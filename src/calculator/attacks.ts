@@ -1105,7 +1105,11 @@ export const calculateAttackDamage = (
     // Lynae, and others, have special Tune Break type attacks that have talents leveled off of their forte
     // also, normal tune break doesn't get affected by resist or resist reduction
     // but the special attacks do element based dmg, so they do
+    // Newer kits mark these on the attack itself (`elementalTuneBreak: true`) and
+    // name the skill tree they level with in `talentRef` (e.g. Lucielle's
+    // responses level with her Intro Skill); the older ones are listed here.
     if (
+      attack.elementalTuneBreak === true ||
       attack.key === "TuneRuptureResponseSpectralAnalysisDMG" ||
       attack.key === "TuneRuptureResponseParticleJetDMG" ||
       attack.key === "TuneRuptureResponseStarburstDMG" ||
@@ -1114,7 +1118,9 @@ export const calculateAttackDamage = (
       attack.key === "HackResponseDataCrashDMG" ||
       attack.key === "SpoofingProgramCrippleMovementDMG"
     ) {
-      talent = attack.talents[context.character.talentData?.forte];
+      const talentRef: keyof NonNullable<typeof context.character.talentData> =
+        attack.talentRef ?? "forte";
+      talent = attack.talents[context.character.talentData?.[talentRef]];
       resistReduction = totalResistReduction;
       resistIgnore = totalResistIgnore;
     }

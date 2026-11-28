@@ -65,6 +65,23 @@ Every `talentModifierMultiply` source on the same attack (self buffs, resonance 
 
 An attack that only exists once a resonance chain (or self buff) is active gets `requiresResonanceChain: "<UnlockKey>"`, and the chain/buff that unlocks it **must** carry an `EnableAttack` modifier listing that same key — e.g. Jianxin S6 (`SequenceNode6TruthfromWithin`) has `{ modifier: "EnableAttack", modifierValue: ["SequenceNode6TruthfromWithinSpecialChiCounter"] }`. The unlock key doesn't have to match the chain's own key, and one chain can unlock several attacks (Aalto S3). Without the `EnableAttack` modifier the attack never unlocks — in the damage panel or in rotations. See `src/calculator/enabledAttacks.ts`.
 
+### Elemental Tune Break responses
+
+Tune Rupture / Tune Concord Responses (and Hack Responses) deal elemental damage through the Tune Break formula: they take resistance and resistance shred, and their multiplier levels with a skill tree. Give the attack `type: "TuneBreak"` and `elementalTuneBreak: true`. It levels with the Forte Circuit by default; if it sits in another tree, name it in `talentRef` (`"basic"`, `"skill"`, `"liberation"` or `"intro"`). Lucielle's responses are under her Intro Skill:
+
+```
+    {
+      key: "TuneRuptureResponseChamberedRoundDMG",
+      label: "Tune Rupture Response - Chambered Round DMG",
+      talents: { "1": "150.00%", ..., "10": "298.22%" },
+      type: "TuneBreak",
+      elementalTuneBreak: true,
+      talentRef: "intro",
+    },
+```
+
+Older kits are listed by key in `calculateAttackDamage` (`src/calculator/attacks.ts`) instead.
+
 ### Base talent multiplier additional
 
 When you need to add a multiplier to the base talent value (e.g. Changli R5), but it's a straight addition to the multiplier (e.g. Zani S3). Only works with Resonance Chains right now.
