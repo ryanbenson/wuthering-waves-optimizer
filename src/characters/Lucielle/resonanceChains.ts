@@ -56,7 +56,9 @@ export const resonanceChains = [
     hasStacks: false,
     modifiers: [
       {
-        modifier: "HealingBonus",
+        // Same wording as Lily's Sequence Node 4: the heal's multiplier is
+        // scaled by 1.3x rather than adding Healing Bonus.
+        modifier: "talentModifierMultiply",
         modifySpecificTalents: ["ResonanceSkillCastingTechniqueHealing"],
         modifierValue: 0.3,
       },
