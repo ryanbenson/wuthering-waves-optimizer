@@ -500,6 +500,9 @@ export const echoSetImageMap: Record<string, string> = {
   HeartofSwornVigil: "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/sets/HeartofSwornVigil.webp",
   FlashofElectricReflection: "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/sets/FlashofElectricReflection.webp",
   FlowerofTingedYearning: "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/sets/FlowerofTingedYearning.webp",
+  // TODO(4.0): upload the set icons to the assets repo and point these at echoes/sets/
+  VowforTomorrow: "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureA1.webp",
+  ThornsofAmbition: "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA3.webp",
 };
 
 export function getEchoSetIconByType(type: string): string {
@@ -544,6 +547,8 @@ export const echoSetLabelMap: Record<string, string> = {
   HeartofSwornVigil: "Heart of Sworn Vigil",
   FlashofElectricReflection: "Flash of Electric Reflection",
   FlowerofTingedYearning: "Flower of Tinged Yearning",
+  VowforTomorrow: "Vow for Tomorrow",
+  ThornsofAmbition: "Thorns of Ambition",
 };
 
 export function getEchoSetLabelByType(type: string): string {

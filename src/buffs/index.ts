@@ -2891,6 +2891,169 @@ While this effect is active, Suoming's Outro Skill grants the incoming Resonator
       alwaysEnabled: false,
     },
   ],
+  Lucielle: [
+    {
+      key: "OutroSkillJusticeCalls",
+      name: `Outro Skill: Justice Calls`,
+      details: `<div>Casting Outro Skill grants all Resonators in the team 25% All DMG Amplification for 30s.</div>`,
+      hasStacks: false,
+      modifiers: [
+        {
+          modifier: "DMGDeepen",
+          modifierValue: 0.25,
+        },
+      ],
+      minStacks: 0,
+      maxStacks: 0,
+      alwaysEnabled: false,
+    },
+    {
+      key: "HeartforgeSynchrony",
+      name: `Heartforge - Synchrony`,
+      details: `<div>Granted to the Resonator who inflicts Tune Rupture - Shifting or Tune Concord - Shifting (Tune Concord - Shifting also grants it to the whole team), or to the whole team by Lucielle's Resonance Liberation at Sequence Node 1. With both <span class="Highlight">Heartforge - Synchrony</span> and <span class="Highlight">Reel-In Ready</span>, the Resonator's ATK is increased: every 0.8% of Lucielle's Energy Regen above 100% counts as 0.1% ATK, up to 20%.</div>`,
+      hasStacks: false,
+      modifiers: [
+        {
+          modifier: "ATK",
+          modifierValue: 0.001,
+          modifierStep: 0.008,
+          minStatValue: 100,
+          maximumValue: 0.2,
+        },
+      ],
+      minStacks: 0,
+      maxStacks: 0,
+      alwaysEnabled: false,
+      inputBase: true,
+      modifierBasedOn: "Energy Regen",
+      realisticBaseAttrValue: 260,
+    },
+    {
+      key: "HeartforgePursuit",
+      name: `Heartforge - Pursuit`,
+      details: `<div>Granted to the Resonator who inflicts Tune Rupture - Shifting or Tune Concord - Shifting, or to the whole team by Lucielle's Resonance Liberation at Sequence Node 1. With both <span class="Highlight">Heartforge - Pursuit</span> and <span class="Highlight">Reel-In Ready</span>, the Resonator's ATK is increased: every 0.8% of Lucielle's Energy Regen above 100% counts as 0.1% ATK, up to 20%.</div>`,
+      hasStacks: false,
+      modifiers: [
+        {
+          modifier: "ATK",
+          modifierValue: 0.001,
+          modifierStep: 0.008,
+          minStatValue: 100,
+          maximumValue: 0.2,
+        },
+      ],
+      minStacks: 0,
+      maxStacks: 0,
+      alwaysEnabled: false,
+      inputBase: true,
+      modifierBasedOn: "Energy Regen",
+      realisticBaseAttrValue: 260,
+    },
+    {
+      key: "SequenceNode2MindAndHeart",
+      name: `Sequence Node 2: Mind and Heart`,
+      details: `<div>A Resonator who inflicts Tune Concord - Shifting or Tune Rupture - Shifting gains <span class="Highlight">Heartforge - Ambush</span>. With both <span class="Highlight">Reel-In Ready</span> and <span class="Highlight">Heartforge - Ambush</span>, every 1% of Lucielle's Energy Regen above 100% increases their Crit. DMG by 0.25%, up to 40%, and their Off-Tune Buildup Rate by 20%.</div>`,
+      hasStacks: false,
+      modifiers: [
+        {
+          modifier: "CritDMG",
+          modifierValue: 0.0025,
+          modifierStep: 0.01,
+          minStatValue: 100,
+          maximumValue: 0.4,
+        },
+      ],
+      minStacks: 0,
+      maxStacks: 0,
+      alwaysEnabled: false,
+      inputBase: true,
+      modifierBasedOn: "Energy Regen",
+      realisticBaseAttrValue: 260,
+    },
+  ],
+  Anna: [
+    {
+      key: "OutroSkillLingeringScentTuneConcord",
+      name: `Outro Skill: Lingering Scent (Tune Concord)`,
+      details: `<div>While Anna is in <span class="Highlight">Resonance Mode - Tune Concord</span>, the incoming Resonator gains 15% All DMG Amplification and 25% Basic Attack DMG Amplification for 14s. Ends early if the Resonator is switched out or Anna switches Resonance Mode.</div>`,
+      hasStacks: false,
+      modifiers: [
+        {
+          modifier: "DMGDeepen",
+          modifierValue: 0.15,
+        },
+        {
+          modifier: "DMGDeepen:Basic",
+          modifierValue: 0.25,
+        },
+      ],
+      minStacks: 0,
+      maxStacks: 0,
+      alwaysEnabled: false,
+    },
+    {
+      key: "OutroSkillLingeringScentTuneRupture",
+      name: `Outro Skill: Lingering Scent (Tune Rupture)`,
+      details: `<div>While Anna is in <span class="Highlight">Resonance Mode - Tune Rupture</span>, the incoming Resonator gains 15% All DMG Amplification for 14s. Ends early if the Resonator is switched out or Anna switches Resonance Mode.</div>`,
+      hasStacks: false,
+      modifiers: [
+        {
+          modifier: "DMGDeepen",
+          modifierValue: 0.15,
+        },
+      ],
+      minStacks: 0,
+      maxStacks: 0,
+      alwaysEnabled: false,
+    },
+    {
+      key: "OutroSkillLingeringScentTuneRuptureShifting",
+      name: `Outro Skill: Lingering Scent (Tune Rupture - Shifting)`,
+      details: `<div>While the Tune Rupture Outro effect is active, after that Resonator inflicts <span class="Highlight">Tune Rupture - Shifting</span>, the All DMG Amplification gained is increased to 40%. Enable together with the Tune Rupture Outro: this adds the extra 25%.</div>`,
+      hasStacks: false,
+      modifiers: [
+        {
+          modifier: "DMGDeepen",
+          modifierValue: 0.25,
+        },
+      ],
+      minStacks: 0,
+      maxStacks: 0,
+      alwaysEnabled: false,
+    },
+    {
+      key: "Bloodbathed",
+      name: `Bloodbathed`,
+      details: `<div>Basic Attack - Crescent Moon Waltz Stage 4 consumes <span class="Highlight">Bloodthirst</span>; Anna's next Outro Skill grants the incoming Resonator <span class="Highlight">Bloodbathed</span>, which gives DMG Bonus for each stack of Bloodthirst consumed. Stacks are the Bloodthirst consumed. The beta text has scrambled numbers here: this assumes 1% DMG Bonus per stack, up to 40%. Verify before relying on it.</div>`,
+      // `stacks` is the Bloodthirst consumed by Crescent Moon Waltz Stage 4
+      hasStacks: true,
+      modifiers: [
+        {
+          modifier: "DMGBonus",
+          modifierValue: 0.01,
+        },
+      ],
+      minStacks: 0,
+      maxStacks: 40,
+      alwaysEnabled: false,
+    },
+    {
+      key: "SequenceNode2NewMoonEclipsed",
+      name: `Sequence Node 2: New Moon Eclipsed`,
+      details: `<div>While Anna is in <span class="Highlight">Resonance Mode - Tune Rupture</span>, Resonators with <span class="Highlight">Bloodbathed</span> gain an additional 1% DMG Bonus for every stack of Bloodthirst consumed by Basic Attack - Crescent Moon Waltz Stage 4, up to 40%. Stacks are the Bloodthirst consumed.</div>`,
+      // `stacks` is the Bloodthirst consumed by Crescent Moon Waltz Stage 4
+      hasStacks: true,
+      modifiers: [
+        {
+          modifier: "DMGBonus",
+          modifierValue: 0.01,
+        },
+      ],
+      minStacks: 0,
+      maxStacks: 40,
+      alwaysEnabled: false,
+    },
+  ],
 };
 
 export const allEchoBuffs = [
@@ -3267,6 +3430,44 @@ CD: 20s`,
         modifierValue: 0.15,
       },
     ],
+    alwaysEnabled: false,
+  },
+  {
+    key: "VowforTomorrow",
+    name: "Vow for Tomorrow",
+    details: `When the Resonator heals another Resonator in the team, they gain Dusk for 3s. Each time they lose HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and all Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%, for 30s.`,
+    imageUrl: "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureA1.webp",
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "AllElementAttributeBonus",
+        modifierValue: 0.001,
+        maximumValue: 0.25,
+        modifierStep: 0.01,
+        minStatValue: 0,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+    inputBase: true,
+    modifierBasedOn: "Energy Regen",
+    realisticBaseAttrValue: 250,
+  },
+  {
+    key: "ThornsofAmbition",
+    name: "Thorns of Ambition",
+    details: `When the Resonator inflicts Tune Concord - Shifting on an enemy, they gain the following effect for 10s: After casting their Outro Skill, increase the ATK of the incoming Resonator by 40% for 10s or until they are switched out.`,
+    imageUrl: "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA3.webp",
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "ATK",
+        modifierValue: 0.4,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
     alwaysEnabled: false,
   },
 ];
@@ -3662,6 +3863,52 @@ export const allWeaponTeamBuffs = [
     minStacks: 0,
     maxStacks: 0,
     details: `When the wielder provides healing with Heavy Attack, the active Resonator gains 24%/30%/36%/42%/48% Echo Skill DMG Bonus for 30s. Effects of the same name do not stack.`,
+    alwaysEnabled: false,
+  },
+  {
+    name: "Meow",
+    key: "MeowATK",
+    weaponType: "Pistol",
+    hasStacks: false,
+    imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/weapons/Meow.png",
+    modifiers: [
+      {
+        modifier: "ATK",
+        modifierByRefinement: {
+          "1": 0.2,
+          "2": 0.25,
+          "3": 0.3,
+          "4": 0.35,
+          "5": 0.4,
+        },
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    details: `When the wielder gains 3 stacks of Final Blaze by losing HP, the ATK of all nearby Resonators in the team is increased by 20%/25%/30%/35%/40% for 30s. Effects of the same name do not stack.`,
+    alwaysEnabled: false,
+  },
+  {
+    name: "Nightmare's Desire",
+    key: "NightmaresDesireTeamDMG",
+    weaponType: "Rectifier",
+    hasStacks: false,
+    imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/weapons/NightmaresDesire.png",
+    modifiers: [
+      {
+        modifier: "DMGBonus",
+        modifierByRefinement: {
+          "1": 0.24,
+          "2": 0.3,
+          "3": 0.36,
+          "4": 0.42,
+          "5": 0.48,
+        },
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    details: `When the wielder inflicts Tune Concord - Shifting or Tune Rupture - Shifting on a target, Resonators in the team deal 24%/30%/36%/42%/48% more DMG for 30s. Effects of the same name do not stack.`,
     alwaysEnabled: false,
   },
 ];

@@ -1,0 +1,112 @@
+export const resonanceChains = [
+  {
+    key: `SequenceNode1ScarletVerdict`,
+    name: `Sequence Node 1: Scarlet Verdict`,
+    details: `<div><span style="color:#ffd12f;" class="font-bold">Basic Attack - Crescent Moon Waltz</span> is immune to interruption and its DMG Multiplier is increased by 100%. <span style="color:#ffd12f;" class="font-bold">Basic Attack - Crescent Moon Waltz Stage 3</span> can pull in targets within range.<br>Each time Anna leaves combat or is revived, if she remains out of combat for a short time with few stacks of <span style="color:#ffd12f;" class="font-bold">Bloodthirst</span>, she gains <span style="color:#ffd12f;" class="font-bold">Bloodthirst</span> (exact values not in the beta data yet).</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM1_UI.webp`,
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "talentModifierMultiply",
+        modifySpecificTalents: [
+          "BasicAttackCrescentMoonWaltzStage1DMG",
+          "BasicAttackCrescentMoonWaltzStage2DMG",
+          "BasicAttackCrescentMoonWaltzStage3DMG",
+          "BasicAttackCrescentMoonWaltzStage4DMG",
+          "BasicAttackCrescentMoonWaltzOvertureDMG",
+          "BasicAttackCrescentMoonWaltzFinaleDMG",
+        ],
+        modifierValue: 1,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+  },
+  {
+    key: `SequenceNode2NewMoonEclipsed`,
+    name: `Sequence Node 2: New Moon Eclipsed`,
+    details: `<div>For every 1 stacks of <span style="color:#ffd12f;" class="font-bold">Bloodthirst</span> consumed by casting <span style="color:#ffd12f;" class="font-bold">Basic Attack - Crescent Moon Waltz Stage 4</span>, Resonators in the <span style="color:#ffd12f;" class="font-bold">Bloodbathed</span> state gain the following effects based on Anna's <span style="color:#ffd12f;" class="font-bold">Resonance Mode</span>:<br>- While Anna is in <span style="color:#ffd12f;" class="font-bold">Resonance Mode - Tune Rupture</span>, they gain an additional 1% DMG Bonus, up to 40%.<br>- While Anna is in <span style="color:#ffd12f;" class="font-bold">Resonance Mode - Tune Concord</span>, the first time they inflict <span style="color:#ffd12f;" class="font-bold">Tune Concord - Shifting</span>, their Tune Break Boost is increased by an additional 100% points, up to 10% points.</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM2_UI.webp`,
+    hasStacks: false,
+    modifiers: [],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+  },
+  {
+    key: `SequenceNode3FullMoonCrowned`,
+    name: `Sequence Node 3: Full Moon Crowned`,
+    details: `<div>The DMG Multiplier of <span style="color:#ffd12f;" class="font-bold">Resonance Skill - Voracity: Eclipse</span> is increased by 80%.<br>Casting <span style="color:#ffd12f;" class="font-bold">Basic Attack - Crescent Moon Waltz: Overture</span> additionally restores 20 point of <span style="color:#ffd12f;" class="font-bold">Gluttony</span>.</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM3_UI.webp`,
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "talentModifierMultiply",
+        modifySpecificTalents: ["ResonanceSkillVoracityEclipseDMG"],
+        modifierValue: 0.8,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+  },
+  {
+    key: `SequenceNode4BeyondTheSunWithinTheShade`,
+    name: `Sequence Node 4: Beyond the Sun, Within the Shade`,
+    details: `<div>Anna's ATK is increased by 20%.</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM4_UI.webp`,
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "ATK",
+        modifierValue: 0.2,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+  },
+  {
+    key: `SequenceNode5FlawedJustice`,
+    name: `Sequence Node 5: Flawed Justice`,
+    details: `<div>The DMG Multiplier of <span style="color:#ffd12f;" class="font-bold">Resonance Liberation - Moonlit Kiss</span> is increased by 50%.</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM5_UI.webp`,
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "talentModifierMultiply",
+        modifySpecificTalents: ["MoonlitKissDMG"],
+        modifierValue: 0.5,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+  },
+  {
+    key: `SequenceNode6EvernightRevelry`,
+    name: `Sequence Node 6: Evernight Revelry`,
+    details: `<div>Casting <span style="color:#ffd12f;" class="font-bold">Resonance Skill - Pyre of Desire</span> grants Anna the following effect: when <span style="color:#ffd12f;" class="font-bold">Basic Attack - Crescent Moon Waltz</span> or <span style="color:#ffd12f;" class="font-bold">Resonance Skill - Voracity: Eclipse</span> deals DMG, Anna's Crit. DMG is increased by 300% for 8s. This effect can be triggered once every 25s.<br>For every 1 stack of <span style="color:#ffd12f;" class="font-bold">Bloodthirst</span> consumed when casting <span style="color:#ffd12f;" class="font-bold">Resonance Skill - Voracity: Eclipse</span>, the skill additionally gains 2% DMG Bonus. This effect is removed after casting the skill.<br>While in the <span style="color:#ffd12f;" class="font-bold">Eclipse Phantom</span> form, Anna gains <SapTag=5>25%</SapTag> stack of <span style="color:#ffd12f;" class="font-bold">Bloodthirst</span> each time she defeats a target.</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM6_UI.webp`,
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "CritDMG",
+        modifySpecificTalents: [
+          "BasicAttackCrescentMoonWaltzStage1DMG",
+          "BasicAttackCrescentMoonWaltzStage2DMG",
+          "BasicAttackCrescentMoonWaltzStage3DMG",
+          "BasicAttackCrescentMoonWaltzStage4DMG",
+          "BasicAttackCrescentMoonWaltzOvertureDMG",
+          "BasicAttackCrescentMoonWaltzFinaleDMG",
+          "ResonanceSkillVoracityEclipseDMG",
+        ],
+        modifierValue: 3,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+  }
+];

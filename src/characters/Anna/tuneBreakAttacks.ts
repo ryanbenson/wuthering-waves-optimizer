@@ -1,0 +1,13 @@
+export const tuneBreakAttacks = {
+  name: "Tune Break: Bloom of Voracity",
+  description: `<div>Anna can perform <span style="color:#ffd12f;" class="font-bold">Tune Break</span> against targets with full <span style="color:#ffd12f;" class="font-bold">Off-Tune Level</span>.</span><br><br>While in <span style="color:#ffd12f;" class="font-bold">Resonance Mode - Tune Concord</span>, gain the following effects:<br>- Anna can inflict <span style="color:#ffd12f;" class="font-bold">Tune Concord - Shifting</span> on targets.<br>- Responding to <span style="color:#ffd12f;" class="font-bold">Tune Concord - Interfered</span>: When a nearby Resonator in the team with the ability to respond to <span style="color:#ffd12f;" class="font-bold">Tune Concord - Interfered</span> deals DMG to a target in the <span style="color:#ffd12f;" class="font-bold">Tune Concord - Interfered</span> state, Anna casts <span style="color:#ffd12f;" class="font-bold">Tune Concord Response - Bloom of Voracity</span>, dealing <span style="color:#ffd12f;" class="font-bold">Tune Concord DMG</span> and removing 1 stack of <span style="color:#ffd12f;" class="font-bold">Tune Concord - Interfered</span>. Each target can be damaged by this skill up to once per second. Damage dealt when responding to <span style="color:#ffd12f;" class="font-bold">Tune Concord - Interfered</span> cannot respond to <span style="color:#ffd12f;" class="font-bold">Tune Concord - Interfered</span>.</span><br><br>While in <span style="color:#ffd12f;" class="font-bold">Resonance Mode - Tune Rupture</span>, gain the following effects:<br>- Anna can inflict <span style="color:#ffd12f;" class="font-bold">Tune Rupture - Shifting</span> on targets.<br>- Anna can respond to <span style="color:#ffd12f;" class="font-bold">Tune Rupture - Interfered</span> and <span style="color:#ffd12f;" class="font-bold">Tune Concord - Interfered</span>.<br>Responding to <span style="color:#ffd12f;" class="font-bold">Tune Rupture - Interfered</span>: When a nearby Resonator in the team deals <span style="color:#ffd12f;" class="font-bold">Tune Break</span> DMG to a target and inflicts the <span style="color:#ffd12f;" class="font-bold">Tune Rupture - Interfered</span> state, Anna casts <span style="color:#ffd12f;" class="font-bold">Tune Rupture Response - Bloom of Voracity</span>. Each target can be damaged by this skill up to once every 8s.</div>`,
+  icon: "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconNor/SP_IconWeakPointBreakMagic.webp",
+  attacks: [
+    {
+      key: "TuneBreakDMG",
+      label: "Tune Break DMG",
+      talent: "1600.00%",
+      type: "TuneBreak",
+    }
+  ],
+};

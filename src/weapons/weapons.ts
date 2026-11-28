@@ -86,6 +86,7 @@ const rectifiersList = {
     { key: "FreezeFrame", name: "Freeze Frame", mainStat: "CritRate" },
     { key: "LetheanElegy", name: "Lethean Elegy", mainStat: "CritRate" },
     { key: "LuminousHymn", name: "Luminous Hymn", mainStat: "CritRate" },
+    { key: "NightmaresDesire", name: "Nightmare's Desire", mainStat: "CritRate" },
     { key: "RimeDrapedSprouts", name: "Rime-Draped Sprouts", mainStat: "CritDMG" },
     { key: "StellarSymphony", name: "Stellar Symphony", mainStat: "EnergyRegen" },
     { key: "Stringmaster", name: "Stringmaster", mainStat: "CritRate" },
@@ -121,6 +122,7 @@ const pistolsList = {
   five: [
     { key: "Lullaby", name: "Lullaby", mainStat: "EnergyRegen" },
     { key: "LuxUmbra", name: "Lux & Umbra", mainStat: "CritDMG" },
+    { key: "Meow", name: "Meow", mainStat: "EnergyRegen" },
     { key: "PhasicHomogenizer", name: "Phasic Homogenizer", mainStat: "CritDMG" },
     { key: "SkullThrasher", name: "Skull Thrasher", mainStat: "CritDMG" },
     { key: "SpectralTrigger", name: "Spectral Trigger", mainStat: "CritDMG" },

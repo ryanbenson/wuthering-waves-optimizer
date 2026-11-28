@@ -34,7 +34,9 @@ export const twoSetBonuses: string[] = [
   "Lamp of Nether Road 2 Set",
   "Heart of Sworn Vigil 2 Set",
   "Flash of Electric Reflection 2 Set",
-  "Flower of Tinged Yearning 2 Set"
+  "Flower of Tinged Yearning 2 Set",
+  "Vow for Tomorrow 2 Set",
+  "Thorns of Ambition 2 Set",
 ];
 export const threeSetBonuses: string[] = [
   "Crown of Valor 3 Set",
@@ -75,6 +77,8 @@ export const fiveSetBonuses: string[] = [
   "Heart of Sworn Vigil 5 Set",
   "Flash of Electric Reflection 5 Set",
   "Flower of Tinged Yearning 5 Set",
+  "Vow for Tomorrow 5 Set",
+  "Thorns of Ambition 5 Set",
 ];
 
 /** Reverse map: set display label -> set type key (built once) */
@@ -978,6 +982,46 @@ export const setBonusEffectsOne: Record<string, EchoSetBonus> = {
       },
     ],
     details: `Healing + 10%`,
+  },
+  "Vow for Tomorrow 2 Set": {
+    name: "Vow for Tomorrow",
+    key: "VowforTomorrow2Set",
+    passives: [
+      {
+        key: "VowforTomorrow",
+        details: `Healing + 10%`,
+        modifiers: [
+          {
+            modifier: "HealingBonus",
+            modifierValue: 10,
+          },
+        ],
+        minStacks: 0,
+        maxStacks: 0,
+        alwaysEnabled: true,
+      },
+    ],
+    details: `Healing + 10%`,
+  },
+  "Thorns of Ambition 2 Set": {
+    name: "Thorns of Ambition",
+    key: "ThornsofAmbition2Set",
+    passives: [
+      {
+        key: "ThornsofAmbitionFusion",
+        details: `Fusion DMG + 10%`,
+        modifiers: [
+          {
+            modifier: "Fusion",
+            modifierValue: 10,
+          },
+        ],
+        minStacks: 0,
+        maxStacks: 0,
+        alwaysEnabled: true,
+      },
+    ],
+    details: `Fusion DMG + 10%`,
   },
 };
 
@@ -1889,6 +1933,38 @@ When Snowfall is removed, only one of the effects above can be triggered.`,
       },
     ],
     details: `Healing a Resonator in the team increases the ATK of all Resonators in the team by 10% for 30s. Effects of the same name cannot be stacked. While the effect is active, if the Resonator gains Unison or triggers Unison Response, their ATK is further increased by 15%.`,
+  },
+  "Vow for Tomorrow 5 Set": {
+    name: "Vow for Tomorrow",
+    key: "VowforTomorrow5Set",
+    passives: [
+      {
+        key: "VowforTomorrow5SetAllDMG",
+        details: `When the Resonator heals another Resonator in the team, they gain Dusk for 3s. Each time they lose HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and all Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%, for 30s.`,
+        modifiers: [
+          {
+            modifier: "AllElementAttributeBonus:AdditionalBase",
+            modifierValue: 0.001,
+            maximumValue: 0.25,
+            modifierStep: 1,
+            modifierBasedOn: "EnergyRegen",
+            modifierTargetAttr: "AllElementAttributeBonus",
+            minStatValue: 0,
+          },
+        ],
+        minStacks: 0,
+        maxStacks: 0,
+        alwaysEnabled: false,
+      },
+    ],
+    details: `When the Resonator heals another Resonator in the team, they gain Dusk for 3s. Each time they lose HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and all Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%, for 30s.`,
+  },
+  "Thorns of Ambition 5 Set": {
+    name: "Thorns of Ambition",
+    key: "ThornsofAmbition5Set",
+    // Only the incoming Resonator benefits: see ThornsofAmbition in allEchoBuffs
+    passives: [],
+    details: `When the Resonator inflicts Tune Concord - Shifting on an enemy, they gain the following effect for 10s: After casting their Outro Skill, increase the ATK of the incoming Resonator by 40% for 10s or until they are switched out.`,
   },
 };
 
