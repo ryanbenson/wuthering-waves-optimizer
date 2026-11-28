@@ -24,16 +24,26 @@ const WEAPON_SINGULAR_MAP: Record<string, string> = {
   Pistol: "Pistol",
 };
 
-export function toCharacterKey(displayName: string): string {
+function toPascalKey(displayName: string): string {
   const parts = displayName.match(/[a-zA-Z0-9]+/g) ?? [];
   return parts
     .map((part) => part.charAt(0).toUpperCase() + part.slice(1).toLowerCase())
     .join("");
 }
 
+/**
+ * Character and weapon keys drop apostrophes before splitting, so
+ * "Nightmare's Desire" becomes `NightmaresDesire` (like `BloodpactsPledge`),
+ * not `NightmareSDesire`. Echo and enemy keys keep the old split: some
+ * shipped keys (e.g. `pilgrimSShell`) depend on it.
+ */
+export function toCharacterKey(displayName: string): string {
+  return toPascalKey(displayName.replace(/['\u2019]/g, ""));
+}
+
 export function toEchoKey(displayName: string): string {
   const normalized = displayName.normalize("NFD").replace(/\p{M}/gu, "");
-  return toCharacterKey(normalized);
+  return toPascalKey(normalized);
 }
 
 export function toEnemyKey(displayName: string): string {
