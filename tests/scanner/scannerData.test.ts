@@ -4,7 +4,17 @@ import {
   resolveEchoByNameAndCost,
   setScannerGameData,
 } from "@wutheringtools/scanner-core";
-import { buildScannerData, buildScannerDataFile, SCANNER_DATA_VERSION } from "../../src/scanner/scannerData";
+import {
+  buildScannerData,
+  buildScannerDataFile,
+  SCANNER_DATA_VERSION,
+  SCANNER_LEVELS,
+} from "../../src/scanner/scannerData";
+import { verboseStatLabelMap } from "../../src/echoes/stats";
+import { WEAPON_MAIN_STAT_LABELS } from "../../src/weapons/weapons";
+import { getWeaponData as blazingBrilliance } from "../../src/weapons/Swords/BlazingBrilliance";
+import { character as jinhsiLevels } from "../../src/characters/Jinhsi/character";
+import { buffs as jinhsiBuffs } from "../../src/characters/Jinhsi/buffs";
 import { mainEchoesData } from "../../src/echoes/index";
 import { allCharactersList } from "../../src/characters/characters";
 
@@ -58,5 +68,84 @@ describe("scanner-data.json", () => {
     expect(a.version).toBe(SCANNER_DATA_VERSION);
     expect(a.hash).toBe(sha256(JSON.stringify(a.data)));
     expect(a.hash).toMatch(/^[0-9a-f]{64}$/);
+  });
+
+  describe("weapon stats by level", () => {
+    const data = buildScannerData();
+
+    it("gives every weapon its main stat and every level, 3★ and up to 90", () => {
+      for (const weapon of data.weapons) {
+        expect(Object.keys(WEAPON_MAIN_STAT_LABELS)).toContain(weapon.mainStat);
+        const levels = Object.keys(weapon.levels).sort();
+        const expected = weapon.rarity >= 3 ? SCANNER_LEVELS : SCANNER_LEVELS.filter((l) => !/^(80|90|70\+)/.test(l));
+        expect(levels, weapon.key).toEqual([...expected].sort());
+        for (const row of Object.values(weapon.levels)) {
+          expect(row.attack, weapon.key).toBeGreaterThan(0);
+          expect(row.mainStatValue, weapon.key).toBeGreaterThan(0);
+        }
+      }
+    });
+
+    it("copies the weapon's own table", () => {
+      const weapon = data.weapons.find((w) => w.key === "BlazingBrilliance")!;
+      const source = blazingBrilliance();
+      expect(weapon.mainStat).toBe(source["90"].modifier);
+      expect(weapon.levels["90"]).toEqual({ attack: 587, mainStatValue: 0.486 });
+      expect(weapon.levels["20+"]).toEqual({ attack: source["20+"].attack, mainStatValue: source["20+"].modifierValue });
+    });
+  });
+
+  describe("character stats and self buffs", () => {
+    const data = buildScannerData();
+    const jinhsi = data.characters.find((c) => c.key === "Jinhsi")!;
+
+    it("gives every character an element and base stats at every level", () => {
+      for (const character of data.characters) {
+        expect(character.element, character.key).toBeTruthy();
+        expect(Object.keys(character.levels).sort(), character.key).toEqual([...SCANNER_LEVELS].sort());
+      }
+      expect(jinhsi.levels["90"]).toEqual({ hp: 10825, attack: 412, defense: 1258 });
+      expect(jinhsi.levels["20+"]).toEqual(jinhsiLevels["20+"]);
+    });
+
+    it("publishes only Stat Bonus and Inherent Skill buffs, without descriptions", () => {
+      const expected = jinhsiBuffs
+        .map((buff) => buff.key)
+        .filter((key) => key.startsWith("StatBonus") || key.startsWith("InherentSkill"));
+      expect(jinhsi.buffs.map((buff) => buff.key)).toEqual(expected);
+      for (const character of data.characters) {
+        for (const buff of character.buffs) {
+          expect(Object.keys(buff).every((field) => ["key", "name", "kind", "stat", "value"].includes(field))).toBe(true);
+          expect(buff.kind).toBe(buff.key.startsWith("StatBonus") ? "statBonus" : "inherentSkill");
+        }
+      }
+    });
+
+    it("gives every Stat Bonus a known stat and a fractional value", () => {
+      const stats = new Set(Object.values(verboseStatLabelMap));
+      for (const character of data.characters) {
+        for (const buff of character.buffs.filter((b) => b.kind === "statBonus")) {
+          expect(stats.has(buff.stat!), `${character.key} ${buff.key}`).toBe(true);
+          expect(buff.value).toBeGreaterThan(0);
+          expect(buff.value).toBeLessThan(1);
+        }
+      }
+    });
+
+    it("gives an Inherent Skill a stat only when it's one plain, unconditional stat", () => {
+      expect(jinhsi.buffs.find((b) => b.key === "InherentSkillRadiantSurge")).toEqual({
+        key: "InherentSkillRadiantSurge",
+        name: "Inherent Skill: Radiant Surge",
+        kind: "inherentSkill",
+        stat: "Spectro",
+        value: 0.2,
+      });
+      // A talent-multiplier buff has no stat to publish.
+      expect(jinhsi.buffs.find((b) => b.key === "InherentSkillConvergedFlash")).toEqual({
+        key: "InherentSkillConvergedFlash",
+        name: "Inherent Skill: Converged Flash",
+        kind: "inherentSkill",
+      });
+    });
   });
 });

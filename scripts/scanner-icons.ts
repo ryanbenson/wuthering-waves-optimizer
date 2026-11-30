@@ -22,7 +22,7 @@
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
 import sharp from "sharp";
-import { buildScannerData } from "../src/scanner/scannerData";
+import { runnerImport } from "vite";
 import type { IconSource, ScannerIconsFile } from "../src/scanner/scannerAssets";
 
 const TARGET = new URL("../src/scanner/scanner-icons.json", import.meta.url);
@@ -33,7 +33,12 @@ const ECHO_QUALITY = 70;
 const MAX_BYTES = 5 * 1024 * 1024;
 
 const all = process.argv.includes("--all");
-const data = buildScannerData();
+// scannerData.ts uses import.meta.glob, so it's loaded through Vite rather than imported.
+const { module: scannerData } = await runnerImport<typeof import("../src/scanner/scannerData")>(
+  new URL("../src/scanner/scannerData.ts", import.meta.url).pathname,
+  { configFile: false, logLevel: "warn", resolve: { alias: { "@": new URL("../src", import.meta.url).pathname } } },
+);
+const data = scannerData.buildScannerData();
 
 let previous: ScannerIconsFile | null = null;
 try {

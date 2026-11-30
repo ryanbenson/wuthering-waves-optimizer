@@ -39,6 +39,7 @@ tags: [scanner, data, interop]
 ## Updates
 
 - 2026-10-10: echoes also carry `icon`, the URL of the echo's picture on the assets site (or null). Additive, so `version` stays 1. Wavescan bundles small copies (from wherever the URL points) to show next to echo names.
+- 2026-11-30 (#750): weapons carry `mainStat` and `levels` (base ATK and main-stat value per level); characters carry `element`, `levels` (base HP/ATK/DEF per level) and `buffs`, their Stat Bonus and Inherent Skill nodes as `{ key, name, kind, stat?, value? }`. `stat`/`value` are set only when the buff is one panel stat (not stacking, not tied to specific skills), whatever turns it on in game; buff descriptions and talent modifiers aren't published. Level keys are `SCANNER_LEVELS` (`"1"` … `"90"`, with `"20+"` etc. for ascended); 1–2★ weapons stop at 70, and the build fails if a weapon's table disagrees with its registry `mainStat`. Values are fractions, as in the app. Additive, so `version` stays 1. The file grew to about 265 KB (26 KB gzipped). The per-entity tables are read with `import.meta.glob`, so `vite.config.ts` and `scripts/scanner-icons.ts` load `scannerData.ts` through Vite's `runnerImport` rather than importing it.
 
 ## Related
 
