@@ -44,7 +44,7 @@ const weaponData: WeaponData = {
   "1": {
     attack: 22,
     modifier: "ATK",
-    modifierValue: 0.033,
+    modifierValue: 0.032,
   },
   "20": {
     attack: 57,
