@@ -262,3 +262,48 @@ The source lives in the Wuthering Tools repo under [`packages/scanner-core/`](ht
 ## License
 
 [GPL-3.0-or-later](https://github.com/ryanbenson/wuthering-waves-optimizer/blob/master/LICENSE). Not affiliated with Kuro Games. Wuthering Waves is a trademark of Kuro Games.
+
+## Weapon reference review
+
+The optional weapon reference helpers validate **already parsed observations**;
+they do not parse OCR text or capture weapon panels. Supply a weapon reference
+directly (e.g. an entry from the scanner-data payload). Unlike the echo parsers,
+these functions do not require `setScannerGameData` and do not cache tables.
+
+```ts
+import { reviewWeaponReference, weaponReferenceFlags } from "@wutheringtools/scanner-core";
+
+const reference = {
+  rarity: 3,
+  mainStat: "EnergyRegen",
+  levels: { "1": { attack: 24, mainStatValue: 0.072 } },
+};
+const observed = {
+  level: 1, maxLevel: 20, attack: 24,
+  secondary: { label: "Energy Regen", value: 7.2, percent: true },
+};
+const review = reviewWeaponReference(reference, observed);
+// { level: "valid", attack: "valid", secondary: "valid", secondaryKind: "valid" }
+const flags = weaponReferenceFlags(reference, observed); // []
+```
+
+- Reference values are fractional (0.072 means 7.2%); observations use displayed
+  percentage points. The comparison rounds the reference to the nearest tenth
+  of a percentage point. A difference is reported, not automatically corrected.
+  This is a conservative review policy, not a guarantee of game display rounding.
+- `weaponLevelKey(level, maxLevel)` distinguishes exact ascensions (20/20 →
+  "20", 20/40 → "20+") and rejects impossible pairs. 1–2★ references are
+  limited to level/cap 70.
+- Each review field is `valid`, `mismatch`, `not-observed` or `unavailable`.
+  Level validity means a legal observed level/cap, not that a numeric reference
+  row exists. `secondaryKind` checks the expected label and percent unit
+  independently of the numeric value.
+- Use `null` for an unread field. Missing/sparse/malformed reference rows are
+  unavailable; no interpolation or invented observations. Typed inputs are
+  expected (this is not an untrusted JSON schema validator).
+- `weaponReferenceFlags` lists only mismatches, without duplicates. An empty
+  array does not mean every field was read or could be verified.
+
+The host owns OCR confidence, user review and storage. Neither function changes
+its inputs. Weapon identity, rank, owner, layouts and material parsing are
+outside this API.
