@@ -45,6 +45,33 @@ Copying it would fork it; the API proof of concept already drifted that way. The
 - **Do** bump the package version when a change should reach Wavescan.
 - **Don't** import `src/echoes/*` (or any app module) from the package; pass new data through `ScannerGameData` instead.
 
+## Extension: standalone weapon reference validation (2026-12-03)
+
+The package also provides pure review functions for already parsed weapon
+observations, initially for the external WuWa Companion host. Neither Wuthering
+Tools nor Wavescan calls this weapon API yet. Keeping the validation here avoids
+duplicating game-rule and reference comparisons across scanner hosts.
+
+**Decision:** `weaponReference` accepts a structural weapon reference explicitly
+per call, rather than adding weapon tables to `ScannerGameData`. The host already
+has the reference (for example from scanner-data.json); a per-call input keeps
+validation independent of global state, table initialization and caching. This
+is a narrow exception to the data-injection guidance above. Existing echo
+parsers and their `ScannerGameData` contract are unchanged. Weapon OCR,
+identity, capture, storage and UI remain outside this API.
+
+**Consequences:** the package maintains a public weapon validation contract even
+before its existing apps use it. Tests cover exact ascension keys, missing and
+incomplete observations, mismatches and generated reference compatibility.
+The package still has no runtime dependencies or bundled game tables. The
+additive API ships in 0.4.0 through the existing staged publishing process;
+maintainer approval remains required.
+
+**Guidance:** prefer explicit per-call input for this self-contained validation;
+do not infer a general replacement for `ScannerGameData`. Review mismatches
+without replacing observations, and keep unverified values distinguishable
+from valid ones.
+
 ## Related
 
 - `packages/scanner-core/`, `src/scanner/gameData.ts`, [docs/scanner.md](../scanner.md), [ADR 0032](./0032-echo-screen-scanner.md)
