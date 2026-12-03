@@ -1,11 +1,13 @@
 # @wutheringtools/scanner-core
 
-Turns OCR text from the **Wuthering Waves echo screen** (Bag → Echoes) into structured echo data: name, set, cost, main stat and substats, with a confidence flag on every field.
+Shared Wuthering Waves scanner logic: parses OCR text from the **echo screen** (Bag → Echoes) into structured echo data with field confidence, and validates **already parsed weapon stats** against host-supplied references.
 
-It's the shared scanning logic behind two apps:
+Its echo scanning logic is shared by two apps:
 
 - **[Wuthering Tools](https://wutheringtools.com)**: the in-browser echo scanner (screen share or video upload).
 - **[Wavescan](https://wavescan.app)**: a desktop app that reads the game window directly.
+
+The standalone weapon reference API is intended for external scanner hosts, initially Mugen Art Lab's WuWa Companion; it is not integrated into either app's weapon UI.
 
 It's plain TypeScript with **no runtime dependencies** and no DOM, Vue or framework code, so it runs in a browser, a web worker, a webview or Node.
 
@@ -27,6 +29,7 @@ You bring the **pixels** and the **OCR**. This package knows **where to look** a
 | Validates substats against legal roll values and flags anything doubtful | Show results and save them |
 | Builds dedupe signatures, so the same echo isn't imported twice | Supply the game data (see below) |
 | Filters and summarises results for a review screen | |
+| Validates parsed weapon levels and stats against an explicit reference | Parse weapon observations and supply the reference for that weapon |
 
 The current layouts were measured on the **English** client at **16:10 and 16:9** aspect ratios.
 
@@ -213,56 +216,6 @@ const summary = summarizeCandidates(candidates, context);
 
 ---
 
-## API at a glance
-
-| Module | Highlights |
-|---|---|
-| `gameData` | `setScannerGameData`, `scannerGameData`, `ScannerGameData`, `ScannerEcho` |
-| `layout` | Region constants (`NAME_BLOCK`, `SUBSTAT_LABEL_COLUMN`, …), `toPixelRegion`, `isSupportedAspect`, `SUPPORTED_ASPECT_RANGE` |
-| `contentRect` | `detectContentRect`: finds the game area inside a frame with a title bar or letterboxing |
-| `layoutCheck` | `readsAsPanel`, `createLayoutCheck`: confirms the echo panel is really where the layout expects |
-| `fingerprint` | `computeFingerprint`, `fingerprintDistance`, `countChangedCells` |
-| `stability` | `createStableFrameDetector` |
-| `queue` | `createSerialQueue` |
-| `parse` | `parseEchoCandidate`, `resolveEchoByNameAndCost`, `matchEchoName`, `inferCostFromSecondaryStat`, `parseSubstatColumns`, `normalizeStatLabel`, `parseStatRow` |
-| `review` | `filterCandidates`, `summarizeCandidates`, `needsAttention`, `hasLowConfidence` |
-| `dedupe` | `computeSignature`, `createDedupeSet` |
-| `parsedEchoMapping` | `mapParsedEchoes`, `isEmptyParsedEcho`, `getSubstatType`, `getSubstatValue`. An empty slot (no echo, set, main stat or substat value) never gets an `echoId`, so it isn't saved to an inventory (`ParsedSubstat` is exported from the root as `LooseParsedSubstat`) |
-| `echoIdentity` | `getEchoIdentityKey`, `buildIdentityKeySet` |
-| `equippedBy` | `matchEquippedBy`, `findEquippedByName`, `PLAYER_CHARACTER_KEY`, `isPlayerCharacterKey` |
-| `levenshtein` | `levenshteinSimilarity`, `prefixTolerantSimilarity` |
-| `types` | `RegionFrac`, `FrameSize`, `OcrLine`, `ParsedEchoSlot`, `ScanCandidate`, `FieldConfidence` |
-
-Import everything from the package root, or a single module by path, e.g. `@wutheringtools/scanner-core/layout`. Full TypeScript types are included.
-
-The package is ESM only and works in Node 18+ and in bundlers (Vite, webpack, esbuild, Rollup).
-
----
-
-## How it was built
-
-The layouts and parsing rules come from real captures of the game: screenshots and videos at 2880×1800, 2800×1752 and 2304×1440. They're refined by fixing real misreads, each of which became a test. The reasoning behind each design choice is documented in the Wuthering Tools repo:
-
-- [`docs/scanner.md`](https://github.com/ryanbenson/wuthering-waves-optimizer/blob/master/docs/scanner.md): how the region numbers were measured, why echoes are identified by name before set icon, how substat columns are paired, and accuracy notes.
-- [ADR 0032](https://github.com/ryanbenson/wuthering-waves-optimizer/blob/master/docs/adr/0032-echo-screen-scanner.md) (scanner design) and [ADR 0034](https://github.com/ryanbenson/wuthering-waves-optimizer/blob/master/docs/adr/0034-scanner-core-package.md) (this package).
-
----
-
-## Contributing and releases
-
-The source lives in the Wuthering Tools repo under [`packages/scanner-core/`](https://github.com/ryanbenson/wuthering-waves-optimizer/tree/master/packages/scanner-core), where its tests also live (`tests/scanner/`). Misreads are best reported with a screenshot of the echo panel. Please black out your User ID (bottom-right of the screen) first.
-
-- Relative imports in the source use `.js` extensions (`./parse.js`), so the build is valid Node ESM. Keep that when adding files.
-- Keep the package free of DOM, Vue and app imports. New data goes through `ScannerGameData`.
-- **Releasing:**
-  1. Bump `version` in `package.json` and merge to `master`.
-  2. CI tests, builds and **stages** the release on npm via Trusted Publishing (no tokens).
-  3. A maintainer approves it on npmjs.com with 2FA, and it goes live.
-
-## License
-
-[GPL-3.0-or-later](https://github.com/ryanbenson/wuthering-waves-optimizer/blob/master/LICENSE). Not affiliated with Kuro Games. Wuthering Waves is a trademark of Kuro Games.
-
 ## Weapon reference review
 
 The optional weapon reference helpers validate **already parsed observations**;
@@ -294,10 +247,15 @@ const flags = weaponReferenceFlags(reference, observed); // []
 - `weaponLevelKey(level, maxLevel)` distinguishes exact ascensions (20/20 →
   "20", 20/40 → "20+") and rejects impossible pairs. 1–2★ references are
   limited to level/cap 70.
-- Each review field is `valid`, `mismatch`, `not-observed` or `unavailable`.
+- Review statuses: `valid` (checked), `mismatch` (contradiction or invalid
+  value), `not-observed` (nothing read for the field), `incomplete` (only
+  one of level/cap was read and is individually legal), or `unavailable`
+  (an observed value cannot be checked against an exact usable reference).
   Level validity means a legal observed level/cap, not that a numeric reference
-  row exists. `secondaryKind` checks the expected label and percent unit
-  independently of the numeric value.
+  row exists. With an incomplete level/cap, observed ATK and numeric secondary
+  remain unavailable unless independently invalid; no row is guessed.
+  `secondaryKind` checks the expected label and percent unit independently
+  of the numeric value.
 - Use `null` for an unread field. Missing/sparse/malformed reference rows are
   unavailable; no interpolation or invented observations. Typed inputs are
   expected (this is not an untrusted JSON schema validator).
@@ -307,3 +265,56 @@ const flags = weaponReferenceFlags(reference, observed); // []
 The host owns OCR confidence, user review and storage. Neither function changes
 its inputs. Weapon identity, rank, owner, layouts and material parsing are
 outside this API.
+
+---
+
+## API at a glance
+
+| Module | Highlights |
+|---|---|
+| `gameData` | `setScannerGameData`, `scannerGameData`, `ScannerGameData`, `ScannerEcho` |
+| `layout` | Region constants (`NAME_BLOCK`, `SUBSTAT_LABEL_COLUMN`, …), `toPixelRegion`, `isSupportedAspect`, `SUPPORTED_ASPECT_RANGE` |
+| `contentRect` | `detectContentRect`: finds the game area inside a frame with a title bar or letterboxing |
+| `layoutCheck` | `readsAsPanel`, `createLayoutCheck`: confirms the echo panel is really where the layout expects |
+| `fingerprint` | `computeFingerprint`, `fingerprintDistance`, `countChangedCells` |
+| `stability` | `createStableFrameDetector` |
+| `queue` | `createSerialQueue` |
+| `parse` | `parseEchoCandidate`, `resolveEchoByNameAndCost`, `matchEchoName`, `inferCostFromSecondaryStat`, `parseSubstatColumns`, `normalizeStatLabel`, `parseStatRow` |
+| `review` | `filterCandidates`, `summarizeCandidates`, `needsAttention`, `hasLowConfidence` |
+| `weaponReference` | `reviewWeaponReference`, `weaponReferenceFlags`, `weaponLevelKey`, `WeaponReference`, `ObservedWeaponStats`, `WeaponReferenceReview`, `WeaponReferenceStatus`, `WeaponReferenceField` |
+| `dedupe` | `computeSignature`, `createDedupeSet` |
+| `parsedEchoMapping` | `mapParsedEchoes`, `isEmptyParsedEcho`, `getSubstatType`, `getSubstatValue`. An empty slot (no echo, set, main stat or substat value) never gets an `echoId`, so it isn't saved to an inventory (`ParsedSubstat` is exported from the root as `LooseParsedSubstat`) |
+| `echoIdentity` | `getEchoIdentityKey`, `buildIdentityKeySet` |
+| `equippedBy` | `matchEquippedBy`, `findEquippedByName`, `PLAYER_CHARACTER_KEY`, `isPlayerCharacterKey` |
+| `levenshtein` | `levenshteinSimilarity`, `prefixTolerantSimilarity` |
+| `types` | `RegionFrac`, `FrameSize`, `OcrLine`, `ParsedEchoSlot`, `ScanCandidate`, `FieldConfidence` |
+
+Import everything from the package root, or a single module by path, e.g. `@wutheringtools/scanner-core/layout`. Full TypeScript types are included.
+
+The package is ESM only and works in Node 18+ and in bundlers (Vite, webpack, esbuild, Rollup).
+
+---
+
+## How it was built
+
+The layouts and parsing rules come from real captures of the game: screenshots and videos at 2880×1800, 2800×1752 and 2304×1440. They're refined by fixing real misreads, each of which became a test. The reasoning behind each design choice is documented in the Wuthering Tools repo:
+
+- [`docs/scanner.md`](https://github.com/ryanbenson/wuthering-waves-optimizer/blob/master/docs/scanner.md): how the region numbers were measured, why echoes are identified by name before set icon, how substat columns are paired, and accuracy notes.
+- [ADR 0032](https://github.com/ryanbenson/wuthering-waves-optimizer/blob/master/docs/adr/0032-echo-screen-scanner.md) (scanner design) and [ADR 0034](https://github.com/ryanbenson/wuthering-waves-optimizer/blob/master/docs/adr/0034-scanner-core-package.md) (this package).
+
+---
+
+## Contributing and releases
+
+The source lives in the Wuthering Tools repo under [`packages/scanner-core/`](https://github.com/ryanbenson/wuthering-waves-optimizer/tree/master/packages/scanner-core), where its tests also live (`tests/scanner/`). Misreads are best reported with a screenshot of the echo panel. Please black out your User ID (bottom-right of the screen) first.
+
+- Relative imports in the source use `.js` extensions (`./parse.js`), so the build is valid Node ESM. Keep that when adding files.
+- Keep the package free of DOM, Vue and app imports. Echo data goes through `ScannerGameData`; standalone weapon reference validation receives its data per call (ADR 0034, weapon reference extension).
+- **Releasing:**
+  1. Bump `version` in `package.json` and merge to `master`.
+  2. CI tests, builds and **stages** the release on npm via Trusted Publishing (no tokens).
+  3. A maintainer approves it on npmjs.com with 2FA, and it goes live.
+
+## License
+
+[GPL-3.0-or-later](https://github.com/ryanbenson/wuthering-waves-optimizer/blob/master/LICENSE). Not affiliated with Kuro Games. Wuthering Waves is a trademark of Kuro Games.

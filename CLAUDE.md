@@ -42,7 +42,7 @@ npm run guides:screenshots           # recapture the guide images into guide-ima
 | `src/scanner/scannerAssets.ts` | Builds `/scanner-assets.json` (set-icon references + echo pictures for Wavescan, ADR 0041) from `scanner-icons.json`. After adding an echo or set, CI runs `npm run scanner:icons` on the PR and commits the result (ADR 0042) |
 | `packages/formulas/` | Damage/heal/shield/Tune Break/negative-status formulas (`@wutheringtools/formulas`, ADR 0036); `src/calculator/calculator.ts` is a re-export shim. Bump its version to publish |
 | `packages/build-card-scanner/` | Discord-bot build card parser: layout, OCR text parsing, match order (`@wutheringtools/build-card-scanner`, ADR 0037); `CalculatorEchoParser.vue` supplies OCR + image matching. Bump its version to publish |
-| `packages/scanner-core/` | Echo scanner logic shared with Wavescan (`@wutheringtools/scanner-core`, ADR 0034); `src/scanner/*` are re-export shims. Bump its version to publish |
+| `packages/scanner-core/` | Echo scanner logic shared with Wavescan and standalone weapon reference validation (`@wutheringtools/scanner-core`, ADR 0034); `src/scanner/*` are re-export shims. Bump its version to publish |
 | `src/characters/<Name>/` | Per-character game data (attacks, buffs, RCs, presets) |
 | `src/weapons/`, `src/echoes/`, `src/buffs/` | Game data registries |
 | `src/components/Calculator.vue` | Main UI orchestrator (stats → damage pipeline) |

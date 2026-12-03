@@ -43,8 +43,7 @@ describe("weapon reference validation", () => {
   });
 });
 
-
-describe("weapon reference contract — upstream candidate", () => {
+describe("weapon reference status and field flags", () => {
   const caps = [20, 40, 50, 60, 70, 80, 90];
   it("checks all 630 level and cap pairs including ascension boundaries", () => {
     for (const [i, cap] of caps.entries()) for (let level = 1; level <= 90; level++) {
@@ -88,6 +87,27 @@ describe("weapon reference contract — upstream candidate", () => {
     });
     expect(weaponReferenceFlags({ rarity: 5 }, { ...observed, level: null, maxLevel: 15 })).toEqual(["level"]);
     expect(weaponReferenceFlags({ rarity: 2 }, { ...observed, level: 80, maxLevel: null })).toEqual(["level"]);
+  });
+  it("distinguishes legal partial level observations from missing or invalid values", () => {
+    for (const partial of [{ level: 90, maxLevel: null }, { level: null, maxLevel: 90 }]) {
+      const observation = { ...observed, ...partial };
+      expect(reviewWeaponReference(reference, observation)).toEqual({
+        level: "incomplete", attack: "unavailable", secondary: "unavailable", secondaryKind: "valid",
+      });
+      expect(weaponReferenceFlags(reference, observation)).toEqual([]);
+      expect(reviewWeaponReference(reference, { ...observation, attack: null, secondary: null })).toEqual({
+        level: "incomplete", attack: "not-observed", secondary: "not-observed", secondaryKind: "not-observed",
+      });
+    }
+    for (const partial of [{ level: 0, maxLevel: null }, { level: null, maxLevel: 30 },
+      { level: 90, maxLevel: null }, { level: null, maxLevel: 90 }]) {
+      expect(reviewWeaponReference({ ...reference, rarity: 2 }, { ...observed, ...partial }).level).toBe("mismatch");
+    }
+    expect(reviewWeaponReference(reference, { ...observed, level: null, maxLevel: 90, attack: -1 }).attack).toBe("mismatch");
+    expect(reviewWeaponReference(reference, { ...observed, maxLevel: null,
+      secondary: { label: "HP", value: 24.3, percent: true } })).toMatchObject({
+      level: "incomplete", secondary: "mismatch", secondaryKind: "mismatch",
+    });
   });
   it("rejects invalid numbers independently of reference availability", () => {
     for (const attack of [NaN, Infinity, -1, 0, 1.5, Number.MAX_SAFE_INTEGER + 1]) {
@@ -136,14 +156,13 @@ describe("weapon reference integration with generated scanner data", () => {
       }
     }
     expect(compared).toBeGreaterThan(500);
-    console.info("Weapon reference contract: " + data.weapons.length + " weapons, " + compared + " published rows checked (not OCR ground truth)");
   });
   it("does not mistake an unavailable stat label or row for a match", () => {
     expect(reviewWeaponReference({ ...reference, mainStat: "UnknownStat" }, observed)).toMatchObject({
       attack: "valid", secondary: "unavailable", secondaryKind: "unavailable",
     });
     expect(reviewWeaponReference(reference, { ...observed, maxLevel: null })).toEqual({
-      level: "not-observed", attack: "unavailable", secondary: "unavailable", secondaryKind: "valid",
+      level: "incomplete", attack: "unavailable", secondary: "unavailable", secondaryKind: "valid",
     });
   });
   it("accepts the corrected level-one references for all five Tyro weapon types", () => {

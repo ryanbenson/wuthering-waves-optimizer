@@ -1066,7 +1066,8 @@ already parsed weapon stats, using a host-supplied structural reference such as
 one entry of `buildScannerData().weapons`. No new global scanner game-data
 fields, signed-data format changes, OCR or UI integration are required.
 The helpers validate legal level/cap pairs, exact ascension keys, ATK and
-secondary label/unit/value; distinguish missing observations and unavailable
+secondary label/unit/value; distinguish missing or incomplete observations and unavailable
 references from mismatches; and never replace the observation. See the
 [scanner-core README](../packages/scanner-core/README.md#weapon-reference-review)
-for the API, display comparison policy and its limits.
+for the API, display comparison policy and its limits. The per-call data contract
+and package scope are recorded in [ADR 0034](adr/0034-scanner-core-package.md#extension-standalone-weapon-reference-validation-2026-12-03).

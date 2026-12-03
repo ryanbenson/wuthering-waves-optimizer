@@ -24,9 +24,10 @@ export interface ObservedWeaponStats {
 
 export type WeaponReferenceField = "level" | "attack" | "secondary";
 /** Valid means checked against game rules for level, or against an exact reference
- * for attack/secondary. Unavailable includes unsupported or malformed reference data.
- * Incomplete observations remain the parser's responsibility. */
-export type WeaponReferenceStatus = "valid" | "mismatch" | "not-observed" | "unavailable";
+ * for attack/secondary. Not-observed means the field was not read; incomplete means
+ * exactly one of level and cap was read and is individually legal. Unavailable means
+ * an observed value cannot be checked against an exact, usable reference. */
+export type WeaponReferenceStatus = "valid" | "mismatch" | "not-observed" | "incomplete" | "unavailable";
 export interface WeaponReferenceReview {
   level: WeaponReferenceStatus;
   attack: WeaponReferenceStatus;
@@ -53,39 +54,73 @@ function displaySecondary(value: number): number {
   return Math.round(value * 1000 + 1e-9) / 10;
 }
 
+type WeaponLevelRow = NonNullable<WeaponReference["levels"]>[string];
+
+function levelStatus(rarity: number, level: number | null, cap: number | null): WeaponReferenceStatus {
+  const max = rarity === 1 || rarity === 2 ? 70 : 90;
+  if (level !== null && (!Number.isInteger(level) || level < 1 || level > max)) {
+    return "mismatch";
+  }
+  if (cap !== null && (!CAPS.some(value => value === cap) || cap > max)) {
+    return "mismatch";
+  }
+  if (level === null && cap === null) return "not-observed";
+  if (level === null || cap === null) return "incomplete";
+  return weaponLevelKey(level, cap) === null ? "mismatch" : "valid";
+}
+
+function secondaryKindStatus(expectedStat: string | undefined, secondary: ObservedWeaponStats["secondary"]): WeaponReferenceStatus {
+  if (secondary === null) return "not-observed";
+  if (expectedStat === undefined || !Object.values(STAT_KEYS).includes(expectedStat)) {
+    return "unavailable";
+  }
+  const label = secondary.label.toLowerCase().replace(/[^a-z]/g, "");
+  return own(STAT_KEYS, label) === expectedStat && secondary.percent ? "valid" : "mismatch";
+}
+
+function attackStatus(attack: number | null, row: WeaponLevelRow | undefined): WeaponReferenceStatus {
+  if (attack === null) return "not-observed";
+  if (!Number.isSafeInteger(attack) || attack <= 0) return "mismatch";
+  if (!row || !Number.isSafeInteger(row.attack) || row.attack <= 0) return "unavailable";
+  return attack === row.attack ? "valid" : "mismatch";
+}
+
+function secondaryStatus(secondary: ObservedWeaponStats["secondary"], kind: WeaponReferenceStatus,
+  row: WeaponLevelRow | undefined): WeaponReferenceStatus {
+  if (secondary === null) return "not-observed";
+  const { value, percent } = secondary;
+  if (!Number.isFinite(value) || value <= 0 || (percent && value > 100) || kind === "mismatch") {
+    return "mismatch";
+  }
+  if (kind !== "valid" || !row || !Number.isFinite(row.mainStatValue) ||
+      row.mainStatValue <= 0 || row.mainStatValue > 1) {
+    return "unavailable";
+  }
+  // Compare the displayed percentage; keep differences visible for review.
+  const expected = displaySecondary(row.mainStatValue);
+  return Math.abs(value - expected) <= 1e-6 ? "valid" : "mismatch";
+}
+
 /** Review only observed values. Never interpolate, coerce, fill or mutate data. */
 export function reviewWeaponReference(reference: WeaponReference, observed: ObservedWeaponStats): WeaponReferenceReview {
   const { level, maxLevel, attack, secondary } = observed;
-  const key = level === null || maxLevel === null ? null : weaponLevelKey(level, maxLevel);
-  const invalidLevel = (level !== null && (!Number.isInteger(level) || level < 1 || level > 90)) ||
-    (maxLevel !== null && (!CAPS.some(cap => cap === maxLevel) ||
-      ((reference.rarity === 1 || reference.rarity === 2) && maxLevel > 70))) ||
-    (level !== null && maxLevel !== null && key === null) ||
-    ((reference.rarity === 1 || reference.rarity === 2) && level !== null && level > 70);
-  const levelStatus: WeaponReferenceStatus = invalidLevel ? "mismatch" : key === null ? "not-observed" : "valid";
-  const row = levelStatus === "valid" && key !== null ? own(reference.levels, key) : undefined;
-  const expectedStat = reference.mainStat;
-  const knownStat = typeof expectedStat === "string" && Object.values(STAT_KEYS).includes(expectedStat);
-  const kind: WeaponReferenceStatus = secondary === null ? "not-observed" : !knownStat ? "unavailable" :
-    own(STAT_KEYS, secondary.label.toLowerCase().replace(/[^a-z]/g, "")) === expectedStat && secondary.percent ? "valid" : "mismatch";
-  const attackStatus: WeaponReferenceStatus = attack === null ? "not-observed" :
-    !Number.isSafeInteger(attack) || attack <= 0 ? "mismatch" :
-    !row || !Number.isSafeInteger(row.attack) || row.attack <= 0 ? "unavailable" : attack === row.attack ? "valid" : "mismatch";
-  let secondaryStatus: WeaponReferenceStatus = "unavailable";
-  if (secondary === null) secondaryStatus = "not-observed";
-  else if (!Number.isFinite(secondary.value) || secondary.value <= 0 || (secondary.percent && secondary.value > 100) || kind === "mismatch") secondaryStatus = "mismatch";
-  else if (kind === "valid" && row && Number.isFinite(row.mainStatValue) && row.mainStatValue > 0 && row.mainStatValue <= 1) {
-    // Compare the displayed percentage; keep differences visible for review.
-    const expected = displaySecondary(row.mainStatValue);
-    secondaryStatus = Math.abs(secondary.value - expected) <= 1e-6 ? "valid" : "mismatch";
-  }
-  return { level: levelStatus, attack: attackStatus, secondary: secondaryStatus, secondaryKind: kind };
+  const levelResult = levelStatus(reference.rarity, level, maxLevel);
+  const key = levelResult === "valid" && level !== null && maxLevel !== null
+    ? weaponLevelKey(level, maxLevel) : null;
+  const row = key === null ? undefined : own(reference.levels, key);
+  const kind = secondaryKindStatus(reference.mainStat, secondary);
+  return {
+    level: levelResult,
+    attack: attackStatus(attack, row),
+    secondary: secondaryStatus(secondary, kind, row),
+    secondaryKind: kind,
+  };
 }
 
 /** Project mismatches into field names. No flag does not mean reference validation succeeded. */
 export function weaponReferenceFlags(reference: WeaponReference, observed: ObservedWeaponStats): WeaponReferenceField[] {
   const review = reviewWeaponReference(reference, observed);
-  // Preserve old ordering for label/unit conflicts, then level, attack, numeric secondary.
+  // Label/unit conflicts first, then level, attack and numeric secondary.
   const flags: WeaponReferenceField[] = [];
   if (review.secondaryKind === "mismatch") flags.push("secondary");
   if (review.level === "mismatch") flags.push("level");
