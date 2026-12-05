@@ -16,7 +16,7 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
     signatureWeapon: "BlazingJustice",
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
     suggestedWeapons: [
-      { key: "Tragicomedy", label: "Alterante" },
+      { key: "Tragicomedy", label: "Alternate" },
       { key: "VeritysHandle", label: "Stat stick" },
       { key: "PulsationBracer", label: "Standard" },
       { key: "AetherStrike", label: "BP" },
