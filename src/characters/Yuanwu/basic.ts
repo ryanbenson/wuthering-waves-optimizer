@@ -13,6 +13,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconYuanwu/SP_IconYuanwuD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "VeritysHandle", label: "Alternate" },
+      { key: "MoongazersSigil", label: "Alternate" },
+      { key: "AmityAccord", label: "4*" },
+      { key: "SolswornCiphers", label: "Alternate" },
+      { key: "PulsationBracer", label: "Standard" },
+      { key: "Stonard", label: "BP" },
+      { key: "AetherStrike", label: "BP" },
+      { key: "HollowMirage", label: "4*" },
+      { key: "AbyssSurges", label: "Standard" },
+    ],
   };
 }

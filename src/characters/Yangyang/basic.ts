@@ -13,6 +13,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconYangyang/SP_IconYangyangD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "EmeraldSentence", label: "Alternate" },
+      { key: "BlazingBrilliance", label: "Alternate" },
+      { key: "RedSpring", label: "Alternate" },
+      { key: "EmeraldOfGenesis", label: "Standard" },
+      { key: "LaserShearer", label: "Standard" },
+      { key: "CommandoOfConviction", label: "4*" },
+      { key: "FeatherEdge", label: "BP" },
+      { key: "LunarCutter", label: "4*" },
+      { key: "Lumingloss", label: "BP" },
+    ],
   };
 }

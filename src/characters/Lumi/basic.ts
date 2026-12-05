@@ -13,6 +13,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconDengdeng/SP_IconDengdengD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "WildfireMark", label: "Alternate" },
+      { key: "AgesOfHarvest", label: "Alternate" },
+      { key: "VerdantSummit", label: "Alternate" },
+      { key: "RadianceCleaver", label: "Standard" },
+      { key: "LustrousRazor", label: "Standard" },
+      { key: "MeditationsonMercy", label: "4*" },
+      { key: "WaningRedshift", label: "4*" },
+      { key: "Autumntrace", label: "BP" },
+      { key: "AureateZenith", label: "BP" },
+    ],
   };
 }

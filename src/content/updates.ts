@@ -62,8 +62,9 @@ export const updateEntries: UpdateEntry[] = [
     dateLabel: "December 5, 2026",
     items: [
       "Lupa's Radiance Cleaver and Cantarella's Jinzhou Keeper weapon suggestions showed a garbled name (and Jinzhou Keeper the wrong rarity) because of typos, and a few suggestion labels were misspelled",
+      "Every resonator now has suggested weapons in the weapon picker, including all 4★ resonators and every Rover form, with alternates, Battle Pass, standard banner and 4★ options. Rover (Aero) now shows Bloodpact's Pledge as their signature weapon",
     ],
-    itemDetails: { 0: { tag: "fix" } },
+    itemDetails: { 0: { tag: "fix" }, 1: { tag: "content" } },
   },
   {
     date: "2026-11-23",

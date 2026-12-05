@@ -13,6 +13,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconZhujueDark/SP_IconZhujueDarkD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "BlazingBrilliance", label: "Alternate" },
+      { key: "EmeraldSentence", label: "Alternate" },
+      { key: "RedSpring", label: "Alternate" },
+      { key: "EmeraldOfGenesis", label: "Standard" },
+      { key: "LaserShearer", label: "Standard" },
+      { key: "CommandoOfConviction", label: "4*" },
+      { key: "FeatherEdge", label: "BP" },
+      { key: "SomnoireAnchor", label: "4*" },
+      { key: "Lumingloss", label: "BP" },
+    ],
   };
 }

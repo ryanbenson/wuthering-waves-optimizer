@@ -13,6 +13,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconLingyang/SP_IconLingyangD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "MoongazersSigil", label: "Alternate" },
+      { key: "BlazingJustice", label: "Alternate" },
+      { key: "SolswornCiphers", label: "Alternate" },
+      { key: "PulsationBracer", label: "Standard" },
+      { key: "AbyssSurges", label: "Standard" },
+      { key: "AetherStrike", label: "BP" },
+      { key: "CelestialSpiral", label: "4*" },
+      { key: "HollowMirage", label: "4*" },
+      { key: "Stonard", label: "BP" },
+    ],
   };
 }

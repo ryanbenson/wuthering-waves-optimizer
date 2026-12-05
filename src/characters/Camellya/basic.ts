@@ -14,7 +14,17 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconChun/SP_IconChunD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "GlintOfClouds", label: "Alternate" },
+      { key: "AzureOath", label: "Alternate" },
+      { key: "EverbrightPolestar", label: "Alternate" },
+      { key: "EmeraldOfGenesis", label: "Standard" },
+      { key: "SomnoireAnchor", label: "4*" },
+      { key: "LaserShearer", label: "Standard" },
+      { key: "CommandoOfConviction", label: "4*" },
+      { key: "FeatherEdge", label: "BP" },
+      { key: "Lumingloss", label: "BP" },
+    ],
     suggestedTeams: [
       { members: ["Roccia", "Shorekeeper"], tags: ["Hypercarry"] },
       { members: ["Sanhua", "Shorekeeper"], tags: ["Hypercarry"] },
