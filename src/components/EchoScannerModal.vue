@@ -3,13 +3,19 @@
     ref="modalRef"
     :title="captureRef?.isShowingGuide ? 'How to scan your echoes' : 'Scan echoes from the game'"
     box-class="max-w-6xl"
-    @close="resetDuplicateReview">
+    :lazy="false"
+    :before-close="confirmLeaveScan"
+    @close="tidyUpAfterClose">
     <template #header-actions>
-      <button v-if="captureRef?.isShowingGuide" type="button" class="btn btn-sm" @click="captureRef?.closeGuide()">
+      <button
+        v-if="!isReviewingDuplicates && captureRef?.isShowingGuide"
+        type="button"
+        class="btn btn-sm"
+        @click="captureRef?.closeGuide()">
         Got it
       </button>
       <button
-        v-if="captureRef?.canOpenGuide"
+        v-if="!isReviewingDuplicates && captureRef?.canOpenGuide"
         type="button"
         class="btn btn-ghost btn-sm"
         @click="captureRef?.openGuide()">
@@ -27,18 +33,20 @@
         How to scan
       </button>
     </template>
-    <EchoScannerCapture
-      v-if="!isReviewingDuplicates"
-      ref="captureRef"
-      inventory-only
-      @echoes-parsed="handleEchoesParsed"></EchoScannerCapture>
-    <EchoDuplicateReviewList
-      v-else
-      :items="duplicateReviewItems"
-      inventory-only
-      :has-selected-echoes="hasSelectedEchoes"
-      @cancel="handleCancelDuplicateReview"
-      @confirm="handleConfirmDuplicateReview"></EchoDuplicateReviewList>
+    <template v-if="hasOpened">
+      <EchoScannerCapture
+        v-show="!isReviewingDuplicates"
+        ref="captureRef"
+        inventory-only
+        @echoes-parsed="handleEchoesParsed"></EchoScannerCapture>
+      <EchoDuplicateReviewList
+        v-if="isReviewingDuplicates"
+        :items="duplicateReviewItems"
+        inventory-only
+        :has-selected-echoes="hasSelectedEchoes"
+        @cancel="handleCancelDuplicateReview"
+        @confirm="handleConfirmDuplicateReview"></EchoDuplicateReviewList>
+    </template>
   </AppModal>
 </template>
 
@@ -65,26 +73,61 @@ import EchoDuplicateReviewList from "./EchoDuplicateReviewList.vue";
 import { useEchoDuplicateReview } from "../composables/useEchoDuplicateReview";
 import { trackEvent } from "../utils/analytics";
 import { useToast } from "../composables/useToast";
+import { useConfirm } from "../composables/useConfirm";
 
 const modalRef = ref<InstanceType<typeof AppModal> | null>(null);
+/**
+ * Mounted on first open and then kept, closed or not (AppModal's body isn't lazy here),
+ * so a scan being reviewed survives closing the window by mistake: reopening continues
+ * it. Memory only, like the rest of the scan; a save or "Scan again" clears it.
+ */
+const hasOpened = ref(false);
 const captureRef = ref<InstanceType<typeof EchoScannerCapture> | null>(null);
 
 async function triggerOpenModal() {
   trackEvent("scanner-opened");
+  hasOpened.value = true;
   await modalRef.value?.triggerOpenModal();
 }
 
 /**
- * Programmatic close (saved or cancelled review). A user close (✕,
- * backdrop, Escape) is handled by AppModal itself: it closes the
- * dialog, unmounts the body (lazy) and emits `close` → resetDuplicateReview.
- * Either way EchoScannerCapture unmounts, so its cleanup runs and a live
- * screen-share stream never keeps running behind a closed dialog — Escape
- * included, which is why the body must stay lazy (not `:lazy="false"`).
+ * EchoScannerCapture stays mounted while closed (see hasOpened), so every close has
+ * to stop a capture that's still going itself — for a feature whose whole pitch is
+ * "nothing keeps running once you're done," leaving a live screen-share stream active
+ * behind a closed dialog would be exactly the wrong failure mode. Runs on AppModal's
+ * `close` (✕, backdrop or Escape, after confirmLeaveScan) and on a programmatic close.
+ * Safe to call more than once.
  */
+function tidyUpAfterClose() {
+  captureRef.value?.stopCapture();
+  resetDuplicateReview();
+}
+
+/** Programmatic close (a save, or a confirmed Cancel on the duplicate review). */
 function triggerCloseModal() {
   modalRef.value?.triggerCloseModal();
-  resetDuplicateReview();
+  tidyUpAfterClose();
+}
+
+const { ask } = useConfirm();
+
+/**
+ * AppModal asks this before a user close (✕, backdrop, Escape); the duplicate review's
+ * Cancel asks it too. With unsaved results, ask first: Discard drops them, Keep and
+ * close keeps them so opening the scanner again carries on the review, and Cancel (or
+ * clicking away from the question) stays in the scan.
+ */
+async function confirmLeaveScan(): Promise<boolean> {
+  const unsaved = captureRef.value?.unsavedCount() ?? 0;
+  if (!unsaved) return true;
+  const echoes = unsaved === 1 ? "1 echo isn't" : `${unsaved} echoes aren't`;
+  const choice = await ask(
+    `${echoes} saved yet. Keep and close keeps them here: open Scan echoes again to carry on reviewing. They're lost if you leave this page, reload or close this tab.`,
+    { title: "Leave this scan?", discardLabel: "Discard", cancelLabel: "Cancel", confirmLabel: "Keep and close" },
+  );
+  if (choice === "cancel") return false;
+  if (choice === "discard") captureRef.value?.discardScan();
+  return true;
 }
 
 const {
@@ -103,6 +146,7 @@ const {
 const { showToast } = useToast();
 
 function handleFinalized(savedCount: number) {
+  captureRef.value?.discardScan();
   triggerCloseModal();
   showToast(
     savedCount
@@ -112,8 +156,8 @@ function handleFinalized(savedCount: number) {
   );
 }
 
-function handleCancelDuplicateReview() {
-  triggerCloseModal();
+async function handleCancelDuplicateReview() {
+  if (await confirmLeaveScan()) triggerCloseModal();
 }
 
 defineExpose({ triggerOpenModal, triggerCloseModal });

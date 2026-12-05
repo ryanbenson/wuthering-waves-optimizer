@@ -1,5 +1,6 @@
 import { describe, it, expect, beforeEach } from "vitest";
 import { render, fireEvent } from "@testing-library/vue";
+import { flushPromises } from "@vue/test-utils";
 import AppModal from "../../src/components/AppModal.vue";
 
 function renderModal(props: Record<string, unknown> = {}) {
@@ -81,6 +82,24 @@ describe("AppModal", () => {
     await fireEvent.click(getByText("close from code"));
     expect(dialog()?.hasAttribute("open")).toBe(false);
     expect(closes()).toBe(3);
+  });
+
+  it("asks beforeClose on the ✕ and Esc, and stays open while it answers false", async () => {
+    let answer = false;
+    const { getByText, getByRole } = renderModal({ beforeClose: async () => answer });
+    await fireEvent.click(getByText("open"));
+
+    await fireEvent.click(getByRole("button", { name: "Close" }));
+    const esc = new Event("cancel", { cancelable: true });
+    dialog()!.dispatchEvent(esc);
+    await flushPromises();
+    expect(esc.defaultPrevented).toBe(true);
+    expect(dialog()?.hasAttribute("open")).toBe(true);
+
+    answer = true;
+    await fireEvent.click(getByRole("button", { name: "Close" }));
+    await flushPromises();
+    expect(dialog()?.hasAttribute("open")).toBe(false);
   });
 
   it("is a full-screen sheet on phones unless sheet is false", async () => {

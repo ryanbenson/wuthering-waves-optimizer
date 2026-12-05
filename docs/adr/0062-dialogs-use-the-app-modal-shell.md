@@ -35,6 +35,7 @@ The five choosers ([ADR 0026](./0026-chooser-modals-redesign.md)) share `AppChoo
 
 - **Do** build new dialogs that have a ✕ on `AppModal`. **Don't** hand-roll `<dialog class="modal">` with an absolute ✕.
 - **Do** open and close through the ref's `triggerOpenModal()`/`triggerCloseModal()`. `close` is emitted only when the user closes the dialog (✕, backdrop, Esc, a `method="dialog"` form); cleanup that must also follow a programmatic close belongs in the function that closes it.
+- **Do** pass `before-close` when a user close could lose work: the shell asks it before the ✕, a backdrop click or Esc closes the dialog, and `false` keeps it open (the scanner's unsaved results).
 - **Don't** scope Cypress queries to a dialog through its page; use the dialog's own `data-test-*`.
 
 ## Related

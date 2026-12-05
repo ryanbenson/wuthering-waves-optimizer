@@ -5,7 +5,7 @@
     enemy browsers sit deep inside cards with their own overflow rules).
   -->
   <Teleport to="body">
-    <dialog ref="dialogEl" class="modal app-modal" v-bind="$attrs" @close="handleDialogClose">
+    <dialog ref="dialogEl" class="modal app-modal" v-bind="$attrs" @close="handleDialogClose" @cancel="handleEscape">
       <div
         v-if="isOpen || !lazy"
         class="modal-box app-modal__box flex flex-col p-0 gap-0"
@@ -58,7 +58,7 @@
         </div>
       </div>
       <!-- After the box, as in DaisyUI's docs: showModal() focuses the first focusable element, which should be in the box, not this hidden button. -->
-      <form method="dialog" class="modal-backdrop" @click="handleClose">
+      <form method="dialog" class="modal-backdrop" @click.prevent="handleClose">
         <button>close</button>
       </form>
     </dialog>
@@ -88,6 +88,8 @@ const props = withDefaults(
     lazy?: boolean;
     /** Full-screen sheet on phones. Off for small forms. */
     sheet?: boolean;
+    /** Asked before a user close (✕, backdrop, Escape); resolve false to stay open. */
+    beforeClose?: () => boolean | Promise<boolean>;
   }>(),
   {
     title: "",
@@ -132,9 +134,17 @@ function handleDialogClose() {
   emit("close");
 }
 
-function handleClose() {
+async function handleClose() {
+  if (props.beforeClose && !(await props.beforeClose())) return;
   triggerCloseModal();
   emit("close");
+}
+
+/** Escape: with a beforeClose, ask it instead of letting the dialog close itself. */
+function handleEscape(event: Event) {
+  if (!props.beforeClose) return;
+  event.preventDefault();
+  void handleClose();
 }
 
 defineExpose({ triggerOpenModal, triggerCloseModal });

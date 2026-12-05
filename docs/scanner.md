@@ -212,9 +212,11 @@ done. Every capture path releases the same way:
 - **Component unmount**: `useEchoScanner.ts` registers an `onBeforeUnmount`
   that calls `abort()` whenever the composable's owning component
   (`EchoScannerCapture.vue`) disappears while a session was still
-  `starting`/`running`/`trimming`/`stopping`. That's the safety net for
-  "the modal closed out from under an active session," not just the
-  explicit Stop/Cancel buttons. Unlike Stop, it doesn't let the capture
+  `starting`/`running`/`trimming`/`stopping` (`abortIfActive`). The same
+  check runs when the scanner window closes, since `EchoScannerModal.vue`
+  keeps the component mounted (see "Reviewing results"). That's the safety net
+  for "the window closed on an active session," not just the explicit
+  Stop/Cancel buttons. Unlike Stop, it doesn't let the capture
   queue drain first (see "Capture queue").
 - **The `<dialog>` itself**: `EchoScannerModal.vue` and
   `CalculatorEchoImporter.vue` sit on the shared `AppModal.vue` shell
@@ -228,20 +230,25 @@ done. Every capture path releases the same way:
   visually gone, `EchoScannerCapture.vue` still mounted underneath, its
   unmount cleanup never firing) — exactly the wrong failure mode for a
   feature whose whole pitch is "nothing keeps running once you're done."
-  Now Escape, the ✕ and the backdrop all clear the shell's open state, and
-  because both modals keep the shell's body lazy (not `:lazy="false"`),
-  that unmounts `EchoScannerCapture.vue`, which is what stops the capture
-  (the unmount bullet above). A close by the user also emits `close`, which
-  each modal routes to `resetDuplicateReview`; a close from code goes
-  through the modal's own `triggerCloseModal`, which resets the same state
-  itself. Closing an already-closed dialog, or resetting empty state, are
-  no-ops, so it's safe for both paths to run.
+  `CalculatorEchoImporter.vue` keeps the shell's body lazy, so a close
+  unmounts its content. `EchoScannerModal.vue` doesn't (`:lazy="false"`,
+  mounted on first open): the capture stays mounted while the window is
+  closed so an unsaved review survives, so its close handler
+  (`tidyUpAfterClose`) stops a running capture itself (`stopCapture`) and
+  resets the duplicate review. It passes `before-close` to the shell, so the
+  ✕, the backdrop and Escape (the shell cancels the native close) ask
+  "Leave this scan?" first when results are unsaved. A close by the user
+  emits `close` after that; a close from code goes through the modal's own
+  `triggerCloseModal`, which runs the same tidy-up. Closing an
+  already-closed dialog, stopping an idle capture, or resetting empty state
+  are no-ops, so it's safe for both paths to run.
 
 If a future change adds another way to dismiss either modal (a keyboard
 shortcut, a route change, etc.), close it through the modal's
-`triggerCloseModal` (or the shell) and keep the body lazy, so the same
-unmount cleanup runs, rather than adding a new one-off close path — that's
-exactly the kind of path the Escape-key gap above shows is easy to miss.
+`triggerCloseModal` (or the shell, which asks `before-close` first), so the
+same cleanup runs (the scanner's `tidyUpAfterClose`, the importer's
+unmount), rather than adding a new one-off close path — that's exactly the
+kind of path the Escape-key gap above shows is easy to miss.
 
 ## ROI layout — how the numbers in `layout.ts` were derived
 
@@ -900,8 +907,25 @@ Every candidate now carries:
 - `panelPreviewUrl`: a ~480px-wide JPEG of `PANEL_BOX` from the same
   frame (`grabRegionPreviewJpeg`), always kept, not only in debug mode.
   At ~30-50KB each, a 200-echo scan holds under ~10MB in memory. It's
-  never persisted and goes away with the candidate list when the modal
-  closes.
+  never persisted.
+
+**Closing the window keeps the review.** `EchoScannerModal.vue` mounts
+`EchoScannerCapture.vue` on first open and keeps it, so closing the window
+(✕, backdrop, Escape, or Cancel on the duplicate review) keeps the results,
+Reviewed marks, saved edits and filter, and reopening continues where it
+was. A capture that's still going is stopped on close, keeping what it read.
+Closing with unsaved results asks first (`useConfirm().ask`): Discard drops
+the review, Keep and close keeps it, and Cancel (or clicking away from the
+question) stays in the scan. Escape is
+intercepted on the dialog's `cancel` event so it asks too (browsers only let a
+page cancel Escape after the player has clicked in it; otherwise Escape closes
+and keeps the review). While there are
+unsaved results, the page asks before a reload or closing the tab
+(`beforeunload`). A
+save or "Scan again" (`discard()`) clears it. Everything stays in the
+tab's memory only. Navigating to another page inside the app isn't
+guarded: it unmounts the inventory page and the review with it, without a
+question.
 
 `src/scanner/review.ts` holds the pure rules (unit-tested in
 `tests/scanner/review.test.ts`):
