@@ -13,6 +13,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconMicai/SP_IconMicaiD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "BlazingBrilliance", label: "Alternate" },
+      { key: "EmeraldSentence", label: "Alternate" },
+      { key: "AzureOath", label: "Alternate" },
+      { key: "EmeraldOfGenesis", label: "Standard" },
+      { key: "LaserShearer", label: "Standard" },
+      { key: "SomnoireAnchor", label: "4*" },
+      { key: "CommandoOfConviction", label: "4*" },
+      { key: "FeatherEdge", label: "BP" },
+      { key: "Lumingloss", label: "BP" },
+    ],
   };
 }

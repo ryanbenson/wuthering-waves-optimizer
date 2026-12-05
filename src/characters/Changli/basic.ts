@@ -14,7 +14,17 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
     ],
     signatureWeapon: "BlazingBrilliance",
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "EmeraldSentence", label: "Alternate" },
+      { key: "GlintOfClouds", label: "Alternate" },
+      { key: "AzureOath", label: "Alternate" },
+      { key: "EmeraldOfGenesis", label: "Standard" },
+      { key: "SomnoireAnchor", label: "4*" },
+      { key: "LaserShearer", label: "Standard" },
+      { key: "CommandoOfConviction", label: "4*" },
+      { key: "FeatherEdge", label: "BP" },
+      { key: "Lumingloss", label: "BP" },
+    ],
     suggestedTeams: [
       { members: ["Brant", "Lupa"], tags: ["Mono Fusion", "No healer"] },
       { members: ["Lupa", "Shorekeeper"], tags: ["Dual DPS"] },

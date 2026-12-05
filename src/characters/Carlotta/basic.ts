@@ -14,7 +14,17 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconKelaita/SP_IconKelaitaD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "PhasicHomogenizer", label: "Standard" },
+      { key: "WoodlandAria", label: "Alternate" },
+      { key: "SpectrumBlaster", label: "Alternate" },
+      { key: "SpectralTrigger", label: "Alternate" },
+      { key: "StaticMist", label: "Standard" },
+      { key: "UndyingFlame", label: "4*" },
+      { key: "RelativisticJet", label: "4*" },
+      { key: "SolarFlame", label: "BP" },
+      { key: "Thunderbolt", label: "BP" },
+    ],
     suggestedTeams: [
       { members: ["Zhezhi", "Shorekeeper"], tags: ["Hypercarry"] },
       { members: ["Zhezhi", "Verina"], tags: ["Hypercarry"] },
