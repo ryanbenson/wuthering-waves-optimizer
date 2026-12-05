@@ -18,8 +18,8 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
     suggestedWeapons: [
       { key: "AgesOfHarvest", label: "Stat stick" },
       { key: "Kumokiri", label: "Stat stick" },
-      { key: "VerdantSummit", label: "Stat sick" },
-      { key: "RadiantCleaver", label: "Standard" },
+      { key: "VerdantSummit", label: "Stat stick" },
+      { key: "RadianceCleaver", label: "Standard" },
       { key: "WaningRedshift", label: "4*" },
       { key: "AureateZenith", label: "BP" },
     ],

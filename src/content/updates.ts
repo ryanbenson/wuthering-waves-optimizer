@@ -58,6 +58,14 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-05",
+    dateLabel: "December 5, 2026",
+    items: [
+      "Lupa's Radiance Cleaver and Cantarella's Jinzhou Keeper weapon suggestions showed a garbled name (and Jinzhou Keeper the wrong rarity) because of typos, and a few suggestion labels were misspelled",
+    ],
+    itemDetails: { 0: { tag: "fix" } },
+  },
+  {
     date: "2026-11-23",
     dateLabel: "November 23, 2026",
     items: [
