@@ -25,6 +25,7 @@ vi.mock("../../src/composables/useConfirm", () => ({
 }));
 
 // The real capture needs screen sharing and workers; this stand-in exposes the same methods.
+// Passed as a stub (not a module mock) so the header test below can use the real one.
 const capture = vi.hoisted(() => ({ mounts: 0, stopCapture: 0, discardScan: 0, unsaved: 0 }));
 const EchoScannerCaptureStub = defineComponent({
   emits: ["echoes-parsed"],
@@ -40,7 +41,7 @@ const EchoScannerCaptureStub = defineComponent({
   },
 });
 
-function renderModal() {
+function renderModal(stubs: Record<string, unknown> = { EchoScannerCapture: EchoScannerCaptureStub }) {
   return render(
     {
       components: { EchoScannerModal },
@@ -49,19 +50,20 @@ function renderModal() {
         <EchoScannerModal ref="modal" />
       `,
     },
-    { global: { stubs: { EchoScannerCapture: EchoScannerCaptureStub } } },
+    { global: { stubs } },
   );
 }
 
-const dialog = (container: Element) => container.querySelector("dialog") as HTMLDialogElement;
+// AppModal teleports the dialog to <body>.
+const dialog = () => document.querySelector("dialog.app-modal") as HTMLDialogElement;
 
 async function open(getByText: ReturnType<typeof renderModal>["getByText"]) {
   await fireEvent.click(getByText("open"));
   await flushPromises();
 }
 
-async function closeWithX(container: Element) {
-  await fireEvent.click(container.querySelector(".modal-box .btn-circle")!);
+async function closeWithX() {
+  await fireEvent.click(document.querySelector('dialog.app-modal [aria-label="Close"]')!);
   await flushPromises();
 }
 
@@ -87,26 +89,26 @@ describe("EchoScannerModal", () => {
   });
 
   it("closes without asking when nothing is unsaved", async () => {
-    const { container, getByText } = renderModal();
+    const { getByText } = renderModal();
     await open(getByText);
 
-    await closeWithX(container);
+    await closeWithX();
     expect(confirmCalls.list).toEqual([]);
-    expect(dialog(container).open).toBe(false);
+    expect(dialog().open).toBe(false);
   });
 
   it("asks before closing an unsaved scan, and Keep and close keeps it for the next open", async () => {
-    const { container, getByText } = renderModal();
+    const { getByText } = renderModal();
     await open(getByText);
     capture.unsaved = 3;
 
-    await closeWithX(container);
+    await closeWithX();
     expect(confirmCalls.list).toHaveLength(1);
     const [{ message, options }] = confirmCalls.list;
     expect(message).toContain("3 echoes aren't saved yet");
     expect(message).toContain("Scan echoes");
     expect(options).toMatchObject({ discardLabel: "Discard", cancelLabel: "Cancel", confirmLabel: "Keep and close" });
-    expect(dialog(container).open).toBe(false);
+    expect(dialog().open).toBe(false);
     expect(capture.stopCapture).toBeGreaterThan(0);
     expect(capture.discardScan).toBe(0);
 
@@ -115,49 +117,67 @@ describe("EchoScannerModal", () => {
   });
 
   it("drops the scan when the player picks Discard", async () => {
-    const { container, getByText } = renderModal();
+    const { getByText } = renderModal();
     await open(getByText);
     capture.unsaved = 2;
     confirmCalls.answer = "discard";
 
-    await closeWithX(container);
+    await closeWithX();
     expect(capture.discardScan).toBe(1);
-    expect(dialog(container).open).toBe(false);
+    expect(dialog().open).toBe(false);
   });
 
   it("stays open when the player picks Cancel or clicks away from the question", async () => {
-    const { container, getByText } = renderModal();
+    const { getByText } = renderModal();
     await open(getByText);
     capture.unsaved = 2;
     confirmCalls.answer = "cancel";
 
-    await closeWithX(container);
-    expect(dialog(container).open).toBe(true);
+    await closeWithX();
+    expect(dialog().open).toBe(true);
     expect(capture.stopCapture).toBe(0);
     expect(capture.discardScan).toBe(0);
   });
 
   it("asks on Escape too, instead of letting the dialog close on its own", async () => {
-    const { container, getByText } = renderModal();
+    const { getByText } = renderModal();
     await open(getByText);
     capture.unsaved = 1;
 
     const escape = new Event("cancel", { cancelable: true });
-    dialog(container).dispatchEvent(escape);
+    dialog().dispatchEvent(escape);
     await flushPromises();
     expect(escape.defaultPrevented).toBe(true);
     expect(confirmCalls.list).toHaveLength(1);
     expect(confirmCalls.list[0].message).toContain("1 echo isn't saved yet");
-    expect(dialog(container).open).toBe(false);
+    expect(dialog().open).toBe(false);
   });
 
   it("starts the next scan fresh after a save, without asking", async () => {
-    const { container, getByText } = renderModal();
+    const { getByText } = renderModal();
     await open(getByText);
 
-    await fireEvent.click(container.querySelector("[data-test-stub-save]")!);
+    await fireEvent.click(document.querySelector("[data-test-stub-save]")!);
     await flushPromises();
     expect(capture.discardScan).toBe(1);
     expect(confirmCalls.list).toEqual([]);
+  });
+
+  it("the header's How to scan button opens the guide and hides while it is shown", async () => {
+    localStorage.setItem("echoScanner.guideSeen", "1");
+    const { getByText, queryByText, baseElement } = renderModal({});
+    await open(getByText);
+
+    getByText("Scan echoes from the game");
+    expect(baseElement.querySelector("[data-test-scanner-guide]")).toBeNull();
+
+    await fireEvent.click(getByText("How to scan"));
+    expect(baseElement.querySelector("[data-test-scanner-guide]")).not.toBeNull();
+    expect(queryByText("How to scan")).toBeNull();
+    // The guide's title and Got it live in the header too.
+    getByText("How to scan your echoes");
+    await fireEvent.click(getByText("Got it"));
+    expect(baseElement.querySelector("[data-test-scanner-guide]")).toBeNull();
+    getByText("Scan echoes from the game");
   });
 });

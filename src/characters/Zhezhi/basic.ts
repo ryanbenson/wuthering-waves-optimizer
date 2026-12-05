@@ -14,6 +14,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
     ],
     signatureWeapon: "RimeDrapedSprouts",
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "WhispersofSirens", label: "Alternate" },
+      { key: "Stringmaster", label: "Alternate" },
+      { key: "LetheanElegy", label: "Alternate" },
+      { key: "CosmicRipples", label: "Standard" },
+      { key: "BosonAstrolabe", label: "Standard" },
+      { key: "WaltzinMasquerade", label: "4*" },
+      { key: "RadiantDawn", label: "BP" },
+      { key: "FusionAccretion", label: "4*" },
+      { key: "Augment", label: "BP" },
+    ],
   };
 }

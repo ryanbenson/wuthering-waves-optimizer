@@ -14,6 +14,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconYinlin/SP_IconYinlinD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "LetheanElegy", label: "Alternate" },
+      { key: "BloomingJadehaven", label: "Alternate" },
+      { key: "WhispersofSirens", label: "Alternate" },
+      { key: "CosmicRipples", label: "Standard" },
+      { key: "BosonAstrolabe", label: "Standard" },
+      { key: "Augment", label: "BP" },
+      { key: "RadiantDawn", label: "BP" },
+      { key: "FusionAccretion", label: "4*" },
+      { key: "JinzhouKeeper", label: "4*" },
+    ],
   };
 }

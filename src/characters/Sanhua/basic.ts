@@ -13,6 +13,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconSanhua/SP_IconSanhuaD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "EmeraldSentence", label: "Alternate" },
+      { key: "AzureOath", label: "Alternate" },
+      { key: "EverbrightPolestar", label: "Alternate" },
+      { key: "EmeraldOfGenesis", label: "Standard" },
+      { key: "LaserShearer", label: "Standard" },
+      { key: "CommandoOfConviction", label: "4*" },
+      { key: "FeatherEdge", label: "BP" },
+      { key: "EndlessCollapse", label: "4*" },
+      { key: "Lumingloss", label: "BP" },
+    ],
   };
 }

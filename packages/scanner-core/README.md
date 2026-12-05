@@ -1,11 +1,13 @@
 # @wutheringtools/scanner-core
 
-Turns OCR text from the **Wuthering Waves echo screen** (Bag → Echoes) into structured echo data: name, set, cost, main stat and substats, with a confidence flag on every field.
+Shared Wuthering Waves scanner logic: parses OCR text from the **echo screen** (Bag → Echoes) into structured echo data with field confidence, and validates **already parsed weapon stats** against host-supplied references.
 
-It's the shared scanning logic behind two apps:
+Its echo scanning logic is shared by two apps:
 
 - **[Wuthering Tools](https://wutheringtools.com)**: the in-browser echo scanner (screen share or video upload).
 - **[Wavescan](https://wavescan.app)**: a desktop app that reads the game window directly.
+
+The standalone weapon reference API is intended for external scanner hosts, initially Mugen Art Lab's WuWa Companion; it is not integrated into either app's weapon UI.
 
 It's plain TypeScript with **no runtime dependencies** and no DOM, Vue or framework code, so it runs in a browser, a web worker, a webview or Node.
 
@@ -27,6 +29,7 @@ You bring the **pixels** and the **OCR**. This package knows **where to look** a
 | Validates substats against legal roll values and flags anything doubtful | Show results and save them |
 | Builds dedupe signatures, so the same echo isn't imported twice | Supply the game data (see below) |
 | Filters and summarises results for a review screen | |
+| Validates parsed weapon levels and stats against an explicit reference | Parse weapon observations and supply the reference for that weapon |
 
 The current layouts were measured on the **English** client at **16:10 and 16:9** aspect ratios.
 
@@ -213,6 +216,58 @@ const summary = summarizeCandidates(candidates, context);
 
 ---
 
+## Weapon reference review
+
+The optional weapon reference helpers validate **already parsed observations**;
+they do not parse OCR text or capture weapon panels. Supply a weapon reference
+directly (e.g. an entry from the scanner-data payload). Unlike the echo parsers,
+these functions do not require `setScannerGameData` and do not cache tables.
+
+```ts
+import { reviewWeaponReference, weaponReferenceFlags } from "@wutheringtools/scanner-core";
+
+const reference = {
+  rarity: 3,
+  mainStat: "EnergyRegen",
+  levels: { "1": { attack: 24, mainStatValue: 0.072 } },
+};
+const observed = {
+  level: 1, maxLevel: 20, attack: 24,
+  secondary: { label: "Energy Regen", value: 7.2, percent: true },
+};
+const review = reviewWeaponReference(reference, observed);
+// { level: "valid", attack: "valid", secondary: "valid", secondaryKind: "valid" }
+const flags = weaponReferenceFlags(reference, observed); // []
+```
+
+- Reference values are fractional (0.072 means 7.2%); observations use displayed
+  percentage points. The comparison rounds the reference to the nearest tenth
+  of a percentage point. A difference is reported, not automatically corrected.
+  This is a conservative review policy, not a guarantee of game display rounding.
+- `weaponLevelKey(level, maxLevel)` distinguishes exact ascensions (20/20 →
+  "20", 20/40 → "20+") and rejects impossible pairs. 1–2★ references are
+  limited to level/cap 70.
+- Review statuses: `valid` (checked), `mismatch` (contradiction or invalid
+  value), `not-observed` (nothing read for the field), `incomplete` (only
+  one of level/cap was read and is individually legal), or `unavailable`
+  (an observed value cannot be checked against an exact usable reference).
+  Level validity means a legal observed level/cap, not that a numeric reference
+  row exists. With an incomplete level/cap, observed ATK and numeric secondary
+  remain unavailable unless independently invalid; no row is guessed.
+  `secondaryKind` checks the expected label and percent unit independently
+  of the numeric value.
+- Use `null` for an unread field. Missing/sparse/malformed reference rows are
+  unavailable; no interpolation or invented observations. Typed inputs are
+  expected (this is not an untrusted JSON schema validator).
+- `weaponReferenceFlags` lists only mismatches, without duplicates. An empty
+  array does not mean every field was read or could be verified.
+
+The host owns OCR confidence, user review and storage. Neither function changes
+its inputs. Weapon identity, rank, owner, layouts and material parsing are
+outside this API.
+
+---
+
 ## API at a glance
 
 | Module | Highlights |
@@ -226,6 +281,7 @@ const summary = summarizeCandidates(candidates, context);
 | `queue` | `createSerialQueue` |
 | `parse` | `parseEchoCandidate`, `resolveEchoByNameAndCost`, `matchEchoName`, `inferCostFromSecondaryStat`, `parseSubstatColumns`, `normalizeStatLabel`, `parseStatRow` |
 | `review` | `filterCandidates`, `summarizeCandidates`, `needsAttention`, `hasLowConfidence` |
+| `weaponReference` | `reviewWeaponReference`, `weaponReferenceFlags`, `weaponLevelKey`, `WeaponReference`, `ObservedWeaponStats`, `WeaponReferenceReview`, `WeaponReferenceStatus`, `WeaponReferenceField` |
 | `dedupe` | `computeSignature`, `createDedupeSet` |
 | `parsedEchoMapping` | `mapParsedEchoes`, `isEmptyParsedEcho`, `getSubstatType`, `getSubstatValue`. An empty slot (no echo, set, main stat or substat value) never gets an `echoId`, so it isn't saved to an inventory (`ParsedSubstat` is exported from the root as `LooseParsedSubstat`) |
 | `echoIdentity` | `getEchoIdentityKey`, `buildIdentityKeySet` |
@@ -253,7 +309,7 @@ The layouts and parsing rules come from real captures of the game: screenshots a
 The source lives in the Wuthering Tools repo under [`packages/scanner-core/`](https://github.com/ryanbenson/wuthering-waves-optimizer/tree/master/packages/scanner-core), where its tests also live (`tests/scanner/`). Misreads are best reported with a screenshot of the echo panel. Please black out your User ID (bottom-right of the screen) first.
 
 - Relative imports in the source use `.js` extensions (`./parse.js`), so the build is valid Node ESM. Keep that when adding files.
-- Keep the package free of DOM, Vue and app imports. New data goes through `ScannerGameData`.
+- Keep the package free of DOM, Vue and app imports. Echo data goes through `ScannerGameData`; standalone weapon reference validation receives its data per call (ADR 0034, weapon reference extension).
 - **Releasing:**
   1. Bump `version` in `package.json` and merge to `master`.
   2. CI tests, builds and **stages** the release on npm via Trusted Publishing (no tokens).

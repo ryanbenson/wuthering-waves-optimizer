@@ -13,6 +13,15 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconQiushui/SP_IconQiushuiD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "PhasicHomogenizer", label: "Alternate" },
+      { key: "SpectrumBlaster", label: "Alternate" },
+      { key: "TheLastDance", label: "Alternate" },
+      { key: "StaticMist", label: "Standard" },
+      { key: "SolarFlame", label: "BP" },
+      { key: "RelativisticJet", label: "4*" },
+      { key: "UndyingFlame", label: "4*" },
+      { key: "Thunderbolt", label: "BP" },
+    ],
   };
 }

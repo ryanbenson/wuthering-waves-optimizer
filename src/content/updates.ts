@@ -58,6 +58,32 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-05",
+    dateLabel: "December 5, 2026",
+    items: [
+      "Lupa's Radiance Cleaver and Cantarella's Jinzhou Keeper weapon suggestions showed a garbled name (and Jinzhou Keeper the wrong rarity) because of typos, and a few suggestion labels were misspelled",
+      "Every resonator now has suggested weapons in the weapon picker, including all 4★ resonators and every Rover form, with alternates, Battle Pass, standard banner and 4★ options. Rover (Aero) now shows Bloodpact's Pledge as their signature weapon",
+    ],
+    itemDetails: { 0: { tag: "fix" }, 1: { tag: "content" } },
+  },
+  {
+    date: "2026-11-23",
+    dateLabel: "November 23, 2026",
+    items: [
+      "The team optimizer has been taken out of Labs for now while it's reworked. Builds it already saved stay as they are",
+    ],
+    itemDetails: { 0: { tag: "labs" } },
+  },
+  {
+    date: "2026-11-22",
+    dateLabel: "November 22, 2026",
+    items: [
+      "Optimizer results now show how much each stat itself goes up or down (like -8.1% Crit Rate), plus the % and flat split for HP, ATK and DEF, next to the total change",
+      "The optimizer's stat table showed your ATK change on the stat you optimized for (HP, DEF, Crit or Energy Regen) instead of that stat's own change",
+    ],
+    itemDetails: { 0: { tag: "improvement" }, 1: { tag: "fix" } },
+  },
+  {
     date: "2026-11-20",
     dateLabel: "November 20, 2026",
     items: [
