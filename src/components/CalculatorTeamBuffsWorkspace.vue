@@ -29,7 +29,8 @@
           Cancel
         </button>
       </template>
-      <template v-else>
+      <!-- Nothing to name when the team is unsaved and truly empty (#758). -->
+      <template v-else-if="activeTeam || !liveTeamEmpty">
         <span class="text-sm opacity-70">Team:</span>
         <span class="text-sm font-bold truncate max-w-[16rem]" data-test-current-team-label>{{ currentTeamName }}</span>
         <template v-if="activeTeam">
@@ -65,6 +66,14 @@
           data-test-current-team-save-as-new
           @click="startSave">
           Save as new
+        </button>
+        <button
+          type="button"
+          class="btn btn-sm"
+          :disabled="!activeTeam && liveTeamEmpty"
+          data-test-current-team-new
+          @click="startNewTeam">
+          New team
         </button>
         <button
           type="button"
@@ -899,25 +908,42 @@ watch(
   () => cancelName(),
 );
 
+/**
+ * Before replacing the live team: false when the player cancels. Asks only
+ * when the current team is unsaved and not empty; a saved current team is
+ * already synced, so nothing is lost by switching.
+ */
+async function keepUnsavedTeam(action: string): Promise<boolean> {
+  if (activeTeam.value || liveTeamEmpty.value) return true;
+  const choice = await ask(`${action} replaces your current teammates and buffs. Save them as a team first?`, {
+    title: "Your current team isn't saved",
+    confirmLabel: "Save first",
+    discardLabel: "Discard",
+    cancelLabel: "Cancel",
+  });
+  if (choice === "cancel") return false;
+  if (choice === "confirm") characterStore.saveTeam(props.character, liveDefaultName());
+  return true;
+}
+
 async function applySavedTeam(teamId: string) {
   const target = savedTeams.value.find((team) => team.id === teamId);
   if (!target) return;
-  // A saved current team is already synced, so nothing is lost by switching.
-  if (!activeTeam.value && !liveTeamEmpty.value) {
-    const choice = await ask(
-      `Applying "${target.name}" replaces your current teammates and buffs. Save them as a team first?`,
-      {
-        title: "Your current team isn't saved",
-        confirmLabel: "Save first",
-        discardLabel: "Discard",
-        cancelLabel: "Cancel",
-      },
-    );
-    if (choice === "cancel") return;
-    if (choice === "confirm") characterStore.saveTeam(props.character, liveDefaultName());
-  }
+  if (!(await keepUnsavedTeam(`Applying "${target.name}"`))) return;
   cancelName();
   characterStore.applyTeam(props.character, teamId);
+}
+
+// Issue #758: start an empty, unsaved team. Same result as Reset all, but
+// asks to save an unsaved team first instead of a plain confirm.
+async function startNewTeam() {
+  const saved = activeTeam.value;
+  if (!(await keepUnsavedTeam("Starting a new team"))) return;
+  cancelName();
+  characterStore.clearAllTeamBuffs(props.character);
+  if (saved) {
+    showToast(`Started a new team. "${saved.name}" wasn't changed.`);
+  }
 }
 
 async function deleteSavedTeam(teamId: string) {

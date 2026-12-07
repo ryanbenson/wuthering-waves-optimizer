@@ -58,6 +58,15 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-07",
+    dateLabel: "December 7, 2026",
+    items: [
+      "Start a fresh team in one click with the new New team button in Team Buffs. If your current team isn't saved, you're asked whether to save it first",
+      "Reset all in Team Buffs no longer turns off your Hide unused and Hide impossible settings",
+    ],
+    itemDetails: { 0: { tag: "qol" }, 1: { tag: "fix" } },
+  },
+  {
     date: "2026-12-06",
     dateLabel: "December 6, 2026",
     items: [

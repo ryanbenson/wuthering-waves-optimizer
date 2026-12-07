@@ -21,6 +21,8 @@ A character has one team on the Team Buffs tab: two teammate slots and the team 
 6. **Deleting a team never removes buffs.** The live team stays on as an unsaved team, and every build that used it switches to unsaved.
 7. **No migration.** Both fields are optional; a missing list is empty and a missing `activeTeamId` is an unsaved team. Existing teams show as Unsaved team, unchanged.
 
+**Addendum 2026-12-07 (issue #758):** a **New team** button sits next to Reset all. Both empty the team (keeping the view toggles) and leave any saved team unchanged; New team asks Save first / Discard / Cancel like applying a team, where Reset all is a plain confirm. Both stay: one is for starting another team, the other for clearing the current setup. An unsaved team with nothing on shows no team name at all, rather than "Unsaved team".
+
 ## Consequences
 
 - Pros: switching setups is one click, saved teams work from any build, and nothing is lost without the player being asked or told.
