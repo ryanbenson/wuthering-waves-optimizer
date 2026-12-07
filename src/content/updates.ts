@@ -58,6 +58,14 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-06",
+    dateLabel: "December 6, 2026",
+    items: [
+      "Save your Team Buffs setups as named teams for each resonator and switch between them from My teams. Changes save to the team you're using automatically",
+    ],
+    itemDetails: { 0: { tag: "feature" } },
+  },
+  {
     date: "2026-12-05",
     dateLabel: "December 5, 2026",
     items: [
