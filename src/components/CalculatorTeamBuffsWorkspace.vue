@@ -124,11 +124,34 @@
     <p v-if="query && !anySearchMatch" class="text-sm opacity-50 text-center py-8">No buffs match "{{ query }}".</p>
 
     <!-- Teammate 1 -->
-    <div class="bg-base-200 border border-base-300 rounded-xl mb-3">
+    <div
+      class="bg-base-200 border border-base-300 rounded-xl mb-1 transition"
+      :class="[
+        teammateDropIndex === 0 && teammateDragIndex !== null && teammateDragIndex !== 0 ? 'ring-2 ring-primary' : '',
+        teammateDragIndex === 0 ? 'opacity-40' : '',
+      ]"
+      data-test-team-buffs-teammate-card="1"
+      @dragover.prevent="onTeammateDragOver(0, $event)"
+      @dragenter.prevent="onTeammateDragEnter(0)"
+      @drop.prevent="onTeammateDrop(0)">
       <div
         class="p-3 flex items-center gap-3"
         :class="{ 'cursor-pointer': selectedCharacter1 }"
         @click="selectedCharacter1 && (openTeam1 = !openTeam1)">
+        <span
+          v-if="selectedCharacter1"
+          class="inline-flex items-center justify-center w-5 h-10 -ml-1 -mr-1 shrink-0 rounded cursor-grab active:cursor-grabbing text-base-content/50 hover:text-base-content select-none"
+          draggable="true"
+          :aria-label="`Drag ${partyMember1DisplayName} to swap teammates`"
+          title="Drag to swap teammates"
+          data-test-team-buffs-teammate-handle="1"
+          @click.stop
+          @dragstart="onTeammateHandleDragStart(0, $event)"
+          @dragend="onTeammateDragEnd">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4 pointer-events-none" aria-hidden="true">
+            <path d="M7 4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM7 10a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM7 16a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 10a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 16a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" />
+          </svg>
+        </span>
         <AppHoverZoomAvatar
           class="team-buffs-workspace__avatar shrink-0"
           :class="{
@@ -205,12 +228,50 @@
         @character-browser:chosen-character="handlePartyMember1Chosen" />
     </div>
 
+    <!-- Issue #760: swap teammates without dragging (touch, keyboard). -->
+    <div class="flex justify-center mb-1">
+      <button
+        type="button"
+        class="btn btn-ghost btn-xs gap-1 font-normal opacity-80"
+        :disabled="!selectedCharacter1 && !selectedCharacter2"
+        data-test-team-buffs-swap-teammates
+        @click="swapTeammates">
+        <svg class="size-3.5 rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 4l-4 4 4 4M3 8h14M17 20l4-4-4-4M21 16H7" />
+        </svg>
+        Swap teammates
+      </button>
+    </div>
+
     <!-- Teammate 2 -->
-    <div class="bg-base-200 border border-base-300 rounded-xl mb-3">
+    <div
+      class="bg-base-200 border border-base-300 rounded-xl mb-3 transition"
+      :class="[
+        teammateDropIndex === 1 && teammateDragIndex !== null && teammateDragIndex !== 1 ? 'ring-2 ring-primary' : '',
+        teammateDragIndex === 1 ? 'opacity-40' : '',
+      ]"
+      data-test-team-buffs-teammate-card="2"
+      @dragover.prevent="onTeammateDragOver(1, $event)"
+      @dragenter.prevent="onTeammateDragEnter(1)"
+      @drop.prevent="onTeammateDrop(1)">
       <div
         class="p-3 flex items-center gap-3"
         :class="{ 'cursor-pointer': selectedCharacter2 }"
         @click="selectedCharacter2 && (openTeam2 = !openTeam2)">
+        <span
+          v-if="selectedCharacter2"
+          class="inline-flex items-center justify-center w-5 h-10 -ml-1 -mr-1 shrink-0 rounded cursor-grab active:cursor-grabbing text-base-content/50 hover:text-base-content select-none"
+          draggable="true"
+          :aria-label="`Drag ${partyMember2DisplayName} to swap teammates`"
+          title="Drag to swap teammates"
+          data-test-team-buffs-teammate-handle="2"
+          @click.stop
+          @dragstart="onTeammateHandleDragStart(1, $event)"
+          @dragend="onTeammateDragEnd">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4 pointer-events-none" aria-hidden="true">
+            <path d="M7 4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM7 10a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM7 16a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 10a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 16a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" />
+          </svg>
+        </span>
         <AppHoverZoomAvatar
           class="team-buffs-workspace__avatar shrink-0"
           :class="{
@@ -483,6 +544,7 @@ import {
 } from "../buffs/teamBuffs";
 import { buffIsPossibleForTeam, buffIsUsed, buffMatchesSearch, resolveHideImpossible } from "../buffs/buffFilters";
 import { useFilterPanelOpen } from "../composables/useFilterPanelOpen";
+import { setDragPreview, useDragReorder } from "../composables/useDragReorder";
 import { getRealisticMaxStacks } from "../characters/effectiveBuffStacks";
 import TeamBuffsRecommendedTeams, { type UseTeamRequest } from "./teamBuffsWorkspace/TeamBuffsRecommendedTeams.vue";
 import TeamBuffsMyTeams, { type MyTeamsEntry } from "./teamBuffsWorkspace/TeamBuffsMyTeams.vue";
@@ -1110,6 +1172,44 @@ function clearCharacter1() {
 }
 function clearCharacter2() {
   selectedCharacter2.value = null;
+}
+
+// Issue #760: swap the two teammates, by dragging one card's handle onto the
+// other or with the Swap teammates button. Both slots are read the same way
+// by the calculator, so numbers don't change; one write, so a saved team in
+// use syncs once. Each card's open/closed state goes with its teammate.
+function swapTeammates() {
+  const first = selectedCharacter1.value;
+  const second = selectedCharacter2.value;
+  if (!first && !second) return;
+  void setCharacterData(props.character, { teamBuffs: { selectedCharacter1: second, selectedCharacter2: first } });
+  const wasOpen1 = openTeam1.value;
+  openTeam1.value = openTeam2.value;
+  openTeam2.value = wasOpen1;
+}
+
+const {
+  dragIndex: teammateDragIndex,
+  dropIndex: teammateDropIndex,
+  onDragStart: onTeammateDragStart,
+  onDragEnter: onTeammateDragEnter,
+  onDragOver: onTeammateDragOver,
+  onDrop: onTeammateDrop,
+  onDragEnd: onTeammateDragEnd,
+} = useDragReorder(() => swapTeammates());
+
+function onTeammateHandleDragStart(index: number, event: DragEvent) {
+  // Must set dataTransfer during dragstart on the draggable node (esp. Safari/Firefox)
+  if (event.dataTransfer) {
+    event.dataTransfer.effectAllowed = "move";
+    event.dataTransfer.setData("text/plain", String(index));
+  }
+  setDragPreview(
+    event,
+    (event.currentTarget as HTMLElement | null)?.closest<HTMLElement>("[data-test-team-buffs-teammate-card]"),
+    { maxHeight: 64 },
+  );
+  onTeammateDragStart(index);
 }
 
 function getCharacterImage(character: string) {
