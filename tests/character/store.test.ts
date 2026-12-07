@@ -427,6 +427,7 @@ describe("saved teams", () => {
     expect(store.applyTeam("Jinhsi", first.id)).toBe(true);
 
     expect(live(store)).toEqual({
+      hideUnused: true,
       hideImpossible: false,
       selectedCharacter1: "Zhezhi",
       selectedCharacter2: "Shorekeeper",
@@ -436,7 +437,7 @@ describe("saved teams", () => {
     expect(store.applyTeam("Jinhsi", "missing")).toBe(false);
   });
 
-  it("Reset all starts an unsaved team and leaves the saved one alone", () => {
+  it("Reset all (and New team, #758) starts an empty unsaved team, keeps the view toggles and leaves the saved one alone", () => {
     const store = useCharacterStore();
     setUpTeam(store);
     store.saveTeam("Jinhsi", "Hypercarry");
@@ -445,7 +446,7 @@ describe("saved teams", () => {
 
     expect(store.getActiveTeam("Jinhsi")).toBeNull();
     expect(store.getSavedTeams("Jinhsi")[0].team.selectedCharacter1).toBe("Zhezhi");
-    expect(live(store).selectedCharacter1).toBeNull();
+    expect(live(store)).toEqual({ hideUnused: true, selectedCharacter1: null, selectedCharacter2: null, buffs: {} });
   });
 
   it("renames, ignoring blank names", () => {

@@ -204,11 +204,13 @@ export const useCharacterStore = defineStore("character", {
       }
       this.detachTeam(characterId);
 
-      this.characters[characterId].teamBuffs = {
+      // Empties the team but keeps the tab's view toggles (they're preferences,
+      // not part of a team). Also how the Team Buffs tab's New team starts (#758).
+      this.characters[characterId].teamBuffs = teamBuffsWithTeam(this.characters[characterId].teamBuffs, {
         selectedCharacter1: null,
         selectedCharacter2: null,
         buffs: {},
-      };
+      });
     },
     getCharacterWeaponData(characterId) {
       return this.characters[characterId] || {};
