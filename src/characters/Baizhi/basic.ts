@@ -13,6 +13,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconBailian/SP_IconBailianD1.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "StellarSymphony", label: "Alternate" },
+      { key: "Stringmaster", label: "Alternate" },
+      { key: "LetheanElegy", label: "Alternate" },
+      { key: "Augment", label: "BP" },
+      { key: "RadiantDawn", label: "BP" },
+      { key: "JinzhouKeeper", label: "4*" },
+      { key: "CometFlare", label: "4*" },
+      { key: "CosmicRipples", label: "Standard" },
+      { key: "BosonAstrolabe", label: "Standard" },
+    ],
   };
 }

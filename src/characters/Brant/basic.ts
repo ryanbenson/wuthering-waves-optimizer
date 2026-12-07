@@ -22,7 +22,7 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       { key: "LaserShearer", label: "Standard" },
       { key: "BloodpactsPledge", label: "Alternate" },
       { key: "RedSpring", label: "Alternate" },
-      { key: "EmeraldOfGenesis", label: "Stanrdard" },
+      { key: "EmeraldOfGenesis", label: "Standard" },
     ],
     suggestedTeams: [
       { members: ["Changli", "Lupa"], tags: ["Mono Fusion"] },

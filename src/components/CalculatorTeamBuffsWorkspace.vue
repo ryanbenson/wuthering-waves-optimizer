@@ -2,15 +2,78 @@
   <div class="team-buffs-workspace">
     <WorkspaceSplitLayout label="Team Contribution & Active Buffs" :count="activeTrayEntries.length">
     <div
-      class="team-buffs-workspace__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
+      class="team-buffs-workspace__header flex flex-wrap items-center gap-2 mb-4 rounded-lg bg-base-200 p-1 pl-3"
+      data-test-current-team>
       <h3 class="text-sm font-semibold">Team Buffs</h3>
-      <button
-        type="button"
-        class="btn btn-sm"
-        @click="handleResetAll"
-        data-test-team-buffs-workspace-reset>
-        Reset all
-      </button>
+      <span class="opacity-30" aria-hidden="true">|</span>
+      <template v-if="nameMode">
+        <input
+          ref="nameInputEl"
+          v-model="nameDraft"
+          type="text"
+          maxlength="60"
+          class="input input-bordered input-sm w-56"
+          :aria-label="nameMode === 'rename' ? 'Team name' : 'New team name'"
+          data-test-current-team-name-input
+          @keydown.enter.prevent="confirmName"
+          @keydown.esc.prevent="cancelName" />
+        <button
+          type="button"
+          class="btn btn-primary btn-sm"
+          :disabled="!nameDraft.trim()"
+          data-test-current-team-name-confirm
+          @click="confirmName">
+          {{ nameMode === "rename" ? "Save" : "Save team" }}
+        </button>
+        <button type="button" class="btn btn-ghost btn-sm" data-test-current-team-name-cancel @click="cancelName">
+          Cancel
+        </button>
+      </template>
+      <template v-else>
+        <span class="text-sm opacity-70">Team:</span>
+        <span class="text-sm font-bold truncate max-w-[16rem]" data-test-current-team-label>{{ currentTeamName }}</span>
+        <template v-if="activeTeam">
+          <span class="badge badge-sm badge-outline badge-primary" data-test-current-team-saved>Saved</span>
+          <button
+            type="button"
+            class="btn btn-ghost btn-xs"
+            aria-label="Rename team"
+            data-test-current-team-rename
+            @click="startRename">
+            <svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 20h4L19 9l-4-4L4 16z" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </template>
+        <span v-else-if="!liveTeamEmpty" class="badge badge-sm badge-outline badge-warning" data-test-current-team-unsaved>
+          Not saved
+        </span>
+      </template>
+      <div class="ml-auto flex gap-1.5">
+        <button
+          v-if="!nameMode && !activeTeam && !liveTeamEmpty"
+          type="button"
+          class="btn btn-primary btn-sm"
+          data-test-current-team-save
+          @click="startSave">
+          Save team
+        </button>
+        <button
+          v-if="!nameMode && activeTeam"
+          type="button"
+          class="btn btn-sm"
+          data-test-current-team-save-as-new
+          @click="startSave">
+          Save as new
+        </button>
+        <button
+          type="button"
+          class="btn btn-sm"
+          @click="handleResetAll"
+          data-test-team-buffs-workspace-reset>
+          Reset all
+        </button>
+      </div>
     </div>
 
     <div class="bg-base-200 rounded-xl p-3 flex flex-col gap-3 mb-3">
@@ -368,6 +431,13 @@
           </div>
         </template>
       </div>
+      <TeamBuffsMyTeams
+        class="mt-3"
+        :teams="myTeamsEntries"
+        :current-id="activeTeam?.id ?? null"
+        :character-name="mainCharacterName"
+        @apply="applySavedTeam"
+        @delete="deleteSavedTeam" />
       <TeamBuffsRecommendedTeams
         v-if="showRecommendedTeams"
         class="mt-3"
@@ -394,6 +464,7 @@ import AppHoverZoomAvatar from "./AppHoverZoomAvatar.vue";
 import WorkspaceCharacterBrowser from "./characterWorkspace/WorkspaceCharacterBrowser.vue";
 import BuffRow from "./teamBuffsWorkspace/TeamBuffsWorkspaceRow.vue";
 import { useCharacterStore } from "../stores/character";
+import { useConfirm } from "../composables/useConfirm";
 import {
   resolveTeamBuffInstance,
   getExclusiveTeamBuffKeys,
@@ -405,6 +476,15 @@ import { buffIsPossibleForTeam, buffIsUsed, buffMatchesSearch, resolveHideImposs
 import { useFilterPanelOpen } from "../composables/useFilterPanelOpen";
 import { getRealisticMaxStacks } from "../characters/effectiveBuffStacks";
 import TeamBuffsRecommendedTeams, { type UseTeamRequest } from "./teamBuffsWorkspace/TeamBuffsRecommendedTeams.vue";
+import TeamBuffsMyTeams, { type MyTeamsEntry } from "./teamBuffsWorkspace/TeamBuffsMyTeams.vue";
+import { useToast } from "../composables/useToast";
+import {
+  defaultTeamName,
+  groupTeamPreview,
+  isTeamEmpty,
+  teamFromTeamBuffs,
+  type SavedTeam,
+} from "../characters/savedTeams";
 import {
   buildRecommendedTeamBuffs,
   parseTeammateCopy,
@@ -747,9 +827,143 @@ const openTeam2 = useFilterPanelOpen("team-buffs-team2");
 const openEcho = useFilterPanelOpen("team-buffs-echo");
 const openWeapon = useFilterPanelOpen("team-buffs-weapon");
 
-function handleResetAll() {
+const { confirm, ask } = useConfirm();
+const { showToast } = useToast();
+
+async function handleResetAll() {
+  const saved = activeTeam.value;
+  const confirmed = await confirm(
+    `Reset all team buffs for ${getCharacterRosterDisplayName(props.character)}?` +
+      (saved ? ` Your saved team "${saved.name}" won't change.` : ""),
+    {
+      title: "Reset team buffs",
+      confirmLabel: "Reset all",
+      variant: "warning",
+    },
+  );
+  if (!confirmed) {
+    return;
+  }
   characterStore.clearAllTeamBuffs(props.character);
+  if (saved) {
+    showToast(`Started an unsaved team. "${saved.name}" wasn't changed.`);
+  }
 }
+
+// --- Saved teams (issue #756, ADR 0063) ---
+// The store keeps a saved team in step with the live team; this section is
+// the tab's controls: name, save, rename, apply, delete.
+const activeTeam = computed<SavedTeam | null>(() => characterStore.getActiveTeam(props.character));
+const savedTeams = computed<SavedTeam[]>(() => characterStore.getSavedTeams(props.character));
+const liveTeam = computed(() =>
+  teamFromTeamBuffs((currentCharacter.value as { teamBuffs?: Parameters<typeof teamFromTeamBuffs>[0] }).teamBuffs),
+);
+const liveTeamEmpty = computed(() => isTeamEmpty(liveTeam.value));
+const currentTeamName = computed(() => activeTeam.value?.name ?? "Unsaved team");
+
+function liveDefaultName(): string {
+  return defaultTeamName([partyMember1DisplayName.value, partyMember2DisplayName.value]) || "New team";
+}
+
+const nameMode = ref<"save" | "rename" | null>(null);
+const nameDraft = ref("");
+const nameInputEl = ref<HTMLInputElement | null>(null);
+
+async function openNameInput(mode: "save" | "rename", draft: string) {
+  nameMode.value = mode;
+  nameDraft.value = draft;
+  await nextTick();
+  nameInputEl.value?.select();
+}
+function startSave() {
+  void openNameInput("save", liveDefaultName());
+}
+function startRename() {
+  if (activeTeam.value) void openNameInput("rename", activeTeam.value.name);
+}
+function cancelName() {
+  nameMode.value = null;
+}
+function confirmName() {
+  const name = nameDraft.value.trim();
+  if (!name) return;
+  if (nameMode.value === "rename" && activeTeam.value) {
+    characterStore.renameTeam(props.character, activeTeam.value.id, name);
+  } else if (nameMode.value === "save") {
+    characterStore.saveTeam(props.character, name);
+  }
+  nameMode.value = null;
+}
+watch(
+  () => props.character,
+  () => cancelName(),
+);
+
+async function applySavedTeam(teamId: string) {
+  const target = savedTeams.value.find((team) => team.id === teamId);
+  if (!target) return;
+  // A saved current team is already synced, so nothing is lost by switching.
+  if (!activeTeam.value && !liveTeamEmpty.value) {
+    const choice = await ask(
+      `Applying "${target.name}" replaces your current teammates and buffs. Save them as a team first?`,
+      {
+        title: "Your current team isn't saved",
+        confirmLabel: "Save first",
+        discardLabel: "Discard",
+        cancelLabel: "Cancel",
+      },
+    );
+    if (choice === "cancel") return;
+    if (choice === "confirm") characterStore.saveTeam(props.character, liveDefaultName());
+  }
+  cancelName();
+  characterStore.applyTeam(props.character, teamId);
+}
+
+async function deleteSavedTeam(teamId: string) {
+  const target = savedTeams.value.find((team) => team.id === teamId);
+  if (!target) return;
+  const isCurrent = activeTeam.value?.id === teamId;
+  const confirmed = await confirm(
+    isCurrent
+      ? `Delete "${target.name}"? It's your current team, so its teammates and buffs stay on as an unsaved team. Other builds using it also switch to an unsaved team.`
+      : `Delete "${target.name}"? Builds using it switch to an unsaved team, with their buffs still on.`,
+    { title: "Delete team", confirmLabel: "Delete team", variant: "error" },
+  );
+  if (!confirmed) return;
+  if (isCurrent) cancelName();
+  characterStore.deleteTeam(props.character, teamId);
+}
+
+function memberSummary(key: string | null) {
+  if (!key) return null;
+  return {
+    key,
+    name: getCharacterRosterDisplayName(key),
+    rarity: allCharactersList.find((c) => c.key === key)?.rarity ?? null,
+  };
+}
+
+const myTeamsEntries = computed<MyTeamsEntry[]>(() =>
+  savedTeams.value.map((saved) => {
+    const groups = groupTeamPreview(saved.team, {
+      buffsByCharacter: buffsByCharacterIndex,
+      echoBuffs: echoBuffList,
+      weaponBuffs: weaponTeamBuffList,
+      displayName: getCharacterRosterDisplayName,
+      modifierLabel: getModifierLabel,
+    });
+    return {
+      id: saved.id,
+      name: saved.name,
+      members: [saved.team.selectedCharacter1, saved.team.selectedCharacter2]
+        .map(memberSummary)
+        .filter((m): m is NonNullable<ReturnType<typeof memberSummary>> => m !== null),
+      groups,
+      buffCount: groups.reduce((sum, group) => sum + group.entries.length, 0),
+    };
+  }),
+);
 
 function clearSectionBuffs(defs: PartyBuffDef[]) {
   characterStore.removeTeamBuffKeys(
@@ -838,6 +1052,12 @@ function elementOf(key: string): string {
 // Without buffs, the same as picking each teammate by hand: fills the slots,
 // leaves buffs alone. With buffs, also saves their typical buffs (ADR 0059).
 function useRecommendedTeam({ members: [first, second], withBuffs, mode }: UseTeamRequest) {
+  // A different team is never written into a saved one (ADR 0063).
+  const saved = activeTeam.value;
+  if (saved) {
+    characterStore.detachTeam(props.character);
+    showToast(`Started an unsaved team. "${saved.name}" wasn't changed.`);
+  }
   selectedCharacter1.value = first;
   selectedCharacter2.value = second;
   if (!withBuffs) return;

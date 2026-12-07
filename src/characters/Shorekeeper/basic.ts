@@ -14,6 +14,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
     ],
     signatureWeapon: "StellarSymphony",
     liveResultBarStats: ["totalHp", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "FirstlightsHerald", label: "Alternate" },
+      { key: "BosonAstrolabe", label: "Standard" },
+      { key: "Variation", label: "4*" },
+      { key: "CalloftheAbyss", label: "4*" },
+      { key: "CosmicRipples", label: "Standard" },
+      { key: "WhispersofSirens", label: "Alternate" },
+      { key: "RimeDrapedSprouts", label: "Alternate" },
+      { key: "RadiantDawn", label: "BP" },
+      { key: "Augment", label: "BP" },
+    ],
   };
 }

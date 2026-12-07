@@ -21,7 +21,7 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       { key: "LetheanElegy", label: "Alternate" },
       { key: "CosmicRipples", label: "Standard" },
       { key: "RadiantDawn", label: "BP" },
-      { key: "JizhouKeeper", label: "4*" },
+      { key: "JinzhouKeeper", label: "4*" },
     ],
   };
 }

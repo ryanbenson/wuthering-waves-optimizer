@@ -12,7 +12,7 @@ The scanner's pure logic (layouts, stability, parsing, matching, review, dedupe)
 
 The older **build card** import (`CalculatorEchoParser.vue`, the Discord bot's 1920×1080 image) is a separate parser: its layout, text parsing and read order live in **`packages/build-card-scanner/`**, published as `@wutheringtools/build-card-scanner` ([ADR 0037](adr/0037-build-card-scanner-package.md)). The component supplies tesseract.js and the `echoParser.worker` image matching as adapters.
 
-The same game data is published for the desktop scanner as **`/scanner-data.json`**. It's generated at build time by `src/scanner/scannerData.ts` via a Vite plugin, and is never committed ([ADR 0035](adr/0035-publish-scanner-data-json.md)). Its shape is a public contract: add fields additively. It's signed for Wavescan, which downloads it on every launch, and it names **`/scanner-assets.json`**: the set-icon references and echo pictures, made by `npm run scanner:icons` and committed as `src/scanner/scanner-icons.json` ([ADR 0041](adr/0041-signed-scanner-data-and-assets.md)). After adding an echo or a set, CI runs `npm run scanner:icons` on the PR and commits any new pictures to it ([ADR 0042](adr/0042-ci-commits-scanner-pictures.md)). Running it yourself works too; `tests/scanner/scannerAssets.test.ts` fails until one of you has.
+The same game data is published for the desktop scanner as **`/scanner-data.json`**. It's generated at build time by `src/scanner/scannerData.ts` via a Vite plugin, and is never committed ([ADR 0035](adr/0035-publish-scanner-data-json.md)). Besides echoes, sets and stat tables, it carries each weapon's main stat and base ATK by level, and each character's base stats by level and Stat Bonus / Inherent Skill buffs. Its shape is a public contract: add fields additively. It's signed for Wavescan, which downloads it on every launch, and it names **`/scanner-assets.json`**: the set-icon references and echo pictures, made by `npm run scanner:icons` and committed as `src/scanner/scanner-icons.json` ([ADR 0041](adr/0041-signed-scanner-data-and-assets.md)). After adding an echo or a set, CI runs `npm run scanner:icons` on the PR and commits any new pictures to it ([ADR 0042](adr/0042-ci-commits-scanner-pictures.md)). Running it yourself works too; `tests/scanner/scannerAssets.test.ts` fails until one of you has.
 
 ## Mental model
 
@@ -212,29 +212,43 @@ done. Every capture path releases the same way:
 - **Component unmount**: `useEchoScanner.ts` registers an `onBeforeUnmount`
   that calls `abort()` whenever the composable's owning component
   (`EchoScannerCapture.vue`) disappears while a session was still
-  `starting`/`running`/`trimming`/`stopping`. That's the safety net for
-  "the modal closed out from under an active session," not just the
-  explicit Stop/Cancel buttons. Unlike Stop, it doesn't let the capture
+  `starting`/`running`/`trimming`/`stopping` (`abortIfActive`). The same
+  check runs when the scanner window closes, since `EchoScannerModal.vue`
+  keeps the component mounted (see "Reviewing results"). That's the safety net
+  for "the window closed on an active session," not just the explicit
+  Stop/Cancel buttons. Unlike Stop, it doesn't let the capture
   queue drain first (see "Capture queue").
-- **The `<dialog>` itself**: `EchoScannerModal.vue`/`CalculatorEchoImporter.vue`
-  wire `@close` on the `<dialog>` element itself, not just `@click` on the
-  backdrop and ✕ button — a real gap found from asking "does this actually
-  cover every way to close it": a native `<dialog>` shown via `showModal()`
-  closes on **Escape** directly, bypassing both click handlers entirely.
-  Without the `@close` listener, Escape left the modal's own `isOpen` state
-  stuck `true` (dialog visually gone, `EchoScannerCapture.vue` still
-  mounted underneath, its unmount cleanup never firing) — exactly the
-  wrong failure mode for a feature whose whole pitch is "nothing keeps
-  running once you're done." `triggerCloseModal` is idempotent (closing an
-  already-closed dialog, or resetting empty state, are no-ops), so it's
-  safe that both the click path and the native close event can end up
-  calling it.
+- **The `<dialog>` itself**: `EchoScannerModal.vue` and
+  `CalculatorEchoImporter.vue` sit on the shared `AppModal.vue` shell
+  (ADR [0062](./adr/0062-dialogs-use-the-app-modal-shell.md)), which
+  listens to the `<dialog>`'s own native `close` event
+  (`handleDialogClose`), not just the ✕ and backdrop clicks. That matters
+  because a native `<dialog>` shown via `showModal()` closes on **Escape**
+  directly, bypassing every click handler — a real gap found from asking
+  "does this actually cover every way to close it": before the native
+  listener, Escape left the modal's own open state stuck `true` (dialog
+  visually gone, `EchoScannerCapture.vue` still mounted underneath, its
+  unmount cleanup never firing) — exactly the wrong failure mode for a
+  feature whose whole pitch is "nothing keeps running once you're done."
+  `CalculatorEchoImporter.vue` keeps the shell's body lazy, so a close
+  unmounts its content. `EchoScannerModal.vue` doesn't (`:lazy="false"`,
+  mounted on first open): the capture stays mounted while the window is
+  closed so an unsaved review survives, so its close handler
+  (`tidyUpAfterClose`) stops a running capture itself (`stopCapture`) and
+  resets the duplicate review. It passes `before-close` to the shell, so the
+  ✕, the backdrop and Escape (the shell cancels the native close) ask
+  "Leave this scan?" first when results are unsaved. A close by the user
+  emits `close` after that; a close from code goes through the modal's own
+  `triggerCloseModal`, which runs the same tidy-up. Closing an
+  already-closed dialog, stopping an idle capture, or resetting empty state
+  are no-ops, so it's safe for both paths to run.
 
 If a future change adds another way to dismiss either modal (a keyboard
-shortcut, a route change, etc.), route it through the same
-`triggerCloseModal`/`onBeforeUnmount` machinery rather than adding a new
-one-off close path — that's exactly the kind of path the Escape-key gap
-above shows is easy to miss.
+shortcut, a route change, etc.), close it through the modal's
+`triggerCloseModal` (or the shell, which asks `before-close` first), so the
+same cleanup runs (the scanner's `tidyUpAfterClose`, the importer's
+unmount), rather than adding a new one-off close path — that's exactly the
+kind of path the Escape-key gap above shows is easy to miss.
 
 ## ROI layout — how the numbers in `layout.ts` were derived
 
@@ -893,8 +907,25 @@ Every candidate now carries:
 - `panelPreviewUrl`: a ~480px-wide JPEG of `PANEL_BOX` from the same
   frame (`grabRegionPreviewJpeg`), always kept, not only in debug mode.
   At ~30-50KB each, a 200-echo scan holds under ~10MB in memory. It's
-  never persisted and goes away with the candidate list when the modal
-  closes.
+  never persisted.
+
+**Closing the window keeps the review.** `EchoScannerModal.vue` mounts
+`EchoScannerCapture.vue` on first open and keeps it, so closing the window
+(✕, backdrop, Escape, or Cancel on the duplicate review) keeps the results,
+Reviewed marks, saved edits and filter, and reopening continues where it
+was. A capture that's still going is stopped on close, keeping what it read.
+Closing with unsaved results asks first (`useConfirm().ask`): Discard drops
+the review, Keep and close keeps it, and Cancel (or clicking away from the
+question) stays in the scan. Escape is
+intercepted on the dialog's `cancel` event so it asks too (browsers only let a
+page cancel Escape after the player has clicked in it; otherwise Escape closes
+and keeps the review). While there are
+unsaved results, the page asks before a reload or closing the tab
+(`beforeunload`). A
+save or "Scan again" (`discard()`) clears it. Everything stays in the
+tab's memory only. Navigating to another page inside the app isn't
+guarded: it unmounts the inventory page and the review with it, without a
+question.
 
 `src/scanner/review.ts` holds the pure rules (unit-tested in
 `tests/scanner/review.test.ts`):
@@ -1051,3 +1082,16 @@ capture ends, not after the capture queue finishes draining.
   manual verification step (upload the reviewer's own recorded clip through
   the "Upload a video" path in `npm run dev`), not a unit test.
 - See `src/workers/DEBUGGING.md` for general worker debugging tips.
+
+## Weapon reference validation
+
+`packages/scanner-core/src/weaponReference.ts` exports pure review helpers for
+already parsed weapon stats, using a host-supplied structural reference such as
+one entry of `buildScannerData().weapons`. No new global scanner game-data
+fields, signed-data format changes, OCR or UI integration are required.
+The helpers validate legal level/cap pairs, exact ascension keys, ATK and
+secondary label/unit/value; distinguish missing or incomplete observations and unavailable
+references from mismatches; and never replace the observation. See the
+[scanner-core README](../packages/scanner-core/README.md#weapon-reference-review)
+for the API, display comparison policy and its limits. The per-call data contract
+and package scope are recorded in [ADR 0034](adr/0034-scanner-core-package.md#extension-standalone-weapon-reference-validation-2026-12-03).

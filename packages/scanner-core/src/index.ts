@@ -1,8 +1,8 @@
 /**
- * @wutheringtools/scanner-core: Wuthering Waves echo-screen scanning logic shared by
- * Wuthering Tools (browser scanner) and Wavescan (desktop scanner).
+ * @wutheringtools/scanner-core: Wuthering Waves scanner logic: echo parsing shared by
+ * Wuthering Tools and Wavescan, plus standalone weapon reference validation.
  *
- * Call `setScannerGameData(...)` once before using the parsing functions. Everything here
+ * Call `setScannerGameData(...)` before echo parsing; weapon review takes explicit data. Everything here
  * is plain TypeScript with no DOM, Vue or Pinia dependencies (ADR 0034).
  */
 export * from "./gameData.js";
@@ -30,3 +30,4 @@ export {
 } from "./parsedEchoMapping.js";
 export * from "./echoIdentity.js";
 export * from "./equippedBy.js";
+export * from "./weaponReference.js";

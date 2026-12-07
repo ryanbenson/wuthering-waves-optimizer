@@ -17,11 +17,11 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       },
       {
         key: "EmeraldSentence",
-        label: "Stat Stick",
+        label: "Stat stick",
       },
       {
         key: "Frostburn",
-        label: "Stat Stick",
+        label: "Stat stick",
       },
       {
         key: "EmeraldOfGenesis",

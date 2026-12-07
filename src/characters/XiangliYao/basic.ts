@@ -14,6 +14,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
     ],
     signatureWeapon: "VeritysHandle",
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "MoongazersSigil", label: "Alternate" },
+      { key: "BlazingJustice", label: "Alternate" },
+      { key: "SolswornCiphers", label: "Alternate" },
+      { key: "PulsationBracer", label: "Standard" },
+      { key: "AbyssSurges", label: "Standard" },
+      { key: "Stonard", label: "BP" },
+      { key: "CelestialSpiral", label: "4*" },
+      { key: "AetherStrike", label: "BP" },
+      { key: "HollowMirage", label: "4*" },
+    ],
   };
 }

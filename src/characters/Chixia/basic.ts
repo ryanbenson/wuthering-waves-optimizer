@@ -13,6 +13,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconMaxiaofang/SP_IconMaxiaofangD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "TheLastDance", label: "Alternate" },
+      { key: "PhasicHomogenizer", label: "Standard" },
+      { key: "SpectralTrigger", label: "Alternate" },
+      { key: "LuxUmbra", label: "Alternate" },
+      { key: "StaticMist", label: "Standard" },
+      { key: "RelativisticJet", label: "4*" },
+      { key: "UndyingFlame", label: "4*" },
+      { key: "SolarFlame", label: "BP" },
+      { key: "Thunderbolt", label: "BP" },
+    ],
   };
 }

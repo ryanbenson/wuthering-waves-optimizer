@@ -13,6 +13,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconJueyuan/SP_IconJueyuanD2.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "Stringmaster", label: "Alternate" },
+      { key: "LetheanElegy", label: "Alternate" },
+      { key: "BloomingJadehaven", label: "Alternate" },
+      { key: "CosmicRipples", label: "Standard" },
+      { key: "BosonAstrolabe", label: "Standard" },
+      { key: "Augment", label: "BP" },
+      { key: "FusionAccretion", label: "4*" },
+      { key: "JinzhouKeeper", label: "4*" },
+      { key: "RadiantDawn", label: "BP" },
+    ],
   };
 }

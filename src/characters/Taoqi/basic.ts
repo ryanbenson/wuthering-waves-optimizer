@@ -13,6 +13,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconTaohua/SP_IconTaoHuaD2.webp",
     ],
     liveResultBarStats: ["totalDef", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "Kumokiri", label: "Alternate" },
+      { key: "AgesOfHarvest", label: "Alternate" },
+      { key: "WildfireMark", label: "Alternate" },
+      { key: "RadianceCleaver", label: "Standard" },
+      { key: "DauntlessEvernight", label: "4*" },
+      { key: "Autumntrace", label: "BP" },
+      { key: "AureateZenith", label: "BP" },
+      { key: "LustrousRazor", label: "Standard" },
+      { key: "WaningRedshift", label: "4*" },
+    ],
   };
 }

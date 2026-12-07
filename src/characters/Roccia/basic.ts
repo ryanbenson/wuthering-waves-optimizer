@@ -14,6 +14,16 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconLuokeke/SP_IconLuokekeD1.webp",
     ],
     liveResultBarStats: ["totalAtk", "totalCritRate", "totalCritDMG", "energyRegen"],
-    suggestedWeapons: [],
+    suggestedWeapons: [
+      { key: "VeritysHandle", label: "Alternate" },
+      { key: "MoongazersSigil", label: "Alternate" },
+      { key: "DaybreakersSpine", label: "Alternate" },
+      { key: "PulsationBracer", label: "Standard" },
+      { key: "AbyssSurges", label: "Standard" },
+      { key: "LegendofDrunkenHero", label: "4*" },
+      { key: "Stonard", label: "BP" },
+      { key: "CelestialSpiral", label: "4*" },
+      { key: "AetherStrike", label: "BP" },
+    ],
   };
 }
