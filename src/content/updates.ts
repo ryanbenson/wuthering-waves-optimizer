@@ -63,8 +63,9 @@ export const updateEntries: UpdateEntry[] = [
     items: [
       "Start a fresh team in one click with the new New team button in Team Buffs. If your current team isn't saved, you're asked whether to save it first",
       "Reset all in Team Buffs no longer turns off your Hide unused and Hide impossible settings",
+      "Reorder your teammates by dragging them, or with the move buttons, on the Teams page and in Team Buffs. Rotations keep each action on the right character",
     ],
-    itemDetails: { 0: { tag: "qol" }, 1: { tag: "fix" } },
+    itemDetails: { 0: { tag: "qol" }, 1: { tag: "fix" }, 2: { tag: "feature" } },
   },
   {
     date: "2026-12-06",

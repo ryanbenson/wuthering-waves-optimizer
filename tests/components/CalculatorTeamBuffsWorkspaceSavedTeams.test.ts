@@ -183,6 +183,34 @@ describe("Team Buffs saved teams", () => {
     expect(useToast().toasts.value).toHaveLength(1);
   });
 
+  // Issue #760: swapping teammates.
+  it("Swap teammates exchanges the two slots and syncs to the saved team in use", async () => {
+    const store = setUp({ selectedCharacter1: "Zhezhi", selectedCharacter2: "Shorekeeper", buffs: { MoonlitClouds: { isEnabled: true } } });
+    store.saveTeam("Jinhsi", "Hypercarry");
+    const { getByRole, container } = mount();
+
+    await fireEvent.click(getByRole("button", { name: "Swap teammates" }));
+
+    expect(store.characters.Jinhsi.teamBuffs.selectedCharacter1).toBe("Shorekeeper");
+    expect(store.characters.Jinhsi.teamBuffs.selectedCharacter2).toBe("Zhezhi");
+    expect(store.characters.Jinhsi.teamBuffs.buffs).toEqual({ MoonlitClouds: { isEnabled: true } });
+    expect(store.getActiveTeam("Jinhsi")?.team.selectedCharacter1).toBe("Shorekeeper");
+    expect(container.querySelector('[data-test-team-buffs-slot-name="1"]')!.textContent).toContain("Shorekeeper");
+  });
+
+  it("swaps a lone teammate into the other slot, and is disabled with nobody picked", async () => {
+    const store = setUp({ selectedCharacter1: null, selectedCharacter2: "Verina" });
+    const { getByRole } = mount();
+
+    await fireEvent.click(getByRole("button", { name: "Swap teammates" }));
+    expect(store.characters.Jinhsi.teamBuffs.selectedCharacter1).toBe("Verina");
+    expect(store.characters.Jinhsi.teamBuffs.selectedCharacter2).toBeNull();
+
+    store.setCharacterData("Jinhsi", { teamBuffs: { selectedCharacter1: null } });
+    await nextTick();
+    expect((getByRole("button", { name: "Swap teammates" }) as HTMLButtonElement).disabled).toBe(true);
+  });
+
   it("deletes the current team after asking, keeping its buffs on", async () => {
     const store = setUp({ selectedCharacter1: "Zhezhi" });
     store.saveTeam("Jinhsi", "Hypercarry");

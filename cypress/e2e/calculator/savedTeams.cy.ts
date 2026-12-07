@@ -41,6 +41,14 @@ describe("Saved teams", () => {
     // Changes sync into the current team.
     cy.get('[data-test-team-buffs-buff-enabled="RejuvenatingGlow"]').check();
 
+    // Swapping teammates (#760) moves Shorekeeper to slot 2 and back.
+    cy.get("[data-test-team-buffs-swap-teammates]").click();
+    cy.get('[data-test-team-buffs-slot-name="2"]').should("contain.text", "Shorekeeper");
+    cy.get('[data-test-team-buffs-slot-name="1"]').should("contain.text", "None");
+    cy.get("[data-test-team-buffs-swap-teammates]").click();
+    cy.get('[data-test-team-buffs-slot-name="1"]').should("contain.text", "Shorekeeper");
+    cy.get('[data-test-team-buffs-buff-enabled="RejuvenatingGlow"]').should("be.checked");
+
     // Second team, branched off with Save as new, then changed.
     cy.get("[data-test-current-team-save-as-new]").click();
     cy.get("[data-test-current-team-name-input]").clear().type("Second{enter}");
