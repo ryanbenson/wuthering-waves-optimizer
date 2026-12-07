@@ -103,10 +103,11 @@ Architecture ADRs (0001–0012, 0029, 0031, 0032, 0034, 0035, 0036, 0037, 0038, 
 | [0056](./0056-build-card-layouts-and-curated-art.md) | Build card layouts and curated art | accepted | | components, build-card, persistence |
 | [0057](./0057-substat-roll-value.md) | Show what each substat is worth | accepted | | components, calculator |
 | [0058](./0058-per-character-filter-memory.md) | Remember picker filters per character (and the inventory's globally) | accepted | | components, composables, persistence |
-| [0059](./0059-recommended-team-typical-buffs.md) | Recommended teams turn on hand-written typical buffs | accepted | | buffs, components, labs, persistence |
+| [0059](./0059-recommended-team-typical-buffs.md) | Recommended teams turn on hand-written typical buffs | accepted | [0063](./0063-saved-teams-per-character.md) (using one while a saved team is current starts an unsaved team) | buffs, components, labs, persistence |
 | [0060](./0060-attacks-tab-pins-and-remembered-groups.md) | Attacks tab: pinned attacks and remembered groups | accepted | | components, composables, persistence |
 | [0061](./0061-team-optimizer-rotation-as-written.md) | Team optimizer: the rotation as written, and saving only touches the team | accepted | | calculator, components, labs, team-rotations |
 | [0062](./0062-dialogs-use-the-app-modal-shell.md) | Dialogs with a close button use the `AppModal` shell | accepted | | components, ui |
+| [0063](./0063-saved-teams-per-character.md) | Saved teams per character | accepted | | buffs, components, persistence, characters |
 | [0061](./0061-team-optimizer-rotation-as-written.md) | Team optimizer: the rotation as written, and saving only touches the team | accepted (parked on `labs/team-optimizer`, #748; decision 1 still applies) | | calculator, components, labs, team-rotations |
 
 ## When to write a new ADR

@@ -2,6 +2,7 @@
 status: accepted
 date: 2026-11-18
 tags: [buffs, components, labs, persistence]
+superseded_by: [63]
 ---
 
 # 59. Recommended teams turn on hand-written typical buffs
@@ -15,6 +16,8 @@ The Team Buffs tab's Recommended teams card (Labs `recommendedTeams`, issue #663
 1. **Typical buffs are hand-written per support** in `src/buffs/teamBuffDefaults.ts`: keys from the teammate's own buffs, their signature weapon's team buff (marked `signature`) and their usual echo buffs. A teammate with no entry gets nothing turned on. `tests/buffs/teamBuffDefaults.test.ts` checks every key is real and the teammate's to give.
 2. **What applies is worked out, not listed per sequence.** `src/buffs/recommendedTeamBuffs.ts` keeps an entry when the chosen sequence reaches its `SequenceNodeN` key, `signature` entries only with Sig, and `fullTeamElement` entries only when all three Resonators share that element. Buffs go to realistic max stacks (or the entry's `stacks`), weapons to refinement 1, and base-stat buffs to `realisticBaseAttrValue`. Of buffs that can't be on together, the first is kept.
 3. **It's opt-in and visible.** "Also turn on their buffs" is off by default and isn't saved. Everything it turns on shows in the Active buffs tray. When team buffs are already on, the player chooses Replace (turn off every enabled team buff first) or Add.
+
+   **Superseded 2026-12-06:** with saved teams ([ADR 0063](./0063-saved-teams-per-character.md)), using a recommended team while a saved team is current first switches to an unsaved team, so Replace or Add never changes the saved team.
 4. **Each teammate's sequence and Sig are remembered across characters** in `settings.config.teammateCopies[teammateKey]` (`{ sequence, signature }`). Like ADR 0058's filters, `settings` isn't migrated, so values are read through `parseTeammateCopy` (missing or malformed means S0 without Sig), and each teammate's entry is replaced whole.
 
 ## Consequences

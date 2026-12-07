@@ -353,3 +353,162 @@ describe("swapCharacterEchoes", () => {
     expect(store.characters.Carlotta.echoes[1].rank).toBeUndefined();
   });
 });
+
+// Issue #756, ADR 0063: saved teams per character.
+describe("saved teams", () => {
+  beforeEach(() => {
+    setActivePinia(createPinia());
+  });
+
+  const live = (store: ReturnType<typeof useCharacterStore>) => store.characters.Jinhsi.teamBuffs;
+
+  function setUpTeam(store: ReturnType<typeof useCharacterStore>) {
+    store.setCharacterData("Jinhsi", {
+      teamBuffs: {
+        selectedCharacter1: "Zhezhi",
+        selectedCharacter2: "Shorekeeper",
+        hideUnused: true,
+        buffs: { MoonlitClouds: { isEnabled: true }, RejuvenatingGlow: { isEnabled: true } },
+      },
+    });
+  }
+
+  it("saves the live team, without the view toggles, and makes it current", () => {
+    const store = useCharacterStore();
+    setUpTeam(store);
+
+    const saved = store.saveTeam("Jinhsi", "  Hypercarry  ");
+
+    expect(saved.name).toBe("Hypercarry");
+    expect(saved.team).toEqual({
+      selectedCharacter1: "Zhezhi",
+      selectedCharacter2: "Shorekeeper",
+      buffs: { MoonlitClouds: { isEnabled: true }, RejuvenatingGlow: { isEnabled: true } },
+    });
+    expect(store.getActiveTeam("Jinhsi")?.id).toBe(saved.id);
+    expect(store.getSavedTeams("Jinhsi")).toHaveLength(1);
+  });
+
+  it("syncs changes to the current saved team, including removed buffs", () => {
+    const store = useCharacterStore();
+    setUpTeam(store);
+    const saved = store.saveTeam("Jinhsi", "Hypercarry");
+
+    store.setCharacterData("Jinhsi", { teamBuffs: { buffs: { ImpermanenceHeron: { isEnabled: true } } } });
+    store.removeTeamBuffKeys("Jinhsi", ["MoonlitClouds"]);
+
+    const team = store.getSavedTeams("Jinhsi").find((t: { id: string }) => t.id === saved.id)!.team;
+    expect(Object.keys(team.buffs).sort()).toEqual(["ImpermanenceHeron", "RejuvenatingGlow"]);
+  });
+
+  it("doesn't sync an unsaved team", () => {
+    const store = useCharacterStore();
+    setUpTeam(store);
+    const saved = store.saveTeam("Jinhsi", "Hypercarry");
+    store.detachTeam("Jinhsi");
+
+    store.setCharacterData("Jinhsi", { teamBuffs: { selectedCharacter2: "Verina" } });
+
+    expect(store.getActiveTeam("Jinhsi")).toBeNull();
+    expect(store.getSavedTeams("Jinhsi")[0].team.selectedCharacter2).toBe("Shorekeeper");
+    expect(saved.id).toBeTruthy();
+  });
+
+  it("applies a saved team whole, keeping the view toggles", () => {
+    const store = useCharacterStore();
+    setUpTeam(store);
+    const first = store.saveTeam("Jinhsi", "Hypercarry");
+    store.clearAllTeamBuffs("Jinhsi");
+    store.setCharacterData("Jinhsi", {
+      teamBuffs: { selectedCharacter1: "Yuanwu", hideImpossible: false, buffs: { OutroSkillBlossom: { isEnabled: true } } },
+    });
+    store.saveTeam("Jinhsi", "Budget");
+
+    expect(store.applyTeam("Jinhsi", first.id)).toBe(true);
+
+    expect(live(store)).toEqual({
+      hideImpossible: false,
+      selectedCharacter1: "Zhezhi",
+      selectedCharacter2: "Shorekeeper",
+      buffs: { MoonlitClouds: { isEnabled: true }, RejuvenatingGlow: { isEnabled: true } },
+    });
+    expect(store.getActiveTeam("Jinhsi")?.name).toBe("Hypercarry");
+    expect(store.applyTeam("Jinhsi", "missing")).toBe(false);
+  });
+
+  it("Reset all starts an unsaved team and leaves the saved one alone", () => {
+    const store = useCharacterStore();
+    setUpTeam(store);
+    store.saveTeam("Jinhsi", "Hypercarry");
+
+    store.clearAllTeamBuffs("Jinhsi");
+
+    expect(store.getActiveTeam("Jinhsi")).toBeNull();
+    expect(store.getSavedTeams("Jinhsi")[0].team.selectedCharacter1).toBe("Zhezhi");
+    expect(live(store).selectedCharacter1).toBeNull();
+  });
+
+  it("renames, ignoring blank names", () => {
+    const store = useCharacterStore();
+    setUpTeam(store);
+    const saved = store.saveTeam("Jinhsi", "Hypercarry");
+
+    store.renameTeam("Jinhsi", saved.id, "   ");
+    expect(store.getSavedTeams("Jinhsi")[0].name).toBe("Hypercarry");
+    store.renameTeam("Jinhsi", saved.id, "Quickswap");
+    expect(store.getSavedTeams("Jinhsi")[0].name).toBe("Quickswap");
+  });
+
+  it("deleting the current team keeps its buffs on as an unsaved team, on every build", () => {
+    const store = useCharacterStore();
+    setUpTeam(store);
+    store.ensureCharacterBuilds("Jinhsi");
+    const saved = store.saveTeam("Jinhsi", "Hypercarry");
+    const first = store.getActiveBuildId("Jinhsi");
+    store.createBuild("Jinhsi", "Second", { from: "active" });
+
+    store.deleteTeam("Jinhsi", saved.id);
+
+    expect(store.getSavedTeams("Jinhsi")).toEqual([]);
+    expect(store.getActiveTeam("Jinhsi")).toBeNull();
+    expect(live(store).selectedCharacter1).toBe("Zhezhi");
+    store.equipBuild("Jinhsi", first);
+    expect(store.characters.Jinhsi.activeTeamId).toBeNull();
+    expect(live(store).selectedCharacter1).toBe("Zhezhi");
+  });
+
+  it("shares the team list across builds and brings in a team's latest version when switching", () => {
+    const store = useCharacterStore();
+    setUpTeam(store);
+    store.ensureCharacterBuilds("Jinhsi");
+    const saved = store.saveTeam("Jinhsi", "Hypercarry");
+    const first = store.getActiveBuildId("Jinhsi");
+    const second = store.createBuild("Jinhsi", "Second", { from: "blank" });
+
+    expect(store.getSavedTeams("Jinhsi")).toHaveLength(1);
+    expect(store.getActiveTeam("Jinhsi")).toBeNull();
+    expect(second).not.toHaveProperty("savedTeams");
+
+    store.applyTeam("Jinhsi", saved.id);
+    store.setCharacterData("Jinhsi", { teamBuffs: { selectedCharacter2: "Verina" } });
+    store.detachTeam("Jinhsi");
+    store.setCharacterData("Jinhsi", { teamBuffs: { selectedCharacter2: "Sanhua" } });
+
+    store.equipBuild("Jinhsi", first);
+
+    expect(store.getActiveTeam("Jinhsi")?.id).toBe(saved.id);
+    expect(live(store).selectedCharacter2).toBe("Verina");
+    expect(store.getBuilds("Jinhsi").some((b: Record<string, unknown>) => "savedTeams" in b)).toBe(false);
+  });
+
+  it("falls back to an unsaved team when a build points at a team that doesn't exist", () => {
+    const store = useCharacterStore();
+    setUpTeam(store);
+    store.ensureCharacterBuilds("Jinhsi");
+    const imported = store.importBuild("Jinhsi", { name: "From another device", activeTeamId: "gone", teamBuffs: { selectedCharacter1: "Verina" } });
+
+    expect(store.getActiveBuildId("Jinhsi")).toBe(imported.id);
+    expect(store.characters.Jinhsi.activeTeamId).toBeNull();
+    expect(live(store).selectedCharacter1).toBe("Verina");
+  });
+});
