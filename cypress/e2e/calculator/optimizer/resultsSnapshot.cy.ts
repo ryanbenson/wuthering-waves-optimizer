@@ -31,7 +31,7 @@ describe("Optimizer results snapshot (v3)", () => {
       .invoke("text")
       .then((beforeEquip) => {
         // Equipping is the expected next step: no alert, comparisons follow the new build.
-        cy.get("[data-test-optimizer-workspace-equip-btn]").click();
+        cy.equipOptimizerLoadout("[data-test-optimizer-workspace-equip-btn]");
         cy.get("[data-test-optimizer-workspace-equip-btn]").should("contain.text", "Already equipped");
         cy.get("[data-test-optimizer-stale-alert]").should("not.exist");
         cy.get(firstRow).invoke("text").should("not.eq", beforeEquip);

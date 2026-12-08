@@ -29,9 +29,9 @@ describe("Calculator Data Verification: Phrolova", () => {
     )
       .invoke("text")
       .should("contain", optimizerResults.totalCrit);
-    cy.get(
+    cy.equipOptimizerLoadout(
       '[data-test-optimizer-results-index="0"] [data-test-optimizer-results-equip-btn]',
-    ).click();
+    );
     cy.get(
       `[data-test-optimizer-results-index="0"] [data-test-optimizer-rotation-damage-total]`,
     )

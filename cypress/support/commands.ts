@@ -13,6 +13,14 @@ Cypress.Commands.add("importCharacterData", (data: object) => {
   cy.wait(2000);
 });
 
+// "Equip loadout" waits 3s showing Cancel before it equips (issue #744).
+// Click it, check the countdown started, then wait for the equip to land.
+Cypress.Commands.add("equipOptimizerLoadout", (selector: string) => {
+  cy.get(selector).should("not.be.disabled").click();
+  cy.get(selector).should("have.attr", "data-test-loadout-equip-cancel");
+  cy.get(selector, { timeout: 8000 }).should("have.attr", "data-test-loadout-equipped");
+});
+
 Cypress.Commands.add(
   "richSelect",
   (selector: string, value: string, options?: { search?: string }) => {
