@@ -58,6 +58,14 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-08",
+    dateLabel: "December 8, 2026",
+    items: [
+      "Equipping an optimizer loadout now waits 3 seconds with a Cancel button, so a misclick doesn't replace your echoes",
+    ],
+    itemDetails: { 0: { tag: "improvement" } },
+  },
+  {
     date: "2026-12-07",
     dateLabel: "December 7, 2026",
     items: [

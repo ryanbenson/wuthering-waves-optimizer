@@ -4,34 +4,11 @@
       <span class="badge" :class="rank === 0 ? 'badge-primary' : ''">
         Loadout #{{ rank + 1 }}{{ rank === 0 ? " · Best overall" : "" }}
       </span>
-      <div v-if="isEquipped" class="flex flex-wrap items-center justify-end gap-2">
-        <button
-          v-if="hasBuffChanges"
-          type="button"
-          class="btn btn-sm btn-outline"
-          v-tooltip="'Turn on the main echo buff and set effects this result used, so your build\'s numbers match'"
-          @click="syncBuffs"
-          data-test-loadout-sync-buffs>
-          Use optimizer buffs
-        </button>
-        <span v-tooltip="'These echoes are already equipped on this resonator, with the same main echo'">
-          <button
-            type="button"
-            class="btn btn-primary btn-sm"
-            disabled
-            data-test-optimizer-workspace-equip-btn
-            data-test-loadout-equipped>
-            Already equipped
-          </button>
-        </span>
-      </div>
-      <button
-        v-else
-        class="btn btn-primary btn-sm"
-        @click="equipLoadout"
-        data-test-optimizer-workspace-equip-btn>
-        Equip loadout
-      </button>
+      <OptimizerEquipButton
+        :character="character"
+        :loadout="loadout as LoadoutEcho[]"
+        test-attr="data-test-optimizer-workspace-equip-btn"
+        label="Equip loadout" />
     </div>
 
     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2">
@@ -134,6 +111,7 @@
 </template>
 
 <script setup lang="ts">
+import OptimizerEquipButton from "../OptimizerEquipButton.vue";
 import type { CurrentStatParts } from "../../utils/statDeltas";
 import { computed, ref } from "vue";
 import CalculatorOptimizerResultLoadoutEcho from "../CalculatorOptimizerResultLoadoutEcho.vue";
@@ -144,11 +122,7 @@ import CalculatorOptimizerResultRotationDamage, {
 import CalculatorOptimizerResultStats from "../CalculatorOptimizerResultStats.vue";
 import OptimizerWorkspaceResultHighlights from "./OptimizerWorkspaceResultHighlights.vue";
 import { sortLoadoutForDisplay } from "./optimizerLoadoutSort";
-import { buildCharacterBuffUpdatesFromOptimizer } from "../../calculator/syncOptimizerBuffs";
-import { useCharacterStore } from "../../stores/character";
-import { useInventoryStore } from "../../stores/inventory";
-import { useLoadoutEquipped } from "../../composables/useEchoEquippedBy";
-import { useOptimizerBuffSync } from "../../composables/useOptimizerBuffSync";
+import type { LoadoutEcho } from "../../calculator/syncOptimizerBuffs";
 
 defineOptions({ name: "OptimizerWorkspaceSpotlight" });
 
@@ -177,8 +151,6 @@ const props = withDefaults(
   },
 );
 
-const characterStore = useCharacterStore();
-const inventoryStore = useInventoryStore();
 const showFullStats = ref(false);
 const showRotationDetails = ref(false);
 
@@ -223,32 +195,4 @@ const rotationPayload = computed((): RotationPayload => {
 const finalStats = computed(
   () => (context.value.finalStats ?? {}) as Record<string, number> & { totalCritDMG?: number },
 );
-
-const loadoutEchoIds = computed(() =>
-  props.loadout.map((echo) => (echo as { echoId?: string } | undefined)?.echoId),
-);
-const isEquipped = useLoadoutEquipped(loadoutEchoIds, () => props.character);
-const { hasBuffChanges, syncBuffs } = useOptimizerBuffSync(
-  () => props.character,
-  () => props.loadout as Array<{ echo?: string; echoId?: string }>,
-);
-
-async function equipLoadout() {
-  if (isEquipped.value) return;
-  characterStore.applyEchoLoadout(props.character, {
-    echoIds: loadoutEchoIds.value,
-    presetId: null,
-    fillSlots: props.loadout.length,
-  });
-
-  const characterData = characterStore.characters[props.character] ?? {};
-  const buffUpdates = buildCharacterBuffUpdatesFromOptimizer(
-    characterData,
-    props.loadout as Array<{ echo?: string; echoId?: string }>,
-    (echoId) => inventoryStore.getEchoById(echoId)?.echo,
-  );
-  if (buffUpdates.mainEcho || buffUpdates.echoSetPassives) {
-    await characterStore.setCharacterData(props.character, buffUpdates);
-  }
-}
 </script>

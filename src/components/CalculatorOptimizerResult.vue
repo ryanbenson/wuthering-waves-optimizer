@@ -6,34 +6,11 @@
     <div
       class="optimizer-result__header flex justify-between mb-2 items-center">
       <span class="badge">Loadout #{{ index + 1 }}</span>
-      <div v-if="isEquipped" class="flex flex-wrap items-center justify-end gap-2">
-        <button
-          v-if="hasBuffChanges"
-          type="button"
-          class="btn btn-sm btn-outline"
-          v-tooltip="'Turn on the main echo buff and set effects this result used, so your build\'s numbers match'"
-          @click="syncBuffs"
-          data-test-loadout-sync-buffs>
-          Use optimizer buffs
-        </button>
-        <span v-tooltip="'These echoes are already equipped on this resonator, with the same main echo'">
-          <button
-            type="button"
-            class="btn btn-primary btn-sm"
-            disabled
-            data-test-optimizer-results-equip-btn
-            data-test-loadout-equipped>
-            Already equipped
-          </button>
-        </span>
-      </div>
-      <button
-        v-else
-        class="btn btn-primary btn-sm"
-        @click="equipLoadout"
-        data-test-optimizer-results-equip-btn>
-        Equip Loadout
-      </button>
+      <OptimizerEquipButton
+        :character="character"
+        :loadout="loadout as LoadoutEcho[]"
+        test-attr="data-test-optimizer-results-equip-btn"
+        label="Equip Loadout" />
     </div>
     <CalculatorOptimizerResultLoadout :loadout="loadout" />
     <div class="optimizer_result_target">
@@ -75,6 +52,7 @@
 </template>
 
 <script setup lang="ts">
+import OptimizerEquipButton from "./OptimizerEquipButton.vue";
 import type { CurrentStatParts } from "../utils/statDeltas";
 import { computed } from "vue";
 import CalculatorOptimizerResultStats from "./CalculatorOptimizerResultStats.vue";
@@ -83,11 +61,7 @@ import CalculatorOptimizerResultLoadout from "./CalculatorOptimizerResultLoadout
 import CalculatorOptimizerResultRotationDamage, {
   type RotationPayload,
 } from "./CalculatorOptimizerResultRotationDamage.vue";
-import { buildCharacterBuffUpdatesFromOptimizer } from "../calculator/syncOptimizerBuffs";
-import { useCharacterStore } from "../stores/character";
-import { useInventoryStore } from "../stores/inventory";
-import { useLoadoutEquipped } from "../composables/useEchoEquippedBy";
-import { useOptimizerBuffSync } from "../composables/useOptimizerBuffSync";
+import type { LoadoutEcho } from "../calculator/syncOptimizerBuffs";
 
 defineOptions({ name: "CalculatorOptimizerResult" });
 
@@ -117,8 +91,6 @@ const props = withDefaults(
   },
 );
 
-const characterStore = useCharacterStore();
-const inventoryStore = useInventoryStore();
 
 const context = computed(() => props.context ?? {});
 
@@ -194,34 +166,6 @@ const finalStats = computed(
       healingBonus?: number;
     },
 );
-
-const loadoutEchoIds = computed(() =>
-  props.loadout.map((echo) => (echo as { echoId?: string } | undefined)?.echoId),
-);
-const isEquipped = useLoadoutEquipped(loadoutEchoIds, () => props.character);
-const { hasBuffChanges, syncBuffs } = useOptimizerBuffSync(
-  () => props.character,
-  () => props.loadout as Array<{ echo?: string; echoId?: string }>,
-);
-
-async function equipLoadout() {
-  if (isEquipped.value) return;
-  characterStore.applyEchoLoadout(props.character, {
-    echoIds: loadoutEchoIds.value,
-    presetId: null,
-    fillSlots: props.loadout.length,
-  });
-
-  const characterData = characterStore.characters[props.character] ?? {};
-  const buffUpdates = buildCharacterBuffUpdatesFromOptimizer(
-    characterData,
-    props.loadout as Array<{ echo?: string; echoId?: string }>,
-    (echoId) => inventoryStore.getEchoById(echoId)?.echo,
-  );
-  if (buffUpdates.mainEcho || buffUpdates.echoSetPassives) {
-    await characterStore.setCharacterData(props.character, buffUpdates);
-  }
-}
 </script>
 
 <style>
