@@ -28,20 +28,24 @@
     "test:e2e": "vite dev & wait-on http://localhost:5173 && cypress run",
     "cli": "tsx cli/index.ts",
     "scanner:icons": "tsx scripts/scanner-icons.ts",
+    "agent:data": "tsx scripts/agentGameData.ts",
     "guides:screenshots": "ELECTRON_EXTRA_LAUNCH_ARGS=--force-device-scale-factor=2 cypress run --config-file cypress/capture/cypress.capture.config.ts && tsx scripts/guide-images.ts",
     "fixtures:wuwalab": "tsx scripts/fixtures-wuwalab.ts",
     "scanner:keygen": "tsx scripts/scanner-data-keygen.ts"
   },
   "dependencies": {
+    "@openai/agents": "^0.23.2",
     "chart.js": "^4.5.0",
     "chartjs-plugin-datalabels": "^2.2.0",
     "html-to-image": "^1.11.13",
     "lodash": "^4.17.21",
+    "markdown-it": "^15.0.3",
     "pinia": "^2.1.7",
     "pinia-plugin-persistedstate": "^3.2.1",
     "pixelmatch": "^7.1.0",
     "tesseract.js": "^6.0.1",
-    "vue": "^3.4.21"
+    "vue": "^3.4.21",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -51,6 +55,7 @@
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/vue": "^8.1.0",
     "@types/jest": "^29.5.14",
+    "@types/markdown-it": "^14.2.0",
     "@typescript-eslint/parser": "^8.68.0",
     "@vitejs/plugin-vue": "^6.0.8",
     "@vitest/browser": "^4.1.11",

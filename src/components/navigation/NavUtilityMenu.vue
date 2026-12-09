@@ -212,6 +212,12 @@
           </a>
         </li>
         <li v-if="isLoggedIn" class="subnav__eyebrow">Account</li>
+        <li v-if="agentPanel.canUse.value">
+          <button type="button" class="w-full flex items-center gap-[0.55rem]" data-test-options-agent @click="openAgent">
+            <NavIcon :icon="NAV_ICONS.assistant" class="size-4" />
+            Build assistant
+          </button>
+        </li>
         <li v-if="isLoggedIn">
           <button type="button" class="w-full flex items-center gap-[0.55rem]" data-test-options-logout @click="onLogout">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" class="size-4" aria-hidden="true"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"></path><path d="M16 17l5-5-5-5"></path><path d="M21 12H9"></path></svg>
@@ -247,7 +253,9 @@ import { computed, nextTick, ref } from "vue";
 import ThemeOptions from "../ThemeOptions.vue";
 import { useClassicUi } from "../../composables/useClassicUi";
 import { closeDropdownOnTriggerReclick } from "../../utils/dropdownToggle";
-import { SCANNERS_NEW_UNTIL, isNewUntil } from "./navSections";
+import { NAV_ICONS, SCANNERS_NEW_UNTIL, isNewUntil } from "./navSections";
+import NavIcon from "./NavIcon.vue";
+import { useAgentPanel } from "../../composables/useAgentPanel";
 import { useAuth } from "../../composables/useAuth";
 import { useToast } from "../../composables/useToast";
 
@@ -300,6 +308,12 @@ async function openAppearance(open: boolean) {
 
 // Private sign-in (ADR 0064): Log out shows only while logged in; there's no Log in here.
 const { isLoggedIn, logout } = useAuth();
+// The private build assistant (ADR 0065), v3 only.
+const agentPanel = useAgentPanel();
+function openAgent() {
+  closeMenu();
+  agentPanel.open();
+}
 const { showToast } = useToast();
 async function onLogout() {
   closeMenu();

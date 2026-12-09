@@ -108,6 +108,11 @@ export const NAV_ICONS = {
   scanner: outline("M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3M4 12h16"),
   more: outline("M5 12h.01M12 12h.01M19 12h.01"),
   menu: outline("M4 6h16M4 12h16M4 18h16"),
+  // The private build assistant (ADR 0065): a sparkle.
+  assistant: outline(
+    "M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z",
+    "M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z",
+  ),
   // Info and Settings sections.
   overview: outline("M2 12a10 10 0 1020 0 10 10 0 10-20 0z", "M12 16v-4M12 8h.01"),
   echoRating: outline("M6 8a6 6 0 1012 0 6 6 0 10-12 0z", "M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"),

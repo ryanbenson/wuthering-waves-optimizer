@@ -1,0 +1,247 @@
+import { computed, ref, type Ref } from "vue";
+import {
+  AGENT_CHAT_PATH,
+  AGENT_MAX_MESSAGE_CHARS,
+  AGENT_MAX_MESSAGES,
+  decodeAgentEvents,
+  type AgentCard,
+  type AgentChatMessage,
+  type AgentErrorCode,
+  type AgentEvent,
+  type AgentSnapshot,
+  type AgentUsage,
+} from "../agent/protocol";
+
+/**
+ * The private build assistant's conversation (ADR 0065). In memory only: never
+ * Pinia, never localStorage, so a reload or New chat clears it. Each message
+ * sends the recent history plus a fresh snapshot of the user's build; the
+ * answer streams back as server-sent events.
+ */
+
+export type ChatStep = { id: string; label: string; parentId?: string; done: boolean };
+
+export type ChatTurn = {
+  id: number;
+  role: "user" | "assistant";
+  text: string;
+  cards: AgentCard[];
+  steps: ChatStep[];
+  status: "pending" | "streaming" | "done" | "stopped" | "error";
+  error?: { code: AgentErrorCode; message: string };
+  usage?: AgentUsage;
+};
+
+export type AgentChatDeps = {
+  fetchFn: typeof fetch;
+  /** Builds (or returns a cached) snapshot for the open character. */
+  buildSnapshot: () => Promise<AgentSnapshot>;
+};
+
+const SNAPSHOT_STEP: ChatStep = { id: "snapshot", label: "Reading your build", done: false };
+
+const ERROR_MESSAGES: Record<AgentErrorCode, string> = {
+  unauthorized: "Your sign-in has expired.",
+  forbidden: "Your account doesn't have access to the assistant.",
+  disabled: "The assistant is switched off right now.",
+  not_configured: "The assistant isn't set up on this server.",
+  bad_request: "That message couldn't be sent. Try a shorter question or start a new chat.",
+  rate_limited: "The assistant is busy or out of budget right now. Try again later.",
+  too_many_steps: "That question needed too many steps. Try asking something narrower.",
+  upstream_error: "Couldn't get an answer. Please try again.",
+};
+
+function errorFromStatus(status: number, body: { error?: string; message?: string } | null): { code: AgentErrorCode; message: string } {
+  const code: AgentErrorCode =
+    status === 401
+      ? "unauthorized"
+      : status === 403
+        ? "forbidden"
+        : body?.error === "disabled"
+          ? "disabled"
+          : body?.error === "not_configured" || status === 404
+            ? "not_configured"
+            : status === 429
+              ? "rate_limited"
+              : status >= 500
+                ? "upstream_error"
+                : "bad_request";
+  return { code, message: ERROR_MESSAGES[code] };
+}
+
+/** The history sent with a message: finished turns only, newest last, capped. */
+export function historyFor(turns: ChatTurn[]): AgentChatMessage[] {
+  const usable = turns.filter((t) => t.role === "user" || ((t.status === "done" || t.status === "stopped") && t.text.trim()));
+  // Drop an assistant reply that lost its question, and a question whose answer failed.
+  const messages: AgentChatMessage[] = [];
+  for (const turn of usable) {
+    const last = messages[messages.length - 1];
+    if (turn.role === "user" && last?.role === "user") messages.pop();
+    if (turn.role === "assistant" && last?.role !== "user") continue;
+    messages.push({ role: turn.role, content: turn.text });
+  }
+  return messages.slice(-AGENT_MAX_MESSAGES);
+}
+
+export function createAgentChat(deps: AgentChatDeps) {
+  const turns: Ref<ChatTurn[]> = ref([]);
+  const totalUsage = ref<AgentUsage>({ requests: 0, inputTokens: 0, outputTokens: 0, costUsd: 0 });
+  let controller: AbortController | null = null;
+  let nextId = 1;
+
+  const running = computed(() => turns.value.some((t) => t.status === "pending" || t.status === "streaming"));
+
+  /** The reactive copy of a turn (mutating the pushed object wouldn't trigger updates). */
+  function latest(id: number): ChatTurn | undefined {
+    return turns.value.find((t) => t.id === id);
+  }
+
+  function apply(turn: ChatTurn, event: AgentEvent) {
+    switch (event.type) {
+      case "STEP_STARTED":
+        if (!turn.steps.some((s) => s.id === event.id)) {
+          turn.steps.push({ id: event.id, label: event.label, ...(event.parentId ? { parentId: event.parentId } : {}), done: false });
+        }
+        break;
+      case "STEP_FINISHED": {
+        const step = turn.steps.find((s) => s.id === event.id);
+        if (step) step.done = true;
+        break;
+      }
+      case "TEXT_MESSAGE_CONTENT":
+        turn.status = "streaming";
+        turn.text += event.delta;
+        break;
+      case "CARD":
+        turn.cards.push(event.card);
+        break;
+      case "RUN_FINISHED":
+        turn.status = "done";
+        turn.usage = event.usage;
+        totalUsage.value = {
+          requests: totalUsage.value.requests + event.usage.requests,
+          inputTokens: totalUsage.value.inputTokens + event.usage.inputTokens,
+          outputTokens: totalUsage.value.outputTokens + event.usage.outputTokens,
+          costUsd: event.usage.costUsd === null || totalUsage.value.costUsd === null ? null : totalUsage.value.costUsd + event.usage.costUsd,
+        };
+        break;
+      case "RUN_ERROR":
+        turn.status = "error";
+        turn.error = { code: event.code, message: event.message || ERROR_MESSAGES[event.code] };
+        break;
+    }
+  }
+
+  async function runTurn(assistantId: number) {
+    // After New chat the turn is gone; keep writing to a throwaway copy so the old run ends quietly.
+    const orphan: ChatTurn = { id: assistantId, role: "assistant", text: "", cards: [], steps: [], status: "pending" };
+    const turn = () => latest(assistantId) ?? orphan;
+    const mine = new AbortController();
+    controller = mine;
+    const signal = mine.signal;
+    try {
+      turn().steps.push({ ...SNAPSHOT_STEP });
+      const snapshot = await deps.buildSnapshot();
+      turn().steps[0].done = true;
+      if (signal.aborted) throw new DOMException("Aborted", "AbortError");
+
+      const messages = historyFor(turns.value.filter((t) => t.id < assistantId));
+      const response = await deps.fetchFn(AGENT_CHAT_PATH, {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json", Accept: "text/event-stream" },
+        body: JSON.stringify({ messages, snapshot }),
+        signal,
+      });
+      if (!response.ok || !response.body) {
+        const body = await response.json().catch(() => null);
+        turn().status = "error";
+        turn().error = errorFromStatus(response.status, body);
+        return;
+      }
+
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder();
+      let buffer = "";
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (value) buffer += decoder.decode(value, { stream: true });
+        const { events, rest } = decodeAgentEvents(done ? `${buffer}\n\n` : buffer);
+        buffer = rest;
+        for (const event of events) apply(turn(), event);
+        if (done) break;
+      }
+      if (turn().status === "pending" || turn().status === "streaming") {
+        // The stream ended without RUN_FINISHED (a dropped connection).
+        turn().status = turn().text ? "stopped" : "error";
+        if (!turn().text) turn().error = { code: "upstream_error", message: ERROR_MESSAGES.upstream_error };
+      }
+    } catch (error) {
+      const current = turn();
+      if ((error as { name?: string })?.name === "AbortError" || signal.aborted) {
+        current.status = "stopped";
+      } else {
+        current.status = "error";
+        current.error = { code: "upstream_error", message: ERROR_MESSAGES.upstream_error };
+      }
+    } finally {
+      for (const step of turn().steps) step.done = true;
+      if (controller === mine) controller = null;
+    }
+  }
+
+  /** Sends a message. Ignored while a reply is running or when empty/too long. */
+  async function send(text: string): Promise<void> {
+    const content = text.trim();
+    if (!content || content.length > AGENT_MAX_MESSAGE_CHARS || running.value) return;
+    turns.value.push({ id: nextId++, role: "user", text: content, cards: [], steps: [], status: "done" });
+    const assistantId = nextId++;
+    turns.value.push({ id: assistantId, role: "assistant", text: "", cards: [], steps: [], status: "pending" });
+    await runTurn(assistantId);
+  }
+
+  /** Stops the reply in progress; what's already written stays. */
+  function stop() {
+    controller?.abort();
+  }
+
+  /** Re-asks the last question after an error. */
+  async function retry(): Promise<void> {
+    const last = turns.value[turns.value.length - 1];
+    if (running.value || last?.role !== "assistant" || last.status !== "error") return;
+    turns.value.pop();
+    const assistantId = nextId++;
+    turns.value.push({ id: assistantId, role: "assistant", text: "", cards: [], steps: [], status: "pending" });
+    await runTurn(assistantId);
+  }
+
+  function reset() {
+    stop();
+    turns.value = [];
+    totalUsage.value = { requests: 0, inputTokens: 0, outputTokens: 0, costUsd: 0 };
+  }
+
+  return { turns, running, totalUsage, send, stop, retry, reset };
+}
+
+export type AgentChat = ReturnType<typeof createAgentChat>;
+
+let shared: AgentChat | null = null;
+
+/**
+ * The app's one conversation, shared by every mount of the panel. `deps` is
+ * only used the first time (AgentPanel.vue supplies the store-backed snapshot).
+ */
+export function useAgentChat(deps?: AgentChatDeps): AgentChat {
+  if (!shared) {
+    if (!deps) throw new Error("useAgentChat needs its dependencies the first time");
+    shared = createAgentChat(deps);
+  }
+  return shared;
+}
+
+/** Test helper. */
+export function resetAgentChat() {
+  shared?.reset();
+  shared = null;
+}

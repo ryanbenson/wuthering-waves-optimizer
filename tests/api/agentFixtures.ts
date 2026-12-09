@@ -1,0 +1,116 @@
+import type { AgentGameData } from "../../src/agent/gameData";
+import { emptyAgentSnapshot, type AgentEcho, type AgentSnapshot } from "../../src/agent/protocol";
+
+export function echo(overrides: Partial<AgentEcho> = {}): AgentEcho {
+  return {
+    echoId: "e1",
+    key: "GlacioDreadmane",
+    name: "Glacio Dreadmane",
+    cost: 3,
+    rarity: 5,
+    mainStat: "Glacio DMG",
+    set: "Frosty Resolve",
+    substats: [
+      { stat: "ATK%", value: 7.9 },
+      { stat: "HP", value: 470 },
+    ],
+    score: 21,
+    ...overrides,
+  };
+}
+
+export function snapshot(overrides: Partial<AgentSnapshot> = {}): AgentSnapshot {
+  return {
+    ...emptyAgentSnapshot("Carlotta"),
+    build: {
+      characterKey: "Carlotta",
+      name: "Carlotta",
+      element: "Glacio",
+      weaponType: "Pistols",
+      level: "90",
+      sequence: 1,
+      talents: { basic: 10, skill: 10, forte: 10, liberation: 10, intro: 10 },
+      weapon: { key: "StaticMist", name: "Static Mist", refinement: 1, level: "90" },
+      echoes: [echo(), echo({ echoId: "e9", name: "Sentry Construct", key: "SentryConstruct", cost: 4, score: 55 })],
+      stats: [{ key: "totalAtk", label: "ATK", value: "2,104" }],
+      rotation: { damage: 812345.67, damageType: "Average" },
+    },
+    roster: [
+      { key: "Carlotta", name: "Carlotta", level: "90", sequence: 1 },
+      { key: "Zhezhi", name: "Zhezhi", level: "80", sequence: 0 },
+    ],
+    weapons: [
+      { key: "TheLastDance", name: "The Last Dance", rarity: 5, statOnlyPct: 9.23, fullyBuffedPct: 18.44 },
+      { key: "UndyingFlame", name: "Undying Flame", rarity: 4, statOnlyPct: -2.1, fullyBuffedPct: 1.2 },
+    ],
+    echoUpgrades: [
+      {
+        slot: 0,
+        current: echo(),
+        candidates: [{ ...echo({ echoId: "e2", score: 64, substats: [{ stat: "Crit Rate", value: 8.1 }] }), deltaPct: 6.24 }],
+      },
+    ],
+    tuning: [{ echo: echo({ echoId: "e5", substats: [] }), tunedCount: 2, chancePct: 12.5, tag: "keep" }],
+    ...overrides,
+  };
+}
+
+const kit = { groups: [], effects: [], statBonuses: [], chains: [], rotations: [] };
+
+export function gameData(): AgentGameData {
+  return {
+    version: 1,
+    characters: {
+      Carlotta: {
+        key: "Carlotta",
+        name: "Carlotta",
+        rarity: 5,
+        element: "Glacio",
+        weaponType: "Pistols",
+        signatureWeapon: "TheLastDance",
+        suggestedWeapons: [{ key: "UndyingFlame", label: "4*" }],
+        kit: {
+          ...kit,
+          groups: [{ type: "Resonance Skill", name: "Art of Violence", description: "Deal Glacio DMG.", attacks: ["Art of Violence DMG"] }],
+          chains: [
+            { node: 1, name: "Beauty Blazes", text: "Crit Rate +12.5%." },
+            { node: 2, name: "Fallen Petals", text: "Fatal Finale +126%." },
+          ],
+        },
+        teams: [{ members: ["Zhezhi", "Shorekeeper"], tags: ["Hypercarry"] }],
+        substatPriorities: [{ stat: "CritRate", label: "Crit. Rate", weight: 4 }],
+      },
+      Zhezhi: {
+        key: "Zhezhi",
+        name: "Zhezhi",
+        rarity: 5,
+        element: "Glacio",
+        weaponType: "Rectifiers",
+        signatureWeapon: null,
+        suggestedWeapons: [],
+        kit,
+        teams: [],
+        substatPriorities: [],
+      },
+      Shorekeeper: {
+        key: "Shorekeeper",
+        name: "Shorekeeper",
+        rarity: 5,
+        element: "Spectro",
+        weaponType: "Rectifiers",
+        signatureWeapon: null,
+        suggestedWeapons: [],
+        kit,
+        teams: [],
+        substatPriorities: [],
+      },
+    },
+    weapons: {
+      TheLastDance: { key: "TheLastDance", name: "The Last Dance", type: "Pistols", rarity: 5, mainStat: "Crit DMG", passiveName: "Silent Eulogy", passive: "ATK +12%." },
+      StaticMist: { key: "StaticMist", name: "Static Mist", type: "Pistols", rarity: 5, mainStat: "Crit Rate", passiveName: null, passive: "" },
+      UndyingFlame: { key: "UndyingFlame", name: "Undying Flame", type: "Pistols", rarity: 4, mainStat: "ATK", passiveName: null, passive: "" },
+    },
+    echoSets: { FrostyResolve: { key: "FrostyResolve", name: "Frosty Resolve", bonuses: [{ pieces: 2, text: "Skill DMG +12%." }] } },
+    echoes: { GlacioDreadmane: { key: "GlacioDreadmane", name: "Glacio Dreadmane", cost: 3, sets: ["FrostyResolve"] } },
+  };
+}

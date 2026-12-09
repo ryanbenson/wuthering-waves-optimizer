@@ -51,6 +51,20 @@
       </span>
     </div>
 
+    <!-- The private build assistant (ADR 0065): only for accounts with the private grant. -->
+    <button
+      v-if="agentPanel.canUse.value"
+      type="button"
+      class="nav-rail__item bg-transparent border-0 cursor-pointer"
+      :class="{ 'nav-rail__item--active': agentPanel.isOpen.value }"
+      :aria-pressed="agentPanel.isOpen.value"
+      title="Build assistant"
+      data-test-nav-agent
+      @click="agentPanel.toggle()">
+      <span class="nav-rail__pill"><NavIcon :icon="NAV_ICONS.assistant" class="size-5" /></span>
+      Ask
+    </button>
+
     <div class="flex flex-col items-center gap-1">
       <ThemeChooser placement="right" />
       <NavUtilityMenu :cur-page="curPage" :is-v3="true" placement="right" />
@@ -65,6 +79,7 @@ import NavIcon from "./NavIcon.vue";
 import NavUtilityMenu from "./NavUtilityMenu.vue";
 import { MAIN_SECTIONS, NAV_ICONS, SCANNERS_NEW_UNTIL, isNewUntil } from "./navSections";
 import { useSizeCssVar } from "../../composables/useSizeCssVar";
+import { useAgentPanel } from "../../composables/useAgentPanel";
 
 // The v3 desktop side rail (ADR 0045): logo, the main sections, Scanners,
 // theme and the utility menu.
@@ -75,6 +90,7 @@ defineProps<{ curPage: string }>();
 const emit = defineEmits<{ home: [] }>();
 
 const isScannersNew = isNewUntil(SCANNERS_NEW_UNTIL);
+const agentPanel = useAgentPanel();
 
 // Pages offset themselves by --nav-rail-w (AppLayout.vue).
 const railRef = ref<HTMLElement | null>(null);
