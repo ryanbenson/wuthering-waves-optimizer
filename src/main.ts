@@ -27,6 +27,8 @@ import InventoryView from "./pages/InventoryView.vue";
 import ConveneView from "./pages/ConveneView.vue";
 import TeamRotationsView from "./pages/TeamRotationsView.vue";
 import ScannersView from "./pages/ScannersView.vue";
+import LoginView from "./pages/LoginView.vue";
+import { useAuth } from "./composables/useAuth";
 
 const routes = [
   { path: "/", component: HomeView, name: "HomeView" },
@@ -59,6 +61,8 @@ const routes = [
   { path: "/convene", component: ConveneView, name: "ConveneView" },
   { path: "/teams", component: TeamRotationsView, name: "TeamRotationsView" },
   { path: "/scanners", component: ScannersView, name: "ScannersView" },
+  // Private sign-in (ADR 0064): unlisted, nothing in the app links here.
+  { path: "/login", component: LoginView, name: "LoginView" },
 ];
 
 const router = createRouter({
@@ -76,6 +80,9 @@ const router = createRouter({
 });
 
 injectAnalytics();
+
+// Who's logged in (ADR 0064); one request, doesn't block the first render.
+useAuth().load();
 
 console.time("runMigrations");
 // Upgrade persisted localStorage before Pinia hydrates stores from it

@@ -17,8 +17,15 @@
     <p>
       Everything you enter — characters, builds, echo inventory, settings —
       is stored only in your browser's local storage, on your own device.
-      None of it is sent to us or to any server; we have no account system
-      and nothing to log in to.
+      None of it is sent to us or to any server, and you don't need an account.
+    </p>
+    <h2>Invite-only sign-in</h2>
+    <p>
+      An optional, invite-only Discord sign-in gives some people early
+      features. If you use it, we store only your Discord ID and name, in a
+      sign-in cookie on your device. We check your role in our Discord server
+      when you sign in and don't keep anything else from Discord. Logging out
+      removes the cookie.
     </p>
     <h2>Echo scanner (screen share / video upload)</h2>
     <p>
@@ -42,7 +49,7 @@
   <div v-else class="page-privacy page-privacy--v3 flex flex-col gap-8">
     <header class="flex flex-col gap-2 max-w-3xl">
       <h1 class="text-3xl sm:text-4xl font-extrabold text-base-content">Your data stays on your device</h1>
-      <p class="text-lg leading-relaxed">There's no account and nothing to log in to. Here's where your data goes.</p>
+      <p class="text-lg leading-relaxed">You don't need an account. Here's where your data goes.</p>
     </header>
 
     <section class="flex flex-wrap gap-4 items-center" aria-label="Where your data goes" data-test-privacy-diagram>
@@ -93,8 +100,20 @@
             <p class="text-sm opacity-80">
               Everything you enter — characters, builds, echo inventory,
               settings — is stored only in your browser's local storage, on
-              your own device. None of it is sent to us or to any server; we
-              have no account system and nothing to log in to.
+              your own device. None of it is sent to us or to any server, and
+              you don't need an account.
+            </p>
+          </div>
+          <div class="border-t border-base-300 pt-4">
+            <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50 mb-2">
+              Invite-only sign-in
+            </div>
+            <p class="text-sm opacity-80">
+              An optional, invite-only Discord sign-in gives some people early
+              features. If you use it, we store only your Discord ID and name,
+              in a sign-in cookie on your device. We check your role in our
+              Discord server when you sign in and don't keep anything else from
+              Discord. Logging out removes the cookie.
             </p>
           </div>
           <div class="border-t border-base-300 pt-4">

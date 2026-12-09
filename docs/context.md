@@ -6,7 +6,7 @@ How to think about this codebase — for humans and AI assistants. Read this bef
 
 A browser-only optimizer for *Wuthering Waves*: pick a resonator, weapon, echoes, buffs, and rotations; get accurate stats and damage; optionally search inventory for better echo loadouts.
 
-There is no game server. Game data is checked into `src/characters`, `src/weapons`, `src/echoes`, and `src/buffs`. User builds live in Pinia → localStorage (and optional import/export).
+There is no game server. Game data is checked into `src/characters`, `src/weapons`, `src/echoes`, and `src/buffs`. User builds live in Pinia → localStorage (and optional import/export). The only server code is a few Vercel functions under `api/` for an invite-only Discord sign-in ([src-api.md](./src-api.md), ADR [0064](./adr/0064-private-discord-login.md)); nothing in the calculator depends on it.
 
 ## Priority order
 
