@@ -23,7 +23,7 @@ Issue #766 asks for a chat panel, for invited accounts only (ADR 0064), that can
 ## Consequences
 
 - Pros: answers use the same numbers as the calculator; nobody without the role can spend tokens; no user data is stored anywhere; the panel's code loads only for those who can use it; tools are testable without a model (`ScriptedModel`).
-- Cons: each message rebuilds a snapshot in the browser (cached until the build changes) and can take a second or two with a big inventory. The model only knows what the snapshot and game data contain, so questions about other characters' builds or unreleased content get "I don't know". A new runtime dependency (`@openai/agents`, `zod`) lives on the server only, plus `markdown-it` in the lazy chunk. Questions and build summaries go to OpenAI (stated on the privacy page).
+- Cons: each message rebuilds a snapshot in the browser (cached until the build changes) and can take a second or two with a big inventory. The model only knows what the snapshot and game data contain, so questions about other characters' builds or unreleased content get "I don't know". A new runtime dependency (`@openai/agents`, `zod`) lives on the server only, plus `markdown-it` in the lazy chunk. Questions and build summaries go to OpenAI. The privacy page doesn't mention this yet, while the assistant is for the owner only; add it before anyone else gets the grant.
 
 ## Guidance
 
@@ -31,6 +31,7 @@ Issue #766 asks for a chat panel, for invited accounts only (ADR 0064), that can
 - New tools: plain `defineAgentTool` definitions, nullable rather than optional parameters, `{ error, suggestions }` instead of throwing, small outputs.
 - Keep `OPENAI_API_KEY` server-only and keep a hard spending cap on the OpenAI project.
 - Don't add memory, saved chats or write tools without a new decision.
+- Before giving the grant to anyone else, add the assistant to the privacy page: each question sends the question, the chat so far and a build summary to our server and to OpenAI; chats aren't saved.
 
 ## Related
 

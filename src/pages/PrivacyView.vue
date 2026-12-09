@@ -17,8 +17,7 @@
     <p>
       Everything you enter — characters, builds, echo inventory, settings —
       is stored only in your browser's local storage, on your own device.
-      None of it is sent to us or to any server (except what you send to the
-      invite-only build assistant, below), and you don't need an account.
+      None of it is sent to us or to any server, and you don't need an account.
     </p>
     <h2>Invite-only sign-in</h2>
     <p>
@@ -27,12 +26,6 @@
       sign-in cookie on your device. We check your role in our Discord server
       when you sign in and don't keep anything else from Discord. Logging out
       removes the cookie.
-    </p>
-    <p>
-      Signed-in members can use a build assistant. Each question you ask sends
-      the question, the chat so far and a summary of your build to our server
-      and to OpenAI, which writes the answer. We don't save chats, and OpenAI
-      is asked not to store them.
     </p>
     <h2>Echo scanner (screen share / video upload)</h2>
     <p>
@@ -107,9 +100,8 @@
             <p class="text-sm opacity-80">
               Everything you enter — characters, builds, echo inventory,
               settings — is stored only in your browser's local storage, on
-              your own device. None of it is sent to us or to any server
-              (except what you send to the invite-only build assistant, below),
-              and you don't need an account.
+              your own device. None of it is sent to us or to any server, and
+              you don't need an account.
             </p>
           </div>
           <div class="border-t border-base-300 pt-4">
@@ -122,12 +114,6 @@
               in a sign-in cookie on your device. We check your role in our
               Discord server when you sign in and don't keep anything else from
               Discord. Logging out removes the cookie.
-            </p>
-            <p class="text-sm opacity-80 mt-2">
-              Signed-in members can use a build assistant. Each question you
-              ask sends the question, the chat so far and a summary of your
-              build to our server and to OpenAI, which writes the answer. We
-              don't save chats, and OpenAI is asked not to store them.
             </p>
           </div>
           <div class="border-t border-base-300 pt-4">
