@@ -122,6 +122,19 @@
           ⧉
         </button>
         <slot name="extra-buttons"></slot>
+        <label
+          v-if="showDisabledOption"
+          class="label cursor-pointer flex items-center gap-1.5 py-0"
+          data-test-rotation-action-disabled
+          @click.stop>
+          <input
+            v-model="disabled"
+            type="checkbox"
+            class="checkbox checkbox-xs"
+            data-test-rotation-action-disabled-input
+            @change="onChangeDisabled" />
+          <span class="label-text text-xs">Disabled</span>
+        </label>
         <button
           type="button"
           class="btn btn-xs"
@@ -311,18 +324,6 @@
           :data-test-action-add-buff="actionKeyValue">
           Add Buff
         </button>
-      </div>
-      <div class="ignore__buffs mt-2">
-        <div class="form-control flex flex-wrap flex-row gap-2">
-          <label v-if="showDisabledOption" class="label cursor-pointer flex gap-2">
-            <input
-              v-model="disabled"
-              type="checkbox"
-              class="checkbox checkbox-xs"
-              @change="onChangeDisabled" />
-            <span class="label-text">Disabled</span>
-          </label>
-        </div>
       </div>
     </div>
     <slot name="extra-panel"></slot>
@@ -521,7 +522,13 @@ const actionKeyValue = ref<string | null>(null);
 const actionSkillType = ref<string | null>(null);
 const sequence = ref(0);
 const hits = ref(0);
-const disabled = ref(false);
+const disabled = ref(props.isDisabled);
+watch(
+  () => props.isDisabled,
+  (val) => {
+    disabled.value = Boolean(val);
+  },
+);
 const buffData = ref<BuffRow[]>([]);
 const negativeStatusStacksLocal = ref(1);
 const electroRageStacksLocal = ref(0);
@@ -1037,7 +1044,6 @@ onMounted(() => {
   actionSkillType.value = props.type;
   sequence.value = Number(props.order);
   hits.value = Number(props.count);
-  disabled.value = props.isDisabled;
   buffData.value = JSON.parse(JSON.stringify(props.buffs)) as BuffRow[];
   negativeStatusStacksLocal.value =
     props.negativeStatusStacks !== undefined && props.negativeStatusStacks !== null
