@@ -7,6 +7,7 @@ import { buildScannerAssetsFile } from "./src/scanner/scannerAssets";
 import { SCANNER_ASSETS_FILE_NAME, signScannerData, type ScannerDataSigner } from "./src/scanner/scannerSignature";
 import { SIGNING_KEY_ENV, signerFromPrivateKey } from "./scripts/scannerDataKey";
 import { devApiPlugin } from "./scripts/devApiPlugin";
+import { writeAgentGameData } from "./scripts/agentGameData";
 
 /**
  * Publishes /scanner-data.json (game data for the Wavescan desktop scanner, ADR 0035) and
@@ -72,9 +73,31 @@ function scannerDataPlugin(): Plugin {
   };
 }
 
+/**
+ * Writes the private build assistant's game data (ADR 0065) for the Vercel function to read:
+ * api/_lib/agent/generated/agent-game-data.json, gitignored and never served. Production
+ * builds regenerate it before bundling; the dev server writes it once on start.
+ */
+function agentGameDataPlugin(): Plugin {
+  return {
+    name: "wutheringtools:agent-game-data",
+    apply: (_config, env) => env.command === "serve" || !env.isPreview,
+    async buildStart() {
+      if (this.meta.watchMode) return;
+      const result = await writeAgentGameData();
+      this.info(`agent game data: ${result.characters} characters, ${result.bytes} bytes`);
+    },
+    configureServer(server) {
+      writeAgentGameData().catch((error: unknown) =>
+        server.config.logger.warn(`agent game data not written: ${String(error)}`),
+      );
+    },
+  };
+}
+
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [vue(), scannerDataPlugin(), devApiPlugin()],
+  plugins: [vue(), scannerDataPlugin(), agentGameDataPlugin(), devApiPlugin()],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),

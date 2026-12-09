@@ -10,6 +10,7 @@ Vercel functions for the invite-only Discord sign-in (issue #763, ADR [0064](./a
 | `/api/auth/discord/callback` | GET | Checks `state`, exchanges the code, fetches the member record in `DISCORD_GUILD_ID`, revokes the Discord token. With `DISCORD_ROLE_ID`: sets `wwo_session` and redirects to `/`. Otherwise redirects to `/login?error=not-authorized` (no role / not in the server), `cancelled` (declined on Discord), `failed` (bad state, Discord error) or `not-configured`. |
 | `/api/auth/session` | GET | `{ configured, loggedIn, user?: { id, name }, grants? }`, `Cache-Control: no-store`. Clears an invalid cookie. For the UI only. |
 | `/api/auth/logout` | POST | Clears `wwo_session` (204). Refuses other methods (405) and requests from other sites (403, `Origin` / `Sec-Fetch-Site` check). |
+| `/api/agent/chat` | POST | The private build assistant (ADR 0065): needs the `private` grant, streams server-sent events. See [src-agent.md](./src-agent.md). |
 
 The logic is in `api/_lib/`:
 - `handlers.ts`: the endpoints, with config and `fetch` passed in. Also `requireGrant`, for future private endpoints.
@@ -17,6 +18,8 @@ The logic is in `api/_lib/`:
 - `discord.ts`: the OAuth and member calls, and the role check.
 - `config.ts`: env vars.
 - `cookies.ts`: cookie parsing and building.
+
+`agent/` holds the build assistant's handler, agents and tools ([src-agent.md](./src-agent.md)).
 
 Each `api/auth/**` file only wires a handler to `readAuthConfig()`. Vercel doesn't serve `_`-prefixed folders as endpoints.
 
@@ -50,7 +53,7 @@ If any required variable is missing, the endpoints answer "not configured" and `
 
 ## Local dev
 
-`npm run dev` serves `api/**` through `scripts/devApiPlugin.ts`, a Vite plugin that only runs under `serve`. It loads `.env.local` into `process.env`, maps `/api/a/b` to the `GET`/`POST` export of `api/a/b.ts` through Vite's SSR loader, and skips `_`-prefixed paths. `vercel dev` works too.
+`npm run dev` serves `api/**` through `scripts/devApiPlugin.ts`, a Vite plugin that only runs under `serve`. Responses are passed on chunk by chunk, so streamed ones arrive live, and closing the tab aborts the request. It loads `.env.local` into `process.env`, maps `/api/a/b` to the `GET`/`POST` export of `api/a/b.ts` through Vite's SSR loader, and skips `_`-prefixed paths. `vercel dev` works too.
 
 ## Tests
 

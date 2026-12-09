@@ -1,0 +1,161 @@
+import { describe, expect, it, vi } from "vitest";
+import { createAgentChat, historyFor, type ChatTurn } from "../../src/composables/useAgentChat";
+import { emptyAgentSnapshot, encodeAgentEvent, type AgentEvent } from "../../src/agent/protocol";
+
+function sseResponse(events: AgentEvent[], split = 7): Response {
+  const text = events.map(encodeAgentEvent).join("");
+  const bytes = new TextEncoder().encode(text);
+  // Deliver in small chunks so events are cut mid-line, like a real network.
+  const body = new ReadableStream<Uint8Array>({
+    start(controller) {
+      for (let i = 0; i < bytes.length; i += split) controller.enqueue(bytes.slice(i, i + split));
+      controller.close();
+    },
+  });
+  return new Response(body, { status: 200, headers: { "content-type": "text/event-stream" } });
+}
+
+const USAGE = { requests: 3, inputTokens: 1200, outputTokens: 300, costUsd: 0.0003 };
+
+function chat(fetchFn: typeof fetch) {
+  return createAgentChat({ fetchFn, buildSnapshot: async () => emptyAgentSnapshot("Carlotta") });
+}
+
+describe("useAgentChat", () => {
+  it("streams steps, text and cards into the assistant turn and adds up usage", async () => {
+    const fetchFn = vi.fn(async () =>
+      sseResponse([
+        { type: "RUN_STARTED" },
+        { type: "STEP_STARTED", id: "c1", label: "Asking the build advisor" },
+        { type: "STEP_STARTED", id: "a1", label: "Ranking your echoes", parentId: "c1" },
+        { type: "STEP_FINISHED", id: "a1" },
+        { type: "CARD", card: { kind: "echo", key: "e2", deltaPct: 6.2 } },
+        { type: "STEP_FINISHED", id: "c1" },
+        { type: "TEXT_MESSAGE_CONTENT", delta: "Swap your " },
+        { type: "TEXT_MESSAGE_CONTENT", delta: "**Dreadmane** — ünïcode ok." },
+        { type: "RUN_FINISHED", usage: USAGE },
+      ]),
+    );
+    const c = chat(fetchFn as unknown as typeof fetch);
+    await c.send("  What should I upgrade next?  ");
+
+    const [question, answer] = c.turns.value;
+    expect(question).toMatchObject({ role: "user", text: "What should I upgrade next?" });
+    expect(answer).toMatchObject({ role: "assistant", status: "done", text: "Swap your **Dreadmane** — ünïcode ok." });
+    expect(answer.steps.map((s) => [s.id, s.parentId ?? null, s.done])).toEqual([
+      ["snapshot", null, true],
+      ["c1", null, true],
+      ["a1", "c1", true],
+    ]);
+    expect(answer.cards).toEqual([{ kind: "echo", key: "e2", deltaPct: 6.2 }]);
+    expect(c.totalUsage.value).toEqual(USAGE);
+    expect(c.running.value).toBe(false);
+
+    const [url, init] = fetchFn.mock.calls[0] as unknown as [string, RequestInit];
+    expect(url).toBe("/api/agent/chat");
+    expect(init.credentials).toBe("same-origin");
+    expect(JSON.parse(init.body as string)).toMatchObject({
+      messages: [{ role: "user", content: "What should I upgrade next?" }],
+      snapshot: { characterKey: "Carlotta" },
+    });
+  });
+
+  it("sends the earlier conversation with a follow-up", async () => {
+    const fetchFn = vi.fn(async () => sseResponse([{ type: "TEXT_MESSAGE_CONTENT", delta: "Hi" }, { type: "RUN_FINISHED", usage: USAGE }]));
+    const c = chat(fetchFn as unknown as typeof fetch);
+    await c.send("first");
+    await c.send("second");
+    const body = JSON.parse((fetchFn.mock.calls[1] as unknown as [string, RequestInit])[1].body as string);
+    expect(body.messages).toEqual([
+      { role: "user", content: "first" },
+      { role: "assistant", content: "Hi" },
+      { role: "user", content: "second" },
+    ]);
+  });
+
+  it("maps HTTP refusals to plain messages and can retry", async () => {
+    const fetchFn = vi
+      .fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({ error: "unauthorized" }), { status: 401 }))
+      .mockResolvedValueOnce(sseResponse([{ type: "TEXT_MESSAGE_CONTENT", delta: "ok" }, { type: "RUN_FINISHED", usage: USAGE }]));
+    const c = chat(fetchFn as unknown as typeof fetch);
+    await c.send("hello");
+    expect(c.turns.value[1]).toMatchObject({ status: "error", error: { code: "unauthorized" } });
+
+    await c.retry();
+    expect(c.turns.value).toHaveLength(2);
+    expect(c.turns.value[1]).toMatchObject({ status: "done", text: "ok" });
+  });
+
+  it("shows the server's error event and a dropped stream as errors", async () => {
+    const c = chat(vi.fn(async () => sseResponse([{ type: "RUN_ERROR", code: "too_many_steps", message: "Too many steps." }])) as unknown as typeof fetch);
+    await c.send("x");
+    expect(c.turns.value[1]).toMatchObject({ status: "error", error: { code: "too_many_steps", message: "Too many steps." } });
+
+    const dropped = chat(vi.fn(async () => sseResponse([{ type: "RUN_STARTED" }])) as unknown as typeof fetch);
+    await dropped.send("x");
+    expect(dropped.turns.value[1]).toMatchObject({ status: "error", error: { code: "upstream_error" } });
+  });
+
+  it("Stop keeps what was written and ignores sends while running", async () => {
+    let release!: () => void;
+    const fetchFn = vi.fn(
+      (_url: string, init: RequestInit) =>
+        new Promise<Response>((resolve, reject) => {
+          init.signal?.addEventListener("abort", () => reject(new DOMException("Aborted", "AbortError")));
+          release = () => resolve(sseResponse([]));
+        }),
+    );
+    const c = chat(fetchFn as unknown as typeof fetch);
+    const pending = c.send("long question");
+    await vi.waitFor(() => expect(fetchFn).toHaveBeenCalled());
+    expect(c.running.value).toBe(true);
+    await c.send("another");
+    expect(c.turns.value).toHaveLength(2);
+
+    c.stop();
+    await pending;
+    expect(c.turns.value[1].status).toBe("stopped");
+    expect(c.running.value).toBe(false);
+    release();
+  });
+
+  it("ignores empty and over-long messages; reset clears everything", async () => {
+    const fetchFn = vi.fn();
+    const c = chat(fetchFn as unknown as typeof fetch);
+    await c.send("   ");
+    await c.send("x".repeat(1001));
+    expect(fetchFn).not.toHaveBeenCalled();
+    expect(c.turns.value).toEqual([]);
+    c.reset();
+    expect(c.totalUsage.value.requests).toBe(0);
+  });
+});
+
+describe("historyFor", () => {
+  const turn = (role: "user" | "assistant", text: string, status: ChatTurn["status"] = "done"): ChatTurn => ({
+    id: 0,
+    role,
+    text,
+    cards: [],
+    steps: [],
+    status,
+  });
+
+  it("drops failed answers and their dangling question", () => {
+    expect(
+      historyFor([turn("user", "a"), turn("assistant", "", "error"), turn("user", "b"), turn("assistant", "B"), turn("user", "c")]),
+    ).toEqual([
+      { role: "user", content: "b" },
+      { role: "assistant", content: "B" },
+      { role: "user", content: "c" },
+    ]);
+  });
+
+  it("keeps the last 20 messages", () => {
+    const turns = Array.from({ length: 30 }, (_, i) => turn(i % 2 ? "assistant" : "user", `m${i}`));
+    const history = historyFor(turns);
+    expect(history).toHaveLength(20);
+    expect(history.at(-1)?.content).toBe("m29");
+  });
+});

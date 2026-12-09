@@ -15,6 +15,7 @@ Root agent briefing: [CLAUDE.md](../CLAUDE.md).
 | **ADRs** | Architecture decision records | [adr/](./adr/) |
 | **Architecture** | Vue 3, types, performance, testing, UI, workers | [architecture.md](./architecture.md) |
 | **API** | Vercel functions: private Discord sign-in and sessions | [src-api.md](./src-api.md) |
+| **Build assistant** | Private AI chat panel: agents, tools, snapshot, event stream | [src-agent.md](./src-agent.md) |
 | **Buffs** | Team buffs and modifiers | [src-buffs.md](./src-buffs.md) |
 | **Calculator** | Formulas, stats, attacks, deep math | [src-calculator.md](./src-calculator.md) |
 | **Characters** | Character definitions and type definitions | [src-characters.md](./src-characters.md) |

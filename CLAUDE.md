@@ -39,6 +39,7 @@ npm run guides:screenshots           # recapture the guide images into guide-ima
 | `src/calculator/` | Pure TS engine: stats, damage, attacks, optimizer context — **no Vue** |
 | `src/workers/` | Optimizer + echo OCR; serializable messages only |
 | `api/` | Vercel functions: private Discord sign-in and signed sessions (ADR 0064). `npm run dev` serves them via `scripts/devApiPlugin.ts`; secrets in `.env.local`. Private features must check `requireGrant` server-side |
+| `src/agent/`, `api/_lib/agent/` | Private AI build assistant (ADR 0065): browser snapshot, event protocol and cards in `src/agent/`; agents, tools and the `/api/agent/chat` handler in `api/_lib/agent/`. Numbers come from the calculator, never the model. See `docs/src-agent.md` |
 | `src/scanner/scannerData.ts` | Builds the public `/scanner-data.json` (game data for Wavescan, ADR 0035); emitted by a Vite plugin at build, signed with `SCANNER_DATA_SIGNING_KEY` (ADR 0041) |
 | `src/scanner/scannerAssets.ts` | Builds `/scanner-assets.json` (set-icon references + echo pictures for Wavescan, ADR 0041) from `scanner-icons.json`. After adding an echo or set, CI runs `npm run scanner:icons` on the PR and commits the result (ADR 0042) |
 | `packages/formulas/` | Damage/heal/shield/Tune Break/negative-status formulas (`@wutheringtools/formulas`, ADR 0036); `src/calculator/calculator.ts` is a re-export shim. Bump its version to publish |

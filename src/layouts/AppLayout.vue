@@ -3,6 +3,7 @@
   <ToastContainer />
   <ConfirmDialog />
   <GuideDrawer v-if="isV3" />
+  <AgentPanel v-if="isV3 && agentPanel.canUse.value" />
   <!-- --nav-h / --nav-rail-w / --nav-bottom-h: the fixed nav's measured sizes (Nav.vue). -->
   <div
     class="contain"
@@ -19,7 +20,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, onBeforeUnmount, watch } from "vue";
+import { computed, defineAsyncComponent, onBeforeUnmount, watch } from "vue";
 import { useRoute } from "vue-router";
 import { useSettingsStore } from "../stores/settings";
 import { isV3UiEnabled } from "../utils/uiVersion";
@@ -27,6 +28,10 @@ import ToastContainer from "../components/ToastContainer.vue";
 import ConfirmDialog from "../components/ConfirmDialog.vue";
 import AppUpdateBanner from "../components/AppUpdateBanner.vue";
 import GuideDrawer from "../components/guides/GuideDrawer.vue";
+import { useAgentPanel } from "../composables/useAgentPanel";
+// Loaded only for accounts that can use it, so everyone else downloads none of it (ADR 0065).
+const AgentPanel = defineAsyncComponent(() => import("../components/agent/AgentPanel.vue"));
+const agentPanel = useAgentPanel();
 
 const route = useRoute();
 const settingsStore = useSettingsStore();

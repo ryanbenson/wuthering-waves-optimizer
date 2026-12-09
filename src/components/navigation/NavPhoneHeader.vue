@@ -45,6 +45,18 @@
     <span class="flex-1 min-w-0 truncate text-base font-bold px-1" data-test-nav-section-title>
       {{ activeItem?.label ?? pageLabel(curPage) }}
     </span>
+
+    <!-- The private build assistant (ADR 0065). -->
+    <button
+      v-if="agentPanel.canUse.value"
+      type="button"
+      class="btn btn-ghost btn-square shrink-0 -mr-2"
+      aria-label="Build assistant"
+      :aria-pressed="agentPanel.isOpen.value"
+      data-test-nav-agent-phone
+      @click="agentPanel.toggle()">
+      <NavIcon :icon="NAV_ICONS.assistant" class="size-6" />
+    </button>
   </header>
 </template>
 
@@ -53,6 +65,7 @@ import { computed } from "vue";
 import NavIcon from "./NavIcon.vue";
 import { NAV_ICONS, pageLabel, type NavSections } from "./navSections";
 import { closeDropdownOnTriggerReclick } from "../../utils/dropdownToggle";
+import { useAgentPanel } from "../../composables/useAgentPanel";
 
 // The v3 phone header (ADR 0045): a hamburger with the page's sections, the
 // logo and the current section (or page) name. The main sections and the
@@ -66,6 +79,7 @@ const props = defineProps<{
 }>();
 
 const emit = defineEmits<{ home: []; select: [key: string] }>();
+const agentPanel = useAgentPanel();
 
 const label = computed(() => `${pageLabel(props.curPage)} sections`);
 const activeItem = computed(() =>

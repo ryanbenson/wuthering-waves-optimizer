@@ -65,7 +65,17 @@ async function handleApiRequest(server: ViteDevServer, req: IncomingMessage, res
     else if (value !== undefined) headers.set(key, value);
   }
   const body = await readBody(req);
-  const request = new Request(url, { method, headers, body: body && body.length > 0 ? new Uint8Array(body) : undefined });
+  // Like Vercel, abort the request when the browser goes away (e.g. Stop in the build assistant).
+  const abort = new AbortController();
+  res.on("close", () => {
+    if (!res.writableFinished) abort.abort();
+  });
+  const request = new Request(url, {
+    method,
+    headers,
+    body: body && body.length > 0 ? new Uint8Array(body) : undefined,
+    signal: abort.signal,
+  });
   const response = (await handler(request)) as Response;
 
   res.statusCode = response.status;
@@ -74,6 +84,23 @@ async function handleApiRequest(server: ViteDevServer, req: IncomingMessage, res
   });
   const cookies = response.headers.getSetCookie();
   if (cookies.length > 0) res.setHeader("Set-Cookie", cookies);
-  res.end(Buffer.from(await response.arrayBuffer()));
+  if (!response.body) {
+    res.end();
+    return true;
+  }
+  // Pass the body on chunk by chunk, so streamed responses (the build assistant's events) arrive live.
+  res.flushHeaders();
+  const reader = response.body.getReader();
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      res.write(Buffer.from(value));
+    }
+  } catch {
+    // The browser went away; the abort above has already stopped the handler.
+  } finally {
+    res.end();
+  }
   return true;
 }

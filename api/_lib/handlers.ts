@@ -141,7 +141,7 @@ export async function handleSession(request: Request, config: AuthConfig | null)
 }
 
 /** Same-site check for state-changing POSTs, so another site can't log you out. */
-function isSameOrigin(request: Request, config: AuthConfig | null): boolean {
+export function isSameOrigin(request: Request, config: AuthConfig | null): boolean {
   const origin = request.headers.get("origin");
   if (origin) {
     return origin === new URL(request.url).origin || origin === config?.origin;
