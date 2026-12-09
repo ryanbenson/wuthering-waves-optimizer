@@ -28,6 +28,6 @@
       "@wutheringtools/build-card-scanner": ["./packages/build-card-scanner/src/index.ts"]
     }
   },
-  "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.vue", ".d.ts", "packages/scanner-core/src/**/*.ts", "packages/formulas/src/**/*.ts", "packages/build-card-scanner/src/**/*.ts"],
+  "include": ["api/**/*.ts", "src/**/*.ts", "src/**/*.tsx", "src/**/*.vue", ".d.ts", "packages/scanner-core/src/**/*.ts", "packages/formulas/src/**/*.ts", "packages/build-card-scanner/src/**/*.ts"],
   "references": [{ "path": "./tsconfig.node.json" }]
 }

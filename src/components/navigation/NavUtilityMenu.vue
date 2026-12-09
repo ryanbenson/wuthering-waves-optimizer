@@ -94,6 +94,9 @@
             GitHub
           </a>
         </li>
+        <li v-if="isLoggedIn" class="mt-2">
+          <button type="button" data-test-options-logout @click="onLogout">Log out</button>
+        </li>
       </ul>
 
       <!-- v3 UI: grouped, with icons. -->
@@ -208,6 +211,13 @@
             GitHub
           </a>
         </li>
+        <li v-if="isLoggedIn" class="subnav__eyebrow">Account</li>
+        <li v-if="isLoggedIn">
+          <button type="button" class="w-full flex items-center gap-[0.55rem]" data-test-options-logout @click="onLogout">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" class="size-4" aria-hidden="true"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"></path><path d="M16 17l5-5-5-5"></path><path d="M21 12H9"></path></svg>
+            Log out
+          </button>
+        </li>
       </ul>
 
       <!-- Phones: theme and density, which have no button of their own there.
@@ -238,6 +248,8 @@ import ThemeOptions from "../ThemeOptions.vue";
 import { useClassicUi } from "../../composables/useClassicUi";
 import { closeDropdownOnTriggerReclick } from "../../utils/dropdownToggle";
 import { SCANNERS_NEW_UNTIL, isNewUntil } from "./navSections";
+import { useAuth } from "../../composables/useAuth";
+import { useToast } from "../../composables/useToast";
 
 defineOptions({
   name: "NavUtilityMenu",
@@ -284,6 +296,15 @@ async function openAppearance(open: boolean) {
   showAppearance.value = open;
   await nextTick();
   (open ? backButtonRef : appearanceButtonRef).value?.focus();
+}
+
+// Private sign-in (ADR 0064): Log out shows only while logged in; there's no Log in here.
+const { isLoggedIn, logout } = useAuth();
+const { showToast } = useToast();
+async function onLogout() {
+  closeMenu();
+  const ok = await logout();
+  showToast(ok ? "You're logged out." : "Couldn't log out. Please try again.", ok ? "success" : "error");
 }
 
 // Same switch as the theme menu's Interface → Classic (ADR 0038).

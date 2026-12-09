@@ -1,0 +1,79 @@
+import { existsSync } from "node:fs";
+import type { IncomingMessage, ServerResponse } from "node:http";
+import path from "node:path";
+import { loadEnv, type Plugin, type ViteDevServer } from "vite";
+
+/**
+ * Dev-only: serves the Vercel functions under api/ from `npm run dev`, so the
+ * auth endpoints (ADR 0064) work locally without `vercel dev`. A request to
+ * /api/foo/bar runs the `GET`/`POST`/… export of api/foo/bar.ts through Vite's
+ * SSR loader. Secrets come from .env.local (gitignored). Never part of a build.
+ */
+export function devApiPlugin(): Plugin {
+  return {
+    name: "wutheringtools:dev-api",
+    apply: "serve",
+    configureServer(server) {
+      const env = loadEnv(server.config.mode, server.config.root, "");
+      for (const [key, value] of Object.entries(env)) {
+        if (process.env[key] === undefined) process.env[key] = value;
+      }
+      server.middlewares.use("/api", (req, res, next) => {
+        handleApiRequest(server, req, res).then((handled) => {
+          if (!handled) next();
+        }, next);
+      });
+    },
+  };
+}
+
+function resolveHandlerFile(root: string, pathname: string): string | null {
+  const apiDir = path.resolve(root, "api");
+  const segments = pathname.split("/").filter(Boolean);
+  // Underscore folders (api/_lib) are helpers, not endpoints — same rule as Vercel.
+  if (segments.length === 0 || segments.some((s) => s.startsWith("_") || s.startsWith("."))) return null;
+  const file = path.resolve(apiDir, `${segments.join("/")}.ts`);
+  if (!file.startsWith(`${apiDir}${path.sep}`) || !existsSync(file)) return null;
+  return file;
+}
+
+async function readBody(req: IncomingMessage): Promise<Buffer | undefined> {
+  if (req.method === "GET" || req.method === "HEAD") return undefined;
+  const chunks: Buffer[] = [];
+  for await (const chunk of req) chunks.push(chunk as Buffer);
+  return Buffer.concat(chunks);
+}
+
+async function handleApiRequest(server: ViteDevServer, req: IncomingMessage, res: ServerResponse): Promise<boolean> {
+  // Mounted at /api, so req.url is the rest of the path.
+  const url = new URL(`/api${req.url ?? ""}`, `http://${req.headers.host ?? "localhost"}`);
+  const file = resolveHandlerFile(server.config.root, url.pathname.replace(/^\/api/, ""));
+  if (!file) return false;
+
+  const mod = (await server.ssrLoadModule(file)) as Record<string, unknown>;
+  const method = (req.method ?? "GET").toUpperCase();
+  const handler = mod[method];
+  if (typeof handler !== "function") {
+    res.statusCode = 405;
+    res.end();
+    return true;
+  }
+
+  const headers = new Headers();
+  for (const [key, value] of Object.entries(req.headers)) {
+    if (Array.isArray(value)) value.forEach((v) => headers.append(key, v));
+    else if (value !== undefined) headers.set(key, value);
+  }
+  const body = await readBody(req);
+  const request = new Request(url, { method, headers, body: body && body.length > 0 ? new Uint8Array(body) : undefined });
+  const response = (await handler(request)) as Response;
+
+  res.statusCode = response.status;
+  response.headers.forEach((value, key) => {
+    if (key.toLowerCase() !== "set-cookie") res.setHeader(key, value);
+  });
+  const cookies = response.headers.getSetCookie();
+  if (cookies.length > 0) res.setHeader("Set-Cookie", cookies);
+  res.end(Buffer.from(await response.arrayBuffer()));
+  return true;
+}

@@ -6,6 +6,7 @@ import path from "path";
 import { buildScannerAssetsFile } from "./src/scanner/scannerAssets";
 import { SCANNER_ASSETS_FILE_NAME, signScannerData, type ScannerDataSigner } from "./src/scanner/scannerSignature";
 import { SIGNING_KEY_ENV, signerFromPrivateKey } from "./scripts/scannerDataKey";
+import { devApiPlugin } from "./scripts/devApiPlugin";
 
 /**
  * Publishes /scanner-data.json (game data for the Wavescan desktop scanner, ADR 0035) and
@@ -73,7 +74,7 @@ function scannerDataPlugin(): Plugin {
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [vue(), scannerDataPlugin()],
+  plugins: [vue(), scannerDataPlugin(), devApiPlugin()],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),
