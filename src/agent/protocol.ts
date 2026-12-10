@@ -65,7 +65,11 @@ export type AgentEvent =
   | { type: "STEP_FINISHED"; id: string }
   | { type: "TEXT_MESSAGE_CONTENT"; delta: string }
   | { type: "CARD"; card: AgentCard }
-  | { type: "RUN_FINISHED"; usage: AgentUsage }
+  /**
+   * `unverified`: numbers in the answer that no tool or message in the
+   * conversation gave (#770). Absent when every number checked out.
+   */
+  | { type: "RUN_FINISHED"; usage: AgentUsage; unverified?: string[] }
   | { type: "RUN_ERROR"; code: AgentErrorCode; message: string };
 
 /** One server-sent event frame. */

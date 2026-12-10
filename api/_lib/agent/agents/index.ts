@@ -16,7 +16,12 @@ export const ADVISOR_MAX_TURNS = 6;
 
 type AdvisorStreamEvent = Parameters<NonNullable<Parameters<Agent<AgentRunContext>["asTool"]>[0]["onStream"]>>[0];
 
-/** Wraps a plain tool definition with the SDK's `tool()`; its result goes to the model as JSON. */
+/**
+ * Wraps a plain tool definition with the SDK's `tool()`; its result goes to
+ * the model as JSON and is kept on the run context for the numbers check
+ * (#770). The advisor's own reply isn't a tool result, so a number it makes
+ * up and the orchestrator repeats is still flagged.
+ */
 export function toSdkTool(def: AgentToolDef<any>): FunctionTool<AgentRunContext> {
   return tool({
     name: def.name,
@@ -24,7 +29,9 @@ export function toSdkTool(def: AgentToolDef<any>): FunctionTool<AgentRunContext>
     parameters: def.parameters,
     execute: async (input: unknown, runContext) => {
       if (!runContext) return JSON.stringify({ error: "no_context" });
-      return JSON.stringify(def.execute(input as never, runContext.context));
+      const output = JSON.stringify(def.execute(input as never, runContext.context));
+      runContext.context.toolOutputs.push(output);
+      return output;
     },
     errorFunction: () => JSON.stringify({ error: "tool_failed" }),
   }) as FunctionTool<AgentRunContext>;

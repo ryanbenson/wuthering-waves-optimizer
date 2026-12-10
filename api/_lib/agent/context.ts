@@ -16,6 +16,8 @@ export type AgentRunContext = {
   emit: (event: AgentEvent) => void;
   /** Cards already sent this run, by kind:key, so a repeat call doesn't show one twice. */
   shownCards: Map<string, string>;
+  /** Every tool result this run, as the JSON the model saw: the sources for the numbers check (#770). */
+  toolOutputs: string[];
 };
 
 export function createRunContext(
@@ -23,7 +25,7 @@ export function createRunContext(
   gameData: AgentGameData,
   emit: (event: AgentEvent) => void,
 ): AgentRunContext {
-  return { snapshot, gameData, emit, shownCards: new Map() };
+  return { snapshot, gameData, emit, shownCards: new Map(), toolOutputs: [] };
 }
 
 /** The identity of a card: one per kind and key in a turn. */

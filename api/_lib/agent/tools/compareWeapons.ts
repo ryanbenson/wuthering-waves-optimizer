@@ -1,13 +1,21 @@
 import { z } from "zod";
-import { contextCharacter, defineAgentTool, isToolError, round } from "./shared.js";
+import type { AgentWeaponOption } from "../../../../src/agent/protocol.js";
+import { defineAgentTool, recommendedWeapons, round } from "./shared.js";
 
 const LIMIT = 8;
+const OTHERS_LIMIT = 5;
 
-/** Weapon options ranked by rotation damage, precomputed by the calculator. */
+/**
+ * Weapon options, precomputed by the calculator. The signature and suggested
+ * weapons are ranked on the app's figure (passive fully active). Others are
+ * ranked with their passive off: the app can't tell whether this kit can
+ * trigger their passive, and a passive it can't trigger made an unsuitable
+ * weapon look best (#770).
+ */
 export const compareWeapons = defineAgentTool({
   name: "compare_weapons",
   description:
-    "Weapons the open character can use, ranked by the rotation damage change vs. their current weapon, flagged signature / suggested label / rarity. damageChangePct is the app's own figure (passive fully active), in percent: 34.2 means +34.2%. Numbers are precomputed by the app's calculator; quote them, never estimate your own.",
+    "Weapons the open character can use vs. their current weapon. `recommended` (signature and suggested weapons) is ranked by damageChangePct, the app's own figure with the passive active. `others` are ranked by statOnlyPct (passive off), because their passive may not trigger with this kit; ifPassiveTriggersPct is only an upper bound. Percent: 34.2 means +34.2%. Numbers are precomputed by the app's calculator; quote them, never estimate your own.",
   parameters: z.object({
     rarity: z.number().int().min(1).max(5).nullable().describe("Only this rarity (e.g. 4 for budget options); null for all"),
   }),
@@ -18,10 +26,9 @@ export const compareWeapons = defineAgentTool({
     if (!snapshot.weapons.length) {
       return { error: "no_rotation", suggestions: ["Weapon comparisons need a rotation set up for this character."] };
     }
-    const character = contextCharacter(context, snapshot.build.characterKey);
-    const signature = isToolError(character) ? null : character.signatureWeapon;
-    const suggested = new Map((isToolError(character) ? [] : character.suggestedWeapons).map((w) => [w.key, w.label]));
-    const toOption = (w: (typeof snapshot.weapons)[number]) => ({
+    const { signature, suggested } = recommendedWeapons(context);
+    const isRecommended = (w: AgentWeaponOption) => w.key === signature || suggested.has(w.key);
+    const toRecommended = (w: AgentWeaponOption) => ({
       key: w.key,
       name: w.name,
       rarity: w.rarity,
@@ -30,20 +37,31 @@ export const compareWeapons = defineAgentTool({
       damageChangePct: round(w.fullyBuffedPct),
       statOnlyPct: round(w.statOnlyPct),
     });
-    const ranked = snapshot.weapons
-      .filter((w) => w.key !== snapshot.build?.weapon?.key)
-      .sort((a, b) => (b.fullyBuffedPct ?? -Infinity) - (a.fullyBuffedPct ?? -Infinity));
-    const options = ranked.filter((w) => rarity === null || w.rarity === rarity).slice(0, LIMIT).map(toOption);
-    const signatureWeapon = ranked.find((w) => w.key === signature);
-    const bestOther = ranked.find((w) => w.key !== signature);
+    const toOther = (w: AgentWeaponOption) => ({
+      key: w.key,
+      name: w.name,
+      rarity: w.rarity,
+      statOnlyPct: round(w.statOnlyPct),
+      ifPassiveTriggersPct: round(w.fullyBuffedPct),
+    });
+    const byFull = (a: AgentWeaponOption, b: AgentWeaponOption) => (b.fullyBuffedPct ?? -Infinity) - (a.fullyBuffedPct ?? -Infinity);
+    const byStatOnly = (a: AgentWeaponOption, b: AgentWeaponOption) => (b.statOnlyPct ?? -Infinity) - (a.statOnlyPct ?? -Infinity);
+
+    const candidates = snapshot.weapons.filter((w) => w.key !== snapshot.build?.weapon?.key);
+    const recommended = candidates.filter(isRecommended).sort(byFull);
+    const others = candidates.filter((w) => !isRecommended(w)).sort(byStatOnly);
+    const ofRarity = (w: AgentWeaponOption) => rarity === null || w.rarity === rarity;
+    const signatureWeapon = recommended.find((w) => w.key === signature);
+    const bestOther = recommended.find((w) => w.key !== signature);
     return {
       current: snapshot.build.weapon,
       currentIsSignature: snapshot.build.weapon?.key === signature,
-      signature: signatureWeapon ? toOption(signatureWeapon) : null,
-      bestAlternative: bestOther ? toOption(bestOther) : null,
-      options,
+      signature: signatureWeapon ? toRecommended(signatureWeapon) : null,
+      bestAlternative: bestOther ? toRecommended(bestOther) : null,
+      recommended: recommended.filter(ofRarity).slice(0, LIMIT).map(toRecommended),
+      others: others.filter(ofRarity).slice(0, OTHERS_LIMIT).map(toOther),
       note:
-        "damageChangePct: rotation damage change in percent with the weapon's passive fully active (what the app's weapon browser shows). statOnlyPct: lower bound, passive not counted. Each option is at R1, compared with the current weapon at its current refinement.",
+        "recommended: the signature and the app's suggested weapons for this character; damageChangePct is the rotation damage change with the passive active (what the app's weapon browser shows), statOnlyPct is the lower bound with it off. others: not suggested for this character, ranked with the passive off; ifPassiveTriggersPct assumes a passive this kit may not be able to trigger, so never recommend one of them over a recommended weapon on that figure. Each option is at R1, compared with the current weapon at its current refinement.",
     };
   },
 });

@@ -93,6 +93,7 @@ describe("Private build assistant", () => {
     cy.get("[data-test-agent-steps-toggle]").should("contain.text", "3 steps").click();
     cy.get("[data-test-agent-step]").should("have.length", 3);
     cy.get("[data-test-agent-usage]").should("contain.text", "4.5k tokens");
+    cy.get("[data-test-agent-unverified]").should("not.exist");
 
     cy.get("[data-test-agent-new-chat]").click();
     cy.get("[data-test-agent-empty]").should("be.visible");
@@ -147,6 +148,25 @@ describe("Private build assistant", () => {
     cy.wait("@chat");
     cy.get("[data-test-agent-card=echo]").should("contain.text", "Glacio Dreadmane").and("contain.text", "Replace first");
     cy.get("[data-test-agent-echo-grade]").invoke("text").should("match", /^\s*(E|D|C|B|A|S|SS|SSS) \d+%\s*$/);
+  });
+
+  it("warns under the answer about numbers the server couldn't verify (#770)", () => {
+    stubSession(SIGNED_IN);
+    cy.intercept("POST", "/api/agent/chat", {
+      statusCode: 200,
+      headers: { "content-type": "text/event-stream" },
+      body: sse([
+        { type: "RUN_STARTED" },
+        { type: "TEXT_MESSAGE_CONTENT", delta: "The Last Dance is about 35% better." },
+        { type: "RUN_FINISHED", usage: { requests: 1, inputTokens: 10, outputTokens: 5, costUsd: 0 }, unverified: ["35%"] },
+      ]),
+    }).as("chat");
+    visit("/");
+    cy.wait("@session");
+    cy.get("[data-test-nav-agent]").click();
+    cy.get("[data-test-agent-starter]").first().click();
+    cy.wait("@chat");
+    cy.get("[data-test-agent-unverified]").should("contain.text", "Couldn't verify: 35%");
   });
 
   it("shows an error with Retry, and sign in again on 401", () => {
