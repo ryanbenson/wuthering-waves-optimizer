@@ -23,6 +23,7 @@ export function echo(overrides: Partial<AgentEcho> = {}): AgentEcho {
     score: 21,
     grade: "D",
     provisional: false,
+    inInventory: true,
     ...overrides,
   };
 }
@@ -64,8 +65,8 @@ export function snapshot(overrides: Partial<AgentSnapshot> = {}): AgentSnapshot 
         current: echo(),
         missingPrioritySubstats: ["Crit Rate", "Crit DMG"],
         candidates: [
-          { ...echo({ echoId: "e2", score: 64, grade: "A", substats: [{ stat: "Crit Rate", value: 8.1 }] }), deltaPct: pct(0.0624) },
-          { ...echo({ echoId: "e3", score: 30, grade: "D", substats: [{ stat: "ATK%", value: 6.4 }] }), deltaPct: pct(0.021) },
+          { ...echo({ echoId: "e2", score: 64, grade: "A", substats: [{ stat: "Crit Rate", value: 8.1 }] }), deltaPct: pct(0.0624), equippedBy: [] },
+          { ...echo({ echoId: "e3", score: 30, grade: "D", substats: [{ stat: "ATK%", value: 6.4 }] }), deltaPct: pct(0.021), equippedBy: [] },
         ],
       },
     ],

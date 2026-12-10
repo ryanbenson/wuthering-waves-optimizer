@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   buildAgentSnapshot,
+  linkEquippedToInventory,
   prioritySubstats,
   rankTuning,
   sequenceFrom,
@@ -207,6 +208,41 @@ describe("buildAgentSnapshot (ADR 0065)", () => {
     expect(body.length).toBeLessThan(AGENT_MAX_BODY_BYTES / 4);
   });
 
+  it("links an id-less equipped echo to its inventory twin and never suggests it as its own replacement (#773)", async () => {
+    const input = inputs();
+    // Saved on the character with no echoId: the same content as "weak" in the inventory.
+    const { echoId: _id, ...inline } = WEAK;
+    input.characters.Carlotta.echoes = { 0: inline };
+    const snap = await buildAgentSnapshot(input);
+    expect(snap.build?.echoes[0]).toMatchObject({ echoId: "weak", inInventory: true });
+    const slot = snap.echoUpgrades[0];
+    expect(slot.current.echoId).toBe("weak");
+    expect(slot.candidates.map((c) => c.echoId)).not.toContain("weak");
+    expect(slot.candidates.map((c) => c.echoId)).toContain("strong");
+  });
+
+  it("grades an equipped echo that isn't in the inventory, without an id (#773)", async () => {
+    const input = inputs();
+    const { echoId: _id, ...inline } = WEAK;
+    input.characters.Carlotta.echoes = { 0: { ...inline, echoSubStatsValue1: "6.4" } };
+    input.inventoryEchoes = [STRONG];
+    const snap = await buildAgentSnapshot(input);
+    expect(snap.build?.echoes[0]).toMatchObject({ echoId: null, inInventory: false, name: "Glacio Dreadmane" });
+    expect(snap.build?.echoes[0].grade).toBeTruthy();
+    expect(snap.echoUpgrades[0].current.inInventory).toBe(false);
+  });
+
+  it("says who else wears a replacement, by name (#773)", async () => {
+    const input = inputs();
+    input.inventoryEquipped = { weak: { Carlotta: 0 }, strong: { Zhezhi: 2 } };
+    const snap = await buildAgentSnapshot(input);
+    expect(snap.echoUpgrades[0].candidates.find((c) => c.echoId === "strong")?.equippedBy).toEqual(["Zhezhi"]);
+
+    input.inventoryEquipped = { weak: { Carlotta: 0 } };
+    const free = await buildAgentSnapshot(input);
+    expect(free.echoUpgrades[0].candidates.find((c) => c.echoId === "strong")?.equippedBy).toEqual([]);
+  });
+
   it("works without a build: roster only", async () => {
     const snap = await buildAgentSnapshot({ ...inputs(), characterKey: "Shorekeeper" });
     expect(snap.build).toBeNull();
@@ -246,6 +282,18 @@ describe("snapshot helpers", () => {
     expect(picks.map((p) => p.echo.echoId)).toEqual(["half"]);
     expect(picks[0]).toMatchObject({ tunedCount: 1, tag: "keep" });
     expect(picks[0].chancePct).toBeGreaterThan(0);
+  });
+
+  it("links each inventory echo to one slot at most", () => {
+    const { echoId: _id, ...inline } = WEAK;
+    const linked = linkEquippedToInventory([inline, { ...inline }, {}], [WEAK]);
+    expect(linked.map((e) => e?.echoId ?? null)).toEqual(["weak", null, null]);
+  });
+
+  it("changes the fingerprint when who wears what changes (#773)", () => {
+    const a = inputs();
+    const b = { ...inputs(), inventoryEquipped: { strong: { Zhezhi: 0 } } };
+    expect(snapshotFingerprint(a)).not.toBe(snapshotFingerprint(b));
   });
 
   it("changes the fingerprint when the build changes", () => {

@@ -16,10 +16,12 @@ import { characterPickerRoster, getCharByName } from "../characters/characters";
 import { resolveCharacterSubstatWeights } from "../characters/substatPriorities";
 import { mainEchoesData } from "../echoes";
 import { estimateEchoSwapImpactBatch } from "../echoes/echoImpact";
+import { getEchoEquippedBy } from "../echoes/equippedBy";
 import { getSubstatScoreGrade } from "../echoes/rating";
 import { getEchoSetLabelByType, getEchoSubStatEntries, getReadableSubStatLabel } from "../echoes/stats";
 import { ECHO_SUBSTAT_SLOTS, TUNING_GOAL_PRESETS, getUnfinishedEchoTag, goalOdds } from "../echoes/tuningOdds";
 import { estimateWeaponSwapImpactBatch } from "../weapons/weaponImpact";
+import { getEchoIdentityKey } from "../utils/echoIdentity";
 import { getWeaponsByType } from "../weapons/weapons";
 import {
   emptyAgentSnapshot,
@@ -41,6 +43,8 @@ export type SnapshotInputs = {
   inventoryEchoes: any[];
   /** The settings store's `config` (for the Live Result Bar's rotation and damage type). */
   settingsConfig?: Record<string, any> | null;
+  /** The inventory store's `equipped` map, `{ echoId: { characterKey: slot } }`: who wears each echo (#773). */
+  inventoryEquipped?: Record<string, Record<string, number>> | null;
 };
 
 export const ECHO_CANDIDATES_PER_SLOT = 6;
@@ -114,6 +118,7 @@ export function toAgentEcho(echo: any, weights: Record<string, number>): AgentEc
       score: null,
       grade: null,
       provisional: false,
+      inInventory: false,
     };
   }
   const entries = getEchoSubStatEntries(echo);
@@ -131,6 +136,8 @@ export function toAgentEcho(echo: any, weights: Record<string, number>): AgentEc
     // The same Substat Score grade the echo tiles show (CalculatorEchoCard.vue).
     grade: rating?.grade ?? null,
     provisional: rating?.provisional ?? false,
+    // Inventory echoes always have an id; one saved only on the character doesn't (#773).
+    inInventory: Boolean(echo.echoId),
   };
 }
 
@@ -187,6 +194,30 @@ export function prioritySubstats(weights: Record<string, number>): string[] {
  * inventory (each echo candidate rebuilds the calculation), so callers cache
  * it by `snapshotFingerprint` until the inputs change.
  */
+/**
+ * Equipped slots saved on the character without an inventory id are matched
+ * to the inventory echo with the same content (the import duplicate check's
+ * identity key), so they get an id and a card (#773). Unmatched ones stay as
+ * they are.
+ */
+export function linkEquippedToInventory(equipped: any[], inventoryEchoes: any[]): any[] {
+  const byIdentity = new Map<string, any>();
+  for (const echo of inventoryEchoes ?? []) {
+    if (echo?.echoId && echo.echo) {
+      const key = getEchoIdentityKey(echo);
+      if (!byIdentity.has(key)) byIdentity.set(key, echo);
+    }
+  }
+  const used = new Set<string>(equipped.map((e) => e?.echoId).filter(Boolean));
+  return equipped.map((slot) => {
+    if (!slot?.echo || slot.echoId) return slot;
+    const match = byIdentity.get(getEchoIdentityKey(slot));
+    if (!match || used.has(match.echoId)) return slot;
+    used.add(match.echoId);
+    return match;
+  });
+}
+
 export async function buildAgentSnapshot(inputs: SnapshotInputs): Promise<AgentSnapshot> {
   const { characterKey, characters, inventoryEchoes, settingsConfig } = inputs;
   const snapshot = emptyAgentSnapshot(characterKey);
@@ -215,7 +246,7 @@ export async function buildAgentSnapshot(inputs: SnapshotInputs): Promise<AgentS
     stats.splice(6, 0, { key: "elementDmgBonus", label: `${element} DMG Bonus`, value: formatLiveStatValue("elementDmgBonus", values[elementProp]) });
   }
 
-  const equipped = resolveCharacterEchoes(record.echoes, inventoryEchoes ?? []);
+  const equipped = linkEquippedToInventory(resolveCharacterEchoes(record.echoes, inventoryEchoes ?? []), inventoryEchoes ?? []);
   const echoes = equipped.map((echo) => toAgentEcho(echo, weights));
   const weaponOptions = weaponOptionsFor(weaponType);
   const weaponKey: string | null = record.weapon ?? null;
@@ -258,7 +289,8 @@ export async function buildAgentSnapshot(inputs: SnapshotInputs): Promise<AgentS
     prioritySubstats: prioritySubstats(weights).map(getReadableSubStatLabel),
   };
   snapshot.weapons = weapons;
-  snapshot.echoUpgrades = await rankEchoUpgrades(inputs, equipped, weights, enemyConfig, preference, Boolean(rotation));
+  const names = new Map(snapshot.roster.map((entry) => [entry.key, entry.name]));
+  snapshot.echoUpgrades = await rankEchoUpgrades(inputs, equipped, weights, enemyConfig, preference, Boolean(rotation), names);
   snapshot.tuning = rankTuning(inventoryEchoes, weights);
   return snapshot;
 }
@@ -277,12 +309,17 @@ async function rankEchoUpgrades(
   enemyConfig: ReturnType<typeof resolveTeamEnemyConfig>,
   preference: { target: any; damageType: LiveResultBarDamageType },
   canMeasure: boolean,
+  names: Map<string, string> = new Map(),
 ): Promise<AgentEchoUpgrade[]> {
   const { characterKey, characters, inventoryEchoes } = inputs;
   if (!characterKey) return [];
+  // What's equipped, by id and by content, so the echo a character wears is never its own replacement (#773).
   const equippedIds = new Set(equipped.map((e) => e?.echoId).filter(Boolean));
+  const equippedIdentities = new Set(equipped.filter((e) => e?.echo).map((e) => getEchoIdentityKey(e)));
+  const wornBy = (echoId: string) =>
+    getEchoEquippedBy(inputs.inventoryEquipped, echoId, characterKey).others.map((key) => names.get(key) ?? key);
   const scored = (inventoryEchoes ?? [])
-    .filter((echo) => echo?.echoId && !equippedIds.has(echo.echoId) && echo.echo)
+    .filter((echo) => echo?.echoId && echo.echo && !equippedIds.has(echo.echoId) && !equippedIdentities.has(getEchoIdentityKey(echo)))
     .map((echo) => ({ echo, agent: toAgentEcho(echo, weights) }));
   const priority = prioritySubstats(weights);
 
@@ -309,8 +346,8 @@ async function rankEchoUpgrades(
       preference,
     );
     const candidates = pool
-      .map((c) => ({ ...c.agent, deltaPct: toPercent(impacts.get(c.echo.echoId)?.pct) }))
-      .filter((c): c is AgentEcho & { deltaPct: number } => c.deltaPct !== null && c.deltaPct > 0)
+      .map((c) => ({ ...c.agent, deltaPct: toPercent(impacts.get(c.echo.echoId)?.pct), equippedBy: wornBy(c.echo.echoId) }))
+      .filter((c): c is AgentEcho & { deltaPct: number; equippedBy: string[] } => c.deltaPct !== null && c.deltaPct > 0)
       .sort((a, b) => b.deltaPct - a.deltaPct)
       .slice(0, ECHO_REPLACEMENTS_KEPT);
     upgrades.push({ slot, current, missingPrioritySubstats, candidates });
@@ -347,5 +384,6 @@ export function snapshotFingerprint(inputs: SnapshotInputs): string {
     inputs.characters,
     inputs.inventoryEchoes,
     inputs.settingsConfig?.liveResultBarByCharacter?.[key] ?? null,
+    inputs.inventoryEquipped ?? null,
   ]);
 }
