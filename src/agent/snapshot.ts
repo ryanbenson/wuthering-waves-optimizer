@@ -291,7 +291,7 @@ export async function buildAgentSnapshot(inputs: SnapshotInputs): Promise<AgentS
   snapshot.weapons = weapons;
   const names = new Map(snapshot.roster.map((entry) => [entry.key, entry.name]));
   snapshot.echoUpgrades = await rankEchoUpgrades(inputs, equipped, weights, enemyConfig, preference, Boolean(rotation), names);
-  snapshot.tuning = rankTuning(inventoryEchoes, weights);
+  snapshot.tuning = rankTuning(inventoryEchoes, weights, equipped);
   return snapshot;
 }
 
@@ -355,12 +355,20 @@ async function rankEchoUpgrades(
   return upgrades;
 }
 
-/** Unfinished echoes most worth tuning toward double crit (the Tuning Odds default goal). */
-export function rankTuning(inventoryEchoes: any[], weights: Record<string, number>): AgentTuningPick[] {
+/**
+ * Unfinished echoes most worth tuning toward double crit (the Tuning Odds
+ * default goal), among those that fit one of the character's equipped slots:
+ * same cost and main stat, in a set she already wears. An echo from a set she
+ * doesn't use isn't worth tuning for her, however good its odds.
+ */
+export function rankTuning(inventoryEchoes: any[], weights: Record<string, number>, equipped: any[]): AgentTuningPick[] {
   const goal = TUNING_GOAL_PRESETS["double-crit"].goal;
   const freshChance = goalOdds([], goal).chance;
+  const slots = (equipped ?? []).filter((e) => e?.echo && e.echoSet && e.stat);
+  const fits = (echo: any) =>
+    slots.some((slot) => toNumber(slot.type) === toNumber(echo.type) && slot.stat === echo.stat && slot.echoSet === echo.echoSet);
   return (inventoryEchoes ?? [])
-    .filter((echo) => echo?.echoId && echo.echo && getEchoSubStatEntries(echo).length < ECHO_SUBSTAT_SLOTS)
+    .filter((echo) => echo?.echoId && echo.echo && getEchoSubStatEntries(echo).length < ECHO_SUBSTAT_SLOTS && fits(echo))
     .map((echo) => {
       const tuned = getEchoSubStatEntries(echo);
       const chance = goalOdds(tuned, goal).chance;

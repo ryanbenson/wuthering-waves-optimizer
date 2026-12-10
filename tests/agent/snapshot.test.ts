@@ -278,10 +278,21 @@ describe("snapshot helpers", () => {
 
   it("picks unfinished echoes worth tuning toward double crit", () => {
     const weights = resolveCharacterSubstatWeights("Carlotta", undefined);
-    const picks = rankTuning([WEAK, STRONG, UNFINISHED], weights);
+    const picks = rankTuning([WEAK, STRONG, UNFINISHED], weights, [WEAK]);
     expect(picks.map((p) => p.echo.echoId)).toEqual(["half"]);
     expect(picks[0]).toMatchObject({ tunedCount: 1, tag: "keep" });
     expect(picks[0].chancePct).toBeGreaterThan(0);
+  });
+
+  it("only suggests tuning echoes that fit an equipped slot", () => {
+    const weights = resolveCharacterSubstatWeights("Carlotta", undefined);
+    const otherSet = { ...UNFINISHED, echoId: "set", echoSet: "SierraGale" };
+    const otherCost = { ...UNFINISHED, echoId: "cost", type: 4 };
+    const otherMain = { ...UNFINISHED, echoId: "main", stat: "ATK" };
+    const ids = (equipped: any[]) => rankTuning([UNFINISHED, otherSet, otherCost, otherMain], weights, equipped).map((p) => p.echo.echoId);
+    expect(ids([WEAK])).toEqual(["half"]);
+    expect(ids([{ ...WEAK, echoSet: "SierraGale" }])).toEqual(["set"]);
+    expect(ids([])).toEqual([]);
   });
 
   it("links each inventory echo to one slot at most", () => {

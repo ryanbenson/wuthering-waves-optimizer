@@ -5,7 +5,7 @@ import { compactEcho, defineAgentTool, round } from "./shared.js";
 export const rankEchoUpgrades = defineAgentTool({
   name: "rank_echo_upgrades",
   description:
-    "For the open character: every equipped echo slot, weakest first, with the app's grade (E, D, C, B, A, S, SS, SSS; '*' = not fully tuned), the character's priority substats it's missing, the best replacements from the user's inventory with the rotation damage change of each swap (percent: 6.2 means +6.2%) and who else wears each one now (equippedBy), and what to farm when the inventory has nothing better. Plus unfinished echoes most worth tuning (chance to reach double crit). Quote the numbers, never estimate your own.",
+    "For the open character: every equipped echo slot, weakest first, with the app's grade (E, D, C, B, A, S, SS, SSS; '*' = not fully tuned), the character's priority substats it's missing, the best replacements from the user's inventory with the rotation damage change of each swap (percent: 6.2 means +6.2%) and who else wears each one now (equippedBy), and what to farm when the inventory has nothing better. Plus unfinished echoes most worth tuning (chance to reach double crit), only ones that fit an equipped slot's cost, main stat and set. Quote the numbers, never estimate your own.",
   parameters: z.object({}),
   step: "Ranking your echoes",
   execute: (_input, { snapshot }) => {
