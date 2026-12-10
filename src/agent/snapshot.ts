@@ -102,9 +102,22 @@ function toNumber(value: unknown): number | null {
 export function toAgentEcho(echo: any, weights: Record<string, number>): AgentEcho {
   const key: string | null = echo?.echo ?? null;
   if (!echo || (!key && !echo.echoId)) {
-    return { echoId: null, key: null, name: null, cost: null, rarity: null, mainStat: null, set: null, substats: [], score: null };
+    return {
+      echoId: null,
+      key: null,
+      name: null,
+      cost: null,
+      rarity: null,
+      mainStat: null,
+      set: null,
+      substats: [],
+      score: null,
+      grade: null,
+      provisional: false,
+    };
   }
   const entries = getEchoSubStatEntries(echo);
+  const rating = entries.length ? getSubstatScoreGrade(echo, weights) : null;
   return {
     echoId: echo.echoId ?? null,
     key,
@@ -114,7 +127,10 @@ export function toAgentEcho(echo: any, weights: Record<string, number>): AgentEc
     mainStat: echo.stat ? getReadableSubStatLabel(echo.stat) : null,
     set: echo.echoSet ? (getEchoSetLabelByType(echo.echoSet) ?? echo.echoSet) : null,
     substats: entries.map(([stat, value]) => ({ stat: getReadableSubStatLabel(stat), value })),
-    score: entries.length ? Math.round(getSubstatScoreGrade(echo, weights).percent) : null,
+    score: rating ? Math.round(rating.percent) : null,
+    // The same Substat Score grade the echo tiles show (CalculatorEchoCard.vue).
+    grade: rating?.grade ?? null,
+    provisional: rating?.provisional ?? false,
   };
 }
 
@@ -142,8 +158,28 @@ async function buildRoster(characters: Record<string, any>): Promise<AgentRoster
   );
 }
 
-function pct(delta: { pct: number } | null | undefined): number | null {
-  return delta && Number.isFinite(delta.pct) ? delta.pct : null;
+/**
+ * The impact helpers return fractions (delta / baseline, so +34% is 0.34); the
+ * weapon and echo browsers show them as percents through signedImpact. Every
+ * `*Pct` in the snapshot is a percent (34.2 for +34.2%), converted here once.
+ */
+export function toPercent(fraction: number | null | undefined): number | null {
+  return typeof fraction === "number" && Number.isFinite(fraction) ? fraction * 100 : null;
+}
+
+/**
+ * The character's priority substats (weight at least half the top weight),
+ * highest first. Empty for an uncustomized flat profile, where nothing stands out.
+ */
+export function prioritySubstats(weights: Record<string, number>): string[] {
+  const entries = Object.entries(weights).filter(([, w]) => w > 0);
+  const max = Math.max(0, ...entries.map(([, w]) => w));
+  const min = Math.min(...entries.map(([, w]) => w));
+  if (!entries.length || max === min) return [];
+  return entries
+    .filter(([, w]) => w >= max / 2)
+    .sort((a, b) => b[1] - a[1])
+    .map(([stat]) => stat);
 }
 
 /**
@@ -195,7 +231,7 @@ export async function buildAgentSnapshot(inputs: SnapshotInputs): Promise<AgentS
       const range = impacts.get(option.key);
       if (!range) continue;
       rotation ??= { damage: range.baselineDamage, damageType: preference.damageType };
-      weapons.push({ ...option, statOnlyPct: range.statOnlyPct, fullyBuffedPct: range.fullyBuffedPct });
+      weapons.push({ ...option, statOnlyPct: toPercent(range.statOnlyPct), fullyBuffedPct: toPercent(range.fullyBuffedPct) });
     }
   }
 
@@ -219,17 +255,20 @@ export async function buildAgentSnapshot(inputs: SnapshotInputs): Promise<AgentS
     echoes,
     stats,
     rotation,
+    prioritySubstats: prioritySubstats(weights).map(getReadableSubStatLabel),
   };
   snapshot.weapons = weapons;
-  snapshot.echoUpgrades = rotation ? await rankEchoUpgrades(inputs, equipped, weights, enemyConfig, preference) : [];
+  snapshot.echoUpgrades = await rankEchoUpgrades(inputs, equipped, weights, enemyConfig, preference, Boolean(rotation));
   snapshot.tuning = rankTuning(inventoryEchoes, weights);
   return snapshot;
 }
 
 /**
- * For each equipped slot: the inventory echoes of the same cost with a better
- * Substat Score (top ECHO_CANDIDATES_PER_SLOT), measured by the calculator,
- * keeping the ones that actually raise rotation damage.
+ * Every equipped slot, with its grade and missing priority substats, so a weak
+ * echo is reported even when the inventory has nothing better. Candidates are
+ * the inventory echoes of the same cost with a better Substat Score (top
+ * ECHO_CANDIDATES_PER_SLOT), measured by the calculator, keeping the ones that
+ * actually raise rotation damage; none without a rotation to measure against.
  */
 async function rankEchoUpgrades(
   inputs: SnapshotInputs,
@@ -237,6 +276,7 @@ async function rankEchoUpgrades(
   weights: Record<string, number>,
   enemyConfig: ReturnType<typeof resolveTeamEnemyConfig>,
   preference: { target: any; damageType: LiveResultBarDamageType },
+  canMeasure: boolean,
 ): Promise<AgentEchoUpgrade[]> {
   const { characterKey, characters, inventoryEchoes } = inputs;
   if (!characterKey) return [];
@@ -244,16 +284,22 @@ async function rankEchoUpgrades(
   const scored = (inventoryEchoes ?? [])
     .filter((echo) => echo?.echoId && !equippedIds.has(echo.echoId) && echo.echo)
     .map((echo) => ({ echo, agent: toAgentEcho(echo, weights) }));
+  const priority = prioritySubstats(weights);
 
   const upgrades: AgentEchoUpgrade[] = [];
   for (let slot = 0; slot < equipped.length; slot++) {
     const current = toAgentEcho(equipped[slot], weights);
     if (current.cost === null) continue;
+    const have = new Set(getEchoSubStatEntries(equipped[slot]).map(([stat]) => stat));
+    const missingPrioritySubstats = priority.filter((stat) => !have.has(stat)).map(getReadableSubStatLabel);
     const pool = scored
       .filter((c) => c.agent.cost === current.cost && (c.agent.score ?? 0) > (current.score ?? 0))
       .sort((a, b) => (b.agent.score ?? 0) - (a.agent.score ?? 0))
       .slice(0, ECHO_CANDIDATES_PER_SLOT);
-    if (!pool.length) continue;
+    if (!pool.length || !canMeasure) {
+      upgrades.push({ slot, current, missingPrioritySubstats, candidates: [] });
+      continue;
+    }
     const impacts = await estimateEchoSwapImpactBatch(
       characterKey,
       characters,
@@ -263,11 +309,11 @@ async function rankEchoUpgrades(
       preference,
     );
     const candidates = pool
-      .map((c) => ({ ...c.agent, deltaPct: pct(impacts.get(c.echo.echoId)) }))
+      .map((c) => ({ ...c.agent, deltaPct: toPercent(impacts.get(c.echo.echoId)?.pct) }))
       .filter((c): c is AgentEcho & { deltaPct: number } => c.deltaPct !== null && c.deltaPct > 0)
       .sort((a, b) => b.deltaPct - a.deltaPct)
       .slice(0, ECHO_REPLACEMENTS_KEPT);
-    if (candidates.length) upgrades.push({ slot, current, candidates });
+    upgrades.push({ slot, current, missingPrioritySubstats, candidates });
   }
   return upgrades;
 }

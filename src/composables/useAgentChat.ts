@@ -112,9 +112,13 @@ export function createAgentChat(deps: AgentChatDeps) {
         turn.status = "streaming";
         turn.text += event.delta;
         break;
-      case "CARD":
-        turn.cards.push(event.card);
+      case "CARD": {
+        // One card per kind and key: a repeat (e.g. with a new label) replaces it.
+        const index = turn.cards.findIndex((c) => c.kind === event.card.kind && c.key === event.card.key);
+        if (index === -1) turn.cards.push(event.card);
+        else turn.cards.splice(index, 1, event.card);
         break;
+      }
       case "RUN_FINISHED":
         turn.status = "done";
         turn.usage = event.usage;

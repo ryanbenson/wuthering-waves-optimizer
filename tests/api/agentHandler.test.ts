@@ -120,21 +120,23 @@ describe("handleAgentChat refusals (no model call)", () => {
 });
 
 describe("handleAgentChat streaming", () => {
-  it("streams steps (advisor steps nested), a card from the snapshot, text and usage", async () => {
+  it("streams steps (advisor steps nested), cards from the orchestrator only and once each, text and usage", async () => {
     const { createRunner, orchestrator, advisor } = scripted(
       new ScriptedModel([
         [functionCall("ask_build_advisor", { input: "Best upgrade for the current build?" }, { callId: "c1" })],
+        [
+          functionCall("show_echo_card", { echoId: "e2", label: "Equip this instead" }, { callId: "c2" }),
+          functionCall("show_weapon_card", { weapon: "TheLastDance", label: "Best pick" }, { callId: "c3" }),
+          functionCall("show_weapon_card", { weapon: "TheLastDance", label: "Best pick" }, { callId: "c4" }),
+        ],
         modelResponse({
           output: [assistantMessage("Swap your **Glacio Dreadmane** first.")],
           usage: new Usage({ requests: 1, inputTokens: 1000, outputTokens: 200, totalTokens: 1200 }),
         }),
       ]),
       new ScriptedModel([
-        [
-          functionCall("rank_echo_upgrades", {}, { callId: "a1" }),
-          functionCall("show_echo_card", { echoId: "e2", label: "Equip this instead" }, { callId: "a2" }),
-        ],
-        [assistantMessage("Slot 1: e2 is +6.2%.")],
+        [functionCall("rank_echo_upgrades", {}, { callId: "a1" })],
+        [assistantMessage("Slot 1: e2 is +6.2%. Show: echo e2: Equip this instead")],
       ]),
     );
     const response = await handleAgentChat(await chatRequest(), deps({ createRunner }));
@@ -146,7 +148,15 @@ describe("handleAgentChat streaming", () => {
     expect(events).toContainEqual({ type: "STEP_STARTED", id: "a1", label: "Ranking your echoes", parentId: "c1" });
     expect(events).toContainEqual({ type: "STEP_FINISHED", id: "a1" });
     expect(events).toContainEqual({ type: "STEP_FINISHED", id: "c1" });
-    expect(events).toContainEqual({ type: "CARD", card: { kind: "echo", key: "e2", label: "Equip this instead", deltaPct: 6.2 } });
+    expect(events.filter((e) => e.type === "CARD")).toEqual([
+      { type: "CARD", card: { kind: "echo", key: "e2", label: "Equip this instead", deltaPct: 6.2 } },
+      { type: "CARD", card: { kind: "weapon", key: "TheLastDance", label: "Best pick", deltaPct: 34.2 } },
+    ]);
+    // Only the orchestrator has the card tools (#768).
+    const toolNames = (model: ScriptedModel) => model.firstCall!.request.tools.map((t) => t.name);
+    expect(toolNames(orchestrator)).toContain("show_weapon_card");
+    expect(toolNames(advisor).filter((name) => name.startsWith("show_"))).toEqual([]);
+    expect(toolNames(advisor)).toContain("rank_echo_upgrades");
     const text = events.filter((e) => e.type === "TEXT_MESSAGE_CONTENT").map((e) => (e as { delta: string }).delta).join("");
     expect(text).toBe("Swap your **Glacio Dreadmane** first.");
     // The advisor's own reply is for the orchestrator only.

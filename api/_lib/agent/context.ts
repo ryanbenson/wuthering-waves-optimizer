@@ -1,8 +1,8 @@
 /**
  * What every tool in one assistant run can read (ADR 0065): the browser's
- * snapshot, the generated game data, and `emit` for cards. The SDK passes the
- * same object to the orchestrator's and the Build Advisor's tools, so a card
- * either agent asks for reaches the stream.
+ * snapshot, the generated game data, and `emit` for cards. Only the
+ * orchestrator has the card tools (#768); the SDK passes the same object to
+ * the Build Advisor's tools too.
  */
 import { readFile } from "node:fs/promises";
 import path from "node:path";
@@ -14,8 +14,8 @@ export type AgentRunContext = {
   snapshot: AgentSnapshot;
   gameData: AgentGameData;
   emit: (event: AgentEvent) => void;
-  /** Cards already sent this run, so a repeat call doesn't show one twice. */
-  shownCards: Set<string>;
+  /** Cards already sent this run, by kind:key, so a repeat call doesn't show one twice. */
+  shownCards: Map<string, string>;
 };
 
 export function createRunContext(
@@ -23,14 +23,24 @@ export function createRunContext(
   gameData: AgentGameData,
   emit: (event: AgentEvent) => void,
 ): AgentRunContext {
-  return { snapshot, gameData, emit, shownCards: new Set() };
+  return { snapshot, gameData, emit, shownCards: new Map() };
 }
 
-/** Sends a card once per run. */
+/** The identity of a card: one per kind and key in a turn. */
+export function cardId(card: Pick<AgentCard, "kind" | "key">): string {
+  return `${card.kind}:${card.key}`;
+}
+
+/**
+ * Sends a card once per run. Asking again for the same kind and key with a
+ * different label sends it again, and the panel replaces the first one
+ * (the later label wins) instead of adding a second card.
+ */
 export function emitCard(context: AgentRunContext, card: AgentCard): void {
-  const id = `${card.kind}:${card.key}:${card.label ?? ""}`;
-  if (context.shownCards.has(id)) return;
-  context.shownCards.add(id);
+  const id = cardId(card);
+  const body = JSON.stringify(card);
+  if (context.shownCards.get(id) === body) return;
+  context.shownCards.set(id, body);
   context.emit({ type: "CARD", card });
 }
 

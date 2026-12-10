@@ -1,5 +1,11 @@
 import type { AgentGameData } from "../../src/agent/gameData";
 import { emptyAgentSnapshot, type AgentEcho, type AgentSnapshot } from "../../src/agent/protocol";
+import { toPercent } from "../../src/agent/snapshot";
+
+// Percents go through the snapshot's own conversion from the calculator's
+// fractions (+34.23% is 0.3423 from estimateWeaponSwapImpactBatch), so a
+// units mistake there shows up here too (#768).
+const pct = (fraction: number) => toPercent(fraction)!;
 
 export function echo(overrides: Partial<AgentEcho> = {}): AgentEcho {
   return {
@@ -15,6 +21,8 @@ export function echo(overrides: Partial<AgentEcho> = {}): AgentEcho {
       { stat: "HP", value: 470 },
     ],
     score: 21,
+    grade: "D",
+    provisional: false,
     ...overrides,
   };
 }
@@ -31,23 +39,34 @@ export function snapshot(overrides: Partial<AgentSnapshot> = {}): AgentSnapshot 
       sequence: 1,
       talents: { basic: 10, skill: 10, forte: 10, liberation: 10, intro: 10 },
       weapon: { key: "StaticMist", name: "Static Mist", refinement: 1, level: "90" },
-      echoes: [echo(), echo({ echoId: "e9", name: "Sentry Construct", key: "SentryConstruct", cost: 4, score: 55 })],
+      echoes: [echo(), echo({ echoId: "e9", name: "Sentry Construct", key: "SentryConstruct", cost: 4, score: 55, grade: "A" })],
       stats: [{ key: "totalAtk", label: "ATK", value: "2,104" }],
       rotation: { damage: 812345.67, damageType: "Average" },
+      prioritySubstats: ["Crit Rate", "Crit DMG", "ATK%"],
     },
     roster: [
       { key: "Carlotta", name: "Carlotta", level: "90", sequence: 1 },
       { key: "Zhezhi", name: "Zhezhi", level: "80", sequence: 0 },
     ],
     weapons: [
-      { key: "TheLastDance", name: "The Last Dance", rarity: 5, statOnlyPct: 9.23, fullyBuffedPct: 18.44 },
-      { key: "UndyingFlame", name: "Undying Flame", rarity: 4, statOnlyPct: -2.1, fullyBuffedPct: 1.2 },
+      { key: "TheLastDance", name: "The Last Dance", rarity: 5, statOnlyPct: pct(0.1912), fullyBuffedPct: pct(0.3423) },
+      { key: "UndyingFlame", name: "Undying Flame", rarity: 4, statOnlyPct: pct(-0.021), fullyBuffedPct: pct(0.012) },
     ],
     echoUpgrades: [
       {
+        slot: 1,
+        current: echo({ echoId: "e9", name: "Sentry Construct", key: "SentryConstruct", cost: 4, score: 55, grade: "A" }),
+        missingPrioritySubstats: ["ATK%"],
+        candidates: [],
+      },
+      {
         slot: 0,
         current: echo(),
-        candidates: [{ ...echo({ echoId: "e2", score: 64, substats: [{ stat: "Crit Rate", value: 8.1 }] }), deltaPct: 6.24 }],
+        missingPrioritySubstats: ["Crit Rate", "Crit DMG"],
+        candidates: [
+          { ...echo({ echoId: "e2", score: 64, grade: "A", substats: [{ stat: "Crit Rate", value: 8.1 }] }), deltaPct: pct(0.0624) },
+          { ...echo({ echoId: "e3", score: 30, grade: "D", substats: [{ stat: "ATK%", value: 6.4 }] }), deltaPct: pct(0.021) },
+        ],
       },
     ],
     tuning: [{ echo: echo({ echoId: "e5", substats: [] }), tunedCount: 2, chancePct: 12.5, tag: "keep" }],

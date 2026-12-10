@@ -9,7 +9,11 @@ export const AGENT_CHAT_PATH = "/api/agent/chat";
 export const AGENT_MAX_BODY_BYTES = 256 * 1024;
 export const AGENT_MAX_MESSAGES = 20;
 export const AGENT_MAX_MESSAGE_CHARS = 1000;
-export const AGENT_SNAPSHOT_VERSION = 1;
+/**
+ * Bumped when the snapshot's shape or units change (2: every *Pct is a percent,
+ * echoes carry grades, every slot is listed). Only the server checks it.
+ */
+export const AGENT_SNAPSHOT_VERSION = 2;
 
 export type AgentRole = "user" | "assistant";
 
@@ -33,6 +37,7 @@ export type AgentCard = {
   /** A short tag such as "Signature", "Replace this" or "Equip this instead". */
   label?: string;
   /** Rotation damage change in percent, from the snapshot. */
+  /** Percent, e.g. 34.2 for +34.2%. */
   deltaPct?: number;
 };
 
@@ -109,6 +114,10 @@ export type AgentEcho = {
   substats: AgentSubstat[];
   /** Substat Score, 0-100, against this character's weights. */
   score: number | null;
+  /** The Substat Score's letter grade, as the echo tiles show it (E, D, C, B, A, S, SS, SSS). */
+  grade: string | null;
+  /** True while the echo has fewer than 5 substats (the tiles add a "*"). */
+  provisional: boolean;
 };
 
 export type AgentStat = { key: string; label: string; value: string };
@@ -127,6 +136,8 @@ export type AgentBuild = {
   echoes: AgentEcho[];
   stats: AgentStat[];
   rotation: { damage: number; damageType: string } | null;
+  /** The character's priority substats (labels, highest weight first), from the Substat Score weights. */
+  prioritySubstats: string[];
 };
 
 export type AgentRosterEntry = { key: string; name: string; level: string; sequence: number };
@@ -135,14 +146,23 @@ export type AgentWeaponOption = {
   key: string;
   name: string;
   rarity: number;
-  /** Change vs. the current weapon at R1, passives as stored ("stat only") and at max. */
+  /**
+   * Rotation damage change vs. the user's current weapon (at its current
+   * refinement), with this weapon at R1. Percent, e.g. 34.2 for +34.2%.
+   * statOnlyPct: passive off (a lower bound). fullyBuffedPct: passive fully
+   * active, the number the weapon browser shows.
+   */
   statOnlyPct: number | null;
   fullyBuffedPct: number | null;
 };
 
+/** One equipped slot (0-based). Every equipped slot is listed, even with no candidates. */
 export type AgentEchoUpgrade = {
   slot: number;
   current: AgentEcho;
+  /** The character's priority substats this echo doesn't have, by label. */
+  missingPrioritySubstats: string[];
+  /** Better inventory echoes of the same cost; deltaPct is the rotation damage change in percent (6.2 for +6.2%). */
   candidates: Array<AgentEcho & { deltaPct: number }>;
 };
 

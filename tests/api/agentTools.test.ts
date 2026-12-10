@@ -70,30 +70,68 @@ describe("agent tools (ADR 0065)", () => {
     });
   });
 
-  it("compare_weapons ranks precomputed options, flags the signature and can filter by rarity", () => {
+  it("compare_weapons ranks options in percent, leads with the app's figure and flags the signature", () => {
     const { context } = run();
     const result = compareWeapons.execute({ rarity: null }, context) as any;
+    // 0.3423 from the calculator is +34.2%, not 0.3 (#768).
     expect(result.options[0]).toEqual({
       key: "TheLastDance",
       name: "The Last Dance",
       rarity: 5,
       signature: true,
       suggestedAs: null,
-      statOnlyPct: 9.2,
-      fullyBuffedPct: 18.4,
+      damageChangePct: 34.2,
+      statOnlyPct: 19.1,
     });
+    expect(Object.keys(result.options[0]).indexOf("damageChangePct")).toBeLessThan(Object.keys(result.options[0]).indexOf("statOnlyPct"));
+    expect(result.signature).toMatchObject({ key: "TheLastDance", damageChangePct: 34.2 });
+    expect(result.bestAlternative).toMatchObject({ key: "UndyingFlame", damageChangePct: 1.2 });
+    expect(result.currentIsSignature).toBe(false);
+    expect(result.note).toMatch(/lower bound, passive not counted/);
+    expect(result.note).toMatch(/R1/);
     expect((compareWeapons.execute({ rarity: 4 }, context) as any).options.map((o: any) => o.key)).toEqual(["UndyingFlame"]);
     expect(compareWeapons.execute({ rarity: null }, run(snapshot({ weapons: [] })).context)).toMatchObject({ error: "no_rotation" });
   });
 
-  it("rank_echo_upgrades lists swaps by gain and tuning picks", () => {
+  it("rank_echo_upgrades lists every slot weakest first, with grades, swaps in percent and tuning picks", () => {
     const result = rankEchoUpgrades.execute({}, run().context) as any;
-    expect(result.slots[0]).toMatchObject({ slot: 1, bestGainPct: 6.2, replacements: [{ echoId: "e2", deltaPct: 6.2, score: 64 }] });
+    expect(result.slots.map((s: any) => [s.slot, s.grade])).toEqual([
+      [1, "D"],
+      [2, "A"],
+    ]);
+    expect(result.slots[0]).toMatchObject({
+      score: 21,
+      missingPrioritySubstats: ["Crit Rate", "Crit DMG"],
+      bestGainPct: 6.2,
+      replacements: [
+        { echoId: "e2", deltaPct: 6.2, score: 64, grade: "A" },
+        // A small gain stays above zero (it was 0.0 when fractions were rounded).
+        { echoId: "e3", deltaPct: 2.1 },
+      ],
+    });
+    expect(result.slots[0].whatToFarm).toBeUndefined();
     expect(result.worthTuning[0]).toMatchObject({ echoId: "e5", tunedSubstats: 2, doubleCritChancePct: 12.5, verdict: "keep" });
+  });
+
+  it("rank_echo_upgrades says what to farm for a weak slot with nothing better, never 'nothing to do'", () => {
+    const weak = snapshot({
+      echoUpgrades: [{ slot: 0, current: snapshot().build!.echoes[0], missingPrioritySubstats: ["Crit Rate", "Crit DMG"], candidates: [] }],
+    });
+    const result = rankEchoUpgrades.execute({}, run(weak).context) as any;
+    expect(result.slots[0]).toMatchObject({
+      slot: 1,
+      grade: "D",
+      replacements: [],
+      whatToFarm: { cost: 3, mainStat: "Glacio DMG", set: "Frosty Resolve", prioritySubstats: ["Crit Rate", "Crit DMG", "ATK%"] },
+    });
+    expect(result.slots[0].note).toMatch(/farm or tune a replacement/);
+    expect(JSON.stringify(result)).not.toMatch(/No better echoes found/);
+    expect(result.gradeGuide).toMatch(/C or lower/);
   });
 
   it("card tools only send known keys, take deltas from the snapshot and send each card once", () => {
     const { context, events } = run();
+    expect(showWeaponCard.execute({ weapon: "TheLastDance", label: "Best pick" }, context)).toEqual({ shown: true });
     expect(showWeaponCard.execute({ weapon: "TheLastDance", label: "Signature" }, context)).toEqual({ shown: true });
     expect(showWeaponCard.execute({ weapon: "TheLastDance", label: "Signature" }, context)).toEqual({ shown: true });
     expect(showWeaponCard.execute({ weapon: "Excalibur", label: null }, context)).toMatchObject({ error: "unknown_key" });
@@ -103,8 +141,10 @@ describe("agent tools (ADR 0065)", () => {
     expect(showTeamCard.execute({ character: null, teammates: ["Shorekeeper", "Zhezhi"] }, context)).toEqual({ shown: true });
     expect(showTeamCard.execute({ character: null, teammates: ["Zhezhi", "Zhezhi"] }, context)).toMatchObject({ error: "duplicate_member" });
 
+    // Same weapon again with a new label: sent again so the panel replaces it; an identical repeat isn't sent.
     expect(events).toEqual([
-      { type: "CARD", card: { kind: "weapon", key: "TheLastDance", label: "Signature", deltaPct: 18.4 } },
+      { type: "CARD", card: { kind: "weapon", key: "TheLastDance", label: "Best pick", deltaPct: 34.2 } },
+      { type: "CARD", card: { kind: "weapon", key: "TheLastDance", label: "Signature", deltaPct: 34.2 } },
       { type: "CARD", card: { kind: "echo", key: "e2", deltaPct: 6.2 } },
       { type: "CARD", card: { kind: "character", key: "Zhezhi" } },
       { type: "CARD", card: { kind: "team", key: "Carlotta+Shorekeeper+Zhezhi", label: "Hypercarry" } },

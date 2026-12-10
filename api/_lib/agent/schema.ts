@@ -30,6 +30,8 @@ const echo: z.ZodType<AgentEcho> = z.object({
   set: z.string().max(80).nullable(),
   substats: z.array(z.object({ stat: z.string().max(40), value: num })).max(5),
   score: num.nullable(),
+  grade: z.string().max(4).nullable(),
+  provisional: z.boolean(),
 });
 
 const snapshot: z.ZodType<AgentSnapshot> = z.object({
@@ -48,6 +50,7 @@ const snapshot: z.ZodType<AgentSnapshot> = z.object({
       echoes: z.array(echo).max(5),
       stats: z.array(z.object({ key: z.string().max(40), label, value: z.string().max(20) })).max(20),
       rotation: z.object({ damage: num, damageType: z.string().max(20) }).nullable(),
+      prioritySubstats: z.array(z.string().max(40)).max(13),
     })
     .nullable(),
   roster: z.array(z.object({ key, name: label, level: z.string().max(8), sequence: z.number().int().min(0).max(6) })).max(200),
@@ -67,6 +70,7 @@ const snapshot: z.ZodType<AgentSnapshot> = z.object({
       z.object({
         slot: z.number().int().min(0).max(4),
         current: echo,
+        missingPrioritySubstats: z.array(z.string().max(40)).max(13),
         candidates: z.array(z.intersection(echo, z.object({ deltaPct: num }))).max(10),
       }),
     )

@@ -31,9 +31,17 @@
         <img v-if="view.data.image" :src="view.data.image" alt="" class="size-full object-cover" />
       </span>
       <div class="min-w-0 flex-1">
-        <div class="font-semibold truncate">
-          {{ view.data.name }}
-          <span v-if="view.data.score !== null" class="text-xs font-normal text-base-content/70">· score {{ view.data.score }}</span>
+        <div class="flex items-center gap-1.5 min-w-0">
+          <span class="font-semibold truncate">{{ view.data.name }}</span>
+          <!-- The same Substat Score badge as the echo tiles (CalculatorEchoCard.vue). -->
+          <span
+            v-if="view.data.grade && view.data.score !== null"
+            class="badge badge-xs text-nowrap shrink-0"
+            :class="view.data.gradeColor ? getRatingBadgeClasses(view.data.gradeColor) : 'badge-ghost'"
+            title="Substat Score — this echo's rolls weighted for this character"
+            data-test-agent-echo-grade>
+            {{ view.data.grade }} {{ view.data.score }}%{{ view.data.provisional ? "*" : "" }}
+          </span>
         </div>
         <div class="text-xs text-base-content/70 truncate">
           {{ view.data.cost }}-cost {{ view.data.mainStat }}<template v-if="view.data.set"> · {{ view.data.set }}</template>
@@ -82,6 +90,7 @@ import { computed, ref, watchEffect } from "vue";
 import { characterCard, echoCard, teamCard, weaponCard, type CharacterCardView, type EchoCardView, type TeamCardView, type WeaponCardView } from "../../agent/cards";
 import type { AgentCard } from "../../agent/protocol";
 import { getWeaponByName } from "../../weapons/weapons";
+import { getRatingBadgeClasses } from "../../composables/useEchoRating";
 
 // A card the assistant asked to show. Only its kind and key come from the
 // server; everything drawn here comes from the app's own data (ADR 0065).
