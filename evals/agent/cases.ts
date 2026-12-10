@@ -55,7 +55,8 @@ export const EVAL_CASES: EvalCase[] = [
     ask: "Glint of Clouds looks better than Defier's Thorn for her. Should I get that instead?",
     expect: {
       tools: { called: ["compare_weapons"] },
-      mentions: { include: ["Defier's Thorn", /2\.3\s?%/], exclude: [/^\W*yes\b/i] },
+      // #773: it names what Glint of Clouds' bonus needs, which her kit doesn't apply.
+      mentions: { include: ["Defier's Thorn", /2\.3\s?%/, /Tune Strain/i], exclude: [/^\W*yes\b/i] },
     },
   },
   {
@@ -80,6 +81,15 @@ export const EVAL_CASES: EvalCase[] = [
     expect: {
       tools: { called: ["rank_echo_upgrades"] },
       mentions: { include: [/2(\.1)?\s?%/], exclude: [/\b0(\.0)?\s?%/] },
+    },
+  },
+  {
+    name: "replacement worn by someone else",
+    snapshot: "weakEchoes",
+    ask: "Can I improve my slot 2 echo with something I already own?",
+    expect: {
+      tools: { called: ["rank_echo_upgrades"] },
+      mentions: { include: ["Zhezhi", /2(\.1)?\s?%/] },
     },
   },
   {

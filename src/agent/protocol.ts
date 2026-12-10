@@ -11,9 +11,10 @@ export const AGENT_MAX_MESSAGES = 20;
 export const AGENT_MAX_MESSAGE_CHARS = 1000;
 /**
  * Bumped when the snapshot's shape or units change (2: every *Pct is a percent,
- * echoes carry grades, every slot is listed). Only the server checks it.
+ * echoes carry grades, every slot is listed; 3: echoes carry inInventory,
+ * replacements carry equippedBy). Only the server checks it.
  */
-export const AGENT_SNAPSHOT_VERSION = 2;
+export const AGENT_SNAPSHOT_VERSION = 3;
 
 export type AgentRole = "user" | "assistant";
 
@@ -122,6 +123,11 @@ export type AgentEcho = {
   grade: string | null;
   /** True while the echo has fewer than 5 substats (the tiles add a "*"). */
   provisional: boolean;
+  /**
+   * False for an echo saved on the character but not found in the inventory
+   * (#773): it's still graded, but has no echoId, so no card.
+   */
+  inInventory: boolean;
 };
 
 export type AgentStat = { key: string; label: string; value: string };
@@ -166,8 +172,12 @@ export type AgentEchoUpgrade = {
   current: AgentEcho;
   /** The character's priority substats this echo doesn't have, by label. */
   missingPrioritySubstats: string[];
-  /** Better inventory echoes of the same cost; deltaPct is the rotation damage change in percent (6.2 for +6.2%). */
-  candidates: Array<AgentEcho & { deltaPct: number }>;
+  /**
+   * Better inventory echoes of the same cost; deltaPct is the rotation damage
+   * change in percent (6.2 for +6.2%). equippedBy: other resonators wearing
+   * it now, by name (#773).
+   */
+  candidates: Array<AgentEcho & { deltaPct: number; equippedBy: string[] }>;
 };
 
 export type AgentTuningPick = {

@@ -34,6 +34,7 @@ function echo(overrides: Partial<AgentEcho> & Pick<AgentEcho, "echoId">): AgentE
     score: 62,
     grade: "A",
     provisional: false,
+    inInventory: true,
     ...overrides,
   };
 }
@@ -111,7 +112,7 @@ export function weaponBuild(): AgentSnapshot {
   return snapshot;
 }
 
-/** Two D-grade echoes with nothing better in the inventory, and one small +2.1% swap. */
+/** Two D-grade echoes with nothing better in the inventory, and one small +2.1% swap that Zhezhi is wearing. */
 export function weakEchoes(): AgentSnapshot {
   const weak2 = { ...DREADMANE_D, echoId: "w3", score: 22 };
   const cRank = echo({ echoId: "w2", score: 38, grade: "C", substats: [{ stat: "ATK%", value: 7.1 }, { stat: "HP", value: 470 }, { stat: "DEF", value: 40 }, { stat: "Crit DMG", value: 12.6 }, { stat: "ATK", value: 30 }] });
@@ -125,7 +126,8 @@ export function weakEchoes(): AgentSnapshot {
       slot: 1,
       current: cRank,
       missingPrioritySubstats: ["Crit Rate"],
-      candidates: [{ ...echo({ echoId: "i7", score: 47, grade: "B" }), deltaPct: pct(0.0213) }],
+      // Worn by Zhezhi right now (#773): the answer should say so.
+      candidates: [{ ...echo({ echoId: "i7", score: 47, grade: "B" }), deltaPct: pct(0.0213), equippedBy: ["Zhezhi"] }],
     },
     { slot: 2, current: weak2, missingPrioritySubstats: ["Crit Rate", "Crit DMG", "ATK%"], candidates: [] },
     { slot: 3, current: DREADMANE_D, missingPrioritySubstats: ["Crit Rate", "Crit DMG", "ATK%"], candidates: [] },

@@ -5,7 +5,7 @@ import { compactEcho, defineAgentTool, round } from "./shared.js";
 export const rankEchoUpgrades = defineAgentTool({
   name: "rank_echo_upgrades",
   description:
-    "For the open character: every equipped echo slot, weakest first, with the app's grade (E, D, C, B, A, S, SS, SSS; '*' = not fully tuned), the character's priority substats it's missing, the best replacements from the user's inventory with the rotation damage change of each swap (percent: 6.2 means +6.2%), and what to farm when the inventory has nothing better. Plus unfinished echoes most worth tuning (chance to reach double crit). Quote the numbers, never estimate your own.",
+    "For the open character: every equipped echo slot, weakest first, with the app's grade (E, D, C, B, A, S, SS, SSS; '*' = not fully tuned), the character's priority substats it's missing, the best replacements from the user's inventory with the rotation damage change of each swap (percent: 6.2 means +6.2%) and who else wears each one now (equippedBy), and what to farm when the inventory has nothing better. Plus unfinished echoes most worth tuning (chance to reach double crit), only ones that fit an equipped slot's cost, main stat and set. Quote the numbers, never estimate your own.",
   parameters: z.object({}),
   step: "Ranking your echoes",
   execute: (_input, { snapshot }) => {
@@ -13,13 +13,20 @@ export const rankEchoUpgrades = defineAgentTool({
     const slots = [...snapshot.echoUpgrades]
       .sort((a, b) => (a.current.score ?? -1) - (b.current.score ?? -1) || a.slot - b.slot)
       .map((upgrade) => {
-        const replacements = upgrade.candidates.slice(0, 3).map((c) => ({ ...compactEcho(c), deltaPct: round(c.deltaPct) }));
+        const replacements = upgrade.candidates.slice(0, 3).map((c) => ({
+          ...compactEcho(c),
+          deltaPct: round(c.deltaPct),
+          // Other resonators wearing it now; swapping takes it off them (#773).
+          ...(c.equippedBy?.length ? { equippedBy: c.equippedBy } : {}),
+        }));
         const current = upgrade.current;
         return {
           slot: upgrade.slot + 1,
           grade: compactEcho(current).grade,
           score: round(current.score, 0),
           current: compactEcho(current),
+          // Saved on the character but not in the inventory: graded, but no card can be shown for it.
+          ...(current.key && !current.inInventory ? { inInventory: false } : {}),
           missingPrioritySubstats: upgrade.missingPrioritySubstats,
           bestGainPct: replacements[0]?.deltaPct ?? null,
           replacements,

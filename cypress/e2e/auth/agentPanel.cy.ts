@@ -80,7 +80,7 @@ describe("Private build assistant", () => {
 
     cy.wait("@chat").its("request.body").should((body) => {
       expect(body.messages).to.have.length(1);
-      expect(body.snapshot).to.have.property("version", 2);
+      expect(body.snapshot).to.have.property("version", 3);
       expect(body.snapshot).to.have.property("roster");
     });
     cy.get("[data-test-agent-message=user]").should("have.length", 1);

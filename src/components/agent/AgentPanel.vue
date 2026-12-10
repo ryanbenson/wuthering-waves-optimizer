@@ -125,6 +125,7 @@ function snapshotInputs(): SnapshotInputs {
     characters: characters.value ?? {},
     inventoryEchoes: inventoryEchoes.value,
     settingsConfig: (settingsStore as any).config ?? null,
+    inventoryEquipped: (inventoryStore as any).equipped ?? null,
   };
 }
 

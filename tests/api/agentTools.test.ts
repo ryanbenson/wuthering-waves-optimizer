@@ -107,8 +107,8 @@ describe("agent tools (ADR 0065)", () => {
     expect(result.recommended.map((o: any) => o.key)).toEqual(["TheLastDance", "UndyingFlame"]);
     expect(result.bestAlternative.key).toBe("UndyingFlame");
     expect(result.others).toEqual([
-      { key: "Thunderbolt", name: "Thunderbolt", rarity: 4, statOnlyPct: 3.1, ifPassiveTriggersPct: 4 },
-      { key: "WoodlandAria", name: "Woodland Aria", rarity: 5, statOnlyPct: 1, ifPassiveTriggersPct: 50.4 },
+      { key: "Thunderbolt", name: "Thunderbolt", rarity: 4, statOnlyPct: 3.1, ifPassiveTriggersPct: 4, passiveNeeds: [] },
+      { key: "WoodlandAria", name: "Woodland Aria", rarity: 5, statOnlyPct: 1, ifPassiveTriggersPct: 50.4, passiveNeeds: [] },
     ]);
     expect(result.others[0]).not.toHaveProperty("damageChangePct");
     expect(result.note).toMatch(/never recommend one of them over a recommended weapon/);
@@ -117,6 +117,44 @@ describe("agent tools (ADR 0065)", () => {
     showWeaponCard.execute({ weapon: "WoodlandAria", label: null }, context);
     showWeaponCard.execute({ weapon: "TheLastDance", label: null }, context);
     expect(events.map((e) => (e as any).card?.deltaPct)).toEqual([1, 34.2]);
+  });
+
+  it("compare_weapons says what an unlisted weapon's passive needs and whether the kit mentions it (#773)", () => {
+    const glint = { key: "GlintOfClouds", name: "Glint of Clouds", rarity: 5, statOnlyPct: 2.3, fullyBuffedPct: 39.4 };
+    const data = gameData();
+    data.weapons.GlintOfClouds = {
+      key: "GlintOfClouds",
+      name: "Glint of Clouds",
+      type: "Pistols",
+      rarity: 5,
+      mainStat: "Crit Rate",
+      passiveName: null,
+      passive: "Increases ATK by 12%. After applying Tune Strain - Shifting, gain 11.2% Aero DMG Bonus.",
+    };
+    const context = createRunContext(snapshot({ weapons: [...snapshot().weapons, glint] }), data, () => {});
+    const result = compareWeapons.execute({ rarity: null }, context) as any;
+    expect(result.others.find((o: any) => o.key === "GlintOfClouds").passiveNeeds).toEqual([
+      { mechanic: "Tune Strain - Shifting", kitMentions: false },
+    ]);
+    expect(result.recommended[0]).not.toHaveProperty("passiveNeeds");
+  });
+
+  it("rank_echo_upgrades names who else wears a replacement, and marks echoes not in the inventory (#773)", () => {
+    const base = snapshot();
+    const notInInventory = { ...base.echoUpgrades[1].current, echoId: null, inInventory: false };
+    const snap = snapshot({
+      echoUpgrades: [
+        {
+          ...base.echoUpgrades[1],
+          current: notInInventory,
+          candidates: [{ ...base.echoUpgrades[1].candidates[0], equippedBy: ["Zhezhi"] }, base.echoUpgrades[1].candidates[1]],
+        },
+      ],
+    });
+    const slot = (rankEchoUpgrades.execute({}, run(snap).context) as any).slots[0];
+    expect(slot.inInventory).toBe(false);
+    expect(slot.replacements[0]).toMatchObject({ echoId: "e2", equippedBy: ["Zhezhi"] });
+    expect(slot.replacements[1]).not.toHaveProperty("equippedBy");
   });
 
   it("rank_echo_upgrades lists every slot weakest first, with grades, swaps in percent and tuning picks", () => {
