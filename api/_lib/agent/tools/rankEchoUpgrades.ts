@@ -1,32 +1,53 @@
 import { z } from "zod";
 import { compactEcho, defineAgentTool, round } from "./shared.js";
 
-/** Echo swaps and tuning picks, precomputed by the calculator. */
+/** Every equipped echo, weakest first, with replacements and tuning picks, precomputed by the calculator. */
 export const rankEchoUpgrades = defineAgentTool({
   name: "rank_echo_upgrades",
   description:
-    "For the open character: each equipped echo slot with the best replacements from the user's inventory and the rotation damage change of each swap (precomputed by the calculator), weakest slots first; plus unfinished echoes most worth tuning (chance to reach double crit). Quote the numbers, never estimate your own.",
+    "For the open character: every equipped echo slot, weakest first, with the app's grade (E, D, C, B, A, S, SS, SSS; '*' = not fully tuned), the character's priority substats it's missing, the best replacements from the user's inventory with the rotation damage change of each swap (percent: 6.2 means +6.2%), and what to farm when the inventory has nothing better. Plus unfinished echoes most worth tuning (chance to reach double crit). Quote the numbers, never estimate your own.",
   parameters: z.object({}),
   step: "Ranking your echoes",
   execute: (_input, { snapshot }) => {
     if (!snapshot.build) return { error: "no_build" };
-    const slots = snapshot.echoUpgrades
-      .map((upgrade) => ({
-        slot: upgrade.slot + 1,
-        current: compactEcho(upgrade.current),
-        bestGainPct: round(upgrade.candidates[0]?.deltaPct ?? null),
-        replacements: upgrade.candidates.slice(0, 3).map((c) => ({ ...compactEcho(c), deltaPct: round(c.deltaPct) })),
-      }))
-      .sort((a, b) => (b.bestGainPct ?? -Infinity) - (a.bestGainPct ?? -Infinity));
+    const slots = [...snapshot.echoUpgrades]
+      .sort((a, b) => (a.current.score ?? -1) - (b.current.score ?? -1) || a.slot - b.slot)
+      .map((upgrade) => {
+        const replacements = upgrade.candidates.slice(0, 3).map((c) => ({ ...compactEcho(c), deltaPct: round(c.deltaPct) }));
+        const current = upgrade.current;
+        return {
+          slot: upgrade.slot + 1,
+          grade: compactEcho(current).grade,
+          score: round(current.score, 0),
+          current: compactEcho(current),
+          missingPrioritySubstats: upgrade.missingPrioritySubstats,
+          bestGainPct: replacements[0]?.deltaPct ?? null,
+          replacements,
+          ...(replacements.length
+            ? {}
+            : {
+                note: snapshot.build?.rotation
+                  ? "No better echo in the inventory for this slot. If it's weak, farm or tune a replacement."
+                  : "No rotation to measure swaps with. If it's weak, farm or tune a replacement.",
+                whatToFarm: {
+                  cost: current.cost,
+                  mainStat: current.mainStat,
+                  set: current.set,
+                  prioritySubstats: snapshot.build?.prioritySubstats ?? [],
+                },
+              }),
+        };
+      });
     return {
       slots,
+      emptySlots: snapshot.build.echoes.filter((e) => e.echoId === null && e.key === null).length,
       worthTuning: snapshot.tuning.slice(0, 5).map((pick) => ({
         ...compactEcho(pick.echo),
         tunedSubstats: pick.tunedCount,
         doubleCritChancePct: round(pick.chancePct),
         verdict: pick.tag,
       })),
-      note: snapshot.echoUpgrades.length ? undefined : "No better echoes found in the inventory, or no rotation to compare with.",
+      gradeGuide: "Grades from weakest: E, D, C, B, A, S, SS, SSS. C or lower is worth replacing even with nothing better in the inventory.",
     };
   },
 });

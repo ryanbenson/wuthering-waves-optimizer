@@ -106,6 +106,8 @@ export function compactEcho(echo: AgentEcho): Record<string, unknown> {
     set: echo.set,
     substats: echo.substats.map((s) => `${s.stat} ${round(s.value, 1)}`),
     score: round(echo.score, 0),
+    // The app's letter grade; "*" while the echo has fewer than 5 substats, as on the echo tiles.
+    grade: echo.grade ? `${echo.grade}${echo.provisional ? "*" : ""}` : null,
   };
 }
 

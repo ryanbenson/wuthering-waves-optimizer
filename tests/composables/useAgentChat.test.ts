@@ -60,6 +60,24 @@ describe("useAgentChat", () => {
     });
   });
 
+  it("keeps one card per kind and key; a repeat replaces it", async () => {
+    const c = chat(
+      vi.fn(async () =>
+        sseResponse([
+          { type: "CARD", card: { kind: "weapon", key: "TheLastDance", label: "Best pick", deltaPct: 34.2 } },
+          { type: "CARD", card: { kind: "echo", key: "e2" } },
+          { type: "CARD", card: { kind: "weapon", key: "TheLastDance", label: "Signature", deltaPct: 34.2 } },
+          { type: "RUN_FINISHED", usage: USAGE },
+        ]),
+      ) as unknown as typeof fetch,
+    );
+    await c.send("weapons?");
+    expect(c.turns.value[1].cards).toEqual([
+      { kind: "weapon", key: "TheLastDance", label: "Signature", deltaPct: 34.2 },
+      { kind: "echo", key: "e2" },
+    ]);
+  });
+
   it("sends the earlier conversation with a follow-up", async () => {
     const fetchFn = vi.fn(async () => sseResponse([{ type: "TEXT_MESSAGE_CONTENT", delta: "Hi" }, { type: "RUN_FINISHED", usage: USAGE }]));
     const c = chat(fetchFn as unknown as typeof fetch);

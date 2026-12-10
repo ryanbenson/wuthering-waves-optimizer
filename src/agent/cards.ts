@@ -7,6 +7,7 @@
 import { characterPickerRoster, characterPortraitUrl } from "../characters/characters";
 import { resolveCharacterSubstatWeights } from "../characters/substatPriorities";
 import { getEchoData } from "../echoes";
+import { getSubstatScoreGrade, type RatingColor } from "../echoes/rating";
 import { getWeaponMainStatLabel, getWeaponsByType } from "../weapons/weapons";
 import type { AgentCard, AgentEcho } from "./protocol";
 import { toAgentEcho } from "./snapshot";
@@ -22,7 +23,7 @@ const RARITIES: Array<[string, number]> = [
 
 export type CharacterCardView = { key: string; name: string; image: string; owned: boolean };
 export type WeaponCardView = { key: string; name: string; type: string; rarity: number; mainStat: string };
-export type EchoCardView = AgentEcho & { image: string | null; owner: string | null };
+export type EchoCardView = AgentEcho & { image: string | null; owner: string | null; gradeColor: RatingColor | null };
 export type TeamCardView = { members: CharacterCardView[] };
 
 type Lookup = { characters: Record<string, any>; inventoryEchoes: any[] };
@@ -55,8 +56,10 @@ export function echoCard(echoId: string, lookup: Lookup, characterKey: string | 
     Object.entries(lookup.characters ?? {}).find(([, record]) =>
       Object.values((record as any)?.echoes ?? {}).some((slot: any) => slot?.echoId === echoId),
     )?.[0] ?? null;
+  const view = toAgentEcho(echo, weights);
   return {
-    ...toAgentEcho(echo, weights),
+    ...view,
+    gradeColor: view.grade ? (getSubstatScoreGrade(echo, weights).color as RatingColor) : null,
     image: getEchoData(echo.echo)?.image ?? null,
     owner: owner ? (releasedNames().get(owner) ?? owner) : null,
   };

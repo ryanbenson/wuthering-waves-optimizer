@@ -52,7 +52,8 @@ export function createAgents(
     instructions: ADVISOR_INSTRUCTIONS,
     model: models.advisor,
     modelSettings: settings,
-    tools: [...DATA_TOOLS, ...DISPLAY_TOOLS].map(toSdkTool),
+    // No card tools: the advisor recommends keys and the orchestrator decides what to show (#768).
+    tools: DATA_TOOLS.map(toSdkTool),
   });
 
   const orchestrator = new Agent<AgentRunContext>({

@@ -80,7 +80,7 @@ describe("Private build assistant", () => {
 
     cy.wait("@chat").its("request.body").should((body) => {
       expect(body.messages).to.have.length(1);
-      expect(body.snapshot).to.have.property("version", 1);
+      expect(body.snapshot).to.have.property("version", 2);
       expect(body.snapshot).to.have.property("roster");
     });
     cy.get("[data-test-agent-message=user]").should("have.length", 1);
@@ -98,6 +98,55 @@ describe("Private build assistant", () => {
     cy.get("[data-test-agent-empty]").should("be.visible");
     cy.get("[data-test-agent-close]").click();
     cy.get("[data-test-agent-panel]").should("not.exist");
+  });
+
+  it("draws an echo card from the inventory with the echo tiles' grade badge", () => {
+    stubSession(SIGNED_IN);
+    cy.intercept("POST", "/api/agent/chat", {
+      statusCode: 200,
+      headers: { "content-type": "text/event-stream" },
+      body: sse([
+        { type: "CARD", card: { kind: "echo", key: "weak-echo", label: "Replace first" } },
+        { type: "TEXT_MESSAGE_CONTENT", delta: "Your weakest echo is graded low." },
+        { type: "RUN_FINISHED", usage: { requests: 1, inputTokens: 10, outputTokens: 5, costUsd: 0 } },
+      ]),
+    }).as("chat");
+    cy.visit("/", {
+      onBeforeLoad(win) {
+        win.localStorage.setItem("settings", JSON.stringify({ config: {}, labs: {} }));
+        win.localStorage.setItem(
+          "inventory",
+          JSON.stringify({
+            echoes: [
+              {
+                echoId: "weak-echo",
+                echo: "GlacioDreadmane",
+                type: 3,
+                rank: 5,
+                stat: "Glacio",
+                echoSet: "FrostyResolve",
+                echoSubStatsType1: "HP_FLAT",
+                echoSubStatsValue1: "320",
+                echoSubStatsType2: "DEF",
+                echoSubStatsValue2: "8.1",
+                echoSubStatsType3: "DEF_FLAT",
+                echoSubStatsValue3: "40",
+                echoSubStatsType4: "HP",
+                echoSubStatsValue4: "6.4",
+                echoSubStatsType5: "EnergyRegen",
+                echoSubStatsValue5: "6.8",
+              },
+            ],
+          }),
+        );
+      },
+    });
+    cy.wait("@session");
+    cy.get("[data-test-nav-agent]").click();
+    cy.get("[data-test-agent-input]").type("Which echo should I replace?{enter}");
+    cy.wait("@chat");
+    cy.get("[data-test-agent-card=echo]").should("contain.text", "Glacio Dreadmane").and("contain.text", "Replace first");
+    cy.get("[data-test-agent-echo-grade]").invoke("text").should("match", /^\s*(E|D|C|B|A|S|SS|SSS) \d+%\s*$/);
   });
 
   it("shows an error with Retry, and sign in again on 401", () => {

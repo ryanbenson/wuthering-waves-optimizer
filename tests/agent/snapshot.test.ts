@@ -1,5 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { buildAgentSnapshot, rankTuning, sequenceFrom, snapshotFingerprint, toAgentEcho, type SnapshotInputs } from "../../src/agent/snapshot";
+import {
+  buildAgentSnapshot,
+  prioritySubstats,
+  rankTuning,
+  sequenceFrom,
+  snapshotFingerprint,
+  toAgentEcho,
+  toPercent,
+  type SnapshotInputs,
+} from "../../src/agent/snapshot";
 import { buildCharacterCalculationContext, resolveTeamEnemyConfig } from "../../src/calculator/buildCharacterContext";
 import { toLiveStatValues } from "../../src/calculator/buildOnlyStats";
 import { formatLiveStatValue } from "../../src/calculator/statSplit";
@@ -8,6 +17,12 @@ import { estimateEchoSwapImpactBatch } from "../../src/echoes/echoImpact";
 import { estimateWeaponSwapImpactBatch } from "../../src/weapons/weaponImpact";
 import { chatRequestSchema } from "../../api/_lib/agent/schema";
 import { AGENT_MAX_BODY_BYTES } from "../../src/agent/protocol";
+import { signedImpact, signedPercent } from "../../src/utils/signedDelta";
+import { getSubstatScoreGrade } from "../../src/echoes/rating";
+import { createRunContext } from "../../api/_lib/agent/context";
+import { compareWeapons } from "../../api/_lib/agent/tools/compareWeapons";
+import { rankEchoUpgrades } from "../../api/_lib/agent/tools/rankEchoUpgrades";
+import { gameData } from "../api/agentFixtures";
 
 function invEcho(echoId: string, overrides: Record<string, unknown> = {}) {
   return {
@@ -93,7 +108,8 @@ describe("buildAgentSnapshot (ADR 0065)", () => {
     // Weapons: the weapon browser's own estimate, with the Live Result Bar's damage type.
     const impacts = await estimateWeaponSwapImpactBatch("Carlotta", input.characters, [{ weaponKey: "TheLastDance" }], enemy, input.inventoryEchoes, preference);
     const lastDance = snap.weapons.find((w) => w.key === "TheLastDance");
-    expect(lastDance).toMatchObject({ rarity: 5, fullyBuffedPct: impacts.get("TheLastDance")!.fullyBuffedPct, statOnlyPct: impacts.get("TheLastDance")!.statOnlyPct });
+    const range = impacts.get("TheLastDance")!;
+    expect(lastDance).toMatchObject({ rarity: 5, fullyBuffedPct: range.fullyBuffedPct * 100, statOnlyPct: range.statOnlyPct * 100 });
     expect(snap.build?.rotation).toEqual({ damage: impacts.get("TheLastDance")!.baselineDamage, damageType: "Crit" });
     expect(snap.weapons.some((w) => w.key === "StaticMist")).toBe(false);
 
@@ -102,8 +118,47 @@ describe("buildAgentSnapshot (ADR 0065)", () => {
     expect(snap.echoUpgrades).toHaveLength(1);
     expect(snap.echoUpgrades[0].slot).toBe(0);
     expect(snap.echoUpgrades[0].current.echoId).toBe("weak");
-    expect(snap.echoUpgrades[0].candidates[0]).toMatchObject({ echoId: "strong", deltaPct: echoImpact.get("strong")!.pct });
+    expect(snap.echoUpgrades[0].candidates[0]).toMatchObject({ echoId: "strong", deltaPct: echoImpact.get("strong")!.pct * 100 });
     expect(echoImpact.get("strong")!.pct).toBeGreaterThan(0);
+  });
+
+  it("quotes the same weapon and echo percents the browsers show (#768: no fractions)", async () => {
+    const input = inputs();
+    const snap = await buildAgentSnapshot(input);
+    const enemy = resolveTeamEnemyConfig(input.characters.Carlotta);
+    const preference = { target: null, damageType: "Crit" as const };
+    const context = createRunContext(snap, gameData(), () => {});
+
+    // Weapon browser: WorkspaceWeaponBrowser.vue shows signedImpact(fullyBuffedDelta, fullyBuffedPct).
+    const impacts = await estimateWeaponSwapImpactBatch("Carlotta", input.characters, [{ weaponKey: "TheLastDance" }], enemy, input.inventoryEchoes, preference);
+    const range = impacts.get("TheLastDance")!;
+    const browserText = signedImpact(range.fullyBuffedDelta, range.fullyBuffedPct).text.split(" · ")[1];
+    const tool = compareWeapons.execute({ rarity: null }, context) as any;
+    const fromTool = tool.options.find((o: any) => o.key === "TheLastDance");
+    expect(signedPercent(fromTool.damageChangePct).text).toBe(browserText);
+    expect(Math.abs(fromTool.damageChangePct)).toBeGreaterThan(1);
+
+    // Echo browser: the swap's pct, as a percent.
+    const echoImpact = await estimateEchoSwapImpactBatch("Carlotta", input.characters, [{ echoId: "strong", slotIndex: 0 }], enemy, input.inventoryEchoes, preference);
+    const slots = (rankEchoUpgrades.execute({}, context) as any).slots;
+    expect(signedPercent(slots[0].replacements[0].deltaPct).text).toBe(signedPercent(echoImpact.get("strong")!.pct * 100).text);
+  });
+
+  it("lists a weak equipped echo with its grade even when the inventory has nothing better", async () => {
+    const input = { ...inputs(), inventoryEchoes: [WEAK, UNFINISHED] };
+    const snap = await buildAgentSnapshot(input);
+    const weights = resolveCharacterSubstatWeights("Carlotta", undefined);
+    const grade = getSubstatScoreGrade(WEAK, weights);
+    expect(["E", "D", "C"]).toContain(grade.grade);
+    expect(snap.echoUpgrades).toEqual([
+      {
+        slot: 0,
+        current: expect.objectContaining({ echoId: "weak", grade: grade.grade, provisional: false, score: Math.round(grade.percent) }),
+        missingPrioritySubstats: expect.arrayContaining(["Crit Rate", "Crit DMG"]),
+        candidates: [],
+      },
+    ]);
+    expect(snap.build?.prioritySubstats.slice(0, 2)).toEqual(expect.arrayContaining(["Crit Rate", "Crit DMG"]));
   });
 
   it("describes the build: weapon refinement, sequence, echoes with scores", async () => {
@@ -161,6 +216,19 @@ describe("buildAgentSnapshot (ADR 0065)", () => {
 });
 
 describe("snapshot helpers", () => {
+  it("converts fractions to percents once and keeps small gains above zero", () => {
+    expect(toPercent(0.3423)).toBeCloseTo(34.23);
+    expect(toPercent(0.02)).toBeCloseTo(2);
+    expect(Math.round(toPercent(0.021)! * 10) / 10).toBe(2.1);
+    expect(toPercent(Number.NaN)).toBeNull();
+    expect(toPercent(undefined)).toBeNull();
+  });
+
+  it("picks priority substats from a curated profile and none from a flat one", () => {
+    expect(prioritySubstats({ CritRate: 4, CritDMG: 4, ATK: 2, ATK_FLAT: 1, HP: 0 })).toEqual(["CritRate", "CritDMG", "ATK"]);
+    expect(prioritySubstats({ CritRate: 1, CritDMG: 1, ATK: 1 })).toEqual([]);
+  });
+
   it("reads the sequence from switched-on nodes", () => {
     const defs = [
       { key: "a", name: "Sequence Node 1: A" },
