@@ -83,6 +83,19 @@ export function contextCharacter(context: AgentRunContext, value: string | null)
   return resolveCharacter(context.gameData, target);
 }
 
+/**
+ * The open character's signature and suggested weapons (#770). The calculator's
+ * "passive fully active" figure assumes every passive effect triggers, which
+ * isn't true for every kit (Glint of Clouds needs Tune Strain - Shifting,
+ * which Cartethyia can't apply), so only these weapons are compared on it;
+ * others are compared with their passive off.
+ */
+export function recommendedWeapons(context: AgentRunContext): { signature: string | null; suggested: Map<string, string> } {
+  const character = contextCharacter(context, context.snapshot.build?.characterKey ?? null);
+  if (isToolError(character)) return { signature: null, suggested: new Map() };
+  return { signature: character.signatureWeapon, suggested: new Map(character.suggestedWeapons.map((w) => [w.key, w.label])) };
+}
+
 /** The user's sequence for a character, or null if they don't own them. */
 export function ownedSequence(context: AgentRunContext, characterKey: string): number | null {
   const { build, roster } = context.snapshot;

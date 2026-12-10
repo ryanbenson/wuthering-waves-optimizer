@@ -7,34 +7,18 @@
  * signed session with the `private` grant (ADR 0064), same-origin, JSON
  * content type, configured + AGENT_ENABLED, body size, schema.
  */
-import {
-  MaxTurnsExceededError,
-  OpenAIProvider,
-  Runner,
-  assistant,
-  getGlobalTraceProvider,
-  setTracingDisabled,
-  setTracingExportApiKey,
-  user,
-  type AgentInputItem,
-  type RunStreamEvent,
-} from "@openai/agents";
-import {
-  AGENT_MAX_BODY_BYTES,
-  encodeAgentEvent,
-  type AgentErrorCode,
-  type AgentEvent,
-  type AgentUsage,
-} from "../../../src/agent/protocol.js";
+import { getGlobalTraceProvider, type Runner } from "@openai/agents";
+import { AGENT_MAX_BODY_BYTES, encodeAgentEvent, type AgentErrorCode, type AgentEvent } from "../../../src/agent/protocol.js";
 import type { AgentGameData } from "../../../src/agent/gameData.js";
 import type { AuthConfig } from "../config.js";
 import { isSameOrigin, requireGrant } from "../handlers.js";
 import { GRANT_PRIVATE } from "../session.js";
-import { createAgents, ORCHESTRATOR_MAX_TURNS, type AgentModels } from "./agents/index.js";
+import type { AgentModels } from "./agents/index.js";
 import type { AgentConfig } from "./config.js";
-import { createRunContext } from "./context.js";
+import { runAgentTurn } from "./run.js";
 import { chatRequestSchema, type ChatRequest } from "./schema.js";
-import { stepLabelFor } from "./tools/index.js";
+
+export { createOpenAIRunner, mapRunError } from "./run.js";
 
 export type AgentChatDeps = {
   authConfig: AuthConfig | null;
@@ -54,74 +38,6 @@ function refuse(status: number, error: AgentErrorCode | "method_not_allowed" | "
     status,
     headers: { "Content-Type": "application/json", ...NO_STORE },
   });
-}
-
-/** The production runner: OpenAI models, traces to the OpenAI dashboard unless disabled. */
-export function createOpenAIRunner(config: AgentConfig): Runner {
-  setTracingDisabled(config.tracingDisabled);
-  if (!config.tracingDisabled) setTracingExportApiKey(config.apiKey);
-  return new Runner({
-    modelProvider: new OpenAIProvider({ apiKey: config.apiKey }),
-    tracingDisabled: config.tracingDisabled,
-    traceIncludeSensitiveData: config.traceSensitiveData,
-    workflowName: "Build assistant",
-  });
-}
-
-export function toAgentInput(messages: ChatRequest["messages"]): AgentInputItem[] {
-  return messages.map((m) => (m.role === "user" ? user(m.content) : assistant(m.content)));
-}
-
-/** Maps a run failure to a code the panel understands, without passing on OpenAI's own message. */
-export function mapRunError(error: unknown): { code: AgentErrorCode; message: string } {
-  if (error instanceof MaxTurnsExceededError) {
-    return { code: "too_many_steps", message: "That question needed too many steps. Try asking something narrower." };
-  }
-  const status = (error as { status?: number } | null)?.status;
-  if (status === 429) {
-    return { code: "rate_limited", message: "The assistant is busy or out of budget right now. Try again later." };
-  }
-  return { code: "upstream_error", message: "Couldn't get an answer. Please try again." };
-}
-
-function usageFrom(runUsage: { requests?: number; inputTokens?: number; outputTokens?: number } | undefined, config: AgentConfig): AgentUsage {
-  const inputTokens = runUsage?.inputTokens ?? 0;
-  const outputTokens = runUsage?.outputTokens ?? 0;
-  const prices = config.pricePerMillion;
-  return {
-    requests: runUsage?.requests ?? 0,
-    inputTokens,
-    outputTokens,
-    costUsd: prices ? (inputTokens * prices.input + outputTokens * prices.output) / 1_000_000 : null,
-  };
-}
-
-/**
- * Turns SDK stream events into status steps. A tool call opens a step (when
- * it has a label) and its output closes it; the advisor's own tool calls are
- * nested under its "Asking the build advisor" step.
- */
-export function createStepTracker(emit: (event: AgentEvent) => void) {
-  const open = new Set<string>();
-  function handle(event: RunStreamEvent, parentId?: string) {
-    if (event.type !== "run_item_stream_event") return;
-    const raw = (event.item as { rawItem?: { type?: string; name?: string; callId?: string } }).rawItem;
-    if (!raw?.callId) return;
-    if (event.name === "tool_called" && raw.type === "function_call" && raw.name) {
-      const label = stepLabelFor(raw.name);
-      if (!label || open.has(raw.callId)) return;
-      open.add(raw.callId);
-      emit({ type: "STEP_STARTED", id: raw.callId, label, ...(parentId ? { parentId } : {}) });
-    } else if (event.name === "tool_output" && open.has(raw.callId)) {
-      open.delete(raw.callId);
-      emit({ type: "STEP_FINISHED", id: raw.callId });
-    }
-  }
-  function closeAll() {
-    for (const id of open) emit({ type: "STEP_FINISHED", id });
-    open.clear();
-  }
-  return { handle, closeAll };
 }
 
 export async function handleAgentChat(request: Request, deps: AgentChatDeps): Promise<Response> {
@@ -176,58 +92,38 @@ export async function handleAgentChat(request: Request, deps: AgentChatDeps): Pr
           closed = true;
         }
       };
-      const steps = createStepTracker(emit);
-      const context = createRunContext(parsed.snapshot, gameData, emit);
-      const { orchestrator } = createAgents(
+      const turn = await runAgentTurn({
+        createRunner: () => deps.createRunner(config),
         config,
-        deps.models ?? { orchestrator: config.model, advisor: config.advisorModel },
-        ({ event, toolCall }) => steps.handle(event, toolCall?.callId),
-      );
-
-      emit({ type: "RUN_STARTED" });
-      let usage: AgentUsage = usageFrom(undefined, config);
+        models: deps.models ?? { orchestrator: config.model, advisor: config.advisorModel },
+        snapshot: parsed.snapshot,
+        gameData,
+        messages: parsed.messages,
+        emit,
+        signal: abort.signal,
+      });
+      if (turn.error) {
+        const cause = turn.cause;
+        deps.log?.({ event: "agent_run_error", code: turn.error.code, error: cause instanceof Error ? `${cause.name}: ${cause.message}` : String(cause) });
+      }
+      // Counts and timings only, never message text or the numbers themselves.
+      deps.log?.({
+        event: "agent_run",
+        ms: Date.now() - startedAt,
+        requests: turn.usage.requests,
+        inputTokens: turn.usage.inputTokens,
+        outputTokens: turn.usage.outputTokens,
+        aborted: turn.aborted,
+        checked: turn.checked,
+        unverifiedCount: turn.unverified.length,
+      });
       try {
-        const runner = deps.createRunner(config);
-        const result = await runner.run(orchestrator, toAgentInput(parsed.messages), {
-          stream: true,
-          context,
-          maxTurns: ORCHESTRATOR_MAX_TURNS,
-          signal: abort.signal,
-        });
-        for await (const event of result) {
-          if (event.type === "raw_model_stream_event") {
-            const data = event.data as { type?: string; delta?: string };
-            if (data.type === "output_text_delta" && data.delta) emit({ type: "TEXT_MESSAGE_CONTENT", delta: data.delta });
-          } else {
-            steps.handle(event);
-          }
-        }
-        await result.completed;
-        if (result.error) throw result.error;
-        usage = usageFrom(result.state.usage, config);
-        steps.closeAll();
-        emit({ type: "RUN_FINISHED", usage });
-      } catch (error) {
-        steps.closeAll();
-        if (!abort.signal.aborted) {
-          const mapped = mapRunError(error);
-          deps.log?.({ event: "agent_run_error", code: mapped.code, error: error instanceof Error ? `${error.name}: ${error.message}` : String(error) });
-          emit({ type: "RUN_ERROR", ...mapped });
-        }
-      } finally {
-        deps.log?.({
-          event: "agent_run",
-          ms: Date.now() - startedAt,
-          requests: usage.requests,
-          inputTokens: usage.inputTokens,
-          outputTokens: usage.outputTokens,
-          aborted: abort.signal.aborted,
-        });
         if (!config.tracingDisabled) {
           await getGlobalTraceProvider()
             .forceFlush()
             .catch(() => undefined);
         }
+      } finally {
         if (!closed) {
           closed = true;
           controller.close();

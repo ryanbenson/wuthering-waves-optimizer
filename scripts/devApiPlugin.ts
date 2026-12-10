@@ -1,4 +1,4 @@
-import { existsSync } from "node:fs";
+import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import type { IncomingMessage, ServerResponse } from "node:http";
 import path from "node:path";
 import { loadEnv, type Plugin, type ViteDevServer } from "vite";
@@ -44,6 +44,26 @@ async function readBody(req: IncomingMessage): Promise<Buffer | undefined> {
   return Buffer.concat(chunks);
 }
 
+/**
+ * Saves the build assistant's snapshot from a chat request for the evals
+ * (#770), when AGENT_EVAL_CAPTURE=1. Dev server only; the folder is
+ * gitignored because it holds the user's own builds.
+ */
+function captureAgentSnapshot(root: string, body: Buffer): void {
+  try {
+    const snapshot = JSON.parse(body.toString("utf8"))?.snapshot;
+    if (!snapshot || typeof snapshot !== "object") return;
+    const dir = path.resolve(root, "evals/agent/snapshots/captured");
+    const name = String(snapshot.characterKey ?? "none").replace(/[^A-Za-z0-9_-]/g, "") || "none";
+    mkdirSync(dir, { recursive: true });
+    const file = path.join(dir, `${name}-${new Date().toISOString().replace(/[:.]/g, "-")}.json`);
+    writeFileSync(file, JSON.stringify(snapshot, null, 2));
+    console.info(`[agent eval] captured ${path.relative(root, file)}`);
+  } catch {
+    // A bad body is the handler's problem; capture just skips it.
+  }
+}
+
 async function handleApiRequest(server: ViteDevServer, req: IncomingMessage, res: ServerResponse): Promise<boolean> {
   // Mounted at /api, so req.url is the rest of the path.
   const url = new URL(`/api${req.url ?? ""}`, `http://${req.headers.host ?? "localhost"}`);
@@ -65,6 +85,9 @@ async function handleApiRequest(server: ViteDevServer, req: IncomingMessage, res
     else if (value !== undefined) headers.set(key, value);
   }
   const body = await readBody(req);
+  if (process.env.AGENT_EVAL_CAPTURE === "1" && method === "POST" && url.pathname === "/api/agent/chat" && body) {
+    captureAgentSnapshot(server.config.root, body);
+  }
   // Like Vercel, abort the request when the browser goes away (e.g. Stop in the build assistant).
   const abort = new AbortController();
   res.on("close", () => {

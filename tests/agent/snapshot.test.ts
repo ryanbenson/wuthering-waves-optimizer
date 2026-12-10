@@ -134,7 +134,7 @@ describe("buildAgentSnapshot (ADR 0065)", () => {
     const range = impacts.get("TheLastDance")!;
     const browserText = signedImpact(range.fullyBuffedDelta, range.fullyBuffedPct).text.split(" · ")[1];
     const tool = compareWeapons.execute({ rarity: null }, context) as any;
-    const fromTool = tool.options.find((o: any) => o.key === "TheLastDance");
+    const fromTool = tool.recommended.find((o: any) => o.key === "TheLastDance");
     expect(signedPercent(fromTool.damageChangePct).text).toBe(browserText);
     expect(Math.abs(fromTool.damageChangePct)).toBeGreaterThan(1);
 

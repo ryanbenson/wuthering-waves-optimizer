@@ -78,6 +78,19 @@ describe("useAgentChat", () => {
     ]);
   });
 
+  it("keeps the numbers the server couldn't verify (#770)", async () => {
+    const c = chat(
+      vi.fn(async () =>
+        sseResponse([
+          { type: "TEXT_MESSAGE_CONTENT", delta: "About 35%." },
+          { type: "RUN_FINISHED", usage: USAGE, unverified: ["35%"] },
+        ]),
+      ) as unknown as typeof fetch,
+    );
+    await c.send("weapons?");
+    expect(c.turns.value[1]).toMatchObject({ status: "done", unverified: ["35%"] });
+  });
+
   it("sends the earlier conversation with a follow-up", async () => {
     const fetchFn = vi.fn(async () => sseResponse([{ type: "TEXT_MESSAGE_CONTENT", delta: "Hi" }, { type: "RUN_FINISHED", usage: USAGE }]));
     const c = chat(fetchFn as unknown as typeof fetch);

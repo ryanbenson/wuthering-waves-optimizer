@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { emitCard } from "../context.js";
-import { defineAgentTool, findSnapshotEcho, isToolError, resolveCharacter, round } from "./shared.js";
+import { defineAgentTool, findSnapshotEcho, isToolError, recommendedWeapons, resolveCharacter, round } from "./shared.js";
 
 const cardLabel = z.string().max(40).nullable().describe("A short tag on the card, e.g. 'Signature' or 'Replace this'; null for none");
 
@@ -30,7 +30,10 @@ export const showWeaponCard = defineAgentTool({
   execute: ({ weapon, label }, context) => {
     const found = context.gameData.weapons[weapon];
     if (!found) return { error: "unknown_key", suggestions: ["Use find_game_data to get the weapon key."] };
-    const delta = context.snapshot.weapons.find((w) => w.key === weapon)?.fullyBuffedPct;
+    // Same figure compare_weapons leads with: passive on for recommended weapons, off for others (#770).
+    const option = context.snapshot.weapons.find((w) => w.key === weapon);
+    const { signature, suggested } = recommendedWeapons(context);
+    const delta = option && (option.key === signature || suggested.has(option.key)) ? option.fullyBuffedPct : option?.statOnlyPct;
     emitCard(context, {
       kind: "weapon",
       key: found.key,

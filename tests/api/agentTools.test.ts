@@ -74,7 +74,7 @@ describe("agent tools (ADR 0065)", () => {
     const { context } = run();
     const result = compareWeapons.execute({ rarity: null }, context) as any;
     // 0.3423 from the calculator is +34.2%, not 0.3 (#768).
-    expect(result.options[0]).toEqual({
+    expect(result.recommended[0]).toEqual({
       key: "TheLastDance",
       name: "The Last Dance",
       rarity: 5,
@@ -83,14 +83,40 @@ describe("agent tools (ADR 0065)", () => {
       damageChangePct: 34.2,
       statOnlyPct: 19.1,
     });
-    expect(Object.keys(result.options[0]).indexOf("damageChangePct")).toBeLessThan(Object.keys(result.options[0]).indexOf("statOnlyPct"));
+    expect(Object.keys(result.recommended[0]).indexOf("damageChangePct")).toBeLessThan(Object.keys(result.recommended[0]).indexOf("statOnlyPct"));
     expect(result.signature).toMatchObject({ key: "TheLastDance", damageChangePct: 34.2 });
     expect(result.bestAlternative).toMatchObject({ key: "UndyingFlame", damageChangePct: 1.2 });
     expect(result.currentIsSignature).toBe(false);
-    expect(result.note).toMatch(/lower bound, passive not counted/);
+    expect(result.note).toMatch(/lower bound with it off/);
     expect(result.note).toMatch(/R1/);
-    expect((compareWeapons.execute({ rarity: 4 }, context) as any).options.map((o: any) => o.key)).toEqual(["UndyingFlame"]);
+    expect((compareWeapons.execute({ rarity: 4 }, context) as any).recommended.map((o: any) => o.key)).toEqual(["UndyingFlame"]);
     expect(compareWeapons.execute({ rarity: null }, run(snapshot({ weapons: [] })).context)).toMatchObject({ error: "no_rotation" });
+  });
+
+  it("compare_weapons ranks weapons outside the recommended list with their passive off (#770)", () => {
+    // Like Glint of Clouds on Cartethyia: best on paper only if a passive the kit can't trigger is on.
+    const unsuitable = { key: "WoodlandAria", name: "Woodland Aria", rarity: 5, statOnlyPct: 1.02, fullyBuffedPct: 50.4 };
+    const lowRisk = { key: "Thunderbolt", name: "Thunderbolt", rarity: 4, statOnlyPct: 3.1, fullyBuffedPct: 4.0 };
+    const snap = snapshot({ weapons: [...snapshot().weapons, unsuitable, lowRisk] });
+    const data = gameData();
+    data.weapons.WoodlandAria = { key: "WoodlandAria", name: "Woodland Aria", type: "Pistols", rarity: 5, mainStat: "Crit Rate", passiveName: null, passive: "" };
+    const events: AgentEvent[] = [];
+    const context = createRunContext(snap, data, (event) => events.push(event));
+
+    const result = compareWeapons.execute({ rarity: null }, context) as any;
+    expect(result.recommended.map((o: any) => o.key)).toEqual(["TheLastDance", "UndyingFlame"]);
+    expect(result.bestAlternative.key).toBe("UndyingFlame");
+    expect(result.others).toEqual([
+      { key: "Thunderbolt", name: "Thunderbolt", rarity: 4, statOnlyPct: 3.1, ifPassiveTriggersPct: 4 },
+      { key: "WoodlandAria", name: "Woodland Aria", rarity: 5, statOnlyPct: 1, ifPassiveTriggersPct: 50.4 },
+    ]);
+    expect(result.others[0]).not.toHaveProperty("damageChangePct");
+    expect(result.note).toMatch(/never recommend one of them over a recommended weapon/);
+
+    // The card shows the same figure the tool leads with: passive off for an unlisted weapon.
+    showWeaponCard.execute({ weapon: "WoodlandAria", label: null }, context);
+    showWeaponCard.execute({ weapon: "TheLastDance", label: null }, context);
+    expect(events.map((e) => (e as any).card?.deltaPct)).toEqual([1, 34.2]);
   });
 
   it("rank_echo_upgrades lists every slot weakest first, with grades, swaps in percent and tuning picks", () => {
@@ -157,7 +183,9 @@ describe("agent tools (ADR 0065)", () => {
       weapons: Array.from({ length: 40 }, (_, i) => ({ key: `W${i}`, name: `W${i}`, rarity: 4, statOnlyPct: i, fullyBuffedPct: i })),
     });
     const { context } = run(big);
-    expect((compareWeapons.execute({ rarity: null }, context) as any).options).toHaveLength(8);
+    const weapons = compareWeapons.execute({ rarity: null }, context) as any;
+    expect(weapons.recommended).toHaveLength(0);
+    expect(weapons.others).toHaveLength(5);
     const roster = ALL_TOOLS.find((t) => t.name === "list_my_characters")!.execute({}, context) as any;
     expect(roster.count).toBe(150);
     expect(roster.characters).toHaveLength(80);

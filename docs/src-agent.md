@@ -5,7 +5,7 @@ A private chat panel that answers three kinds of question about the open charact
 - **v3 UI only.** The Ask item on the rail, a sparkle button on the phone header, and Build assistant in the "…" menu's Account group. `AppLayout.vue` lazy-loads `AgentPanel.vue` only for accounts that can use it.
 - **Read-only.** No tool changes user data. Answers suggest; the user acts in the calculator.
 - **Nothing saved.** The conversation lives in memory (`useAgentChat`), never in Pinia or localStorage. A reload or New chat clears it. OpenAI is called with `store: false`.
-- **Numbers come from the calculator.** The browser precomputes everything numeric (`src/agent/snapshot.ts`) with the same helpers the UI uses. The model only quotes them.
+- **Numbers come from the calculator.** The browser precomputes everything numeric (`src/agent/snapshot.ts`) with the same helpers the UI uses. The model only quotes them, and the server checks that it did (see [Grounding](#grounding-the-numbers-check)).
 - **Cards come from app data.** The model can only ask for a card by kind and key. Names, pictures and stats are drawn by `src/agent/cards.ts` from the app's own data, and unknown keys are dropped. Only the orchestrator has the card tools, and a turn shows each kind and key once.
 - **Every `*Pct` is a percent.** The calculator's impact helpers return fractions (`delta / baseline`, so +34% is `0.34`). `snapshot.ts` converts them once with `toPercent`, so the snapshot, the tools and the cards all carry `34.2` for +34.2%, the same number the weapon and echo browsers show (#768).
 
@@ -24,13 +24,14 @@ sequenceDiagram
     S-->>P: build, roster, weapon/echo deltas, tuning picks
     P->>F: POST {messages, snapshot} (session cookie)
     F->>F: requireGrant, origin, size and schema checks
-    F->>O: run (stream, maxTurns 8)
+    F->>O: runAgentTurn (run.ts: stream, maxTurns 8)
     O->>A: ask_build_advisor (agent as tool)
     A->>A: data tools (game data + snapshot)
     A-->>O: findings + keys to show
     O-->>F: show_*_card → CARD event
     O-->>F: answer text
-    F-->>P: SSE: STEP_*, CARD, TEXT_MESSAGE_CONTENT, RUN_FINISHED
+    F->>F: check the answer's numbers against tool outputs and the chat
+    F-->>P: SSE: STEP_*, CARD, TEXT_MESSAGE_CONTENT, RUN_FINISHED (+ unverified)
 ```
 
 ## Agents and tools
@@ -55,7 +56,10 @@ Each tool is a plain definition in `api/_lib/agent/tools/` (`name`, `description
 - Percent fields are already percents: round them, never multiply or divide.
 
 Tools worth knowing:
-- `compare_weapons` leads with `damageChangePct` (the passive fully active, the weapon browser's figure), then `statOnlyPct` (lower bound, passive not counted). Options are at R1 against the current weapon at its current refinement. It also returns `signature` and `bestAlternative` so both gains are given together.
+- `compare_weapons` splits weapons in two (#770):
+  - **`recommended`**: the signature and the character's suggested weapons, ranked by `damageChangePct` (passive fully active, the weapon browser's figure), with `statOnlyPct` (passive off) as the lower bound. `signature` and `bestAlternative` come from this list, so both gains are given together.
+  - **`others`**: everything else, ranked by `statOnlyPct`, with `ifPassiveTriggersPct` as an upper bound. The calculator can't tell whether a kit can trigger a passive: Glint of Clouds shows +39% on Cartethyia only because its Aero DMG (which needs Tune Strain - Shifting, which she can't apply) is counted. The advisor never recommends one of these over a recommended weapon.
+  - Options are at R1 against the current weapon at its current refinement. `show_weapon_card` uses the same figure: passive on for recommended weapons, off for others.
 - `rank_echo_upgrades` lists every equipped slot, weakest first: `grade` (the Substat Score grade the echo tiles show; `*` while not fully tuned), `score`, `missingPrioritySubstats`, `replacements` with `deltaPct`, and, when there are none, `whatToFarm` (cost, main stat, set, priority substats). An echo graded C or lower is worth replacing even with nothing better in the inventory.
 - `get_recommended_teams` reads the hand-written `suggestedTeams` only. A better team data source is pending (#768): the guide sites checked so far (Slyraf, Prydwen, Game8) don't allow reuse without permission.
 - `step` is the status line the panel shows while the tool runs; `null` hides it (context and card tools).
@@ -88,7 +92,7 @@ The response is `text/event-stream` with one JSON event per `data:` line. The sh
 | `STEP_FINISHED {id}` | That tool returned. |
 | `TEXT_MESSAGE_CONTENT {delta}` | Answer text (the orchestrator's only; the advisor's reply goes to the orchestrator). |
 | `CARD {card}` | Draw a card: `{kind, key, label?, deltaPct?}` (`deltaPct` in percent). Echo keys are `echoId`s; team keys are `Main+A+B`. A repeat of the same kind and key replaces the earlier card. |
-| `RUN_FINISHED {usage}` | Done, with requests, tokens and an estimated cost. |
+| `RUN_FINISHED {usage, unverified?}` | Done, with requests, tokens and an estimated cost. `unverified` lists numbers in the answer that no tool or message gave (at most 10); absent when they all check out. |
 | `RUN_ERROR {code, message}` | Stopped with one of the `AgentErrorCode`s. Never OpenAI's own message. |
 
 ```mermaid
@@ -101,6 +105,26 @@ stateDiagram-v2
     pending --> stopped: Stop
     error --> pending: Retry
 ```
+
+## Grounding: the numbers check
+
+`api/_lib/agent/run.ts` runs one turn for both the handler and the evals. When the answer is complete it calls `checkGrounding` (`api/_lib/agent/grounding.ts`):
+
+- **Checked:** percents (`34%`, `+6.2 %`) and figures of 1,000 or more (`812,345`). Smaller bare numbers are labels or counts (R1, S2, Lv 90, 4-cost, 2-piece, list numbers) and are skipped.
+- **Sources:** every tool result in the run (recorded by `toSdkTool` on the run context, advisor tools included) and the conversation's messages. The advisor's reply is not a source, so a number it makes up and the orchestrator repeats is still flagged.
+- **Match:** a source number rounded to the quote's precision equals it (`34.23` covers "34%" and "34.2%", not "35%" or "0.3%"). Signs are ignored.
+- **Result:** unmatched numbers go out as `RUN_FINISHED.unverified`, and the panel shows "Couldn't verify: … Check these in the calculator." under the answer. The answer itself is never changed or blocked. The log line gets `checked` and `unverifiedCount` only.
+
+The orchestrator is told to put comparisons in words rather than work out new figures, since a computed difference can't be traced.
+
+## Evals (`evals/agent/`)
+
+`npm run agent:eval` asks the real model a fixed set of questions and checks the answers with plain rules: tools called (or not), numbers grounded, cards shown once, words the answer must or mustn't contain, and a request and cost budget. It spends tokens (about a cent for the whole set with the default model), so it's run by hand and never in CI. `npm run test` doesn't pick it up.
+
+- **Run:** `npm run agent:eval`, or `npm run agent:eval -- -t "weapon"` for matching cases. Needs `OPENAI_API_KEY` in `.env` / `.env.local`; `AGENT_MODEL` and friends apply. It writes the game data first if it's missing. It prints a pass/fail table with requests, tokens and cost, and saves full transcripts to `evals/agent/results/` (gitignored).
+- **Add a case:** append to `EVAL_CASES` in `evals/agent/cases.ts`: a question (or a conversation ending with the user), a snapshot, and `expect`. Use `custom` for anything the shared checks can't say.
+- **Snapshots:** `evals/agent/snapshots.ts` has small committed ones with real game keys. To test against your own builds, start `npm run dev` with `AGENT_EVAL_CAPTURE=1`: each chat request's snapshot is saved to `evals/agent/snapshots/captured/` (gitignored, dev server only), and a case can use it as `captured:<file name>`.
+- **Reading failures:** a failure prints the answer. Before changing a check, decide whether the assistant or the check is wrong; the first run found the assistant answering about the open character when asked about one it didn't know.
 
 ## Server checks (`api/_lib/agent/handler.ts`)
 
@@ -142,10 +166,12 @@ Set a hard spending cap on the OpenAI project too: the panel's cost is only an e
 
 ## Tests
 
-- `tests/api/agentHandler.test.ts`: every refusal with no model call, a full scripted run (orchestrator → advisor → tools → card → text → usage) with the SDK's `ScriptedModel`, error mapping and the step cap.
+- `tests/api/agentHandler.test.ts`: every refusal with no model call, a full scripted run (orchestrator → advisor → tools → card → text → usage) with the SDK's `ScriptedModel`, error mapping, the step cap, and unverified numbers (including one only the advisor wrote).
 - `tests/api/agentTools.test.ts`: each tool, unknown keys, size caps, strict schemas.
 - `tests/agent/snapshot.test.ts`: the snapshot's numbers match the calculator's own functions; no raw inventory.
 - `tests/agent/gameData.test.ts`: released roster only, deterministic, plain text.
 - `tests/agent/markdown.test.ts`: raw HTML escaped, unsafe links and images dropped.
-- `tests/composables/useAgentChat.test.ts`: streaming, history, errors, Retry, Stop.
+- `tests/composables/useAgentChat.test.ts`: streaming, history, errors, Retry, Stop, unverified numbers.
+- `tests/api/agentGrounding.test.ts`: what's checked, what's skipped, rounding, signs, sources from the chat, the cap.
+- `tests/api/agentEvalChecks.test.ts`: each eval check, and that every committed eval snapshot passes the chat schema.
 - `cypress/e2e/auth/agentPanel.cy.ts`: visibility by grant and UI, a stubbed stream, errors, phone and menu entry points.

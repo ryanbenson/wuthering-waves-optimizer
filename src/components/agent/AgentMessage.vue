@@ -25,6 +25,10 @@
         :character-key="characterKey" />
     </div>
 
+    <p v-if="turn.status === 'done' && turn.unverified?.length" class="text-xs text-warning" data-test-agent-unverified>
+      Couldn't verify: {{ turn.unverified.join(", ") }}. Check these in the calculator.
+    </p>
+
     <p v-if="turn.status === 'stopped'" class="text-xs text-base-content/60">Stopped.</p>
     <div v-if="turn.status === 'error' && turn.error" role="alert" class="alert alert-warning py-2 text-sm" data-test-agent-error>
       <span>{{ turn.error.message }}</span>

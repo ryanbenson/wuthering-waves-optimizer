@@ -174,6 +174,33 @@ describe("handleAgentChat streaming", () => {
     advisor.assertComplete();
   });
 
+  it("flags numbers no tool or message gave, including ones only the advisor wrote (#770)", async () => {
+    const { createRunner } = scripted(
+      new ScriptedModel([
+        [functionCall("ask_build_advisor", { input: "Is the signature weapon worth it?" }, { callId: "c1" })],
+        [assistantMessage("**The Last Dance** gains 34.2% (34% rounded). Undying Flame is 99.9%, and you'd gain 77%.")],
+      ]),
+      new ScriptedModel([
+        [functionCall("compare_weapons", { rarity: null }, { callId: "a1" })],
+        [assistantMessage("TheLastDance damageChangePct 34.2. UndyingFlame 99.9.")],
+      ]),
+    );
+    const lines: Record<string, unknown>[] = [];
+    const events = await readEvents(await handleAgentChat(await chatRequest(), deps({ createRunner, log: (line) => lines.push(line) })));
+    expect(events.at(-1)).toMatchObject({ type: "RUN_FINISHED", unverified: ["99.9%", "77%"] });
+    const run = lines.find((line) => line.event === "agent_run");
+    expect(run).toMatchObject({ checked: 4, unverifiedCount: 2 });
+    // Counts only: the numbers and the text never reach the logs.
+    expect(JSON.stringify(lines)).not.toContain("99.9");
+  });
+
+  it("sends no unverified list when every number checks out", async () => {
+    const { createRunner } = scripted(new ScriptedModel([[assistantMessage("No numbers here.")]]));
+    const events = await readEvents(await handleAgentChat(await chatRequest(), deps({ createRunner })));
+    expect(events.at(-1)).toMatchObject({ type: "RUN_FINISHED" });
+    expect(events.at(-1)).not.toHaveProperty("unverified");
+  });
+
   it("sends history as input and stores nothing on OpenAI's side", async () => {
     const { createRunner, orchestrator } = scripted(new ScriptedModel([[assistantMessage("Hi!")]]));
     await readEvents(

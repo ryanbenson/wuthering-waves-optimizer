@@ -30,6 +30,8 @@ export type ChatTurn = {
   status: "pending" | "streaming" | "done" | "stopped" | "error";
   error?: { code: AgentErrorCode; message: string };
   usage?: AgentUsage;
+  /** Numbers in the answer the server couldn't trace to a tool or the conversation (#770). */
+  unverified?: string[];
 };
 
 export type AgentChatDeps = {
@@ -122,6 +124,9 @@ export function createAgentChat(deps: AgentChatDeps) {
       case "RUN_FINISHED":
         turn.status = "done";
         turn.usage = event.usage;
+        if (Array.isArray(event.unverified) && event.unverified.length) {
+          turn.unverified = event.unverified.filter((n): n is string => typeof n === "string").slice(0, 10);
+        }
         totalUsage.value = {
           requests: totalUsage.value.requests + event.usage.requests,
           inputTokens: totalUsage.value.inputTokens + event.usage.inputTokens,
