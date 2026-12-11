@@ -13,6 +13,15 @@
       </div>
     </div>
     <div class="collapse-content">
+      <!-- v3 UI: the same enemy panel as the calculator's Enemy tab (#529). -->
+      <EnemySettingsPanel
+        v-if="isV3Ui"
+        :model-value="props.modelValue"
+        :character-element="characterElement"
+        :team-elements="teamElements ?? []"
+        :status-relevance="statusRelevance"
+        @update:model-value="emit('update:modelValue', $event as TeamEnemySettingsValue)" />
+      <template v-else>
       <div
         class="card card-bordered shadow mb-6 overflow-hidden"
         data-test-team-rotation-enemy-preset-card>
@@ -269,7 +278,7 @@
             v-model.number="electroFlareStacks"
             type="range"
             min="0"
-            max="13"
+            max="16"
             step="1"
             class="range range-xs"
             data-test-team-rotation-enemy-electro-flare-input />
@@ -305,6 +314,7 @@
             data-test-team-rotation-enemy-electro-rage-input />
         </div>
       </div>
+      </template>
     </div>
   </div>
 </template>
@@ -312,6 +322,9 @@
 <script setup lang="ts">
 import { computed, ref, watch } from "vue";
 import CalculatorEnemyBrowser from "./CalculatorEnemyBrowser.vue";
+import EnemySettingsPanel, { type EnemyStatusRelevance } from "./EnemySettingsPanel.vue";
+import { useSettingsStore } from "../stores/settings";
+import { isV3UiEnabled } from "../utils/uiVersion";
 import enemiesCatalog, {
   getEnemyResistFractionForElement,
   mapEnemyTypeToBrowserCategory,
@@ -341,7 +354,12 @@ const props = defineProps<{
   // Distinct attributes of the team's current members — which per-attribute
   // resistance sliders to show.
   teamElements?: string[];
+  // Which negative statuses any teammate's kit uses (v3 panel only).
+  statusRelevance?: EnemyStatusRelevance;
 }>();
+
+const settingsStore = useSettingsStore();
+const isV3Ui = computed(() => isV3UiEnabled(settingsStore));
 
 const ALL_RESIST_ELEMENTS = ["Aero", "Electro", "Fusion", "Glacio", "Havoc", "Physical", "Spectro"];
 
@@ -519,7 +537,8 @@ watch(
   () => props.characterElement,
   (element) => {
     const key = enemyBrowserKey.value;
-    if (!key || !element) return;
+    // The v3 panel does this itself.
+    if (isV3Ui.value || !key || !element) return;
     const entry = enemiesCatalog[key];
     if (!entry) return;
     enemyResist.value = getEnemyResistFractionForElement(entry.resist, element);
