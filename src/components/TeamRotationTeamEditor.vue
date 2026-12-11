@@ -182,6 +182,7 @@
           :model-value="team.enemyConfig"
           :character-element="primaryCharacterElement"
           :team-elements="teamElements"
+          :status-relevance="teamStatusRelevance"
           @update:model-value="updateEnemyConfig" />
 
         <div>
@@ -1144,6 +1145,21 @@ const teamElements = computed(() => {
     .map((slot) => (slotContexts.value[slot]?.chosenChar as { basic?: { element?: string } } | undefined)?.basic?.element)
     .filter((element): element is string => !!element);
   return [...new Set(elements)];
+});
+
+// A negative status is relevant to the team when any teammate's kit uses it (#529).
+const teamStatusRelevance = computed(() => {
+  const kits = [0, 1, 2].map(
+    (slot) => ((slotContexts.value[slot]?.chosenChar as { basic?: Record<string, unknown> } | undefined)?.basic ?? {}),
+  );
+  const any = (flag: string) => kits.some((basic) => !!basic[flag]);
+  return {
+    spectroFrazzle: any("spectroFrazzle"),
+    aeroErosion: any("aeroErosion"),
+    fusionBurst: any("fusionBurst"),
+    electroFlare: any("electroFlare"),
+    glacioChafe: any("glacioChafe"),
+  };
 });
 
 const definitionsForSlot = computed(() => {

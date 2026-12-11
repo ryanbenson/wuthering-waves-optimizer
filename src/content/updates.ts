@@ -58,6 +58,16 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-11",
+    dateLabel: "December 11, 2026",
+    items: [
+      "Enemy settings on the Teams page now look and work like the calculator's Enemy tab, with quick level buttons, recently used enemies and per-attribute resistance on the element chips",
+      "Added a 110 quick button for enemy level, for Tower of Adversity's second round",
+      "Electro Flare stacks on the Teams page now go up to 16, the same as the calculator",
+    ],
+    itemDetails: { 0: { tag: "improvement" }, 1: { tag: "qol" }, 2: { tag: "fix" } },
+  },
+  {
     date: "2026-12-08",
     dateLabel: "December 8, 2026",
     items: [
