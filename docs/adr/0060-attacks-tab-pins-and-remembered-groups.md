@@ -32,6 +32,8 @@ The design artifact compared four options: remove the number, one pin per group 
 
 `CalculatorDamage.vue` gained optional `before-label`, `label`, `after-label` and `row-end` slots for the pin, the category line, the tag and the right-hand pin cell. Its other callers pass none and render as before.
 
+**Extended 2026-12-12 (#734):** the same pattern now covers the Rotations tab and the open tab. Rotations collapse and are saved per character in `rotationsOpenByCharacter` (first and target rotation open by default; a closed rotation shows its own total Average, which is unambiguous unlike the removed group number), and the open tab is saved in `liveResultDetailTabByCharacter`. See `src/calculator/liveResultPanelMemory.ts`.
+
 ## Consequences
 
 - Pros: the misleading number is gone; players keep a short watch list per character; open groups survive recalcs, character switches and reloads.

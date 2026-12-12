@@ -58,6 +58,15 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-12",
+    dateLabel: "December 12, 2026",
+    items: [
+      "The Full breakdown panel remembers which tab you had open for each resonator",
+      "Rotations in the Full breakdown panel can now be collapsed, with only the first open to start and each closed one showing its total average damage",
+    ],
+    itemDetails: { 0: { tag: "qol" }, 1: { tag: "improvement" } },
+  },
+  {
     date: "2026-12-11",
     dateLabel: "December 11, 2026",
     items: [

@@ -243,3 +243,16 @@ export function attackIdForTarget(
 
   return rest;
 }
+
+/**
+ * The rotation id of a `"Rotation:<id>"` target, so the Rotations tab can
+ * open and tag the rotation the optimizer is targeting (#734). Other
+ * targets and empty ids resolve to `null`.
+ */
+export function rotationIdForTarget(
+  target: string | null | undefined,
+): string | null {
+  if (!target?.startsWith("Rotation:")) return null;
+  const id = target.slice("Rotation:".length);
+  return id || null;
+}
