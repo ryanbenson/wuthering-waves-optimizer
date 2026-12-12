@@ -4,7 +4,8 @@
  */
 import type { AgentTurnResult } from "../../api/_lib/agent/run";
 
-export type EvalTurn = Pick<AgentTurnResult, "text" | "usage" | "unverified" | "toolCalls" | "cards" | "error">;
+export type EvalTurn = Pick<AgentTurnResult, "text" | "usage" | "unverified" | "toolCalls" | "cards" | "error"> &
+  Partial<Pick<AgentTurnResult, "truncated">>;
 
 export type EvalExpectations = {
   /** Tools that must be called (anywhere in the run), and tools that must not be. */

@@ -169,6 +169,35 @@ describe("Private build assistant", () => {
     cy.get("[data-test-agent-unverified]").should("contain.text", "Couldn't verify: 35%");
   });
 
+  it("notes a reply cut off at the length limit, and shows the per-user limit without Retry (#776)", () => {
+    stubSession(SIGNED_IN);
+    cy.intercept("POST", "/api/agent/chat", {
+      statusCode: 200,
+      headers: { "content-type": "text/event-stream" },
+      body: sse([
+        { type: "RUN_STARTED" },
+        { type: "TEXT_MESSAGE_CONTENT", delta: "Her kit has three parts. First," },
+        { type: "RUN_FINISHED", usage: { requests: 1, inputTokens: 10, outputTokens: 5, costUsd: 0 }, truncated: true },
+      ]),
+    }).as("chat");
+    visit("/");
+    cy.wait("@session");
+    cy.get("[data-test-nav-agent]").click();
+    cy.get("[data-test-agent-starter]").first().click();
+    cy.wait("@chat");
+    cy.get("[data-test-agent-truncated]").should("contain.text", "hit the length limit");
+
+    cy.intercept("POST", "/api/agent/chat", {
+      statusCode: 429,
+      headers: { "retry-after": "720" },
+      body: { error: "user_rate_limited", message: "You've hit the assistant's limit for now. Try again in 12 minutes." },
+    }).as("limited");
+    cy.get("[data-test-agent-input]").type("And her Forte Circuit?{enter}");
+    cy.wait("@limited");
+    cy.get("[data-test-agent-error]").should("contain.text", "Try again in 12 minutes");
+    cy.get("[data-test-agent-retry]").should("not.exist");
+  });
+
   it("shows an error with Retry, and sign in again on 401", () => {
     stubSession(SIGNED_IN);
     cy.intercept("POST", "/api/agent/chat", {

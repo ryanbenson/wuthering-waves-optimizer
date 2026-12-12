@@ -29,11 +29,16 @@
       Couldn't verify: {{ turn.unverified.join(", ") }}. Check these in the calculator.
     </p>
 
+    <p v-if="turn.status === 'done' && turn.truncated" class="text-xs text-base-content/60" data-test-agent-truncated>
+      This answer hit the length limit. Ask about one part for more.
+    </p>
+
     <p v-if="turn.status === 'stopped'" class="text-xs text-base-content/60">Stopped.</p>
     <div v-if="turn.status === 'error' && turn.error" role="alert" class="alert alert-warning py-2 text-sm" data-test-agent-error>
       <span>{{ turn.error.message }}</span>
       <RouterLink v-if="turn.error.code === 'unauthorized'" to="/login" class="btn btn-xs">Sign in again</RouterLink>
-      <button v-else-if="canRetry" type="button" class="btn btn-xs" data-test-agent-retry @click="emit('retry')">Retry</button>
+      <!-- Retrying the same message would hit the same limit. -->
+      <button v-else-if="canRetry && !NO_RETRY.has(turn.error.code)" type="button" class="btn btn-xs" data-test-agent-retry @click="emit('retry')">Retry</button>
     </div>
   </div>
 </template>
@@ -45,6 +50,9 @@ import { renderAgentMarkdown } from "../../agent/markdown";
 import type { ChatTurn } from "../../composables/useAgentChat";
 import AgentCard from "./AgentCard.vue";
 import AgentStatusSteps from "./AgentStatusSteps.vue";
+import type { AgentErrorCode } from "../../agent/protocol";
+
+const NO_RETRY = new Set<AgentErrorCode>(["user_rate_limited", "budget_exceeded"]);
 
 const props = defineProps<{
   turn: ChatTurn;

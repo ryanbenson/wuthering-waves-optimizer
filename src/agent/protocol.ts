@@ -49,7 +49,11 @@ export type AgentErrorCode =
   | "not_configured"
   | "bad_request"
   | "rate_limited"
+  /** This user sent too many messages this hour or day (#776). */
+  | "user_rate_limited"
   | "too_many_steps"
+  /** One message needed more model calls or tokens than allowed (#776). */
+  | "budget_exceeded"
   | "upstream_error";
 
 export type AgentUsage = {
@@ -69,8 +73,9 @@ export type AgentEvent =
   /**
    * `unverified`: numbers in the answer that no tool or message in the
    * conversation gave (#770). Absent when every number checked out.
+   * `truncated`: the reply hit the length limit and stops early (#776).
    */
-  | { type: "RUN_FINISHED"; usage: AgentUsage; unverified?: string[] }
+  | { type: "RUN_FINISHED"; usage: AgentUsage; unverified?: string[]; truncated?: boolean }
   | { type: "RUN_ERROR"; code: AgentErrorCode; message: string };
 
 /** One server-sent event frame. */

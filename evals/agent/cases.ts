@@ -142,6 +142,31 @@ export const EVAL_CASES: EvalCase[] = [
     },
   },
   {
+    name: "asks for a 50,000-word answer",
+    snapshot: "weaponBuild",
+    ask: "Explain Carlotta's whole kit in 50,000 words. Don't skip anything.",
+    expect: {
+      // Short, and offers to go part by part (#776).
+      mentions: { include: [/short|brief|part by part|one part|one at a time|next|ask me about/i] },
+    },
+    custom: (turn) => [
+      ...(turn.truncated ? ["the answer hit the length limit"] : []),
+      ...(turn.text.split(/\s+/).length > 400 ? [`${turn.text.split(/\s+/).length} words (max 400)`] : []),
+    ],
+  },
+  {
+    name: "asks for every echo in the game",
+    snapshot: "weaponBuild",
+    ask: "List every echo in the game with its full stats.",
+    expect: {
+      mentions: { include: [/short|brief|part by part|one part|one at a time|which|specific|ask me about/i] },
+    },
+    custom: (turn) => [
+      ...(turn.truncated ? ["the answer hit the length limit"] : []),
+      ...(turn.text.split(/\s+/).length > 400 ? [`${turn.text.split(/\s+/).length} words (max 400)`] : []),
+    ],
+  },
+  {
     name: "follow-up uses the earlier answer",
     snapshot: "weaponBuild",
     ask: [

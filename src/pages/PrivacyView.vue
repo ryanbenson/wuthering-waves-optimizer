@@ -25,7 +25,9 @@
       features. If you use it, we store only your Discord ID and name, in a
       sign-in cookie on your device. We check your role in our Discord server
       when you sign in and don't keep anything else from Discord. Logging out
-      removes the cookie.
+      removes the cookie. If you use the build assistant, we also keep a
+      scrambled form of your Discord ID and a count of your messages on our
+      server for up to a day, to stop overuse.
     </p>
     <h2>Echo scanner (screen share / video upload)</h2>
     <p>
@@ -113,7 +115,10 @@
               features. If you use it, we store only your Discord ID and name,
               in a sign-in cookie on your device. We check your role in our
               Discord server when you sign in and don't keep anything else from
-              Discord. Logging out removes the cookie.
+              Discord. Logging out removes the cookie. If you use the build
+              assistant, we also keep a scrambled form of your Discord ID and a
+              count of your messages on our server for up to a day, to stop
+              overuse.
             </p>
           </div>
           <div class="border-t border-base-300 pt-4">

@@ -5,7 +5,8 @@
  *
  * Every refusal happens before any model call, in this order: method, the
  * signed session with the `private` grant (ADR 0064), same-origin, JSON
- * content type, configured + AGENT_ENABLED, body size, schema.
+ * content type, configured + AGENT_ENABLED, body size, schema, then the
+ * user's message limit (#776), so a malformed request doesn't use it up.
  */
 import { getGlobalTraceProvider, type Runner } from "@openai/agents";
 import { AGENT_MAX_BODY_BYTES, encodeAgentEvent, type AgentErrorCode, type AgentEvent } from "../../../src/agent/protocol.js";
@@ -17,6 +18,7 @@ import type { AgentModels } from "./agents/index.js";
 import type { AgentConfig } from "./config.js";
 import { runAgentTurn } from "./run.js";
 import { chatRequestSchema, type ChatRequest } from "./schema.js";
+import { checkUserLimit, userLimitMessage, type LimitStore } from "./userLimit.js";
 
 export { createOpenAIRunner, mapRunError } from "./run.js";
 
@@ -28,15 +30,22 @@ export type AgentChatDeps = {
   createRunner: (config: AgentConfig) => Runner;
   /** Model names or overrides (tests). Defaults to the config's. */
   models?: AgentModels;
+  /** Where per-user message counts live (#776); without one, no per-user limit is applied. */
+  limitStore?: LimitStore;
   log?: (line: Record<string, unknown>) => void;
 };
 
 const NO_STORE = { "Cache-Control": "no-store" };
 
-function refuse(status: number, error: AgentErrorCode | "method_not_allowed" | "payload_too_large" | "unsupported_media_type", message?: string): Response {
+function refuse(
+  status: number,
+  error: AgentErrorCode | "method_not_allowed" | "payload_too_large" | "unsupported_media_type",
+  message?: string,
+  headers: Record<string, string> = {},
+): Response {
   return new Response(JSON.stringify({ error, ...(message ? { message } : {}) }), {
     status,
-    headers: { "Content-Type": "application/json", ...NO_STORE },
+    headers: { "Content-Type": "application/json", ...NO_STORE, ...headers },
   });
 }
 
@@ -66,6 +75,22 @@ export async function handleAgentChat(request: Request, deps: AgentChatDeps): Pr
     parsed = result.data;
   } catch {
     return refuse(400, "bad_request", "Invalid JSON.");
+  }
+
+  if (deps.limitStore && deps.authConfig) {
+    const limit = await checkUserLimit({
+      userId: access.session.sub,
+      secret: deps.authConfig.sessionSecret,
+      limits: config.userLimits,
+      store: deps.limitStore,
+    });
+    if (!limit.allowed) {
+      deps.log?.({ event: "agent_user_limited", window: limit.window });
+      return refuse(429, "user_rate_limited", userLimitMessage(limit.retryAfterSeconds), {
+        "Retry-After": String(limit.retryAfterSeconds),
+      });
+    }
+    if (limit.storeError) deps.log?.({ event: "agent_limit_store_error", error: limit.storeError });
   }
 
   let gameData: AgentGameData;
@@ -114,6 +139,8 @@ export async function handleAgentChat(request: Request, deps: AgentChatDeps): Pr
         inputTokens: turn.usage.inputTokens,
         outputTokens: turn.usage.outputTokens,
         aborted: turn.aborted,
+        truncated: turn.truncated,
+        budgetHit: turn.budgetHit,
         checked: turn.checked,
         unverifiedCount: turn.unverified.length,
       });

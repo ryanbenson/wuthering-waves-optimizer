@@ -109,7 +109,8 @@ Architecture ADRs (0001–0012, 0029, 0031, 0032, 0034, 0035, 0036, 0037, 0038, 
 | [0062](./0062-dialogs-use-the-app-modal-shell.md) | Dialogs with a close button use the `AppModal` shell | accepted | | components, ui |
 | [0063](./0063-saved-teams-per-character.md) | Saved teams per character | accepted | | buffs, components, persistence, characters |
 | [0064](./0064-private-discord-login.md) | Private Discord sign-in on Vercel functions | accepted | [0065](./0065-private-build-assistant.md) (agent endpoint adds dependencies and `fs`) | api, auth, privacy, security |
-| [0065](./0065-private-build-assistant.md) | Private AI build assistant: an orchestrator over app-computed data | accepted | | api, agent, privacy, security, components |
+| [0065](./0065-private-build-assistant.md) | Private AI build assistant: an orchestrator over app-computed data | accepted | [0066](./0066-assistant-per-user-limits.md) (a per-user message count is kept server-side) | api, agent, privacy, security, components |
+| [0066](./0066-assistant-per-user-limits.md) | Per-user and per-message limits for the build assistant | accepted | | api, agent, privacy, security |
 | [0061](./0061-team-optimizer-rotation-as-written.md) | Team optimizer: the rotation as written, and saving only touches the team | accepted (parked on `labs/team-optimizer`, #748; decision 1 still applies) | | calculator, components, labs, team-rotations |
 
 ## When to write a new ADR
