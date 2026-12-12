@@ -205,6 +205,68 @@ describe("Live Result panel tabs (Labs flag)", () => {
     );
   });
 
+  it("remembers the open tab per character across closing the panel and a reload (#734)", () => {
+    enableLiveResultBarLab();
+    openBreakdown("Brant");
+    cy.get("[data-test-live-result-detail-tab-rotations]").click();
+
+    // Closing and reopening the panel keeps the tab.
+    cy.get("[data-test-live-result-detail-close]").click();
+    cy.get("[data-test-live-result-bar-toggle]").click();
+    cy.get("[data-test-live-result-detail-tab-rotations]").should("have.class", "tab-active");
+
+    // Another character starts on its own tab (Overview, nothing saved).
+    cy.get("[data-test-live-result-detail-close]").click();
+    openBreakdown("Carlotta");
+    cy.get("[data-test-live-result-detail-tab-overview]").should("have.class", "tab-active");
+    cy.get("[data-test-live-result-detail-tab-attacks]").click();
+
+    cy.reload();
+    openBreakdown("Brant");
+    cy.get("[data-test-live-result-detail-tab-rotations]").should("have.class", "tab-active");
+  });
+
+  it("rotations collapse, show their total average when closed, and are remembered (#734)", () => {
+    // Same import-then-switch-to-v3 route as the Elemental Effects test above.
+    cy.visit("/");
+    cy.importCharacterData(cartethyiaConfig);
+    cy.get("[data-test-nav-calculator]").click();
+    cy.get(".character__selection.Cartethyia").should("be.visible");
+    cy.get("[data-test-options-menu]").click();
+    cy.get("[data-test-options-settings]").click();
+    cy.get("[data-test-use-classic-ui]").uncheck();
+    cy.get("[data-test-nav-calculator]").click();
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+
+    cy.get("[data-test-live-result-bar-toggle]").click();
+    cy.get("[data-test-live-result-detail-tab-rotations]").click();
+
+    const rotation = "[data-test-live-result-rotation]";
+    const toggle = `${rotation} [data-test-live-result-rotation-toggle]`;
+
+    // The first rotation starts open, with its table and no peek.
+    cy.get(toggle).first().should("have.attr", "aria-expanded", "true");
+    cy.get(rotation).first().find("table").should("exist");
+    cy.get(rotation).first().find("[data-test-live-result-rotation-peek]").should("not.exist");
+
+    // Closing it hides the table and shows its total average.
+    cy.get(toggle).first().click();
+    cy.get(toggle).first().should("have.attr", "aria-expanded", "false");
+    cy.get(rotation).first().find("table").should("not.exist");
+    cy.get(rotation).first().find("[data-test-live-result-rotation-peek]").should("contain.text", "avg");
+
+    cy.reload();
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get("[data-test-live-result-bar-toggle]").click();
+    cy.get("[data-test-live-result-detail-tab-rotations]").should("have.class", "tab-active");
+    cy.get(toggle).first().should("have.attr", "aria-expanded", "false");
+
+    cy.get("[data-test-live-result-rotations-expand-all]").click();
+    cy.get(toggle).each(($el) => cy.wrap($el).should("have.attr", "aria-expanded", "true"));
+    cy.get("[data-test-live-result-rotations-collapse-all]").click();
+    cy.get(toggle).each(($el) => cy.wrap($el).should("have.attr", "aria-expanded", "false"));
+  });
+
   it("dragging the resize handle resizes the panel and persists across a reload", () => {
     cy.viewport(1600, 900);
     enableLiveResultBarLab();
