@@ -73,6 +73,7 @@
       <AgentComposer
         ref="composer"
         :running="running"
+        :notice="remainingText"
         :placeholder="characterName ? `Ask about ${characterName}…` : 'Ask about your characters…'"
         @send="ask"
         @stop="stop" />
@@ -91,7 +92,7 @@ import { storeToRefs } from "pinia";
 import { buildAgentSnapshot, snapshotFingerprint, type SnapshotInputs } from "../../agent/snapshot";
 import type { AgentSnapshot } from "../../agent/protocol";
 import { characterPortraitUrl, getCharacterRosterDisplayName } from "../../characters/characters";
-import { useAgentChat } from "../../composables/useAgentChat";
+import { remainingNotice, useAgentChat } from "../../composables/useAgentChat";
 import { useAgentPanel } from "../../composables/useAgentPanel";
 import { useCharacterStore } from "../../stores/character";
 import { useInventoryStore } from "../../stores/inventory";
@@ -143,7 +144,8 @@ watch(characterKey, () => {
   sequence.value = null;
 });
 
-const { turns, running, totalUsage, send, stop, retry, reset } = useAgentChat({ fetchFn: (...args) => fetch(...args), buildSnapshot });
+const { turns, running, totalUsage, remaining, send, stop, retry, reset } = useAgentChat({ fetchFn: (...args) => fetch(...args), buildSnapshot });
+const remainingText = computed(() => remainingNotice(remaining.value));
 const lastTurn = computed(() => turns.value[turns.value.length - 1]);
 
 const starters = computed(() => {

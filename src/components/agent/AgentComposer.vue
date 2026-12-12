@@ -37,7 +37,11 @@
       </button>
     </div>
     <div class="flex justify-between text-[11px] text-base-content/60 px-1">
-      <span>Enter to send · Shift+Enter for a new line</span>
+      <!-- One live region, so the warning is announced when it replaces the hint. -->
+      <span
+        aria-live="polite"
+        :class="{ 'text-warning font-semibold': notice }"
+        :data-test-agent-remaining="notice ? '' : undefined">{{ notice || "Enter to send · Shift+Enter for a new line" }}</span>
       <span :class="{ 'text-warning': text.length > AGENT_MAX_MESSAGE_CHARS * 0.9 }">{{ text.length }}/{{ AGENT_MAX_MESSAGE_CHARS }}</span>
     </div>
   </form>
@@ -47,7 +51,8 @@
 import { computed, nextTick, ref } from "vue";
 import { AGENT_MAX_MESSAGE_CHARS } from "../../agent/protocol";
 
-const props = defineProps<{ running: boolean; placeholder: string }>();
+/** `notice`: the "messages left" warning (#778); it replaces the keyboard hint. */
+const props = defineProps<{ running: boolean; placeholder: string; notice?: string | null }>();
 const emit = defineEmits<{ send: [text: string]; stop: [] }>();
 
 const text = ref("");

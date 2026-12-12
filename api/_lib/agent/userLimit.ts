@@ -18,7 +18,8 @@ export type LimitCounter = { key: string; ttlSeconds: number };
 export type LimitStore = { increment: (counters: LimitCounter[]) => Promise<number[]> };
 
 export type UserLimitResult =
-  | { allowed: true; storeError?: string }
+  | { allowed: true; remaining: { hour: number; day: number } }
+  | { allowed: true; storeError: string }
   | { allowed: false; window: "hour" | "day"; retryAfterSeconds: number };
 
 const HOUR = 3600;
@@ -51,7 +52,13 @@ export async function checkUserLimit(input: {
   if (hourCount > input.limits.perHour) {
     return { allowed: false, window: "hour", retryAfterSeconds: (hourBucket + 1) * HOUR - nowSeconds };
   }
-  return { allowed: true };
+  return {
+    allowed: true,
+    remaining: {
+      hour: Math.max(0, input.limits.perHour - hourCount),
+      day: Math.max(0, input.limits.perDay - dayCount),
+    },
+  };
 }
 
 /** The message shown when a user is over the limit. */
