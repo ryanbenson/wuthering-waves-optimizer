@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { describe, expect, it, vi } from "vitest";
-import { MaxTurnsExceededError, Runner, Usage, setTracingDisabled, type Model, type ModelProvider } from "@openai/agents";
+import { MaxTurnsExceededError, ModelBehaviorError, Runner, Usage, setTracingDisabled, type Model, type ModelProvider } from "@openai/agents";
 import { ScriptedModel, assistantMessage, functionCall, modelError, modelResponse } from "@openai/agents/testing";
 import type { AuthConfig } from "../../api/_lib/config";
 import { readAgentConfig, type AgentConfig } from "../../api/_lib/agent/config";
@@ -8,6 +8,7 @@ import { handleAgentChat, mapRunError, type AgentChatDeps } from "../../api/_lib
 import { GRANT_PRIVATE, SESSION_COOKIE, nowSeconds, signSession } from "../../api/_lib/session";
 import { decodeAgentEvents, type AgentEvent } from "../../src/agent/protocol";
 import { gameData, snapshot } from "./agentFixtures";
+import { createMemoryStore, type LimitStore } from "../../api/_lib/agent/userLimit";
 
 setTracingDisabled(true);
 
@@ -265,5 +266,134 @@ describe("readAgentConfig", () => {
     })!;
     expect(config).toMatchObject({ model: "m1", advisorModel: "m1", maxOutputTokens: 500, reasoningEffort: null, traceSensitiveData: false, pricePerMillion: null });
     expect(readAgentConfig({ OPENAI_API_KEY: "k" })?.traceSensitiveData).toBe(true);
+  });
+});
+
+describe("guardrails (#776)", () => {
+  const INCOMPLETE = 'OpenAI Responses request ended with unsuccessful terminal state "response.incomplete".';
+
+  /** A model that streams some text, then ends at the output cap like the real API. */
+  function cutOffModel(textBefore: string): Model {
+    return {
+      getResponse: async () => {
+        throw new Error("not used");
+      },
+      async *getStreamedResponse() {
+        yield { type: "response_started" } as never;
+        if (textBefore) yield { type: "output_text_delta", delta: textBefore } as never;
+        throw new ModelBehaviorError(INCOMPLETE);
+      },
+    } as Model;
+  }
+
+  function runnerFor(model: Model) {
+    const provider: ModelProvider = { getModel: async () => model };
+    return vi.fn(() => new Runner({ modelProvider: provider, tracingDisabled: true }));
+  }
+
+  it("finishes a reply cut off at the length limit as truncated, keeping its text", async () => {
+    const events = await readEvents(await handleAgentChat(await chatRequest(), deps({ createRunner: runnerFor(cutOffModel("Her kit has three parts. First,")) })));
+    expect(events.filter((e) => e.type === "RUN_ERROR")).toEqual([]);
+    expect(events.at(-1)).toMatchObject({ type: "RUN_FINISHED", truncated: true });
+  });
+
+  it("still reports an error when the cut-off reply has no text", async () => {
+    const events = await readEvents(await handleAgentChat(await chatRequest(), deps({ createRunner: runnerFor(cutOffModel("")) })));
+    expect(events.at(-1)).toMatchObject({ type: "RUN_ERROR", code: "upstream_error" });
+  });
+
+  it("stops a run that keeps asking for more work once the request budget is used", async () => {
+    const loop = Array.from({ length: 6 }, (_, i) => [functionCall("get_context", {}, { callId: `g${i}` })]);
+    const { createRunner, orchestrator } = scripted(new ScriptedModel(loop));
+    const lines: Record<string, unknown>[] = [];
+    const response = await handleAgentChat(
+      await chatRequest(),
+      deps({ createRunner, agentConfig: { ...AGENT, maxRequestsPerMessage: 3 }, log: (line) => lines.push(line) }),
+    );
+    const events = await readEvents(response);
+    expect(events.at(-1)).toMatchObject({ type: "RUN_ERROR", code: "budget_exceeded" });
+    // Three model calls, then nothing more.
+    expect(orchestrator.calls).toHaveLength(3);
+    expect(lines.find((line) => line.event === "agent_run")).toMatchObject({ requests: 3, budgetHit: "requests" });
+  });
+
+  it("stops on the token budget too, counting the advisor's tokens", async () => {
+    const usage = () => new Usage({ requests: 1, inputTokens: 600, outputTokens: 100, totalTokens: 700 });
+    const { createRunner, advisor } = scripted(
+      new ScriptedModel([
+        modelResponse({ output: [functionCall("ask_build_advisor", { input: "Everything?" }, { callId: "c1" })], usage: usage() }),
+        modelResponse({ output: [functionCall("ask_build_advisor", { input: "More?" }, { callId: "c2" })], usage: usage() }),
+      ]),
+      new ScriptedModel([
+        modelResponse({ output: [functionCall("rank_echo_upgrades", {}, { callId: "a1" })], usage: usage() }),
+        modelResponse({ output: [functionCall("compare_weapons", { rarity: null }, { callId: "a2" })], usage: usage() }),
+        modelResponse({ output: [assistantMessage("Done.")], usage: usage() }),
+      ]),
+    );
+    const events = await readEvents(
+      await handleAgentChat(await chatRequest(), deps({ createRunner, agentConfig: { ...AGENT, maxTokensPerMessage: 2000 } })),
+    );
+    expect(events.at(-1)).toMatchObject({ type: "RUN_ERROR", code: "budget_exceeded" });
+    // The third response (the advisor's second) passes 2,000 tokens and asks for more, so the run stops there.
+    expect(advisor.calls).toHaveLength(2);
+  });
+
+  it("lets a final reply finish even when it uses the last of the budget", async () => {
+    const { createRunner } = scripted(
+      new ScriptedModel([[functionCall("get_context", {}, { callId: "g1" })], [assistantMessage("Here's the short answer.")]]),
+    );
+    const events = await readEvents(
+      await handleAgentChat(await chatRequest(), deps({ createRunner, agentConfig: { ...AGENT, maxRequestsPerMessage: 2 } })),
+    );
+    expect(events.at(-1)).toMatchObject({ type: "RUN_FINISHED" });
+  });
+
+  it("refuses with 429 and Retry-After once a user is over the limit, before any model call", async () => {
+    const store = createMemoryStore();
+    const { createRunner } = scripted(new ScriptedModel([[assistantMessage("One.")], [assistantMessage("Two.")]]));
+    const d = deps({ createRunner, limitStore: store, agentConfig: { ...AGENT, userLimits: { perHour: 2, perDay: 10 } } });
+    expect((await handleAgentChat(await chatRequest(), d)).status).toBe(200);
+    expect((await handleAgentChat(await chatRequest(), d)).status).toBe(200);
+    const refused = await handleAgentChat(await chatRequest(), d);
+    expect(refused.status).toBe(429);
+    expect(Number(refused.headers.get("retry-after"))).toBeGreaterThan(0);
+    expect(await refused.json()).toMatchObject({ error: "user_rate_limited", message: expect.stringMatching(/^You've hit the assistant's limit for now\. Try again in \d+ minutes?\.$/) });
+    expect(createRunner).toHaveBeenCalledTimes(2);
+  });
+
+  it("doesn't count a malformed request toward the limit", async () => {
+    const increment = vi.fn(async () => [1, 1]);
+    const d = deps({ limitStore: { increment } });
+    expect((await handleAgentChat(await chatRequest("{not json"), d)).status).toBe(400);
+    expect(increment).not.toHaveBeenCalled();
+  });
+
+  it("allows the message, and logs it, when the limit store fails", async () => {
+    const failing: LimitStore = { increment: async () => Promise.reject(new Error("store down")) };
+    const { createRunner } = scripted(new ScriptedModel([[assistantMessage("Fine.")]]));
+    const lines: Record<string, unknown>[] = [];
+    const response = await handleAgentChat(await chatRequest(), deps({ createRunner, limitStore: failing, log: (line) => lines.push(line) }));
+    expect(response.status).toBe(200);
+    expect(lines).toContainEqual({ event: "agent_limit_store_error", error: "store down" });
+  });
+
+  it("reads the limits and the Upstash store from the environment", () => {
+    const config = readAgentConfig({
+      OPENAI_API_KEY: "k",
+      AGENT_MAX_REQUESTS_PER_MESSAGE: "5",
+      AGENT_MAX_TOKENS_PER_MESSAGE: "9000",
+      AGENT_USER_LIMIT_PER_HOUR: "3",
+      AGENT_USER_LIMIT_PER_DAY: "x",
+      KV_REST_API_URL: "https://example.upstash.io",
+      KV_REST_API_TOKEN: "t",
+    })!;
+    expect(config).toMatchObject({
+      maxRequestsPerMessage: 5,
+      maxTokensPerMessage: 9000,
+      userLimits: { perHour: 3, perDay: 150 },
+      limitStore: { url: "https://example.upstash.io", token: "t" },
+    });
+    expect(readAgentConfig({ OPENAI_API_KEY: "k", UPSTASH_REDIS_REST_URL: "https://u", UPSTASH_REDIS_REST_TOKEN: "t2" })?.limitStore).toEqual({ url: "https://u", token: "t2" });
+    expect(readAgentConfig({ OPENAI_API_KEY: "k" })?.limitStore).toBeNull();
   });
 });

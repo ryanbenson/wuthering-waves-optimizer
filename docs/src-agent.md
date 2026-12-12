@@ -92,7 +92,7 @@ The response is `text/event-stream` with one JSON event per `data:` line. The sh
 | `STEP_FINISHED {id}` | That tool returned. |
 | `TEXT_MESSAGE_CONTENT {delta}` | Answer text (the orchestrator's only; the advisor's reply goes to the orchestrator). |
 | `CARD {card}` | Draw a card: `{kind, key, label?, deltaPct?}` (`deltaPct` in percent). Echo keys are `echoId`s; team keys are `Main+A+B`. A repeat of the same kind and key replaces the earlier card. |
-| `RUN_FINISHED {usage, unverified?}` | Done, with requests, tokens and an estimated cost. `unverified` lists numbers in the answer that no tool or message gave (at most 10); absent when they all check out. |
+| `RUN_FINISHED {usage, unverified?, truncated?}` | Done, with requests, tokens and an estimated cost, counted over both agents. `unverified` lists numbers in the answer that no tool or message gave (at most 10); absent when they all check out. `truncated` means the reply hit the output cap and stops early; the panel says so under it. |
 | `RUN_ERROR {code, message}` | Stopped with one of the `AgentErrorCode`s. Never OpenAI's own message. |
 
 ```mermaid
@@ -137,10 +137,18 @@ flowchart TD
     J --> C{configured and AGENT_ENABLED?} -->|no| E503[503]
     C --> S{≤ 256 KB?} -->|no| E413[413]
     S --> Z{schema: ≤ 20 messages, last from user, ≤ 1000 chars} -->|no| E400[400]
-    Z --> RUN[stream the run]
+    Z --> U{under the user's hourly and daily limit?} -->|no| E429[429 user_rate_limited + Retry-After]
+    U --> RUN[stream the run]
 ```
 
-Every refusal happens before any model call. The run is capped at 8 orchestrator turns and 6 advisor turns, and output tokens per response (`AGENT_MAX_OUTPUT_TOKENS`). Stopping in the panel aborts the request, which aborts the run. Logs hold counts only (requests, tokens, cost, duration, error code), never message text.
+Every refusal happens before any model call. The run is capped at 8 orchestrator turns and 6 advisor turns, and output tokens per response (`AGENT_MAX_OUTPUT_TOKENS`). Stopping in the panel aborts the request, which aborts the run. Logs hold counts only (requests, tokens, cost, duration, error code, `truncated`, `budgetHit`), never message text.
+
+## Limits (#776, ADR [0066](./adr/0066-assistant-per-user-limits.md))
+
+- **Long answers.** Both prompts say to give the short answer to a request for a very long or exhaustive one, say so in a line, and offer to go part by part. If a reply still reaches `AGENT_MAX_OUTPUT_TOKENS`, the SDK throws on OpenAI's `response.incomplete`; `runAgentTurn` keeps the text already streamed and finishes with `RUN_FINISHED { truncated: true }` instead of an error, and the panel adds "This answer hit the length limit. Ask about one part for more." With nothing streamed yet it stays an error.
+- **Per message** (`api/_lib/agent/budget.ts`). Every finished model response (`response_done`), from the orchestrator's stream and the advisor's `onStream`, is counted. Once `AGENT_MAX_REQUESTS_PER_MESSAGE` or `AGENT_MAX_TOKENS_PER_MESSAGE` is reached, a response that asks for more work (tool calls) aborts the run and it ends with `RUN_ERROR budget_exceeded`; a final reply already written is let through. The eval set's heaviest message uses about 10 requests and 17K tokens.
+- **Per user** (`api/_lib/agent/userLimit.ts`). After the schema check, `checkUserLimit` adds one to the user's hour and day counters (fixed UTC windows) and refuses with 429 `user_rate_limited`, `Retry-After` and "Try again in N minutes" when either is over `AGENT_USER_LIMIT_PER_HOUR` / `_PER_DAY`. Keys are an HMAC of the Discord id with `AUTH_SESSION_SECRET` and expire with their window. The counters live in Upstash Redis (one REST pipeline per message, no client library) when `KV_REST_API_URL`/`KV_REST_API_TOKEN` (or `UPSTASH_REDIS_REST_*`) are set; otherwise in the instance's memory, which only limits each instance. If the store fails, the message is allowed and `agent_limit_store_error` is logged. A refused message still counts.
+- **In the panel.** `budget_exceeded` and `user_rate_limited` show their message without Retry, since retrying hits the same limit.
 
 ## Environment variables
 
@@ -154,6 +162,10 @@ Every refusal happens before any model call. The run is capped at 8 orchestrator
 | `AGENT_REASONING_EFFORT` | `low` | Empty for models without reasoning. |
 | `AGENT_PRICE_INPUT_PER_M`, `AGENT_PRICE_OUTPUT_PER_M` | default model's prices | USD per million tokens, for the cost shown in the panel. Without them, other models show tokens only. |
 | `OPENAI_AGENTS_DISABLE_TRACING` | on | `true` turns off OpenAI traces. In production traces never include inputs or outputs. |
+| `AGENT_MAX_REQUESTS_PER_MESSAGE` | 12 | Model requests per message, both agents together. |
+| `AGENT_MAX_TOKENS_PER_MESSAGE` | 60000 | Input plus output tokens per message, both agents together. |
+| `AGENT_USER_LIMIT_PER_HOUR`, `AGENT_USER_LIMIT_PER_DAY` | 30, 150 | Messages per user. |
+| `KV_REST_API_URL`, `KV_REST_API_TOKEN` | none | Upstash Redis REST endpoint for the per-user counts (`UPSTASH_REDIS_REST_URL`/`_TOKEN` also work). Without them each instance counts in memory. |
 
 Set a hard spending cap on the OpenAI project too: the panel's cost is only an estimate.
 

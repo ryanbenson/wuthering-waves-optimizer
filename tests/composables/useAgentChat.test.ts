@@ -91,6 +91,39 @@ describe("useAgentChat", () => {
     expect(c.turns.value[1]).toMatchObject({ status: "done", unverified: ["35%"] });
   });
 
+  it("marks a reply cut off at the length limit (#776)", async () => {
+    const c = chat(
+      vi.fn(async () =>
+        sseResponse([
+          { type: "TEXT_MESSAGE_CONTENT", delta: "Her kit has three parts. First," },
+          { type: "RUN_FINISHED", usage: USAGE, truncated: true },
+        ]),
+      ) as unknown as typeof fetch,
+    );
+    await c.send("explain everything");
+    expect(c.turns.value[1]).toMatchObject({ status: "done", truncated: true });
+  });
+
+  it("shows the per-user limit with the server's wait time, and other 429s as busy (#776)", async () => {
+    const limited = chat(
+      vi.fn(
+        async () =>
+          new Response(JSON.stringify({ error: "user_rate_limited", message: "You've hit the assistant's limit for now. Try again in 12 minutes." }), {
+            status: 429,
+          }),
+      ) as unknown as typeof fetch,
+    );
+    await limited.send("hi");
+    expect(limited.turns.value[1]).toMatchObject({
+      status: "error",
+      error: { code: "user_rate_limited", message: "You've hit the assistant's limit for now. Try again in 12 minutes." },
+    });
+
+    const busy = chat(vi.fn(async () => new Response(JSON.stringify({ error: "rate_limited" }), { status: 429 })) as unknown as typeof fetch);
+    await busy.send("hi");
+    expect(busy.turns.value[1]).toMatchObject({ error: { code: "rate_limited" } });
+  });
+
   it("sends the earlier conversation with a follow-up", async () => {
     const fetchFn = vi.fn(async () => sseResponse([{ type: "TEXT_MESSAGE_CONTENT", delta: "Hi" }, { type: "RUN_FINISHED", usage: USAGE }]));
     const c = chat(fetchFn as unknown as typeof fetch);

@@ -2,6 +2,7 @@
 status: accepted
 date: 2026-12-09
 tags: [api, agent, privacy, security, components]
+superseded_by: [0066]
 ---
 
 # 65. Private AI build assistant: an orchestrator over app-computed data
@@ -21,6 +22,8 @@ Issue #766 asks for a chat panel, for invited accounts only (ADR 0064), that can
 5. **Our own small event stream.** Server-sent events with AG-UI-style names (`RUN_STARTED`, `STEP_STARTED/FINISHED`, `TEXT_MESSAGE_CONTENT`, `CARD`, `RUN_FINISHED`, `RUN_ERROR`), defined in `src/agent/protocol.ts`, rather than a dependency on AG-UI or a vendor SDK on the client.
 6. **The server gates and caps everything before the model.** `requireGrant("private")`, a same-origin check, JSON only, `AGENT_ENABLED` kill switch, a 256 KB body cap, a zod schema (20 messages, 1000 characters each), then turn caps (8 / 6), an output-token cap, `store: false`, and abort on disconnect. Errors are mapped to our own codes; OpenAI's messages are never forwarded. Logs carry counts, not text.
 7. **Nothing is persisted.** The chat is in memory only. The v3 UI only; classic gets no entry point.
+
+   **Superseded 2026-12-11:** the server now keeps one thing: a per-user message count for the per-user limit, under an HMAC of the Discord id, expiring within a day (ADR [0066](./0066-assistant-per-user-limits.md)). The chat itself is still in memory only.
 
 ## Consequences
 

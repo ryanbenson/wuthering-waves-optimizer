@@ -6,6 +6,7 @@
  */
 import {
   MaxTurnsExceededError,
+  ModelBehaviorError,
   OpenAIProvider,
   Runner,
   assistant,
@@ -17,6 +18,7 @@ import {
 } from "@openai/agents";
 import type { AgentCard, AgentErrorCode, AgentEvent, AgentSnapshot, AgentUsage } from "../../../src/agent/protocol.js";
 import type { AgentGameData } from "../../../src/agent/gameData.js";
+import { createTurnBudget, finishedResponse } from "./budget.js";
 import { createAgents, ORCHESTRATOR_MAX_TURNS, type AgentModels } from "./agents/index.js";
 import type { AgentConfig } from "./config.js";
 import { createRunContext } from "./context.js";
@@ -50,6 +52,16 @@ export function mapRunError(error: unknown): { code: AgentErrorCode; message: st
     return { code: "rate_limited", message: "The assistant is busy or out of budget right now. Try again later." };
   }
   return { code: "upstream_error", message: "Couldn't get an answer. Please try again." };
+}
+
+export const BUDGET_EXCEEDED_ERROR = {
+  code: "budget_exceeded",
+  message: "That question needed more work than one message allows. Try asking about one thing at a time.",
+} as const satisfies { code: AgentErrorCode; message: string };
+
+/** A model response that ended early, e.g. at the output token cap (#776). */
+export function isIncompleteResponse(error: unknown): boolean {
+  return error instanceof ModelBehaviorError && /response\.incomplete/.test(error.message);
 }
 
 export function usageFrom(
@@ -109,7 +121,10 @@ export function createStepTracker(emit: (event: AgentEvent) => void) {
 export type AgentTurnInput = {
   /** Called inside the turn, so a runner that fails to start ends as RUN_ERROR. */
   createRunner: () => Runner;
-  config: Pick<AgentConfig, "maxOutputTokens" | "reasoningEffort" | "pricePerMillion">;
+  config: Pick<
+    AgentConfig,
+    "maxOutputTokens" | "reasoningEffort" | "pricePerMillion" | "maxRequestsPerMessage" | "maxTokensPerMessage"
+  >;
   models: AgentModels;
   snapshot: AgentSnapshot;
   gameData: AgentGameData;
@@ -132,6 +147,10 @@ export type AgentTurnResult = {
   /** The mapped failure, or null. Null too when the run was stopped. */
   error: { code: AgentErrorCode; message: string } | null;
   aborted: boolean;
+  /** The reply hit the length limit and stops early (#776). */
+  truncated: boolean;
+  /** Which per-message cap stopped the run, if one did (#776). */
+  budgetHit: "requests" | "tokens" | null;
   /** The underlying failure, for logs only: never sent to the browser. */
   cause?: unknown;
 };
@@ -151,7 +170,24 @@ export async function runAgentTurn(input: AgentTurnInput): Promise<AgentTurnResu
     emit(event);
   };
   const steps = createStepTracker(send);
+  // The per-message budget (#776): every finished model response counts,
+  // orchestrator and advisor. Once it's used up, a response that asks for
+  // more work stops the run; a reply already written is let through.
+  const budget = createTurnBudget({ maxRequests: config.maxRequestsPerMessage, maxTokens: config.maxTokensPerMessage });
+  const stop = new AbortController();
+  if (signal?.aborted) stop.abort();
+  signal?.addEventListener("abort", () => stop.abort(), { once: true });
+  let budgetHit: AgentTurnResult["budgetHit"] = null;
+  const countResponse = (event: unknown) => {
+    const finished = finishedResponse(event);
+    if (!finished) return;
+    if (budget.count(finished.usage) && finished.wantsMore && !stop.signal.aborted) {
+      budgetHit = budget.exceeded();
+      stop.abort();
+    }
+  };
   const onEvent = (event: RunStreamEvent, parentId?: string) => {
+    countResponse(event);
     const called = calledTool(event);
     if (called) toolCalls.push(called.name);
     steps.handle(event, parentId);
@@ -168,6 +204,8 @@ export async function runAgentTurn(input: AgentTurnInput): Promise<AgentTurnResu
     cards,
     error: null,
     aborted: false,
+    truncated: false,
+    budgetHit: null,
   };
 
   send({ type: "RUN_STARTED" });
@@ -176,10 +214,11 @@ export async function runAgentTurn(input: AgentTurnInput): Promise<AgentTurnResu
       stream: true,
       context,
       maxTurns: ORCHESTRATOR_MAX_TURNS,
-      signal,
+      signal: stop.signal,
     });
     for await (const event of run) {
       if (event.type === "raw_model_stream_event") {
+        countResponse(event);
         const data = event.data as { type?: string; delta?: string };
         if (data.type === "output_text_delta" && data.delta) {
           text += data.delta;
@@ -191,18 +230,21 @@ export async function runAgentTurn(input: AgentTurnInput): Promise<AgentTurnResu
     }
     await run.completed;
     if (run.error) throw run.error;
-    steps.closeAll();
-    result.usage = usageFrom(run.state.usage, config);
-    // Sources: what the tools returned, plus the conversation, so numbers the
-    // user gave or an earlier answer already quoted count too.
-    const grounding = checkGrounding(text, [...context.toolOutputs, ...input.messages.map((m) => m.content)]);
-    result.checked = grounding.checked;
-    result.unverified = grounding.unverified;
-    send({ type: "RUN_FINISHED", usage: result.usage, ...(grounding.unverified.length ? { unverified: grounding.unverified } : {}) });
+    // A stopped stream can end without throwing; the catch sorts out why it stopped.
+    if (stop.signal.aborted) throw new Error("run stopped");
+    finish(false);
   } catch (error) {
     steps.closeAll();
+    result.usage = usageFrom(budget.used(), config);
     if (signal?.aborted) {
       result.aborted = true;
+    } else if (budgetHit) {
+      result.budgetHit = budgetHit;
+      result.error = { ...BUDGET_EXCEEDED_ERROR };
+      send({ type: "RUN_ERROR", ...result.error });
+    } else if (isIncompleteResponse(error) && text.trim()) {
+      // The reply was cut off at the output cap: keep what was written and say so (#776).
+      finish(true);
     } else {
       result.error = mapRunError(error);
       result.cause = error;
@@ -211,4 +253,22 @@ export async function runAgentTurn(input: AgentTurnInput): Promise<AgentTurnResu
   }
   result.text = text;
   return result;
+
+  function finish(truncated: boolean) {
+    steps.closeAll();
+    // Counted from every model response, so the advisor's requests are included.
+    result.usage = usageFrom(budget.used(), config);
+    result.truncated = truncated;
+    // Sources: what the tools returned, plus the conversation, so numbers the
+    // user gave or an earlier answer already quoted count too.
+    const grounding = checkGrounding(text, [...context.toolOutputs, ...input.messages.map((m) => m.content)]);
+    result.checked = grounding.checked;
+    result.unverified = grounding.unverified;
+    send({
+      type: "RUN_FINISHED",
+      usage: result.usage,
+      ...(grounding.unverified.length ? { unverified: grounding.unverified } : {}),
+      ...(truncated ? { truncated: true } : {}),
+    });
+  }
 }

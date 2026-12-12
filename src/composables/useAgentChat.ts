@@ -32,6 +32,8 @@ export type ChatTurn = {
   usage?: AgentUsage;
   /** Numbers in the answer the server couldn't trace to a tool or the conversation (#770). */
   unverified?: string[];
+  /** The reply hit the length limit and stops early (#776). */
+  truncated?: boolean;
 };
 
 export type AgentChatDeps = {
@@ -49,7 +51,9 @@ const ERROR_MESSAGES: Record<AgentErrorCode, string> = {
   not_configured: "The assistant isn't set up on this server.",
   bad_request: "That message couldn't be sent. Try a shorter question or start a new chat.",
   rate_limited: "The assistant is busy or out of budget right now. Try again later.",
+  user_rate_limited: "You've hit the assistant's limit for now. Try again later.",
   too_many_steps: "That question needed too many steps. Try asking something narrower.",
+  budget_exceeded: "That question needed more work than one message allows. Try asking about one thing at a time.",
   upstream_error: "Couldn't get an answer. Please try again.",
 };
 
@@ -63,12 +67,16 @@ function errorFromStatus(status: number, body: { error?: string; message?: strin
           ? "disabled"
           : body?.error === "not_configured" || status === 404
             ? "not_configured"
-            : status === 429
+            : status === 429 && body?.error === "user_rate_limited"
+              ? "user_rate_limited"
+              : status === 429
               ? "rate_limited"
               : status >= 500
                 ? "upstream_error"
                 : "bad_request";
-  return { code, message: ERROR_MESSAGES[code] };
+  // The per-user limit's message says when it resets ("Try again in 12 minutes").
+  const message = code === "user_rate_limited" && typeof body?.message === "string" ? body.message.slice(0, 200) : ERROR_MESSAGES[code];
+  return { code, message };
 }
 
 /** The history sent with a message: finished turns only, newest last, capped. */
@@ -127,6 +135,7 @@ export function createAgentChat(deps: AgentChatDeps) {
         if (Array.isArray(event.unverified) && event.unverified.length) {
           turn.unverified = event.unverified.filter((n): n is string => typeof n === "string").slice(0, 10);
         }
+        if (event.truncated === true) turn.truncated = true;
         totalUsage.value = {
           requests: totalUsage.value.requests + event.usage.requests,
           inputTokens: totalUsage.value.inputTokens + event.usage.inputTokens,
