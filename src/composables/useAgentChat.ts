@@ -8,6 +8,7 @@ import {
   type AgentChatMessage,
   type AgentErrorCode,
   type AgentEvent,
+  type AgentRemaining,
   type AgentSnapshot,
   type AgentUsage,
 } from "../agent/protocol";
@@ -79,6 +80,25 @@ function errorFromStatus(status: number, body: { error?: string; message?: strin
   return { code, message };
 }
 
+/** `remaining` from RUN_STARTED when it's well formed, otherwise null. */
+function readRemaining(value: unknown): AgentRemaining | null {
+  const v = value as Partial<AgentRemaining> | null | undefined;
+  const ok = (n: unknown) => typeof n === "number" && Number.isFinite(n) && n >= 0;
+  return v && ok(v.hour) && ok(v.day) ? { hour: Math.floor(v.hour as number), day: Math.floor(v.day as number) } : null;
+}
+
+/**
+ * The warning under the input when the user is near the limit (#778): the
+ * window with fewer messages left, once it's at `threshold` or below.
+ */
+export function remainingNotice(remaining: AgentRemaining | null, threshold = 5): string | null {
+  if (!remaining) return null;
+  const [count, window] = remaining.day <= remaining.hour ? [remaining.day, "today"] : [remaining.hour, "this hour"];
+  if (count > threshold) return null;
+  if (count === 0) return `No messages left ${window}`;
+  return `${count} message${count === 1 ? "" : "s"} left ${window}`;
+}
+
 /** The history sent with a message: finished turns only, newest last, capped. */
 export function historyFor(turns: ChatTurn[]): AgentChatMessage[] {
   const usable = turns.filter((t) => t.role === "user" || ((t.status === "done" || t.status === "stopped") && t.text.trim()));
@@ -96,6 +116,8 @@ export function historyFor(turns: ChatTurn[]): AgentChatMessage[] {
 export function createAgentChat(deps: AgentChatDeps) {
   const turns: Ref<ChatTurn[]> = ref([]);
   const totalUsage = ref<AgentUsage>({ requests: 0, inputTokens: 0, outputTokens: 0, costUsd: 0 });
+  /** Messages left this hour and day, from the latest reply (#778); null when unknown. */
+  const remaining = ref<AgentRemaining | null>(null);
   let controller: AbortController | null = null;
   let nextId = 1;
 
@@ -108,6 +130,9 @@ export function createAgentChat(deps: AgentChatDeps) {
 
   function apply(turn: ChatTurn, event: AgentEvent) {
     switch (event.type) {
+      case "RUN_STARTED":
+        remaining.value = readRemaining(event.remaining);
+        break;
       case "STEP_STARTED":
         if (!turn.steps.some((s) => s.id === event.id)) {
           turn.steps.push({ id: event.id, label: event.label, ...(event.parentId ? { parentId: event.parentId } : {}), done: false });
@@ -173,6 +198,8 @@ export function createAgentChat(deps: AgentChatDeps) {
       });
       if (!response.ok || !response.body) {
         const body = await response.json().catch(() => null);
+        // The refusal says when to try again; drop counts it may contradict.
+        if (response.status === 429) remaining.value = null;
         turn().status = "error";
         turn().error = errorFromStatus(response.status, body);
         return;
@@ -239,7 +266,7 @@ export function createAgentChat(deps: AgentChatDeps) {
     totalUsage.value = { requests: 0, inputTokens: 0, outputTokens: 0, costUsd: 0 };
   }
 
-  return { turns, running, totalUsage, send, stop, retry, reset };
+  return { turns, running, totalUsage, remaining, send, stop, retry, reset };
 }
 
 export type AgentChat = ReturnType<typeof createAgentChat>;

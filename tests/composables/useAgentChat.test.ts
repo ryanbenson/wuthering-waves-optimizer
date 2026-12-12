@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { createAgentChat, historyFor, type ChatTurn } from "../../src/composables/useAgentChat";
+import { createAgentChat, historyFor, remainingNotice, type ChatTurn } from "../../src/composables/useAgentChat";
 import { emptyAgentSnapshot, encodeAgentEvent, type AgentEvent } from "../../src/agent/protocol";
 
 function sseResponse(events: AgentEvent[], split = 7): Response {
@@ -124,6 +124,24 @@ describe("useAgentChat", () => {
     expect(busy.turns.value[1]).toMatchObject({ error: { code: "rate_limited" } });
   });
 
+  it("keeps the messages left from RUN_STARTED, and drops them on a refusal (#778)", async () => {
+    let next: Response = sseResponse([{ type: "RUN_STARTED", remaining: { hour: 3, day: 40 } }, { type: "RUN_FINISHED", usage: USAGE }]);
+    const c = chat(vi.fn(async () => next) as unknown as typeof fetch);
+    expect(c.remaining.value).toBeNull();
+    await c.send("hi");
+    expect(c.remaining.value).toEqual({ hour: 3, day: 40 });
+
+    next = sseResponse([{ type: "RUN_STARTED", remaining: { hour: "x" } } as unknown as AgentEvent, { type: "RUN_FINISHED", usage: USAGE }]);
+    await c.send("again");
+    expect(c.remaining.value).toBeNull();
+
+    next = sseResponse([{ type: "RUN_STARTED", remaining: { hour: 1, day: 9 } }, { type: "RUN_FINISHED", usage: USAGE }]);
+    await c.send("once more");
+    next = new Response(JSON.stringify({ error: "user_rate_limited", message: "Try again in 5 minutes." }), { status: 429 });
+    await c.send("too many");
+    expect(c.remaining.value).toBeNull();
+  });
+
   it("sends the earlier conversation with a follow-up", async () => {
     const fetchFn = vi.fn(async () => sseResponse([{ type: "TEXT_MESSAGE_CONTENT", delta: "Hi" }, { type: "RUN_FINISHED", usage: USAGE }]));
     const c = chat(fetchFn as unknown as typeof fetch);
@@ -193,6 +211,20 @@ describe("useAgentChat", () => {
     expect(c.turns.value).toEqual([]);
     c.reset();
     expect(c.totalUsage.value.requests).toBe(0);
+  });
+});
+
+describe("remainingNotice (#778)", () => {
+  it("says nothing until a window has 5 or fewer left", () => {
+    expect(remainingNotice(null)).toBeNull();
+    expect(remainingNotice({ hour: 6, day: 100 })).toBeNull();
+  });
+
+  it("names the window with fewer messages left", () => {
+    expect(remainingNotice({ hour: 3, day: 100 })).toBe("3 messages left this hour");
+    expect(remainingNotice({ hour: 20, day: 4 })).toBe("4 messages left today");
+    expect(remainingNotice({ hour: 1, day: 1 })).toBe("1 message left today");
+    expect(remainingNotice({ hour: 0, day: 50 })).toBe("No messages left this hour");
   });
 });
 

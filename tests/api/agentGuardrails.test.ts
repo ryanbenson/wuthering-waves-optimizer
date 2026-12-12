@@ -58,8 +58,8 @@ describe("checkUserLimit (#776)", () => {
     const store = createMemoryStore();
     const now = at("2026-12-11T10:15:00Z");
     const check = () => checkUserLimit({ userId: "42", secret: "s", limits, store, now });
-    expect(await check()).toEqual({ allowed: true });
-    expect(await check()).toEqual({ allowed: true });
+    expect(await check()).toEqual({ allowed: true, remaining: { hour: 1, day: 2 } });
+    expect(await check()).toEqual({ allowed: true, remaining: { hour: 0, day: 1 } });
     expect(await check()).toEqual({ allowed: false, window: "hour", retryAfterSeconds: 45 * 60 });
   });
 

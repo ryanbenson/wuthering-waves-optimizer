@@ -9,7 +9,7 @@
  * user's message limit (#776), so a malformed request doesn't use it up.
  */
 import { getGlobalTraceProvider, type Runner } from "@openai/agents";
-import { AGENT_MAX_BODY_BYTES, encodeAgentEvent, type AgentErrorCode, type AgentEvent } from "../../../src/agent/protocol.js";
+import { AGENT_MAX_BODY_BYTES, encodeAgentEvent, type AgentErrorCode, type AgentEvent, type AgentRemaining } from "../../../src/agent/protocol.js";
 import type { AgentGameData } from "../../../src/agent/gameData.js";
 import type { AuthConfig } from "../config.js";
 import { isSameOrigin, requireGrant } from "../handlers.js";
@@ -77,6 +77,7 @@ export async function handleAgentChat(request: Request, deps: AgentChatDeps): Pr
     return refuse(400, "bad_request", "Invalid JSON.");
   }
 
+  let remaining: AgentRemaining | undefined;
   if (deps.limitStore && deps.authConfig) {
     const limit = await checkUserLimit({
       userId: access.session.sub,
@@ -90,7 +91,8 @@ export async function handleAgentChat(request: Request, deps: AgentChatDeps): Pr
         "Retry-After": String(limit.retryAfterSeconds),
       });
     }
-    if (limit.storeError) deps.log?.({ event: "agent_limit_store_error", error: limit.storeError });
+    if ("storeError" in limit) deps.log?.({ event: "agent_limit_store_error", error: limit.storeError });
+    else remaining = limit.remaining;
   }
 
   let gameData: AgentGameData;
@@ -126,6 +128,7 @@ export async function handleAgentChat(request: Request, deps: AgentChatDeps): Pr
         messages: parsed.messages,
         emit,
         signal: abort.signal,
+        remaining,
       });
       if (turn.error) {
         const cause = turn.cause;

@@ -16,7 +16,7 @@ import {
   type AgentInputItem,
   type RunStreamEvent,
 } from "@openai/agents";
-import type { AgentCard, AgentErrorCode, AgentEvent, AgentSnapshot, AgentUsage } from "../../../src/agent/protocol.js";
+import type { AgentCard, AgentErrorCode, AgentEvent, AgentRemaining, AgentSnapshot, AgentUsage } from "../../../src/agent/protocol.js";
 import type { AgentGameData } from "../../../src/agent/gameData.js";
 import { createTurnBudget, finishedResponse } from "./budget.js";
 import { createAgents, ORCHESTRATOR_MAX_TURNS, type AgentModels } from "./agents/index.js";
@@ -131,6 +131,8 @@ export type AgentTurnInput = {
   messages: ChatRequest["messages"];
   emit: (event: AgentEvent) => void;
   signal?: AbortSignal;
+  /** Messages the user has left, sent on RUN_STARTED (#778). */
+  remaining?: AgentRemaining;
 };
 
 export type AgentTurnResult = {
@@ -208,7 +210,7 @@ export async function runAgentTurn(input: AgentTurnInput): Promise<AgentTurnResu
     budgetHit: null,
   };
 
-  send({ type: "RUN_STARTED" });
+  send(input.remaining ? { type: "RUN_STARTED", remaining: input.remaining } : { type: "RUN_STARTED" });
   try {
     const run = await input.createRunner().run(orchestrator, toAgentInput(input.messages), {
       stream: true,

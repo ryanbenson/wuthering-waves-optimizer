@@ -352,8 +352,12 @@ describe("guardrails (#776)", () => {
     const store = createMemoryStore();
     const { createRunner } = scripted(new ScriptedModel([[assistantMessage("One.")], [assistantMessage("Two.")]]));
     const d = deps({ createRunner, limitStore: store, agentConfig: { ...AGENT, userLimits: { perHour: 2, perDay: 10 } } });
-    expect((await handleAgentChat(await chatRequest(), d)).status).toBe(200);
-    expect((await handleAgentChat(await chatRequest(), d)).status).toBe(200);
+    const first = await handleAgentChat(await chatRequest(), d);
+    expect(first.status).toBe(200);
+    // #778: the first event says how many messages are left.
+    expect((await readEvents(first))[0]).toEqual({ type: "RUN_STARTED", remaining: { hour: 1, day: 9 } });
+    const second = await handleAgentChat(await chatRequest(), d);
+    expect((await readEvents(second))[0]).toEqual({ type: "RUN_STARTED", remaining: { hour: 0, day: 8 } });
     const refused = await handleAgentChat(await chatRequest(), d);
     expect(refused.status).toBe(429);
     expect(Number(refused.headers.get("retry-after"))).toBeGreaterThan(0);
@@ -375,6 +379,8 @@ describe("guardrails (#776)", () => {
     const response = await handleAgentChat(await chatRequest(), deps({ createRunner, limitStore: failing, log: (line) => lines.push(line) }));
     expect(response.status).toBe(200);
     expect(lines).toContainEqual({ event: "agent_limit_store_error", error: "store down" });
+    // No counts to report (#778).
+    expect((await readEvents(response))[0]).toEqual({ type: "RUN_STARTED" });
   });
 
   it("reads the limits and the Upstash store from the environment", () => {

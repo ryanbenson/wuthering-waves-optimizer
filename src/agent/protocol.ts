@@ -64,8 +64,12 @@ export type AgentUsage = {
   costUsd: number | null;
 };
 
+/** Messages this user has left in the current hour and day (#778). */
+export type AgentRemaining = { hour: number; day: number };
+
 export type AgentEvent =
-  | { type: "RUN_STARTED" }
+  /** `remaining`: absent when the server couldn't count (no store, or it failed). */
+  | { type: "RUN_STARTED"; remaining?: AgentRemaining }
   | { type: "STEP_STARTED"; id: string; label: string; parentId?: string }
   | { type: "STEP_FINISHED"; id: string }
   | { type: "TEXT_MESSAGE_CONTENT"; delta: string }

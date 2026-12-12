@@ -22,6 +22,8 @@ ADR 0065 kept no server-side state at all. A per-user limit needs a count that e
 5. **Keys hold no identity**: an HMAC of the Discord id with the session secret, and they expire with their window (a day at most). Nothing else is stored.
 6. **If the store fails, the message is allowed** and the failure is logged. The per-message budget and the OpenAI spending cap still bound the cost, and a store outage shouldn't switch the assistant off.
 
+**Extended 2026-12-12 (#778):** an allowed message now reports the messages left (`RUN_STARTED.remaining`), and the panel warns once a window has 5 or fewer. Still counters only: nothing new is stored.
+
 ## Consequences
 
 - Pros: one message has a hard ceiling; one person can't exhaust the budget for everyone; the store is free at this size (about 4 commands per message against a 500K a month free tier) and needs no package; a cut-off answer keeps its text.
