@@ -2278,6 +2278,9 @@ export default defineComponent({
 // to behave as if it were still a direct child of the outer grid, unchanged.
 .calculations__body--legacy {
   display: contents;
+  // No box, so nothing to clip: drops the base class's overflow: hidden, which
+  // made Cypress read everything inside as hidden by a 0x0 parent.
+  overflow: visible;
 }
 
 .calculations__screens {
