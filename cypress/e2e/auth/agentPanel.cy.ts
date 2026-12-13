@@ -80,7 +80,7 @@ describe("Private build assistant", () => {
 
     cy.wait("@chat").its("request.body").should((body) => {
       expect(body.messages).to.have.length(1);
-      expect(body.snapshot).to.have.property("version", 3);
+      expect(body.snapshot).to.have.property("version", 4);
       expect(body.snapshot).to.have.property("roster");
     });
     cy.get("[data-test-agent-message=user]").should("have.length", 1);
@@ -223,6 +223,46 @@ describe("Private build assistant", () => {
     cy.wait("@low");
     cy.get("[data-test-agent-remaining]").should("have.text", "2 messages left this hour");
     cy.get("[data-test-agent-composer]").should("not.contain.text", "Enter to send");
+  });
+
+  it("suggests follow-up questions under a finished answer, and hides them on an error (#781)", () => {
+    stubSession(SIGNED_IN);
+    cy.intercept("POST", "/api/agent/chat", {
+      statusCode: 200,
+      headers: { "content-type": "text/event-stream" },
+      body: sse([
+        { type: "RUN_STARTED" },
+        { type: "TEXT_MESSAGE_CONTENT", delta: "Start with your main damage dealer." },
+        { type: "RUN_FINISHED", usage: { requests: 1, inputTokens: 10, outputTokens: 5, costUsd: 0 } },
+      ]),
+    }).as("chat");
+    visit("/");
+    cy.wait("@session");
+    cy.get("[data-test-nav-agent]").click();
+    cy.get("[data-test-agent-starter]").first().invoke("text").then((raw) => {
+      const asked = raw.trim();
+      cy.get("[data-test-agent-starter]").first().click();
+      cy.wait("@chat");
+      // Up to three, and never the question just asked.
+      cy.get("[data-test-agent-followup]")
+        .should("have.length.within", 1, 3)
+        .each(($chip) => expect($chip.text().trim()).not.to.equal(asked));
+    });
+
+    cy.intercept("POST", "/api/agent/chat", {
+      statusCode: 200,
+      headers: { "content-type": "text/event-stream" },
+      body: sse([{ type: "RUN_STARTED" }, { type: "RUN_ERROR", code: "too_many_steps", message: "That question needed too many steps." }]),
+    }).as("failed");
+    cy.get("[data-test-agent-followup]").first().invoke("text").then((raw) => {
+      const followUp = raw.trim();
+      cy.get("[data-test-agent-followup]").first().click();
+      cy.wait("@failed").its("request.body.messages").should((messages) => {
+        expect(messages[messages.length - 1]).to.deep.equal({ role: "user", content: followUp });
+      });
+    });
+    cy.get("[data-test-agent-error]").should("exist");
+    cy.get("[data-test-agent-followups]").should("not.exist");
   });
 
   it("shows an error with Retry, and sign in again on 401", () => {

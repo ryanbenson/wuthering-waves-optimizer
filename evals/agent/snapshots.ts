@@ -80,7 +80,21 @@ function carlotta(build: Partial<NonNullable<AgentSnapshot["build"]>> = {}): Age
         { key: "critDmg", label: "Crit. DMG", value: "236.8%" },
         { key: "energyRegen", label: "Energy Regen", value: "118.6%" },
       ],
-      rotation: { damage: 812345.67, damageType: "Average" },
+      rotation: {
+        damage: 812345.67,
+        damageType: "Average",
+        label: "Standard rotation",
+        // Made-up shares that add up to less than 100 (the rest is smaller attacks).
+        topAttacks: [
+          { label: "Death Knell DMG", type: "Resonance Liberation", damage: 255888.89, times: 1, sharePct: 31.5 },
+          { label: "Fatal Finale DMG", type: "Resonance Liberation", damage: 160032.1, times: 1, sharePct: 19.7 },
+          { label: "Art of Violence DMG", type: "Forte Circuit", damage: 121039.5, times: 2, sharePct: 14.9 },
+          { label: "Chromatic Splendor DMG", type: "Forte Circuit", damage: 79608.88, times: 1, sharePct: 9.8 },
+          { label: "Wintertime Aria DMG", type: "Intro Skill", damage: 46303.7, times: 1, sharePct: 5.7 },
+          { label: "Necessary Measures Stage 3 DMG", type: "Basic Attack", damage: 31681.48, times: 1, sharePct: 3.9 },
+        ],
+      },
+      enemy: { level: 90, type: "Calamity", resistancePct: 10 },
       prioritySubstats: ["Crit Rate", "Crit DMG", "ATK%"],
       ...build,
     },
@@ -89,6 +103,13 @@ function carlotta(build: Partial<NonNullable<AgentSnapshot["build"]>> = {}): Age
       { key: "Zhezhi", name: "Zhezhi", level: "90", sequence: 0 },
       { key: "Shorekeeper", name: "Shorekeeper", level: "90", sequence: 0 },
     ],
+    // Crit DMG ahead of Crit Rate at 68.4% rate; ATK% last (#781).
+    substatRolls: [
+      { stat: "Crit DMG", rollValue: 15.12, gainPct: 4.31 },
+      { stat: "Crit Rate", rollValue: 7.53, gainPct: 3.87 },
+      { stat: "ATK%", rollValue: 8.82, gainPct: 2.46 },
+    ],
+    nextSequence: { sequence: 1, gainPct: 11.6 },
   };
 }
 
@@ -139,6 +160,8 @@ export function weakEchoes(): AgentSnapshot {
 /** A build with no rotation chosen: nothing can be measured. */
 export function noRotation(): AgentSnapshot {
   const snapshot = carlotta({ rotation: null });
+  snapshot.substatRolls = [];
+  snapshot.nextSequence = null;
   snapshot.echoUpgrades = snapshot.build!.echoes.map((current, slot) => ({ slot, current, missingPrioritySubstats: [], candidates: [] }));
   return snapshot;
 }
@@ -168,6 +191,7 @@ export function cartethyia(): AgentSnapshot {
         { key: "totalCritRate", label: "Crit Rate", value: "75.5%" },
       ],
       rotation: { damage: 142097.76, damageType: "Average" },
+      enemy: { level: 90, type: "Calamity", resistancePct: 10 },
       prioritySubstats: ["Crit Rate", "HP%"],
     },
     roster: [{ key: "Cartethyia", name: "Cartethyia", level: "90", sequence: 0 }],

@@ -8,7 +8,10 @@ import { getContext } from "../../api/_lib/agent/tools/getContext";
 import { getCurrentBuild } from "../../api/_lib/agent/tools/getCurrentBuild";
 import { getRecommendedTeams } from "../../api/_lib/agent/tools/getRecommendedTeams";
 import { ALL_TOOLS, stepLabelFor } from "../../api/_lib/agent/tools/index";
+import { getNextSequenceValue } from "../../api/_lib/agent/tools/getNextSequenceValue";
 import { rankEchoUpgrades } from "../../api/_lib/agent/tools/rankEchoUpgrades";
+import { rankSubstatRolls } from "../../api/_lib/agent/tools/rankSubstatRolls";
+import { checkGrounding } from "../../api/_lib/agent/grounding";
 import { showCharacterCard, showEchoCard, showTeamCard, showWeaponCard } from "../../api/_lib/agent/tools/showCards";
 import { emptyAgentSnapshot, type AgentEvent, type AgentSnapshot } from "../../src/agent/protocol";
 import { gameData, snapshot } from "./agentFixtures";
@@ -36,8 +39,44 @@ describe("agent tools (ADR 0065)", () => {
     const build = getCurrentBuild.execute({}, context) as any;
     expect(build.weapon).toMatchObject({ key: "StaticMist", refinement: 1 });
     expect(build.echoes[0]).toMatchObject({ slot: 1, echoId: "e1", substats: ["ATK% 7.9", "HP 470"], score: 21 });
-    expect(build.rotationDamage).toEqual({ damage: 812346, type: "Average" });
+    expect(build.rotationDamage).toEqual({
+      damage: 812346,
+      type: "Average",
+      measuredOn: "Standard rotation",
+      topAttacks: [
+        { attack: "Death Knell DMG", type: "Resonance Liberation", damage: 255889, timesUsed: 1, sharePct: 31.5 },
+        { attack: "Art of Violence DMG", type: "Forte Circuit", damage: 121040, timesUsed: 2, sharePct: 14.9 },
+      ],
+    });
+    expect(build.enemy).toEqual({ level: 90, type: "Calamity", resistancePct: 10 });
     expect(getCurrentBuild.execute({}, run(emptyAgentSnapshot("Carlotta")).context)).toMatchObject({ error: "no_build" });
+  });
+
+  it("rank_substat_rolls returns the snapshot's rolls, rounded, and says why when there are none (#781)", () => {
+    const { context } = run();
+    const result = rankSubstatRolls.execute({}, context) as any;
+    expect(result.measuredOn).toBe("Standard rotation");
+    expect(result.rolls).toEqual([
+      { stat: "Crit DMG", rollValue: 15.1, gainPct: 4.31 },
+      { stat: "Crit Rate", rollValue: 7.5, gainPct: 3.87 },
+    ]);
+    // The numbers it gives pass the grounding check when quoted.
+    expect(checkGrounding("A Crit DMG roll adds 4.31%, Crit Rate 3.87%.", [JSON.stringify(result)]).unverified).toEqual([]);
+
+    const none = snapshot({ substatRolls: [] });
+    expect(rankSubstatRolls.execute({}, run(none).context)).toMatchObject({ error: "nothing_to_measure" });
+    expect(rankSubstatRolls.execute({}, run(emptyAgentSnapshot("Carlotta")).context)).toMatchObject({ error: "no_build" });
+  });
+
+  it("get_next_sequence_value returns the next node's gain, and nothing at max sequence (#781)", () => {
+    const { context } = run();
+    const result = getNextSequenceValue.execute({}, context) as any;
+    expect(result).toMatchObject({ currentSequence: 1, nextSequence: 2, gainPct: 8.4, measuredOn: "Standard rotation" });
+    expect(result.covers).toMatch(/buffs/);
+    expect(checkGrounding("S2 adds about 8.4% to your rotation.", [JSON.stringify(result)]).unverified).toEqual([]);
+
+    expect(getNextSequenceValue.execute({}, run(snapshot({ nextSequence: null })).context)).toMatchObject({ error: "max_sequence" });
+    expect(getNextSequenceValue.execute({}, run(emptyAgentSnapshot("Carlotta")).context)).toMatchObject({ error: "no_build" });
   });
 
   it("find_game_data matches partial names across kinds", () => {

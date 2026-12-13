@@ -8,9 +8,16 @@
  * inventory never leaves the browser; only the user's equipped echoes, a few
  * ranked replacement candidates and tuning picks are included.
  */
-import { buildCharacterCalculationContext, resolveCharacterEchoes, resolveTeamEnemyConfig } from "../calculator/buildCharacterContext";
+import {
+  buildCharacterCalculationContext,
+  resolveCharacterEchoes,
+  resolveEnemyResistForElement,
+  resolveTeamEnemyConfig,
+} from "../calculator/buildCharacterContext";
 import { toLiveStatValues, type LiveStatValues } from "../calculator/buildOnlyStats";
-import type { LiveResultBarDamageType } from "../calculator/liveResultBar";
+import { ATTACK_DAMAGE_FIELD, type LiveResultBarDamageType } from "../calculator/liveResultBar";
+import { applyToggleUpdates, nextChainLevelUpdates, type ResonanceChainBuffDef } from "../calculator/resonanceChainLevels";
+import { filterBuffsForStance, resolveActiveStance } from "../calculator/stances";
 import { formatLiveStatValue } from "../calculator/statSplit";
 import { characterPickerRoster, getCharByName } from "../characters/characters";
 import { resolveCharacterSubstatWeights } from "../characters/substatPriorities";
@@ -18,6 +25,7 @@ import { mainEchoesData } from "../echoes";
 import { estimateEchoSwapImpactBatch } from "../echoes/echoImpact";
 import { getEchoEquippedBy } from "../echoes/equippedBy";
 import { getSubstatScoreGrade } from "../echoes/rating";
+import { createSubstatMeasurer, typicalSubstatRoll, type SubstatMeasurer } from "../echoes/substatRollValue";
 import { getEchoSetLabelByType, getEchoSubStatEntries, getReadableSubStatLabel } from "../echoes/stats";
 import { ECHO_SUBSTAT_SLOTS, TUNING_GOAL_PRESETS, getUnfinishedEchoTag, goalOdds } from "../echoes/tuningOdds";
 import { estimateWeaponSwapImpactBatch } from "../weapons/weaponImpact";
@@ -28,9 +36,12 @@ import {
   type AgentBuild,
   type AgentEcho,
   type AgentEchoUpgrade,
+  type AgentNextSequence,
   type AgentRosterEntry,
+  type AgentRotationAttack,
   type AgentSnapshot,
   type AgentStat,
+  type AgentSubstatRoll,
   type AgentTuningPick,
   type AgentWeaponOption,
 } from "./protocol";
@@ -50,6 +61,20 @@ export type SnapshotInputs = {
 export const ECHO_CANDIDATES_PER_SLOT = 6;
 export const ECHO_REPLACEMENTS_KEPT = 3;
 export const TUNING_PICKS = 5;
+export const ROTATION_TOP_ATTACKS = 6;
+
+/** Attack types in the words the game uses; anything else is passed as it is. */
+const ATTACK_TYPE_LABELS: Record<string, string> = {
+  Basic: "Basic Attack",
+  Heavy: "Heavy Attack",
+  Skill: "Resonance Skill",
+  Liberation: "Resonance Liberation",
+  Forte: "Forte Circuit",
+  Intro: "Intro Skill",
+  Outro: "Outro Skill",
+  Echo: "Echo Skill",
+  TuneBreak: "Tune Break",
+};
 
 const RARITY_BUCKETS: Array<[string, number]> = [
   ["five", 5],
@@ -218,6 +243,90 @@ export function linkEquippedToInventory(equipped: any[], inventoryEchoes: any[])
   });
 }
 
+/** One attack's damage of the given type, read the way aggregateRotationDamage adds it up. */
+function attackDamage(attack: any, damageType: LiveResultBarDamageType): number {
+  const damage = attack?.damage;
+  if (attack?.type === "ElementalEffect" && damage?.damage !== undefined && damage?.totalDamage === undefined) {
+    return Number(damage.damage) || 0;
+  }
+  return Number(damage?.[ATTACK_DAMAGE_FIELD[damageType]]) || 0;
+}
+
+/**
+ * The rotation's biggest attacks (#781), from the same run the Live Result
+ * Bar's number comes from. Repeats of one attack (same key and label) are
+ * merged; switched-off and no-damage entries are left out. `sharePct` is the
+ * percent of `total`, so the shares of every attack add up to 100.
+ */
+export function topRotationAttacks(
+  attacks: any[],
+  damageType: LiveResultBarDamageType,
+  total: number,
+  limit = ROTATION_TOP_ATTACKS,
+): AgentRotationAttack[] {
+  if (!(total > 0)) return [];
+  const merged = new Map<string, { label: string; type: string; damage: number; times: number }>();
+  for (const attack of attacks ?? []) {
+    if (attack?.originalIsEnabled === false) continue;
+    const damage = attackDamage(attack, damageType);
+    if (!(damage > 0)) continue;
+    const label = String(attack.label ?? attack.name ?? attack.key ?? "Attack");
+    const id = `${attack.key ?? ""}|${label}`;
+    const entry = merged.get(id) ?? { label, type: ATTACK_TYPE_LABELS[attack.type] ?? String(attack.type ?? ""), damage: 0, times: 0 };
+    entry.damage += damage;
+    // An attack listed more than once (or with a count) is merged, so say how
+    // many uses the total covers: "173,753" alone reads as one hit.
+    entry.times += Math.max(1, Number(attack.count) || 1);
+    merged.set(id, entry);
+  }
+  return [...merged.values()]
+    .sort((a, b) => b.damage - a.damage)
+    .slice(0, limit)
+    .map((entry) => ({ ...entry, sharePct: (entry.damage / total) * 100 }));
+}
+
+/**
+ * One average roll of each priority substat, added to a copy of the build and
+ * measured against the rotation (ADR 0057's method, #781), biggest gain first.
+ */
+export async function measureSubstatRolls(measurer: SubstatMeasurer, priorityKeys: string[]): Promise<AgentSubstatRoll[]> {
+  const rolls = await Promise.all(
+    priorityKeys.map(async (key) => {
+      const rollValue = typicalSubstatRoll(key);
+      const delta = await measurer.measure({ [key]: rollValue });
+      return { stat: getReadableSubStatLabel(key), rollValue, gainPct: (delta / measurer.baseline) * 100 };
+    }),
+  );
+  return rolls.sort((a, b) => b.gainPct - a.gainPct);
+}
+
+/**
+ * The next sequence node switched on, as the chain track would switch it on
+ * (shared rules in resonanceChainLevels.ts), and the rotation re-measured on
+ * a copy of the characters (#781). Counts only what the node's buffs do to
+ * the rotation as written. Null at max sequence or with nothing to measure.
+ */
+export async function measureNextSequence(
+  inputs: SnapshotInputs,
+  chosenChar: any,
+  enemyConfig: ReturnType<typeof resolveTeamEnemyConfig>,
+  preference: { target: any; damageType: LiveResultBarDamageType },
+  baseline: number,
+): Promise<AgentNextSequence | null> {
+  const { characterKey, characters, inventoryEchoes } = inputs;
+  const record = characterKey ? characters?.[characterKey] : null;
+  if (!characterKey || !record || !(baseline > 0)) return null;
+  const stance = record.activeStance ?? resolveActiveStance(chosenChar?.basic?.stances, undefined, record.buffs);
+  const chainDefs: ResonanceChainBuffDef[] = filterBuffsForStance(chosenChar?.resonanceChains ?? [], stance);
+  const next = nextChainLevelUpdates(chainDefs, record.resonanceChains);
+  // Sequences run 1-6; anything else means chain data the track can't place.
+  if (!next || next.level < 1 || next.level > 6) return null;
+  const copy = { ...characters, [characterKey]: applyToggleUpdates(record, next.updates) };
+  const measurer = await createSubstatMeasurer(characterKey, copy, enemyConfig, inventoryEchoes, preference);
+  if (!measurer) return null;
+  return { sequence: next.level, gainPct: ((measurer.baseline - baseline) / baseline) * 100 };
+}
+
 export async function buildAgentSnapshot(inputs: SnapshotInputs): Promise<AgentSnapshot> {
   const { characterKey, characters, inventoryEchoes, settingsConfig } = inputs;
   const snapshot = emptyAgentSnapshot(characterKey);
@@ -266,6 +375,18 @@ export async function buildAgentSnapshot(inputs: SnapshotInputs): Promise<AgentS
     }
   }
 
+  // The rotation itself, its biggest attacks, and what one roll of each priority
+  // substat adds, from one baseline run on the Live Result Bar's target (#781).
+  const measurer = await createSubstatMeasurer(characterKey, characters, enemyConfig, inventoryEchoes, preference);
+  if (measurer) {
+    rotation = {
+      damage: rotation?.damage ?? measurer.baseline,
+      damageType: preference.damageType,
+      label: measurer.label,
+      ...(measurer.isRotation ? { topAttacks: topRotationAttacks(measurer.attacks, preference.damageType, measurer.baseline) } : {}),
+    };
+  }
+
   snapshot.build = {
     characterKey,
     name: chosen?.basic?.name ?? characterKey,
@@ -286,8 +407,17 @@ export async function buildAgentSnapshot(inputs: SnapshotInputs): Promise<AgentS
     echoes,
     stats,
     rotation,
+    enemy: {
+      level: Number(enemyConfig.enemyLevel) || 90,
+      type: String(enemyConfig.enemyType ?? ""),
+      resistancePct: resolveEnemyResistForElement(enemyConfig, element) * 100,
+    },
     prioritySubstats: prioritySubstats(weights).map(getReadableSubStatLabel),
   };
+  if (measurer) {
+    snapshot.substatRolls = await measureSubstatRolls(measurer, prioritySubstats(weights));
+    snapshot.nextSequence = await measureNextSequence(inputs, chosen, enemyConfig, preference, measurer.baseline);
+  }
   snapshot.weapons = weapons;
   const names = new Map(snapshot.roster.map((entry) => [entry.key, entry.name]));
   snapshot.echoUpgrades = await rankEchoUpgrades(inputs, equipped, weights, enemyConfig, preference, Boolean(rotation), names);

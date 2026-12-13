@@ -58,6 +58,12 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-13",
+    dateLabel: "December 13, 2026",
+    items: ["Fixed Yuanwu's Sequence 3: Thunder Wedge's Coordinated Attacks now get the extra damage from 20% of his DEF"],
+    itemDetails: { 0: { tag: "fix" } },
+  },
+  {
     date: "2026-12-12",
     dateLabel: "December 12, 2026",
     items: [

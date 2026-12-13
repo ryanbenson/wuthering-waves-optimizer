@@ -85,6 +85,10 @@ export interface SubstatMeasurer {
   baseline: number;
   label: string;
   damageType: LiveResultBarDamageType;
+  /** False when the target is one attack rather than a rotation. */
+  isRotation: boolean;
+  /** The baseline run's per-attack results (the build assistant's rotation breakdown, #781). */
+  attacks: any[];
   /** Damage added by these extra substat amounts (Custom Buffs units). */
   measure: (extra: Record<string, number>) => Promise<number>;
 }
@@ -155,7 +159,7 @@ export async function createSubstatMeasurer(
     return Math.abs(delta) < 1e-6 ? 0 : delta;
   };
 
-  return { baseline, label, damageType, measure };
+  return { baseline, label, damageType, isRotation: !isSingleAttack, attacks: baselineResult.attacks ?? [], measure };
 }
 
 /**

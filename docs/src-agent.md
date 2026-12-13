@@ -1,8 +1,9 @@
 # Build assistant (`src/agent/`, `api/_lib/agent/`)
 
-A private chat panel that answers three kinds of question about the open character: how they work, what to upgrade next, and who to team them with. Only accounts with the `private` grant (ADR 0064) see it, and the server checks the grant on every message. Decision record: [ADR 0065](./adr/0065-private-build-assistant.md). Issue: #766.
+A private chat panel that answers questions about the open character: how they work, what to upgrade next (echoes, weapons, which substat to roll for, the next sequence), what does most of their damage, and who to team them with (asked in their own words: no suggested question offers teams until there's a team data source, #768). Only accounts with the `private` grant (ADR 0064) see it, and the server checks the grant on every message. Decision record: [ADR 0065](./adr/0065-private-build-assistant.md). Issue: #766.
 
 - **v3 UI only.** The Ask item on the rail, a sparkle button on the phone header, and Build assistant in the "…" menu's Account group. `AppLayout.vue` lazy-loads `AgentPanel.vue` only for accounts that can use it.
+- **Follow-up questions (#781).** Under the latest finished answer, the panel shows up to three questions in the starter style (`data-test-agent-followup`), picked in the browser by `pickFollowUps` (`src/agent/followUps.ts`) from a fixed list about the open character. The rotation, substat and sequence questions come first, and each is only offered when the snapshot can answer it. Questions already asked in the chat are left out. They're hidden while a reply runs and after an error (limits included) or a stop. No model call.
 - **Read-only.** No tool changes user data. Answers suggest; the user acts in the calculator.
 - **Nothing saved.** The conversation lives in memory (`useAgentChat`), never in Pinia or localStorage. A reload or New chat clears it. OpenAI is called with `store: false`.
 - **Numbers come from the calculator.** The browser precomputes everything numeric (`src/agent/snapshot.ts`) with the same helpers the UI uses. The model only quotes them, and the server checks that it did (see [Grounding](#grounding-the-numbers-check)).
@@ -41,7 +42,7 @@ flowchart LR
     O[Orchestrator<br/>talks to the user] -->|ask_build_advisor| A[Build Advisor<br/>does the analysis]
     O --> C1[get_context<br/>get_current_build<br/>list_my_characters]
     O --> D[show_character_card<br/>show_weapon_card<br/>show_echo_card<br/>show_team_card]
-    A --> T[find_game_data<br/>get_character_kit<br/>get_recommended_teams<br/>compare_weapons<br/>rank_echo_upgrades<br/>get_current_build<br/>list_my_characters]
+    A --> T[find_game_data<br/>get_character_kit<br/>get_recommended_teams<br/>compare_weapons<br/>rank_echo_upgrades<br/>rank_substat_rolls<br/>get_next_sequence_value<br/>get_current_build<br/>list_my_characters]
 ```
 
 Only the orchestrator shows cards. The advisor ends its reply with a "Show:" list (kind, key or echoId, label) and the orchestrator decides what to show, so the same weapon isn't shown by both. `emitCard` sends a card once per kind and key per run; asking again with a new label sends it again, and `useAgentChat` replaces the earlier card (the later label wins).
@@ -61,6 +62,9 @@ Tools worth knowing:
   - **`others`**: everything else, ranked by `statOnlyPct`, with `ifPassiveTriggersPct` as an upper bound. The calculator can't tell whether a kit can trigger a passive: Glint of Clouds shows +39% on Cartethyia only because its Aero DMG (which needs Tune Strain - Shifting, which she can't apply) is counted. The advisor never recommends one of these over a recommended weapon. Each also carries `passiveNeeds` (#773): the mechanics its passive text depends on that only some kits have (Tune Strain / Rupture by type, the six negative statuses or any of them, healing, shields), each with `kitMentions`, whether the character's own kit text mentions it. It's text matching on game data, not hand-kept tags, so it's a hint: the assistant says "its bonus needs Tune Strain - Shifting, which Cartethyia's kit doesn't apply". The weapon browser's figures are unchanged on purpose; the calculator doesn't model which kit can trigger what.
   - Options are at R1 against the current weapon at its current refinement. `show_weapon_card` uses the same figure: passive on for recommended weapons, off for others.
 - `rank_echo_upgrades` lists every equipped slot, weakest first: `grade` (the Substat Score grade the echo tiles show; `*` while not fully tuned), `score`, `missingPrioritySubstats`, `replacements` with `deltaPct`, `equippedBy` on a replacement another resonator wears now (the assistant names them), `inInventory: false` on an equipped echo saved only on the character, and, when there are none, `whatToFarm` (cost, main stat, set, priority substats). An echo graded C or lower is worth replacing even with nothing better in the inventory.
+- `get_current_build` also gives the rotation's `topAttacks` (up to 6, repeats merged, each with `timesUsed` so the answer can say a total covers several uses, and `sharePct` of the rotation's damage; absent when the Live Result Bar targets one attack) and the `enemy` the numbers assume (level, type, the resistance for this character's element). The orchestrator names the enemy in one short clause when it quotes damage (#781).
+- `rank_substat_rolls` (#781): what one average roll of each priority substat adds to rotation damage now (`gainPct`), biggest first, with the roll's size (`rollValue`). It's the Echoes panel's roll-value method (ADR 0057) for the priority substats only.
+- `get_next_sequence_value` (#781): the current sequence and what the next node adds (`gainPct`). It counts damage from the node's buffs to the rotation as written only; attacks the node unlocks, utility and survival aren't counted, and the assistant says so. Nothing at max sequence.
 - `get_recommended_teams` reads the hand-written `suggestedTeams` only. A better team data source is pending (#768): the guide sites checked so far (Slyraf, Prydwen, Game8) don't allow reuse without permission.
 - `step` is the status line the panel shows while the tool runs; `null` hides it (context and card tools).
 
@@ -80,6 +84,14 @@ flowchart TB
 
 - **Game data** (`src/agent/gameData.ts`): the released roster only (`characterPickerRoster`), each character's kit as plain text, signature and suggested weapons, recommended teams, substat priorities, every weapon's passive, echo sets and echoes. Generated by a Vite plugin at build and dev start (gitignored, about 0.6 MB), read by the function with `fs`, and shipped with `vercel.json`'s `includeFiles`. Regenerate by hand with `npm run agent:data`.
 - **Snapshot** (`src/agent/snapshot.ts`): the open character's build with final stats formatted like the Stats panel, the user's roster with sequences, every same-type weapon's `statOnlyPct`/`fullyBuffedPct` (`estimateWeaponSwapImpactBatch`), every equipped slot with its grade and the character's priority substats it's missing, plus swaps. An equipped slot saved on the character without an `echoId` is matched to the inventory echo with the same content (`getEchoIdentityKey`, the import duplicate check), so it gets an id and a card; one with no match is still graded but has `inInventory: false` and no card. Equipped echoes are left out of the swaps by id and by content, and each swap lists who else wears it (`equippedBy`, from `getEchoEquippedBy` and the inventory store's `equipped` map, which is also part of the snapshot fingerprint). The swaps are the six best same-cost inventory echoes by Substat Score, measured with `estimateEchoSwapImpactBatch`, keeping the top three gains (none without a rotation). The snapshot also carries the character's priority substats (weight at least half the top weight) and unfinished echoes worth tuning toward double crit, limited to ones that fit an equipped slot (same cost, main stat and set), so an echo from a set the character doesn't wear is never suggested. Rotation and damage type follow the Live Result Bar. The raw inventory never leaves the browser.
+
+  Snapshot version 4 (#781) adds:
+  - `build.enemy`: from `resolveTeamEnemyConfig`, with the resistance for the character's element (`resolveEnemyResistForElement`), in percent.
+  - `build.rotation.label` and `topAttacks`: from the baseline run of `createSubstatMeasurer` (the same target and damage type as the Live Result Bar), merged by attack key and label (`topRotationAttacks`).
+  - `substatRolls`: one `typicalSubstatRoll` of each priority substat through the same measurer, so about one run per priority substat.
+  - `nextSequence`: the next node switched on with `nextChainLevelUpdates` (`src/calculator/resonanceChainLevels.ts`, the same rules as the workspace's chain track: grouped by "Sequence Node N", the active stance's entries only, stacks at their realistic max like Max all, mutual exclusions applied), merged into a copy of the character with `applyToggleUpdates`, and measured again. The user's data is never changed.
+
+  All of it is cached with the rest of the snapshot by `snapshotFingerprint`.
 
 ## Events (`src/agent/protocol.ts`)
 
@@ -180,10 +192,12 @@ Set a hard spending cap on the OpenAI project too: the panel's cost is only an e
 
 - `tests/api/agentHandler.test.ts`: every refusal with no model call, a full scripted run (orchestrator → advisor → tools → card → text → usage) with the SDK's `ScriptedModel`, error mapping, the step cap, and unverified numbers (including one only the advisor wrote).
 - `tests/api/agentTools.test.ts`: each tool, unknown keys, size caps, strict schemas.
-- `tests/agent/snapshot.test.ts`: the snapshot's numbers match the calculator's own functions; no raw inventory.
+- `tests/agent/snapshot.test.ts`: the snapshot's numbers match the calculator's own functions (including substat rolls and the next sequence); no raw inventory; the user's data is unchanged.
+- `tests/agent/followUps.test.ts`: which follow-up questions are offered.
+- `tests/calculator/resonanceChainLevels.test.ts`: chain grouping, levels, mutual exclusion and the next-node update.
 - `tests/agent/gameData.test.ts`: released roster only, deterministic, plain text.
 - `tests/agent/markdown.test.ts`: raw HTML escaped, unsafe links and images dropped.
 - `tests/composables/useAgentChat.test.ts`: streaming, history, errors, Retry, Stop, unverified numbers.
 - `tests/api/agentGrounding.test.ts`: what's checked, what's skipped, rounding, signs, sources from the chat, the cap.
 - `tests/api/agentEvalChecks.test.ts`: each eval check, and that every committed eval snapshot passes the chat schema.
-- `cypress/e2e/auth/agentPanel.cy.ts`: visibility by grant and UI, a stubbed stream, errors, phone and menu entry points.
+- `cypress/e2e/auth/agentPanel.cy.ts`: visibility by grant and UI, a stubbed stream, errors, follow-up questions, phone and menu entry points.

@@ -42,7 +42,16 @@ export function snapshot(overrides: Partial<AgentSnapshot> = {}): AgentSnapshot 
       weapon: { key: "StaticMist", name: "Static Mist", refinement: 1, level: "90" },
       echoes: [echo(), echo({ echoId: "e9", name: "Sentry Construct", key: "SentryConstruct", cost: 4, score: 55, grade: "A" })],
       stats: [{ key: "totalAtk", label: "ATK", value: "2,104" }],
-      rotation: { damage: 812345.67, damageType: "Average" },
+      rotation: {
+        damage: 812345.67,
+        damageType: "Average",
+        label: "Standard rotation",
+        topAttacks: [
+          { label: "Death Knell DMG", type: "Resonance Liberation", damage: 255888.89, times: 1, sharePct: 31.5 },
+          { label: "Art of Violence DMG", type: "Forte Circuit", damage: 121039.5, times: 2, sharePct: 14.9 },
+        ],
+      },
+      enemy: { level: 90, type: "Calamity", resistancePct: 10 },
       prioritySubstats: ["Crit Rate", "Crit DMG", "ATK%"],
     },
     roster: [
@@ -71,6 +80,11 @@ export function snapshot(overrides: Partial<AgentSnapshot> = {}): AgentSnapshot 
       },
     ],
     tuning: [{ echo: echo({ echoId: "e5", substats: [] }), tunedCount: 2, chancePct: 12.5, tag: "keep" }],
+    substatRolls: [
+      { stat: "Crit DMG", rollValue: 15.12, gainPct: 4.314 },
+      { stat: "Crit Rate", rollValue: 7.53, gainPct: 3.871 },
+    ],
+    nextSequence: { sequence: 2, gainPct: 8.44 },
     ...overrides,
   };
 }

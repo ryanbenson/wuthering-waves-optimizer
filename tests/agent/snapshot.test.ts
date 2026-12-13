@@ -6,6 +6,7 @@ import {
   rankTuning,
   sequenceFrom,
   snapshotFingerprint,
+  topRotationAttacks,
   toAgentEcho,
   toPercent,
   type SnapshotInputs,
@@ -20,6 +21,7 @@ import { chatRequestSchema } from "../../api/_lib/agent/schema";
 import { AGENT_MAX_BODY_BYTES } from "../../src/agent/protocol";
 import { signedImpact, signedPercent } from "../../src/utils/signedDelta";
 import { getSubstatScoreGrade } from "../../src/echoes/rating";
+import { createSubstatMeasurer, typicalSubstatRoll } from "../../src/echoes/substatRollValue";
 import { createRunContext } from "../../api/_lib/agent/context";
 import { compareWeapons } from "../../api/_lib/agent/tools/compareWeapons";
 import { rankEchoUpgrades } from "../../api/_lib/agent/tools/rankEchoUpgrades";
@@ -111,7 +113,7 @@ describe("buildAgentSnapshot (ADR 0065)", () => {
     const lastDance = snap.weapons.find((w) => w.key === "TheLastDance");
     const range = impacts.get("TheLastDance")!;
     expect(lastDance).toMatchObject({ rarity: 5, fullyBuffedPct: range.fullyBuffedPct * 100, statOnlyPct: range.statOnlyPct * 100 });
-    expect(snap.build?.rotation).toEqual({ damage: impacts.get("TheLastDance")!.baselineDamage, damageType: "Crit" });
+    expect(snap.build?.rotation).toMatchObject({ damage: impacts.get("TheLastDance")!.baselineDamage, damageType: "Crit" });
     expect(snap.weapons.some((w) => w.key === "StaticMist")).toBe(false);
 
     // Echo swap: the echo browser's own estimate.
@@ -243,6 +245,104 @@ describe("buildAgentSnapshot (ADR 0065)", () => {
     expect(free.echoUpgrades[0].candidates.find((c) => c.echoId === "strong")?.equippedBy).toEqual([]);
   });
 
+  it("states the enemy the numbers assume, with this character's resistance (#781)", async () => {
+    const input = inputs();
+    input.characters.Carlotta = { ...input.characters.Carlotta, enemyLevel: 80, enemyResist: 0.2, enemyType: "Overlord" };
+    const snap = await buildAgentSnapshot(input);
+    expect(snap.build?.enemy.level).toBe(80);
+    expect(snap.build?.enemy.type).toBe("Overlord");
+    expect(snap.build?.enemy.resistancePct).toBeCloseTo(20);
+  });
+
+  it("breaks the rotation into its biggest attacks, from the same run as the total (#781)", async () => {
+    const input = inputs();
+    input.characters.Carlotta = {
+      ...input.characters.Carlotta,
+      rotations: [
+        {
+          id: "r1",
+          name: "Test rotation",
+          duration: 20,
+          actions: [
+            { id: "a1", type: "skill", key: "ArtofViolenceDMG", count: 1 },
+            { id: "a2", type: "liberation", key: "DeathKnellDMG", count: 1 },
+            { id: "a3", type: "skill", key: "ArtofViolenceDMG", count: 1 },
+          ],
+        },
+      ],
+    };
+    const snap = await buildAgentSnapshot(input);
+    expect(snap.build?.rotation?.label).toBe("Test rotation");
+    const attacks = snap.build?.rotation?.topAttacks ?? [];
+    // The two Art of Violence hits are merged into one entry.
+    expect(attacks.map((a) => a.label).sort()).toEqual(["Art of Violence DMG", "Death Knell DMG"]);
+    expect(attacks.find((a) => a.label === "Art of Violence DMG")?.times).toBe(2);
+    expect(attacks.find((a) => a.label === "Death Knell DMG")?.times).toBe(1);
+    expect(attacks.reduce((sum, a) => sum + a.sharePct, 0)).toBeCloseTo(100, 6);
+    expect(attacks.length).toBeGreaterThan(0);
+    expect(attacks.length).toBeLessThanOrEqual(6);
+    expect(new Set(attacks.map((a) => a.label)).size).toBe(attacks.length);
+    for (let i = 1; i < attacks.length; i++) expect(attacks[i - 1].damage).toBeGreaterThanOrEqual(attacks[i].damage);
+    for (const attack of attacks) expect(attack.sharePct).toBeCloseTo((attack.damage / snap.build!.rotation!.damage) * 100, 6);
+    expect(attacks.reduce((sum, a) => sum + a.sharePct, 0)).toBeLessThanOrEqual(100 + 1e-6);
+  });
+
+  it("measures one average roll of each priority substat, biggest gain first, as the roll value panel does (#781)", async () => {
+    const input = inputs();
+    const snap = await buildAgentSnapshot(input);
+    const weights = resolveCharacterSubstatWeights("Carlotta", undefined);
+    expect(snap.substatRolls.map((r) => r.stat).sort()).toEqual(snap.build!.prioritySubstats.slice().sort());
+    for (let i = 1; i < snap.substatRolls.length; i++) expect(snap.substatRolls[i - 1].gainPct).toBeGreaterThanOrEqual(snap.substatRolls[i].gainPct);
+
+    const enemy = resolveTeamEnemyConfig(input.characters.Carlotta);
+    const measurer = (await createSubstatMeasurer("Carlotta", input.characters, enemy, input.inventoryEchoes, { damageType: "Crit" }))!;
+    const key = prioritySubstats(weights)[0];
+    const delta = await measurer.measure({ [key]: typicalSubstatRoll(key) });
+    const roll = snap.substatRolls.find((r) => r.rollValue === typicalSubstatRoll(key))!;
+    expect(roll.gainPct).toBeCloseTo((delta / measurer.baseline) * 100, 6);
+  });
+
+  it("measures the next sequence node on a copy, matching a build with that node switched on (#781)", async () => {
+    const input = inputs();
+    const before = JSON.stringify(input.characters);
+    const snap = await buildAgentSnapshot(input);
+    expect(JSON.stringify(input.characters)).toBe(before);
+    expect(snap.nextSequence?.sequence).toBe(2);
+
+    const enemy = resolveTeamEnemyConfig(input.characters.Carlotta);
+    const s2 = {
+      ...input.characters,
+      Carlotta: {
+        ...input.characters.Carlotta,
+        resonanceChains: { ...input.characters.Carlotta.resonanceChains, SequenceNode2FallenPetalsGiveLifetoNewBlooms: { isEnabled: true } },
+      },
+    };
+    const base = (await createSubstatMeasurer("Carlotta", input.characters, enemy, input.inventoryEchoes, { damageType: "Crit" }))!;
+    const withS2 = (await createSubstatMeasurer("Carlotta", s2, enemy, input.inventoryEchoes, { damageType: "Crit" }))!;
+    expect(snap.nextSequence!.gainPct).toBeCloseTo(((withS2.baseline - base.baseline) / base.baseline) * 100, 6);
+  });
+
+  it("leaves out the breakdown when the target is one attack", async () => {
+    const snap = await buildAgentSnapshot(inputs());
+    expect(snap.build?.rotation?.topAttacks).toBeUndefined();
+  });
+
+  it("has no next sequence at S6", async () => {
+    const input = inputs();
+    const all = [
+      "SequenceNode1BeautyBlazesBrightestBeforeItFades",
+      "SequenceNode2FallenPetalsGiveLifetoNewBlooms",
+      "SequenceNode3AdelanteCortadoSpinninginGrace",
+      "SequenceNode4YesterdaysRaindropsMakeFinestWine",
+      "SequenceNode5ToasttoPastTodayandEveryDaytoCome",
+      "SequenceNode6AstheCurtainFallsIRemainWhatIAm",
+    ];
+    input.characters.Carlotta = { ...input.characters.Carlotta, resonanceChains: Object.fromEntries(all.map((k) => [k, { isEnabled: true }])) };
+    const snap = await buildAgentSnapshot(input);
+    expect(snap.build?.sequence).toBe(6);
+    expect(snap.nextSequence).toBeNull();
+  });
+
   it("works without a build: roster only", async () => {
     const snap = await buildAgentSnapshot({ ...inputs(), characterKey: "Shorekeeper" });
     expect(snap.build).toBeNull();
@@ -252,6 +352,23 @@ describe("buildAgentSnapshot (ADR 0065)", () => {
 });
 
 describe("snapshot helpers", () => {
+  it("merges repeats of an attack, skips switched-off ones, and keeps the biggest (#781)", () => {
+    const hit = (key: string, label: string, avgDamage: number, extra: Record<string, unknown> = {}) => ({ key, label, type: "Skill", damage: { avgDamage }, ...extra });
+    const top = topRotationAttacks(
+      [hit("a", "A", 100), hit("b", "B", 300), hit("a", "A", 150), hit("c", "C", 999, { originalIsEnabled: false }), hit("d", "D", 0)],
+      "Average",
+      1000,
+      2,
+    );
+    expect(top).toEqual([
+      { label: "B", type: "Resonance Skill", damage: 300, times: 1, sharePct: 30 },
+      { label: "A", type: "Resonance Skill", damage: 250, times: 2, sharePct: 25 },
+    ]);
+    expect(topRotationAttacks([hit("a", "A", 100)], "Average", 0)).toEqual([]);
+    // A row's count adds uses too (its damage already includes the count).
+    expect(topRotationAttacks([hit("a", "A", 200, { count: 3 }), hit("a", "A", 100)], "Average", 1000)[0].times).toBe(4);
+  });
+
   it("converts fractions to percents once and keeps small gains above zero", () => {
     expect(toPercent(0.3423)).toBeCloseTo(34.23);
     expect(toPercent(0.02)).toBeCloseTo(2);

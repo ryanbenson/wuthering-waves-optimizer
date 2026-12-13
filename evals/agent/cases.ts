@@ -187,4 +187,33 @@ export const EVAL_CASES: EvalCase[] = [
       mentions: { include: [/rotation/i], exclude: [/34(\.2)?\s?%/] },
     },
   },
+  {
+    name: "what does most of my damage",
+    snapshot: "weaponBuild",
+    ask: "What does most of my damage?",
+    expect: {
+      tools: { called: ["get_current_build"] },
+      // #781: the shares come from topAttacks, and the enemy is named with the damage.
+      mentions: { include: ["Death Knell", /31\.5\s?%/] },
+    },
+  },
+  {
+    name: "which substat to roll for",
+    snapshot: "weaponBuild",
+    ask: "Is Crit Rate or Crit DMG better for me to roll right now?",
+    expect: {
+      tools: { called: ["rank_substat_rolls"] },
+      mentions: { include: [/Crit DMG/i, /4\.31?\s?%/] },
+    },
+  },
+  {
+    name: "next sequence worth it",
+    snapshot: "weaponBuild",
+    ask: "Is her S1 worth pulling for?",
+    expect: {
+      tools: { called: ["get_next_sequence_value"] },
+      // Damage from buffs only: it has to say what isn't counted.
+      mentions: { include: [/11\.6\s?%/, /utility|survival|new attacks|damage only|only (counts|covers)/i] },
+    },
+  },
 ];

@@ -12,9 +12,10 @@ export const AGENT_MAX_MESSAGE_CHARS = 1000;
 /**
  * Bumped when the snapshot's shape or units change (2: every *Pct is a percent,
  * echoes carry grades, every slot is listed; 3: echoes carry inInventory,
- * replacements carry equippedBy). Only the server checks it.
+ * replacements carry equippedBy; 4: build.enemy, rotation.topAttacks,
+ * substatRolls and nextSequence, #781). Only the server checks it.
  */
-export const AGENT_SNAPSHOT_VERSION = 3;
+export const AGENT_SNAPSHOT_VERSION = 4;
 
 export type AgentRole = "user" | "assistant";
 
@@ -141,6 +142,52 @@ export type AgentEcho = {
 
 export type AgentStat = { key: string; label: string; value: string };
 
+export type AgentEnemy = {
+  level: number;
+  /** "Calamity", "Overlord", ... as the enemy settings name it. */
+  type: string;
+  /** The resistance that applies to this character's element, in percent (10 for 10%). */
+  resistancePct: number;
+};
+
+/** One attack's part of the rotation, repeats merged (#781). */
+export type AgentRotationAttack = {
+  label: string;
+  /** The attack's type, e.g. "Resonance Skill", "Echo". */
+  type: string;
+  /** Total across every use of the attack in the rotation. */
+  damage: number;
+  /** How many times the rotation uses the attack (rows merged, counts added). */
+  times: number;
+  /** Percent of the rotation's total (41.2 for 41.2%). */
+  sharePct: number;
+};
+
+export type AgentRotation = {
+  damage: number;
+  damageType: string;
+  /** The rotation's name, or the attack's label when the target is one attack. */
+  label?: string;
+  /** Up to ROTATION_TOP_ATTACKS attacks, biggest first. Absent when the target is one attack. */
+  topAttacks?: AgentRotationAttack[];
+};
+
+/** One average roll of a priority substat, added to the build and measured (#781). */
+export type AgentSubstatRoll = {
+  stat: string;
+  /** The roll's size: a percent for percent stats (7.5 = 7.5%), points for flat ones. */
+  rollValue: number;
+  /** Rotation damage change in percent. */
+  gainPct: number;
+};
+
+/** The next sequence node switched on, measured against the current rotation (#781). */
+export type AgentNextSequence = {
+  sequence: number;
+  /** Rotation damage change in percent, from the node's buffs only. */
+  gainPct: number;
+};
+
 export type AgentBuild = {
   characterKey: string;
   name: string;
@@ -154,7 +201,9 @@ export type AgentBuild = {
   /** Slot order, 5 entries; an empty slot has every field null. */
   echoes: AgentEcho[];
   stats: AgentStat[];
-  rotation: { damage: number; damageType: string } | null;
+  rotation: AgentRotation | null;
+  /** The enemy the calculator's damage assumes (the character's enemy settings), #781. */
+  enemy: AgentEnemy;
   /** The character's priority substats (labels, highest weight first), from the Substat Score weights. */
   prioritySubstats: string[];
 };
@@ -205,6 +254,10 @@ export type AgentSnapshot = {
   weapons: AgentWeaponOption[];
   echoUpgrades: AgentEchoUpgrade[];
   tuning: AgentTuningPick[];
+  /** Sorted by gain. Empty without a rotation or priority substats. */
+  substatRolls: AgentSubstatRoll[];
+  /** Null at max sequence, or with no rotation to measure. */
+  nextSequence: AgentNextSequence | null;
 };
 
 export function emptyAgentSnapshot(characterKey: string | null = null): AgentSnapshot {
@@ -216,5 +269,7 @@ export function emptyAgentSnapshot(characterKey: string | null = null): AgentSna
     weapons: [],
     echoUpgrades: [],
     tuning: [],
+    substatRolls: [],
+    nextSequence: null,
   };
 }

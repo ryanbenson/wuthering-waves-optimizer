@@ -8,9 +8,11 @@ import { findGameData } from "./findGameData.js";
 import { getCharacterKit } from "./getCharacterKit.js";
 import { getContext } from "./getContext.js";
 import { getCurrentBuild } from "./getCurrentBuild.js";
+import { getNextSequenceValue } from "./getNextSequenceValue.js";
 import { getRecommendedTeams } from "./getRecommendedTeams.js";
 import { listMyCharacters } from "./listMyCharacters.js";
 import { rankEchoUpgrades } from "./rankEchoUpgrades.js";
+import { rankSubstatRolls } from "./rankSubstatRolls.js";
 import { showCharacterCard, showEchoCard, showTeamCard, showWeaponCard } from "./showCards.js";
 import type { AgentToolDef } from "./shared.js";
 
@@ -22,6 +24,8 @@ export const DATA_TOOLS: AgentToolDef<any>[] = [
   getRecommendedTeams,
   compareWeapons,
   rankEchoUpgrades,
+  rankSubstatRolls,
+  getNextSequenceValue,
 ];
 
 export const DISPLAY_TOOLS: AgentToolDef<any>[] = [showCharacterCard, showWeaponCard, showEchoCard, showTeamCard];

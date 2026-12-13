@@ -39,7 +39,7 @@
     <div ref="scroller" class="flex-1 overflow-y-auto px-4 py-4 flex flex-col gap-4" aria-live="polite" data-test-agent-messages>
       <div v-if="!turns.length" class="flex flex-col gap-3 my-auto" data-test-agent-empty>
         <p class="text-sm text-base-content/80">
-          Ask about <strong>{{ characterName ?? "your characters" }}</strong>: how they work, what to upgrade next, or who to team them with. Answers use
+          Ask about <strong>{{ characterName ?? "your characters" }}</strong>: how they work, what to upgrade next, or which substat to roll for. Answers use
           your saved build and the calculator's numbers.
         </p>
         <div class="flex flex-col gap-2">
@@ -67,6 +67,19 @@
         :inventory-echoes="inventoryEchoes"
         :character-key="characterKey"
         @retry="retry" />
+
+      <!-- Follow-ups under the latest finished answer (#781): fixed questions, no model call. -->
+      <div v-if="followUps.length" class="flex flex-col gap-2" aria-label="Suggested questions" role="group" data-test-agent-followups>
+        <button
+          v-for="prompt in followUps"
+          :key="prompt"
+          type="button"
+          class="btn btn-outline btn-sm justify-start text-left h-auto py-2 normal-case font-normal"
+          data-test-agent-followup
+          @click="ask(prompt)">
+          {{ prompt }}
+        </button>
+      </div>
     </div>
 
     <footer class="border-t border-base-300 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] flex flex-col gap-2">
@@ -90,6 +103,7 @@
 import { computed, nextTick, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { buildAgentSnapshot, snapshotFingerprint, type SnapshotInputs } from "../../agent/snapshot";
+import { NO_FOLLOW_UP_FACTS, pickFollowUps, type FollowUpFacts } from "../../agent/followUps";
 import type { AgentSnapshot } from "../../agent/protocol";
 import { characterPortraitUrl, getCharacterRosterDisplayName } from "../../characters/characters";
 import { remainingNotice, useAgentChat } from "../../composables/useAgentChat";
@@ -119,6 +133,8 @@ const characterLevel = computed(() => (characterKey.value ? (characters.value[ch
 // The snapshot is rebuilt only when something it reads has changed (it runs the calculator).
 let cached: { fingerprint: string; snapshot: AgentSnapshot } | null = null;
 const sequence = ref<number | null>(null);
+// What the latest snapshot can answer, for the follow-up questions.
+const followUpFacts = ref<FollowUpFacts>(NO_FOLLOW_UP_FACTS);
 
 function snapshotInputs(): SnapshotInputs {
   return {
@@ -136,12 +152,19 @@ async function buildSnapshot(): Promise<AgentSnapshot> {
   if (cached?.fingerprint !== fingerprint) {
     cached = { fingerprint, snapshot: await buildAgentSnapshot(inputs) };
   }
-  sequence.value = cached.snapshot.build?.sequence ?? null;
-  return cached.snapshot;
+  const snapshot = cached.snapshot;
+  sequence.value = snapshot.build?.sequence ?? null;
+  followUpFacts.value = {
+    hasRotationBreakdown: Boolean(snapshot.build?.rotation?.topAttacks?.length),
+    hasSubstatRolls: snapshot.substatRolls.length > 0,
+    nextSequence: snapshot.nextSequence?.sequence ?? null,
+  };
+  return snapshot;
 }
 
 watch(characterKey, () => {
   sequence.value = null;
+  followUpFacts.value = NO_FOLLOW_UP_FACTS;
 });
 
 const { turns, running, totalUsage, remaining, send, stop, retry, reset } = useAgentChat({ fetchFn: (...args) => fetch(...args), buildSnapshot });
@@ -151,7 +174,15 @@ const lastTurn = computed(() => turns.value[turns.value.length - 1]);
 const starters = computed(() => {
   const name = characterName.value;
   if (!name) return ["What should I build next?", "Which of my characters are the strongest?"];
-  return [`How does ${name} work?`, "What should I upgrade next?", `Who should I team ${name} with?`, `Is my weapon good on ${name}?`];
+  return [`How does ${name} work?`, "What should I upgrade next?", "Which substat should I roll for?", `Is my weapon good on ${name}?`];
+});
+
+// Only under a finished answer: not while one runs, after an error (limits included) or a stop.
+const followUps = computed(() => {
+  const last = lastTurn.value;
+  if (running.value || last?.role !== "assistant" || last.status !== "done" || !last.text.trim()) return [];
+  const asked = turns.value.filter((t) => t.role === "user").map((t) => t.text);
+  return pickFollowUps(characterName.value, asked, followUpFacts.value);
 });
 
 const scroller = ref<HTMLElement | null>(null);
