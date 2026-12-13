@@ -4,6 +4,7 @@
  * folder (`npm run fixtures:wuwalab`); the ability snapshots in `abilities/`
  * are committed.
  */
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -99,4 +100,16 @@ export function referenceTimingActions(rotation: ReferenceRotation): TimingActio
 /** The author's gap from each row to the next (the last row has none). */
 export function referenceGaps(rotation: ReferenceRotation): number[] {
   return rotation.rows.slice(0, -1).map((row, i) => rotation.rows[i + 1].frame - row.frame);
+}
+
+/**
+ * A short fingerprint of the rows the timing is checked on. wuwalab's
+ * rotations are community-edited, so a refetch can bring a different
+ * rotation under the same id; expectations record the fingerprint they were
+ * written for, and a mismatch means "re-record", not "the engine broke".
+ * Only the hash is committed, never the rows.
+ */
+export function referenceFingerprint(rotation: ReferenceRotation): string {
+  const rows = rotation.rows.map((r) => [r.index, r.charId, r.skill, r.frame, r.cancel, r.cancelFrame, r.swapFrame]);
+  return createHash("sha256").update(JSON.stringify(rows)).digest("hex").slice(0, 16);
 }
