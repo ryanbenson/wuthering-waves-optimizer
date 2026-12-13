@@ -60,8 +60,11 @@ export const updateEntries: UpdateEntry[] = [
   {
     date: "2026-12-13",
     dateLabel: "December 13, 2026",
-    items: ["Fixed Yuanwu's Sequence 3: Thunder Wedge's Coordinated Attacks now get the extra damage from 20% of his DEF"],
-    itemDetails: { 0: { tag: "fix" } },
+    items: [
+      "Fixed Yuanwu's Sequence 3: Thunder Wedge's Coordinated Attacks now get the extra damage from 20% of his DEF",
+      "Fixed the top and bottom bars on phones endlessly shrinking and growing at some scroll positions",
+    ],
+    itemDetails: { 0: { tag: "fix" }, 1: { tag: "fix" } },
   },
   {
     date: "2026-12-12",

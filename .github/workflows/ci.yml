@@ -17,7 +17,7 @@ jobs:
   # Keeps src/scanner/scanner-icons.json (Wavescan's set-icon references and echo pictures,
   # ADR 0041) in step with the echo data, so nobody has to remember `npm run scanner:icons`.
   # On a pull request that changes the echoes, it runs the script and commits any new
-  # pictures to the PR branch. The tests then run on that new commit (see e2e below).
+  # pictures to the PR branch. The tests then run on that new commit (see unit-tests below).
   scanner-icons:
     # Not for forks: their PRs get a read-only token. Their tests say to run the script.
     if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
@@ -84,7 +84,7 @@ jobs:
           gh workflow run ci.yml --ref "$BRANCH"
           echo "pushed=true" >> "$GITHUB_OUTPUT"
 
-  e2e:
+  unit-tests:
     needs: scanner-icons
     # Runs when scanner-icons was skipped (pushes to master, forks, dispatched runs) or had
     # nothing to commit. When it pushed, this commit is already out of date: the run it

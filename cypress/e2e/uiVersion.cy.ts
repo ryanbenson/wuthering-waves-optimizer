@@ -1,3 +1,4 @@
+import { currentAnnouncement } from "../../src/content/updates";
 // v3 is the default UI; classic is an opt-in from the theme menu or Settings (ADR 0038).
 // cypress/support/e2e.ts seeds classic for specs without settings, so these specs
 // remove or replace that seed to see what a real user gets.
@@ -70,11 +71,20 @@ describe("UI version (v3 default, classic opt-in)", () => {
     cy.get("h1").should("contain.text", "Settings");
   });
 
-  it("announces v3 with a 'See what's new' modal", () => {
+  // Follows the live announcement, which comes and goes (null hides the banner);
+  // tests/components/AppUpdateBanner.test.ts covers the modal with a fixed one.
+  it("shows the current announcement, with 'See what's new' when it has one", () => {
     visitAsNewUser();
-    cy.get("[data-test-update-banner]").should("contain.text", "v3");
-    cy.get("[data-test-update-banner-changelog]").click();
-    cy.get("[data-test-whats-new-v3-modal]").should("have.attr", "open");
-    cy.get("[data-test-whats-new-use-classic]").should("exist");
+    if (!currentAnnouncement) {
+      cy.get("[data-test-workspace-avatar]").should("exist");
+      cy.get("[data-test-update-banner]").should("not.exist");
+      return;
+    }
+    cy.get("[data-test-update-banner]").should("contain.text", currentAnnouncement.headline);
+    if (currentAnnouncement.whatsNew) {
+      cy.get("[data-test-update-banner-changelog]").click();
+      cy.get("[data-test-whats-new-v3-modal]").should("have.attr", "open");
+      cy.get("[data-test-whats-new-use-classic]").should("exist");
+    }
   });
 });

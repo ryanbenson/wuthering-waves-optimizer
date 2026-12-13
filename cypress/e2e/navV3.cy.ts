@@ -10,6 +10,14 @@ const visitV3 = (path: string) =>
     },
   });
 
+// The bar slides back in with a 0.2s transform; a click mid-slide can land
+// below the viewport, so wait until it has settled.
+const bottomBarSettled = () =>
+  cy
+    .get("[data-test-nav-bottom-bar]")
+    .should("not.have.class", "nav-bottom-bar--tucked")
+    .and(($bar) => expect(getComputedStyle($bar[0]).transform).to.be.oneOf(["none", "matrix(1, 0, 0, 1, 0, 0)"]));
+
 describe("v3 nav", () => {
   it("switches main sections and calculator sections on desktop", () => {
     visitV3("/");
@@ -133,7 +141,7 @@ describe("v3 nav", () => {
     cy.scrollTo(0, 1000);
     cy.get("[data-test-nav-bottom-bar]").should("have.class", "nav-bottom-bar--tucked");
     cy.scrollTo(0, 900);
-    cy.get("[data-test-nav-bottom-bar]").should("not.have.class", "nav-bottom-bar--tucked");
+    bottomBarSettled();
     cy.get("[data-test-nav-bottom-more]").click({ scrollBehavior: false });
     cy.scrollTo(0, 1400);
     cy.get("[data-test-options-settings]").should("be.visible");
@@ -163,7 +171,7 @@ describe("v3 nav", () => {
     // Scrolling down tucks the bottom bar away; a small scroll up brings it back.
     cy.get("[data-test-nav-bottom-bar]").should("have.class", "nav-bottom-bar--tucked");
     cy.window().then((win) => win.scrollBy(0, -20));
-    cy.get("[data-test-nav-bottom-bar]").should("not.have.class", "nav-bottom-bar--tucked");
+    bottomBarSettled();
     // Cypress's scroll-into-view before a click would tuck it away again.
     cy.get("[data-test-nav-inventory]").click({ scrollBehavior: false });
     cy.location("pathname").should("eq", "/inventory");
