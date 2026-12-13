@@ -78,6 +78,14 @@ describe("Optimizer Workspace: setup readiness", () => {
     cy.get("[data-test-optimizer-workspace-buffs-toggle]").click();
     cy.get("[data-test-optimizer-workspace-buffs-toggle]").should("have.attr", "aria-expanded", "false");
 
+    // Jump instead of animating: a smooth scroll can be cut short on a slow CI
+    // runner, and where it lands is what this checks, not the animation.
+    cy.window().then((win) => {
+      const scrollIntoView = win.Element.prototype.scrollIntoView;
+      win.Element.prototype.scrollIntoView = function (options?: boolean | ScrollIntoViewOptions) {
+        return scrollIntoView.call(this, typeof options === "object" ? { ...options, behavior: "instant" } : options);
+      };
+    });
     check("buffs").click();
     cy.get("[data-test-optimizer-workspace-buffs-toggle]").should("have.attr", "aria-expanded", "true");
     // Scrolled into view under the sticky run bar, not hidden behind it.

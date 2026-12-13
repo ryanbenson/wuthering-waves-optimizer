@@ -21,6 +21,8 @@ jobs:
           - optimizer
           - team-rotations
           - calculator-core
+          # Everything outside the folders above: pages, navigation, sign-in, inventory.
+          - app
 
     steps:
       - name: Checkout repository

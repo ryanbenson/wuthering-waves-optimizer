@@ -13,7 +13,8 @@ describe("Calculator Resonance Chains", () => {
   it("should verify that by default no resonance chains are chosen", () => {
     cy.get('[data-test-calculator-nav="resonanceChains"]').click();
     cy.get(".character__resonance-chains").should("be.visible");
-    cy.get('[type="checkbox"]').should("not.be.checked");
+    // Only the chain toggles: the page has other checkboxes (drawer toggles, settings).
+    cy.get('.character__resonance-chains [type="checkbox"]').should("have.length.gt", 0).and("not.be.checked");
   });
 
   it("should ensure all resonance chains are able to be chosen and affect your results", () => {
