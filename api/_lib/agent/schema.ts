@@ -15,6 +15,9 @@ import {
   type AgentSnapshot,
 } from "../../../src/agent/protocol.js";
 
+/** Matches ROTATION_TOP_ATTACKS in src/agent/snapshot.ts (not imported: that module pulls in the calculator). */
+const ROTATION_TOP_ATTACKS = 6;
+
 const key = z.string().trim().min(1).max(80);
 const label = z.string().max(120);
 const num = z.number().finite();
@@ -50,7 +53,18 @@ const snapshot: z.ZodType<AgentSnapshot> = z.object({
       weapon: z.object({ key, name: label, refinement: z.number().int().min(1).max(5), level: z.string().max(8) }).nullable(),
       echoes: z.array(echo).max(5),
       stats: z.array(z.object({ key: z.string().max(40), label, value: z.string().max(20) })).max(20),
-      rotation: z.object({ damage: num, damageType: z.string().max(20) }).nullable(),
+      rotation: z
+        .object({
+          damage: num,
+          damageType: z.string().max(20),
+          label: label.optional(),
+          topAttacks: z
+            .array(z.object({ label, type: z.string().max(40), damage: num, times: z.number().int().min(1).max(999), sharePct: num }))
+            .max(ROTATION_TOP_ATTACKS)
+            .optional(),
+        })
+        .nullable(),
+      enemy: z.object({ level: num, type: z.string().max(40), resistancePct: num }),
       prioritySubstats: z.array(z.string().max(40)).max(13),
     })
     .nullable(),
@@ -86,6 +100,8 @@ const snapshot: z.ZodType<AgentSnapshot> = z.object({
       }),
     )
     .max(10),
+  substatRolls: z.array(z.object({ stat: z.string().max(40), rollValue: num, gainPct: num })).max(13),
+  nextSequence: z.object({ sequence: z.number().int().min(1).max(6), gainPct: num }).nullable(),
 });
 
 const message: z.ZodType<AgentChatMessage> = z.object({

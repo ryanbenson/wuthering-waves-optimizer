@@ -74,7 +74,7 @@ export type LiveResultBarDamageType = "Normal" | "Average" | "Crit";
 
 // Matches optimizer.ts's own two field maps (individual attacks vs.
 // rotation aggregates use different field names for the same three modes).
-const ATTACK_DAMAGE_FIELD: Record<LiveResultBarDamageType, string> = {
+export const ATTACK_DAMAGE_FIELD: Record<LiveResultBarDamageType, string> = {
   Normal: "totalDamage",
   Average: "avgDamage",
   Crit: "critDamage",
