@@ -100,7 +100,7 @@
       </ul>
 
       <!-- v3 UI: grouped, with icons. -->
-      <ul v-else v-show="!showAppearance" class="menu subnav--v3 w-56" data-test-options-menu-v3>
+      <ul v-else v-show="!panel" class="menu subnav--v3 w-56" data-test-options-menu-v3>
         <li class="subnav__eyebrow">Workspace</li>
         <li class="mb-1">
           <RouterLink
@@ -119,10 +119,24 @@
             class="w-full flex items-center gap-[0.55rem]"
             aria-haspopup="true"
             data-test-options-appearance
-            @click="openAppearance(true)">
+            @click="openPanel('appearance')">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" class="size-4"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 000 18z" fill="currentColor"></path></svg>
             Appearance
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" class="size-4 ml-auto opacity-60"><path d="M9 18l6-6-6-6"></path></svg>
+          </button>
+        </li>
+        <li v-if="appearance && languageEnabled" class="mb-1">
+          <button
+            ref="languageButtonRef"
+            type="button"
+            class="w-full flex items-center gap-[0.55rem]"
+            aria-haspopup="true"
+            data-test-options-language
+            @click="openPanel('language')">
+            <LanguageIcon class="size-4" />
+            Language
+            <span class="ml-auto text-xs opacity-60">{{ languageLabel }}</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" class="size-4 opacity-60"><path d="M9 18l6-6-6-6"></path></svg>
           </button>
         </li>
         <li class="mb-1">
@@ -228,7 +242,7 @@
 
       <!-- Phones: theme and density, which have no button of their own there.
            v-show, not v-if: ThemeOptions applies the saved theme on mount. -->
-      <div v-if="isV3 && appearance" v-show="showAppearance" data-test-options-appearance-panel>
+      <div v-if="isV3 && appearance" v-show="panel === 'appearance'" data-test-options-appearance-panel>
         <ul class="menu subnav--v3 w-56 pb-0">
           <li>
             <button
@@ -236,13 +250,31 @@
               type="button"
               class="w-full flex items-center gap-[0.55rem]"
               data-test-options-appearance-back
-              @click="openAppearance(false)">
+              @click="openPanel(null)">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" class="size-4"><path d="M15 18l-6-6 6-6"></path></svg>
               Appearance
             </button>
           </li>
         </ul>
         <ThemeOptions :show-interface="false" />
+      </div>
+
+      <!-- Phones: the game text language (#783), while the Languages lab is on. -->
+      <div v-if="isV3 && appearance && languageEnabled" v-show="panel === 'language'" data-test-options-language-panel>
+        <ul class="menu subnav--v3 w-56 pb-0">
+          <li>
+            <button
+              ref="languageBackButtonRef"
+              type="button"
+              class="w-full flex items-center gap-[0.55rem]"
+              data-test-options-language-back
+              @click="openPanel(null)">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" class="size-4"><path d="M15 18l-6-6 6-6"></path></svg>
+              Language
+            </button>
+          </li>
+        </ul>
+        <LanguageOptions />
       </div>
     </div>
   </div>
@@ -251,6 +283,10 @@
 <script setup lang="ts">
 import { computed, nextTick, ref } from "vue";
 import ThemeOptions from "../ThemeOptions.vue";
+import LanguageIcon from "../LanguageIcon.vue";
+import LanguageOptions from "../LanguageOptions.vue";
+import { useContentLanguage } from "../../composables/useContentLanguage";
+import { CONTENT_LANGUAGES } from "../../i18n/contentLanguage";
 import { useClassicUi } from "../../composables/useClassicUi";
 import { closeDropdownOnTriggerReclick } from "../../utils/dropdownToggle";
 import { NAV_ICONS, SCANNERS_NEW_UNTIL, isNewUntil } from "./navSections";
@@ -291,20 +327,30 @@ const contentClass = computed(() => {
 });
 
 function closeMenu() {
-  showAppearance.value = false;
+  panel.value = null;
   (document.activeElement as HTMLElement | null)?.blur();
 }
 
 // Swapping panels hides the focused button, which would close this
 // focus-driven dropdown, so focus moves to the other panel's button.
-const showAppearance = ref(false);
+type Panel = "appearance" | "language";
+const panel = ref<Panel | null>(null);
 const appearanceButtonRef = ref<HTMLButtonElement | null>(null);
 const backButtonRef = ref<HTMLButtonElement | null>(null);
-async function openAppearance(open: boolean) {
-  showAppearance.value = open;
+const languageButtonRef = ref<HTMLButtonElement | null>(null);
+const languageBackButtonRef = ref<HTMLButtonElement | null>(null);
+async function openPanel(next: Panel | null) {
+  const from = panel.value;
+  panel.value = next;
   await nextTick();
-  (open ? backButtonRef : appearanceButtonRef).value?.focus();
+  if (next === "appearance") backButtonRef.value?.focus();
+  else if (next === "language") languageBackButtonRef.value?.focus();
+  else (from === "language" ? languageButtonRef : appearanceButtonRef).value?.focus();
 }
+
+// The game text language (#783): its own panel on phones, like Appearance.
+const { enabled: languageEnabled, language } = useContentLanguage();
+const languageLabel = computed(() => CONTENT_LANGUAGES.find((option) => option.code === language.value)?.label ?? "");
 
 // Private sign-in (ADR 0064): Log out shows only while logged in; there's no Log in here.
 const { isLoggedIn, logout } = useAuth();

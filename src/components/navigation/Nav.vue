@@ -109,6 +109,7 @@
         <div class="navbar-end">
           <!-- relative z-[100]: keeps both dropdowns above the page content. -->
           <div class="flex gap-2 relative z-[100]">
+            <LanguageChooser></LanguageChooser>
             <ThemeChooser></ThemeChooser>
             <NavUtilityMenu :cur-page="curPage" :is-v3="false" />
           </div>
@@ -126,6 +127,7 @@
 <script setup lang="ts">
 import { computed, ref, type PropType } from "vue";
 import { storeToRefs } from "pinia";
+import LanguageChooser from "../LanguageChooser.vue";
 import ThemeChooser from "../ThemeChooser.vue";
 import CalculatorCharacterBrowser from "../CalculatorCharacterBrowser.vue";
 import NavUtilityMenu from "./NavUtilityMenu.vue";
