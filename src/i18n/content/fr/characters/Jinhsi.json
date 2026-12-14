@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "BasicAttack1DMG": "Dégâts I de Limpidité : Attaque normale",
+    "CrescentDivinityDMG": "Dégâts de Divinité Croissante",
+    "DodgeCounterDMG": "Dégâts (Contre-attaque d'esquive)",
+    "HeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "MidAirAttackDMG": "Dégâts Attaque aérienne",
+    "OverflowingRadianceDMG": "Dégâts (Rayonnement débordant)",
+    "SolarFlareDMG": "Dégâts (Épiphanie lumineuse : Fusée solaire)",
+    "Stage1DMG": "Dégâts (I)",
+    "Stage2DMG": "Dégâts (II)",
+    "Stage3DMG": "Dégâts (III)",
+    "Stage4DMG": "Dégâts (IV)",
+    "StarGlamourDMG": "Dégâts (Épiphanie Lumineuse-Glamour Stella)"
+  },
+  "buffs": {
+    "InherentSkillConvergedFlash": {
+      "details": "<div>Le multiplicateur de dégâts de la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Halo du dragon</span> augmente de 50%.</div>",
+      "name": "Compétence essentielle: Flash Convergé"
+    },
+    "InherentSkillRadiantSurge": {
+      "details": "<div>Le bonus de Dégâts Spectro de Jinhsi augmente de 20%.</div>",
+      "name": "Compétence essentielle: Flot Radieux"
+    }
+  },
+  "chains": {
+    "SequenceNode1AbyssalAscension": {
+      "details": "<div>Quand Jinhsi effectue une attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Limpidité : Attaque normale</span> » ou utilise sa Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Divinité croissante</span> », elle gagne une charge d' <span style=\"color:#ffd12f;\" class=\"font-bold\">Héraut de la résurrection</span>, qui peut s'accumuler jusqu'à 4 fois et dure 6 secondes. Lors du lancement de la compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Epiphanie lumineuse</span> », Jinhsi consomme toutes les charges du <span style=\"color:#ffd12f;\" class=\"font-bold\">Héraut de la résurrection</span>. Chaque charge augmente les dégâts de la compétence résonatrice l' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Epiphanie lumineuse</span> » de 20%.</div>",
+      "name": "Ascension abyssale"
+    },
+    "SequenceNode2ChronofrostRepose": {
+      "details": "<div>Jinhsi récupère 50 points d'Incandescence si votre équipe ne participe pas au combat pendant plus de 4 secondes. Cet effet peut être déclenché 1 fois toutes les 4 secondes.</div>",
+      "name": "Repos de Chronofrost"
+    },
+    "SequenceNode3CelestialIncarnate": {
+      "details": "<div>Jinhsi obtient une charge de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Descendance de l'Immortel</span> dès qu'elle lance sa compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Halo du dragon</span>. Chaque charge de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Descendance de l'Immortel</span> augmente son ATQ de 25%. Cet effet peut être accumulé 2 fois et il dure 20 secondes.</div>",
+      "name": "Incarnation céleste"
+    },
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>Lors du lancement de la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Épuration illuminante</span> » ou de la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Epiphanie lumineuse</span> », tous les membres de l'équipe à proximité gagnent un bonus de dégâts de tous les attributs de 20%. Cet effet dure 20 secondes.</div>",
+      "name": "Grâce bienveillante"
+    },
+    "SequenceNode5FrostfireIllumination": {
+      "details": "<div>Le multiplicateur de dégâts de la Libération résonatrice : « <span style=\"color:#ffd12f;\" class=\"font-bold\">Épuration illuminante</span> » augmente de 120%.</div>",
+      "name": "Pureté illuminante"
+    },
+    "SequenceNode6ComesSpringwhenChillExhausts1": {
+      "details": "<div>Le multiplicateur de dégâts de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Epiphanie lumineuse</span> augmente de 45%. Quand vous consommez l' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Incandescence</span> », l'effet de l'augmentation du multiplicateur de dégâts est renforcé 45% de surcroît.</div>",
+      "name": "Le printemps arrive quand le froid s'épuise"
+    }
+  },
+  "name": "Jinhsi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Effectuer jusqu'à 4 attaques consécutives pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer des points d'Endurance pour effectuer une attaque chargée, qui inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour effectuer une attaque plongeante, qui inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une <span style=\"color:#ffd12f;\" class=\"font-bold\">esquive réussie</span> pour lancer une contre-attaque. Elle inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</div>",
+      "name": "Attaques normales: Aube tranchante"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Limpidité</span></span><br>Pendant que l'effet <span style=\"color:#ffd12f;\" class=\"font-bold\">Limpidité</span> est actif :<br>- L'Attaque normale de Jinhsi est remplacée par <span style=\"color:#ffd12f;\" class=\"font-bold\">Limpidité : Attaque normale</span>. Elle enchaîne 4 attaques consécutives infligeant des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Ces dégâts sont considérés comme des dégâts de Compétence résonatrice. Le combo n'est pas réinitialisé et l'attaque peut être lancée en l'air.<br>- La Compétence résonatrice est remplacée par <span style=\"color:#ffd12f;\" class=\"font-bold\">Divinité croissante</span>. Elle inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span> et peut être lancée en l'air.<br>- Lorsqu'elle lance une Attaque lourde en l'air, celle-ci devient <span style=\"color:#ffd12f;\" class=\"font-bold\">Limpidité : Attaque lourde</span>. Cette attaque consomme des points d'Endurance et inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br>- Lorsqu'elle esquive en l'air, l'esquive de Jinhsi devient <span style=\"color:#ffd12f;\" class=\"font-bold\">Limpidité : Esquive</span>, ce qui consomme des points d'Endurance et permet d'esquiver plusieurs fois.<br>- La Contre-attaque d'esquive de Jinhsi devient <span style=\"color:#ffd12f;\" class=\"font-bold\">Limpidité : Contre-attaque d'esquive</span>. Elle inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span> et peut être lancée en l'air.</span><br><br><span class=\"Title\">Compétence résonatrice : Épiphanie lumineuse</span></span><br>Après le lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Limpidité : Attaque normale IV</span>, l'effet <span style=\"color:#ffd12f;\" class=\"font-bold\">Limpidité</span> prend fin et Jinhsi obtient l'effet <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillance d'ordination</span>. Cette compétence peut être lancée en l'air.<br>Pendant que l'effet <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillance d'ordination</span> est actif :<br>- Lorsque Jinhsi est en l'air, son Attaque normale devient <span style=\"color:#ffd12f;\" class=\"font-bold\">Limpidité : Attaque lourde</span>. Cette attaque consomme des points d'Endurance et inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br>- La Compétence résonatrice devient <span style=\"color:#ffd12f;\" class=\"font-bold\">Épiphanie lumineuse</span>. Elle lance une <span style=\"color:#ffd12f;\" class=\"font-bold\">Fusée solaire</span> qui explose en <span style=\"color:#ffd12f;\" class=\"font-bold\">Glamour Stella</span> après un court délai. Si Jinhsi possède des points d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Incandescence</span>, elle en consomme jusqu'à 50 pour augmenter le multiplicateur de dégâts d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Épiphanie lumineuse : Glamour Stella</span> et infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span> supplémentaires.<br>Cette attaque peut être lancée en l'air.<br>- Après avoir lancé l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Épiphanie lumineuse</span>, Jinhsi obtient l'effet <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisson</span>. Cet effet peut être déclenché une fois toutes les 25 seconde(s).</span><br><br><span class=\"Title\">Unisson</span></span><br>Lorsque l'effet <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisson</span> de Jinhsi est actif, changer de membre actif déclenche la Compétence d'Outro de Jinhsi et la Compétence d'Intro du membre actif en consommant un cumul d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Unisson</span>.<br>De plus, lorsque l'Énergie concertante est pleine, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Unisson</span> est consommé en priorité à la place de l'Énergie concertante.</span><br><br><span class=\"Title\">Incandescence</span></span><br>Jinhsi peut accumuler jusqu'à 50 point(s) d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Incandescence</span>.<br>Lorsque Jinhsi est dans l'équipe, tous les membres à proximité obtiennent l'effet <span style=\"color:#ffd12f;\" class=\"font-bold\">Ères unifiées</span>.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Ères unifiées</span> ont deux effets indépendants :<br>- Lorsqu'un membre de l'équipe inflige des dégâts d'attribut, Jinhsi obtient 1 point(s) d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Incandescence</span>. Cet effet peut être déclenché jusqu'à 1 fois par attribut toutes les 3 secondes.<br>- Lorsqu'un membre de l'équipe inflige des dégâts d'attaque coopérative, Jinhsi obtient 2 points d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Incandescence</span>. Cet effet peut être déclenché jusqu'à 1 fois par attribut toutes les 3 secondes.</div>",
+      "name": "Forte Circuit: Synthèse Lumineuse"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer la cible et infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</div>",
+      "name": "Compétence d'Intro: Halo du dragon"
+    },
+    "liberationAttacks": {
+      "description": "<div>Libérez le pouvoir d'un souhait du cœur pour infliger des <span style=\"color:#ffd12f;\" class=\"font-bold\">Dégâts Spectro</span>.<br>Peut être lancée en l'air.</div>",
+      "name": "Libération résonatrice: Épuration illuminante"
+    },
+    "outroAttacks": {
+      "description": "<div>Avec la puissance homologue à celle de la Sentinelle, le Temps de recharge de l'effet des « <span style=\"color:#ffd12f;\" class=\"font-bold\">Ères unifiées</span> », qui récupèrent les « Incandescence » pour Jinhsi réduit. Il peut être déclenché 1 fois toutes les 1 secondes par les dégâts attributaires du type identique. Cet effet dure 20 secondes.</div>",
+      "name": "Compétence d'Outro: Maîtrise du temps"
+    },
+    "skillAttacks": {
+      "description": "<div>Jinhsi fonce et effectue des attaques consécutives. Ces attaques infligent des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</span><br><br><color=Title>Rayonnement débordant</span><br>Quand Jinhsi effectue l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span> ou, quand sa compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Halo du dragon</span> a été déclenchée si le buff « <span style=\"color:#ffd12f;\" class=\"font-bold\">Limpidité</span> » n'est pas actif, sa compétence résonatrice devient le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rayonnement débordant</span> » pendant 5 secondes.<br>Quand vous utilisez la compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Rayonnement débordant</span> de Jinhsi, elle inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Cela vous permet d'activer le buff : « <span style=\"color:#ffd12f;\" class=\"font-bold\">Limpidité</span> ».<br>Cette attaque peut être exécutée en l'air.</div>",
+      "name": "Compétence résonatrice: Lumières des Éons"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Epée"
+    }
+  }
+}

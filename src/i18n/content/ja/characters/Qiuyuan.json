@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "MidairAttackDMG": "空中攻撃ダメージ",
+    "Stage1DMG": "1段目ダメージ",
+    "Stage2DMG": "2段目ダメージ",
+    "Stage3DMG": "3段目ダメージ",
+    "ThusSpoketheBladeInkwashStage1DMG": "応剣・黒中の蒼1段目ダメージ",
+    "ThusSpoketheBladeInkwashStage2DMG": "応剣・黒中の蒼2段目ダメージ",
+    "ThusSpoketheBladeInkwashStage3DMG": "応剣・黒中の蒼3段目ダメージ",
+    "ThusSpoketheBladeInkwashStage4DMG": "応剣・黒中の蒼4段目ダメージ",
+    "ThusSpoketheBladeToSacrificeDMG": "応剣・不変の忠節ダメージ",
+    "ThusSpoketheBladeToSaveDMG": "応剣・献身の決意ダメージ",
+    "ThusSpoketheBladeToTeachDMG": "応剣・伝承の音律ダメージ",
+    "UndauntedWayfarerDMG": "千里をも辞せずダメージ"
+  },
+  "buffs": {
+    "InherentSkillDrinkAwayWoesAgeOld": {
+      "details": "<div>仇遠が音骸スキルを発動時、竹筒が散逸したエネルギーを吸収し、<span style=\"color:#ffd12f;\" class=\"font-bold\">【妙薬玉膳】</span>に変換する。<br>次に【灯りにかざす剣舞】を獲得時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【妙薬玉膳】</span>を消費して仇遠の攻撃力が10%アップ、20秒間持続。</div>",
+      "name": "固有スキル: 万古の愁を共に晴らさん"
+    },
+    "InherentSkillQuietudeWithin": {
+      "details": "<div>【酔墨淋漓】状態に入ると、仇遠は<span style=\"color:#ffd12f;\" class=\"font-bold\">心は従容なり</span>效果を獲得、10秒間持続。この効果は22秒ごとに1回発動可能。<br>目標が受ける重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・伝承の音律</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・献身の決意</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・不変の忠節</span>のダメージが50%アップ。<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・不変の忠節</span>が目標に命中すると、追加で30Ptの協奏エネルギーを獲得。<br>· 他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "固有スキル: 心は従容なり"
+    }
+  },
+  "chains": {
+    "SequenceNode1SwordSheathedMindUnclouded": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・伝承の音律</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・献身の決意</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・不変の忠節</span>は中断されない。<br>仇遠のクリティカル率が20%アップ。</div>",
+      "name": "不動の剣、万象を起こす心"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>【竹映】が追加効果を獲得：近くにいるチーム内キャラに30%の音骸スキルダメージブーストを付与する。</div>",
+      "name": "剣よ、某を伝承の音律を断ち切った者と謂うか"
+    },
+    "SequenceNode3OBladeIWhoSaveNoMore": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">万鈞の一振り</span>のダメージ倍率+500%。<br>協奏エネルギー満タン、かつ【酔墨淋漓】状態でない場合、仇遠の<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>は共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">竹林より出づる<ano=みの>蓑</ano></span>に代わり、20秒ごとに1回発動可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">竹林より出づる<ano=みの>蓑</ano></span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">心は従容なり</span>効果は消え、60Ptの協奏エネルギーを消費した後【灯りにかざす剣舞】を400Pt獲得し、目標に仇遠の攻撃力500%分の<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。次の基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・黒中の蒼</span>3段目に代わる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">竹林より出づる<ano=みの>蓑</ano></span>を発動後、次回の【酔墨淋漓】状態中、仇遠は<span style=\"color:#ffd12f;\" class=\"font-bold\">心は従容なり</span>効果を獲得できない代わりに、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・伝承の音律</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・献身の決意</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・不変の忠節</span>のダメージ倍率+600%。また、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・不変の忠節</span>が命中時、協奏エネルギーを追加で30Pt獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">竹林より出づる<ano=みの>蓑</ano></span>を発動後、非マルチプレイ状態では、次の<span style=\"color:#ffd12f;\" class=\"font-bold\">終奏スキル</span>は終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">若竹の一新</span>に代わり、仇遠自身の攻撃力500%分の<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。</div>",
+      "name": "剣よ、某を献身の決意を踏み躙った者と謂うか"
+    },
+    "SequenceNode4OBladeIWhoSacrificeNoMore": {
+      "details": "<div>仇遠の攻撃力が20%アップ。</div>",
+      "name": "剣よ、某を不変の忠節を斬り刻んだ者と謂うか"
+    },
+    "SequenceNode5OBladeIWhoAwaittobeWielded": {
+      "details": "<div>仇遠は目標の防御力を15%無視。</div>",
+      "name": "剣よ、今は某と高らかに歌おう"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpoke": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・不変の忠節</span>を発動時、周囲の目標を5秒間停滞させる。マルチプレイ中、この効果は発動しない。キャラを切り替える、または目標がダメージを受けると停滞効果は解除される。<br>チーム内登場キャラである仇遠が、【酔墨淋漓】状態を解除した時、範囲内の敵に自身の攻撃力600%分の<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">竹林より出づる<ano=みの>蓑</ano></span>発動時、仇遠のクリティカルダメージ+100%、6秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "己を成す傾聴、心象、言葉"
+    }
+  },
+  "name": "仇遠",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大3段の連続攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して目標を攻撃し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このスキルを発動後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・黒中の蒼</span>4段目を発動する。</span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、目標を攻撃して<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>発動直後に攻撃を受けると、そのダメージを1回無効かし、さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>で目標に<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 黒中の蒼"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃・応剣・黒中の蒼</span></span><br>【灯りにかざす剣舞】が200Ptに達すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>は通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・黒中の蒼</span>に代わり、最大4段の連続攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。</span><br><br></span><br><span class=\"Title\">竹映</span></span><br>【灯りにかざす剣舞】が400Ptに達すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【竹映】</span>効果を獲得し、近くにいるチーム内登場キャラの音骸スキルダメージが30%アップ、30秒間持続。</span><br><br><span class=\"Title\">酔墨淋漓</span></span><br>【灯りにかざす剣舞】が満タン時、仇遠は<span style=\"color:#ffd12f;\" class=\"font-bold\">【酔墨淋漓】</span>状態に入り、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>は重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・献身の決意</span>に代わり、8秒間持続。<br>【酔墨淋漓】状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると【灯りにかざす剣舞】を消費して、順に重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・伝承の音律</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・献身の決意</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・不変の忠節</span>を発動し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・伝承の音律</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・献身の決意</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・不変の忠節</span>の発動は、<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキル</span>の発動と見なされる。<br>· 【灯りにかざす剣舞】を全て消費すると、仇遠の【酔墨淋漓】状態は解除される。</span><br><br><span class=\"Title\">【灯りにかざす剣舞】の獲得方法</span></span><br>【灯りにかざす剣舞】は最大600Pt。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>3段目を発動時、【灯りにかざす剣舞】を100Pt獲得。<br>· 通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・黒中の蒼</span>を発動時、1段につき【灯りにかざす剣舞】を100Pt獲得。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>を発動時、【灯りにかざす剣舞】を100Pt獲得。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動時、【灯りにかざす剣舞】を400Pt獲得。<br>· 【酔墨淋漓】状態中、【灯りにかざす剣舞】は獲得できない。<br>· 【酔墨淋漓】状態終了時、【灯りにかざす剣舞】を全て消費する。</div>",
+      "name": "共鳴回路: 竹裁り鋒あり"
+    },
+    "introAttacks": {
+      "description": "<div>目標を攻撃し<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。<br>このスキルを発動後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・黒中の蒼</span>3段目を発動する。</div>",
+      "name": "変奏スキル: 急所を狙う一撃"
+    },
+    "liberationAttacks": {
+      "description": "<div>範囲内の目標に<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。<br>スキル発動時、仇遠のクリティカル率が50%を上回った場合、超過分1%につき、近くにいるチーム内登場キャラのクリティカルダメージは2%アップ、30秒間持続、最大30%アップ可能。</div>",
+      "name": "共鳴解放: 万鈞の一振り"
+    },
+    "outroAttacks": {
+      "description": "<div>目標を攻撃し、仇遠自身の攻撃力100%分の<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。<br>次の登場キャラに50%の音骸スキルダメージブーストを付与し、14秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "終奏スキル: 不意を突く"
+    },
+    "skillAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を一回押しすると、仇遠は前方に突進し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。攻撃を受ける直前に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を発動すると、ダメージを1回無効化し、さらに周囲の敵を停滞させる。この時の<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>は中断されない。<br>他のキャラに切り替えると目標の停滞効果は解除される。</span><br><br><span class=\"Title\">千里をも辞せず</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を長押しすると、仇遠は前方に突進し、目標に<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を長押しする際、周囲に目標がいない場合、仇遠は空へ飛び上がり、スタミナを消費しながら一定時間前方へ突進し続ける。空中でスタミナが尽きる、または<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>ボタンを離すと突進を中断する。突進終了時、近くに目標がいる場合、目標に<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。このスキルは空中でも発動可能。</div>",
+      "name": "共鳴スキル: 枝葉をよぎる剣影"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・迅刀"
+    }
+  }
+}

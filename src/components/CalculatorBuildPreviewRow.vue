@@ -54,7 +54,7 @@
             <div
               class="size-6 rounded-full bg-cover bg-center border shrink-0"
               :style="{ backgroundImage: `url(${teammate.icon})` }"></div>
-            <span class="truncate">{{ teammate.name }}</span>
+            <span class="truncate">{{ characterDisplayName(teammate.key, teammate.name) }}</span>
           </div>
         </template>
         <span v-else class="opacity-60">No teammates</span>
@@ -91,6 +91,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../stores/character";

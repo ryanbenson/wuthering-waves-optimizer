@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "AbsolutionLitanyDMG": "Dégâts Liturgie d'absolution",
+    "ChamuelsStarDodgeCounterDMG": "Dégâts Étoile de Chamuel Contre-attaque d'esquive",
+    "ChamuelsStarStage1DMG": "Dégâts I Étoile de Chamuel",
+    "ChamuelsStarStage2DMG": "Dégâts II Étoile de Chamuel",
+    "ChamuelsStarStage3DMG": "Dégâts III Étoile de Chamuel",
+    "DodgeCounterDMG": "Dégâts Contre-attaque d'esquive",
+    "HeavyAttackDMG": "Dégâts Attaque lourde",
+    "HeavyAttackStarflashDMG": "Dégâts Attaque lourde Lueur stellaire",
+    "RingofMirrorsRefractedHolyLightDMG": "Dégâts Lumière sacrée Anneau des miroirs",
+    "Stage1DMG": "Dégâts I",
+    "Stage2DMG": "Dégâts II",
+    "Stage3DMG": "Dégâts III",
+    "UtterConfessionDMG": "Dégâts Confession complète"
+  },
+  "buffs": {
+    "InherentSkillPresence": {
+      "details": "<div>La tentative de lancer l'Attaque lourde aérienne est augmentée de 1.</div>",
+      "name": "Compétence essentielle: Présence"
+    },
+    "InherentSkillRevelation": {
+      "details": "<div>Pendant l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span> » et la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession</span> », le Bonus de Dégâts Spectro est augmenté de 12%.</div>",
+      "name": "Compétence essentielle: Révélation"
+    }
+  },
+  "chains": {
+    "SequenceNode1WarmLightandBedsideWishesAbsolution": {
+      "details": "<div>Pendant l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span> », l'effet d'augmentation du multiplicateur de dégâts de Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Aube de l'Éveil</span> » est 480% au lieu de 255%.<br>Pendant la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession</span> », le multiplicateur de dégâts de Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Aube de l'Éveil</span> » est augmenté de 90% et vous imposez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> à la cible jusqu'au maximum.</div>",
+      "name": "Lueur douce et vœux au chevet"
+    },
+    "SequenceNode2ABoatAdriftinTearsAbsolution": {
+      "details": "<div>Pendant l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span>, les Dégâts infligés par la Compétence d'Outro aux cibles affectées par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> sont intensifiés de 120%.<br>Pendant la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession</span> », l'effet d'intensification des dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> provient par la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Prière silencieuse</span> » est amélioré de 120% de manière additionnelle.</div>",
+      "name": "Barque à la dérive des larmes"
+    },
+    "SequenceNode3DaisyWreathsandDreamsAbsolution": {
+      "details": "<div>- Pendant l' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span> », le multiplicateur de dégâts de l'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Lueur stellaire</span> » est augmenté de 91%.<br>- Pendant la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession</span> », le multiplicateur de dégâts de l'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Lueur stellaire</span> » est augmenté de 249%.</div>",
+      "name": "Couronnes de marguerites et rêveries"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div>Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>, l'Attaquer normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Étoile de Chamuel</span> », la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span> et l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Étoile de Chamuel : Contre-attaque d'esquive</span> atteignent la cible, la résistance aux Dégâts Spectro de cette dernière est réduite de 10% pendant 30 secondes.</div>",
+      "name": "Carillons sur ailes célestes"
+    },
+    "SequenceNode5PrayertotheDistantLight": {
+      "details": "<div>Quand vous lancez la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Grâce dorée</span> », le Bonus de Dégâts Spectro de Phoebe est augmenté de 12% pendant 15 secondes.</div>",
+      "name": "Prière à la lumière lointaine"
+    },
+    "SequenceNode6WhisperingChirpsinSilence": {
+      "details": "<div>L'effet d'immobilisation l' « Anneau des miroirs » est prolongé de 2 secondes. Si l'anneau existe, toutes les cibles qui entrent dans sa portée seront affectées par cet effet. Un anneau peut immobiliser environ 12 cibles et l'effet sera appliqué une fois à chaque cible.<br>Pendant l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span> ou la <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession</span>, Phoebe peut lancer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> pour invoquer un Anneau des miroirs. Son ATQ est augmentée de 10% pendant 20 secondes et elle lance simultanément une Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Lueur stellaire</span> », <span style=\"color:#ffd12f;\" class=\"font-bold\">cela</span> ne consomme pas de « Voix Divine » ou de tentative de lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span>.</div>",
+      "name": "Gazouillis dans le silence"
+    }
+  },
+  "name": "Phoebe",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Lancer 3 attaques consécutives avec la Lumière sacrée pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer les points d'Endurance pour attaquer la cible et infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer les points d'Endurance, plonger et attaquer l'ennemi avec la canne pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde aérienne</span></span><br>Consommer les points d'Endurance pour s'avancer avec la canne dans les airs.<br>- Peut-être relancée après une Esquive aérienne ou l'utilisation du Grappin.<br> </span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Appuyer brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive réussie</span> pour attaquer la cible et infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br>- Si Phoebe est dans la portée de l' « Anneau des miroirs », la Contre-attaque d'esquive devient « <span style=\"color:#ffd12f;\" class=\"font-bold\">Étoile de Chamuel : Contre-attaque d'esquive</span> ».</div>",
+      "name": "Attaques normales: Ô lumière divine"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Si les points de « Prière » de Phoebe sont pleins, elle peut consommer toutes les « Prières » pour lancer l'une de ces deux compétences : <br>- L'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Liturgie d'absolution</span> » : Appuyez longuement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span> et imposer 1 pile(s) de l' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> » à la cible. Le mode « <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span> » est activé, Phoebe peut infliger plus de dégâts.<br>- La Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession complète</span> » : Appuyez longuement sur la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span> et imposer 1 pile(s) de l' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> » à la cible. Le mode « <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession</span> » est activé, Phoebe peut utiliser l'Effet de la lumière spectro de manière plus efficace.<br>- L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span> et la <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession</span> ne peuvent pas être activées simultanément. L'une sera remplacée si l'autre est activée.<br>- Quand vous avez la « Voix Divine », vous ne pouvez pas lancer l'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Liturgie d'absolution</span> » et la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession complète</span> ».<br>- L'effet de l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span> » ou celui de la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession</span> » persiste même si tous les points de « Voix Divine » sont consommés.<br> </span><br><br><span class=\"Title\">Attaque lourde « Lueur stellaire »</span></span><br>Si Phoebe a la « Voix Divine », après le lancement de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span> ou de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span>, la prochaine <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> devient l'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Lueur stellaire</span> ».<br>Cela consomme 30 points de « Voix Divine » pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br>- Bonus de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span> : les points de « Voix Divine » consommés sont diminués de 15. Si la cible est affectée par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span>, vos dégâts sont intensifiés de 256%.<br>- Bonus de la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession</span> » : Imposer 5 piles de l' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> » à la cible touchée.<br> </span><br><br><span class=\"Title\"> « Prière »</span></span><br>Vous pouvez accumuler 120 points de « Prière ».<br>Vous obtenez 5 points de « Prière » chaque seconde.<br> </span><br><br><span class=\"Title\"> « Voix Divine »</span></span><br>Vous pouvez accumuler 60 points de « Voix Divine ».<br>Quand vous lancez l'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Liturgie d'absolution</span> », la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession complète</span> », vous obtenez 60 points de « Voix Divine ».</div>",
+      "name": "Forte Circuit: Invocation radieuse"
+    },
+    "introAttacks": {
+      "description": "<div>Repousser les cibles à proximité et infliger les <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</div>",
+      "name": "Compétence d'Intro: Grâce dorée"
+    },
+    "liberationAttacks": {
+      "description": "<div>Phoebe crée un Miroir de l'Éveil et le briser pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br>- Pendant l' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span> », le multiplicateur de dégâts est augmenté de 255%.<br>- Pendant la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession</span> », vous imposez 8 piles d' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> » à la cible touchée.</div>",
+      "name": "Libération résonatrice: Aube de l'Éveil"
+    },
+    "outroAttacks": {
+      "description": "<div>Infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span> équivalents à 528.41% de l'ATQ de Phoebe aux cibles autour de vous.<br>- Pendant l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span>, le multiplicateur de dégâts est augmenté de 255%.<br>- Pendant la <span style=\"color:#ffd12f;\" class=\"font-bold\">Confession</span>, le membre actif obtient l'effet de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Prière silencieuse</span> ». La Résistance aux Dégâts Spectro des ennemis dans une certaine zone est réduite de 10%. Les dégâts de l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> » sont intensifiés de 100%. Après que l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> de la cible a infligé le dégât, le prochain dégât infligé par cet <span style=\"color:#ffd12f;\" class=\"font-bold\">effet</span> sera retardé de 50%. Ces effets durent 30 secondes et ils seront annulés si l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span> » de Phoebe est activée.</div>",
+      "name": "Compétence d'Outro: Cœur bienveillant"
+    },
+    "skillAttacks": {
+      "description": "<div>Invoquer un « Anneau des miroirs » et immobilise les cibles pendant 2 secondes, cela inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Un anneau peut immobiliser environ 12 cibles. Puis, appuyer brièvement sur la touche de <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> pour se téléporter vers la position de l'Anneau des miroirs pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br>- Impossible de se téléporter si la distance entre vous et l'Anneau des miroirs est trop longue.<br> </span><br><br><span class=\"Title\"> « Anneau des miroirs »</span></span><br>- L'Anneau des miroirs dure 30 secondes. Quand un autre anneau est généré, le précédent sera effacé.<br>- Si Phoebe est en dehors de l'Anneau des miroirs, quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> et la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span> touchent l'Anneau des miroirs, les Lumières sacrées vont attaquer les cibles pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Les cibles seront tirées vers le centre de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Anneau des miroirs</span>. Ces dégâts sont considérés comme ceux de l'Attaque normale. Cet effet peut être déclenché 1 fois toutes les 0.5 seconde(s).<br>- Quand Phoebe est dans la portée de l' « Anneau des miroirs », l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> devient l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Étoile de Chamuel</span> ». Cela effectue 3 attaques consécutives et inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span> et ces dégâts sont considérés comme ceux de l'Attaque normale.</div>",
+      "name": "Compétence résonatrice: Vers la lumière"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Amplificateur"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "MidAirAttackDMG": "空中攻撃ダメージ"
+  },
+  "buffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">磐石の庇護</span>発動中、防御力が15%アップ。</div>",
+      "name": "固有スキル: 守備"
+    }
+  },
+  "chains": {
+    "SequenceNode1EssenseofTranquility": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">攻守転換</span>で獲得するシールド値が40%アップ。</div>",
+      "name": "楽に生きたい願い"
+    },
+    "SequenceNode2SilentStrengthCR": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">不倒</span>のクリティカル率が20%、クリティカルダメージが20%アップ。</div>",
+      "name": "世に隠れたい心"
+    },
+    "SequenceNode3KeeneyedObserver": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">磐石の庇護</span>の持続時間が30秒に延長。</div>",
+      "name": "人間洞察の眼光"
+    },
+    "SequenceNode4HeavyliftingDuty": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">後手有利</span>が発動されると、HPを25%回復し、防御力が50%アップ、5秒間持続、15秒ごとに1回発動可能。</div>",
+      "name": "予想以上の重荷"
+    },
+    "SequenceNode5BenevolentGuardian": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">攻守転換</span>ダメージが50%アップ、共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">攻守転換</span>が敵に命中すると、共鳴エネルギーを20Pt獲得。</div>",
+      "name": "民を助ける責任"
+    },
+    "SequenceNode6DefenderofPeace": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">磐石の庇護</span>で獲得したシールドの発動中、桃祈の通常攻撃と重撃のダメージが40%アップ。</div>",
+      "name": "城を守る砦"
+    }
+  },
+  "name": "桃祈",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段で、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>通常攻撃を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">磐石の構え</span>状態に入る。<br> </span><br><br><span class=\"Title\">磐石の構え</span></span><br>桃祈の被ダメージが35%軽減される。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">磐石の構え</span>状態中、桃祈が攻撃を受けると、自動的に<span style=\"color:#ffd12f;\" class=\"font-bold\">後手有利</span>が発動される。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">磐石の構え</span>が3秒続くと、自動的に<span style=\"color:#ffd12f;\" class=\"font-bold\">後手有利</span>が発動される。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">磐石の庇護</span>を発動する時、攻撃を受けると、自動的に<span style=\"color:#ffd12f;\" class=\"font-bold\">後手有利</span>が発動される。<br> </span><br><br><span class=\"Title\">後手有利</span></span><br>敵を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>に成功後一定の時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、敵を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 巨刃の鋒隠れ"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">後の先</span></span><br>【剛柔の守備】所持時、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">後手有利</span>または変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">攻防兼備</span>を発動した直後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと<span style=\"color:#ffd12f;\" class=\"font-bold\">後の先</span>を発動できる。<br>最大3段で、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。通常攻撃ダメージと見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">後の先</span>が命中すると、【剛柔の守備】を1Pt消費し、同時にシールドを獲得。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">攻防兼備</span>使用直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、そのまま<span style=\"color:#ffd12f;\" class=\"font-bold\">後の先</span>を発動できる。<br> </span><br><br><span class=\"Title\">剛柔の守備の獲得方法</span></span><br>【剛柔の守備】は最大3Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃の4段目</span>は、桃祈の全ての<span style=\"color:#ffd12f;\" class=\"font-bold\">【磐石の庇護】</span>を消費し、同等の数の【剛柔の守備】を回復。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【磐石の庇護】</span>持続時間内、チームの登場キャラクターが攻撃を受けた場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">磐石の庇護</span>を1消費し、【剛柔の守備】を回復。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【磐石の庇護】</span>終了後、残りの<span style=\"color:#ffd12f;\" class=\"font-bold\">【磐石の庇護】</span>を消費し、同等の数の【剛柔の守備】を回復。</div>",
+      "name": "共鳴回路: 攻守転換"
+    },
+    "introAttacks": {
+      "description": "<div>敵を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 攻防兼備"
+    },
+    "liberationAttacks": {
+      "description": "<div>敵に桃祈の防御力に基づいた攻撃を1回行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "共鳴解放: 不倒"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに38%の共鳴スキルダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "終奏スキル: 千鈞"
+    },
+    "skillAttacks": {
+      "description": "<div>周りの敵に<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与え、桃祈のHPを回復する同時に【磐石の庇護】を3つ生成する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">不落</span>発動中に攻撃を受けると、自動的に通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">後手有利</span>が発動される。<br> </span><br><br><span class=\"Title\">磐石の庇護</span></span><br>登場キャラが攻撃を受けると、【磐石の庇護】を1つ消費して被ダメージを軽減させる。</div>",
+      "name": "共鳴スキル: 不落"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・長刃"
+    }
+  }
+}

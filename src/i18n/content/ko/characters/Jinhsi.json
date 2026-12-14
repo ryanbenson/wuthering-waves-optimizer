@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "BasicAttack1DMG": "하늘로 향해 · 일반 공격 1단 피해",
+    "CrescentDivinityDMG": "달을 품은 용녀 스킬 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "MidAirAttackDMG": "공중 공격 피해",
+    "OverflowingRadianceDMG": "창공의 무지개 피해",
+    "SolarFlareDMG": "승천하는 용 · 햇살 피해",
+    "Stage1DMG": "1단 피해",
+    "Stage2DMG": "2단 피해",
+    "Stage3DMG": "3단 피해",
+    "Stage4DMG": "4단 피해",
+    "StarGlamourDMG": "승천하는 용 · 별빛 피해"
+  },
+  "buffs": {
+    "InherentSkillConvergedFlash": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">반룡의 빛</span> 피해 배율이 50% 상승한다</div>",
+      "name": "고유 스킬: 정신"
+    },
+    "InherentSkillRadiantSurge": {
+      "details": "<div>금희의 회절 피해 보너스가 20% 증가한다</div>",
+      "name": "고유 스킬: 수호신의 빛"
+    }
+  },
+  "chains": {
+    "SequenceNode1AbyssalAscension": {
+      "details": "<div>금희가 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">하늘로 향해 · 일반 공격</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">달을 품은 용녀</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">경칩</span> 1스택을 획득하고, 4스택 중첩이 가능하며, 6초간 지속된다. 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 용</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">경칩</span>의 모든 스택을 소진하며, 1스택씩 소모할 때마다 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 용</span>이 입힌 피해가 20% 증가한다</div>",
+      "name": "승천하는 물결"
+    },
+    "SequenceNode2ChronofrostRepose": {
+      "details": "<div>금희의 비전투 상태 지속 시간이 4초를 초과할 경우, 「봄의 빛」 50pt를 회복하며, 4초마다 1회만 적용한다</div>",
+      "name": "그치는 눈송이"
+    },
+    "SequenceNode3CelestialIncarnate": {
+      "details": "<div>금희가 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">반룡의 빛</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">「적선」</span> 효과를 1스택 획득하며, 스택마다 공격력이 25% 증가한다. 2스택까지 중첩이 가능하며 20초간 지속된다</div>",
+      "name": "운명적인 사도"
+    },
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>금희가 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 정화</span> 또는 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 용</span> 발동 시, 근처에 있는 파티 내 모든 캐릭터의 전체 속성 피해 보너스가 20% 증가하며, 20초간 지속된다</div>",
+      "name": "인간 세상의 수호자"
+    },
+    "SequenceNode5FrostfireIllumination": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 정화</span> 피해 배율이 120% 상승한다</div>",
+      "name": "눈을 녹이는 햇살"
+    },
+    "SequenceNode6ComesSpringwhenChillExhausts1": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 용</span> 피해 배율이 45% 상승되며, 「봄의 빛」 소모 시 얻는 배율 증가 효과가 추가로 45% 상승된다</div>",
+      "name": "엄동설한 끝에 비추는 봄"
+    }
+  },
+  "name": "금희",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여, <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하여, <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 달빛의 서리"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">용을 타고 하늘로 향해</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">용을 타고 하늘로 향해</span> 상태 지속 기간:<br>· 일반 공격이 <span style=\"color:#ffd12f;\" class=\"font-bold\">하늘로 향해 · 일반 공격</span>으로 대체되며, 최대 4단 연속 공격을 진행하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 해당 피해는 공명 스킬 피해로 적용되며, 연속 공격 단수는 리셋되지 않는다.<br>공중에서 발동 가능하다.<br>· 공명 스킬이 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">달을 품은 용녀</span>로 대체되며 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>공중에서 발동 가능하다.<br>· 공중에 있을 때, 강공격이 <span style=\"color:#ffd12f;\" class=\"font-bold\">하늘로 향해 · 강공격</span>으로 대체되며, 스태미나를 소모하여 목표를 공격하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>· 공중에 있을 때, 회피가 <span style=\"color:#ffd12f;\" class=\"font-bold\">하늘로 향해 · 회피</span>로 대체되며, 스태미나를 소모하여 여러 번 회피가 가능하다.<br>· 회피 반격이 <span style=\"color:#ffd12f;\" class=\"font-bold\">하늘로 향해 · 회피 반격</span>으로 대체되며, <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>공중에서 발동 가능하다.<br> </span><br><br><span class=\"Title\">공명 스킬 · 승천하는 용</span></span><br>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">하늘로 향해 · 일반 공격</span> 4단 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">용을 타고 하늘로 향해</span> 상태가 즉시 종료되고 <span style=\"color:#ffd12f;\" class=\"font-bold\">용의 광휘</span> 효과를 얻는다.<br>공중에서 발동 가능하다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">용의 광휘</span> 효과 지속 기간:<br>· 공중에 있을 때, 일반 공격은 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">하늘로 향해 · 강공격</span>으로 대체되고, 스태미나를 소모하여 목표를 공격하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>· 공명 스킬이 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 용</span>으로 대체되어 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇살</span>을 형성하고 목표에게 공격을 가하며, 짧은 시간 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">별빛</span>을 폭발시킨다. 발동 시 금희의 「봄의 빛」 최대 50pt를 소모하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 「봄의 빛」 1pt를 소모할 때마다 이번 회 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 용</span>의 <span style=\"color:#ffd12f;\" class=\"font-bold\">별빛</span>의 피해 배율을 증가시킨다.<br>공중에서 발동 가능하다.<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 용</span> 발동 후, 금희는 <span style=\"color:#ffd12f;\" class=\"font-bold\">합일</span>을 획득한다. 25초마다 1회만 획득 가능하다.<br> </span><br><br><span class=\"Title\">합일</span></span><br>금희가 <span style=\"color:#ffd12f;\" class=\"font-bold\">합일</span> 보유 시, 다른 캐릭터로 교체할 경우, 출전 캐릭터는 자신의 변주 스킬을, 금희는 자신의 반주 스킬을 발동하는 동시에 금희의 <span style=\"color:#ffd12f;\" class=\"font-bold\">합일</span> 효과가 종료된다. 금희의 협주 에너지가 최대치에 도달한 상태에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">합일</span> 효과 보유 시에는 <span style=\"color:#ffd12f;\" class=\"font-bold\">합일</span> 효과만 소모된다.<br> </span><br><br><span class=\"Title\">「봄의 빛」 획득 규칙</span></span><br>「봄의 빛」 최대 누적 가능: 50pt<br>금희가 파티에 있을 때, 근처 파티의 모든 캐릭터는 <span style=\"color:#ffd12f;\" class=\"font-bold\">봄의 빛 공생</span> 효과를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">봄의 빛 공생</span>은 다음 두 가지 독립적인 효과를 포함한다. <br>· 속성 피해를 입힐 시, 금희에게 「봄의 빛」 1pt를 제공한다. 각 속성 별 3초마다 1회 발생할 수 있다.<br>· 협동 공격으로 피해를 입힐 시, 금희에게 「봄의 빛」 2pt를 제공한다. 각 속성 별 3초마다 1회 발생할 수 있다</div>",
+      "name": "공명 회로: 만물합일"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 반룡의 빛"
+    },
+    "liberationAttacks": {
+      "description": "<div>금희가 기원의 힘을 사용하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>공중에서 발동 가능하다</div>",
+      "name": "공명 해방: 만물의 정화"
+    },
+    "outroAttacks": {
+      "description": "<div>금희가 수호신과 같은 주파수의 힘을 사용하여, <span style=\"color:#ffd12f;\" class=\"font-bold\">봄의 빛 공생</span>의 효과를 다음과 같이 강화시킨다.<br>· 각 속성 별 「봄의 빛」을 제공하는 시간 간격을 1초마다 1회로 단축시킨다. <br>· 해당 효과는 20초간 지속된다</div>",
+      "name": "반주 스킬: 시간의 통제"
+    },
+    "skillAttacks": {
+      "description": "<div>금희가 전방으로 돌진하여 다단 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br> </span><br><br><color=Title>창공의 무지개</span><br>금희가 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span> 발동 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">용을 타고 하늘로 향해</span> 상태가 아닐 때 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">반룡의 빛</span> 발동 시, 공명 스킬은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">창공의 무지개</span>로 대체되며 5초간 지속된다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">창공의 무지개</span> 발동 시, <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 금희가 <span style=\"color:#ffd12f;\" class=\"font-bold\">용을 타고 하늘로 향해</span> 상태로 진입한다.<br>공중에서 발동 가능하다</div>",
+      "name": "공명 스킬: 달빛의 석양"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 대검"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "attacks": {
+    "AbysmalVortexDMG": "蠢く渦巻きダメージ",
+    "DelusiveDiveDMG": "浮き沈みの幻海ダメージ",
+    "DiffusionDMG": "ディフュージョンダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "FlickeringReverieDMG": "混じり合う夢現ダメージ",
+    "FlowingSuffocationDMG": "陥溺ダメージ",
+    "GracefulStepDMG": "軽やかなワルツダメージ",
+    "HealingByConsumingTrance": "【トランス】消費時のHP回復量",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "JoltDMG": "驚きの目覚めダメージ",
+    "MidAirAttackDMG": "空中攻撃ダメージ",
+    "PerceptionDrainDMG": "五感ドレインダメージ",
+    "PerceptionDrainHealing": "五感ドレインHP回復量",
+    "PhantomStingStage1DMG": "クラゲの幻1段目ダメージ",
+    "PhantomStingStage2DMG": "クラゲの幻2段目ダメージ",
+    "PhantomStingStage3DMG": "クラゲの幻3段目ダメージ",
+    "RippleDMG": "水撫でダメージ",
+    "ShadowySweepDMG": "掠める影ダメージ",
+    "Stage1DMG": "1段目ダメージ",
+    "Stage2DMG": "2段目ダメージ",
+    "Stage3DMG": "3段目ダメージ",
+    "TidalSurgeDMG": "波追いダメージ"
+  },
+  "buffs": {
+    "InherentSkillCure": {
+      "details": "<div>HP回復効果が20%アップ。</div>",
+      "name": "固有スキル: 「薬」"
+    },
+    "InherentSkillPoison": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキル</span>発動時、自身の消滅ダメージが6%アップ、10秒間持続、最大2スタック。</div>",
+      "name": "固有スキル: 「毒」"
+    }
+  },
+  "chains": {
+    "SequenceNode1EmbracetheEndlessWaves": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>発動時、【トランス】を1Pt獲得。共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">軽やかなワルツ</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">混じり合う夢現</span>、共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">五感ドレイン</span>のダメージ倍率が50%アップ。共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">五感ドレイン</span>は中断されない。</div>",
+      "name": "無限に広がる波の中で"
+    },
+    "SequenceNode2SurrendertotheIllusiveReverie": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">陥溺</span>が目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">まどろみの夢</span>効果を付与できるようになる。カンタレラが発動させる<span style=\"color:#ffd12f;\" class=\"font-bold\">驚きの目覚め</span>のダメージ倍率が245%アップ。</div>",
+      "name": "朦朧とした夢へ墜ちる"
+    },
+    "SequenceNode3GazeintotheAbyss": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">陥溺</span>のダメージ倍率が370%アップ。共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">陥溺</span>発動後、直ちに<span style=\"color:#ffd12f;\" class=\"font-bold\">ミラージュ状態</span>に入る。既に<span style=\"color:#ffd12f;\" class=\"font-bold\">ミラージュ状態</span>になっている場合、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">陥溺</span>を発動しても持続時間はリセットされない。</div>",
+      "name": "深淵を見詰めて"
+    },
+    "SequenceNode4PoreonYourOwnSoul": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">ミラージュ状態</span>中、HP回復効果が25%アップ。</div>",
+      "name": "己の魂を見詰めるがごとし"
+    },
+    "SequenceNode5RestinYourReflection": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">ディフュージョン</span>での<span style=\"color:#ffd12f;\" class=\"font-bold\">夢織りのクラゲ</span>の最大召喚数+5。</div>",
+      "name": "逆さの影に抱かれて"
+    },
+    "SequenceNode6FallFallandFallDeeperintotheDreamMultiplier": {
+      "details": "<div>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">クラゲの幻</span>のダメージ倍率が80%アップ。共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">陥溺</span>発動時、カンタレラからの与ダメージは目標の30%の防御力を無視、10秒間持続。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">まどろみの夢</span>効果発動直後の1.2秒以内に、<span style=\"color:#ffd12f;\" class=\"font-bold\">まどろみの夢</span>効果を付与しない攻撃によって目標がダメージを受けても、<span style=\"color:#ffd12f;\" class=\"font-bold\">驚きの目覚め</span>は発動しない。</div>",
+      "name": "墜ちて、墜ちて……もっと深き夢へと墜ちてゆく"
+    }
+  },
+  "name": "カンタレラ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大3段の連続攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して目標を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃・浮き沈みの幻海</span></span><br>【トランス】を所持時、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">浮き沈みの幻海</span>に代わり、発動すると目標に<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">ミラージュ状態</span>に入る。既に<span style=\"color:#ffd12f;\" class=\"font-bold\">ミラージュ状態</span>になっている場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">浮き沈みの幻海</span>を発動しても持続時間はリセットされない。<br>水中で発動可能。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、目標を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 虚像の陥落"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">ミラージュ状態</span></span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>が通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">クラゲの幻</span>に代わり、最大3段の連続攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">クラゲの幻</span>は空中で発動可能（スタミナ消費あり）。また、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">クラゲの幻</span>の段数カウントはリセットされない。<br>· 通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">クラゲの幻</span>が命中時、1Ptの【トランス】を消費して1Ptの【トレマー】を獲得し、近くにいるチーム内全員のHPを回復する。<br>· 通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">クラゲの幻3段目</span>で目標を攻撃すると、協同攻撃を3回行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">蠢く渦巻き</span>に代わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">ジャンプ</span>を一回押しすると発動でき、スタミナを消費して落下攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>が回避反撃<span style=\"color:#ffd12f;\" class=\"font-bold\">掠める影</span>に代わり、目標に<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">掠める影</span>発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">クラゲの幻2段目</span>を発動する。<br>· 空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">蠢く渦巻き</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・掠める影</span>が命中時、1Ptの【トランス】を消費して1Ptの【トレマー】を獲得し、近くにいるチーム内全員のHPを回復する。<br>· ミラージュ状態は8秒間持続。<br>· 全ての【トランス】を消費すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">ミラージュ状態</span>は解除される。<br> </span><br><br><span class=\"Title\">共鳴回路・五感ドレイン</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">ミラージュ状態</span>中、3Ptの【トレマー】を所持している場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">五感ドレイン</span>に代わる。<br>それを発動すると、【トレマー】を全て消費して目標に<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">まどろみの夢</span>効果を付与する他、近くにいるチーム内全員のHPを回復する。このダメージは通常攻撃ダメージと見なされる。<br>このスキルの発動は、<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキル</span>の発動とも見なされる。<br>空中で発動可能。<br> </span><br><br><span class=\"Title\">溟海からの蘇り</span></span><br>カンタレラの<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>発動後の25秒間、チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキル</span>を発動するたびに、カンタレラが協奏エネルギーを6Pt獲得、最大6回。同名音骸スキルにつき1回まで獲得可能。25秒以内に再度変奏スキルを発動しても効果はリセットされない。<br>自身が水中にいる時、水泳速度が上昇し、スタミナ消費が減少する。<br> </span><br><br><span class=\"Title\">トランスの獲得方法</span></span><br>最大5Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>発動時、【トランス】を1Pt獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>が命中時、【トランス】を1Pt獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">軽やかなワルツ</span>発動時、【トランス】を1Pt獲得。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">陥溺</span>発動時、【トランス】を3Pt獲得。<br>自身が水中にいる時、5秒ごとに【トランス】を1Pt獲得。<br> </span><br><br><span class=\"Title\">トレマーの獲得方法</span></span><br>最大3Pt。<br>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">クラゲの幻</span>が命中時、【トレマー】を1Pt獲得。<br>空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">蠢く渦巻き</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・掠める影</span>が命中時、【トレマー】を1Pt獲得。</div>",
+      "name": "共鳴回路: 虚実の間"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">水撫で</span></span><br>目標を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>このスキルを発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動する。<br> </span><br><br><span class=\"Title\">波追い</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">ミラージュ状態</span>中、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">波追い</span>に代わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">波追い</span>で目標を攻撃時、協同攻撃を3回行い、目標に<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">波追い</span>を発動すると、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">クラゲの幻</span>の段数カウントはリセットされる。</div>",
+      "name": "変奏スキル: 遊弋"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">陥溺</span></span><br>目標を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える他、チーム内全員に<span style=\"color:#ffd12f;\" class=\"font-bold\">ディフュージョン</span>効果を付与する。このダメージは通常攻撃ダメージと見なされる。<br>このスキルの発動は、<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキル</span>の発動とも見なされる。<br>低空で発動可能。<br> </span><br><br><span class=\"Title\">ディフュージョン</span></span><br>フィールド上のチーム内キャラがダメージを与えると、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢織りのクラゲ</span>が召喚され、協同攻撃で目標に<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br>· 与ダメージ発生後3秒間、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢織りのクラゲ</span>が1秒ごとに1匹召喚される。この効果は1秒ごとに1回発動可能。<span style=\"color:#ffd12f;\" class=\"font-bold\">夢織りのクラゲ</span>によるダメージはこの効果を発動できない。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">夢織りのクラゲ</span>は1秒ごとに最大1匹召喚可能、合計21匹まで召喚可能。<br>· この効果は30秒間持続。ただ<span style=\"color:#ffd12f;\" class=\"font-bold\">夢織りのクラゲ</span>の最大召喚数に達した場合、この効果は消える。</div>",
+      "name": "共鳴解放: 海面の下"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに20%の消滅ダメージブースト、25%の共鳴スキルダメージブーストを付与、14秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "終奏スキル: 柔らかな触手"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">軽やかなワルツ</span></span><br>目標を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">混じり合う夢現</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">ミラージュ状態</span>中、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">混じり合う夢現</span>に代わる。このスキルの発動は、<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキル</span>の発動とも見なされる。<br>発動すると目標に<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">まどろみの夢</span>効果を付与する。<br>空中で発動可能。<br> </span><br><br><span class=\"Title\">まどろみの夢</span></span><br>目標の行動速度をダウンさせ、6.5秒間持続。<span style=\"color:#ffd12f;\" class=\"font-bold\">まどろみの夢</span>効果が付与されている目標にダメージを与えると、<span style=\"color:#ffd12f;\" class=\"font-bold\">まどろみの夢</span>効果を消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">驚きの目覚め</span>を1回発動し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br>チーム内の他のキャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">まどろみの夢</span>効果を付与されている目標を攻撃した場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">驚きの目覚め</span>は発動せず、さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">まどろみの夢</span>効果が解除される。<br>探索モジュールダメージと協同攻撃は<span style=\"color:#ffd12f;\" class=\"font-bold\">驚きの目覚め</span>を発動できない。</div>",
+      "name": "共鳴スキル: 舞い踊る幽影"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・増幅器"
+    }
+  }
+}

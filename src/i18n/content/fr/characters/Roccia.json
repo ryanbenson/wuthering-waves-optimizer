@@ -1,0 +1,73 @@
+{
+  "attacks": {
+    "AerialAttackDMG": "Dégâts Attaque aérienne",
+    "BasicAttackStage1DMG": "Dégâts I",
+    "BasicAttackStage2DMG": "Dégâts II",
+    "BasicAttackStage4DMG": "Dégâts IV",
+    "DodgeCounterattackDMG": "Dégâts Contre-attaque d'Esquive",
+    "HeavyAttackDMG": "Dégâts Attaque lourde"
+  },
+  "buffs": {
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "<div>Après le lancement de la Compétence d'Outro, la « Boîte Magique » de Roccia remplace l'Outil d'exploration du prochain membre actif.<br> </span><br><br>La « <span class=\"Title\">Boîte Magique</span></span><br> »<br>- La Boîte Magique attire les cibles proches et elle inflige 100 points de <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Ces dégâts sont considérés comme ceux d'Outils d'exploration. Le lancement de celle-ci est considéré comme un lancement de la Compétence d'Écho.<br>- La Boîte Magique dure 14 secondes ou jusqu'au membre actif est changé.</div>",
+      "name": "Compétence essentielle: Super Boîte Magique"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhenShadowsEngulftheHull": {
+      "details": "<div>Quand vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Acrobatie</span> », vous obtenez 100 points d'« Imagination » et 10 points d'Énergie concertante supplémentaires.<br>L'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve Réel</span> » est immunisée contre l'interruption.</div>",
+      "name": "Quand les ombres envahissent la coque"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>Quand vous lancez l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve Réel</span> », le Bonus de dégâts Havoc de tous les membres de l'équipe est augmenté de 10%. L'effet peut être cumulé 3 fois et il dure 30 secondes. S'il atteint le maximum, le Bonus de Dégâts Havoc de tous les membres de l'équipe est augmenté de manière supplémentaire de 10% pendant 30 secondes.</div>",
+      "name": "Quand la Lucéanite brille"
+    },
+    "SequenceNode3WhentheHeartSeesandHandsFeel": {
+      "details": "<div>Quand vous lancez la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Pero, aide-moi</span> » le taux critique de Roccia est augmenté de 10% et le Dégât critique est augmenté de 30% pendant 15 secondes.</div>",
+      "name": "Quand le Cœur Voit et les Mains Sentent"
+    },
+    "SequenceNode4WhenWondersGatherintheBox": {
+      "details": "<div>Quand vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Acrobatie</span> », le multiplicateur de Dégâts de l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve Réel</span> » est augmenté de 60% pendant 12 secondes.</div>",
+      "name": "Quand les merveilles se rassemblent dans la boîte"
+    },
+    "SequenceNode5WhenDreamsAreRebornonStage": {
+      "details": "<div>Le multiplicateur de dégâts de la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Commedia Improvviso !</span> » est augmenté de 20% et celui de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> est augmenté de 80%.</div>",
+      "name": "Quand les rêves renaissent sur scène"
+    },
+    "SequenceNode6WhentheGoldenWingsFly": {
+      "details": "<div>Dès le lancement de la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Commedia Improvviso !</span> », vous avez les effets suivants pendant 12 secondes :<br>- L'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve Réel</span> » ignore 60% de la DEF des ennemis.<br>- Quand Roccia atterrit après avoir effectué l'Attaque normale III du <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve Réel</span>, elle s'est lancée encore une fois en l'air et entre en mode « <span style=\"color:#ffd12f;\" class=\"font-bold\">Au-delà de l'Imagination</span>. Appuyez brièvement la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Réalité reconstruite</span> ». <span style=\"color:#ffd12f;\" class=\"font-bold\">Celle-ci</span> est immunisée contre l'interruption, elle inflige des dégâts égaux à 100% de l'Attaque normale III du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve Réel</span> ». Ces dégâts sont considérés comme ceux de l'Attaque lourde.<br>- Quand Roccia atterrit après avoir effectué l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Réalité reconstruite</span> », elle s'est lancée encore une fois en l'air et entre en état d' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Au-delà de l'Imagination</span> ». L'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Réalité reconstruite</span> » doit être lancée pendant l' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Au-delà de l'Imagination</span> ».</div>",
+      "name": "Quand les Ailes dorées volent"
+    }
+  },
+  "name": "Roccia",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Effectuer jusqu'à 4 attaques consécutives et infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer de l'Endurance pour attaquer et infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Si vous lancez une attaque quand vous avez au moins 100 points d'Imagination, Roccia va se lancer en l'air et activer « <span style=\"color:#ffd12f;\" class=\"font-bold\">Au-delà de l'Imagination</span> ». Vous pouvez appuyer longuement sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour charger et obtenir les points d'Imagination même si l'Endurance est épuisée. L'Attaque lourde sera automatiquement lancée lorsque vous relâchez la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> ou quand la charge atteint la limite maximale.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer de l'Endurance pour effectuer une Attaque plongeante et infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Lancer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie pour attaquer la cible. Elle inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Attaques normales: Pero, détends."
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Au-delà de l'imagination</span></span><br>- Pendant « <span style=\"color:#ffd12f;\" class=\"font-bold\">Au-delà de l'imagination</span> », si vous avez au moins 100 points d' « Imagination », appuyez sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour consommer 100 points d'Imagination et lancer l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve Réel</span> ».<br>- Roccia quitte cet état si elle n'est pas en l'air ou quand elle n'est pas le personnage actif.<br> </span><br><br><span class=\"Title\">Attaque normale - Rêve Réel</span></span><br>- Effectuer jusqu'à 3 attaques consécutives, infligeant des <span style=\"color:#fcc4db;\">Dégâts Havoc</span> qui sont considérés comme des Dégâts d'Attaque lourde. Après le 1er et le 2ème coup, si Roccia atterrit avec plus de 100 points d'Imagination, elle se lance en l'air. L' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Au-delà de l'imagination</span> » est activé.<br> </span><br><br><span class=\"Title\">Imagination</span></span><br>Roccia peut accumuler 300 points d'Imagination.<br>- Infliger des Dégâts avec des Attaques Normales pour restaurer l'Imagination.<br>- Appuyez longuement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour charger vous permet d'obtenir l' « Imagination ».<br>- Lancer la Compétence résonatrice «  <span style=\"color:#ffd12f;\" class=\"font-bold\">Acrobatie</span> » pour restaurer 100 points d'Imagination.<br>- Lancer la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Pero, aide-moi</span> » pour obtenir 100 points d'Imagination.</div>",
+      "name": "Forte Circuit: L'Experte en accessoires"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer la cible pour infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Pendant une certaine durée après le lancement de la compétence, appuyez brièvement sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span>.</div>",
+      "name": "Compétence d'Intro: Pero, aide-moi"
+    },
+    "liberationAttacks": {
+      "description": "<div>La comédie improvisée de Roccia commence ! Elle inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span> à l'ennemi. Ces dégâts sont considérés comme ceux d'Attaque lourde. Si le taux critique de Roccia est supérieur à 50%, quand elle lance cette compétence, 0.1% de Taux critique augmenté va augmenter 1 point(s) de l'ATQ des membres de l'équipe pendant 30 secondes. 200 points de l'ATQ peuvent être augmentés par cet effet de manière supplémentaire.</div>",
+      "name": "Libération résonatrice: Commedia Improvviso !"
+    },
+    "outroAttacks": {
+      "description": "<div>Les Dégâts Havoc du prochain membre actif sont intensifiés de 20% et ceux de l'Attaque normale sont intensifiés de 25% pendant 14 secondes. L'effet est terminé si vous changez de personnage.</div>",
+      "name": "Compétence d'Outro: Applaudissements, s'il vous plaît !"
+    },
+    "skillAttacks": {
+      "description": "<div>Roccia projette sa créativité dans la réalité pour attirer les cibles proches. Cela inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Elle s'envole ensuite et entre le mode « <span style=\"color:#ffd12f;\" class=\"font-bold\">Au-delà de l'Imagination</span> » est activé.</div>",
+      "name": "Compétence résonatrice: Acrobatie"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Gantelets"
+    }
+  }
+}

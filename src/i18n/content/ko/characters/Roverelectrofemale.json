@@ -1,0 +1,97 @@
+{
+  "attacks": {
+    "BasicAttackRepelDMG": "일반 공격 · 적군 제압 피해",
+    "BasicAttackStage1DMG": "일반 공격 1단 피해",
+    "BasicAttackStage2DMG": "일반 공격 2단 피해",
+    "BasicAttackStage3DMG": "일반 공격 3단 피해",
+    "BasicAttackStage4DMG": "일반 공격 4단 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "MidAirAttackHavocStage1DMG": "공중 공격 · 인멸 1단 피해",
+    "MidAirAttackHavocStage2DMG": "공중 공격 · 인멸 2단 피해",
+    "MidAirAttackHavocStage3DMG": "공중 공격 · 인멸 3단 피해",
+    "OvershockDMG": "과부하 피해",
+    "ThrumOfAllSoundsAeroDMG": "밀려온 천개의 소리 · 기류 피해",
+    "ThrumOfAllSoundsAeroMidAirAttackHealing": "밀려온 천개의 소리 · 기류 공중 공격 치료량",
+    "ThrumOfAllSoundsAeroMidAirAttackStage1DMG": "밀려온 천개의 소리 · 기류 공중 공격 1단 피해",
+    "ThrumOfAllSoundsAeroMidAirAttackStage2DMG": "밀려온 천개의 소리 · 기류 공중 공격 2단 피해",
+    "ThrumOfAllSoundsAeroPlungingAttackDMG": "밀려온 천개의 소리 · 기류 낙하 공격 피해",
+    "ThrumOfAllSoundsHavocMidAirAttackStage1DMG": "밀려온 천개의 소리 · 인멸 공중 공격 1단 피해",
+    "ThrumOfAllSoundsHavocMidAirAttackStage2DMG": "밀려온 천개의 소리 · 인멸 공중 공격 2단 피해",
+    "ThrumOfAllSoundsHavocMidAirAttackStage3DMG": "밀려온 천개의 소리 · 인멸 공중 공격 3단 피해",
+    "ThrumOfAllSoundsHavocStage1DMG": "밀려온 천개의 소리 · 인멸 1단 피해",
+    "ThrumOfAllSoundsHavocStage2DMG": "밀려온 천개의 소리 · 인멸 2단 피해",
+    "ThrumOfAllSoundsHavocStage3DMG": "밀려온 천개의 소리 · 인멸 3단 피해",
+    "ThrumOfAllSoundsSilencingBladeDMG": "밀려온 천개의 소리 · 만율을 베는 검 피해",
+    "ThrumOfAllSoundsSpectroStage1DMG": "밀려온 천개의 소리 · 회절 1단 피해",
+    "ThrumOfAllSoundsSpectroStage2DMG": "밀려온 천개의 소리 · 회절 2단 피해",
+    "ThrumOfAllSoundsSpectroStage3DMG": "밀려온 천개의 소리 · 회절 3단 피해",
+    "ThunderBaneDMG": "천둥의 추락 피해"
+  },
+  "buffs": {
+    "InherentSkillDecipher": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">과부하</span>로 목표에게 피해를 입힌 후, 10스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「전자 효과」</span>를 추가한다</div>",
+      "name": "고유 스킬: 해명"
+    },
+    "InherentSkillRegression": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">과부하</span>를 길게 눌러 발동 후, 자신의 공명 스킬 피해 보너스가 20% 증가되고, 20초간 지속된다. 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다</div>",
+      "name": "고유 스킬: 중추 귀환"
+    }
+  },
+  "chains": {
+    "SequenceNode1CelestialIngenuity": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">기본 공격</span>과 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리</span> 발동 시, 경직 저항력 증가 효과를 획득하고, 0.5초간 지속된다</div>",
+      "name": "신묘한 솜씨"
+    },
+    "SequenceNode2ThousandfoldArtifice": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">최종 전략</span>으로 피해를 입힌 후, 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「전자 효과」</span> 5스택을 추가한다</div>",
+      "name": "뛰어난 기교"
+    },
+    "SequenceNode3AlchemyOfWonders": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">과부하</span>의 피해 배율이 20% 상승된다</div>",
+      "name": "피어난 기적"
+    },
+    "SequenceNode4EarthquakingRumble": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">최종 전략</span>의 피해 배율이 20% 상승된다</div>",
+      "name": "울리는 천둥"
+    },
+    "SequenceNode5PrincipleOfChange": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">임계 공명</span> 상태 기간 동안 크리티컬 피해가 20% 증가된다</div>",
+      "name": "변화의 이치"
+    },
+    "SequenceNode6MindSDepthsInACasket": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥의 추락</span>의 피해 배율이 20% 상승된다</div>",
+      "name": "함 속의 심연"
+    }
+  },
+  "name": "방랑자 · 전도 ♀",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">가드 자세</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면 스태미나를 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">가드 자세</span>에 진입한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">가드 자세</span>에 있을 시, 적의 공격에 의해 중단되지 않고 받는 피해가 60% 감소되며, 스태미나가 지속적으로 소모된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>에서 손을 떼면, <span style=\"color:#ffd12f;\" class=\"font-bold\">가드 자세</span>가 종료되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 역전의 일격</span>을 발동하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 역전의 일격</span>을 발동하는 일정 시간 내에 적의 공격을 받을 경우, 이번 피해를 면역하고 목표를 잠시 정체시킨다. 이후 자동으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 역전의 일격 · 붕괴</span>를 발동하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 역전의 일격</span> 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 2단을 발동한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 역전의 일격 · 붕괴</span> 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 인멸</span>을 발동한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">가드 자세</span>에 있을 시, 스태미나를 소모하여 해당 방향으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 · 순간 이동</span>을 할 수 있으며, 해당 스킬을 발동하는 일정 기간 내에,  <span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공을 발생시킬 수 있다.</span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">공중 공격 · 인멸</span></span><br>최대 3단 연속 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다. 해당 스킬 3단 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 적군 제압</span>을 발동한다.</span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하고, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>해당 스킬 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 3단을 발동한다.</span><br><br><span class=\"Title\">공중 회피 반격</span></span><br>공중에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 스태미나를 소모하여 공중 낙하 공격을 가하고, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 종결"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">과부하</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「솟구치는 번개」</span>가 최대치에 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">과부하</span>로 대체된다.<br>해당 스킬 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 4단을 발동한다.<br>공중에서 발동 가능하다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">과부하</span>를 짧게 눌러 발동하면, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌 후 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「솟구치는 번개」</span>를 제거하고 파티 내 캐릭터가 10%의 공격력 보너스를 획득하게 되며, 20초간 지속된다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">과부하</span>를 길게 눌러 발동하면 60pt의 협주 에너지를 소모하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌 후, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「솟구치는 번개」</span>를 제거하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">임계 공명</span> 상태에 진입한다.</span><br><br><span class=\"Title\">임계 공명</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">임계 공명</span> 상태에 있을 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리</span>가 해제되며 전투 상태에 있을 경우 1초마다 <span style=\"color:#ffd12f;\" class=\"font-bold\">「천둥의 분노」</span> 최대치의 10%를 소모한다.<br>지면에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르면 최대 7단 연속 공격을 가한다. 처음 3단은 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리 · 회절</span>이며, <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 다음 3단은 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리 · 인멸</span>이며, <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다. 마지막 1단은 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리 · 만율을 베는 검</span>이며, <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br>지면에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 길게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리 · 기류</span>를 발동하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고 공중으로 떠오른다.<br>공중에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르면 최대 6단 공중 공격을 가한다. 처음 3단은 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리 · 인멸 공중 공격</span>이며, <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다. 다음 2단은 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리 · 기류 공중 공격</span>이며, <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고 근처 파티 내 모든 캐릭터의 HP를 회복시킨다. 마지막 1단은 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리 · 기류 낙하 공격</span>이며, <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 착지 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리 · 만율을 베는 검</span>을 발동할 수 있다.<br>공중에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 길게 눌러 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리 · 기류 낙하 공격</span>을 발동해도 된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리</span>로 목표 명중 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥의 추락</span>을 발생시켜 범위 내의 목표에게 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다. 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 피해</span>로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">임계 공명</span> 상태에 있을 시, 일반 공격 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르면 일반 공격 단수에 따라 서로 다른 형태의 <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리</span>를 발동한다.</span><br><br><span class=\"Title\">「솟구치는 번개」 획득 규칙</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「솟구치는 번개」</span> 최대 누적 가능: 120pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 몰아치는 뇌전</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">기본 공격 · 종결</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 번개의 인도</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 적군 제압</span>으로 피해를 입힐 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「솟구치는 번개」</span>를 회복한다.</span><br><br><span class=\"Title\">「천둥의 분노」 획득 규칙</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「천둥의 분노」</span> 최대 누적 가능: 100pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">임계 공명</span> 상태에 진입 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「천둥의 분노」</span>를 최대치까지 획득한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">밀려온 천개의 소리</span>로 피해를 입힐 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「천둥의 분노」</span>를 회복한다</div>",
+      "name": "공명 회로: 천기만상"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 몰아치는 뇌전"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">벼락</span>을 발사하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "공명 해방: 최종 전략"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터는 <span style=\"color:#ffd12f;\" class=\"font-bold\">번개의 정수</span>를 획득하고, 20초간 지속된다. 다른 캐릭터로 전환 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">번개의 정수</span>가 제거된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">번개의 정수</span>를 보유한 캐릭터가 이상 효과 추가 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">번개의 정수</span>를 소모하고 전체 피해를 25% 부스트시키며, 14초간 지속된다. 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다.<br>반주 스킬 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">임계 공명</span> 상태가 종료되고 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「천둥의 분노」</span>가 제거된다</div>",
+      "name": "반주 스킬: 천둥의 울림"
+    },
+    "skillAttacks": {
+      "description": "<div>구름 사이의 밧줄을 발동하여 자신을 목표 방향으로 끌어당기고, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다. 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 적군 제압</span>을 발동하고, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다. 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 피해</span>로 적용된다</div>",
+      "name": "공명 스킬: 번개의 인도"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">부조화 수치</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다</div>",
+      "name": "조화도 파괴 · 직검"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "attacks": {
+    "AtonementDMG": "偿赎伤害",
+    "BasicAttack1DMG": "第一段伤害",
+    "BasicAttack2DMG": "第二段伤害",
+    "BasicAttack3DMG": "第三段伤害",
+    "BasicAttack4DMG": "第四段伤害",
+    "BasicAttack5DMG": "第五段伤害",
+    "BlazingWaltzDMG": "烬华蔓舞伤害",
+    "CrimsonBlossomDMG": "红椿盛绽伤害",
+    "DodgeCounterDMG": "闪避反击伤害",
+    "EphemeralDMG": "一日花伤害",
+    "FloralRavageDMG": "黯蕊猎心伤害",
+    "HeavyAttackDMG": "重击伤害",
+    "MidAirAttackDMG": "空中攻击伤害",
+    "ViningRondeDMG": "旋舞伤害",
+    "ViningWaltz1DMG": "蔓舞第一段伤害",
+    "ViningWaltz2DMG": "蔓舞第二段伤害",
+    "ViningWaltz3DMG": "蔓舞第三段伤害",
+    "ViningWaltz4DMG": "蔓舞第四段伤害"
+  },
+  "buffs": {
+    "InherentSkillEpiphyte": {
+      "details": "<div>普攻伤害加成提升15%，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>和普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">烬华蔓舞</span>的抗打断能力提升。</div>",
+      "name": "固有技能: 侵占"
+    },
+    "InherentSkillSeedbed": {
+      "details": "<div>湮灭伤害加成提升15%，重击<span style=\"color:#ffd12f;\" class=\"font-bold\">修枝</span>伤害视为普攻伤害。</div>",
+      "name": "固有技能: 温床"
+    }
+  },
+  "name": "椿",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多5段的连续攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第3段普攻</span>或重击<span style=\"color:#ffd12f;\" class=\"font-bold\">修枝</span>后，长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会持续攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">第4段普攻</span>结束后，将会自动施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第5段普攻</span>。<br> </span><br><br><span class=\"Title\">重击·修枝</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。</div>",
+      "name": "常态攻击: 育种"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">常态攻击</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">烬华蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">旋舞</span>、闪避反击<span style=\"color:#ffd12f;\" class=\"font-bold\">偿赎</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">红椿盛绽</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊猎心</span>命中目标时，消耗【红椿·蕊】，此次攻击的基础共鸣能量回复效率提升150%。<br>每消耗10点【红椿·蕊】，回复4点协奏能量，并获得1层红椿·蕾，持续15秒，可叠加10层。<br> </span><br><br><span class=\"Title\">共鸣回路·一日花</span></span><br>当协奏能量充满时，若<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>不处于冷却状态，共鸣技能替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>时，消耗70点协奏能量，并攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为普攻伤害。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>时，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">含苞状态</span>。<br>可在空中施放。<br> </span><br><br><span class=\"Title\">含苞状态</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">酣梦</span>：<span style=\"color:#ffd12f;\" class=\"font-bold\">常态攻击</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">烬华蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">旋舞</span>、闪避反击<span style=\"color:#ffd12f;\" class=\"font-bold\">偿赎</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">红椿盛绽</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊猎心</span>的伤害倍率提升50%；<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>时，清除所有红椿·蕾，每层红椿·蕾使<span style=\"color:#ffd12f;\" class=\"font-bold\">酣梦</span>的伤害倍率提升效果额外提升5%，最多可额外提升50%； <br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">含苞状态</span>期间，无法获得红椿·蕾；<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">含苞状态</span>期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">常态攻击</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">烬华蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">旋舞</span>、闪避反击<span style=\"color:#ffd12f;\" class=\"font-bold\">偿赎</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">红椿盛绽</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊猎心</span>的基础共鸣能量回复效率降低至0%；<br>·切换至其他角色时，将提前结束<span style=\"color:#ffd12f;\" class=\"font-bold\">含苞状态</span>；<br>·消耗完【红椿·蕊】时，将提前结束<span style=\"color:#ffd12f;\" class=\"font-bold\">含苞状态</span>。<br> </span><br><br><span class=\"Title\">红椿·蕊获取规则</span></span><br>上限100点。<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>时，回复100点【红椿·蕊】。<br>施放共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>时，回复100点【红椿·蕊】。</div>",
+      "name": "共鸣回路: 植物性宇宙"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。</div>",
+      "name": "变奏技能: 八千春秋"
+    },
+    "liberationAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br>可在低空中施放。</div>",
+      "name": "共鸣解放: 芳华绽烬"
+    },
+    "outroAttacks": {
+      "description": "<div>攻击目标，造成椿329.24%攻击的<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br>施放共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>后，下次延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">缠绕</span>额外造成椿459.02%攻击的<span style=\"color:#fcc4db;\">湮灭伤害</span>。</div>",
+      "name": "延奏技能: 缠绕"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">红椿盛绽</span></span><br>攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，并进入<span style=\"color:#ffd12f;\" class=\"font-bold\">盛绽状态</span>，此次伤害为普攻伤害。<br>可在空中施放。<br> </span><br><br><span class=\"Title\">盛绽状态</span></span><br>·椿缠绕藤蔓期间无法移动；<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>和重击<span style=\"color:#ffd12f;\" class=\"font-bold\">修枝</span>替换为普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓舞</span>，进行最多4段的连续攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为普攻伤害;<br>·施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">第3段蔓舞</span>时，长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">烬华蔓舞</span>，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，并自动施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">第4段蔓舞</span>;<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>替换为闪避反击<span style=\"color:#ffd12f;\" class=\"font-bold\">偿赎</span>，成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为普攻伤害；<br>·共鸣技能替换为共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊猎心</span>，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊猎心</span>时，将会攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为普攻伤害；<br>·可在空中施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊猎心</span>；<br>·施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊猎心</span>后，将会退出<span style=\"color:#ffd12f;\" class=\"font-bold\">盛绽状态</span>;<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">控物</span>时，将会退出<span style=\"color:#ffd12f;\" class=\"font-bold\">盛绽状态</span>；<br>·跳跃替换为普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">旋舞</span>，短按跳跃，将会消耗耐力攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为普攻伤害，并退出<span style=\"color:#ffd12f;\" class=\"font-bold\">盛绽状态</span>；<br>·在空中施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">烬华蔓舞</span>，将会消耗耐力；<br>·施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊猎心</span>时，无法回复耐力；<br>·在空中缠绕藤蔓期间，持续消耗耐力。</div>",
+      "name": "共鸣技能: 盛放与凋零的轮舞"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·迅刀"
+    }
+  }
+}

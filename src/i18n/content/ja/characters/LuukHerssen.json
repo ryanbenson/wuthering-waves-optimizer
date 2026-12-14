@@ -1,0 +1,91 @@
+{
+  "attacks": {
+    "AureoleofExecutionBreachDMG": "光輪の斬撃・破壊ダメージ",
+    "AureoleofExecutionGlareDMG": "光輪の斬撃・光輝ダメージ",
+    "AureoleofExecutionRingDMG": "光輪の斬撃・円環ダメージ",
+    "BasicAttackGoldenImpaleDMG": "通常攻撃・流金の貫通ダメージ",
+    "BasicAttackStage1DMG": "通常攻撃1段目ダメージ",
+    "BasicAttackStage2DMG": "通常攻撃2段目ダメージ",
+    "BasicAttackStage3DMG": "通常攻撃3段目ダメージ",
+    "BasicAttackStage4DMG": "通常攻撃4段目ダメージ",
+    "GavelofEarthshakerDMG": "大地を裁く轟きダメージ",
+    "GoldenRefluxDMG": "流金の回潮ダメージ",
+    "GroundDodgeCounterDMG": "地面回避反撃ダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "IchorDepositDMG": "日髄の陣ダメージ",
+    "MidairAttackStage1DMG": "空中攻撃1段目ダメージ",
+    "MidairAttackStage2ScytheDissectionDMG": "空中攻撃2段目・鎌・解剖ダメージ",
+    "MidairAttackStage2ScytheResctionDMG": "空中攻撃2段目・鎌・裁断ダメージ",
+    "MidairAttackStage3ScytheDissectionDMG": "空中攻撃3段目・鎌・解剖ダメージ",
+    "MidairAttackStage3ScytheResctionDMG": "空中攻撃3段目・鎌・裁断ダメージ",
+    "MidairAttackStage4DMG": "空中攻撃4段目ダメージ",
+    "MidairDodgeCounterDMG": "空中回避反撃ダメージ"
+  },
+  "buffs": {
+    "InherentSkillPulsesUndertheSnow": {
+      "details": "<div>チーム内キャラによる直接ダメージで、<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果が付与されている目標を倒した場合：<br>· リューク・ヘルセンは、【白昼の続編】効果を持っていない場合、目標が持つ<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>のスタック数と同じ数だけ、【白昼の続編】効果を獲得する。<br>· リューク・ヘルセンが【白昼の続編】効果を持っていて、且つ目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>スタック数より少ない場合、リューク・ヘルセンの【白昼の続編】スタック数は目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>と同じになる。</span><br><br><span class=\"Title\">【白昼の続編】</span></span><br>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動時、目標が<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>効果を持つ場合、リューク・ヘルセンは【白昼の続編】のスタックをすべて失い、それと同数の<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>を目標に追加で付与する。目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>スタック上限までスタック可能、クールタイム1秒。<br>リューク・ヘルセンは戦闘不能になると、【白昼の続編】効果を獲得できず、すでに獲得している【白昼の続編】効果も無効となる。<br>【白昼の続編】効果は最大2スタック。</div>",
+      "name": "固有スキル: 雪に埋もれた鼓動"
+    },
+    "InherentSkillUncausedDiagnosis": {
+      "details": "<div>自身が発動したスキルが、<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果を付与されている目標に直接ダメージを与えた時、リューク・ヘルセンが所持している協和破壊増強の10Ptごとに、今回の与ダメージに5%のダメージブーストを付与する。最大30%。<br>近くにいるチーム内キャラが敵に<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与、または<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与えた後、リューク・ヘルセンの攻撃力が25%アップ、20秒間持続。</div>",
+      "name": "固有スキル: 医者の切な意見"
+    }
+  },
+  "chains": {
+    "SequenceNode1GoldKindledinAsh": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>ダメージが150%アップ。<br>【陽の光の加護】の最大スタック数+1。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">黄金の裁量</span>状態中、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃</span>を発動すると、【陽の光の加護】を1スタック獲得できる。</div>",
+      "name": "灰白に燃える流金"
+    },
+    "SequenceNode2AvalancheRoaringinEyes": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">凍土よりの審判</span>のダメージ倍率が60%アップ。この効果は、【終局の定義】のダメージ倍率アップ効果と重ね掛けできる。<br>固有スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">医者の切な意見</span>効果中：<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果が付与されている目標にダメージを与える時、リューク・ヘルセンは所持している協和破壊増強10Ptにつき、獲得するダメージブースト効果が10%となる。この効果の上限は従来の30%から60%にアップ。</div>",
+      "name": "その目には雪崩が未だ止まらず"
+    },
+    "SequenceNode3SpineTemperedbyGoldenRain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">黄金の裁量</span>状態中、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃</span>のすべての形態のダメージ倍率が136%アップ。<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃・光輝</span>発動後、次の<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・大地を裁く轟き</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">日髄の陣</span>のダメージ倍率が136%アップ。この効果は、共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">黄金の裁量</span>による倍率アップ効果と重ね掛けできる。<br>固有スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">雪に埋もれた鼓動</span>が強化される：【白昼の続編】効果の最大スタック数が4になる。</div>",
+      "name": "金色の雨がその背骨に降り注ぐ"
+    },
+    "SequenceNode4PulseThrummingUnderRime": {
+      "details": "<div>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与えた後、チーム内全員の与ダメージが20%アップ、20秒間持続、スタック不可。</div>",
+      "name": "凍土の下より新たに生まれ変わり"
+    },
+    "SequenceNode5ThroughtheStillnessofSnowstorm": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">夜明けを注ぎ入れる前に</span>と終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">瀕死に答えを</span>のダメージが80%アップ。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">流金の回潮</span>のダメージ倍率が50%アップ。さらにクールタイムが2秒短縮され、発動可能回数が1回増加する。</div>",
+      "name": "風雪が吹き荒ぶ場所を通り抜け"
+    },
+    "SequenceNode6DawnUnfurlingoverFrostlands": {
+      "details": "<div>近くにいるチーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与えると、目標が受ける<span style=\"color:#ffd12f;\" class=\"font-bold\">日髄の陣</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・大地を裁く轟き</span>および共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃</span>のすべての形態のダメージが30%アップ、25秒間持続。<br>リューク・ヘルセンの【終局の定義】1スタックにつき、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">凍土よりの審判</span>のダメージが追加で40%アップ、最大120%。<br>リューク・ヘルセンが<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>が付与された目標にダメージを与えた時、目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>の現在スタック数は+2と見なされる。この効果は最大スタック数を無視できる。</div>",
+      "name": "凍土の上で果てのない夜明けをもたらそう"
+    }
+  },
+  "name": "リューク・ヘルセン",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>3段目の攻撃では空刃を操作し、他のダメージを与えるスキルを発動時、またはリューク・ヘルセンが退場時、空刃は消える。</span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して空中に跳び上がり、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</span><br><br><span class=\"Title\">空中攻撃</span></span><br>空中で最大4段の連続攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。4段目はスタミナを消費して落下攻撃を行う。<br>空中で行う2段目、3段目の<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>は、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃一回押し</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">ジャンプ一回押し</span>で発動できる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃一回押し</span>で発動時は、<span style=\"color:#ffd12f;\" class=\"font-bold\">鎌・解剖</span>で攻撃を行う。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">ジャンプ一回押し</span>で発動時は、<span style=\"color:#ffd12f;\" class=\"font-bold\">鎌・裁断</span>で攻撃を行い、命中した目標に25秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与する。さらに、1秒間自身の被ダメージを15%軽減する。<br>登場キャラとして空中にいる場合、攻撃の段数カウントはリセットされない。<br>空中にいる時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を長押し</span>すると、スタミナを消費して落下攻撃を行う。</span><br><br><span class=\"Title\">回避反撃</span></span><br>地上で回避に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。また、このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動する。<br>空中で回避に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、目標の位置まで高速移動し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: これぞ光"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">空中攻撃・大地を裁く轟き</span></span><br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃・光輝</span>で固相の日髄を投げた後、一定時間内に空中で<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を押す</span>と、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・大地を裁く轟き</span>を発動できる。<br>空から跳び降り、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。また、着地と同時に<span style=\"color:#ffd12f;\" class=\"font-bold\">日髄の陣</span>を起爆し、スタミナを全回復する。<br>期間中に共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">凍土よりの審判</span>を発動、または他のキャラに切り替えると、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・大地を裁く轟き</span>は発動できなくなる。</span><br><br><span class=\"Title\">黄金の裁量</span></span><br>【日髄の流れ】が満タンになると、<span style=\"color:#ffd12f;\" class=\"font-bold\">黄金の裁量</span>状態に入り、以下の効果を得る：<br>【日髄の流れ】は獲得できなくなり、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃</span>の、すべての形態のダメージ倍率が110%アップ。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃・光輝</span>を発動後、次の<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・大地を裁く轟き</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">日髄の陣</span>のダメージ倍率が110%アップ。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃</span>を発動するたび、【日髄の流れ】を100Pt消費する。<br>【日髄の流れ】がなくなると、<span style=\"color:#ffd12f;\" class=\"font-bold\">黄金の裁量</span>状態を終了する。</span><br><br><span class=\"Title\">黄金の診断</span></span><br>リューク・ヘルセンをチームに編成している場合、他のチーム内キャラは【黄金の診断】を獲得できる。【黄金の診断】を持つキャラが終奏スキルを発動時、次に登場するキャラがリューク・ヘルセンの場合、チーム内全員の【黄金の診断】を解除し、リューク・ヘルセンは200Ptの【日髄の流れ】と12Ptの協奏エネルギーを獲得する。24秒後、他のチーム内キャラは再び【黄金の診断】を獲得できる。マルチプレイ中、この効果は発動しない。</span><br><br><span class=\"Title\">陽の光の加護</span></span><br>非戦闘状態でいる時間が4秒を上回る時、または変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">夜明けを注ぎ入れる前に</span>を発動時、【陽の光の加護】を1スタック獲得する。<br>【陽の光の加護】は最大1スタック。敵の攻撃によるダメージを受けた時、【陽の光の加護】を1スタック消費して、1秒の間自身の被ダメージを60%軽減し、中断できなくすることができる。この効果は1秒ごとに1回発動可能。</span><br><br><span class=\"Title\">降り注ぐ光の雨</span></span><br>空中で回避を発動すると、リューク・ヘルセンはしばらく空中に留まり、<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓刃</span>を発動する。<br>リューク・ヘルセンは空中にいる間、持続的にスタミナを消費する。<br>敵の攻撃で吹き飛ばされた状態から着地するまでの間に、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避を一回押し</span>することで、上記の効果を発動できる。最大3回まで発動可能。地上にいるか、他のキャラに切り替えて3秒経つと、発動回数はリセットされる。</span><br><br><span class=\"Title\">日髄刃</span></span><br>固定値の<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされ、ダメージアップ効果の影響を受けない。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">日髄刃</span>は同時に1つまでしか存在できず、<span style=\"color:#ffd12f;\" class=\"font-bold\">パリィ</span>を発動できない。<br>攻撃可能な目標が近くにいない場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">日髄刃</span>は発動できない。<br>ダメージを与える他のスキルを発動時、またはリューク・ヘルセンが退場時、<span style=\"color:#ffd12f;\" class=\"font-bold\">日髄刃</span>は消える。</span><br><br><span class=\"Title\">【日髄の流れ】獲得方法</span></span><br>【日髄の流れ】は最大300Pt。<br>基本攻撃、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">流金の回潮</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・流金の貫通</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・大地を裁く轟き</span>が命中時に【日髄の流れ】を獲得。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">夜明けを注ぎ入れる前に</span>を発動時、【日髄の流れ】を100Pt獲得。</div>",
+      "name": "共鳴回路: 霜より生まれし火花"
+    },
+    "introAttacks": {
+      "description": "<div><span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、命中した目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与し、さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓刃</span>を放つ。<br>このスキルを発動後、空中で<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃2段目・鎌・解剖</span>を、<span style=\"color:#ffd12f;\" class=\"font-bold\">ジャンプを一回押し</span>すると<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃2段目・鎌・裁断</span>を発動できる。</div>",
+      "name": "変奏スキル: 夜明けを注ぎ入れる前に"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br>空中で発動可能。</div>",
+      "name": "共鳴解放: 凍土よりの審判"
+    },
+    "outroAttacks": {
+      "description": "<div>リューク・ヘルセンの攻撃力500%分の<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "終奏スキル: 瀕死に答えを"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">流金の回潮</span></span><br>目標の位置まで高速移動し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。さらに、命中した目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与、25秒間持続。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">流金の回潮</span>は2回発動できる。<br>空中で発動可能。</span><br><br><span class=\"Title\">光輪の斬撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>或いは<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃3段目</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃</span>に代わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃</span>によるダメージは通常攻撃ダメージと見なされる。さらに、命中した目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与、25秒間持続。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃</span>は、<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃・円環</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃・破壊</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃・光輝</span>の3つの形態を持つ。<br>任意の形態の<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃</span>を発動時、【終局の定義】を1スタック獲得し、<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃</span>は次の形態に代わる。<br>他のキャラに切り替えると、<span style=\"color:#ffd12f;\" class=\"font-bold\">光輪の斬撃</span>の形態順序はリセットされ、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">流金の回潮</span>に戻る。<br>空中で発動可能。</span><br><br><span class=\"Title\">光輪の斬撃・円環</span></span><br><span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>が1段目にリセットされる。<br>次に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を押す</span>と、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・流金の貫通</span>を発動できる。<br>期間中に他のキャラに切り替える、または空中で<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・流金の貫通</span>は発動できなくなる。</span><br><br><span class=\"Title\">光輪の斬撃・破壊</span></span><br>体を回転させて突進し、攻撃範囲内の敵に<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。この際<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>は1段目にリセットされ、さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓刃</span>を放つ。<br>次に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を押す</span>と、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・流金の貫通</span>を発動できる。<br>期間中に他のキャラに切り替える、または空中で<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・流金の貫通</span>は発動できなくなる。</span><br><br><span class=\"Title\">光輪の斬撃・光輝</span></span><br>固相の日髄を投げ、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与えると同時に、地面に<span style=\"color:#ffd12f;\" class=\"font-bold\">日髄の陣</span>を生成する。</span><br><br><span class=\"Title\">通常攻撃・流金の貫通</span></span><br>目標の位置まで高速移動し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。</span><br><br><span class=\"Title\">日髄の陣</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">日髄の陣</span>は5秒後に自動で爆発し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。</span><br><br><span class=\"Title\">終局の定義</span></span><br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">凍土よりの審判</span>のダメージ倍率を25%アップ、最大3スタック。共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">凍土よりの審判</span>を発動、または他のキャラに切り替えるとこの効果は消える。</div>",
+      "name": "共鳴スキル: 墜ちたものの再会"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>リューク・ヘルセンは目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与する能力を持つ。<br>リューク・ヘルセンは<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>にレスポンスする能力を持つ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>へのレスポンス：目標に付与されている<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果1スタックごとに、リューク・ヘルセンがその目標に与える最終ダメージが、自身の協和破壊増強×0.12%分アップする。リューク・ヘルセンをチームに編成している場合、目標に付与できる<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果の最大スタック数が1増加する。<br>また、目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、リューク・ヘルセンはその目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。</div>",
+      "name": "協和破壊: 光に関する弁論"
+    }
+  }
+}

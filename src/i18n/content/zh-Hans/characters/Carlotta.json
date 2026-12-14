@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "普攻第一段伤害",
+    "ChromaticSplendorDMG": "示我璀璨伤害",
+    "ContainmentTacticsDMG": "限制性策略伤害",
+    "CustomaryGreetingsDMG": "礼节性问候伤害",
+    "DeathKnellDMG": "死兆伤害",
+    "DodgeCounterDMG": "闪避反击伤害",
+    "FatalFinaleDMG": "致死以终伤害",
+    "HeavyAttackDMG": "重击伤害",
+    "ImminentOblivionDMG": "末路见行伤害",
+    "MidairAttackDMG": "空中攻击伤害",
+    "NecessaryMeasuresStage1DMG": "必要性手段第一段伤害",
+    "NecessaryMeasuresStage2DMG": "必要性手段第二段伤害",
+    "NecessaryMeasuresStage3DMG": "必要性手段第三段伤害"
+  },
+  "buffs": {
+    "InherentSkillArsGratiaArtis": {
+      "details": "<div>变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">入冬叹调</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">示我璀璨</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">死兆</span>、重击<span style=\"color:#ffd12f;\" class=\"font-bold\">末路见行</span>可以为命中的目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">解离</span>效果。</div>",
+      "name": "固有技能: 艺术至上"
+    },
+    "InherentSkillFlawlessPurity": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">示我璀璨</span>后一定时间内施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>，该次空中攻击在造成伤害前免疫伤害和受击。<br>珂莱塔在队伍中时，减少队伍中登场角色20%翱翔耐力消耗。</div>",
+      "name": "固有技能: 无瑕净度"
+    }
+  },
+  "chains": {
+    "SequenceNode1BeautyBlazesBrightestBeforeItFades": {
+      "details": "<div>珂莱塔对拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">解离</span>效果的目标攻击造成伤害时，该次伤害的暴击提升12.5%。对处于<span style=\"color:#ffd12f;\" class=\"font-bold\">变彩</span>状态下的目标施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">示我璀璨</span>并命中时，额外回复30点【灵萃】。</div>",
+      "name": "美或死，璀璨即凋零"
+    },
+    "SequenceNode2FallenPetalsGiveLifetoNewBlooms": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">致死以终</span>的伤害倍率提升126%。</div>",
+      "name": "寂与亡，衰败亦新生"
+    },
+    "SequenceNode3AdelanteCortadoSpinninginGrace": {
+      "details": "<div>延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">碎璃镜花</span>：施放延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">致辞</span>后，额外进行一次攻击，造成珂莱塔1032.18%攻击的冷凝伤害。<br>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">暴力美学</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">示我璀璨</span>的伤害倍率提升93%。</div>",
+      "name": "切步、向前，此为优雅的进行式"
+    },
+    "SequenceNode4YesterdaysRaindropsMakeFinestWine": {
+      "details": "<div>珂莱塔施放重击、重击<span style=\"color:#ffd12f;\" class=\"font-bold\">限制性策略</span>、重击<span style=\"color:#ffd12f;\" class=\"font-bold\">末路见行</span>时，队伍中的角色共鸣技能伤害加成提升25%，持续30秒。</div>",
+      "name": "以旧雨，为颂赞的苦酒"
+    },
+    "SequenceNode5ToasttoPastTodayandEveryDaytoCome": {
+      "details": "<div>重击<span style=\"color:#ffd12f;\" class=\"font-bold\">末路见行</span>的伤害倍率提升47%。</div>",
+      "name": "敬昨夜、今日和彼时彼刻"
+    },
+    "SequenceNode6AstheCurtainFallsIRemainWhatIAm": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">死兆</span>的射击造成更高的伤害，并且生成的晶体数量翻倍，二者总计使共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">死兆</span>伤害倍率提升186.6%。<br>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">死兆</span>的射击命中目标时，对目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">焕彩</span>效果：持续时间内无法进行任何动作，受到伤害或持续1.5秒时清除效果。</div>",
+      "name": "我依然故我，于终幕之上"
+    }
+  },
+  "name": "珂莱塔",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多2段的连续攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">普攻·必要性手段</span></span><br>珂莱塔身上拥有【可塑晶质】时，施放的<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>将替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">必要性手段</span>。<br>进行最多3段的连续攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，每段<span style=\"color:#ffd12f;\" class=\"font-bold\">必要性手段</span>将消耗1个【可塑晶质】。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">重击·限制性策略</span></span><br>珂莱塔【灵萃】充满时，施放的<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>将替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">限制性策略</span>，消耗所有【灵萃】，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，并使共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">暴力美学</span>的冷却时间减少6秒。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。施放空中攻击落地后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">礼节性问候</span>。<br> </span><br><br><span class=\"Title\">空中攻击·礼节性问候</span></span><br>向后空翻越进行攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>时，一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，并消耗1个【可塑晶质】。</div>",
+      "name": "常态攻击: 缄默执行"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重击·末路见行</span></span><br>珂莱塔每22秒可激活<span style=\"color:#ffd12f;\" class=\"font-bold\">【镀色晶】</span>。<br>当【灵萃】充满，且<span style=\"color:#ffd12f;\" class=\"font-bold\">【镀色晶】</span>处于激活状态时，长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可消耗所有【灵萃】，施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">末路见行</span>，施放后<span style=\"color:#ffd12f;\" class=\"font-bold\">【镀色晶】</span>进入冷却状态，此次伤害为共鸣技能伤害。<br>造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，使共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">暴力美学</span>的冷却时间减少6秒。<br> </span><br><br><span class=\"Title\">揭幕者</span></span><br>【灵萃】达到上限时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">揭幕者</span>效果。<br>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">新浪潮时代</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">死兆</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">致死以终</span>的伤害倍率提升80%，<span style=\"color:#ffd12f;\" class=\"font-bold\">枪花轮舞</span>状态时若切换至其他角色或<span style=\"color:#ffd12f;\" class=\"font-bold\">枪花轮舞</span>状态结束时，效果结束。<br> </span><br><br><span class=\"Title\">【灵萃】获取规则</span></span><br>【灵萃】上限120点。<br>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">枪花轮舞</span>状态下，无法获得【灵萃】。<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">入冬叹调</span>时，回复30点【灵萃】。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">示我璀璨</span>时，每消耗1颗【可塑晶质】，回复10点【灵萃】。<br>施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">必要性手段</span>时，每消耗1颗【可塑晶质】，回复10点【灵萃】。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>时，消耗1颗【可塑晶质】，回复10点【灵萃】。<br> </span><br><br><span class=\"Title\">【可塑晶质】获取规则</span></span><br>【可塑晶质】上限6颗。<br>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">枪花轮舞</span>状态下，无法获得【可塑晶质】。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第2段普攻</span>时，回复3个【可塑晶质】。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>时，回复3个【可塑晶质】。<br>施放空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">礼节性问候</span>时，回复3个【可塑晶质】。<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">入冬叹调</span>时，回复3个【可塑晶质】。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">暴力美学</span>时，回复3个【可塑晶质】。<br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>时，回复3个【可塑晶质】。</div>",
+      "name": "共鸣回路: 艺间巡礼"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</div>",
+      "name": "变奏技能: 入冬叹调"
+    },
+    "liberationAttacks": {
+      "description": "<div>对范围内的目标造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，为命中的目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">解离</span>效果，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">枪花轮舞</span>状态，此次伤害为共鸣技能伤害。<br>可以在低空中施放。<br> </span><br><br><span class=\"Title\">解离</span></span><br>珂莱塔攻击携带<span style=\"color:#ffd12f;\" class=\"font-bold\">解离</span>效果的目标，造成伤害时忽视目标18%防御。<br> </span><br><br><span class=\"Title\">枪花轮舞</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">枪花轮舞</span>状态下按下<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">死兆</span>。<br>每次施放<span style=\"color:#ffd12f;\" class=\"font-bold\">死兆</span>时，获得1点【镜向箔】。<br>【镜向箔】达到4点时，按下<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">致死以终</span>。<br>·进入和退出<span style=\"color:#ffd12f;\" class=\"font-bold\">枪花轮舞</span>状态时，清空灵萃，<span style=\"color:#ffd12f;\" class=\"font-bold\">枪花轮舞</span>状态下无法施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">必要性手段</span>、重击<span style=\"color:#ffd12f;\" class=\"font-bold\">限制性策略</span>、重击<span style=\"color:#ffd12f;\" class=\"font-bold\">末路见行</span>。<br> </span><br><br><span class=\"Title\">死兆</span></span><br>珂莱塔使用铳枪射击并召唤4枚晶体攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，此次伤害为共鸣技能伤害。<br>·每次施放<span style=\"color:#ffd12f;\" class=\"font-bold\">死兆</span>时，可以朝方向键方向移动一段距离。<br> </span><br><br><span class=\"Title\">致死以终</span></span><br>对范围内的目标造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，此次伤害为共鸣技能伤害。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">致死以终</span>后结束<span style=\"color:#ffd12f;\" class=\"font-bold\">枪花轮舞</span>状态。</div>",
+      "name": "共鸣解放: 新浪潮时代"
+    },
+    "outroAttacks": {
+      "description": "<div>攻击目标，造成珂莱塔794.2%攻击的<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</div>",
+      "name": "延奏技能: 致辞"
+    },
+    "skillAttacks": {
+      "description": "<div>造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，对命中的目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">变彩</span>效果。施放后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">示我璀璨</span>。<br> </span><br><br><span class=\"Title\">变彩</span></span><br>效果持续时间内无法进行任何动作，效果持续1.5秒。<br> </span><br><br><span class=\"Title\">示我璀璨</span></span><br>珂莱塔消耗所有当前拥有的【可塑晶质】，对目标造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br>若一定时间内没有施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">示我璀璨</span>或者切换至其他角色，则技能进入冷却状态。</div>",
+      "name": "共鸣技能: 暴力美学"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·佩枪"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "attacks": {
+    "FeatherasBladeDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "FeatherasBladeHeavyAttackDMG": "Daño de ATQ cargado",
+    "FeatherasBladeMidAirAttackDMG": "Daño de ATQ aéreo",
+    "FeatherasBladeStage1DMG": "Daño de 1.ª etapa",
+    "FeatherasBladeStage2DMG": "Daño de 2.ª etapa",
+    "FeatherasBladeStage3DMG": "Daño de 3.ª etapa"
+  },
+  "buffs": {
+    "InherentSkillLazulineMercy": {
+      "details": "<div>La Bonif. de Daño Aero de Yangyang se incrementa en un 8% durante 8 s después de lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Canción cerúlea</span>.</div>",
+      "name": "Habilidad inherente: Merced Lazulina"
+    }
+  },
+  "chains": {
+    "SequenceNode1SapphireSkiesSoaringSparrows": {
+      "details": "<div>La Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Canción cerúlea</span> aumenta la Bonif. de Daño Aero de Yangyang en un 15% adicional durante 8 s.</div>",
+      "name": "Cielos de zafiro, gorriones altísimos"
+    },
+    "SequenceNode2NestingTwigsinBeaksTheyHarrow": {
+      "details": "<div>El <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> recupera 10 de Energía de resonancia adicional para Yangyang cuando golpea a un objetivo, el cual puede ser activado 1 vez cada 20 s.</div>",
+      "name": "Ramitas anidadas, en picos que rastrillan"
+    },
+    "SequenceNode3NatureSingsinSymphony": {
+      "details": "<div>La Bonif. de daño de Habilidad de resonancia se incrementa en 40%. El efecto de atracción del Campo de viento en los objetivos circundantes se mejora, y el rango de atracción se expande en 33%.</div>",
+      "name": "La naturaleza canta en sinfonía"
+    },
+    "SequenceNode4CloseYourEyesandListenin": {
+      "details": "<div>El daño del Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Liberación de plumas</span> se incrementa por 95%.</div>",
+      "name": "Cierra los ojos y escucha"
+    },
+    "SequenceNode5WindsWhisperinHarmony": {
+      "details": "<div>El daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espirales de viento</span> de la Liberación de resonancia se incrementa en 85%.</div>",
+      "name": "Los vientos susurran en armonía"
+    },
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>Después de lanzar el Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Liberación de plumas</span>, el ATQ de todos los personajes del equipo se incrementa en un 20% durante 20 s.</div>",
+      "name": "Un tributo al dulce himno de la vida"
+    }
+  },
+  "name": "Yangyang",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Yangyang realiza hasta 4 ataques consecutivos, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Yangyang consume resistencia para lanzarse hacia adelante, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado: Canción del céfiro</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span> para realizar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Canción del céfiro</span>, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Yangyang consume resistencia para realizar un Ataque descendente desde el aire, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para lanzarte hacia adelante, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Ataque normal: Pluma como hoja"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque cargado: Golpe tormentoso</span></span><br>Cuando Yangyang tiene 3 Melodías, puede lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe tormentoso</span> después de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span>, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo: Liberación de plumas</span></span><br>Cuando Yangyang tiene 3 Melodías, lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> en el aire hará que consuma todas las Melodías, realice ataques consecutivos, y se lance en picado desde el aire, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>. Cuando Yangyang aterriza, enfunda su espada con un ATQ, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado como daño de Ataque básico.<br> </span><br><br><span class=\"Title\">Melodía</span></span><br>Yangyang puede tener hasta 3 Melodías<br>Yangyang obtiene 1 Melodía por cada <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span> que golpea.<br>Yangyang obtiene 1 Melodía por cada Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Canción del céfiro</span> que golpea.<br>Yangyang obtiene 1 Melodía por cada Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Dominio céfiro</span> que golpea.<br>Yangyang obtiene 1 Melodía al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Canción cerúlea</span>.</div>",
+      "name": "Circuito del Forte: Plumas que hacen eco"
+    },
+    "introAttacks": {
+      "description": "<div>Yangyang lanza al objetivo al aire, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Habilidad Intro: Canción cerúlea"
+    },
+    "liberationAttacks": {
+      "description": "<div>Yangyang conjura un poderoso ciclón que reúne a los enemigos cercanos, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Liberación de resonancia: Espirales de viento"
+    },
+    "outroAttacks": {
+      "description": "<div>Restaura 4 de energía de resonancia por segundo durante 5 s para el personaje entrante.</div>",
+      "name": "Habilidad Outro: Brisa susurrante"
+    },
+    "skillAttacks": {
+      "description": "<div>Yangyang maneja su espada para crear un vórtice giratorio de vientos que reúne a los enemigos cercanos en el centro, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Habilidad de resonancia: Dominio céfiro"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Espada"
+    }
+  }
+}

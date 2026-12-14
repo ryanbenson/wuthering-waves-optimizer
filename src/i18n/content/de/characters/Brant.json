@@ -1,0 +1,87 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "Ausweichangriff-SCH",
+    "HeavyAttackDMG": "SCH des Schweren Angriffs",
+    "HeavyAttackRhapsodicRiffDMG": "Schwerer Angriff - Schaden des Rhapsodischen Riffs",
+    "MidAirAttackStage1ChargedAttackDMG": "Luftangriff-Phase 1: Geladener Angriffsschaden",
+    "MidAirAttackStage1FlipDMG": "Luftangriff-Phase 1: Überschlagsschaden",
+    "MidAirAttackStage1SlashDMG": "[Luftangriff-Phase 1] Schlag-Schaden",
+    "MidAirAttackStage2DMG": "SCH der Luftangriff-Phase 2",
+    "MidairAttackStage1DMG": "SCH der Luftangriff-Phase 1",
+    "MidairAttackStage2ChargedAttackDMG": "Luftangriff-Phase 2: Geladener Angriffsschaden",
+    "MidairAttackStage2FlipDMG": "Luftangriff-Phase 2: Überschlagsschaden",
+    "MidairAttackStage3DMG": "SCH der Luftangriff-Phase 3",
+    "MidairAttackStage3FlipDMG": "Luftangriff-Phase 3: Überschlagsschaden",
+    "MidairAttackStage4DMG": "SCH der Luftangriff-Phase 4",
+    "PlungingAttackDMG": "SCH des Sturzangriffs",
+    "ReturnedfromAshesDMG": "[Zurück aus der Asche] Schaden",
+    "Stage1DMG": "SCH der Phase 1",
+    "Stage2DMG": "SCH der Phase 2",
+    "Stage3DMG": "SCH der Phase 3",
+    "Stage4DMG": "SCH der Phase 4",
+    "WavesofAcclaimsHealing": "[Wellen des Lobes] Heilung"
+  },
+  "buffs": {
+    "InherentSkillTrialbyFireandTide": {
+      "details": "<div>Brants Anti-Unterbrechung erhöht sich während des <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriffs</span> und der <span style=\"color:#fbcaad;\">Fusions-Schaden-Bonus</span> erhöht sich um 15%.</div>",
+      "name": "Angeborener Skill: Prüfung durch Feuer und Flut"
+    },
+    "InherentSkillVoyagersBlaze": {
+      "details": "<div>Erhöht die Heilung von <span style=\"color:#ffd12f;\" class=\"font-bold\">Wellen des Lobes</span> um 20%.</div>",
+      "name": "Angeborener Skill: Glut der Reise"
+    }
+  },
+  "chains": {
+    "SequenceNode2ForSmilesandCheers": {
+      "details": "<div>Beim Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Zurück aus der Asche</span> erhöht sich die Krit. Rate um 30%.<br>Brants Outro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Der Kurs ist gesetzt!</span> gewährt einen zusätzlichen Effekt innerhalb von 20 s:<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span>, der vom als Nächstes eingewechselten Resonator (oder nahegelegenen Resonatoren, die Brants Outro-Skill aktivieren) ausgeführt wird, löst beim Treffer Brants Koordinierte Angriffe aus, die eine Explosion auslösen und Fusions-Schaden in Höhe von 440% von Brants ANG verursachen (gilt als Standardangriffsschaden). Die Explosion ist 1-mal pro Sekunde auslösbar, bis zu 2-mal.<br>- Dieser Effekt bleibt aktiviert, wenn Brant ausgewechselt wird.</div>",
+      "name": "Für Lächeln und Jubel"
+    },
+    "SequenceNode3ThroughStormsISail": {
+      "details": "<div>Der Multiplikator des verursachten Schadens durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Zurück aus der Asche</span> wird um 42% erhöht.</div>",
+      "name": "Durch Stürme segeln"
+    },
+    "SequenceNode4ToFreedomISing": {
+      "details": "<div>Das Schild, das durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Zurück aus der Asche</span> erhalten wird, wird um 20% erhöht. <span style=\"color:#ffd12f;\" class=\"font-bold\">Zurück aus der Asche</span> stellt LP für alle nahegelegenen Resonatoren im Team wieder her (6.60 LP für jede 1% Energie-Regeneration).</div>",
+      "name": "Zur Freiheit singe ich"
+    },
+    "SequenceNode5AlltheWorldsanActorsStage": {
+      "details": "<div>Wenn Brant mit einem Standardangriff Schaden verursacht, wird sein <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-SCH-Bonus</span> um 15% für 10 s erhöht.</div>",
+      "name": "Die Welt ist eine Bühne für Schauspieler"
+    },
+    "SequenceNode6AlltheWorldsaCaptainsCarnevale": {
+      "details": "<div>Der Multiplikator des <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriffs</span> wird um 30% erhöht. <span style=\"color:#ffd12f;\" class=\"font-bold\">Zurück aus der Asche</span> löst eine zweite Explosion aus, die <span style=\"color:#fbcaad;\">Fusion-SCH</span> in Höhe von 30% des durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Zurück aus der Asche</span> verursachten Schadens verursacht. Dieser Schaden wird als Standardangriffsschaden betrachtet.</div>",
+      "name": "Die Welt ist ein Karneval für Kapitäne"
+    }
+  },
+  "name": "Brant",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Brant führt bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Brant verbraucht Ausdauer, um das Ziel anzugreifen und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff: Rhapsodischer Riff</span></span><br>Brant verbraucht Ausdauer, um das Ziel anzugreifen und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen.<br>- Nach dem Ausführen der Standardangriff-<span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 2</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">-Phase 4</span>, halte den Standardangriff gedrückt, um den <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Rhapsodischer Riff</span> auszuführen.<br>- Nach dem Ausführen der Luftangriff-<span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 4</span>, {Cus:Ipt,Touch=tippe auf PC=drücke Gamepad=drücke} Standardangriff, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Rhapsodischer Riff</span> auszuführen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Brant führt bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursachen.<br>{Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} Standardangriff nach der Luftangriff-<span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 1</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">-Phase 2</span>, um mit dem Greifhaken zum Ziel zu schwingen. Brant wird das Ziel angreifen, wenn er es mit dem Schwung erreicht. Lass die Taste los, um sich nach dem Treffer <span style=\"color:#ffd12f;\" class=\"font-bold\">rückwärts zu überschlagen</span>; oder halte den Standardangriff gedrückt, um das Ziel kontinuierlich anzugreifen und sich nach der finalen Aktion <span style=\"color:#ffd12f;\" class=\"font-bold\">rückwärts zu überschlagen</span>. Brant <span style=\"color:#ffd12f;\" class=\"font-bold\">überschlägt sich</span> nach <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff-Phase 3</span> automatisch rückwärts. {Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} Standardangriff nach jedem <span style=\"color:#ffd12f;\" class=\"font-bold\">Überschlag</span>, um die nächste Phase des <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriffs</span> auszuführen. <span style=\"color:#ffd12f;\" class=\"font-bold\">Überschlag</span> kann die Anzahl des Luftausweichens zurücksetzen.<br>- Wenn Brant das Ziel mit dem Greifhaken-Schwingen während der <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff-Phase 1</span> nicht erreicht, führt er einen Vorwärtsschlag aus, der <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursacht.<br>- Wenn Brant das Ziel mit dem Greifhaken-Schwingen während der Luftangriff-<span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 1</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 2</span> erreicht, aber der Angriff das Ziel nicht trifft, wird er nach einem kurzen Schweben in der Luft zu Boden fallen.<br> </span><br> <br><span class=\"Title\">Ausweichangriff</span></span><br>{Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Rhapsodie des Kapitäns"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Theatralischer Moment</span></span><br>Brant erhält ANG-Bonus basierend auf seiner Energieregeneration: Für je 1% der Energieregeneration über 150% erhält er zusätzlich 12 Punkte ANG, bis zu 1560.<br> </span><br><br><span class=\"Title\">Wellen des Lobes</span></span><br>Brant heilt alle Teammitglieder in der Nähe, wenn Bravo 25, 50, 75 und 100 erreicht.<br> </span><br><br><span class=\"Title\">Zurück aus der Asche</span></span><br>Wenn Bravo voll ist, wird der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Anker lichten!</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Zurück aus der Asche</span> ersetzt.<br>Das Ausführen von <span style=\"color:#ffd12f;\" class=\"font-bold\">Zurück aus der Asche</span> verbraucht alle Bravo, wobei <span style=\"color:#fbcaad;\">Fusion-Schaden</span> verursacht wird, der als <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-Schaden</span> gilt. Alle Teammitglieder erhalten einen Schild. Wird dieser Skill während des Zustands <span style=\"color:#ffd12f;\" class=\"font-bold\">Entflammung</span> ausgeführt, wird dieser Zustand danach beendet.<br>Der Schild kann nicht übertragen werden, wenn der Resonator ausgewechselt wird.<br> </span><br><br><span class=\"Title\">Bravo</span></span><br>Brant kann bis zu 100 Bravo halten.<br>- Beim Treffer mit Normalen Angriffen erhält Brant Bravo.<br>- Beim Treffer mit Intro-Skills erhält Brant Bravo.<br>- Beim Treffer mit Resonanzskills erhält Brant Bravo.</div>",
+      "name": "Kraftkreislauf: Epik im Meer"
+    },
+    "introAttacks": {
+      "description": "<div>Brant greift das Ziel an, verursacht <span style=\"color:#fbcaad;\">Fusions-SCH</span> und erhält den Effekt <span style=\"color:#ffd12f;\" class=\"font-bold\">Zwischenapplaus</span>.<br> </span><br><br><span class=\"Title\">Zwischenapplaus</span></span><br>Der nächste Luftangriff beginnt ab <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 2</span>. Dieser Effekt endet, wenn Brant früher landet oder ausgewechselt wird.</div>",
+      "name": "Intro-Skill: Applaus für mich!"
+    },
+    "liberationAttacks": {
+      "description": "<div>Brant fügt den Zielen in einem Bereich <span style=\"color:#fbcaad;\">Fusions-SCH</span> zu und heilt alle nahegelegenen Resonatoren im Team. Danach tritt er in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Entflammung</span>-Zustand ein.<br>Kann auch in der Luft ausgeführt werden.<br> </span><br><br><span class=\"Title\">Entflammung</span></span><br>Trifft <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Anker lichten!</span> das Ziel, wird die Regeneration des Bravos um 100% erhöht. Der Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Theatralischer Moment</span> wird durch <span style=\"color:#ffd12f;\" class=\"font-bold\">„Mein“ Moment</span> ersetzt.<br> </span><br><br><span class=\"Title\">„Mein“ Moment</span></span><br>Brant erhält ANG-Bonus basierend auf seiner Energieregeneration: Für jede 1% der Energieregeneration über 150% erhält Brant zusätzliche 20 ANG-Bonus, bis zu 2600.<br> </span><br></div>",
+      "name": "Resonanzbefreiung: Bis zum Horizont"
+    },
+    "outroAttacks": {
+      "description": "<div>Erhöht den Fusion-SCH des als Nächstes eingewechselten Resonators um 20% und verstärkt den Resonanzskill-SCH um 25%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>",
+      "name": "Outro-Skill: Der Kurs ist gesetzt!"
+    },
+    "skillAttacks": {
+      "description": "<div>Brant schickt sich in die Luft und fügt allen Zielen in einem Bereich <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu. Wenn er in der Luft ist und Bravo nicht voll ist, wird der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Anker lichten!</span> durch den <span style=\"color:#ffd12f;\" class=\"font-bold\">Sturzangriff</span> ersetzt.<br> </span><br><br><span class=\"Title\">Sturzangriff</span></span><br>Brant stürzt sich auf das Ziel auf Kosten von Ausdauer und verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span>, der als <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriffsschaden</span> betrachtet wird.<br>- Wenn Brant das Ziel während der <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff-Phase 1</span> nicht mit dem Greifhaken erreicht, führt er einen Vorwärtsschlag aus. {Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} Standardangriff danach, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Sturzangriff</span> auszuführen.<br>- Wenn Brant das Ziel während der <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff-Phase 1</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">-Phase 2</span> mit dem Greifhaken erreicht, aber sein Angriff das Ziel nicht trifft, {Cus:Ipt,Touch=tippe auf PC=drücke Gamepad=drücke} Standardangriff, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Sturzangriff</span> auszuführen.<br> </span><br></div>",
+      "name": "Resonanzskill: Anker lichten!"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Schwert"
+    }
+  }
+}

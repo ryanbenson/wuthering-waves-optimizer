@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "BasicAttack1DMG": "天舞・通常攻撃1段目ダメージ",
+    "CrescentDivinityDMG": "月と戯れる天仙ダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "MidAirAttackDMG": "空中攻撃ダメージ",
+    "OverflowingRadianceDMG": "遍く照らす神光ダメージ",
+    "SolarFlareDMG": "天幕を突き破る驚龍・烈日ダメージ",
+    "Stage1DMG": "1段目ダメージ",
+    "Stage2DMG": "2段目ダメージ",
+    "Stage3DMG": "3段目ダメージ",
+    "Stage4DMG": "4段目ダメージ",
+    "StarGlamourDMG": "天幕を突き破る驚龍・煌く星ダメージ"
+  },
+  "buffs": {
+    "InherentSkillConvergedFlash": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">蟠龍の輝き</span>ダメージ倍率が50%アップ。</div>",
+      "name": "固有スキル: 専心"
+    },
+    "InherentSkillRadiantSurge": {
+      "details": "<div>今汐の回折ダメージが20%アップ。</div>",
+      "name": "固有スキル: 光纏の御身"
+    }
+  },
+  "chains": {
+    "SequenceNode1AbyssalAscension": {
+      "details": "<div>今汐が通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">天舞・通常攻撃</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">月と戯れる天仙</span>発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">啓蟄</span>を1スタック獲得、最大4スタック、6秒間持続。共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">天幕を突き破る驚龍</span>発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">啓蟄</span>を全スタック消費する。消費した<span style=\"color:#ffd12f;\" class=\"font-bold\">啓蟄</span>1スタックにつき、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">天幕を突き破る驚龍</span>によるダメージが20%アップ。</div>",
+      "name": "海天を貫く廻遊"
+    },
+    "SequenceNode2ChronofrostRepose": {
+      "details": "<div>戦闘離脱状態から4秒後、今汐が【韶光】を50Pt獲得する。4秒ごとに1回獲得可能。</div>",
+      "name": "粉雪を吹き込む息吹"
+    },
+    "SequenceNode3CelestialIncarnate": {
+      "details": "<div>今汐が変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">蟠龍の輝き</span>発動後、効果<span style=\"color:#ffd12f;\" class=\"font-bold\">俗世を抱く天仙</span>を1スタック獲得。1スタックにつき、攻撃力が25%アップ、最大2スタック、20秒間持続。</div>",
+      "name": "選ばれし御身"
+    },
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>今汐が共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">邪を潰す歳月の重さ</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">天幕を突き破る驚龍</span>を発動時、近くにいるチーム内全員の全属性ダメージが20%アップ、20秒間持続。</div>",
+      "name": "蒼生を守る決意"
+    },
+    "SequenceNode5FrostfireIllumination": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">邪を潰す歳月の重さ</span>のダメージ倍率が120%アップ。</div>",
+      "name": "霜雪を融かす流光"
+    },
+    "SequenceNode6ComesSpringwhenChillExhausts1": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">天幕を突き破る驚龍</span>のダメージ倍率45%アップ、【韶光】の消費によるダメージ倍率増加効果が45%アップ。</div>",
+      "name": "三冬を絶つ春意"
+    }
+  },
+  "name": "今汐",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃で、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して敵を攻撃し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して空中から落下攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避成功</span>直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、敵を攻撃して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 寒風散らす光"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">龍憑の天舞</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">龍憑の天舞</span>状態発動中：<br>·通常攻撃が<span style=\"color:#ffd12f;\" class=\"font-bold\">天舞・通常攻撃</span>に代わる。最大4段の連続攻撃で、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。さらに、<span style=\"color:#ffd12f;\" class=\"font-bold\">天舞・通常攻撃</span>の段数カウントはリセットされない。<br>空中で発動可能。<br>·共鳴スキルが共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">月と戯れる天仙</span>に代わり、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>空中で発動可能。<br>·空中にいる時、重撃が<span style=\"color:#ffd12f;\" class=\"font-bold\">天舞・重撃</span>に代わり、スタミナを消費して敵を攻撃し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>·空中にいる時、回避は<span style=\"color:#ffd12f;\" class=\"font-bold\">天舞・回避</span>に代わり、スタミナを消費して複数回回避可能。<br>·回避反撃が<span style=\"color:#ffd12f;\" class=\"font-bold\">天舞・回避反撃</span>に代わり、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>空中で発動可能。<br> </span><br><br><span class=\"Title\">共鳴スキル・天幕を突き破る驚龍</span></span><br>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">天舞・通常攻撃</span>4段目発動後、直ちに<span style=\"color:#ffd12f;\" class=\"font-bold\">龍憑の天舞</span>状態を終了して効果<span style=\"color:#ffd12f;\" class=\"font-bold\">廻る龍光</span>を獲得。<br>空中で発動可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">廻る龍光</span>効果発動中：<br>·空中にいる時、通常攻撃が重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">天舞・重撃</span>に代わり、スタミナを消費して敵を攻撃し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>·共鳴スキルが共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">天幕を突き破る驚龍</span>に代わり、<span style=\"color:#ffd12f;\" class=\"font-bold\">烈日</span>を生成して敵を攻撃し、そして<span style=\"color:#ffd12f;\" class=\"font-bold\">煌く星</span>を爆発させる。スキル発動時、最大50Ptの【韶光】を消費して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。消費された【韶光】に応じて、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">天幕を突き破る驚龍</span>の<span style=\"color:#ffd12f;\" class=\"font-bold\">煌く星</span>のダメージ倍率が増加。<br>空中で発動可能。<br>·共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">天幕を突き破る驚龍</span>発動後、効果<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>を獲得。25秒ごとに1回獲得可能。<br> </span><br><br><span class=\"Title\">同奏</span></span><br>効果<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>発動中、今汐から他のキャラに切替時、登場するキャラが自身の変奏スキルを発動し、今汐は終奏スキルを発動して効果<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>を終了する。今汐の協奏エネルギーが満タンかつ<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>発動中では、<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>のみ消費する。<br> </span><br><br><span class=\"Title\">韶光獲得方法</span></span><br>【韶光】は最大50Pt。<br>今汐がチームにいる時、近くにいるチーム内全員に<span style=\"color:#ffd12f;\" class=\"font-bold\">照り返す光</span>を付与する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">照り返す光</span>は以下の2つの効果を持つ：<br>属性ダメージを与えるたびに、今汐は【韶光】を1Pt獲得する。1つの属性につき、3秒ごとに最大1回発動可能。<br>協同攻撃でダメージを与えるたびに、今汐は【韶光】を2Pt獲得する。1つの属性につき、3秒ごとに最大1回発動可能。</div>",
+      "name": "共鳴回路: 万物一心"
+    },
+    "introAttacks": {
+      "description": "<div>敵を攻撃して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 蟠龍の輝き"
+    },
+    "liberationAttacks": {
+      "description": "<div>今汐が願いを込めて、敵に<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>空中で発動可能。</div>",
+      "name": "共鳴解放: 邪を潰す歳月の重さ"
+    },
+    "outroAttacks": {
+      "description": "<div>歳主の周波数と同調し、<span style=\"color:#ffd12f;\" class=\"font-bold\">照り返す光</span>経由の【韶光】獲得効果を以下に変更：<br>1つの属性につき、1秒ごとに最大1回発動可能。<br>この効果は20秒間持続する。</div>",
+      "name": "終奏スキル: 時間の司掌者"
+    },
+    "skillAttacks": {
+      "description": "<div>前方に突進して複数回<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><color=Title>遍く照らす神光</span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">龍憑の天舞状態でない時</span>に変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">蟠龍の輝き</span>を使う時、共鳴スキルは共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">遍く照らす神光</span>に代わる、5秒間持続。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">遍く照らす神光</span>発動時、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、今汐が<span style=\"color:#ffd12f;\" class=\"font-bold\">龍憑の天舞</span>状態に入る。<br>空中で発動可能。</div>",
+      "name": "共鳴スキル: 光の中の夕影"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・長刃"
+    }
+  }
+}

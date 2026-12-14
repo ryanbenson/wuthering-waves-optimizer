@@ -1,0 +1,81 @@
+{
+  "attacks": {
+    "BasicAttack1DMG": "Dégât I (Attaque normale)",
+    "BasicAttack2DMG": "Dégât II (Attaque normale)",
+    "BasicAttack3DMG": "Dégât III (Attaque normale)",
+    "BasicAttack4DMG": "Dégât IV (Attaque normale)",
+    "DodgeCounterDMG": "Contre-attaque d'esquive",
+    "MidAirAttack1DMG": "Dégât I : Attaque aérienne",
+    "MidAirAttack2DMG": "Dégât II : Attaque aérienne",
+    "MidAirAttack3DMG": "Dégât III : Attaque aérienne",
+    "MidAirAttack4DMG": "Dégât IV : Attaque aérienne",
+    "MidAirHeavyAttackDMG": "Attaque lourde aérienne"
+  },
+  "buffs": {
+    "InherentSkillSecretStrategist": {
+      "details": "<div>Quand vous lancez l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit : Conquête</span> ou l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit : Charge</span>, chaque « Véhémence » augmente le bonus de dégâts Fusion de Changli de 5%.</div>",
+      "name": "Compétence essentielle: Stratégie secrète"
+    },
+    "InherentSkillSweepingForce": {
+      "details": "<div>Quand Changli lance l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Âme brûlée</span> ou la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Radiance de Fidélité</span>, son bonus de dégâts Fusion augmente de 20% et ses attaques ignorent 15% de la DEF de l'ennemi.</div>",
+      "name": "Compétence essentielle: Force Balayante"
+    }
+  },
+  "chains": {
+    "SequenceNode1HiddenThoughts": {
+      "details": "<div>Quand Changli lance sa Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Flammes Tripartites</span> ou son Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Âme brûlée</span>, la résistance aux interruptions est augmentée. Ses dégâts infligés augmentent de 10%.</div>",
+      "name": "Pensées Cachées"
+    },
+    "SequenceNode2PursuitofDesires": {
+      "details": "<div>Quand Changli obtient la « Véhémence », son Taux critique augmente de 25% pendant 8 secondes.</div>",
+      "name": "Poursuite des Désirs"
+    },
+    "SequenceNode3LearnedSecrets": {
+      "details": "<div>Augmenter les dégâts de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Radiance de Fidélité</span> de 80%.</div>",
+      "name": "Secrets Appris"
+    },
+    "SequenceNode4PolishedWords": {
+      "details": "<div>Après l'utilisation de la Compétence d'Intro, l'ATQ des membres de l'équipe augmente de 20% pendant 30 secondes.</div>",
+      "name": "Jolis mots"
+    },
+    "SequenceNode5SacrificedGains": {
+      "details": "<div>Le multiplicateur de dégâts de l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Âme brûlée</span> augmente de 50%, les dégâts infligés par celle-ci augmentent de 50%.</div>",
+      "name": "Gains Sacrifiés"
+    },
+    "SequenceNode6RealizedPlans": {
+      "details": "<div>Les dégâts de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Flammes Tripartites</span>, ceux de l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Âme brûlée</span> et ceux de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Radiance de Fidélité</span> ignorent 40% de la DEF de l'ennemi de manière supplémentaire.</div>",
+      "name": "Plans Réalisés"
+    }
+  },
+  "name": "Changli",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Effectuer jusqu'à 4 attaques consécutives pour infliger <span style=\"color:#fbcaad;\">des Dégâts Fusion</span>.<br>Après avoir effectué l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span> au sol, Changli entre en état <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit</span> pendant 12 secondes.</span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour effectuer jusqu'à quatre attaques consécutives en l'air et infliger <span style=\"color:#fbcaad;\">des Dégâts Fusion</span>.<br>Après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne IV</span>, Changli entre en état <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit</span> pendant 12 secondes.</span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Sur le sol, maintenez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour consommer des points d'Endurance et attaquer l'adversaire. Cette attaque inflige <span style=\"color:#fbcaad;\">des Dégâts Fusion</span>. Appuyez brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> dans un certain délai pour effectuer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne III</span>.</span><br><br><span class=\"Title\">Attaque lourde aérienne</span></span><br>Maintenez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> ou utilisez l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit : Charge</span> en l'air, puis tapez brièvement la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour consommer des points d'Endurance et effectuer une attaque plongeante. Cette attaque inflige <span style=\"color:#fbcaad;\">des Dégâts Fusion</span>. Dans un certain délai, tapez brièvement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour effectuer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span>.</span><br><br><span class=\"Title\">Contre-attaque d'Esquive</span></span><br>Après avoir réussi une esquive, appuyez brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> dans un certain délai pour attaquer l'adversaire. Cette attaque inflige <span style=\"color:#fbcaad;\">des Dégâts Fusion</span>.</div>",
+      "name": "Attaques normales: Éclairage Flamboyant"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Attaque lourde : Âme brûlée</span></span><br>Si Changli possède 4 « Véhémences » quand elle lance l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span>, elle consomme toutes les « Véhémences » pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Âme brûlée</span> et infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span> à l'ennemi. Ces dégâts sont considérés comme ceux de la Compétence résonatrice.<br>Quand elle lance l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Âme brûlée</span> », les dégâts subis réduisent 40%.</span><br><br><span class=\"Title\">« Enflamement »</span></span><br>Changli peut avoir jusqu'à 4 cumuls d'Enflamement.<br>Changli obtient 1 cumul d'Enflamement lorsque l'Attaque normale <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit : Conquête</span> touche une cible.<br>Changli obtient 1 cumul d'Enflamement lorsque l'Attaque normale <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit : Charge</span> touche une cible.<br>Changli obtient 4 cumuls d'Enflamement lorsqu'elle lance la <span style=\"color:#ffd12f;\" class=\"font-bold\">Libération résonatrice : Radiance de Fidélité</span>.</div>",
+      "name": "Forte Circuit: Âme brûlée"
+    },
+    "introAttacks": {
+      "description": "<div>Changli apparaît en l'air pour attaquer l'ennemi. Elle entre en état <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit</span> pendant 12 secondes.</div>",
+      "name": "Compétence d'Intro: Obéissance aux Règles"
+    },
+    "liberationAttacks": {
+      "description": "<div>Infliger les <span style=\"color:#fbcaad;\">Dégâts Fusion</span> aux ennemis à proximité et obtenir quatre « Véhémences » et entrer dans l'état <span style=\"color:#ffd12f;\" class=\"font-bold\">Plume Enflammée</span>.<br>Cette attaque peut-être lancée en l'air.</span><br><br><span class=\"Title\">Plume Enflammée</span></span><br>Quand vous lancez l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Âme brûlée</span> dans 10 secondes après le lancement de la Libération résonatrice, votre ATQ augmente de 25%. L'effet de la « Plume Enflammée » se termine immédiatement lorsque cette attaque lourde est lancée.</div>",
+      "name": "Libération résonatrice: Radiance de Fidélité"
+    },
+    "outroAttacks": {
+      "description": "<div>Intensifier les dégâts Fusion du prochain personnage qui entre dans le combat : 20%. Intensifier ceux de la Libération résonatrice : 25%. Cet effet dure 10 secondes et se termine dès qu'on change de personnage.</div>",
+      "name": "Compétence d'Outro: Dualité analogique"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Œil de l'esprit : Capture</span></span><br>Appuyez brièvement sur la touche de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> pour attaquer l'ennemi à grande vitesse, puis, Changli entre en état : <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit</span> pendant 12 secondes. Puis, elle lance une attaque plongeante pour infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br>Initialement, vous pouvez utiliser cette compétence pour 2 fois. Elle recharge 1 fois toutes les 12 secondes, jusqu'à ce que vous ayez accumulé 2 fois.<br>Cette compétence peut être lancée en l'air.</span><br><br><span class=\"Title\">Attaque normale-Œil de l'esprit : Conquête</span></span><br>En état d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit</span>, tapez brièvement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> sur le sol pour lancer <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit : Conquête</span>. Changli se rapproche rapidement de l'ennemi et inflige des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>, puis quitte l'état de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit</span> après l'attaque. Ces dégâts sont ceux de la Compétence résonatrice.<br> </span><br><br><span class=\"Title\">Attaque normale-Œil de l'esprit : Charge</span></span><br>En état d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit</span>, appuyez brièvement sur la touche de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sauter</span> ou celle de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> en l'air pour lancer <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit : Charge</span>. Changli se rapproche rapidement de l'ennemi et inflige des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>, puis quitte l'état d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit</span> après l'attaque. Ces dégâts sont ceux de la Compétence résonatrice.</div>",
+      "name": "Compétence résonatrice: Flammes Tripartites"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Sabre"
+    }
+  }
+}

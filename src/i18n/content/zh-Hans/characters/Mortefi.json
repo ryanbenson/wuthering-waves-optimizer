@@ -1,0 +1,71 @@
+{
+  "attacks": {
+    "ImpromptuShowDodgeCounterDMG": "闪避反击伤害",
+    "ImpromptuShowStage1DMG": "第一段伤害",
+    "ImpromptuShowStage2DMG": "第二段伤害",
+    "ImpromptuShowStage3DMG": "第三段伤害"
+  },
+  "buffs": {
+    "InherentSkillHarmonicControl": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">激昂变奏</span>后8秒内，共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">怒火赋格</span>的伤害提升25%。</div>",
+      "name": "固有技能: 密接和应"
+    },
+    "InherentSkillRhythmicVibrato": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">浮翼狂想</span>持续期间，每次共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">加强音</span>命中后，都会使下次的共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">加强音</span>伤害提升1.5%，每0.35秒可触发1次，上限50层。<br>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">浮翼狂想</span>结束后重置效果层数。</div>",
+      "name": "固有技能: 节奏自由"
+    }
+  },
+  "chains": {
+    "SequenceNode1SolitaryEtude": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">浮翼狂想</span>持续期间，队伍中登场角色施放共鸣技能时，莫特斐会进行协同攻击，打出2发共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">加强音</span>，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</div>",
+      "name": "孤独的练习曲"
+    },
+    "SequenceNode2HypocriticalHymn": {
+      "details": "<div>使用声骸技能后，额外回复10点共鸣能量，每20秒可触发1次。</div>",
+      "name": "虚伪的赞美诗"
+    },
+    "SequenceNode3FlamingRecitativo": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">浮翼狂想</span>持续期间，共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">加强音</span>的暴击伤害提升30%。</div>",
+      "name": "预热的宣叙调"
+    },
+    "SequenceNode4CatharticWaltz": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">浮翼狂想</span>的持续时间延长7秒。</div>",
+      "name": "宣泄的华尔兹"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">暴烈终曲</span>时，队伍中的角色攻击提升20%，持续20秒。</div>",
+      "name": "盛怒的无言歌"
+    }
+  },
+  "name": "莫特斐",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>使用双枪和火焰对目标进行最多4段的连续攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>进入瞄准状态，可以进行更强力的射击。<br>蓄力完成后攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力，在空中进行连续攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</div>",
+      "name": "常态攻击: 即兴发挥"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">共鸣技能·怒火赋格</span></span><br>莫特斐的【怒气值】到达100时，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">怒火赋格</span>。<br>施放怒火赋格时，消耗所有【怒气值】，用力打出高速火焰闪电，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害视为共鸣技能伤害。<br> </span><br><br><span class=\"Title\">怒气值获取规则</span></span><br>【怒气值】上限100点。<br>常态攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">即兴发挥</span>命中目标时，回复【怒气值】。<br>变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">不协和音</span>命中目标时，回复【怒气值】。<br>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">激昂变奏</span>命中目标时，回复【怒气值】。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">激昂变奏</span>后5秒内，常态攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">即兴发挥</span>命中目标时，额外回复【怒气值】。</div>",
+      "name": "共鸣回路: 怒火赋格"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</div>",
+      "name": "变奏技能: 不协和音"
+    },
+    "liberationAttacks": {
+      "description": "<div>造成<span style=\"color:#fbcaad;\">热熔伤害</span>，并为队伍中所有角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">浮翼狂想</span>。<br> </span><br><br><span class=\"Title\">浮翼狂想</span></span><br>·队伍中登场角色的<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>命中目标时，进行协同攻击，打出1发<span style=\"color:#ffd12f;\" class=\"font-bold\">加强音</span>；<br>·队伍中登场角色的<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>命中目标时，进行协同攻击，打出2发<span style=\"color:#ffd12f;\" class=\"font-bold\">加强音</span>；<br>·每0.35秒可进行1次协同攻击。<br> </span><br><br><span class=\"Title\">加强音</span></span><br>造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</div>",
+      "name": "共鸣解放: 暴烈终曲"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登场角色重击伤害加深38%，效果持续14秒，若切换至其他角色则该效果提前结束。</div>",
+      "name": "延奏技能: 怒意移调"
+    },
+    "skillAttacks": {
+      "description": "<div>向正前方打出高速火焰闪电，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</div>",
+      "name": "共鸣技能: 激昂变奏"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·佩枪"
+    }
+  }
+}

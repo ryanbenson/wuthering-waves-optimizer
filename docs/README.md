@@ -21,6 +21,7 @@ Root agent briefing: [CLAUDE.md](../CLAUDE.md).
 | **Characters** | Character definitions and type definitions | [src-characters.md](./src-characters.md) |
 | **Components** | Vue components, data flow, Calculator as orchestrator | [src-components.md](./src-components.md) |
 | **Echoes** | Echo definitions, stats, sets | [src-echoes.md](./src-echoes.md) |
+| **Game text languages** | Names and kits in other languages, the chooser, the CLI that writes them | [src-i18n.md](./src-i18n.md) |
 | **Migrations** | localStorage / export schema versioning | [src-migrations.md](./src-migrations.md) |
 | **Stores** | Pinia stores, user data only, auto-sync | [src-stores.md](./src-stores.md) |
 | **Utils** | Generic helpers | [src-utils.md](./src-utils.md) |

@@ -422,6 +422,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { useRouter } from "vue-router";
 import { storeToRefs } from "pinia";
@@ -458,7 +459,6 @@ import { useToast } from "../composables/useToast";
 import { setDragPreview, useDragReorder } from "../composables/useDragReorder";
 import { slotMoveMap } from "../teamRotations/moveSlot";
 import { buildTeamExportPayload, generateTeamExportFilename } from "../teamRotations/exportImport";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import {
   buildCharacterCalculationContext,
   type CharacterCalculationContext,
@@ -570,7 +570,7 @@ watch(team, (t) => {
 const hasAnyCharacter = computed(() => (team.value?.characterIds ?? []).some(Boolean));
 
 function displayName(characterId: string) {
-  return getCharacterRosterDisplayName(characterId);
+  return characterDisplayName(characterId);
 }
 
 function characterImage(characterId: string) {

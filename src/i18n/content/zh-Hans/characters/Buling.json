@@ -1,0 +1,76 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "闪避反击伤害",
+    "FiveThundersSpellArrayContinuousDMG": "五雷荡煞阵持续伤害",
+    "FlashingThunderSpellDMG": "飞雷诀伤害",
+    "FlashingThunderSpellHarmonyDMG": "飞雷诀·归一伤害",
+    "HeavyAttackMountainOverThunderDMG": "重击·山雷颐伤害",
+    "HeavyAttackThunderOverMountainDMG": "重击·雷山小过伤害",
+    "HeavyAttackTwinMountainsHealing": "重击·艮为山治疗量",
+    "HeavyAttackTwinThundersHealing": "重击·震为雷治疗量",
+    "MidairAttackDMG": "空中攻击伤害",
+    "PullinEffectContinuousDMG": "牵引持续伤害",
+    "Stage1DMG": "第一段伤害",
+    "Stage2DMG": "第二段伤害",
+    "Stage3DMG": "第三段伤害",
+    "Stage4DMG": "第四段伤害",
+    "ThunderTalismanDMG": "引雷符伤害"
+  },
+  "chains": {
+    "SequenceNode1ExorcistGadgetsLendMeYourPower": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·飞雷诀·归一</span>造成伤害时，此次伤害的暴击提升20%。</div>",
+      "name": "百般法宝，借物打力"
+    },
+    "SequenceNode2TalismanBurnsSpiritsTurn": {
+      "details": "<div>卜灵进入<span style=\"color:#ffd12f;\" class=\"font-bold\">【阴阳相生】</span>状态时，回复25点共鸣能量，该效果每24秒可生效1次。</div>",
+      "name": "符法通玄，神鬼咸听"
+    },
+    "SequenceNode3SummonerofSpiritsSeekerofFate": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【五雷荡煞阵】</span>持续期间，队伍中的角色生命值低于50%时，立即回复350+150%卜灵攻击的生命值，该效果每24秒可生效1次。</div>",
+      "name": "召灵遣将，窥探天机"
+    },
+    "SequenceNode4WandererofSolarisBlessedbyFortune": {
+      "details": "<div>卜灵的治疗效果加成提升20%。</div>",
+      "name": "索拉云游，气运加身"
+    },
+    "SequenceNode5ForumBanNewAccount": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【五雷荡煞阵】</span>生成时，立即对范围内所有目标附加6层<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>。</div>",
+      "name": "论坛禁言，速换马甲"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·三才合一】</span>状态持续期间，队伍中登场的角色获得的<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>伤害加成效果提升至50%。</div>",
+      "name": "“天地混元雷符水帖天尊”"
+    }
+  },
+  "name": "卜灵",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">重击·山雷颐</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">长按普攻</span>，按从左到右顺序消耗高亮状态下的【卦象·艮】和【卦象·震】可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·山雷颐</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">重击·雷山小过</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">长按普攻</span>，按从左到右顺序消耗高亮状态下的【卦象·震】和【卦象·艮】可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·雷山小过</span>，造成较少<span style=\"color:#ebb0ff;\">导电伤害</span>，额外削减共振度。</span><br><br><span class=\"Title\">重击·艮为山</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">长按普攻</span>，按从左到右顺序消耗高亮状态下的【卦象·艮】和【卦象·艮】可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·艮为山</span>，回复附近队伍中所有角色的生命值。</span><br><br><span class=\"Title\">重击·震为雷</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">长按普攻</span>，按从左到右顺序消耗高亮状态下的【卦象·震】和【卦象·震】可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·震为雷</span>，持续回复附近队伍中所有角色的生命值，每秒回复1次，持续8秒。</span><br><br><span class=\"Title\">重击·鬼门占卦</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">长按普攻</span>时，若不足2枚【卦象】，则卜灵进入卜卦失败状态，消耗全部【卦象】并损失20%的当前生命值；当卜灵生命低于1%时，不消耗生命值。</span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">闪避反击</span></span><br>成功闪避后一定时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>后一定时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>。</span><br><br><span class=\"Title\">【卦象】获取规则</span></span><br>【卦象】上限4枚，达上限时，再次获取【卦象】，所有【卦象】将左移1格，最左侧【卦象】将被移除。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>造成伤害时获得【卦象·艮】。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>造成伤害时获得【卦象·震】。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·遁影牵雷</span>时获得【卦象·震】。</div>",
+      "name": "常态攻击: 卦起雷动"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">阴阳相生</span></span><br>拥有【少阴】和【少阳】时，卜灵进入<span style=\"color:#ffd12f;\" class=\"font-bold\">【阴阳相生】</span>状态，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·飞雷诀</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·飞雷诀·归一</span>。</span><br><br><span class=\"Title\">飞雷诀·归一</span></span><br>攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，并在目标位置生成<span style=\"color:#ffd12f;\" class=\"font-bold\">【五雷荡煞阵】</span>，每2秒对范围内所有目标造成<span style=\"color:#ebb0ff;\">导电伤害</span>，并添加2层<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>，持续24秒。<span style=\"color:#ffd12f;\" class=\"font-bold\">【五雷荡煞阵】</span>持续期间，队伍中的角色获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·一气初动】</span>状态。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·一气初动】</span>状态持续期间，队伍中的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>后，<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·一气初动】</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·两仪交泰】</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·两仪交泰】</span>状态持续期间，使队伍中登场的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>伤害加成提升10%。队伍中的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>后，<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·两仪交泰】</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·三才合一】</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·三才合一】</span>状态持续期间，使队伍中登场的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>伤害加成提升25%。</span><br><br><span class=\"Title\">【少阳】和【少阴】获取规则</span></span><br>·释放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·山雷颐</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·雷山小过</span>后获得【少阳】。<br>·释放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·艮为山</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·震为雷</span>后获得【少阴】。</div>",
+      "name": "共鸣回路: 雷炁化生"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，并回复附近队伍中所有角色的生命值。</div>",
+      "name": "变奏技能: 召劾鬼神"
+    },
+    "liberationAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br></span><br></div>",
+      "name": "共鸣解放: 飞雷诀"
+    },
+    "outroAttacks": {
+      "description": "<div>持续为队伍中登场角色回复生命值，每秒回复卜灵18%攻击的生命值，持续16秒。附近队伍中所有角色全伤害加深15%，持续30秒。</div>",
+      "name": "延奏技能: 役将驱邪"
+    },
+    "skillAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，并持续牵引周围的目标。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>后，一定时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，将会释放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第四段</span>。</div>",
+      "name": "共鸣技能: 遁影牵雷"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·音感仪"
+    }
+  }
+}

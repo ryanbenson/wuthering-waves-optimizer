@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "DeductionDMG": "Daño de Ilación",
+    "DimStarButterflyDMG": "Daño de Mariposa estelar oscura",
+    "DiscernmentDMG": "Daño de Perspicacia",
+    "DiscernmentHealing": "Curación de Perspicacia",
+    "EnlightenmentDMG": "Daño de Iluminación",
+    "EnlightenmentHealing": "Curación de Iluminación",
+    "FlareStarButterflyDMG": "Daño de Mariposa estelar de llamarada",
+    "OriginCalculusHeavyAttackDMG": "Daño de ATQ cargado",
+    "OriginCalculusPlungingAttackDMG": "Daño de ATQ descendente",
+    "OriginCalculusStage1DMG": "Daño del 1.º ATQ básico",
+    "OriginCalculusStage2DMG": "Daño del 2.º ATQ básico",
+    "OriginCalculusStage3DMG": "Daño del 3.º ATQ básico",
+    "OriginCalculusStage4DMG": "Daño del 4.º ATQ básico",
+    "TransmutationDMG": "Daño de Transmutación"
+  },
+  "buffs": {
+    "InherentSkillLifeEntwined": {
+      "details": "<div>Cuando un personaje del equipo, excepto Guardacostas, reciba daño letal, no cae por ese daño y, en su lugar, recupera un 50% de los PS actuales de Guardacostas. Guardacostas pierde la misma cantidad de PS y mantiene al menos 1 PS. Este efecto solo puede activarse una vez cada 10 min.</div>",
+      "name": "Habilidad inherente: Vida entrelazada"
+    },
+    "InherentSkillSelfGravitation": {
+      "details": "<div>Cuando los personajes del equipo estén dentro del área de efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar</span>, la Regen. de energía de la Guardacostas aumenta en un 10%. Si Errante está en el mismo equipo, la Regen. de energía de Errante también aumenta en un 10%.</div>",
+      "name": "Habilidad inherente: Autogravitación"
+    }
+  },
+  "chains": {
+    "SequenceNode1UnspokenConjecture": {
+      "details": "<div>El efecto del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar</span> generado por la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo final</span> se refuerza:<br>- El área de los efectos de curación y bonificación aumenta en un 150%.<br>- La duración se extiende en 10 s.<br>- Lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Perspicacia</span> no terminará el <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar</span>.</div>",
+      "name": "Conjetura tácita"
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar exterior</span> aumenta el ATQ de los aliados cercanos un 40%.</div>",
+      "name": "Obsequio y rechazo de la noche"
+    },
+    "SequenceNode3InfinityAwaitsMe": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo final</span>, la Guardacostas recupera 20 de energía de concierto adicionales. Este efecto se puede activar una vez cada 25 s.</div>",
+      "name": "La infinitud me espera"
+    },
+    "SequenceNode4OverflowingQuietude": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Teoría del caos</span>, la Bonif. de curación aumenta en un 70%.</div>",
+      "name": "Calma desbordante"
+    },
+    "SequenceNode5EchoesinSilence": {
+      "details": "<div>El rango de atracción del <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span> se incrementa en un 50%, y el rango de atracción del Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Ilación</span> aumenta en un 30%.</div>",
+      "name": "Ecos en el silencio"
+    },
+    "SequenceNode6TotheNewWorldThusProved": {
+      "details": "<div>El multiplicador de daño de la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Perspicacia</span> aumenta en un 42%. Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Perspicacia</span>, el Daño CRIT de la Guardacostas aumenta en un 500%.</div>",
+      "name": "Hacia el nuevo mundo"
+    }
+  },
+  "name": "Guardacostas",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 4 ataques consecutivos, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>. Cada golpe genera un <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo colapsado</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para consumir resistencia y entrar en <span style=\"color:#ffd12f;\" class=\"font-bold\">Forma liberada</span>. En este estado:<br>- Acumula 1 segmento de <span style=\"color:#ffd12f;\" class=\"font-bold\">Dato especulativo</span> cada segundo.<br>- Recolectará automáticamente plantas cercanas.<br>- Agotar toda la resistencia o realizar acciones como pulsar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> terminará la <span style=\"color:#ffd12f;\" class=\"font-bold\">Forma liberada</span> y causará <span style=\"color:#f8e56cff;\">Daño Espectro</span> al objetivo. Cada segmento acumulado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Dato especulativo</span> se convierte en 1 segmento de <span style=\"color:#ffd12f;\" class=\"font-bold\">Dato real</span> y genera un <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo colapsado</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar un Ataque descendente. Cada golpe genera un <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo colapsado</span>. Pulsa rápidamente <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después del Ataque descendente para lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º Ataque básico</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Después de una evasión exitosa, pulsa brevemente <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para atacar al objetivo, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</div>",
+      "name": "Ataque normal: Cálculo del origen"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Mariposa estelar de llamarada</span></span><br>Cuando el ataque normal golpea al objetivo, genera un <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo colapsado</span> que flota en el aire y se transforma en una <span style=\"color:#ffd12f;\" class=\"font-bold\">Mariposa estelar de llamarada</span> después de 6 s. <span style=\"color:#ffd12f;\" class=\"font-bold\">Las Mariposas estelares de llamarada</span> rastrean y atacan automáticamente a un objetivo, causando <span style=\"color:#f8e56cff;\">Daño Espectro</span>. Si el número de <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo colapsado</span> alcanza 5, el siguiente <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> de la Guardacostas convertirá un <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo colapsado</span> en una <span style=\"color:#ffd12f;\" class=\"font-bold\">Mariposa estelar de llamarada</span>.<br> </span><br><br><span class=\"Title\">Ilación</span></span><br>Cuando se tienen 5 segmentos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Dato real</span>, usar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> consumirá todos los <span style=\"color:#ffd12f;\" class=\"font-bold\">Datos reales</span>, atraerá a los objetivos cercanos, causará <span style=\"color:#f8e56cff;\">Daño Espectro</span> y convertirá todos los <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleos colapsados</span> en <span style=\"color:#ffd12f;\" class=\"font-bold\">Mariposas estelares de llamarada</span>.<br> </span><br><br><span class=\"Title\">Transmutación</span></span><br>Cuando se tienen 5 segmentos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Dato real</span>, usar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span> consumirá todos los <span style=\"color:#ffd12f;\" class=\"font-bold\">Datos reales</span>, causará <span style=\"color:#f8e56cff;\">Daño Espectro</span> y convertirá todos los <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleos colapsados</span> en <span style=\"color:#ffd12f;\" class=\"font-bold\">Mariposas estelar de llamarada</span>. Dentro de un tiempo determinado, pulsar rápidamente <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> realizará el <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º Ataque básico</span>.<br> </span><br><br><span class=\"Title\">Dato real</span></span><br>El límite de <span style=\"color:#ffd12f;\" class=\"font-bold\">Dato real</span> es de 5 segmentos.<br>Al golpear al objetivo con <span style=\"color:#ffd12f;\" class=\"font-bold\">el 1.º Ataque básico</span>， <span style=\"color:#ffd12f;\" class=\"font-bold\">el 2.º Ataque básico</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">el 4.º Ataque básico</span>, obtienes 1 acumulación de Dato real.<br>Al golpear al objetivo con el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span>, obtienes 2 acumulaciones de Dato real. <br>Al golpear al objetivo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span>, obtienes 1 acumulación de Dato real. <br>Al golpear al objetivo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span>, obtienes 1 acumulación de Dato real.</div>",
+      "name": "Circuito del Forte: Acorde astral"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">Iluminación</span></span><br>La Guardacostas aparece, restaura los PS de todos los personajes cercanos del equipo y convoca 5 <span style=\"color:#ffd12f;\" class=\"font-bold\">Mariposas estelares oscuras</span>. Las <span style=\"color:#ffd12f;\" class=\"font-bold\">Mariposas estelares oscuras</span> rastrean automáticamente a su objetivo, causando <span style=\"color:#f8e56cff;\">Daño Espectro</span>. Este daño se considera como daño de Habilidad de resonancia.<br> </span><br><br><span class=\"Title\">Perspicacia</span></span><br>Mientras el <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar supremo</span> esté activo, la Habilidad Intro de la Guardacostas, <span style=\"color:#ffd12f;\" class=\"font-bold\">Iluminación</span>, se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Perspicacia</span>. Al lanzarla, el estado de reino estelar correspondiente termina, restaura los PS de todos los personajes cercanos del equipo y causa <span style=\"color:#f8e56cff;\">Daño Espectro</span>. Este daño se considera como daño de Liberación de resonancia y será un golpe crítico garantizado. Solo se puede activar una vez la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Perspicacia</span> dentro del mismo <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar supremo</span>.</div>",
+      "name": "Habilidad Intro: Prueba de existencia"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">Reino estelar exterior</span></span><br>Activa el <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar exterior</span> para restaurar los PS de los aliados activos cercanos que estén en el rango de efecto del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar</span>, 1 vez cada 3 s.<br> </span><br><br><span class=\"Title\">Reino estelar interior</span></span><br>Durante la duración del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar exterior</span>, si un aliado cercano lanza la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>, se activará el <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar interior</span>. En el rango de efecto del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar interior</span>, la Prob. CRIT de los aliados cercanos aumenta: cada 0.2% de la Regen. de energía de la Guardacostas se considera como 0.01% de aumento en la Prob. CRIT, hasta un máximo de 12.5%.<br>El <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar interior</span> tiene todos los efectos del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar exterior</span>.<br> </span><br><br><span class=\"Title\">Reino estelar supremo</span></span><br>Durante la duración del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar interior</span>, si un aliado cercano lanza la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>, se activará el <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar supremo</span>. En el rango de efecto del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar supremo</span>, el Daño CRIT de los aliados cercanos aumenta: cada 0.1% de la regen. de resonancia de la Guardacostas se considera como 0.01% de aumento en el Daño CRIT, hasta un máximo de 25%.<br>El <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar supremo</span> tiene todos los efectos del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar exterior</span> y del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar interior</span>.</div>",
+      "name": "Liberación de resonancia: Ciclo final"
+    },
+    "outroAttacks": {
+      "description": "<div>La Guardacostas invoca una <span style=\"color:#ffd12f;\" class=\"font-bold\">Mariposa estelar de llamarada</span> y una <span style=\"color:#ffd12f;\" class=\"font-bold\">Mariposa estelar oscura</span> que rodean al personaje que está en el campo, durando hasta 30 s, y proporciona los siguientes efectos: <br>- Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquivar</span> para liberar al personaje activo de la interrupción si está siendo golpeado o lanzado por los aires, lo que contará como una evasión exitosa. Si está en el aire bajo, volverá al suelo. Este efecto se puede activar hasta 5 veces.<br>- Todo el daño de los personajes del equipo se amplifica un 15%.</div>",
+      "name": "Habilidad Outro: Mariposa binaria"
+    },
+    "skillAttacks": {
+      "description": "<div>Restaura los PS de todos los personajes cercanos del equipo y convoca 5 <span style=\"color:#ffd12f;\" class=\"font-bold\">Mariposas estelares oscuras</span>. <span style=\"color:#ffd12f;\" class=\"font-bold\">Las Mariposas estelares oscuras</span> rastrean y atacan automáticamente a un objetivo, causando <span style=\"color:#f8e56cff;\">Daño Espectro</span>. Pulsa rápidamente <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> dentro de un tiempo determinado para lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º Ataque básico</span>.<br>Se puede lanzar en el aire.</div>",
+      "name": "Habilidad de resonancia: Teoría del caos"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Rectificador"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "attacks": {
+    "BOOMFireworksDMG": "大烟花！伤害",
+    "BangbangbangGutsDMG": "砰砰砰！·铁胆伤害",
+    "BasicAttackGutsStage1DMG": "普攻·铁胆第一段伤害",
+    "BasicAttackGutsStage2DMG": "普攻·铁胆第二段伤害",
+    "BasicAttackGutsStage3DMG": "普攻·铁胆第三段伤害",
+    "BasicAttackHuntressStage1DMG": "普攻·猎手第一段伤害",
+    "BasicAttackHuntressStage2DMG": "普攻·猎手第二段伤害",
+    "BasicAttackHuntressStage3DMG": "普攻·猎手第三段伤害",
+    "ComenGetMeDMG": "共鸣技能·有本事来抓我！伤害",
+    "DodgeCounterGutsDMG": "闪避反击·铁胆伤害",
+    "DodgeCounterHuntressDMG": "闪避反击·猎手伤害",
+    "HackResponseMeltdownDMG": "骇破响应·熔触伤害",
+    "HeavyAttackGutsDMG": "重击·铁胆伤害",
+    "HeavyAttackHuntressDMG": "重击·猎手伤害",
+    "HeyLeadheadComenGetMeDMG": "蠢货，有本事来抓我！伤害",
+    "ItsBigBoominTimeDMG": "共鸣技能·来发大的！伤害",
+    "MidairAttackGutsDMG": "空中攻击·铁胆伤害",
+    "MidairAttackHuntressDMG": "空中攻击·猎手伤害",
+    "Mk31HMG1stEnhancementDMG": "【31型重机枪】威力提升1次伤害",
+    "Mk31HMG2ndEnhancementDMG": "【31型重机枪】威力提升2次伤害",
+    "Mk31HMGDMG": "【31型重机枪】伤害",
+    "RattattatHuntressDMG": "哒哒哒！·猎手伤害",
+    "TacticalDodgeGutsDMG": "战术闪避·铁胆伤害",
+    "TacticalDodgeGutsSuccessfulDodgeDMG": "战术闪避·铁胆闪避成功伤害",
+    "TacticalDodgeHuntressDMG": "战术闪避·猎手伤害",
+    "TacticalDodgeHuntressSuccessfulDodgeDMG": "战术闪避·猎手闪避成功伤害",
+    "YoItsBigBoominTimeDMG": "呜呼，来发大的！伤害"
+  },
+  "buffs": {
+    "InherentSkillLeftanOpening": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·哒哒哒！·猎手</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·砰砰砰！·铁胆</span>抗打断能力提升。<br>丽贝卡施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·狂欢时间！</span>时，附近队伍中所有角色攻击提升20%，持续30秒。</div>",
+      "name": "固有技能: 有破绽！"
+    },
+    "InherentSkillTagYoureIt": {
+      "details": "<div>每次获得<span style=\"color:#ffd12f;\" class=\"font-bold\">小孩子才做选择！</span>效果或者施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·哒哒哒！·猎手</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·砰砰砰！·铁胆</span>时，攻击提升10%，持续12秒，可叠加2层。<br>队伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·偏移】</span>时，谐度破坏增幅提升30点，持续30秒。</div>",
+      "name": "固有技能: 该你了！"
+    }
+  },
+  "chains": {
+    "SequenceNode1TryNottoGetintheWay": {
+      "details": "<div>丽贝卡以下技能伤害倍率提升50%：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·猎手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·猎手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">战术闪避·猎手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·猎手</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·铁胆</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">战术闪避·铁胆</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·铁胆</span>。<br>丽贝卡获得<span style=\"color:#ffd12f;\" class=\"font-bold\">小孩子才做选择！</span>效果时，额外获得3层街头直觉，持续12秒。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">战术闪避·猎手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">战术闪避·铁胆</span>时，若拥有街头直觉则消耗1层街头直觉，回复20点耐力。<br>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">大烟花！</span>免疫打断。</div>",
+      "name": "请多指教咯~"
+    },
+    "SequenceNode2OhHeyChoom": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">呜呼，来发大的！</span>、变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">蠢货，有本事来抓我！</span>或共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">狂欢时间！</span>时，队伍中的角色全属性伤害加成提升20%，持续30秒。<br>队伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·偏移】</span>时，全伤害加深15%，持续30秒。<br>处于非战斗状态时，<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火热】</span>回复速度翻倍。</div>",
+      "name": "哦，原来是你啊！"
+    },
+    "SequenceNode3DontSweatYourSix": {
+      "details": "<div>丽贝卡共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">狂欢时间！</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">大烟花！</span>伤害倍率提升60%。<br>丽贝卡共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">狂欢时间！</span>爆炸范围增加30%。<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">呜呼，来发大的！</span>、变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">蠢货，有本事来抓我！</span>时，获得120点<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火热】</span>。</div>",
+      "name": "背后就交给我吧！"
+    },
+    "SequenceNode4GotYaCovered": {
+      "details": "<div>丽贝卡<span style=\"color:#ffd12f;\" class=\"font-bold\">小孩子才做选择！</span>属性加成效果额外提升60%。</div>",
+      "name": "我会保护你的！"
+    },
+    "SequenceNode5DreaminontheEdge": {
+      "details": "<div>丽贝卡附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·偏移】</span>时，自身普攻伤害加成提升20%，持续8秒。</div>",
+      "name": "边缘幻梦"
+    },
+    "SequenceNode6MaybeJustMaybe": {
+      "details": "<div>丽贝卡从所有来源中获得的普攻伤害加成数值提升40%。<br>丽贝卡施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·哒哒哒！·猎手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·砰砰砰！·铁胆</span>期间，额外造成一次900%的<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为普攻伤害。<br>丽贝卡施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·哒哒哒！·猎手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·砰砰砰！·铁胆</span>时，额外回复20点<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火热】</span>。<br>受到致死伤害时，此次伤害不会使丽贝卡倒下，并且立即回复5次2077点固定生命值，该效果每10分钟可触发1次。<br>处于非战斗状态大于4秒时，丽贝卡回复120点<span style=\"color:#ffd12f;\" class=\"font-bold\">【狂热】</span>，每4秒只生效1次。</div>",
+      "name": "也许……"
+    }
+  },
+  "name": "丽贝卡",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻·猎手</span></span><br>进行最多3段的攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">重击·猎手</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">长按普攻</span>，消耗耐力并持续对敌人进行射击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为普攻伤害。<br>·若在长按过程中<span style=\"color:#ffd12f;\" class=\"font-bold\">松开普攻</span>，且此时不处于施放<span style=\"color:#ffd12f;\" class=\"font-bold\">战术闪避·猎手</span>期间，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·吃枪子吧！·猎手</span>。</span><br><br><span class=\"Title\">重击·吃枪子吧！·猎手</span></span><br>造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">空中突袭！·猎手</span></span><br>从空中空翻落地。<br>施放该技能后保持<span style=\"color:#ffd12f;\" class=\"font-bold\">长按普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·猎手</span>，且不需要消耗耐力。</span><br><br><span class=\"Title\">空中攻击·猎手</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">闪避反击·猎手</span></span><br>成功闪避后一定时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，将会攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">战术闪避·猎手</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">短按闪避</span>，闪避期间会攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br>可以在进行以下操作时施放（需在地面时）：<br>·进行<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·猎手</span>期间。<br>·进行<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·猎手</span>期间。<br>·进行<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·吃枪子吧！·猎手</span>期间。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中突袭！·猎手</span>期间。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">战术闪避·猎手</span>期间。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>期间。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>期间。<br>使用<span style=\"color:#ffd12f;\" class=\"font-bold\">战术闪避·猎手</span>成功闪避时，额外造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br>施放该技能后保持<span style=\"color:#ffd12f;\" class=\"font-bold\">长按普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·猎手</span>，且不需要消耗耐力。</span><br><br><span class=\"Title\">普攻·铁胆</span></span><br>进行最多3段的攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">战术闪避·铁胆</span>一定时间内不会重置<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·铁胆</span>连击段数。</span><br><br><span class=\"Title\">重击·铁胆</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">空中攻击·铁胆</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">闪避反击·铁胆</span></span><br>成功闪避后一定时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，将会攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">战术闪避·铁胆</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">短按闪避</span>，闪避期间会攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br>可以在进行以下操作时施放（需在地面时）：<br>·进行<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·铁胆</span>期间。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">战术闪避·铁胆</span>期间。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>期间。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>期间。<br>使用<span style=\"color:#ffd12f;\" class=\"font-bold\">战术闪避·铁胆</span>成功闪避时，额外造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "常态攻击: 混搭战术"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">该用这个了！</span></span><br>丽贝卡施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>可以在<span style=\"color:#ffd12f;\" class=\"font-bold\">【猎手】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【铁胆】</span>模式之间切换：<br>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">【猎手】</span>模式时，丽贝卡暴击伤害提升30%。<br>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">【铁胆】</span>模式时，丽贝卡造成伤害无视目标15%防御。<br>·丽贝卡初始处于<span style=\"color:#ffd12f;\" class=\"font-bold\">【猎手】</span>模式。</span><br><br><span class=\"Title\">骇破·偏移</span></span><br>丽贝卡施放以下技能造成伤害时会对目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·偏移】</span>，同一技能对同一目标3秒内只能触发1次。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·呜呼，来发大的！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·蠢货，有本事来抓我！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·哒哒哒！·猎手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·砰砰砰！·铁胆</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·大烟花！</span>。</span><br><br><span class=\"Title\">骇破响应·熔触</span></span><br>丽贝卡对范围内处于<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·干涉】</span>状态的目标造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为骇破伤害。</span><br><br><span class=\"Title\">重击·哒哒哒！·猎手</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【狂热】</span>达到120点时，<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·猎手</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·哒哒哒！·猎手</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">长按普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·哒哒哒！·猎手</span>，消耗所有的<span style=\"color:#ffd12f;\" class=\"font-bold\">【狂热】</span>，牵引周围的目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为普攻伤害。<br>在施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·猎手</span>期间，若<span style=\"color:#ffd12f;\" class=\"font-bold\">【狂热】</span>达到120点，且此时不处于施放<span style=\"color:#ffd12f;\" class=\"font-bold\">战术闪避·猎手</span>期间，可以通过<span style=\"color:#ffd12f;\" class=\"font-bold\">松开普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·哒哒哒！·猎手</span>。</span><br><br><span class=\"Title\">重击·砰砰砰！·铁胆</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【狂热】</span>达到120点时，<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·铁胆</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·砰砰砰！·铁胆</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">长按普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·砰砰砰！·铁胆</span>，消耗所有的<span style=\"color:#ffd12f;\" class=\"font-bold\">【狂热】</span>，牵引周围的目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为普攻伤害。</span><br><br><span class=\"Title\">【狂热】获取规则</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【狂热】</span>上限120点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">常态攻击</span>造成伤害时，回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【狂热】</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>造成伤害时，回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【狂热】</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·呜呼，来发大的！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·蠢货，有本事来抓我！</span>并获得<span style=\"color:#ffd12f;\" class=\"font-bold\">小孩子才做选择！</span>时，回复50点。</span><br><br><span class=\"Title\">【手感火热】获取规则</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火热】</span>上限120点。<br>随时间持续获得，每秒获得10点。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·哒哒哒！·猎手</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·砰砰砰！·铁胆</span>时回复40点。</span><br><br><span class=\"Title\">小孩子才做选择！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火热】</span>达到120点时，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·呜呼，来发大的！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·蠢货，有本事来抓我！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·来发大的！</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·有本事来抓我！</span>时，获得额外效果，12秒内：<br>无论处于哪种模式，丽贝卡同时获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【猎手】</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">【铁胆】</span>模式的属性加成效果。<br>此期间无法回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火热】</span>，并且每秒消耗10点<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火热】</span>。</div>",
+      "name": "共鸣回路: 我要认真了！"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">呜呼，来发大的！</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">【猎手】</span>模式时，变奏入场，接近敌人并使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【猎手】</span>快速扫射，同时切换为<span style=\"color:#ffd12f;\" class=\"font-bold\">【铁胆】</span>模式轰击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">蠢货，有本事来抓我！</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">【铁胆】</span>模式时，变奏入场，使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【铁胆】</span>对地射击并利用后坐力接近敌人，同时切换为<span style=\"color:#ffd12f;\" class=\"font-bold\">【猎手】</span>模式快速扫射，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br>施放该技能后，若处于低空，一定时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按或长按普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中突袭！·猎手</span>。</div>",
+      "name": "变奏技能: 到我了！"
+    },
+    "liberationAttacks": {
+      "description": "<div>切换为<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重机枪】</span>模式，生成停滞领域，9.5秒内：<br>丽贝卡使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重机枪】</span>自动射击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为普攻伤害，并持续获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【过载】</span>。射击期间，每隔一定时间后<span style=\"color:#ffd12f;\" class=\"font-bold\">短按或长按普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">短按共鸣解放</span>，可提升<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重机枪】</span>威力，并更快的获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【过载】</span>，至多可触发2次。<br>·机枪会自动锁定屏幕中央瞄准框内距离准星最近的敌人，不会攻击瞄准框外的敌人。<br>·丽贝卡使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重机枪】</span>期间无法移动，但受到的伤害降低50%且免疫打断。</span><br><br><span class=\"Title\">【过载】获取规则</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【过载】</span>上限为90点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重机枪】</span>未提升威力时：命中获得2点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重机枪】</span>威力提升1次后：命中获得4点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重机枪】</span>威力提升2次后：命中获得6点。</span><br><br><span class=\"Title\">大烟花！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重机枪】</span>模式持续时间结束时或<span style=\"color:#ffd12f;\" class=\"font-bold\">【过载】</span>达到上限时，自动施放<span style=\"color:#ffd12f;\" class=\"font-bold\">大烟花！</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">大烟花！</span>时，会退出<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重机枪】</span>模式。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重机枪】</span>模式下<span style=\"color:#ffd12f;\" class=\"font-bold\">长按共鸣解放</span>，可提前施放<span style=\"color:#ffd12f;\" class=\"font-bold\">大烟花！</span>。<br>·退出<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重机枪】</span>模式时，会清除所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【过载】</span>。</div>",
+      "name": "共鸣解放: 狂欢时间！"
+    },
+    "outroAttacks": {
+      "description": "<div>召唤机枪塔持续攻击敌人，持续14秒，每次攻击造成2.5%的<span style=\"color:#ebb0ff;\">导电伤害</span>。<br>下一位登场角色获得<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羁绊</span>，全伤害加深15%，持续14秒。持有<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羁绊</span>的角色每0.2秒会获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">超限</span>，造成重击伤害加深0.5%（若是露西持有<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羁绊</span>，则直接获得满层），上限为35%。若切换至其他角色则提前结束<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羁绊</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">超限</span>。<br>机枪塔可被露西强化，伤害倍率提升250%，但持续时间变为4秒。</div>",
+      "name": "延奏技能: 好搭档"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">共鸣技能·来发大的！</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">【猎手】</span>模式时，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按共鸣技能</span>，可接近敌人然后使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【猎手】</span>快速扫射，同时切换模式为<span style=\"color:#ffd12f;\" class=\"font-bold\">【铁胆】</span>，并使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【铁胆】</span>轰击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">共鸣技能·有本事来抓我！</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">【铁胆】</span>模式时，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按共鸣技能</span>，用<span style=\"color:#ffd12f;\" class=\"font-bold\">【铁胆】</span>快速扫击敌人，然后对地射击利用后坐力接近敌人，同时切换模式为<span style=\"color:#ffd12f;\" class=\"font-bold\">【猎手】</span>，并使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【猎手】</span>快速扫射，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br>施放该技能后，若处于低空，一定时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按或长按普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中突袭！·猎手</span>。</div>",
+      "name": "共鸣技能: 战术性调整"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，丽贝卡可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</span><br><br>丽贝卡拥有为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·偏移】</span>以及响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·干涉】</span>的能力。<br>响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·干涉】</span>：队伍中的角色对目标造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>伤害并使其进入<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·干涉】</span>状态时，丽贝卡将触发<span style=\"color:#ffd12f;\" class=\"font-bold\">骇破响应·熔触</span>效果，同一目标每8秒仅可受到1次该伤害。</div>",
+      "name": "谐度破坏: 骇破·熔触"
+    }
+  }
+}

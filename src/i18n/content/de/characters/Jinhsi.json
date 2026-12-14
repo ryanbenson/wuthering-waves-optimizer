@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "BasicAttack1DMG": "SCH von Inkarnation: Standardangriff I",
+    "CrescentDivinityDMG": "Halbmondgöttlichkeit-SCH",
+    "DodgeCounterDMG": "Ausweichangriffs-SCH",
+    "HeavyAttackDMG": "Schwerer Angriffs-SCH",
+    "MidAirAttackDMG": "Luftangriffs-SCH",
+    "OverflowingRadianceDMG": "SCH vom Überströmenden Strahlen",
+    "SolarFlareDMG": "SCH der Erleuchtenden Offenbarung: Sonnenflare",
+    "Stage1DMG": "SCH der Phase 1",
+    "Stage2DMG": "SCH der Phase 2",
+    "Stage3DMG": "SCH Phase 3",
+    "Stage4DMG": "SCH Phase 4",
+    "StarGlamourDMG": "Loongs Herrschaft: Sternenglanz SCH"
+  },
+  "buffs": {
+    "InherentSkillConvergedFlash": {
+      "details": "<div>Der SCH-Multiplikator von Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Loongs Halo</span> wird um 50% erhöht.</div>",
+      "name": "Angeborener Skill: Konvergierter Blitz"
+    },
+    "InherentSkillRadiantSurge": {
+      "details": "<div>Jinhsis Spectro-SCH-Bonus wird um 20% erhöht.</div>",
+      "name": "Angeborener Skill: Lichtwoge"
+    }
+  },
+  "chains": {
+    "SequenceNode1AbyssalAscension": {
+      "details": "<div>Beim Einsatz vom Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Inkarnation: Standardangriff“</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Halbmondgöttlichkeit</span> erhält Jinhsi einen Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Herold der Wiederbelebung</span> für 6s, bis zu 4-mal stapelbar. Beim Einsatz der <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtenden Offenbarung</span> verbraucht Jinhsi alle Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Herold der Wiederbelebung</span>. Jeder Stapel erhöht den SCH des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtende Offenbarung</span> um 20%.</div>",
+      "name": "Wanderung von den Tiefen zu den Höhen"
+    },
+    "SequenceNode2ChronofrostRepose": {
+      "details": "<div>Jinhsi stellt 50 Strahlen wieder her, wenn sie sich länger als 4s außerhalb des Kampfes befindet. Dieser Effekt kann nur 1-mal alle 4s ausgelöst werden.</div>",
+      "name": "Atem anhalten bis Schnee schmilzt"
+    },
+    "SequenceNode3CelestialIncarnate": {
+      "details": "<div>Beim Einsatz vom Intro-Skill Loongs Halo erhält Jinhsi einen Stapel Nachkomme des Unsterblichen. Nachdem Jinhsi die Fähigkeit <span style=\"color:#ffd12f;\" class=\"font-bold\">Loongs Halo</span> eingesetzt hat, erhält sie ein Stapel des Effekts <span style=\"color:#ffd12f;\" class=\"font-bold\">Nachkomme des Unsterblichen</span>. Jeder Stapel erhöht den Angriff um 25% und kann bis zu 2 Schichten gestapelt werden. Der Effekt hält 20 Sekunden lang an.</div>",
+      "name": "Himmlische Inkarnation"
+    },
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>Nachdem Jinhsi die Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Läuterung des Lichts</span> oder den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtende Offenbarung</span> eingesetzt hat, wird der SCH-Bonus aller Attribute von umliegenden Resonatoren im Team für 20s um 20% erhöht.</div>",
+      "name": "Segne alle mit gesegneter Kraft"
+    },
+    "SequenceNode5FrostfireIllumination": {
+      "details": "<div>Der SCH-Multiplikator von Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Läuterung des Bösen</span> wird um 120% erhöht.</div>",
+      "name": "Erleuchte den Frost"
+    },
+    "SequenceNode6ComesSpringwhenChillExhausts1": {
+      "details": "<div>Der SCH-Multiplikator des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtende Offenbarung</span> wird um 45% erhöht. Beim Verbrauchen von Strahlen wird der SCH-Multiplikator zusätzlich um 45% erhöht.</div>",
+      "name": "Kommt Frühling, wenn Kälte erschöpft"
+    }
+  },
+  "name": "Jinhsi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Führt bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursachen.</span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Verbraucht Ausdauer, um einen aufgeladenen Angriff auszuführen, der <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursacht.</span><br><br><span class=\"Title\">Luftangriff</span></span><br>Verbraucht Ausdauer, um einen Sturzangriff beim Fallen aus der Luft auszuführen, der <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursacht.</span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Führt einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um einen Gegenangriff auszuführen, der <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursacht.</div>",
+      "name": "Normaler Angriff: Schnitt der Morgenröte"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Inkarnation</span></span><br>Während der <span style=\"color:#ffd12f;\" class=\"font-bold\">Inkarnation</span>:<br>- Alternativer Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Inkarnation: Standardangriff“</span> wird verfügbar. Führe bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursachen, der als Resonanzskill-SCH gilt. Der Standardangriffszyklus wird nicht zurückgesetzt. Kann in der Luft eingesetzt werden.<br>- Alternativer Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Halbmondgöttlichkeit</span> wird verfügbar sein. Verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>. Kann in der Luft eingesetzt werden.<br>- Alternativer Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Inkarnation: Schwerer Angriff“</span> wird verfügbar sein. Verbraucht Ausdauer, greift das Ziel in der Luft an und verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>.<br>- Alternatives Ausweichen <span style=\"color:#ffd12f;\" class=\"font-bold\">„Inkarnation: Ausweichen“</span> wird beim Bleiben in der Luft verfügbar sein. Kann durch Verbrauch von Ausdauer mehrmals eingesetzt werden.<br>- Alternativer Ausweichangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Inkarnation: Ausweichangriff“</span> wird verfügbar sein. Verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>.<br>Kann in der Luft eingesetzt werden.</span><br><br><span class=\"Title\">Resonanzskill: Erleuchtende Offenbarung</span></span><br>Nach dem 4. Angriff von <span style=\"color:#ffd12f;\" class=\"font-bold\">Inkarnation: Standardangriff</span> wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Inkarnation</span> beendet und Jinhsi erhält <span style=\"color:#ffd12f;\" class=\"font-bold\">Weihglanz</span>. <br>Kann in der Luft eingesetzt werden.<br>Während der Dauer von <span style=\"color:#ffd12f;\" class=\"font-bold\">Weihglanz</span>:<br>- Der Standardangriff wird durch den Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Inkarnation: Schwerer Angriff“</span> ersetzt. Verbraucht Ausdauer, greift das Ziel in der Luft an und verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>.<br>- Der Resonanzskill wird durch den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtende Offenbarung</span> ersetzt. Sendet <span style=\"color:#ffd12f;\" class=\"font-bold\">Sonnenflare</span> aus, die als <span style=\"color:#ffd12f;\" class=\"font-bold\">Stella Glamour</span> nach einer kurzen Zeit detoniert und <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursacht. Verbraucht bis zu 50 Punkte Strahlen und für je 1 verbrauchten Punkt von Strahlen wird der SCH-Multiplikator von <span style=\"color:#ffd12f;\" class=\"font-bold\">Stella Glamour</span> erhöht, verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>. Kann in der Luft eingesetzt werden.<br>- Beim Einsatz vom Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtende Offenbarung</span> erhält Jinhsi <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono</span>. Kann alle 25s einmal ausgelöst werden.</span><br><br><span class=\"Title\">Unisono</span></span><br>Wenn Jinhsi über <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono</span> verfügt, wird das Wechseln zu anderen Resonatoren Jinhsis <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono</span> entfernen, wobei Jinhsis Outro-Skill und der Intro-Skill des aktuellen aktiven Resonators ausgelöst werden. <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono</span> wird bevorzugt verbraucht, anstelle von Concerto-Energie, wenn die Concerto-Energie voll ist.</span><br><br><span class=\"Title\">Strahlen</span></span><br>Jinhsi kann bis zu 50 Strahlen halten.<br>Wenn Jinhsi in der Gruppe ist, erhalten alle Resonatoren in der Nähe in der Gruppe <span style=\"color:#ffd12f;\" class=\"font-bold\">Ären in Einheit</span>.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Ären in Einheit</span> bietet 2 unabhängige Effekte:<br>Jinhsi erhält 1 Strahlen, wenn Resonatoren in der Gruppe Attributschaden verursachen. Dieser Effekt kann durch Schaden desselben Attributs bis zu 1 Mal alle 3s ausgelöst werden. Zusätzlich erhält Jinhsi 2 Strahlen, wenn Resonatoren im Team dem Feind mit koordinierten Angriffen Schaden zufügen. Dieser Effekt kann durch koordinierte Angriffe desselben Attributs bis zu 1 Mal alle 3s ausgelöst werden.</div>",
+      "name": "Kraftkreislauf: Luminiale Synthese"
+    },
+    "introAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-SCH</span>.</div>",
+      "name": "Intro-Skill: Loongs Halo"
+    },
+    "liberationAttacks": {
+      "description": "<div>Setzt die Kraft von Wunsch des Herzens frei und verursacht <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-SCH</span>.<br>Kann in der Luft eingesetzt werden.</div>",
+      "name": "Resonanzbefreiung: Läuterung des Lichts"
+    },
+    "outroAttacks": {
+      "description": "<div>Mit der dem Hütenden entsprechenden Kraft erhält Jinhsi jetzt alle 1 s Strahlen durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Ären in Einheit</span> bei Schaden desselben Attributs 1-mal. Dieser Effekt hält 20 s an.</div>",
+      "name": "Outro-Skill: Zeitkrümmer"
+    },
+    "skillAttacks": {
+      "description": "<div>Sprint nach vorne, führt aufeinanderfolgende Angriffe aus und verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>.</span><br><br><color=Title>Überströmendes Strahlen</span><br>Nachdem Jinhsi <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff 4</span> eingesetzt hat oder, wenn sie sich beim Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Loongs Halo</span> nicht in <span style=\"color:#ffd12f;\" class=\"font-bold\">Inkarnation</span> befindet, ist der alternative Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Überströmendes Strahlen</span> für 5s verfügbar.<br>Der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Überströmendes Strahlen</span> verursacht <span style=\"color:#f8e56cff;\"> Spectro-SCH</span> und lässt Jinhsi in <span style=\"color:#ffd12f;\" class=\"font-bold\">Inkarnation</span> eintreten.<br>Kann in der Luft eingesetzt werden.</div>",
+      "name": "Resonanzskill: Wanderlicht der Äonen"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Breitschwert"
+    }
+  }
+}

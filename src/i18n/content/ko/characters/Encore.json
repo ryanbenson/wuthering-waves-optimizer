@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "CosmosDodgeCounterDMG": "그늘이·회피 반격 피해",
+    "CosmosFrolickingStage1DMG": "그늘이·난리법석 1단 피해",
+    "CosmosFrolickingStage2DMG": "그늘이·난리법석 2단 피해",
+    "CosmosFrolickingStage3DMG": "그늘이·난리법석 3단 피해",
+    "CosmosHeavyAttackDMG": "그늘이·강공격 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "MidAirAttack": "공중 공격",
+    "Stage1DMG": "1단 피해",
+    "Stage2DMG": "2단 피해",
+    "Stage3DMG": "3단 피해",
+    "Stage4DMG": "4단 피해"
+  },
+  "buffs": {
+    "InherentSkillAngryCosmos": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">그늘이의 대폭주</span>가 지속되는 동안, 앙코의 HP가 70% 이상일 때, 피해가 10% 증가한다</div>",
+      "name": "고유 스킬: 화난 그늘이"
+    },
+    "InherentSkillWooliesCheerDance": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">불꽃 양</span> 또는 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">그늘이·광란</span> 발동 시, 앙코의 용융 피해 보너스가 10% 증가하며,  10초간 지속된다</div>",
+      "name": "고유 스킬: 음메음메 응원가"
+    }
+  },
+  "chains": {
+    "SequenceNode1WoolysFairyTale": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>이 목표에 명중 시 용융 피해 보너스가 추가로 3% 증가되고, 4스택 중첩이 가능하며, 6초간 지속된다</div>",
+      "name": "그늘이와 구름이의 동화책"
+    },
+    "SequenceNode2SheepcountingLullaby": {
+      "details": "<div>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">메에메에</span> 혹은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">열렬한 환영식</span> 발동 시 추가로 공명 에너지 10pt를 회복하며, 10초마다 1회 발동된다</div>",
+      "name": "양세기 수면곡"
+    },
+    "SequenceNode3FogTheBlackShores": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">구름이 · 제어불가의 화염</span> 및 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">그늘이 · 폭주하는 화염</span>의 피해 배율이 40% 상승한다</div>",
+      "name": "안개? 검은해안!"
+    },
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">그늘이·폭주하는 화염</span> 발동 시, 파티 내의 캐릭터 용융 피해가 추가로 20% 증가하며, 30초간 지속된다</div>",
+      "name": "모험? 재밌어!"
+    },
+    "SequenceNode5HeroTakestheStage": {
+      "details": "<div>공명 스킬 피해 보너스가 35% 증가한다</div>",
+      "name": "주목주목, 용사 등장!"
+    },
+    "SequenceNode6WooliesSavetheWorld": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">그늘이의 대폭주</span> 기간 동안 입히는 피해마다 자신에게 1스택의 「길 잃은 새끼양」을 중첩하며 매 스택의 공격력이 5% 증가하며 최대 5스택까지 중첩이 가능하며, 10초간 지속된다</div>",
+      "name": "그늘이와 구름이가 세계를 구한다!"
+    }
+  },
+  "name": "앙코",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하며 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다. <br> </span><br><br><span class=\"Title\">일반 공격·메에메에</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">4단 일반 공격</span>이 발동 후, 일정 시간 내에 일반 공격을 짧게 누르면 목표를 공격하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하며 공중 낙하 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다</div>",
+      "name": "기본 공격: 그늘이와 구름이 출격"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강공격 · 구름이 · 제어불가의 화염</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 발동 시, 앙코의 「무질서 게이지」가 가득 차면 「무질서 게이지」를 전부 소모하고 무질서 상태로 진입할 수 있으며, 무질서 상태에서 앙코가 받는 피해가 70% 감소된다. 캐릭터를 교체해도 무질서 상태는 중단되지 않는다.<br>무질서 상태가 종료되면 <span style=\"color:#ffd12f;\" class=\"font-bold\">제어불가의 화염</span>을 시전하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 공명 해방 피해로 적용된다. </span><br><br><span class=\"Title\">강공격·그늘이·폭주하는 화염</span></span><br>그늘이의 대폭주 기간, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 발동 시, 앙코의 「무질서 게이지」가 가득 차면 「무질서 게이지」를 전부 소모하고 그늘이의 무질서 상태로 진입할 수 있으며, 무질서 상태에서 앙코가 받는 피해가 70% 감소된다. 캐릭터를 교체해도 그늘이의 무질서 상태는 중단되지 않는다.<br>그늘이의 무질서 상태가 끝나면 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭주하는 화염</span>을 시전하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 공명 해방 피해로 적용된다. </span><br><br><span class=\"Title\">「무질서 게이지」 획득 규칙</span></span><br>「무질서 게이지」 최대 누적 가능: 100pt<br>기본 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">그늘이와 구름이 출격</span>이 목표에 명중할 시 「무질서 게이지」가 회복된다. <br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">불꽃 양</span>이 목표에 명중할 시 「무질서 게이지」가 회복된다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">열렬한 환영식</span>이 목표에 명중할 시 「무질서 게이지」가 회복된다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">양들의 도움</span>이 목표에 명중할 시 「무질서 게이지」가 회복된다. <br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">그늘이의 대폭주</span> 지속 기간 동안 목표를 명중할 시 「무질서 게이지」가 회복된다</div>",
+      "name": "공명 회로: 그늘이와 구름이"
+    },
+    "introAttacks": {
+      "description": "<div>그늘이와 함께 하늘에서 떨어져 목표를 공격하고, <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 양들의 도움"
+    },
+    "liberationAttacks": {
+      "description": "<div>앙코가 그늘이를 제압할 힘이 없어, 폭주한 그늘이가 나타나 목표물을 공격한다.<br> </span><br> <br><span class=\"Title\">일반 공격·그늘이·난리법석</span></span><br> <br>그늘이의 대폭주 기간，<span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">그늘이·난리법석</span>으로 대체되어 최대 4단 연속 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 일반 공격 피해로 적용된다. <br> </span><br> <br><span class=\"Title\">그늘이·강공격</span></span><br> <br>그늘이의 대폭주 기간, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">그늘이·강공격</span>으로 대체되고 스태미나를 소모하여 목표를 공격하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 강공격 피해로 적용된다.<br> </span><br> <br><span class=\"Title\">공명 스킬·그늘이·광란</span></span><br> <br>그늘이의 대폭주 기간, <span style=\"color:#ffd12f;\" class=\"font-bold\">불꽃 양</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">그늘이·광란</span>으로 전환되며 폭주하는 화염으로 목표에게 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 공명 스킬 피해로 적용된다. <br> </span><br> <br><span class=\"Title\">그늘이·회피 반격</span></span><br>그늘이의 대폭주 기간, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 기간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 눌러 목표에게 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 일반 공격 피해로 적용된다</div>",
+      "name": "공명 해방: 그늘이의 대폭주"
+    },
+    "outroAttacks": {
+      "description": "<div>스킬 목표를 중심으로 반경 3m의 「대지의 불길」이 생성된다. 「대지의 불길」은 범위 내의 적을 불태우며 1.5초마다 앙코 공격력의 176.76%에 해당하는 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, 6초간 지속된다</div>",
+      "name": "반주 스킬: 워밍업"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">불꽃 양</span></span><br>구름이와 그늘이를 소환하여 고온의 광선으로 목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다.</span><br><br><span class=\"Title\">열렬한 환영식</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">불꽃 양</span>을 발동한 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">열렬한 환영식</span>이 발동하여 목표를 공격하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다</div>",
+      "name": "공명 스킬: 불꽃 양"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 증폭기"
+    }
+  }
+}

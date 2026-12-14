@@ -10,6 +10,7 @@ import {
 } from "../lib/echoes.js";
 import { withSpinner } from "../lib/progress.js";
 import { printReviewChecklist } from "../lib/reviewNotices.js";
+import { refreshNames, updateTextAfterGenerate } from "./backfillText.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(__dirname, "../..");
@@ -51,5 +52,9 @@ export async function runImportEchoes(options: {
   fs.writeFileSync(echoesIndexPath, result.content);
 
   console.log(`Updated ${path.relative(projectRoot, echoesIndexPath)}`);
-  printReviewChecklist(getEchoImportNotices(result));
+  const textNotices = await updateTextAfterGenerate("Updating names in other languages", async () => {
+    await refreshNames(["echoes", "sets"]);
+    return [];
+  });
+  printReviewChecklist([...textNotices, ...getEchoImportNotices(result)]);
 }

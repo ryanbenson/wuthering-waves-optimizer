@@ -1,0 +1,70 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "閃避反擊傷害",
+    "HeavyAttackDMG2": "重擊傷害",
+    "MidAirAttackDMG2": "空中攻擊傷害"
+  },
+  "buffs": {
+    "InherentSkillCrimsonLight": {
+      "details": "<div>以<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊·逐影</span>觸發的共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕</span>傷害提升20%，且其消耗的生命值和回復的【彤華】翻倍。</div>",
+      "name": "固有技能: 緋光"
+    },
+    "InherentSkillOverflow": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">燼滅</span>後，丹瑾的重擊傷害提升30%，效果持續5秒。</div>",
+      "name": "固有技能: 盈溢"
+    }
+  },
+  "chains": {
+    "SequenceNode1": {
+      "details": "<div>丹瑾攻擊攜帶共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕之刻</span>的目標時，自身的攻擊提升5%，持續6秒，可疊加6層，每次受到傷害時減少1層。</div>",
+      "name": "丹心本如鑒"
+    },
+    "SequenceNode2": {
+      "details": "<div>丹瑾攻擊攜帶共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕之刻</span>的目標時，造成的傷害額外提升20%。</div>",
+      "name": "明鏡卻蒙塵"
+    },
+    "SequenceNode3": {
+      "details": "<div>共鳴解放傷害加成提升30%。</div>",
+      "name": "刹那芳華不長久"
+    },
+    "SequenceNode4": {
+      "details": "<div>【彤華】積攢60點以上時，丹瑾的暴擊提升15%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·繚亂</span>消耗所有【彤華】後，此效果會被延續至<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·紛落</span>結束。</div>",
+      "name": "孤豔難紅"
+    },
+    "SequenceNode6": {
+      "details": "<div>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">繚亂</span>時，隊伍中的角色的攻擊提升20%，持續20秒。</div>",
+      "name": "緋染碧玉豈堪留"
+    }
+  },
+  "name": "丹瑾",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多3段的連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，發動連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊·逐影</span></span><br>閃避反擊成功後，丹瑾可使用共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱華殘章</span>，施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕</span>。</div>",
+      "name": "常態攻擊: 執刃"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重擊·繚亂</span></span><br>【彤華】積攢60點以上時，長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會消耗所有【彤華】施放<span style=\"color:#ffd12f;\" class=\"font-bold\">繚亂</span>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為重擊傷害，並回復自身生命值。<br>若【彤華】積攢至120點時，則消耗120點【彤華】，此次<span style=\"color:#ffd12f;\" class=\"font-bold\">繚亂</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">紛落</span>的傷害倍率提升。<br> </span><br><br><span class=\"Title\">重擊·紛落</span></span><br>重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">繚亂</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">紛落</span>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為重擊傷害。<br> </span><br><br><span class=\"Title\">彤華獲取規則</span></span><br>【彤華】上限120點。<br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱華殘章</span>時，回復【彤華】。</div>",
+      "name": "共鳴回路: 丹心昭瑾"
+    },
+    "introAttacks": {
+      "description": "<div>將戰意托於刃上，發動攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。</div>",
+      "name": "變奏技能: 擊讎"
+    },
+    "liberationAttacks": {
+      "description": "<div>對目標的敵意激增，狂亂中對目標揮舞雙刃，進行多段快速連續攻擊，及1段緋刹爆發攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。</div>",
+      "name": "共鳴解放: 緋紅綻放"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色湮滅傷害加深23%，效果持續14秒，若切換至其他角色則該效果提前結束。</div>",
+      "name": "延奏技能: 明晦"
+    },
+    "skillAttacks": {
+      "description": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">朱華殘章</span>時，每次攻擊消耗丹瑾生命上限3%的生命值； 當丹瑾生命低於1%時，不消耗生命值。<br> </span><br><br><span class=\"Title\">赤華</span></span><br>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">朱蝕</span></span><br>在<span style=\"color:#ffd12f;\" class=\"font-bold\">第2段普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>或變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">擊讎</span>施放後，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>，可進行最多2段的連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">第2段朱蝕</span>命中目標時，對目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕之刻</span>。<br> </span><br><br><span class=\"Title\">朱蝕之刻</span></span><br>丹瑾攻擊攜帶<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕之刻</span>的目標時，造成的傷害提升20%。<br> </span><br><br><span class=\"Title\">燼滅</span></span><br>在<span style=\"color:#ffd12f;\" class=\"font-bold\">第3段普攻</span>後短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>，可進行最多3段的連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。</div>",
+      "name": "共鳴技能: 朱華殘章"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·迅刀"
+    }
+  }
+}

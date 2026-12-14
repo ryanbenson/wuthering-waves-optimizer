@@ -1,0 +1,73 @@
+{
+  "attacks": {
+    "TuneslayerBasicAttack1DMG": "第一段伤害",
+    "TuneslayerBasicAttack2DMG": "第二段伤害",
+    "TuneslayerBasicAttack3DMG": "第三段伤害",
+    "TuneslayerBasicAttack4DMG": "第四段伤害",
+    "TuneslayerBasicAttack5DMG": "第五段伤害",
+    "TuneslayerDodgeCounterDMG": "闪避反击伤害",
+    "TuneslayerHeavyAttackDMG": "重击伤害",
+    "TuneslayerMidAirAttackDMG": "空中攻击伤害",
+    "UmbraBasicAttack1DMG": "暗流·普攻第一段伤害",
+    "UmbraBasicAttack2DMG": "暗流·普攻第二段伤害",
+    "UmbraBasicAttack3DMG": "暗流·普攻第三段伤害",
+    "UmbraDodgeCounterDMG": "暗流·闪避反击伤害",
+    "UmbraHeavyAttackDMG": "暗流·重击伤害",
+    "UmbraPlungingAttackDMG": "暗流·下落攻击伤害"
+  },
+  "buffs": {
+    "InherentSkillMetamorph": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">暗涌</span>状态时，湮灭伤害加成提升20%。</div>",
+      "name": "固有技能: 变格"
+    }
+  },
+  "chains": {
+    "SequenceNode1CrypticInsight": {
+      "details": "<div>共鸣技能伤害加成提升30%。</div>",
+      "name": "弦外知机"
+    },
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>重击<span style=\"color:#ffd12f;\" class=\"font-bold\">灭音</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">临渊死寂</span>命中目标时，目标的湮灭抗性降低10%，持续20秒。</div>",
+      "name": "尘声湮灭"
+    },
+    "SequenceNode5AeonSymphony": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">暗涌</span>状态时<span style=\"color:#ffd12f;\" class=\"font-bold\">第5段普攻</span>可额外造成一次<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为<span style=\"color:#ffd12f;\" class=\"font-bold\">第5段普攻</span>伤害的50%。</div>",
+      "name": "万物寂听"
+    },
+    "SequenceNode6EbbingUndercurrent": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">暗涌</span>状态时，漂泊者的暴击提升25%。</div>",
+      "name": "暗涌潮升"
+    }
+  },
+  "name": "漂泊者·湮灭 ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多5段的连续攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br>施放重击后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第4段普攻</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功闪避后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。</div>",
+      "name": "常态攻击: 裁羽弑音"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">灭音</span></span><br>【暗流】充满时，长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">灭音</span>攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为重击伤害。<br> </span><br><br><span class=\"Title\">暗涌状态</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">灭音</span>后，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">暗涌</span>状态，在该状态下：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">强化普攻</span>，可进行最多5段的连续攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>； <br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">强化重击</span>；<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">强化重击</span>后短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">鸣刃</span>攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为重击伤害；<br>·施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">鸣刃</span>后短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第3段强化普攻</span>攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>；<br>·共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">行刃</span>替换为共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">破命</span>，化音为刃攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br> </span><br><br><span class=\"Title\">暗流获取规则</span></span><br>【暗流】上限100点。<br>常态攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">裁羽弑音</span>命中目标时，可积攒【暗流】。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">行刃</span>时，可积攒【暗流】。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">破命</span>时，可积攒【暗流】。<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">化刹</span>时，可积攒【暗流】。</div>",
+      "name": "共鸣回路: 永夜开明"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。</div>",
+      "name": "变奏技能: 化刹"
+    },
+    "liberationAttacks": {
+      "description": "<div>聚拢回响于掌间，攻击前方的目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。</div>",
+      "name": "共鸣解放: 临渊死寂"
+    },
+    "outroAttacks": {
+      "description": "<div>召唤湮灭场攻击目标，每2秒对湮灭场范围内的目标造成143.3%攻击的<span style=\"color:#fcc4db;\">湮灭伤害</span>，持续6秒。</div>",
+      "name": "延奏技能: 唤声"
+    },
+    "skillAttacks": {
+      "description": "<div>化音成羽造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。</div>",
+      "name": "共鸣技能: 行刃"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·迅刀"
+    }
+  }
+}

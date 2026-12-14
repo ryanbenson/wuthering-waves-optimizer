@@ -1,0 +1,87 @@
+{
+  "attacks": {
+    "EnergizedPounceDMG": "強化前撲傷害",
+    "EnergizedReboundDMG": "強化後撤傷害",
+    "FlyingStars": "飛星",
+    "GlareDMG": "強光傷害",
+    "PounceDMG": "前撲傷害",
+    "ReboundDMG": "後撤傷害",
+    "RedLightDodgeCounterDMG": "紅燈·閃避反擊傷害",
+    "RedLightHeavyAttack": "紅燈·重擊傷害",
+    "RedLightStage1DMG": "紅燈·普攻一段傷害",
+    "RedSpotlightBasicAttack1DMG": "紅燈聚光·普攻一段傷害",
+    "RedSpotlightBasicAttack2DMG": "紅燈聚光·普攻二段傷害",
+    "RedSpotlightBasicAttack3DMG": "紅燈聚光·普攻三段傷害",
+    "RedSpotlightHeavyAttackDMG": "紅燈聚光·重擊傷害",
+    "SingleLaserBeamDMG": "強光穿射每段傷害",
+    "YellowLightBasicAttack": "黃燈·普攻",
+    "YellowLightPlungingAttack": "黃燈·下落攻擊"
+  },
+  "buffs": {
+    "InherentSkillExpediting": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">強化·前撲</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">強化·後撤</span>時，5秒內燈燈攻擊力提升10%。</div>",
+      "name": "固有技能: 奔赴"
+    },
+    "InherentSkillPathfinding": {
+      "details": "<div>紅燈模式期間，燈燈導電傷害加成提升10%。</div>",
+      "name": "固有技能: 尋路"
+    }
+  },
+  "chains": {
+    "SequenceNode1ParcelToBeDelivered": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">強化·後撤</span>後3秒內，逐漸回復60點耐力。</div>",
+      "name": "包裹正等待攬收"
+    },
+    "SequenceNode2LolloLogisticsReadytoHelp": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">強化·前撲</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">強化·後撤</span>攻擊敵人時，無視對方20%的防禦。</div>",
+      "name": "嗚嗚物流已收件"
+    },
+    "SequenceNode3PriorityParcelInTransit": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">啾啾專送</span>造成的傷害提升30%。</div>",
+      "name": "特快專遞運輸中"
+    },
+    "SequenceNode4CaptainLumiAtYourService": {
+      "details": "<div>燈燈普攻傷害加成提升30%。</div>",
+      "name": "燈燈正為您派送"
+    },
+    "SequenceNode5ParcelCollectedOnTime": {
+      "details": "<div>【光能】充滿時，<span style=\"color:#ffd12f;\" class=\"font-bold\">強光穿射</span>造成的傷害倍率提升100%。</div>",
+      "name": "快件已順利簽收"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">啾啾專送</span>時，隊伍中的角色的攻擊提升20%，持續20秒。</div>",
+      "name": "給個五星好評喔"
+    }
+  },
+  "name": "燈燈",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">黃燈·普攻</span></span><br>召喚啾啾進行三連射擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br><br><span class=\"Title\">黃燈·加速</span></span><br>短按閃避，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">加速</span>，並進入<span style=\"color:#ffd12f;\" class=\"font-bold\">疾奔</span>狀態，<span style=\"color:#ffd12f;\" class=\"font-bold\">加速</span>無法成功閃避敵人的攻擊。<br><br><span class=\"Title\">黃燈·疾奔</span></span><br>該狀態下，自動釋放<span style=\"color:#ffd12f;\" class=\"font-bold\">飛星</span>攻擊被鎖定的敵人，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為普攻傷害。<br><br><span class=\"Title\">黃燈·下落攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br><br><span class=\"Title\">紅燈·普攻</span></span><br>進行最多3段的連續攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br><br><span class=\"Title\">紅燈·重擊</span></span><br>消耗耐力，啾啾和燈燈一同下砸，攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為普攻傷害。<br><br><span class=\"Title\">紅燈·下落攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br><br><span class=\"Title\">紅燈·閃避反擊</span></span><br>成功閃避後一定時間內短按普攻，攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "常態攻擊: 前路領航"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">強化·前撲</span></span><br>當【黃燈光能】滿時，共鳴技能替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">強化·前撲</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，並進入<span style=\"color:#ffd12f;\" class=\"font-bold\">紅燈聚光</span>模式，此次傷害為普攻傷害。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">紅燈聚光</span>模式期間，<span style=\"color:#ffd12f;\" class=\"font-bold\">紅燈·普攻</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">紅燈·重擊</span>造成傷害的倍率提升，回復的【光能】增加。<br>施放4次普攻或重擊後，退出<span style=\"color:#ffd12f;\" class=\"font-bold\">紅燈聚光</span>模式。<br><br><span class=\"Title\">強化·後撤</span></span><br>當【紅燈光能】滿時，共鳴技能替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">強化·後撤</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，並進入<span style=\"color:#ffd12f;\" class=\"font-bold\">黃燈聚光</span>模式，此次傷害為普攻傷害。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">黃燈聚光</span>模式期間，<span style=\"color:#ffd12f;\" class=\"font-bold\">飛星</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">強光</span>，造成傷害的倍率提升，回復的【光能】增加。<br>施放6次<span style=\"color:#ffd12f;\" class=\"font-bold\">強光</span>後，退出<span style=\"color:#ffd12f;\" class=\"font-bold\">黃燈聚光</span>模式。<br><br><span class=\"Title\">強光穿射</span></span><br>燈燈施放延奏技能時，消耗當前模式的全部【光能】。<br>消耗的【光能】大於等於25點時，可施放強光穿射，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為普攻傷害。<br>每25點【光能】可使強光穿射的傷害段數加1，最多4段。<br><br><span class=\"Title\">黃燈光能獲取規則</span></span><br>上限100點。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">黃燈·普攻</span>命中目標，可獲得【黃燈光能】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">飛星</span>命中目標，可獲得【黃燈光能】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">強光</span>命中目標，可獲得【黃燈光能】。<br>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">強化·後撤</span>命中目標，可獲得【黃燈光能】。<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">專項派送</span>時，可獲得【黃燈光能】。<br><br><span class=\"Title\">紅燈光能獲取規則</span></span><br>上限100點。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">紅燈</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">紅燈聚光</span>模式期間，常態攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">前路領航</span>命中目標，可獲得【紅燈光能】。</div>",
+      "name": "共鳴回路: 信號閃耀"
+    },
+    "introAttacks": {
+      "description": "<div>進入<span style=\"color:#ffd12f;\" class=\"font-bold\">黃燈模式</span>，攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "變奏技能: 專項派送"
+    },
+    "liberationAttacks": {
+      "description": "<div>燈燈將啾啾巨大化之後投擲出去，攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "共鳴解放: 啾啾專送"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色共鳴技能傷害加深38%，效果持續10秒，若切換至其他角色則該效果提前結束。</div>",
+      "name": "延奏技能: 護航"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">前撲</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">黃燈</span>模式期間，共鳴技能轉換為前撲，消耗耐力，燈燈朝技能目標位置進行前衝爪擊，並切換為<span style=\"color:#ffd12f;\" class=\"font-bold\">紅燈</span>模式。<br>燈燈登場時會施放一次不消耗耐力的<span style=\"color:#ffd12f;\" class=\"font-bold\">前撲</span>。<br><br><span class=\"Title\">後撤</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">紅燈</span>模式期間，共鳴技能轉換為後撤，消耗耐力，燈燈朝後方撤退，攻擊目標，並切換為<span style=\"color:#ffd12f;\" class=\"font-bold\">黃燈</span>模式。<br><br><span class=\"Title\">黃燈模式</span></span><br>黃燈模式期間，進行遠程攻擊。<br><br><span class=\"Title\">紅燈模式</span></span><br>紅燈模式期間，進行近戰攻擊。</div>",
+      "name": "共鳴技能: 燈光探照"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·長刃"
+    }
+  }
+}

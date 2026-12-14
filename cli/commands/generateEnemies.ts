@@ -13,6 +13,7 @@ import {
 } from "../lib/enemies.js";
 import { createProgressSpinner, withSpinner } from "../lib/progress.js";
 import { printReviewChecklist } from "../lib/reviewNotices.js";
+import { refreshNames, updateTextAfterGenerate } from "./backfillText.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(__dirname, "../..");
@@ -136,5 +137,9 @@ export async function runGenerateEnemies(options: {
   console.log(
     `${mode === "overwrite" ? "Regenerated" : "Added"} ${blocks.length} enem${blocks.length === 1 ? "y" : "ies"}.`,
   );
-  printReviewChecklist(notices);
+  const textNotices = await updateTextAfterGenerate("Updating names in other languages", async () => {
+    await refreshNames(["enemies"]);
+    return [];
+  });
+  printReviewChecklist([...textNotices, ...notices]);
 }

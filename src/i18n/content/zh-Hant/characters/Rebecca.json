@@ -1,0 +1,98 @@
+{
+  "attacks": {
+    "BOOMFireworksDMG": "大煙火！傷害",
+    "BangbangbangGutsDMG": "砰砰砰！·鐵膽傷害",
+    "BasicAttackGutsStage1DMG": "普攻·鐵膽第一段傷害",
+    "BasicAttackGutsStage2DMG": "普攻·鐵膽第二段傷害",
+    "BasicAttackGutsStage3DMG": "普攻·鐵膽第三段傷害",
+    "BasicAttackHuntressStage1DMG": "普攻·獵手第一段傷害",
+    "BasicAttackHuntressStage2DMG": "普攻·獵手第二段傷害",
+    "BasicAttackHuntressStage3DMG": "普攻·獵手第三段傷害",
+    "ComenGetMeDMG": "共鳴技能·有本事來抓我！傷害",
+    "DodgeCounterGutsDMG": "閃避反擊·鐵膽傷害",
+    "DodgeCounterHuntressDMG": "閃避反擊·獵手傷害",
+    "HackResponseMeltdownDMG": "駭破響應·熔觸傷害",
+    "HeavyAttackGutsDMG": "重擊·鐵膽傷害",
+    "HeavyAttackHuntressDMG": "重擊·獵手傷害",
+    "HeyLeadheadComenGetMeDMG": "蠢貨，有本事來抓我！傷害",
+    "ItsBigBoominTimeDMG": "共鳴技能·來發大的！傷害",
+    "MidairAttackGutsDMG": "空中攻擊·鐵膽傷害",
+    "MidairAttackHuntressDMG": "空中攻擊·獵手傷害",
+    "Mk31HMG1stEnhancementDMG": "【31型重機槍】威力提升1次傷害",
+    "Mk31HMG2ndEnhancementDMG": "【31型重機槍】威力提升2次傷害",
+    "Mk31HMGDMG": "【31型重機槍】傷害",
+    "RattattatHuntressDMG": "噠噠噠！·獵手傷害",
+    "TacticalDodgeGutsDMG": "戰術閃避·鐵膽傷害",
+    "TacticalDodgeGutsSuccessfulDodgeDMG": "戰術閃避·鐵膽閃避成功傷害",
+    "TacticalDodgeHuntressDMG": "戰術閃避·獵手傷害",
+    "TacticalDodgeHuntressSuccessfulDodgeDMG": "戰術閃避·獵手閃避成功傷害",
+    "YoItsBigBoominTimeDMG": "嗚呼，來發大的！傷害"
+  },
+  "buffs": {
+    "InherentSkillLeftanOpening": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·噠噠噠！·獵手</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·砰砰砰！·鐵膽</span>抗打斷能力提升。<br>蕾貝卡施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·狂歡時間！</span>時，附近隊伍中所有角色攻擊提升20%，持續30秒。</div>",
+      "name": "固有技能: 有破綻！"
+    },
+    "InherentSkillTagYoureIt": {
+      "details": "<div>每次獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">小孩子才做選擇！</span>效果或者施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·噠噠噠！·獵手</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·砰砰砰！·鐵膽</span>時，攻擊提升10%，持續12秒，可疊加2層。<br>隊伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>時，諧度破壞增幅提升30點，持續30秒。</div>",
+      "name": "固有技能: 該你了！"
+    }
+  },
+  "chains": {
+    "SequenceNode1TryNottoGetintheWay": {
+      "details": "<div>蕾貝卡以下技能傷害倍率提升50%：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·獵手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·獵手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">戰術閃避·獵手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊·獵手</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·鐵膽</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">戰術閃避·鐵膽</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊·鐵膽</span>。<br>蕾貝卡獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">小孩子才做選擇！</span>效果時，額外獲得3層街頭直覺，持續12秒。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">戰術閃避·獵手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">戰術閃避·鐵膽</span>時，若擁有街頭直覺則消耗1層街頭直覺，回復20點耐力。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">大煙火！</span>免疫打斷。</div>",
+      "name": "請多指教囉~"
+    },
+    "SequenceNode2OhHeyChoom": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">嗚呼，來發大的！</span>、變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">蠢貨，有本事來抓我！</span>或共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">狂歡時間！</span>時，隊伍中的角色全屬性傷害加成提升20%，持續30秒。<br>隊伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>時，全傷害加深15%，持續30秒。<br>處於非戰鬥狀態時，<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火熱】</span>回復速度翻倍。</div>",
+      "name": "哦，原來是你啊！"
+    },
+    "SequenceNode3DontSweatYourSix": {
+      "details": "<div>蕾貝卡共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">狂歡時間！</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">大煙火！</span>傷害倍率提升60%。<br>蕾貝卡共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">狂歡時間！</span>爆炸範圍增加30%。<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">嗚呼，來發大的！</span>、變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">蠢貨，有本事來抓我！</span>時，獲得120點<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火熱】</span>。</div>",
+      "name": "背後就交給我吧！"
+    },
+    "SequenceNode4GotYaCovered": {
+      "details": "<div>蕾貝卡<span style=\"color:#ffd12f;\" class=\"font-bold\">小孩子才做選擇！</span>屬性加成效果額外提升60%。</div>",
+      "name": "我會保護你的！"
+    },
+    "SequenceNode5DreaminontheEdge": {
+      "details": "<div>蕾貝卡附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>時，自身普攻傷害加成提升20%，持續8秒。</div>",
+      "name": "邊緣幻夢"
+    },
+    "SequenceNode6MaybeJustMaybe": {
+      "details": "<div>蕾貝卡從所有來源中獲得的普攻傷害加成數值提升40%。<br>蕾貝卡施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·噠噠噠！·獵手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·砰砰砰！·鐵膽</span>期間，額外造成一次900%的<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為普攻傷害。<br>蕾貝卡施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·噠噠噠！·獵手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·砰砰砰！·鐵膽</span>時，額外回復20點<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火熱】</span>。<br>受到致死傷害時，此次傷害不會使蕾貝卡倒下，並且立即回復5次2077點固定生命值，該效果每10分鐘可觸發1次。<br>處於非戰鬥狀態大於4秒時，蕾貝卡回復120點<span style=\"color:#ffd12f;\" class=\"font-bold\">【狂熱】</span>，每4秒只生效1次。</div>",
+      "name": "也許……"
+    }
+  },
+  "name": "蕾貝卡",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻·獵手</span></span><br>進行最多3段的攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">重擊·獵手</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">長按普攻</span>，消耗耐力並持續對敵人進行射擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為普攻傷害。<br>·若在長按過程中<span style=\"color:#ffd12f;\" class=\"font-bold\">鬆開普攻</span>，且此時不處於施放<span style=\"color:#ffd12f;\" class=\"font-bold\">戰術閃避·獵手</span>期間，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·吃子彈吧！·獵手</span>。</span><br><br><span class=\"Title\">重擊·吃子彈吧！·獵手</span></span><br>造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">空中突襲！·獵手</span></span><br>從空中空翻落地。<br>施放該技能後保持<span style=\"color:#ffd12f;\" class=\"font-bold\">長按普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·獵手</span>，且不需要消耗耐力。</span><br><br><span class=\"Title\">空中攻擊·獵手</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">閃避反擊·獵手</span></span><br>成功閃避後一定時間內<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，將會攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">戰術閃避·獵手</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">短按閃避</span>，閃避期間會攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>可以在進行以下操作時施放（需在地面時）：<br>·進行<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·獵手</span>期間。<br>·進行<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·獵手</span>期間。<br>·進行<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·吃子彈吧！·獵手</span>期間。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中突襲！·獵手</span>期間。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">戰術閃避·獵手</span>期間。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>期間。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>期間。<br>使用<span style=\"color:#ffd12f;\" class=\"font-bold\">戰術閃避·獵手</span>成功閃避時，額外造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>施放該技能後保持<span style=\"color:#ffd12f;\" class=\"font-bold\">長按普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·獵手</span>，且不需要消耗耐力。</span><br><br><span class=\"Title\">普攻·鐵膽</span></span><br>進行最多3段的攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">戰術閃避·鐵膽</span>一定時間內不會重置<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·鐵膽</span>連擊段數。</span><br><br><span class=\"Title\">重擊·鐵膽</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">空中攻擊·鐵膽</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">閃避反擊·鐵膽</span></span><br>成功閃避後一定時間內<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，將會攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">戰術閃避·鐵膽</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">短按閃避</span>，閃避期間會攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>可以在進行以下操作時施放（需在地面時）：<br>·進行<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·鐵膽</span>期間。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">戰術閃避·鐵膽</span>期間。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>期間。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>期間。<br>使用<span style=\"color:#ffd12f;\" class=\"font-bold\">戰術閃避·鐵膽</span>成功閃避時，額外造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "常態攻擊: 混搭戰術"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">該用這個了！</span></span><br>蕾貝卡施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>可以在<span style=\"color:#ffd12f;\" class=\"font-bold\">【獵手】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【鐵膽】</span>模式之間切換：<br>·處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【獵手】</span>模式時，蕾貝卡暴擊傷害提升30%。<br>·處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【鐵膽】</span>模式時，蕾貝卡造成傷害無視目標15%防禦。<br>·蕾貝卡初始處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【獵手】</span>模式。</span><br><br><span class=\"Title\">駭破·偏移</span></span><br>蕾貝卡施放以下技能造成傷害時會對目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>，同一技能對同一目標3秒內只能觸發1次。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·嗚呼，來發大的！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·蠢貨，有本事來抓我！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·噠噠噠！·獵手</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·砰砰砰！·鐵膽</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·大煙火！</span>。</span><br><br><span class=\"Title\">駭破響應·熔觸</span></span><br>蕾貝卡對範圍內處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·干涉】</span>狀態的目標造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為駭破傷害。</span><br><br><span class=\"Title\">重擊·噠噠噠！·獵手</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【狂熱】</span>達到120點時，<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·獵手</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·噠噠噠！·獵手</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">長按普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·噠噠噠！·獵手</span>，消耗所有的<span style=\"color:#ffd12f;\" class=\"font-bold\">【狂熱】</span>，牽引周圍的目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為普攻傷害。<br>在施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·獵手</span>期間，若<span style=\"color:#ffd12f;\" class=\"font-bold\">【狂熱】</span>達到120點，且此時不處於施放<span style=\"color:#ffd12f;\" class=\"font-bold\">戰術閃避·獵手</span>期間，可以通過<span style=\"color:#ffd12f;\" class=\"font-bold\">鬆開普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·噠噠噠！·獵手</span>。</span><br><br><span class=\"Title\">重擊·砰砰砰！·鐵膽</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【狂熱】</span>達到120點時，<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·鐵膽</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·砰砰砰！·鐵膽</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">長按普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·砰砰砰！·鐵膽</span>，消耗所有的<span style=\"color:#ffd12f;\" class=\"font-bold\">【狂熱】</span>，牽引周圍的目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為普攻傷害。</span><br><br><span class=\"Title\">【狂熱】獲取規則</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【狂熱】</span>上限120點。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">常態攻擊</span>造成傷害時，回復<span style=\"color:#ffd12f;\" class=\"font-bold\">【狂熱】</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>造成傷害時，回復<span style=\"color:#ffd12f;\" class=\"font-bold\">【狂熱】</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·嗚呼，來發大的！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·蠢貨，有本事來抓我！</span>並獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">小孩子才做選擇！</span>時，回復50點。</span><br><br><span class=\"Title\">【手感火熱】獲取規則</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火熱】</span>上限120點。<br>隨時間持續獲得，每秒獲得10點。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·噠噠噠！·獵手</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·砰砰砰！·鐵膽</span>時回復40點。</span><br><br><span class=\"Title\">小孩子才做選擇！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火熱】</span>達到120點時，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·嗚呼，來發大的！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·蠢貨，有本事來抓我！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·來發大的！</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·有本事來抓我！</span>時，獲得額外效果，12秒內：<br>無論處於哪種模式，蕾貝卡同時獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【獵手】</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">【鐵膽】</span>模式的屬性加成效果。<br>此期間無法回復<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火熱】</span>，並且每秒消耗10點<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火熱】</span>。</div>",
+      "name": "共鳴回路: 我要認真了！"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">嗚呼，來發大的！</span></span><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【獵手】</span>模式時，變奏入場，接近敵人並使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【獵手】</span>快速掃射，同時切換為<span style=\"color:#ffd12f;\" class=\"font-bold\">【鐵膽】</span>模式轟擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">蠢貨，有本事來抓我！</span></span><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【鐵膽】</span>模式時，變奏入場，使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【鐵膽】</span>對地射擊並利用後坐力接近敵人，同時切換為<span style=\"color:#ffd12f;\" class=\"font-bold\">【獵手】</span>模式快速掃射，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>施放該技能後，若處於低空，一定時間內<span style=\"color:#ffd12f;\" class=\"font-bold\">短按或長按普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中突襲！·獵手</span>。</div>",
+      "name": "變奏技能: 到我了！"
+    },
+    "liberationAttacks": {
+      "description": "<div>切換為<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重機槍】</span>模式，生成停滯領域，9.5秒內：<br>蕾貝卡使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重機槍】</span>自動射擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為普攻傷害，並持續獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【過載】</span>。射擊期間，每隔一定時間後<span style=\"color:#ffd12f;\" class=\"font-bold\">短按或長按普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">短按共鳴解放</span>，可提升<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重機槍】</span>威力，並更快的獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【過載】</span>，至多可觸發2次。<br>·機槍會自動鎖定螢幕中央瞄準框內距離準星最近的敵人，不會攻擊瞄準框外的敵人。<br>·蕾貝卡使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重機槍】</span>期間無法移動，但受到的傷害降低50%且免疫打斷。</span><br><br><span class=\"Title\">【過載】獲取規則</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【過載】</span>上限為90點。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重機槍】</span>未提升威力時：命中獲得2點。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重機槍】</span>威力提升1次後：命中獲得4點。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重機槍】</span>威力提升2次後：命中獲得6點。</span><br><br><span class=\"Title\">大煙火！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重機槍】</span>模式持續時間結束時或<span style=\"color:#ffd12f;\" class=\"font-bold\">【過載】</span>達到上限時，自動施放<span style=\"color:#ffd12f;\" class=\"font-bold\">大煙火！</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">大煙火！</span>時，會退出<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重機槍】</span>模式。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重機槍】</span>模式下<span style=\"color:#ffd12f;\" class=\"font-bold\">長按共鳴解放</span>，可提前施放<span style=\"color:#ffd12f;\" class=\"font-bold\">大煙火！</span>。<br>·退出<span style=\"color:#ffd12f;\" class=\"font-bold\">【31型重機槍】</span>模式時，會清除所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【過載】</span>。</div>",
+      "name": "共鳴解放: 狂歡時間！"
+    },
+    "outroAttacks": {
+      "description": "<div>召喚機槍塔持續攻擊敵人，持續14秒，每次攻擊造成2.5%的<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>下一位登場角色獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羈絆</span>，全傷害加深15%，持續14秒。持有<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羈絆</span>的角色每0.2秒會獲得1層<span style=\"color:#ffd12f;\" class=\"font-bold\">超限</span>，造成重擊傷害加深0.5%（若是露西持有<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羈絆</span>，則直接獲得滿層），上限為35%。若切換至其他角色則提前結束<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羈絆</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">超限</span>。<br>機槍塔可被露西強化，傷害倍率提升250%，但持續時間變為4秒。</div>",
+      "name": "延奏技能: 好搭檔"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">共鳴技能·來發大的！</span></span><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【獵手】</span>模式時，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按共鳴技能</span>，可接近敵人然後使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【獵手】</span>快速掃射，同時切換模式為<span style=\"color:#ffd12f;\" class=\"font-bold\">【鐵膽】</span>，並使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【鐵膽】</span>轟擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">共鳴技能·有本事來抓我！</span></span><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【鐵膽】</span>模式時，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按共鳴技能</span>，用<span style=\"color:#ffd12f;\" class=\"font-bold\">【鐵膽】</span>快速掃擊敵人，然後對地射擊利用後坐力接近敵人，同時切換模式為<span style=\"color:#ffd12f;\" class=\"font-bold\">【獵手】</span>，並使用<span style=\"color:#ffd12f;\" class=\"font-bold\">【獵手】</span>快速掃射，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>施放該技能後，若處於低空，一定時間內<span style=\"color:#ffd12f;\" class=\"font-bold\">短按或長按普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中突襲！·獵手</span>。</div>",
+      "name": "共鳴技能: 戰術性調整"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，蕾貝卡可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</span><br><br>蕾貝卡擁有為目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>以及響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·干涉】</span>的能力。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·干涉】</span>：隊伍中的角色對目標造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害並使其進入<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·干涉】</span>狀態時，蕾貝卡將觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">駭破響應·熔觸</span>效果，同一目標每8秒僅可受到1次該傷害。</div>",
+      "name": "諧度破壞: 駭破·熔觸"
+    }
+  }
+}

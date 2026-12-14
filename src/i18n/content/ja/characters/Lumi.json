@@ -1,0 +1,87 @@
+{
+  "attacks": {
+    "EnergizedPounceDMG": "強化・飛びかかりダメージ",
+    "EnergizedReboundDMG": "強化・バックジャンプのダメージ",
+    "FlyingStars": "飛星",
+    "GlareDMG": "貫通ビームダメージ",
+    "PounceDMG": "飛びかかりダメージ",
+    "ReboundDMG": "バックジャンプのダメージ",
+    "RedLightDodgeCounterDMG": "赤色灯・回避反撃ダメージ",
+    "RedLightHeavyAttack": "赤色灯・重撃ダメージ",
+    "RedLightStage1DMG": "赤色灯・通常攻撃1段目ダメージ",
+    "RedSpotlightBasicAttack1DMG": "赤色灯・高出力の通常攻撃1段目ダメージ",
+    "RedSpotlightBasicAttack2DMG": "赤色灯・高出力の通常攻撃2段目ダメージ",
+    "RedSpotlightBasicAttack3DMG": "赤色灯・高出力の通常攻撃3段目ダメージ",
+    "RedSpotlightHeavyAttackDMG": "赤色灯・高出力の重撃ダメージ",
+    "SingleLaserBeamDMG": "貫通ビーム爆撃の1発ごとのダメージ",
+    "YellowLightBasicAttack": "黄色灯・通常攻撃",
+    "YellowLightPlungingAttack": "黄色灯・空中攻撃"
+  },
+  "buffs": {
+    "InherentSkillExpediting": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">強化・飛びかかり</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">強化・バックジャンプ</span>を発動すると、灯灯の攻撃力が10%アップ、5秒間持続。</div>",
+      "name": "固有スキル: 急行"
+    },
+    "InherentSkillPathfinding": {
+      "details": "<div>赤色灯モード期間中、灯灯の電導ダメージが10%アップ。</div>",
+      "name": "固有スキル: 道探し"
+    }
+  },
+  "chains": {
+    "SequenceNode1ParcelToBeDelivered": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">強化・バックジャンプ</span>発動後3秒間、徐々にスタミナを60回復。</div>",
+      "name": "お荷物集荷待ち"
+    },
+    "SequenceNode2LolloLogisticsReadytoHelp": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">強化・飛びかかり</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">強化・バックジャンプ</span>のダメージは敵の防御力の20%を無視できる。</div>",
+      "name": "お荷物集荷済み"
+    },
+    "SequenceNode3PriorityParcelInTransit": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">キュキュ配達</span>のダメージが30%アップ。</div>",
+      "name": "特急便で輸送中"
+    },
+    "SequenceNode4CaptainLumiAtYourService": {
+      "details": "<div>灯灯の通常攻撃ダメージが30%アップ。</div>",
+      "name": "配達員灯灯が全力配達中"
+    },
+    "SequenceNode5ParcelCollectedOnTime": {
+      "details": "<div>【光エネルギー】満タン時、<span style=\"color:#ffd12f;\" class=\"font-bold\">貫通ビーム爆撃</span>のダメージ倍率が100%アップ。</div>",
+      "name": "お荷物配達完了"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">キュキュ配達</span>発動時、チーム内全員の攻撃力が20%アップ、20秒間持続。</div>",
+      "name": "高評価お願いしますね"
+    }
+  },
+  "name": "灯灯",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">黄色灯・通常攻撃</span></span><br>キュキュを召喚して三連射撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br><br><span class=\"Title\">黄色灯・加速</span></span><br>回避を一回押しすると<span style=\"color:#ffd12f;\" class=\"font-bold\">加速</span>を発動し、<span style=\"color:#ffd12f;\" class=\"font-bold\">疾走</span>状態に入る。<span style=\"color:#ffd12f;\" class=\"font-bold\">加速</span>は敵の攻撃を回避できない。<br><br><span class=\"Title\">黄色灯・疾走</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">疾走</span>状態中、自動的に<span style=\"color:#ffd12f;\" class=\"font-bold\">飛星</span>を発射してロックオンされた敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br><br><span class=\"Title\">黄色灯・空中攻撃</span></span><br>スタミナを消費して空中から落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br><br><span class=\"Title\">赤色灯・通常攻撃</span></span><br>最大3段の連続攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br><br><span class=\"Title\">赤色灯・重撃</span></span><br>スタミナを消費し、キュキュと灯灯が共に落下して敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br><br><span class=\"Title\">赤色灯・空中攻撃</span></span><br>スタミナを消費して空中から落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br><br><span class=\"Title\">赤色灯・回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に通常攻撃を行うと、敵を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 道案内"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">強化・飛びかかり</span></span><br>【黄光エネルギー】満タン時、共鳴スキルは<span style=\"color:#ffd12f;\" class=\"font-bold\">強化・飛びかかり</span>に代わる。発動すると<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える他、<span style=\"color:#ffd12f;\" class=\"font-bold\">赤色灯・高出力</span>モードに切り替える。このダメージは通常攻撃ダメージと見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">赤色灯・高出力</span>モード期間中、<span style=\"color:#ffd12f;\" class=\"font-bold\">赤色灯・通常攻撃</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">赤色灯・重撃</span>はダメージ倍率がアップし、獲得できる【光エネルギー】が増加。<br>通常攻撃または重撃を4回行うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">赤色灯・高出力</span>モードは解除される。<br><br><span class=\"Title\">強化・バックジャンプ</span></span><br>【赤光エネルギー】満タン時、共鳴スキルは<span style=\"color:#ffd12f;\" class=\"font-bold\">強化・バックジャンプ</span>に代わる。発動すると<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える他、<span style=\"color:#ffd12f;\" class=\"font-bold\">黄色灯・高出力</span>モードに切り替える。このダメージは通常攻撃ダメージと見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">黄色灯・高出力</span>モード期間中、<span style=\"color:#ffd12f;\" class=\"font-bold\">飛星</span>はより高いダメージ倍率と【光エネルギー】獲得効率を持つ<span style=\"color:#ffd12f;\" class=\"font-bold\">貫通ビーム</span>に代わる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">貫通ビーム</span>を6回発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">黄色灯・高出力</span>モードは解除される。<br><br><span class=\"Title\">貫通ビーム爆撃</span></span><br>灯灯が終奏スキルを発動すると、現行モードの【光エネルギー】をすべて消費する。<br>【光エネルギー】を25Pt以上消費する場合、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える貫通ビーム爆撃を発動できる。このダメージは通常攻撃ダメージと見なされる。<br>消費される【光エネルギー】の25Ptにつき、貫通ビームの発数が1発増え、最大4発。<br><br><span class=\"Title\">黄光エネルギー獲得方法</span></span><br>最大100Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">黄色灯・通常攻撃</span>が敵に命中すると、【黄光エネルギー】を獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">飛星</span>が敵に命中すると、【黄光エネルギー】を獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">貫通ビーム</span>が敵に命中すると、【黄光エネルギー】を獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">強化・バックジャンプ</span>が敵に命中すると、【黄光エネルギー】を獲得。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">専任配達</span>を発動すると、【黄光エネルギー】を獲得。<br><br><span class=\"Title\">赤光エネルギー獲得方法</span></span><br>最大100Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">赤色灯</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">赤色灯・高出力</span>モード期間中、基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">道案内</span>が敵に命中すると、【赤光エネルギー】を獲得。</div>",
+      "name": "共鳴回路: シャインガール"
+    },
+    "introAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">黄色灯モード</span>に切り替え、敵を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 専任配達"
+    },
+    "liberationAttacks": {
+      "description": "<div>灯灯は巨大化したキュキュを投げ出して敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "共鳴解放: キュキュ配達"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに38%の共鳴スキルダメージブーストが付与される、10秒間持続。他のキャラに切り替えるとこの効果は消える。</div>",
+      "name": "終奏スキル: 護送"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">飛びかかり</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">黄色灯</span>モード期間中、共鳴スキルは飛びかかりに代わる。発動すると灯灯はスタミナを消費し、スキル目標の位置へダッシュして引っ搔き攻撃をする他、<span style=\"color:#ffd12f;\" class=\"font-bold\">赤色灯</span>モードに切り替える。<br>灯灯登場時、<span style=\"color:#ffd12f;\" class=\"font-bold\">飛びかかり</span>がスタミナ消費なしで1回発動する。<br><br><span class=\"Title\">バックジャンプ</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">赤色灯</span>モード期間中、共鳴スキルはバックジャンプに代わる。発動すると灯灯はスタミナを消費し、バックジャンプして敵に攻撃する他、<span style=\"color:#ffd12f;\" class=\"font-bold\">黄色灯</span>モードに切り替える。<br><br><span class=\"Title\">黄色灯モード</span></span><br>黄色灯モード期間中、遠距離攻撃に切り替える。<br><br><span class=\"Title\">赤色灯モード</span></span><br>赤色灯モード期間中、近距離攻撃に切り替える。</div>",
+      "name": "共鳴スキル: サーチライト"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・長刃"
+    }
+  }
+}

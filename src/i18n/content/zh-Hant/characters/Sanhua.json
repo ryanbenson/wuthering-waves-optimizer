@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "FrigidLightDodgeCounterDMG": "閃避反擊傷害",
+    "FrigidLightHeavyAttackDMG": "重擊傷害",
+    "FrigidLightMidAirAttackDMG": "空中攻擊傷害",
+    "FrigidLightStage1DMG": "第一段傷害",
+    "FrigidLightStage2DMG": "第二段傷害",
+    "FrigidLightStage3DMG": "第三段傷害",
+    "FrigidLightStage4DMG": "第四段傷害",
+    "FrigidLightStage5DMG": "第五段傷害"
+  },
+  "buffs": {
+    "InherentSkillAvalanche": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第5段普攻</span>後，散華共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">冰綻</span>造成的傷害提升20%，持續8秒。</div>",
+      "name": "固有技能: 瀑雪"
+    },
+    "InherentSkillCondensation": {
+      "details": "<div>施放變奏技能時，散華的共鳴技能傷害提升20%，持續8秒。</div>",
+      "name": "固有技能: 凝冰"
+    }
+  },
+  "chains": {
+    "SequenceNode1SolitudesEmbrace": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第5段</span>後，散華自身暴擊提升15%，持續10秒。</div>",
+      "name": "孤身孑然"
+    },
+    "SequenceNode2SnowyClarity": {
+      "details": "<div>重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">爆裂</span>消耗的耐力降低10點，施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朔雪永凍</span>時散華抗打斷能力提升，持續5秒。</div>",
+      "name": "淨雪明心"
+    },
+    "SequenceNode3AnomalousVision": {
+      "details": "<div>散華攻擊生命低於70%的目標時，造成的傷害提升35%。</div>",
+      "name": "目視異常"
+    },
+    "SequenceNode4BladeMastery": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">焦瞑凍土</span>時，回復10點共鳴能量。<br>並且5秒內的下次重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">爆裂</span>傷害提升120%。</div>",
+      "name": "劍修五蘊"
+    },
+    "SequenceNode5UnravelingFate": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">冰綻</span>的暴擊傷害提升100%。<br>即使沒有成功引爆，【冰棘】、【冰稜】、【冰川】也會在消失時直接爆炸。</div>",
+      "name": "顛覆無常"
+    },
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>引爆【冰稜】或【冰川】後，隊伍中的角色攻擊提升10%，持續20秒，可疊加2層。</div>",
+      "name": "曙色天光"
+    }
+  },
+  "name": "散華",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多5段的連續攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力發動攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。</div>",
+      "name": "常態攻擊: 寒光"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重擊·爆裂</span></span><br>按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>時，指針將會移動，若指針在【冰痕】區域時鬆開<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，散華將施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">爆裂</span>攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，此次傷害為重擊傷害。<br> </span><br><br><span class=\"Title\">冰綻</span></span><br>重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">爆裂</span>會引爆攻擊範圍內的【冰棘】、【冰棱】和【冰川】，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">冰綻</span>造成的傷害為共鳴技能傷害。<br> </span><br><br><span class=\"Title\">冰痕區域擴大規則</span></span><br>每擁有1層【透視】都會擴大【冰痕】區域，最多可擁有2層【透視】。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第5段普攻</span>時，獲得1層【透視】。<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">凜刺</span>時，獲得1層【透視】。<br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朔雪永凍</span>時，獲得1層【透視】。<br>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">焦瞑凍土</span>時，獲得2層【透視】。<br>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">爆裂</span>時，移除所有【透視】。</div>",
+      "name": "共鳴回路: 無明心音"
+    },
+    "introAttacks": {
+      "description": "<div>揮刀墜擊 ，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，留下1道【冰棘】。</div>",
+      "name": "變奏技能: 凜刺"
+    },
+    "liberationAttacks": {
+      "description": "<div>造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，並形成1道【冰川】。</div>",
+      "name": "共鳴解放: 焦瞑凍土"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色普攻傷害加深38%，效果持續14秒，若切換至其他角色則該效果提前結束。</div>",
+      "name": "延奏技能: 凜絜"
+    },
+    "skillAttacks": {
+      "description": "<div>造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，劍氣會留下1道【冰稜】。</div>",
+      "name": "共鳴技能: 朔雪永凍"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·迅刀"
+    }
+  }
+}

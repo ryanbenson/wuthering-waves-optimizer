@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "CosmosDodgeCounterDMG": "Daño de Cosmos: Contraataque evasivo",
+    "CosmosFrolickingStage1DMG": "Daño de 1.ª Travesura de Cosmos",
+    "CosmosFrolickingStage2DMG": "Daño de 2.ª Travesura de Cosmos",
+    "CosmosFrolickingStage3DMG": "Daño de 3.ª Travesura de Cosmos",
+    "CosmosHeavyAttackDMG": "Daño de Cosmos: ATQ cargado",
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "HeavyAttackDMG": "Daño de ATQ cargado",
+    "MidAirAttack": "ATQ aéreo",
+    "Stage1DMG": "Daño de 1.ª etapa",
+    "Stage2DMG": "Daño de 2.ª etapa",
+    "Stage3DMG": "Daño de 3.ª etapa",
+    "Stage4DMG": "Daño de 4.ª etapa"
+  },
+  "buffs": {
+    "InherentSkillAngryCosmos": {
+      "details": "<div>Durante la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Rave de Cosmos</span>, cuando los PS de Encore están por encima de 70%, el daño infligido se incrementa por 10%.</div>",
+      "name": "Habilidad inherente: Cosmos enojado"
+    },
+    "InherentSkillWooliesCheerDance": {
+      "details": "<div>Cuando se lanza la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Woolies llameantes</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos: Rampage</span>, la Bonif. de Daño Fusión de Encore se incrementa por 10% durante 10 s.</div>",
+      "name": "Habilidad inherente: Baile de alegría de Woolies"
+    }
+  },
+  "chains": {
+    "SequenceNode1WoolysFairyTale": {
+      "details": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> golpea a un objetivo, la Bonif. de daño de la Fusión de Encore se incrementa en 3%, acumulándose hasta 4 veces durante 6 s.</div>",
+      "name": "El cuento de hadas de Wooly"
+    },
+    "SequenceNode2SheepcountingLullaby": {
+      "details": "<div>Encore restaura adicionalmente 10 de de Energía de resonancia cuando se lanza el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque de Woolies</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Bienvenida energética</span>. Esto se puede activar una vez cada 10 s.</div>",
+      "name": "Canción de cuna"
+    },
+    "SequenceNode3FogTheBlackShores": {
+      "details": "<div>El multiplicador de daño de Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Frenesí de Cloudy</span> y ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Cosmos</span> aumenta un 40%.</div>",
+      "name": "¿Niebla? ¡La Costa Negra!"
+    },
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Cosmos</span> aumenta la Bonif. de Daño Fusión de todos los personajes del equipo en un 20% durante 30 s.</div>",
+      "name": "¿Aventura? ¡Vamos!"
+    },
+    "SequenceNode5HeroTakestheStage": {
+      "details": "<div>La Bonif. de daño de Habilidad de resonancia aumenta en un 35%.</div>",
+      "name": "¡El héroe sube al escenario!"
+    },
+    "SequenceNode6WooliesSavetheWorld": {
+      "details": "<div>Durante la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Rave de Cosmos</span>, Encore gana 1 acumulación de Cordero perdido cada vez que inflige daño, cada acumulación incrementa su ATQ por 5% durante 10 s, acumulándose hasta 5 veces.</div>",
+      "name": "¡Los Woolies salvan el mundo!"
+    }
+  },
+  "name": "Encore",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Encore realiza hasta 4 ataques consecutivos, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Ataque básico: Ataque de Woolies</span></span><br>Después de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico IV</span>, pulsa Ataque básico para atacar al objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Encore consume resistencia para atacar al objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Encore consume resistencia para realizar un Ataque descendente en el aire, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Ataque normal: ATQ de Wooly"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque cargado: Frenesí de Cloudy</span></span><br>Cuando el \"Caos\" de Encore esté llena, después de lanzar un <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span>, Encore consumirá todo el \"Caos\" para entrar en el estado de Caos, lo que reducirá el daño recibido en 70%. Cambiar de personaje no interrumpe \"Caos\".<br>Una vez que finaliza el estado de Caos, Encore lanzará <span style=\"color:#ffd12f;\" class=\"font-bold\">Frenesí de Cloudy</span>, lo que infligirá <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado como daño de Liberación de resonancia.<br> </span><br><br><span class=\"Title\">Ataque cargado: Ruptura de Cosmos</span></span><br>Durante el Rave del Cosmos, al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span>, si \"Caos\" está lleno, Encore consumirá todo \"Caos\" para entrar en el estado de Caos de Cosmos, lo que reducirá el daño recibido en 70%. Cambiar de personaje no interrumpe \"Caos\".<br>Después de que finalice el estado de Caos de Cosmos, Encore lanzará <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Cosmos</span>, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado como daño de Liberación de resonancia.<br> </span><br><br><span class=\"Title\">Caos</span></span><br>Encore puede contener hasta 100 de \"Caos\".<br>Cuando el ataque normal <span style=\"color:#ffd12f;\" class=\"font-bold\">ATQ de Wooly</span> golpea al objetivo, Encore restaura el \"Caos\".<br>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Woolies llameantes</span> golpea al objetivo, Encore restaura el \"Caos\".<br>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Bienvenida energética</span> golpea al objetivo, Encore restaura el \"Caos\".<br>Cuando la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Ayudantes de Woolies</span> alcanza el objetivo, Encore restaura el \"Caos\".<br>Durante la duración de Liberacion de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Rave de Cosmos</span>, golpear objetivos restaurará el \"Caos\" en Encore.</div>",
+      "name": "Circuito del Forte: Woolies Negros & Blancos"
+    },
+    "introAttacks": {
+      "description": "<div>Encore se lanza a los enemigos con Cosmos, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Habilidad Intro: ¡Los Woolies pueden ayudar!"
+    },
+    "liberationAttacks": {
+      "description": "<div>A medida que Encore pierde el control, Cosmos se libera y causa estragos en su entorno.<br> </span><br><br><span class=\"Title\">Ataque básico: Travesura de Cosmos</span></span><br>Durante el Rave de Cosmos, el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Travesura de Cosmos</span>, que realiza hasta 4 ataques consecutivos, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado como daño de Ataque básico.<br> </span><br><br><span class=\"Title\">Cosmos: Ataque cargado</span></span><br>Durante el Rave de Cosmos, el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos: Ataque cargado</span>, consumiendo resistencia para atacar al objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado como daño de Ataque cargado.<br> </span><br><br><span class=\"Title\">Habilidad de resonancia: Alboroto de Cosmos</span></span><br>Durante el Rave de Cosmos, <span style=\"color:#ffd12f;\" class=\"font-bold\">Woolies llameantes</span> se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Alboroto de Cosmos</span>, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado como daño de Habilidad de resonancia.<br> </span><br><br><span class=\"Title\">Cosmos: Contraataque evasivo</span></span><br>Durante el Rave de Cosmos, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado como daño de Ataque básico.</div>",
+      "name": "Liberación de resonancia: Rave de cosmos"
+    },
+    "outroAttacks": {
+      "description": "<div>Genera un Campo térmico centrado alrededor del objetivo de la habilidad, con un radio de 3 m. Los objetivos dentro del Campo térmico son quemados continuamente, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span> igual al 176.76% del ATQ de Encore cada 1.5 s durante 6 s.</div>",
+      "name": "Habilidad Outro: Campo térmico"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Woolies llameantes</span></span><br>Encore invoca a Cloudy y Cosmos para atacar con rayos ardientes, causando <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Bienvenida energética</span></span><br>Después de lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Woolies llameantes</span>, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para realizar <span style=\"color:#ffd12f;\" class=\"font-bold\">Bienvenida energética</span>, causando <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Habilidad de resonancia: Woolies llameantes"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Rectificador"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "attacks": {
+    "FengyiquanHeavyAttackDMG": "강공격 피해",
+    "FengyiquanMidAirAttackDMG": "공중 공격 피해",
+    "FengyiquanStage1DMG": "1단 피해",
+    "FengyiquanStage3DMG": "3단 피해",
+    "FengyiquanStage4DMG": "4단 피해"
+  },
+  "buffs": {
+    "InherentSkillFormlessRelease": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">바람장의 정화</span>의 피해가 20% 증가한다</div>",
+      "name": "고유 스킬: 형식 무극"
+    },
+    "InherentSkillReflection": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">혼원기선</span>으로 획득한 실드량이 20% 증가된다</div>",
+      "name": "고유 스킬: 감싸는 마음"
+    }
+  },
+  "chains": {
+    "SequenceNode1VerdantBranchlet": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">손바닥의 요령</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>으로 획득한 「기」가 추가로 100% 증가되며 10초간 지속된다</div>",
+      "name": "숲 속의 푸른 새싹"
+    },
+    "SequenceNode2TaoSeekersJourney": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">순환의 기</span>의 사용 횟수가 추가로 1회 증가한다</div>",
+      "name": "득도의 수행자"
+    },
+    "SequenceNode3PrinciplesofWuwei": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">순환의 기</span>가 <span style=\"color:#ffd12f;\" class=\"font-bold\">발동하는 자세</span>를 2.5초 유지 시 직접 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 반격 · 행</span>을 발동한다</div>",
+      "name": "무심무위의 추구"
+    },
+    "SequenceNode4MultitideReflection": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격·혼원기선</span> 발동 시, 감심은 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">바람장의 정화</span>의 피해가 80%증가하며, 14초간 지속된다</div>",
+      "name": "물음에 대한 해답"
+    },
+    "SequenceNode5MirroringIntrospection": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">바람장의 정화</span> 범위가 33%만큼 증가한다</div>",
+      "name": "자신에 대한 성찰"
+    },
+    "SequenceNode6TruthfromWithin": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격·혼원기선</span> 기간 동안 <span style=\"color:#ffd12f;\" class=\"font-bold\">충권</span>을 시전하여 강화된 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">특수 · 기의 반격 · 행</span>을 얻을 수 있다(5초 이내에 1회 발동 가능). <span style=\"color:#ffd12f;\" class=\"font-bold\">특수 · 기의 반격 · 행</span>: 감심 556.67% 공격의 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며 해당 피해는 강공격 피해로 적용된다. 동시에 대주일·외단계에 도달하는 실드(고유 스킬이 <span style=\"color:#ffd12f;\" class=\"font-bold\">감싸는 마음</span> 보너스 영향을 받음)를 획득한다</div>",
+      "name": "자신을 위하여"
+    }
+  },
+  "name": "감심",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br> <br>최대 4단 공격을 하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">강공격</span></span><br> <br>스태미나를 소모하여 목표를 공격하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">공중 공격</span></span><br> <br>스태미나를 소모하여 공중에서 빠르게 낙하하여 다리 기술을 발휘하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 기간 내 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표에 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다</div>",
+      "name": "기본 공격: 풍의권"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강공격·혼원기선</span></span><br> <br>「기」가 최대치에 도달할 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">혼원기선</span>이 발동되고 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 축적 상태</span>에 진입하다.<br> </span><br><br><span class=\"Title\">기의 축적 상태</span></span><br>감심의 경직 저항력이 증가하고 받는 피해가 50% 감소한다.<br>지속적으로 「기」를 소모하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 축적</span>을 진행하여 근처의 목표를 공격하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다.<br>감심은 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 축적</span> 시간에 따라 부동한 「주천」에 도달한다.<br>· 소주천 미만: 1스택의 실드를 획득하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 축적 상태</span>를 중단할 시, 전방을 향해 <span style=\"color:#ffd12f;\" class=\"font-bold\">충권</span>을 가하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다.<br>· 소주천: 2스택의 기의 축적 실드를 획득하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 진동</span>으로 목표에 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 축적 상태</span> 중단 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">밀기</span>를 발동하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br>· 대주천 · 내: 3스택의 기의 축적 실드를 획득하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 진동</span>을 가하여 목표에 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 축적 상태</span> 중단 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">밀기</span>를 발동하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br>· 대주천 · 외: 4스택의 기의 축적 실드를 획득하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 진동</span>을 가하여 목표에 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 버튼을 놓으면 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 축적 상태</span>가 중단되고 「기」를 전부 소모한다.<br>· 「기」가 전부 소모되면 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 축적 상태</span>가 중단된다.<br></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">기의 축적 상태</span>가 중단할 시, 「주천」의 단계에 따라 상응한 실드를 다시 한 번 얻는다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격·혼원기선</span>이 획득한 실드가 지속하는 기간 동안, 6초 당 파티 중 출전한 캐릭터의 HP를 1회 회복한다.</span><br><br><span class=\"Title\">「기」 획득 규칙</span></span><br> <br>「기」의 최대 누적 가능: 120pt<br>기본 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">풍의권</span>이 목표에 명중 시 「기」를 획득한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">순환의 기</span> 발동 시 「기」를 획득한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 반격 · 행</span> 혹은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 반격 · 강</span>이 목표에 명중 시 「기」를 획득한다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">손바닥의 요령</span>이 목표에 명중 시, 「기」를 획득한다</div>",
+      "name": "공명 회로: 혼원기선"
+    },
+    "introAttacks": {
+      "description": "<div>범위 내의 목표를 끌어당기고 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 손바닥의 요령"
+    },
+    "liberationAttacks": {
+      "description": "<div>강력한 바람 필드를 만들어, 바람 필드 범위 내의 목표를 바람 필드 중앙으로 계속 끌어당기고 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. 바람 필드가 사라질 때 폭발을 일으켜 범위 내의 모든 목표에게 다시 한 번 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다</div>",
+      "name": "공명 해방: 바람장의 정화"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 공명 해방 피해가 38% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다</div>",
+      "name": "반주 스킬: 화경"
+    },
+    "skillAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 길게 눌러 <span style=\"color:#ffd12f;\" class=\"font-bold\">발동자세 상태</span>에 진입한다. <br></span><br> <br><span class=\"Title\">기의 반격 · 행</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">발동자세 상태</span>에서 공격을 받을 시, 해당 공격으로 인한 피해를 면역하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 반격 · 행</span>을 발동하며 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">기의 반격 · 강</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">발동자세 상태</span>에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span> 발동 버튼을 놓으면 <span style=\"color:#ffd12f;\" class=\"font-bold\">발동자세 상태</span>를 중단하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">기의 반격 · 강</span>이 발동하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다</div>",
+      "name": "공명 스킬: 순환의 기"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권갑"
+    }
+  }
+}

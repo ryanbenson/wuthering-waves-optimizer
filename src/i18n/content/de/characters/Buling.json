@@ -1,0 +1,76 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "Ausweichangriffsschaden",
+    "FiveThundersSpellArrayContinuousDMG": "Kontinuierlicher Schaden vom Fünf-Donner-Zauberfeld",
+    "FlashingThunderSpellDMG": "Schaden des Blitzsiegels",
+    "FlashingThunderSpellHarmonyDMG": "SCH vom Blitzsiegel-Harmonie",
+    "HeavyAttackMountainOverThunderDMG": "SCH vom Schweren Angriff: Berg über Donner",
+    "HeavyAttackThunderOverMountainDMG": "SCH vom Schweren Angriff: Donner über Berg",
+    "HeavyAttackTwinMountainsHealing": "Heilung vom Schweren Angriff: Zwillingsberge",
+    "HeavyAttackTwinThundersHealing": "Heilung vom Schweren Angriff: Zwillingsdonner",
+    "MidairAttackDMG": "Luftangriffs-SCH",
+    "PullinEffectContinuousDMG": "Kontinuierlicher Schaden vom Anziehen",
+    "Stage1DMG": "SCH der Phase 1",
+    "Stage2DMG": "SCH der Phase 2",
+    "Stage3DMG": "SCH der Phase 3",
+    "Stage4DMG": "SCH der Phase 4",
+    "ThunderTalismanDMG": "Schaden des Donnertalismans"
+  },
+  "chains": {
+    "SequenceNode1ExorcistGadgetsLendMeYourPower": {
+      "details": "<div>Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzbefreiung: Blitzsiegel-Harmonie</span> Schaden verursacht, wird die Krit. Rate dieses Angriffs um 20% erhöht.</div>",
+      "name": "Exorzistische Hilfsmittel, leiht mir eure Macht"
+    },
+    "SequenceNode2TalismanBurnsSpiritsTurn": {
+      "details": "<div>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Yin-Yang-Balance </span>wird 25 Punkte Resonanzenergie wiederhergestellt. Dieser Effekt ist einmal pro 24 Sek. auslösbar.</div>",
+      "name": "Talisman verbrennt, Geister drehen"
+    },
+    "SequenceNode3SummonerofSpiritsSeekerofFate": {
+      "details": "<div>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Fünf-Donner-Zauberfeld </span>werden Resonatoren im Team mit weniger als 50% LP sofort um 350 + 150% von Bulings ANG geheilt. Dieser Effekt kann alle 24 Sekunden einmal ausgelöst werden.</div>",
+      "name": "Beschwörerin der Geister, Seherin des Schicksals"
+    },
+    "SequenceNode4WandererofSolarisBlessedbyFortune": {
+      "details": "<div>Bulings Heilungsbonus + 20 %.</div>",
+      "name": "Wandererin von Solaris, vom Glück gesegnet"
+    },
+    "SequenceNode5ForumBanNewAccount": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Fünf-Donner-Zauberfeld </span>fügt den Zielen im Bereich sofort 6 Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektroflamme-Effekt</span> zu.</div>",
+      "name": "Forenverbot? Neues Konto!"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzauber: Himmel, Erde, Geist</span> wird SCH-Bonus von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> des aktiven Resonators auf 50% erhöht.</div>",
+      "name": "„Allmächtiger Forumsherr des Donnerzaubers“"
+    }
+  },
+  "name": "Buling",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Buling führt bis zu 4 aufeinanderfolgende Angriffe aus und verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>. </span><br><br><span class=\"Title\">Schwerer Angriff: Berg über Donner</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Halte Standardangriff gedrückt</span>, um das hervorgehobene Trigramm: Berg und Trigramm: Donner von links nach rechts zu verbrauchen und den <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Berg über Donner</span> auszuführen, der <span style=\"color:#ebb0ff;\">Electro-Schaden</span> verursacht.  </span><br><br><span class=\"Title\">Schwerer Angriff: Donner über Berg</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Halte Standardangriff gedrückt</span>, um das hervorgehobene Trigramm: Donner und Trigramm: Berg von links nach rechts zu verbrauchen und den <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Donner über Berg</span> auszuführen, der eine kleine Menge <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursacht und eine zusätzliche Verringerung der Vibrationstärke des Ziels bewirkt.</span><br><br><span class=\"Title\">Schwerer Angriff: Zwillingsberge</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Halte Standardangriff gedrückt</span>, um zwei hervorgehobene Trigramme: Berg von links nach rechts zu verbrauchen und den <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Zwillingsberge</span> auszuführen, der alle nahegelegenen Teammitglieder heilt.</span><br><br><span class=\"Title\">Schwerer Angriff: Zwillingsdonner</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Halte Standardangriff gedrückt</span>, um zwei hervorgehobene Trigramme: Donner von links nach rechts zu verbrauchen und den <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Zwillingsdonner</span> auszuführen, der LP aller nahegelegenen Teammitglieder einmal pro Sek. wiederherstellt. Dieser Effekt hält 8 Sek. an. </span><br><br><span class=\"Title\">Schwerer Angriff: Omen am Geistertor</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Wenn du Standardangriff gedrückt hältst</span> und Buling weniger als 2 Trigramme hält, scheitert Buling bei der Weissagung. Sie verliert alle Trigramme und 20% ihrer aktuellen LP. Wenn Bulings aktuelle LP unter 1% liegen, verliert sie keine weiteren LP. </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Buling führt den Sturzangriff auf Kosten von Ausdauer aus und verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>. </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Drücke Standardangriff</span> nach einem erfolgreichen Ausweichen, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-Phase 3</span> auszuführen und <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu verursachen. <br>- Nach der Ausführung von <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">drücke Standardangriff</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-Phase 4</span> auszuführen. </span><br><br><span class=\"Title\">Trigramm</span></span><br>Buling kann bis zu 4 Trigramme halten. Wenn die Trigramme die maximale Anzahl überschreiten, verschieben sich alle Trigramme um 1 Feld nach links, und das Trigramm ganz links wird entfernt.<br>- Buling erhält Trigramm: Berg, wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-Phase 2</span> Schaden verursacht.<br>- Buling erhält Trigramm: Donner, wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-Phase 4</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff</span> Schaden verursacht.<br>- Buling erhält Trigramm: Donner, wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Im Schatten donnert es</span> ausgeführt wird.</div>",
+      "name": "Normaler Angriff: Hexagramm ruft, Blitz stürzt"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Yin-Yang-Balance</span></span><br>Wenn Buling „Junges Yin“ und „Junges Yang“ hält, betritt sie den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Yin-Yang-Balance</span> und ersetzt ihre <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzbefreiung: Blitzsiegel</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzbefreiung: Blitzsiegel-Harmonie</span>. <br></span><br> <br><span class=\"Title\">Blitzsiegel-Harmonie</span></span><br>Buling greift das Ziel an, fügt <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu und erzeugt ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Fünf-Donner-Zauberfeld</span> im Zielbereich. Alle 2 Sek. fügt das Feld allen Zielen im Bereich <span style=\"color:#ebb0ff;\">Electro-SCH</span> und 2 Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektroflamme-Effekt</span> zu und hält 24 Sek. an. Wenn das <span style=\"color:#ffd12f;\" class=\"font-bold\">Fünf-Donner-Zauberfeld</span> aktiv ist, betreten alle nahegelegenen Resonatoren im Team den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzauber: Ur-Qi</span>.<br>- Wenn ein Resonator im Team den <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzauber: Ur-Qi</span> ausführt, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzauber: Ur-Qi</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzauber: Yin und Yang</span> ersetzt.<br>- Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzauber: Yin und Yang</span> wird SCH-Bonus von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> des aktiven Teammitglieds um 10% erhöht. Wenn ein Resonator im Team während dieses Zustands den <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> wirkt, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzauber: Yin und Yang</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzauber: Himmel, Erde, Geist</span> ersetzt.<br>- Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzauber: Himmel, Erde, Geist</span> wird SCH-Bonus von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> des aktiven Teammitglieds um 25% erhöht. </span><br><br><span class=\"Title\">Junges Yang und Junges Yin</span></span><br>- Buling erhält Junges Yang, nachdem sie <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Berg über Donner</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Donner über Berg</span> ausgeführt hat.<br>- Buling erhält Junges Yin, nachdem sie <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Zwillingsberge</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Zwillingsdonner</span> ausgeführt hat.</div>",
+      "name": "Kraftkreislauf: Donner erschafft Leben"
+    },
+    "introAttacks": {
+      "description": "<div>Buling greift das Ziel an, fügt <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu und heilt alle nahegelegenen Teammitglieder.</div>",
+      "name": "Intro-Skill: Beschwören und Zerschmettern"
+    },
+    "liberationAttacks": {
+      "description": "<div>Buling greift das Ziel an und fügt <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu.<br></span><br></div>",
+      "name": "Resonanzbefreiung: Blitzsiegel"
+    },
+    "outroAttacks": {
+      "description": "<div>Heilt den aktiven Resonator um 18% von Bulings ANG pro Sekunde für 16 Sek. Alle nahegelegenen Resonatoren im Team erhalten 15% Schadensbonus für 30 Sek.</div>",
+      "name": "Outro-Skill: Exorzismusritual"
+    },
+    "skillAttacks": {
+      "description": "<div>Buling greift das Ziel an und fügt <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu, während sie nahegelegene Ziele anzieht.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Drücke Standardangriff-Taste</span> nach dem Wirken des <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskills</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-Phase 4</span> auszuführen.</div>",
+      "name": "Resonanzskill: Im Schatten donnert es"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Gleichrichter"
+    }
+  }
+}

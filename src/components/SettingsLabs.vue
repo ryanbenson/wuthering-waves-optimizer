@@ -68,7 +68,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import SettingsLab from "./SettingsLab.vue";
-import { RECOMMENDED_TEAMS_LAB } from "../utils/labs";
+import { CONTENT_LANGUAGE_LAB, RECOMMENDED_TEAMS_LAB } from "../utils/labs";
 
 withDefaults(defineProps<{ variant?: "legacy" | "v3" }>(), {
   variant: "legacy",
@@ -86,6 +86,12 @@ const labsFeatures = ref<LabFeature[]>([
     label: "Recommended teams",
     details:
       "Adds suggested teams to the Team Buffs tab. Pick one to fill both teammate slots in one click. Only a few characters have teams so far.",
+  },
+  {
+    key: CONTENT_LANGUAGE_LAB,
+    label: "Languages",
+    details:
+      "Shows game names in Chinese, Japanese, Korean, German, French or Spanish. Pick one in Settings → Preferences. Character names come first; kits, weapons, echoes and the app's own text will follow.",
   },
 ]);
 </script>

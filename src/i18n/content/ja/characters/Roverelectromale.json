@@ -1,0 +1,97 @@
+{
+  "attacks": {
+    "BasicAttackRepelDMG": "通常攻撃・制敵ダメージ",
+    "BasicAttackStage1DMG": "通常攻撃1段目ダメージ",
+    "BasicAttackStage2DMG": "通常攻撃2段目ダメージ",
+    "BasicAttackStage3DMG": "通常攻撃3段目ダメージ",
+    "BasicAttackStage4DMG": "通常攻撃4段目ダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "MidAirAttackHavocStage1DMG": "空中攻撃・消滅1段目ダメージ",
+    "MidAirAttackHavocStage2DMG": "空中攻撃・消滅2段目ダメージ",
+    "MidAirAttackHavocStage3DMG": "空中攻撃・消滅3段目ダメージ",
+    "OvershockDMG": "過負荷ダメージ",
+    "ThrumOfAllSoundsAeroDMG": "千声奔流・気動ダメージ",
+    "ThrumOfAllSoundsAeroMidAirAttackHealing": "千声奔流・気動空中攻撃HP回復量",
+    "ThrumOfAllSoundsAeroMidAirAttackStage1DMG": "千声奔流・気動空中攻撃1段目ダメージ",
+    "ThrumOfAllSoundsAeroMidAirAttackStage2DMG": "千声奔流・気動空中攻撃2段目ダメージ",
+    "ThrumOfAllSoundsAeroPlungingAttackDMG": "千声奔流・気動落下攻撃ダメージ",
+    "ThrumOfAllSoundsHavocMidAirAttackStage1DMG": "千声奔流・消滅空中攻撃1段目ダメージ",
+    "ThrumOfAllSoundsHavocMidAirAttackStage2DMG": "千声奔流・消滅空中攻撃2段目ダメージ",
+    "ThrumOfAllSoundsHavocMidAirAttackStage3DMG": "千声奔流・消滅空中攻撃3段目ダメージ",
+    "ThrumOfAllSoundsHavocStage1DMG": "千声奔流・消滅1段目ダメージ",
+    "ThrumOfAllSoundsHavocStage2DMG": "千声奔流・消滅2段目ダメージ",
+    "ThrumOfAllSoundsHavocStage3DMG": "千声奔流・消滅3段目ダメージ",
+    "ThrumOfAllSoundsSilencingBladeDMG": "千声奔流・万律断刃ダメージ",
+    "ThrumOfAllSoundsSpectroStage1DMG": "千声奔流・回折1段目ダメージ",
+    "ThrumOfAllSoundsSpectroStage2DMG": "千声奔流・回折2段目ダメージ",
+    "ThrumOfAllSoundsSpectroStage3DMG": "千声奔流・回折3段目ダメージ",
+    "ThunderBaneDMG": "雷隕ダメージ"
+  },
+  "buffs": {
+    "InherentSkillDecipher": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">過負荷</span>でダメージを与えた後、目標に10スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>を付与する。</div>",
+      "name": "固有スキル: 解明"
+    },
+    "InherentSkillRegression": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">過負荷</span>を長押しして発動後、自身の共鳴スキルダメージが20%アップ、20秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "固有スキル: 帰枢"
+    }
+  },
+  "chains": {
+    "SequenceNode1CelestialIngenuity": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">基本攻撃</span>および共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流</span>発動時、中断耐性がアップ、0.5秒間持続。</div>",
+      "name": "鬼工の玲瓏"
+    },
+    "SequenceNode2ThousandfoldArtifice": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">最終戦略</span>でダメージを与えた後、目標に5スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>を付与する。</div>",
+      "name": "万千の巧み"
+    },
+    "SequenceNode3AlchemyOfWonders": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">過負荷</span>のダメージ倍率が20%アップ。</div>",
+      "name": "朽を奇へ転ず"
+    },
+    "SequenceNode4EarthquakingRumble": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">最終戦略</span>のダメージ倍率が20%アップ。</div>",
+      "name": "天地轟く声"
+    },
+    "SequenceNode5PrincipleOfChange": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">臨界共鳴</span>状態中、クリティカルダメージが20%アップ。</div>",
+      "name": "変転の理"
+    },
+    "SequenceNode6MindSDepthsInACasket": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流</span>および<span style=\"color:#ffd12f;\" class=\"font-bold\">雷隕</span>のダメージ倍率が20%アップ。</div>",
+      "name": "匣中の淵"
+    }
+  },
+  "name": "漂泊者・電導 ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">守勢</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、スタミナを消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">守勢</span>に入る。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">守勢</span>中は中断されず、受けるダメージが60%軽減され、スタミナを継続的に消費する。<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を離すと、<span style=\"color:#ffd12f;\" class=\"font-bold\">守勢</span>を終了し、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・逆転の一撃</span>を発動して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・逆転の一撃</span>を発動した直後に敵の攻撃を受けた場合、そのダメージを無効化し、目標を短時間の間停滞させる。その後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・逆転の一撃・崩解</span>を自動的に発動し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・逆転の一撃</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>2段目を発動する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・逆転の一撃・崩解</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・消滅</span>を発動する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">守勢</span>中はスタミナを消費して対応する方向へ<span style=\"color:#ffd12f;\" class=\"font-bold\">回避・瞬身</span>を発動できる。発動から一定時間の間は、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功効果を発動できる。</span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">空中攻撃・消滅</span></span><br>最大3段の連続攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このスキルの3段目を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・制敵</span>を発動する。</span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、目標を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>3段目を発動する。</span><br><br><span class=\"Title\">空中回避反撃</span></span><br>空中で<span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、スタミナを消費して落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 戈を止む"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">過負荷</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【電涌】</span>が上限に達すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>は共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">過負荷</span>に代わる。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>4段目を発動する。<br>空中でも発動可能。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">過負荷</span>を一回押しして発動すると、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。その後、<span style=\"color:#ffd12f;\" class=\"font-bold\">【電涌】</span>をすべて消費し、チーム内キャラの攻撃力が10%アップ、20秒間持続。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">過負荷</span>を長押しして発動すると、60Ptの協奏エネルギーを消費して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。その後、<span style=\"color:#ffd12f;\" class=\"font-bold\">【電涌】</span>をすべて消費し、<span style=\"color:#ffd12f;\" class=\"font-bold\">臨界共鳴</span>状態に入る。</span><br><br><span class=\"Title\">臨界共鳴</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">臨界共鳴</span>状態中、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流</span>が発動可能になり、戦闘状態中は1秒ごとに、上限の10%分の<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷霆の怒り】</span>を消費する。<br>地面で<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を一回押しすると、最大7段の連続攻撃を行う。最初3段は<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流・回折</span>を発動し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。その後の3段は<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流・消滅</span>を発動し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。最後の1段は<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流・万律断刃</span>を発動し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br>地面で<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流・気動</span>を発動し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与えて空中へと飛び上がる。<br>空中で<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を一回押しすると、最大6段の空中攻撃を行う。最初3段は<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流・消滅空中攻撃</span>を発動し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。その後の2段は<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流・気動空中攻撃</span>を発動し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与え、近くにいるチーム内全員のHPを回復する。最後の1段は<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流・気動落下攻撃</span>を発動し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。着地直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流・万律断刃</span>を発動できる。<br>空中で<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を長押しした場合も、<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流・気動落下攻撃</span>を発動できる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流</span>は命中時に<span style=\"color:#ffd12f;\" class=\"font-bold\">雷隕</span>を発動し、範囲内にいる目標に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキルダメージ</span>と見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">臨界共鳴</span>状態中、通常攻撃を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を一回押しすると、通常攻撃の段数に応じた異なる形態の<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流</span>を発動する。</span><br><br><span class=\"Title\">【電涌】の獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【電涌】</span>は最大120Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・蒼雷一閃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">基本攻撃・戈を止む</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・蒼雷を呼ぶ</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・制敵</span>でダメージを与えると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【電涌】</span>を獲得する。</span><br><br><span class=\"Title\">【雷霆の怒り】の獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【雷霆の怒り】</span>は最大100Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">臨界共鳴</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷霆の怒り】</span>を最大まで獲得する。<span style=\"color:#ffd12f;\" class=\"font-bold\">千声奔流</span>でダメージを与えた時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷霆の怒り】</span>を獲得する。</div>",
+      "name": "共鳴回路: 天機万象"
+    },
+    "introAttacks": {
+      "description": "<div>目標を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 蒼雷一閃"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">雷殛</span>を放ち、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "共鳴解放: 最終戦略"
+    },
+    "outroAttacks": {
+      "description": "<div>次に登場するキャラは、20秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">電髄</span>を獲得する。他のキャラに切り替えると、<span style=\"color:#ffd12f;\" class=\"font-bold\">電髄</span>は消える。<span style=\"color:#ffd12f;\" class=\"font-bold\">電髄</span>を所持しているキャラは、異常効果を付与した時に<span style=\"color:#ffd12f;\" class=\"font-bold\">電髄</span>を消費し、25%の全ダメージブーストを獲得、14秒間持続。他のキャラに切り替えると、この効果は消える。<br>終奏スキルを発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">臨界共鳴</span>を終了し、<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷霆の怒り】</span>をすべてリセットする。</div>",
+      "name": "終奏スキル: 雷鳴万鈞"
+    },
+    "skillAttacks": {
+      "description": "<div>穿雲索を発動して自身を目標まで引き寄せ、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・制敵</span>を発動し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃ダメージ</span>と見なされる。</div>",
+      "name": "共鳴スキル: 蒼雷を呼ぶ"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">不協和値</span>が満タン時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。</div>",
+      "name": "協和破壊・迅刀"
+    }
+  }
+}

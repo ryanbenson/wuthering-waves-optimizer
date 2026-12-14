@@ -9,7 +9,7 @@
         v-for="character in shownAvatars"
         :key="character"
         :src="characterPortraitUrl(character)"
-        :alt="getCharacterRosterDisplayName(character)"
+        :alt="characterDisplayName(character)"
         class="size-5 rounded-full bg-accent-content ring-1 ring-base-100 object-cover" />
     </span>
     <span class="truncate">{{ label }}</span>
@@ -17,11 +17,11 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed } from "vue";
 import { useEchoEquippedBy } from "../composables/useEchoEquippedBy";
 import {
   characterPortraitUrl,
-  getCharacterRosterDisplayName,
 } from "../characters/characters";
 
 const MAX_AVATARS = 3;
@@ -33,7 +33,7 @@ const props = defineProps<{
 const equippedBy = useEchoEquippedBy(() => props.echoId);
 
 const otherNames = computed(() =>
-  equippedBy.value.others.map(getCharacterRosterDisplayName),
+  equippedBy.value.others.map((key) => characterDisplayName(key)),
 );
 
 const shownAvatars = computed(() =>

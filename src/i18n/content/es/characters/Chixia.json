@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "PowPowDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "PowPowFullChargeHeavyAttackDMG": "Daño de ATQ cargado (carga completa",
+    "PowPowHeavyAttackDMG": "Daño de ATQ cargado",
+    "PowPowMidAirAttackDMG": "Daño de ATQ aéreo",
+    "PowPowStage1DMG": "Daño de 1.ª etapa",
+    "PowPowStage2DMG": "Daño de 2.ª etapa",
+    "PowPowStage3DMG": "Daño de 3.ª etapa",
+    "PowPowStage4DMG": "Daño de 4.ª etapa"
+  },
+  "buffs": {
+    "InherentSkillNumbinglySpicy": {
+      "details": "<div>Cada Balas termobáricas que acierta a un objetivo durante la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">¡DAKA DAKA!</span> incrementa el ATQ en un 1% durante 10 s, acumulándose hasta 30 veces.</div>",
+      "name": "Habilidad inherente: ¡Más picante!"
+    },
+    "InherentSkillScorchingMagazine": {
+      "details": "<div>La capacidad de Balas termobáricas aumenta en 10, el daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span> aumenta en un 50%.</div>",
+      "name": "Habilidad inherente: Cargador abrasador"
+    }
+  },
+  "chains": {
+    "SequenceNode1No1HeroPlayFan": {
+      "details": "<div>Cuando se lanza la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span>, es un golpe crítico garantizado.</div>",
+      "name": "Fanático N.º 1 del Drama de Héroe"
+    },
+    "SequenceNode2LeapingSparkles": {
+      "details": "<div>Durante la liberación de Resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamas ardientes</span>, por cada 1 objetivo derrotado, Chixia recupera 5 de de Energía de resonancia, hasta 20 cada vez.</div>",
+      "name": "Destellos saltadores"
+    },
+    "SequenceNode3EternalFlames": {
+      "details": "<div>La Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamas ardientes</span> inflige 40% más de daño a los objetivos cuyos PS están por debajo de 50%.</div>",
+      "name": "Llamas eternas"
+    },
+    "SequenceNode4HerosUltimateMove": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamas ardientes</span>, Chixia obtiene 60 Balas termobáricas y reinicia inmediatamente la REU de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Espíritu de lucha zumbante</span>.</div>",
+      "name": "Ulti del héroe"
+    },
+    "SequenceNode5TriumphantExplosions": {
+      "details": "<div>Cuando la Habilidad Inherente <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Más picante!</span> alcanza el máximo de acumulaciones, el ATQ se incrementa adicionalmente en 30%.</div>",
+      "name": "Explosiones triunfantes"
+    },
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span> aumenta la Bonif. de daño de Ataque básico de todos los personajes del equipo en un 25% durante 15 s.</div>",
+      "name": "Escena extra"
+    }
+  },
+  "name": "Chixia",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Chixia dispara hasta 4 tiros consecutivos a un solo objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Chixia entra en el estado de apuntado para un disparo más potente.<br>El disparo inflige <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Chixia consume resistencia para disparar continuamente al objetivo en el aire, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Contraataque de esquive</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de un <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> exitoso para atacar al objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Ataque normal: POW POW"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Habilidad de resonancia: ¡DAKA DAKA!</span></span><br>Mantén pulsada Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Espíritu de lucha zumbante</span> para ingresar a <span style=\"color:#ffd12f;\" class=\"font-bold\">DAKA DAKA!</span>. En este estado:<br>Chixia consume continuamente \"Balas termobáricas\" para atacar al objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado como daño de Habilidad de resonancia;<br>Toca <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span>, lo que inflige <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado como daño de Ataque básico. Luego termina \"DAKA DAKA!\";<br>· Si se han disparado 30 \"Balas termobáricas\" cuando se activa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, Chixia lanzará la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span> y terminará \"DAKA DAKA!\"<br>Chixia termina \"DAKA DAKA!\" cuando se consuman todas las \"Balas termobáricas\".<br> </span><br><br><span class=\"Title\">Habilidad de resonancia: Boom Boom</span></span><br>Chixia causa <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado como daño de Habilidad de resonancia.<br> </span><br><br><span class=\"Title\">Balas termobáricas</span></span><br>Chixia puede contener hasta 60 \"balas termobáricas\".<br>La habilidad inherente <span style=\"color:#ffd12f;\" class=\"font-bold\">Cargador abrasador</span> aumenta el máximo de \"balas termobáricas\" en 10.<br>Chixia obtiene \"Balas termobáricas\" por cada ataque normal <span style=\"color:#ffd12f;\" class=\"font-bold\">POW POW</span> al acertar.<br>Chixia obtiene \"Balas termobáricas\" al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Gran entrada</span> y la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Espíritu de lucha zumbante</span>.</div>",
+      "name": "Circuito del Forte: Balas heroicas"
+    },
+    "introAttacks": {
+      "description": "<div>Chixia hace una entrada heroica y dispara rápidamente con sus pistolas dobles al objetivo, causando <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Habilidad Intro: Gran entrada"
+    },
+    "liberationAttacks": {
+      "description": "<div>Chixia lanza disparos rápidos a los enemigos cercanos, causando <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Liberación de resonancia: Llamas ardientes"
+    },
+    "outroAttacks": {
+      "description": "<div>Chixia lanza una onda de choque que rodea al objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span> igual a 530.00% del ATQ de Chixia a los enemigos dentro del alcance.</div>",
+      "name": "Habilidad Outro: Llamas saltantes"
+    },
+    "skillAttacks": {
+      "description": "<div>Chixia desata una ráfaga de disparos, causando <span style=\"color:#fbcaad;\">Daño Fusión</span>.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Espíritu de lucha zumbante</span> tiene 2 cargas iniciales.</div>",
+      "name": "Habilidad de resonancia: Espíritu de lucha zumbante"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Pistolas"
+    }
+  }
+}

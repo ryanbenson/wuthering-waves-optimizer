@@ -1,0 +1,73 @@
+{
+  "attacks": {
+    "TuneslayerBasicAttack1DMG": "Daño de 1.ª etapa",
+    "TuneslayerBasicAttack2DMG": "Daño de 2.ª etapa",
+    "TuneslayerBasicAttack3DMG": "Daño de 3.ª etapa",
+    "TuneslayerBasicAttack4DMG": "Daño de 4.ª etapa",
+    "TuneslayerBasicAttack5DMG": "Daño de 5.ª etapa",
+    "TuneslayerDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "TuneslayerHeavyAttackDMG": "Daño de ATQ cargado",
+    "TuneslayerMidAirAttackDMG": "Daño de ATQ aéreo",
+    "UmbraBasicAttack1DMG": "Umbría: Daño del 1.º ATQ básico",
+    "UmbraBasicAttack2DMG": "Umbría: Daño del 2.º ATQ básico",
+    "UmbraBasicAttack3DMG": "Umbría: Daño del 3.º ATQ básico",
+    "UmbraDodgeCounterDMG": "Umbría: Daño de Contraataque evasivo",
+    "UmbraHeavyAttackDMG": "Umbría: Daño de ATQ cargado",
+    "UmbraPlungingAttackDMG": "Umbría: Daño de ATQ descendente"
+  },
+  "buffs": {
+    "InherentSkillMetamorph": {
+      "details": "<div>La Bonif. de Daño Destrucción aumenta en un 20% en <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleada oscura</span>.</div>",
+      "name": "Habilidad inherente: Metamorfosis"
+    }
+  },
+  "chains": {
+    "SequenceNode1CrypticInsight": {
+      "details": "<div>La Bonif. de daño de Habilidad de resonancia aumenta en 30%.</div>",
+      "name": "Visión críptica"
+    },
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Devastación</span> y la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Abismo amortiguante</span> reduce la RES a Destrucción del enemigo en 10% durante 20 s al acertar.</div>",
+      "name": "Silencio aniquilado"
+    },
+    "SequenceNode5AeonSymphony": {
+      "details": "<div>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleada oscura</span>, el <span style=\"color:#ffd12f;\" class=\"font-bold\">5.º Ataque básico</span> inflige un <span style=\"color:#fcc4db;\">Daño Destrucción</span> adicional equivalente al 50% del daño del <span style=\"color:#ffd12f;\" class=\"font-bold\">5.º Ataque básico</span>.</div>",
+      "name": "Sinfonía del Eón"
+    },
+    "SequenceNode6EbbingUndercurrent": {
+      "details": "<div>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleada oscura</span>, la Prob. CRIT de Errante aumenta un 25%.</div>",
+      "name": "Corriente subterránea"
+    }
+  },
+  "name": "Errante: Destrucción ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>«Errante: Destrucción» realiza hasta 5 ataques consecutivos, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>«Errante: Destrucción» consume resistencia para atacar, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de lanzar el Ataque cargado para lanzar el Ataque básico IV.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>«Errante: Destrucción» consume resistencia para lanzar un Ataque descendente en el aire, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una esquiva exitosa para atacar al objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.</div>",
+      "name": "Ataque normal: Cazador de melodías"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Devastación</span></span><br>Cuando \"Umbría\" está llena, mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Devastación</span> y atacar al objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>, considerado como daño de Ataque cargado.<br> </span><br><br><span class=\"Title\">Oleada oscura</span></span><br>Después de lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Devastación</span>, Errante entra en el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleada oscura</span>. En este estado:<br>El <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> es reemplazado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico mejorado</span>, que realiza hasta 5 ataques consecutivos, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>;<br>El <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> es reemplazado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado mejorado</span>;<br>Usar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado mejorado</span> para lanzar Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Hoja de golpe</span> para atacar al objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>, considerado como daño de Ataque cargado;<br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de lanzar Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Hoja de golpe</span> para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\"> Ataque básico mejorado III</span> para atacar al objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>;<br>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Hoja de ala</span> es reemplazada por la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tomador de vida</span>, transformando sonidos en cuchillas para atacar al objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br> </span><br><br><span class=\"Title\">Umbría</span></span><br>Errante puede acumular hasta 100 puntos de Umbría.<br>El ataque normal <span style=\"color:#ffd12f;\" class=\"font-bold\">Cazador de melodías</span> recupera Umbría al acertar.<br>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Hoja de ala</span> recupera Umbría al lanzar.<br>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tomador de vida</span> recupera Umbría al lanzar.<br>La Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Instante de Aniquilación</span> recupera Umbría al lanzar.</div>",
+      "name": "Circuito del Forte: Eclipse de sombra"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.</div>",
+      "name": "Habilidad Intro: Instante de Aniquilación"
+    },
+    "liberationAttacks": {
+      "description": "<div>Reúne los ecos entre las palmas de Errante para atacar a un objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.</div>",
+      "name": "Liberación de resonancia: Abismo amortiguante"
+    },
+    "outroAttacks": {
+      "description": "<div>Invoca un Campo de Destrucción para atacar a un objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span> equivalente al 143.3% de ATQ de Errante a los objetivos dentro del rango cada 2 s durante 6 s.</div>",
+      "name": "Habilidad Outro: Tejedor de sonido"
+    },
+    "skillAttacks": {
+      "description": "<div>Transforma el sonido en plumas, causando <span style=\"color:#fcc4db;\">Daño Destrucción</span>.</div>",
+      "name": "Habilidad de resonancia: Hoja de ala"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Espada"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "attacks": {
+    "HalfTruthsAimedShotDMG": "照準ダメージ",
+    "HalfTruthsChargedAimedShotDMG": "照準完全溜めダメージ",
+    "HalfTruthsDodgeCounterDMG": "回避反撃ダメージ",
+    "HalfTruthsMidAirAttackDMG": "空中攻撃",
+    "HalfTruthsStage1DMG": "1段目ダメージ",
+    "HalfTruthsStage2DMG": "2段目ダメージ",
+    "HalfTruthsStage3DMG": "3段目ダメージ",
+    "HalfTruthsStage4DMG": "4段目ダメージ",
+    "HalfTruthsStage5DMG": "5段目ダメージ",
+    "MistBulletDMG": "霧弾丸ダメージ"
+  },
+  "buffs": {
+    "InherentSkillPerfectPerformance": {
+      "details": "<div>アールトの<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>は必ずクリティカルヒットになる。この効果は30秒ごとに1回発動可能。</div>",
+      "name": "固有スキル: パーフェクトパフォーマンス"
+    }
+  },
+  "chains": {
+    "SequenceNode1TrickstersOpeningShow": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">瞬間移動トリック</span>のクールタイムが4秒減少。</div>",
+      "name": "最初のイタズラ"
+    },
+    "SequenceNode2MistweaversDebut": {
+      "details": "<div>【霧のフェイク】が継承するHPが100%アップ。【霧のフェイク】に挑発された敵を攻撃する場合、アールトの攻撃力が15%アップ。</div>",
+      "name": "霧の手品"
+    },
+    "SequenceNode3HazeyTransition": {
+      "details": "<div>アールトの<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>、または<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>が【スパイラル】を通ると、弾を追加で2発生成し、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>、または<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>の50%のダメージを与える。</div>",
+      "name": "転々とフェイドアウト"
+    },
+    "SequenceNode4BlakeBloomforFinale": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">霧弾丸</span>のダメージが30%アップ、共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">霧の潜行</span>状態で受けるダメージが30%ダウン。</div>",
+      "name": "終幕の黒花"
+    },
+    "SequenceNode5ApplauseoftheLost": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">霧の潜行</span>状態へ移行すると、アールトの与える気動ダメージが25%アップ、6秒間持続。</div>",
+      "name": "迷いし者の喝采"
+    },
+    "SequenceNode6BrokersSecrets": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">霧中の花</span>がクリティカル8%アップの効果を追加、重撃が【虚実の門】を通ると、ダメージがさらに50%アップ。</div>",
+      "name": "舞台裏の商売人"
+    }
+  },
+  "name": "アールト",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大5段で、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。4段目は前方に【スパイラル】を生成、【スパイラル】は1.5秒間存在する。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>照準モードになり、より強力な弾を撃てる。<br>溜め完了後は強力な射撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して空中から射撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、敵を攻撃して<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 真偽"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>アールトが【スパイラル】または【虚実の門】を通過するたびに、<span style=\"color:#ffd12f;\" class=\"font-bold\">【霧の潜行】</span>状態に入る。<br> </span><br><br><span class=\"Title\">霧の潜行</span></span><br>·移動速度アップ；<br>·継続的に【ドロップ】を消費し、【ドロップ】を1Pt消費するたびに、共鳴スキル【霧弾丸】1発生成。<br> </span><br><br><span class=\"Title\">ドロップ獲得方法</span></span><br>【ドロップ】は最大6Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>が【スパイラル】を通過して敵に命中すると、【ドロップ】を1Pt獲得</div>",
+      "name": "共鳴回路: 霧の援護"
+    },
+    "introAttacks": {
+      "description": "<div>アールトが読めない行動を取り、連続射撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 実否"
+    },
+    "liberationAttacks": {
+      "description": "<div>前方に【虚実の門】を生成し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。さらに弾を【虚実の門】を通過させると、その攻撃力がアップ。【虚実の門】は10秒間持続。</div>",
+      "name": "共鳴解放: 霧中の花"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに23%の気動ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "終奏スキル: 霧解"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">霧のフェイク</span></span><br>【霧のフェイク】1体と【スパイラル】を生成し、【霧のフェイク】に周りの敵を挑発させる。霧のフェイクのHPはアールトのHPの一部を継承する。霧のフェイクの周りに霧弾丸を6発生成し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">霧弾丸</span></span><br><span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。</div>",
+      "name": "共鳴スキル: 瞬間移動トリック"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・拳銃"
+    }
+  }
+}

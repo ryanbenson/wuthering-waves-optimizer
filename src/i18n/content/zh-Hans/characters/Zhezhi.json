@@ -1,0 +1,70 @@
+{
+  "attacks": {
+    "CreationsZenithDMG": "极意·神来之笔伤害",
+    "InklitSpiritDMG": "墨鹤伤害",
+    "NormalAttackDodgeCounterDMG": "闪避反击伤害",
+    "NormalAttackStage1DMG": "第一段伤害",
+    "NormalAttackStage2DMG": "第二段伤害",
+    "NormalAttackStage3DMG": "第三段伤害",
+    "StrokeOfGeniusDMG": "神来之笔伤害"
+  },
+  "buffs": {
+    "InherentSkillCalligraphersTouch": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神来之笔</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">极意·神来之笔</span>时，攻击提升6%，可叠加3层，持续27秒。</div>",
+      "name": "固有技能: 挥毫"
+    }
+  },
+  "chains": {
+    "SequenceNode1BrushworkFinish": {
+      "details": "<div>折枝施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">极意·神来之笔</span>时，回复15点共鸣能量，且自身暴击提升10%，持续27秒。</div>",
+      "name": "骨法用笔"
+    },
+    "SequenceNode3ReflectionsGrace": {
+      "details": "<div>折枝施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">以形写神</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神来之笔</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">极意·神来之笔</span>时，攻击提升15%，可叠加3层，持续27秒。</div>",
+      "name": "应物象形"
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>折枝施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">虚实境趣</span>时，队伍中角色攻击提升20%，持续30秒。</div>",
+      "name": "随类赋彩"
+    },
+    "SequenceNode5CompositionsClue": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">虚实境趣</span>持续期间，每召唤3只<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鹤</span>，会额外召唤1只<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鹤</span>进行协同攻击，能造成等同于墨鹤140%的伤害，此次伤害为普攻伤害，该伤害不会触发召唤墨鹤的效果。</div>",
+      "name": "经营位置"
+    },
+    "SequenceNode6InfiniteLegacy": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神来之笔</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">极意·神来之笔</span>时，会额外召唤一只<span style=\"color:#ffd12f;\" class=\"font-bold\">白鹤</span>，能造成等同于共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神来之笔</span>120%的伤害，此次伤害为普攻伤害。</div>",
+      "name": "传移摹写"
+    }
+  },
+  "name": "折枝",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多3段的连续攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br>重击不会打断普攻段数。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力在空中进行最多2段的连续攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</div>",
+      "name": "常态攻击: 轻云淡墨"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">鹤影</span></span><br>折枝施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">以形写神</span>或重击<span style=\"color:#ffd12f;\" class=\"font-bold\">构形</span>时，消耗【灵韵】可召唤<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影</span>分为<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影·左</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影·中</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影·右</span>三种，每种最多存在1幅，持续15秒。<br> </span><br><br><span class=\"Title\">重击·构形</span></span><br>进行下述5种操作时，可消耗耐力施放该技能攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>后一定时间内长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span><br>·施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">以形写神</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span><br>·施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神来之笔</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">极意·神来之笔</span>后一定时间内长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span><br>·处于空中状态时长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span><br>·成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span><br>若施放时折枝至少拥有30点【灵韵】，则消耗30点【灵韵】在场上召唤<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影·中</span>。<br> </span><br><br><span class=\"Title\">共鸣技能·神来之笔</span></span><br>折枝附近存在<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影</span>时，共鸣技能替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">神来之笔</span>。施放时：<br>·移动到<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影</span>的位置并将它清除，然后召唤白鹤攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，此次伤害为普攻伤害。若移动到处于空中的<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影</span>，可重置空中闪避次数。<br>·获得1层【极意】，持续8秒，可叠加2层。<br>·可在空中施放。<br> </span><br><br><span class=\"Title\">共鸣技能·极意·神来之笔</span></span><br>折枝附近存在<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影</span>，且【极意】层数为2时，<span style=\"color:#ffd12f;\" class=\"font-bold\">神来之笔</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">极意·神来之笔</span>。施放时：<br>·移除全部【极意】。<br>·移动到<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影</span>的位置并将它清除，然后召唤白鹤攻击目标，造成更高的<span style=\"color:#a2fbfc;\">冷凝伤害</span>，此次伤害为普攻伤害，并且让折枝的普攻伤害加成提升18%，持续27秒。若移动到处于空中的<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影</span>，可重置空中闪避次数。<br>·可在空中施放。<br> </span><br><br><span class=\"Title\">【灵韵】获取规则</span></span><br>【灵韵】上限为90点。<br>常态攻击造成伤害可回复【灵韵】。<br>施放变奏技能可回复【灵韵】。</div>",
+      "name": "共鸣回路: 妙笔丹青"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</div>",
+      "name": "变奏技能: 柔翰生辉"
+    },
+    "liberationAttacks": {
+      "description": "<div>折枝召唤<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鹤</span>协助战斗。<br>可以在空中施放。<br> </span><br><br><span class=\"Title\">墨鹤</span></span><br>队伍中在场角色造成伤害时，会召唤<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鹤</span>对目标进行协同攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，此次伤害为普攻伤害。<br>·造成伤害的接下来3秒内，每秒可召唤1只<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鹤</span>，该效果每秒可触发1次。墨鹤造成的伤害不会触发该效果。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鹤</span>每秒最多召唤1只，共可召唤21只。<br>·效果持续30秒，或持续至<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鹤</span>达到最大召唤数。</div>",
+      "name": "共鸣解放: 虚实境趣"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登场角色冷凝伤害加深20%，共鸣技能伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。</div>",
+      "name": "延奏技能: 提白"
+    },
+    "skillAttacks": {
+      "description": "<div>造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。若折枝至少拥有60点【灵韵】，则会消耗60点【灵韵】，召唤<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影·左</span>以及<span style=\"color:#ffd12f;\" class=\"font-bold\">鹤影·右</span>。<br>·在地面短按时，鹤影会召唤在地面。<br>·在地面长按或空中短按时，鹤影会召唤在空中。</div>",
+      "name": "共鸣技能: 以形写神"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·音感仪"
+    }
+  }
+}

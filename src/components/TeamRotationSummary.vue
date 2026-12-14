@@ -192,6 +192,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useTeamRotationsStore } from "../stores/teamRotations";
@@ -200,7 +201,6 @@ import { useInventoryStore } from "../stores/inventory";
 import { useSettingsStore } from "../stores/settings";
 import { rotationLength, type RotationTiming } from "../calculator/rotationTiming";
 import FrameDataNote from "./FrameDataNote.vue";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import { getWeaponByName } from "../weapons/weapons";
 import enemiesCatalog, { type Enemy } from "../enemies/index";
 import { displayDamage, displayInt, displayPercentage } from "../utils/numbers";
@@ -251,7 +251,7 @@ const damageMetric = ref<ChartDamageMetric>(
 const team = computed(() => teamRotationsStore.getTeamById(props.teamId));
 
 function displayName(characterId: string) {
-  return getCharacterRosterDisplayName(characterId);
+  return characterDisplayName(characterId);
 }
 
 function characterImage(characterId: string) {

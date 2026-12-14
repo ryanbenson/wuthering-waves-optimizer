@@ -1,0 +1,81 @@
+{
+  "attacks": {
+    "CogitationModelDMG": "사고의 배열 피해",
+    "DecipherDMG": "해답 피해",
+    "DivergenceDMG": "하나의 이치 피해",
+    "LawofReignsDMG": "만물의 법칙 피해",
+    "PivotImpaleStage1DMG": "논리 · 간파 1단 피해",
+    "PivotImpaleStage2DMG": "논리 · 간파 2단 피해",
+    "PivotImpaleStage3DMG": "논리 · 간파 3단 피해",
+    "ProbeDodgeCounterDMG": "회피 반격 피해",
+    "ProbeMidAirAttackDMG": "공중 공격 피해",
+    "ProbeStage1DMG": "1단 피해",
+    "ProbeStage2DMG": "2단 피해",
+    "ProbeStage3DMG": "3단 피해",
+    "ProbeStage5DMG": "5단 피해",
+    "RevampDMG": "해체와 재구성 피해"
+  },
+  "buffs": {
+    "InherentSkillKnowing": {
+      "details": "<div>공명 스킬 발동 시, 전도 피해 보너스가 5% 증가되고, 8초간 지속되며, 최대 4스택 중첩이 가능하다</div>",
+      "name": "고유 스킬: 예지"
+    }
+  },
+  "chains": {
+    "SequenceNode1ProdigyofProteges": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 법칙</span> 발동 시, 추가로 6개의 회선 매트릭스를 생성하여 목표를 공격하고, 피해 배율은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 법칙</span>의 8%에 해당하며, 해당 피해는 공명 해방 피해로 적용된다</div>",
+      "name": "청출어람"
+    },
+    "SequenceNode2TracesofPredecessors": {
+      "details": "<div>공명 스킬 혹은 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">사고의 배열</span> 발동 시, 자신의 크리티컬 피해가 30% 증가되며, 8초간 지속된다</div>",
+      "name": "선구자의 발자취"
+    },
+    "SequenceNode3RuinsofAncient": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">사고의 배열</span> 발동 후, 다음 효과를 얻을 수 있다. <br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">해답</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">기본 추론</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">하나의 이치</span> 혹은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 법칙</span>의 피해가 63% 증가되며, 24초간 지속되고, 최대 5회 발생할 수 있다</div>",
+      "name": "고대 유적지"
+    },
+    "SequenceNode4VesselofRebirth": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">사고의 배열</span> 발동 시, 파티 내 캐릭터의 공명 해방 피해 보너스가 25% 증가되며, 30초간 지속된다</div>",
+      "name": "육체 재구성"
+    },
+    "SequenceNode5EndofStars": {
+      "details": "<div>반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">연쇄 법칙</span> 피해 배율이 222% 증가되며, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">사고의 배열</span> 피해 배율이 100% 상승된다</div>",
+      "name": "뭇별의 가장자리"
+    },
+    "SequenceNode6SolaceoftheOrdinary": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">사고의 배열</span> 발동 시 획득한 판타지 큐브를 강화하고, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 법칙</span> 피해 배율을 76% 상승시킨다</div>",
+      "name": "도시의 연기"
+    }
+  },
+  "name": "상리요",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 5단 연속 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 토론"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">공명 스킬 · 해답</span></span><br>「연산 효과」 100pt 도달 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">기본 추론</span>이 <span style=\"color:#ffd12f;\" class=\"font-bold\">해답</span>으로 대체된다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">해답</span> 발동 시, 「연산 효과」 100pt를 소모하여 목표를 공격하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 해당 피해는 공명 해방 피해로 적용된다.<br> </span><br><br><span class=\"Title\">공명 스킬 · 만물의 법칙</span></span><br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">통찰</span> 상태 기간 「강력 연산 효과」 5pt 도달 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">하나의 이치</span>가 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 법칙</span>으로 대체된다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 법칙</span> 발동 시, 「강력 연산 효과」 5pt를 소모하여 목표를 공격하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 해당 피해는 공명 해방 피해로 적용된다.<br> </span><br><br><span class=\"Title\">공중 공격 · 해체와 재구성</span></span><br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">해답</span> 혹은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">하나의 이치</span> 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 스태미나를 소모하여 공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">해체와 재구성</span>을 발동하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 해당 피해는 공명 해방 피해로 적용된다.<br> </span><br><br><span class=\"Title\">「연산 효과」 획득 규칙</span></span><br>「연산 효과」 최대 누적 가능: 100pt<br>기본 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">토론</span>으로 목표 명중 시 「연산 효과」를 회복한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">기본 추론</span>으로 목표 명중 시 「연산 효과」를 회복한다.<br> </span><br><br><span class=\"Title\">「강력 연산 효과」 획득 규칙</span></span><br>「강력 연산 효과」 최대 누적 가능: 5pt<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">통찰</span> 상태 기간 동안:<br>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">논리 · 간파 1단</span>으로 목표 명중 시 「강력 연산 효과」 1pt를 회복한다.<br>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">논리 · 간파 2단, 3단</span>으로 목표 명중 시 「강력 연산 효과」 2pt를 회복한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">하나의 이치</span> 발동 시 「강력 연산 효과」 2pt를 회복한다.<br>공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">해체와 재구성</span>으로 목표 명중 시 「강력 연산 효과」 3pt를 회복한다.<br>회피 반격 <span style=\"color:#ffd12f;\" class=\"font-bold\">탐구의 관점</span>으로 목표 명중 시 「강력 연산 효과」 2pt를 회복한다</div>",
+      "name": "공명 회로: 이론의 일치"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 진리"
+    },
+    "liberationAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#ebb0ff;\"> 전도 피해</span>를 입히며, <span style=\"color:#ffd12f;\" class=\"font-bold\">통찰</span> 상태에 진입한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">통찰</span> 상태:<br>· 판타지 큐브 3개를 획득하게 되며, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 법칙</span>을 발동할 시 판타지 큐브 1개를 소모하게 되고, 모든 판타지 큐브가 소진되면 <span style=\"color:#ffd12f;\" class=\"font-bold\">통찰</span> 상태가 종료된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>은 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">논리 · 간파</span>로 대체되며, 최대 3단 연속 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">기본 추론</span>이 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">하나의 이치</span>로 대체되며 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>이 회피 반격 <span style=\"color:#ffd12f;\" class=\"font-bold\">탐구의 관점</span>으로 대체되며, 해당 피해는 공명 해방 피해로 적용된다</div>",
+      "name": "공명 해방: 사고의 배열"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>으로 목표 명중 시, 상리요가 목표를 공격하여 상리요 공격력의 237.63%에 해당하는 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다. 8초간 지속되고, 2초마다 1회 발생할 수 있으며, 최대 3회 발생할 수 있다</div>",
+      "name": "반주 스킬: 연쇄 법칙"
+    },
+    "skillAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "공명 스킬: 기본 추론"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권갑"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "attacks": {
+    "BasicAttack1DMG": "SCH von Standardangriff I",
+    "BasicAttack2DMG": "SCH von Standardangriff II",
+    "BasicAttack3DMG": "SCH von Standardangriff III",
+    "BasicAttack4DMG": "SCH von Standardangriff IV",
+    "DodgeCounterDMG": "Ausweichangriff",
+    "MidAirAttack1DMG": "SCH von Phase I des Luftangriffs",
+    "MidAirAttack2DMG": "SCH von Phase II des Luftangriffs",
+    "MidAirAttack3DMG": "SCH von Phase III des Luftangriffs",
+    "MidAirAttack4DMG": "SCH von Phase IV des Luftangriffs",
+    "MidAirHeavyAttackDMG": "Schwerer Angriff in der Luft"
+  },
+  "buffs": {
+    "InherentSkillSecretStrategist": {
+      "details": "<div>Wenn Changli Standardangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick: Eroberung</span> oder Standardangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick: Aufladung</span> einsetzt, wird Changlis Fusion-SCH-Bonus für jeden Stapel Entflammung um 5% erhöht.</div>",
+      "name": "Angeborener Skill: Geheimer Stratege"
+    },
+    "InherentSkillSweepingForce": {
+      "details": "<div>Wenn Changli den Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Flammendes Opfer</span> oder die Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Glanz der Treue</span> einsetzt, wird Changlis Fusion-SCH-Bonus um 20% erhöht, und Changli ignoriert beim Verursachen von Schaden 15% der VTD des Ziels.</div>",
+      "name": "Angeborener Skill: Durchschlagende Kraft"
+    }
+  },
+  "chains": {
+    "SequenceNode1HiddenThoughts": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Dreifache Flammen</span> oder Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Flammendes Opfer</span> erhöhen den von Changli verursachten SCH um 10% und ihre Unterbrechungsresistenz.</div>",
+      "name": "Verborgene Gedanken"
+    },
+    "SequenceNode2PursuitofDesires": {
+      "details": "<div>Entflammung erhöht Changlis Krit. Rate um 25% für 8s.</div>",
+      "name": "Verfolgung von Wünschen"
+    },
+    "SequenceNode3LearnedSecrets": {
+      "details": "<div>Der SCH von Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Glanz der Treue</span> wird um 80% erhöht.</div>",
+      "name": "Erlernte Geheimnisse"
+    },
+    "SequenceNode4PolishedWords": {
+      "details": "<div>Intro-Skill erhöht den ANG aller Teammitglieder um 20% für 30s.</div>",
+      "name": "Polierte Worte"
+    },
+    "SequenceNode5SacrificedGains": {
+      "details": "<div>Der Multiplikator vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Flammendes Opfer</span> wird um 50% erhöht und der verursachte Schaden wird um 50% erhöht.</div>",
+      "name": "Geopferte Gewinne"
+    },
+    "SequenceNode6RealizedPlans": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Dreifache Flammen</span>, Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Flammendes Opfer</span> oder Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Glanz der Treue</span> ignorieren beim Verursachen von Schaden zusätzlich 40% der VTD des Ziels.</div>",
+      "name": "Verwirklichte Pläne"
+    }
+  },
+  "name": "Changli",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Führt bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursachen.<br>Tritt beim Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">4. Angriff des Boden-Standardangriffs</span> in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick</span> ein, hält 12s.</span><br><br><span class=\"Title\">Luftangriff</span></span><br>Verbraucht Ausdauer und führt bis zu 4 aufeinanderfolgende Angriffe in der Luft aus, wobei <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursacht wird.<br>Tritt beim Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">4. Angriff des Luftangriffs</span> in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick</span> ein, hält 12s.</span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Halte <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> auf dem Boden gedrückt und verbraucht Ausdauer, um einen Angriff nach oben auszuführen, der <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursacht. Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> innerhalb einer gewissen Zeit, um den <span style=\"color:#ffd12f;\" class=\"font-bold\">3. Angriff des Luftangriffs</span> auszuführen.</span><br><br><span class=\"Title\">Schwerer Angriff aus der Luft</span></span><br>Kurz nach dem Gedrückthalten von <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> in der Luft oder dem Verwenden von Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick: Aufladung</span>, verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> und verbrauche Ausdauer, um einen Sturzangriff auszuführen, der <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursacht. Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> innerhalb einer gewissen Zeit, um den <span style=\"color:#ffd12f;\" class=\"font-bold\">3. Angriff des Standardangriffs</span> auszuführen.</span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen, wobei <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursacht wird.</div>",
+      "name": "Normaler Angriff: Lodernde Erleuchtung"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Schwerer Angriff: Flammendes Opfer</span></span><br>Verfügt Changli über 4 Stapel Entflammung beim Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff</span>, verbraucht sie alle Stapel Entflammung, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Flammendes Opfer</span> einzusetzen, wobei <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursacht wird, der als Resonanzskill-SCH gilt.<br>Während des Wirkens der <span style=\"color:#ffd12f;\" class=\"font-bold\">Entflammung</span> wird der Schaden, den Changli erleidet, um 40% reduziert.</span><br><br><span class=\"Title\">Entflammung</span></span><br>Changli kann bis zu 4 Stapel Entflammung erhalten.<br>Changli erhält 1 Stapel Entflammung für jeden Treffer mit Standardangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick: Eroberung</span>.<br>Changli erhält 1 Stapel Entflammung für jeden Treffer mit Standardangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick - Aufladung</span>.<br>Changli erhält 4 Stapel Entflammung für jede Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Glanz der Treue</span>.</div>",
+      "name": "Kraftkreislauf: Flammendes Opfer"
+    },
+    "introAttacks": {
+      "description": "<div>Changli taucht in der Luft auf, greift das Ziel an und tritt in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick</span> ein, hält 12s.</div>",
+      "name": "Intro-Skill: Befolgung der Regeln"
+    },
+    "liberationAttacks": {
+      "description": "<div>Verursache <span style=\"color:#fbcaad;\">Fusion-SCH</span> bei nahegelegenen Zielen, erhalte 4 Stapel von Entflammung und tritt in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Feuerfeder</span> ein.<br>Kann in der Luft eingesetzt werden.</span><br><br><span class=\"Title\">Feuerfeder</span></span><br>Wenn Changli innerhalb von 10 Sekunden den Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Flammendes Opfer</span> ausführt, wird ihr ANG um 25% erhöht, danach endet der Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Feuerfeder</span>.</div>",
+      "name": "Resonanzbefreiung: Glanz der Treue"
+    },
+    "outroAttacks": {
+      "description": "<div>Erhöht den Fusion-SCH des Resonators, der als nächstes einzuwechseln ist, um 20% und seinen Resonanzbefreiungs-SCH um 25%. Dauer: 10 Sekunden oder bis er ausgewechselt wird.</div>",
+      "name": "Outro-Skill: Strategie der Dualität"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Wahrer Blick: Fang</span></span><br>Nach dem Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> stürzt Changli auf den Feind und tritt in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick</span>ein, hält 12s. Am Ende führt sie einen Sturzangriff aus und verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span>.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick: Fang</span> hat anfänglich 2 Versuche und kann bis zu 2 Mal verwendet werden. Die Anzahl der Versuche wird alle 12s um 1 erhöht.<br>Kann in der Luft eingesetzt werden.</span><br><br><span class=\"Title\">Standardangriff: Wahrer Blick - Eroberung</span></span><br>Während des <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahren Blicks</span> kann Changli durchs Verwenden von <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> auf dem Boden <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick: Eroberung</span> einsetzen, wobei sie auf den Feind stürzt und <span style=\"color:#fbcaad;\">Fusion-SCH verursacht</span>, der als Resonanzskill-SCH gilt. Nach dem Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahren Blick: Eroberung</span> wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick</span> beendet.</span><br><br><span class=\"Title\">Standardangriff: Wahrer Blick: Aufladung</span></span><br>Während des <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahren Blicks</span> kann Changli durchs <span style=\"color:#ffd12f;\" class=\"font-bold\">Springen</span> oder Verwenden von <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> in der Luft <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick: Aufladung</span> einsetzen, wobei sie auf den Feind stürzt und <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursacht, der als Resonanzskill-SCH gilt. Nach dem Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahren Blick: Aufladung</span> wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick</span> beendet.</div>",
+      "name": "Resonanzskill: Dreifache Flammen"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Schwert"
+    }
+  }
+}

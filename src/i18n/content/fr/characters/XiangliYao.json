@@ -1,0 +1,81 @@
+{
+  "attacks": {
+    "CogitationModelDMG": "Dégâts Modèle de Cogitation",
+    "DecipherDMG": "Dégâts : Décryptage",
+    "DivergenceDMG": "Dégâts : Divergence",
+    "LawofReignsDMG": "Dégâts : Règle suprême",
+    "PivotImpaleStage1DMG": "Dégât I : Pivot-Empalement",
+    "PivotImpaleStage2DMG": "Dégât II : Pivot-Empalement",
+    "PivotImpaleStage3DMG": "Dégât III : Pivot-Empalement",
+    "ProbeDodgeCounterDMG": "Dégât Contre-attaque d'esquive",
+    "ProbeMidAirAttackDMG": "Dégât Attaque aérienne",
+    "ProbeStage1DMG": "Dégât (I)",
+    "ProbeStage2DMG": "Dégât (II)",
+    "ProbeStage3DMG": "Dégât (III)",
+    "ProbeStage5DMG": "Dégât (V)",
+    "RevampDMG": "Dégâts : Révision"
+  },
+  "buffs": {
+    "InherentSkillKnowing": {
+      "details": "<div>Quand vous lancez la Compétence résonatrice, le bonus de Dégâts Electro augmente de 5% pendant 8 secondes. Cet effet peut être cumulé 4 fois.</div>",
+      "name": "Compétence essentielle: Savoir"
+    }
+  },
+  "chains": {
+    "SequenceNode1ProdigyofProteges": {
+      "details": "<div>Quand vous lancez la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Règle suprême</span>, vous obtenez 6 Matrices de convolution supplémentaires qui attaquent l'ennemi. Le multiplicateur de dégât est équivalent à 8% de celui de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Règle suprême</span>. Ce dégât est celui de la Libération résonatrice.</div>",
+      "name": "Protégé prodigieux"
+    },
+    "SequenceNode2TracesofPredecessors": {
+      "details": "<div>Quand vous lancez les Compétences résonatrices ou la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Modèle de Cogitation</span> », les dégâts critiques augmentent de 30% pendant 8 secondes.</div>",
+      "name": "Traces des prédécesseurs"
+    },
+    "SequenceNode3RuinsofAncient": {
+      "details": "<div>Après avoir lancé la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Modèle de Cogitation</span> », les dégâts des Compétences résonatrices « <span style=\"color:#ffd12f;\" class=\"font-bold\">Décryptage</span> », « <span style=\"color:#ffd12f;\" class=\"font-bold\">Déduction</span> », « <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergence</span> » ou « <span style=\"color:#ffd12f;\" class=\"font-bold\">Règle suprême</span> » augmentent de 63%. L'effet peut être déclenché au maximum 5 fois et il dure 24 secondes.</div>",
+      "name": "Anciens vestiges"
+    },
+    "SequenceNode4VesselofRebirth": {
+      "details": "<div>Quand vous lancez la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Modèle de Cogitation</span> », le bonus de Dégâts de la Libération résonatrice de tous les membres de l'équipe augmente de 25% pendant 30 secondes.</div>",
+      "name": "Vaisseau de la Renaissance"
+    },
+    "SequenceNode5EndofStars": {
+      "details": "<div>Le multiplicateur des dégâts de la Compétence d'Outro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Règle de Chaîne</span> » augmente de manière additionnel de 222%. Le multiplicateur de Dégâts de la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Modèle de cogitation</span> » augmente de 100%.</div>",
+      "name": "Frontière des étoiles"
+    },
+    "SequenceNode6SolaceoftheOrdinary": {
+      "details": "<div>Renforcer les Hypercubes obtenus pendant la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Modèle de Cogitation</span> ». Augmenter le multiplicateur de dégâts de la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Règle suprême</span> » de 76%.</div>",
+      "name": "Confort quotidien"
+    }
+  },
+  "name": "Xiangli Yao",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Effectuer jusqu'à 5 attaques consécutives et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer des points d'Endurance pour effectuer une attaque qui inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour effectuer une Attaque plongeante qui inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Appuyez sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie pour attaquer la cible. Cette attaque inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</div>",
+      "name": "Attaques normales: Sonder"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Compétence résonatrice - Décryptage</span></span><br>Quand vous avez 100 points de « Capacité », la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Déduction</span> » est remplacée par  le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Décryptage</span> ».<br>Quand vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Décryptage</span> », vous consommez 100 points de « Capacité » pour attaquer l'ennemi et infligez des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>, qui sont considérés comme ceux de la Libération résonatrice.<br> </span><br><br><span class=\"Title\">Compétence résonatrice - Règle suprême</span></span><br>En état de la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuition</span>, quand vous avez 5 points de Capacité de Performance, la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergence</span> » est remplacée par la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Règle suprême</span>.<br>Quand vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Règle suprême</span> », vous consommez 5 points de « Capacité de Performance » pour attaquer la cible et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>, qui sont considérés comme ceux de la Libération résonatrice.<br> </span><br><br><span class=\"Title\">Attaque aérienne - Révision</span></span><br>Peu après avoir lancé la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Décryptage</span> ou la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergence</span>, appuyez sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> en consommant des points d'Endurance pour effectuer l'Attaque aérienne <span style=\"color:#ffd12f;\" class=\"font-bold\">Révision</span> et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>, qui sont considérés comme ceux de la Libération résonatrice.<br> </span><br><br><span class=\"Title\">Règles d'obtenir la « Capacité »</span></span><br>Xiangli Yao peut obtenir jusqu'à 100 points de Capacité.<br>Vous récupérez la « Capacité » quand l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Sonder</span> » touche la cible. <br>Vous récupérez la « Capacité » quand la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Déduction</span> » touche la cible. <br> </span><br><br><span class=\"Title\">Règles d'obtenir la « Capacité de Performance »</span></span><br>Xiangli Yao peut obtenir jusqu'à 5 points de « Capacité de Performance ».<br>En état de la Libération résonatrice : « <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuition</span> »<br>- Obtenir 1 point de « Capacité de Performance » quand l'Attaque normale I de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Pivot - Empalement</span> » touche la cible.<br>Obtenir 2 points de « Capacité de Performance » quand <span style=\"color:#ffd12f;\" class=\"font-bold\">l'Attaque normale II et l'Attaque normale III de Pivot - Empalement</span> touchent la cible.<br>Obtenir 2 points de « Capacité de Performance » quand vous lancez la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergence</span>.<br>Obtenir 3 points de « Capacité de Performance » quand l'Attaque aérienne « <span style=\"color:#ffd12f;\" class=\"font-bold\">Révision</span> » touche la cible.<br>Obtenir 2 points de « Capacité de Performance » quand la Contre-attaque d'esquive <span style=\"color:#ffd12f;\" class=\"font-bold\">Insondable</span> touche la cible.</div>",
+      "name": "Forte Circuit: Toujours à la recherche"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer la cible et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</div>",
+      "name": "Compétence d'Intro: Principe"
+    },
+    "liberationAttacks": {
+      "description": "<div>Attaquer la cible et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>. Entrer en état d' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuition</span> ».<br>En état d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Intuition</span> :<br>-Obtenir 3 Hypercubes. Chaque fois vous lancez la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Règle suprême</span>, vous consommez 1 Hypercube(s). L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Intuition</span> se termine une fois que tous les Hypercubes sont consommés.<br>- L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> et l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> sont remplacées par l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Pivot-Empalement</span>, qui effectue jusqu'à 3 attaques consécutives et inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br>-La Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Déduction</span> est remplacée par la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergence</span>, qui inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br>-La <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span> est remplacée par la Contre-attaque d'esquive - <span style=\"color:#ffd12f;\" class=\"font-bold\"> Insondable</span>. Ces dégâts sont considérés comme ceux de la Libération résonatrice.</div>",
+      "name": "Libération résonatrice: Modèle de cogitation"
+    },
+    "outroAttacks": {
+      "description": "<div>Lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> du personnage qui entrera dans le combat atteint la cible, Xiangli Yao invoque un rayon laser pour attaquer et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span> équivalents à 237.63% son ATQ. Cet effet dure 8 secondes et il peut être déclenché une fois toutes les 2 secondes, jusqu'à 3 fois.</div>",
+      "name": "Compétence d'Outro: Règle de Chaîne"
+    },
+    "skillAttacks": {
+      "description": "<div>Attaquer la cible et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</div>",
+      "name": "Compétence résonatrice: Déduction"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Gantelets"
+    }
+  }
+}

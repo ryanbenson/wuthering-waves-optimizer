@@ -1,0 +1,99 @@
+{
+  "attacks": {
+    "AbsoluteFullnessDMG": "Dégâts Plénitude absolue",
+    "AbsoluteFullnessHealing": "Soin Plénitude absolue",
+    "ArcBeyondtheEdgeDMG": "Dégâts Arc au-delà des limites",
+    "ArcBeyondtheEdgeHealing": "Soin Arc au-delà des limites",
+    "ClosingRefrainDMG": "Dégâts Refrain final",
+    "EnhancedArcBeyondtheEdgeDMG": "Dégâts Arc au-delà des limites renforcé",
+    "EnhancedMoonbowBasicAttack1DMG": "Dégâts Arc lunaire renforcé Attaque normale I",
+    "EnhancedMoonbowBasicAttack2DMG": "Dégâts Arc lunaire renforcé Attaque normale II",
+    "EnhancedMoonbowBasicAttack3DMG": "Dégâts Arc lunaire renforcé Attaque normale III",
+    "EnhancedMoonbowDodgeCounterDMG": "Dégâts de Arc lunaire Contre-attaque d'esquive",
+    "FluxMoonbowDMG": "Dégâts Flux - Arc lunaire",
+    "FluxMoonringDMG": "Dégâts Flux - Anneau lunaire",
+    "FullMoonDomainHealing": "Soin Domaine de la pleine lune",
+    "MidairAttack": "Attaque aérienne",
+    "MoonbowBasicAttack1DMG": "Dégâts Arc lunaire Attaque normale I",
+    "MoonbowBasicAttack1Healing": "Soin Arc lunaire Attaque normale I",
+    "MoonbowBasicAttack2DMG": "Dégâts Arc lunaire Attaque normale II",
+    "MoonbowBasicAttack2Healing": "Soin Arc lunaire Attaque normale II",
+    "MoonbowBasicAttack3DMG": "Dégâts Arc lunaire : Attaque normale III",
+    "MoonbowBasicAttack3Healing": "Soin Arc lunaire Attaque normale III",
+    "MoonbowDodgeCounterDMG": "Dégâts Arc lunaire Contre-attaque d'esquive",
+    "MoonbowDodgeCounterHealing": "Soin Arc lunaire Contre-attaque d'esquive",
+    "MoonringBasicAttack1DMG": "Dégâts Anneau lunaire - Attaque normale I",
+    "MoonringBasicAttack2DMG": "Dégâts Anneau lunaire - Attaque normale II",
+    "MoonringBasicAttack3DMG": "Dégâts Anneau lunaire - Attaque normale II",
+    "MoonringDodgeCounter": "Anneau lunaire : Contre-attaque d'esquive",
+    "PulseofOriginsDMG": "Pulsation des origines",
+    "UnfinishedRefrainDMG": "Dégâts Refrain inachevé"
+  },
+  "buffs": {
+    "InherentSkillDerivation": {
+      "details": "<div>Lorsque la Compétence d'Intro ou la Libération résonatrice d'Iuno est lancée, elle obtient 5 points de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Bénédiction de la blafarde lumière</span> ».</div>",
+      "name": "Compétence essentielle: Dérivation"
+    },
+    "InherentSkillWaxingAscent": {
+      "details": "<div>Chaque fois que l'Attaque normale, l'Attaque lourde, la Contre-attaque d'esquive, la Compétence résonatrice, la Libération résonatrice ou la Compétence d'Intro d'Iuno est lancée, elle obtient 1 bouclier équivalent à 32% de son ATQ. L'effet dure 15 seconde(s). Ce bouclier ne sera pas transféré au prochain membre actif.</div>",
+      "name": "Compétence essentielle: Ascension croissante"
+    }
+  },
+  "chains": {
+    "SequenceNode1WaxorWaneAllGildtheBough": {
+      "details": "<div>L'ATQ d'Iuno est augmentée de 40% pendant l'état de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire</span> ».<br>Iuno obtient 1 point(s) d'énergie résonatrice supplémentaire(s) chaque seconde si elle est à l'intérieur du <span style=\"color:#ffd12f;\" class=\"font-bold\">Domaine de pleine lune</span>.<br>La <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice « Arc au-delà des limites »</span> et l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Plénitude absolue »</span> sont immunisées contre l'interruption.</div>",
+      "name": "Croissante ou décroissante, la lune pare la branche d'or"
+    },
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>Si les points de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Bénédiction de la blafarde lumière</span> » des membres de l'équipe ≥ 10, ses dégâts sont intensifiés de 40% de manière supplémentaire.</div>",
+      "name": "Jour ou nuit, que cela soit éternel"
+    },
+    "SequenceNode3IDrinkDeepofTheirForgetting": {
+      "details": "<div>Si le <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire</span> d'Iuno est activé, les dégâts infligés par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Arc lunaire - Attaque normale</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice « Arc au-delà des limites »</span> et l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Arc lunaire - Contre-attaque d'esquive</span> sont intensifiés de 65%.<br>Dans un certain délai après le lancement de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Arc lunaire - Attaque normale</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Arc lunaire - Contre-attaque d'esquive</span>, le lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice « Arc au-delà des limites »</span> ne réinitialise pas le combo de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Arc lunaire : Attaque normale</span>.</div>",
+      "name": "Je m'abreuve de l'oubli des autres"
+    },
+    "SequenceNode4RainySeasonDwellinMyEyes": {
+      "details": "<div>Tous les membres de l'équipe obtiennent un bouclier équivalent à 160% de l'ATQ d'Iuno qui dure 30 seconde(s) lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Plénitude absolue »</span> est lancée. Ce bouclier ne peut pas être transféré à un autre membre si le membre actif a été changé.</div>",
+      "name": "La saison pluvieuse habite mes yeux"
+    },
+    "SequenceNode5AThousandFutileGlimpses": {
+      "details": "<div>Le Bonus de dégâts de Libération résonatrice est augmenté de 20%.</div>",
+      "name": "Mille visions vaines"
+    },
+    "SequenceNode6IAmtheConstantintheChaos": {
+      "details": "<div>Le multiplicateur de dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Plénitude absolue »</span> est augmenté de 1600%.<br>Iuno entre à nouveau en état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire : Nouvelle Lune</span> lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Plénitude absolue »</span> est lancée. Elle obtient 100 point(s) de <span style=\"color:#ffd12f;\" class=\"font-bold\"> « Sentience »</span> et le temps de recharge de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice « Arc au-delà des limites »</span> sera réinitialisé.</div>",
+      "name": "Je suis la constante dans le chaos"
+    }
+  },
+  "name": "Iuno",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Anneau lunaire - Attaque normale</span></span><br>Lancez jusqu'à 3 attaques consécutives avec l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Anneau lunaire</span> pour infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.</span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consomme des points d'endurance pour effectuer une attaque plongeante, qui inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.</span><br><br><span class=\"Title\">Anneau lunaire - Contre-attaque d'esquive</span></span><br>Appuyez brièvement sur l'Attaque normale peu après une Esquive réussie pour attaquer la cible avec l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Anneau lunaire</span> et infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Appuyez brièvement sur l'Attaque normale peu après le lancement de cette attaque pour lancer l'Anneau lunaire - Attaque normale III.<br><br><span class=\"Title\">Arc lunaire - Attaque normale</span></span><br>Iuno peut lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde - Flux : Anneau lunaire</span> pour entrer en état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire : Nouvelle Lune</span>. Pendant cet état, Iuno lance les attaques avec son <span style=\"color:#ffd12f;\" class=\"font-bold\">Arc lunaire</span>.<br>Lancez jusqu'à 3 attaques consécutives avec l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Arc lunaire</span> pour infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>, qui sont ceux de Libération résonatrice.<br>Cette attaque peut être lancée en l'air.<br><br><span class=\"Title\">Arc lunaire - Contre-attaque d'esquive</span></span><br>Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire : Nouvelle Lune</span>, appuyez brièvement sur l'Attaque normale peu après une Esquive réussie pour attaquer la cible avec l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Arc lunaire</span>. Cela inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span> qui sont ceux de Libération résonatrice.<br>Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire : Nouvelle Lune</span>, appuyez brièvement sur l'Attaque normale peu après le lancement de cette attaque pour lancer l'Arc lunaire - Attaque normale III.<br>Cette attaque peut être lancée en l'air.</div>",
+      "name": "Attaques normales: Marche de la lune"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Cycle lunaire</span></span><br>Lancez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice « Refrain final »</span> ou la <span style=\"color:#ffd12f;\" class=\"font-bold\">Libération résonatrice</span> d'Iuno pour entrer en état de « Cycle lunaire ».<br>L'état de « Cycle lunaire » se distingue en « <span style=\"color:#ffd12f;\" class=\"font-bold\">Demi-Lune</span> » et « <span style=\"color:#ffd12f;\" class=\"font-bold\">Nouvelle Lune</span> ». Il commence par la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Demi-Lune</span> ». Lancez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde - Flux</span> d'Iuno pour alterner entre les deux états.<br>Pendant le « Cycle lunaire », appuyez sur la touche de saut pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde - Flux</span> d'Iuno. Si elle est en l'air, ses points d'endurance ne seront pas restaurés.<br>Quand Iuno se déplace, elle entre en état de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Méandres</span> », sa manière de déplacement sera changée lorsqu'elle est en l'air en consommant continuellement de l'endurance.<br>L'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire</span> prend fin automatiquement si vous interagissez avec la scène, utilisez un outil d'exploration ou appuyez longuement sur la touche de saut.<br><br><span class=\"Title\">Cycle lunaire : Demi-Lune</span></span><br>Iuno attaque avec l'Anneau lunaire. Elle obtient des points de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentience</span> » lorsqu'une attaque touche la cible.<br>L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde - Flux : Arc lunaire</span> inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span>, qui sont des Dégâts de Libération résonatrice. L'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire : Nouvelle Lune</span> sera activé.<br>L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde - Flux : Arc lunaire</span> peut être lancée en l'air.<br><br><span class=\"Title\">Cycle lunaire : Nouvelle Lune</span></span><br>Iuno attaque la cible avec son Arc lunaire. Des points de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentience</span> seront consommés quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Arc lunaire - Attaque normale</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice « Arc au-delà des limites »</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Arc lunaire - Contre-attaque d'esquive</span> est lancé. Ils augmentent le multiplicateur de dégâts de cette attaque, accordent de l'énergie concertante supplémentaire et restaurent les PV des membres à proximité.<br>L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde - Flux : Anneau lunaire</span> inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span>, qui sont des Dégâts de Libération résonatrice. L'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire : Demi-Lune</span> sera activé.<br>L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde - Flux : Anneau lunaire</span> peut être lancée en l'air.<br><br><span class=\"Title\">Attaque lourde « Plénitude absolue »</span></span><br>Lorsque l'énergie concertante d'Iuno est pleine, son Attaque lourde devient l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Plénitude absolue »</span>.<br>La « Plénitude absolue » met fin à l'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire</span> d'Iuno et restaure les PV des membres de l'équipe à proximité.<br>Cela inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span>, qui sont des Dégâts de Libération résonatrice.<br>Un <span style=\"color:#ffd12f;\" class=\"font-bold\">Domaine de la pleine lune</span> sera généré autour d'Iuno. L'effet peut être déclenché une fois toutes les 25 secondes.<br>Cette attaque peut être lancée en l'air.<br><br><span class=\"Title\">Domaine de la pleine lune</span></span><br>Ce domaine restaure régulièrement les PV et les points d'endurance des membres de l'équipe qui se trouvent à l'intérieur.<br>Lorsqu'un membre actif qui se trouve dans ce domaine obtient un bouclier, il obtient aussi 1 « <span style=\"color:#ffd12f;\" class=\"font-bold\">Bénédiction de la blafarde lumière</span> ». L'effet peut être déclenché une fois toutes les 0,5 secondes.<br><br><span class=\"Title\">Bénédiction de la blafarde lumière</span></span><br>Tous les Dégâts infligés par le personnage sont intensifiés de 4 % pendant 10 secondes. L'effet peut être cumulé 10 fois et sa durée est réinitialisée lorsqu'il est activé de manière répétitive. L'effet disparaît lorsque le membre actif est changé.<br><br><span class=\"Title\">Sentience</span></span><br>Iuno peut accumuler 100 points de « Sentience ».<br>Quand la Compétence d'Intro d'Iuno est lancée, elle obtient 40 points de <span style=\"color:#ffd12f;\" class=\"font-bold\">« Sentience »</span>.<br>Quand la Libération résonatrice d'Iuno est lancée, elle obtient 60 points de <span style=\"color:#ffd12f;\" class=\"font-bold\">« Sentience »</span>.<br>Quand le <span style=\"color:#ffd12f;\" class=\"font-bold\">Refrain final</span> ou le <span style=\"color:#ffd12f;\" class=\"font-bold\">Refrain inachevé</span> est lancé, Iuno obtient 25 points de <span style=\"color:#ffd12f;\" class=\"font-bold\">« Sentience »</span>.<br>Pendant le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire</span> », lorsque l'Anneau lunaire - Attaque normale, l'Anneau lunaire - Contre-attaque d'esquive ou l'Attaque aérienne touche la cible, elle obtient des points de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentience</span> ».</div>",
+      "name": "Forte Circuit: Flux et reflux"
+    },
+    "introAttacks": {
+      "description": "<div>Infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.</div>",
+      "name": "Compétence d'Intro: Manifestation illuminée"
+    },
+    "liberationAttacks": {
+      "description": "<div>Infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>. L'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire</span> sera activé.<br>Cette compétence peut être lancée en l'air.</div>",
+      "name": "Libération résonatrice: Sous la marée lunaire"
+    },
+    "outroAttacks": {
+      "description": "<div>Infliger 100% de <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Les dégâts d'Attaque lourde du prochain membre actif sont intensifiés de 50% pendant 14 seconde(s). L'effet disparaît lorsque le membre actif est changé.<br>- Si la Compétence d'Outro est lancée pendant le lancement de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Plénitude absolue »</span>, le lancement de <span style=\"color:#ffd12f;\" class=\"font-bold\">cette dernière</span> ne sera pas interrompu et le bonus de la Compétence d'Outro sera accordé.</div>",
+      "name": "Compétence d'Outro: De l'ombre à la lumière"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Pulsation des origines</span></span><br>Iuno fonce vers l'avant pour attaquer et infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.<br><br><span class=\"Title\">Refrain final</span></span><br>Si l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Anneau lunaire - Attaque normale III</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span> ou la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Pulsation des origines</span> » est lancée quand l'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire</span> n'est pas activé, la Compétence résonatrice d'Iuno devient le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Refrain final</span> ». L'effet dure 5 secondes.<br>Le « Refrain final » inflige plusieurs fois des <span style=\"color:#c7ffed\";>Dégâts Aero</span>. L'état du <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire</span> sera activé.<br><br><span class=\"Title\">Refrain inachevé</span></span><br>Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire : Demi-Lune</span>, la Compétence résonatrice d'Iuno devient le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Refrain inachevé</span> ».<br>Le « Refrain inachevé » inflige plusieurs fois des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.<br>Le « Refrain inachevé » et le « Refrain final » partagent le Temps de recharge.<br><br><span class=\"Title\">Arc au-delà des limites</span></span><br>Pendant l'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Cycle lunaire : Nouvelle Lune</span>, la Compétence résonatrice d'Iuno devient l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Arc au-delà des limites</span>. Initialement, cela peut être lancé 2 fois.<br>Iuno se déplace quand elle lance l'« Arc au-delà des limites », qui inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span> considérés comme des Dégâts de Libération résonatrice. <br>- Appuyez sur les touches de direction pour qu'Iuno se déplace plus loin quand cette compétence est lancée. Lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Arc au-delà des limites</span> permet à Iuno de se libérer immédiatement de l'étourdissement.<br>Cette compétence peut être lancée en l'air.</div>",
+      "name": "Compétence résonatrice: Fugue prophétique"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Gantelets"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "attacks": {
+    "BreakthroughDMG": "ブレイクスルーダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "ForcibleRiposteDMG": "ブレイクカウンターダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "HeavySlashDawningDMG": "重斬り・夜明けダメージ",
+    "HeavySlashDaybreakDMG": "重斬り・暁ダメージ",
+    "HeavySlashLightsmashDMG": "重斬り・閃裂ダメージ",
+    "HeavySlashNightfallDMG": "重斬り・長夜ダメージ",
+    "PinpointStrikeDMG": "ジャストカウンターダメージ",
+    "PlungingAttackDMG": "空中攻撃ダメージ",
+    "RekindleDMG": "リバーンダメージ",
+    "Stage1DMG": "1段目ダメージ",
+    "Stage2DMG": "2段目ダメージ",
+    "Stage3DMG": "3段目ダメージ",
+    "Stage4DMG": "4段目ダメージ",
+    "StandardDefenseProtocolDMG": "標準防衛対策ダメージ",
+    "TargetedActionDMG": "一点集中制圧ダメージ",
+    "TheLastStandDMG": "終焉が訪れる頃ダメージ"
+  },
+  "buffs": {
+    "InherentSkillFearNoPain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">ガードの構え</span>状態中、被ダメージが40%軽減。</div>",
+      "name": "固有スキル: フィアー・ノー・ペイン"
+    },
+    "InherentSkillQuickResponse": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">即時執行</span>を発動時、回折ダメージが12%アップ、14秒間持続。</div>",
+      "name": "固有スキル: クイックレスポンス"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhentheAlarmClockRings": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">一点集中制圧</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">ブレイクカウンター</span>を発動時、回折ダメージが50%アップ、14秒間持続。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・長夜</span>は中断されない。</div>",
+      "name": "目覚まし時計の鳴る朝"
+    },
+    "SequenceNode2StaleBreadWithEnergyDrink": {
+      "details": "<div>クリティカル率が20%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">一点集中制圧</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">ブレイクカウンター</span>のダメージ倍率が80%アップ。</div>",
+      "name": "冷めたパンにドリンク"
+    },
+    "SequenceNode3EachDayANewCommute": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>期間中、【焔光】を1Pt消費するたび、今回の共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">終焉が訪れる頃</span>の最終段ダメージ倍率+8%、最大1200%増加可能。</div>",
+      "name": "繰り返される通勤"
+    },
+    "SequenceNode4MoreEfficiencyLessDrama": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">即時執行</span>を発動時、チーム内キャラの攻撃力が20%アップ、30秒間持続。</div>",
+      "name": "効率重視の省エネ主義者"
+    },
+    "SequenceNode5DeliveredInFullOnTime": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">リバーン</span>のダメージ倍率が120%アップ。</div>",
+      "name": "仕事は全部時間通りに"
+    },
+    "SequenceNode6FirstThingsFirstClockOut": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・暁</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・夜明け</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・長夜</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・閃裂</span>のダメージ倍率が40%アップ。【焔光】の消費による、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・長夜</span>命中時のダメージ倍率増加効果が40%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>期間中、以下の効果を獲得：<br>·【焔光】が70Ptを下回ると、直ちに【焔光】を70Pt獲得する。この効果は<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>期間中に1回のみ発動可能。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>に入ってから8秒間、戦闘不能に至るダメージを受けても、HPが1以下にならない。</div>",
+      "name": "今の最優先事項？退勤だ！"
+    }
+  },
+  "name": "ザンニー",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>発動後、適切なタイミングで<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">ブレイクスルー</span>を発動する。その直後にもう一度<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>を発動する。<br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して目標を攻撃し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。その直後にもう一度<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動する。<br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。その直後にもう一度<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動する。<br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、目標を攻撃して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>発動後、適切なタイミングで<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">ブレイクスルー</span>を発動する。</div>",
+      "name": "基本攻撃: 無言の交渉"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">烈日の残光</span></span><br>ザンニーをチームに編成している場合、近くにいるチーム内キャラが目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>を付与した時、全てのスタックのダメージは直ちに適用され、付与した分と同じスタックの【烈日の残光】に変換する。変換するたびに、ザンニーは変換したスタック数に応じて【焔光】を獲得する。【烈日の残光】は最大60スタック、スタックごとに6秒間持続。【烈日の残光】のスタック数に応じて、「エターナル・ライト」のハーモニー効果が適用される。<br><br><span class=\"Title\">闇を照らす光</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>期間中、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・暁</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・夜明け</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・長夜</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・閃裂</span>が発動可能になる。上記の攻撃によるダメージは、重撃ダメージおよび<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>ダメージと見なされる。<br>【焔光】が30Pt以上の場合、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">標準防衛対策</span>が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">闇を照らす光</span>に代わる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">ガードの構え</span>状態に入る。<span style=\"color:#ffd12f;\" class=\"font-bold\">ガードの構え</span>状態は中断されず、他のキャラに切り替えると解除される。<span style=\"color:#ffd12f;\" class=\"font-bold\">ガードの構え</span>状態に入った後、一定時間内にボタンを離すと、【焔光】を消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・暁</span>を発動する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">ガードの構え</span>状態に入った直後に攻撃を受けると、そのダメージを100%軽減させ、周囲の目標を停滞させる他、【焔光】を消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・閃裂</span>を発動し、追加で共振度を10%削る。発動してから2秒間、ザンニーの受けるダメージが30%軽減。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・閃裂</span>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・長夜</span>に代わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・長夜</span>命中時、最大【焔光】を40Pt消費可能。【焔光】の消費量に応じて今回の<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・長夜</span>のダメージ倍率が追加で増加する。<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・長夜1段目</span>が中断された場合、もう一度<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・長夜2段目</span>を発動する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">ガードの構え</span>状態に入ってから一定時間後にボタンを離す、または<span style=\"color:#ffd12f;\" class=\"font-bold\">ガードの構え</span>状態の持続時間が終了すると、直接<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・長夜</span>を発動する。<br>【焔光】が30Pt以上の場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・暁</span>に代わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>に入った直後、すぐ<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を押すと、代わりに共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">闇を照らす光</span>を発動する（長押しの場合は<span style=\"color:#ffd12f;\" class=\"font-bold\">ガードの構え</span>状態に入る）。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・暁</span>発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、【焔光】を消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・夜明け</span>を発動する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・夜明け</span>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・長夜</span>に代わる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・長夜</span>に代わっていない、かつ【焔光】が30Pt以上の場合、回避成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、【焔光】を消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬り・閃裂</span>を発動する。<br><br><span class=\"Title\">リダンダントエナジーの獲得方法</span></span><br>【リダンダントエナジー】は最大100Pt。<br>基本攻撃が目標に命中すると、【リダンダントエナジー】を獲得。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">即時執行</span>を発動すると、【リダンダントエナジー】を獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">標準防衛対策</span>を発動すると、【リダンダントエナジー】を獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">ジャストカウンター</span>が目標に命中すると、【リダンダントエナジー】を獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>期間中は【リダンダントエナジー】を獲得不可。<br><br><span class=\"Title\">焔光の獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>でない場合、【焔光】は最大100Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>の場合、【焔光】は最大150Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">一点集中制圧</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">ブレイクカウンター</span>を発動すると、【焔光】を10Pt獲得。<br>1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>を【烈日の残光】に変換するごとに、【焔光】を5Pt獲得。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">リバーン</span>を発動すると、【焔光】を50Pt獲得。</div>",
+      "name": "共鳴回路: 長夜の明け時"
+    },
+    "introAttacks": {
+      "description": "<div>目標を攻撃し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 即時執行"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">リバーン</span></span><br><span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>に入る。<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>に入ると、直ちに【焔光】を50Pt獲得し、【焔光】の所持上限を100Ptから150Ptまでアップ。<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>期間中、通常攻撃のダメージ倍率がアップ。<br><br><span class=\"Title\">終焉が訪れる頃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>期間中、【焔光】が30Ptを下回るか、<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>が8秒間持続すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>が共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">終焉が訪れる頃</span>に代わる。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">終焉が訪れる頃</span>を発動すると、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>が解除される。</div>",
+      "name": "共鳴解放: 夜が明ける頃"
+    },
+    "outroAttacks": {
+      "description": "<div>目標を攻撃してザンニーの攻撃力150%分の<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。また、命中した目標に付与されている【烈日の残光】をすべて消費し、消費したスタック数につき、今回の攻撃による目標の被ダメージが10%アップする（目標ごとに個別計算）。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>ダメージとも見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【烈日の残光】</span>が付いている目標に対し、チーム内キャラ（ザンニーを除く）による回折ダメージに20%のダメージブーストを付与、20秒間持続。</div>",
+      "name": "終奏スキル: 来る日の道標"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">標準防衛対策</span></span><br>目標を攻撃して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、ガード状態に入る。他のキャラに切り替えると、ガード状態は解除される。<br>ガード状態中に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動し、命中した場合は追加で【リダンダントエナジー】を10Pt獲得し、目標を停滞させる。<br>ガード状態中に攻撃を受けると、そのダメージを100%軽減させ、周囲の目標を停滞させ、同時に共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">ジャストカウンター</span>を発動：<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、共振度を追加で5%削る。発動してから2秒間、ザンニーの受けるダメージが30%軽減。<br><br><span class=\"Title\">危機管理対策</span></span><br>【リダンダントエナジー】満タン時、かつ<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焔モード</span>でない場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>は共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">危機管理対策</span>に代わる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">ガードの構え</span>状態に入る。<span style=\"color:#ffd12f;\" class=\"font-bold\">ガードの構え</span>状態は中断されず、他のキャラに切り替えると解除される。<span style=\"color:#ffd12f;\" class=\"font-bold\">ガードの構え</span>状態中にボタンを離すか、最大持続時間になると、【リダンダントエナジー】を全て消費して共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">一点集中制圧</span>を発動し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>ダメージとも見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">ガードの構え</span>状態に入った直後に攻撃を受けると、そのダメージを100%軽減させ、周囲の目標を停滞させ、同時に【リダンダントエナジー】を全て消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">ブレイクカウンター</span>を発動：目標の共振度を追加で5%削り、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>ダメージとも見なされる。発動してから2秒間、ザンニーの受けるダメージが30%軽減。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">一点集中制圧</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">ブレイクカウンター</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">斬棘</span>効果を獲得し、命中した目標に1スタックの【烈日の残光】を付与する。攻撃の最終段を発動後、【焔光】を獲得する。<br><br><span class=\"Title\">斬棘</span></span><br>ザンニーが直接与える<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>ダメージに、20%のダメージブーストを付与する。</div>",
+      "name": "共鳴スキル: 眠らぬ守り人"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・手甲"
+    }
+  }
+}

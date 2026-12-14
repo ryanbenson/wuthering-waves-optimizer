@@ -1,0 +1,73 @@
+{
+  "attacks": {
+    "TuneslayerBasicAttack1DMG": "Dégât (I)",
+    "TuneslayerBasicAttack2DMG": "Dégât (II)",
+    "TuneslayerBasicAttack3DMG": "Dégât (III)",
+    "TuneslayerBasicAttack4DMG": "Dégât (IV)",
+    "TuneslayerBasicAttack5DMG": "Dégât (V)",
+    "TuneslayerDodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "TuneslayerHeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "TuneslayerMidAirAttackDMG": "Dégâts (Attaque aérienne)",
+    "UmbraBasicAttack1DMG": "Dégâts I:Attaque normale-Courants sombres",
+    "UmbraBasicAttack2DMG": "Dégâts II: Attaque normale-Courants sombres",
+    "UmbraBasicAttack3DMG": "Dégâts III: Attaque normale-Courants sombres",
+    "UmbraDodgeCounterDMG": "Dégâts Contreattaque d'Esquive-Courant sombre",
+    "UmbraHeavyAttackDMG": "Dégâts: Attaque lourde-Courants sombres",
+    "UmbraPlungingAttackDMG": "Dégâts: Attaque plongeante-Courants sombres"
+  },
+  "buffs": {
+    "InherentSkillMetamorph": {
+      "details": "<div>En état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Vague sombre</span>, augmenter <span style=\"color:#ffd12f;\" class=\"font-bold\">Dégâts Havoc</span> de 20%.</div>",
+      "name": "Compétence essentielle: Métamorphose"
+    }
+  },
+  "chains": {
+    "SequenceNode1CrypticInsight": {
+      "details": "<div>Augmenter les dégâts des Compétences résonatrices de 30%.</div>",
+      "name": "Aperçu Cryptique"
+    },
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>Quand l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Silence</span> ou la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Silence de l'abîme</span> atteint l'ennemi, la résistance de l'ennemi aux <span style=\"color:#fcc4db;\">Dégâts Havoc</span> diminue de 10% pendant 20 secondes.</div>",
+      "name": "Le Néant silencieux"
+    },
+    "SequenceNode5AeonSymphony": {
+      "details": "<div>Quand le buff <span style=\"color:#ffd12f;\" class=\"font-bold\">Vague sombre</span> est activé, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale V</span> inflige un <span style=\"color:#fcc4db;\">Dégât Havoc</span> supplémentaire équivalent à 50% des dégâts de cette <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale V</span>.</div>",
+      "name": "Symphonie étherée"
+    },
+    "SequenceNode6EbbingUndercurrent": {
+      "details": "<div>Quand le bonus <span style=\"color:#ffd12f;\" class=\"font-bold\">Vague sombre</span> est activé, le Taux critique de Nomade augmente de 25%.</div>",
+      "name": "Marée sombre"
+    }
+  },
+  "name": "Nomade-Havoc ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaquer l'ennemi successivement 5 fois en infligeant les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer des points d'Endurance pour attaquer l'adversaire en infligeant les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br>Après l'Attaque lourde, appuyer brièvement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer la quatrième attaque normale.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour utiliser Attaque plongeant en infligeant les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'esquive</span></span><br>Après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive extrême</span> réussie, appuyer brièvement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire. Cette attaque inflige les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Attaques normales: Son du jugement"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Silence</span></span><br>Quand le « Courant sombre » est plein, maintenez la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Silence</span>. Cette attaque inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span> et ces dégâts sont considérés comme ceux de l'Attaque lourde.<br> </span><br><br><span class=\"Title\">Buff : Vague sombre</span></span><br>Après avoir utilisé le <span style=\"color:#ffd12f;\" class=\"font-bold\">Silence</span>, vous activez le buff : <span style=\"color:#ffd12f;\" class=\"font-bold\">Vague sombre</span>.<br>- L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> est remplacée par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale renforcée</span>, qui inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br>- L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> est remplacée par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde renforcée</span>.<br>- Après avoir effectué une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde renforcée</span>, tapez brièvement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire avec l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Lame sonore</span>. Ces dégâts sont considérés comme ceux de l'Attaque lourde.<br>- Après avoir effectué une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde : Lame sonore</span>, tapez brièvement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire avec l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale renforcée III</span> et infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br>- La Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Lame marchante</span> est remplacée par la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Vie brisée</span> qui inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Règles de récupération : Courants sombres</span></span><br>« Courants sombres » maximums : 100 points.<br>Quand l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Son du jugement</span> atteint l'ennemi, vous récuperez des points de « Courant sombre » <br>Utilisez la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Lame marchante</span> pour récupérer des points de « Courant sombre ».<br>Utilisez la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Vie brisée</span> pour récupérer des points de « Courant sombre ».<br>Utilisez la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Instant transformé</span> pour récupérer des points de « Courant sombre ».</div>",
+      "name": "Forte Circuit: L'illumination éternelle"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer l'adversaire et infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Compétence d'Intro: Instant transformé"
+    },
+    "liberationAttacks": {
+      "description": "<div>Rassembler les réverbations dans les mains pour attaquer l'adversaire. Cette attaque inflige <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Libération résonatrice: Le silence d'abîme"
+    },
+    "outroAttacks": {
+      "description": "<div>Invoquer un Champ Havoc pour attaquer l'ennemi. Celui-ci inflige 143.3% de l'ATQ de <span style=\"color:#fcc4db;\">Dégâts Havoc</span> aux ennemis toutes les 2 secondes. Cette effet dure 6 secondes.</div>",
+      "name": "Compétence d'Outro: Cri"
+    },
+    "skillAttacks": {
+      "description": "<div>Transformer le son en plumes pour infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Compétence résonatrice: Lame marchante"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Sabre"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "attacks": {
+    "CreationsZenithDMG": "極意·神の宿りし筆ダメージ",
+    "InklitSpiritDMG": "墨鶴ダメージ",
+    "NormalAttackDodgeCounterDMG": "回避反撃ダメージ",
+    "NormalAttackStage1DMG": "1段目ダメージ",
+    "NormalAttackStage2DMG": "2段目ダメージ",
+    "NormalAttackStage3DMG": "3段目ダメージ",
+    "StrokeOfGeniusDMG": "神の宿りし筆ダメージ"
+  },
+  "buffs": {
+    "InherentSkillCalligraphersTouch": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">神の宿りし筆</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">極意・神の宿りし筆</span>発動時、攻撃力が6%アップ、27秒間持続、最大3スタック。</div>",
+      "name": "固有スキル: 揮毫"
+    }
+  },
+  "chains": {
+    "SequenceNode1BrushworkFinish": {
+      "details": "<div>折枝が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">極意・神の宿りし筆</span>を発動する時、15Ptの共鳴エネルギーを獲得し、自身のクリティカル率が10%アップ、27秒間持続。</div>",
+      "name": "骨法用筆"
+    },
+    "SequenceNode3ReflectionsGrace": {
+      "details": "<div>折枝が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">形を以て韻を為す</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">神の宿りし筆</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">極意・神の宿りし筆</span>を発動する時、攻撃力が15%アップ、最大3スタック、27秒間持続。</div>",
+      "name": "応物象形"
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>折枝が共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">虚実の雅趣</span>を発動する時、チーム内全員の攻撃力が20%アップし、30秒間持続。</div>",
+      "name": "随類賦彩"
+    },
+    "SequenceNode5CompositionsClue": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">虚実の雅趣</span>の持続時間中、3羽の<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>を召喚する度に、追加で1羽の<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>が協同攻撃を行い、墨鶴の140%に相当するダメージを与える。このダメージは通常攻撃ダメージと見なされ、墨鶴を召喚する効果は発動しない。</div>",
+      "name": "経営位置"
+    },
+    "SequenceNode6InfiniteLegacy": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">神の宿りし筆</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">極意・神の宿りし筆</span>発動時、追加で1羽の<span style=\"color:#ffd12f;\" class=\"font-bold\">白鶴</span>を召喚する。白鶴は共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">神の宿りし筆</span>の120%相当のダメージを与える。このダメージは通常攻撃ダメージと見なされる。</div>",
+      "name": "伝移模写"
+    }
+  },
+  "name": "折枝",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大3段の連続攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br>通常攻撃の段数カウントは重撃にリセットされない。</span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費し、空中で最大2段の連続攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、敵を攻撃して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 軽雲淡墨"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">鶴影</span></span><br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">形を以て韻を為す</span>または重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">形作り</span>発動時、【神韻】を消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>を召喚できる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影・左</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影・中</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影・右</span>の3種類あり、1種類につき1つ存在可能、15秒間持続。</span><br><br><span class=\"Title\">重撃・形作り</span></span><br>下記の5種の操作を行う時、スタミナを消費してスキルを発動し、敵に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押し<br>·共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">形を以て韻を為す</span>発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を短押し<br>·共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">神の宿りし筆</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">極意・神の宿りし筆</span>発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押し<br>·空中状態で<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押し<br>·回避成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押し<br>スキル発動時、折枝の所持する【神韻】が30Pt以上の場合、【神韻】を30Pt消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影・中</span>を召喚する。</span><br><br><span class=\"Title\">共鳴スキル・神の宿りし筆</span></span><br>折枝の近くに<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>が存在する間、共鳴スキルが<span style=\"color:#ffd12f;\" class=\"font-bold\">神の宿りし筆</span>に代わる。スキル発動時：<br><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>の位置に移動し、<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>を消して白鶴を召喚し、敵に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。移動の座標となる<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>が空中にあった場合、空中回避回数はリセットされる。<br>·さらに【極意】を1スタック獲得、8秒間持続、最大2スタック。<br>·空中で発動可能。</span><br><br><span class=\"Title\">共鳴スキル・極意・神の宿りし筆</span></span><br>折枝の近くに<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>が存在し、かつ【極意】が2スタックの時、<span style=\"color:#ffd12f;\" class=\"font-bold\">神の宿りし筆</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">極意・神の宿りし筆</span>に代わる。発動時：<br>·すべての【極意】が消える。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>の位置に移動し、<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>を消し白鶴を召喚して、敵により強力な<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与えると同時に、折枝の通常攻撃ダメージが18%アップ、27秒間持続。このダメージは通常攻撃ダメージと見なされる。移動の座標となる<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>が空中にあった場合、空中回避回数はリセットされる。<br>·空中で発動可能。</span><br><br><span class=\"Title\">【神韻】獲得方法</span></span><br>【神韻】は最大90Pt。<br>基本攻撃でダメージを与えると、【神韻】を獲得。<br>変奏スキルを発動すると、【神韻】を獲得。</div>",
+      "name": "共鳴回路: 丹青の妙筆"
+    },
+    "introAttacks": {
+      "description": "<div>敵を攻撃して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 燦然たる柔毫"
+    },
+    "liberationAttacks": {
+      "description": "<div>折枝が<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>を召喚して協同攻撃を行わせる。<br>空中で発動可能。</span><br><br><span class=\"Title\">墨鶴</span></span><br>フィールド上のチーム内キャラがダメージを与えると、<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>が召喚され、協同攻撃で敵に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br>·ダメージを与えた後3秒間、1秒ごとに最大<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>を1羽召喚できる。この効果は1秒ごとに1回発動可能、墨鶴によるダメージには発動されない。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>は1秒ごとに最大1羽召喚でき、合計21羽召喚可能。<br>·この効果は30秒間持続、<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>の最大召喚数に達した場合、この効果は消える。</div>",
+      "name": "共鳴解放: 虚実の雅趣"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに20%の凝縮ダメージブーストと25%の共鳴スキルダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "終奏スキル: ハイライト"
+    },
+    "skillAttacks": {
+      "description": "<div><span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。折枝の所持する【神韻】が60Pt以上の場合、【神韻】を60Pt消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影・左</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影・右</span>を召喚する。<br>·地面で短押しすると、鶴影を地面に召喚する。<br>·地面で長押しまたは空中で短押しすると、鶴影を空中に召喚する。</div>",
+      "name": "共鳴スキル: 形を以て韻を為す"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・増幅器"
+    }
+  }
+}

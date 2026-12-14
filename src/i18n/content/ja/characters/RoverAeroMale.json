@@ -1,0 +1,86 @@
+{
+  "attacks": {
+    "AwakeningGaleDMG": "万象破りの蒼息ダメージ",
+    "CloudburstDanceHealing": "光風と慈雨の輪舞HP回復量",
+    "CloudburstDanceStage1DMG": "光風と慈雨の輪舞1段目ダメージ",
+    "CloudburstDanceStage2DMG": "光風と慈雨の輪舞2段目ダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "MidAirAttackDMG": "空中攻撃ダメージ",
+    "RazorWindDMG": "縊る突風ダメージ",
+    "SkyfallSeveranceDMG": "碧空を切り開く風路ダメージ",
+    "Stage1DMG": "1段目ダメージ",
+    "Stage2DMG": "2段目ダメージ",
+    "Stage3DMG": "3段目ダメージ",
+    "Stage4DMG": "4段目ダメージ",
+    "UnboundFlowStage1DMG": "無形無相の朧1段目ダメージ",
+    "UnboundFlowStage2DMG": "無形無相の朧2段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillBoundlessWinds": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">寂れる万象</span>によるHP回復量が20%アップ。</div>",
+      "name": "固有スキル: 不滅の風"
+    },
+    "InherentSkillSandintheStorm": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">嵐の再生</span>発動時、攻撃力が20%アップ、10秒間持続。</div>",
+      "name": "固有スキル: 宙に浮かぶ塵"
+    }
+  },
+  "chains": {
+    "SequenceNode1StormSubsidesintheVoid": {
+      "details": "<div>空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">光風と慈雨の輪舞</span>発動時、中断耐性アップ効果を獲得、3秒間持続。</div>",
+      "name": "無明世界に止まる風"
+    },
+    "SequenceNode2GlimmersFadeintotheDark": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">無形無相の朧</span>発動時、チーム内の登場キャラが継続的なHP回復効果を獲得：3秒ごとに漂泊者の攻撃力の20%のHPを回復、30秒間持続。効果発動中、登場キャラのHPが35%を下回ると、失くした分の10%のHPを直ちに回復する。この効果は10秒ごとに1回発動可能、HP回復効果アップの影響を受けない。</div>",
+      "name": "永き夜に閃く流光"
+    },
+    "SequenceNode3IllusionsCollapseinaGrip": {
+      "details": "<div>気動ダメージが15%アップ。</div>",
+      "name": "掌中に収まる空虚"
+    },
+    "SequenceNode4BoundariesShatterinanInstant": {
+      "details": "<div>空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">光風と慈雨の輪舞</span>発動時、共鳴スキルダメージが15%アップ、5秒間持続。</div>",
+      "name": "刹那で崩れ落ちる境界"
+    },
+    "SequenceNode5LifeandDeathIntertwine": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">寂れる万象</span>のダメージ倍率が20%アップ。</div>",
+      "name": "生滅交錯する一方通行"
+    },
+    "SequenceNode6AllCrumbleintheWind": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">無形無相の朧</span>のダメージ倍率が30%アップ。</div>",
+      "name": "万象砕ける風域"
+    }
+  },
+  "name": "漂泊者・気動 ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して目標を攻撃し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br>· 発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、直接<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動できる。<br> </span><br><br><span class=\"Title\">重撃・縊る突風</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、スタミナを消費して重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">縊る突風</span>を発動し、目標に<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br>· 着地直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>を発動する。<br>·【風弦の息吹】満タン時、着地直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">無形無相の朧</span>を発動する。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、目標を攻撃し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 霧と風の剣さばき"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">空中攻撃・光風と慈雨の輪舞</span></span><br>以下の3種類の操作を行うと、このスキルを発動できる：最大2段の連続攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与え、近くにいるチーム内全員のHPを回復する。このダメージは共鳴スキルダメージと見なされる。<br>· 共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万象破りの蒼息</span>発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しする。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しする。<br>· 重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">縊る突風</span>発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しする。<br>空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">光風と慈雨の輪舞</span>発動中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、基本攻撃の<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>を発動できる。<br> </span><br><br><span class=\"Title\">共鳴スキル・無形無相の朧</span></span><br>【風弦の息吹】満タン時、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万象破りの蒼息</span>が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">無形無相の朧</span>に代わる。最大2段の連続攻撃を行い、1段につき特殊エネルギーを60Pt消費し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。<br>1段目の攻撃を行った直後に他のキャラに切り替えると、2段目の攻撃は自動的に行われる。<br> </span><br><br><span class=\"Title\">【風弦の息吹】の獲得方法</span></span><br>【風弦の息吹】は最大120Pt。<br>空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">光風と慈雨の輪舞</span>の各段が命中するたびに、【風弦の息吹】を25Pt獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>発動時、【風弦の息吹】を20Pt獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>命中時、【風弦の息吹】を10Pt獲得。</div>",
+      "name": "共鳴回路: 風の流転"
+    },
+    "introAttacks": {
+      "description": "<div><span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 嵐の再生"
+    },
+    "liberationAttacks": {
+      "description": "<div>瞳から風の力を解放し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与え、近くにいるチーム内全員のHPを回復する。<br>低空で発動可能。</div>",
+      "name": "共鳴解放: 寂れる万象"
+    },
+    "outroAttacks": {
+      "description": "<div>近くにいるチーム内全員に<span style=\"color:#ffd12f;\" class=\"font-bold\">破界の嵐</span>を付与、30秒間持続。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">破界の嵐</span>状態では：<br>· 攻撃命中後、目標に付与可能な【風蝕効果】の最大スタック数+3、10秒間持続。この効果は重複発動不可。</div>",
+      "name": "終奏スキル: こだます風"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">万象破りの蒼息</span></span><br>空中に飛び上がり斬撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">碧空を切り開く風路</span></span><br>空中にいる時、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を一回押しすると、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。目標に命中後、命中した目標の【騒光効果】、【虚滅効果】、【斉爆効果】、【結霜効果】、【電磁効果】をすべて解除し、解除した分と同じスタックの【風蝕効果】を付与する。</div>",
+      "name": "共鳴スキル: 風裂刃"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・迅刀"
+    }
+  }
+}

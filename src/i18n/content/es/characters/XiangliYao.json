@@ -1,0 +1,81 @@
+{
+  "attacks": {
+    "CogitationModelDMG": "Daño de Modelo de cogitación",
+    "DecipherDMG": "Daño de Desciframiento",
+    "DivergenceDMG": "Daño de Divergencia",
+    "LawofReignsDMG": "Daño de Ley de los reinos",
+    "PivotImpaleStage1DMG": "Daño del 1.º Pivote: Empalar",
+    "PivotImpaleStage2DMG": "Daño del 2.º Pivote: Empalar",
+    "PivotImpaleStage3DMG": "Daño del 3.º Pivote: Empalar",
+    "ProbeDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "ProbeMidAirAttackDMG": "Daño de ATQ aéreo",
+    "ProbeStage1DMG": "Daño de 1.ª etapa",
+    "ProbeStage2DMG": "Daño de 2.ª etapa",
+    "ProbeStage3DMG": "Daño de 3.ª etapa",
+    "ProbeStage5DMG": "Daño de 5.ª etapa",
+    "RevampDMG": "Daño de Modernización"
+  },
+  "buffs": {
+    "InherentSkillKnowing": {
+      "details": "<div>Al lanzar la Habilidad de resonancia, aumenta la Bonif. de Daño Electro en un 5% durante 8 s, acumulándose hasta 4 veces.</div>",
+      "name": "Habilidad inherente: Sabiduría"
+    }
+  },
+  "chains": {
+    "SequenceNode1ProdigyofProteges": {
+      "details": "<div>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ley de los reinos</span> lanza adicionalmente 6 matrices de convolución contra los enemigos, cada una inflige un daño de Liberación de resonancia equivalente a 8% el multiplicador de daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ley de los reinos</span>.</div>",
+      "name": "Prodigio de los protegidos"
+    },
+    "SequenceNode2TracesofPredecessors": {
+      "details": "<div>Al lanzar la Habilidad de resonancia o la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Modelo de cogitación</span>, el Daño CRIT aumenta un 30%, durante 8 s.</div>",
+      "name": "Rastros de los predecesores"
+    },
+    "SequenceNode3RuinsofAncient": {
+      "details": "<div>Después de lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Modelo de cogitación</span>, aumenta el daño de las siguientes habilidades de resonancia en un 63% durante 24 s: <span style=\"color:#ffd12f;\" class=\"font-bold\">Desciframiento</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Deducción</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergencia</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Ley de los reinos</span>. Este efecto se puede activar hasta 5 veces.</div>",
+      "name": "Ruinas de lo antiguo"
+    },
+    "SequenceNode4VesselofRebirth": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Modelo de cogitación</span>, la Bonif. de daño de Liberación de resonancia de todos los personajes del equipo aumenta un 25%, durante 30 s.</div>",
+      "name": "Vasija del renacimiento"
+    },
+    "SequenceNode5EndofStars": {
+      "details": "<div>El multiplicador de daño de la Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Regla de la cadena</span> aumenta en un 222%, el multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Modelo de cogitación </span> aumenta en un 100%.</div>",
+      "name": "Fin de las estrellas"
+    },
+    "SequenceNode6SolaceoftheOrdinary": {
+      "details": "<div>Los Hipercubos obtenidos de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Modelo de Cogitación</span> se mejoran, aumentando el multiplicador de daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ley de los reinos</span> en un 76%.</div>",
+      "name": "Aromas de vida mortal"
+    }
+  },
+  "name": "Xiangli Yao",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 5 ataques consecutivos, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Realiza un Ataque cargado a costa de resistencia, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Realiza un Ataque descendente desde el aire a costa de resistencia, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Usa el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Ataque normal: Investigación"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Habilidad de resonancia: Desciframiento</span></span><br>Al obtener 100 de Capacidad, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Deducción</span> se reemplaza por la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Desciframiento</span>.<br>Consume 100 de Capacidad para lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Desciframiento</span>, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>, considerado como daño de Liberación de resonancia.<br> </span><br><br><span class=\"Title\">Habilidad de resonancia: Ley de los reinos</span></span><br>Cuando estés en <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuición</span> activada por la Liberación de resonancia y obtengas 5 de Capacidad de rendimiento, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergencia</span> se reemplaza por la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ley de los reinos</span>.<br>Consume 5 de Capacidad para lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ley de los reinos</span>, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>, considerado como daño de Liberación de resonancia.<br> </span><br><br><span class=\"Title\">Ataque aéreo: Modernización</span></span><br>Poco después de lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Desciframiento</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergencia</span>, usa el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para realizar el Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Modernización</span> a costa de resistencia, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>, considerado como daño de Liberación de resonancia.<br> </span><br><br><span class=\"Title\">Capacidad</span></span><br>Xiangli Yao puede tener hasta 100 de Capacidad.<br>Obtienes Capacidad por cada <span style=\"color:#ffd12f;\" class=\"font-bold\">Investigación</span> de Ataque normal que golpee.<br>Obtienes Capacidad por cada Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Deducción</span> que golpee.<br> </span><br><br><span class=\"Title\">Capacidad de rendimiento</span></span><br>Xiangli Yao puede tener hasta 5 de Capacidad de rendimiento.<br>Cuando estés en <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuición</span> activada por la Liberación de resonancia:<br>· Obtienes 1 de Capacidad de rendimiento cuando la Etapa 1 del Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Pivote: Empalar</span> golpee a un objetivo.<br>· Obtienes 2 de Capacidad de rendimiento cuando las Etapas 2 y 3 del Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Pivote: Empalar</span> golpeen a un objetivo.<br>· Obtienes 2 de Capacidad de rendimiento por cada Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergencia</span> que lance.<br>· Obtienes 3 de Capacidad de rendimiento por cada Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Modernización</span> que golpee.<br>· Obtienes 2 de Capacidad de rendimiento por cada Contraataque evasivo: <span style=\"color:#ffd12f;\" class=\"font-bold\">Insondable</span> que golpee.</div>",
+      "name": "Circuito del Forte: Búsqueda eterna"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Habilidad Intro: Principio"
+    },
+    "liberationAttacks": {
+      "description": "<div>Ataca al objetivo infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span> y entra en <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuición</span>.<br>Cuando estés en <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuición</span>:<br>Obtienes 3 Hipercubos. Cada vez que se lanza la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ley de los reinos</span>, consume 1 Hipercubo. <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuición</span> termina una vez que se consumen todos los Hipercubos.<br>El <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> y el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> se reemplazan con el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Pivote: Empalar</span>, que realiza hasta 3 ataques consecutivos, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Deducción</span> se reemplaza con la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergencia</span>, que inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br>El <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span> se reemplaza con el Contraataque evasivo: <span style=\"color:#ffd12f;\" class=\"font-bold\">Insondable</span>, considerado como daño de Liberación de resonancia.</div>",
+      "name": "Liberación de resonancia: Modelo de cogitación"
+    },
+    "outroAttacks": {
+      "description": "<div>Xiangli Yao invocará un rayo láser sobre el primer objetivo que golpee el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> del personaje entrante, infligiendo un <span style=\"color:#ebb0ff;\">daño de Electro</span> igual a 237.63% del ATQ de Xiangli Yao en un área. Este efecto dura 8 s y puede activarse una vez cada 2 s, hasta 3 veces.</div>",
+      "name": "Habilidad Outro: Regla de la cadena"
+    },
+    "skillAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Habilidad de resonancia: Deducción"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Brazales"
+    }
+  }
+}

@@ -525,11 +525,12 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, nextTick, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import WorkspaceSplitLayout from "./characterWorkspace/WorkspaceSplitLayout.vue";
 import { buffsByCharacter, allEchoBuffs, allWeaponTeamBuffs } from "../buffs/index.ts";
-import { allCharactersList, getCharacterRosterDisplayName } from "../characters/characters.ts";
+import { allCharactersList } from "../characters/characters.ts";
 import AppHoverZoomAvatar from "./AppHoverZoomAvatar.vue";
 import WorkspaceCharacterBrowser from "./characterWorkspace/WorkspaceCharacterBrowser.vue";
 import BuffRow from "./teamBuffsWorkspace/TeamBuffsWorkspaceRow.vue";
@@ -904,7 +905,7 @@ const { showToast } = useToast();
 async function handleResetAll() {
   const saved = activeTeam.value;
   const confirmed = await confirm(
-    `Reset all team buffs for ${getCharacterRosterDisplayName(props.character)}?` +
+    `Reset all team buffs for ${characterDisplayName(props.character)}?` +
       (saved ? ` Your saved team "${saved.name}" won't change.` : ""),
     {
       title: "Reset team buffs",
@@ -1027,7 +1028,7 @@ function memberSummary(key: string | null) {
   if (!key) return null;
   return {
     key,
-    name: getCharacterRosterDisplayName(key),
+    name: characterDisplayName(key),
     rarity: allCharactersList.find((c) => c.key === key)?.rarity ?? null,
   };
 }
@@ -1038,7 +1039,7 @@ const myTeamsEntries = computed<MyTeamsEntry[]>(() =>
       buffsByCharacter: buffsByCharacterIndex,
       echoBuffs: echoBuffList,
       weaponBuffs: weaponTeamBuffList,
-      displayName: getCharacterRosterDisplayName,
+      displayName: (key: string) => characterDisplayName(key),
       modifierLabel: getModifierLabel,
     });
     return {
@@ -1096,10 +1097,10 @@ const partyMemberBrowser2Ref = ref<{
 } | null>(null);
 
 const partyMember1DisplayName = computed(() =>
-  selectedCharacter1.value ? getCharacterRosterDisplayName(selectedCharacter1.value) : "",
+  selectedCharacter1.value ? characterDisplayName(selectedCharacter1.value) : "",
 );
 const partyMember2DisplayName = computed(() =>
-  selectedCharacter2.value ? getCharacterRosterDisplayName(selectedCharacter2.value) : "",
+  selectedCharacter2.value ? characterDisplayName(selectedCharacter2.value) : "",
 );
 
 const partyMember1Rarity = computed(() => {
@@ -1123,7 +1124,7 @@ function openPartyMember2Browser() {
 const settingsStore = useSettingsStore();
 const showRecommendedTeams = computed(() => isRecommendedTeamsEnabled(settingsStore));
 const recommendedTeams = computed(() => getRecommendedTeams(props.character, props.suggestedTeams));
-const mainCharacterName = computed(() => getCharacterRosterDisplayName(props.character));
+const mainCharacterName = computed(() => characterDisplayName(props.character));
 // Each teammate's sequence and signature weapon, remembered across characters.
 const teammateCopies = computed(() => {
   const saved = (settingsStore.config as { teammateCopies?: unknown })?.teammateCopies;

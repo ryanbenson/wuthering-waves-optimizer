@@ -7,6 +7,7 @@ import { runImportFrames } from "./commands/importFrames.js";
 import { runGenerateEchoPreset } from "./commands/generateEchoPreset.js";
 import { runGenerateEnemies, type EnemyGeneratorMode } from "./commands/generateEnemies.js";
 import { runBackfillIcons } from "./commands/backfillIcons.js";
+import { runBackfillText } from "./commands/backfillText.js";
 import { runEditTeamData } from "./commands/editTeamData.js";
 
 function parseIdOption(value: string): number {
@@ -165,6 +166,22 @@ backfill
   .action(async (commandOptions: { character?: string }) => {
     try {
       await runBackfillIcons({ character: commandOptions.character });
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      console.error(`Error: ${message}`);
+      process.exit(1);
+    }
+  });
+
+backfill
+  .command("text")
+  .description(
+    "Fetch every supported language and write the game text files under src/i18n/content (names and character kits)",
+  )
+  .option("--character <key>", "Only this character folder's kit text and name (e.g. Carlotta)")
+  .action(async (commandOptions: { character?: string }) => {
+    try {
+      await runBackfillText({ character: commandOptions.character });
     } catch (error) {
       const message = error instanceof Error ? error.message : String(error);
       console.error(`Error: ${message}`);

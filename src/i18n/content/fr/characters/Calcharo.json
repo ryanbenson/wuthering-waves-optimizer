@@ -1,0 +1,75 @@
+{
+  "attacks": {
+    "HeavyAttackDamage": "Dégâts (Attaque lourde)",
+    "MidAirAttackDamage": "Dégâts (Attaque aérienne)",
+    "Part1Damage": "Dégât (I)",
+    "Part2Damage": "Dégât (II)"
+  },
+  "buffs": {
+    "InherentSkillBloodshedAwaken": {
+      "details": "<div>Lorsque vous utilisez l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">« Indulgence »</span>, les dégâts de Libération résonatrice de Calcharo augmentent de 10% pendant 15 secondes.</div>",
+      "name": "Compétence essentielle: Tenacité"
+    },
+    "InherentSkillRevenantRush": {
+      "details": "<div>Quand l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">« Mort annoncée »</span> atteint l'ennemi, les dégâts subis par Calcharo sont réduits de 15% pendant 5 secondes.</div>",
+      "name": "Compétence essentielle: Meurs un autre jour"
+    }
+  },
+  "chains": {
+    "SequenceNode1CovertNegotiation": {
+      "details": "<div>Lorsque la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Ordre de Carnage</span> atteint la cible, vous récupérez 10 points d'Énergie résonatrice supplémentaires. L'effet peut être déclenché une fois toutes les 20 secondes.</div>",
+      "name": "Négociations secrètes"
+    },
+    "SequenceNode2ZeroSumGame": {
+      "details": "<div>Après avoir utilisé la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Criminel recherché</span> » ou la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">« Moyens nécessaires »</span>, les dégâts de la Compétence résonatrice augmentent de 30% pendant 15 secondes.</div>",
+      "name": "Jeu à somme nulle"
+    },
+    "SequenceNode3IronFistDiplomacy": {
+      "details": "<div>Lorsque le bonus de la Libératin résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Armement de massacre</span> est activé, les dégâts d'Electro de Calcharo augmentent de 25%.</div>",
+      "name": "Une main de fer"
+    },
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>Quand vous utilisez la Compétence d'Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Le Raid orageux</span>, les dégâts d'Electro infligés par les personnages dans l'Équipe augmentent de 20% pendant 30 secondes.</div>",
+      "name": "L'alliance ténèbre"
+    },
+    "SequenceNode5UnconventionalCompact": {
+      "details": "<div>Les dégâts de la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Criminel recherché</span> et de la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Moyens nécessaires</span> augmentent de 50%.</div>",
+      "name": "Accord Non Conventionnel"
+    },
+    "SequenceNode6TheUltimatum": {
+      "details": "<div>Quand Calcharo effectue une Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">« Mort annoncée »</span>, il invoque 2 <span style=\"color:#ffd12f;\" class=\"font-bold\">Ombres</span> pour attaquer simultanément. Chaque <span style=\"color:#ffd12f;\" class=\"font-bold\">Ombre</span> inflige 100.00% de l'ATQ de Calcharo. Ces dégâts sont des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>, ils sont considérés comme ceux de la Libération résonatrice.</div>",
+      "name": "L'Ultimatum"
+    }
+  },
+  "name": "Calcharo",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaquer l'ennemi successivement 4 fois. Ces attaques infligent les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer les points d'Endurance pour attaquer l'adversaire. Ces attaques infligent les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer les points d'Endurance pour effectuer une Attaque plongeant qui infligent les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'Esquive</span></span><br>Utiliser l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> pour esquiver l'attaque de l'ennemi, puis appuyez brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire. Cette attaque inflige les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</div>",
+      "name": "Attaques normales: Les Hurles du Chasseur"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Attaque lourde : « Indulgence »</span></span><br>Quand vous avez 3 point de « Cruauté », l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> est remplacée par l'Attaque lourde<span style=\"color:#ffd12f;\" class=\"font-bold\">« Indulgence »</span>.<br>Quand vous utilisez l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">« Indulgence »</span>, vous consommez 3 point de « Cruauté » pour infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>. Ces dégâts sont ceux de l'Attaque lourde. Vous récupérez de l'Énergie résonatrice et de l'Énergie concertante.<br> </span><br><br><span class=\"Title\">Les règles de récupération de « Cruauté »</span></span><br>« Cruauté » maximale : 3 points.<br>Quand vous êtes en état d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Armement de massacre</span> de Libération résonatrice, vous ne pouvez pas récupérer de « Cruauté ».<br>Quand la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Ordre de Carnage</span> atteint l'ennemi, vous récupérez 1 points de « Cruauté ».<br> </span><br><br><color=Title>Attaque lourde : « Mort annoncée »</span><br>Quand vous avez 5 points de « Férocités », l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> est remplacée par l'Attaque lourde<span style=\"color:#ffd12f;\" class=\"font-bold\">« Mort annoncée »</span>.<br>Quand vous utilisez l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">« Mort annoncée »</span>, vous consommez 5 points de « Férocités » pour infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>. Ces dégâts sont ceux de la Libération résonatrice. Vous récupérez de l'Énergie résonatrice et de l'Énergie concertante.<br> </span><br><br><span class=\"Title\">Les règles de récupération de « Férocités »</span></span><br>Quand vous êtes en état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Armement de massacre</span> de Libération résonatrice, l'Énergie particulière est remplacée par « Férocités ».<br>« Férocités » maximales : 5 points.<br>Quand l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Des ombres dévorantes</span> atteint l'ennemi, vous récupérez 1 point de « Férocités ».</div>",
+      "name": "Forte Circuit: Mission du chasseur"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer l'adversaire et infliger les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</div>",
+      "name": "Compétence d'Intro: Criminel recherché"
+    },
+    "liberationAttacks": {
+      "description": "<div>Attaquer l'ennemi pour infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span> et activer le buff : <span style=\"color:#ffd12f;\" class=\"font-bold\">Armement de massacre</span>. Après que ce buff est terminé, quand Calcharo utilise la prochaine Compétence d'Intro, cette dernière sera remplacée par la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">« Moyens nécessaires »</span> qui inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>. Ces dégâts sont considérés comme ceux de la Compétence d'Intro.<br> </span><br><br><span class=\"Title\">Armement de massacre</span></span><br>- L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> sera remplacée par l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Des ombres dévorantes</span>.<br>- Augmenter les dégâts de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque en Esquivant</span>. Ces dégâts sont considérés comme ceux de la Libération résonatrice.<br> </span><br><br><span class=\"Title\">Attaque normale : Des ombres dévorantes</span></span><br>Effectuer 5 Attaques consécutives qui infligent des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>. Ces dégâts sont considérés comme ceux de l'Attaque normale.</div>",
+      "name": "Libération résonatrice: Gravure fantôme"
+    },
+    "outroAttacks": {
+      "description": "<div>Calcharo invoque son <span style=\"color:#ffd12f;\" class=\"font-bold\">Ombre</span> pour assister le membre qui entre dans le combat et éliminer les cibles devant lui. Les attaques de son <span style=\"color:#ffd12f;\" class=\"font-bold\">Ombre </span> infligent des <span style=\"color:#ebb0ff;\">Dégâts Electro</span> équivalents à 195.98%+391.96% de l'ATQ de Calcharo.</div>",
+      "name": "Compétence d'Outro: Le Raid orageux"
+    },
+    "skillAttacks": {
+      "description": "<div>Effectuer trois attaques consécutives qui infligent des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br>Si vous <span style=\"color:#ffd12f;\" class=\"font-bold\">Changez</span> de personnage ou si vous n'utilisez pas la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Ordre de Carnage</span> pendant un certain temps, la compétence entre en état de recharge.<br>La Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Ordre de Carnage</span> n'interrompt pas le combo d'Attaques normales.</div>",
+      "name": "Compétence résonatrice: Ordre de Carnage"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Epée"
+    }
+  }
+}

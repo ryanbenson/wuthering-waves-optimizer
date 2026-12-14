@@ -1,0 +1,77 @@
+{
+  "attacks": {
+    "HalfTruthsAimedShotDMG": "조준 피해",
+    "HalfTruthsChargedAimedShotDMG": "조준 풀 차지 피해",
+    "HalfTruthsDodgeCounterDMG": "회피 반격 피해",
+    "HalfTruthsMidAirAttackDMG": "공중 공격",
+    "HalfTruthsStage1DMG": "1단 피해",
+    "HalfTruthsStage2DMG": "2단 피해",
+    "HalfTruthsStage3DMG": "3단 피해",
+    "HalfTruthsStage4DMG": "4단 피해",
+    "HalfTruthsStage5DMG": "5단 피해",
+    "MistBulletDMG": "안개탄 피해"
+  },
+  "buffs": {
+    "InherentSkillPerfectPerformance": {
+      "details": "<div>알토의 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>은 반드시 크리티컬을 발동하며, 30초마다 1번 발동할 수 있다</div>",
+      "name": "고유 스킬: 퍼펙트 퍼포먼스"
+    }
+  },
+  "chains": {
+    "SequenceNode1TrickstersOpeningShow": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">순간이동</span>의 쿨타임이 4초 감소한다</div>",
+      "name": "장난의 시작"
+    },
+    "SequenceNode2MistweaversDebut": {
+      "details": "<div>「안개 분신」이 계승한 HP 100% 증가, 알토가 분신에 의해 도발당한 목표를 공격할 경우 공격력이 15% 증가한다</div>",
+      "name": "안개 매직 쇼타임"
+    },
+    "SequenceNode3HazeyTransition": {
+      "details": "<div>알토의 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 또는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>이 「안개」를 통과할 때 2개의 총알이 추가로 생성되어 총 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 또는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span> 피해량의 50%에 해당하는 피해를 입힌다</div>",
+      "name": "안개의 마법"
+    },
+    "SequenceNode4BlakeBloomforFinale": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">안개탄</span>의 피해가 30% 증가하며, 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">안개의 잠복</span> 상태 하에 알토가 받은 피해가 30% 감소한다</div>",
+      "name": "종막의 검은 꽃"
+    },
+    "SequenceNode5ApplauseoftheLost": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">안개의 잠복</span> 상태에 있을 시, 알토의 기류 피해 보너스가 25% 증가하며, 6초간 지속된다</div>",
+      "name": "미로의 갈채"
+    },
+    "SequenceNode6BrokersSecrets": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">안개속의 꽃구경</span>의 효과로 크리티컬이 추가로 8% 증가되며 알토의 강공격이 「허공의 문」을 통과할 시 피해가 추가로 50% 증가된다</div>",
+      "name": "엘리트 상인"
+    }
+  },
+  "name": "알토",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br> <br>최대 5단 연속 사격을 가하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고 4단 일반 공격은 전방에 「안개」를 퍼트리고 1.5초간 지속된다.<br> </span><br> <br><span class=\"Title\">강공격</span></span><br> <br>조준 상태 진입 시, 더욱 높은 피해의 공격을 가할 수 있다. <br>차지 완료 후 목표를 공격하면 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">공중 공격</span></span><br> <br>스태미나를 소모하여, 공중에서 목표에 연속 사격을 가하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">회피 반격</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다</div>",
+      "name": "기본 공격: 진실과 거짓"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>알토가 「안개」 또는 「허공의 문」을 통과할 때 <span style=\"color:#ffd12f;\" class=\"font-bold\">안개의 잠복</span> 상태에 들어간다. <br> </span><br> <br><span class=\"Title\">안개의 잠복</span></span><br> <br>·이동 속도가 향상된다.<br>·상태가 지속되는 동안 「안개 방울」을 지속적으로 소모하고, 「안개 방울」 1pt를 소모할 때마다 공명 스킬 「안개탄」 1개를 생성한다. <br> </span><br> <br><span class=\"Title\">「안개 방울」 획득 규칙</span></span><br> <br>「안개 방울」 최대 누적 가능: 6pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 또는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>이 「안개」를 통과하여 목표를 명중시키면 「안개 방울」 1pt를 회복한다</div>",
+      "name": "공명 회로: 안개의 보호"
+    },
+    "introAttacks": {
+      "description": "<div>알토는 흔적을 남기지 않고, 빠른 연속 사격을 통해 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 허공 사격"
+    },
+    "liberationAttacks": {
+      "description": "<div>앞에 「허공의 문」을 생성하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, 공격이 「허공의 문」을 통과할 때 공격력이 증가되며, 「허공의 문」은 10초간 지속된다</div>",
+      "name": "공명 해방: 안개속의 꽃구경"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 기류 피해가 23% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다</div>",
+      "name": "반주 스킬: 안개의 미로"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">안개 팬텀</span></span><br> <br>「안개」와 1개의 「안개 분신」을 발동해 주변의 목표를 도발한다. 분신은 알토의 일부 HP를 이어받고 팬텀 주위에 6개의 「안개탄」을 생성하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.</span><br><br><span class=\"Title\">안개탄</span></span><br><span style=\"color:#c7ffed\";>기류 피해</span>를 입히며, 해당 피해는 공명 스킬 피해로 적용된다</div>",
+      "name": "공명 스킬: 순간이동"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권총"
+    }
+  }
+}

@@ -501,6 +501,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, nextTick, onMounted, ref } from "vue";
 import { storeToRefs } from "pinia";
 import { randomString } from "../utils/strings";
@@ -517,7 +518,6 @@ import { useCharacterActionList } from "../composables/useCharacterActionList";
 import Range from "./input/Range.vue";
 import { getEchoSetIconByType, echoSetLabelMap } from "../echoes/stats";
 import { useCharacterStore } from "../stores/character";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import {
   mainEchoesData,
   getEchoData,
@@ -860,7 +860,7 @@ const rotationAvgDamage = computed<number | null>(() => {
 const rangeActions = computed<DurationRangeAction[]>(() =>
   actionsSorted.value.map((action) => ({
     id: action.id,
-    characterName: getCharacterRosterDisplayName(props.character),
+    characterName: characterDisplayName(props.character),
     key: (action.key as string | null | undefined) ?? null,
   })),
 );

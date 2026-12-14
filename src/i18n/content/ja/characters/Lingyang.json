@@ -1,0 +1,72 @@
+{
+  "attacks": {
+    "FeralGyrateStage1DMG": "狂舞・金光揺動1段目ダメージ",
+    "FeralGyrateStage2DMG": "狂舞・金光揺動2段目ダメージ",
+    "MajesticFistDodgeCounterDMG": "回避反撃ダメージ",
+    "MajesticFistHeavyAttackDMG": "重撃ダメージ",
+    "MajesticFistMidAirAttackDMG": "空中攻撃ダメージ",
+    "MajesticFistStage1DMG": "1段目ダメージ",
+    "MajesticFistStage2DMG": "2段目ダメージ",
+    "MajesticFistStage3DMG": "3段目ダメージ",
+    "MajesticFistStage5DMG": "5段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillDiligentPractice": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子舞</span>状態では、毎回<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使った後の3秒以内に、次回の共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">飛揚・千山万水</span>は追加で<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>が発生する。そのダメージは共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">飛揚・千山万水</span>の150%になり、共鳴スキルダメージと見なされる。</div>",
+      "name": "固有スキル: 研鑽琢磨"
+    },
+    "InherentSkillLionsPride": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">出撃・獅子の目覚め</span>ダメージが50%アップ。</div>",
+      "name": "固有スキル: 百獣退散"
+    }
+  },
+  "chains": {
+    "SequenceNode3JawDroppingFeatsLoudandWide": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子奮迅</span>発動中、凌陽の通常攻撃ダメージが20%、共鳴スキルダメージが10%アップ。</div>",
+      "name": "張眉怒目、獅子咆吼"
+    },
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">着痕・雪に星々</span>発動時、チーム内全員の凝縮ダメージが20%アップ、持続時間30秒。</div>",
+      "name": "大胆不敵、獅子躍起"
+    },
+    "SequenceNode5SevenStarsShineSteppeduponHigh": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">猛進・獅子奮迅、万行具足</span>発動時、追加で凌陽攻撃力200%の<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</div>",
+      "name": "七星庇護、獅子独歩"
+    },
+    "SequenceNode6DemonsTrembleDivinePowerNigh": {
+      "details": "<div>共鳴回路の<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子舞</span>状態中、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">飛揚・千山万水</span>を発動する3秒以内に通常攻撃ダメージ100%アップ効果を1回獲得する。</div>",
+      "name": "鬼神退避、獅子神力"
+    }
+  },
+  "name": "凌陽",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大5段で、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">通常攻撃・崩拳・獅子吼</span></span><br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">驚躍・怒りの追撃</span>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃5段目</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">崩拳・獅子吼</span>に代わり、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して敵を攻撃し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、敵を攻撃して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 威風堂々"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重撃・開演・金光明照</span></span><br>【獅魂】満タン時に<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">開演・金光明照</span>を発動して敵を攻撃し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃・登楼・千斤の墜</span></span><br>【獅魂】未満時に<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">登楼・千斤の墜</span>を発動して敵を攻撃し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">獅子舞</span></span><br>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">開演・金光明照</span>発動後は、<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子舞</span>状態になる。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">出撃・獅子の目覚め</span>または共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">猛進・獅子奮迅、万行具足</span>発動後、【獅魂】が満タンになった時に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使っても<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子舞</span>状態になる。<br>獅子舞状態では：<br>·空中で攻撃可能。着地後、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">開演・金光明照</span>を発動すると再び飛び上がる。<br>·継続的に【獅魂】を消費する。【獅魂】を使い切ると、<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子舞</span>状態は終了する。<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子舞</span>状態は5秒間持続する。<br>·同時に共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子奮迅</span>状態でいると、【獅魂】消費速度は50%減少する。<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子舞</span>状態は最大10秒まで延長可能。<br>·凌陽の<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>は通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">狂舞・金光揺動</span>に代わり、最大2段で<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br>·凌陽の<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>は共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">飛揚・千山万水</span>に代わり、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br>·【獅魂】が10Pt以下の時に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">凌雲・連環蹴</span>を発動して敵を攻撃し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">凌雲・連環蹴</span>発動後は、空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">登楼・千斤の墜</span>を発動可能。<br>·【獅魂】を消費するたびに、協奏エネルギーを獲得。<br> </span><br><br><span class=\"Title\">獅魂の獲得方法</span></span><br>【獅魂】は最大100Pt。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">驚躍・怒りの追撃</span>発動で【獅魂】を獲得。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">出撃・獅子の目覚め</span>発動で【獅魂】を獲得。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">猛進・獅子奮迅、万行具足</span>発動で【獅魂】を獲得。</div>",
+      "name": "共鳴回路: 形神統一"
+    },
+    "introAttacks": {
+      "description": "<div>凌陽が登場し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 出撃・獅子の目覚め"
+    },
+    "liberationAttacks": {
+      "description": "<div>敵を攻撃し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。同時に<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子奮迅</span>の効果が付与される。<br> </span><br><br><span class=\"Title\">獅子奮迅</span></span><br>凌陽の<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>が50%アップ。</div>",
+      "name": "共鳴解放: 猛進・獅子奮迅、万行具足"
+    },
+    "outroAttacks": {
+      "description": "<div>スキルの目標を中心に衝撃波を放ち、範囲内の敵に凌陽攻撃力587.94%の<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</div>",
+      "name": "終奏スキル: 着痕・雪に星々"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">衝掌・猛攻不断</span></span><br>敵を攻撃して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">驚躍・怒りの追撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3、4、5段目</span>または通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">崩拳・獅子吼</span>で敵に命中すると、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">衝掌・猛攻不断</span>が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">驚躍・怒りの追撃</span>に代わる。<br>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">崩拳・獅子吼</span>発動後に后共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">驚躍・怒りの追撃</span>を使って、再度<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>が発動される。<br> </span><br><br>共鳴スキルを挟んでも、通常攻撃の段数カウントはリセットされない。</div>",
+      "name": "共鳴スキル: 衝掌・猛攻不断"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・手甲"
+    }
+  }
+}

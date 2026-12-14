@@ -58,6 +58,14 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-14",
+    dateLabel: "December 14, 2026",
+    items: [
+      "New Lab: see character names in Chinese, Japanese, Korean, German, French or Spanish. Turn on Languages in Settings → Labs, then pick one in Preferences. Search still finds the English names, and your saved builds don't change",
+    ],
+    itemDetails: { 0: { tag: "labs" } },
+  },
+  {
     date: "2026-12-13",
     dateLabel: "December 13, 2026",
     items: [

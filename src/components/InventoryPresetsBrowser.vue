@@ -238,6 +238,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useInventoryStore } from "../stores/inventory";
@@ -322,7 +323,7 @@ const characterFilterOptions = computed((): AppRichSelectOption[] => {
   ];
   return buildSimpleSelectOptions(
     all.map((c) => c.key),
-    (key) => all.find((c) => c.key === key)?.name ?? String(key),
+    (key) => characterDisplayName(String(key), all.find((c) => c.key === key)?.name ?? String(key)),
   );
 });
 

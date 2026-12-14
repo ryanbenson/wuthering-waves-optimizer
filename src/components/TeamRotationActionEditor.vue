@@ -168,6 +168,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import { useSettingsStore } from "../stores/settings";
 import { isV3UiEnabled } from "../utils/uiVersion";
@@ -179,7 +180,6 @@ import RotationActionFramesChip from "./RotationActionFramesChip.vue";
 import type { AttackFrames } from "../calculator/frameData";
 import { normalizeActionEnd, type ActionEnd, type ActionTimingSummary } from "../calculator/rotationTiming";
 import type { AdvancedBuffOverride, DurationRangeAction } from "./TeamRotationAdvancedBuffRow.vue";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import type { TeamRotationAction } from "../calculator/teamRotation";
 import {
   buildAdvancedConfigSnapshot,
@@ -370,7 +370,7 @@ function onDuplicateAction(payload: { id: string }) {
 }
 
 function displayName(characterId: string) {
-  return getCharacterRosterDisplayName(characterId);
+  return characterDisplayName(characterId);
 }
 
 function characterImage(characterId: string) {

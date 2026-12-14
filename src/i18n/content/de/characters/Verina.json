@@ -1,0 +1,87 @@
+{
+  "attacks": {
+    "ArborealFlourishHealing": "Heilung des Baumhaften Erblühens",
+    "CultivationHeavyAttackDMG": "Schwerer Angriffsschaden",
+    "CultivationMidAirAttackStage1DMG": "SCH der Phase 1 vom Luftangriff",
+    "CultivationMidAirAttackStage2DMG": "SCH der Phase 2 vom Luftangriff",
+    "CultivationMidAirAttackStage3DMG": "SCH 3 vom Luftangriff",
+    "CultivationMidAirHeavyAttackDMG": "Luftschwerangriffschaden",
+    "CultivationNormalAttackStage1DMG": "SCH der Phase 1",
+    "CultivationNormalAttackStage2DMG": "SCH der Phase 2",
+    "CultivationNormalAttackStage3DMG": "SCH Phase 3",
+    "CultivationNormalAttackStage4DMG": "SCH Phase 4",
+    "CultivationNormalAttackStage5DMG": "SCH Phase 5",
+    "DodgeCounterDMG": "Ausweichangriffsschaden",
+    "MidAirAttackStarflowerBloomsStage1DMG": "SCH der Phase 1 vom Luftangriff: Sternblumenblüten",
+    "MidAirAttackStarflowerBloomsStage2DMG": "SCH der Phase 2 vom Luftangriff: Sternblumenblüten",
+    "MidAirAttackStarflowerBloomsStage3DMG": "SCH 3 vom Luftangriff: Sternblumenblüten",
+    "StarflowerBloomsHealing": "Heilung von Sternblumenblüten"
+  },
+  "buffs": {
+    "InherentSkillGiftofNature": {
+      "details": "<div>Wenn Verina Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternblumenblüten</span>, den Luftangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternblumenblüten</span>, die Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Baumhaftes Erblühen</span> oder den Outro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Blüte</span> einsetzt, wird der ANG aller Teammitglieder um 20% für 20s erhöht.</div>",
+      "name": "Angeborener Skill: Geschenk der Natur"
+    },
+    "InherentSkillGraceofLife": {
+      "details": "<div>Verina schützt ein Gruppenmitglied vor tödlichem Schaden und gewährt einen Schild in Höhe von 120% von Verinas ANG. Hält 10s an. Dies kann einmal alle 10 Minuten ausgelöst werden.</div>",
+      "name": "Angeborener Skill: Gnade des Lebens"
+    }
+  },
+  "chains": {
+    "SequenceNode1MomentofEmergence": {
+      "details": "<div>Outro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Blüte</span> gewährt dem nächsten Charakter einen kontinuierlichen Heileffekt, der LP in Höhe von 20% von Verinas ANG alle 5s für 30s wiederherstellt.</div>",
+      "name": "Augenblick der Keimung"
+    },
+    "SequenceNode2SproutingReflections": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Botanisches Experiment</span> gewährt zusätzlich 1 Photosynthetische-Energie und 10 Concerto-Energie.</div>",
+      "name": "Sprießende Reflexionen"
+    },
+    "SequenceNode3TheChoicetoFlourish": {
+      "details": "<div>Die Heilung der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Photosynthese-Zeichen</span> wird um 12% erhöht.</div>",
+      "name": "Die Wahl des Wachstums"
+    },
+    "SequenceNode4BlossomingEmbrace": {
+      "details": "<div>Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternblumenblüten</span>, Luftangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternblumenblüten</span>, Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Baumhaftes Erblühen</span> oder Outro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Blüte</span> erhöhen den Spectro-SCH-Bonus aller Teammitglieder um 15% für 24s.</div>",
+      "name": "Blühende Umarmung"
+    },
+    "SequenceNode5MiraculousBlooms": {
+      "details": "<div>Wenn Verina ein Teammitglied mit LP weniger als 50% heilt, wird ihre Heilung um 20% erhöht.</div>",
+      "name": "Wunder des Ergebnisses"
+    },
+    "SequenceNode6JoyousHarvest": {
+      "details": "<div>Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternblumenblüten</span> und Luftangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternblumenblüten</span> verursachen 20% mehr Schaden. Sie lösen 1 Mal den koordinierten Angriff aus und heilen alle nahegelegenen Charaktere. Der Schaden dieses koordinierten Angriffs und die Heilung entsprechen denen der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Photosynthese-Zeichen</span>.</div>",
+      "name": "Freude der Ernte"
+    }
+  },
+  "name": "Verina",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Verina führt bis zu 5 aufeinanderfolgende Angriffe mit Ranken durch und verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Verina verbraucht Ausdauer, um vorwärtszustürmen und dabei <span style=\"color:#f8e56cff;\">Spectro-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Verina verbraucht Ausdauer, um bis zu drei aufeinanderfolgende Angriffe aus der Luft auszuführen und dabei <span style=\"color:#f8e56cff;\">Spectro-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff aus der Luft</span></span><br>Halte <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt, um Ausdauer zu verbrauchen und einen Sturzangriff aus der Luft auszuführen, der <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und ihm <span style=\"color:#f8e56cff;\">Spectro-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Kultivierung"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Schwerer Angriff: Sternblumenblüten</span></span><br>Wenn Verina beim Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff</span> „Photosynthese-Energie“ trägt, verbraucht Verina 1 Stapel „Photosynthese-Energie“, um Concerto-Energie wiederherzustellen und die LP für alle Teammitglieder in der Nähe wiederherzustellen;<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Sternblumenblüten</span> verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>, der als Schwerer Angriffsschaden gilt.<br> </span><br><br><span class=\"Title\">Luftangriff: Sternblumenblüten</span></span><br>Wenn Verina beim Einsatz des <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriffs</span> „Photosynthese-Energie“ trägt, verbraucht Verina 1 Stapel „Photosynthese-Energie“, um Concerto-Energie wiederherzustellen und die LP für alle Teammitglieder in der Nähe wiederherzustellen;<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff: Sternblumenblüten</span> verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>, der als Standardangriffsschaden gilt.<br>Verina kann <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff: Sternblumenblüten</span> einsetzen, indem sie nach dem Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Sternblumenblüten</span> den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> benutzt.<br> </span><br><br><span class=\"Title\">Photosynthese-Energie</span></span><br>Verina kann bis zu 4 Stapel von „Photosynthese-Energie“ halten.<br>Verina erhält 1 Stapel von „Photosynthese-Energie“, wenn Standardangriff Phase 5 das Ziel trifft;<br>Verina erhält 1 Stapel von „Photosynthese-Energie“ beim Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Botanisches Experiment</span>;<br>Verina erhält 1 Stapel von „Photosynthese-Energie“ beim Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Grünes Wachstum</span>.</div>",
+      "name": "Kraftkreislauf: Sternblumenblüten"
+    },
+    "introAttacks": {
+      "description": "<div>Verina greift das Ziel an und verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>.</div>",
+      "name": "Intro-Skill: Grünes Wachstum"
+    },
+    "liberationAttacks": {
+      "description": "<div>Verina versorgt nahe gelegene Pflanzen mit rasender Geschwindigkeit und verursacht dabei<span style=\"color:#f8e56cff;\">Spectro-SCH</span>, während sie die LP aller in der Nähe befindlichen Teammitglieder wiederherstellt. Ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Photosynthese-Zeichen</span> wird beim Treffen auf das Ziel angewendet.<br> </span><br><br><span class=\"Title\">Photosynthese-Zeichen</span></span><br>Immer wenn ein Teammitglied in der Nähe einen Angriff auf Ziele mit einem Photosynthese-Zeichen ausführt, führt Verina einen koordinierten Angriff aus, verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span> und stellt gleichzeitig die LP der angreifenden Teammitglieder wieder her, ausgelöst einmal pro Sekunde.</div>",
+      "name": "Resonanzbefreiung: Baumhaftes Erblühen"
+    },
+    "outroAttacks": {
+      "description": "<div>Heilt den als Nächstes eingewechselten Resonator um 19% von Verinas ANG pro Sekunde für 6 s. Zudem erhalten alle nahegelegenen Resonatoren im Team eine 15%-Schadensverstärkung für alle Typ-Attribute für 30 Sek.</div>",
+      "name": "Outro-Skill: Blüte"
+    },
+    "skillAttacks": {
+      "description": "<div>Verina erschafft ein Energiefeld vor sich, aus dem Pflanzen sprießen, und verursacht damit <span style=\"color:#f8e56cff;\">Spectro-SCH</span> im Bereich.</div>",
+      "name": "Resonanzskill: Botanisches Experiment"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Gleichrichter"
+    }
+  }
+}

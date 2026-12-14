@@ -1,0 +1,77 @@
+{
+  "attacks": {
+    "HalfTruthsAimedShotDMG": "瞄准伤害",
+    "HalfTruthsChargedAimedShotDMG": "瞄准完全蓄力伤害",
+    "HalfTruthsDodgeCounterDMG": "闪避反击伤害",
+    "HalfTruthsMidAirAttackDMG": "空中攻击",
+    "HalfTruthsStage1DMG": "第一段伤害",
+    "HalfTruthsStage2DMG": "第二段伤害",
+    "HalfTruthsStage3DMG": "第三段伤害",
+    "HalfTruthsStage4DMG": "第四段伤害",
+    "HalfTruthsStage5DMG": "第五段伤害",
+    "MistBulletDMG": "雾化子弹伤害"
+  },
+  "buffs": {
+    "InherentSkillPerfectPerformance": {
+      "details": "<div>秋水的<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>必定暴击，每30秒可触发1次。</div>",
+      "name": "固有技能: 零失误演绎"
+    }
+  },
+  "chains": {
+    "SequenceNode1TrickstersOpeningShow": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">移位戏法</span>的冷却时间减少4秒。</div>",
+      "name": "恶作剧开场"
+    },
+    "SequenceNode2MistweaversDebut": {
+      "details": "<div>【雾化分身】继承的生命值提升100%，秋水攻击被分身嘲讽的目标时，攻击提升15%。</div>",
+      "name": "织雾首秀"
+    },
+    "SequenceNode3HazeyTransition": {
+      "details": "<div>秋水的<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>穿过【雾气】时，会额外生成2颗子弹，共造成<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>的50%伤害。</div>",
+      "name": "雾化转场"
+    },
+    "SequenceNode4BlakeBloomforFinale": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">雾化子弹</span>伤害提升30%，共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">迷雾潜行</span>状态下秋水受到的伤害降低30%。</div>",
+      "name": "终幕的黑花"
+    },
+    "SequenceNode5ApplauseoftheLost": {
+      "details": "<div>处于共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">迷雾潜行</span>时，秋水的气动伤害加成提升25%，效果持续6秒。</div>",
+      "name": "迷途者喝彩"
+    },
+    "SequenceNode6BrokersSecrets": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">雾里观花</span>的效果会使暴击额外提升8%，秋水的重击穿过【虚实之门】时，伤害额外提升50%。</div>",
+      "name": "幕后卖家"
+    }
+  },
+  "name": "秋水",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多5段连续射击，造成<span style=\"color:#c7ffed\";>气动伤害</span>，普攻第4段会向前方扩散出【雾气】，【雾气】持续1.5秒。<br> </span><br><br><span class=\"Title\">重击</span></span><br>进入瞄准状态，可以进行更强力的射击。<br>蓄力完成后攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力，在空中进行连续攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "常态攻击: 真假参半"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>当秋水穿过【雾气】或【虚实之门】时，会进入<span style=\"color:#ffd12f;\" class=\"font-bold\">迷雾潜行</span>状态。<br> </span><br><br><span class=\"Title\">迷雾潜行</span></span><br>·移动速度提升；<br>·期间可持续消耗【雾滴】，每消耗1点【雾滴】，生成1颗共鸣技能【雾化子弹】。<br> </span><br><br><span class=\"Title\">雾滴获取规则</span></span><br>【雾滴】上限6点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>穿过【雾气】命中目标时，回复1点【雾滴】。</div>",
+      "name": "共鸣回路: 雾色掩护"
+    },
+    "introAttacks": {
+      "description": "<div>秋水神出鬼没，进行快速的连续射击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "变奏技能: 虚晃一枪"
+    },
+    "liberationAttacks": {
+      "description": "<div>在面前生成【虚实之门】，造成<span style=\"color:#c7ffed\";>气动伤害</span>且当攻击穿过【虚实之门】时攻击提升，【虚实之门】持续10秒。</div>",
+      "name": "共鸣解放: 雾里观花"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登场角色气动伤害加深23%，效果持续14秒，若切换至其他角色则该效果提前结束。</div>",
+      "name": "延奏技能: 雾解"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">雾化幻影</span></span><br>施放【雾气】和1个【雾化分身】嘲讽周围的目标，分身会继承秋水一定比例生命值，并在幻影周围生成6颗【雾化子弹】，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">雾化子弹</span></span><br>造成<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为共鸣技能伤害。</div>",
+      "name": "共鸣技能: 移位戏法"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·佩枪"
+    }
+  }
+}

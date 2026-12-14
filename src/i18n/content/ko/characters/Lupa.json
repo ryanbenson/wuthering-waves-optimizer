@@ -1,0 +1,90 @@
+{
+  "attacks": {
+    "BasicAttackStarfallDMG": "일반 공격 · 별의 소멸 피해",
+    "DanceWiththeWolfDMG": "늑대의 춤에 비롯된 결심 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "FeralFangDMG": "흉악한 포식 피해",
+    "FoebreakerDMG": "타파 피해",
+    "HeavyAttack": "강공격 피해",
+    "HeavyAttackWolfsClawDMG": "강공격 · 예리한 발톱 피해",
+    "HeavyAttackWolfsGnawingDMG": "강공격 · 늑대의 송곳니 피해",
+    "MidairAttackFirestrikeDMG": "공중 공격 · 불의 습격 피해",
+    "MidairAttackStage1DMG": "공중 공격 1단 피해",
+    "MidairAttackStage2DMG": "공중 공격 2단 피해",
+    "MidairAttackStage3DMG": "공중 공격 3단 피해",
+    "NowheretoRunDMG": "넌 도망칠 수 없어! 피해",
+    "PlungingAttackDMG": "공중 낙하 공격 피해",
+    "SettheArenaAblazeDMG": "지금이야, 경기장을 뜨겁게 불태워 피해",
+    "Stage1DMG": "1단 피해",
+    "Stage2DMG": "2단 피해",
+    "Stage3DMG": "3단 피해",
+    "Stage4DMG": "4단 피해"
+  },
+  "buffs": {
+    "InherentSkillApplauseofVictory": {
+      "details": "<div>루파가 <span style=\"color:#ffd12f;\" class=\"font-bold\">표식</span>이 있는 목표를 처치 시 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">포위 사냥</span>의 쿨타임이 리셋된다.<br><br><span class=\"Title\">공명 해방 · 영광</span></span><br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광이 그려내는 불꽃의 단꿈</span> 발동 시 추가로 35초 동안 지속되는 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광</span> 효과를 획득한다.<br>파티 내 캐릭터가 공격을 가할 시 목표의 3%의 용융 저항을 무시하며, 파티 내 루파 외의 다른 용융 속성 캐릭터가 1명 존재할 때마다 용융 저항 무시 효과를 3% 증가시키고, 최대 9%까지 증가시킬 수 있다. 파티 내에 3명의 용융 속성 캐릭터가 존재할 경우 용융 저항 무시 효과를 추가로 6% 증가시킨다</div>",
+      "name": "고유 스킬: 승리의 박수갈채"
+    },
+    "InherentSkillRememberMyName": {
+      "details": "<div>루파가 2.5초 동안 돌진 상태를 유지한 후 가속 돌진 상태에 진입하게 되며, 다음 기본 공격 · <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 별의 소멸</span>로 대체된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 늑대의 송곳니</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 예리한 발톱</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불의 습격</span>의 경직 저항력이 증가된다</div>",
+      "name": "고유 스킬: 내 이름을 기억하라"
+    }
+  },
+  "chains": {
+    "SequenceNode1BeholdtheNamelessOne": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광이 그려내는 불꽃의 단꿈</span> 발동 시, 루파는 추가로 10pt의 협주 에너지를 회복하며, 크리티컬이 20% 증가되고 10초간 지속된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심 · 극</span>은 적의 공격에 의해 중단되지 않는다</div>",
+      "name": "이름 없는 자여"
+    },
+    "SequenceNode2EveryGroundHerHuntingField": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광이 그려내는 불꽃의 단꿈</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 늑대의 송곳니</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 예리한 발톱</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불의 습격</span> 발동 시 파티 내 캐릭터의 용융 피해 보너스가 20% 증가되고 30초간 지속되며, 최대 2스택 중첩이 가능하다</div>",
+      "name": "발 딛는 곳마다 사냥터"
+    },
+    "SequenceNode3WolflameHowlsinHerWake": {
+      "details": "<div>· 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">넌 도망칠 수 없어!</span>의 피해 배율이 100% 상승된다.<br>· 파티 내 용융 속성 캐릭터가 3명 미만이어도 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">추적 사냥</span>의 추가 효과를 획득할 수 있다.<br>· 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광</span> 효과가 다음과 같은 효과로 대체된다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광이 그려내는 불꽃의 단꿈</span> 발동 시 추가로 35초 동안 지속되는 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광</span> 효과를 획득한다: 파티 내 캐릭터가 공격을 가할 시 15%의 용융 저항을 무시한다</div>",
+      "name": "이글거리는 늑대의 포효"
+    },
+    "SequenceNode4HighandAflameIsHerBanner": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심 · 극</span>의 피해 배율이 125% 상승된다</div>",
+      "name": "높고 뜨겁게 휘날리는 깃발"
+    },
+    "SequenceNode5EmbracetheThunderousTriumph": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">한 눈 팔지마!</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">넌 도망칠 수 없어!</span> 발동 시 공명 해방 피해 보너스가 15% 증가되고 10초간 지속된다</div>",
+      "name": "승리가 부른 박수갈채"
+    },
+    "SequenceNode6TotheBrightestFlamingStar": {
+      "details": "<div>· 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심 · 극</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광이 그려내는 불꽃의 단꿈</span>, 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">넌 도망칠 수 없어!</span>로 공격하여 피해를 입힐 시 목표의 30% 방어력을 무시한다.<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">흉악한 포식</span>으로 목표 명중 시 100pt의 「늑대의 불」을 회복하고, 20초마다 1회 발생할 수 있다.<br>· 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심</span>이 <span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심 · 극</span>으로 대체되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">매치 포인트</span> 상태가 아닌 경우에도 <span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심 · 극</span>을 발동할 수 있다.<br>· 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">넌 도망칠 수 없어!</span> 발동 후에도 <span style=\"color:#ffd12f;\" class=\"font-bold\">추적 사냥</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광</span> 효과는 종료되지 않는다</div>",
+      "name": "가장 눈부신 별에게"
+    }
+  },
+  "name": "루파",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br>· 일반 공격 3단 후, 적절한 타이밍에 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 1단</span>을 발동할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 소멸</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">포위 사냥</span> 혹은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">흉악한 포식</span> 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동할 수 있다.<br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하고, <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br><br><span class=\"Title\">강공격 · 늑대의 송곳니</span></span><br>루파의 「늑대의 불」이 50pt 도달 시 발동한 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 송곳니</span>로 대체되며, 스태미나를 소모하여 목표를 공격하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br>· 「늑대의 불」을 회복할 수 없으며, 발동 시 50pt의 「늑대의 불」을 소모하고, 1pt의 「늑대의 혼」을 획득한다.<br><br><span class=\"Title\">강공격 · 예리한 발톱</span></span><br>루파의 「늑대의 불」이 50pt에 도달하고 1pt의 「늑대의 혼」을 보유할 경우, 발동한 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">예리한 발톱</span>으로 대체되며, 스태미나를 소모하여 목표를 공격하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불의 습격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 늑대의 송곳니</span> 발동 후 루파의 「늑대의 불」이 50pt에 도달하고 1pt의 「늑대의 혼」을 보유할 경우, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 예리한 발톱</span>을 발동할 수 있다.<br>· 「늑대의 불」을 회복할 수 없으며, 발동 시 50pt의 「늑대의 불」을 소모하고, 1pt의 「늑대의 혼」을 획득한다.<br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 최대 3단 공중 공격을 가하고, <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>의 연속 공격 단수는 리셋되지 않는다.<br><br><span class=\"Title\">공중 공격 · 불의 습격</span></span><br>루파의 「늑대의 불」이 50pt 도달 시 발동한 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 3단</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불의 습격</span>으로 대체되며, 스태미나를 소모하여 목표를 공격하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 강공격 피해로 적용된다.<br>· 「늑대의 불」을 회복할 수 없으며, 발동 시 50pt의 「늑대의 불」을 소모하고, 1pt의 「늑대의 혼」을 획득한다.<br><br><span class=\"Title\">공중 낙하 공격</span></span><br>공중에서 일반 공격을 길게 누르면 스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 낙하 공격</span> 발동 후 일정 시간 내에 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 소멸</span>을 발동할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 3단</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불의 습격</span> 발동 기간에 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span>를 발동하면 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 눌러 스태미나를 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 낙하 공격</span>을 발동할 수 있다.<br><br><span class=\"Title\">일반 공격 · 별의 소멸</span></span><br>목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br><br><span class=\"Title\">회피 반격</span></span><br>회피 성공 후 일정 시간 내에 일반 공격을 짧게 누르면, 목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 불타는 별"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">타오르는 깃발</span></span><br>루파가 다음과 같은 조작을 진행 시 공격력이 12% 증가되고 8초간 지속된다.<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">흉악한 포식</span> 발동 기간.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 늑대의 송곳니</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 예리한 발톱</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불의 습격</span> 발동 기간.<br>· 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광이 그려내는 불꽃의 단꿈</span> 발동 기간.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심 · 극</span> 발동 기간.<br><br><span class=\"Title\">공명 스킬 · 늑대의 춤에 비롯된 결심</span></span><br>「늑대의 혼」이 2pt에 도달 시, 공명 스킬은 <span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심</span>으로 대체된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심</span> 발동 시, 모든 「늑대의 혼」을 소모하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, 해당 피해는 공명 해방 피해로 적용된다.<br>낮은 공중에서 발동 가능하다.<br><br><span class=\"Title\">공명 스킬 · 늑대의 춤에 비롯된 결심 · 극</span></span><br>「늑대의 혼」이 2pt에 도달하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">매치 포인트</span> 상태에 있을 시, 공명 스킬은 <span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심 · 극</span>으로 대체된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심 · 극</span> 발동 시, 모든 「늑대의 혼」을 소모하고, <span style=\"color:#ffd12f;\" class=\"font-bold\">매치 포인트</span> 상태가 종료되며, <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 공명 해방 피해로 적용된다.<br>낮은 공중에서 발동 가능하다.<br><br><span class=\"Title\">공명 스킬 · 지금이야, 경기장을 뜨겁게 불태워</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">늑대의 춤에 비롯된 결심 · 극</span>을 발동한 8초 내에, 다른 캐릭터로 전환하면 루파는 필드에 머물러 파티원이 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방</span>을 발동 시 파티원과 협력하여 공격을 가하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 공명 스킬 피해로 적용되고 최대 1회 발생할 수 있다.<br><br><span class=\"Title\">「늑대의 불」 획득 규칙</span></span><br>「늑대의 불」 최대 누적 가능: 100pt<br>기본 공격으로 목표 명중 시 「늑대의 불」을 회복한다.<br>공명 스킬 발동 기간 동안 「늑대의 불」을 회복한다.<br>공명 해방 발동 시 「늑대의 불」을 회복한다.<br><br><span class=\"Title\">「늑대의 혼」 획득 규칙</span></span><br>「늑대의 혼」 최대 누적 가능: 2pt<br>「늑대의 혼」의 지속 시간은 10초이며, 중복 획득 시 지속 시간이 리셋된다. 지속 시간 종료 후 소모되지 않은 「늑대의 혼」 1pt 당 50pt의 「늑대의 불」로 반환된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 늑대의 송곳니</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 예리한 발톱</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불의 습격</span> 발동 시 1pt 획득한다</div>",
+      "name": "공명 회로: 불꽃 늑대의 선고"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">한 눈 팔지마!</span> 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 3단</span>을 발동할 수 있다.<br><br><span class=\"Title\">넌 도망칠 수 없어!</span></span><br>루파가 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 추격 상태</span>에 있을 시, 다음 변주 스킬이 <span style=\"color:#ffd12f;\" class=\"font-bold\">넌 도망칠 수 없어!</span>로 대체된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">넌 도망칠 수 없어!</span> 발동 시 파티 내 모든 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">추적 사냥</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광</span> 효과를 제거하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, 해당 피해는 공명 해방 피해로 적용된다</div>",
+      "name": "변주 스킬: 한 눈 팔지마!"
+    },
+    "liberationAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 발동 시 모든 「늑대의 혼」을 소모하고 100pt의 「늑대의 불」을 회복하며, 일정 시간 내에 일반 공격 혹은 공명 스킬을 짧게 누르면 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">타파</span>를 발동할 수 있다.<br>낮은 공중에서 발동 가능하다.<br>해당 스킬 발동 시, 루파는 자신과 파티원을 강화하고 35초 동안 다음과 같은 효과를 획득한다.<br>· 파티 내 모든 캐릭터는 <span style=\"color:#ffd12f;\" class=\"font-bold\">추적 사냥</span> 효과를 획득한다.<br>· 파티 내 등장 캐릭터가 공격을 받거나 피격 후 공중에 뜬 상태인 경우, 즉시 이 상태에서 자동적으로 벗어나게 되며, 이때 지상에 있을 경우 회피 성공으로 간주된다. 해당 효과는 최대 3회 발생할 수 있다.<br><br><span class=\"Title\">추적 사냥</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">추적 사냥</span>을 보유한 캐릭터의 공격력이 6% 증가되고, 노도급 혹은 해일급 목표를 공격할 시 용융 피해 보너스가 10% 증가되며, 중첩이 불가하다. 파티 내에 3명의 용융 속성 캐릭터가 존재할 경우, 노도급 혹은 해일급 목표를 공격할 시 용융 피해 보너스 효과가 추가로 10% 증가된다. 파티 내 등장 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 시 추적 사냥 효과가 강화되며, 파티 내 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">추적 사냥</span>의 공격력 증가 효과를 추가로 6% 증가시키며, 최대 18%까지 증가시킬 수 있다.<br>루파의 <span style=\"color:#ffd12f;\" class=\"font-bold\">추적 사냥</span> 효과가 최대치에 도달한 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">추적 사냥</span> 지속 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 추격 상태</span>에 진입하게 되고, 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">넌 도망칠 수 없어!</span>를 발동할 수 있다. 동일한 <span style=\"color:#ffd12f;\" class=\"font-bold\">추적 사냥</span>일 경우 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 추격 상태</span>에 한 번만 진입할 수 있다.<br><br><span class=\"Title\">공명 스킬 · 타파</span></span><br>모든 「늑대의 불」을 소모하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">타파</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">매치 포인트</span> 상태에 진입한다.<br><br><span class=\"Title\">매치 포인트</span></span><br>기본 공격으로 목표 명중 시 「늑대의 불」 획득 효율이 500% 증가되고, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">포위 사냥</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">흉악한 포식</span>을 발동할 수 없다</div>",
+      "name": "공명 해방: 영광이 그려내는 불꽃의 단꿈"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 용융 피해가 20% 부스트되고, 일반 공격 피해가 25% 부스트되며, 14초간 지속된다. 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다</div>",
+      "name": "반주 스킬: 함께 싸우자 파트너!"
+    },
+    "skillAttacks": {
+      "description": "<div>루파가 목표를 향해 화염의 깃발을 던진다. 발동 기간에 15pt의 「늑대의 불」을 회복하고, <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 동시에 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">표식</span>을 추가하고 8초간 지속된다. 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">포위 사냥</span> 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">흉악한 포식</span>을 발동할 수 있다.<br>낮은 공중에서 발동 가능하다.<br>· 공명 스킬을 길게 누르면 루파가 공중으로 뛰어오르며, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 1단</span>을 발동한다.<br><br><span class=\"Title\">공명 스킬 · 흉악한 포식</span></span><br>루파가 목표를 추격한다. 발동 기간에 15pt의 「늑대의 불」을 회복하고, <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, <span style=\"color:#ffd12f;\" class=\"font-bold\">표식</span>이 있는 목표에 대한 피해 배율이 50% 상승된다. 일정 시간 내에 공명 스킬 · 흉악한 포식을 발동하지 않거나 다른 캐릭터로 전환하면 해당 스킬은 쿨타임 상태에 진입한다.<br>낮은 공중에서 발동 가능하다</div>",
+      "name": "공명 스킬: 포위 사냥"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 대검"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "attacks": {
+    "FeralGyrateStage1DMG": "Daño del 1.º Girato salvaje",
+    "FeralGyrateStage2DMG": "Daño de 2.º Girato salvaje",
+    "MajesticFistDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "MajesticFistHeavyAttackDMG": "Daño de ATQ cargado",
+    "MajesticFistMidAirAttackDMG": "Daño de ATQ aéreo",
+    "MajesticFistStage1DMG": "Daño de 1.ª etapa",
+    "MajesticFistStage2DMG": "Daño de 2.ª etapa",
+    "MajesticFistStage3DMG": "Daño de 3.ª etapa",
+    "MajesticFistStage5DMG": "Daño de 5.ª etapa"
+  },
+  "buffs": {
+    "InherentSkillDiligentPractice": {
+      "details": "<div>En Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">León caminante</span>, después de usar un <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, dentro de 3 s, el próximo Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Vagabundo montañés</span> inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span> adicional equivalente al 150% del daño de Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Vagabundo montañés</span>. Este daño adicional se considera daño de Habilidad de resonancia.</div>",
+      "name": "Habilidad inherente: Práctica diligente"
+    },
+    "InherentSkillLionsPride": {
+      "details": "<div>El daño de la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">León despertado</span> se incrementa en un 50%.</div>",
+      "name": "Habilidad inherente: Orgullo del león"
+    }
+  },
+  "chains": {
+    "SequenceNode3JawDroppingFeatsLoudandWide": {
+      "details": "<div>Durante la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Vigor del león</span>, la Bonif. de daño del Ataque básico de Lingyang se incrementa en 20%, y la Bonif. de daño de la Habilidad de resonancia se incrementa en 10%.</div>",
+      "name": "Hazañas asombrosas, ruidosas y amplias"
+    },
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>La Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcas heladas</span> aumenta la Bonif. de Daño Gelio de todos los personajes del equipo en un 20% durante 30 s.</div>",
+      "name": "Arco de los Inmortales, en Reverencia Defectuosa"
+    },
+    "SequenceNode5SevenStarsShineSteppeduponHigh": {
+      "details": "<div>La liberación de Resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Esforzarse: Vigor del león</span> adicionalmente inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span> igual al 200% del ATQ de Lingyang.</div>",
+      "name": "Siete estrellas brillan, pisadas en lo alto"
+    },
+    "SequenceNode6DemonsTrembleDivinePowerNigh": {
+      "details": "<div>En el Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">León caminante</span> durante los primeros 3 s después de cada Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Vagabundo montañés</span>, la Bonif. de daño de Ataque básico para el siguiente Ataque básico aumenta un 100%.</div>",
+      "name": "Los demonios tiemblan, el poder divino está cerca"
+    }
+  },
+  "name": "Lingyang",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Lingyang realiza hasta 5 ataques consecutivos, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Ataque básico: Rugidos salvajes</span></span><br>Después de que se lanza la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpes furiosos</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">5.º Ataque básico</span> se reemplaza con <span style=\"color:#ffd12f;\" class=\"font-bold\">Rugidos salvajes</span>, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Lingyang consume resistencia para atacar al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Lingyang consume resistencia para realizar un Ataque descendente, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.</div>",
+      "name": "Ataque normal: Puños majestuosos"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque cargado: Zambullida gloriosa</span></span><br>Cuando el Espíritu del león esté lleno, usa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> para realizar <span style=\"color:#ffd12f;\" class=\"font-bold\">Zambullida gloriosa</span>, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo: Golpe de cola</span></span><br>Cuando el Espíritu del león no esté lleno, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después del <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> para realizar <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe de cola</span>, lo que inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">León caminante</span></span><br>Después de lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Zambullida gloriosa</span>, ingresa al estado <span style=\"color:#ffd12f;\" class=\"font-bold\">León caminante</span>;<br>Después de lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">León despertado</span> o Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Esforzarse: Vigor del león</span>, si Espíritu del león está lleno, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>. para entrar en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">León caminante</span>.<br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">León Caminante</span>:<br>Los ataques se pueden lanzar en el aire. Si Lingyang está en el suelo, usa Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Zambullida gloriosa</span> para volver al aire.<br>El Espíritu del león se consume continuamente y el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">León caminante</span> termina en 5 s después de que se agote el Espíritu del león;<br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Vigor del León</span> de Liberación de resonancia, la velocidad de consumo del Espíritu del león se reduce en 50%, extendiendo el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">León caminante</span> hasta 10 s. .<br>El <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> de Lingyang se reemplaza por el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Girato salvaje</span>, que realiza hasta 2 ataques consecutivos e inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br>La <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> de Lingyang se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Vagabundo montañés</span>, que inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br>Cuando el Espíritu del león sea menor que 10, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para realizar <span style=\"color:#ffd12f;\" class=\"font-bold\">Patadas tormentosas</span>, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>; Después de realizar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Patadas tormentosas</span>, el Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Zambullida radiante</span> estará disponible.<br>La energía de concierto se restaura cuando se consume Espíritu del león.<br> </span><br><br><span class=\"Title\">Espíritu del león</span></span><br>Lingyang puede contener hasta 100 Espíritu de León.<br>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpes furiosos</span>, se restaura el Espíritu del león.<br>Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">León despertado</span>, se restaura el Espíritu del león.<br>Al lanzar Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Esforzarse: Vigor del león</span>, se restaura el Espíritu del león.</div>",
+      "name": "Circuito del Forte: Unificación de espíritus"
+    },
+    "introAttacks": {
+      "description": "<div>Lingyang entra al campo de batalla, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.</div>",
+      "name": "Habilidad Intro: León despertado"
+    },
+    "liberationAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>, y recibe la bendición de <span style=\"color:#ffd12f;\" class=\"font-bold\">Vigor del león</span>.<br> </span><br><br><span class=\"Title\">Vigor del león</span></span><br>La <span style=\"color:#a2fbfc;\">Bonif. de Daño Gelio</span> de Lingyang se incrementa en un 50%.</div>",
+      "name": "Liberación de resonancia: Esforzarse: Vigor del león"
+    },
+    "outroAttacks": {
+      "description": "<div>Libera una onda de choque centrada en el objetivo de la habilidad, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span> igual a 587.94% del ATQ de Lingyang a los objetivos dentro del rango.</div>",
+      "name": "Habilidad Outro: Marcas heladas"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Artes Antiguas</span></span><br>Ataca al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Golpes Furiosos</span></span><br>Cuando <span style=\"color:#ffd12f;\" class=\"font-bold\">ataques Básicos III, IV, o V</span> o Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Rugidos Salvajes</span> golpea al objetivo, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Artes Antiguas</span> es reemplazada con la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpes furiosos</span>.<br>Si Lingyang usa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de lanzar Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Rugidos Salvajes</span> y Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpes furiosos</span>, él comenzará desde <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico III</span>.<br> </span><br><br>La Habilidad de resonancia de Lingyang no reiniciará su etapa de Ataque básico.</div>",
+      "name": "Habilidad de resonancia: Artes antiguas"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Brazales"
+    }
+  }
+}

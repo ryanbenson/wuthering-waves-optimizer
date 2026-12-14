@@ -40,7 +40,7 @@ export interface SkillAttackData {
   attacks: GeneratedAttack[];
 }
 
-const SKILL_TYPE_TO_EXPORT: Record<string, string> = {
+export const SKILL_TYPE_TO_EXPORT: Record<string, string> = {
   "Normal Attack": "basicAttacks",
   "Resonance Skill": "skillAttacks",
   "Resonance Liberation": "liberationAttacks",

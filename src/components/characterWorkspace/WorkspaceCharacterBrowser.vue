@@ -164,7 +164,7 @@
         v-for="character in charactersList"
         :key="character.key"
         :name-key="character.key"
-        :name="character.name"
+        :name="characterDisplayName(character.key, character.name)"
         :rarity="character.rarity"
         :element="character.element"
         :weapon="character.weapon"
@@ -184,7 +184,7 @@
         v-for="character in charactersList"
         :key="character.key"
         :name-key="character.key"
-        :name="character.name"
+        :name="characterDisplayName(character.key, character.name)"
         :rarity="character.rarity"
         :element="character.element"
         :weapon="character.weapon"
@@ -195,6 +195,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName, characterMatches } from "../../i18n/displayNames";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
 import {
@@ -306,9 +307,8 @@ const charactersList = computed((): ListedCharacter[] => {
   }
   const needle = search.value.trim().toLowerCase();
   if (needle) {
-    characterList = characterList.filter((c) =>
-      c.name.toLowerCase().includes(needle),
-    );
+    // The shown name or the English one (#783).
+    characterList = characterList.filter((c) => characterMatches(c, needle));
   }
   if (filterElement.value) {
     characterList = characterList.filter((c) => c.element === filterElement.value);
@@ -335,7 +335,8 @@ const charactersList = computed((): ListedCharacter[] => {
   }
   // Favorites first, then everyone else; A-Z within each.
   const rank = (c: ListedCharacter) => (favoriteCharacters.value.includes(c.key) ? 0 : 1);
-  return characterList.sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name));
+  const shown = (c: ListedCharacter) => characterDisplayName(c.key, c.name);
+  return characterList.sort((a, b) => rank(a) - rank(b) || shown(a).localeCompare(shown(b)));
 });
 
 function triggerOpenModal() {

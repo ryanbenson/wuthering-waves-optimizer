@@ -27,6 +27,7 @@ import { getBuffGenerationNotices } from "../lib/buffs.js";
 import { getResonanceChainNotices } from "../lib/resonanceChains.js";
 import { getTuneBreakGenerationNotices } from "../lib/tuneBreakAttacks.js";
 import { printReviewChecklist } from "../lib/reviewNotices.js";
+import { updateTextAfterGenerate, writeCharacterText } from "./backfillText.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(__dirname, "../..");
@@ -185,7 +186,13 @@ export async function runGenerateCharacter(
 
   console.log(`Updated ${path.relative(projectRoot, charactersRegistryPath)}`);
 
+  const textNotices = await updateTextAfterGenerate(`Writing ${name}'s text in other languages`, async () => {
+    const { unmatched } = await writeCharacterText(key, selectedId, { beta });
+    return unmatched.length ? [`${key}: left in English in other languages (no API match): ${unmatched.join(", ")}`] : [];
+  });
+
   printReviewChecklist([
+    ...textNotices,
     ...getBasicGenerationNotices(detail),
     ...getSkillGenerationNotices(detail),
     ...getBuffGenerationNotices(detail),
