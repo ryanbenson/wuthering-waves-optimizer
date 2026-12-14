@@ -65,6 +65,16 @@
       Ask
     </button>
 
+    <!-- The game text language (#783), while the Languages lab is on. -->
+    <LanguageChooser placement="right">
+      <template #trigger>
+        <div tabindex="0" role="button" class="nav-rail__item" aria-label="Language" title="Language" data-test-nav-language>
+          <span class="nav-rail__pill"><LanguageIcon class="size-5" /></span>
+          Language
+        </div>
+      </template>
+    </LanguageChooser>
+
     <div class="flex flex-col items-center gap-1">
       <ThemeChooser placement="right" />
       <NavUtilityMenu :cur-page="curPage" :is-v3="true" placement="right" />
@@ -74,6 +84,8 @@
 
 <script setup lang="ts">
 import { ref } from "vue";
+import LanguageChooser from "../LanguageChooser.vue";
+import LanguageIcon from "../LanguageIcon.vue";
 import ThemeChooser from "../ThemeChooser.vue";
 import NavIcon from "./NavIcon.vue";
 import NavUtilityMenu from "./NavUtilityMenu.vue";

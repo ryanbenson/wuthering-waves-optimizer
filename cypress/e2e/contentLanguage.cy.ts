@@ -36,6 +36,26 @@ describe("Game text language (Labs)", () => {
     });
   });
 
+  it("has a language button beside the theme button while the lab is on (desktop and phones)", () => {
+    visit("/", { config: { language: "en" }, labs: {} });
+    cy.get("[data-test-language-chooser]").should("not.exist");
+
+    visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.get("[data-test-nav-language]").should("contain.text", "Language").click();
+    cy.get('[data-test-language-chooser] [data-set-language="ja"]').click();
+    cy.get('[data-test-language-chooser] [data-set-language="ja"]').should("have.attr", "aria-pressed", "true");
+    cy.window().then((win) => {
+      expect(JSON.parse(win.localStorage.getItem("settings") ?? "{}").config.language).to.equal("ja");
+    });
+
+    cy.viewport(390, 844);
+    cy.get("[data-test-nav-bottom-more]").click();
+    cy.get("[data-test-options-language]").should("contain.text", "日本語").click();
+    cy.get('[data-test-options-language-panel] [data-set-language="de"]').click();
+    cy.get("[data-test-options-language-back]").click();
+    cy.get("[data-test-options-language]").should("contain.text", "Deutsch");
+  });
+
   it("shows character names in the chosen language, and search finds either name", () => {
     visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
     openPicker();
