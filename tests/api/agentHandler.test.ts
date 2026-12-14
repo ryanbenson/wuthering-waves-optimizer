@@ -8,7 +8,8 @@ import { handleAgentChat, mapRunError, type AgentChatDeps } from "../../api/_lib
 import { GRANT_PRIVATE, SESSION_COOKIE, nowSeconds, signSession } from "../../api/_lib/session";
 import { decodeAgentEvents, type AgentEvent } from "../../src/agent/protocol";
 import { gameData, snapshot } from "./agentFixtures";
-import { createMemoryStore, type LimitStore } from "../../api/_lib/agent/userLimit";
+import { createMemoryStore, peekUserLimit, type LimitStore } from "../../api/_lib/agent/userLimit";
+import { createMemorySummaryCache, type SummaryCache } from "../../api/_lib/agent/summaryCache";
 
 setTracingDisabled(true);
 
@@ -361,7 +362,7 @@ describe("guardrails (#776)", () => {
     const refused = await handleAgentChat(await chatRequest(), d);
     expect(refused.status).toBe(429);
     expect(Number(refused.headers.get("retry-after"))).toBeGreaterThan(0);
-    expect(await refused.json()).toMatchObject({ error: "user_rate_limited", message: expect.stringMatching(/^You've hit the assistant's limit for now\. Try again in \d+ minutes?\.$/) });
+    expect(await refused.json()).toMatchObject({ error: "user_rate_limited", message: expect.stringMatching(/^You've hit the assistant's limit for now\. Try again in (\d+ minutes?|1 hour)\.$/) });
     expect(createRunner).toHaveBeenCalledTimes(2);
   });
 
@@ -373,7 +374,7 @@ describe("guardrails (#776)", () => {
   });
 
   it("allows the message, and logs it, when the limit store fails", async () => {
-    const failing: LimitStore = { increment: async () => Promise.reject(new Error("store down")) };
+    const failing: LimitStore = { increment: async () => Promise.reject(new Error("store down")), peek: async () => Promise.reject(new Error("store down")) };
     const { createRunner } = scripted(new ScriptedModel([[assistantMessage("Fine.")]]));
     const lines: Record<string, unknown>[] = [];
     const response = await handleAgentChat(await chatRequest(), deps({ createRunner, limitStore: failing, log: (line) => lines.push(line) }));
@@ -401,5 +402,176 @@ describe("guardrails (#776)", () => {
     });
     expect(readAgentConfig({ OPENAI_API_KEY: "k", UPSTASH_REDIS_REST_URL: "https://u", UPSTASH_REDIS_REST_TOKEN: "t2" })?.limitStore).toEqual({ url: "https://u", token: "t2" });
     expect(readAgentConfig({ OPENAI_API_KEY: "k" })?.limitStore).toBeNull();
+  });
+});
+
+describe("kit summaries from the shared cache (#782)", () => {
+  const kitRequest = (character = "Carlotta", extra: Record<string, unknown> = {}) =>
+    chatRequest({
+      messages: [{ role: "user", content: `How does ${character} work?` }],
+      snapshot: snapshot(),
+      intent: { kind: "kitSummary", characterKey: character },
+      ...extra,
+    });
+  const textOf = (events: AgentEvent[]) =>
+    events.filter((e) => e.type === "TEXT_MESSAGE_CONTENT").map((e) => (e as { delta: string }).delta).join("");
+  const SUMMARY = "Carlotta is a Glacio main damage dealer. **Art of Violence** is her main skill.";
+  const used = async (store: LimitStore) =>
+    peekUserLimit({ userId: "42", secret: AUTH.sessionSecret, limits: AGENT.userLimits, store });
+
+  it("writes it once, then serves everyone the stored copy with no model call", async () => {
+    const { createRunner, orchestrator } = scripted(new ScriptedModel([[assistantMessage(SUMMARY)]]));
+    const summaryCache = createMemorySummaryCache();
+    const limitStore = createMemoryStore();
+    const d = deps({ createRunner, summaryCache, limitStore });
+
+    const first = await readEvents(await handleAgentChat(await kitRequest(), d));
+    expect(textOf(first)).toBe(SUMMARY);
+    expect(first).toContainEqual({ type: "STEP_STARTED", id: "kit", label: "Reading the kit" });
+    expect(first).toContainEqual({ type: "CARD", card: { kind: "character", key: "Carlotta" } });
+    expect(first.at(-1)?.type).toBe("RUN_FINISHED");
+    expect(createRunner).toHaveBeenCalledTimes(1);
+    // One model call, with no tools: nothing to read the user's data with.
+    expect(orchestrator.firstCall!.request.tools).toEqual([]);
+
+    const second = await readEvents(await handleAgentChat(await kitRequest(), d));
+    expect(createRunner).toHaveBeenCalledTimes(1);
+    expect(textOf(second)).toBe(SUMMARY);
+    expect(second.filter((e) => e.type === "CARD")).toEqual([{ type: "CARD", card: { kind: "character", key: "Carlotta" } }]);
+    expect(second.at(-1)).toEqual({ type: "RUN_FINISHED", usage: { requests: 0, inputTokens: 0, outputTokens: 0, costUsd: 0 } });
+    orchestrator.assertComplete();
+  });
+
+  it("counts a miss once and a hit not at all, and still says what's left on a hit", async () => {
+    const { createRunner } = scripted(new ScriptedModel([[assistantMessage(SUMMARY)]]));
+    const limitStore = createMemoryStore();
+    const d = deps({ createRunner, summaryCache: createMemorySummaryCache(), limitStore });
+    const full = AGENT.userLimits;
+
+    const miss = await readEvents(await handleAgentChat(await kitRequest(), d));
+    expect(miss[0]).toEqual({ type: "RUN_STARTED", remaining: { hour: full.perHour - 1, day: full.perDay - 1 } });
+    expect(await used(limitStore)).toEqual({ hour: full.perHour - 1, day: full.perDay - 1 });
+
+    const hit = await readEvents(await handleAgentChat(await kitRequest(), d));
+    expect(hit[0]).toEqual({ type: "RUN_STARTED", remaining: { hour: full.perHour - 1, day: full.perDay - 1 } });
+    expect(await used(limitStore)).toEqual({ hour: full.perHour - 1, day: full.perDay - 1 });
+  });
+
+  it("serves a stored summary even when the user is out of messages", async () => {
+    const { createRunner } = scripted(new ScriptedModel([[assistantMessage(SUMMARY)]]));
+    const summaryCache = createMemorySummaryCache();
+    await readEvents(await handleAgentChat(await kitRequest(), deps({ createRunner, summaryCache })));
+    const exhausted: LimitStore = { increment: async () => [999, 999], peek: async () => [999, 999] };
+    const response = await handleAgentChat(await kitRequest(), deps({ summaryCache, limitStore: exhausted }));
+    expect(response.status).toBe(200);
+    expect(textOf(await readEvents(response))).toBe(SUMMARY);
+  });
+
+  it("refuses a character outside the released roster before it counts or calls the model", async () => {
+    const limitStore = createMemoryStore();
+    const d = deps({ summaryCache: createMemorySummaryCache(), limitStore });
+    const response = await handleAgentChat(await kitRequest("SomeLeakedCharacter"), d);
+    expect(response.status).toBe(400);
+    expect(d.createRunner).not.toHaveBeenCalled();
+    expect(await used(limitStore)).toEqual({ hour: AGENT.userLimits.perHour, day: AGENT.userLimits.perDay });
+  });
+
+  it("doesn't store an answer with numbers the kit data doesn't have, so the next one is written fresh", async () => {
+    const { createRunner } = scripted(
+      new ScriptedModel([[assistantMessage("Her Forte deals 999% more damage.")], [assistantMessage(SUMMARY)]]),
+    );
+    const summaryCache = createMemorySummaryCache();
+    const d = deps({ createRunner, summaryCache });
+
+    const flagged = await readEvents(await handleAgentChat(await kitRequest(), d));
+    // The person who asked still sees it, with the number flagged.
+    expect(flagged.at(-1)).toMatchObject({ type: "RUN_FINISHED", unverified: ["999%"] });
+
+    const fresh = await readEvents(await handleAgentChat(await kitRequest(), d));
+    expect(createRunner).toHaveBeenCalledTimes(2);
+    expect(textOf(fresh)).toBe(SUMMARY);
+  });
+
+  it("keeps numbers that are in the kit data", async () => {
+    const { createRunner } = scripted(new ScriptedModel([[assistantMessage("Her first sequence gives Crit Rate +12.5%.")]]));
+    const summaryCache = createMemorySummaryCache();
+    const events = await readEvents(await handleAgentChat(await kitRequest(), deps({ createRunner, summaryCache })));
+    expect(events.at(-1)).not.toHaveProperty("unverified");
+    const replay = await readEvents(await handleAgentChat(await kitRequest(), deps({ summaryCache })));
+    expect(textOf(replay)).toBe("Her first sequence gives Crit Rate +12.5%.");
+  });
+
+  it("stores nothing after a model error or a reply cut off at the length limit", async () => {
+    const summaryCache = createMemorySummaryCache();
+    const set = vi.spyOn(summaryCache, "set");
+    const upstream = Object.assign(new Error("Incorrect API key provided: sk-secret"), { status: 401 });
+    const failed = scripted(new ScriptedModel([modelError(upstream)]));
+    const errorEvents = await readEvents(await handleAgentChat(await kitRequest(), deps({ createRunner: failed.createRunner, summaryCache })));
+    expect(errorEvents.at(-1)).toMatchObject({ type: "RUN_ERROR", code: "upstream_error" });
+    expect(JSON.stringify(errorEvents)).not.toContain("sk-secret");
+    // The step it opened is closed.
+    expect(errorEvents).toContainEqual({ type: "STEP_FINISHED", id: "kit" });
+
+    const cutOff: Model = {
+      getResponse: async () => {
+        throw new Error("not used");
+      },
+      async *getStreamedResponse() {
+        yield { type: "response_started" } as never;
+        yield { type: "output_text_delta", delta: "Carlotta is a Glacio main damage dealer. First," } as never;
+        throw new ModelBehaviorError('OpenAI Responses request ended with unsuccessful terminal state "response.incomplete".');
+      },
+    } as Model;
+    const provider: ModelProvider = { getModel: async () => cutOff };
+    const createRunner = vi.fn(() => new Runner({ modelProvider: provider, tracingDisabled: true }));
+    const truncated = await readEvents(await handleAgentChat(await kitRequest(), deps({ createRunner, summaryCache })));
+    expect(truncated.at(-1)).toMatchObject({ type: "RUN_FINISHED", truncated: true });
+    expect(set).not.toHaveBeenCalled();
+  });
+
+  it("writes it fresh, and logs it, when the cache can't be read", async () => {
+    const { createRunner } = scripted(new ScriptedModel([[assistantMessage(SUMMARY)]]));
+    const broken: SummaryCache = { get: async () => Promise.reject(new Error("cache down")), set: async () => Promise.reject(new Error("cache down")) };
+    const lines: Record<string, unknown>[] = [];
+    const events = await readEvents(await handleAgentChat(await kitRequest(), deps({ createRunner, summaryCache: broken, log: (line) => lines.push(line) })));
+    expect(textOf(events)).toBe(SUMMARY);
+    expect(lines).toContainEqual(expect.objectContaining({ event: "agent_summary_cache_error", op: "get" }));
+    expect(lines).toContainEqual(expect.objectContaining({ event: "agent_kit_summary", cache: "miss", stored: false }));
+  });
+
+  it("never sends the user's build, roster or earlier messages to the model", async () => {
+    const { createRunner, orchestrator } = scripted(new ScriptedModel([[assistantMessage(SUMMARY)]]));
+    await readEvents(
+      await handleAgentChat(
+        await kitRequest("Carlotta", {
+          messages: [
+            { role: "user", content: "I run Static Mist" },
+            { role: "assistant", content: "Noted." },
+            { role: "user", content: "How does Carlotta work?" },
+          ],
+        }),
+        deps({ createRunner, summaryCache: createMemorySummaryCache() }),
+      ),
+    );
+    const sent = JSON.stringify(orchestrator.firstCall!.request.input);
+    expect(sent).toContain("Art of Violence");
+    for (const fromUser of ["Static Mist", "Glacio Dreadmane", "Sentry Construct", "Zhezhi", "owned"]) {
+      expect(sent).not.toContain(fromUser);
+    }
+  });
+
+  it("answers a typed 'How does X work?' with the live assistant, not the cache", async () => {
+    const { createRunner, orchestrator } = scripted(new ScriptedModel([[assistantMessage("Live answer.")]]));
+    const summaryCache = createMemorySummaryCache();
+    const get = vi.spyOn(summaryCache, "get");
+    const events = await readEvents(
+      await handleAgentChat(
+        await chatRequest({ messages: [{ role: "user", content: "How does Carlotta work?" }], snapshot: snapshot() }),
+        deps({ createRunner, summaryCache }),
+      ),
+    );
+    expect(textOf(events)).toBe("Live answer.");
+    expect(get).not.toHaveBeenCalled();
+    expect(orchestrator.firstCall!.request.tools.length).toBeGreaterThan(0);
   });
 });

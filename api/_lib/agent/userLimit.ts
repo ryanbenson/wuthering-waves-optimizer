@@ -14,8 +14,14 @@ export type UserLimits = { perHour: number; perDay: number };
 
 export type LimitCounter = { key: string; ttlSeconds: number };
 
-/** Adds one to each counter (creating it with its TTL) and returns the new counts, in order. */
-export type LimitStore = { increment: (counters: LimitCounter[]) => Promise<number[]> };
+/**
+ * increment: adds one to each counter (creating it with its TTL) and returns the new counts, in order.
+ * peek: the current counts (0 when missing), without changing them (#782).
+ */
+export type LimitStore = {
+  increment: (counters: LimitCounter[]) => Promise<number[]>;
+  peek: (keys: string[]) => Promise<number[]>;
+};
 
 export type UserLimitResult =
   | { allowed: true; remaining: { hour: number; day: number } }
@@ -32,15 +38,12 @@ export async function checkUserLimit(input: {
   store: LimitStore;
   now?: number;
 }): Promise<UserLimitResult> {
-  const nowSeconds = Math.floor((input.now ?? Date.now()) / 1000);
-  const id = await hashUserId(input.userId, input.secret);
-  const hourBucket = Math.floor(nowSeconds / HOUR);
-  const dayBucket = Math.floor(nowSeconds / DAY);
+  const { nowSeconds, hourBucket, dayBucket, hourKey, dayKey } = await limitKeys(input);
   let counts: number[];
   try {
     counts = await input.store.increment([
-      { key: `agent:limit:${id}:h:${hourBucket}`, ttlSeconds: HOUR },
-      { key: `agent:limit:${id}:d:${dayBucket}`, ttlSeconds: DAY },
+      { key: hourKey, ttlSeconds: HOUR },
+      { key: dayKey, ttlSeconds: DAY },
     ]);
   } catch (error) {
     return { allowed: true, storeError: error instanceof Error ? error.message.slice(0, 120) : "store_failed" };
@@ -59,6 +62,34 @@ export async function checkUserLimit(input: {
       day: Math.max(0, input.limits.perDay - dayCount),
     },
   };
+}
+
+async function limitKeys(input: { userId: string; secret: string; now?: number }) {
+  const nowSeconds = Math.floor((input.now ?? Date.now()) / 1000);
+  const id = await hashUserId(input.userId, input.secret);
+  const hourBucket = Math.floor(nowSeconds / HOUR);
+  const dayBucket = Math.floor(nowSeconds / DAY);
+  return { nowSeconds, hourBucket, dayBucket, hourKey: `agent:limit:${id}:h:${hourBucket}`, dayKey: `agent:limit:${id}:d:${dayBucket}` };
+}
+
+/**
+ * Messages left this hour and day without using one (#782): for an answer
+ * that doesn't count, such as a cached kit summary. Null if the store fails.
+ */
+export async function peekUserLimit(input: {
+  userId: string;
+  secret: string;
+  limits: UserLimits;
+  store: LimitStore;
+  now?: number;
+}): Promise<{ hour: number; day: number } | null> {
+  const { hourKey, dayKey } = await limitKeys(input);
+  try {
+    const [hourCount = 0, dayCount = 0] = await input.store.peek([hourKey, dayKey]);
+    return { hour: Math.max(0, input.limits.perHour - hourCount), day: Math.max(0, input.limits.perDay - dayCount) };
+  } catch {
+    return null;
+  }
 }
 
 /** The message shown when a user is over the limit. */
@@ -105,6 +136,20 @@ export function createUpstashStore(
         return incr.result;
       });
     },
+    async peek(keys) {
+      const response = await fetchFn(config.url.replace(/\/$/, ""), {
+        method: "POST",
+        headers: { Authorization: `Bearer ${config.token}`, "Content-Type": "application/json" },
+        body: JSON.stringify(["MGET", ...keys]),
+        signal: AbortSignal.timeout(timeoutMs),
+      });
+      if (!response.ok) throw new Error(`limit store returned ${response.status}`);
+      const body = (await response.json()) as { result?: unknown; error?: string };
+      const counts = body.result;
+      if (body.error || !Array.isArray(counts)) throw new Error("limit store gave no counts");
+      // MGET gives null for a missing key, and counts as strings.
+      return keys.map((_, i) => Number(counts[i]) || 0);
+    },
   };
 }
 
@@ -120,6 +165,13 @@ export function createMemoryStore(): LimitStore {
         entry.count += 1;
         counts.set(key, entry);
         return entry.count;
+      });
+    },
+    async peek(keys) {
+      const now = Date.now();
+      return keys.map((key) => {
+        const entry = counts.get(key);
+        return entry && entry.expiresAt > now ? entry.count : 0;
       });
     },
   };

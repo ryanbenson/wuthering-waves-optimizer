@@ -4,6 +4,7 @@ A private chat panel that answers questions about the open character: how they w
 
 - **v3 UI only.** The Ask item on the rail, a sparkle button on the phone header, and Build assistant in the "…" menu's Account group. `AppLayout.vue` lazy-loads `AgentPanel.vue` only for accounts that can use it.
 - **Follow-up questions (#781).** Under the latest finished answer, the panel shows up to three questions in the starter style (`data-test-agent-followup`), picked in the browser by `pickFollowUps` (`src/agent/followUps.ts`) from a fixed list about the open character. The rotation, substat and sequence questions come first, and each is only offered when the snapshot can answer it. Questions already asked in the chat are left out. They're hidden while a reply runs and after an error (limits included) or a stop. No model call.
+- **Kit summaries are shared (#782).** The suggested "How does {name} work?" is answered once per character and stored for everyone; see [Kit summaries](#kit-summaries-782-adr-0067).
 - **Read-only.** No tool changes user data. Answers suggest; the user acts in the calculator.
 - **Nothing saved.** The conversation lives in memory (`useAgentChat`), never in Pinia or localStorage. A reload or New chat clears it. OpenAI is called with `store: false`.
 - **Numbers come from the calculator.** The browser precomputes everything numeric (`src/agent/snapshot.ts`) with the same helpers the UI uses. The model only quotes them, and the server checks that it did (see [Grounding](#grounding-the-numbers-check)).
@@ -23,7 +24,7 @@ sequenceDiagram
     U->>P: question
     P->>S: buildAgentSnapshot (cached by fingerprint)
     S-->>P: build, roster, weapon/echo deltas, tuning picks
-    P->>F: POST {messages, snapshot} (session cookie)
+    P->>F: POST {messages, snapshot, intent?} (session cookie)
     F->>F: requireGrant, origin, size and schema checks
     F->>O: runAgentTurn (run.ts: stream, maxTurns 8)
     O->>A: ask_build_advisor (agent as tool)
@@ -138,6 +139,19 @@ The orchestrator is told to put comparisons in words rather than work out new fi
 - **Snapshots:** `evals/agent/snapshots.ts` has small committed ones with real game keys. To test against your own builds, start `npm run dev` with `AGENT_EVAL_CAPTURE=1`: each chat request's snapshot is saved to `evals/agent/snapshots/captured/` (gitignored, dev server only), and a case can use it as `captured:<file name>`.
 - **Reading failures:** a failure prints the answer. Before changing a check, decide whether the assistant or the check is wrong; the first run found the assistant answering about the open character when asked about one it didn't know.
 
+## Kit summaries (#782, ADR [0067](./adr/0067-shared-kit-summary-cache.md))
+
+"How does {name} work?" only depends on the app's kit data, so it's written once per character and kit version and shared with everyone.
+
+- **Marked, not guessed.** The starter and follow-up chip send `intent: { kind: "kitSummary", characterKey }` with that message (`kitSummaryQuestion` in `src/agent/followUps.ts`; `useAgentChat` keeps it on the user turn, so Retry sends it again). Typed questions never carry one and always reach the live assistant, as do follow-ups in the same chat.
+- **Written from kit data alone** (`api/_lib/agent/kitSummary.ts`). One model call with no tools: `KIT_SUMMARY_INSTRUCTIONS` and `kitFacts` (`get_character_kit`'s output without `owned`/`sequence`). The snapshot, roster and conversation are never sent. It streams like a live answer: a "Reading the kit" step, the text, a character card, `RUN_FINISHED`.
+- **Key:** `kit-summary:<characterKey>:<hash>`, the hash being SHA-256 of the kit facts, the prompt, the model and `KIT_SUMMARY_FORMAT_VERSION`. A kit data fix, a prompt edit or a model change gives a new key. Entries expire after 30 days.
+- **Stored only when trustworthy** (`isCacheable`): finished, not cut off or stopped, and every number found in the kit data. A flagged answer is still shown to the person who asked, and the next request writes a new one.
+- **Limits.** A hit replays the stored text and card with zero usage and doesn't count; `peekUserLimit` reads the counts left without using one, so the composer's warning stays right. A hit is served even to a user who is out of messages. A miss counts once.
+- **Store** (`api/_lib/agent/summaryCache.ts`): Upstash Redis (`GET`, `SET … EX`) with the limits' env vars, else a per-instance memory map. A cache error is logged (`agent_summary_cache_error`) and treated as a miss.
+- **Released only.** An `intent` naming a character the game data doesn't have gets 400 before it counts or calls the model.
+- **Logs:** `agent_kit_summary` with `cache: "hit"` or `"miss"`, and for a miss `stored`, usage and timing.
+
 ## Server checks (`api/_lib/agent/handler.ts`)
 
 ```mermaid
@@ -149,8 +163,11 @@ flowchart TD
     J --> C{configured and AGENT_ENABLED?} -->|no| E503[503]
     C --> S{≤ 256 KB?} -->|no| E413[413]
     S --> Z{schema: ≤ 20 messages, last from user, ≤ 1000 chars} -->|no| E400[400]
-    Z --> U{under the user's hourly and daily limit?} -->|no| E429[429 user_rate_limited + Retry-After]
-    U --> RUN[stream the run]
+    Z --> K{intent kitSummary?} -->|yes| KC{released character?} -->|no| E400K[400]
+    KC --> KH{in the summary cache?} -->|yes| REPLAY[replay it: no count, no model call]
+    KH -->|no| U
+    K -->|no| U{under the user's hourly and daily limit?} -->|no| E429[429 user_rate_limited + Retry-After]
+    U --> RUN[stream the run, or write the summary]
 ```
 
 Every refusal happens before any model call. The run is capped at 8 orchestrator turns and 6 advisor turns, and output tokens per response (`AGENT_MAX_OUTPUT_TOKENS`). Stopping in the panel aborts the request, which aborts the run. Logs hold counts only (requests, tokens, cost, duration, error code, `truncated`, `budgetHit`), never message text.
@@ -177,7 +194,7 @@ Every refusal happens before any model call. The run is capped at 8 orchestrator
 | `AGENT_MAX_REQUESTS_PER_MESSAGE` | 12 | Model requests per message, both agents together. |
 | `AGENT_MAX_TOKENS_PER_MESSAGE` | 60000 | Input plus output tokens per message, both agents together. |
 | `AGENT_USER_LIMIT_PER_HOUR`, `AGENT_USER_LIMIT_PER_DAY` | 30, 150 | Messages per user. |
-| `KV_REST_API_URL`, `KV_REST_API_TOKEN` | none | Upstash Redis REST endpoint for the per-user counts (`UPSTASH_REDIS_REST_URL`/`_TOKEN` also work). Without them each instance counts in memory. |
+| `KV_REST_API_URL`, `KV_REST_API_TOKEN` | none | Upstash Redis REST endpoint for the per-user counts and the shared kit summaries (`UPSTASH_REDIS_REST_URL`/`_TOKEN` also work). Without them each instance counts in memory. |
 
 Set a hard spending cap on the OpenAI project too: the panel's cost is only an estimate.
 
@@ -193,11 +210,13 @@ Set a hard spending cap on the OpenAI project too: the panel's cost is only an e
 - `tests/api/agentHandler.test.ts`: every refusal with no model call, a full scripted run (orchestrator → advisor → tools → card → text → usage) with the SDK's `ScriptedModel`, error mapping, the step cap, and unverified numbers (including one only the advisor wrote).
 - `tests/api/agentTools.test.ts`: each tool, unknown keys, size caps, strict schemas.
 - `tests/agent/snapshot.test.ts`: the snapshot's numbers match the calculator's own functions (including substat rolls and the next sequence); no raw inventory; the user's data is unchanged.
-- `tests/agent/followUps.test.ts`: which follow-up questions are offered.
+- `tests/agent/followUps.test.ts`: which follow-up questions are offered, and which carry the kit summary intent.
+- `tests/api/agentKitSummary.test.ts`: the summary's input has no user data, the key changes with the kit, prompt or model, what's stored, the replay, the cache stores and `peekUserLimit`.
+- `tests/api/agentHandler.test.ts` ("kit summaries from the shared cache (#782)"): a second request makes no model call, hits don't count, unreleased characters are refused, flagged answers aren't stored, a cache failure still answers, and typed questions bypass the cache.
 - `tests/calculator/resonanceChainLevels.test.ts`: chain grouping, levels, mutual exclusion and the next-node update.
 - `tests/agent/gameData.test.ts`: released roster only, deterministic, plain text.
 - `tests/agent/markdown.test.ts`: raw HTML escaped, unsafe links and images dropped.
 - `tests/composables/useAgentChat.test.ts`: streaming, history, errors, Retry, Stop, unverified numbers.
 - `tests/api/agentGrounding.test.ts`: what's checked, what's skipped, rounding, signs, sources from the chat, the cap.
 - `tests/api/agentEvalChecks.test.ts`: each eval check, and that every committed eval snapshot passes the chat schema.
-- `cypress/e2e/auth/agentPanel.cy.ts`: visibility by grant and UI, a stubbed stream, errors, follow-up questions, phone and menu entry points.
+- `cypress/e2e/auth/agentPanel.cy.ts`: visibility by grant and UI, a stubbed stream, errors, follow-up questions, the starter's kit summary intent, phone and menu entry points.

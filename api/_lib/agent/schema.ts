@@ -12,6 +12,7 @@ import {
   AGENT_SNAPSHOT_VERSION,
   type AgentChatMessage,
   type AgentEcho,
+  type AgentIntent,
   type AgentSnapshot,
 } from "../../../src/agent/protocol.js";
 
@@ -120,6 +121,7 @@ export const chatRequestSchema = z.object({
       `user messages are 1-${AGENT_MAX_MESSAGE_CHARS} characters`,
     ),
   snapshot,
+  intent: (z.object({ kind: z.literal("kitSummary"), characterKey: key }) satisfies z.ZodType<AgentIntent>).optional(),
 });
 
 export type ChatRequest = z.infer<typeof chatRequestSchema>;

@@ -21,9 +21,17 @@ export type AgentRole = "user" | "assistant";
 
 export type AgentChatMessage = { role: AgentRole; content: string };
 
+/**
+ * What a suggested question asks for, so the server can recognise it without
+ * reading the wording (#782). Typed questions never carry one.
+ * kitSummary: "How does {name} work?", answered from a cache shared by all users.
+ */
+export type AgentIntent = { kind: "kitSummary"; characterKey: string };
+
 export type AgentChatRequest = {
   messages: AgentChatMessage[];
   snapshot: AgentSnapshot;
+  intent?: AgentIntent;
 };
 
 /** What an agent can show. Built in the browser from its own data; the server only sends keys. */

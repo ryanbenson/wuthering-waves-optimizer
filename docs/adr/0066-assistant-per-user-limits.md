@@ -3,6 +3,7 @@ status: accepted
 date: 2026-12-11
 tags: [api, agent, privacy, security]
 supersedes: [0065]
+superseded_by: [0067]
 ---
 
 # 66. Per-user and per-message limits for the build assistant
@@ -20,6 +21,8 @@ ADR 0065 kept no server-side state at all. A per-user limit needs a count that e
 3. **A limit per user**, checked in the handler after the schema check and before any model call: fixed hour and day windows (UTC), 30 and 150 messages by default, refused with 429 `user_rate_limited` and `Retry-After`.
 4. **The counts live in Upstash Redis**, through the Vercel Marketplace, over its REST API with plain `fetch` (one pipeline of `INCR` + `EXPIRE … NX` per message): no client library and no connections held by short-lived functions. Without its env vars each instance counts in memory, which is fine for local dev but only limits each instance.
 5. **Keys hold no identity**: an HMAC of the Discord id with the session secret, and they expire with their window (a day at most). Nothing else is stored.
+
+   **Superseded 2026-12-13:** the store now also holds shared kit summaries, text written from game data only, with no user data (ADR [0067](./0067-shared-kit-summary-cache.md)). A cached summary doesn't count against the limits.
 6. **If the store fails, the message is allowed** and the failure is logged. The per-message budget and the OpenAI spending cap still bound the cost, and a store outage shouldn't switch the assistant off.
 
 **Extended 2026-12-12 (#778):** an allowed message now reports the messages left (`RUN_STARTED.remaining`), and the panel warns once a window has 5 or fewer. Still counters only: nothing new is stored.

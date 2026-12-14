@@ -24,7 +24,7 @@ export type AgentConfig = {
   maxTokensPerMessage: number;
   /** Messages one user may send per hour and per day (#776). */
   userLimits: { perHour: number; perDay: number };
-  /** Upstash Redis REST endpoint for the per-user counts; null uses an in-memory count. */
+  /** Upstash Redis REST endpoint for the per-user counts and the shared kit summaries (#782); null keeps both in memory. */
   limitStore: { url: string; token: string } | null;
 };
 
