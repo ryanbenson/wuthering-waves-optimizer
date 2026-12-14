@@ -238,6 +238,7 @@ import { randomString } from "../utils/strings.ts";
 import CalculatorRotation from "./CalculatorRotation.vue";
 import CalculatorRotationRow from "./CalculatorRotationRow.vue";
 import CalculatorRotationsImportModal from "./CalculatorRotationsImportModal.vue";
+import { JINHSI, renameAction } from "../migrations/versions/011_renameJinhsiIncarnationHeavy";
 import CalculatorRotationsPresetsModal from "./CalculatorRotationsPresetsModal.vue";
 import AppOverflowMenu from "./AppOverflowMenu.vue";
 import { useToast } from "../composables/useToast";
@@ -639,6 +640,9 @@ async function importRotationFromData(rotationData: RotationRow) {
 }
 
 async function handleImportedRotation(data: RotationExportData) {
+  // Rotation exports don't say whose they are; an old one of Jinhsi's may use
+  // her Forte heavy attack's former key (migration 11).
+  if (props.character === JINHSI) data.actions.forEach(renameAction);
   await importRotationFromData({ id: "", order: 0, ...data } as RotationRow);
 }
 

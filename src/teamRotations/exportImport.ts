@@ -1,4 +1,5 @@
 import { slugify } from "../utils/strings";
+import { renameJinhsiIncarnationHeavy, renameTeamActions } from "../migrations/versions/011_renameJinhsiIncarnationHeavy";
 import { renameMistypedKeys } from "../migrations/versions/010_renameMistypedKeys";
 
 /**
@@ -66,7 +67,7 @@ export function parseTeamImportPayload(raw: string): TeamExportData {
   let parsed: unknown;
   try {
     // exports aren't on the app data-version timeline, so rename old keys here
-    parsed = JSON.parse(renameMistypedKeys(raw));
+    parsed = JSON.parse(renameJinhsiIncarnationHeavy(renameMistypedKeys(raw)));
   } catch {
     throw new Error("That doesn't look like valid JSON.");
   }
@@ -74,6 +75,8 @@ export function parseTeamImportPayload(raw: string): TeamExportData {
   if (!parsed || typeof parsed !== "object") {
     throw new Error("That doesn't look like a team export.");
   }
+  // A wrapped export's team sits under `data`, which the rename above doesn't reach.
+  renameTeamActions((parsed as { data?: unknown }).data);
 
   const asRecord = parsed as Record<string, unknown>;
   const meta = asRecord.meta as { type?: string } | undefined;
