@@ -20,6 +20,10 @@
     "ShadowStepDMG": "SCH von Schattenschritt"
   },
   "buffs": {
+    "FortuneInDisguise": {
+      "details": "<div><span class=\"Title\">Unheil und Segen</span></span><br>Jingran kann bis zu 50 Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Unheil und Segen</span> halten. Jeder Stapel erhöht seinen Fusion-SCH-Bonus basierend auf seinen max. LP zusätzlich: Für je 1000 max. LP erhält Jingran 0.05% Fusion-SCH-Bonus. Jeder Stapel kann Jingrans Fusion-SCH-Bonus auf diese Weise um bis zu 2.5% erhöhen. Dauer: 15 Sek.<br>Beim Wechsel zu einem anderen Resonator endet dieser Effekt vorzeitig.</span></div>",
+      "name": "Unheil und Segen"
+    },
     "InherentSkillHarkTheDust": {
       "details": "<div>Beim Ausführen von <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill: Grabmonolog</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Knochenzehrendes Yin</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Leibverbrennendes Yang</span> erhält Jingran <span style=\"color:#ffd12f;\" class=\"font-bold\">Erdsiegel</span>.</span><br><br><span class=\"Title\">Erdsiegel</span></span><br>Für 15 Sek. erhält Jingran, wenn er der aktive Resonator im Team ist, beim Verursachen von Schaden einen Schild in Höhe von 1.6% seiner max. LP + 700. Dieser Schild ist nicht stapelbar, hält 5 Sek. an und kann einmal alle 0.5 Sek. ausgelöst werden. Beim Wechsel zu einem anderen Resonator wird der Schild nicht übertragen.<br>Befindet sich Jingran im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Yinghuo</span> und ist der aktive Resonator im Team, erhält er beim Verursachen von Schaden zusätzlich einen Schild in Höhe von 0.8% seiner max. LP + 350. Dieser Schild ist nicht stapelbar, hält 5 Sek. an und kann einmal alle 0.5 Sek. ausgelöst werden. Beim Wechsel zu einem anderen Resonator wird der Schild nicht übertragen.</div>",
       "name": "Angeborener Skill: Staublauscher"

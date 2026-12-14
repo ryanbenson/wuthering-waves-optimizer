@@ -4,6 +4,9 @@ import {
   buildCharacterKitText,
   characterNames,
   enemyNames,
+  isSafeHtml,
+  matchParagraphs,
+  paragraphs,
   namesById,
   setNames,
   stableJson,
@@ -114,6 +117,36 @@ describe("buildCharacterKitText (#783)", () => {
   });
 });
 
+describe("sequence nodes and HTML (#783 PR 2)", () => {
+  it("leaves a node split by hand into several toggles in English", () => {
+    const chains = new Set(["SequenceNode1BeautyBlazesCritRate", "SequenceNode1BeautyBlazesSubstance", "SequenceNode2FallenPetalsGiveLifetoNewBlooms"]);
+    const { text, unmatched } = buildCharacterKitText(detail("en"), detail("de"), local({ chains }));
+    expect(Object.keys(text.chains ?? {})).toEqual(["SequenceNode2FallenPetalsGiveLifetoNewBlooms"]);
+    expect(unmatched).toEqual(expect.arrayContaining(["sequence SequenceNode1BeautyBlazesCritRate", "sequence SequenceNode1BeautyBlazesSubstance"]));
+  });
+
+  it("drops text whose HTML could run script, so the English shows", () => {
+    const de = detail("de");
+    de.Skills[0]!.SkillDescribe = '<img src=x onerror="alert(1)">';
+    de.ResonantChain![0]!.AttributesDescription = "<script>alert(1)</script>";
+    const { text, unmatched } = buildCharacterKitText(detail("en"), de, local());
+    expect(text.skills?.skillAttacks).toBeUndefined();
+    expect(text.chains?.SequenceNode1BeautyBlazes).toBeUndefined();
+    expect(unmatched).toEqual(expect.arrayContaining(["skill skillAttacks (unsafe HTML)", "sequence SequenceNode1BeautyBlazes (unsafe HTML)"]));
+  });
+
+  it.each([
+    ['<span style="color:#ffd12f;" class="font-bold">Dispersion</span><br>', true],
+    ['<div class="Title">Ice</div>', true],
+    ["<script>x</script>", false],
+    ['<a href="javascript:alert(1)">x</a>', false],
+    ['<div onclick="x">', false],
+    ["<iframe src=x>", false],
+  ])("isSafeHtml(%s) is %s", (html, safe) => {
+    expect(isSafeHtml(html)).toBe(safe);
+  });
+});
+
 describe("names (#783)", () => {
   it("joins by id, compares keys without case, and keeps only the app's keys", () => {
     const en = [
@@ -158,5 +191,40 @@ describe("names (#783)", () => {
 
   it("writes JSON with sorted keys, so unchanged text gives no diff", () => {
     expect(stableJson({ b: 1, a: { d: 2, c: 3 } })).toBe('{\n  "a": {\n    "c": 3,\n    "d": 2\n  },\n  "b": 1\n}\n');
+  });
+});
+
+describe("whole-paragraph matching for hand-written buffs and split sequences (#783 PR 2)", () => {
+  const pair = {
+    en: "<div>Bated Breath<br>If active, gain <span>Bated Breath</span> for 15s.<br>It can be gained once every 25s.</div>",
+    other: "<div>息を潜める<br>登場中、15秒間<span>息を潜める</span>を獲得。<br>25秒ごとに1回獲得できる。</div>",
+  };
+
+  it("takes the same paragraphs, and the name when it's a title line", () => {
+    expect(
+      matchParagraphs({ name: "Bated Breath", details: "<div>If active, gain <span>Bated Breath</span> for 15s.</div>" }, [pair]),
+    ).toEqual({ name: "息を潜める", details: "<div>登場中、15秒間<span>息を潜める</span>を獲得。</div>" });
+  });
+
+  it("keeps the English name when it isn't a title line", () => {
+    expect(matchParagraphs({ name: "Breath Cooldown", details: "It can be gained once every 25s." }, [pair])).toEqual({
+      details: "<div>25秒ごとに1回獲得できる。</div>",
+    });
+  });
+
+  it("stays English for reworded text, a part paragraph, or different paragraph counts", () => {
+    expect(matchParagraphs({ name: "x", details: "When casting a skill, gain Bated Breath for 15s." }, [pair])).toBeNull();
+    expect(matchParagraphs({ name: "x", details: "If active, gain Bated Breath." }, [pair])).toBeNull();
+    const uneven = { en: pair.en, other: "<div>息を潜める<br>登場中、15秒間獲得。</div>" };
+    expect(matchParagraphs({ name: "x", details: "It can be gained once every 25s." }, [uneven])).toBeNull();
+  });
+
+  it("stays English when two descriptions match differently", () => {
+    const other = { en: pair.en, other: pair.other.replace("25秒", "30秒") };
+    expect(matchParagraphs({ name: "x", details: "It can be gained once every 25s." }, [pair, other])).toBeNull();
+  });
+
+  it("splits paragraphs at line breaks and drops empty ones", () => {
+    expect(paragraphs("<div>One<br><br/>Two</div>").map((p) => p.text)).toEqual(["one", "two"]);
   });
 });

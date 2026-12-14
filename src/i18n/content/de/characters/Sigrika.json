@@ -20,6 +20,10 @@
     "SoliskintotheAidDMG": "SCH von Solisling, hilf mit"
   },
   "buffs": {
+    "BlessingOfRunesEnergy": {
+      "details": "<div>Übersteigt Sigrikas Energieregeneration 125%, erhöht jede weitere 1% Energieregeneration ihren Echo-Skill-Schadenbonus um 2%, bis zu 50%.</div>",
+      "name": "Segen des Wahren Namens"
+    },
     "InherentSkillTrueNamesAligned": {
       "details": "<div>Wenn ein nahegelegener Resonator im Team einen Echo-Skill einsetzt, erhält Sigrika einen Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Segen des Wahren Namens</span>. Dieser Effekt ist bis zu 6 Mal stapelbar. Echos mit demselben Namen können diesen Effekt nur einmal auslösen.<br>Bei der Änderung der Teamaufstellung wird der Effekt zurückgesetzt.</span><br><br><span class=\"Title\">Segen des Wahren Namens</span></span><br>Jeder Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Segen des Wahren Namens</span> erhöht den Schadensbonus der aktiven Resonatoren für Aero- und Echo-Skill-Schaden jeweils um 3% und 3%.<br>Bei 6 Stapeln von <span style=\"color:#ffd12f;\" class=\"font-bold\">Segen des Wahren Namens</span> erhöht sich der Schadensbonus für Aero- und Echo-Skill-Schaden zusätzlich um 30%.</span><br><br>Übersteigt Sigrikas Energieregeneration 125%, erhöht jede weitere 1% Energieregeneration ihren Echo-Skill-Schadenbonus um 2%, bis zu 50%.</div>",
       "name": "Angeborener Skill: Wahre Namen im Einklang"

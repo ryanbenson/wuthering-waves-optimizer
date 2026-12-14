@@ -37,7 +37,7 @@
         @input="update(track.key, ($event.target as HTMLInputElement).value)" />
     </div>
 
-    <WorkspaceForteDetailsModal ref="detailsModalRef" :attack-info="attackInfo" />
+    <WorkspaceForteDetailsModal ref="detailsModalRef" :attack-info="shownAttackInfo" />
   </div>
 </template>
 
@@ -46,8 +46,10 @@ import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../../stores/character";
 import WorkspaceForteDetailsModal from "./WorkspaceForteDetailsModal.vue";
+import { kitSkill } from "../../i18n/kitText";
 
 interface AttackInfo {
+  name?: string;
   icon?: string;
   description?: string;
 }
@@ -68,6 +70,27 @@ const emit = defineEmits<{
   "character-talent-updated": [payload: { type: string; value: string }];
 }>();
 
+type TrackKey = "basic" | "skill" | "forte" | "liberation" | "intro";
+
+/** Attack file export for each track, as the kit text files are keyed. */
+const TRACK_EXPORTS: Record<TrackKey, string> = {
+  basic: "basicAttacks",
+  skill: "skillAttacks",
+  forte: "forteCircuitAttacks",
+  liberation: "liberationAttacks",
+  intro: "introAttacks",
+};
+
+// Skill headings and descriptions in the chosen language (#783), English otherwise.
+const shownAttackInfo = computed(() => {
+  const shown: Partial<Record<TrackKey, AttackInfo>> = {};
+  for (const key of Object.keys(TRACK_EXPORTS) as TrackKey[]) {
+    const info = props.attackInfo[key];
+    if (info) shown[key] = { ...info, ...kitSkill(props.character, TRACK_EXPORTS[key], info) };
+  }
+  return shown;
+});
+
 const characterStore = useCharacterStore();
 const { characters } = storeToRefs(characterStore);
 const { setCharacterData } = characterStore;
@@ -85,7 +108,7 @@ const talents = computed(
 const FALLBACK_ICON =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="opacity-50"><circle cx="12" cy="12" r="8"/></svg>';
 
-const TRACK_DEFS: { key: "basic" | "skill" | "forte" | "liberation" | "intro"; label: string }[] = [
+const TRACK_DEFS: { key: TrackKey; label: string }[] = [
   { key: "basic", label: "Basic Attack" },
   { key: "skill", label: "Resonance Skill" },
   { key: "forte", label: "Forte Circuit" },
@@ -97,7 +120,7 @@ const tracks = computed(() =>
   TRACK_DEFS.map((def) => ({
     ...def,
     icon: props.attackInfo[def.key]?.icon,
-    description: props.attackInfo[def.key]?.description,
+    description: shownAttackInfo.value[def.key]?.description,
     value: talents.value[def.key] ?? 10,
   })),
 );

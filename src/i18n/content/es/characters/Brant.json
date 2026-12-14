@@ -29,9 +29,16 @@
     "InherentSkillVoyagersBlaze": {
       "details": "<div>La curación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Vítores de las olas</span> aumenta un 20%.</div>",
       "name": "Habilidad inherente: Llama navegante"
+    },
+    "MyMoment": {
+      "details": "<div>El ATQ de Brant aumenta basado en su Regen. de energía: Cuando la Regen. de energía de Brant supera 150%, cada 1% de eficiencia adicional otorga un aumento de 20 ATQ, hasta un máximo de 2600.</div>",
+      "name": "Mi momento"
     }
   },
   "chains": {
+    "Sequence1ByCurrentsandWinds": {
+      "details": "<div>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Resurgido de las cenizas</span>, estanca a los objetivos cercanos. Si se cambia a otro personaje durante este tiempo, el efecto de estancamiento se terminará.<br>Después de lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Apláudanme!</span> o tras cada <span style=\"color:#ffd12f;\" class=\"font-bold\">volteo del Ataque aéreo</span>, el daño de Brant aumenta un 20%, durante 5 s. Este efecto puede acumularse hasta un máximo de 3 veces.</div>"
+    },
     "SequenceNode2ForSmilesandCheers": {
       "details": "<div>La Prob. CRIT de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Resurgido de las cenizas</span> aumenta un 30%.<br>La Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Rumbo marcado</span> de Brant otorga efectos adicionales durante 20 s:<br>· Cuando el personaje entrante o el personaje que active la Habilidad Outro de Brant golpea al objetivo con la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span>, Brant atacará al objetivo, provocando una explosión que inflige Daño Fusión equivalente al 440% del ATQ de Brant. Este daño se considera daño de Ataque básico. La explosión puede ocurrir 1 vez por segundo, con un máximo de 2 explosiones.<br>· Al cambiar a otro personaje, este efecto adicional se mantiene.</div>",
       "name": "Por sonrisas y vítores"

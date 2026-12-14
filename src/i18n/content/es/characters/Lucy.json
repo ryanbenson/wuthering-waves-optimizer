@@ -33,6 +33,14 @@
     "InherentSkillGhostCyberware": {
       "details": "<div>Si Lucy es el personaje activo y no recibe daño durante 8 s, obtiene 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ilusión óptica</span>. Máximo 1 acumulación por defecto.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Ilusión óptica</span>: Al ser atacada, Lucy recibe un 100% menos de daño. Si es golpeada o lanzada, se recupera inmediatamente de este ataque. Si en ese momento está en el suelo, activa el efecto de una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión exitosa</span>, lo que elimina 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ilusión óptica</span>. Este efecto solo puede activarse 1 vez cada 0.5 s.</div>",
       "name": "Habilidad inherente: Ciberware fantasmal"
+    },
+    "SpoofingProgramBreachProtocol": {
+      "details": "<div>Consume 4 puntos de <span style=\"color:#ffd12f;\" class=\"font-bold\">RAM</span>. La DEF de los objetivos marcados se reduce en un 5% durante 30 s.</div>",
+      "name": "Programa de suplantación: Protocolo de invasión"
+    },
+    "SpoofingProgramCyberwareMalfunction": {
+      "details": "<div>Consume 4 puntos de <span style=\"color:#ffd12f;\" class=\"font-bold\">RAM</span>. Los objetivos marcados reciben un 5% más de daño durante 30 s.</div>",
+      "name": "Programa de suplantación: Error del ciberware"
     }
   },
   "chains": {

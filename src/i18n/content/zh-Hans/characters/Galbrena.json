@@ -27,6 +27,13 @@
     "ResonanceSkillRavageDMG": "共鸣技能·掠袭伤害"
   },
   "buffs": {
+    "BurningDrive": {
+      "details": "<div><span class=\"Title\">内燃烧</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">地狱穿行</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·炽天猎杀第4段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·迫近</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·恶翼扬升</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·掠袭</span>时，嘉贝莉娜的攻击提升20%，抗打断能力提升，持续4秒。</span></div>",
+      "name": "内燃烧"
+    },
+    "HellfireAbsolution": {
+      "details": "<div>攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害为<span style=\"color:#ffd12f;\" class=\"font-bold\">声骸技能伤害</span>，并使<span style=\"color:#ffd12f;\" class=\"font-bold\">恶魔位格</span>期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·炽天猎杀</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·炼羽裁决</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击·火狱暴雨</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·罪业当涤</span>的伤害倍率提升85%，持续14秒。</div>"
+    },
     "InherentSkillOathboundHunt": {
       "details": "<div>嘉贝莉娜的<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·炽天猎杀</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·燧发杀戮</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·炼羽裁决</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">地狱穿行</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·迫近</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·恶翼扬升</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·掠袭</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放</span>命中目标时，会为目标叠加一层<span style=\"color:#ffd12f;\" class=\"font-bold\">死运既定</span>，每层使嘉贝莉娜的<span style=\"color:#ffd12f;\" class=\"font-bold\">常态攻击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣回路</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能</span>造成的伤害加深5%，可叠加4层，持续5.5秒。同种类型的技能，对同一目标5秒内只能叠加一次。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·迫近</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·掠袭</span>共享技能类型。</div>",
       "name": "固有技能: 誓猎"

@@ -47,16 +47,11 @@
       "name": "Al mirar al abismo"
     },
     "SequenceNode4PoreonYourOwnSoul": {
-      "details": "<div>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Espejismo</span>, la Bonif. de curación aumenta un 25%.</div>",
-      "name": "Es el alma la que devuelve la mirada"
+      "details": "<div>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Espejismo</span>, la Bonif. de curación aumenta un 25%.</div>"
     },
     "SequenceNode5RestinYourReflection": {
       "details": "<div>El número máximo de <span style=\"color:#ffd12f;\" class=\"font-bold\">Medusas del tejesueños</span> invocadas por la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Difusión</span> aumenta en 5.</div>",
       "name": "Descansar en el reflejo"
-    },
-    "SequenceNode6FallFallandFallDeeperintotheDreamMultiplier": {
-      "details": "<div>El multiplicador de daño del Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Picadura fantasma</span> aumenta un 80%. Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Asfixia fluida</span>, el daño de Cantarella ignora un 30% de la DEF del objetivo durante 10 s.<br>Si el daño infligido al objetivo en los primeros 1.2 s de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sueño brumoso</span> no le aplica el <span style=\"color:#ffd12f;\" class=\"font-bold\">Sueño brumoso</span>, el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Despertar de golpe</span> no se activará en el objetivo.</div>",
-      "name": "Caer, caer… y hundirse más profundo"
     }
   },
   "name": "Cantarella",

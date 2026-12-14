@@ -21,6 +21,10 @@
     "SublimeistheSunSunborneDMG": "赫日の君臨・炎天ダメージ"
   },
   "buffs": {
+    "CrownofWills": {
+      "details": "<div>1スタックにつき、電導ダメージが15%アップ、最大1スタック。<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・赫日の君臨・不滅の英魂を宿す一閃</span>が発動終了後、自身の【万民の願い、栄光の冠】はすべてリセットされる。</div>",
+      "name": "【万民の願い、栄光の冠】"
+    },
     "InherentSkillBlazingValor": {
       "details": "<div>戦闘離脱状態から4秒後、オーガスタが以下の効果を獲得、4秒ごとに1回獲得可能：<br>·【威圧】が1スタック未満の場合、1スタックまで獲得。<br>·【万民の願い、栄光の冠】を最大まで獲得。</div>",
       "name": "固有スキル: 燃え盛る決意"

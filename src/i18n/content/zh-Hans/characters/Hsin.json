@@ -43,6 +43,9 @@
       "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·转相</span>时，心获得2层<span style=\"color:#ffd12f;\" class=\"font-bold\">敛华障</span>，可叠加2层，转变为<span style=\"color:#ffd12f;\" class=\"font-bold\">应世相</span>时移除全部层数。心受到敌方怪物攻击造成的伤害时，可消耗1层<span style=\"color:#ffd12f;\" class=\"font-bold\">敛华障</span>，使自身免疫打断且受到的伤害降低60%，持续1秒，该效果每1秒可触发1次。<br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·同奏</span>时：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·应世相·诸相同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·照世相·诸相同奏</span>的伤害倍率提升15%。且每有1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，使<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·应世相·诸相同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·照世相·诸相同奏</span>的伤害倍率额外提升10%，至多叠加4层。<br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·电磁</span>时：<br>心进入战斗状态时，若<span style=\"color:#ffd12f;\" class=\"font-bold\">霆心域</span>层数不足50层，则增加至50层，每12秒可触发一次。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·踏月归心</span>触发<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>伤害提升至42%*自身<span style=\"color:#ffd12f;\" class=\"font-bold\">霆心域</span>层数*目标当前<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>的层数对应的<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>伤害倍率。</div>",
       "name": "授以舟楫渡潮生"
     },
+    "SequenceNode1ABoatToCrossTheRisingTideUnison": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·同奏</span>时：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·应世相·诸相同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·照世相·诸相同奏</span>的伤害倍率提升15%。且每有1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，使<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·应世相·诸相同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·照世相·诸相同奏</span>的伤害倍率额外提升10%，至多叠加4层。</div>"
+    },
     "SequenceNode2ToWakeIsToWonderWhatIAm": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·应世相·步红尘</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·应世相·镇红尘</span>的伤害倍率提升60%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·照世相·临寰宇</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·照世相·镇寰宇</span>的伤害倍率提升60%。<br><br>心进入战斗状态时，重置心获得<span style=\"color:#ffd12f;\" class=\"font-bold\">了尘愿</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">承天则</span>的冷却时间，并额外回复100点<span style=\"color:#ffd12f;\" class=\"font-bold\">【应世心】</span>，上述效果每12秒可触发一次。</div>",
       "name": "一念初醒问此身"
@@ -50,6 +53,12 @@
     "SequenceNode3ADreamOfReturnAmongTheHills": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·万阙垂天</span>的伤害倍率提升70%。<br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·同奏</span>时：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·万阙垂天</span>的暴击伤害提升20%。且每有1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>额外使其暴击伤害提升15%，至多叠加4层。<br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·电磁</span>时：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·万阙垂天</span>最后一段命中具有<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>的目标时，主动触发一次<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>伤害，伤害倍率为1500%*目标当前<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>的层数对应的<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>伤害倍率。</div>",
       "name": "溪山深处留归梦"
+    },
+    "SequenceNode3ADreamOfReturnAmongTheHillsElectroFlare": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·电磁</span>时：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·万阙垂天</span>最后一段命中具有<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>的目标时，主动触发一次<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>伤害，伤害倍率为1500%*目标当前<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>的层数对应的<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>伤害倍率。</div>"
+    },
+    "SequenceNode3ADreamOfReturnAmongTheHillsUnison": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·同奏</span>时：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·万阙垂天</span>的暴击伤害提升20%。且每有1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>额外使其暴击伤害提升15%，至多叠加4层。</div>"
     },
     "SequenceNode4ARiverOfLanternsARiverOfWishes": {
       "details": "<div>队伍中的角色触发以下任意效果时使队伍中所有角色全属性伤害加成提升20%，持续30秒：<br>·为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁爆发】</span>后。<br>·未拥有并获得<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>时。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">响应同奏</span>时。</div>",
@@ -62,6 +71,12 @@
     "SequenceNode6TheMoonOwesItsLightToTheLiving": {
       "details": "<div>目标受到心的共鸣技能伤害提升40%。<br><br>心造成的共鸣技能伤害无视目标20%防御。<br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·同奏</span>时：<br>队伍中的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>效果的层数上限额外增加1层。队伍中的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">响应同奏</span>时，队伍中的角色额外获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，持续30秒，该效果无法叠加。<br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·电磁</span>时：<br>处于战斗状态时，心附近一定范围内的目标受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>的伤害可暴击，暴击固定为80%，暴击伤害固定为230%。</div>",
       "name": "不教朝月负今人"
+    },
+    "SequenceNode6TheMoonOwesItsLightToTheLivingElectroFlare": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·电磁</span>时：<br>处于战斗状态时，心附近一定范围内的目标受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>的伤害可暴击，暴击固定为80%，暴击伤害固定为230%。</div>"
+    },
+    "SequenceNode6TheMoonOwesItsLightToTheLivingUnison": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·同奏</span>时：<br>队伍中的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>效果的层数上限额外增加1层。队伍中的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">响应同奏</span>时，队伍中的角色额外获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，持续30秒，该效果无法叠加。</div>"
     }
   },
   "name": "心",

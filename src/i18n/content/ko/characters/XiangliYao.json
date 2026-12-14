@@ -23,8 +23,7 @@
   },
   "chains": {
     "SequenceNode1ProdigyofProteges": {
-      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 법칙</span> 발동 시, 추가로 6개의 회선 매트릭스를 생성하여 목표를 공격하고, 피해 배율은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 법칙</span>의 8%에 해당하며, 해당 피해는 공명 해방 피해로 적용된다</div>",
-      "name": "청출어람"
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 법칙</span> 발동 시, 추가로 6개의 회선 매트릭스를 생성하여 목표를 공격하고, 피해 배율은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 법칙</span>의 8%에 해당하며, 해당 피해는 공명 해방 피해로 적용된다</div>"
     },
     "SequenceNode2TracesofPredecessors": {
       "details": "<div>공명 스킬 혹은 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">사고의 배열</span> 발동 시, 자신의 크리티컬 피해가 30% 증가되며, 8초간 지속된다</div>",

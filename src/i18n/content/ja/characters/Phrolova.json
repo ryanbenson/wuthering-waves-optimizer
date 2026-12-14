@@ -25,6 +25,10 @@
     "InherentSkillOctet": {
       "details": "<div>戦闘状態に入ると<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>を10スタック獲得する。戦闘離脱状態に入ってから4秒間はこの効果を発動できない。<br>所持する<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>1スタックにつき、クリティカルダメージが2.5%アップ。<br>スタック数が上限に達している状態で、さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>を獲得した場合、超過した<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>1スタックにつき、フローヴァのクリティカルダメージが1%アップ、この方法で最大100%まで。<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>のスタックがリセットされると、この方法によるクリティカルダメージアップ効果も同時に解除される。</div>",
       "name": "固有スキル: オクテット"
+    },
+    "Maestro": {
+      "details": "<div>攻撃力120%アップ。</div>",
+      "name": "コンダクター状態"
     }
   },
   "chains": {

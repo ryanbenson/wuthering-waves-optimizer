@@ -22,6 +22,9 @@
     "InherentSkillWindsofRinascita": {
       "details": "<div>Les Dégâts infligés par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Temps fort sur quatre »</span> sont augmentés de 30%.</div>",
       "name": "Compétence essentielle: Vents de Rinascita"
+    },
+    "OutroSkillWindcallingTune": {
+      "details": "<div>Les Dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'érosion aéronautique</span> subis par les cibles à proximité du membre actif sont intensifiés de 100% pendant 30 seconde(s).</div>"
     }
   },
   "chains": {

@@ -43,6 +43,9 @@
       "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·轉相</span>時，心獲得2層<span style=\"color:#ffd12f;\" class=\"font-bold\">斂華障</span>，可疊加2層，轉變為<span style=\"color:#ffd12f;\" class=\"font-bold\">應世相</span>時移除全部層數。心受到敵方怪物攻擊造成的傷害時，可消耗1層<span style=\"color:#ffd12f;\" class=\"font-bold\">斂華障</span>，使自身免疫打斷且受到的傷害降低60%，持續1秒，該效果每1秒可觸發1次。<br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·同奏</span>時：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·應世相·諸相同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·照世相·諸相同奏</span>的傷害倍率提升15%。且每有1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，使<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·應世相·諸相同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·照世相·諸相同奏</span>的傷害倍率額外提升10%，至多疊加4層。<br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·電磁</span>時：<br>心進入戰鬥狀態時，若<span style=\"color:#ffd12f;\" class=\"font-bold\">霆心域</span>層數不足50層，則增加至50層，每12秒可觸發一次。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·踏月歸心</span>觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>傷害提升至42%*自身<span style=\"color:#ffd12f;\" class=\"font-bold\">霆心域</span>層數*目標當前<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>的層數對應的<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>傷害倍率。</div>",
       "name": "授以舟楫渡潮生"
     },
+    "SequenceNode1ABoatToCrossTheRisingTideUnison": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·同奏</span>時：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·應世相·諸相同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·照世相·諸相同奏</span>的傷害倍率提升15%。且每有1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，使<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·應世相·諸相同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·照世相·諸相同奏</span>的傷害倍率額外提升10%，至多疊加4層。</div>"
+    },
     "SequenceNode2ToWakeIsToWonderWhatIAm": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·應世相·步紅塵</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·應世相·鎮紅塵</span>的傷害倍率提升60%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·照世相·臨寰宇</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·照世相·鎮寰宇</span>的傷害倍率提升60%。<br><br>心進入戰鬥狀態時，重置心獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">了塵願</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">承天則</span>的冷卻時間，並額外回復100點<span style=\"color:#ffd12f;\" class=\"font-bold\">【應世心】</span>，上述效果每12秒可觸發一次。</div>",
       "name": "一念初醒問此身"
@@ -50,6 +53,12 @@
     "SequenceNode3ADreamOfReturnAmongTheHills": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·萬闕垂天</span>的傷害倍率提升70%。<br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·同奏</span>時：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·萬闕垂天</span>的暴擊傷害提升20%。且每有1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>額外使其暴擊傷害提升15%，至多疊加4層。<br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·電磁</span>時：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·萬闕垂天</span>最後一段命中具有<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>的目標時，主動觸發一次<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>傷害，傷害倍率為1500%*目標當前<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>的層數對應的<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>傷害倍率。</div>",
       "name": "溪山深處留歸夢"
+    },
+    "SequenceNode3ADreamOfReturnAmongTheHillsElectroFlare": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·電磁</span>時：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·萬闕垂天</span>最後一段命中具有<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>的目標時，主動觸發一次<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>傷害，傷害倍率為1500%*目標當前<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>的層數對應的<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>傷害倍率。</div>"
+    },
+    "SequenceNode3ADreamOfReturnAmongTheHillsUnison": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·同奏</span>時：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·萬闕垂天</span>的暴擊傷害提升20%。且每有1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>額外使其暴擊傷害提升15%，至多疊加4層。</div>"
     },
     "SequenceNode4ARiverOfLanternsARiverOfWishes": {
       "details": "<div>隊伍中的角色觸發以下任意效果時使隊伍中所有角色全屬性傷害加成提升20%，持續30秒：<br>·為目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁爆發】</span>後。<br>·未擁有並獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>時。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">響應同奏</span>時。</div>",
@@ -62,6 +71,12 @@
     "SequenceNode6TheMoonOwesItsLightToTheLiving": {
       "details": "<div>目標受到心的共鳴技能傷害提升40%。<br><br>心造成的共鳴技能傷害無視目標20%防禦。<br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·同奏</span>時：<br>隊伍中的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>效果的層數上限額外增加1層。隊伍中的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">響應同奏</span>時，隊伍中的角色額外獲得1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，持續30秒，該效果無法疊加。<br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·電磁</span>時：<br>處於戰鬥狀態時，心附近一定範圍內的目標受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>的傷害可暴擊，暴擊固定為80%，暴擊傷害固定為230%。</div>",
       "name": "不教朝月負今人"
+    },
+    "SequenceNode6TheMoonOwesItsLightToTheLivingElectroFlare": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·電磁</span>時：<br>處於戰鬥狀態時，心附近一定範圍內的目標受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>的傷害可暴擊，暴擊固定為80%，暴擊傷害固定為230%。</div>"
+    },
+    "SequenceNode6TheMoonOwesItsLightToTheLivingUnison": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·同奏</span>時：<br>隊伍中的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>效果的層數上限額外增加1層。隊伍中的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">響應同奏</span>時，隊伍中的角色額外獲得1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，持續30秒，該效果無法疊加。</div>"
     }
   },
   "name": "心",

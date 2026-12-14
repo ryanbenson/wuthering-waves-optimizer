@@ -11,16 +11,15 @@
     "InherentSkillSuperAttractiveMagicBox": {
       "details": "<div>施放延奏技能后，下一个登场角色的探索工具，替换为【珍奇箱】。<br> </span><br><br><span class=\"Title\">【珍奇箱】</span></span><br>·使用后以【珍奇箱】为中心牵引周围目标，造成共计100点的<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为探索工具伤害。该技能施放时，视为施放声骸技能。<br>·【珍奇箱】持续14秒，若切换至其他角色则【珍奇箱】提前消失。</div>",
       "name": "固有技能: 无尽引力珍奇箱"
+    },
+    "InheritSkillImmersivePerformance": {
+      "details": "<div>施放共鸣技能或重击时，洛可可攻击提升20%，持续12秒。</div>"
     }
   },
   "chains": {
     "SequenceNode1WhenShadowsEngulftheHull": {
       "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">高难度设计</span>时，额外回复100点【想象力】与10点协奏能量。<br>普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照进现实</span>免疫打断。</div>",
       "name": "沉闷的灰暗涌进船舱"
-    },
-    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
-      "details": "<div>施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照进现实</span>时，队伍中的角色湮灭伤害加成提升10%，可叠加3层，持续30秒。满层时，队伍中的角色湮灭伤害加成额外提升10%，持续30秒。</div>",
-      "name": "海萤石闪烁着微弱光芒"
     },
     "SequenceNode3WhentheHeartSeesandHandsFeel": {
       "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">佩洛，来帮忙</span>时，洛可可暴击提升10%，暴击伤害提升30%，持续15秒。</div>",

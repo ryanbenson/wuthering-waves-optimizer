@@ -27,6 +27,9 @@
     "InherentSkillAHeartsTruestWishes": {
       "details": "<div>파티 내  <span style=\"color:#ffd12f;\" class=\"font-bold\">「카르티시아」</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">「플뢰르 드 리스」</span> 외의 캐릭터가 받는 치료 효과가 20% 증가되고 경직 저항력이 증가된다. 방랑자 · 기류가 같은 파티에 있는 경우, 방랑자 · 기류가 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 허상</span> 발동 시, 추가로 25pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「바람의 호흡」</span>을 획득한다</div>",
       "name": "고유 스킬: 마음으로 엮어낸 기도"
+    },
+    "InherentSkillWindsIndelibleImprintFirstStacks": {
+      "details": "<div>목표가 1~3스택의 <span style=\"color:#c7ffed\";>「풍식 효과」</span>를 보유 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「카르티시아」</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">「플뢰르 드 리스」</span>가 해당 목표에게 입히는 피해가 30% 증가된다. 목표가 보유한 <span style=\"color:#c7ffed\";>「풍식 효과」</span>가 3스택을 초과할 시 각 스택마다 <span style=\"color:#ffd12f;\" class=\"font-bold\">「카르티시아」</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">「플뢰르 드 리스」</span>가 해당 목표에게 입히는 피해를 추가로 10% 증가시키며, 해당 효과는 최대 3스택 중첩이 가능하다</div>"
     }
   },
   "chains": {

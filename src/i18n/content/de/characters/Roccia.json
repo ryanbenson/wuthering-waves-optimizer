@@ -11,16 +11,15 @@
     "InherentSkillSuperAttractiveMagicBox": {
       "details": "<div>Nach dem Ausführen des Outro-Skills wird die Ausstattung des als Nächstes eingewechselten Resonators durch den ZauberKoffer ersetzt.<br> </span><br><br><span class=\"Title\">Zauberkoffer</span></span><br>- Der Resonator zieht nahegelegene Ziele zum Zauberkoffer, und verursacht insgesamt 100 Punkte <span style=\"color:#fcc4db;\">Chaos-SCH</span>. Dieser Schaden gilt als Ausstattungsschaden und dieser Skill gilt als Echo-Skill.<br>- Der Zauberkoffer bleibt aktiv für 14s, oder bis der Resonator ausgewechselt wird.</div>",
       "name": "Angeborener Skill: Mega Zauberkoffer"
+    },
+    "InheritSkillImmersivePerformance": {
+      "details": "<div>Beim Einsetzen des Resonanzskills oder eines Schweren Angriffs erhöht sich Roccias ANG um 20% für 12s.</div>"
     }
   },
   "chains": {
     "SequenceNode1WhenShadowsEngulftheHull": {
       "details": "<div>Der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Akrobatisches Kunststück</span> gewährt 100 zusätzliche Vorstellungskraft und 10 Concerto-Energie.  <br>- Immun gegen Unterbrechungen beim Einsatz des Standardangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Reale Fantasie</span>.</div>",
       "name": "Wenn die Schatten den Schiffrumpf umhüllen"
-    },
-    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
-      "details": "<div>Der Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Reale Fantasie</span> gewährt allen Teammitgliedern 10% Chaos-Schaden-Bonus für 30 Sekunden, der bis zu 3 gestapelt werden kann. Sobald die maximalen Stapel erreicht sind, erhalten alle Teammitglieder 10% zusätzlichen Chaos-Schaden-Bonus für 30 Sekunden.</div>",
-      "name": "Wenn der Luceanit erstrahlt"
     },
     "SequenceNode3WhentheHeartSeesandHandsFeel": {
       "details": "<div>Der Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Pero, Hilfe</span> erhöht Roccias Krit. Rate um 10% und Krit. SCH um 30% für 15 Sekunden.</div>",

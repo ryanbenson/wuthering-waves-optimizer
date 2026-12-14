@@ -29,9 +29,26 @@
     "PhantomBubbleStagecraftFormDMG": "擬態の泡沫・芝居の形ダメージ"
   },
   "buffs": {
+    "EntropyShiftBreakdownForm": {
+      "details": "<div>攻撃力が30%アップ。<br>この効果を獲得時、<span style=\"color:#ffd12f;\" class=\"font-bold\">強化エントロピー・芝居の形</span>効果は解除される。</span></div>",
+      "name": "強化エントロピー・幻滅の形"
+    },
+    "InherentSkillEtchedColorsFusionBurst": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">強化エントロピー</span>の効果中、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>によって以下の効果を得る：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・斉爆</span>状態中、チーム内キャラの焦熱ダメージが30%アップ。</div>"
+    },
+    "InherentSkillEtchedColorsOffTuneBuildupRate": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">強化エントロピー</span>の効果中、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>によって以下の効果を得る：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・密集協和</span>状態中、チーム内キャラの協和破壊増強が10アップ。チーム内キャラの不協和値蓄積効率が100%を上回ると、超過分10%につき、対象キャラの協和破壊増強が8アップ、最大40。</div>"
+    },
+    "InherentSkillEtchedColorsTuneStrain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">強化エントロピー</span>の効果中、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>によって以下の効果を得る：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・密集協和</span>状態中、チーム内キャラの協和破壊増強が10アップ。チーム内キャラの不協和値蓄積効率が100%を上回ると、超過分10%につき、対象キャラの協和破壊増強が8アップ、最大40。</div>"
+    },
     "InherentSkillVestigesOfFalsehood": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">芝居の形</span>状態で戦闘に入る時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ダークコア】</span>が2個未満の場合は2個まで、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ヴォイドマター粒子】</span>が20Pt未満の場合は20Ptまで補填する。この効果は12秒ごとに1回のみ発動可能。</div>",
       "name": "固有スキル: 残されし偽物"
+    },
+    "VoidParticle": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">幻滅の形</span>状態中、かつ<span style=\"color:#ffd12f;\" class=\"font-bold\">【ヴォイドマター粒子】</span>が0を上回る場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">基本攻撃</span>は目標に命中した際に、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ヴォイドマター粒子】</span>を消費して以下の効果を得る：<br>· ダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放ダメージ</span>となり、ダメージ倍率が50%アップ。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">【共形エネルギー】</span>の獲得効率が100%アップ。</span></div>",
+      "name": "【ヴォイドマター粒子】"
     }
   },
   "chains": {
@@ -43,13 +60,15 @@
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・斉爆</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>を付与したチーム内キャラは、焦熱ダメージが50%アップ、15秒間持続。登場キャラ付近の敵の<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>が起爆されると、ダーニャは<span style=\"color:#ffd12f;\" class=\"font-bold\">縮退するヴォイドマター</span>を1スタック獲得、15秒間持続、最大10スタック。1スタックごとに、ダーニャが与えるダメージは目標の焦熱耐性を1%無視する。<br>ダーニャがモダリティを切り替えた時、この効果は消える。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・密集協和</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路</span>の効果が強化：<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与したチーム内キャラは、協和破壊増強が20アップ、15秒間持続。目標は不協和値上限100%分の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が蓄積される。この<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>の蓄積効果は、同一目標に対して300秒以内に1回のみ発動可能。<br>ダーニャがモダリティを切り替えた時、この効果は消える。</span><br><br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">駆逐・幻滅の形</span>のダメージ倍率が40%アップ。</div>",
       "name": "潮満ちるこの世へ堕ちて"
     },
+    "SequenceNode2TossedintheTidesofRealityTuneStrain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・密集協和</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路</span>の効果が強化：<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与したチーム内キャラは、協和破壊増強が20アップ、15秒間持続。目標は不協和値上限100%分の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が蓄積される。この<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>の蓄積効果は、同一目標に対して300秒以内に1回のみ発動可能。<br>ダーニャがモダリティを切り替えた時、この効果は消える。</span></div>"
+    },
     "SequenceNode3ThroughDarkandWindtheErlkingFollows": {
       "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">幕引きの光景・幻滅の形</span>のダメージ倍率が80%アップ。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ダークコア】</span>の最大獲得数が5にアップ。<span style=\"color:#ffd12f;\" class=\"font-bold\">強化エントロピー</span>の効果中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ダークコア】</span>の獲得間隔が6秒に短縮。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">強化エントロピー・芝居の形</span>効果が強化：1秒ごとに<span style=\"color:#ffd12f;\" class=\"font-bold\">【ヴォイドマター粒子】</span>を4Pt獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">強化エントロピー・幻滅の形</span>効果が強化：共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">幕引きの光景・幻滅の形</span>を発動すると、追加で協奏エネルギーを30Pt獲得。</span><br><br>固有スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">残されし偽物</span>の効果が強化：<br>戦闘に入ると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ダークコア】</span>及び<span style=\"color:#ffd12f;\" class=\"font-bold\">【ヴォイドマター粒子】</span>を最大まで獲得する。この効果は12秒ごとに1回のみ発動可能。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ダークコア】</span>が最大に達している場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・芝居の形4段目</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">擬態の泡沫・芝居の形</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ダークコア】</span>をすべて消費する。この際、発動したスキルのダメージ倍率は+1200%、ダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放ダメージ</span>と見なされる。</div>",
       "name": "夜風を駆けるはヤナギの木"
     },
     "SequenceNode4FromtheFarBeyondtoFarBeyond": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">侵食領域</span>の攻撃間隔が3秒に短縮。</div>",
-      "name": "遠くから、遠くへ"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">侵食領域</span>の攻撃間隔が3秒に短縮。</div>"
     },
     "SequenceNode5IfLiesPatchUpaHeart": {
       "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">幕引きの光景・芝居の形</span>の与ダメージが100%アップ。</div>",
@@ -58,6 +77,12 @@
     "SequenceNode6MayYouFindYourSunintheSilence": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">強化エントロピー</span>の効果中、攻撃力が60%アップ、焦熱ダメージが60%アップ。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・斉爆</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">侵食領域</span>が目標にダメージを与えた後、<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>の最大スタック数に基づいて<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>を起爆する。この起爆は<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>のメイン目標へのダメージ倍率が200%アップし、<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>のスタック数をリセットしない。この効果は同一目標に対して最大1回まで発動可能。目標が共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">幕引きの光景・幻滅の形</span>のダメージを受けた後、この回数はリセットされる。このリセット効果は同一目標に対して2秒以内に1回のみ発動可能。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・密集協和</span>状態中、チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を持つ<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和】</span>状態の目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">協和破壊ダメージ</span>を与えた時、追加で<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>を1スタック付与する。この効果は同一目標に対して3秒以内に1回のみ発動可能。</div>",
       "name": "静寂の中、太陽を得られますように"
+    },
+    "SequenceNode6MayYouFindYourSunintheSilenceFusionBurst": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・斉爆</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">侵食領域</span>が目標にダメージを与えた後、<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>の最大スタック数に基づいて<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>を起爆する。この起爆は<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>のメイン目標へのダメージ倍率が200%アップし、<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>のスタック数をリセットしない。この効果は同一目標に対して最大1回まで発動可能。目標が共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">幕引きの光景・幻滅の形</span>のダメージを受けた後、この回数はリセットされる。このリセット効果は同一目標に対して2秒以内に1回のみ発動可能。</span></div>"
+    },
+    "SequenceNode6MayYouFindYourSunintheSilenceTuneStrain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・密集協和</span>状態中、チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を持つ<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和】</span>状態の目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">協和破壊ダメージ</span>を与えた時、追加で<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>を1スタック付与する。この効果は同一目標に対して3秒以内に1回のみ発動可能。</div>"
     }
   },
   "name": "ダーニャ",

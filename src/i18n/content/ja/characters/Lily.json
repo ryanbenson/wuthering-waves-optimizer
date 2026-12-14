@@ -27,6 +27,9 @@
     "InherentSkillWovenScent": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・永咲き</span>を発動時、追加で協奏エネルギーを10Pt獲得する。20秒ごとに1回獲得可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の童話の幕引き</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の影の終結</span>を発動時、追加で協奏エネルギーを15Pt獲得する。20秒ごとに1回獲得可能。</div>",
       "name": "固有スキル: 夢織りの香り"
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>チーム内キャラは25％の全ダメージブーストを獲得、30秒間持続。</div>"
     }
   },
   "chains": {

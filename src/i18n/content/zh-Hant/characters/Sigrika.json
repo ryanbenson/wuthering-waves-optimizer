@@ -20,6 +20,10 @@
     "SoliskintotheAidDMG": "日靈幫幫忙傷害"
   },
   "buffs": {
+    "BlessingOfRunesEnergy": {
+      "details": "<div>西格莉卡自身的共鳴效率大於125%時，每超過1%的共鳴效率使自身聲骸技能傷害加成提升2%，上限50%。</div>",
+      "name": "語義的祝福"
+    },
     "InherentSkillTrueNamesAligned": {
       "details": "<div>隊伍中的角色施放聲骸技能時，西格莉卡為自身疊加一層<span style=\"color:#ffd12f;\" class=\"font-bold\">語義的祝福</span>，最多疊加6層，同名聲骸僅可觸發一次該效果。<br>角色編入隊伍時，重置該效果。 </span><br><br><span class=\"Title\">語義的祝福</span></span><br>每層<span style=\"color:#ffd12f;\" class=\"font-bold\">語義的祝福</span>使隊伍中登場角色氣動傷害加成提升3%，聲骸技能傷害加成提升3%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">語義的祝福</span>達到6層時，西格莉卡的氣動傷害加成和聲骸技能傷害加成額外提升30%。</span><br><br>西格莉卡自身的共鳴效率大於125%時，每超過1%的共鳴效率使自身聲骸技能傷害加成提升2%，上限50%。</div>",
       "name": "固有技能: 語義共鳴"

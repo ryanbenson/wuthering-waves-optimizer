@@ -48,6 +48,25 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-character-browser-close]").click({ force: true });
   });
 
+  it("shows Carlotta's skills, sequences and inherent skills in the chosen language (PR 2)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+
+    // Inherent skill from the game's data: translated. A hand-written buff: English.
+    cy.get('[data-test-workspace-buff-card="InherentSkillFlawlessPurity"]').should("contain.text", "固有スキル: フローレス・ピュリティ");
+    cy.get('[data-test-workspace-buff-card="Deconstruction"]')
+      .should("contain.text", "Deconstruction")
+      .find("[data-test-kit-untranslated] a")
+      .should("have.length", 2);
+    cy.get('[data-test-workspace-buff-card="InherentSkillFlawlessPurity"] [data-test-kit-untranslated]').should("not.exist");
+
+    // Sequence nodes keep the app's English prefix until the UI is translated.
+    cy.contains("h4", "Sequence Node 1: 散り際こそ美しく").should("exist");
+
+    cy.get('[data-test-workspace-forte-details="skill"]').click();
+    cy.get("dialog[open]").contains("h4", "共鳴スキル: バイオレンス・ロマン").should("be.visible");
+  });
+
   it("stays English with the lab off, whatever language is saved", () => {
     visit("/", { config: { language: "ja" }, labs: {} });
     openPicker();
@@ -55,5 +74,13 @@ describe("Game text language (Labs)", () => {
     cy.get('[data-test-character-browse-select="Carlotta"]').should("exist");
     cy.contains("カルロッタ").should("not.exist");
     cy.get("[data-test-character-browser-close]").click({ force: true });
+  });
+
+  it("shows the kit in English with the lab off", () => {
+    visit("/", { config: { language: "ja" }, labs: {} });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-workspace-buff-card="InherentSkillFlawlessPurity"]').should("contain.text", "Inherent Skill: Flawless Purity");
+    cy.contains("h4", "Sequence Node 1: Beauty Blazes Brightest Before It Fades").should("exist");
+    cy.get("[data-test-kit-untranslated]").should("not.exist");
   });
 });

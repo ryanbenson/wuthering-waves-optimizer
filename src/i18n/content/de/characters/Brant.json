@@ -29,9 +29,20 @@
     "InherentSkillVoyagersBlaze": {
       "details": "<div>Erhöht die Heilung von <span style=\"color:#ffd12f;\" class=\"font-bold\">Wellen des Lobes</span> um 20%.</div>",
       "name": "Angeborener Skill: Glut der Reise"
+    },
+    "MyMoment": {
+      "details": "<div>Brant erhält ANG-Bonus basierend auf seiner Energieregeneration: Für jede 1% der Energieregeneration über 150% erhält Brant zusätzliche 20 ANG-Bonus, bis zu 2600.</div>",
+      "name": "„Mein“ Moment"
+    },
+    "TheatricalMoment": {
+      "details": "<div>Brant erhält ANG-Bonus basierend auf seiner Energieregeneration: Für je 1% der Energieregeneration über 150% erhält er zusätzlich 12 Punkte ANG, bis zu 1560.</div>",
+      "name": "Theatralischer Moment"
     }
   },
   "chains": {
+    "Sequence1ByCurrentsandWinds": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Zurück aus der Asche</span> führt vorübergehend zu einer Stagnation bei den nahegelegenen Zielen. Dieser Effekt endet vorzeitig, wenn Brant ausgewechselt wird.<br>Nach dem Ausführen vom Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Applaus für mich!</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Überschlag nach dem Luftangriff</span> wird Brants verursachter Schaden um 20% für 5 s erhöht, bis zu 3-mal stapelbar.</div>"
+    },
     "SequenceNode2ForSmilesandCheers": {
       "details": "<div>Beim Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Zurück aus der Asche</span> erhöht sich die Krit. Rate um 30%.<br>Brants Outro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Der Kurs ist gesetzt!</span> gewährt einen zusätzlichen Effekt innerhalb von 20 s:<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span>, der vom als Nächstes eingewechselten Resonator (oder nahegelegenen Resonatoren, die Brants Outro-Skill aktivieren) ausgeführt wird, löst beim Treffer Brants Koordinierte Angriffe aus, die eine Explosion auslösen und Fusions-Schaden in Höhe von 440% von Brants ANG verursachen (gilt als Standardangriffsschaden). Die Explosion ist 1-mal pro Sekunde auslösbar, bis zu 2-mal.<br>- Dieser Effekt bleibt aktiviert, wenn Brant ausgewechselt wird.</div>",
       "name": "Für Lächeln und Jubel"

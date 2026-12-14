@@ -16,8 +16,7 @@
       "name": "Gelassenes Gemüt"
     },
     "SequenceNode2SilentStrengthCR": {
-      "details": "<div>Die Krit. Rate und der Krit. SCH der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Unbeweglich</span> werden jeweils um 20% und 20% erhöht.</div>",
-      "name": "Tarnung in der Menge"
+      "details": "<div>Die Krit. Rate und der Krit. SCH der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Unbeweglich</span> werden jeweils um 20% und 20% erhöht.</div>"
     },
     "SequenceNode3KeeneyedObserver": {
       "details": "<div>Die Wirkungsdauer des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Schild</span> wird auf 30 Sek. verlängert.</div>",

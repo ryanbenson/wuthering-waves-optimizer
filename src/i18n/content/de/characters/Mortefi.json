@@ -35,6 +35,9 @@
     "SequenceNode6ApoplecticInstrumental": {
       "details": "<div>Wenn Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Gewaltvolles Finale</span> eingestzt wird, erhöht sich der ANG aller Teammitglieder um 20% für 20s.</div>",
       "name": "Schweigendes Wutlied"
+    },
+    "SequenceNodeFuneraryQuartet": {
+      "details": "<div>Wenn der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Leidenschaftliche Variation</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Wutfuge</span> ein Ziel trifft, werden koordinierte Angriffe ausgelöst, um 4 <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span>-Treffer der Resonanzbefreiung abzufeuern und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen. Der Schaden des auf diese Weise abgefeuerten <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> der Resonanzbefreiung wird um 50% reduziert.</div>"
     }
   },
   "name": "Mortefi",

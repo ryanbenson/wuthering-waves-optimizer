@@ -21,6 +21,10 @@
     "SublimeistheSunSunborneDMG": "뜨거운 태양의 강림 · 뜨거운 태양 피해"
   },
   "buffs": {
+    "CrownofWills": {
+      "details": "<div>각 스택마다 전도 피해 보너스가 15% 증가되고, 최대 스택은 1스택이다. <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 뜨거운 태양의 강림 · 불멸자의 보우</span> 종료 시 자신의 모든 「만민의 염원, 영광의 왕관」이 제거된다</div>",
+      "name": "「만민의 염원, 영광의 왕관」"
+    },
     "InherentSkillBlazingValor": {
       "details": "<div>아우구스타의 비전투 상태 지속 시간이 4초를 초과할 시, 다음과 같은 효과를 획득하며, 4초마다 1회만 적용된다. <br>· 「위협」이 1스택 미만일 시 1스택까지 보충된다. <br>· 「만민의 염원, 영광의 왕관」이 최대치까지 보충된다</div>",
       "name": "고유 스킬: 타오르는 결의"

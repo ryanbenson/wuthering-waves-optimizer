@@ -23,6 +23,9 @@
     "InherentSkillQuietudeWithin": {
       "details": "<div>Qiuyuan obtient le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Quiétude intérieure</span> qui dure 10 secondes lorsqu'il entre en état de Jet d'encre spirituel, cet effet peut être déclenché une fois toutes les 22 secondes.<br>Les Dégâts infligés à la cible par l'Attaque lourde de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : enseigner</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sauver</span> ou par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sacrifier</span> sont augmentés de 50%. 30 points d'énergie concertante supplémentaires sont accordés lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sacrifier</span> touche la cible. <br>Ce bonus disparaît lorsque le membre actif est changé.</div>",
       "name": "Compétence essentielle: Quiétude intérieure"
+    },
+    "SunderingStrike": {
+      "details": "<div>Si le Taux critique de Qiuyuan excède 50%, quand cette compétence est lancée, chaque 1% du Taux critique excédé augmente les dégâts critiques du membre actif de l'équipe à proximité de 2% pendant 30 secondes, jusqu'à un maximum de 30%.</div>"
     }
   },
   "chains": {
@@ -49,6 +52,9 @@
     "SequenceNode6ThusIHeardThusISawThusISpoke": {
       "details": "<div>L'Attaque lourde de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : Lavis d'encre</span> rend les cibles à proximité immobiles pendant 5 secondes lorsqu'elle est lancée. Cet effet n'est pas activé en Mode Co-op et il est annulé si la cible subit des dégâts ou si le membre actif est changé.<br>Si Qiuyuan quitte l'état de Jet d'encre spirituel en tant que le membre de l'équipe, il inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span> équivalents à 600% de son ATQ qui sont ceux de Compétence d'Écho.<br>Lors du lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Cape de paille sous la bruine</span>, les Dégâts critiques de Qiuyuan sont augmentés de 100% pendant 6 secondes. Ce bonus disparaît lorsque le membre actif est changé.</div>",
       "name": "Ainsi j'ai entendu, ainsi j'ai vu, ainsi j'ai dit"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpokeStrawCapeinDrizzlyRain": {
+      "details": "<div>Lors du lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Cape de paille sous la bruine</span>, les Dégâts critiques de Qiuyuan sont augmentés de 100% pendant 6 secondes. Ce bonus disparaît lorsque le membre actif est changé.</div>"
     }
   },
   "name": "Qiuyuan",

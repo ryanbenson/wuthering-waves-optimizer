@@ -23,8 +23,7 @@
   },
   "chains": {
     "SequenceNode1ProdigyofProteges": {
-      "details": "<div>Quand vous lancez la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Règle suprême</span>, vous obtenez 6 Matrices de convolution supplémentaires qui attaquent l'ennemi. Le multiplicateur de dégât est équivalent à 8% de celui de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Règle suprême</span>. Ce dégât est celui de la Libération résonatrice.</div>",
-      "name": "Protégé prodigieux"
+      "details": "<div>Quand vous lancez la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Règle suprême</span>, vous obtenez 6 Matrices de convolution supplémentaires qui attaquent l'ennemi. Le multiplicateur de dégât est équivalent à 8% de celui de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Règle suprême</span>. Ce dégât est celui de la Libération résonatrice.</div>"
     },
     "SequenceNode2TracesofPredecessors": {
       "details": "<div>Quand vous lancez les Compétences résonatrices ou la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Modèle de Cogitation</span> », les dégâts critiques augmentent de 30% pendant 8 secondes.</div>",

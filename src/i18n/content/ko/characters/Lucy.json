@@ -33,6 +33,14 @@
     "InherentSkillGhostCyberware": {
       "details": "<div>루시가 파티 내 등장 캐릭터이고 8초 내에 어떠한 피해도 받지 않을 시, 자신에게 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">옵티컬 일루전</span> 효과를 추가한다. 해당 효과의 기본 최대치는 1스택이다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">옵티컬 일루전</span>: 공격을 받을 시 해당 피해를 100% 감소시키고, 해당 공격에 의해 자신이 공격을 받거나 피격 후 공중에 뜬 상태인 경우 즉시 이 상태에서 자동으로 벗어나게 되며, 이때 지면에 있으면 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 효과를 발생시키고, 효과 발생 후 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">옵티컬 일루전</span>이 제거된다. 해당 효과는 0.5초 내에 1회만 발생할 수 있다</div>",
       "name": "고유 스킬: 고스트 사이버웨어"
+    },
+    "SpoofingProgramBreachProtocol": {
+      "details": "<div>4pt의 램을 소모한다. 표기된 모든 목표의 방어력을 5% 감소시키고, 30초간 지속된다.</div>",
+      "name": "스푸핑 프로그램 · 침투 프로토콜"
+    },
+    "SpoofingProgramCyberwareMalfunction": {
+      "details": "<div>4pt의 램을 소모한다. 표기된 모든 목표가 받는 피해를 5% 증가시키고, 30초간 지속된다.</div>",
+      "name": "스푸핑 프로그램 · 사이버웨어 오작동"
     }
   },
   "chains": {

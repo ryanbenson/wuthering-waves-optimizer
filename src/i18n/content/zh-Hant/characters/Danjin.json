@@ -16,24 +16,16 @@
   },
   "chains": {
     "SequenceNode1": {
-      "details": "<div>丹瑾攻擊攜帶共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕之刻</span>的目標時，自身的攻擊提升5%，持續6秒，可疊加6層，每次受到傷害時減少1層。</div>",
-      "name": "丹心本如鑒"
+      "details": "<div>丹瑾攻擊攜帶共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕之刻</span>的目標時，自身的攻擊提升5%，持續6秒，可疊加6層，每次受到傷害時減少1層。</div>"
     },
     "SequenceNode2": {
-      "details": "<div>丹瑾攻擊攜帶共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕之刻</span>的目標時，造成的傷害額外提升20%。</div>",
-      "name": "明鏡卻蒙塵"
+      "details": "<div>丹瑾攻擊攜帶共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕之刻</span>的目標時，造成的傷害額外提升20%。</div>"
     },
     "SequenceNode3": {
-      "details": "<div>共鳴解放傷害加成提升30%。</div>",
-      "name": "刹那芳華不長久"
-    },
-    "SequenceNode4": {
-      "details": "<div>【彤華】積攢60點以上時，丹瑾的暴擊提升15%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·繚亂</span>消耗所有【彤華】後，此效果會被延續至<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·紛落</span>結束。</div>",
-      "name": "孤豔難紅"
+      "details": "<div>共鳴解放傷害加成提升30%。</div>"
     },
     "SequenceNode6": {
-      "details": "<div>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">繚亂</span>時，隊伍中的角色的攻擊提升20%，持續20秒。</div>",
-      "name": "緋染碧玉豈堪留"
+      "details": "<div>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">繚亂</span>時，隊伍中的角色的攻擊提升20%，持續20秒。</div>"
     }
   },
   "name": "丹瑾",

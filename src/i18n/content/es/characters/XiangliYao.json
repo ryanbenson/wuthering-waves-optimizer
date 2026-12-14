@@ -23,8 +23,7 @@
   },
   "chains": {
     "SequenceNode1ProdigyofProteges": {
-      "details": "<div>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ley de los reinos</span> lanza adicionalmente 6 matrices de convolución contra los enemigos, cada una inflige un daño de Liberación de resonancia equivalente a 8% el multiplicador de daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ley de los reinos</span>.</div>",
-      "name": "Prodigio de los protegidos"
+      "details": "<div>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ley de los reinos</span> lanza adicionalmente 6 matrices de convolución contra los enemigos, cada una inflige un daño de Liberación de resonancia equivalente a 8% el multiplicador de daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ley de los reinos</span>.</div>"
     },
     "SequenceNode2TracesofPredecessors": {
       "details": "<div>Al lanzar la Habilidad de resonancia o la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Modelo de cogitación</span>, el Daño CRIT aumenta un 30%, durante 8 s.</div>",

@@ -20,6 +20,10 @@
     "ShadowStepDMG": "잠행 피해"
   },
   "buffs": {
+    "FortuneInDisguise": {
+      "details": "<div><span class=\"Title\">화 또는 복</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">화 또는 복</span> 스택 최대치는 50스택이다. <span style=\"color:#ffd12f;\" class=\"font-bold\">화 또는 복</span> 1스택 당 HP 최대치에 따라 경연의 용융 피해 보너스를 추가로 증가시킨다. 경연의 HP 최대치 1000 당 용융 피해 보너스를 0.05% 증가시키고, 해당 방식을 통해 1스택 당 용융 피해 보너스를 최대 2.5%까지 증가시킬 수 있으며, 15초간 지속된다.<br>다른 캐릭터로 전환하면 해당 효과가 즉시 종료된다.</span></div>",
+      "name": "화 또는 복"
+    },
     "InherentSkillHarkTheDust": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 등불 들고 무덤에 던지는 질문</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 뼈를 갉는 음기</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 몸을 사르는 양기</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">대지에 그은 경계</span>를 획득할 수 있다.</span><br><br><span class=\"Title\">대지에 그은 경계</span></span><br>15초 내에 경연이 파티 내 등장 캐릭터인 상태에서 피해를 입힐 시,  HP 최대치의 1.6%+700에 해당하는 실드를 획득한다. 해당 효과는 중첩이 불가하고, 5초간 지속되며, 0.5초마다 1회만 적용된다. 다른 캐릭터는 해당 실드를 이어받을 수 없다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">등불의 미혹</span> 상태일 경우, 경연이 파티 내 등장 캐릭터인 상태에서 피해를 입힐 시, 추가로 HP 최대치의 0.8%+350에 해당하는 실드를 획득한다. 해당 효과는 중첩이 불가하고, 5초간 지속되며, 0.5초마다 1회만 적용된다. 다른 캐릭터는 해당 실드를 이어받을 수 없다</div>",
       "name": "고유 스킬: 벽에 기대어 듣게 된 속세"

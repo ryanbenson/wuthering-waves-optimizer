@@ -29,9 +29,16 @@
     "InherentSkillVoyagersBlaze": {
       "details": "<div>Les PV restaurés par les « <span style=\"color:#ffd12f;\" class=\"font-bold\">Vagues d'Acclamations</span> » sont augmentés de 20%.</div>",
       "name": "Compétence essentielle: Brasier du voyageur"
+    },
+    "MyMoment": {
+      "details": "<div>L'ATQ de Brant est augmentée selon la Recharge résonante : si la Recharge résonante dépasse 150%, 1% de Recharge résonante dépassée devient 20 points d'ATQ augmentés, ils peuvent être accumulés jusqu'à 2600.</div>",
+      "name": "« Moment de mien »"
     }
   },
   "chains": {
+    "Sequence1ByCurrentsandWinds": {
+      "details": "<div>Pendant le lancement du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Retour des cendres</span> », les cibles à proximité seront immobilisées brièvement, l'effet sera annulé si le membre actif est changé.<br>Après le lancement de la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">À moi !</span> » ou quand vous effectuez un <span style=\"color:#ffd12f;\" class=\"font-bold\">Saut périlleux de l'Attaque aérienne</span>, les Dégâts de Brant sont augmentés de 20% pendant 5 secondes. L'effet peut être cumulé jusqu'à 3 fois.</div>"
+    },
     "SequenceNode2ForSmilesandCheers": {
       "details": "<div>Quand vous lancez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span> et le <span style=\"color:#ffd12f;\" class=\"font-bold\">Retour des cendres</span>, le Taux critique est augmenté de 30%.<br>La Compétence d'Outro de Brant « <span style=\"color:#ffd12f;\" class=\"font-bold\">Le Cap est Fixé !</span> » obtient des effets supplémentaires, pendant 20 secondes :<br>Si la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> du prochain membre actif ou celle du membre qui a déclenché la Compétence d'Outro de Brant atteint la cible, Brant lance une autre attaque et une explosion sera déclenchée, elle inflige des Dégâts Fusion équivalents à 440% de son ATQ. Ces dégâts sont considérés comme ceux de l'Attaque normale. L'explosion peut être déclenchée 1 fois par seconde et elle peut être déclenchée jusqu'à 2 fois.<br>- Cet effet ne sera pas annulé même le membre actif est changé.</div>",
       "name": "Pour les rires et les joies"

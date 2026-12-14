@@ -29,6 +29,23 @@
       "name": "固有技能: 温床"
     }
   },
+  "chains": {
+    "S1SomewhereNoOneTravelled": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>时，暴击伤害提升28%，持续18秒，每25秒可触发1次。<br>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>免疫打断。</div>"
+    },
+    "S2CallingUpontheSilentRose": {
+      "details": "<div>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>伤害倍率提升120%。</div>"
+    },
+    "S4RootsSetDeepInEternity": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>后，队伍中的角色普攻伤害加成提升25%，持续30秒。</div>"
+    },
+    "S6BBloomForYouThousandTimesOverDeepSlumberBuff": {
+      "details": "<div>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">酣梦</span>的伤害倍率提升效果额外提升150%；<br>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>：施放共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>后15秒内，协奏能量充满时，若<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>不处于冷却状态，共鸣技能替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>时，消耗50点协奏值，回复50点【红椿·蕊】，造成共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>100%的<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为普攻伤害，每25秒可施放1次。<br>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>免疫打断。</div>"
+    },
+    "S6BloomingforYouThousandsofTimesDeepSlumberEternalFlowerBuff": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>后，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">含苞状态</span>，清除所有红椿·蕾，并将共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">酣梦</span>的伤害倍率提升效果提升至250%。</div>"
+    }
+  },
   "name": "椿",
   "skills": {
     "basicAttacks": {

@@ -25,6 +25,10 @@
     "InherentSkillOctet": {
       "details": "<div>Vous obtenez 10 points de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Son résiduel</span> »  lorsque le combat commence. Il est impossible de déclencher cet effet pendant 4 secondes après avoir quitté l'état de combat.<br>Les Dégâts critiques sont augmentés de 2.5% chaque fois que vous avez accumulé 1 point(s) de <span style=\"color:#ffd12f;\" class=\"font-bold\">Son résiduel</span>.<br>Vous pouvez continuer à obtenir les points de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Son résiduel</span> » même s'<span style=\"color:#ffd12f;\" class=\"font-bold\">ils</span> ont atteint leur limite maximale. Chaque point de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Son résiduel</span> » augmente les Dégâts critiques de Phrolova de 1%, jusqu'à 100%. Le bonus de Dégâts critiques sera annulé s'il n'y a plus de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Son résiduel</span> ».</div>",
       "name": "Compétence essentielle: Octuor"
+    },
+    "Maestro": {
+      "details": "<div>L'ATQ est augmentée de 120%.</div>",
+      "name": "Maestro"
     }
   },
   "chains": {

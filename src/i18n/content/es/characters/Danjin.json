@@ -5,6 +5,10 @@
     "MidAirAttackDMG2": "Daño de ATQ aéreo"
   },
   "buffs": {
+    "IncineratingWill": {
+      "details": "<div>El daño infligido por Danjin a los objetivos marcados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Voluntad incineradora</span> se incrementa en un 20%.</div>",
+      "name": "Voluntad incineradora"
+    },
     "InherentSkillCrimsonLight": {
       "details": "<div>El daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión Carmesí</span> activada por <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo: Sombras de rubí</span> aumenta en un 20%. El coste de PS y Flor rubí que se restauran se duplican.</div>",
       "name": "Habilidad inherente: Luz carmesí"
@@ -16,24 +20,16 @@
   },
   "chains": {
     "SequenceNode1": {
-      "details": "<div>Cuando Danjin ataca a un objetivo con la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Voluntad incineradora</span>, su ATQ aumenta un 5% durante 6 s, acumulándose hasta 6 veces. Danjin pierde 1 acumulaciones de este efecto cada vez que recibe daño.</div>",
-      "name": "Corazón carmesí de la justicia"
+      "details": "<div>Cuando Danjin ataca a un objetivo con la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Voluntad incineradora</span>, su ATQ aumenta un 5% durante 6 s, acumulándose hasta 6 veces. Danjin pierde 1 acumulaciones de este efecto cada vez que recibe daño.</div>"
     },
     "SequenceNode2": {
-      "details": "<div>Cuando Danjin ataca a un objetivo con la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Voluntad incineradora</span>, el daño infligido aumenta un 20% adicional.</div>",
-      "name": "Espejo empolvado"
+      "details": "<div>Cuando Danjin ataca a un objetivo con la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Voluntad incineradora</span>, el daño infligido aumenta un 20% adicional.</div>"
     },
     "SequenceNode3": {
-      "details": "<div>La Bonif. de daño de Liberación de resonancia aumenta un 30%.</div>",
-      "name": "Flor fugaz"
-    },
-    "SequenceNode4": {
-      "details": "<div>Cuando Danjin tiene más de 60 <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor rubí</span>, su Prob. CRIT se incrementa en 15%.<br>Este efecto dura hasta el final de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Flor de dispersión</span> incluso después de que se consuma toda \"Flor rubí\" al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Hendidura del caos</span>.</div>",
-      "name": "Clavel solitario"
+      "details": "<div>La Bonif. de daño de Liberación de resonancia aumenta un 30%.</div>"
     },
     "SequenceNode6": {
-      "details": "<div>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Hendidura del caos</span> aumenta el ATQ de todos los personajes del equipo en un 20% durante 20 s.</div>",
-      "name": "Jade ensangrentado"
+      "details": "<div>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Hendidura del caos</span> aumenta el ATQ de todos los personajes del equipo en un 20% durante 20 s.</div>"
     }
   },
   "name": "Danjin",

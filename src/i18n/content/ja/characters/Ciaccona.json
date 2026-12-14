@@ -22,6 +22,9 @@
     "InherentSkillWindsofRinascita": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・四拍子の強拍</span>によるダメージが30%アップ。</div>",
       "name": "固有スキル: リナシータの風"
+    },
+    "OutroSkillWindcallingTune": {
+      "details": "<div>チーム内登場キャラ近くの目標が受ける<span style=\"color:#ffd12f;\" class=\"font-bold\">【風蝕効果】</span>ダメージに、100%のダメージブーストを付与、30秒間持続。</div>"
     }
   },
   "chains": {

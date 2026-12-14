@@ -36,6 +36,12 @@
     "InherentSkillTagYoureIt": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">ちまちまやってられっかよ！！</span>効果を獲得するたび、または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ダダダダッ！・ハントレス</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ドカン！ドカン！・ガッツ</span>発動時、攻撃力が10%アップ、12秒間持続、最大2スタック。<br>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、協和破壊増強が30Ptアップ、30秒間持続。</div>",
       "name": "固有スキル: 出番だ！"
+    },
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "<div>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、協和破壊増強が30Ptアップ、30秒間持続。</div>"
+    },
+    "PreemChoomLucy": {
+      "details": "<div>タレットはルーシーによって強化可能で、ダメージ倍率が250%アップする代わり、持続時間が4秒になる。</div>"
     }
   },
   "chains": {
@@ -46,6 +52,9 @@
     "SequenceNode2OhHeyChoom": {
       "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">アハハハ！ぶっ放すぜ！</span>、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">バァーカ！捕まえてみな！</span>または共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">パーティーの時間だ！</span>を発動時、チーム内キャラの全属性ダメージが20%アップ、30秒間持続。<br>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、15%の全ダメージブーストを獲得、30秒間持続。<br>戦闘離脱状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ノッてきた！】</span>の獲得速度が倍になる。</div>",
       "name": "おお、偶然じゃん！"
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "<div>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、15%の全ダメージブーストを獲得、30秒間持続。<br>戦闘離脱状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ノッてきた！】</span>の獲得速度が倍になる。</div>"
     },
     "SequenceNode3DontSweatYourSix": {
       "details": "<div>レベッカの共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">パーティーの時間だ！</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">ド派手な花火だ！</span>のダメージ倍率が60%アップ。<br>レベッカの共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">パーティーの時間だ！</span>の爆発範囲が30%拡大。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">アハハハ！ぶっ放すぜ！</span>、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">バァーカ！捕まえてみな！</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ノッてきた！】</span>を120Pt獲得。</div>",

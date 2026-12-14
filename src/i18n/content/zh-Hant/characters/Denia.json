@@ -29,9 +29,26 @@
     "PhantomBubbleStagecraftFormDMG": "擬態泡泡·布景之形傷害"
   },
   "buffs": {
+    "EntropyShiftBreakdownForm": {
+      "details": "<div>攻擊提升30%。<br>獲得該效果時，移除<span style=\"color:#ffd12f;\" class=\"font-bold\">熵變強化·布景之形</span>。</span></div>",
+      "name": "熵變強化·幻滅之形"
+    },
+    "InherentSkillEtchedColorsFusionBurst": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">熵變強化</span>時，根據<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態</span>獲得以下效果：<br>·若處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聚爆</span>，隊伍中的角色熱熔傷害加成提升30%。</div>"
+    },
+    "InherentSkillEtchedColorsOffTuneBuildupRate": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">熵變強化</span>時，根據<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態</span>獲得以下效果：<br>·若處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·集諧</span>，隊伍中的角色諧度破壞增幅提升10點。隊伍中的角色偏諧值累積效率超過100%時，每超過10%的偏諧值累積效率使對應角色諧度破壞增幅提升8點，上限40點。</div>"
+    },
+    "InherentSkillEtchedColorsTuneStrain": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">熵變強化</span>時，根據<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態</span>獲得以下效果：<br>·若處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·集諧</span>，隊伍中的角色諧度破壞增幅提升10點。隊伍中的角色偏諧值累積效率超過100%時，每超過10%的偏諧值累積效率使對應角色諧度破壞增幅提升8點，上限40點。</div>"
+    },
     "InherentSkillVestigesOfFalsehood": {
       "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">布景之形</span>進入戰鬥時，<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>不足2枚則回復至2枚，<span style=\"color:#ffd12f;\" class=\"font-bold\">【虛質粒子】</span>不足20點則回復至20點。該效果每12秒可觸發1次。</div>",
       "name": "固有技能: 偽物彌留"
+    },
+    "VoidParticle": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">幻滅之形</span>且<span style=\"color:#ffd12f;\" class=\"font-bold\">【虛質粒子】</span>大於0時，<span style=\"color:#ffd12f;\" class=\"font-bold\">常態攻擊</span>命中目標，消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【虛質粒子】</span>，使本次技能獲得以下效果：<br>·傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放傷害</span>，且傷害倍率提升50%。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">【共形能量】</span>獲取效率提升100%。</span></div>",
+      "name": "【虛質粒子】"
     }
   },
   "chains": {
@@ -43,13 +60,15 @@
       "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聚爆</span>，隊伍中的角色施加<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>後，該角色熱熔傷害加成提升50%，持續15秒。登場角色附近的敵人觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>引爆後，達妮婭獲得1層<span style=\"color:#ffd12f;\" class=\"font-bold\">簡並虛質</span>，持續15秒，上限10層。每層<span style=\"color:#ffd12f;\" class=\"font-bold\">簡並虛質</span>使達妮婭造成傷害無視目標1%熱熔傷害抗性。<br>達妮婭切換模態時，該效果提前結束。</span><br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·集諧</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路</span>效果提升：隊伍中的角色施加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>後，該角色諧度破壞增幅提升20點，持續15秒，目標將積累偏諧值上限100%的<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>，積累<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>效果對同一目標300秒內只能觸發1次。<br>達妮婭切換模態時，該效果提前結束。</span><br><br>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">放逐·幻滅之形</span>傷害倍率提升40%。</div>",
       "name": "墜入此世一片潮水"
     },
+    "SequenceNode2TossedintheTidesofRealityTuneStrain": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·集諧</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路</span>效果提升：隊伍中的角色施加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>後，該角色諧度破壞增幅提升20點，持續15秒，目標將積累偏諧值上限100%的<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>，積累<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>效果對同一目標300秒內只能觸發1次。<br>達妮婭切換模態時，該效果提前結束。</span></div>"
+    },
     "SequenceNode3ThroughDarkandWindtheErlkingFollows": {
       "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕終景·幻滅之形</span>傷害倍率提升80%。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>上限提升至5枚，處於<span style=\"color:#ffd12f;\" class=\"font-bold\">熵變強化</span>時，<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>的獲取間隔縮短至6秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">熵變強化·布景之形</span>效果獲得強化：每秒獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【虛質粒子】</span>提升至4點。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">熵變強化·幻滅之形</span>效果獲得強化：施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕終景·幻滅之形</span>時，額外回復30點協奏能量。</span><br><br>固有技能<span style=\"color:#ffd12f;\" class=\"font-bold\">偽物彌留</span>效果強化：<br>進入戰鬥時，<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>與<span style=\"color:#ffd12f;\" class=\"font-bold\">【虛質粒子】</span>回復至上限。該效果每12秒可觸發1次。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>數量達到上限時，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·布景之形第4段</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">擬態泡泡·布景之形</span>消耗所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>，使本次技能傷害倍率增加1200%，本次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放傷害</span>。</div>",
       "name": "黑夜與風中奔馳著赤楊"
     },
     "SequenceNode4FromtheFarBeyondtoFarBeyond": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">蝕域</span>攻擊間隔縮短至3秒。</div>",
-      "name": "從遠方，回到遠方"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">蝕域</span>攻擊間隔縮短至3秒。</div>"
     },
     "SequenceNode5IfLiesPatchUpaHeart": {
       "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕終景·布景之形</span>造成的傷害提升100%。</div>",
@@ -58,6 +77,12 @@
     "SequenceNode6MayYouFindYourSunintheSilence": {
       "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">熵變強化</span>時，攻擊提升60%，熱熔傷害加成提升60%。</span><br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聚爆</span>時，<span style=\"color:#ffd12f;\" class=\"font-bold\">蝕域</span>對目標造成傷害後，根據<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>層數上限引爆<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>，本次引爆對<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>主目標的傷害倍率提升200%，且不移除<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>層數。同一目標最多可受到1次該效果，目標受到共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕終景·幻滅之形</span>的傷害後，重置該次數，重置效果對同一目標2秒內只能觸發1次。</span><br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·集諧</span>時，隊伍中的角色對擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>的<span style=\"color:#ffd12f;\" class=\"font-bold\">【失諧】</span>目標造成<span style=\"color:#ffd12f;\" class=\"font-bold\">諧度破壞傷害</span>時，將額外附加1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>，該效果對同一目標3秒內只能觸發1次。</div>",
       "name": "祝願你於靜默中，得到太陽"
+    },
+    "SequenceNode6MayYouFindYourSunintheSilenceFusionBurst": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聚爆</span>時，<span style=\"color:#ffd12f;\" class=\"font-bold\">蝕域</span>對目標造成傷害後，根據<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>層數上限引爆<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>，本次引爆對<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>主目標的傷害倍率提升200%，且不移除<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>層數。同一目標最多可受到1次該效果，目標受到共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕終景·幻滅之形</span>的傷害後，重置該次數，重置效果對同一目標2秒內只能觸發1次。</span></div>"
+    },
+    "SequenceNode6MayYouFindYourSunintheSilenceTuneStrain": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·集諧</span>時，隊伍中的角色對擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>的<span style=\"color:#ffd12f;\" class=\"font-bold\">【失諧】</span>目標造成<span style=\"color:#ffd12f;\" class=\"font-bold\">諧度破壞傷害</span>時，將額外附加1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>，該效果對同一目標3秒內只能觸發1次。</div>"
     }
   },
   "name": "達妮婭",

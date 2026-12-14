@@ -23,6 +23,13 @@
     "InherentSkillSelfGravitation": {
       "details": "<div>チーム内の登場キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>の効果範囲内にいる時、ショアキーパーの共鳴効率が10%アップ、漂泊者と同じチームに編成している場合、漂泊者の共鳴効率が10%アップ。</div>",
       "name": "固有スキル: 自己重力"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">深き星域</span>発動中、近くにいるチームメンバーが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">超制限星域</span>になる。<span style=\"color:#ffd12f;\" class=\"font-bold\">超制限星域</span>内では、近くにいるチーム内全員のクリティカルダメージがアップ：ショアキーパーの共鳴効率の0.1%につき、クリティカルダメージが0.01%アップ、最大25%まで。</div>",
+      "name": "超制限星域"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">浅き星域</span>発動中、近くにいるチームメンバーが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">深き星域</span>になる。<span style=\"color:#ffd12f;\" class=\"font-bold\">深き星域</span>範囲内では、近くにいるチーム内全員のクリティカル率がアップ：ショアキーパーの共鳴効率の0.2%につき、クリティカル率が0.01%アップ、最大12.5%まで。</div>"
     }
   },
   "chains": {
@@ -45,10 +52,6 @@
     "SequenceNode5EchoesinSilence": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>の牽引範囲が50%拡大し、共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">演繹</span>の牽引範囲が30%拡大する。</div>",
       "name": "無音より生まれるエコー"
-    },
-    "SequenceNode6TotheNewWorldThusProved": {
-      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">慧眼</span>のダメージ倍率が42%アップ。変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">慧眼</span>発動時、ショアキーパーのクリティカルダメージが500%アップ。</div>",
-      "name": "新世界への航海"
     }
   },
   "name": "ショアキーパー",

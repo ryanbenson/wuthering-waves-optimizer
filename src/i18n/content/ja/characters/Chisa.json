@@ -36,6 +36,18 @@
     "InherentSkillInescapableFate": {
       "details": "<div>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">虚無の絞め痕</span>が付与された目標を倒した時、千咲の共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">解弦の眼</span>のクールタイムをリセットする。この効果は3秒ごとに1回発動可能。</div>",
       "name": "固有スキル: 出口のない運命"
+    },
+    "RingofChainsaw": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">切り裂き・速攻</span>および<span style=\"color:#ffd12f;\" class=\"font-bold\">チェンソーモード・回避反撃</span>を発動する際、<span style=\"color:#ffd12f;\" class=\"font-bold\">【切り裂きの残響】</span>を1Pt消費するごとに、次回の<span style=\"color:#ffd12f;\" class=\"font-bold\">切り裂き・終結</span>のダメージ倍率が増加する。最大100Ptまでカウントされる。</div>",
+      "name": "【切り裂きの残響】の獲得方法"
+    },
+    "ThreadofBane": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">虚無の絞め痕</span>が付与された目標にダメージを与える時、目標の防御力を18%無視する。</span></div>",
+      "name": "虚ろなる線"
+    },
+    "WovenMyriadConvergence": {
+      "details": "<div><span class=\"Title\">万の糸・終への収束</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">切り裂き・速攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">チェンソーモード・回避反撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">切り裂き・終結</span>のダメージ倍率が120%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">切り裂き・速攻</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">チェンソーモード・回避反撃</span>で<span style=\"color:#ffd12f;\" class=\"font-bold\">【切り裂きの残響】</span>を消費した際の、<span style=\"color:#ffd12f;\" class=\"font-bold\">切り裂き・終結</span>のダメージ倍率増加効果が120%アップ。</div>",
+      "name": "万の糸・終への収束"
     }
   },
   "chains": {

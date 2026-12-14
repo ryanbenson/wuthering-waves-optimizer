@@ -22,6 +22,9 @@
     "TuneRuptureResponseParticleJetDMG": "조화 파동 대응 · 입자 분사 피해"
   },
   "buffs": {
+    "CriticalProtocol": {
+      "details": "<div>모니에 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당, 해당 스킬로 입히는 피해의 크리티컬을 0.5% 증가시키고, 최대 80%까지 증가시킬 수 있으며, 입히는 크리티컬 피해를 1% 증가시키고, 최대 160%까지 증가시킬 수 있다.</div>"
+    },
     "InherentSkillBlueprint": {
       "details": "<div>모니에의 공명 효율이 10% 증가된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 컨버전스</span> 발동 시, 자신의 협주 에너지를 20pt 회복하고, 20초마다 1회 발생할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 광역 관측 모드 3단</span> 발동 시, 자신의 협주 에너지를 20pt 회복하고, 20초마다 1회 발생할 수 있다</div>",
       "name": "고유 스킬: 청사진"
@@ -29,6 +32,13 @@
     "InherentSkillBoundedness": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 기대 오차</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 분산 배열</span> 발동 시, 파티 내 캐릭터는 <span style=\"color:#ffd12f;\" class=\"font-bold\">유계성 증명</span>을 획득한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">유계성 증명</span>은 60초간 지속되며, 5분마다 1회 획득할 수 있다.<br>· 파티 내 등장 캐릭터가 피해를 받을 시, 해당 피해가 등장 캐릭터의 HP 최대치의 30%를 초과할 경우, 해당 캐릭터는 HP 최대치의 30%에 해당하는 피해만 받는다. 해당 효과는 최대 3회 발생할 수 있으며, 누적 3회 발생 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">유계성 증명</span>이 제거된다.<br>· 파티 내 등장 캐릭터가 치명적인 피해를 입은 경우, 해당 피해로 인해 해당 캐릭터는 의식을 잃지 않는다. 해당 효과는 최대 1회 발생할 수 있으며, 누적 1회 발생 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">유계성 증명</span>이 제거된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">유계성 증명</span>이 제거될 시, 파티 내 등장 캐릭터는 모니에 방어력의 150%에 해당하는 HP를 회복한다</div>",
       "name": "고유 스킬: 유계"
+    },
+    "InterferedMarker": {
+      "details": "<div>목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 상태에 있을 경우, 근처 파티 내 모든 캐릭터가 해당 목표에게 입히는 피해가 증가된다: 모니에 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당 피해를 0.25% 증가시키며, 최대 40%까지 증가시킬 수 있다.</span></div>",
+      "name": "간섭 표기"
+    },
+    "OutroSkillRecursion": {
+      "details": "<div>파티 내 캐릭터의 전체 피해가 25% 부스트되고, 30초간 지속된다</div>"
     }
   },
   "chains": {

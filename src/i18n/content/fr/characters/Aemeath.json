@@ -30,6 +30,9 @@
     "InherentSkillBeforeAllSounds": {
       "details": "<div>Dans l'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Réponse instantanée</span>, les dégâts infligés par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde - Aemeath</span> et par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde - Mécha</span> sont intensifiés de 200%.</div>",
       "name": "Compétence essentielle: Avant le moindre son"
+    },
+    "StardustResonance": {
+      "details": "<div>- En <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Explosion fusion</span>, le multiplicateur de dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'explosion fusion</span> déclenché par la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Duo de plumes séraphiques</span> sur la cible principale est augmenté de 200% de manière additionnelle. Cet effet d'augmentation du multiplicateur de dégâts peut se cumuler avec celui accordé par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Sillage de Fusion</span>.</span></div>"
     }
   },
   "chains": {
@@ -56,6 +59,12 @@
     "SequenceNode6AZephyrKissedJourneytoYou": {
       "details": "<div>Les Dégâts de Libération résonatrice d'Aemeath subis par la cible sont augmentés de 40%.</span><br><br>- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Rupture d'accord</span>, Aemeath peut infliger des dégâts de Rupture d'accord critiques. Le Taux critique de ces dégâts est fixé à 80%, ses dégâts critiques sont fixés à 275%.</span><br><br>- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Explosion fusion</span>, si Aemeath et son équipe sont en combat, les dégâts déclenchés par l'Effet de l'explosion fusion infligés aux cibles à proximité du membre actif de l'équipe peuvent être un coup critique. Le Taux critique de ces dégâts est fixé à 80%, ses dégâts critiques sont fixés à 275%.</span><br><br>Les cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sillage de Rupture</span> et de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sillage de Fusion</span> appliqués par le Forte circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Sculpter le silence</span> sont doublés.</span><br><br>- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Rupture d'accord</span> ou le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Explosion fusion</span>, si Aemeath et son équipe sont en combat, les cumuls max de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sillage de Rupture</span> et de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sillage de Fusion</span> des cibles à proximité du membre actif de l'équipe sont augmentés à 60. Quand la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Duo de plumes séraphiques</span> est lancée, 10 cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sillage de Rupture</span> ou de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sillage de Fusion</span> seront appliqués aux cibles à proximité. Ils durent 30 secondes.<br></span><br></div>",
       "name": "Vers toi au souffle du zéphyr"
+    },
+    "SequenceNode6AZephyrKissedJourneytoYouFusionBurst": {
+      "details": "<div>- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Explosion fusion</span>, si Aemeath et son équipe sont en combat, les dégâts déclenchés par l'Effet de l'explosion fusion infligés aux cibles à proximité du membre actif de l'équipe peuvent être un coup critique. Le Taux critique de ces dégâts est fixé à 80%, ses dégâts critiques sont fixés à 275%.</span></div>"
+    },
+    "SequenceNode6AZephyrKissedJourneytoYouTuneRupture": {
+      "details": "<div>- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Rupture d'accord</span>, Aemeath peut infliger des dégâts de Rupture d'accord critiques. Le Taux critique de ces dégâts est fixé à 80%, ses dégâts critiques sont fixés à 275%.</span></div>"
     }
   },
   "name": "Aemeath",

@@ -6,6 +6,9 @@
     "MidAirAttackFollowUpDMG": "공중 공격 추가 공격 피해"
   },
   "buffs": {
+    "ForteCircuitQingloongatWar2": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">파진 상태</span>일 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진의 창</span> 피해가 20% 증가되며, 「파진치」는 더 이상 소모되지 않는다.</div>"
+    },
     "InherentSkillHeavenlyBalance": {
       "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">청룡의 습격</span> 발동 후, 기염의 공격력이 10% 증가하며, 15초간 지속된다</div>",
       "name": "고유 스킬: 수천평란"
@@ -32,9 +35,8 @@
       "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡 · 결정</span> 혹은 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡 · 처형</span> 발동 시, 파티 내 캐릭터의 강공격 피해 보너스가 25% 증가하며, 30초간 지속된다</div>",
       "name": "절묘"
     },
-    "SequenceNode5ResolutionOutro": {
-      "details": "<div>반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">극기의 각오</span> 피해 배율+120%. <br>공격으로 목표 명중 시, 기염의 공격력이 3% 증가하고, 8초간 지속되며, 최대 15스택 중첩이 가능하다. 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">청룡의 습격</span> 발동 후, 스택 최대치까지 중첩된다</div>",
-      "name": "과감"
+    "SequenceNode5ResolutionATK": {
+      "details": "<div>공격으로 목표 명중 시, 기염의 공격력이 3% 증가하고, 8초간 지속되며, 최대 15스택 중첩이 가능하다. 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">청룡의 습격</span> 발동 후, 스택 최대치까지 중첩된다</div>"
     },
     "SequenceNode6Fortitude": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>, 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">청룡의 습격</span> 또는 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진의 창</span> 사용할 때마다, 1스택의 「예리한 기세」를 획득하며 최대 2스택까지 중첩이 가능하다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡·처형</span> 발동 시, 모든 「예리한 기세」가 소모되며, 매 스택의 「예리한 기세」가 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡·처형</span>의 피해 배율을 120% 상승시킨다</div>",

@@ -23,6 +23,13 @@
     "InherentSkillSelfGravitation": {
       "details": "<div>Quand un personnage actif de l'équipe est à l'intérieur de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Sphère d'étoiles</span>, l'efficacité de récupérer l'Énergie résonatrice de Gardienne du littoral augmente de 10%. Si ce personnage est Nomade, son efficacité de récupérer l'Énergie résonatrice est augmentée de 10%.</div>",
       "name": "Compétence essentielle: Auto gravitation"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "<div>Quand un membre de l'équipe à proximité lance la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span> dans l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre sophistiqué</span>, ce dernier devient l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre libéré</span>. Dans la portée de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre libéré</span>, le dégât critique de tous les membres de l'équipe augmente : 0.1% de la Recharge résonante de Gardienne du littoral égale à 0.01% de dégât critique augmenté, jusqu'à 25%.</div>",
+      "name": "Astre libéré"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "<div>Quand un membre de l'équipe à proximité lance la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span> dans l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre primaire</span>, ce dernier devient l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre sophistiqué</span>. Le Taux critique de tous les membres dans la zone de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre sophistiqué</span> augmente : 0.2% de la Recharge résonante de Gardienne du littoral égale à 0.01% du Taux critique augmenté, jusqu'à 12.5%.</div>"
     }
   },
   "chains": {
@@ -45,10 +52,6 @@
     "SequenceNode5EchoesinSilence": {
       "details": "<div>Étendre la portée effective de l'effet d'attraction de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span> de 50% et celle de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Illation</span> de 30%.</div>",
       "name": "Échos dans le silence"
-    },
-    "SequenceNode6TotheNewWorldThusProved": {
-      "details": "<div>Augmenter le Multiplicateur de Dégâts de la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Discernement</span> » de 42%. Quand vous lancez la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Discernement</span> », le Dégât critique de Gardienne du littoral augmente de 500%.</div>",
-      "name": "Vers le Nouveau Monde"
     }
   },
   "name": "Gardienne du littoral",

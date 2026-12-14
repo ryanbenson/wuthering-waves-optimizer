@@ -36,6 +36,12 @@
     "InherentSkillTagYoureIt": {
       "details": "<div>Chaque fois que Rebecca obtient le bonus d'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Une fille obtient toujours ce qu'elle veut !</span> », ou qu'elle lance l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Rat-ta-ta ! - Chasseresse</span> ou l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Bang-bang-bang ! - Guts</span>, son ATQ augmente de 10% pendant 12 secondes. L'effet peut être cumulé 2 fois.<br>Le bonus de rupture augmente de 30 points pendant 30 secondes lorsqu'un membre de l'équipe applique <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Basculement</span>.</div>",
       "name": "Compétence essentielle: C'est toi le chat !"
+    },
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "<div>Le bonus de rupture augmente de 30 points pendant 30 secondes lorsqu'un membre de l'équipe applique <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Basculement</span>.</div>"
+    },
+    "PreemChoomLucy": {
+      "details": "<div>Lucy peut améliorer la tourelle, augmentant son multiplicateur de dégâts de 250%, mais sa durée est réduite à 4 secondes.</div>"
     }
   },
   "chains": {
@@ -46,6 +52,9 @@
     "SequenceNode2OhHeyChoom": {
       "details": "<div>Lorsqu'elle lance la Compétence d'Intro<span style=\"color:#ffd12f;\" class=\"font-bold\"> - Hé, celle-là, elle va faire mal !</span>, Compétence d'Intro<span style=\"color:#ffd12f;\" class=\"font-bold\"> - Allez, viens m'chercher, moudub !</span> ou Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Il est temps de se lâcher !</span>, le bonus de dégâts de tous les attributs des membres de l'équipe augmente de 20% pendant 30 secondes.<br>Lorsqu'un membre de l'équipe applique <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Basculement</span>, ses Dégâts de tous les attributs intensifient de 15% pendant 30 secondes.<br>La vitesse de restauration d'« <span style=\"color:#ffd12f;\" class=\"font-bold\">À chaud !</span> » est doublée quand Rebecca et son équipe ne participent pas au combat.</div>",
       "name": "Hé, salut choom !"
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "<div>Lorsqu'un membre de l'équipe applique <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Basculement</span>, ses Dégâts de tous les attributs intensifient de 15% pendant 30 secondes.<br>La vitesse de restauration d'« <span style=\"color:#ffd12f;\" class=\"font-bold\">À chaud !</span> » est doublée quand Rebecca et son équipe ne participent pas au combat.</div>"
     },
     "SequenceNode3DontSweatYourSix": {
       "details": "<div>Les multiplicateurs de dégâts de Libération résonatrice - <span style=\"color:#ffd12f;\" class=\"font-bold\">Il est temps de se lâcher !</span> et de Libération résonatrice - <span style=\"color:#ffd12f;\" class=\"font-bold\">BOUM ! Feu d'artifice !</span> de Rebecca augmentent de 60%.<br>La portée de l'explosion de la Libération résonatrice - <span style=\"color:#ffd12f;\" class=\"font-bold\">Il est temps de se lâcher !</span> de Rebecca est améliorée de 30%.<br>Lorsqu'elle lance sa Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">- Hé, celle-là, elle va faire mal !</span> ou Compétence d'Intro<span style=\"color:#ffd12f;\" class=\"font-bold\"> - Allez, viens m'chercher, moudub !</span>, elle obtient 120 points d'« <span style=\"color:#ffd12f;\" class=\"font-bold\">À chaud !</span> ».</div>",

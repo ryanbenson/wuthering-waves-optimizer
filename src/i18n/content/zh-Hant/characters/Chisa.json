@@ -36,6 +36,18 @@
     "InherentSkillInescapableFate": {
       "details": "<div>隊伍中的角色擊敗擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">虛無絞痕</span>的目標時，重置千咲的共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">解弦之眼</span>冷卻時間，該效果每3秒最多觸發1次。</div>",
       "name": "固有技能: 無解的命途"
+    },
+    "RingofChainsaw": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">鋸環·疾攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">電鋸模式·閃避反擊</span>每消耗1點<span style=\"color:#ffd12f;\" class=\"font-bold\">【鋸環殘響】</span>，可增加下一次<span style=\"color:#ffd12f;\" class=\"font-bold\">鋸環·終結</span>傷害倍率，最多計入100點。</div>",
+      "name": "【鋸環殘響】獲取規則"
+    },
+    "ThreadofBane": {
+      "details": "<div>對擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">虛無絞痕</span>的目標造成傷害時，可無視其18%防禦。</span></div>",
+      "name": "虛湮之線"
+    },
+    "WovenMyriadConvergence": {
+      "details": "<div><span class=\"Title\">萬縷·匯終</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">鋸環·疾攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">電鋸模式·閃避反擊</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">鋸環·終結</span>傷害倍率提升120%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">鋸環·疾攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">電鋸模式·閃避反擊</span>消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【鋸環殘響】</span>提供的<span style=\"color:#ffd12f;\" class=\"font-bold\">鋸環·終結</span>倍率增加效果提升120%。</div>",
+      "name": "萬縷·匯終"
     }
   },
   "chains": {

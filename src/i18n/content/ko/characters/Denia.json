@@ -29,9 +29,26 @@
     "PhantomBubbleStagecraftFormDMG": "흉내낸 거품 · 연극의 모습 피해"
   },
   "buffs": {
+    "EntropyShiftBreakdownForm": {
+      "details": "<div>공격력이 30% 증가된다.<br>해당 효과 획득 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">엔트로피 변이 강화 · 연극의 모습</span>이 제거된다.</span></div>",
+      "name": "엔트로피 변이 강화 · 환멸의 모습"
+    },
+    "InherentSkillEtchedColorsFusionBurst": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">엔트로피 변이 강화</span>에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드</span>에 따라 다음과 같은 효과를 획득한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 불꽃</span>에 있을 시, 파티 내 캐릭터의 용융 피해 보너스가 30% 증가된다.</div>"
+    },
+    "InherentSkillEtchedColorsOffTuneBuildupRate": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">엔트로피 변이 강화</span>에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드</span>에 따라 다음과 같은 효과를 획득한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 밀집</span>에 있을 시, 파티 내 캐릭터의 조화도 파괴 증폭이 10pt 증가된다. 파티 내 캐릭터의 부조화 수치 누적 효율이 100%를 초과 시, 초과한 부조화 수치 누적 효율 10% 당, 해당되는 캐릭터의 조화도 파괴 증폭을 8pt 증가시키고, 최대 40pt까지 증가시킬 수 있다</div>"
+    },
+    "InherentSkillEtchedColorsTuneStrain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">엔트로피 변이 강화</span>에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드</span>에 따라 다음과 같은 효과를 획득한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 밀집</span>에 있을 시, 파티 내 캐릭터의 조화도 파괴 증폭이 10pt 증가된다. 파티 내 캐릭터의 부조화 수치 누적 효율이 100%를 초과 시, 초과한 부조화 수치 누적 효율 10% 당, 해당되는 캐릭터의 조화도 파괴 증폭을 8pt 증가시키고, 최대 40pt까지 증가시킬 수 있다</div>"
+    },
     "InherentSkillVestigesOfFalsehood": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">연극의 모습</span>에서 전투 진입 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「어둠의 핵심」</span>이 2개 미만인 경우 2개까지 회복되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">「보이드매터 입자」</span>가 20pt 미만인 경우 20pt까지 회복된다. 해당 효과는 12초마다 1회 발생할 수 있다</div>",
       "name": "고유 스킬: 남겨진 거짓말"
+    },
+    "VoidParticle": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">환멸의 모습</span>에 있고 <span style=\"color:#ffd12f;\" class=\"font-bold\">「보이드매터 입자」</span>가 0을 초과할 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">기본 공격</span>으로 목표를 명중시키면 <span style=\"color:#ffd12f;\" class=\"font-bold\">「보이드매터 입자」</span>를 소모하고, 이번 스킬은 다음과 같은 효과를 획득한다.<br>· 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 피해</span>로 적용되고, 피해 배율이 50% 상승된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">「위상 동형 에너지」</span> 획득 효율이 100% 증가된다.</span></div>",
+      "name": "「보이드매터 입자」"
     }
   },
   "chains": {
@@ -43,13 +60,15 @@
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 불꽃</span>에 있을 시, 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span>를 추가한 후, 해당 캐릭터의 용융 피해 보너스가 50% 증가되고, 15초간 지속된다. 등장 캐릭터 주변 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span>가 폭발 후, 데니아는 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">타락한 보이드매터</span>를 획득하고 15초간 지속되며, 최대치는 10스택이다. <span style=\"color:#ffd12f;\" class=\"font-bold\">타락한 보이드매터</span> 1스택마다 데니아가 입히는 피해가 목표의 1% 용융 피해 저항을 무시한다.<br>데니아가 모드 전환 시, 해당 효과는 즉시 종료된다.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 밀집</span>에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 회로</span> 효과가 향상된다. 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가한 후, 해당 캐릭터의 조화도 파괴 증폭이 20pt 증가되고, 15초간 지속된다. 목표는 부조화 수치 최대치의 100%에 해당하는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 누적되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span> 누적 효과는 동일한 목표에게 300초 내에 1회만 발생할 수 있다.<br>데니아가 모드 전환 시, 해당 효과는 즉시 종료된다.</span><br><br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">추방 · 환멸의 모습</span>의 피해 배율이 40% 상승된다</div>",
       "name": "이 세계에 추락한 조수 하나"
     },
+    "SequenceNode2TossedintheTidesofRealityTuneStrain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 밀집</span>에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 회로</span> 효과가 향상된다. 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가한 후, 해당 캐릭터의 조화도 파괴 증폭이 20pt 증가되고, 15초간 지속된다. 목표는 부조화 수치 최대치의 100%에 해당하는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 누적되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span> 누적 효과는 동일한 목표에게 300초 내에 1회만 발생할 수 있다.<br>데니아가 모드 전환 시, 해당 효과는 즉시 종료된다.</span></div>"
+    },
     "SequenceNode3ThroughDarkandWindtheErlkingFollows": {
       "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">막이 내리는 순간 · 환멸의 모습</span>의 피해 배율이 80% 상승된다.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「어둠의 핵심」</span> 최대치가 5개로 증가되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">엔트로피 변이 강화</span>에 있을 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「어둠의 핵심」</span>의 획득 간격이 6초로 단축된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">엔트로피 변이 강화 · 연극의 모습</span> 효과 강화: 1초마다 획득하는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「보이드매터 입자」</span>가 4pt로 증가된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">엔트로피 변이 강화 · 환멸의 모습</span> 효과 강화: 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">막이 내리는 순간 · 환멸의 모습</span> 발동 시, 추가로 30pt의 협주 에너지를 회복한다.</span><br><br>고유 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">남겨진 거짓말</span> 효과 강화:<br>전투 진입 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「어둠의 핵심」</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">「보이드매터 입자」</span>가 최대치까지 회복된다. 해당 효과는 12초마다 1회 발생할 수 있다.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「어둠의 핵심」</span> 수량이 최대치에 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 연극의 모습 4단</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">흉내낸 거품 · 연극의 모습</span>을 발동할 경우, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「어둠의 핵심」</span>을 소모하여 이번 스킬 피해 배율을 1200% 증가시킨다. 이번 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 피해</span>로 적용된다</div>",
       "name": "밤바람을 가르는 붉은 버들"
     },
     "SequenceNode4FromtheFarBeyondtoFarBeyond": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">침식 영역</span>의 공격 간격이 3초로 단축된다</div>",
-      "name": "먼 곳에서, 먼 곳으로"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">침식 영역</span>의 공격 간격이 3초로 단축된다</div>"
     },
     "SequenceNode5IfLiesPatchUpaHeart": {
       "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">막이 내리는 순간 · 연극의 모습</span>으로 입히는 피해가 100% 증가된다</div>",
@@ -58,6 +77,12 @@
     "SequenceNode6MayYouFindYourSunintheSilence": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">엔트로피 변이 강화</span>에 있을 시, 공격력이 60% 증가되고 용융 피해 보너스가 60% 증가된다.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 불꽃</span>에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">침식 영역</span>이 목표에게 피해를 입힌 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span> 스택 최대치에 따라 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span>를 폭발시키고, 이번 폭발이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span>의 메인 목표에게 입히는 피해 배율이 200% 상승되며 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span> 스택이 제거되지 않는다. 해당 효과는 동일한 목표에게 최대 1회만 적용되며 목표가 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">막이 내리는 순간 · 환멸의 모습</span>의 피해를 받은 후 해당 횟수가 리셋된다. 리셋 효과는 동일한 목표에게 2초 내에 1회만 발생할 수 있다.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 밀집</span>에 있을 시, 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 보유하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 소실」</span> 상태에 빠진 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">조화도 파괴 피해</span>를 입힐 시, 추가로 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>을 추가하고, 해당 효과는 동일한 목표에게 3초 내에 1회만 발생할 수 있다</div>",
       "name": "침묵 속에서 태양을 얻기를"
+    },
+    "SequenceNode6MayYouFindYourSunintheSilenceFusionBurst": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 불꽃</span>에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">침식 영역</span>이 목표에게 피해를 입힌 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span> 스택 최대치에 따라 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span>를 폭발시키고, 이번 폭발이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span>의 메인 목표에게 입히는 피해 배율이 200% 상승되며 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span> 스택이 제거되지 않는다. 해당 효과는 동일한 목표에게 최대 1회만 적용되며 목표가 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">막이 내리는 순간 · 환멸의 모습</span>의 피해를 받은 후 해당 횟수가 리셋된다. 리셋 효과는 동일한 목표에게 2초 내에 1회만 발생할 수 있다.</span></div>"
+    },
+    "SequenceNode6MayYouFindYourSunintheSilenceTuneStrain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 밀집</span>에 있을 시, 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 보유하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 소실」</span> 상태에 빠진 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">조화도 파괴 피해</span>를 입힐 시, 추가로 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>을 추가하고, 해당 효과는 동일한 목표에게 3초 내에 1회만 발생할 수 있다</div>"
     }
   },
   "name": "데니아",

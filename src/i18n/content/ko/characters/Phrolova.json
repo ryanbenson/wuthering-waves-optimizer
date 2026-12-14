@@ -25,6 +25,10 @@
     "InherentSkillOctet": {
       "details": "<div>전투 상태에 진입하면 10스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">잔음</span>을 획득하며, 전투 상태 종료 후 4초간 해당 효과를 발생시킬 수 없다.<br>1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">잔음</span>을 보유할 때마다 크리티컬 피해가 2.5% 증가된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">잔음</span> 스택이 최대치에 도달 시, 다시 <span style=\"color:#ffd12f;\" class=\"font-bold\">잔음</span>을 획득하면 초과한 <span style=\"color:#ffd12f;\" class=\"font-bold\">잔음</span> 1스택 당 플로로의 크리티컬 피해를 1% 증가시키고, 해당 방식을 통해 최대 100%까지 증가시킬 수 있으며, <span style=\"color:#ffd12f;\" class=\"font-bold\">잔음</span> 스택 제거 시 해당 방식으로 제공된 크리티컬 피해 증가 효과도 제거된다</div>",
       "name": "고유 스킬: 팔중주"
+    },
+    "Maestro": {
+      "details": "<div>공격력이 120% 증가된다.</div>",
+      "name": "지휘 상태"
     }
   },
   "chains": {

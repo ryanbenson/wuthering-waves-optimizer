@@ -23,8 +23,7 @@
   },
   "chains": {
     "SequenceNode1ProdigyofProteges": {
-      "details": "<div>Nach dem Wirken des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesetz der Herrschaft</span> werden zusätzlich 6 Erweiterungsstrukturen beschworen, die das Ziel angreifen. Der Schadensmultiplikator liegt bei 8% des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesetz der Herrschaft</span>. Dieser Schaden wird als Resonanzbefreiungsschaden bezeichnet.</div>",
-      "name": "Schützling der Genies"
+      "details": "<div>Nach dem Wirken des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesetz der Herrschaft</span> werden zusätzlich 6 Erweiterungsstrukturen beschworen, die das Ziel angreifen. Der Schadensmultiplikator liegt bei 8% des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesetz der Herrschaft</span>. Dieser Schaden wird als Resonanzbefreiungsschaden bezeichnet.</div>"
     },
     "SequenceNode2TracesofPredecessors": {
       "details": "<div>Beim Ausführen des Resonanzskills oder der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Denkmodell</span> erhöht sich der Krit. SCH um 30%, hält für 8 Sek an.</div>",

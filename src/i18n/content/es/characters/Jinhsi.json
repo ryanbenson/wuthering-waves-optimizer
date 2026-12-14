@@ -45,8 +45,7 @@
       "name": "Iluminación de fuego helado"
     },
     "SequenceNode6ComesSpringwhenChillExhausts1": {
-      "details": "<div>El multiplicador de daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Epifanía luminosa</span> aumenta un 45%. Cuando se consume Incandescencia, el multiplicador de daño aumenta un 45% adicional.</div>",
-      "name": "Triunfo del deshielo"
+      "details": "<div>El multiplicador de daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Epifanía luminosa</span> aumenta un 45%. Cuando se consume Incandescencia, el multiplicador de daño aumenta un 45% adicional.</div>"
     }
   },
   "name": "Jinhsi",

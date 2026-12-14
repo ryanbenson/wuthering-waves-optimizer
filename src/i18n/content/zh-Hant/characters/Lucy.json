@@ -33,6 +33,14 @@
     "InherentSkillGhostCyberware": {
       "details": "<div>露西為隊伍中登場角色且8秒內不受到任何傷害時，為自身添加1層<span style=\"color:#ffd12f;\" class=\"font-bold\">光學欺騙</span>效果，該效果初始上限為1層。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">光學欺騙</span>：受到攻擊時使該次傷害降低100%，若該次攻擊使自身處於受擊或被擊飛狀態，將會立即自動脫離受擊狀態或被擊飛狀態，若此時處於地面則觸發成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>效果，效果觸發後移除1層<span style=\"color:#ffd12f;\" class=\"font-bold\">光學欺騙</span>。該效果0.5秒內只能觸發1次。</div>",
       "name": "固有技能: 幽靈義體"
+    },
+    "SpoofingProgramBreachProtocol": {
+      "details": "<div>消耗4點Ram。使所有標記目標降低5%的防禦，持續30秒。</div>",
+      "name": "欺騙程式·突破協議"
+    },
+    "SpoofingProgramCyberwareMalfunction": {
+      "details": "<div>消耗4點Ram。使所有標記目標受到傷害提升5%，持續30秒。</div>",
+      "name": "欺騙程式·義體故障"
     }
   },
   "chains": {

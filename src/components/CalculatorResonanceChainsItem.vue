@@ -6,9 +6,10 @@
     <div class="card-body">
       <h2 class="card-title flex items-center gap-2">
         <img v-if="icon" :src="icon" class="resonance-chain-item__icon size-6" />
-        {{ name }}
+        {{ shownText.name }}
       </h2>
-      <div v-html="details"></div>
+      <div v-html="shownText.details"></div>
+      <KitUntranslatedNote v-if="shownText.untranslated" />
       <div class="flex gap-2 items-center">
         <div class="form-control" @click.stop>
           <label
@@ -73,6 +74,8 @@
 </template>
 
 <script setup lang="ts">
+import KitUntranslatedNote from "./KitUntranslatedNote.vue";
+import { kitChain } from "../i18n/kitText";
 import { computed, onMounted, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { getRealisticMaxStacks } from "../characters/effectiveBuffStacks";
@@ -124,6 +127,11 @@ const props = withDefaults(
 const emit = defineEmits<{
   "updated-character-buff": [];
 }>();
+
+// Name and details in the chosen language (#783), English otherwise.
+const shownText = computed(() =>
+  kitChain(props.character, { key: props.uniqueKey, name: props.name ?? "", details: props.details ?? "" }),
+);
 
 const characterStore = useCharacterStore();
 const { characters } = storeToRefs(characterStore);

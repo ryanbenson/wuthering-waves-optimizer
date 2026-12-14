@@ -36,6 +36,18 @@
     "InherentSkillInescapableFate": {
       "details": "<div>队伍中的角色击败拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">虚无绞痕</span>的目标时，重置千咲的共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">解弦之眼</span>冷却时间，该效果每3秒最多触发1次。</div>",
       "name": "固有技能: 无解的命途"
+    },
+    "RingofChainsaw": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">锯环·疾攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">电锯模式·闪避反击</span>每消耗1点<span style=\"color:#ffd12f;\" class=\"font-bold\">【锯环残响】</span>，可增加下一次<span style=\"color:#ffd12f;\" class=\"font-bold\">锯环·终结</span>伤害倍率，最多计入100点。</div>",
+      "name": "【锯环残响】获取规则"
+    },
+    "ThreadofBane": {
+      "details": "<div>对拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">虚无绞痕</span>的目标造成伤害时，可无视其18%防御。</span></div>",
+      "name": "虚湮之线"
+    },
+    "WovenMyriadConvergence": {
+      "details": "<div><span class=\"Title\">万缕·汇终</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">锯环·疾攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">电锯模式·闪避反击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">锯环·终结</span>伤害倍率提升120%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">锯环·疾攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">电锯模式·闪避反击</span>消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【锯环残响】</span>提供的<span style=\"color:#ffd12f;\" class=\"font-bold\">锯环·终结</span>倍率增加效果提升120%。</div>",
+      "name": "万缕·汇终"
     }
   },
   "chains": {

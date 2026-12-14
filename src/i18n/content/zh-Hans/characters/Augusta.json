@@ -21,6 +21,10 @@
     "SublimeistheSunSunborneDMG": "赫日威临·烈阳伤害"
   },
   "buffs": {
+    "CrownofWills": {
+      "details": "<div>每层使导电伤害加成提升15%，上限为1层。<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·赫日威临·不朽者之肃</span>结束时，清除自身全部的【以众愿为冕】。</div>",
+      "name": "【以众愿为冕】"
+    },
     "InherentSkillBlazingValor": {
       "details": "<div>奥古斯塔处于非战斗状态大于4秒时，获得如下效果，每4秒可生效1次：<br>·若【威慑】少于1层，则补至1层。<br>·【以众愿为冕】补充至上限。</div>",
       "name": "固有技能: 炽盛决意"

@@ -27,6 +27,9 @@
     "InherentSkillWovenScent": {
       "details": "<div>Lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro - Floraison éternelle</span> est lancée, 10 points d'énergie concertante supplémentaires sont restaurés. L'effet peut être déclenché une fois toutes les 20 secondes.<br>Lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde - Final de la féerie</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde - Fin de l'illusion</span> est lancée, 15 points d'énergie concertante supplémentaires sont restaurés. L'effet peut être déclenché une fois toutes les 20 secondes.</div>",
       "name": "Compétence essentielle: Fragrance tissée"
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>Les Dégâts de tous les types de tous les membres de l'équipe sont intensifiés de 25 % pendant 30 secondes.</div>"
     }
   },
   "chains": {

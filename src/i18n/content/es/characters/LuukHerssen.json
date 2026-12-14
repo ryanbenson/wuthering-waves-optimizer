@@ -29,6 +29,9 @@
     "InherentSkillUncausedDiagnosis": {
       "details": "<div>Al infligir daño directo de sus habilidades a objetivos afectados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span>, este daño se amplifica un 5% por cada 10 de Impulso de Ruptura de Tonalidad, hasta un máximo del 30%.<br>Cuando un aliado cercano aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Transición</span> a los enemigos o inflige daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span>, el ATQ de Luuk Herssen aumenta un 25% durante 20 s.</div>",
       "name": "Habilidad inherente: Diagnóstico sin causa"
+    },
+    "InherentSkillUncausedDiagnosisATK": {
+      "details": "<div>Cuando un aliado cercano aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Transición</span> a los enemigos o inflige daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span>, el ATQ de Luuk Herssen aumenta un 25% durante 20 s.</div>"
     }
   },
   "chains": {

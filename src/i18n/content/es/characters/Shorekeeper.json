@@ -23,6 +23,13 @@
     "InherentSkillSelfGravitation": {
       "details": "<div>Cuando los personajes del equipo estén dentro del área de efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar</span>, la Regen. de energía de la Guardacostas aumenta en un 10%. Si Errante está en el mismo equipo, la Regen. de energía de Errante también aumenta en un 10%.</div>",
       "name": "Habilidad inherente: Autogravitación"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "<div>Durante la duración del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar interior</span>, si un aliado cercano lanza la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>, se activará el <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar supremo</span>. En el rango de efecto del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar supremo</span>, el Daño CRIT de los aliados cercanos aumenta: cada 0.1% de la regen. de resonancia de la Guardacostas se considera como 0.01% de aumento en el Daño CRIT, hasta un máximo de 25%.</div>",
+      "name": "Reino estelar supremo"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "<div>Durante la duración del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar exterior</span>, si un aliado cercano lanza la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>, se activará el <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar interior</span>. En el rango de efecto del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar interior</span>, la Prob. CRIT de los aliados cercanos aumenta: cada 0.2% de la Regen. de energía de la Guardacostas se considera como 0.01% de aumento en la Prob. CRIT, hasta un máximo de 12.5%.</div>"
     }
   },
   "chains": {
@@ -45,10 +52,6 @@
     "SequenceNode5EchoesinSilence": {
       "details": "<div>El rango de atracción del <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span> se incrementa en un 50%, y el rango de atracción del Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Ilación</span> aumenta en un 30%.</div>",
       "name": "Ecos en el silencio"
-    },
-    "SequenceNode6TotheNewWorldThusProved": {
-      "details": "<div>El multiplicador de daño de la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Perspicacia</span> aumenta en un 42%. Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Perspicacia</span>, el Daño CRIT de la Guardacostas aumenta en un 500%.</div>",
-      "name": "Hacia el nuevo mundo"
     }
   },
   "name": "Guardacostas",

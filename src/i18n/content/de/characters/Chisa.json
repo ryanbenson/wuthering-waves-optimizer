@@ -36,6 +36,10 @@
     "InherentSkillInescapableFate": {
       "details": "<div>Wenn ein Resonator im Team ein durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Schlinge des Nichts</span> markiertes Ziel besiegt, wird die Abklingzeit von Chisas Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Auge der Entwirrung</span> zurückgesetzt. Dieser Effekt kann nur einmal alle 3 Sek. aktiviert werden.</div>",
       "name": "Angeborener Skill: Unlösbares Schicksal"
+    },
+    "WovenMyriadConvergence": {
+      "details": "<div><span class=\"Title\">Geflochtene Myriade – Konvergenz</span></span><br>Während dieses Zustands werden die Schadensmultiplikatoren von <span style=\"color:#ffd12f;\" class=\"font-bold\">Sägering – Blitz</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Kettensägemodus: Ausweichangriff</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Sägering – Vernichtung</span> um 120% erhöht.<br>Die durch das Verbrauchen von <span style=\"color:#ffd12f;\" class=\"font-bold\">Ring der Kettensäge</span> beim Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Sägering – Blitz</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Kettensägemodus: Ausweichangriff</span> gewährte Schadenssteigerung für <span style=\"color:#ffd12f;\" class=\"font-bold\">Sägering – Vernichtung</span> wird zusätzlich um 120% erhöht.</div>",
+      "name": "Geflochtene Myriade – Konvergenz"
     }
   },
   "chains": {

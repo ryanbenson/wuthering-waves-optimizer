@@ -20,6 +20,10 @@
     "SoliskintotheAidDMG": "Daño de Solistirpe al rescate"
   },
   "buffs": {
+    "BlessingOfRunesEnergy": {
+      "details": "<div>Por cada 1% de Regen. de energía de Sigrika que exceda el 125%, su Bonif. de daño de Habilidad de Eco aumenta un 2%, hasta un máximo del 50%.</div>",
+      "name": "Bendición de runas"
+    },
     "InherentSkillTrueNamesAligned": {
       "details": "<div>Cuando un personaje del equipo lanza una Habilidad de Eco, Sigrika obtiene 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de runas</span>, acumulándose hasta 6 veces. Los Ecos con el mismo nombre solo pueden activar este efecto una vez.<br>El efecto se reinicia al unirse un nuevo personaje al equipo.</span><br><br><span class=\"Title\">Bendición de runas</span></span><br>Por cada acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de runas</span>, la Bonif. de Daño Aero del personaje activo del equipo aumenta un 3% y su Bonif. de daño de Habilidad de Eco un 3%.<br>Al alcanzar 6 acumulaciones, la Bonif. de Daño Aero y la Bonif. de daño de Habilidad de Eco de Sigrika aumentan un 30% adicional.</span><br><br>Por cada 1% de Regen. de energía de Sigrika que exceda el 125%, su Bonif. de daño de Habilidad de Eco aumenta un 2%, hasta un máximo del 50%.</div>",
       "name": "Habilidad inherente: Nombres verdaderos alineados"

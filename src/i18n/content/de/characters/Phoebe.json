@@ -15,6 +15,9 @@
     "UtterConfessionDMG": "SCH von [Offensichtliche Beichte]"
   },
   "buffs": {
+    "Confession": {
+      "details": "<div>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beicht-Zustand</span>: Gewährt dem aktiven Charakter den <span style=\"color:#ffd12f;\" class=\"font-bold\">Stilles Gebet</span>-Effekt, der die Spectro-SCH-Resistenz der nahen Ziele um 10% verringert. Der <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> erhält eine Schadensverstärkung von 100%. Verursacht der <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> Schaden, wird dessen Dauer für den nächsten Schaden um 50% verlängert. Dieser Effekt hält 30 Sekunden an oder endet, sobald Phoebe in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> wechselt.</div>"
+    },
     "InherentSkillPresence": {
       "details": "<div>Schwerer Angriff in der Luft kann 1-mal mehr eingesetzt werden.</div>",
       "name": "Angeborener Skill: Präsenz"
@@ -26,16 +29,22 @@
   },
   "chains": {
     "SequenceNode1WarmLightandBedsideWishesAbsolution": {
-      "details": "<div>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> erhöht sich der Schadensmultiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtungseinbruch</span> von um 255% auf um 480%.  <br>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beichte-Zustand</span> erhöht sich der Schadensmultiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtungseinbruch</span> um 90% und fügt dem Ziel den <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> bis zu maximalen Stapeln hinzu.</div>",
-      "name": "Warmes Licht und Betseitige Wünsche"
+      "details": "<div>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> erhöht sich der Schadensmultiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtungseinbruch</span> von um 255% auf um 480%.</div>"
+    },
+    "SequenceNode1WarmLightandBedsideWishesConfession": {
+      "details": "<div>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beichte-Zustand</span> erhöht sich der Schadensmultiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtungseinbruch</span> um 90% und fügt dem Ziel den <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> bis zu maximalen Stapeln hinzu.</div>"
     },
     "SequenceNode2ABoatAdriftinTearsAbsolution": {
-      "details": "<div>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> wird der Schaden, der durch Outro-Skill gegen Ziele mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> verursacht wird, um 120% verstärkt.  <br>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beichte-Zustand</span> gewährt <span style=\"color:#ffd12f;\" class=\"font-bold\">Stilles Gebet</span> 120% mehr Schadenverstärkung für <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span>.</div>",
-      "name": "Ein Boot, verloren in Tränen"
+      "details": "<div>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> wird der Schaden, der durch Outro-Skill gegen Ziele mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> verursacht wird, um 120% verstärkt.</div>"
+    },
+    "SequenceNode2ABoatAdriftinTearsConfession": {
+      "details": "<div>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beichte-Zustand</span> gewährt <span style=\"color:#ffd12f;\" class=\"font-bold\">Stilles Gebet</span> 120% mehr Schadenverstärkung für <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span>.</div>"
     },
     "SequenceNode3DaisyWreathsandDreamsAbsolution": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Im Absolution-Zustand</span> wird der Schadensmultiplikator vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternglimmer</span> um 91% erhöht.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Im Beichte-Zustand</span> wird der Schadensmultiplikator vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternglimmer</span> um 249% erhöht.</div>",
-      "name": "Gänseblümchenkränze und Träume"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Im Absolution-Zustand</span> wird der Schadensmultiplikator vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternglimmer</span> um 91% erhöht.</div>"
+    },
+    "SequenceNode3DaisyWreathsandDreamsConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Im Beichte-Zustand</span> wird der Schadensmultiplikator vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternglimmer</span> um 249% erhöht.</div>"
     },
     "SequenceNode4RingingBellsonWingsAloft": {
       "details": "<div>Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> oder der Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Chamuels Stern</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Chamuels Stern: Ausweichangriff</span> ein Ziel trifft, wird die Spectro-Ressistenz des Ziels für 30 s um 10% verringert.</div>",

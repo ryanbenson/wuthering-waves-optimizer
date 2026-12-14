@@ -21,6 +21,10 @@
     "SublimeistheSunSunborneDMG": "Dégâts Sublime est le Soleil : Née du Soleil"
   },
   "buffs": {
+    "CrownofWills": {
+      "details": "<div>Chaque point de « Couronne des volontés » augmente le Bonus de Dégâts Electro de 15%. L'effet peut être cumulé 1 fois. Tous les points de « Couronne des volontés » seront supprimés lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">Libération résonatrice : Sublime est le Soleil : Protectrice de l'éclat perpétuel</span> est terminée.</div>",
+      "name": "Couronne des volontés"
+    },
     "InherentSkillBlazingValor": {
       "details": "<div>Augusta obtient les bonus suivants si l'équipe ne participe pas au combat pendant plus de 4 secondes. Ces bonus peuvent être obtenus une fois toutes les 4 secondes.<br>- Elle obtient un point de « Majesté » si cela est inférieur à un.<br>- Les points de « Couronne des volontés » seront restaurés pleinement.</div>",
       "name": "Compétence essentielle: Vaillance ardente"

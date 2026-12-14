@@ -16,8 +16,7 @@
       "name": "Esprit détendu"
     },
     "SequenceNode2SilentStrengthCR": {
-      "details": "<div>Le taux critique de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Libération résonatrice : Inébranlable</span> augmente de 20%. Les dégâts critiques de celle-ci augmentent de 20%.</div>",
-      "name": "Puissance cachée"
+      "details": "<div>Le taux critique de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Libération résonatrice : Inébranlable</span> augmente de 20%. Les dégâts critiques de celle-ci augmentent de 20%.</div>"
     },
     "SequenceNode3KeeneyedObserver": {
       "details": "<div>Prolonger la durée de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Mur de protection</span> jusqu'aux 30 secondes.</div>",

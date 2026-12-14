@@ -29,9 +29,20 @@
     "InherentSkillVoyagersBlaze": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">涛声喝彩</span>的治疗量提升20%。</div>",
       "name": "固有技能: 领航之焰"
+    },
+    "MyMoment": {
+      "details": "<div>布兰特基于共鸣效率获得额外攻击：当自身共鸣效率大于150%时，每超过1%的共鸣效率计算为20点攻击提升，上限为2600。</div>",
+      "name": "「我」的人生"
+    },
+    "TheatricalMoment": {
+      "details": "<div>布兰特基于共鸣效率获得额外攻击：当自身共鸣效率大于150%时，每超过1%的共鸣效率计算为12点攻击提升，上限为1560。</div>",
+      "name": "戏中人生"
     }
   },
   "chains": {
+    "Sequence1ByCurrentsandWinds": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">火焰归亡曲</span>施放期间会短暂停滞周围的目标，若在此期间切换至其他角色则提前结束停滞效果。<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">为我！</span>后或每次<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击空翻</span>时，布兰特造成伤害提升20%，持续5秒，可叠加3层。</div>"
+    },
     "SequenceNode2ForSmilesandCheers": {
       "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">火焰归亡曲</span>时暴击提升30%。<br>布兰特延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">航向确定！</span>获得额外效果，20秒内：<br>下一位登场角色或附近队伍中激活布兰特延奏技能的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>命中目标时，布兰特将攻击目标，会产生一次爆炸，造成布兰特攻击440%的热熔伤害，此次伤害为普攻伤害。爆炸每秒可触发1次，最多可触发2次爆炸。<br>·切换至其他角色会保留该额外效果。</div>",
       "name": "掠夺欢声与笑颜"

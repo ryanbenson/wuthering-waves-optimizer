@@ -36,6 +36,12 @@
     "InherentSkillTagYoureIt": {
       "details": "<div>Jedes Mal, wenn Rebecca den Effekt <span style=\"color:#ffd12f;\" class=\"font-bold\">Ein Mädchen bekommt alles, was es will!</span> erhält oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Ratatat!: Jägerin</span> bzw. <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Bang-Bang-Bang!: Guts</span> einsetzt, erhöht sich der ANG 12 Sek. lang um 10%; dieser Effekt ist bis zu 2-fach stapelbar.<br>Wenn ein Resonator im Team <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Verschiebung</span> verursacht, erhöht sich die Harmoniebruch-Verstärkung 30 Sek. lang um 30 Pkt.</div>",
       "name": "Angeborener Skill: Du bist dran!"
+    },
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "<div>Wenn ein Resonator im Team <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Verschiebung</span> verursacht, erhöht sich die Harmoniebruch-Verstärkung 30 Sek. lang um 30 Pkt.</div>"
+    },
+    "PreemChoomLucy": {
+      "details": "<div>Lucy kann das Geschütz verstärken, wodurch dessen SCH-Multiplikator um 250% erhöht, aber seine Dauer auf dem Feld auf 4 Sek. verringert wird.</div>"
     }
   },
   "chains": {
@@ -46,6 +52,9 @@
     "SequenceNode2OhHeyChoom": {
       "details": "<div>Der Einsatz von Intro-Skill – <span style=\"color:#ffd12f;\" class=\"font-bold\">Yo, das wird ein Knaller!</span>, Intro-Skill – <span style=\"color:#ffd12f;\" class=\"font-bold\">Hey, Bleischädel, komm und hol mich!</span> oder Resonanzbefreiung – <span style=\"color:#ffd12f;\" class=\"font-bold\">Ab geht die Party!</span> gewährt allen Resonatoren im Team 30 Sek. lang 20% Schadensbonus für alle Attribute.<br>Wenn Resonatoren im Team Ziele mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Verschiebung</span> belegen, wird ihr Schaden aller Schadenstypen 30 Sek. lang um 15% verstärkt.<br>Befindet sich Rebecca außerhalb des Kampfes, stellt sich <span style=\"color:#ffd12f;\" class=\"font-bold\">Heiße Hand</span> doppelt so schnell wieder her.</div>",
       "name": "Ach, du bist es!"
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "<div>Wenn Resonatoren im Team Ziele mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Verschiebung</span> belegen, wird ihr Schaden aller Schadenstypen 30 Sek. lang um 15% verstärkt.<br>Befindet sich Rebecca außerhalb des Kampfes, stellt sich <span style=\"color:#ffd12f;\" class=\"font-bold\">Heiße Hand</span> doppelt so schnell wieder her.</div>"
     },
     "SequenceNode3DontSweatYourSix": {
       "details": "<div>Erhöht den SCH-Multiplikator von Rebeccas Resonanzbefreiung – <span style=\"color:#ffd12f;\" class=\"font-bold\">Ab geht die Party!</span> und Resonanzbefreiung – <span style=\"color:#ffd12f;\" class=\"font-bold\">BOOM! Feuerwerk!</span> um 60%.<br>Die Explosionsreichweite von Rebeccas Resonanzbefreiung – <span style=\"color:#ffd12f;\" class=\"font-bold\">Ab geht die Party!</span> wird um 30% erhöht.<br>Der Einsatz von Intro-Skill – <span style=\"color:#ffd12f;\" class=\"font-bold\">Yo, das wird ein Knaller!</span> oder Intro-Skill – <span style=\"color:#ffd12f;\" class=\"font-bold\">Hey, Bleischädel, komm und hol mich!</span> gewährt jeweils 120 Pkt. <span style=\"color:#ffd12f;\" class=\"font-bold\">Heiße Hand</span>.</div>",

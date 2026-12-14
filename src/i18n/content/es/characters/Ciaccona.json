@@ -22,6 +22,9 @@
     "InherentSkillWindsofRinascita": {
       "details": "<div>Aumenta el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Tiempo fuerte cuádruple</span> en un 30%.</div>",
       "name": "Habilidad inherente: Vientos de Rinascita"
+    },
+    "OutroSkillWindcallingTune": {
+      "details": "<div>Se amplifica en un 100% el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión eólica</span> infligido a los objetivos cercanos al personaje activo durante 30 s.</div>"
     }
   },
   "chains": {

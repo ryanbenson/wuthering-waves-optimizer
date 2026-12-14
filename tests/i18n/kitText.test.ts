@@ -1,0 +1,83 @@
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { setContentLanguage } from "../../src/i18n/contentLanguage";
+import { kitBuff, kitChain, kitSkill, kitText, loadKitText } from "../../src/i18n/kitText";
+
+const chain = {
+  key: "SequenceNode1BeautyBlazesBrightestBeforeItFades",
+  name: "Sequence Node 1: Beauty Blazes Brightest Before It Fades",
+  details: "<span>English details</span>",
+};
+
+afterEach(async () => {
+  await setContentLanguage("en");
+});
+
+describe("kit text (#783 PR 2)", () => {
+  it("is English while English is showing, and loads nothing", () => {
+    expect(kitText("Carlotta")).toBeNull();
+    expect(kitChain("Carlotta", chain)).toEqual({ name: chain.name, details: chain.details, untranslated: false });
+  });
+
+  it("shows English while a character's file loads, then that language", async () => {
+    await setContentLanguage("ja");
+    expect(kitText("Carlotta")).toBeNull();
+    await vi.waitFor(() => expect(kitText("Carlotta")).not.toBeNull());
+
+    expect(kitSkill("Carlotta", "skillAttacks", { name: "Resonance Skill: Art of Violence", description: "<div>en</div>" })).toEqual({
+      name: "共鳴スキル: バイオレンス・ロマン",
+      description: expect.stringContaining("<div>"),
+    });
+  });
+
+  it("keeps the app's \"Sequence Node N:\" prefix and translates the node's own name", async () => {
+    await setContentLanguage("ja");
+    await loadKitText("ja", "Carlotta");
+    const shown = kitChain("Carlotta", chain);
+    expect(shown.name).toMatch(/^Sequence Node 1: \S/);
+    expect(shown.name).not.toContain("Beauty Blazes");
+    expect(shown.details).not.toBe(chain.details);
+  });
+
+  it("translates inherent skills and leaves hand-written buffs English", async () => {
+    await setContentLanguage("de");
+    await loadKitText("de", "Carlotta");
+    const inherent = kitBuff("Carlotta", { key: "InherentSkillFlawlessPurity", name: "Inherent Skill: Flawless Purity", details: "en" });
+    expect(inherent.name).not.toBe("Inherent Skill: Flawless Purity");
+    expect(inherent.untranslated).toBe(false);
+    expect(kitBuff("Carlotta", { key: "Deconstruction", name: "Deconstruction", details: "en" })).toEqual({
+      name: "Deconstruction",
+      details: "en",
+      untranslated: true,
+    });
+  });
+
+  it("flags English fallbacks only once the file has loaded, and never stat bonuses", async () => {
+    const deconstruction = { key: "Deconstruction", name: "Deconstruction", details: "en" };
+    expect(kitBuff("Carlotta", deconstruction).untranslated).toBe(false); // English showing
+    await setContentLanguage("es");
+    expect(kitBuff("Carlotta", deconstruction).untranslated).toBe(false); // still loading
+    await loadKitText("es", "Carlotta");
+    expect(kitBuff("Carlotta", deconstruction).untranslated).toBe(true);
+    expect(kitBuff("Carlotta", { key: "StatBonusATK1", name: "Stat Bonus: ATK+", details: "en" }).untranslated).toBe(false);
+    expect(kitChain("Carlotta", { ...chain, key: "SequenceNode9NotInFile" }).untranslated).toBe(true);
+    expect(kitChain("Carlotta", chain).untranslated).toBe(false);
+  });
+
+  it("falls back to English for a character or key with no file entry", async () => {
+    await setContentLanguage("fr");
+    await loadKitText("fr", "NotACharacter");
+    expect(kitText("NotACharacter")).toBeNull();
+    expect(kitSkill("NotACharacter", "skillAttacks", { name: "Skill", description: "d" })).toEqual({ name: "Skill", description: "d" });
+    await loadKitText("fr", "Carlotta");
+    expect(kitSkill("Carlotta", "utilityAttacks", { name: "Utility", description: "u" })).toEqual({ name: "Utility", description: "u" });
+    expect(kitChain(null, chain)).toEqual({ name: chain.name, details: chain.details, untranslated: false });
+  });
+
+  it("follows the language: switching back shows English again", async () => {
+    await setContentLanguage("ko");
+    await loadKitText("ko", "Carlotta");
+    expect(kitChain("Carlotta", chain).name).not.toBe(chain.name);
+    await setContentLanguage("en");
+    expect(kitChain("Carlotta", chain).name).toBe(chain.name);
+  });
+});

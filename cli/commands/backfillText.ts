@@ -61,11 +61,18 @@ export async function loadCharacterLocalKeys(characterKey: string): Promise<Char
       keys.attacks.push({ group: exportName, key: attack.key, label: attack.label ?? "", talent1: attack.talents?.["1"] });
     }
   }
-  for (const node of (data.resonanceChains as Array<{ key?: string }> | undefined) ?? []) {
-    if (node.key) keys.chains.add(node.key);
+  type Entry = { key?: string; name?: string; details?: string };
+  keys.chainTexts = new Map();
+  keys.buffTexts = new Map();
+  for (const node of (data.resonanceChains as Entry[] | undefined) ?? []) {
+    if (!node.key) continue;
+    keys.chains.add(node.key);
+    keys.chainTexts.set(node.key, { name: node.name ?? "", details: node.details ?? "" });
   }
-  for (const buff of (data.buffs as Array<{ key?: string }> | undefined) ?? []) {
-    if (buff.key) keys.buffs.add(buff.key);
+  for (const buff of (data.buffs as Entry[] | undefined) ?? []) {
+    if (!buff.key) continue;
+    keys.buffs.add(buff.key);
+    keys.buffTexts.set(buff.key, { name: buff.name ?? "", details: buff.details ?? "" });
   }
   return keys;
 }

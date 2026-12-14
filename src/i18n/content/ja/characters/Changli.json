@@ -12,6 +12,10 @@
     "MidAirHeavyAttackDMG": "空中重撃"
   },
   "buffs": {
+    "FieryFeather": {
+      "details": "<div>10秒内に重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">身を熾す烈火</span>発動時、効果を終了して攻撃力が25%アップ。</div>",
+      "name": "焔羽"
+    },
     "InherentSkillSecretStrategist": {
       "details": "<div>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼・征</span>または通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼・割り込み</span>発動時、溜まった【離火】1Ptにつき、長離の焦熱ダメージが5%アップ。</div>",
       "name": "固有スキル: 潜謀の術"

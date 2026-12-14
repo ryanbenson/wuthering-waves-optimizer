@@ -20,6 +20,10 @@
     "SoliskintotheAidDMG": "太陽の精霊助けてダメージ"
   },
   "buffs": {
+    "BlessingOfRunesEnergy": {
+      "details": "<div>シグリカ自身の共鳴効率が125%を上回ると、超過分1%につき、自身の音骸スキルダメージが2%アップ、最大50%。</div>",
+      "name": "意味の祝福"
+    },
     "InherentSkillTrueNamesAligned": {
       "details": "<div>チーム内キャラが音骸スキルを発動時、シグリカは自身に<span style=\"color:#ffd12f;\" class=\"font-bold\">意味の祝福</span>を1スタック付与する、最大6スタック。同名音骸による効果の発動は1回のみ。<br>キャラをチームに編成時、この効果はリセットされる。</span><br><br><span class=\"Title\">意味の祝福</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">意味の祝福</span>1スタックごとに、チーム内登場キャラの気動ダメージが3%、音骸スキルダメージが3%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">意味の祝福</span>が6スタックに達すると、シグリカの気動ダメージと音骸スキルダメージが追加で30%アップ。</span><br><br>シグリカ自身の共鳴効率が125%を上回ると、超過分1%につき、自身の音骸スキルダメージが2%アップ、最大50%。</div>",
       "name": "固有スキル: 意味の共鳴"

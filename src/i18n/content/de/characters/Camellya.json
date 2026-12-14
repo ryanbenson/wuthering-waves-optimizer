@@ -29,6 +29,23 @@
       "name": "Angeborener Skill: Anzuchtbett"
     }
   },
+  "chains": {
+    "S1SomewhereNoOneTravelled": {
+      "details": "<div>Beim Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Wiedergeburt</span> wird der Krit. SCH um 28% für 18 s erhöht, pro 25 s einmal auslösbar.<br>Immun gegen Unterbrechungen beim Einsatz des Kraftkreislaufs <span style=\"color:#ffd12f;\" class=\"font-bold\">Eintagsblume</span>.</div>"
+    },
+    "S2CallingUpontheSilentRose": {
+      "details": "<div>Erhöht den Schadensmultiplikator des Kraftkreislaufs <span style=\"color:#ffd12f;\" class=\"font-bold\">Eintagsblume</span> um 120%.</div>"
+    },
+    "S4RootsSetDeepInEternity": {
+      "details": "<div>Nach dem Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Wiedergeburt</span> erhöht sich der Standardangriffsschaden-Bonus für alle Teammitglieder um 25% für 30 Sekunden.</div>"
+    },
+    "S6BBloomForYouThousandTimesOverDeepSlumberBuff": {
+      "details": "<div>Der SCH-Multiplikator vom Kraftkreislauf: <span style=\"color:#ffd12f;\" class=\"font-bold\">Süßer Traum</span> wird zusätzlich um 150% erhöht.<br>Kraftkreislauf: <span style=\"color:#ffd12f;\" class=\"font-bold\">Ewige Blume</span>: Wenn die Concerto-Energie voll ist und <span style=\"color:#ffd12f;\" class=\"font-bold\">Ewige Blume</span> nicht in der Abklingzeit ist, wird der Resonanzskill innerhalb von 15 s nach dem Ausführen von <span style=\"color:#ffd12f;\" class=\"font-bold\">Eintagsblume</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Ewige Blume</span> ersetzt.<br>Beim Einsatz der <span style=\"color:#ffd12f;\" class=\"font-bold\">Ewigen Blume</span> verbraucht Camllya 50 Concerto-Energie, stellt 50 Kamelie: Blume wieder her und verursacht <span style=\"color:#fcc4db;\">Chaos-SCH</span> in Höhe von 100% der <span style=\"color:#ffd12f;\" class=\"font-bold\">Eintagsblume</span>. Der verursachte Schaden gilt als Standardangriffsschaden, alle 25 s einmal auslösbar.<br>Immun gegen Unterbrechungen beim Einsatz des Kraftkreislaufs <span style=\"color:#ffd12f;\" class=\"font-bold\">Ewige Blume</span>.</div>"
+    },
+    "S6BloomingforYouThousandsofTimesDeepSlumberEternalFlowerBuff": {
+      "details": "<div>Nach dem Einsatz der <span style=\"color:#ffd12f;\" class=\"font-bold\">Ewigen Blume</span> tritt Camellya in die <span style=\"color:#ffd12f;\" class=\"font-bold\">Vorblüte</span> ein, wobei alle „Kamelie: Blumen“ entfernt werden und der SCH-Multiplikator vom Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Süßer Traum</span> auf 250% erhöht wird.</div>"
+    }
+  },
   "name": "Camellya",
   "skills": {
     "basicAttacks": {

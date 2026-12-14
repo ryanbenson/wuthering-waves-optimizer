@@ -45,8 +45,7 @@
       "name": "Erleuchte den Frost"
     },
     "SequenceNode6ComesSpringwhenChillExhausts1": {
-      "details": "<div>Der SCH-Multiplikator des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtende Offenbarung</span> wird um 45% erhöht. Beim Verbrauchen von Strahlen wird der SCH-Multiplikator zusätzlich um 45% erhöht.</div>",
-      "name": "Kommt Frühling, wenn Kälte erschöpft"
+      "details": "<div>Der SCH-Multiplikator des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtende Offenbarung</span> wird um 45% erhöht. Beim Verbrauchen von Strahlen wird der SCH-Multiplikator zusätzlich um 45% erhöht.</div>"
     }
   },
   "name": "Jinhsi",

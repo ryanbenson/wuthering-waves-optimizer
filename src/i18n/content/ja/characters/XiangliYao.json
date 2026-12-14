@@ -23,8 +23,7 @@
   },
   "chains": {
     "SequenceNode1ProdigyofProteges": {
-      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万方の法則</span>を発動時、追加で6個の回旋マトリクスを生成して目標を攻撃、ダメージ倍率は共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万方の法則</span>の8%、このダメージは共鳴解放ダメージと見なされる。</div>",
-      "name": "卓越した教え子"
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万方の法則</span>を発動時、追加で6個の回旋マトリクスを生成して目標を攻撃、ダメージ倍率は共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万方の法則</span>の8%、このダメージは共鳴解放ダメージと見なされる。</div>"
     },
     "SequenceNode2TracesofPredecessors": {
       "details": "<div>共鳴スキルまたは共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思考の羅列</span>発動時、自身のクリティカルダメージが30%アップ、8秒間持続。</div>",

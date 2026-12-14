@@ -33,6 +33,14 @@
     "InherentSkillGhostCyberware": {
       "details": "<div>Si Lucy est le membre actif de l'équipe et ne subit aucun dégât pendant 8 secondes, elle obtient 1 cumul d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Illusion d'optique</span>. Initialement, cet effet peut être cumulé jusqu'à 1 fois.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Illusion d'optique</span> : Lorsque Lucy est attaquée, les dégâts qu'elle subit pour ce coup sont réduits de 100 %. Si cette attaque interrompt les actions de Lucy, elle se libère immédiatement. Si elle est au sol, elle consomme 1 cumul d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Illusion d'optique</span> pour déclencher l'effet de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">esquive réussie</span>, qui peut être déclenché 1 fois toutes les 0.5 secondes.</div>",
       "name": "Compétence essentielle: Matériel cybernétique spectral"
+    },
+    "SpoofingProgramBreachProtocol": {
+      "details": "<div>Coûte 4 points de Mémoire vive. La DEF de toutes les cibles marquées est réduite de 5 % pendant 30 secondes.</div>",
+      "name": "Programme d'usurpation - Protocole de piratage"
+    },
+    "SpoofingProgramCyberwareMalfunction": {
+      "details": "<div>Coûte 4 points de Mémoire vive. Les dégâts subis par toutes les cibles marquées augmentent de 5 % pendant 30 secondes.</div>",
+      "name": "Programme d'usurpation - Dysfonctionnement matériel"
     }
   },
   "chains": {

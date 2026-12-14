@@ -22,6 +22,9 @@
     "TuneRuptureResponseParticleJetDMG": "DGT Réaction de rupture Flux particulaire"
   },
   "buffs": {
+    "CriticalProtocol": {
+      "details": "<div>Si la Recharge résonante de Mornye dépasse 100%, 1% de Recharge résonante dépassé devient 0.5% de Taux critique augmenté, jusqu'à un maximum de 80% et 1% de dégâts critiques augmentés, jusqu'à un maximum de 160%.</div>"
+    },
     "InherentSkillBlueprint": {
       "details": "<div>La Recharge résonante de Mornye est augmentée de 10%.<br>Lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro - Convergence</span> est lancée, Mornye obtient 20 points d'énergie concertante. L'effet peut être déclenché 1 fois toutes les 20 secondes.<br>Lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Mode d'observation à grand champ III</span> est lancée, elle obtient 20 points d'énergie concertante. L'effet peut être déclenché 1 fois toutes les 20 secondes.</div>",
       "name": "Compétence essentielle: Plan directeur"
@@ -29,6 +32,13 @@
     "InherentSkillBoundedness": {
       "details": "<div>Lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice - Erreur prévisionnelle</span> ou la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice - Matrice distribuée</span> est lancée, les membres de l'équipe obtiennent la <span style=\"color:#ffd12f;\" class=\"font-bold\">Preuve de limitation</span> : <br>- L'effet de <span style=\"color:#ffd12f;\" class=\"font-bold\">Preuve de limitation</span> dure 60 secondes et il peut être obtenu une fois toutes les 5 minute(s).<br>- Si le membre actif subit des dégâts qui dépassent 30% de ses PV max, ces dégâts seront réduits à 30% et cet effet peut être déclenché 3 fois. L'effet de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Preuve de limitation</span> est annulé dès qu'il a été déclenché 3 fois.<br>- Si le membre actif subit des dégâts mortels, ces dégâts ne le feront tomber. Cet effet peut être déclenché 1 fois et l'effet de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Preuve de limitation</span> sera annulé après qu'il a été déclenché 1 fois.<br>- Lorsque l'effet de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Preuve de limitation</span> est annulé, le membre actif obtient des PV équivalents à 150% de la DEF de Mornye.</div>",
       "name": "Compétence essentielle: Limitation"
+    },
+    "InterferedMarker": {
+      "details": "<div>Si une cible a été affectée par la <span style=\"color:#ffd12f;\" class=\"font-bold\">Rupture d'accord - Interférence</span> ou par la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span>, les dégâts infligés par tous les membres de l'équipe à proximité sont augmentés. Si la Recharge résonante de Mornye dépasse 100%, 1% de Recharge résonante dépassée devient 0.25% de dégâts augmentés, jusqu'à un maximum de 40%.</span></div>",
+      "name": "Marqueur d'interférence"
+    },
+    "OutroSkillRecursion": {
+      "details": "<div>Tous les dégâts des membres de l'équipe sont intensifiés de 25% pendant 30 secondes.</div>"
     }
   },
   "chains": {

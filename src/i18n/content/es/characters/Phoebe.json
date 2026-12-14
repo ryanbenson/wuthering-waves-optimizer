@@ -15,6 +15,9 @@
     "UtterConfessionDMG": "Daño de Confesión reveladora"
   },
   "buffs": {
+    "Confession": {
+      "details": "<div>· Estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>: El personaje entrante obtiene el efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración silenciosa</span>: Reduce en un 10% la RES a Espectro de los objetivos en un área determinada y amplifica el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> en un 100%. Después de que el <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> de un objetivo inflija el daño, el ciclo del siguiente daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> se extiende en un 50%. Este efecto dura 30 s. Si Phoebe entra en el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el efecto termina.</div>"
+    },
     "InherentSkillPresence": {
       "details": "<div>El ataque cargado aéreo puede lanzarse 1 vez más.</div>",
       "name": "Habilidad inherente: Presencia"
@@ -26,16 +29,22 @@
   },
   "chains": {
     "SequenceNode1WarmLightandBedsideWishesAbsolution": {
-      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el aumento del multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Alba de iluminación</span> pasa del 255% al 480%<br>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, el multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Alba de iluminación</span> aumenta un 90% y aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> con la cantidad máxima de acumulaciones que el objetivo puede recibir.</div>",
-      "name": "Luz cálida y deseos junto a la cama"
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el aumento del multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Alba de iluminación</span> pasa del 255% al 480%</div>"
+    },
+    "SequenceNode1WarmLightandBedsideWishesConfession": {
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, el multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Alba de iluminación</span> aumenta un 90% y aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> con la cantidad máxima de acumulaciones que el objetivo puede recibir.</div>"
     },
     "SequenceNode2ABoatAdriftinTearsAbsolution": {
-      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el daño de la Habilidad Outro a los objetivos afectados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> se amplifica en un 120%.<br>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, el efecto de amplificación del daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span>, activado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración silenciosa</span>, se incrementa en un 120%</div>",
-      "name": "Bote a la deriva en lágrimas"
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el daño de la Habilidad Outro a los objetivos afectados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> se amplifica en un 120%.</div>"
+    },
+    "SequenceNode2ABoatAdriftinTearsConfession": {
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, el efecto de amplificación del daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span>, activado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración silenciosa</span>, se incrementa en un 120%</div>"
     },
     "SequenceNode3DaisyWreathsandDreamsAbsolution": {
-      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el multiplicador de daño de Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillo estelar</span> aumenta un 91%.<br>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, el multiplicador de daño de Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillo estelar</span> aumenta un 249%.</div>",
-      "name": "Margarita tejiendo coronas y sueños"
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el multiplicador de daño de Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillo estelar</span> aumenta un 91%.</div>"
+    },
+    "SequenceNode3DaisyWreathsandDreamsConfession": {
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, el multiplicador de daño de Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillo estelar</span> aumenta un 249%.</div>"
     },
     "SequenceNode4RingingBellsonWingsAloft": {
       "details": "<div>Al golpear al objetivo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Estrella de Chamuel</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo: Estrella de Chamuel</span>, la RES a Espectro del objetivo se reduce en un 10%, durante 30 s.</div>",

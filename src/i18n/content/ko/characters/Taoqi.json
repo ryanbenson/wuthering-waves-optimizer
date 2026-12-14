@@ -16,8 +16,7 @@
       "name": "여유로운 마음"
     },
     "SequenceNode2SilentStrengthCR": {
-      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">불굴의 의지</span>의 크리티컬이 20%, 크리티컬 피해가 20% 증가한다</div>",
-      "name": "숨겨진 실력"
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">불굴의 의지</span>의 크리티컬이 20%, 크리티컬 피해가 20% 증가한다</div>"
     },
     "SequenceNode3KeeneyedObserver": {
       "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">철벽의 실드</span>의 지속 시간을 30초까지 연장한다</div>",

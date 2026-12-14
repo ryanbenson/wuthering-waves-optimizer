@@ -7,8 +7,11 @@ Players can see game names in Chinese (Simplified or Traditional), Japanese, Kor
 | Area | Shown in the chosen language | Still English |
 |------|------------------------------|---------------|
 | Character names | Pickers, header, weapon panel, team buffs, rotations, charts, build previews, recommended teams | The build assistant |
-| Weapon, echo, set, enemy names | Generated, not shown yet | Everything (next PR) |
-| Character kits (skills, attack labels, sequences, inherent skills) | Generated, not shown yet | Everything (next PR) |
+| Skills | Headings and descriptions in the v3 Forte details and the classic damage tabs | |
+| Sequences | Node names and details in the v3 sequence panel and the classic list, after the app's English "Sequence Node N:" prefix. A node split by hand into several toggles: each part's details when they're whole paragraphs of the node | Reworded split parts; split parts' names |
+| Inherent skills and other buffs | Inherent skills on the buff cards (both UIs). Hand-written buffs whose text is whole paragraphs of one skill or sequence description: those paragraphs, and the name when it's a title line there | Reworded buffs, team buffs |
+| Attack labels | Generated, not shown yet | Everything (PR 2b) |
+| Weapon, echo, set, enemy names | Generated, not shown yet | Everything (PR 3) |
 
 ## Rules
 
@@ -23,6 +26,7 @@ Players can see game names in Chinese (Simplified or Traditional), Japanese, Kor
 
 - `src/i18n/contentLanguage.ts`: the language list (`CONTENT_LANGUAGES`, each in its own script), `setContentLanguage` (loads a language; a later call wins), `contentName(area, key, english)`, `matchesContentName`.
 - `src/i18n/displayNames.ts`: `characterDisplayName(key, english?)` and `characterMatches(character, query)`. Components use these; `getCharacterRosterDisplayName` in `src/characters/characters.ts` stays English for the calculator, the workers and the assistant.
+- `src/i18n/kitText.ts`: loads `content/<lang>/characters/<Key>.json` the first time a character's kit is shown in a language (one chunk per character and language; reading `kitText(key)` starts the load and shows English until it lands). `kitSkill(key, export, english)`, `kitChain(key, chain)` (keeps the English "Sequence Node N:" prefix: the file has only the node's own name, and the prefix is UI text, #784) and `kitBuff(key, buff)`, each falling back to English. `kitChain` and `kitBuff` also return `untranslated` (the file loaded but has nothing for that entry; never for stat bonuses, which are UI text), and the buff and sequence cards in both UIs then show `KitUntranslatedNote`: a short line asking players for the in-game text on Discord or GitHub. Components call these with the character key; `WorkspaceForteRail` translates the attack info it passes to the details modal.
 - `src/i18n/browserLanguage.ts`: `guessContentLanguage(navigator.languages)`. Chinese splits by region: Taiwan, Hong Kong and Macau get Traditional.
 - `src/composables/useContentLanguage.ts`: the setting is `settings.config.language` (no migration: `config` is free-form). It's used only while the lab is on. `useContentLanguageSync()`, called once in `AppLayout.vue`, loads the active language and, the first time the lab is on with no language saved, saves the browser's guess.
 - The chooser is a select in Settings → Preferences (`data-test-content-language`), shown only while the lab is on. Both UIs.
@@ -45,14 +49,17 @@ npm run cli -- backfill text --character Carlotta   # one character's kit and na
 **How text is matched** (`cli/lib/contentText.ts`): by the API's ids, never by text, because the app's keys come from the English.
 
 - Names: list entries joined by id; the English entry gives the key, compared without case (older keys like `BloodpactsPledge` capitalised differently). Enemies by English name, so `hecate` and `hecate2` share one. Rover gets ♀/♂ after the translated name, since "(Female)" is the app's own text.
-- Skills by `SkillId`; sequence nodes by number; inherent skills by key, without case.
+- Skills by `SkillId`; inherent skills by key, without case. Sequence nodes by number, and only while the app's key is still the API's node key (any case).
+- Hand-written buffs and split sequence parts (`matchParagraphs`): only when every paragraph of the English text is a whole paragraph of exactly one game description (skill or sequence node) whose other-language version has the same number of paragraphs. The same paragraphs are taken from that version, so a translation never says more than its toggle does. Reworded text stays English.
+- Descriptions are rendered with `v-html`, like the English. Text with script-like tags, `on…=` handlers or `javascript:` is dropped (`isSafeHtml`), so the English shows, and a test checks every generated file.
 - Attacks by key, or by level 1 multiplier when exactly one attribute in that skill has it. An attack is translated only while its English label is still the API's own name (or that plus " DMG"). A label renamed by hand, like "Skill DMG" → "Art of Violence DMG", says more than the translation would, so it stays English. About two thirds of attack labels are translated; the run lists the rest per character.
 - Not matched (fallback English): hand-written buffs and their text, team buffs, outro attacks built from the skill name, stat bonus nodes, echo presets and rotation presets.
 
 ## Tests
 
 - `tests/cli/contentText.test.ts`: matching by id, case, level 1 value, hand-renamed labels, Rover, sets, enemies, stable JSON.
+- `tests/i18n/kitText.test.ts`: English while loading, then the language; the sequence prefix; inherent versus hand-written buffs; fallbacks; switching back.
 - `tests/i18n/contentLanguage.test.ts`: fallback, loading, a later choice winning, search, the browser guess.
 - `tests/composables/useContentLanguage.test.ts`: lab on/off, first-visit guess saved once, choice kept.
 - `tests/i18n/contentSafety.test.ts`: every generated name belongs to something the app has; no imports from the calculator or workers; saved data and exports unchanged in every language; identical damage in every language.
-- `cypress/e2e/contentLanguage.cy.ts`: the lab gates the chooser, the choice survives a reload, names and search in the picker.
+- `cypress/e2e/contentLanguage.cy.ts`: the lab gates the chooser, the choice survives a reload, names and search in the picker, and Carlotta's Forte details, sequences and inherent skills in Japanese (English with the lab off).

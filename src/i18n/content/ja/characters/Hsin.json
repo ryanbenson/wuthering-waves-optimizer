@@ -43,6 +43,9 @@
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・相の変化</span>を発動時、心は<span style=\"color:#ffd12f;\" class=\"font-bold\">光を斂むる障壁</span>を2スタック獲得する（最大2スタック）。<span style=\"color:#ffd12f;\" class=\"font-bold\">応世の相</span>に切り替わった時、全スタックがリセットされる。心が敵の攻撃によるダメージを受けた時、<span style=\"color:#ffd12f;\" class=\"font-bold\">光を斂むる障壁</span>を1スタック消費すると、自身は中断されなくなり、受けるダメージも60%軽減される。この効果は1秒間持続し、1秒ごとに1回発動可能。<br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・同奏</span>状態中：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・応世の相・諸相同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・照世の相・諸相同奏</span>のダメージ倍率が15%アップ。さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏増幅】</span>1スタックごとに、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・応世の相・諸相同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・照世の相・諸相同奏</span>のダメージ倍率が追加で10%アップ、最大4スタック。<br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・電磁</span>状態中： <br>心が戦闘状態に入る時、<span style=\"color:#ffd12f;\" class=\"font-bold\">雷霆の心域</span>が50スタックに満たない場合、50スタックまで増加する。この効果は12秒ごとに1回発動可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・踏月帰心</span>によって発生した<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>ダメージは、42%×自身の<span style=\"color:#ffd12f;\" class=\"font-bold\">雷霆の心域</span>のスタック数×目標が現在所持している<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>のスタック数に対応する<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>ダメージ倍率までアップする。</div>",
       "name": "舟を漕ぎ出し、満ちゆく波濤を渡る"
     },
+    "SequenceNode1ABoatToCrossTheRisingTideUnison": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・同奏</span>状態中：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・応世の相・諸相同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・照世の相・諸相同奏</span>のダメージ倍率が15%アップ。さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏増幅】</span>1スタックごとに、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・応世の相・諸相同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・照世の相・諸相同奏</span>のダメージ倍率が追加で10%アップ、最大4スタック。</div>"
+    },
     "SequenceNode2ToWakeIsToWonderWhatIAm": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・応世の相・紅塵を歩む</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・応世の相・紅塵を鎮む</span>のダメージ倍率が60%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・照世の相・宇内に臨む</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・照世の相・宇内を鎮む</span>のダメージ倍率が60%アップ。  <br><br>心が戦闘状態に入る時、心の<span style=\"color:#ffd12f;\" class=\"font-bold\">塵願を了す</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">天理を承く</span>の獲得クールタイムをリセットし、追加で<span style=\"color:#ffd12f;\" class=\"font-bold\">【応世の心】</span>を100Pt獲得する。この効果は12秒ごとに1回発動可能。</div>",
       "name": "迷いを越え、己が在りようを問い直す"
@@ -50,6 +53,12 @@
     "SequenceNode3ADreamOfReturnAmongTheHills": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・天より垂るる楼閣</span>のダメージ倍率が70%アップ。<br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・同奏</span>状態中：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・天より垂るる楼閣</span>のクリティカルダメージが20%アップ。さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏増幅】</span>1スタックごとに、クリティカルダメージが追加で15%アップ、最大4スタック。 <br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・電磁</span>状態中： <br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・天より垂るる楼閣</span>の最後の一段の攻撃が<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>を持つ目標に命中した時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>ダメージを1回発生させる。このダメージの倍率は1500%×目標が現在所持している<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>のスタック数に対応する<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>のダメージ倍率となる。</div>",
       "name": "渓山の奥深く、還る日の夢を残す"
+    },
+    "SequenceNode3ADreamOfReturnAmongTheHillsElectroFlare": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・電磁</span>状態中：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・天より垂るる楼閣</span>の最後の一段の攻撃が<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>を持つ目標に命中した時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>ダメージを1回発生させる。このダメージの倍率は1500%×目標が現在所持している<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>のスタック数に対応する<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>のダメージ倍率となる。</div>"
+    },
+    "SequenceNode3ADreamOfReturnAmongTheHillsUnison": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・同奏</span>状態中：<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・天より垂るる楼閣</span>のクリティカルダメージが20%アップ。さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏増幅】</span>1スタックごとに、クリティカルダメージが追加で15%アップ、最大4スタック。</div>"
     },
     "SequenceNode4ARiverOfLanternsARiverOfWishes": {
       "details": "<div>チーム内キャラが以下のいずれかの条件を満たすと、チーム内全員の全属性ダメージが20%アップ、30秒間持続。<br>· 目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁バースト】</span>を付与した後。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>を所持していない状態で獲得した時。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">同奏にレスポンス</span>した時。</div>",
@@ -62,6 +71,12 @@
     "SequenceNode6TheMoonOwesItsLightToTheLiving": {
       "details": "<div>目標が受ける心の共鳴スキルダメージが40%アップ。 <br><br>心が与える共鳴スキルダメージは、目標の防御力を20%無視する。<br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・同奏</span>状態中：<br>チーム内キャラの<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏増幅】</span>効果の最大スタック数が追加で+1。チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏にレスポンス</span>した時、チーム内キャラは追加で1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏増幅】</span>を獲得、30秒間持続。 この効果は重複発動不可。<br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・電磁</span>状態中： <br>戦闘状態中、心の周囲一定範囲内の目標が受ける<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>のダメージはクリティカルヒットするようになり、クリティカル率は80%、クリティカルダメージは230%に固定される。</div>",
       "name": "朝月の名を、決して辱めはしない"
+    },
+    "SequenceNode6TheMoonOwesItsLightToTheLivingElectroFlare": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・電磁</span>状態中：<br>戦闘状態中、心の周囲一定範囲内の目標が受ける<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>のダメージはクリティカルヒットするようになり、クリティカル率は80%、クリティカルダメージは230%に固定される。</div>"
+    },
+    "SequenceNode6TheMoonOwesItsLightToTheLivingUnison": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・同奏</span>状態中：<br>チーム内キャラの<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏増幅】</span>効果の最大スタック数が追加で+1。チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏にレスポンス</span>した時、チーム内キャラは追加で1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏増幅】</span>を獲得、30秒間持続。 この効果は重複発動不可。</div>"
     }
   },
   "name": "心",

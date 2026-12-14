@@ -15,10 +15,6 @@
     }
   },
   "chains": {
-    "SequenceNode1BrushworkFinish": {
-      "details": "<div>折枝施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">极意·神来之笔</span>时，回复15点共鸣能量，且自身暴击提升10%，持续27秒。</div>",
-      "name": "骨法用笔"
-    },
     "SequenceNode3ReflectionsGrace": {
       "details": "<div>折枝施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">以形写神</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神来之笔</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">极意·神来之笔</span>时，攻击提升15%，可叠加3层，持续27秒。</div>",
       "name": "应物象形"

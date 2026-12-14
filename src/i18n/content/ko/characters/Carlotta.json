@@ -15,6 +15,10 @@
     "NecessaryMeasuresStage3DMG": "필수의 수단 3단 피해"
   },
   "buffs": {
+    "FinalBow": {
+      "details": "<div><span class=\"Title\">제막자</span></span><br>「영민」이 상한에 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">제막자</span> 효과를 획득한다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">새로운 트렌드</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 징조</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">피할 수 없는 죽음</span>의 피해 배율이 80% 상승되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태에서 다른 캐릭터로 전환하거나 <span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태가 종료되면 해당 효과도 종료된다.</div>",
+      "name": "제막자"
+    },
     "InherentSkillArsGratiaArtis": {
       "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">겨울의 음률</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">눈부시는 현란함</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 징조</span>, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">마지막 길</span>은 명중된 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">해리</span> 효과를 추가할 수 있다</div>",
       "name": "고유 스킬: 예술지상주의"

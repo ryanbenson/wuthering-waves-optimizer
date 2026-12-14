@@ -36,6 +36,18 @@
     "InherentSkillInescapableFate": {
       "details": "<div>Lorsqu'un membre vainc une cible marquée par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Piège invisible</span>, le temps de recharge de la Compétence résonatrice de Chisa « <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil du démêlement</span> » sera réinitialisé. L'effet peut être déclenché une fois toutes les 3 secondes.</div>",
       "name": "Compétence essentielle: Destin inéluctable"
+    },
+    "RingofChainsaw": {
+      "details": "<div>Chaque fois que la <span style=\"color:#ffd12f;\" class=\"font-bold\">Scie circulaire - Rafale</span> ou la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive du Mode tronçonneuse</span> consomme 1 point d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Hurlement de tronçonneuse</span>, le multiplicateur de dégâts de la prochaine <span style=\"color:#ffd12f;\" class=\"font-bold\">Scie circulaire - Éradication</span> augmente, jusqu'à un maximum de 100 points.</div>",
+      "name": "Hurlement de tronçonneuse"
+    },
+    "ThreadofBane": {
+      "details": "<div>Les dégâts infligés à une cible marquée par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Piège invisible</span> ignorent 18% de sa DEF.</span></div>",
+      "name": "Fil du fléau"
+    },
+    "WovenMyriadConvergence": {
+      "details": "<div><span class=\"Title\">Myriade tissée - Convergence</span></span><br>Les multiplicateurs de dégâts de <span style=\"color:#ffd12f;\" class=\"font-bold\">Scie circulaire - Rafale</span>, de <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive du Mode tronçonneuse</span> et de <span style=\"color:#ffd12f;\" class=\"font-bold\">Scie circulaire - Éradication</span> sont augmentés de 120%.<br>Les points d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Hurlement de tronçonneuse</span> consommés par la <span style=\"color:#ffd12f;\" class=\"font-bold\">Scie circulaire - Rafale</span> et par la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive du Mode tronçonneuse</span> augmentent le multiplicateur de Dégâts de <span style=\"color:#ffd12f;\" class=\"font-bold\">Scie circulaire - Éradication</span> de 120% de manière additionnelle.</div>",
+      "name": "Myriade tissée - Convergence"
     }
   },
   "chains": {

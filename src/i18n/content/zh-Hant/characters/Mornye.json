@@ -22,6 +22,9 @@
     "TuneRuptureResponseParticleJetDMG": "震諧響應·粒子射流傷害"
   },
   "buffs": {
+    "CriticalProtocol": {
+      "details": "<div>莫寧自身共鳴效率大於100%時，每超過1%的共鳴效率使該技能造成傷害的暴擊提升0.5%，上限80%，並使造成的暴擊傷害提升1%，上限160%。</div>"
+    },
     "InherentSkillBlueprint": {
       "details": "<div>莫寧的共鳴效率提升10%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·歸斂</span>時，回復自身20點協奏能量，每20秒可觸發1次。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·廣域觀測模式第3段</span>時，回復自身20點協奏能量，每20秒可觸發1次。</div>",
       "name": "固有技能: 藍圖"
@@ -29,6 +32,13 @@
     "InherentSkillBoundedness": {
       "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·期望誤差</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·分布式陣列</span>時，隊伍中的角色獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性證明</span>：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性證明</span>持續60秒，每5分鐘可獲得1次。<br>·隊伍中登場角色受到傷害時，若此次傷害高於該角色最大生命值的30%，則僅使該角色受到等同於最大生命值30%的傷害，該效果最多可觸發3次，累計觸發3次後移除<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性證明</span>。<br>·隊伍中登場角色受到致死傷害時，此次傷害不會使該角色倒下，該效果最多可觸發1次，累計觸發1次後移除<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性證明</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性證明</span>被移除時，隊伍中登場角色回復莫寧150%防禦的生命值。</div>",
       "name": "固有技能: 有界"
+    },
+    "InterferedMarker": {
+      "details": "<div>若目標處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>狀態，則附近隊伍中所有角色對其造成的傷害提升：莫寧自身共鳴效率大於100%時，每超過1%的共鳴效率計算為0.25%的傷害提升，上限40%。</span></div>",
+      "name": "干涉標記"
+    },
+    "OutroSkillRecursion": {
+      "details": "<div>隊伍中的角色全傷害加深25%，持續30秒。</div>"
     }
   },
   "chains": {

@@ -5,7 +5,8 @@
     @click="toggleEnabled">
     <div class="card-body">
       <h2 class="card-title">{{ displayBuffName }}</h2>
-      <div v-html="details"></div>
+      <div v-html="shownText.details"></div>
+      <KitUntranslatedNote v-if="shownText.untranslated" />
       <div class="flex gap-2 items-center">
         <div class="form-control" @click.stop>
           <label
@@ -66,6 +67,8 @@
 </template>
 
 <script setup lang="ts">
+import KitUntranslatedNote from "./KitUntranslatedNote.vue";
+import { kitBuff } from "../i18n/kitText";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, nextTick, onMounted, watch } from "vue";
 import { storeToRefs } from "pinia";
@@ -126,8 +129,12 @@ const emit = defineEmits<{
 const characterStore = useCharacterStore();
 const { characters } = storeToRefs(characterStore);
 
+// Inherent skills in the chosen language (#783); other buffs are hand-written and stay English.
+const shownText = computed(() =>
+  kitBuff(props.character, { key: props.uniqueKey, name: props.name ?? "", details: props.details ?? "" }),
+);
 const displayBuffName = computed(() =>
-  characterDisplayName(props.name ?? ""),
+  shownText.value.name !== (props.name ?? "") ? shownText.value.name : characterDisplayName(props.name ?? ""),
 );
 
 const currentCharacter = computed((): StoreCharacterSlice => {

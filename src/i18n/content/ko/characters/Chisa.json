@@ -36,6 +36,18 @@
     "InherentSkillInescapableFate": {
       "details": "<div>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">공허히 얽힌 흔적</span>이 있는 목표를 격파할 시, 치사의 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">해답의 눈빛</span>의 쿨타임이 리셋되며, 해당 효과는 3초마다 최대 1회 발생할 수 있다</div>",
       "name": "고유 스킬: 풀리지 않는 운명"
+    },
+    "RingofChainsaw": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">톱니바퀴 · 속공</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">전기톱 모드 · 회피 반격</span>을 발동하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">「톱니바퀴의 잔향」</span>을 1pt 소모할 때마다 다음 <span style=\"color:#ffd12f;\" class=\"font-bold\">톱니바퀴 · 종결</span>의 피해 배율을 증가시킬 수 있고, 최대 100pt까지 계산된다.</div>",
+      "name": "「톱니바퀴의 잔향」 획득 규칙"
+    },
+    "ThreadofBane": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공허히 얽힌 흔적</span>이 있는 목표에게 피해를 입힐 시, 목표의 18% 방어력을 무시할 수 있다.</span></div>",
+      "name": "파멸의 선"
+    },
+    "WovenMyriadConvergence": {
+      "details": "<div><span class=\"Title\">얽힘 · 결말</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">톱니바퀴 · 속공</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">전기톱 모드 · 회피 반격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">톱니바퀴 · 종결</span>의 피해 배율이 120% 상승된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">톱니바퀴 · 속공</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">전기톱 모드 · 회피 반격</span>으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">「톱니바퀴의 잔향」</span>을 소모하여 제공되는 <span style=\"color:#ffd12f;\" class=\"font-bold\">톱니바퀴 · 종결</span>의 피해 배율 증가 효과가 120% 상승된다.</div>",
+      "name": "얽힘 · 결말"
     }
   },
   "chains": {

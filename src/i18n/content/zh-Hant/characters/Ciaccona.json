@@ -22,6 +22,9 @@
     "InherentSkillWindsofRinascita": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·四拍重奏</span>造成的傷害提升30%。</div>",
       "name": "固有技能: 黎那汐塔之風"
+    },
+    "OutroSkillWindcallingTune": {
+      "details": "<div>隊伍中登場角色周圍的目標受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【風蝕效應】</span>的傷害加深100%，持續30秒。</div>"
     }
   },
   "chains": {

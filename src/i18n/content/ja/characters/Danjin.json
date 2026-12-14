@@ -5,6 +5,10 @@
     "MidAirAttackDMG2": "空中攻撃ダメージ"
   },
   "buffs": {
+    "IncineratingWill": {
+      "details": "<div>丹瑾の<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕の刻印</span>の付いた敵への与ダメージが20%アップ。</div>",
+      "name": "朱蝕の刻印"
+    },
     "InherentSkillCrimsonLight": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃：影追</span>で発動した共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕</span>のダメージが20%アップ。それにより消費されるHPと【心紅】の回復量が2倍になる。</div>",
       "name": "固有スキル: 緋光"
@@ -16,24 +20,16 @@
   },
   "chains": {
     "SequenceNode1": {
-      "details": "<div>丹瑾が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕の刻印</span>の付いた敵を攻撃する場合、自身の攻撃力が5%アップ、6秒間持続。最大6スタック。ダメージを受けるたびに1スタック減少。</div>",
-      "name": "透き通る赤き心"
+      "details": "<div>丹瑾が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕の刻印</span>の付いた敵を攻撃する場合、自身の攻撃力が5%アップ、6秒間持続。最大6スタック。ダメージを受けるたびに1スタック減少。</div>"
     },
     "SequenceNode2": {
-      "details": "<div>丹瑾が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕の刻印</span>の付いた敵を攻撃する場合、ダメージが20%アップ。</div>",
-      "name": "明鏡につく埃"
+      "details": "<div>丹瑾が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕の刻印</span>の付いた敵を攻撃する場合、ダメージが20%アップ。</div>"
     },
     "SequenceNode3": {
-      "details": "<div>共鳴解放ダメージ30%アップ。</div>",
-      "name": "一瞬だけの狂咲"
-    },
-    "SequenceNode4": {
-      "details": "<div>【心紅】が60以上所有する時、丹瑾のクリティカル率が15%アップ。<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・繚乱</span>ですべての【心紅】を消費した後でも、この効果は<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・零れ華</span>終了まで持続する。</div>",
-      "name": "寂れた一輪"
+      "details": "<div>共鳴解放ダメージ30%アップ。</div>"
     },
     "SequenceNode6": {
-      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">繚乱</span>を行うと、チーム内全員の攻撃力が20%アップ、20秒間持続。</div>",
-      "name": "赤く染められた玉"
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">繚乱</span>を行うと、チーム内全員の攻撃力が20%アップ、20秒間持続。</div>"
     }
   },
   "name": "丹瑾",

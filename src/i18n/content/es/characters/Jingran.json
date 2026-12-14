@@ -20,6 +20,10 @@
     "ShadowStepDMG": "Daño de Fundirse en las sombras"
   },
   "buffs": {
+    "FortuneInDisguise": {
+      "details": "<div><span class=\"Title\">Fortuna y adversidad</span></span><br>El límite máximo de acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Fortuna y adversidad</span> es 50. Por cada acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Fortuna y adversidad</span>, la Bonif. de Daño Fusión aumenta adicionalmente en función de sus PS máximos: un 0.05% por cada 1000 puntos de sus PS máximos durante 15 s, hasta un máximo del 2.5% por acumulación.<br>El efecto termina al cambiar de personaje.</span></div>",
+      "name": "Fortuna y adversidad"
+    },
     "InherentSkillHarkTheDust": {
       "details": "<div>Al lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro: Inquisición espectral</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia: Yin invasor</span> o la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia: Yang abrasador</span>, Jingran obtiene <span style=\"color:#ffd12f;\" class=\"font-bold\">Talismán de tierra</span>.</span><br><br><span class=\"Title\">Talismán de tierra</span></span><br>Durante los siguientes 15 s, si Jingran es el personaje activo del equipo, al infligir daño obtiene un escudo equivalente al 1.6% de sus PS máximos + 700 durante 5 s. Este efecto no se acumula y solo puede activarse una vez cada 0.5 s. El escudo no puede transferirse al personaje entrante.<br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Yinghuo</span>, si Jingran es el personaje activo del equipo, al infligir daño obtiene un escudo adicional equivalente al 0.8% de sus PS máximos + 350 durante 5 s. Este efecto no se acumula y solo puede activarse una vez cada 0.5 s. El escudo no puede transferirse al personaje entrante.</div>",
       "name": "Habilidad inherente: Escuchar el polvo"

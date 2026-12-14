@@ -35,6 +35,9 @@
     "SequenceNode6ApoplecticInstrumental": {
       "details": "<div>Cuando se lanza la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Final violento</span>, el ATQ de todos los personajes del equipo se incrementa en un 20% durante 20 s.</div>",
       "name": "Instrumental Apopléjico"
+    },
+    "SequenceNodeFuneraryQuartet": {
+      "details": "<div>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Variación apasionada</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Fuga de furia</span> golpea a un objetivo, realizan los Ataques coordinados y se dispararán 4 golpes de <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> de la Liberación de resonancia, causando <span style=\"color:#fbcaad;\">Daño Fusión</span>. El daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> de la Liberación de resonancia disparado de esta manera se reduce en un 50%.</div>"
     }
   },
   "name": "Mortefi",

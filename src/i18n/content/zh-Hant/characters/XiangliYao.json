@@ -23,8 +23,7 @@
   },
   "chains": {
     "SequenceNode1ProdigyofProteges": {
-      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">萬方法則</span>時，額外生成6個衍構模體攻擊目標，傷害倍率為共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">萬方法則</span>的8%，此次傷害為共鳴解放傷害。</div>",
-      "name": "卓異的門生"
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">萬方法則</span>時，額外生成6個衍構模體攻擊目標，傷害倍率為共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">萬方法則</span>的8%，此次傷害為共鳴解放傷害。</div>"
     },
     "SequenceNode2TracesofPredecessors": {
       "details": "<div>施放共鳴技能或共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思維矩陣</span>時，自身暴擊傷害提升30%，持續8秒。</div>",

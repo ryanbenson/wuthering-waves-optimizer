@@ -11,16 +11,15 @@
     "InherentSkillSuperAttractiveMagicBox": {
       "details": "<div>Al lanzar la Habilidad Outro, la Utilidad del personaje entrante se reemplazará por la Caja Peculiar.<br> </span><br><br><span class=\"Title\">Caja Peculiar</span></span><br>· Al activarla, atrae a los objetivos cercanos hacia su centro e inflige 100 de <span style=\"color:#fcc4db;\">Daño Destrucción</span>. Esta habilidad se considera una Habilidad de Eco que inflige daño de Utilidad.<br>· Permanece activa durante 14 s. Si cambias de personaje, desaparecerá.</div>",
       "name": "Habilidad inherente: Caja de gravedad infinita"
+    },
+    "InheritSkillImmersivePerformance": {
+      "details": "<div>Al lanzar la Liberación de resonancia o un Ataque cargado, el ATQ de Roccia aumenta un 20% durante 12 s.</div>"
     }
   },
   "chains": {
     "SequenceNode1WhenShadowsEngulftheHull": {
       "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Truco acrobático</span>, restaura 100 de Imaginación y 10 de Energía de Concierto adicionales.<br>El Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasía real</span> es ininterrumpible.</div>",
       "name": "Cuando las sombras envuelven el casco"
-    },
-    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
-      "details": "<div>Al usar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasía real</span>, la Bonif. de Daño Destrucción de todo el equipo aumenta un 10% durante 30 s, acumulándose hasta 3 vez. Al alcanzar el máximo de acumulaciones, esta bonificación aumenta un 10% durante 30 s.</div>",
-      "name": "Cuando brilla la Luceanita"
     },
     "SequenceNode3WhentheHeartSeesandHandsFeel": {
       "details": "<div>Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Venga, Perri!</span>, Roccia obtiene un 10% de Prob. CRIT y un 30% de Daño CRIT adicionales durante 15 s.</div>",

@@ -21,7 +21,8 @@
         @click.stop
         @change="isEnabled = ($event.target as HTMLInputElement).checked" />
     </div>
-    <div class="text-xs opacity-70 mt-2 leading-relaxed" v-html="details"></div>
+    <div class="text-xs opacity-70 mt-2 leading-relaxed" v-html="shownText.details"></div>
+    <KitUntranslatedNote v-if="shownText.untranslated" />
     <div
       v-if="hasStacks && effectiveMaxStacks > 0 && !alwaysEnabled"
       class="flex items-center gap-2 mt-2.5 pt-2.5 border-t border-base-300"
@@ -52,6 +53,8 @@
 </template>
 
 <script setup lang="ts">
+import KitUntranslatedNote from "../KitUntranslatedNote.vue";
+import { kitBuff } from "../../i18n/kitText";
 import { characterDisplayName } from "../../i18n/displayNames";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
@@ -99,7 +102,13 @@ const TALENT_LABELS: Record<string, string> = {
   intro: "Intro Skill",
 };
 
-const displayName = computed(() => characterDisplayName(props.name ?? ""));
+// Inherent skills in the chosen language (#783); other buffs are hand-written and stay English.
+const shownText = computed(() =>
+  kitBuff(props.character, { key: props.uniqueKey, name: props.name ?? "", details: props.details ?? "" }),
+);
+const displayName = computed(() =>
+  shownText.value.name !== (props.name ?? "") ? shownText.value.name : characterDisplayName(props.name ?? ""),
+);
 
 const scalesWithLabel = computed(() => {
   const ref = props.modifiers.find((m) => m.modifierValueTalentRef)?.modifierValueTalentRef;
