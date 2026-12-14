@@ -1,0 +1,87 @@
+{
+  "attacks": {
+    "ArborealFlourishHealing": "Curación de Florecimiento arbóreo",
+    "CultivationHeavyAttackDMG": "Daño de ATQ cargado",
+    "CultivationMidAirAttackStage1DMG": "Daño del 1.º ATQ aéreo",
+    "CultivationMidAirAttackStage2DMG": "Daño del 2.º ATQ aéreo",
+    "CultivationMidAirAttackStage3DMG": "Daño del 3.º ATQ aéreo",
+    "CultivationMidAirHeavyAttackDMG": "Daño de ATQ cargado aéreo",
+    "CultivationNormalAttackStage1DMG": "Daño de 1.ª etapa",
+    "CultivationNormalAttackStage2DMG": "Daño de 2.ª etapa",
+    "CultivationNormalAttackStage3DMG": "Daño de 3.ª etapa",
+    "CultivationNormalAttackStage4DMG": "Daño de 4.ª etapa",
+    "CultivationNormalAttackStage5DMG": "Daño de 5.ª etapa",
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "MidAirAttackStarflowerBloomsStage1DMG": "ATQ aéreo: Daño de 1.ª Flores de estrella",
+    "MidAirAttackStarflowerBloomsStage2DMG": "ATQ aéreo: Daño de 2.ª Flores de estrella",
+    "MidAirAttackStarflowerBloomsStage3DMG": "ATQ aéreo: Daño de 3.ª Flores de estrella",
+    "StarflowerBloomsHealing": "Curación de Flores de estrella"
+  },
+  "buffs": {
+    "InherentSkillGiftofNature": {
+      "details": "<div>Cuando Verina lanza un Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Flores de estrella</span>, Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Flores de estrella</span>, Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Florecimiento arbóreo</span> o Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Florecer</span>, el ATQ de todos los miembros del grupo se incrementa en un 20% durante 20 s.</div>",
+      "name": "Habilidad inherente: Regalo de la naturaleza"
+    },
+    "InherentSkillGraceofLife": {
+      "details": "<div>Verina protege a un miembro del grupo de un daño letal y otorga un escudo con una fuerza igual a 120% del ATQ de Verina durante 10 s. Esto puede ser activado una vez cada 10 min.</div>",
+      "name": "Habilidad inherente: Gracia de la vida"
+    }
+  },
+  "chains": {
+    "SequenceNode1MomentofEmergence": {
+      "details": "<div>La Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Florecer</span> otorga al siguiente personaje un efecto de curación continua, recuperando PS equivalentes al 20% del ATQ de Verina cada 5 s durante 30 s.</div>",
+      "name": "Brote instantáneo"
+    },
+    "SequenceNode2SproutingReflections": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Experimento de botánica</span>, restaura 1 de Energía de fotosíntesis y 10 de Energía de Concierto adicionales.</div>",
+      "name": "Reflexiones brotadas"
+    },
+    "SequenceNode3TheChoicetoFlourish": {
+      "details": "<div>La curación de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca de fotosíntesis</span> de la Liberación de resonancia se incrementa por 12%.</div>",
+      "name": "La elección de florecer"
+    },
+    "SequenceNode4BlossomingEmbrace": {
+      "details": "<div>Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Flores de estrella</span>, Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Flores de estrella</span>, Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Florecimiento arbóreo</span> o Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Florecer</span> aumenta la Bonif. de Daño Espectro de todos los personajes del equipo en un 15% durante 24 s.</div>",
+      "name": "Abrazo floreciente"
+    },
+    "SequenceNode5MiraculousBlooms": {
+      "details": "<div>Cuando Verina cura a un personaje con menos del 50% de PS, la Bonif. de curación aumenta un 20%.</div>",
+      "name": "Flores milagrosas"
+    },
+    "SequenceNode6JoyousHarvest": {
+      "details": "<div>Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Flores de estrella</span> y Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Flores de estrella</span> infligen 20% más de daño. Desencadenarán Ataque coordinado 1 vez y curarán a todos los personajes cercanos. El daño de este Ataque coordinado y la curación son iguales a los de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca de fotosíntesis</span>.</div>",
+      "name": "Cosecha alegre"
+    }
+  },
+  "name": "Verina",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Verina realiza hasta 5 ataques consecutivos con enredaderas, causando <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Verina consume resistencia para cargar hacia adelante, causando <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Verina consume resistencia para realizar hasta 3 ataques consecutivos en el aire, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado aéreo</span></span><br>Mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para consumir resistencia y realizar un Ataque descendente, que inflige <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</div>",
+      "name": "Ataque normal: Cultivo"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque cargado: Flores de estrella</span></span><br>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span>, si Verina lleva \"Energía de fotosíntesis\", consume 1 acumulación de \"Energía de fotosíntesis\" para recuperar energía de concierto y restaurar PS para todos los miembros del grupo cercanos;<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Flores de estrella</span> inflige <span style=\"color:#f8e56cff;\">Daño Espectro</span>, considerado como daño de Ataque cargado.<br> </span><br><br><span class=\"Title\">Ataque aéreo: Flores de estrella</span></span><br>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span>, si Verina lleva \"Energía de fotosíntesis\", Verina consume 1 acumulación de \"Energía de fotosíntesis\" para recuperar energía de concierto y restaurar PS para todos los miembros del grupo cercanos;<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo: Flores de estrella</span> inflige <span style=\"color:#f8e56cff;\">Daño Espectro</span>, considerado como daño de Ataque básico.<br>Verina puede lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo: Daño Espectro</span> pulsando <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Energía de fotosíntesis</span></span><br>Máximo de 4 de Energía de fotosíntesis.<br>Verina obtiene 1 de Energía de fotosíntesis por cada 5.º Ataque básico al acertar;<br>Verina obtiene 1 de Energía de fotosíntesis por cada Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Experimento de botánica</span> al acertar;<br>Verina obtiene 1 de Energía de fotosíntesis por cada Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Crecimiento verde</span> al acertar.</div>",
+      "name": "Circuito del Forte: Flores de estrella"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</div>",
+      "name": "Habilidad Intro: Crecimiento verde"
+    },
+    "liberationAttacks": {
+      "description": "<div>Verina nutre el follaje cercano a gran velocidad, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span> mientras restaura los PS a todos los aliados cercanos. Se aplica una <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca de fotosíntesis</span> al objetivo al acertar.<br> </span><br><br><span class=\"Title\">Marca de fotosíntesis</span></span><br>Cuando un miembro del equipo cercano realiza un ATQ a objetivos con una Marca de fotosíntesis, Verina realiza un Ataque coordinado, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span> mientras restaura los PS a los aliados activos cercanos que infligen daño, activado una vez por segundo.</div>",
+      "name": "Liberación de resonancia: Florecimiento arbóreo"
+    },
+    "outroAttacks": {
+      "description": "<div>Restaura al personaje entrante del equipo un 19% del ATQ de Verina en PS cada segundo durante 6 s. Todo el daño de los aliados cercanos se amplifica un 15% durante 30 s.</div>",
+      "name": "Habilidad Outro: Florecer"
+    },
+    "skillAttacks": {
+      "description": "<div>Concentra energía hacia adelante, permitiendo que algunas plantas crezcan rápidamente, causando <span style=\"color:#f8e56cff;\">Daño Espectro</span> dentro del rango.</div>",
+      "name": "Habilidad de resonancia: Experimento de botánica"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Rectificador"
+    }
+  }
+}

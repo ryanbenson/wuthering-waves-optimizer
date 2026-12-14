@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "AbsolutionLitanyDMG": "聖禱赦罪傷害",
+    "ChamuelsStarDodgeCounterDMG": "夏彌爾之星·閃避反擊傷害",
+    "ChamuelsStarStage1DMG": "夏彌爾之星第一段傷害",
+    "ChamuelsStarStage2DMG": "夏彌爾之星第二段傷害",
+    "ChamuelsStarStage3DMG": "夏彌爾之星第三段傷害",
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "HeavyAttackDMG": "重擊傷害",
+    "HeavyAttackStarflashDMG": "重擊·星輝傷害",
+    "RingofMirrorsRefractedHolyLightDMG": "【鏡之環】折射聖輝傷害",
+    "Stage1DMG": "第一段傷害",
+    "Stage2DMG": "第二段傷害",
+    "Stage3DMG": "第三段傷害",
+    "UtterConfessionDMG": "顯明告解傷害"
+  },
+  "buffs": {
+    "InherentSkillPresence": {
+      "details": "<div>空中重擊每次可施放的次數增加1次。</div>",
+      "name": "固有技能: 臨在"
+    },
+    "InherentSkillRevelation": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態、<span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態時，衍射傷害加成提升12%。</div>",
+      "name": "固有技能: 啟示"
+    }
+  },
+  "chains": {
+    "SequenceNode1WarmLightandBedsideWishesAbsolution": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態下共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">啟明之誓願</span>傷害倍率提升效果從255%變為480%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態下共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">啟明之誓願</span>傷害倍率提升90%，並且附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>層數提升至目標可附加層數的上限。</div>",
+      "name": "暖燈與枕邊的祝願"
+    },
+    "SequenceNode2ABoatAdriftinTearsAbsolution": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態下，延奏技能對擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>的目標傷害加深120%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態下，<span style=\"color:#ffd12f;\" class=\"font-bold\">默禱</span>的<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>傷害加深效果額外提升120%。</div>",
+      "name": "淚水中飄搖的孤船"
+    },
+    "SequenceNode3DaisyWreathsandDreamsAbsolution": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態下，重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星輝</span>傷害倍率提升91%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態下，重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星輝</span>傷害倍率提升249%。</div>",
+      "name": "雛菊編織花環與夢"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">夏彌爾之星</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">夏彌爾之星·閃避反擊</span>命中目標時，目標衍射傷害抗性降低10%，持續30秒。</div>",
+      "name": "再次敲響振翅的鐘聲"
+    },
+    "SequenceNode5PrayertotheDistantLight": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">金色恩典</span>時，菲比的衍射傷害加成提升12%，持續15秒。</div>",
+      "name": "向遙遠光輝虔聲祈禱"
+    },
+    "SequenceNode6WhisperingChirpsinSilence": {
+      "details": "<div>【鏡之環】的停滯效果增加2秒。【鏡之環】持續期間，對每個進入【鏡之環】的目標施加停滯效果；同一個【鏡之環】最多可對12個目標施加停滯效果，且對每個目標只能施加一次。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態、<span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態下，菲比施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>召喚【鏡之環】時，攻擊提升10%，持續20秒，同時向【鏡之環】位置附帶一次重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星輝</span>。此次重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星輝</span>不消耗【福音】，不視為施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>。</div>",
+      "name": "於靜寂窗邊啁啾歌唱"
+    }
+  },
+  "name": "菲比",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>釋放聖輝，進行最多3段的連續攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力，乘著手杖向下俯衝，滑翔並進行攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br> </span><br><br><span class=\"Title\">空中重擊</span></span><br>消耗耐力，乘著手杖往前滑翔一段距離。<br>·空中閃避或使用鉤索後可以重新施放。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>時，一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br>·菲比處於【鏡之環】內時，替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">夏彌爾之星·閃避反擊</span>。</div>",
+      "name": "常態攻擊: 敬請光輝降落"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>若菲比【祈願】滿時，可消耗所有【祈願】，選擇兩個技能中的一個施放：<br>重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">聖禱赦罪</span>：長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，為命中的目標附加1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>，進入更擅長輸出的<span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態。<br>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">顯明告解</span>：長按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，為命中的目標附加1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>，進入更擅長運用【光噪效應】的<span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態、<span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態不能同時存在，進入新狀態時將取代舊狀態。<br>·未消耗完所有【福音】時，無法施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">聖禱赦罪</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">顯明告解</span>。<br>·消耗完所有【福音】時，不會退出<span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態。<br> </span><br><br><span class=\"Title\">重擊·星輝</span></span><br>若菲比擁有【福音】，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>時，下一次<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>替換為重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星輝</span>。<br>消耗30點【福音】，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態：施放時所消耗的【福音】減少15點，命中的目標擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>時，傷害加深256%。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態：為命中的目標附加5層<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>。<br> </span><br><br><span class=\"Title\">【祈願】獲取規則</span></span><br>【祈願】上限120點。<br>隨時間持續獲得，每秒獲得5點。<br> </span><br><br><span class=\"Title\">【福音】獲取規則</span></span><br>【福音】上限60點。<br>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">聖禱赦罪</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">顯明告解</span>時，回復60點。</div>",
+      "name": "共鳴回路: 交錯星輝的祝禱"
+    },
+    "introAttacks": {
+      "description": "<div>擊退附近目標並造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。</div>",
+      "name": "變奏技能: 金色恩典"
+    },
+    "liberationAttacks": {
+      "description": "<div>菲比將手中的光輝凝聚為啟明之鏡，用力敲碎，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態：傷害倍率提升255%。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態：為命中的目標附加8層<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>。</div>",
+      "name": "共鳴解放: 啟明之誓願"
+    },
+    "outroAttacks": {
+      "description": "<div>對周圍的目標造成總計菲比攻擊528.41%的<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態：傷害倍率提升255%。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態：隊伍中登場角色獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">默禱</span>效果：使一定範圍內的目標衍射傷害抗性減少10%，<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>傷害加深100%。目標身上的<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>觸發傷害後，<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>下一次造成傷害的週期延長50%。效果持續30秒，若菲比進入<span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態則該效果提前結束。</div>",
+      "name": "延奏技能: 傾聽之心"
+    },
+    "skillAttacks": {
+      "description": "<div>在目標位置召喚【鏡之環】，並使命中的目標停滯2秒，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。同一個【鏡之環】最多可對12個目標施加停滯效果。施放後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>，可傳送至【鏡之環】位置，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br>·距離【鏡之環】過遠時無法傳送。<br> </span><br><br><span class=\"Title\">【鏡之環】</span></span><br>·【鏡之環】持續30秒；菲比召喚新的【鏡之環】時，會移除之前的【鏡之環】。<br>·菲比處於【鏡之環】外時，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>命中【鏡之環】時會折射聖輝，對【鏡之環】內目標造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，並將命中的目標牽引至<span style=\"color:#ffd12f;\" class=\"font-bold\">【鏡之環】</span>中央，此次傷害為普攻傷害。每0.5秒可觸發一次。<br>·菲比處於【鏡之環】內時，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">夏彌爾之星</span>，進行最多3段的連續攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此次傷害為普攻傷害。</div>",
+      "name": "共鳴技能: 追尋光芒之所"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·音感儀"
+    }
+  }
+}

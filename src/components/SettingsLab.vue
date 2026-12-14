@@ -10,7 +10,8 @@
     <input
       v-model="isEnabled"
       type="checkbox"
-      class="toggle toggle-primary mt-1 shrink-0" />
+      class="toggle toggle-primary mt-1 shrink-0"
+      :data-test-lab-toggle="labKey" />
   </div>
   <div v-else class="labs-list">
     <div class="form-control mt-4">
@@ -18,7 +19,8 @@
         <input
           v-model="isEnabled"
           type="checkbox"
-          class="toggle toggle-primary" />
+          class="toggle toggle-primary"
+          :data-test-lab-toggle="labKey" />
         <span class="label-text font-bold">{{ label }}</span>
         <p class="text-neutral-content">{{ details }}</p>
       </label>

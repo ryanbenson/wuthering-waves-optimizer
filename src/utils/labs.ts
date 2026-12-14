@@ -17,3 +17,10 @@ export function isLabEnabled(settings: object, key: string): boolean {
 export function isRecommendedTeamsEnabled(settings: object): boolean {
   return isLabEnabled(settings, RECOMMENDED_TEAMS_LAB);
 }
+
+/** Game text in other languages (issue #783). */
+export const CONTENT_LANGUAGE_LAB = "contentLanguage";
+
+export function isContentLanguageEnabled(settings: object): boolean {
+  return isLabEnabled(settings, CONTENT_LANGUAGE_LAB);
+}

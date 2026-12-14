@@ -1,0 +1,90 @@
+{
+  "attacks": {
+    "BasicAttackStarfallDMG": "普攻·星滅傷害",
+    "DanceWiththeWolfDMG": "狼舞的決意傷害",
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "FeralFangDMG": "凶噬傷害",
+    "FoebreakerDMG": "破敵傷害",
+    "HeavyAttack": "重擊傷害",
+    "HeavyAttackWolfsClawDMG": "重擊·銳爪傷害",
+    "HeavyAttackWolfsGnawingDMG": "重擊·狼咬傷害",
+    "MidairAttackFirestrikeDMG": "空中攻擊·焰襲傷害",
+    "MidairAttackStage1DMG": "空中攻擊第一段傷害",
+    "MidairAttackStage2DMG": "空中攻擊第二段傷害",
+    "MidairAttackStage3DMG": "空中攻擊第三段傷害",
+    "NowheretoRunDMG": "你無法逃離！傷害",
+    "PlungingAttackDMG": "空中下落攻擊傷害",
+    "SettheArenaAblazeDMG": "此刻，讓火焰延燃賽場傷害",
+    "Stage1DMG": "第一段傷害",
+    "Stage2DMG": "第二段傷害",
+    "Stage3DMG": "第三段傷害",
+    "Stage4DMG": "第四段傷害"
+  },
+  "buffs": {
+    "InherentSkillApplauseofVictory": {
+      "details": "<div>露帕擊殺受到<span style=\"color:#ffd12f;\" class=\"font-bold\">標記</span>的目標時，重置共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">圍獵</span>的冷卻時間。<br><br><span class=\"Title\">共鳴解放·榮光</span></span><br>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光歡酣於火</span>時，額外獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光</span>效果，35秒內：<br>隊伍中的角色攻擊時無視3%熱熔抗性，並且隊伍中每有一名除露帕外的熱熔屬性角色，無視熱熔抗性效果增加3%，上限為9%，當隊伍中的熱熔屬性角色達到3名時，無視熱熔抗性的效果額外增加6%。</div>",
+      "name": "固有技能: 勝利為我呼嚎"
+    },
+    "InherentSkillRememberMyName": {
+      "details": "<div>露帕保持衝刺狀態2.5秒後，進入加速衝刺狀態，下一次常態攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·星滅</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·狼咬</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·銳爪</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·焰襲</span>抗打斷能力提升。</div>",
+      "name": "固有技能: 記住我的名字"
+    }
+  },
+  "chains": {
+    "SequenceNode1BeholdtheNamelessOne": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光歡酣於火</span>時，露帕額外回復10點協奏能量，暴擊提升20%，持續10秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意·極</span>免疫打斷。</div>",
+      "name": "看那無名之人"
+    },
+    "SequenceNode2EveryGroundHerHuntingField": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光歡酣於火</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·狼咬</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·銳爪</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·焰襲</span>時，隊伍中的角色熱熔傷害加成提升20%，持續30秒，可疊加2層。</div>",
+      "name": "所處皆為獵場"
+    },
+    "SequenceNode3WolflameHowlsinHerWake": {
+      "details": "<div>·變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">你無法逃離！</span>的傷害倍率提升100%。<br>·共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">追獵</span>額外效果不再需要隊伍中的熱熔屬性角色達到3名。<br>·共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光</span>效果替換為：<br>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光歡酣於火</span>時，額外獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光</span>效果，35秒內：隊伍中的角色攻擊時無視15%熱熔抗性。</div>",
+      "name": "狼影隨焰咆哮"
+    },
+    "SequenceNode4HighandAflameIsHerBanner": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意·極</span>的傷害倍率提升125%。</div>",
+      "name": "旗幟於火飛揚"
+    },
+    "SequenceNode5EmbracetheThunderousTriumph": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">你在看哪裡？</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">你無法逃離！</span>時，共鳴解放傷害加成提升15%，持續10秒。</div>",
+      "name": "勝利讓掌聲喝彩"
+    },
+    "SequenceNode6TotheBrightestFlamingStar": {
+      "details": "<div>·共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意·極</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光歡酣於火</span>、變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">你無法逃離！</span>攻擊造成傷害時忽視目標30%防禦。<br>·施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">凶噬</span>命中目標時，回復100點【狼焰】，每20秒可觸發一次。<br>·共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意·極</span>，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意·極</span>不需要處於<span style=\"color:#ffd12f;\" class=\"font-bold\">賽點沸騰</span>狀態。<br>·施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">你無法逃離！</span>不再結束<span style=\"color:#ffd12f;\" class=\"font-bold\">追獵</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光</span>效果。</div>",
+      "name": "致那最閃耀的焰星"
+    }
+  },
+  "name": "露帕",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多4段的連續攻擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br>·在普攻第3段後，恰當時機短按普攻，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第1段</span><br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">星滅</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">圍獵</span>或共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">凶噬</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。<br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br><br><span class=\"Title\">重擊·狼咬</span></span><br>露帕【狼焰】達到50點時，施放的<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>將替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">狼咬</span>，消耗耐力攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br>·無法回復【狼焰】，施放時消耗50點【狼焰】，獲得1點【狼魂】。<br><br><span class=\"Title\">重擊·銳爪</span></span><br>露帕【狼焰】達到50點時且持有1點【狼魂】，施放的<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>將替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">銳爪</span>，消耗耐力攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·焰襲</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·狼咬</span>後，若露帕【狼焰】達到50點時且持有1點【狼魂】，一定時間內可以短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·銳爪</span>。<br>·無法回復【狼焰】，施放時消耗50點【狼焰】，獲得1點【狼魂】。<br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行最多3段空中攻擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>的連擊段數不會被重置。<br><br><span class=\"Title\">空中攻擊·焰襲</span></span><br>露帕【狼焰】達到50時，施放的<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第3段</span>將替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·焰襲</span>，消耗耐力攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為重擊傷害。<br>·無法回復【狼焰】，施放時消耗50點【狼焰】，獲得1點【狼魂】。<br><br><span class=\"Title\">空中下落攻擊</span></span><br>在空中長按普攻，消耗耐力進行空中下落攻擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中下落攻擊</span>後一定時間內，可以短按普攻施放<span style=\"color:#ffd12f;\" class=\"font-bold\">星滅</span>。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第3段</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·焰襲</span>期間，若施放<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>，則在一定時間內可以短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>消耗耐力施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中下落攻擊</span>。<br><br><span class=\"Title\">普攻·星滅</span></span><br>攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br><br><span class=\"Title\">閃避反擊</span></span><br>成功閃避後一定時間內短按普攻，將會攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。</div>",
+      "name": "常態攻擊: 燃星"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">燃旗</span></span><br>露帕在進行以下操作時，攻擊提升12%，持續8秒。<br>·施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">凶噬</span>期間。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·狼咬</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·銳爪</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·焰襲</span>期間。<br>·施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光歡酣於火</span>期間。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意·極</span>期間。<br><br><span class=\"Title\">共鳴技能·狼舞的決意</span></span><br>【狼魂】達到2點時，共鳴技能替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意</span>。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意</span>時，消耗所有【狼魂】，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為共鳴解放傷害。<br>可在低空中施放。<br><br><span class=\"Title\">共鳴技能·狼舞的決意·極</span></span><br>【狼魂】達到2點且處於<span style=\"color:#ffd12f;\" class=\"font-bold\">賽點沸騰</span>狀態時，共鳴技能替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意·極</span>。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意·極</span>時，消耗所有【狼魂】，並失去<span style=\"color:#ffd12f;\" class=\"font-bold\">賽點沸騰</span>狀態，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為共鳴解放傷害。<br>可在低空中施放。<br><br><span class=\"Title\">共鳴技能·此刻，讓火焰延燃賽場</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞的決意·極</span>時的8秒內，若切換至其他角色，露帕會停留在場上，當隊友施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>時，會協助隊友進行攻擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為共鳴技能傷害，最多可觸發1次。<br><br><span class=\"Title\">【狼焰】獲取規則</span></span><br>【狼焰】上限100點<br>常態攻擊命中目標時，回復【狼焰】。<br>共鳴技能施放期間，回復【狼焰】。<br>共鳴解放施放時，回復【狼焰】。<br><br><span class=\"Title\">【狼魂】獲取規則</span></span><br>【狼魂】上限2點<br>【狼魂】持續10秒，重複獲得時刷新時間，持續時間結束後，每點未消耗的【狼魂】返還50點【狼焰】。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·狼咬</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·銳爪</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·焰襲</span>時，獲得1點。</div>",
+      "name": "共鳴回路: 焰狼宣告"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">你在看哪裡？</span>後，可以短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第3段</span>。<br><br><span class=\"Title\">你無法逃離！</span></span><br>當露帕處於<span style=\"color:#ffd12f;\" class=\"font-bold\">追殺狀態</span>時，下一次變奏技能替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">你無法逃離！</span>。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">你無法逃離！</span>時，清除隊伍中所有角色<span style=\"color:#ffd12f;\" class=\"font-bold\">追獵</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光</span>效果，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為共鳴解放傷害。</div>",
+      "name": "變奏技能: 你在看哪裡？"
+    },
+    "liberationAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，施放時清除所有【狼魂】，並回復100點【狼焰】，一定時間內短按普攻或共鳴技能可以施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">破敵</span>。<br>可在低空中施放。<br>施放該技能時，露帕將強化自身和隊友，35秒內：<br>·隊伍中的角色獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">追獵</span>效果。<br>·若隊伍中登場角色處於受擊或被擊飛狀態中，將會立刻自動脫離受擊狀態或被擊飛狀態，若此時處於地面則視為閃避成功。該效果最多可觸發3次。<br><br><span class=\"Title\">追獵</span></span><br>持有<span style=\"color:#ffd12f;\" class=\"font-bold\">追獵</span>的角色攻擊提升6%，且攻擊怒濤級或海嘯級目標時熱熔傷害加成提升10%，無法疊加。若隊伍中的熱熔屬性角色達到3名時，攻擊怒濤級或海嘯級目標時的熱熔傷害加成效果額外增加10%。隊伍中登場角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>時，會強化追獵效果，隊伍中的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">追獵</span>的攻擊提升效果額外增加6%，上限為18%。<br>露帕<span style=\"color:#ffd12f;\" class=\"font-bold\">追獵</span>效果達到上限後，在<span style=\"color:#ffd12f;\" class=\"font-bold\">追獵</span>持續時間內，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">追殺狀態</span>，可施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">你無法逃離！</span>。同一個<span style=\"color:#ffd12f;\" class=\"font-bold\">追獵</span>僅可進入一次<span style=\"color:#ffd12f;\" class=\"font-bold\">追殺狀態</span>。<br><br><span class=\"Title\">共鳴技能·破敵</span></span><br>消耗所有【狼焰】，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">破敵</span>時，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">賽點沸騰</span>狀態。<br><br><span class=\"Title\">賽點沸騰</span></span><br>常態攻擊命中時獲取【狼焰】效率提升500%，且無法施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">圍獵</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">凶噬</span>。</div>",
+      "name": "共鳴解放: 榮光歡酣於火"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色熱熔傷害加深20%，普攻傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。</div>",
+      "name": "延奏技能: 搭檔啊，與我並肩"
+    },
+    "skillAttacks": {
+      "description": "<div>露帕向目標投擲焰旗，施放期間回復15點【狼焰】，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，並<span style=\"color:#ffd12f;\" class=\"font-bold\">標記</span>目標，持續8秒。在施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">圍獵</span>後的一定時間內，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">凶噬</span>。<br>可在低空中施放。<br>·長按共鳴技能，露帕會躍向空中，一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第1段</span>。<br><br><span class=\"Title\">共鳴技能·凶噬</span></span><br>露帕追擊目標，施放期間回復15點【狼焰】，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，並對<span style=\"color:#ffd12f;\" class=\"font-bold\">標記</span>的目標傷害倍率提升50%。若一定時間內沒有施放共鳴技能凶噬或者切換至其他角色，則技能進入冷卻狀態。<br>可在低空中施放。</div>",
+      "name": "共鳴技能: 圍獵"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·長刃"
+    }
+  }
+}

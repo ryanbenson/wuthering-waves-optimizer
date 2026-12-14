@@ -1,0 +1,99 @@
+{
+  "attacks": {
+    "AbsoluteFullnessDMG": "SCH von Absolute Fülle",
+    "AbsoluteFullnessHealing": "Heilung von Absolute Fülle",
+    "ArcBeyondtheEdgeDMG": "SCH von Überzug",
+    "ArcBeyondtheEdgeHealing": "Heilung von Überzug",
+    "ClosingRefrainDMG": "SCH vom Schlussrefrain",
+    "EnhancedArcBeyondtheEdgeDMG": "SCH von verstärktem Überzug",
+    "EnhancedMoonbowBasicAttack1DMG": "SCH der verstärkten Phase 1 von Mondbogen: Standardangriff",
+    "EnhancedMoonbowBasicAttack2DMG": "SCH der verstärkten Phase 2 von Mondbogen: Standardangriff",
+    "EnhancedMoonbowBasicAttack3DMG": "SCH der verstärkten Phase 3 von Mondbogen: Standardangriff",
+    "EnhancedMoonbowDodgeCounterDMG": "SCH von verstärktem Mondbogen: Ausweichangriff",
+    "FluxMoonbowDMG": "SCH von Flux: Mondbogen",
+    "FluxMoonringDMG": "SCH von Flux: Mondring",
+    "FullMoonDomainHealing": "Heilung der Vollmond-Domäne",
+    "MidairAttack": "Luftangriff",
+    "MoonbowBasicAttack1DMG": "SCH der Phase 1 von Mondbogen: Standardangriff",
+    "MoonbowBasicAttack1Healing": "Heilung der Phase 1 von Mondbogen: Standardangriff",
+    "MoonbowBasicAttack2DMG": "SCH der Phase 2 von Mondbogen: Standardangriff",
+    "MoonbowBasicAttack2Healing": "Heilung der Phase 2 von Mondbogen: Standardangriff",
+    "MoonbowBasicAttack3DMG": "SCH der Phase 3 von Mondbogen: Standardangriff",
+    "MoonbowBasicAttack3Healing": "Heilung der Phase 3 von Mondbogen: Standardangriff",
+    "MoonbowDodgeCounterDMG": "SCH von Ausweichangriff",
+    "MoonbowDodgeCounterHealing": "Heilung von Mondbogen: Ausweichangriff",
+    "MoonringBasicAttack1DMG": "SCH der Phase 1 von Mondring: Standardangriff",
+    "MoonringBasicAttack2DMG": "SCH der Phase 2 von Mondring: Standardangriff",
+    "MoonringBasicAttack3DMG": "SCH der Phase 3 von Mondring: Standardangriff",
+    "MoonringDodgeCounter": "SCH von Mondring: Ausweichangriff",
+    "PulseofOriginsDMG": "SCH von Puls des Ursprungs",
+    "UnfinishedRefrainDMG": "SCH von Unvollendeter Refrain"
+  },
+  "buffs": {
+    "InherentSkillDerivation": {
+      "details": "<div>Wirkt Iuno Intro-Skill oder Resonanzbefreiung, erhält sie sofort 5 Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Segen des schwindenden Lichts</span>.</div>",
+      "name": "Angeborener Skill: Abwandlung"
+    },
+    "InherentSkillWaxingAscent": {
+      "details": "<div>Jedes Mal, wenn Iuno Standardangriff, Schweren Angriff, Ausweichangriff, Resonanzskill, Resonanzbefreiung oder Intro-Skill wirkt, erhält sie 1 Schild, der 15 Sekunden anhält und 32% ihres ANG entspricht. Dieser Schild wird beim Resonatorwechsel nicht übertragen.</div>",
+      "name": "Angeborener Skill: Zunehmender Aufstieg"
+    }
+  },
+  "chains": {
+    "SequenceNode1WaxorWaneAllGildtheBough": {
+      "details": "<div>Wenn Iuno sich im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase</span> befindet, erhöht sich ihr ANG um 40%.<br>Befindet sich Iuno in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Vollmond-Domäne</span>, erhält sie jede Sekunde 1 Pkt. Resonanzenergie.<br>Beim Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Überzug</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Absolute Fülle</span> ist Iuno immun gegen Unterbrechungen.</div>",
+      "name": "Wachsen oder Schwinden, alles schmückt den Zweig"
+    },
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>Erreicht <span style=\"color:#ffd12f;\" class=\"font-bold\">Segen des schwindenden Lichts</span> eines Resonators im Team 10 Stapel, verursacht er zusätzlich 40% mehr Schaden.</div>",
+      "name": "Tag oder Nacht, es sei ewig"
+    },
+    "SequenceNode3IDrinkDeepofTheirForgetting": {
+      "details": "<div>Befindet sich Iuno im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase</span>, erhöht sich der Schaden von <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondbogen: Standardangriff</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Überzug</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondbogen: Ausweichangriff</span> um 65%.<br>Für kurze Zeit nach dem Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondbogen: Standardangriff</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondbogen: Ausweichangriff</span> setzt das Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Überzug</span> die Kombo von <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondbogen: Standardangriff</span> nicht zurück.</div>",
+      "name": "Ich trinke tief von ihrem Vergessen"
+    },
+    "SequenceNode4RainySeasonDwellinMyEyes": {
+      "details": "<div>Das Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Absolute Fülle</span> gewährt jeden Resonator im Team einen Schild in Höhe von 160% von Iunos ANG. Dieser Schild hält 30 Sek. und zählt separat für jeden Resonator.</div>",
+      "name": "Regenzeit wohnt in meinen Augen"
+    },
+    "SequenceNode5AThousandFutileGlimpses": {
+      "details": "<div>Iuno erhält einen Bonus von 20% auf Resonanzbefreiungs-SCH.</div>",
+      "name": "Tausend vergebliche Blicke"
+    },
+    "SequenceNode6IAmtheConstantintheChaos": {
+      "details": "<div>Der Schadensmultiplikator von <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Absolute Fülle</span> erhöht sich um 1600%.<br>Beim Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Absolute Fülle</span> kehrt Iuno in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase: Neumond</span> zurück und erhält 100 Pkt. <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentienz</span>. Dabei wird die Abklingzeit von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Überzug</span> zurückgesetzt.</div>",
+      "name": "Ich bin die Konstante im Chaos"
+    }
+  },
+  "name": "Iuno",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Mondring: Standardangriff</span></span><br>Führt bis zu 3 Angriffe mit dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondring</span> aus, die <span style=\"color:#c7ffed\";>Aero-SCH</span> verursachen.</span><br><br><span class=\"Title\">Luftangriff</span></span><br>Verbraucht Ausdauer und führt einen Sturzangriff aus, der <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.</span><br><br><span class=\"Title\">Mondring: Ausweichangriff</span></span><br>Verwende kurz nach einem erfolgreichen Ausweichen den Standardangriff, um mit dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondring</span> anzugreifen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zuzufügen.<br>Drückst du kurz nach dem Mondring: Ausweichangriff den Standardangriff, folgt die Phase 3 von Mondring: Standardangriff.<br><br><span class=\"Title\">Mondbogen: Standardangriff</span></span><br>Iuno kann <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff - Flux: Mondring</span> wirken, um in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase: Neumond</span> einzutreten, in dem Iuno mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondbogen</span> angreift.<br>Iuno führt mit dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondbogen</span> bis zu 3 aufeinanderfolgende Angriffe aus und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span> (gilt als Resonanzbefreungs-SCH). Kann auch in der Luft ausgeführt werden.<br><br><span class=\"Title\">Mondbogen: Ausweichangriff</span></span><br>Setze im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase: Neumond</span> kurz nach einem erfolgreichen Ausweichen den Standardangriff ein, um mit dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondbogen</span> anzugreifen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen (gilt als Resonanzbefreiungs-SCH).<br>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase: Neumond</span>: Drücke kurz nach <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondbogen: Ausweichangriff</span> den Standardangriff, um Phase 3 von Mondbogen: Standardangriff auszuführen.<br>Kann auch in der Luft ausgeführt werden.</div>",
+      "name": "Normaler Angriff: Mondschritte"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Mondphase</span></span><br>Durch das Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Schlussrefrain</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzbefreiung</span> kann Iuno in den Zustand Mondphase eintreten. <br>Mondphase besteht aus <span style=\"color:#ffd12f;\" class=\"font-bold\">Halbmond</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Neumond</span>. Standardmäßig betritt sie den <span style=\"color:#ffd12f;\" class=\"font-bold\">Halbmond</span>.<br>Iuno kann durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Flux</span> zwischen den beiden Zuständen wechseln.<br>Im Zustand Mondphase wird ihr Sprung durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Flux</span> ersetzt. In diesem Zustand kann Iuno in der Luft keine Ausdauer wiederherstellen.<br>Iuno tritt bei der Bewegung in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Meandrieren</span> ein, bewegt sich auf einzigartige Weise und verbraucht in der Luft fortlaufend Ausdauer.<br>Der Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase</span> endet, wenn bestimmte Interaktionen oder Ausstattung ausgelöst werden, oder wenn du die Sprungtaste gedrückt hältst.<br><br><span class=\"Title\">Mondphase: Halbmond</span></span><br>Iuno greift mit dem Mondring an und stellt beim Treffer <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentienz</span> wieder her.<br>Iuno kann <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff - Flux: Mondbogen</span> wirken, um <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen (gilt als Resonanzbefreiungs-SCH) und in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase: Neumond</span> einzutreten.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff - Flux: Mondbogen</span> kann in der Luft ausgeführt werden.<br><br><span class=\"Title\">Mondphase: Neumond</span></span><br>Iuno greift mit dem Mondbogen an. Während dieses Zustands können <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondbogen: Standardangriff</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Überzug</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondbogen:  Ausweichangriff</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentienz</span> verbrauchen, um den Schadensmultiplikator des Angriffs zu erhöhen, zusätzliche Concerto-Energie wiederherzustellen und nahegelegene Resonatoren im Team zu heilen.<br>Iuno kann <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff - Flux: Mondring</span> wirken, um <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen (gilt als Resonanzbefreiungs-SCH) und in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase: Halbmond</span> einzutreten.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff - Flux: Mondring</span> kann in der Luft ausgeführt werden.<br><br><span class=\"Title\">Schwerer Angriff - Absolute Fülle</span></span><br>Ist Iunos <span style=\"color:#ffd12f;\" class=\"font-bold\">Concerto-Energie</span> voll, wird ihr Schwerer Angriff durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolute Fülle</span> ersetzt.<br>Beim Wirken von Absolute Fülle verlässt Iuno den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase</span>, stellt dabei LP für alle nahegelegenen Resonatoren im Team wieder her und fügt nahegelegenen Gegnern <span style=\"color:#c7ffed\";>Aero-SCH</span> zu (gilt als Resonanzbefreiungs-SCH). An Iunos Position entsteht eine <span style=\"color:#ffd12f;\" class=\"font-bold\">Vollmond-Domäne</span>. Dieser Effekt kann einmal alle 25 Sek. ausgelöst werden.<br>Kann in der Luft gewirkt werden.<br><br><span class=\"Title\">Vollmond-Domäne</span></span><br>Resonatoren innerhalb der Domäne regenerieren periodisch LP und Ausdauer.<br>Zudem wird dem aktiven Resonator ein Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Segen des schwindenden Lichts</span> gewährt, wenn er innerhalb der Domäne einen Schild erhält. Dieser Effekt kann alle 0,5 Sekunden einmal ausgelöst werden.<br><br><span class=\"Title\">Segen des schwindenden Lichts</span></span><br>Der Resonator mit diesem Buff verursacht 10 Sek. lang 4 % mehr Schaden. Stapelbar bis zu 10-fach. Das Erwerben neuer Stapel erneuert die Dauer. Dieser Effekt endet vorzeitig, wenn er ausgewechselt wird.<br><br><span class=\"Title\">Sentienz</span></span><br>Iuno kann bis zu 100 Pkt. Sentienz halten.<br>Das Wirken von Intro-Skill gewährt Iuno 40 Pkt. <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentienz</span>.<br>Das Wirken von Resonanzbefreiung gewährt Iuno 60 Pkt. <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentienz</span>.<br>Das Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Schlussrefrain</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Unvollendeter Refrain</span> gewährt Iuno 25 Pkt. <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentienz</span>. <br>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase</span> gewähren Mondring: Standardangriff, Mondring: Ausweichangriff und Luftangriff beim Treffer <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentienz</span>.</div>",
+      "name": "Kraftkreislauf: Ebbe und Flut"
+    },
+    "introAttacks": {
+      "description": "<div>Verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>.</div>",
+      "name": "Intro-Skill: Erleuchtete Manifestation"
+    },
+    "liberationAttacks": {
+      "description": "<div>Verursacht <span style=\"color:#c7ffed\";>Aero-Schaden</span> und tritt in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase</span> ein.<br>Kann in der Luft ausgeführt werden.</div>",
+      "name": "Resonanzbefreiung: Unter Mondgezeiten"
+    },
+    "outroAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht 100% <span style=\"color:#c7ffed\";>Aero-SCH.</span><br>Der als Nächstes eingewechselte Resonator erhält 50% Schwerer Angriff-SCH-Bonus für 14 Sek. Dieser Effekt endet vorzeitig, wenn er ausgewechselt wird.<br>Das Wirken des Outro-Skills während <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Absolute Fülle</span> unterbricht den Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Absolute Fülle</span> nicht, und der Outro-Skill-Effekt tritt dennoch ein.</div>",
+      "name": "Outro-Skill: Von Düsternis zu Glanz"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Puls des Ursprungs</span></span><br>Iuno stößt vor und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>.<br><br><span class=\"Title\">Schlussrefrain</span></span><br>Befindet sich Iuno nicht im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase</span>, wird ihr Resonanzskill nach dem Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondring: Phase 3 des Standardangriffs</span>, dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> oder dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Puls des Ursprungs</span> für 5 Sekunden durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Schlussrefrain</span> ersetzt.<br>Beim Wirken von Schlussrefrain führt Iuno mehrere Angriffe aus, die <span style=\"color:#c7ffed\";>Aero-SCH</span> verursachen, und tritt in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase</span> ein.<br><br><span class=\"Title\">Unvollendeter Refrain</span></span><br>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase: Halbmond</span> ersetzt <span style=\"color:#ffd12f;\" class=\"font-bold\">Unvollendeter Refrain</span> den Resonanzskill.<br>Beim Wirken von Unvollendeter Refrain führt Iuno mehrere Angriffe aus, die <span style=\"color:#c7ffed\";>Aero-SCH</span> verursachen. Unvollendeter Refrain und Schlussrefrain teilen sich eine Abklingzeit.<br><br><span class=\"Title\">Überzug</span></span><br>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Mondphase: Neumond</span> ersetzt <span style=\"color:#ffd12f;\" class=\"font-bold\">Überzug</span> den Resonanzskill und verfügt standardmäßig über 2 Aufladungen.<br>Beim Wirken von Überzug verschiebt sich Iunos Position und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span> (gilt als Resonanzbefreiungs-SCH).<br>In Kombination mit einer Richtungsangabe wird die Verschiebungsentfernung verlängert. Sollte Iuno getroffen oder in die Luft geschleudert werden, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Überzug</span> aktivieren, um sie sofort aus diesem Zustand zu befreien.<br>Kann in der Luft ausgeführt werden.</div>",
+      "name": "Resonanzskill: Fuge der Voraussicht"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Armpanzerung"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "attacks": {
+    "AerialAttackDMG": "Daño de ATQ aéreo",
+    "BasicAttackStage1DMG": "Daño de 1.ª etapa",
+    "BasicAttackStage2DMG": "Daño de 2.ª etapa",
+    "BasicAttackStage4DMG": "Daño de 4.ª etapa",
+    "DodgeCounterattackDMG": "Daño de Contraataque evasivo",
+    "HeavyAttackDMG": "Daño de ATQ cargado"
+  },
+  "buffs": {
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "<div>Al lanzar la Habilidad Outro, la Utilidad del personaje entrante se reemplazará por la Caja Peculiar.<br> </span><br><br><span class=\"Title\">Caja Peculiar</span></span><br>· Al activarla, atrae a los objetivos cercanos hacia su centro e inflige 100 de <span style=\"color:#fcc4db;\">Daño Destrucción</span>. Esta habilidad se considera una Habilidad de Eco que inflige daño de Utilidad.<br>· Permanece activa durante 14 s. Si cambias de personaje, desaparecerá.</div>",
+      "name": "Habilidad inherente: Caja de gravedad infinita"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhenShadowsEngulftheHull": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Truco acrobático</span>, restaura 100 de Imaginación y 10 de Energía de Concierto adicionales.<br>El Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasía real</span> es ininterrumpible.</div>",
+      "name": "Cuando las sombras envuelven el casco"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>Al usar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasía real</span>, la Bonif. de Daño Destrucción de todo el equipo aumenta un 10% durante 30 s, acumulándose hasta 3 vez. Al alcanzar el máximo de acumulaciones, esta bonificación aumenta un 10% durante 30 s.</div>",
+      "name": "Cuando brilla la Luceanita"
+    },
+    "SequenceNode3WhentheHeartSeesandHandsFeel": {
+      "details": "<div>Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Venga, Perri!</span>, Roccia obtiene un 10% de Prob. CRIT y un 30% de Daño CRIT adicionales durante 15 s.</div>",
+      "name": "Cuando el corazón ve y las manos sienten"
+    },
+    "SequenceNode4WhenWondersGatherintheBox": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Truco acrobático</span>, el multiplicador de daño del Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasía real</span> aumenta un 60% durante 12 s.</div>",
+      "name": "Cuando las maravillas se reúnen en la caja"
+    },
+    "SequenceNode5WhenDreamsAreRebornonStage": {
+      "details": "<div>Aumenta un 20% el multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Comedia improvisada!</span> y un 80% el del <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span>.</div>",
+      "name": "Cuando los sueños renacen en el escenario"
+    },
+    "SequenceNode6WhentheGoldenWingsFly": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Comedia improvisada!</span>, se aplican los siguientes efectos durante 12 s:<br>· El Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasía real</span> ignora un 60% de la DEF de los enemigos.<br>· Al aterrizar tras el 3.º Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasía real</span>, Roccia se eleva y entra en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta de fantasía</span>. Al usar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, realiza el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Recreación de la realidad</span>, un <span style=\"color:#ffd12f;\" class=\"font-bold\">ataque ininterrumpible</span> que inflige un daño equivalente al 100% del daño del 3.º Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasía real</span>, considerado daño de Ataque cargado.<br>· Al aterrizar tras el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Recreación de la realidad</span>, Roccia se eleva y entra en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta de fantasía</span>. <span style=\"color:#ffd12f;\" class=\"font-bold\">Este ataque</span> solo puede realizarse mientras estás en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta de fantasía</span>.</div>",
+      "name": "Cuando vuelan las alas doradas"
+    }
+  },
+  "name": "Roccia",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 4 ataques consecutivos que infligen <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Consume resistencia para atacar al objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>. Si la Imaginación es igual o superior a 100 puntos al impactar, Roccia se eleva y entra en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta de fantasía</span>. Mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para cargarlo; cuanto más tiempo cargues, más Imaginación obtendrás. Si sueltas el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> durante la carga, o al alcanzar el tiempo máximo, se ejecutará automáticamente un Ataque cargado.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar un Ataque descendente, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Tras una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión exitosa</span>, pulsa rápidamente el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para atacar al objetivo e infligir <span style=\"color:#fcc4db;\">Daño Destrucción</span>.</div>",
+      "name": "Ataque normal: Cuidado Perri"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Tormenta de fantasía</span></span><br>· Cuando Roccia está en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta de fantasía</span> con al menos 100 de Imaginación, {Cus:Ipt,Touch=toca PC=pulsa Gamepad=pulsa} el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para consumir 100 de Imaginación y lanzar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasía real</span>.<br>· Roccia abandona el estado si toca el suelo o sale del campo.<br> </span><br><br><span class=\"Title\">Ataque básico: Fantasía real</span></span><br>· Realiza hasta 3 ataques consecutivos que infligen <span style=\"color:#fcc4db;\">Daño Destrucción</span>, considerado daño de Ataque cargado. Al aterrizar tras el 1.º o el 2.º ataque, si la Imaginación supera 100, Roccia se eleva y entra en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta de fantasía</span>.<br> </span><br><br><span class=\"Title\">Imaginación</span></span><br>· Roccia puede acumular hasta 300 de Imaginación.<br>· Obtén Imaginación al infligir daño con ataques normales.<br>· Mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para generar Imaginación.<br>· Obtén 100 de Imaginación al usar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Truco acrobático</span>.<br>· Obtén 100 de Imaginación al activar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Venga, Perri!</span>.</div>",
+      "name": "Circuito del Forte: Una maestra se prepara"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo e inflige <span style=\"color:#fcc4db;\">Daño Destrucción</span>. Usa el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> inmediatamente después para desatar el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span>.</div>",
+      "name": "Habilidad Intro: ¡Venga, Perri!"
+    },
+    "liberationAttacks": {
+      "description": "<div>¡Es la hora de Comedia improvisada de Roccia! Inflige <span style=\"color:#fcc4db;\">Daño Destrucción</span> al objetivo, considerado daño de Ataque cargado. Por cada 0.1% de Prob. CRIT de Roccia que exceda el 50%, esta habilidad aumenta el ATQ de todo el equipo en 1 durante 30 s, con un máximo acumulable de 200.</div>",
+      "name": "Liberación de resonancia: ¡Comedia improvisada!"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene su Daño Destrucción amplificado en un 20% y el daño de Ataque básico amplificado en un 25% durante 14 s o hasta cambiar de personaje.</div>",
+      "name": "Habilidad Outro: ¡Un aplauso por favor!"
+    },
+    "skillAttacks": {
+      "description": "<div>Roccia materializa su creatividad, atrayendo a los objetivos cercanos e infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>. Luego, se eleva y entra en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta de fantasía</span>.</div>",
+      "name": "Habilidad de resonancia: Truco acrobático"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Brazales"
+    }
+  }
+}

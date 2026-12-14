@@ -101,9 +101,9 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onMounted, watch } from "vue";
 import { storeToRefs } from "pinia";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import { useCharacterStore } from "../stores/character";
 import AppRichSelect from "./AppRichSelect.vue";
 import { buildSimpleSelectOptions } from "../utils/richSelectOptions";
@@ -158,14 +158,14 @@ const { characters } = storeToRefs(characterStore);
 const { setCharacterData } = characterStore;
 
 const displayBuffName = computed(() =>
-  getCharacterRosterDisplayName(props.name ?? ""),
+  characterDisplayName(props.name ?? ""),
 );
 
 const displayModifierBasedOn = computed(() => {
   if (props.modifierBasedOn == null) {
     return "";
   }
-  return getCharacterRosterDisplayName(props.modifierBasedOn);
+  return characterDisplayName(props.modifierBasedOn);
 });
 
 const currentCharacter = computed(

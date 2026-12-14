@@ -38,12 +38,12 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { ref, computed } from "vue";
 import { subStats, getReadableSubStatLabel } from "../echoes/stats";
 import { clampSubstatWeight } from "../echoes/rating";
 import { useSettingsStore } from "../stores/settings";
 import { useCharacterStore } from "../stores/character";
-import { getCharacterRosterDisplayName } from "../characters/characters.ts";
 import { useConfirm } from "../composables/useConfirm";
 import Range from "./input/Range.vue";
 import AppModal from "./AppModal.vue";
@@ -80,7 +80,7 @@ const { confirm } = useConfirm();
 async function handleReset() {
   const what =
     mode.value === "character" && characterId.value
-      ? `${getCharacterRosterDisplayName(characterId.value)}'s substat priorities`
+      ? `${characterDisplayName(characterId.value)}'s substat priorities`
       : "the Echo Rating weights";
   const confirmed = await confirm(`Reset ${what} to default? Your custom weights will be lost.`, {
     title: "Reset to default",

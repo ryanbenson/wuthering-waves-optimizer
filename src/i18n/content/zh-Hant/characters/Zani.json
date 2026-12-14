@@ -1,0 +1,89 @@
+{
+  "attacks": {
+    "BreakthroughDMG": "突破性進展傷害",
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "ForcibleRiposteDMG": "破襲反擊傷害",
+    "HeavyAttackDMG": "重擊傷害",
+    "HeavySlashDawningDMG": "重斬·將明傷害",
+    "HeavySlashDaybreakDMG": "重斬·破曉傷害",
+    "HeavySlashLightsmashDMG": "重斬·閃裂傷害",
+    "HeavySlashNightfallDMG": "重斬·終夜傷害",
+    "PinpointStrikeDMG": "精準反擊傷害",
+    "PlungingAttackDMG": "空中攻擊傷害",
+    "RekindleDMG": "重燃傷害",
+    "Stage1DMG": "第一段傷害",
+    "Stage2DMG": "第二段傷害",
+    "Stage3DMG": "第三段傷害",
+    "Stage4DMG": "第四段傷害",
+    "StandardDefenseProtocolDMG": "標準防衛預案傷害",
+    "TargetedActionDMG": "集中壓制傷害",
+    "TheLastStandDMG": "終絕將至之刻傷害"
+  },
+  "buffs": {
+    "InherentSkillFearNoPain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">準備架勢</span>期間，受到傷害降低40%。</div>",
+      "name": "固有技能: 無懼苦痛"
+    },
+    "InherentSkillQuickResponse": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">即刻執行</span>時，衍射傷害加成提升12%，持續14秒。</div>",
+      "name": "固有技能: 快速響應"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhentheAlarmClockRings": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">集中壓制</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">破襲反擊</span>時，衍射傷害加成提升50%，持續14秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·終夜</span>免疫打斷。</div>",
+      "name": "當清晨鬧鐘響起時"
+    },
+    "SequenceNode2StaleBreadWithEnergyDrink": {
+      "details": "<div>暴擊提升20%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">集中壓制</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">破襲反擊</span>倍率提升80%。</div>",
+      "name": "冷麵包配飲料"
+    },
+    "SequenceNode3EachDayANewCommute": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>時每消耗1點【焰光】，本次共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">終絕將至之刻</span>最後一段傷害倍率增加8%，最多增加1200%。</div>",
+      "name": "日復一日的通勤"
+    },
+    "SequenceNode4MoreEfficiencyLessDrama": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">即刻執行</span>時，隊伍中的角色攻擊提升20%，持續30秒。</div>",
+      "name": "高效節能主義者"
+    },
+    "SequenceNode5DeliveredInFullOnTime": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">重燃</span>倍率提升120%。</div>",
+      "name": "一切需求按時完成"
+    },
+    "SequenceNode6FirstThingsFirstClockOut": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·破曉</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·將明</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·終夜</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·閃裂</span>倍率提升40%。<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·終夜</span>命中時消耗的每點【焰光】額外增加倍率提升40%。<br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>時獲得以下效果：<br>·【焰光】低於70點時立即回復70點，<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>期間可觸發1次。<br>·進入<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span> 後8秒內受到致死傷害時不會倒下，最少保留1點生命值。</div>",
+      "name": "當務之急？下班！"
+    }
+  },
+  "name": "贊妮",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多4段的連續攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">第3段普攻</span>後恰當時機短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">突破性進展</span>，之後短按普攻可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第4段普攻</span>。<br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第3段普攻</span>。<br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第3段普攻</span>。<br><br><span class=\"Title\">閃避反擊</span></span><br>成功閃避後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。之後恰當時機短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">突破性進展</span>。</div>",
+      "name": "常態攻擊: 例行交涉"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">烈陽餘燼</span></span><br>贊妮處於編隊時，附近隊伍中的角色對目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>時，將立刻結算全部層數傷害並轉化為相同層數的【烈陽餘燼】。每次發生轉化，贊妮根據轉化層數汲取【焰光】。【烈陽餘燼】層數上限為60層，每層持續6秒。該層數可觸發「此間永駐之光」 合鳴效果。<br><br><span class=\"Title\">引燃明燈</span></span><br>贊妮處於<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>時，解鎖<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·破曉</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·將明</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·終夜</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·閃裂</span>，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此次傷害為重擊傷害，同時視為<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>傷害。<br>【焰光】不少於30點時，共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">標準防衛預案</span>替換為共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">引燃明燈</span>。<br>按住<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>可進入<span style=\"color:#ffd12f;\" class=\"font-bold\">準備架勢</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">準備架勢</span>期間免疫打斷，若切換至其他角色則提前退出。<span style=\"color:#ffd12f;\" class=\"font-bold\">準備架勢</span>期間一定時間內鬆開<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·破曉</span>並消耗【焰光】。<br>若進入<span style=\"color:#ffd12f;\" class=\"font-bold\">準備架勢</span>一定時間內受到敵方目標攻擊，此次傷害降低100%同時停滯周圍的目標，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·閃裂</span>並消耗【焰光】，額外削減其10%共振度。贊妮在2秒內受到傷害降低30%。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·閃裂</span>後，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·終夜</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·終夜</span>命中時可以消耗贊妮至多40點【焰光】，每消耗1點【焰光】，使本次<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·終夜</span>的傷害倍率額外增加。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第1段重斬·終夜</span>期間若被打斷，可繼續短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第2段重斬·終夜</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">準備架勢</span>一定時間後鬆開或持續時間結束直接施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·終夜</span>。<br>【焰光】不少於30點時，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·破曉</span>。進入<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>後，若立即施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，此次<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">引燃明燈</span>，若按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可進入<span style=\"color:#ffd12f;\" class=\"font-bold\">準備架勢</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·破曉</span>後若立即施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，可施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·將明</span>並消耗【焰光】。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·將明</span>後，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·終夜</span>。<br>成功閃避後，若此時<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>沒有替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·終夜</span>且【焰光】不少於30點，則一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重斬·閃裂</span>並消耗【焰光】。<br><br><span class=\"Title\">冗餘動能獲取規則</span></span><br>【冗餘動能】上限100點。<br>常態攻擊命中目標時，獲得【冗餘動能】。<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">即刻執行</span>時，獲得【冗餘動能】。<br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">標準防衛預案</span>時，獲得【冗餘動能】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">精準反擊</span>命中目標時，獲得【冗餘動能】。<br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>時，無法獲得【冗餘動能】。<br><br><span class=\"Title\">焰光獲取規則</span></span><br>贊妮未處於<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>時，【焰光】上限為100點。<br>贊妮處於<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>時，【焰光】上限為150點。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">集中壓制</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">破襲反擊</span>後，獲得10點【焰光】。<br>每1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>轉化為【烈陽餘燼】時，獲得5點【焰光】。<br>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">重燃</span>時，獲得50點【焰光】。</div>",
+      "name": "共鳴回路: 黯夜將明"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。</div>",
+      "name": "變奏技能: 即刻執行"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">重燃</span></span><br>造成<span style=\"color:#f8e56cff;\">衍射傷害</span>並進入<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>，【焰光】上限從100點提升為150點，立即獲得50點【焰光】。<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>期間，普攻倍率提升。<br><br><span class=\"Title\">終絕將至之刻</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>持續期間，【焰光】低於30點時，或<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>持續8秒後，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>替換為共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">終絕將至之刻</span>。<br>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">終絕將至之刻</span>造成<span style=\"color:#f8e56cff;\">衍射傷害</span>並退出<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>。</div>",
+      "name": "共鳴解放: 晨昏交替之時"
+    },
+    "outroAttacks": {
+      "description": "<div>攻擊目標，造成贊妮150%攻擊的<span style=\"color:#f8e56cff;\">衍射傷害</span>並清空其擁有的【烈陽餘燼】。造成傷害前目標每擁有1層【烈陽餘燼】受到該傷害提升10%，此次傷害同時視為<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>傷害。隊伍中除贊妮以外的角色對擁有【烈陽餘燼】的目標造成的衍射傷害加深20%，持續20秒。</div>",
+      "name": "延奏技能: 來日道標"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">標準防衛預案</span></span><br>攻擊目標造成<span style=\"color:#f8e56cff;\">衍射傷害</span>並進入格擋狀態，若切換至其他角色則提前退出。<br>一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可銜接<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>，命中時額外獲得10點【冗餘動能】，同時停滯目標。<br>若格擋期間受到敵方目標攻擊，此次傷害降低100%同時停滯周圍的目標，並施放<span style=\"color:#ffd12f;\" class=\"font-bold\">精準反擊</span>，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，額外削減其5%共振度。贊妮在2秒內受到傷害降低30%。<br><br><span class=\"Title\">危機處理預案</span></span><br>贊妮未進入<span style=\"color:#ffd12f;\" class=\"font-bold\">灼焰形態</span>且【冗餘動能】充滿時，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>替換為共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">危機處理預案</span>。<br>按住<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>可進入<span style=\"color:#ffd12f;\" class=\"font-bold\">準備架勢</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">準備架勢</span>期間免疫打斷，若切換至其他角色則提前退出。<span style=\"color:#ffd12f;\" class=\"font-bold\">準備架勢</span>期間鬆開<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>或持續時間結束後，消耗全部【冗餘動能】施放<span style=\"color:#ffd12f;\" class=\"font-bold\">集中壓制</span>造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此次傷害同時視為<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>傷害。<br>若進入<span style=\"color:#ffd12f;\" class=\"font-bold\">準備架勢</span>一定時間內受到敵方目標攻擊，此次傷害降低100%同時停滯周圍的目標，並消耗全部【冗餘動能】施放<span style=\"color:#ffd12f;\" class=\"font-bold\">破襲反擊</span>，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此次傷害同時視為<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>傷害。額外削減其5%共振度。贊妮在2秒內受到傷害降低30%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">集中壓制</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">破襲反擊</span>時，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">斬棘</span>狀態，對命中的目標附加1層【烈陽餘燼】。最後一段攻擊施放後自身獲得【焰光】。<br><br><span class=\"Title\">斬棘</span></span><br>自身直接造成的<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>傷害加深20%。</div>",
+      "name": "共鳴技能: 無眠守望"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·臂鎧"
+    }
+  }
+}

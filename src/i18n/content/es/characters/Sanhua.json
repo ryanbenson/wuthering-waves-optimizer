@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "FrigidLightDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "FrigidLightHeavyAttackDMG": "Daño de ATQ cargado",
+    "FrigidLightMidAirAttackDMG": "Daño de ATQ aéreo",
+    "FrigidLightStage1DMG": "Daño de 1.ª etapa",
+    "FrigidLightStage2DMG": "Daño de 2.ª etapa",
+    "FrigidLightStage3DMG": "Daño de 3.ª etapa",
+    "FrigidLightStage4DMG": "Daño de 4.ª etapa",
+    "FrigidLightStage5DMG": "Daño de 5.ª etapa"
+  },
+  "buffs": {
+    "InherentSkillAvalanche": {
+      "details": "<div>El daño infligido por el Circuito del Forte de Sanhua <span style=\"color:#ffd12f;\" class=\"font-bold\">Estallido de hielo</span> se incrementa en 20% durante 8 s después de lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">5.º Ataque básico</span>.</div>",
+      "name": "Habilidad inherente: Avalancha"
+    },
+    "InherentSkillCondensation": {
+      "details": "<div>El daño infligido por la Habilidad de resonancia de Sanhua se incrementa en un 20% durante 8 s después de lanzar su Habilidad Intro.</div>",
+      "name": "Habilidad inherente: Condensación"
+    }
+  },
+  "chains": {
+    "SequenceNode1SolitudesEmbrace": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">5.º Ataque básico</span> aumenta la Prob. CRIT de Sanhua en un 15% durante 10 s.</div>",
+      "name": "El abrazo de la soledad"
+    },
+    "SequenceNode2SnowyClarity": {
+      "details": "<div>El coste de Resistencia del Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Detonar</span> se reduce en 10. Cuando Sanhua lanza la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Escarcha eterna</span>, su Anti-interrupción se mejora durante 5 s.</div>",
+      "name": "Claridad nevada"
+    },
+    "SequenceNode3AnomalousVision": {
+      "details": "<div>El daño infligido por Sanhua se incrementa en 35% contra objetivos con PS por debajo de 70%.</div>",
+      "name": "Visión anómala"
+    },
+    "SequenceNode4BladeMastery": {
+      "details": "<div>Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista al glaciar</span> restaura 10 de Energía de resonancia.<br><br>El Daño del siguiente Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Detonar</span> dentro de 5 s se incrementa en 120%.</div>",
+      "name": "Dominio de la hoja"
+    },
+    "SequenceNode5UnravelingFate": {
+      "details": "<div>El Daño CRIT del Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Estallido de hielo</span> aumenta un 100%. Las Creaciones de Hielo (Espina de hielo, Prisma de hielo, y Glaciar) explotarán incluso si no son detonadas.</div>",
+      "name": "Destino desanudado"
+    },
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>Después de que un Prisma de hielo o un Glaciar es detonado, el ATQ de todos los personajes del equipo aumenta un 10% durante 20 s, acumulándose hasta 2 veces.</div>",
+      "name": "Resplandor del amanecer"
+    }
+  },
+  "name": "Sanhua",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Sanhua realiza hasta 5 ataques consecutivos, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Sanhua consume resistencia para lanzar ataques, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Sanhua consume resistencia para realizar un Ataque descendente en el aire, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.</div>",
+      "name": "Ataque normal: Luz Frígida"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque cargado: Detonar</span></span><br>Al mantener pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, el cursor puede moverse. Si el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> se libera cuando el cursor cae en el área de \"Congelación\", Sanhua lanzará un Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Detonar</span> para atacar al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>, considerado como daño de Ataque cargado.<br> </span><br><br><span class=\"Title\">Estallido de hielo</span></span><br>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Detonar</span> de Sanhua detona todas las \"Espinas de hielo\", \"Prismas de hielo\" y \"Glaciares\" dentro de su rango de ATQ, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>. El daño hecho por el Estallido de hielo se considera como daño de la Habilidad de resonancia.<br> </span><br><br><span class=\"Title\">Área de Congelación</span></span><br>El área de \"Congelación\" se expande con cada 1 de \"Claridad\". \"Claridad\" se acumula hasta 2 veces.<br>Sanhua obtiene 1 acumulación de \"Claridad\" al realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">5.º Ataque básico</span>.<br>Sanhua obtiene 1 acumulación de \"Claridad\" al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Espina fría</span>.<br>Sanhua obtiene 1 acumulación de \"Claridad\" al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Escarcha eterna</span>.<br>Sanhua obtiene 2 acumulaciones de \"Claridad\" al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista al glaciar</span>.<br>Al lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Detonar</span>, toda la \"Claridad\" se elimina.</div>",
+      "name": "Circuito del Forte: Claridad mental"
+    },
+    "introAttacks": {
+      "description": "<div>Sanhua balancea su espada hacia abajo y crea 1 Espina de hielo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.</div>",
+      "name": "Habilidad Intro: Espina Fría"
+    },
+    "liberationAttacks": {
+      "description": "<div>Inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span> y genera 1 Glaciar.</div>",
+      "name": "Liberación de resonancia: Vista al glaciar"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene su daño de Ataque básico amplificado en un 38% durante 14 s o hasta que se cambie.</div>",
+      "name": "Habilidad Outro: Nieve plateada"
+    },
+    "skillAttacks": {
+      "description": "<div>Inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span> y genera 1 Prisma de hielo.</div>",
+      "name": "Habilidad de resonancia: Escarcha eterna"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Espada"
+    }
+  }
+}

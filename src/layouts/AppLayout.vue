@@ -29,8 +29,12 @@ import ConfirmDialog from "../components/ConfirmDialog.vue";
 import AppUpdateBanner from "../components/AppUpdateBanner.vue";
 import GuideDrawer from "../components/guides/GuideDrawer.vue";
 import { useAgentPanel } from "../composables/useAgentPanel";
+import { useContentLanguageSync } from "../composables/useContentLanguage";
 // Loaded only for accounts that can use it, so everyone else downloads none of it (ADR 0065).
 const AgentPanel = defineAsyncComponent(() => import("../components/agent/AgentPanel.vue"));
+
+// Game text language (#783): loads the chosen language's names.
+useContentLanguageSync();
 const agentPanel = useAgentPanel();
 
 const route = useRoute();

@@ -689,6 +689,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import { displayDamage } from "../utils/numbers";
 import { getEchoData } from "../echoes";
@@ -737,7 +738,10 @@ const echoData = computed(() => {
 });
 const echoName = computed(() => echoData.value?.name ?? null);
 const echoDetails = computed(() => echoData.value?.details ?? null);
-const charName = computed(() => props.chosenChar?.value?.basic?.name ?? null);
+const charName = computed(() => {
+  const basic = props.chosenChar?.value?.basic;
+  return basic?.name ? characterDisplayName(props.character, basic.name) : null;
+});
 
 // Frame data first, then the typed duration (ADR 0048).
 function dpsReadings(rotation: { damageAggregation: any; duration: unknown; frameLength?: any }) {

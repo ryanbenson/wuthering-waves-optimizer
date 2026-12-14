@@ -1,0 +1,72 @@
+{
+  "attacks": {
+    "FeralGyrateStage1DMG": "狂態·搖光金獅舞第一段傷害",
+    "FeralGyrateStage2DMG": "狂態·搖光金獅舞第二段傷害",
+    "MajesticFistDodgeCounterDMG": "閃避反擊傷害",
+    "MajesticFistHeavyAttackDMG": "重擊傷害",
+    "MajesticFistMidAirAttackDMG": "空中攻擊傷害",
+    "MajesticFistStage1DMG": "第一段傷害",
+    "MajesticFistStage2DMG": "第二段傷害",
+    "MajesticFistStage3DMG": "第三段傷害",
+    "MajesticFistStage5DMG": "第五段傷害"
+  },
+  "buffs": {
+    "InherentSkillDiligentPractice": {
+      "details": "<div>在共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">行獅</span>狀態下，每次施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>後3秒內，下次共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">飛身式·翻山越澗</span>將額外造成1次<span style=\"color:#a2fbfc;\">冷凝傷害</span>，傷害為共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">飛身式·翻山越澗</span>的150%，此次傷害為共鳴技能傷害。</div>",
+      "name": "固有技能: 勤修苦練，鋸牙磨礪"
+    },
+    "InherentSkillLionsPride": {
+      "details": "<div>變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">出洞·睡獅蟄醒</span>的傷害提升50%。</div>",
+      "name": "固有技能: 獅班免掠，逢場避讓"
+    }
+  },
+  "chains": {
+    "SequenceNode3JawDroppingFeatsLoudandWide": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子奮迅</span>持續期間，凌陽的普攻傷害加成提升20%，共鳴技能傷害加成提升10%。</div>",
+      "name": "瞠目顧盼，其聲昂昂"
+    },
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>凌陽施放延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">留痕·踏雪點星</span>時，隊伍中的角色冷凝傷害加成提升20%，持續30秒。</div>",
+      "name": "一跳三叫，眾仙折腰"
+    },
+    "SequenceNode5SevenStarsShineSteppeduponHigh": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">奮進·獅子奮迅，俱足萬行</span>時，將額外造成凌陽200%攻擊的<span style=\"color:#a2fbfc;\">冷凝傷害</span>。</div>",
+      "name": "躡罡踏鬥，七星懸朗"
+    },
+    "SequenceNode6DemonsTrembleDivinePowerNigh": {
+      "details": "<div>處於共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">行獅</span>狀態時，凌陽每次施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">飛身式·翻山越澗</span>後3秒內，下1次普攻的普攻傷害加成提升100%。</div>",
+      "name": "神功蓋世，百鬼震惶"
+    }
+  },
+  "name": "凌陽",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多5段攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">普攻·崩拳·當頭咆哮</span></span><br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">驚躍·鬱怒追逃</span>後，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第5段</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">崩拳·當頭咆哮</span>，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。</div>",
+      "name": "常態攻擊: 常態·凜凜威風拳"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重擊·起勢·縱地金光</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>時，若滿【獅魂】，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">起勢·縱地金光</span>攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">空中攻擊·登樓·尾墜千斤</span></span><br>在自身【獅魂】未滿時，<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>後短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">登樓·尾墜千斤</span>攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">行獅</span></span><br>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">起勢·縱地金光</span>後，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">行獅</span>狀態；<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">出洞·睡獅蟄醒</span>或共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">奮進·獅子奮迅，俱足萬行</span>後，若滿【獅魂】，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可進入<span style=\"color:#ffd12f;\" class=\"font-bold\">行獅</span>狀態。在行獅狀態中：<br>·可在空中進行攻擊，若回到地面，施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">起勢·縱地金光</span>可再次回到空中；<br>·持續消耗【獅魂】，消耗完後將結束<span style=\"color:#ffd12f;\" class=\"font-bold\">行獅</span>狀態，<span style=\"color:#ffd12f;\" class=\"font-bold\">行獅</span>狀態可維持5秒；<br>·若同時處於共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子奮迅</span>狀態，【獅魂】消耗速率降低50%，<span style=\"color:#ffd12f;\" class=\"font-bold\">行獅</span>狀態最多可延長至10秒；<br>·凌陽的<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">狂態·搖光金獅舞</span>，進行最多2段的連續攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>；<br>·凌陽的<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>替換為共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">飛身式·翻山越澗</span>，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>；<br>·當【獅魂】消耗至10點以下時，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">凌雲式·腿打連環</span>攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>； 施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">凌雲式·腿打連環</span>後，可施放空中攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">登樓·尾墜千斤</span>；<br>·消耗【獅魂】時回復協奏能量。<br> </span><br><br><span class=\"Title\">獅魂的獲取規則</span></span><br>【獅魂】上限100點。<br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">驚躍·鬱怒追逃</span>時，回復【獅魂】。<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">出洞·睡獅蟄醒</span>時，回復【獅魂】。<br>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">奮進·獅子奮迅，俱足萬行</span>時，回復【獅魂】。</div>",
+      "name": "共鳴回路: 形神合一"
+    },
+    "introAttacks": {
+      "description": "<div>凌陽出場造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。</div>",
+      "name": "變奏技能: 出洞·睡獅蟄醒"
+    },
+    "liberationAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，並受到<span style=\"color:#ffd12f;\" class=\"font-bold\">獅子奮迅</span>祝福。<br> </span><br><br><span class=\"Title\">獅子奮迅</span></span><br>凌陽的<span style=\"color:#a2fbfc;\">冷凝傷害加成</span>提升50%。</div>",
+      "name": "共鳴解放: 奮進·獅子奮迅，俱足萬行"
+    },
+    "outroAttacks": {
+      "description": "<div>以技能目標為中心，釋放衝擊波，對範圍內的目標造成凌陽587.94%攻擊的<span style=\"color:#a2fbfc;\">冷凝傷害</span>。</div>",
+      "name": "延奏技能: 留痕·踏雪點星"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">衝掌·勢式相承</span></span><br>攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">驚躍·鬱怒追逃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">第3、4、5段普攻</span>或普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">崩拳·當頭咆哮</span>命中目標時，共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">衝掌·勢式相承</span>替換為共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">驚躍·鬱怒追逃</span>。<br>在普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">崩拳·當頭咆哮</span>後施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">驚躍·鬱怒追逃</span>，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第3段普攻</span>。<br> </span><br><br>凌陽的共鳴技能不會打斷普攻循環段數。</div>",
+      "name": "共鳴技能: 衝掌·勢式相承"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·臂鎧"
+    }
+  }
+}

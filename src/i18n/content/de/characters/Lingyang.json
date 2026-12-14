@@ -1,0 +1,72 @@
+{
+  "attacks": {
+    "FeralGyrateStage1DMG": "SCH der Phase 1 vom wilden Wirbel",
+    "FeralGyrateStage2DMG": "SCH der Phase 2 vom wilden Wirbel",
+    "MajesticFistDodgeCounterDMG": "Ausweichangriffsschaden",
+    "MajesticFistHeavyAttackDMG": "Schwerer Angriffsschaden",
+    "MajesticFistMidAirAttackDMG": "Luftangriffsschaden",
+    "MajesticFistStage1DMG": "SCH der Phase 1",
+    "MajesticFistStage2DMG": "SCH der Phase 2",
+    "MajesticFistStage3DMG": "SCH Phase 3",
+    "MajesticFistStage5DMG": "SCH Phase 5"
+  },
+  "buffs": {
+    "InherentSkillDiligentPractice": {
+      "details": "<div>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Schreitender Löwen</span> wird innerhalb von 3s nach jedem <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> der nächste <span style=\"color:#ffd12f;\" class=\"font-bold\">Bergwanderer</span> zusätzlichen <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursachen, der 150% vom Schaden <span style=\"color:#ffd12f;\" class=\"font-bold\">Bergwanderer</span> entspricht und als Resonanzskill-SCH gilt.</div>",
+      "name": "Angeborener Skill: Fleißige Übung"
+    },
+    "InherentSkillLionsPride": {
+      "details": "<div>Schaden des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Erwachen des Löwen</span> wird um 50% erhöht.</div>",
+      "name": "Angeborener Skill: Löwenstolz"
+    }
+  },
+  "chains": {
+    "SequenceNode3JawDroppingFeatsLoudandWide": {
+      "details": "<div>Während der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Löwenkraft</span> wird Lingyangs SCH-Bonus des Standardangriffs um 20% und SCH-Bonus des Resonanzskills um 10% erhöht.</div>",
+      "name": "Staunend und aufmerksam, mit stolzer Stimme"
+    },
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>Outro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Frostige Zeichen</span> erhöht den Glacio-SCH-Bonus aller Teammitglieder um 20% für 30s.</div>",
+      "name": "Ein Sprung, drei Schreie, die Götter verneigen sich"
+    },
+    "SequenceNode5SevenStarsShineSteppeduponHigh": {
+      "details": "<div>Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Streben: Löwenkraft</span> verursacht zusätzlich <span style=\"color:#a2fbfc;\">Glacio-SCH</span> in Höhe von 200% von Lingyangs ANG.</div>",
+      "name": "Auf den Sternenpfaden, unter dem Siebten Himmel"
+    },
+    "SequenceNode6DemonsTrembleDivinePowerNigh": {
+      "details": "<div>Im Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Schreitender Löwe</span>, in den ersten 3s nach jedem Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Bergwanderer</span>, wird SCH-Bonus für Lingyangs nächsten Standardangriff um 100% erhöht.</div>",
+      "name": "Überragende Fähigkeiten, Furcht unter den Dämonen"
+    }
+  },
+  "name": "Lingyang",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Lingyang führt bis zu 5 aufeinanderfolgende Angriffe aus und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>.<br> </span><br><br><span class=\"Title\">Standardangriff: Wilde Brüller</span></span><br>Nach dem Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Wütende Schläge</span> wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff Phase 5</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Wilde Brüller</span> ersetzt, die <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Lingyang verbraucht Ausdauer, um das Ziel anzugreifen und <span style=\"color:#a2fbfc;\">Glacio-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Lingyang verbraucht Ausdauer, um einen Sturzangriff aus der Luft auszuführen und <span style=\"color:#a2fbfc;\">Glacio-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#a2fbfc;\">Glacio-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Majestätische Fäuste"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Schwerer Angriff: Glorreicher Sturz</span></span><br>Wenn Löwengeist voll ist, verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Glorreichen Sturz</span> auszuführen, der <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Luftangriff: Schweifschlag</span></span><br>Wenn Löwengeist nicht voll ist, verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweifschlag</span> auszuführen, der <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Schreitender Löwe</span></span><br>Nach dem Einsatz vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Glorreicher Sturz</span> gelange in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Schreitender Löwe</span>;<br>Wenn Löwengeist nach dem Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Erwachen des Löwen</span> oder der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Streben: Löwenkraft</span> voll ist, verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Schreitender Löwe</span> zu gelangen.<br>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Schreitender Löwe</span>:<br>Angriffe können in der Luft ausgeführt werden. Wenn Lingyang am Boden liegt, verwende Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Glorreicher Sturz</span>, um wieder in die Luft zu gelangen.<br>Löwengeist wird ständig verbraucht und der Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Schreitender Löwe</span> endet in 5s, nachdem der Löwengeist aufgebraucht ist;<br>Im Zustand der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Löwenkraft</span> wird die Verbrauchsgeschwindigkeit von Löwenkraft um 50% reduziert, wodurch der Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Schreitender Löwe</span> um bis zu 10s verlängert wird.<br>Lingyangs <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> wird durch Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Wilder Wirbel</span> ersetzt, der bis zu zwei aufeinanderfolgende Angriffe ausführt und <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht.<br>Lingyangs <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> wird durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Bergwanderer</span> ersetzt, der <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht.<br>Wenn Löwengeist weniger als 10 beträgt, verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Stürmische Tritte</span> einzusetzen, die <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursachen. Nach dem Einsatz des Standardangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Stürmische Tritte</span> wird der Luftangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweifschlag</span> verfügbar.<br>Concerto-Energie wird wiederhergestellt, wenn Löwengeist verbraucht wird.<br> </span><br><br><span class=\"Title\">Löwengeist</span></span><br>Lingyang kann bis zu 100 Löwengeist halten.<br>Beim Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Wütende Schläge</span> wird der Löwengeist wiederhergestellt.<br>Beim Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Erwachen des Löwen</span> wird der Löwengeist wiederhergestellt.<br>Beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Streben: Löwenkraft</span> wird der Löwengeist wiederhergestellt.</div>",
+      "name": "Kraftkreislauf: Vereinigung der Geister"
+    },
+    "introAttacks": {
+      "description": "<div>Lingyang betritt das Schlachtfeld und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>.</div>",
+      "name": "Intro-Skill: Erwachen des Löwen"
+    },
+    "liberationAttacks": {
+      "description": "<div>Lingyang greift das Ziel an, verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span> und erhält den Segen der <span style=\"color:#ffd12f;\" class=\"font-bold\">Löwenkraft</span>.<br> </span><br><br><span class=\"Title\">Löwenkraft</span></span><br>Lingyangs <span style=\"color:#a2fbfc;\">Glacio-SCH-Bonus</span> wird um 50% erhöht;</div>",
+      "name": "Resonanzbefreiung: Streben: Löwenkraft"
+    },
+    "outroAttacks": {
+      "description": "<div>Lingyang löst eine Schockwelle aus, die sich auf das Skill-Ziel konzentriert und <span style=\"color:#a2fbfc;\">Glacio-SCH</span> in Höhe von 587.94% des Lingyangs ANG bei Zielen in der Reichweite verursacht.</div>",
+      "name": "Outro-Skill: Frostige Zeichen"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Uralte Künste</span></span><br>Greift das Ziel an und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>.<br> </span><br><br><span class=\"Title\">Wütende Schläge</span></span><br>Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriffe Phase 3, 4 oder 5</span> oder Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Wilde Brüller</span> das Ziel trifft, wird Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Uralte Künste</span> durch Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Schnelle Schläge</span> ersetzt.<br>Wenn Lingyang nach dem Einsatz des Standardangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Wilde Brüller</span> und Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Schnelle Schläge</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> verwendet, wird er <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff Phase 3</span> ausführen.<br> </span><br><br>Lingyangs Resonanzskill wird seine Standardangriffsphasen nicht zurücksetzen.</div>",
+      "name": "Resonanzskill: Uralte Künste"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Armpanzerung"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "attacks": {
+    "CreationsZenithDMG": "Daño de Cenit de la Creación",
+    "InklitSpiritDMG": "Daño de Grulla a tinta",
+    "NormalAttackDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "NormalAttackStage1DMG": "Daño de 1.ª etapa",
+    "NormalAttackStage2DMG": "Daño de 2.ª etapa",
+    "NormalAttackStage3DMG": "Daño de 3.ª etapa",
+    "StrokeOfGeniusDMG": "Daño de Trazo de genio"
+  },
+  "buffs": {
+    "InherentSkillCalligraphersTouch": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Trazo de genio</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Cenit de la Creación</span>, el ATQ aumenta un 6%, acumulándose hasta 3 veces durante 27 s.</div>",
+      "name": "Habilidad inherente: Toque del calígrafo"
+    }
+  },
+  "chains": {
+    "SequenceNode1BrushworkFinish": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cenit de la Creación</span>, restaura 15 de Energía de resonancia y aumenta la Prob. CRIT en un 10% durante 27 s.</div>",
+      "name": "Acabado de pincelada"
+    },
+    "SequenceNode3ReflectionsGrace": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestación</span>, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Trazo de genio</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cenit de la Creación</span>, el ATQ aumenta en un 15%, acumulándose hasta 3 veces durante 27 s.</div>",
+      "name": "Gracia del reflejo"
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Lienzo Viviente</span>, el ATQ de los personajes del equipo aumenta un 20% durante 30 s.</div>",
+      "name": "Espectro del tono"
+    },
+    "SequenceNode5CompositionsClue": {
+      "details": "<div>Por cada 3 <span style=\"color:#ffd12f;\" class=\"font-bold\">Grullas a tinta</span> invocadas por la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Lienzo Viviente</span>, se invoca 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Grulla a tinta</span> adicional para realizar un Ataque Coordinado, infligiendo 140% del daño de Grulla a tinta, considerado como Daño de Ataque básico. Este daño no activará el efecto de invocación de Grulla a tinta.</div>",
+      "name": "Pista de Composición"
+    },
+    "SequenceNode6InfiniteLegacy": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Trazo de genio</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cenit de la Creación</span>, se invocará 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Grulla blanca</span> adicional para infligir 120% del daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Trazo de genio</span>, considerado como daño de Ataque Básico.</div>",
+      "name": "Legado infinito"
+    }
+  },
+  "name": "Zhezhi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 3 ataques consecutivos, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.</span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Consume resistencia para realizar un ataque, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br>El Ataque cargado no reinicia el ciclo de Ataque básico.</span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar hasta 2 ataques consecutivos mientras estás en el aire, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.</span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Usa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión</span> exitosa para contraatacar, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.</div>",
+      "name": "Ataque normal: Pincel para atenuar"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Impresión fantasmal</span></span><br>Zhezhi puede invocar <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal</span> a costa de Inspiración al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestación</span> o el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Conjuración</span>.<br>Pueden existir hasta 1 de cada una de <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal: Izquierda</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal: Centro</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal: Derecha</span> al mismo tiempo, cada una con una duración de 15 s.</span><br><br><span class=\"Title\">Ataque cargado: Conjuración</span></span><br>Los 5 movimientos siguientes consumen resistencia para atacar al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br>Mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después del <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span>.<br>Pulsa el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestación</span>.<br>Mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Trazo de genio</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cenit de la Creación</span>.<br>Mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> mientras estés en el aire.<br>Mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión</span> exitosa.<br>Si Zhezhi tiene al menos 30 Inspiraciones al realizar cualquiera de estos movimientos, consume 30 Inspiraciones para invocar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal: Centro</span>.</span><br><br><span class=\"Title\">Habilidad de resonancia: Trazo de genio</span></span><br>Cuando una <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal</span> está cerca, la Habilidad de resonancia se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Trazo de genio</span>. Cuando se lanza, Zhezhi hará lo siguiente:<br>Se teletransportará a la ubicación de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal</span> y la eliminará, luego invocará una grulla blanca para atacar al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>, considerado como daño de Ataque básico. Restablece el intento de evasión aérea si la <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal</span> está en el aire.<br>Gana 1 acumulación de Deleite de la pintora, que dura 8 s y se acumula hasta 2 veces.<br>Se puede lanzar en el aire.</span><br><br><span class=\"Title\">Habilidad de resonancia: Cenit de la Creación</span></span><br>Cuando una <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal</span> está cerca y hay 2 acumulaciones de Deleite de la pintora, <span style=\"color:#ffd12f;\" class=\"font-bold\">Trazo de genio</span> se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Cenit de la Creación</span>. Cuando se lanza, Zhezhi hará lo siguiente:<br>Perderá todas las acumulaciones de Deleite de la pintora.<br>Se teletransportará a la ubicación de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal</span> y la eliminará, luego invocará una grulla blanca para atacar al objetivo, infligiendo mayor <span style=\"color:#a2fbfc;\">Daño Gelio</span>, considerado como daño de Ataque básico y, además, aumentando la Bonif. de daño de Ataque básico en un 18% durante 27 s. Restablece el intento de evasión aérea si la <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal</span> objetivo está en el aire.<br>Se puede lanzar en el aire.</span><br><br><span class=\"Title\">Inspiración</span></span><br>Zhezhi puede tener hasta 90 Inspiraciones.<br>Los Ataques normales otorgan Inspiración.<br>La Habilidad Intro otorga Inspiración.</div>",
+      "name": "Circuito del Forte: Tinta y aguada"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.</div>",
+      "name": "Habilidad Intro: Ruina radiante"
+    },
+    "liberationAttacks": {
+      "description": "<div>Invoca a las <span style=\"color:#ffd12f;\" class=\"font-bold\">Grullas a tinta</span> para ayudar en combate.<br>Se puede lanzar en el aire.</span><br><br><span class=\"Title\">Grulla a tinta</span></span><br>Cuando un personaje del equipo que está en el campo inflige daño, se invocará una <span style=\"color:#ffd12f;\" class=\"font-bold\">Grulla a tinta</span> para realizar un Ataque coordinado, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>, considerado como daño de Ataque básico.<br>Se invoca 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Grulla a tinta</span> cada segundo durante 3 s después de que se inflige el daño. Este efecto se puede activar una vez cada segundo. El daño infligido por la Grulla a tinta no activará este efecto.<br>Se pueden invocar hasta 1 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Grulla a tinta</span> cada segundo, y hasta 21 en total.<br>Esto dura 30 s, hasta que se invoquen el máximo de <span style=\"color:#ffd12f;\" class=\"font-bold\">Grulla a tinta</span>.</div>",
+      "name": "Liberación de resonancia: Lienzo viviente"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene su Daño Gelio amplificado en un 20% y el daño de la Habilidad de resonancia amplificado en un 25% durante 14 s o hasta que se cambie a otro personaje.</div>",
+      "name": "Habilidad Outro: Tallar y dibujar"
+    },
+    "skillAttacks": {
+      "description": "<div>Inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span>. Si la Inspiración es superior a 60, consume 60 de Inspiración para invocar <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal: Izquierda</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Impresión fantasmal: Derecha</span>.<br>-Toca el botón en el suelo para invocar la Impresión fantasmal en el suelo.<br>-Mantén pulsado el botón en el suelo o toca el botón en el aire para invocar la Impresión fantasmal en el aire.</div>",
+      "name": "Habilidad de resonancia: Manifestación"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Rectificador"
+    }
+  }
+}

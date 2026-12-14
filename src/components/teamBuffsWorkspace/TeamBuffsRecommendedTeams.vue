@@ -89,7 +89,7 @@
                   class="size-5 rounded-full bg-cover bg-center bg-base-300"
                   :style="{ backgroundImage: `url(${characterPortraitUrl(member.key)})` }"
                   aria-hidden="true"></span>
-                <span class="truncate">{{ member.name }}</span>
+                <span class="truncate">{{ characterDisplayName(member.key, member.name) }}</span>
                 <template v-if="hasTeamBuffDefaults(member.key)">
                   <select
                     class="select select-bordered select-xs"
@@ -157,6 +157,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../../i18n/displayNames";
 // Issue #663 (Labs "recommendedTeams"): curated teammates for the current
 // character. "Use team" fills the two teammate slots; with "Also turn on
 // their buffs" it also turns on their typical buffs (PR 2, ADR 0059), asking

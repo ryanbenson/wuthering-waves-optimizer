@@ -66,9 +66,9 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, nextTick, onMounted, watch } from "vue";
 import { storeToRefs } from "pinia";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import { getEffectiveMaxStacks, getSelectedTeammateBuffs, getRealisticMaxStacks } from "../characters/effectiveBuffStacks";
 import { buildBuffToggleUpdate, type MutuallyExclusiveRef } from "../characters/mutuallyExclusiveBuffs";
 import { useCharacterStore } from "../stores/character";
@@ -127,7 +127,7 @@ const characterStore = useCharacterStore();
 const { characters } = storeToRefs(characterStore);
 
 const displayBuffName = computed(() =>
-  getCharacterRosterDisplayName(props.name ?? ""),
+  characterDisplayName(props.name ?? ""),
 );
 
 const currentCharacter = computed((): StoreCharacterSlice => {

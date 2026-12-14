@@ -1,0 +1,99 @@
+{
+  "attacks": {
+    "AbsoluteFullnessDMG": "완벽한 결말 피해",
+    "AbsoluteFullnessHealing": "완벽한 결말 치료량",
+    "ArcBeyondtheEdgeDMG": "경계를 넘은 활시위 피해",
+    "ArcBeyondtheEdgeHealing": "경계를 넘은 활시위 치료량",
+    "ClosingRefrainDMG": "종결의 소리 피해",
+    "EnhancedArcBeyondtheEdgeDMG": "경계를 넘은 활시위 강화 피해",
+    "EnhancedMoonbowBasicAttack1DMG": "달의 활 · 일반 공격 1단 강화 피해",
+    "EnhancedMoonbowBasicAttack2DMG": "달의 활 · 일반 공격 2단 강화 피해",
+    "EnhancedMoonbowBasicAttack3DMG": "달의 활 · 일반 공격 3단 강화 피해",
+    "EnhancedMoonbowDodgeCounterDMG": "달의 활 · 회피 반격 강화 피해",
+    "FluxMoonbowDMG": "변화 · 달의 활 피해",
+    "FluxMoonringDMG": "변화 · 달의 고리 피해",
+    "FullMoonDomainHealing": "보름달 영역 주기 치료량",
+    "MidairAttack": "공중 공격",
+    "MoonbowBasicAttack1DMG": "달의 활 · 일반 공격 1단 피해",
+    "MoonbowBasicAttack1Healing": "달의 활 · 일반 공격 1단 치료량",
+    "MoonbowBasicAttack2DMG": "달의 활 · 일반 공격 2단 피해",
+    "MoonbowBasicAttack2Healing": "달의 활 · 일반 공격 2단 치료량",
+    "MoonbowBasicAttack3DMG": "달의 활 · 일반 공격 3단 피해",
+    "MoonbowBasicAttack3Healing": "달의 활 · 일반 공격 3단 치료량",
+    "MoonbowDodgeCounterDMG": "달의 활 · 회피 반격 피해",
+    "MoonbowDodgeCounterHealing": "달의 활 · 회피 반격 치료량",
+    "MoonringBasicAttack1DMG": "달의 고리 · 일반 공격 1단 피해",
+    "MoonringBasicAttack2DMG": "달의 고리 · 일반 공격 2단 피해",
+    "MoonringBasicAttack3DMG": "달의 고리 · 일반 공격 3단 피해",
+    "MoonringDodgeCounter": "달의 고리 · 회피 반격",
+    "PulseofOriginsDMG": "최초의 움직임 피해",
+    "UnfinishedRefrainDMG": "미완의 소리 피해"
+  },
+  "buffs": {
+    "InherentSkillDerivation": {
+      "details": "<div>유노가 변주 스킬 혹은 공명 해방 발동 시, 자신은 5스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">창백한 달빛의 축복</span>을 직접 획득한다</div>",
+      "name": "고유 스킬: 새로운 탄생"
+    },
+    "InherentSkillWaxingAscent": {
+      "details": "<div>유노가 일반 공격, 강공격, 회피 반격, 공명 스킬, 공명 해방, 변주 스킬을 발동할 때마다 자신의 공격력의 32%에 해당하는 실드를 1개 획득할 수 있으며 15초간 지속된다. 다른 캐릭터는 해당 실드를 이어받을 수 없다</div>",
+      "name": "고유 스킬: 가득 차오른 달"
+    }
+  },
+  "chains": {
+    "SequenceNode1WaxorWaneAllGildtheBough": {
+      "details": "<div>유노가 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환</span> 상태에 있을 시, 공격력이 40% 증가된다.<br>유노가 <span style=\"color:#ffd12f;\" class=\"font-bold\">보름달 영역</span>에 있을 시, 자신이 1초마다 추가로 1pt의 공명 에너지를 회복한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 경계를 넘은 활시위</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 완벽한 결말</span>은 적의 공격에 의해 중단되지 않는다</div>",
+      "name": "보름달이든 초승달이든, 그 모든 순간이 고귀한 가지를 금빛으로 물들이고"
+    },
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>파티 내 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">창백한 달빛의 축복</span>이 10스택까지 중첩 시, 해당 캐릭터의 전체 피해가 추가로 40% 부스트된다</div>",
+      "name": "밤이든 낮이든, 나는 그 자체로 영원히 변함없이"
+    },
+    "SequenceNode3IDrinkDeepofTheirForgetting": {
+      "details": "<div>유노가 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환</span> 상태에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 활 · 일반 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 경계를 넘은 활시위</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 활 · 회피 반격</span>으로 입히는 피해가 65% 부스트된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">달의 활 · 일반 공격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 활 · 회피 반격</span>을 발동한 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 경계를 넘은 활시위</span>를 발동하면 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 활 · 일반 공격</span>의 다단 공격이 리셋되지 않는다</div>",
+      "name": "그들의 망각을 음미해"
+    },
+    "SequenceNode4RainySeasonDwellinMyEyes": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 완벽한 결말</span> 발동 시, 파티 내 캐릭터가 유노 공격력의 160%에 해당하는 실드를 획득하고, 30초간 지속되며, 다른 캐릭터로 교체해도 해당 실드 효과를 이어받지 않는다</div>",
+      "name": "빗물이 내 눈동자에 깃들게 하노라"
+    },
+    "SequenceNode5AThousandFutileGlimpses": {
+      "details": "<div>공명 해방 피해 보너스가 20% 증가된다</div>",
+      "name": "수없이 허망한 시선을 받았지만"
+    },
+    "SequenceNode6IAmtheConstantintheChaos": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 완벽한 결말</span>의 피해 배율이 1600% 증가된다.<br>유노가 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 완벽한 결말</span> 발동 시, 다시 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환 · 초승달</span> 상태에 진입하고 100pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「영성」</span>을 획득하며, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 경계를 넘은 활시위</span>의 모든 쿨타임을 리셋한다</div>",
+      "name": "내가 머무는 곳, 그곳이야말로 변치 않는 유일한 진실"
+    }
+  },
+  "name": "유노",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">달의 고리 · 일반 공격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">달의 고리</span>를 사용하여 최대 3단 연속 공격을 가하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.</span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.</span><br><br><span class=\"Title\">달의 고리 · 회피 반격</span></span><br>회피 성공 후 일정 시간 내에 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 고리</span>를 사용하여 목표를 공격하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 해당 스킬 발동 후 일정 시간 내에 일반 공격을 짧게 누르면 달의 고리 · 일반 공격 3단을 발동한다.<br><br><span class=\"Title\">달의 활 · 일반 공격</span></span><br>유노는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 변화 · 달의 고리</span>를 발동하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환 · 초승달</span> 상태에 진입할 수 있다. 해당 상태에서 유노는 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 활</span>을 사용하여 공격을 가한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">달의 활</span>을 사용하여 최대 3단 연속 공격을 가하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 해당 피해는 공명 해방 피해로 적용된다.<br>공중에서 발동 가능하다.<br><br><span class=\"Title\">달의 활 · 회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환 · 초승달</span> 상태에서 회피 성공 후 일정 시간 내에 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 활</span>을 사용하여 목표를 공격하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 해당 피해는 공명 해방 피해로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환 · 초승달</span> 상태에서 해당 스킬 발동 후 일정 시간 내에 일반 공격을 짧게 누르면 달의 활 · 일반 공격 3단을 발동한다.<br>공중에서 발동 가능하다</div>",
+      "name": "기본 공격: 예언자의 발걸음"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">달의 순환</span></span><br>유노는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 종결의 소리</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방</span> 발동을 통해 달의 순환 상태에 진입할 수 있다.<br>달의 순환은 <span style=\"color:#ffd12f;\" class=\"font-bold\">반달</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">초승달</span> 두 가지 상태로 나뉜다. 초기 상태에서는 <span style=\"color:#ffd12f;\" class=\"font-bold\">반달</span> 상태에 진입한다. 유노는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 변화</span> 발동을 통해 두 가지 상태 사이의 전환을 진행할 수 있다.<br>달의 순환 상태에 있을 시:<br>· 유노의 점프는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 변화</span>로 대체된다. 유노가 공중에 있을 시 스태미나를 회복할 수 없다.<br>· 이동 시, 유노는 <span style=\"color:#ffd12f;\" class=\"font-bold\">달빛의 한가로운 발걸음</span> 상태에 진입하고 특수 방식으로 이동하며 공중에 있을 시 스태미나가 지속적으로 소모된다.<br>특정한 필드 상호작용을 발생시키거나 탐색 도구 사용 혹은 점프 버튼을 길게 누를 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환</span> 상태가 종료된다.<br><br><span class=\"Title\">달의 순환 · 반달</span></span><br>유노가 달의 고리로 공격을 가하며, 목표 명중 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「영성」</span>을 회복할 수 있다.<br>유노가 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 변화 · 달의 활</span>을 발동하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환 · 초승달</span> 상태에 진입한다. 해당 피해는 공명 해방 피해로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 변화 · 달의 활</span>은 공중에서 발동 가능하다.<br><br><span class=\"Title\">달의 순환 · 초승달</span></span><br>유노가 달의 활로 공격을 가하며, <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 활 · 일반 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 경계를 넘은 활시위</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 활 · 회피 반격</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「영성」</span>을 소모하여 해당 스킬의 피해 배율을 상승시키고 협주 에너지를 추가로 회복하며, 근처 파티 내 캐릭터의 HP를 회복시킬 수 있다.<br>유노가 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 변화 · 달의 고리</span>를 발동하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환 · 반달</span> 상태에 진입한다. 해당 피해는 공명 해방 피해로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 변화 · 달의 고리</span>는 공중에서 발동 가능하다.<br><br><span class=\"Title\">강공격 · 완벽한 결말</span></span><br>유노의 협주 에너지가 가득 찰 시, 강공격은 <span style=\"color:#ffd12f;\" class=\"font-bold\">완벽한 결말</span>로 대체된다.<br>완벽한 결말 발동 시:<br>· 유노가 자신의 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환</span> 상태를 종료하고 근처 파티 내 캐릭터의 HP를 회복시킨다.<br>· 주변 목표에게 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, 해당 피해는 공명 해방 피해로 적용된다.<br>· 자신을 중심으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">보름달</span> 영역을 펼치며, 해당 효과는 25초마다 최대 1회 발생할 수 있다.<br>공중에서 발동 가능하다.<br><br><span class=\"Title\">보름달 영역</span></span><br>영역 안에 있는 캐릭터는 주기적으로 치료와 스태미나 회복을 획득한다.<br>영역 안에 있는 등장 캐릭터가 실드 획득 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">창백한 달빛의 축복</span> 1스택을 획득하며 해당 효과는 0.5초마다 1회 발생할 수 있다.<br><br><span class=\"Title\">창백한 달빛의 축복</span></span><br>캐릭터 전체 피해가 4% 부스트되고 10초간 지속되며, 최대 10스택 중첩이 가능하고, 중복 추가 시 지속 시간이 리셋된다. 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다.<br><br><span class=\"Title\">영성</span></span><br>영성 최대 누적 가능: 100pt<br>유노가 변주 스킬 발동 시, 40pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「영성」</span>을 획득할 수 있다.<br>유노가 공명 해방 발동 시, 60pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「영성」</span>을 획득할 수 있다.<br>유노가 <span style=\"color:#ffd12f;\" class=\"font-bold\">종결의 소리</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">미완의 소리</span> 발동 시, 25pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「영성」</span>을 획득할 수 있다.<br>유노가 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환</span> 상태에 있을 시, 달의 고리 · 일반 공격, 달의 고리 · 회피 반격, 공중 공격으로 목표 명중 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「영성」</span>을 획득할 수 있다</div>",
+      "name": "공명 회로: 차고 기울 때의 움직임"
+    },
+    "introAttacks": {
+      "description": "<div><span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 내가 비추어 낸 모습"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#c7ffed\";>기류 피해</span>를 입히고 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환</span> 상태에 진입한다.<br>공중에서 발동 가능하다</div>",
+      "name": "공명 해방: 추락한 달의 바다"
+    },
+    "outroAttacks": {
+      "description": "<div>목표를 공격하여 100%의 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고 다음 등장 캐릭터의 강공격 피해가 50% 부스트되고 14초간 지속된다. 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 완벽한 결말</span>을 발동하는 과정에서 반주 스킬 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 완벽한 결말</span>의 발동이 중단되지 않고 반주 스킬 효과도 여전히 유효하다</div>",
+      "name": "반주 스킬: 밤을 건너 새벽으로"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">최초의 움직임</span></span><br>유노가 앞으로 돌진하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br><br><span class=\"Title\">종결의 소리</span></span><br>유노가 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환</span> 상태가 아닐 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 고리 · 일반 공격 3단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">최초의 움직임</span> 발동 시, 공명 스킬은 <span style=\"color:#ffd12f;\" class=\"font-bold\">종결의 소리</span>로 대체되고 5초간 지속된다.<br>종결의 소리 발동 시, 다단 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환</span> 상태에 진입한다.<br><br><span class=\"Title\">미완의 소리</span></span><br>유노가 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환 · 반달</span> 상태에 있을 시, 공명 스킬은 <span style=\"color:#ffd12f;\" class=\"font-bold\">미완의 소리</span>로 대체된다.<br>미완의 소리 발동 시, 다단 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br>종결의 소리와 미완의 소리는 같은 쿨타임을 공유한다.<br><br><span class=\"Title\">경계를 넘은 활시위</span></span><br>유노가 <span style=\"color:#ffd12f;\" class=\"font-bold\">달의 순환 · 초승달</span> 상태에 있을 시, 공명 스킬은 <span style=\"color:#ffd12f;\" class=\"font-bold\">경계를 넘은 활시위</span>로 대체되고 시작 시 2회의 발동 가능 횟수를 보유한다.<br>경계를 넘은 활시위 발동 시, 유노는 일정 거리를 1회 이동하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며, 해당 피해는 공명 해방 피해로 적용된다.<br>- 스킬 발동 기간에 방향키를 사용하여 이동 거리를 연장할 수 있다. 유노가 공격을 받거나 피격 후 공중에 뜬 상태인 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">경계를 넘은 활시위</span>를 발동하면 해당 상태에서 벗어난다.<br>공중에서 발동 가능하다</div>",
+      "name": "공명 스킬: 예언의 인도"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권갑"
+    }
+  }
+}

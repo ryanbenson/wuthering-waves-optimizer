@@ -1,0 +1,87 @@
+{
+  "attacks": {
+    "ArborealFlourishHealing": "急速成長HP回復量",
+    "CultivationHeavyAttackDMG": "重撃ダメージ",
+    "CultivationMidAirAttackStage1DMG": "空中攻撃1段目ダメージ",
+    "CultivationMidAirAttackStage2DMG": "空中攻撃2段目ダメージ",
+    "CultivationMidAirAttackStage3DMG": "空中攻撃3段目ダメージ",
+    "CultivationMidAirHeavyAttackDMG": "空中重撃ダメージ",
+    "CultivationNormalAttackStage1DMG": "1段目ダメージ",
+    "CultivationNormalAttackStage2DMG": "2段目ダメージ",
+    "CultivationNormalAttackStage3DMG": "3段目ダメージ",
+    "CultivationNormalAttackStage4DMG": "4段目ダメージ",
+    "CultivationNormalAttackStage5DMG": "5段目ダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "MidAirAttackStarflowerBloomsStage1DMG": "空中攻撃・綺羅花咲き1段目ダメージ",
+    "MidAirAttackStarflowerBloomsStage2DMG": "空中攻撃・綺羅花咲き2段目ダメージ",
+    "MidAirAttackStarflowerBloomsStage3DMG": "空中攻撃・綺羅花咲き3段目ダメージ",
+    "StarflowerBloomsHealing": "綺羅花咲きHP回復量"
+  },
+  "buffs": {
+    "InherentSkillGiftofNature": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">綺羅花咲き</span>、空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">綺羅花咲き</span>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">急速成長</span>または終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">開花</span>を使うと、チームメンバーの攻撃力が20%アップ。この効果は20秒間持続。</div>",
+      "name": "固有スキル: 自然の恵み"
+    },
+    "InherentSkillGraceofLife": {
+      "details": "<div>チーム内キャラが戦闘不能に至るダメージを受けた場合、このダメージで戦闘不能にならない。同時に10秒間持続するシールドを獲得する。シールドのダメージ吸収量はヴェリーナの攻撃力の120%になる。この効果は10分ごとに1回発動可能。</div>",
+      "name": "固有スキル: 命の恩恵"
+    }
+  },
+  "chains": {
+    "SequenceNode1MomentofEmergence": {
+      "details": "<div>終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">開花</span>発動時、チーム内登場キャラのHPを5秒ごとに回復。回復量はヴェリーナの攻撃力の20%、30秒間持続。</div>",
+      "name": "芽生えた一瞬"
+    },
+    "SequenceNode2SproutingReflections": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">生長実験</span>発動時、追加で【光合成エネルギー】を1Pt、協奏エネルギーを10Pt獲得する。</div>",
+      "name": "子葉の思考"
+    },
+    "SequenceNode3TheChoicetoFlourish": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・光合成マーク</span>のHP回復効果が12%アップ。</div>",
+      "name": "成長の選択"
+    },
+    "SequenceNode4BlossomingEmbrace": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">【綺羅花咲き】</span>、空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">【綺羅花咲き】</span>または共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">【急速成長】</span>を発動すると、チーム内全員の回折ダメージが15%アップ、20秒間持続。</div>",
+      "name": "開花の祝福"
+    },
+    "SequenceNode5MiraculousBlooms": {
+      "details": "<div>HPが50%未満のキャラを回復する時、ヴェリーナによる回復効果が20%アップ。</div>",
+      "name": "実る奇跡"
+    },
+    "SequenceNode6JoyousHarvest": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">綺羅花咲き</span>、空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">綺羅花咲き</span>のダメージが20%アップ、命中すると1回協同攻撃が発動され、さらに近くにいるチーム内全員のHPを回復する。協同攻撃のダメージおよびHP回復量は共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">光合成マーク</span>に等しい。</div>",
+      "name": "収穫の喜び"
+    }
+  },
+  "name": "ヴェリーナ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>蔓を操り最大5段の連続攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費し前にダッシュをし、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して空中で最大3段の連続攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中重撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押し、スタミナを消費し落下攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>に成功後一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 育成"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重撃・綺羅花咲き</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>を使う時、【光合成エネルギー】を所有する場合、【光合成エネルギー】を1Pt消費して協奏エネルギーを獲得し、近くにいるチーム内全員のHPを回復する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・綺羅花咲き</span>で敵に命中した場合、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。<br> </span><br><br><span class=\"Title\">空中攻撃・綺羅花咲き</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>を使う時、【光合成エネルギー】を所有する場合、【光合成エネルギー】を1Pt消費して協奏エネルギーを獲得し、近くにいるチーム内全員のHPを回復する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・綺羅花咲き</span>で敵に命中した場合、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・綺羅花咲き</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・綺羅花咲き</span>使用直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うことで発動する。<br> </span><br><br><span class=\"Title\">光合成エネルギー獲得方法</span></span><br>【光合成エネルギー】は最大4Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃5段目</span>で敵に命中すると【光合成エネルギー】を1Pt獲得<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">生長実験</span>を発動すると【光合成エネルギー】を1Pt獲得<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓延る</span>を発動すると【光合成エネルギー】を1Pt獲得。</div>",
+      "name": "共鳴回路: 綺羅花咲き"
+    },
+    "introAttacks": {
+      "description": "<div>敵を攻撃して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 蔓延る"
+    },
+    "liberationAttacks": {
+      "description": "<div>周りの草木を急速成長させ、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、近くにいるチーム内全員のHPを回復し、命中した敵に<span style=\"color:#ffd12f;\" class=\"font-bold\">光合成マーク</span>を付ける。<br>  </span><br><br> <span class=\"Title\">光合成マーク</span></span><br> 近くにいるチーム内全員が<span style=\"color:#ffd12f;\" class=\"font-bold\">光合成マーク</span>の付いた敵を攻撃するたびに、ヴェリーナによる協同攻撃が発生し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、攻撃を行った近くにいる登場キャラのHPを回復。1秒ごとに1回発動可能。</div>",
+      "name": "共鳴解放: 急速成長"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラのHPを継続的に回復する。1秒ごとにヴェリーナ攻撃力の19%のHPを回復、6秒間持続。近くにいるチーム全員に15%の全ダメージブーストを付与する。30秒間持続。</div>",
+      "name": "終奏スキル: 開花"
+    },
+    "skillAttacks": {
+      "description": "<div>前に向かってエナジーを集わせ、植物を急速成長させ、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "共鳴スキル: 生長実験"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・増幅器"
+    }
+  }
+}

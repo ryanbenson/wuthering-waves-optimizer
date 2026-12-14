@@ -1,0 +1,87 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "회피 반격 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "HeavyAttackRhapsodicRiffDMG": "강공격 · 즉흥 랩소디 피해",
+    "MidAirAttackStage1ChargedAttackDMG": "공중 공격 1단 길게 누르기 피해",
+    "MidAirAttackStage1FlipDMG": "공중 공격 1단 공중 돌기 피해",
+    "MidAirAttackStage1SlashDMG": "공중 공격 1단 참격 피해",
+    "MidAirAttackStage2DMG": "공중 공격 2단 피해",
+    "MidairAttackStage1DMG": "공중 공격 1단 피해",
+    "MidairAttackStage2ChargedAttackDMG": "공중 공격 2단 길게 누르기 피해",
+    "MidairAttackStage2FlipDMG": "공중 공격 2단 공중 돌기 피해",
+    "MidairAttackStage3DMG": "공중 공격 3단 피해",
+    "MidairAttackStage3FlipDMG": "공중 공격 3단 공중 돌기 피해",
+    "MidairAttackStage4DMG": "공중 공격 4단 피해",
+    "PlungingAttackDMG": "낙하 공격 피해",
+    "ReturnedfromAshesDMG": "화염 귀멸의 서곡 피해",
+    "Stage1DMG": "1단 피해",
+    "Stage2DMG": "2단 피해",
+    "Stage3DMG": "3단 피해",
+    "Stage4DMG": "4단 피해",
+    "WavesofAcclaimsHealing": "파도의 갈채 치료량"
+  },
+  "buffs": {
+    "InherentSkillTrialbyFireandTide": {
+      "details": "<div>브렌트 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>의 경직 저항력이 증가되고, <span style=\"color:#fbcaad;\">용융 피해 보너스</span>가 15% 증가된다</div>",
+      "name": "고유 스킬: 파도에 맞서는 결심"
+    },
+    "InherentSkillVoyagersBlaze": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">파도의 갈채</span>의 치료량이 20% 증가된다</div>",
+      "name": "고유 스킬: 인도의 불꽃"
+    }
+  },
+  "chains": {
+    "SequenceNode2ForSmilesandCheers": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 귀멸의 서곡</span> 발동 시 크리티컬이 30% 증가된다. <br>브렌트의  반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">항로 확정!</span>이 20초 내에 다음과 같은 추가 효과를 획득한다.<br>다음 등장 캐릭터 혹은 브렌트의 반주 스킬을 활성화하는 근처 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>로 목표 명중 시, 브렌트가 목표를 공격하여 폭발을 1회 일으키고, 브렌트 공격력의 440%에 해당하는 용융 피해를 입히며, 해당 피해는 일반 공격 피해로 적용된다. 폭발은 1초마다 1회 발생할 수 있으며, 최대 2회까지 발생할 수 있다.<br>· 해당 추가 효과는 다른 캐릭터로 전환해도 종료되지 않는다</div>",
+      "name": "환호와 미소를 위하여"
+    },
+    "SequenceNode3ThroughStormsISail": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">화염 귀멸의 서곡</span> 피해 배율이 42% 상승된다</div>",
+      "name": "폭풍과 파도를 헤치며"
+    },
+    "SequenceNode4ToFreedomISing": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">화염 귀멸의 서곡</span>으로 획득한 실드량이 20% 증가된다. 브렌트가 <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 귀멸의 서곡</span> 발동 시, 근처 파티 내 모든 캐릭터의 HP를 회복시킨다(공명 효율 1% 당 6.60pt의 HP를 회복시킨다)</div>",
+      "name": "마음껏 노래하리라"
+    },
+    "SequenceNode5AlltheWorldsanActorsStage": {
+      "details": "<div>일반 공격 피해를 입힐 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 피해 보너스</span>가 15% 증가되고, 10초간 지속된다</div>",
+      "name": "배우 왈, 「인생이 곧 무대다!」"
+    },
+    "SequenceNode6AlltheWorldsaCaptainsCarnevale": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span> 배율이 30% 상승된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 귀멸의 서곡</span> 발동 후, 그 자리에서 재연을 1회 발생시켜 <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 귀멸의 서곡</span> 피해량의 30%에 해당하는 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, 해당 피해는 일반 공격 피해로 적용된다</div>",
+      "name": "선장 왈, 「카니발이 곧 세계다!」"
+    }
+  },
+  "name": "브렌트",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하고, <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">강공격 · 즉흥 랩소디</span></span><br>스태미나를 소모하여 목표를 공격하고, <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br>· 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">2단</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">4단</span> 발동 후, 일반 공격을 길게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 즉흥 랩소디</span>를 발동할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 4단</span> 발동 후, 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 즉흥 랩소디</span>를 발동할 수 있다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>최대 4단 연속 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 일반 공격을 눌러 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 1단</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">2단</span> 발동 시, 브렌트는 목표를 향해 갈고리를 잡고 휘둘러, 목표에 닿으면 목표에게 공격을 발동한다. 동작이 지속되는 동안 일반 공격을 떼면 공격으로 목표를 명중한 후 자동으로 뒤로 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 돌기</span>를 한다. 계속 누르고 있으면 지속적으로 목표를 공격하고, 지속 시간이 끝난 후 자동으로 뒤로 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 돌기</span>를 한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 3단</span> 발동 후 자동으로 뒤로 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 돌기</span>를 한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>을 발동하고 매번 자동으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 돌기</span>를 한 후, 일반 공격을 누르면 다음 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>을 발동할 수 있다. <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 돌기</span>는 공중 회피 횟수를 리셋할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 1단</span> 발동 시, 갈고리를 잡고 휘둘러 목표에 닿지 못했을 경우, 전방으로 참격 1회를 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 1단</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">2단</span> 발동 시, 갈고리를 잡고 휘둘러 목표에 닿았지만 발동한 공격이 목표를 명중하지 못했을 경우, 잠시 체공한 후 착지한다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 선장의 랩소디"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">극중 인생</span></span><br>공명 효율에 따라 브렌트의 공격력이 추가로 증가된다: 자신의 공명 효율이 150%를 초과할 경우, 초과한 공명 효율 1% 당, 자신의 공격력을 12pt 증가시키고, 최대 1560pt까지 증가시킬 수 있다.<br> </span><br><br><span class=\"Title\">파도의 갈채</span></span><br>「갈채」가 25, 50, 75, 100pt에 도달한 후, 근처 파티 내 모든 캐릭터의 HP를 회복시킨다.<br> </span><br><br><span class=\"Title\">화염 귀멸의 서곡</span></span><br>「갈채」가 가득 찰 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">닻을 올려라!</span>는 <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 귀멸의 서곡</span>으로 대체된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">화염 귀멸의 서곡</span> 발동 시, 모든 「갈채」를 소모하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히고, 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 피해</span>로 적용되며, 근처 파티 내 모든 캐릭터가 실드를 획득하게 된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">타오르는 불길</span> 상태에서 발동하면, <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 귀멸의 서곡</span> 종료 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">솟구치는 불꽃</span> 상태가 종료된다.<br>· 다른 캐릭터로 교체해도 해당 실드 효과를 이어받지 않는다.<br> </span><br><br><span class=\"Title\">「갈채」 획득 규칙</span></span><br>「갈채」 최대 누적 가능: 100pt<br>기본 공격으로 목표 명중 시, 「갈채」를 획득한다.<br>변주 스킬로 목표 명중 시, 「갈채」를 획득한다.<br>공명 스킬로 목표 명중 시, 「갈채」를 획득한다</div>",
+      "name": "공명 회로: 해상 연극"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히고, <span style=\"color:#ffd12f;\" class=\"font-bold\">막간의 박수</span> 효과를 획득한다.<br> </span><br><br><span class=\"Title\">막간의 박수</span></span><br>다음 공중 공격은 <span style=\"color:#ffd12f;\" class=\"font-bold\">2단</span>부터 시작되고, 미리 착지하거나 다른 캐릭터로 전환하면 해당 효과가 즉시 종료된다</div>",
+      "name": "변주 스킬: 나를 위하여!"
+    },
+    "liberationAttacks": {
+      "description": "<div>범위 내의 목표에게 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히고, 근처 파티 내 모든 캐릭터의 HP를 회복시키며, 발동 종료 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">타오르는 불길</span> 상태에 진입한다.<br>공중에서 발동 가능하다.<br> </span><br><br><span class=\"Title\">타오르는 불길</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">기본 공격</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">닻을 올려라!</span>로 적 명중 시 「갈채」의 획득 효율이 100% 증가된다. 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">극중 인생</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「나」의 인생</span>으로 대체된다.<br> </span><br><br><span class=\"Title\">「나」의 인생</span></span><br>공명 효율에 따라 브렌트의 공격력이 추가로 증가된다: 자신의 공명 효율이 150%를 초과할 경우, 초과한 공명 효율 1% 당, 자신의 공격력을 20pt 증가시키고, 최대 2600pt까지 증가시킬 수 있다<br> </span><br></div>",
+      "name": "공명 해방: 세상 끝까지"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 용융 피해가 20% 부스트되고, 공명 스킬 피해가 25% 부스트되며, 해당 효과는 14초간 지속된다. 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다</div>",
+      "name": "반주 스킬: 항로 확정!"
+    },
+    "skillAttacks": {
+      "description": "<div>브렌트는 공중으로 날아올라 범위 내의 목표에게 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 공중에 있을 시, 「갈채」가 가득 차 있지 않을 경우 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">닻을 올려라!</span>는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 낙하 공격</span>으로 대체된다.<br> </span><br><br><span class=\"Title\">공중 낙하 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 발동하고, <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 피해</span>로 적용된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 1단</span> 발동 시, 갈고리를 잡고 휘둘러 목표에 닿지 못했을 경우, 전방으로 참격을 가한 후, 일반 공격을 짧게 눌러 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 낙하 공격</span>을 발동할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 1단</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">2단</span> 발동 시, 갈고리를 잡고 휘둘러 목표에 닿았지만 발동한 공격이 적을 명중하지 못했을 경우, 체공하는 동안 일반 공격을 짧게 눌러 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 낙하 공격</span>을 발동할 수 있다<br> </span><br></div>",
+      "name": "공명 스킬: 닻을 올려라!"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 직검"
+    }
+  }
+}

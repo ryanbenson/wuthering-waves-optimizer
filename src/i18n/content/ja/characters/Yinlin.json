@@ -1,0 +1,70 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "MidAirAttackDMG": "空中攻撃ダメージ"
+  },
+  "buffs": {
+    "InherentSkillDeadlyFocus": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">罪のマーク</span>の付いた敵に対するダメージが10%アップ、この効果が発動すると、攻撃力も同時に10%アップ、4秒間持続。</div>",
+      "name": "固有スキル: 一意専心"
+    },
+    "InherentSkillPainImmersion": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">磁極咆哮</span>発動後、クリティカル率が15%アップ、5秒間持続。</div>",
+      "name": "固有スキル: 痛みに浸す"
+    }
+  },
+  "chains": {
+    "SequenceNode1MoralitysCrossroads": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">磁極咆哮</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>のダメージが70%アップ。</div>",
+      "name": "矛盾の選択"
+    },
+    "SequenceNode3UnyieldingVerdict": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">裁判の雷</span>のダメージ倍率が55%アップ。</div>",
+      "name": "無情なる断罪"
+    },
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">裁判の雷</span>命中時、チーム内全員の攻撃力が20%アップ、12秒間持続。</div>",
+      "name": "進める勇気"
+    },
+    "SequenceNode5ResoundingWill": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">破天雷滅撃</span>が共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">罪のマーク</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">罰のマーク</span>の付与される敵に命中すると、ダメージが100%アップ。</div>",
+      "name": "決意の現し"
+    },
+    "SequenceNode6PursuitofJustice": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">破天雷滅撃</span>発動後30秒間、吟霖の<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>が敵に命中すると、追加で<span style=\"color:#ffd12f;\" class=\"font-bold\">疾走する雷閃</span>を発動し、吟霖の攻撃力の419.59%の<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>1段につき1回発動し、最大4回まで発動可能。このダメージは共鳴スキルダメージと見なされる。</div>",
+      "name": "正義は果たすもの"
+    }
+  },
+  "name": "吟霖",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>人形「ケンシ」を操り、最大4段攻撃をさせ、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費し、人形「ケンシ」を操って攻撃させ、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費し、人形「ケンシ」で空中から落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>に成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 懸糸華刃舞"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">千の顔を持つ</span></span><br>【裁判値】が上限に達した場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">千の顔を持つ</span>に代わり、すべての【裁判値】を消費して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">罪のマーク</span>が付与された敵に命中すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">罪のマーク</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">罰のマーク</span>に代わり、18秒間持続。<span style=\"color:#ffd12f;\" class=\"font-bold\">千の顔を持つ</span>のダメージは重撃ダメージと見なされる。<br> </span><br><br><span class=\"Title\">罪のマーク</span></span><br>基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">懸糸華刃舞</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">破天雷滅撃</span>または変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">狂雷狂風</span>が命中すると敵に<span style=\"color:#ffd12f;\" class=\"font-bold\">罪のマーク</span>を付与する。<br>吟霖が退場する際に<span style=\"color:#ffd12f;\" class=\"font-bold\">罪のマーク</span>が消える。<br> </span><br><br><span class=\"Title\">罰のマーク</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">罰のマーク</span>が付与された敵がダメージを受けると、<span style=\"color:#ffd12f;\" class=\"font-bold\">裁判の雷</span>が落下し、すべて<span style=\"color:#ffd12f;\" class=\"font-bold\">罰のマーク</span>が付与された敵に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える、1秒に最大1回発動可能。<span style=\"color:#ffd12f;\" class=\"font-bold\">裁判の雷</span>のダメージは共鳴スキルダメージと見なされる。<br> </span><br><br><span class=\"Title\">裁判値の獲得方法</span></span><br>【裁判値】は最大100Pt。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">狂雷狂風</span>を発動すると、【裁判値】を獲得。<br>基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">懸糸華刃舞</span>で敵に命中すると、【裁判値】を獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">磁極咆哮</span>を発動すると、【裁判値】を獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">磁極爆発</span>で敵に命中すると、【裁判値】を獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>を発動すると、【裁判値】を獲得。</div>",
+      "name": "共鳴回路: 千の顔を持つ"
+    },
+    "introAttacks": {
+      "description": "<div>人形「ケンシ」を操り攻撃を行い、広範囲に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 狂雷狂風"
+    },
+    "liberationAttacks": {
+      "description": "<div>人形に雷を振り落とさせ、広範囲に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "共鳴解放: 破天雷滅撃"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに20%の電導ダメージブーストと25%の共鳴解放ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "終奏スキル: 電導の操手"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">磁極咆哮</span></span><br>人形を操り敵に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与えながら、吟霖は共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">磁極状態</span>になる。<br> </span><br>  <br><span class=\"Title\">磁極状態</span></span><br>  <br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>が命中すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">磁極爆発</span>が1回発動される。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>は1段につき、最大1回<span style=\"color:#ffd12f;\" class=\"font-bold\">磁極爆発</span>を発動可能。<span style=\"color:#ffd12f;\" class=\"font-bold\">磁極爆発</span>は合計で最大4回まで発動可能。<br> </span><br><br><span class=\"Title\">磁極爆発</span></span><br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">罪のマーク</span>が付与された全ての敵に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">召雷磁爆</span></span><br>  <br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">磁極咆哮</span>発動直後、共鳴スキルボタンを押すと、<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>を発動して敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>一定時間内に共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>を発動しなかった、もしくは他のキャラクターに切り替えた場合、スキルはクールタイムに入る。</div>",
+      "name": "共鳴スキル: 磁極咆哮"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・増幅器"
+    }
+  }
+}

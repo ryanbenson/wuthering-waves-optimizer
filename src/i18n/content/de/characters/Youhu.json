@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "DoublePunBonusHealing": "Doppelschlag-Bonusheilung",
+    "FrostyPunchesDodgeCounterDMG": "Ausweichangriff-SCH",
+    "FrostyPunchesMidAirAttackDMG": "Luftangriffsschaden",
+    "FrostyPunchesStage1DMG": "SCH der Phase 1",
+    "FrostyPunchesStage4DMG": "SCH Phase 4",
+    "PoeticEssenceHealing": "Poetische Essenzheilung",
+    "PoeticEssenceSkillDMG": "Poetic Essence Skill SCH",
+    "ScrollDivinationHealing": "Scroll Divination Healing"
+  },
+  "buffs": {
+    "InherentSkillRareFind": {
+      "details": "<div>Bei der Auslösung des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Wunderrolle</span> erhält Youhu für 14s einen 15% Glacio-SCH-Bonus.</div>",
+      "name": "Angeborener Skill: Seltene Funde"
+    },
+    "InherentSkillTreasuredPiece": {
+      "details": "<div>Youhu stellt beim Wirken des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquitätenbewertung</span> LP für alle nahegelegenen Teammitglieder wieder her, und zwar in Höhe von 30% der Heilungsmenge durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Schriftrollen-Weissagung</span>.</div>",
+      "name": "Angeborener Skill: Geschätztes Stück"
+    }
+  },
+  "chains": {
+    "SequenceNode1WatersideRespite": {
+      "details": "<div>Youhu hat eine 10%-Chance, bei der Anwendung von <span style=\"color:#ffd12f;\" class=\"font-bold\">Glücksziehung</span> Immunität gegen Schaden und Unterbrechungen zu erlangen. Dieser Effekt hält 5 Sekunden an oder bis sie ausgewechselt wird.</div>",
+      "name": "Erholung am Wasser"
+    },
+    "SequenceNode2SunroomSiesta": {
+      "details": "<div>Die Schadenserhöhung von <span style=\"color:#ffd12f;\" class=\"font-bold\">Antithesis</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Triplet</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Perfekte Rhyme</span> für den Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Poetische Essenz</span> wird zusätzlich einmal wirksam sein.</div>",
+      "name": "Wintergarten-Auszeit"
+    },
+    "SequenceNode3RestlessSleep": {
+      "details": "<div>Youhus ANG wird um 20% erhöht.</div>",
+      "name": "Ruheloser Schlaf"
+    },
+    "SequenceNode4FrostedLullaby": {
+      "details": "<div>Jedes Mal, wenn der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Schriftrollen-Weissagung</span> eingesetzt wird, besteht eine 20%-Chance, dass der Skill nicht in die Abkühlphase übergeht.</div>",
+      "name": "Gefrorenes Wiegenlied"
+    },
+    "SequenceNode5DreamlandMeander": {
+      "details": "<div>Beim Auslösen des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Wunderrolle</span> erhöht sich Youhus Krit. Rate um 15% für 14 Sekunden.</div>",
+      "name": "Traumland-Schweiferei"
+    },
+    "SequenceNode6SlumberEvermore": {
+      "details": "<div>Beim Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquitätenbewertung</span> erhält Youhu 1 Stapel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Azurblau</span>, stapelbar bis zu 4 Mal, mit einer Dauer von 7 Sekunden. Jeder Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Azurblau</span> erhöht Youhus Krit. SCH um 15%.</div>",
+      "name": "Ewiger Schlummer"
+    }
+  },
+  "name": "Youhu",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Youhu führt bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>- Wenn „Frost“ voll ist, halte den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Froststurz</span> auszulösen.<br>- Wenn Frost während des Zustands von <span style=\"color:#ffd12f;\" class=\"font-bold\">Glücksrollen</span> voll ist, lasse den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> los, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Froststurz</span> auszulösen. Wenn Youhu momentan <span style=\"color:#ffd12f;\" class=\"font-bold\">Froststurz</span> nicht auslösen kann, führt sie stattdessen einmal <span style=\"color:#ffd12f;\" class=\"font-bold\">Glücksziehung</span> aus.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Youhu kann Frost auf folgende Weisen erhalten:</span><br>- Wenn Frost nicht voll ist, halte <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt, um in den Zustand von <span style=\"color:#ffd12f;\" class=\"font-bold\">Glücksrollen</span> einzutreten und kontinuierlich Frost anzusammeln.<br>- Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> ein Ziel trifft.<br> </span><br><br><span class=\"Title\">Schwerer Angriff: Froststurz</span></span><br>Youhu stürmt nach vorne, verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span> und führt einmal <span style=\"color:#ffd12f;\" class=\"font-bold\">Glücksziehung</span> aus.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Youhu führt einen Sturzangriff auf Kosten von Ausdauer aus und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> direkt nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um <span style=\"color:#a2fbfc;\">Glacio-SCH</span> zu verursachen. Wenn Youhu keine <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquität</span> hat, stößt sie vorwärts und führt einmal <span style=\"color:#ffd12f;\" class=\"font-bold\">Glücksziehung</span> aus.</div>",
+      "name": "Normaler Angriff: Frostige Schläge"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Wenn Youhu 4 Stapel Gunst besitzt, halte den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Poetische Essenz</span> zu wirken. Dieser verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span> und gilt als Resonanzskill-SCH. Zudem stellt er LP für alle nahegelegenen Teammitglieder wieder her.<br>Youhu kann bis zu 4 Stapel Gunst besitzen.<br> </span><br><br><span class=\"Title\">Poetische Essenz</span></span><br>Youhu verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span> bei Feinden innerhalb der Reichweite und erhält zusätzlich einen der folgenden Effekte, abhängig von der Gunst-Kombination:<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Freies Versmaß</span>: Bei 4 unterschiedlichen Gunsttypen reduziert sie zusätzlich die Vibrationsstärke der getroffenen Feinde.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Antithese</span>: Bei einem Paar gleicher Gunst erhöht sich der SCH von <span style=\"color:#ffd12f;\" class=\"font-bold\">Poetischer Essenz</span> um 70%.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Wortspiel</span>: Bei zwei Paaren gleicher Gunst stellt sie zusätzlich LP für alle nahegelegenen Teammitglieder wieder her.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Triplet</span>: Bei 3 gleichen Gunsttypen erhöht sich der SCH von <span style=\"color:#ffd12f;\" class=\"font-bold\">Poetischer Essenz</span> um 175%.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Perfekte Rhyme</span>: Bei 4 gleichen Gunsttypen aktiviert sie gleichzeitig die Effekte von <span style=\"color:#ffd12f;\" class=\"font-bold\">Freies Versmaß</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Wortspiel</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Triplet</span>.<br>Das Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Poetischer Essenz</span> entfernt alle Stapel Gunst.<br> </span><br><br><span class=\"Title\">Gunst</span></span><br>Youhu erhält <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquität</span> beim Ausführen des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Schriftrollen-Glücksziehung</span>, des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Wunderrolle</span>, des schweren Angriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Froststurz</span> und der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Glücksgunst</span> oder des <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichenangriffs</span>.<br>Wenn Youhu <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquität</span> besitzt, tippe auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um je nach Typ der <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquität</span> die entsprechende <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquitätenbewertung</span> auszuführen und „Gunst“ zu erhalten.</div>",
+      "name": "Kraftkreislauf: Poetische Essenz"
+    },
+    "introAttacks": {
+      "description": "<div>Youhu wirft die Schriftrolle aus und führt einmal eine <span style=\"color:#ffd12f;\" class=\"font-bold\">Glücksziehung</span> durch.</div>",
+      "name": "Intro-Skill: Wunderrolle"
+    },
+    "liberationAttacks": {
+      "description": "<div>Youhu wirft ihre Schriftrolle auf die Feinde, die explodiert und <span style=\"color:#a2fbfc;\">Glacio-SCH</span>-Fächenschaden verursacht. Bei der Explosion erscheinen vier Tasten. Wähle innerhalb der vorgegebenen Zeit eine Taste, um die entsprechende <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquität</span> zu erhalten. Andernfalls wird eine zufällige <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquität</span> ausgewählt.</div>",
+      "name": "Resonanzbefreiung: Glücksgunst"
+    },
+    "outroAttacks": {
+      "description": "<div>Der als Nächstes eingewechselte Resonator erhält eine 100% Schadensverstärkung für die Koordinierten Angriffe für 28s.</div>",
+      "name": "Outro-Skill: Zeitlose Klassiker"
+    },
+    "skillAttacks": {
+      "description": "<div>Youhu schlägt ihre Schriftrolle auf den Feind nieder, verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>, stellt LP für alle nahegelegenen Teammitglieder wieder her und führt einmal <span style=\"color:#ffd12f;\" class=\"font-bold\">Glücksziehung</span> aus.<br> </span><br><br><span class=\"Title\">Glücksziehung</span></span><br>Youhu erhält nach der <span style=\"color:#ffd12f;\" class=\"font-bold\">Glücksziehung</span> eine zufällige <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquität</span>. Wenn Youhu <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquität</span> besitzt, führt ihr nächster <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> je nach dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquitätstyp</span> eine entsprechende <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquitätenbewertung</span> aus.<br>Es kann nur eine <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquität</span> zu einem Zeitpunkt existieren. Wenn Youhu bereits eine <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquität</span> besitzt, wird die bestehende <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquität</span> durch die neu gezogene <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquität</span> ersetzt.<br> </span><br><br><span class=\"Title\">Antiquitätenbewertung</span></span><br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Glocke</span>: Youhu greift den Feind mit einer Glocke an, verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>. Die Glocke kann effektiv die Vibrationsstärke des Feindes reduzieren.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruyi</span>: Youhu schlägt mit dem Ruyi den Feind, verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>. Ruyi hat einen höheren SCH-Multiplikator.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Ding</span>: Youhu rammt den Feind auf einem Ding, verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>. Der Ding kann effektiv die Haltung des Feindes brechen.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Maske</span>: Youhu wirft eine Maske auf die Feinde vor sich zu, verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>. Maske kann Feinde auf ihrem Weg anziehen.</div>",
+      "name": "Resonanzskill: Schriftrollen-Weissagung"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Armpanzerung"
+    }
+  }
+}

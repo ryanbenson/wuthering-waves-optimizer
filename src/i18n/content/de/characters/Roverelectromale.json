@@ -1,0 +1,97 @@
+{
+  "attacks": {
+    "BasicAttackRepelDMG": "SCH von Standardangriff: Abwehr",
+    "BasicAttackStage1DMG": "SCH von Standardangriff I",
+    "BasicAttackStage2DMG": "SCH von Standardangriff II",
+    "BasicAttackStage3DMG": "SCH von Standardangriff III",
+    "BasicAttackStage4DMG": "SCH von Standardangriff IV",
+    "DodgeCounterDMG": "SCH von Ausweichangriff",
+    "MidAirAttackHavocStage1DMG": "SCH von Luftangriff: Chaos I",
+    "MidAirAttackHavocStage2DMG": "SCH von Luftangriff: Chaos II",
+    "MidAirAttackHavocStage3DMG": "SCH von Luftangriff: Chaos III",
+    "OvershockDMG": "SCH von Überladen",
+    "ThrumOfAllSoundsAeroDMG": "SCH von Dröhnen aller Klänge: Aero",
+    "ThrumOfAllSoundsAeroMidAirAttackHealing": "Heilung von Luftangriff: Dröhnen aller Klänge: Aero",
+    "ThrumOfAllSoundsAeroMidAirAttackStage1DMG": "SCH von Luftangriff: Dröhnen aller Klänge: Aero I",
+    "ThrumOfAllSoundsAeroMidAirAttackStage2DMG": "SCH von Luftangriff: Dröhnen aller Klänge: Aero II",
+    "ThrumOfAllSoundsAeroPlungingAttackDMG": "SCH von Sturzangriff: Dröhnen aller Klänge: Aero",
+    "ThrumOfAllSoundsHavocMidAirAttackStage1DMG": "SCH von Luftangriff: Dröhnen aller Klänge: Chaos I",
+    "ThrumOfAllSoundsHavocMidAirAttackStage2DMG": "SCH von Luftangriff: Dröhnen aller Klänge: Chaos II",
+    "ThrumOfAllSoundsHavocMidAirAttackStage3DMG": "SCH von Luftangriff: Dröhnen aller Klänge: Chaos III",
+    "ThrumOfAllSoundsHavocStage1DMG": "SCH von Dröhnen aller Klänge: Chaos I",
+    "ThrumOfAllSoundsHavocStage2DMG": "SCH von Dröhnen aller Klänge: Chaos II",
+    "ThrumOfAllSoundsHavocStage3DMG": "SCH von Dröhnen aller Klänge: Chaos III",
+    "ThrumOfAllSoundsSilencingBladeDMG": "SCH von Dröhnen aller Klänge: Klinge der Stille",
+    "ThrumOfAllSoundsSpectroStage1DMG": "SCH von Dröhnen aller Klänge: Spectro I",
+    "ThrumOfAllSoundsSpectroStage2DMG": "SCH von Dröhnen aller Klänge: Spectro II",
+    "ThrumOfAllSoundsSpectroStage3DMG": "SCH von Dröhnen aller Klänge: Spectro III",
+    "ThunderBaneDMG": "SCH von Donnerfluch"
+  },
+  "buffs": {
+    "InherentSkillDecipher": {
+      "details": "<div>Nachdem Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Überladen</span> dem Ziel Schaden zugefügt hat, fügt er ihm 10 Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektroflamme-Effekt</span> zu.</div>",
+      "name": "Angeborener Skill: Entschlüsseln"
+    },
+    "InherentSkillRegression": {
+      "details": "<div>Halte Resonanzskill gedrückt, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Überladen</span> auszuführen und anschließend Rovers Resonanzskill-SCH-Bonus für 20 Sek. um 20% zu erhöhen. Wird zu einem anderen Resonator gewechselt, endet dieser Effekt vorzeitig.</div>",
+      "name": "Angeborener Skill: Regression"
+    }
+  },
+  "chains": {
+    "SequenceNode1CelestialIngenuity": {
+      "details": "<div>Das Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Normaler Angriff</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Dröhnen aller Klänge</span> gewährt eine Unterbrechungsresistenz-Erhöhung für 0.5 Sek.</div>",
+      "name": "Himmlischer Einfallsreichtum"
+    },
+    "SequenceNode2ThousandfoldArtifice": {
+      "details": "<div>Nachdem Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Ultimative Taktiken</span> Schaden verursacht hat, fügt sie dem Ziel 5 Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektroflamme-Effekt</span> zu.</div>",
+      "name": "Tausendfache Kunstfertigkeit"
+    },
+    "SequenceNode3AlchemyOfWonders": {
+      "details": "<div>Der Schadensmultiplikator von Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Überladen</span> wird um 20% erhöht.</div>",
+      "name": "Alchemie der Wunder"
+    },
+    "SequenceNode4EarthquakingRumble": {
+      "details": "<div>Der Schadensmultiplikator von Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Ultimative Taktiken</span> wird um 20% erhöht.</div>",
+      "name": "Erdbebendes Grollen"
+    },
+    "SequenceNode5PrincipleOfChange": {
+      "details": "<div>Der Krit. SCH wird im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Apex-Resonanz</span> um 20% erhöht.</div>",
+      "name": "Prinzip des Wandels"
+    },
+    "SequenceNode6MindSDepthsInACasket": {
+      "details": "<div>Der Schadensmultiplikator von Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Dröhnen aller Klänge</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerfluch</span> wird um 20% erhöht.</div>",
+      "name": "Geistestiefen im Kasten"
+    }
+  },
+  "name": "Rover: Electro ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Führt bis zu 4 aufeinanderfolgende Angriffe aus und verursacht <span style=\"color:#ebb0ff;\">Electro-Schaden</span>.</span><br><br><span class=\"Title\">Parierhaltung</span></span><br>Halte <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt, um unter Verbrauch von Ausdauer in die <span style=\"color:#ffd12f;\" class=\"font-bold\">Parierhaltung</span> überzugehen.<br>In der <span style=\"color:#ffd12f;\" class=\"font-bold\">Parierhaltung</span> ist Rover immun gegen Unterbrechungen, erleidet 60 % weniger Schaden und verbraucht fortlaufend Ausdauer. Lasse <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> los, um die <span style=\"color:#ffd12f;\" class=\"font-bold\">Parierhaltung</span> zu beenden und <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Konterschlag</span> auszuführen, der <span style=\"color:#ebb0ff;\">Electro-Schaden</span> verursacht.<br>Wenn Rover innerhalb kurzer Zeit nach dem Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Konterschlag</span> von einem gegnerischen Angriff getroffen wird, ist er/sie gegen diesen Schaden immun und hält das Ziel kurz an. Anschließend führt Rover <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Konterschlag: Zerfall</span> aus, der <span style=\"color:#ebb0ff;\">Electro-Schaden</span> verursacht.<br>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} innerhalb kurzer Zeit nach dem Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Konterschlag</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Phase 2</span> auszuführen.<br>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} innerhalb kurzer Zeit nach dem Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Konterschlag: Zerfall</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff: Chaos</span> auszuführen.<br>In der <span style=\"color:#ffd12f;\" class=\"font-bold\">Parierhaltung</span> kann Rover Ausdauer verbrauchen, um in die entsprechende Richtung <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen: Flackerschritt</span> auszuführen. Innerhalb kurzer Zeit nach dem Wirken dieses Skills kann ein erfolgreiches <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span> ausgelöst werden.</span><br><br><span class=\"Title\">Luftangriff</span></span><br>Verbraucht Ausdauer, um einen Sturzangriff aus der Luft auszuführen und <span style=\"color:#ebb0ff;\">Electro-Schaden</span> zu verursachen.</span><br><br><span class=\"Title\">Luftangriff: Chaos</span></span><br>Führt bis zu 3 aufeinanderfolgende Angriffe aus und verursacht <span style=\"color:#fcc4db;\">Chaos-Schaden</span>. {Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} innerhalb kurzer Zeit nach dem Wirken von Phase 3 dieses Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Abwehr</span> auszuführen.</span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} innerhalb kurzer Zeit nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um das Ziel anzugreifen und <span style=\"color:#ebb0ff;\">Electro-Schaden</span> zu verursachen.<br>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} innerhalb kurzer Zeit nach dem Wirken dieses Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Phase 3</span> auszuführen.</span><br><br><span class=\"Title\">Ausweichangriff in der Luft</span></span><br>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} innerhalb kurzer Zeit nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span> in der Luft <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um Ausdauer zu verbrauchen und einen Sturzangriff aus der Luft auszuführen, der <span style=\"color:#ebb0ff;\">Elektro-SCH</span> verursacht.</div>",
+      "name": "Normaler Angriff: Abschreckung"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Überladen</span></span><br>Bei maximalem <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektrischer Impuls</span> wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> durch Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Überladen</span> ersetzt.<br>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} innerhalb kurzer Zeit nach dem Wirken des Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um die 4. Phase des <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriffs</span> auszuführen.<br>Kann in der Luft ausgeführt werden.<br>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} Resonanzskill, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Überladen</span> auszuführen, <span style=\"color:#ebb0ff;\">Electro-Schaden</span> zu verursachen, <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektrischer Impuls</span> zu leeren und Resonatoren im Team 10 % ANG-Bonus für 20 Sek. zu gewähren.<br>Halte Resonanzskill gedrückt, um nach dem Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Überladen</span> 60 Pkt. Concerto-Energie zu verbrauchen, <span style=\"color:#ebb0ff;\">Electro-Schaden</span> zu verursachen, <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektrischer Impuls</span> zu leeren und in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Apex-Resonanz</span> einzutreten.</span><br><br><span class=\"Title\">Apex-Resonanz</span></span><br>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Apex-Resonanz</span> wird Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Dröhnen aller Klänge</span> freigeschaltet. Im Kampf werden pro Sekunde 10 % des Maximums von <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzorn</span> verbraucht:<br>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} am Boden <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span>, um bis zu 7 aufeinanderfolgende Angriffe auszuführen. Die ersten 3 Phasen sind <span style=\"color:#ffd12f;\" class=\"font-bold\">Dröhnen aller Klänge: Spectro</span> und verursachen <span style=\"color:#f8e56cff;\">Spectro-Schaden</span>. Die nächsten 3 Phasen sind <span style=\"color:#ffd12f;\" class=\"font-bold\">Dröhnen aller Klänge: Chaos</span> und verursachen <span style=\"color:#fcc4db;\">Chaos-Schaden</span>. Die letzte Phase ist <span style=\"color:#ffd12f;\" class=\"font-bold\">Dröhnen aller Klänge: Klinge der Stille</span> und verursacht <span style=\"color:#c7ffed\";>Aero-Schaden</span>.<br>Halte am Boden <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> gedrückt, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Dröhnen aller Klänge: Aero</span> auszuführen, <span style=\"color:#c7ffed\";>Aero-Schaden</span> zu verursachen und in die Luft aufzusteigen.<br>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} in der Luft <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span>, um bis zu 6 Phasen von Luftangriffen auszuführen. Die ersten 3 Phasen sind <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff: Dröhnen aller Klänge: Chaos</span> und verursachen <span style=\"color:#fcc4db;\">Chaos-Schaden</span>. Die nächsten 2 Phasen sind <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff: Dröhnen aller Klänge: Aero</span>, verursachen <span style=\"color:#c7ffed\";>Aero-Schaden</span> und stellen die LP aller nahegelegenen Resonatoren im Team wieder her. Die letzte Phase ist <span style=\"color:#ffd12f;\" class=\"font-bold\">Sturzangriff: Dröhnen aller Klänge: Aero</span> und verursacht <span style=\"color:#c7ffed\";>Aero-Schaden</span>. {Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} innerhalb kurzer Zeit nach der Landung <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Dröhnen aller Klänge: Klinge der Stille</span> auszuführen.<br>Halte in der Luft <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> gedrückt, um ebenfalls <span style=\"color:#ffd12f;\" class=\"font-bold\">Sturzangriff: Dröhnen aller Klänge: Aero</span> auszuführen.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Dröhnen aller Klänge</span> löst beim Treffer <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerfluch</span> aus und fügt Zielen im Bereich <span style=\"color:#ebb0ff;\">Electro-Schaden</span> zu (gilt als <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill-SCH</span>).<br>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Apex-Resonanz</span>: {Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} innerhalb kurzer Zeit nach dem Wirken eines Standardangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span>, um je nach Phase des Standardangriffs unterschiedliche Formen von <span style=\"color:#ffd12f;\" class=\"font-bold\">Dröhnen aller Klänge</span> auszuführen.</span><br><br><span class=\"Title\">Elektrischer Impuls</span></span><br>Rover kann bis zu 120 Punkte <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektrischer Impuls</span> besitzen.<br>Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill: Gewitterzorn</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Normaler Angriff: Abschreckung</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Donnerschlag</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Abwehr</span> Schaden verursacht, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektrischer Impuls</span> wiederhergestellt.</span><br><br><span class=\"Title\">Donnerzorn</span></span><br>Rover kann bis zu 100 Punkte <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzorn</span> besitzen.<br>Beim Eintreten in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Apex-Resonanz</span> wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzorn</span> bis zum Maximum wiederhergestellt. Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Dröhnen aller Klänge</span> Schaden verursacht, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzorn</span> wiederhergestellt.</div>",
+      "name": "Kraftkreislauf: Mandat myriadenhafter Omen"
+    },
+    "introAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#ebb0ff;\">Electro-Schaden</span>.</div>",
+      "name": "Intro-Skill: Gewitterzorn"
+    },
+    "liberationAttacks": {
+      "description": "<div>Feuert <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerquietus</span> ab und verursacht <span style=\"color:#ebb0ff;\">Electro-Schaden</span>.</div>",
+      "name": "Resonanzbefreiung: Ultimative Taktiken"
+    },
+    "outroAttacks": {
+      "description": "<div>Der als Nächstes eingewechselte Resonator erhält für 20 Sek. <span style=\"color:#ffd12f;\" class=\"font-bold\">Electrokern</span>. Beim Wechsel zu einem anderen Resonator wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Electrokern</span> entfernt. Nachdem ein Resonator mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Electrokern</span> einen abnormalen Effekt zugefügt hat, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Electrokern</span> verbraucht, und dieser Resonator erhält eine Verstärkung aller Schadenstypen von 25 %. Dieser Effekt hält 14 Sek. an und endet beim Wechsel zu einem anderen Resonator vorzeitig.<br>Beim Wirken des Outro-Skills wird der Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Apex-Resonanz</span> beendet und sämtlicher <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzorn</span> entfernt.</div>",
+      "name": "Outro-Skill: Grollendes Gewitter"
+    },
+    "skillAttacks": {
+      "description": "<div>Wirkt Wolkenriss-Fessel, zieht sich zum Ziel und verursacht <span style=\"color:#ebb0ff;\">Electro-Schaden</span>. {Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} kurz darauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Abwehr</span> auszuführen, der <span style=\"color:#ebb0ff;\">Electro-Schaden</span> verursacht. Dieser Schaden gilt als <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-SCH</span>.</div>",
+      "name": "Resonanzskill: Donnerschlag"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Löst bei Zielen mit max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkten</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> aus.</div>",
+      "name": "Harmoniebruch: Schwert"
+    }
+  }
+}

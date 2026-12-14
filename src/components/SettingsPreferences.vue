@@ -45,6 +45,27 @@
 
     <div :class="variant === 'v3' ? 'bg-base-200 rounded-xl p-4' : 'card card-bordered card-compact bg-base-100 shadow'">
       <div :class="variant === 'v3' ? 'flex flex-col gap-4' : 'card-body gap-4'">
+        <div v-if="languageEnabled" data-test-content-language-pref>
+          <label
+            for="content-language"
+            :class="variant === 'v3' ? 'font-bold text-base block mb-1' : 'label-text font-bold block mb-1'">
+            Language
+          </label>
+          <span :class="variant === 'v3' ? 'text-sm opacity-70 block mb-3' : 'text-sm text-neutral-content block mb-3'">
+            Game names show in this language. Search still finds the English
+            names, and your saved builds don't change.
+          </span>
+          <select
+            id="content-language"
+            v-model="language"
+            class="select select-bordered select-sm w-full max-w-xs"
+            data-test-content-language>
+            <option v-for="option in CONTENT_LANGUAGES" :key="option.code" :value="option.code" :lang="option.code">
+              {{ option.label }}
+            </option>
+          </select>
+        </div>
+
         <div>
           <span :class="variant === 'v3' ? 'font-bold text-base block mb-1' : 'label-text font-bold block mb-1'">
             Damage chart default value
@@ -122,6 +143,8 @@ import { computed } from "vue";
 import { storeToRefs } from "pinia";
 import { useSettingsStore } from "../stores/settings";
 import { useClassicUi } from "../composables/useClassicUi";
+import { useContentLanguage } from "../composables/useContentLanguage";
+import { CONTENT_LANGUAGES } from "../i18n/contentLanguage";
 import {
   CHART_DAMAGE_METRIC_OPTIONS,
   CHART_GROUP_BY_OPTIONS,
@@ -149,6 +172,8 @@ type ChartPrefsConfig = {
   chartGroupBy?: ChartGroupBy;
   optimizerWorkerCount?: OptimizerWorkerCount;
 };
+
+const { enabled: languageEnabled, language } = useContentLanguage();
 
 const { isClassicUi, setClassicUi } = useClassicUi();
 const useClassicUiPref = computed({

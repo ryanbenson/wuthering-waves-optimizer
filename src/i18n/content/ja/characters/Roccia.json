@@ -1,0 +1,73 @@
+{
+  "attacks": {
+    "AerialAttackDMG": "空中攻撃ダメージ",
+    "BasicAttackStage1DMG": "1段目ダメージ",
+    "BasicAttackStage2DMG": "2段目ダメージ",
+    "BasicAttackStage4DMG": "4段目ダメージ",
+    "DodgeCounterattackDMG": "回避反撃ダメージ",
+    "HeavyAttackDMG": "重撃ダメージ"
+  },
+  "buffs": {
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "<div>終奏スキル発動後、次の登場キャラの探索モジュールが【不思議ケース】に置き換わる。<br> </span><br><br><span class=\"Title\">【不思議ケース】</span></span><br>· 使用後、【不思議ケース】を中心に近くの目標を牽引し、合計100の<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは探索モジュールダメージと見なされる。このスキルの発動は、音骸スキルの発動と見なされる。<br>·【不思議ケース】は存在時間が14秒、他のキャラに切り替えると消える。</div>",
+      "name": "固有スキル: 超引力・不思議ケース"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhenShadowsEngulftheHull": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">至難の芸</span>発動時、追加で【想像力】を100Pt、協奏エネルギーを10Pt獲得。<br>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想具現</span>は中断されない。</div>",
+      "name": "憂鬱の仄暗さに浸される船倉"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想具現</span>発動時、チーム内全員の消滅ダメージが10%アップ、最大3スタック、30秒間持続。最大スタック到達時、チーム内全員の消滅ダメージが追加で10%アップ、30秒間持続。</div>",
+      "name": "かすかに瞬くルーシャンナイト"
+    },
+    "SequenceNode3WhentheHeartSeesandHandsFeel": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">ペロ、手伝って</span>発動時、ロココのクリティカル率が10%アップ、クリティカルダメージが30%アップ、15秒間持続。</div>",
+      "name": "探究の目と模索の手"
+    },
+    "SequenceNode4WhenWondersGatherintheBox": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">至難の芸</span>発動時、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想具現</span>のダメージ倍率が60%アップ、12秒間持続。</div>",
+      "name": "ケース・オブ・トレジャー"
+    },
+    "SequenceNode5WhenDreamsAreRebornonStage": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">即興喜劇、開幕</span>のダメージ倍率が20%、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>ダメージ倍率が80%アップ。</div>",
+      "name": "舞台上のパラダイス"
+    },
+    "SequenceNode6WhentheGoldenWingsFly": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">即興喜劇、開幕</span>発動時、12秒間持続する以下の効果を獲得：<br>·通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想具現</span>が目標の60%の防御力を無視。<br>·通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想具現</span>3段目着地後、ロココは空中へと飛び上がり、<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想浮遊</span>状態に入る。その時に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、中断されない通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">現実構築</span>を発動して、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想具現</span>3段目の100%のダメージを与える。このダメージは重撃ダメージと見なされる。<br>·通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">現実構築</span>着地後、ロココは空中へと飛び上がり、<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想浮遊</span>状態に入る。通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">現実構築</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想浮遊</span>状態でのみ発動可能。</div>",
+      "name": "飛べ、金のツバサに乗って"
+    }
+  },
+  "name": "ロココ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して目標を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。目標に命中時、【想像力】を100Pt以上所持している場合、ロココはスーツケースに乗って空中へと舞い上がり、<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想浮遊</span>状態に入る。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると溜め状態に入る。溜め時間が長いほど、獲得する【想像力】が多くなる（スタミナが尽きても引き続き溜め可能）。溜め中に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を離すか、最大溜め時間に達すると、重撃が自動的に発動する。<br>  </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して空中から落下攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>  </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、目標を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: ペロ、はしゃぎすぎよ"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">幻想浮遊</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想浮遊</span>状態中、【想像力】を100Pt以上所持している場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすることで、【想像力】を100Pt消費して通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想具現</span>を発動できる。<br>·この状態は、ロココが空中状態解除時または退場時に解除される。<br> </span><br><br><span class=\"Title\">通常攻撃・幻想具現</span></span><br>·最大3段の連続攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。1段目と2段目攻撃着地後、【想像力】を100Pt以上所持している場合、ロココは再び空中へと飛び上がり、<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想浮遊</span>状態に入る。<br> </span><br><br><span class=\"Title\">【想像力】の獲得方法</span></span><br>·【想像力】は最大300Pt。<br>·基本攻撃でダメージを与える時に【想像力】を獲得。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>長押しで溜める時に【想像力】を獲得。<br>·共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">至難の芸</span>発動時、【想像力】を100Pt獲得。<br>·変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">ペロ、手伝って</span>発動時、【想像力】を100Pt獲得。</div>",
+      "name": "共鳴回路: 道具係の修業"
+    },
+    "introAttacks": {
+      "description": "<div>目標を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。その直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>を発動する。</div>",
+      "name": "変奏スキル: ペロ、手伝って"
+    },
+    "liberationAttacks": {
+      "description": "<div>ロココの即興喜劇が開幕！目標に<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与え、このダメージは重撃ダメージと見なされる。このスキル発動時、ロココのクリティカル率が50%を上回る場合、超過分0.1%につき、チーム内全員の攻撃力を1アップ、30秒間持続、最大200アップ可能。</div>",
+      "name": "共鳴解放: 即興喜劇、開幕"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに20%の消滅ダメージブースト、25%の通常攻撃ダメージブーストを付与する、14秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "終奏スキル: 拍手お願い"
+    },
+    "skillAttacks": {
+      "description": "<div>ロココは頭の中でイメージした旋風を投影し、近くの目標を牽引し<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える他、それに乗って空中へと舞い上がり、<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想浮遊</span>状態に入る。</div>",
+      "name": "共鳴スキル: 至難の芸"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・手甲"
+    }
+  }
+}

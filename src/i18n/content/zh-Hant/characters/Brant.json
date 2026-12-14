@@ -1,0 +1,87 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "HeavyAttackDMG": "重擊傷害",
+    "HeavyAttackRhapsodicRiffDMG": "重擊·狂想即興傷害",
+    "MidAirAttackStage1ChargedAttackDMG": "空中攻擊第一段長按傷害",
+    "MidAirAttackStage1FlipDMG": "空中攻擊第一段空翻傷害",
+    "MidAirAttackStage1SlashDMG": "空中攻擊第一段斬擊傷害",
+    "MidAirAttackStage2DMG": "空中攻擊第二段傷害",
+    "MidairAttackStage1DMG": "空中攻擊第一段傷害",
+    "MidairAttackStage2ChargedAttackDMG": "空中攻擊第二段長按傷害",
+    "MidairAttackStage2FlipDMG": "空中攻擊第二段空翻傷害",
+    "MidairAttackStage3DMG": "空中攻擊第三段傷害",
+    "MidairAttackStage3FlipDMG": "空中攻擊第三段空翻傷害",
+    "MidairAttackStage4DMG": "空中攻擊第四段傷害",
+    "PlungingAttackDMG": "下落攻擊傷害",
+    "ReturnedfromAshesDMG": "火焰歸亡曲傷害",
+    "Stage1DMG": "第一段傷害",
+    "Stage2DMG": "第二段傷害",
+    "Stage3DMG": "第三段傷害",
+    "Stage4DMG": "第四段傷害",
+    "WavesofAcclaimsHealing": "濤聲喝彩治療量"
+  },
+  "buffs": {
+    "InherentSkillTrialbyFireandTide": {
+      "details": "<div>布蘭特<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>抗打斷提升，<span style=\"color:#fbcaad;\">熱熔傷害加成</span>提升15%。</div>",
+      "name": "固有技能: 迎海投火的決意"
+    },
+    "InherentSkillVoyagersBlaze": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">濤聲喝彩</span>的治療量提升20%。</div>",
+      "name": "固有技能: 領航之焰"
+    }
+  },
+  "chains": {
+    "SequenceNode2ForSmilesandCheers": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">火焰歸亡曲</span>時暴擊提升30%。<br>布蘭特延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">航向確定！</span>獲得額外效果，20秒內：<br>下一位登場角色或附近隊伍中啟用布蘭特延奏技能的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>命中目標時，布蘭特將攻擊目標，會產生一次爆炸，造成布蘭特攻擊440%的熱熔傷害，此次傷害為普攻傷害。爆炸每秒可觸發1次，最多可觸發2次爆炸。<br>·切換至其他角色會保留該額外效果。</div>",
+      "name": "掠奪歡聲與笑顏"
+    },
+    "SequenceNode3ThroughStormsISail": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">火焰歸亡曲</span>傷害倍率提升42%。</div>",
+      "name": "無懼驚濤駭浪"
+    },
+    "SequenceNode4ToFreedomISing": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">火焰歸亡曲</span>獲得的護盾量提升20%，布蘭特施放<span style=\"color:#ffd12f;\" class=\"font-bold\">火焰歸亡曲</span>時，會回復附近隊伍所有角色的生命值（每1%的共鳴效率回復6.60點生命值）。</div>",
+      "name": "縱情放聲歌唱"
+    },
+    "SequenceNode5AlltheWorldsanActorsStage": {
+      "details": "<div>造成普攻傷害時，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻傷害加成</span>提升15%，持續10秒。</div>",
+      "name": "演員說：生活皆舞台"
+    },
+    "SequenceNode6AlltheWorldsaCaptainsCarnevale": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>的倍率提升30%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">火焰歸亡曲</span>後，會在原地產生一次再燃，造成等同於<span style=\"color:#ffd12f;\" class=\"font-bold\">火焰歸亡曲</span>30%的<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為普攻傷害。</div>",
+      "name": "船長答：狂歡即世界！"
+    }
+  },
+  "name": "布蘭特",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多4段的連續攻擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br> </span><br><br><span class=\"Title\">重擊·狂想即興</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br>·施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">第2段</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">第4段</span>後，長按普攻，可以釋放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·狂想即興</span>。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第4段</span>後，短按普攻，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·狂想即興</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>進行最多4段連續攻擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第1段</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">第2段</span>按下普攻時，布蘭特向目標發起鉤索衝蕩，觸及目標後會向目標發起攻擊，若在動作持續期間鬆開普攻，則會在攻擊命中目標後向後<span style=\"color:#ffd12f;\" class=\"font-bold\">空翻</span>；若持續按住，則會持續攻擊目標，持續時間結束後，向後<span style=\"color:#ffd12f;\" class=\"font-bold\">空翻</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第3段</span>攻擊後會向後<span style=\"color:#ffd12f;\" class=\"font-bold\">空翻</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>每次<span style=\"color:#ffd12f;\" class=\"font-bold\">空翻</span>後，按下普攻可施放下一段<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">空翻</span>可重置空中閃避次數。<br>·若<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第1段</span>鉤索衝蕩未觸及目標，則向前進行一次斬擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br>·若<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第1段</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">第2段</span>鉤索衝蕩觸及目標，但是發起攻擊未命中目標，則會短暫懸停後下落。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後，一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。</div>",
+      "name": "常態攻擊: 船長的狂想演出"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">戲中人生</span></span><br>布蘭特基於共鳴效率獲得額外攻擊：當自身共鳴效率大於150%時，每超過1%的共鳴效率計算為12點攻擊提升，上限為1560。<br> </span><br><br><span class=\"Title\">濤聲喝彩</span></span><br>當【喝彩】達到25、50、75、100點後，會回復附近隊伍所有角色的生命值。<br> </span><br><br><span class=\"Title\">火焰歸亡曲</span></span><br>當【喝彩】充滿，共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">起錨！</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">火焰歸亡曲</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">火焰歸亡曲</span>時，消耗全部【喝彩】，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻傷害</span>，附近隊伍中所有角色獲得護盾。若在<span style=\"color:#ffd12f;\" class=\"font-bold\">燃焰</span>狀態中施放，則在<span style=\"color:#ffd12f;\" class=\"font-bold\">火焰歸亡曲</span>結束後失去<span style=\"color:#ffd12f;\" class=\"font-bold\">燃焰</span>狀態。<br>·切換至其他角色不會繼承該護盾。<br> </span><br><br><span class=\"Title\">喝彩獲取規則</span></span><br>【喝彩】上限100點。<br>常態攻擊命中目標時，獲得【喝彩】。<br>變奏技能命中目標時，獲得【喝彩】。<br>共鳴技能命中目標時，獲得【喝彩】。</div>",
+      "name": "共鳴回路: 海中戲劇"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，並獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">幕間掌聲</span>效果。<br> </span><br><br><span class=\"Title\">幕間掌聲</span></span><br>下一次空中攻擊從<span style=\"color:#ffd12f;\" class=\"font-bold\">第2段</span>開始，提前落地後或切換至其他角色失去該效果。</div>",
+      "name": "變奏技能: 為我！"
+    },
+    "liberationAttacks": {
+      "description": "<div>對範圍內的目標造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，並回復附近隊伍所有角色的生命值，施放結束後進入<span style=\"color:#ffd12f;\" class=\"font-bold\">燃焰</span>狀態。<br>可以在空中施放。<br> </span><br><br><span class=\"Title\">燃焰</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">常態攻擊</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">起錨！</span>命中時獲取【喝彩】效率提升100%。共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">戲中人生</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">「我」的人生</span>。<br> </span><br><br><span class=\"Title\">「我」的人生</span></span><br>布蘭特基於共鳴效率獲得額外攻擊：當自身共鳴效率大於150%時，每超過1%的共鳴效率計算為20點攻擊提升，上限為2600。<br> </span><br></div>",
+      "name": "共鳴解放: 直到世界盡頭"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色熱熔傷害加深20%，共鳴技能傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。</div>",
+      "name": "延奏技能: 航向確定！"
+    },
+    "skillAttacks": {
+      "description": "<div>布蘭特將自己彈飛至空中，並對範圍內的目標造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。處於空中時，若【喝彩】未充滿，共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">起錨！</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">空中下落攻擊</span><br> </span><br><br><span class=\"Title\">空中下落攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻傷害</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第1段</span>鉤索沖蕩未觸及目標，向前斬擊後，可以短按普攻施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中下落攻擊</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第1段</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">第2段</span>鉤索沖蕩觸及目標，但是發起攻擊未命中後，可以在懸停期間短按普攻施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中下落攻擊</span>。<br> </span><br></div>",
+      "name": "共鳴技能: 起錨！"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·迅刀"
+    }
+  }
+}

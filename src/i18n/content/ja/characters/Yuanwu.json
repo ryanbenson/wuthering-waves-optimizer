@@ -1,0 +1,78 @@
+{
+  "attacks": {
+    "LeihuangquanDodgeCounterDMG": "回避反撃ダメージ",
+    "LeihuangquanHeavyAttackDMG": "重撃ダメージ",
+    "LeihuangquanMidairAttackDMG": "空中攻撃ダメージ",
+    "LeihuangquanStage1DMG": "1段目ダメージ",
+    "LightningInfusedBasicAttackStage1DMG": "走る迅雷通常攻撃1段目ダメージ",
+    "LightningInfusedBasicAttackStage2DMG": "走る迅雷通常攻撃2段目ダメージ",
+    "LightningInfusedBasicAttackStage3DMG": "走る迅雷通常攻撃3段目ダメージ",
+    "LightningInfusedBasicAttackStage4DMG": "走る迅雷通常攻撃4段目ダメージ",
+    "LightningInfusedDodgeCounterDMG": "走る迅雷回避反撃ダメージ",
+    "LightningInfusedHeavyAttackDMG": "走る迅雷重撃ダメージ",
+    "ThunderWedgeCoordinatedAttackDMG": "雷の楔協同攻撃ダメージ"
+  },
+  "buffs": {
+    "InherentSkillThunderousDetermination": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">滾る雷</span>のダメージ倍率が40%アップ、敵の共振度を削る能力が上がる。</div>",
+      "name": "固有スキル: 決意の雷"
+    }
+  },
+  "chains": {
+    "SequenceNode1SteamingCupofJustice": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">走る迅雷</span>状態中、淵武自身の通常攻撃速度が20%、重撃速度が20%アップ。</div>",
+      "name": "茶への拘り"
+    },
+    "SequenceNode2FierceHeartSereneMind": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">轟雷</span>を発動すると、共鳴エネルギーを追加で15Pt獲得。</div>",
+      "name": "浅はかだった自分"
+    },
+    "SequenceNode3UpholderofIntegrity": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">雷の楔</span>による協同攻撃が敵に命中すると、淵武の防御力の20%分のダメージがアップ。</div>",
+      "name": "整えた身なり"
+    },
+    "SequenceNode4RetributiveKnuckles": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">枯れた地を灯す</span>を発動すると、フィールド上のチーム内キャラが淵武防御力200%相当のシールドを獲得、10秒間持続。</div>",
+      "name": "恐れなき拳"
+    },
+    "SequenceNode5NeighborhoodProtector": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">雷の楔</span>が場に存在する間、淵武の共鳴解放ダメージが50%アップ。</div>",
+      "name": "事業拡大の願い"
+    },
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">雷の楔</span>の範囲内に、近くにいるチーム内全員の防御力が32%アップ、3秒間持続。</div>",
+      "name": "世界平和の望み"
+    }
+  },
+  "name": "淵武",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大5段の格闘技攻撃で、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費し、突進して敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費し落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、攻撃を発動し、敵に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 雷煌拳"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">万壑の雷</span></span><br>【雷光】が満タン時に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を長押しすると、すべての【雷光】を消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">万壑の雷</span>を発動して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与え、淵武が<span style=\"color:#ffd12f;\" class=\"font-bold\">走る迅雷</span>状態になる。<br> </span><br><br><span class=\"Title\">滾る雷</span></span><br> 【雷光】が満タン時に、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">雷の楔</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">滾る雷</span>を発動し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">走る迅雷</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">走る迅雷</span>状態では、キャラの中断耐性がアップする。<br>淵武自身は：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>の範囲が拡大し、敵の共振度を削る能力が上がる。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>の動きがより素早くなり、敵の共振度を削る能力が上がる。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>の動きがより素早くなり、敵の共振度を削る能力が上がる。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>もしくは<span style=\"color:#ffd12f;\" class=\"font-bold\">パリィ</span>後3秒以内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">追風迅雷</span>で敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br>·【雷光】を獲得しなくなる<br> </span><br><br><span class=\"Title\">雷光獲得方法</span></span><br>【雷光】は最大100Pt。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">雷の楔</span>が存在する間、淵武が1秒ごとに【雷光】を6Pt獲得。後方に戻っても有効である。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">雷の楔</span>の協同攻撃で敵に命中すると、【雷光】を5Pt獲得。</div>",
+      "name": "共鳴回路: 暗躍する雷電"
+    },
+    "introAttacks": {
+      "description": "<div>攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 轟雷"
+    },
+    "liberationAttacks": {
+      "description": "<div>雷電の力を導き、近くにいるチーム内全員に共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">走る迅雷</span>状態を付与し、10秒間持続。そして全力で敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>  </span><br></div>",
+      "name": "共鳴解放: 枯れた地を灯す"
+    },
+    "outroAttacks": {
+      "description": "<div>スキルの目標を中心に落雷を起こし、命中した敵の共振度を大幅に削る。</div>",
+      "name": "終奏スキル: 御雷"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">雷の楔</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">雷の楔</span>を召喚して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">雷の楔</span>を中心に<span style=\"color:#ffd12f;\" class=\"font-bold\">雷の池</span>を生成する。<span style=\"color:#ffd12f;\" class=\"font-bold\">雷の楔</span>は12秒間持続。<br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">万壑の雷</span>および共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">枯れた地を灯す</span>を発動すると、直ちに共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">雷の楔</span>を爆発させ、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。<br> </span><br><br><span class=\"Title\">雷の池</span></span><br>登場キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">雷の池</span>範囲内にいると、以下の有利効果が付与される：敵に命中する時、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">雷の楔</span>による協同攻撃が発生し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。1.2秒ごとに1回発動可能。有利効果は1.5秒間持続。</div>",
+      "name": "共鳴スキル: 震撼の拳"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・手甲"
+    }
+  }
+}

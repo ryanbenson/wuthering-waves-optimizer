@@ -1,0 +1,75 @@
+{
+  "attacks": {
+    "HeavyAttackDamage": "重撃ダメージ",
+    "MidAirAttackDamage": "空中攻撃ダメージ",
+    "Part1Damage": "1段目ダメージ",
+    "Part2Damage": "2段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillBloodshedAwaken": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">「仁慈」</span>を使うと、カカロの共鳴解放ダメージが10%アップ、15秒間持続。</div>",
+      "name": "固有スキル: 血を浴びる覚悟"
+    },
+    "InherentSkillRevenantRush": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">「死告」</span>で敵に命中すると、カカロの被ダメージが15%軽減、5秒間持続。</div>",
+      "name": "固有スキル: 死ぬ暇はない"
+    }
+  },
+  "chains": {
+    "SequenceNode1CovertNegotiation": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">殲滅指令</span>で敵に命中すると、共鳴エネルギーを追加で10Pt獲得し、20秒ごとに1回発動可能。</div>",
+      "name": "水面下の交渉"
+    },
+    "SequenceNode2ZeroSumGame": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">全域指名手配</span>または変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">「必要な手段」</span>発動後、共鳴スキルダメージが30%アップ、15秒間持続。</div>",
+      "name": "ゼロサムゲーム"
+    },
+    "SequenceNode3IronFistDiplomacy": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">殺戮武装</span>発動中、カカロの電導ダメージが25%アップ。</div>",
+      "name": "強面の威圧"
+    },
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">残影奇襲</span>を発動すると、チーム内全員の電導ダメージが20%アップ、持続時間30秒。</div>",
+      "name": "数の暴力"
+    },
+    "SequenceNode5UnconventionalCompact": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">全域指名手配</span>および変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">「必要な手段」</span>のダメージが50%アップ。</div>",
+      "name": "代替案"
+    },
+    "SequenceNode6TheUltimatum": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">「死告」</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">狩殺影</span>を2体召喚し、協同攻撃を行わせる。1体の<span style=\"color:#ffd12f;\" class=\"font-bold\">狩殺の影</span>は、カカロの攻撃力の100.00%分の<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。これは共鳴解放ダメージと見なされる。</div>",
+      "name": "最終警告"
+    }
+  },
+  "name": "カカロ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の攻撃で、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費し落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、攻撃を発動し、敵に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 猟犬剣術・千切り"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重撃・「仁慈」</span></span><br>【残忍】を3Pt所持する場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・「仁慈」</span>に代わる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・「仁慈」</span>を使うと、【残忍】を3Ptを消費して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。さらに共鳴エネルギーと協奏エネルギーを追加で獲得。<br> </span><br><br><span class=\"Title\">残忍の獲得方法</span></span><br>【残忍】は最大3Pt。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">殺戮武装</span>発動中では、【残忍】を獲得できない。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">殲滅指令</span>で敵に命中すると、【残忍】を1Pt獲得。<br> </span><br><br><color=Title>重撃・「死告」</span><br>【殺意】を5Pt以上所持する場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>は重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">「死告」</span>に代わる。<br>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">「死告」</span>を使うと、【殺意】を5Pt消費して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは共鳴解放ダメージと見なされる。さらに共鳴エネルギー協奏エネルギーを追加で獲得。<br> </span><br><br><span class=\"Title\">殺意の獲得方法</span></span><br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">殺戮武装</span>発動中、特殊エネルギーは【殺意】に代わる。<br>【殺意】は最大5Pt。<br>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">猟犬剣術・影の獄</span>で敵に命中すると、【殺意】を1Pt獲得。</div>",
+      "name": "共鳴回路: 殺戮の使命"
+    },
+    "introAttacks": {
+      "description": "<div>敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 全域指名手配"
+    },
+    "liberationAttacks": {
+      "description": "<div>敵に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与え、同時に<span style=\"color:#ffd12f;\" class=\"font-bold\">殺戮武装</span>状態に入る。共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">殺戮武装</span>終了後、カカロの次の変奏スキルが変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">「必要な手段」</span>に代わり、敵に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは変奏スキルダメージと見なされる。<br> </span><br><br><span class=\"Title\">殺戮武装</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>は通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">猟犬剣術・影の獄</span>に代わる。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>ダメージアップ。このダメージは共鳴解放ダメージと見なされる。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>ダメージアップ。このダメージは共鳴解放ダメージと見なされる。<br> </span><br><br><span class=\"Title\">通常攻撃・猟犬剣術・影の獄</span></span><br>最大5段で、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。ダメージは通常攻撃ダメージと見なされる。</div>",
+      "name": "共鳴解放: 幻影壊身"
+    },
+    "outroAttacks": {
+      "description": "<div>カカロが<span style=\"color:#ffd12f;\" class=\"font-bold\">狩殺影</span>を召喚して前方の敵を薙ぎ払う。<span style=\"color:#ffd12f;\" class=\"font-bold\">狩殺影</span>の攻撃はカカロ攻撃力の195.98%+391.96%の<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "終奏スキル: 残影奇襲"
+    },
+    "skillAttacks": {
+      "description": "<div>最大3段の攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>他のキャラに切替、または一定時間内に共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">殲滅指令</span>を発動しなかった場合、スキルクールタイムに入る。<br>一連の通常攻撃の中に共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">殲滅指令</span>を発動しても、通常攻撃の段数カウントはリセットされない。</div>",
+      "name": "共鳴スキル: 殲滅指令"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・長刃"
+    }
+  }
+}

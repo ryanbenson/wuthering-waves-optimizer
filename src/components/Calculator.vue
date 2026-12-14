@@ -28,7 +28,7 @@
       v-if="isLiveResultBarEnabled"
       :character="character"
       :character-rarity="chosenChar.value?.basic?.rarity"
-      :character-name="chosenChar.value?.basic?.name"
+      :character-name="character ? characterDisplayName(character, chosenChar.value?.basic?.name) : undefined"
       :character-level="characterLevel"
       :element="chosenChar?.value?.basic?.element"
       :weapon-type="weaponType"
@@ -139,7 +139,7 @@
           v-else-if="character"
           :key="characterBuildKey"
           :character="character"
-          :character-name="chosenChar.value?.basic?.name"
+          :character-name="character ? characterDisplayName(character, chosenChar.value?.basic?.name) : undefined"
           :weapon-type="weaponType"
           :signature-weapon="chosenChar.value?.basic?.signatureWeapon"
           :suggested-weapons="chosenChar.value?.basic?.suggestedWeapons"
@@ -610,6 +610,7 @@ import {
   type OptimizerRunSnapshot,
 } from "../calculator/optimizerRunSnapshot";
 import { displayPercentage, displayInt } from "../utils/numbers";
+import { characterDisplayName } from "../i18n/displayNames";
 
 export default defineComponent({
   name: "Calculator",
@@ -2092,6 +2093,7 @@ export default defineComponent({
     });
 
     return {
+      characterDisplayName,
       allDamages,
       buildStatValues,
       liveResultBarBuildStatValues,

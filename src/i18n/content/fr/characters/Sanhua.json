@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "FrigidLightDodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "FrigidLightHeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "FrigidLightMidAirAttackDMG": "Dégâts (Attaque aérienne)",
+    "FrigidLightStage1DMG": "Dégât (I)",
+    "FrigidLightStage2DMG": "Dégât (II)",
+    "FrigidLightStage3DMG": "Dégât (III)",
+    "FrigidLightStage4DMG": "Dégât (IV)",
+    "FrigidLightStage5DMG": "Dégât (V)"
+  },
+  "buffs": {
+    "InherentSkillAvalanche": {
+      "details": "<div>Après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale V</span>, les dégâts du Forte Circuit : <span style=\"color:#ffd12f;\" class=\"font-bold\">Glace explosive</span> augmentent de 20% pendant 8 secondes.</div>",
+      "name": "Compétence essentielle: Avalanche"
+    },
+    "InherentSkillCondensation": {
+      "details": "<div>Dès que Sanhua lance la Compétence d'Intro, ses dégâts de la Compétence résonatrice sont augmentés de 20% pendant 8 secondes.</div>",
+      "name": "Compétence essentielle: Condensation"
+    }
+  },
+  "chains": {
+    "SequenceNode1SolitudesEmbrace": {
+      "details": "<div>Après avoir effectué l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale V</span>, le Taux critique de Sanhua augmente de 15% pendant 10 secondes.</div>",
+      "name": "Solitude destiné"
+    },
+    "SequenceNode2SnowyClarity": {
+      "details": "<div>La consommation de l'Endurance pour effectuer une Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Détonation</span> est réduite de 10 points. Dès que Sanhua utilise sa Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">La Neige éternelle</span>, sa résistance à l'interruption est augmentée pendant 5 secondes.</div>",
+      "name": "Esprit pure"
+    },
+    "SequenceNode3AnomalousVision": {
+      "details": "<div>Quand Sanhua attaque des cibles qui ont moins 70% de PVs, ses dégâts infligés augmentent de 35%.</div>",
+      "name": "Perception unique"
+    },
+    "SequenceNode4BladeMastery": {
+      "details": "<div>Quand vous utilisez la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Regarde glaçant</span>, vous récupérez 10 points d'Énergie résonatrice.<br>De plus, les dégâts de la prochaine Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Détoner</span> augmentent : 120% pendant 5 secondes.</div>",
+      "name": "Art de sabre"
+    },
+    "SequenceNode5UnravelingFate": {
+      "details": "<div>Les dégâts critiques de la Forte circuit : <span style=\"color:#ffd12f;\" class=\"font-bold\">Glace explosive</span> augmentent de 100%.<br>Même sans détonation, tous les Prismes glaciers, Epines glacières et Glaciers explosent directement lors de leur disparition.</div>",
+      "name": "Anitya"
+    },
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>Après avoir fait exploser les « Prisme glacier » ou « Glacier », l'ATQ des membres de l'équipe augmente de 10% pendant 20 secondes. Cette effet peut être cumulé 2 fois.</div>",
+      "name": "Aube éclatante"
+    }
+  },
+  "name": "Sanhua",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaquer l'ennemi successivement 5 fois pour infliger les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer les points d'Endurance pour attaquer l'adversaire et infliger les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer les points d'Endurance pour effectuer une Attaque plongeant qui inflige les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'esquive </span></span><br>Utiliser l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive extrême</span> pour esquiver l'attaque de l'ennemi, puis appuyer brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire. Cette attaque inflige les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.</div>",
+      "name": "Attaques normales: Lumière glaçante"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Attaque lourde : Détoner</span></span><br>Quand vous appuyez longuement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>, le curseur se déplace. Relâchez la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> quand le curseur est dans la zone de « Gelure » pour effectuer une Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Détoner</span>. Cette attaque inflige des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> et ses dégâts sont considérés comme ceux des dégâts de l'Attaque lourde.<br><br> </span><br><br><span class=\"Title\">Glace explosive</span></span><br>L'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Détoner</span> fait exploser des « Prismes glaciers », « Epines glacières » et « Glacier » dans la zone d'attaque pour infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>. Les dégâts de <span style=\"color:#ffd12f;\" class=\"font-bold\">Glace explosive</span> sont considérés comme ceux de la Compétence résonatrice.<br><br> </span><br><br><span class=\"Title\">Règles d'extension de la zone de « Gelure »</span></span><br>Chaque point de « Clarté » agrandit la zone de « Gelure ». Vous pouvez récupérer environ 2 points de « Clarté ».<br><br>Quand vous effectuez une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale V</span>, vous obtenez 1 points de « Clarté ».<br><br>Quand vous utilisez la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Neige perçante</span>, vous obtenez 1 points de « Clarté ».<br><br>Quand vous utilisez la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">La neige éternelle</span>, vous obtenez 1 points de « Clarté ».<br><br>Quand vous utilisez la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Regarde glaçant</span>, vous obtenez 2 points de « Clarté ».<br><br>Vous consommez tous les points « Clarté » quand vous effectuez une Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Détoner</span>.</div>",
+      "name": "Forte Circuit: Clarté d'esprit"
+    },
+    "introAttacks": {
+      "description": "<div>Effectuer une attaque qui inflige des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> en laissant une « Epine glacière ».</div>",
+      "name": "Compétence d'Intro: Épine froide"
+    },
+    "liberationAttacks": {
+      "description": "<div>Infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> et créer 1 « Glacier(s) ».</div>",
+      "name": "Libération résonatrice: Regarde glaçant"
+    },
+    "outroAttacks": {
+      "description": "<div>Intensifie les dégâts de l'Attaque normale du prochain membre actif de 38%. Cet effet dure 14 secondes. L'effet se termine si le membre actif est changé.</div>",
+      "name": "Compétence d'Outro: Neige argentée"
+    },
+    "skillAttacks": {
+      "description": "<div>Inflige des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> en laissant 1 « Prisme(s) glacier ».</div>",
+      "name": "Compétence résonatrice: La neige éternelle"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Sabre"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "attacks": {
+    "AbysmalVortexDMG": "Dégâts Vortex abyssal",
+    "DelusiveDiveDMG": "Dégâts Plongée trompeuse",
+    "DiffusionDMG": "Dégâts Diffusion",
+    "DodgeCounterDMG": "Dégâts Contreattaque d'Esquive",
+    "FlickeringReverieDMG": "Dégâts Rêverie vacillante",
+    "FlowingSuffocationDMG": "Dégâts Étouffement insidieux",
+    "GracefulStepDMG": "Dégâts Marche élégante",
+    "HealingByConsumingTrance": "Soin du « Flou » consommé",
+    "HeavyAttackDMG": "Dégâts Attaque lourde",
+    "JoltDMG": "Dégâts Sursaut",
+    "MidAirAttackDMG": "Dégâts Attaque aérienne",
+    "PerceptionDrainDMG": "Dégâts Vol de perception",
+    "PerceptionDrainHealing": "Soin Vol de perception",
+    "PhantomStingStage1DMG": "Dégâts I Piqûre spectrale",
+    "PhantomStingStage2DMG": "Dégâts II Piqûre spectrale",
+    "PhantomStingStage3DMG": "Dégâts III Piqûre spectrale",
+    "RippleDMG": "Dégâts Ondulation",
+    "ShadowySweepDMG": "Dégâts Frappe des ombres",
+    "Stage1DMG": "Dégâts I",
+    "Stage2DMG": "Dégâts II",
+    "Stage3DMG": "Dégâts III",
+    "TidalSurgeDMG": "Dégâts Déferlante"
+  },
+  "buffs": {
+    "InherentSkillCure": {
+      "details": "<div>Le Bonus de soin est augmenté de 20%.</div>",
+      "name": "Compétence essentielle: « Remède »"
+    },
+    "InherentSkillPoison": {
+      "details": "<div>Quand vous lancez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Écho</span>, le bonus de Dégâts Havoc est augmenté de 6% pendant 10 secondes. Cet effet peut être cumulé 2 fois.</div>",
+      "name": "Compétence essentielle: « Toxine »"
+    }
+  },
+  "chains": {
+    "SequenceNode1EmbracetheEndlessWaves": {
+      "details": "<div>Quand vous lancez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span>, vous obtenez 1 point(s) de « Flou ». Le multiplicateur de dégâts des Compétences résonatrices « <span style=\"color:#ffd12f;\" class=\"font-bold\">Marche élégante</span> », « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêverie vacillante</span> » et celui du Forte Circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Vol de perception</span> » sont augmentés de 50%. Le Forte Circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Vol de perception</span> » est immunisé contre l'interruption.</div>",
+      "name": "Étreinte des vagues infinies"
+    },
+    "SequenceNode2SurrendertotheIllusiveReverie": {
+      "details": "<div>La Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Étouffement insidieux</span> » impose le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve brumeux</span> » à la cible. Le multiplicateur de dégâts du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Sursaut</span> » déclenché par Cantarella est augmenté de 245%.</div>",
+      "name": "Chute dans le rêve illusoire"
+    },
+    "SequenceNode3GazeintotheAbyss": {
+      "details": "<div>Le multiplicateur de dégâts de la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Étouffement insidieux</span> » est augmenté de 370%. Après le lancement de celle-ci, vous entrerez en état de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Mirage</span> », si <span style=\"color:#ffd12f;\" class=\"font-bold\">ce dernier</span> a été activé, il ne sera pas réactivé de manière répétitive.</div>",
+      "name": "Le regard dans l'abîme"
+    },
+    "SequenceNode4PoreonYourOwnSoul": {
+      "details": "<div>Pendant le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Mirage</span> », le Bonus de l'effet de soin est augmenté de 25%.</div>",
+      "name": "Médite sur ton âme"
+    },
+    "SequenceNode5RestinYourReflection": {
+      "details": "<div>Le nombre maximum de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Tisseur de rêves</span> » peut être invoqué par la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Diffusion</span> » est augmenté de 5.</div>",
+      "name": "Repose dans ton reflet"
+    },
+    "SequenceNode6FallFallandFallDeeperintotheDreamMultiplier": {
+      "details": "<div>Le multiplicateur de dégâts de l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Piqûre spectrale</span> » est augmenté de 80%. Quand la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Étouffement insidieux</span> » est lancée, les Dégâts infligés par Cantarella ignorent 30% de DEF de la cible, l'effet dure 10 secondes.<br>Pendant les 1,2 première(s) seconde(s) du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve brumeux</span> », si le dégât subi par la cible n'impose pas le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve brumeux</span> », l'effet de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Sursaut</span> » imposé à la cible ne sera pas déclenché.</div>",
+      "name": "Descends, descends… jusqu'aux confins du songe"
+    }
+  },
+  "name": "Cantarella",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Effectuer jusqu'à 3 attaques consécutives qui infligent des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer les points d'Endurance pour attaquer la cible et infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde « Plongée trompeuse »</span></span><br>Avec les points de « Flou », l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> deviendra « <span style=\"color:#ffd12f;\" class=\"font-bold\">Plongée trompeuse</span> » et elle inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Vous entrez en état de <span style=\"color:#ffd12f;\" class=\"font-bold\">« Mirage »</span>. Si le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Mirage</span> » est en vigueur, vous n'entrez pas encore une fois en <span style=\"color:#ffd12f;\" class=\"font-bold\">cet état</span> par lancer la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Plongée trompeuse</span> ».<br>Cette attaque peut être lancée dans l'eau.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer les points de l'Endurance pour effectuer une attaque plongeante, qui inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Appuyer brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive réussie</span> pour attaquer la cible et infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Attaques normales: Chute des illusions"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Mirage</span></span><br> - L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> devient l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Piqûre spectrale</span> », qui effectue jusqu'à 3 attaques consécutives pour infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Cette attaque peut être lancée en l'air. Les points d'Endurance seront consommés si l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Piqûre spectrale</span> » est lancée en l'air. De plus, le combo de l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Piqûre spectrale</span> » ne sera pas réinitialisé. <br> - Quand l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Piqûre spectrale</span> » touche la cible, vous consommez 1 points de « Flou » pour obtenir 1 points de « Frisson ». Cela restaure le PV de tous les personnages de l'équipe à proximité.<br> - Quand vous lancez l'Attaque normale III de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Piqûre spectrale</span> », 3 attaques coopératives seront lancées avec cette attaque pour infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> - L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span> devient « <span style=\"color:#ffd12f;\" class=\"font-bold\">Vortex abyssal</span> ». Appuyez brièvement sur <span style=\"color:#ffd12f;\" class=\"font-bold\">Sauter</span> pour consommer les points de l'Endurance pour effectuer une attaque plongeante, qui inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. <br> - La <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span> devient la Contre-attaque d'esquive « <span style=\"color:#ffd12f;\" class=\"font-bold\">Frappe des ombres</span> ». Cela inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Après le lancement de celle-ci, appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale II de « Piqûre spectrale »</span><br> - Quand l'Attaque aérienne « <span style=\"color:#ffd12f;\" class=\"font-bold\">Vortex abyssal</span> » ou la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive « Frappe des ombres »</span> touche la cible, vous consommez 1 points de « Flou » pour obtenir 1 points de « Frisson ». Cela restaure le PV de tous les membres de l'équipe à proximité.<br> - Le « Mirage » dure 8 secondes.<br> - <span style=\"color:#ffd12f;\" class=\"font-bold\">L'effet</span> sera annulé quand les points de « Flou » sont épuisés.</span><br><br><span class=\"Title\">Forte circuit « Vol de perception »</span></span><br> Pendant le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Mirage</span> », si vous avez 3 points de « Frisson », la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> devient « <span style=\"color:#ffd12f;\" class=\"font-bold\">Vol de perception</span> ».<br> Quand vous lancez le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Vol de perception</span> », vous attaquez la cible et vous consommez tous les points de « Frisson » pour infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Ces dégâts sont considérés comme ceux de l'Attaque normale. Vous imposez le <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve brumeux</span> à la cible et restaurez les PV de tous les membres de l'équipe à proximité.<br> Le lancement de cette compétence sera considéré comme celui de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Écho</span>.<br> Cela peut être lancé en l'air.</span><br><br><span class=\"Title\">Renaissance abyssale</span></span><br> Après le lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span>, l'effet de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Renaissance abyssale</span> » de Cantarella est en vigueur, il dure 25 secondes et il peut être déclenché 1 fois toutes les 25 secondes. Pendant ce temps, Cantarella obtient 6 points d'Énergie concertante quand les membres de l'équipe lancent la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Écho</span>, cela peut être déclenché 6 fois, mais il ne sera pas déclenché de manière répétitive par deux Échos du même nom.<br> L'endurance consommée quand vous nagez dans l'eau est diminuée, la vitesse de nage est augmentée.</span><br><br><span class=\"Title\">« Flou »</span></span><br> Vous pouvez accumuler 5 points de « Flou ».<br> Quand vous lancez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span>, vous obtenez 1 points de « Flou ».<br> Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span> touche la cible, vous obtenez 1 point de « Flou ». <br>Quand vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Marche élégante</span> », vous obtenez 1 points de « Flou ».<br> Quand vous lancez la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Étouffement insidieux</span> », vous obtenez 3 points de « Flou ».<br> Si vous êtes dans l'eau, vous obtenez 1 points de « Flou » toutes les 5 secondes.</span><br><br><span class=\"Title\">« Frisson »</span></span><br> Vous pouvez accumuler 3 points de « Frisson ».<br> Quand l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Piqûre spectrale</span> » touche la cible, vous obtenez 1 points de « Frisson ».<br> Quand l'Attaque aérienne « <span style=\"color:#ffd12f;\" class=\"font-bold\">Vortex abyssal</span> » ou la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive «  Frappe des ombres »</span> touche la cible, vous obtenez 1 points de « Frisson ».</div>",
+      "name": "Forte Circuit: Entre illusion et réalité"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">Ondulation</span></span><br> Attaquer la cible pour infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> Appuyer brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span>.</span><br><br><span class=\"Title\">Déferlante</span></span><br> Pendant le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Mirage</span> », la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span> devient « <span style=\"color:#ffd12f;\" class=\"font-bold\">Déferlante</span> », <span style=\"color:#ffd12f;\" class=\"font-bold\">qui</span> lance 3 Attaques coopératives quand elle attaque la cible. Cela inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Après le lancement de la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Déferlante</span> », le combo de l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Piqûre spectrale</span> » sera réinitialisé.</div>",
+      "name": "Compétence d'Intro: Errance"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">Étouffement insidieux</span></span><br> Attaquer la cible pour infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span> et appliquer la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Diffusion</span> » à tous les membres de l'équipe à proximité, ces dégâts sont considérés comme ceux d'Attaque normale.<br> Le lancement de cette compétence sera considéré comme celui de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Écho</span>.<br> Cette compétence peut être lancée en l'air près du sol.<br> </span><br><br> <span class=\"Title\">Diffusion</span></span><br>Un « <span style=\"color:#ffd12f;\" class=\"font-bold\">Tisseur de rêves</span> » sera invoqué pour lancer une attaque coopérative qui inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span> quand le membre actif inflige des dégâts. Ces dégâts sont considérés comme ceux de l'Attaque normale.<br> - 3 secondes après que les dégâts sont infligés, 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Tisseur(s) de rêves</span> peut être invoqué chaque seconde. L'effet peut être déclenché 1 fois chaque seconde, mais il ne pourra pas être déclenché par les dégâts infligés par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Tisseur de rêves</span>.<br> - Vous pouvez invoquer 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Tisseur(s) de rêves</span> chaque seconde jusqu'il y a 21 Tisseurs de rêves présents.<br> - L'effet dure 30 secondes ou jusqu'à ce qu'on ne puisse plus invoquer de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tisseurs de rêves</span>.</div>",
+      "name": "Libération résonatrice: Sous la mer"
+    },
+    "outroAttacks": {
+      "description": "<div>Les Dégâts Havoc du prochain membre actif sont intensifiés de 20%, ceux de Compétence résonatrice sont intensifiés de 25%. Cet effet dure 14 secondes, il disparaît quand le membre actif est changé.</div>",
+      "name": "Compétence d'Outro: Tentacules doux"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Marche élégante</span></span><br>Attaquer la cible pour infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</span><br><br><span class=\"Title\">Rêverie vacillante</span></span><br>Pendant le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Mirage</span> », la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> devient <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêverie vacillante</span>. Le lancement de cette compétence sera considéré comme celui de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Écho</span>.<br>Cela attaque la cible pour infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span> et lui imposer le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve brumeux</span> ».<br>Cette compétence peut être lancée en l'air.</span><br><br><span class=\"Title\">Rêve brumeux</span></span><br>L'efficacité des actions effectuées par la cible est réduite pendant 6.5 secondes. Quand la cible subit des Dégâts, un <span style=\"color:#ffd12f;\" class=\"font-bold\">Sursaut</span> sera déclenché, il inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span> en annulant l'effet du <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve brumeux</span>. Ces dégâts sont considérés comme ceux de l'Attaque normale.<br>Les attaques des membres autres que Cantarella qui touchent la cible affectée par le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve brumeux</span> » ne peuvent pas déclencher l'effet de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Sursaut</span> » et annuler le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve brumeux</span> ».<br>Le « Sursaut » ne peut pas être déclenché par les Dégâts d'Outils d'exploration et les Attaques coopératives.</div>",
+      "name": "Compétence résonatrice: Danse avec les ombres"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Amplificateur"
+    }
+  }
+}

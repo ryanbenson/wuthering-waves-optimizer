@@ -123,7 +123,7 @@
                 class="preset-avatar rounded-full border-2 bg-cover bg-center size-8 shrink-0"
                 :class="elementClass(characterId)"
                 :style="{ backgroundImage: `url(${characterPortraitUrl(characterId)})` }"
-                :title="getCharacterRosterDisplayName(characterId)"></div>
+                :title="characterDisplayName(characterId)"></div>
             </div>
             <FavoriteHeartButton
               class="ml-auto"
@@ -150,6 +150,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import AppModal from "./AppModal.vue";
@@ -160,7 +161,6 @@ import {
   allCharactersList,
   characterElementsSetImageMap,
   characterPortraitUrl,
-  getCharacterRosterDisplayName,
 } from "../characters/characters";
 import { useTeamRotationsStore } from "../stores/teamRotations";
 import type { TeamRotationPreset } from "../teamRotations/presets";
@@ -245,7 +245,7 @@ const characterFilterOptions = computed((): AppRichSelectOption[] => {
       seen.add(id);
       options.push({
         value: id,
-        label: getCharacterRosterDisplayName(id),
+        label: characterDisplayName(id),
         image: characterPortraitUrl(id),
       });
     }

@@ -1,0 +1,87 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "Dégâts Contre-attaque d'esquive",
+    "HeavyAttackDMG": "Dégâts Attaque lourde",
+    "HeavyAttackRhapsodicRiffDMG": "Dégâts Attaque lourde Riff en Rhapsodie",
+    "MidAirAttackStage1ChargedAttackDMG": "Dégât Appui long Attaque aérienne I",
+    "MidAirAttackStage1FlipDMG": "Dégât Saut périlleux Attaque aérienne I",
+    "MidAirAttackStage1SlashDMG": "Dégâts coup de sabre Attaque aérienne I",
+    "MidAirAttackStage2DMG": "Dégâts Attaque aérienne II",
+    "MidairAttackStage1DMG": "Dégâts Attaque aérienne I",
+    "MidairAttackStage2ChargedAttackDMG": "Dégât Appui long Attaque aérienne II",
+    "MidairAttackStage2FlipDMG": "Dégât Saut périlleux Attaque aérienne II",
+    "MidairAttackStage3DMG": "Dégâts Attaque aérienne III",
+    "MidairAttackStage3FlipDMG": "Dégâts Saut périlleux Attaque aérienne III",
+    "MidairAttackStage4DMG": "Dégât Attaque aérienne IV",
+    "PlungingAttackDMG": "Dégâts Attaque plongeante",
+    "ReturnedfromAshesDMG": "Dégâts Retour des cendres",
+    "Stage1DMG": "Dégâts I",
+    "Stage2DMG": "Dégâts II",
+    "Stage3DMG": "Dégâts III",
+    "Stage4DMG": "Dégâts IV",
+    "WavesofAcclaimsHealing": "Soin Vagues d'Acclamations"
+  },
+  "buffs": {
+    "InherentSkillTrialbyFireandTide": {
+      "details": "<div>La résistance à l'interruption de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span> de Brant est améliorée. Le <span style=\"color:#fbcaad;\">Bonus de dégâts Fusion est augmenté</span> de 15%.</div>",
+      "name": "Compétence essentielle: Épreuve de feu et de marée"
+    },
+    "InherentSkillVoyagersBlaze": {
+      "details": "<div>Les PV restaurés par les « <span style=\"color:#ffd12f;\" class=\"font-bold\">Vagues d'Acclamations</span> » sont augmentés de 20%.</div>",
+      "name": "Compétence essentielle: Brasier du voyageur"
+    }
+  },
+  "chains": {
+    "SequenceNode2ForSmilesandCheers": {
+      "details": "<div>Quand vous lancez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span> et le <span style=\"color:#ffd12f;\" class=\"font-bold\">Retour des cendres</span>, le Taux critique est augmenté de 30%.<br>La Compétence d'Outro de Brant « <span style=\"color:#ffd12f;\" class=\"font-bold\">Le Cap est Fixé !</span> » obtient des effets supplémentaires, pendant 20 secondes :<br>Si la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> du prochain membre actif ou celle du membre qui a déclenché la Compétence d'Outro de Brant atteint la cible, Brant lance une autre attaque et une explosion sera déclenchée, elle inflige des Dégâts Fusion équivalents à 440% de son ATQ. Ces dégâts sont considérés comme ceux de l'Attaque normale. L'explosion peut être déclenchée 1 fois par seconde et elle peut être déclenchée jusqu'à 2 fois.<br>- Cet effet ne sera pas annulé même le membre actif est changé.</div>",
+      "name": "Pour les rires et les joies"
+    },
+    "SequenceNode3ThroughStormsISail": {
+      "details": "<div>Le multiplicateur de dégâts du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Retour des cendres</span> » est augmenté de 42%.</div>",
+      "name": "Je brave les tempêtes"
+    },
+    "SequenceNode4ToFreedomISing": {
+      "details": "<div>Les PV du Bouclier du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Retour des cendres</span> » sont augmentés de 20%. Quand Brant lance le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Retour des cendres</span> », il restaure les PV de tous les membres de l'équipe à proximité. (1% de Recharge résonante restaure 6.60 points de PV.)</div>",
+      "name": "Je chante la Liberté"
+    },
+    "SequenceNode5AlltheWorldsanActorsStage": {
+      "details": "<div>Quand vous infligez des dégâts d'Attaque normale, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Bonus de Dégâts d'Attaque normale</span> est augmenté de 15% pendant 10 secondes.</div>",
+      "name": "Le monde est une scène de théâtre"
+    },
+    "SequenceNode6AlltheWorldsaCaptainsCarnevale": {
+      "details": "<div>Le multiplicateur de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span> est augmenté de 30%.<br>Une Explosion secondaire sera déclenchée après le lancement du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Retour des cendres</span> », cela inflige 30% de <span style=\"color:#fbcaad;\">Dégâts Fusion</span> équivalents au « <span style=\"color:#ffd12f;\" class=\"font-bold\">Retour des cendres</span> ». Ces dégâts sont considérés comme ceux de l'Attaque normale.</div>",
+      "name": "Le monde est un carnaval de Capitaine"
+    }
+  },
+  "name": "Brant",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Effectuer jusqu'à 4 attaques consécutives pour infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer les points d'Endurance pour attaquer et infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde « Riff en Rhapsodie »</span></span><br>Consommer les points d'Endurance pour attaquer et infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br>- Lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale II</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span>, puis appuyer longuement sur l'Attaque normale pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Riff en Rhapsodie »</span>.<br>- Après le lancement de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne IV</span>, appuyer brièvement sur l'Attaque normale pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Riff en Rhapsodie »</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Effectuer 4 attaques consécutives pour infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>. Si vous appuyez sur l'Attaque normale quand vous effectuez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne I</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale II</span>, Brant va se balancer vers la cible avec le grappin et lancer une attaque. Si vous relâchez l'Attaque normale pendant ce temps, il effectue un <span style=\"color:#ffd12f;\" class=\"font-bold\">Saut périlleux</span> vers l'arrière après que l'attaque a touché la cible, si vous maintenez l'appui long, il attaque continuellement la cible et il effectue un autre <span style=\"color:#ffd12f;\" class=\"font-bold\">Saut périlleux</span> vers l'arrière après que tous les coups sont lancés. Un <span style=\"color:#ffd12f;\" class=\"font-bold\">Saut périlleux</span> de Brant sera effectué après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne III</span>. Appuyer sur la touche d'Attaque normale après chaque <span style=\"color:#ffd12f;\" class=\"font-bold\">Saut périlleux</span> de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span> pour lancer le prochain coup de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span>. Le Saut périlleux va réinitialiser les tentatives d'utiliser <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive aérienne</span>.<br>- Si l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne I</span> lancée quand vous vous balancez avec le grappin n'a pas atteint la cible, Brant va attaquer la cible avec le sabre pour infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br>- Si l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne I</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne II</span> en grappin a atteint la cible, mais l'attaque suivante n'a pas atteint la cible, Brant va atterrir après une suspension brève.<br> </span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Appuyer sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie pour attaquer la cible et infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.</div>",
+      "name": "Attaques normales: Rhapsodie du Capitaine"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Moment théâtral</span></span><br>L'ATQ de Brant est augmentée selon la Recharge résonante : si la Recharge résonante dépasse 150%, 1% de Recharge résonante dépassée devient 12 points d'ATQ augmentés, ils peuvent être accumulés jusqu'à 1560.<br> </span><br><br><span class=\"Title\">Vagues d'Acclamations</span></span><br>Vous restaurez les PV de tous les membres de l'équipe à proximité quand vous avez accumulé 25/50/75/100 points de « Bravo ».<br> </span><br><br><span class=\"Title\">Retour des cendres</span></span><br>Si les points de « Bravo » sont pleins, la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Ancre à la mer !</span> » devient « <span style=\"color:#ffd12f;\" class=\"font-bold\">Retour des cendres</span> ».<br>Quand vous lancez le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Retour des cendres</span>», vous consommez tous les points de « Bravo » pour infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>. Ces dégâts sont considérés comme ceux de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>. De plus, tous les membres de l'équipe à proximité obtiennent un bouclier. Si cette attaque est lancée pendant l' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Enflammé</span> », <span style=\"color:#ffd12f;\" class=\"font-bold\">ce dernier</span> sera annulé après le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Retour des cendres</span> ».<br>- La durabilité du bouclier obtenu par chaque personnage ne sera pas transférée lorsque le personnage actif est changé.<br> </span><br><br><span class=\"Title\">« Bravo »</span></span><br>Vous pouvez avoir 100 points de « Bravo ».<br>Vous obtenez des points de « Bravo » dès que l'Attaque normale, la Compétence d'Intro et la Compétence résonatrice atteignent la cible.</div>",
+      "name": "Forte Circuit: Odyssée Océanique"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer la cible pour infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>. Vous obtenez l'effet des « <span style=\"color:#ffd12f;\" class=\"font-bold\">Applaudissements Interludes</span> ».<br> </span><br><br><span class=\"Title\">Applaudissements Interludes</span></span><br>Commencer directement la prochaine Attaque aérienne avec l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne II</span>, l'effet sera annulé dès que vous avez atterri ou vous changez le membre actif.</div>",
+      "name": "Compétence d'Intro: À moi !"
+    },
+    "liberationAttacks": {
+      "description": "<div>Infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span> aux cibles. Vous restaurez les PV de tous les membres de l'équipe à proximité et l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Enflammé</span> » sera activé.<br>Cette compétence peut être lancée en l'air.<br> </span><br><br><span class=\"Title\">Enflammé</span></span><br>L'efficacité d'obtenir les points de « Bravo » est augmentée de 100% quand les <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaques normales</span> et la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Ancre à la mer !</span> » atteignent la cible. Le Forte circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Moment théâtral</span> » devient « <span style=\"color:#ffd12f;\" class=\"font-bold\">Moment de mien</span> ».<br> </span><br><br><span class=\"Title\">« Moment de mien »</span></span><br>L'ATQ de Brant est augmentée selon la Recharge résonante : si la Recharge résonante dépasse 150%, 1% de Recharge résonante dépassée devient 20 points d'ATQ augmentés, ils peuvent être accumulés jusqu'à 2600.<br> </span><br></div>",
+      "name": "Libération résonatrice: Vers l'horizon"
+    },
+    "outroAttacks": {
+      "description": "<div>Les Dégâts Fusion du prochain membre actif sont intensifiés de 20% et ceux de Compétence résonatrice sont intensifiés de 25% pendant 14 secondes. L'effet disparaît quand vous changez le membre actif.</div>",
+      "name": "Compétence d'Outro: Le Cap est Fixé !"
+    },
+    "skillAttacks": {
+      "description": "<div>Brant va se lancer en l'air et infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span> aux cibles. Si les points de « Bravo » ne sont pas pleins quand vous êtes en l'air, la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Ancre à la mer !</span> » devient une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque plongeante</span>.<br> </span><br><br><span class=\"Title\">Attaque plongeante</span></span><br>Consommer les points d'Endurance pour effectuer une Attaque plongeante et infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>. Ces dégâts sont considérés comme ceux de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>.<br>- Si l'attaque lancée quand vous vous balancez avec le Grappin de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne I</span> n'a pas touché la cible, vous pouvez appuyer brièvement sur l'Attaque normale pour effectuer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque plongeante</span> après que Brant attaque la cible avec son sabre.<br>- Si les attaques lancées en grappin de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne I</span> ou de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne II</span> ont atteint la cible, mais l'attaque suivante n'a pas touché la cible, appuyez brièvement sur l'Attaque normale pour lancer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque plongeante</span> avant que vous n'atterrissiez.<br> </span><br></div>",
+      "name": "Compétence résonatrice: Ancre à la mer !"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Sabre"
+    }
+  }
+}

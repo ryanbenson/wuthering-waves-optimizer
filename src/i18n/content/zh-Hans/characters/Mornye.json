@@ -1,0 +1,91 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "普攻第一段伤害",
+    "BasicAttackStage2DMG": "普攻第二段伤害",
+    "BasicAttackStage3DMG": "普攻第三段伤害",
+    "BasicAttackStage4DMG": "普攻第四段伤害",
+    "BasicAttackWideFieldObservationModeStage1DMG": "普攻·广域观测模式第一段伤害",
+    "BasicAttackWideFieldObservationModeStage2DMG": "普攻·广域观测模式第二段伤害",
+    "BasicAttackWideFieldObservationModeStage3DMG": "普攻·广域观测模式第三段伤害",
+    "DistributedArrayDMG": "分布式阵列伤害",
+    "DistributedArrayHealing": "分布式阵列治疗量",
+    "DodgeCounterDMG": "闪避反击伤害",
+    "DodgeCounterWideFieldObservationModeDMG": "闪避反击·广域观测模式伤害",
+    "ExpectationErrorHealing": "期望误差治疗量",
+    "HeavyAttackDMG": "重击伤害",
+    "HeavyAttackGeopotentialShiftDMG": "重击·位势转换伤害",
+    "HeavyAttackInversionDMG": "重击·反演伤害",
+    "MidairAttackDMG": "空中攻击伤害",
+    "OptimalSolutionDMG": "最优求解伤害",
+    "SyntonyFieldDMG": "谐振场伤害",
+    "SyntonyFieldHealing": "谐振场治疗量",
+    "TuneRuptureResponseParticleJetDMG": "震谐响应·粒子射流伤害"
+  },
+  "buffs": {
+    "InherentSkillBlueprint": {
+      "details": "<div>莫宁的共鸣效率提升10%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·归敛</span>时，回复自身20点协奏能量，每20秒可触发1次。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·广域观测模式第3段</span>时，回复自身20点协奏能量，每20秒可触发1次。</div>",
+      "name": "固有技能: 蓝图"
+    },
+    "InherentSkillBoundedness": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·期望误差</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·分布式阵列</span>时，队伍中的角色获得<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性证明</span>：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性证明</span>持续60秒，每5分钟可获得1次。<br>·队伍中登场角色受到伤害时，若此次伤害高于该角色最大生命值的30%，则仅使该角色受到等同于最大生命值30%的伤害，该效果最多可触发3次，累计触发3次后移除<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性证明</span>。<br>·队伍中登场角色受到致死伤害时，此次伤害不会使该角色倒下，该效果最多可触发1次，累计触发1次后移除<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性证明</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性证明</span>被移除时，队伍中登场角色回复莫宁150%防御的生命值。</div>",
+      "name": "固有技能: 有界"
+    }
+  },
+  "chains": {
+    "SequenceNode1TheSilentObserver": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·广域观测模式</span>免疫打断。<br>莫宁为目标附加的<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉标记</span>的持续时间延长150%，且<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉标记</span>的伤害提升效果不再需要目标处于<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>状态。莫宁为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">观测标记</span>时，将同时附加<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉标记</span>。</div>",
+      "name": "缄默的观测者"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "<div>附近队伍中所有角色对拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉标记</span>的目标造成的暴击伤害提升：莫宁自身共鸣效率大于100%时，每超过1%的共鸣效率计算为0.2%的暴击伤害提升，上限32%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">谐振场</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">强谐振场</span>还会使生效范围内附近队伍中所有角色<span style=\"color:#ffd12f;\" class=\"font-bold\">偏谐值累积效率</span>额外提升20%。</div>",
+      "name": "熵增的启明星"
+    },
+    "SequenceNode3BlueprintofRecursion": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·分布式阵列</span>时，额外回复自身25点协奏能量，并回复100点<span style=\"color:#ffd12f;\" class=\"font-bold\">【相对动能】</span>，每25秒可触发1次。</div>",
+      "name": "递归的蓝图"
+    },
+    "SequenceNode4LatentVariablesoftheCosmos": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">强谐振场</span>的治疗量提升30%。</div>",
+      "name": "宇宙的隐变量"
+    },
+    "SequenceNode5TimeDilationEffect": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·临界协议</span>伤害倍率提升40%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">震谐响应·粒子射流</span>伤害倍率提升160%。</div>",
+      "name": "钟慢效应"
+    },
+    "SequenceNode6TotheFarShoresoftheStars": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·临界协议</span>造成的伤害提升400%。<br>莫宁处于非战斗状态大于4秒后，每0.2秒回复共鸣能量上限10%的共鸣能量。</div>",
+      "name": "直到群星的尽头"
+    }
+  },
+  "name": "莫宁",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</span><br><br><span class=\"Title\">普攻·广域观测模式</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·广域观测模式</span>。<br>进行最多3段的连续攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。</span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>施放该技能后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。</span><br><br><span class=\"Title\">闪避反击·广域观测模式</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·广域观测模式</span>。<br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>施放该技能后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·广域观测模式第3段</span>。</div>",
+      "name": "常态攻击: 基态校准"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">基准模式</span></span><br>莫宁初始处于<span style=\"color:#ffd12f;\" class=\"font-bold\">基准模式</span>，可获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【静质量能】</span>。</span><br><br><span class=\"Title\">重击·位势转换</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【静质量能】</span>达到100点时，重击替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·位势转换</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·位势转换</span>时，攻击目标造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害为重击伤害。随后莫宁转入空中，消耗全部<span style=\"color:#ffd12f;\" class=\"font-bold\">【静质量能】</span>，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>。</span><br><br><span class=\"Title\">广域观测模式</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>持续30秒。<br>进入<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>时，展开<span style=\"color:#ffd12f;\" class=\"font-bold\">谐振场</span>。<br>莫宁处于<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>时，可获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【相对动能】</span>。<br>长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>时，若<span style=\"color:#ffd12f;\" class=\"font-bold\">【相对动能】</span>未达到100点，可依次循环施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·广域观测模式第1、2、3段</span>，期间若<span style=\"color:#ffd12f;\" class=\"font-bold\">【相对动能】</span>达到100点，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·反演</span>。<br>移动时，莫宁会持续消耗耐力，且处于<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>时无法进行耐力回复。<br>向前<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>时，莫宁将进入移速更快的冲刺飞行状态，持续10秒，耐力耗尽或退出<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>时将提前结束冲刺飞行状态。<br>若莫宁处于受击或被击飞状态中，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>则可以脱离受击或被击飞状态，并视为闪避成功。该效果最多可触发3次，退出<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>时重置可触发次数。<br>短按跳跃时，莫宁将缓慢降落，期间无法施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·广域观测模式</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·分布式阵列</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·反演</span>。若耐力耗尽时短按跳跃，莫宁将退出<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>。缓慢降落期间，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>、跳跃或进行空中攻击时，莫宁也将退出<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>。<br>此外，当触发特定场景交互、探索工具、切换至其他角色或莫宁不在空中状态时，将退出<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>。</span><br><br><span class=\"Title\">谐振场</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">谐振场</span>持续25秒。<br>·展开<span style=\"color:#ffd12f;\" class=\"font-bold\">谐振场</span>时，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害为共鸣解放伤害。<br>·持续回复<span style=\"color:#ffd12f;\" class=\"font-bold\">谐振场</span>生效范围内的附近队伍中登场角色的生命值，每3秒可触发1次。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">谐振场</span>生效范围内附近队伍中所有角色<span style=\"color:#ffd12f;\" class=\"font-bold\">偏谐值累积效率</span>提升50%。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">谐振场</span>生效范围内附近队伍中登场角色抗打断提升。</span><br><br><span class=\"Title\">重击·反演</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【相对动能】</span>达到100点时，重击替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·反演</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·反演</span>时，消耗全部<span style=\"color:#ffd12f;\" class=\"font-bold\">【相对动能】</span>，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害为重击伤害。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·反演</span>命中目标将为其附加<span style=\"color:#ffd12f;\" class=\"font-bold\">观测标记</span>，持续30秒。</span><br><br><span class=\"Title\">观测标记</span></span><br>队伍中的角色对拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">观测标记</span>的目标造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>伤害后，莫宁为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉标记</span>，持续8秒。</span><br><br><span class=\"Title\">干涉标记</span></span><br>若目标处于<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>状态，则附近队伍中所有角色对其造成的伤害提升：莫宁自身共鸣效率大于100%时，每超过1%的共鸣效率计算为0.25%的伤害提升，上限40%。</span><br><br><span class=\"Title\">视域</span></span><br>队伍中的角色击败被附加<span style=\"color:#ffd12f;\" class=\"font-bold\">观测标记</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉标记</span>状态的目标后，莫宁获得<span style=\"color:#ffd12f;\" class=\"font-bold\">视域</span>，持续3秒。处于<span style=\"color:#ffd12f;\" class=\"font-bold\">视域</span>下，队伍中的角色造成伤害后，莫宁对目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">观测标记</span>。</span><br><br><span class=\"Title\">震谐响应·粒子射流</span></span><br>莫宁对范围内处于<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>状态的目标造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害视为<span style=\"color:#ffd12f;\" class=\"font-bold\">震谐伤害</span>。</span><br><br><span class=\"Title\">静质量能获取规则</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【静质量能】</span>上限100点。<br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">基准模式</span>时，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>时，或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·最优求解</span>命中目标时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【静质量能】</span>。</span><br><br><span class=\"Title\">相对动能获取规则</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【相对动能】</span>上限100点。<br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·广域观测模式</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·广域观测模式</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·分布式阵列</span>命中目标时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【相对动能】</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·反演</span>期间，无法获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【相对动能】</span>。</div>",
+      "name": "共鸣回路: 质能等价"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，随后莫宁转入空中，清除<span style=\"color:#ffd12f;\" class=\"font-bold\">【静质量能】</span>并进入<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>。</div>",
+      "name": "变奏技能: 归敛"
+    },
+    "liberationAttacks": {
+      "description": "<div>攻击范围内的目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>莫宁自身共鸣效率大于100%时，每超过1%的共鸣效率使该技能造成伤害的暴击提升0.5%，上限80%，并使造成的暴击伤害提升1%，上限160%。<br>施放该技能时，若已存在<span style=\"color:#ffd12f;\" class=\"font-bold\">谐振场</span>，随后将其摧毁并展开<span style=\"color:#ffd12f;\" class=\"font-bold\">强谐振场</span>。<br>可在空中施放。</span><br><br><span class=\"Title\">强谐振场</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">强谐振场</span>持续25秒。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">强谐振场</span>生效范围内附近队伍中所有角色防御提升20%。<br>·继承<span style=\"color:#ffd12f;\" class=\"font-bold\">谐振场</span>的抗打断提升效果和<span style=\"color:#ffd12f;\" class=\"font-bold\">偏谐值累积效率</span>提升效果。<br>·继承<span style=\"color:#ffd12f;\" class=\"font-bold\">谐振场</span>的治疗效果，且治疗倍率提升40%。</div>",
+      "name": "共鸣解放: 临界协议"
+    },
+    "outroAttacks": {
+      "description": "<div>队伍中的角色全伤害加深25%，持续30秒。</div>",
+      "name": "延奏技能: 递归"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">期望误差</span></span><br>回复附近队伍中所有角色的生命值，并进入格挡状态。格挡状态下一定时间内受到的伤害降低100%，若切换至其他角色则提前退出格挡状态。<br>若格挡期间受到敌方目标攻击，将退出格挡状态并施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·最优求解</span>。<br>若格挡期间未受到敌方目标攻击，则一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将退出格挡状态并施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。</span><br><br><span class=\"Title\">最优求解</span></span><br>停滞周围的目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，并使<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·期望误差</span>的冷却时间减少2秒。<br>若切换至其他角色则提前清除停滞效果。</span><br><br><span class=\"Title\">分布式阵列</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">广域观测模式</span>时，共鸣技能替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·分布式阵列</span>。<br>回复附近队伍中所有角色的生命值，生成浮游炮单元攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</div>",
+      "name": "共鸣技能: 解算"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>莫宁拥有响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>的能力。<br>响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>：队伍中的角色对目标造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>伤害并使其进入<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>状态时，莫宁将施放<span style=\"color:#ffd12f;\" class=\"font-bold\">震谐响应·粒子射流</span>，同一目标每8秒仅可受到1次该伤害。<br>响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>：目标每有一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>可使莫宁对其造成的最终伤害提升，莫宁的每点<span style=\"color:#ffd12f;\" class=\"font-bold\">谐度破坏增幅</span>计入0.12%的最终伤害提升。莫宁处于编队中时，目标的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>层数上限增加1层。<br>此外，目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，莫宁可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏: 解耦"
+    }
+  }
+}

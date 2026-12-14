@@ -1,0 +1,70 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "Dégâts (Contreattaque d'Esquive)",
+    "HeavyAttackDMG2": "Dégâts (Attaque lourde)",
+    "MidAirAttackDMG2": "Dégâts (Attaque aérienne)"
+  },
+  "buffs": {
+    "InherentSkillCrimsonLight": {
+      "details": "<div>Les dégâts de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclipse vermillon</span> déclenchée par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive : Ombre écarlate</span> augmentent de 20%. De plus, le PV consommé et les « Pétales rouges » récupérés sont doublés.</div>",
+      "name": "Compétence essentielle: Lumière cramoisie"
+    },
+    "InherentSkillOverflow": {
+      "details": "<div>Après avoir utilisé la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Cœur brûlant</span>, les dégâts de l'Attaque lourde de Danjin augmentent de 30% pendant 5 secondes.</div>",
+      "name": "Compétence essentielle: Débordement"
+    }
+  },
+  "chains": {
+    "SequenceNode1": {
+      "details": "<div>Quand Danjin attaque l'adversaire marquée par la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte flamboyante</span> », son ATQ est augmentée de 5% pendant 6 secondes. Cet effet peut être cumulé 6 fois. Chaque fois qu'elle subit des dégâts, l'effet est réduit de 1 fois.</div>",
+      "name": "Un cœur de miroir"
+    },
+    "SequenceNode2": {
+      "details": "<div>Quand Danjin attaque l'ennemi affecté par la Compétence résonatrice :  <span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte flamboyante</span>, ses dégâts sont augmentés de 20%.</div>",
+      "name": "Le reflet poussiéreux"
+    },
+    "SequenceNode3": {
+      "details": "<div>Augmenter les dégâts de la Libération résonatrice de 30%.</div>",
+      "name": "La fleur éphémère"
+    },
+    "SequenceNode4": {
+      "details": "<div>Si Danjin a accumulé plus de 60 points de « Pétale rouge », son Taux critique augmente de 15%.<br><br>Après avoir consommé tous les points de « Pétale rouge » en utilisant <span style=\"color:#ffd12f;\" class=\"font-bold\">l'Attaque lourde : Confusion</span>, cet effet dure jusqu'à l'utilisation de <span style=\"color:#ffd12f;\" class=\"font-bold\">l'Attaque lourde : Fleurs dispersées</span>.</div>",
+      "name": "Œillet Solitaire"
+    },
+    "SequenceNode6": {
+      "details": "<div>Après avoir effectué une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde : Confusion</span>, l'ATQ des membres de l'équipe augmente de 20% pendant 20 secondes.</div>",
+      "name": "Le sang sur le jade"
+    }
+  },
+  "name": "Danjin",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaquer l'ennemi succèssivement 3 fois et infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer des points d'Endurance pour attaquer l'ennemi et infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour effectuer une Attaque plongeante. Cette attaque inflige les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Contre-attaque d'esquive </span></span><br>Lancez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> pour esquiver l'attaque de l'ennemi, puis appuyer brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'esquive : Ombre écarlate</span></span><br>Après une Contre-attaque d'esquive réussie, Danjin peut utiliser la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Fragments rouges </span> pour lancer la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclipse vermillon</span>.</div>",
+      "name": "Attaques normales: Lame tranchante"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Attaque lourde : Confusion</span></span><br>Quand vous avez plus de 60 de « Pétales rouges », tapez longuement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour consommer tous les « Pétales rouges » pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde : Confusion</span>. Cette attaque inflige des <span style=\"color:#fcc4db;\">Dégâts de Havoc</span> et récupère les PVs. Ces dégâts sont ceux de l'Attaque lourde.<br>Si vous avez récupéré 120 points des « Pétales rouges », vous consommez 120 points des « Pétales rouges » pour augmenter le multiplicateur des dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde : Confusion</span> et ceux des <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurs dispersées</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde : Fleurs dispersées</span></span><br>Un moment après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde : Confusion</span>, appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde : Fleurs dispersées</span>. Cette attaque inflige les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Règles de récupération des « Pétales rouges »</span></span><br>« Pétales rouges » maximums : 120 points. <br>Vous récupérez les « Pétales rouges » quand vous utilisez la Compétence résonatrice :<span style=\"color:#ffd12f;\" class=\"font-bold\">Fragments rouges</span>.</div>",
+      "name": "Forte Circuit: Danxin Zhaojin"
+    },
+    "introAttacks": {
+      "description": "<div>Effectuer une attaque avec une détermination ferme pour infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Compétence d'Intro: Vengeance"
+    },
+    "liberationAttacks": {
+      "description": "<div>L'hostilité de Danjin envers l'ennemi augmente fortement. Elle attaque avec des lames rapidement et effectue des attaques consécutives, ainsi que 1 Eclatements, qui sont des attaques explosives. Ces attaques infligent des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Libération résonatrice: Sabre écarlart"
+    },
+    "outroAttacks": {
+      "description": "<div>Intensifie les Dégâts Havoc du prochain membre actif de 23% pendant 14 secondes. Cet effet se termine lorsque le membre actif est changé.</div>",
+      "name": "Compétence d'Outro: Lumen"
+    },
+    "skillAttacks": {
+      "description": "<div>Quand vous utilisez la compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Fragments rouges</span>, chaque attaque consomme 3% points de PVs maximums de Danjin. Quand la vie de Danjin est inférieure à 1%, ces attaques ne consomment pas les PVs.<br> </span><br><br><span class=\"Title\">Lueur carmin</span></span><br>Attaquer l'ennemi et infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Eclipse vermillon</span></span><br>Après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale II</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque en Esquivant</span> ou la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span>, appuyez brièvement la touche de la<span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> de manière consécutive pour effectuer 2 fois d'attaques consécutives. Cette attaque inflige les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Cette attaque inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br>Lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">deuxième attaque de l'Eclipse vermillon</span> atteint l'adversaire, marquer l'ennemi par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte flamboyante</span>.<br> </span><br><br><span class=\"Title\">Empreinte flamboyante</span></span><br>Quand Danjin attaque l'ennemi qui porte l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte flamboyante</span>, ses dégâts infligés augmentent de 20%.<br> </span><br><br><span class=\"Title\">Cœur brûlant</span></span><br>Après <span style=\"color:#ffd12f;\" class=\"font-bold\">l'Attaque normale III</span>, appuyez brièvement la touche de <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> de manière consécutive pour attaquer l'ennemi pour trois fois. Cette attaque inflige les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Compétence résonatrice: Fragments rouges"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Sabre"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "attacks": {
+    "CogitationModelDMG": "Denkmodell-SCH",
+    "DecipherDMG": "Entschlüsseln-SCH",
+    "DivergenceDMG": "Divergenz-SCH",
+    "LawofReignsDMG": "Gesetz der Herrschaft-SCH",
+    "PivotImpaleStage1DMG": "Drehpunkt - Durchbohren Phase 1-SCH",
+    "PivotImpaleStage2DMG": "Drehpunkt - Durchbohren Phase 2-SCH",
+    "PivotImpaleStage3DMG": "Drehpunkt - Durchbohren Phase 3-SCH",
+    "ProbeDodgeCounterDMG": "Ausweichangriff-SCH",
+    "ProbeMidAirAttackDMG": "Luftangriffsschaden",
+    "ProbeStage1DMG": "SCH der Phase 1",
+    "ProbeStage2DMG": "SCH von Phase 2",
+    "ProbeStage3DMG": "SCH von Phase 3",
+    "ProbeStage5DMG": "SCH von Phase 5",
+    "RevampDMG": "Überarbeitungs-SCH"
+  },
+  "buffs": {
+    "InherentSkillKnowing": {
+      "details": "<div>Erhalte beim Ausführen des Resonanzskills 5% Elektro-Schadensbonus für 8 Sek.. Bis zu 4-Mal stapelbar.</div>",
+      "name": "Angeborener Skill: Wissen"
+    }
+  },
+  "chains": {
+    "SequenceNode1ProdigyofProteges": {
+      "details": "<div>Nach dem Wirken des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesetz der Herrschaft</span> werden zusätzlich 6 Erweiterungsstrukturen beschworen, die das Ziel angreifen. Der Schadensmultiplikator liegt bei 8% des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesetz der Herrschaft</span>. Dieser Schaden wird als Resonanzbefreiungsschaden bezeichnet.</div>",
+      "name": "Schützling der Genies"
+    },
+    "SequenceNode2TracesofPredecessors": {
+      "details": "<div>Beim Ausführen des Resonanzskills oder der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Denkmodell</span> erhöht sich der Krit. SCH um 30%, hält für 8 Sek an.</div>",
+      "name": "Spuren der Vorgänger"
+    },
+    "SequenceNode3RuinsofAncient": {
+      "details": "<div>Nachdem Xiangli Yao die Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Denkmodell</span> ausgeführt hat, erhält er den Effekt: Erhöht den Schaden der Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Entschlüsseln</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Deduktion</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergenz</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesetz der Herrschaft</span> um 63%. Dauer: 24 Sek. Dieser Effekt aus maximal 5 mal ausgelöst werden.</div>",
+      "name": "Ruinen der Alten"
+    },
+    "SequenceNode4VesselofRebirth": {
+      "details": "<div>Nach dem Ausführen der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Denkmodell</span>, erhalten alle Teammitglieder einen 25% Schadensbonus für ihre Resonanzbefreiung für 30s.</div>",
+      "name": "Gefäß der Wiedergeburt"
+    },
+    "SequenceNode5EndofStars": {
+      "details": "<div>Der Schadensmultiplikator vom Outro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Kettenregel</span> wird um 222% erhöht. Der Schadensmultiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Denkmodell</span> wird um 100% erhöht.</div>",
+      "name": "Ende der Sterne"
+    },
+    "SequenceNode6SolaceoftheOrdinary": {
+      "details": "<div>Verbessert die Hyperwürfel, die durch die Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Denkmodell</span> erhalten wurden, und erhöht den Schadensmultiplikator des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesetz der Herrschaft</span> um 76%.</div>",
+      "name": "Düfte des sterblichen Lebens"
+    }
+  },
+  "name": "Xiangli Yao",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Führe bis zu 5 aufeinanderfolgende Angriffe aus, die <span style=\"color:#ebb0ff;\">Elektro-Schaden</span> verursachen.</span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Führe einen geladenen Angriff auf Kosten von Ausdauer aus, der <span style=\"color:#ebb0ff;\">Elektro-Schaden</span> verursacht.</span><br><br><span class=\"Title\">Luftangriff</span></span><br>Führe einen Sturzangriff aus der Luft auf Kosten von Ausdauer aus, der <span style=\"color:#ebb0ff;\">Elektro-Schaden</span> verursacht.</span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Benutze den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#ebb0ff;\">Elektro-Schaden</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Sonde"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Resonanzskill - Entschlüsseln</span></span><br>  <br>Bei Erreichung von 100 Kapazität wird der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Deduktion</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Entschlüsseln</span> ersetzt.  <br>Beim Ausführen von Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Entschlüsseln</span> wird 100 Kapazität verbraucht, um das Ziel anzugreifen und <span style=\"color:#ebb0ff;\">Elektro-Schaden</span> zuzufügen, der als Resonanzbefreiungsschaden gilt.  <br> </span><br><br><span class=\"Title\">Resonanzskill - Gesetz der Herrschaft</span></span><br>  <br>Im Zustand der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuition</span> wird der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergenz</span> bei Erreichen von 5 Leistungskapazität durch den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesetz der Herrschaft</span> ersetzt.  <br>Beim Ausführen von Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesetz der Herrschaft</span> wird 5 Leistungskapazität verbraucht, um das Ziel anzugreifen und <span style=\"color:#ebb0ff;\">Elektro-Schaden</span> zuzufügen, der als Resonanzbefreiungsschaden gilt.  <br> </span><br><br><span class=\"Title\">Luftangriff - Überarbeitung</span></span><br>  <br>Drücke kurz nach dem Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Entschlüsseln</span> oder des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergenz</span> den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um Luftangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Überarbeitung</span> auf Kosten von Ausdauer auszuführen und <span style=\"color:#ebb0ff;\">Elektro-Schaden</span> zuzufügen. Dieser Schaden gilt als Resonanzbefreiungsschaden.  <br> </span><br><br><span class=\"Title\">Kapazität</span></span><br>  <br>Xiangli Yao kann bis zu 100 Kapazität besitzen.  <br>Trifft der Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sonde</span> Ziele, stellt Xiangli Yao Kapazität wieder her.  <br>Trifft der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Deduktion</span> Ziele, stellt Xiangli Yao Kapazität wieder her.  <br> </span><br><br><span class=\"Title\">Leistungskapazität</span></span><br>  <br>Xiangli Yao kann bis zu 5 Leistungskapazität besitzen.  <br>Im Zustand der Resonanzbefreiung von <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuition</span>:  <br>erhält Xiangli Yao 1 Leistungskapazität, wenn Phase 1 des Standardangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Drehpunkt - Durchbohren</span> Ziele trifft.  <br>erhält Xiangli Yao 2 Leistungskapazität, wenn Phase 2 und 3 des Standardangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Drehpunkt - Durchbohren</span> Ziele treffen.  <br>erhält Xiangli Yao 2 Leistungskapazität für jeden Treffer des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergenz</span>.  <br>erhält Xiangli Yao 3 Leistungskapazität für jeden Treffer des Luftangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Überarbeitung</span>.  <br>erhält Xiangli Yao 2 Leistungskapazität für jeden Treffer des Ausweichangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Unergründlichkeit</span>.</div>",
+      "name": "Kraftkreislauf: Auf Ewig Suchend"
+    },
+    "introAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>.</div>",
+      "name": "Intro-Skill: Prinzip"
+    },
+    "liberationAttacks": {
+      "description": "<div>Greift das Ziel an und fügt <span style=\"color:#ebb0ff;\">Elektro-Schaden</span> zu und geht in die <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuition</span> über. <br>Im Zustand von <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuition</span>:<br>·Erhält Xiangli Yao 3 Hyperwürfel. Jedes Mal, wenn der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesetz der Herrschaft</span> ausgeführt wird,  verbraucht er 1 Hyperwürfel. <span style=\"color:#ffd12f;\" class=\"font-bold\">Intuition</span> endet, sobald alle Hyperwürfel verbraucht sind.<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> werden durch Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Drehpunkt - Durchbohren</span> ersetzt, der bis zu 3 aufeinanderfolgende Angriffe ausführen kann und <span style=\"color:#ebb0ff;\">Elektro-Schaden</span> zufügt.<br>·Der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Deduktion</span> wird durch den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Divergenz</span> ersetzt, der <span style=\"color:#ebb0ff;\">Elektro-Schaden</span> verursacht.<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> wird durch Ausweichen-Gegenangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Unergründlichkeit</span> ersetzt und gilt als Resonanzbefreiungsschaden.</div>",
+      "name": "Resonanzbefreiung: Denkmodell"
+    },
+    "outroAttacks": {
+      "description": "<div>Wenn der als Nächste eingewechselte Resonator mit seinem <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> Ziele trifft, feuert Xiangli Yao einen Laserstrahl auf das erste getroffene Ziel ab, der bei diesem <span style=\"color:#ebb0ff;\">Electro-SCH</span> in Höhe von 237.63% von Xiangli Yaos ANG verursacht. Dieser Effekt hält 8 Sekunden an und kann einmal alle 2 Sekunden ausgelöst werden – insgesamt bis zu 3 Mal.</div>",
+      "name": "Outro-Skill: Kettenregel"
+    },
+    "skillAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>.</div>",
+      "name": "Resonanzskill: Deduktion"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Armpanzerung"
+    }
+  }
+}

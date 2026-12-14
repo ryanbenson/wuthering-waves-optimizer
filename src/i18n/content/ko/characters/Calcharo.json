@@ -1,0 +1,75 @@
+{
+  "attacks": {
+    "HeavyAttackDamage": "강공격 피해",
+    "MidAirAttackDamage": "공중 공격 피해",
+    "Part1Damage": "1단 피해",
+    "Part2Damage": "2단 피해"
+  },
+  "buffs": {
+    "InherentSkillBloodshedAwaken": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">「자애」</span> 발동 시, 카카루의 공명 해방 피해 보너스가 10% 증가하며, 15초간 지속된다</div>",
+      "name": "고유 스킬: 핏빛의 각오"
+    },
+    "InherentSkillRevenantRush": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">「사형 선고」</span>로 목표 명중 시, 카카루가 받는 피해가 15% 감소하며, 5초간 지속된다</div>",
+      "name": "고유 스킬: 용감한 헌신"
+    }
+  },
+  "chains": {
+    "SequenceNode1CovertNegotiation": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">척살 명령</span>이 목표에 명중 시, 추가로 10pt의 공명 에너지를 회복하며, 20초마다 1회 발동된다</div>",
+      "name": "은밀한 담판"
+    },
+    "SequenceNode2ZeroSumGame": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">전역 수배</span> 또는 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">「필요한 수단」</span> 발동 후, 공명 스킬 피해 보너스가 30% 증가하며, 15초간 지속된다</div>",
+      "name": "제로섬 게임"
+    },
+    "SequenceNode3IronFistDiplomacy": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">살육의 무장</span> 상태가 지속되는 동안, 카카루의 전도 피해 보너스가 25% 증가한다</div>",
+      "name": "강권 외교"
+    },
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">그림자의 기습</span> 발동 시, 파티 내의 캐릭터의 전도 피해 보너스가 20% 증가하며, 30초간 지속된다</div>",
+      "name": "무리의 위협"
+    },
+    "SequenceNode5UnconventionalCompact": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">전역 수배</span> 및 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">「필요한 수단」</span>의 피해가 50% 증가한다</div>",
+      "name": "위탁 협상"
+    },
+    "SequenceNode6TheUltimatum": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">「사형 선고」</span> 발동 시, 카카루는 2개의 <span style=\"color:#ffd12f;\" class=\"font-bold\">사냥의 그림자</span>를 소환하여 협동 공격을 진행한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">사냥의 그림자</span>마다 카카루 100.00% 공격의 <span style=\"color:#ebb0ff;\">전도 피해</span>를 주며, 이번 피해는 공명 해방 피해로 적용된다</div>",
+      "name": "마지막 기회"
+    }
+  },
+  "name": "카카루",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br> <br>최대 4단 공격을 수행하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격해 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 눌러 목표를 공격하면 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다</div>",
+      "name": "기본 공격: 사냥꾼의 검술·날카로운 이빨"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강공격·「자애」</span></span><br>「잔인」 3pt 보유 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>은 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">「자애」</span>로 대체된다.<br>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">「자애」</span> 발동 시, 3pt의 「잔인」을 소모하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다. 해당 피해는 강공격 피해로 적용되며, 추가로 공명 에너지와 협주 에너지를 회복한다.<br> </span><br><br><span class=\"Title\">「잔인」 획득 규칙</span></span><br>「잔인」 최대 누적 가능: 3pt<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">살육의 무장</span> 상태에서는 「잔인」을 획득할 수 없다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">척살 명령</span>이 목표를 명중시킬 시, 1pt의 「잔인」을 획득한다.<br> </span><br><br><color=Title>강공격·「사형 선고」</span><br>「살의」 5pt 보유 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">「사형 선고」</span>로 대체된다.<br>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">「사형 선고」</span> 발동 시, 5pt의 「살의」를 소모하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고 해당 피해는 공명해방 피해로 적용되며 추가로 공명 에너지와 협주 에너지를 회복한다.<br> </span><br><br><span class=\"Title\">「살의」 획득 규칙</span></span><br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">살육의 무장</span> 상태에서 특수 에너지는 「살의」로 대체된다.<br>「살의」 최대 누적 가능: 5pt<br>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">사냥꾼의 검술·지옥의 그림자</span>가 목표에 명중 시, 1pt의 「살의」를 회복한다</div>",
+      "name": "공명 회로: 사냥 임무"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여, <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 전역 수배"
+    },
+    "liberationAttacks": {
+      "description": "<div>목표를 공격해 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">살육의 무장</span> 상태로 진입한다. 상태 종료 후, 카카루의 다음번 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span>이 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">「필요한 수단」</span>으로 변하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다. 해당 피해는 변주 스킬 피해로 적용된다.<br> </span><br><br><span class=\"Title\">살육의 무장</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">사냥꾼의 검술·지옥의 그림자</span>로 대체된다. <br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>의 피해가 증가하며, 해당 피해는 공명 해방 피해로 적용된다.<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>의 피해가 증가하며, 해당 피해는 공명 해방 피해로 적용된다.<br> </span><br><br><span class=\"Title\">일반 공격·사냥꾼의 검술·지옥의 그림자</span></span><br>최대 5단의 연속 공격을 하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 해당 피해는 일반 공격 피해로 적용된다</div>",
+      "name": "공명 해방: 환영의 각인"
+    },
+    "outroAttacks": {
+      "description": "<div>카카루는 <span style=\"color:#ffd12f;\" class=\"font-bold\">사냥 그림자</span>를 소환하여 공명자를 지원하고, 칼을 휘둘러 전방의 목표를 제거한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">사냥 그림자</span>의 공격은 카카루 공격력의 195.98%+391.96%에 해당하는 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "반주 스킬: 그림자의 기습"
+    },
+    "skillAttacks": {
+      "description": "<div>최대 3단 공격을 수행하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다.<br>다른 캐릭터를 교체하거나 일정 시간 동안 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">척살 명령</span>을 시전하지 않으면 스킬이 쿨타임 상태로 들어간다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">척살 명령</span>은 일반 공격의 단수를 중단하지 않는다</div>",
+      "name": "공명 스킬: 척살 명령"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 대검"
+    }
+  }
+}

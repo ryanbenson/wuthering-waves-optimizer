@@ -1,0 +1,89 @@
+{
+  "attacks": {
+    "BasicAttackElucidatedDMG": "普攻·明悟伤害",
+    "BasicAttackStage1DMG": "普攻第一段伤害",
+    "BasicAttackStage2DMG": "普攻第二段伤害",
+    "BasicAttackStage3DMG": "普攻第三段伤害",
+    "BasicAttackStage4DMG": "普攻第四段伤害",
+    "BigBoomyBoomDMG": "大嘭嘭！伤害",
+    "BoomyBoomDMG": "嘭嘭！伤害",
+    "DodgeCounterDMG": "闪避反击伤害",
+    "DodgeCounterDecipherDMG": "闪避反击·解读伤害",
+    "ForteCircuitLearnMyTrueNameDMG": "共鸣回路·我即语义伤害",
+    "HeavyAttackDMG": "重击伤害",
+    "HeavyAttackSchemataofRunesDMG": "重击·符语本源伤害",
+    "MidairAttackDMG": "空中攻击伤害",
+    "MidairDodgeCounterDMG": "空中闪避反击伤害",
+    "RunicChainWhipDMG": "符语链刃伤害",
+    "RunicOutburstDMG": "符语爆破伤害",
+    "RunicSoliskinDMG": "符语日灵伤害",
+    "SoliskintotheAidDMG": "日灵帮帮忙伤害"
+  },
+  "buffs": {
+    "InherentSkillTrueNamesAligned": {
+      "details": "<div>队伍中的角色施放声骸技能时，西格莉卡为自身叠加一层<span style=\"color:#ffd12f;\" class=\"font-bold\">语义的祝福</span>，最多叠加6层，同名声骸仅可触发一次该效果。<br>角色编入队伍时，重置该效果。 </span><br><br><span class=\"Title\">语义的祝福</span></span><br>每层<span style=\"color:#ffd12f;\" class=\"font-bold\">语义的祝福</span>使队伍中登场角色气动伤害加成提升3%，声骸技能伤害加成提升3%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">语义的祝福</span>达到6层时，西格莉卡的气动伤害加成和声骸技能伤害加成额外提升30%。</span><br><br>西格莉卡自身的共鸣效率大于125%时，每超过1%的共鸣效率使自身声骸技能伤害加成提升2%，上限50%。</div>",
+      "name": "固有技能: 语义共鸣"
+    },
+    "InherentSkillTrueNamesInvoked": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·昭日的语源</span>后，西格莉卡获得<span style=\"color:#ffd12f;\" class=\"font-bold\">回声</span>，持续20秒。</span><br><br><span class=\"Title\">回声</span></span><br>西格莉卡下一次获取<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>时，可额外获取一枚相同的<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>，并移除<span style=\"color:#ffd12f;\" class=\"font-bold\">回声</span>。<br>西格莉卡同时拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">专注</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">回声</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">回声</span>优先生效。<br>西格莉卡<span style=\"color:#ffd12f;\" class=\"font-bold\">【句点】</span>为100点时，<span style=\"color:#ffd12f;\" class=\"font-bold\">回声</span>不生效。</div>",
+      "name": "固有技能: 语义复现"
+    }
+  },
+  "chains": {
+    "SequenceNode1TheGleamMeantforRadiance": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·明悟</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·解读</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·大嘭嘭！</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·日灵帮帮忙</span>伤害倍率提升70%。<br>西格莉卡施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·明悟</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·大嘭嘭！</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·日灵帮帮忙</span>期间，免疫打断。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">凝语</span>层数上限改为3层，西格莉卡施放延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">在这一瞬间</span>，可额外获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">凝语</span>。</div>",
+      "name": "那本该闪耀的光辉"
+    },
+    "SequenceNode2TheBitternessSteepedinHope": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣回路·我即语义</span>伤害倍率提升120%。<br>西格莉卡处于非战斗状态大于4秒时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">专注</span>，每4秒只生效1次。</div>",
+      "name": "那深含期待的苦涩"
+    },
+    "SequenceNode3IFleeYetISeek": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">「天赋？」</span>层数上限改为4层且西格莉卡施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣回路·我即语义</span>后或切换至其他角色时不再结束该效果。<br>西格莉卡处于非战斗状态时，每30秒会清除全部<span style=\"color:#ffd12f;\" class=\"font-bold\">「天赋？」</span>层数。</div>",
+      "name": "逃避着，寻找着"
+    },
+    "SequenceNode4ILoseYetIGain": {
+      "details": "<div>队伍中的角色施放声骸技能时，使队伍中的角色攻击提升20%，持续20秒。</div>",
+      "name": "失去着，收获着"
+    },
+    "SequenceNode5UntilSubmergedbytheDark": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">如那期望般！</span>伤害倍率提升30%。</div>",
+      "name": "直到沉于影下"
+    },
+    "SequenceNode6TrueNamesResurfacedRisinginLight": {
+      "details": "<div>目标受到西格莉卡的伤害提升30%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「天赋？」</span>获得下述额外效果：<br>·每层使得西格莉卡<span style=\"color:#ffd12f;\" class=\"font-bold\">符语爆破</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">符语链刃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">符语日灵</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣回路·我即语义</span>造成的伤害加深15%，至多使造成的伤害加深60%。<br>·每层使得西格莉卡<span style=\"color:#ffd12f;\" class=\"font-bold\">符语爆破</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">符语链刃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">符语日灵</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣回路·我即语义</span>造成的伤害无视目标7.5%防御，至多使造成的伤害无视目标30%防御。</div>",
+      "name": "语义点亮，光芒升起"
+    }
+  },
+  "name": "西格莉卡",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>后进入<span style=\"color:#ffd12f;\" class=\"font-bold\">解读</span>状态，持续5秒，若切换至其他角色则该效果提前结束。<br>若西格莉卡至少拥有50点<span style=\"color:#ffd12f;\" class=\"font-bold\">【句点】</span>，普攻从第2段开始。</span><br><br><span class=\"Title\">普攻·明悟</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">解读</span>状态时，地面短按普攻施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·明悟</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>，本次伤害为声骸技能伤害。<br>施放时退出<span style=\"color:#ffd12f;\" class=\"font-bold\">解读</span>状态。</span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>后的一段时间内，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。</span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br>施放空中下落攻击后的一段时间内，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。</span><br><br><span class=\"Title\">闪避反击</span></span><br>在地面成功闪避后一定时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，将会攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>后的一段时间内，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>。</span><br><br><span class=\"Title\">闪避反击·解读</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">解读</span>状态时，在地面成功闪避后一定时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·解读</span>，攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>，本次伤害为声骸技能伤害。<br>施放时退出<span style=\"color:#ffd12f;\" class=\"font-bold\">解读</span>状态。</span><br><br><span class=\"Title\">空中闪避反击</span></span><br>在空中成功闪避后一定时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，将会攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中闪避反击</span>后的一段时间内，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。</div>",
+      "name": "常态攻击: 一、二、三……"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重击·符语本源</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">长按普攻</span>，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·符语本源</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>并消耗两枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>。根据消耗的<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>类型，获得以下效果：<br>·若消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>为一枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文·期望】</span>和一枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文·答问】</span>，追加<span style=\"color:#ffd12f;\" class=\"font-bold\">符语爆破</span>效果。<br>·若消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>为两枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文·期望】</span>，追加<span style=\"color:#ffd12f;\" class=\"font-bold\">符语链刃</span>效果。<br>·若消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>为两枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文·答问】</span>，追加<span style=\"color:#ffd12f;\" class=\"font-bold\">符语日灵</span>效果。<br>消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>时，若<span style=\"color:#ffd12f;\" class=\"font-bold\">【日灵能量】</span>不少于30点，消耗30点<span style=\"color:#ffd12f;\" class=\"font-bold\">【日灵能量】</span>，本次<span style=\"color:#ffd12f;\" class=\"font-bold\">符语爆破</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">符语链刃</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">符语日灵</span>伤害倍率提升50%，并为自身叠加一层<span style=\"color:#ffd12f;\" class=\"font-bold\">「天赋？」</span>。<br>消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>时，若<span style=\"color:#ffd12f;\" class=\"font-bold\">【日灵能量】</span>少于30点，消耗全部<span style=\"color:#ffd12f;\" class=\"font-bold\">【日灵能量】</span>，每消耗10点<span style=\"color:#ffd12f;\" class=\"font-bold\">【日灵能量】</span>，使得本次<span style=\"color:#ffd12f;\" class=\"font-bold\">符语爆破</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">符语链刃</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">符语日灵</span>造成的伤害加深15%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·符语本源</span>造成的伤害为声骸技能伤害。</span><br><br><span class=\"Title\">符语爆破</span></span><br>造成<span style=\"color:#c7ffed\";>气动伤害</span>，本次伤害为声骸技能伤害。</span><br><br><span class=\"Title\">符语链刃</span></span><br>停滞附近目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>，本次伤害为声骸技能伤害。</span><br><br><span class=\"Title\">符语日灵</span></span><br>牵引附近目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>，本次伤害为声骸技能伤害。</span><br><br><span class=\"Title\">共鸣回路·我即语义</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【句点】</span>为100点时，若<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣回路·我即语义</span>不处于冷却状态，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·嘭嘭！</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·日灵帮帮忙</span>改为短按并松开时施放，<span style=\"color:#ffd12f;\" class=\"font-bold\">长按共鸣技能</span>消耗全部<span style=\"color:#ffd12f;\" class=\"font-bold\">【句点】</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣回路·我即语义</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>，本次伤害为声骸技能伤害。</span><br><br><span class=\"Title\">「天赋？」</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「天赋？」</span>可叠加的层数上限为2层，每层可以使得西格莉卡<span style=\"color:#ffd12f;\" class=\"font-bold\">符语爆破</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">符语链刃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">符语日灵</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣回路·我即语义</span>伤害加深30%。<br>西格莉卡施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣回路·我即语义</span>后或切换至其他角色该效果结束。</span><br><br><span class=\"Title\">【符文】获取规则</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>累积上限4枚，未拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">【句点】</span>时仅可累积2枚，达上限时再次获取<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>，已有<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>将左移一格，最左侧的<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>将被移除。拥有50点<span style=\"color:#ffd12f;\" class=\"font-bold\">【句点】</span>后可继续累积2枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·明悟</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·解读</span>期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·明悟</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·解读</span>命中目标时，可获取一枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文·期望】</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·大嘭嘭！</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·日灵帮帮忙</span>期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·大嘭嘭！</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·日灵帮帮忙</span>命中目标时，可获取一枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文·答问】</span>。</span><br><br><span class=\"Title\">【句点】获取规则</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·符语本源后</span>可以获得50点<span style=\"color:#ffd12f;\" class=\"font-bold\">【句点】</span>，上限100点。</span><br><br><span class=\"Title\">【日灵能量】获取规则</span></span><br>附近队伍中所有角色施放声骸技能时，西格莉卡可以获得10点<span style=\"color:#ffd12f;\" class=\"font-bold\">【日灵能量】</span>，上限60点，同名声骸仅可触发一次该效果。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能·在这一瞬间</span>时，重置同名声骸记录。</div>",
+      "name": "共鸣回路: 在那浩瀚中"
+    },
+    "introAttacks": {
+      "description": "<div>造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>后的一段时间内，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。</div>",
+      "name": "变奏技能: 昭日的语源"
+    },
+    "liberationAttacks": {
+      "description": "<div>造成<span style=\"color:#c7ffed\";>气动伤害</span>，本次伤害为声骸技能伤害。西格莉卡获得<span style=\"color:#ffd12f;\" class=\"font-bold\">专注</span>，持续20秒。</span><br><br><span class=\"Title\">专注</span></span><br>西格莉卡下一次获取<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>时，可额外获取一枚不同的<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>，并移除<span style=\"color:#ffd12f;\" class=\"font-bold\">专注</span>。<br>西格莉卡同时拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">专注</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">回声</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">回声</span>优先生效。<br>西格莉卡<span style=\"color:#ffd12f;\" class=\"font-bold\">【句点】</span>为100点时，<span style=\"color:#ffd12f;\" class=\"font-bold\">专注</span>不生效。</div>",
+      "name": "共鸣解放: 如那期望般！"
+    },
+    "outroAttacks": {
+      "description": "<div>攻击目标，造成西格莉卡795%攻击的<span style=\"color:#c7ffed\";>气动伤害</span>。西格莉卡给自身叠加2层<span style=\"color:#ffd12f;\" class=\"font-bold\">凝语</span>，持续30秒。</span><br><br><span class=\"Title\">凝语</span></span><br>附近队伍中所有角色施放声骸技能时，停滞目标，并减少1层<span style=\"color:#ffd12f;\" class=\"font-bold\">凝语</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">凝语</span>可叠加的层数上限为2层。<br>西格莉卡被移出编队时清除全部<span style=\"color:#ffd12f;\" class=\"font-bold\">凝语</span>层数。</div>",
+      "name": "延奏技能: 在这一瞬间"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">嘭嘭！</span></span><br>攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">嘭嘭！</span>后的一段时间内，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。</span><br><br><span class=\"Title\">大嘭嘭！</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">解读</span>状态时，地面<span style=\"color:#ffd12f;\" class=\"font-bold\">短按共鸣技能</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">大嘭嘭！</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>，本次伤害为声骸技能伤害。<br>施放时退出<span style=\"color:#ffd12f;\" class=\"font-bold\">解读</span>状态。</span><br><br><span class=\"Title\">日灵帮帮忙</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">解读</span>状态时，若西格莉卡至少拥有50点<span style=\"color:#ffd12f;\" class=\"font-bold\">【句点】</span>，地面<span style=\"color:#ffd12f;\" class=\"font-bold\">短按共鸣技能</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">日灵帮帮忙</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>，本次伤害为声骸技能伤害。 <br>施放时退出<span style=\"color:#ffd12f;\" class=\"font-bold\">解读</span>状态。</div>",
+      "name": "共鸣技能: 罗伊近身格斗技"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·臂铠"
+    }
+  }
+}

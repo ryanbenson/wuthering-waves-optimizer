@@ -97,6 +97,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onMounted, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import CalculatorCharacterBrowser from "./CalculatorCharacterBrowser.vue";
@@ -160,7 +161,7 @@ const characterSelectOptions = computed((): AppRichSelectOption[] => {
   ): AppRichSelectOption[] =>
     chars.map((char) => ({
       value: char.key,
-      label: char.name,
+      label: characterDisplayName(char.key, char.name),
       group,
       image: `${CHARACTER_IMAGE_BASE}/${char.key}.png`,
     }));

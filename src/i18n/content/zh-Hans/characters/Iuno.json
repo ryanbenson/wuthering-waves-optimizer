@@ -1,0 +1,99 @@
+{
+  "attacks": {
+    "AbsoluteFullnessDMG": "至臻的完满伤害",
+    "AbsoluteFullnessHealing": "至臻的完满治疗量",
+    "ArcBeyondtheEdgeDMG": "越限的弦引伤害",
+    "ArcBeyondtheEdgeHealing": "越限的弦引治疗量",
+    "ClosingRefrainDMG": "告终的喧响伤害",
+    "EnhancedArcBeyondtheEdgeDMG": "越限的弦引强化伤害",
+    "EnhancedMoonbowBasicAttack1DMG": "月弓·普攻第一段强化伤害",
+    "EnhancedMoonbowBasicAttack2DMG": "月弓·普攻第二段强化伤害",
+    "EnhancedMoonbowBasicAttack3DMG": "月弓·普攻第三段强化伤害",
+    "EnhancedMoonbowDodgeCounterDMG": "月弓·闪避反击强化伤害",
+    "FluxMoonbowDMG": "流变·月弓伤害",
+    "FluxMoonringDMG": "流变·月环伤害",
+    "FullMoonDomainHealing": "满月领域周期治疗量",
+    "MidairAttack": "空中攻击",
+    "MoonbowBasicAttack1DMG": "月弓·普攻第一段伤害",
+    "MoonbowBasicAttack1Healing": "月弓·普攻第一段治疗量",
+    "MoonbowBasicAttack2DMG": "月弓·普攻第二段伤害",
+    "MoonbowBasicAttack2Healing": "月弓·普攻第二段治疗量",
+    "MoonbowBasicAttack3DMG": "月弓·普攻第三段伤害",
+    "MoonbowBasicAttack3Healing": "月弓·普攻第三段治疗量",
+    "MoonbowDodgeCounterDMG": "月弓·闪避反击伤害",
+    "MoonbowDodgeCounterHealing": "月弓·闪避反击治疗量",
+    "MoonringBasicAttack1DMG": "月环·普攻第一段伤害",
+    "MoonringBasicAttack2DMG": "月环·普攻第二段伤害",
+    "MoonringBasicAttack3DMG": "月环·普攻第三段伤害",
+    "MoonringDodgeCounter": "月环·闪避反击",
+    "PulseofOriginsDMG": "原初的律动伤害",
+    "UnfinishedRefrainDMG": "未终的喧响伤害"
+  },
+  "buffs": {
+    "InherentSkillDerivation": {
+      "details": "<div>尤诺施放变奏技能或共鸣解放时，自身可直接获得5层<span style=\"color:#ffd12f;\" class=\"font-bold\">苍白死光的祝颂</span>。</div>",
+      "name": "固有技能: 新衍"
+    },
+    "InherentSkillWaxingAscent": {
+      "details": "<div>尤诺每次施放普攻、重击、闪避反击、共鸣技能、共鸣解放、变奏技能时，可获得1个基于自身攻击32%的护盾，持续15秒。该护盾在切换至其他角色时不会继承。</div>",
+      "name": "固有技能: 盈昇"
+    }
+  },
+  "chains": {
+    "SequenceNode1WaxorWaneAllGildtheBough": {
+      "details": "<div>尤诺处于<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转</span>状态时，攻击提升40%。<br>尤诺处于<span style=\"color:#ffd12f;\" class=\"font-bold\">满月领域</span>中时，自身每秒额外回复1点共鸣能量。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·越限的弦引</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·至臻的完满</span>免疫打断。</div>",
+      "name": "圆与缺，皆替金枝镀色"
+    },
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>队伍中的角色的<span style=\"color:#ffd12f;\" class=\"font-bold\">苍白死光的祝颂</span>叠加至10层时，其额外获得40%全伤害加深。</div>",
+      "name": "昼或夜，且以它为永恒"
+    },
+    "SequenceNode3IDrinkDeepofTheirForgetting": {
+      "details": "<div>尤诺处于<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转</span>状态时，<span style=\"color:#ffd12f;\" class=\"font-bold\">月弓·普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·越限的弦引</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">月弓·闪避反击</span>造成的伤害加深65%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">月弓·普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">月弓·闪避反击</span>后一定时间内，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·越限的弦引</span>将不会重置<span style=\"color:#ffd12f;\" class=\"font-bold\">月弓·普攻</span>的连段。</div>",
+      "name": "我痛饮他者的遗忘"
+    },
+    "SequenceNode4RainySeasonDwellinMyEyes": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·至臻的完满</span>时，队伍中的角色获得一个基于尤诺攻击160%的护盾，持续时间30秒，切换至其他角色不会继承该护盾。</div>",
+      "name": "任雨季栖息于眼眸"
+    },
+    "SequenceNode5AThousandFutileGlimpses": {
+      "details": "<div>共鸣解放伤害加成提升20%。</div>",
+      "name": "万千次虚掷的注视"
+    },
+    "SequenceNode6IAmtheConstantintheChaos": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·至臻的完满</span>伤害倍率增加1600%。<br>尤诺施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·至臻的完满</span>时，会再次进入<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转·新月</span>状态，获得100点<span style=\"color:#ffd12f;\" class=\"font-bold\">【灵性】</span>并重置<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·越限的弦引</span>的全部冷却。</div>",
+      "name": "我所在，即为不变的独一"
+    }
+  },
+  "name": "尤诺",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">月环·普攻</span></span><br>使用<span style=\"color:#ffd12f;\" class=\"font-bold\">月环</span>进行最多3段的连续攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</span><br><br><span class=\"Title\">月环·闪避反击</span></span><br>成功闪避后一定时间内短按普攻，将会使用<span style=\"color:#ffd12f;\" class=\"font-bold\">月环</span>攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。施放该技能后一定时间内短按普攻，将会施放月环·普攻第三段。<br><br><span class=\"Title\">月弓·普攻</span></span><br>尤诺可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·流变·月环</span>，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转·新月</span>状态，在此状态下尤诺将使用<span style=\"color:#ffd12f;\" class=\"font-bold\">月弓</span>进行攻击。<br>使用<span style=\"color:#ffd12f;\" class=\"font-bold\">月弓</span>进行最多3段的连续攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为共鸣解放伤害。<br>可在空中施放。<br><br><span class=\"Title\">月弓·闪避反击</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转·新月</span>状态下，成功闪避后一定时间内短按普攻，将会使用<span style=\"color:#ffd12f;\" class=\"font-bold\">月弓</span>攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为共鸣解放伤害。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转·新月</span>状态下，施放该技能后一定时间内短按普攻，将会施放月弓·普攻第三段。<br>可在空中施放。</div>",
+      "name": "常态攻击: 祭者独步"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">月相流转</span></span><br>尤诺可以通过施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·告终的喧响</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放</span>进入月相流转状态。<br>月相流转分为<span style=\"color:#ffd12f;\" class=\"font-bold\">弦月</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">新月</span>两种状态，初始默认进入<span style=\"color:#ffd12f;\" class=\"font-bold\">弦月</span>状态，尤诺可以通过施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·流变</span>进行两种状态间的切换。<br>处于月相流转状态下：尤诺的跳跃替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·流变</span>；尤诺在空中时无法进行耐力回复；<br>移动时，尤诺会进入<span style=\"color:#ffd12f;\" class=\"font-bold\">漫溯巡游</span>状态，以特殊表现进行移动，在空中时会持续消耗耐力。<br>当触发特定场景交互、探索工具或长按跳跃键时，将退出<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转</span>状态。<br><br><span class=\"Title\">月相流转·弦月</span></span><br>尤诺使用月环攻击，命中目标时可恢复<span style=\"color:#ffd12f;\" class=\"font-bold\">【灵性】</span>。<br>尤诺可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·流变·月弓</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为共鸣解放伤害，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转·新月</span>状态。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·流变·月弓</span>可在空中施放。<br><br><span class=\"Title\">月相流转·新月</span></span><br>尤诺使用月弓攻击，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">月弓·普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·越限的弦引</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">月弓·闪避反击</span>时可消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【灵性】</span>，提升该次技能的伤害倍率，回复额外的协奏能量，并为附近队伍中的角色回复生命值。<br>尤诺可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·流变·月环</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为共鸣解放伤害，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转·弦月</span>状态。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·流变·月环</span>可在空中施放。<br><br><span class=\"Title\">重击·至臻的完满</span></span><br>尤诺协奏能量充满时，重击替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">至臻的完满</span>。<br>施放至臻的完满时，尤诺结束自身的<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转</span>状态，为附近队伍中的角色回复生命值；<br>对周围目标造成<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为共鸣解放伤害；<br>以自身为中心展开<span style=\"color:#ffd12f;\" class=\"font-bold\">满月</span>领域，该效果25秒最多可触发一次。<br>可在空中施放。<br><br><span class=\"Title\">满月领域</span></span><br>处于领域中的角色，周期性获得治疗和耐力回复。<br>处于领域中的登场角色获得护盾时，可获得一层<span style=\"color:#ffd12f;\" class=\"font-bold\">苍白死光的祝颂</span>，该效果每0.5秒可触发一次。<br><br><span class=\"Title\">苍白死光的祝颂</span></span><br>角色全伤害加深4%，持续10秒，可叠加10层，重复添加时刷新持续时间。若切换至其他角色则该效果提前结束。<br><br><span class=\"Title\">灵性</span></span><br>灵性上限100点。<br>尤诺施放变奏技能时，可获得40点<span style=\"color:#ffd12f;\" class=\"font-bold\">【灵性】</span>。<br>尤诺施放共鸣解放时，可获得60点<span style=\"color:#ffd12f;\" class=\"font-bold\">【灵性】</span>。<br>尤诺施放<span style=\"color:#ffd12f;\" class=\"font-bold\">告终的喧响</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">未终的喧响</span>时，可获得25点<span style=\"color:#ffd12f;\" class=\"font-bold\">【灵性】</span>。<br>尤诺处于<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转</span>状态时，月环·普攻、月环·闪避反击、空中攻击命中目标时，可获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【灵性】</span>。</div>",
+      "name": "共鸣回路: 于盈亏间涨落"
+    },
+    "introAttacks": {
+      "description": "<div>造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "变奏技能: 照我以显"
+    },
+    "liberationAttacks": {
+      "description": "<div>造成<span style=\"color:#c7ffed\";>气动伤害</span>，并进入<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转</span>状态。<br>可在空中施放。</div>",
+      "name": "共鸣解放: 溺失月海"
+    },
+    "outroAttacks": {
+      "description": "<div>攻击目标造成100%的<span style=\"color:#c7ffed\";>气动伤害</span>，下一个登场角色重击伤害加深50%，持续14秒，若切换至其他角色则该效果提前结束。<br>-在施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·至臻的完满</span>的过程中施放延奏技能时，不会中断<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·至臻的完满</span>的施放，且延奏技能效果仍然生效。</div>",
+      "name": "延奏技能: 晦渡为明"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">原初的律动</span></span><br>尤诺向前突进，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br><br><span class=\"Title\">告终的喧响</span></span><br>尤诺不处于<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转</span>状态时，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">月环·普攻第3段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">原初的律动</span>时，共鸣技能替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">告终的喧响</span>，持续5秒。<br>施放告终的喧响时，造成多段<span style=\"color:#c7ffed\";>气动伤害</span>，并进入<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转</span>状态。 <br><br><span class=\"Title\">未终的喧响</span></span><br>尤诺处于<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转·弦月</span>状态时，共鸣技能替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">未终的喧响</span>。<br>施放未终的喧响时，造成多段<span style=\"color:#c7ffed\";>气动伤害</span>。<br>告终的喧响与未终的喧响共用同一个冷却时间。<br><br><span class=\"Title\">越限的弦引</span></span><br>尤诺处于<span style=\"color:#ffd12f;\" class=\"font-bold\">月相流转·新月</span>状态时，共鸣技能替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">越限的弦引</span>，初始拥有2次可施放次数。<br>施放越限的弦引时，尤诺进行一次位移，并造成<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为共鸣解放伤害。<br>-技能位移期间可通过移动输入延长位移距离。当尤诺处于受击或被击飞状态中，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">越限的弦引</span>将脱离受击状态或被击飞状态。<br>可在空中施放。</div>",
+      "name": "共鸣技能: 先觉赋格"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·臂铠"
+    }
+  }
+}

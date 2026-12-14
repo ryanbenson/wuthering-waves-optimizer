@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "Daño del 1.º ATQ básico",
+    "ChromaticSplendorDMG": "Daño de Esplendor cromático",
+    "ContainmentTacticsDMG": "Daño de Tácticas de contención",
+    "CustomaryGreetingsDMG": "Daño de Saludos habituales",
+    "DeathKnellDMG": "Daño de Sentencia de muerte",
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "FatalFinaleDMG": "Daño de Final fatal",
+    "HeavyAttackDMG": "Daño de ATQ cargado",
+    "ImminentOblivionDMG": "Daño de Olvido inminente",
+    "MidairAttackDMG": "Daño de ATQ aéreo",
+    "NecessaryMeasuresStage1DMG": "Daño de 1.ª Medidas necesarias",
+    "NecessaryMeasuresStage2DMG": "Daño de 2.ª Medidas necesarias",
+    "NecessaryMeasuresStage3DMG": "Daño de 3.ª Medidas necesarias"
+  },
+  "buffs": {
+    "InherentSkillArsGratiaArtis": {
+      "details": "<div>Pueden aplicar <span style=\"color:#ffd12f;\" class=\"font-bold\">Deconstrucción</span> al objetivo las siguientes habilidades: Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Aria invernal</span>, Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Esplendor cromático</span>, Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentencia de muerte</span> y Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Olvido inminente</span>.</div>",
+      "name": "Habilidad inherente: Ars gratia artis"
+    },
+    "InherentSkillFlawlessPurity": {
+      "details": "<div>Durante un tiempo limitado tras lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Esplendor cromático</span>, Carlotta puede realizar <span style=\"color:#ffd12f;\" class=\"font-bold\">ataques aéreos</span> siendo inmune al daño y a las interrupciones antes de infligir daño.<br>Cuando Carlotta está en el equipo, el coste de resistencia de vuelo se reduce un 20% para el personaje en el campo.</div>",
+      "name": "Habilidad inherente: Pureza impecable"
+    }
+  },
+  "chains": {
+    "SequenceNode1BeautyBlazesBrightestBeforeItFades": {
+      "details": "<div>Cuando Carlotta inflige daño a un objetivo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Deconstrucción</span>, su Prob. CRIT de este daño aumenta un 12.5%. Además, si la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Esplendor cromático</span> impacta a un objetivo en <span style=\"color:#ffd12f;\" class=\"font-bold\">Dispersión</span>, restaura 30 de Sustancia extra.</div>",
+      "name": "La belleza resplandece antes de desvanecerse"
+    },
+    "SequenceNode2FallenPetalsGiveLifetoNewBlooms": {
+      "details": "<div>El multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Final fatal</span> aumenta un 126%.</div>",
+      "name": "Pétalos caídos, raíces de nuevas flores"
+    },
+    "SequenceNode3AdelanteCortadoSpinninginGrace": {
+      "details": "<div>Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Chispas de caleidoscopio</span>: Realiza 1 golpe adicional al lanzar la Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Observación final</span>, infligiendo Daño Gelio equivalente al 1032.18% del ATQ de Carlotta.<br>El multiplicador de daño de las Habilidades de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Arte de la violencia</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Esplendor cromático</span> aumenta un 93%.</div>",
+      "name": "Adelante, cortado, gira en gracia"
+    },
+    "SequenceNode4YesterdaysRaindropsMakeFinestWine": {
+      "details": "<div>Cuando Carlotta lanza el Ataque cargado, los ataques cargados <span style=\"color:#ffd12f;\" class=\"font-bold\">Tácticas de contención</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Olvido inminente</span>, la Bonif. de Habilidad de resonancia de todo el equipo aumenta un 25% durante 30 s.</div>",
+      "name": "Las lluvias de ayer destilan el mejor vino"
+    },
+    "SequenceNode5ToasttoPastTodayandEveryDaytoCome": {
+      "details": "<div>El multiplicador de daño de Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Olvido inminente</span> aumenta un 47%.</div>",
+      "name": "Un brindis por el ayer, el hoy y los días por venir"
+    },
+    "SequenceNode6AstheCurtainFallsIRemainWhatIAm": {
+      "details": "<div>Los disparos de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentencia de muerte</span> infligen más daño y generan cristales dobles, aumentando en un 186.6% el multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentencia de muerte</span>.<br>Además, aplican <span style=\"color:#ffd12f;\" class=\"font-bold\">Esparcimiento</span> en los objetivos alcanzados por los disparos de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentencia de muerte</span>, inmovilizándolos. Este efecto se elimina tras 1.5 s o al recibir daño.</div>",
+      "name": "Cuando cae el telón, sigo siendo yo misma"
+    }
+  },
+  "name": "Carlotta",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 2 ataques consecutivos que infligen <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Ataque básico: Medidas necesarias</span></span><br>Con Cristales moldeables, el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> de Carlotta se convierte en <span style=\"color:#ffd12f;\" class=\"font-bold\">Medidas necesarias</span>.<br>Realiza hasta 3 ataques consecutivos que infligen <span style=\"color:#a2fbfc;\">Daño Gelio</span>. Cada golpe de <span style=\"color:#ffd12f;\" class=\"font-bold\">Medidas necesarias</span> consume 1 de Cristal moldeable.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Consume resistencia para atacar al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado: Tácticas de contención</span></span><br>Cuando la Sustancia de Carlotta está llena, su <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> se convierte en <span style=\"color:#ffd12f;\" class=\"font-bold\">Tácticas de contención</span>: consume toda la Sustancia para infligir <span style=\"color:#a2fbfc;\">Daño Gelio</span> y reducir en 6 s la REU de su Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Arte de la violencia</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar un Ataque descendente que inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span> y, al aterrizar, realiza un <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> rápidamente para activar <span style=\"color:#ffd12f;\" class=\"font-bold\">Saludos habituales</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo: Saludos habituales</span></span><br>Realiza un salto hacia atrás que inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Tras una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión exitosa</span>, {Cus:Ipt,Touch=toca PC=pulsa Gamepad=pulsa} rápidamente el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para atacar al objetivo e infligir <span style=\"color:#a2fbfc;\">Daño Gelio</span>, consumiendo 1 de Cristal moldeable.</div>",
+      "name": "Ataque normal: Ejecución silenciosa"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque cargado: Olvido inminente</span></span><br>Cada 22 s, se activa el <span style=\"color:#ffd12f;\" class=\"font-bold\">Cristal tintado</span> de Carlotta.<br>Cuando la Sustancia está llena y se activa el <span style=\"color:#ffd12f;\" class=\"font-bold\">Cristal tintado</span>, mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para consumir toda la Sustancia y realizar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Olvido inminente</span>. Luego, el <span style=\"color:#ffd12f;\" class=\"font-bold\">Cristal tintado</span> entra en REU, considerado daño de Habilidad de resonancia.<br>Inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span>, reduce en 6 s la REU de su Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Arte de la violencia</span>.<br> </span><br><br><span class=\"Title\">Gran inauguración</span></span><br>Cuando las Sustancias alcanzan su máximo, obtienes el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Gran inauguración</span>.<br>Aumenta en un 80% el multiplicador de daño de las Liberaciones de resonancia: <span style=\"color:#ffd12f;\" class=\"font-bold\">Era de la nueva ola</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentencia de muerte</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Final fatal</span>. El efecto finaliza al cambiar de personaje o al concluir el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ballet Crepuscular</span>.<br> </span><br><br><span class=\"Title\">Sustancia</span></span><br>Máximo 120 de Sustancia.<br>No se puede obtener Sustancia mientras estés en la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ballet crepuscular</span>.<br>Restaura 30 de Sustancia al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Aria invernal</span>.<br>Restaura 10 de Sustancia por cada 1 de Cristal moldeable consumido al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Esplendor cromático</span>.<br>Restaura 10 de Sustancia por cada 1 de Cristal moldeable consumido al lanzar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Medidas necesarias</span>.<br>Restaura 10 de Sustancia por cada 1 de Cristal moldeable consumido al lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span>.<br> </span><br><br><span class=\"Title\">Cristal moldeable</span></span><br>Máximo 6 Cristales moldeables.<br>No se puede obtener Cristal moldeable mientras estés en la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ballet crepuscular</span>.<br>Restaura 3 de Cristal moldeable al lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º Ataque básico</span>.<br>Restaura 3 de Cristal moldeable al lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span>.<br>Restaura 3 de Cristal moldeable al lanzar el Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Saludos habituales</span>.<br>Restaura 3 de Cristal moldeable al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Aria invernal</span>.<br>Restaura 3 de Cristal moldeable al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Arte de la violencia</span>.<br>Restaura 3 de Cristal moldeable al <span style=\"color:#ffd12f;\" class=\"font-bold\">evadir</span> con éxito.</div>",
+      "name": "Circuito del Forte: Repertorio letal"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.</div>",
+      "name": "Habilidad Intro: Aria invernal"
+    },
+    "liberationAttacks": {
+      "description": "<div>Inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span> a todos los objetivos en un área y aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Deconstrucción</span> a los objetivos alcanzados, luego activa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ballet crepuscular</span>, considerado daño de Habilidad de resonancia.<br>Se puede lanzar a baja altura.<br> </span><br><br><span class=\"Title\">Deconstrucción</span></span><br>Carlotta ignora un 18% de la DEF de los objetivos afectados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Deconstrucción</span>.<br> </span><br><br><span class=\"Title\">Ballet crepuscular</span></span><br>Mientras estés en <span style=\"color:#ffd12f;\" class=\"font-bold\">Ballet crepuscular</span>, usa el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> o la <span style=\"color:#ffd12f;\" class=\"font-bold\">Liberación de resonancia</span> para activar <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentencia de muerte</span>.<br>Cada <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentencia de muerte</span> otorga 1 Vectores meta.<br>Al acumular 4 Vectores meta, usa el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> o la <span style=\"color:#ffd12f;\" class=\"font-bold\">Liberación de resonancia</span> para activar <span style=\"color:#ffd12f;\" class=\"font-bold\">Final fatal</span>.<br>· Toda la Sustancia se elimina al entrar o salir de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ballet crepuscular</span>. Durante este estado, no se pueden usar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Medidas necesarias</span> ni los ataques cargados <span style=\"color:#ffd12f;\" class=\"font-bold\">Tácticas de contención</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Olvido inminente</span>.<br> </span><br><br><span class=\"Title\">Sentencia de muerte</span></span><br>Carlotta dispara e invoca 4 cristales que infligen <span style=\"color:#a2fbfc;\">Daño Gelio</span>, considerado daño de Habilidad de resonancia.<br>· Carlotta se desplaza en la dirección indicada por la entrada de movimiento con cada activación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentencia de muerte</span>.<br> </span><br><br><span class=\"Title\">Final fatal</span></span><br>Inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span> en un área, considerado daño de Habilidad de resonancia.<br>· Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Final fatal</span>, Carlotta sale del <span style=\"color:#ffd12f;\" class=\"font-bold\">Ballet crepuscular</span>.</div>",
+      "name": "Liberación de resonancia: Era de la nueva ola"
+    },
+    "outroAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span> equivalente al 794.2% del ATQ de Carlotta.</div>",
+      "name": "Habilidad Outro: Observación final"
+    },
+    "skillAttacks": {
+      "description": "<div>Inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span> y aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Dispersión</span> al objetivo. Luego, {Cus:Ipt,Touch=toca PC=pulsa Gamepad=pulsa} rápidamente la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para activar <span style=\"color:#ffd12f;\" class=\"font-bold\">Esplendor cromático</span>.<br> </span><br><br><span class=\"Title\">Dispersión</span></span><br>Los objetivos en Dispersión quedan inmovilizados durante 1.5 s.<br> </span><br><br><span class=\"Title\">Esplendor cromático</span></span><br>Consume todos los Cristales moldeables e inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br>Si cambias de personaje o no lanzas la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Esplendor cromático</span> en un tiempo limitado, esta entrará en REU.</div>",
+      "name": "Habilidad de resonancia: Arte de la violencia"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Pistolas"
+    }
+  }
+}

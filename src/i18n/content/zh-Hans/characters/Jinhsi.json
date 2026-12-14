@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "BasicAttack1DMG": "凌霄·普攻第一段伤害",
+    "CrescentDivinityDMG": "逐天取月技能伤害",
+    "DodgeCounterDMG": "闪避反击伤害",
+    "HeavyAttackDMG": "重击伤害",
+    "MidAirAttackDMG": "空中攻击伤害",
+    "OverflowingRadianceDMG": "神霓飞芒伤害",
+    "SolarFlareDMG": "惊龙破空·熠日伤害",
+    "Stage1DMG": "第一段伤害",
+    "Stage2DMG": "第二段伤害",
+    "Stage3DMG": "第三段伤害",
+    "Stage4DMG": "第四段伤害",
+    "StarGlamourDMG": "惊龙破空·炳星伤害"
+  },
+  "buffs": {
+    "InherentSkillConvergedFlash": {
+      "details": "<div>变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">蟠龙清辉</span>伤害倍率提升50%。</div>",
+      "name": "固有技能: 凝神"
+    },
+    "InherentSkillRadiantSurge": {
+      "details": "<div>今汐的衍射伤害加成提升20%。</div>",
+      "name": "固有技能: 沐光"
+    }
+  },
+  "chains": {
+    "SequenceNode1AbyssalAscension": {
+      "details": "<div>今汐施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">凌霄·普攻</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">逐天取月</span>时，获得一层<span style=\"color:#ffd12f;\" class=\"font-bold\">惊蛰</span>效果，可叠加4层，持续6秒。施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">惊龙破空</span>时，消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">惊蛰</span>效果的所有层数，每消耗一层，共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">惊龙破空</span>造成的伤害提升20%。</div>",
+      "name": "沉海洄天溯"
+    },
+    "SequenceNode2ChronofrostRepose": {
+      "details": "<div>今汐处于非战斗状态大于4秒时，回复50点【韶光】，每4秒只生效1次。</div>",
+      "name": "绒雪凝屏息"
+    },
+    "SequenceNode3CelestialIncarnate": {
+      "details": "<div>今汐施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">蟠龙清辉</span>后，获得一层<span style=\"color:#ffd12f;\" class=\"font-bold\">谪仙</span>效果，每层使攻击提升25%，可叠加2层，效果持续20秒。</div>",
+      "name": "天定神子身"
+    },
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>今汐施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">移岁诛邪</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">惊龙破空</span>时，附近队伍中所有角色全属性伤害加成提升20%，持续20秒。</div>",
+      "name": "自甘佑凡尘"
+    },
+    "SequenceNode5FrostfireIllumination": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">移岁诛邪</span>伤害倍率提升120%。</div>",
+      "name": "流光化霜雪"
+    },
+    "SequenceNode6ComesSpringwhenChillExhausts1": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">惊龙破空</span>伤害倍率提升45%，消耗【韶光】时带来的倍率增加效果额外提升45%。</div>",
+      "name": "寒尽又逢春"
+    }
+  },
+  "name": "今汐",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。</div>",
+      "name": "常态攻击: 浮光霁寒"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">乘岁凌霄</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">乘岁凌霄</span>状态持续期间：<br>·普攻替换为普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">凌霄·普攻</span>，进行最多连续4段攻击，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，此次伤害为共鸣技能伤害，此外，该连击段数不会被重置。<br>可以在空中施放。<br>·共鸣技能替换为共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">逐天取月</span>，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br>可以在空中施放。<br>·处于空中时，重击替换为重击<span style=\"color:#ffd12f;\" class=\"font-bold\">凌霄·重击</span>，消耗耐力攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br>·处于空中时，闪避替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">凌霄·闪避</span>，可以消耗耐力进行多次闪避。<br>·闪避反击，替换为闪避反击<span style=\"color:#ffd12f;\" class=\"font-bold\">凌霄·闪避反击</span>，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br>可以在空中施放。<br> </span><br><br><span class=\"Title\">共鸣技能·惊龙破空</span></span><br>施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">凌霄·普攻</span>第4段后，将立刻结束<span style=\"color:#ffd12f;\" class=\"font-bold\">乘岁凌霄</span>状态，并获得效果<span style=\"color:#ffd12f;\" class=\"font-bold\">游龙廻光</span>。<br>可以在空中施放。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">游龙廻光</span>效果持续期间：<br>·处于空中时，普攻替换为重击<span style=\"color:#ffd12f;\" class=\"font-bold\">凌霄·重击</span>，消耗耐力攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br>·共鸣技能替换为共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">惊龙破空</span>，形成<span style=\"color:#ffd12f;\" class=\"font-bold\">熠日</span>攻击目标，并在短暂时间后引爆<span style=\"color:#ffd12f;\" class=\"font-bold\">炳星</span>。施放时可以消耗今汐至多50点【韶光】，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，每消耗1点【韶光】，使本次共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">惊龙破空</span>的<span style=\"color:#ffd12f;\" class=\"font-bold\">炳星</span>的伤害倍率增加。<br>可以在空中施放。<br>·施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">惊龙破空</span>后，今汐可获得<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>，每25秒内只能获得一次。<br> </span><br><br><span class=\"Title\">同奏</span></span><br>今汐拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>时，今汐切换其他角色时，登场角色将施放自身变奏技能，今汐则施放自身延奏技能，并移除今汐身上的<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>效果。今汐协奏能量达到最大值，并且拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>效果时，只消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>效果。<br> </span><br><br><span class=\"Title\">韶光的获取规则</span></span><br>【韶光】上限50点。<br>当今汐处于队伍中时，附近队伍中所有角色获得效果<span style=\"color:#ffd12f;\" class=\"font-bold\">韶华共济</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">韶华共济</span>包含两个独立效果：<br>造成属性伤害时，为今汐提供1点【韶光】，同类属性伤害每3秒可触发1次。<br>协同攻击造成伤害时，为今汐提供2点【韶光】，同类属性伤害每3秒可触发1次。</div>",
+      "name": "共鸣回路: 万物一心"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。</div>",
+      "name": "变奏技能: 蟠龙清辉"
+    },
+    "liberationAttacks": {
+      "description": "<div>今汐使用祈愿之力，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br>可以在空中施放。</div>",
+      "name": "共鸣解放: 移岁诛邪"
+    },
+    "outroAttacks": {
+      "description": "<div>今汐使用与岁主同频的力量，<span style=\"color:#ffd12f;\" class=\"font-bold\">韶华共济</span>提供【韶光】的触发间隔缩短为同类属性伤害每1秒可触发1次，该效果持续20秒。</div>",
+      "name": "延奏技能: 驭时"
+    },
+    "skillAttacks": {
+      "description": "<div>今汐向前突进，造成多段<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br> </span><br><br><color=Title>神霓飞芒</span><br>当今汐施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第4段普攻</span>或不处于<span style=\"color:#ffd12f;\" class=\"font-bold\">乘岁凌霄</span>状态施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">蟠龙清辉</span>时，共鸣技能替换为共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神霓飞芒</span>，持续5秒。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神霓飞芒</span>时，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，并使今汐进入<span style=\"color:#ffd12f;\" class=\"font-bold\">乘岁凌霄</span>状态。<br>可以在空中施放。</div>",
+      "name": "共鸣技能: 流光夕影"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·长刃"
+    }
+  }
+}

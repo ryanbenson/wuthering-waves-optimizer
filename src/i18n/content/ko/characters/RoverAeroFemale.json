@@ -1,0 +1,86 @@
+{
+  "attacks": {
+    "AwakeningGaleDMG": "하늘의 돌파 피해",
+    "CloudburstDanceHealing": "비바람 속의 춤 치료량",
+    "CloudburstDanceStage1DMG": "비바람 속의 춤 1단 피해",
+    "CloudburstDanceStage2DMG": "비바람 속의 춤 2단 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "MidAirAttackDMG": "공중 공격 피해",
+    "RazorWindDMG": "뒤얽힌 숨결 피해",
+    "SkyfallSeveranceDMG": "창공의 결단 피해",
+    "Stage1DMG": "1단 피해",
+    "Stage2DMG": "2단 피해",
+    "Stage3DMG": "3단 피해",
+    "Stage4DMG": "4단 피해",
+    "UnboundFlowStage1DMG": "허무맹랑 1단 피해",
+    "UnboundFlowStage2DMG": "허무맹랑 2단 피해"
+  },
+  "buffs": {
+    "InherentSkillBoundlessWinds": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 허상</span>의 치료량이 20% 증가된다</div>",
+      "name": "고유 스킬: 끝없는 바람"
+    },
+    "InherentSkillSandintheStorm": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">소멸하지 않는 폭풍</span> 발동 시, 공격력이 20% 증가되고, 10초간 지속된다</div>",
+      "name": "고유 스킬: 허공의 먼지"
+    }
+  },
+  "chains": {
+    "SequenceNode1StormSubsidesintheVoid": {
+      "details": "<div>공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">비바람 속의 춤</span> 발동 시, 경직 저항력이 증가되고, 3초간 지속된다</div>",
+      "name": "어둠의 경계에서 멈춘 바람"
+    },
+    "SequenceNode2GlimmersFadeintotheDark": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">허무맹랑</span> 발동 시, 파티 내 등장 캐릭터는 지속적으로 HP 회복 효과를 획득하고, 3초마다 방랑자의 공격력의 20%에 해당하는 HP를 회복하며, 30초간 지속된다. 해당 기간 동안 등장 캐릭터의 HP가 35% 이하일 경우, 등장 캐릭터가 손실된 HP의 10%에 해당하는 HP를 즉시 회복한다. 해당 효과는 10초마다 1회 발생할 수 있으며, 치료 효과 보너스의 영향을 받지 않는다</div>",
+      "name": "긴긴밤 속으로 사라지는 빛"
+    },
+    "SequenceNode3IllusionsCollapseinaGrip": {
+      "details": "<div>기류 피해 보너스가 15% 증가된다</div>",
+      "name": "손아귀에 떨어진 허상"
+    },
+    "SequenceNode4BoundariesShatterinanInstant": {
+      "details": "<div>공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">비바람 속의 춤</span> 발동 시, 공명 스킬 피해 보너스가 15% 증가되고, 5초간 지속된다</div>",
+      "name": "경계가 무너지는 순간"
+    },
+    "SequenceNode5LifeandDeathIntertwine": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 허상</span>의 피해 배율이 20% 상승된다</div>",
+      "name": "엇갈린 생사의 길"
+    },
+    "SequenceNode6AllCrumbleintheWind": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">허무맹랑</span>의 피해 배율이 30% 상승된다</div>",
+      "name": "바람결에 무너져 내린 모든 것"
+    }
+  },
+  "name": "방랑자 · 기류 ♀",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여, <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.</span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하고, <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br>· 발동 후 짧은 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, 즉시 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>을 발동할 수 있다.</span><br><br><span class=\"Title\">강공격 · 뒤얽힌 숨결</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 발동 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">뒤얽힌 숨결</span>을 발동하여 목표를 공격할 수 있으며, 스태미나를 소모하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.</span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고, <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br>· 착지 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>을 발동할 수 있다.<br>· 「바람의 호흡」이 최대치에 도달 시, 착지 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">허무맹랑</span>을 발동할 수 있다.</span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, 목표를 공격하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 바람의 필력"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">공중 공격 · 비바람 속의 춤</span></span><br>다음 3가지 조작을 진행 시, 해당 스킬을 발동하여 목표를 공격할 수 있으며, 최대 2단 연속 공격을 가하여, <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, 근처 파티 내 모든 캐릭터의 HP를 회복시킨다. 해당 피해는 공명 스킬 피해로 적용된다.<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">하늘의 돌파</span> 발동 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누른다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누른다.<br>· 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">뒤얽힌 숨결</span> 발동 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누른다.<br>공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">비바람 속의 춤</span>을 발동하는 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 눌러 기본 공격인 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>을 발동할 수 있다.</span><br><br><span class=\"Title\">공명 스킬 · 허무맹랑</span></span><br>「바람의 호흡」이  최대치에 도달 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">하늘의 돌파</span>는 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">허무맹랑</span>으로 대체되고, 최대 2단 연속 공격을 가하며, 각 단마다 60pt의 특수 에너지를 소모하여, <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 해당 피해는 공명 스킬 피해로 적용된다.<br>1단 공격 발동 후 일정 시간 내에, 다른 캐릭터로 교체할 경우, 자동으로 2단 공격을 발동한다.</span><br><br><span class=\"Title\">「바람의 호흡」 획득 규칙</span></span><br>「바람의 호흡」 최대 누적 가능: 120pt<br>공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">비바람 속의 춤</span>의 각 단으로 적 명중 시, 「바람의 호흡」 25pt를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 시, 「바람의 호흡」 20pt를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>으로 적 명중 시, 「바람의 호흡」 10pt를 획득한다</div>",
+      "name": "공명 회로: 바람의 회전"
+    },
+    "introAttacks": {
+      "description": "<div><span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 소멸하지 않는 폭풍"
+    },
+    "liberationAttacks": {
+      "description": "<div>바람의 눈을 해방하여, <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, 근처 파티 내 모든 캐릭터의 HP를 회복시킨다.<br>낮은 공중에서 발동 가능하다</div>",
+      "name": "공명 해방: 만물의 허상"
+    },
+    "outroAttacks": {
+      "description": "<div>근처 파티 내 모든 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">침식의 경계</span>를 획득하며, 30초간 지속된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">침식의 경계</span> 상태에서:<br>· 공격으로 목표 명중 후, 목표의 「풍식 효과」 스택 최대치를 3 증가시키며, 10초간 지속된다. 해당 효과는 중첩이 불가하다</div>",
+      "name": "반주 스킬: 바람의 메아리"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">하늘의 돌파</span></span><br>공중에서 참격을 가하여, <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.</span><br><br><span class=\"Title\">창공의 결단</span></span><br>공중에 있을 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르면, <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 목표 명중 후, 목표의 「광학 효과」, 「암흑 효과」, 「불꽃 효과」, 「서리 효과」, 「전자 효과」를 모두 제거하고, 해당 상태 1스택을 제거할 때마다 목표에 「풍식 효과」1스택을 추가한다</div>",
+      "name": "공명 스킬: 분열 형상"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 직검"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "DeductionDMG": "연역 피해",
+    "DimStarButterflyDMG": "어두운 별 · 나비 피해",
+    "DiscernmentDMG": "통찰 피해",
+    "DiscernmentHealing": "통찰 치료량",
+    "EnlightenmentDMG": "계발 피해",
+    "EnlightenmentHealing": "계발 치료량",
+    "FlareStarButterflyDMG": "빛나는 별 · 나비 피해",
+    "OriginCalculusHeavyAttackDMG": "강공격 피해",
+    "OriginCalculusPlungingAttackDMG": "낙하 공격 피해",
+    "OriginCalculusStage1DMG": "일반 공격 1단 피해",
+    "OriginCalculusStage2DMG": "일반 공격 2단 피해",
+    "OriginCalculusStage3DMG": "일반 공격 3단 피해",
+    "OriginCalculusStage4DMG": "일반 공격 4단 피해",
+    "TransmutationDMG": "진화 피해"
+  },
+  "buffs": {
+    "InherentSkillLifeEntwined": {
+      "details": "<div>파티 내의 파수인을 제외한 캐릭터가 치명적인 피해를 입었을 경우, 해당 피해로 인해 캐릭터는 의식을 잃지 않고 파수인 현재 HP의 50%에 해당하는 HP를 회복하게 되며, 파수인은 그에 상응하는 양의 HP를 상실하게 된다. 파수인은 최소 HP 1pt를 유지하며, 해당 효과는 10분마다 1회 발생할 수 있다</div>",
+      "name": "고유 스킬: 흐르는 생사"
+    },
+    "InherentSkillSelfGravitation": {
+      "details": "<div>파티 내 등장 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역</span> 효과 범위 내에 있을 시 파수인의 공명 효율이 10% 증가된다. 방랑자가 같은 파티에 있는 경우, 방랑자의 공명 효율이 10% 증가된다</div>",
+      "name": "고유 스킬: 자아의 이끌림"
+    }
+  },
+  "chains": {
+    "SequenceNode1UnspokenConjecture": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">결말의 순환</span>으로 펼쳐진 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역</span>이 강화된다. <br>· 치료 및 버프의 효과 범위가 150% 증가한다.<br>· 지속 시간이 10초 증가한다.<br>· 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">통찰</span> 발동 후에도 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역</span>은 종료되지 않는다</div>",
+      "name": "말없는 자의 가설"
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 표층</span> 신규 효과 추가: 근처 파티 내 캐릭터의 공격력이 40% 증가된다</div>",
+      "name": "야밤의 선물과 거절"
+    },
+    "SequenceNode3InfinityAwaitsMe": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">결말의 순환</span> 발동 시, 파수인은 추가로 협주 에너지를 20pt 회복하며,  25초마다 1회 발생된다</div>",
+      "name": "끝없는 기다림"
+    },
+    "SequenceNode4OverflowingQuietude": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">혼돈의 이론</span> 발동 시, 치료 효과 보너스가 70% 증가한다</div>",
+      "name": "만물의 적막"
+    },
+    "SequenceNode5EchoesinSilence": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>의 견인 범위가 50% 증가되며, 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">연역</span>의 견인 범위가 30% 증가된다</div>",
+      "name": "침묵 속의 메아리"
+    },
+    "SequenceNode6TotheNewWorldThusProved": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">통찰</span>의 피해 배율이 42% 상승된다. 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">통찰</span> 발동 시, 파수인의 크리티컬 피해가 500% 증가된다</div>",
+      "name": "새로운 세상으로"
+    }
+  },
+  "name": "파수인",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 공격으로 목표 명중 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">붕괴된 코어</span>를 생성한다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면 스태미나를 지속적으로 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">해금 상태</span>로 진입하며, 해당 상태에서는:<br>· 1초마다 1단 <span style=\"color:#ffd12f;\" class=\"font-bold\">연산 데이터</span>를 축적한다.<br>· 일정 범위 내의 식물 채집물을 자동으로 채집할 수 있다.<br>· 스태미나가 부족하거나 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 클릭 등 방식으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">해금 상태</span>를 종료할 시 목표에게 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 축적된 <span style=\"color:#ffd12f;\" class=\"font-bold\">연산 데이터</span> 1단마다 1단 「실증 데이터」로 전환되고 <span style=\"color:#ffd12f;\" class=\"font-bold\">붕괴된 코어</span> 1개를 생성한다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가한다. 공격으로 목표 명중 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">붕괴된 코어</span> 1개를 생성한다. 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>이 발동된다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br>회피 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 근원의 추구"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">빛나는 별 · 나비</span></span><br>기본 공격으로 목표 명중 시 공중에 떠 있는 <span style=\"color:#ffd12f;\" class=\"font-bold\">붕괴된 코어</span>를 생성하고 6초 후에 <span style=\"color:#ffd12f;\" class=\"font-bold\">빛나는 별 · 나비</span>로 변한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">빛나는 별 · 나비</span>는 자동으로 목표를 추적하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 필드에 <span style=\"color:#ffd12f;\" class=\"font-bold\">붕괴된 코어</span>의 수량이 5개 도달한 상태일 경우, 파수인의 다음 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 발동 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">붕괴된 코어</span>의 생성을 촉진하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">빛나는 별 · 나비</span>로 앞당겨 변화시킨다.<br> </span><br><br><span class=\"Title\">연역</span></span><br>5단 「실증 데이터」를 보유 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>을 발동하면 「실증 데이터」를 전부 소모하여 주변 목표를 끌어당기고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">붕괴된 코어</span>를 즉시 <span style=\"color:#ffd12f;\" class=\"font-bold\">빛나는 별 · 나비</span>로 변화시킨다.<br> </span><br><br><span class=\"Title\">진화</span></span><br>5단 「실증 데이터」를 보유 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>을 발동하면 「실증 데이터」를 전부 소모하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">붕괴된 코어</span>를 즉시 <span style=\"color:#ffd12f;\" class=\"font-bold\">빛나는 별 · 나비</span>로 변화시킨다. 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동한다.<br> </span><br><br><span class=\"Title\">실증 데이터 획득 규칙</span></span><br>「실증 데이터」 최대 누적 가능: 5단<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 1단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>으로 목표 명중 시, 1단 「실증 데이터」를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>으로 목표 명중 시, 2단 「실증 데이터」를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>으로 목표 명중 시, 1단 「실증 데이터」를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>으로 목표 명중 시, 1단 「실증 데이터」를 획득한다</div>",
+      "name": "공명 회로: 뭇별의 울림"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">계발</span></span><br>파수인이 나타나 근처 파티 내 모든 캐릭터의 HP를 회복하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">어두운 별 · 나비</span> 5마리를 소환한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">어두운 별 · 나비</span>는 자동으로 목표를 추적하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 해당 피해는 공명 스킬 피해로 적용된다.<br> </span><br><br><span class=\"Title\">통찰</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 해금</span>이 지속되는 동안, 파수인의 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">계발</span>이 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">통찰</span>로 대체된다. 발동 시 해당 별의 영역 상태가 종료되고 근처 파티 내 모든 캐릭터의 HP를 회복하며, 목표에게 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 해당 피해는 공명 해방 피해로 적용되며 반드시 크리티컬이 발동한다. 같은 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 해금</span>에서 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">통찰</span>은 1회만 발생할 수 있다</div>",
+      "name": "변주 스킬: 진실된 증명"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">별의 영역 · 표층</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 표층</span>을 펼쳐 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역</span> 효과 범위 내에 있는 근처 파티 내 등장 캐릭터의 HP를 지속적으로 회복시키고 3초마다 1회 발생할 수 있다.<br> </span><br><br><span class=\"Title\">별의 영역 · 심층</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 표층</span>이 지속되는 동안, 근처 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span>을 사용할 때 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 심층</span>에 진입한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 심층</span> 효과 범위 내에 있는 근처 파티 내 모든 캐릭터의 크리티컬이 증가한다. 파수인의 공명 효율 0.2%마다 크리티컬을 0.01% 증가시키며 최대치는 12.5%이다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 심층</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 표층</span>의 모든 효과를 이어받는다.<br> </span><br><br><span class=\"Title\">별의 영역 · 해금</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 심층</span>이 지속되는 동안, 근처 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span>을 사용할 때 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 해금</span>에 진입한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 해금</span> 효과 범위 내에 있는 근처 파티 내 모든 캐릭터의 크리티컬 피해가 증가한다. 파수인의 공명 효율 0.1%마다 크리티컬 피해를 0.01% 증가시키며 최대치는 25%이다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 해금</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 표층</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 심층</span>의 모든 효과를 이어받는다</div>",
+      "name": "공명 해방: 결말의 순환"
+    },
+    "outroAttacks": {
+      "description": "<div>파수인이 <span style=\"color:#ffd12f;\" class=\"font-bold\">빛나는 별 · 나비</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">어두운 별 · 나비</span> 각각 하나를 소환하여 파티 내 등장 캐릭터 주위를 돌며, 최대 30초간 지속되고, 다음과 같은 효과를 획득한다.<br>· 파티 내 등장 캐릭터가 공격을 받거나 피격 후 공중에 뜬 상태인 경우 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span>를 누르면 공격을 받거나 피격 후 공중에 뜬 상태에서 벗어나 회피 성공으로 간주되며, 낮은 공중에 있는 경우 지상에 착지한다. 해당 효과는 최대 5회 발생할 수 있다.<br>· 파티 내 캐릭터의 전체 피해가 15% 부스트된다</div>",
+      "name": "반주 스킬: 합쳐진 별"
+    },
+    "skillAttacks": {
+      "description": "<div>근처 파티 내 모든 캐릭터의 HP를 회복하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">어두운 별 · 나비</span> 5마리를 소환한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">어두운 별 · 나비</span>는 자동으로 목표를 추적하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>이 발동된다.<br>공중에서 발동 가능하다</div>",
+      "name": "공명 스킬: 혼돈의 이론"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 증폭기"
+    }
+  }
+}

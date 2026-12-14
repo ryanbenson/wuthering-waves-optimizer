@@ -1,0 +1,76 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "FiveThundersSpellArrayContinuousDMG": "Daño continuo (Rayo purificador quíntuple)",
+    "FlashingThunderSpellDMG": "Daño de Hechizo electro",
+    "FlashingThunderSpellHarmonyDMG": "Daño de Hechizo electro: Armonía",
+    "HeavyAttackMountainOverThunderDMG": "Daño de Gen sobre Zhen",
+    "HeavyAttackThunderOverMountainDMG": "Daño de Zhen sobre Gen",
+    "HeavyAttackTwinMountainsHealing": "Curación de Gen, la montaña",
+    "HeavyAttackTwinThundersHealing": "Curación de Zhen, el trueno",
+    "MidairAttackDMG": "Daño de ATQ aéreo",
+    "PullinEffectContinuousDMG": "Daño por atracción continua",
+    "Stage1DMG": "Daño de 1.ª etapa",
+    "Stage2DMG": "Daño de 2.ª etapa",
+    "Stage3DMG": "Daño de 3.ª etapa",
+    "Stage4DMG": "Daño de 4.ª etapa",
+    "ThunderTalismanDMG": "Daño de Talismán electro"
+  },
+  "chains": {
+    "SequenceNode1ExorcistGadgetsLendMeYourPower": {
+      "details": "<div>Al infligir daño con la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Hechizo electro: Armonía</span>, la Prob. CRIT de este daño aumenta un 20%.</div>",
+      "name": "Talismanes, ¡prestadme vuestro poder!"
+    },
+    "SequenceNode2TalismanBurnsSpiritsTurn": {
+      "details": "<div>Buling restaura 25 de Energía de resonancia al entrar en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Codeterminación yinyang</span>. Este efecto solo puede activarse una vez cada 24 s.</div>",
+      "name": "Sello definitivo, espíritus leales"
+    },
+    "SequenceNode3SummonerofSpiritsSeekerofFate": {
+      "details": "<div>Mientras dure <span style=\"color:#ffd12f;\" class=\"font-bold\">Rayo purificador quíntuple</span>, restaura al personaje del equipo con menos del 50% de PS un valor equivalente al 150% del ATQ de Buling + 350 en PS. Este efecto solo puede activarse una vez cada 24 s.</div>",
+      "name": "Espiritista experta, adivina sin par"
+    },
+    "SequenceNode4WandererofSolarisBlessedbyFortune": {
+      "details": "<div>La Bonif. de curación de Buling aumenta un 20%.</div>",
+      "name": "Nómada de SOL-3, Chi integral"
+    },
+    "SequenceNode5ForumBanNewAccount": {
+      "details": "<div>Al generarse <span style=\"color:#ffd12f;\" class=\"font-bold\">Rayo purificador quíntuple</span>, aplica 6 acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamarada eléctrica</span> a todos los objetivos en el área.</div>",
+      "name": "¿Baneo en el fórum? ¡Cambio de cuenta!"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div>Mientras dure <span style=\"color:#ffd12f;\" class=\"font-bold\">Electro: Cielo, tierra y humanidad</span>, la Bonif. de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> de los personajes activos del equipo aumenta ahora un 50%.</div>",
+      "name": "«Señor del Foro, Todopoderoso del Trueno»"
+    }
+  },
+  "name": "Buling",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Ejecuta hasta 4 ataques consecutivos que infligen <span style=\"color:#ebb0ff;\">Daño Electro</span>.</span><br><br><span class=\"Title\">Ataque cargado: Gen sobre Zhen</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Mantén pulsado Ataque básico</span> para consumir los Trigramas: Gen y Zhen resaltados, en orden de izquierda a derecha, y ejecutar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Gen sobre Zhen</span>, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</span><br><br><span class=\"Title\">Ataque cargado: Zhen sobre Gen</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Mantén pulsado Ataque básico</span> para consumir los Trigramas: Zhen y Gen resaltados, en orden de izquierda a derecha, y ejecutar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Zhen sobre Gen</span>, que inflige <span style=\"color:#ebb0ff;\">Daño Electro</span> leve y reduce la Fuerza de vibración adicional del objetivo.</span><br><br><span class=\"Title\">Ataque cargado: Gen, la montaña</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Mantén pulsado Ataque básico</span> para consumir los 2 Trigramas: Gen resaltados, en orden de izquierda a derecha, y ejecutar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Gen, la montaña</span>, que restaura PS a todos los aliados cercanos.</span><br><br><span class=\"Title\">Ataque cargado: Zhen, el trueno</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Mantén pulsado Ataque básico</span> para consumir los 2 Trigramas: Zhen resaltados, en orden de izquierda a derecha, y ejecutar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Zhen, el trueno</span>, que restaura PS a todos los aliados cercanos una vez por segundo durante 8 s.</span><br><br><span class=\"Title\">Ataque cargado: Presagio del portal fantasmagórico</span></span><br>Al <span style=\"color:#ffd12f;\" class=\"font-bold\">mantener pulsado Ataque básico</span> con menos de 2 Trigramas, Buling falla la adivinación y consume todos los Trigramas. Además, pierde un 20% de sus PS actuales si estos no son inferiores al 1%.</span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar un Ataque descendente, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Tras una evasión exitosa, pulsa rápidamente <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para ejecutar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span>, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">Pulsa Ataque básico</span> poco después de lanzar un <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span> para ejecutar el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span>.</span><br><br><span class=\"Title\">Trigramas</span></span><br>Máximo de 4 Trigramas. Al alcanzarse el límite, todos se desplazan 1 posición a la izquierda y se elimina el Trigrama más a la izquierda.<br>· Se restaura el Trigrama: Gen al infligir daño con el <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º Ataque básico</span>.<br>· Se restaura el Trigrama: Zhen al infligir daño con el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span> o un <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span>.<br>· Se restaura el Trigrama: Zhen al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Doma del rayo</span>.</div>",
+      "name": "Ataque normal: Hexagrama del rayo fulminante"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Codeterminación yinyang</span></span><br>Con Yin menor y Yang menor, Buling entra en estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Codeterminación yinyang</span> y reemplaza la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Hechizo electro</span> por Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Hechizo electro: Armonía</span>.</span><br><br><span class=\"Title\">Hechizo electro: Armonía</span></span><br>Ataca al objetivo e inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>. Al mismo tiempo, se genera <span style=\"color:#ffd12f;\" class=\"font-bold\">Rayo purificador quíntuple</span> en la ubicación del objetivo, que inflige <span style=\"color:#ebb0ff;\">Daño Electro</span> y aplica 2 acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamarada eléctrica</span> a todos los objetivos en el área cada 2 s durante 24 s. Mientras dure <span style=\"color:#ffd12f;\" class=\"font-bold\">Rayo purificador quíntuple</span>, los personajes del equipo entran en estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Electro: Chi primordial</span>.<br>· Mientras dure <span style=\"color:#ffd12f;\" class=\"font-bold\">Electro: Chi primordial</span>, al lanzar cualquier personaje del equipo una <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Electro: Chi primordial</span> se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Electro: Yin y Yang</span>.<br>· Mientras dure <span style=\"color:#ffd12f;\" class=\"font-bold\">Electro: Yin y Yang</span>, aumenta un 10% la Bonif. de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> de los personajes activos del equipo. Al lanzar cualquier personaje del equipo una <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Electro: Yin y Yang</span> se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Electro: Cielo, tierra y humanidad</span>.<br>· Mientras dure <span style=\"color:#ffd12f;\" class=\"font-bold\">Electro: Cielo, tierra y humanidad</span>, aumenta un 25% la Bonif. de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> de los personajes activos del equipo.</span><br><br><span class=\"Title\">Yin menor y Yang menor</span></span><br>· Se obtiene Yang menor al ejecutar los Ataques cargados <span style=\"color:#ffd12f;\" class=\"font-bold\">Gen sobre Zhen</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Zhen sobre Gen</span>.<br>· Se obtiene Yin menor al ejecutar los Ataques cargados <span style=\"color:#ffd12f;\" class=\"font-bold\">Gen, la montaña</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Zhen, el trueno</span>.</div>",
+      "name": "Circuito del Forte: Génesis del rayo"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, inflige <span style=\"color:#ebb0ff;\">Daño Electro</span> y restaura PS a todos los aliados cercanos.</div>",
+      "name": "Habilidad Intro: Invocación ofensiva"
+    },
+    "liberationAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Liberación de resonancia: Hechizo electro"
+    },
+    "outroAttacks": {
+      "description": "<div>Restaura al personaje activo del equipo un 18% del ATQ de Buling en PS cada segundo durante 16 s. Todo el daño de los aliados cercanos se amplifica un 15% durante 30 s.</div>",
+      "name": "Habilidad Outro: Hechizo de exorcismo"
+    },
+    "skillAttacks": {
+      "description": "<div>Ataca al objetivo, inflige <span style=\"color:#ebb0ff;\">Daño Electro</span> y atrae continuamente a los objetivos cercanos.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">Pulsa Ataque básico</span> poco después de lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para ejecutar el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span>.</div>",
+      "name": "Habilidad de resonancia: Doma del rayo"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Rectificador"
+    }
+  }
+}

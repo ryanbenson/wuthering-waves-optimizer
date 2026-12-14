@@ -1,0 +1,58 @@
+# Game text in other languages (`src/i18n/`)
+
+Players can see game names in Chinese (Simplified or Traditional), Japanese, Korean, German, French or Spanish (#783, ADR [0068](./adr/0068-game-text-languages.md)). It's behind the **Languages** lab while it's incomplete. The app's own text (buttons, headings, guides) is still English; that's #784.
+
+## What's translated
+
+| Area | Shown in the chosen language | Still English |
+|------|------------------------------|---------------|
+| Character names | Pickers, header, weapon panel, team buffs, rotations, charts, build previews, recommended teams | The build assistant |
+| Weapon, echo, set, enemy names | Generated, not shown yet | Everything (next PR) |
+| Character kits (skills, attack labels, sequences, inherent skills) | Generated, not shown yet | Everything (next PR) |
+
+## Rules
+
+- **Display only.** Keys never change. Saved builds, exports, imports, rotations, URLs and analytics use keys, and switching language leaves them byte-identical (`tests/i18n/contentSafety.test.ts`).
+- **English is the source and the fallback.** It stays in the content files (`src/characters/`, `src/weapons/`, ...). A name the chosen language lacks shows in English, never as a key or a blank (`contentName`).
+- **Not in the calculator or workers.** `src/i18n/` is Vue-reactive, so `src/calculator/` and `src/workers/` never import it; a test checks. Damage and stats are the same in every language.
+- **Search matches both.** A picker search finds the chosen language's name or the English one (`characterMatches`), since guides and other players use English names.
+- **One language at a time.** Each language's `names.json` is its own lazy chunk (`import.meta.glob`), about 10 KB gzipped, loaded only when chosen.
+- **Never name the source** in the chooser or anywhere in the UI.
+
+## Pieces
+
+- `src/i18n/contentLanguage.ts`: the language list (`CONTENT_LANGUAGES`, each in its own script), `setContentLanguage` (loads a language; a later call wins), `contentName(area, key, english)`, `matchesContentName`.
+- `src/i18n/displayNames.ts`: `characterDisplayName(key, english?)` and `characterMatches(character, query)`. Components use these; `getCharacterRosterDisplayName` in `src/characters/characters.ts` stays English for the calculator, the workers and the assistant.
+- `src/i18n/browserLanguage.ts`: `guessContentLanguage(navigator.languages)`. Chinese splits by region: Taiwan, Hong Kong and Macau get Traditional.
+- `src/composables/useContentLanguage.ts`: the setting is `settings.config.language` (no migration: `config` is free-form). It's used only while the lab is on. `useContentLanguageSync()`, called once in `AppLayout.vue`, loads the active language and, the first time the lab is on with no language saved, saves the browser's guess.
+- The chooser is a select in Settings → Preferences (`data-test-content-language`), shown only while the lab is on. Both UIs.
+- Lab key: `CONTENT_LANGUAGE_LAB` (`contentLanguage`) in `src/utils/labs.ts`.
+
+## Generated files (`src/i18n/content/<lang>/`)
+
+Written by the CLI; don't edit by hand, rerun it.
+
+- `names.json`: `{ characters, weapons, echoes, sets, enemies }`, each key → name.
+- `characters/<Key>.json`: one character's kit text: `name`, `skills` (by attack file export: heading and description), `attacks` (label by attack key), `chains` (sequence node name without the "Sequence Node N:" prefix, and details), `buffs` (inherent skills).
+
+```bash
+npm run cli -- backfill text                        # every language, all names and kits
+npm run cli -- backfill text --character Carlotta   # one character's kit and name
+```
+
+`generate character` writes that character's text; `generate weapon`, `import echoes` and `generate enemies` refresh their names. If that step fails (say the API is down), the generator still finishes and its review list says to run `backfill text`.
+
+**How text is matched** (`cli/lib/contentText.ts`): by the API's ids, never by text, because the app's keys come from the English.
+
+- Names: list entries joined by id; the English entry gives the key, compared without case (older keys like `BloodpactsPledge` capitalised differently). Enemies by English name, so `hecate` and `hecate2` share one. Rover gets ♀/♂ after the translated name, since "(Female)" is the app's own text.
+- Skills by `SkillId`; sequence nodes by number; inherent skills by key, without case.
+- Attacks by key, or by level 1 multiplier when exactly one attribute in that skill has it. An attack is translated only while its English label is still the API's own name (or that plus " DMG"). A label renamed by hand, like "Skill DMG" → "Art of Violence DMG", says more than the translation would, so it stays English. About two thirds of attack labels are translated; the run lists the rest per character.
+- Not matched (fallback English): hand-written buffs and their text, team buffs, outro attacks built from the skill name, stat bonus nodes, echo presets and rotation presets.
+
+## Tests
+
+- `tests/cli/contentText.test.ts`: matching by id, case, level 1 value, hand-renamed labels, Rover, sets, enemies, stable JSON.
+- `tests/i18n/contentLanguage.test.ts`: fallback, loading, a later choice winning, search, the browser guess.
+- `tests/composables/useContentLanguage.test.ts`: lab on/off, first-visit guess saved once, choice kept.
+- `tests/i18n/contentSafety.test.ts`: every generated name belongs to something the app has; no imports from the calculator or workers; saved data and exports unchanged in every language; identical damage in every language.
+- `cypress/e2e/contentLanguage.cy.ts`: the lab gates the chooser, the choice survives a reload, names and search in the picker.

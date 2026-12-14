@@ -1,0 +1,76 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "회피 반격 피해",
+    "FiveThundersSpellArrayContinuousDMG": "오뢰 퇴마진 지속 피해",
+    "FlashingThunderSpellDMG": "비뢰결 피해",
+    "FlashingThunderSpellHarmonyDMG": "비뢰결 · 귀일(歸一) 피해",
+    "HeavyAttackMountainOverThunderDMG": "강공격 · 산뢰이(山雷颐) 피해",
+    "HeavyAttackThunderOverMountainDMG": "강공격 · 뇌산소과(雷山小過) 피해",
+    "HeavyAttackTwinMountainsHealing": "강공격 · 간위산(艮爲山) 치료량",
+    "HeavyAttackTwinThundersHealing": "강공격 · 진위뢰(震為雷) 치료량",
+    "MidairAttackDMG": "공중 공격 피해",
+    "PullinEffectContinuousDMG": "끌어당기기 지속 피해",
+    "Stage1DMG": "1단 피해",
+    "Stage2DMG": "2단 피해",
+    "Stage3DMG": "3단 피해",
+    "Stage4DMG": "4단 피해",
+    "ThunderTalismanDMG": "천둥 부적 피해"
+  },
+  "chains": {
+    "SequenceNode1ExorcistGadgetsLendMeYourPower": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 비뢰결 · 귀일(歸一)</span>로 피해를 입힐 시, 해당 피해의 크리티컬이 20% 증가된다</div>",
+      "name": "만물 법보, 힘을 빌려"
+    },
+    "SequenceNode2TalismanBurnsSpiritsTurn": {
+      "details": "<div>복링이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「음양상생(陰陽相生)」</span> 상태에 진입 시 25pt의 공명 에너지를 회복하며, 해당 효과는 24초마다 1회만 적용된다</div>",
+      "name": "부적 써서, 귀신 잡고"
+    },
+    "SequenceNode3SummonerofSpiritsSeekerofFate": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">「오뢰 퇴마진」</span> 지속 기간 동안, 파티 내 캐릭터의 HP가 50% 미만 시 복링 공격력의 350+150%에 해당하는 HP가 즉시 회복되며, 해당 효과는 24초마다 1회만 적용된다</div>",
+      "name": "신령 부려, 천기 보아"
+    },
+    "SequenceNode4WandererofSolarisBlessedbyFortune": {
+      "details": "<div>복링의 치료 효과 보너스가 20% 증가된다</div>",
+      "name": "솔라리스, 기운 모아"
+    },
+    "SequenceNode5ForumBanNewAccount": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">「오뢰 퇴마진」</span> 생성 시 즉시 범위 내의 모든 목표에게 6스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「전자 효과」</span>를 추가한다</div>",
+      "name": "차단 계정, 새로 가입"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">「뇌법(雷法) · 천지인 합일」</span> 상태 지속 기간 동안, 파티 내 등장 캐릭터가 획득하는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span> 피해 보너스 효과가 50%로 증가된다</div>",
+      "name": "「천지 혼원 뇌부 도배 요정 천존」"
+    }
+  },
+  "name": "복링",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">강공격 · 산뢰이(山雷颐)</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 길게 눌러</span> 반짝 표시된 「괘상 · 간(艮)」과 「괘상 · 진(震)」을 왼쪽에서부터 오른쪽으로의 순서대로 소모하면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 산뢰이(山雷颐)</span>를 발동하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힐 수 있다.</span><br><br><span class=\"Title\">강공격 · 뇌산소과(雷山小過)</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 길게 눌러</span> 반짝 표시된 「괘상 · 진(震)」과 「괘상 · 간(艮)」을 왼쪽에서부터 오른쪽으로의 순서대로 소모하면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 뇌산소과(雷山小過)</span>를 발동하여 비교적 낮은 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, 공진 수치를 추가로 감소시킬 수 있다.</span><br><br><span class=\"Title\">강공격 · 간위산(艮爲山)</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 길게 눌러</span> 반짝 표시된 「괘상 · 간(艮)」과 「괘상 · 간(艮)」을 왼쪽에서부터 오른쪽으로의 순서대로 소모하면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 간위산(艮爲山)</span>을 발동하여 근처 파티 내 모든 캐릭터의 HP를 회복시킬 수 있다.</span><br><br><span class=\"Title\">강공격 · 진위뢰(震為雷)</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 길게 눌러</span> 반짝 표시된 「괘상 · 진(震)」과 「괘상 · 진(震)」을 왼쪽에서부터 오른쪽으로의 순서대로 소모하면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 진위뢰(震為雷)</span>를 발동하여 근처 파티 내 모든 캐릭터의 HP를 지속적으로 회복시킬 수 있고, 1초마다 1회 회복시킬 수 있으며 8초간 지속된다.</span><br><br><span class=\"Title\">강공격 · 귀문점괘(鬼門占卦)</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 길게 누를 시</span>, 「괘상」이 2개 미만일 경우 복링은 점괘 실패 상태에 진입하고 모든 「괘상」이 소모되는 동시에 현재 HP의 20%에 해당하는 HP가 소모된다. 복링의 HP가 1% 미만 시 HP가 소모되지 않는다.</span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">회피 반격</span></span><br>회피 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>을 발동하여 목표를 공격하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span> 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>을 발동한다.</span><br><br><span class=\"Title\">「괘상」 획득 규칙</span></span><br>「괘상」의 최대 누적 수량은 4개이고, 최대치에 도달 시 다시 「괘상」을 획득한 경우, 모든 「괘상」이 왼쪽으로 1칸 이동하고, 맨 왼쪽에 있는 「괘상」이 제거된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>으로 피해를 입힐 시 「괘상 · 간(艮)」을 획득한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>으로 피해를 입힐 시 「괘상 · 진(震)」을 획득한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 그림자에 숨은 오뢰</span> 발동 시 「괘상 · 진(震)」을 획득한다</div>",
+      "name": "기본 공격: 괘상이 부르는 오뢰"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">음양상생(陰陽相生)</span></span><br>「소음(少陰)」과 「소양(少陽)」 보유 시, 복링은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「음양상생(陰陽相生)」</span> 상태에 진입하며, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 비뢰결</span>이 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 비뢰결 · 귀일(歸一)</span>로 대체된다.</span><br><br><span class=\"Title\">비뢰결 · 귀일(歸一)</span></span><br>목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, 목표 위치에 <span style=\"color:#ffd12f;\" class=\"font-bold\">「오뢰 퇴마진」</span>을 생성하여 2초마다 범위 내의 모든 목표에게 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, 2스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「전자 효과」</span>를 추가하며 24초간 지속된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">「오뢰 퇴마진」</span> 지속 기간 동안, 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「뇌법(雷法) · 기운의 근원」</span> 상태를 획득한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">「뇌법(雷法) · 기운의 근원」</span> 상태가 지속되는 동안, 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">「뇌법(雷法) · 기운의 근원」</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「뇌법(雷法) · 음양의 조화」</span>로 대체된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">「뇌법(雷法) · 음양의 조화」</span> 상태가 지속되는 동안, 파티 내 등장 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span> 피해 보너스를 10% 증가시킨다. 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">「뇌법(雷法) · 음양의 조화」</span>는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「뇌법(雷法) · 천지인 합일」</span>로 대체된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">「뇌법(雷法) · 천지인 합일」</span> 상태가 지속되는 동안, 파티 내 등장 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span> 피해 보너스를 25% 증가시킨다.</span><br><br><span class=\"Title\">「소양(少陽)」과 「소음(少陰)」 획득 규칙</span></span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 산뢰이(山雷颐)</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 뇌산소과(雷山小過)</span> 발동 후 「소양(少陽)」을 획득한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 간위산(艮爲山)</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 진위뢰(震為雷)</span> 발동 후 「소음(少陰)」을 획득한다</div>",
+      "name": "공명 회로: 오뢰의 기운, 만물의 근원"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, 근처 파티 내 모든 캐릭터의 HP를 회복시킨다</div>",
+      "name": "변주 스킬: 귀신의 심판"
+    },
+    "liberationAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다<br> </span><br></div>",
+      "name": "공명 해방: 비뢰결"
+    },
+    "outroAttacks": {
+      "description": "<div>파티 내 등장 캐릭터의 HP를 지속적으로 회복시키고, 1초마다 복링 공격력의 18%에 해당하는 HP를 회복시키며 16초간 지속된다. 근처 파티 내 모든 캐릭터의 전체 피해가 15% 부스트되고 30초간 지속된다</div>",
+      "name": "반주 스킬: 삿된 것을 몰아내라!"
+    },
+    "skillAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, 주변 목표를 지속적으로 끌어당긴다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span> 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>을 발동한다</div>",
+      "name": "공명 스킬: 그림자에 숨은 오뢰"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 증폭기"
+    }
+  }
+}

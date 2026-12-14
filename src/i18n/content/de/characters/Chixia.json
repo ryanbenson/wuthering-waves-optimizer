@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "PowPowDodgeCounterDMG": "Ausweichangriff-SCH",
+    "PowPowFullChargeHeavyAttackDMG": "Schwerer Angriffsschaden bei Vollladung",
+    "PowPowHeavyAttackDMG": "Schwerer Angriffsschaden",
+    "PowPowMidAirAttackDMG": "Luftangriffsschaden",
+    "PowPowStage1DMG": "SCH der Phase 1",
+    "PowPowStage2DMG": "SCH der Phase 2",
+    "PowPowStage3DMG": "SCH Phase 3",
+    "PowPowStage4DMG": "SCH Phase 4"
+  },
+  "buffs": {
+    "InherentSkillNumbinglySpicy": {
+      "details": "<div>Jedes Thermobarische Geschoss, das während des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">DAKA DAKA!</span> ein Ziel trifft, erhöht den Angriff um 1% für 10s, stapelbar bis zu 30-mal.</div>",
+      "name": "Angeborener Skill: Betäubend scharf!"
+    },
+    "InherentSkillScorchingMagazine": {
+      "details": "<div>Die max. Anzahl von Thermobarischen Geschossen wird um 10 Schüsse erhöht. Der Schaden des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span> wird um 50% erhöht.</div>",
+      "name": "Angeborener Skill: Lodernde Zeitschrift"
+    }
+  },
+  "chains": {
+    "SequenceNode1No1HeroPlayFan": {
+      "details": "<div>Beim Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span> werden immer kritische Treffer sein.</div>",
+      "name": "Nr.1 Fan des Heldenstücks"
+    },
+    "SequenceNode2LeapingSparkles": {
+      "details": "<div>Während der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Lodernde Flammen</span> stellt Chixia für jeden 1 besiegten Gegner 5 Resonanzenergie wieder her, bis zu 20 jedes Mal.</div>",
+      "name": "Zuckende Funken"
+    },
+    "SequenceNode3EternalFlames": {
+      "details": "<div>Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Lodernde Flammen</span> verursacht 40% mehr Schaden bei Zielen, deren LP unter 50% liegen.</div>",
+      "name": "Unsterbliche Fackeln"
+    },
+    "SequenceNode4HerosUltimateMove": {
+      "details": "<div>Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Lodernde Flammen</span> gewährt 60 Thermobarische Geschosse und setzt sofort die Abklingzeit des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Wirbelnder Kampfgeist</span> zurück.</div>",
+      "name": "Heldenhafter Schlag"
+    },
+    "SequenceNode5TriumphantExplosions": {
+      "details": "<div>Wenn der angeborene Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Betäubend scharf!</span> die max. Anzahl an Stapeln erreicht, wird der Angriff zusätzlich um 30% erhöht.</div>",
+      "name": "Siegreiches Kugelfeuerwerk"
+    },
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span> erhöht SCH-Bonus des Standardangriffs aller Teammitglieder um 25% für 15s.</div>",
+      "name": "Ostereierschau"
+    }
+  },
+  "name": "Chixia",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Chixia feuert bis zu 4 aufeinanderfolgende Schüsse auf ein einzelnes Ziel ab, die <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursachten.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Chixia geht in den Zielzustand für einen stärkeren Schuss.<br>Der gezielte Schuss, der nach Abschluss des Ladevorgangs abgefeuert wird, verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span>.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Chixia verbraucht Ausdauer, um das Ziel in der Luft kontinuierlich zu beschießen und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Pow Pow"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Resonanzskill: DAKA DAKA!</span></span><br>Halte Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Wirbelnder Kampfgeist</span> gedrückt, um in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">DAKA DAKA!</span> zu gelangen. In diesem Zustand:<br>Chixia verbraucht kontinuierlich „Thermobarische Geschosse“, um das Ziel anzugreifen und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen, der als Resonanzskill-SCH gilt.<br>Tippe <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff Phase 4</span> einzusetzen und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen, der als Standardangriffsschaden gilt. Dann beendet sie „DAKA DAKA!“.<br>Wenn 30 „Thermobarische Geschossen“ abgefeuert wurden, während <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> aktiviert ist, wird Chixia Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span> einsetzen und „DAKA DAKA!“ beenden.<br>Chixia beendet „DAKA DAKA!“, wenn alle „Thermobarische Geschossen“ verbraucht sind.<br> </span><br><br><span class=\"Title\">Resonanzskill: Boom Boom</span></span><br>Chixia verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span>, der als Resonanzskill-SCH gilt.<br> </span><br><br><span class=\"Title\">Thermobarische Geschossen</span></span><br>Chixia kann bis zu 60 „Thermobarische Geschossen“ halten.<br>Angeborener Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Lodernde Zeitschrift</span> erhöht die max. Anzahl an „Thermobarische Geschossen“ um 10.<br>Chixia erhält „Thermobarische Geschossen“, wenn normaler Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">POW POW</span> das Ziel trifft.<br>Chixia erhält „Thermobarische Geschossen“ beim Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Großer Auftritt</span> und des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Wirbelnder Kampfgeist</span>.</div>",
+      "name": "Kraftkreislauf: Heldenhafte Geschosse"
+    },
+    "introAttacks": {
+      "description": "<div>Chixia macht einen heldenhaften Auftritt und feuert mit ihren Doppelpistolen schnell auf das Ziel, verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span>.</div>",
+      "name": "Intro-Skill: Großer Auftritt"
+    },
+    "liberationAttacks": {
+      "description": "<div>Chixia feuert schnelle Schüsse auf nahegelegene Feinde ab und verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span>.</div>",
+      "name": "Resonanzbefreiung: Lodernde Flammen"
+    },
+    "outroAttacks": {
+      "description": "<div>Chixia löst eine Schockwelle aus, die das Ziel umgibt und Feinden in der Reichweite <span style=\"color:#fbcaad;\">Fusion-SCH</span> in Höhe von 530.00% des Chixias ANG zufügt.</div>",
+      "name": "Outro-Skill: Springende Flammen"
+    },
+    "skillAttacks": {
+      "description": "<div>Chixia entfesselt einen Schwall von Schüssen, die <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursachen.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Wirbelnder Kampfgeist</span> hat 2 anfängliche Aufladungen.</div>",
+      "name": "Resonanzskill: Wirbelnder Kampfgeist"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Pistolen"
+    }
+  }
+}

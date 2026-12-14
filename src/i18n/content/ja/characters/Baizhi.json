@@ -1,0 +1,80 @@
+{
+  "attacks": {
+    "ConcentrationHealing": "思念HP回復量",
+    "DestinedPromiseDodgeCounterDMG": "回避反撃ダメージ",
+    "DestinedPromiseHeavyAttackDMG": "重撃ダメージ",
+    "DestinedPromiseMidAirAttackDMG": "空中攻撃ダメージ",
+    "DestinedPromiseStage1DMG": "1段目ダメージ",
+    "DestinedPromiseStage3DMG": "3段目ダメージ",
+    "MomentaryUnionHealing": "刹那の願いHP回復量",
+    "OverflowingFrostHealing": "雪を覆う流れHP回復量",
+    "RemnantEntitiesHealing": "願いの欠片HP回復量"
+  },
+  "buffs": {
+    "InherentSkillHarmonicRange": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">応急処置</span>発動後、優曇は15秒間存在する<span style=\"color:#ffd12f;\" class=\"font-bold\">天の音</span>を1枚残す。<br> </span><br><br><span class=\"Title\">天の音</span></span><br>天の音を拾うと、該当する共鳴者の攻撃力が15%アップ、20秒間持続。</div>",
+      "name": "固有スキル: 不確かな音"
+    },
+    "InherentSkillStimulusFeedback": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>で敵に命中するたびに、近くにいるチーム内キャラのうち、HPが最も低い1人のHPを回復する。回復量は白芷HP上限の0.25%に相当する。</div>",
+      "name": "固有スキル: 激励"
+    }
+  },
+  "chains": {
+    "SequenceNode1ComplexSimplicity": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">応急処置</span>発動時、【思念】を1消費するごとに、共鳴エネルギーを追加で2.5Pt獲得する。</div>",
+      "name": "簡と繁"
+    },
+    "SequenceNode2SilentTundra": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">応急処置</span>発動時、【思念】を4以上所有する時、白芷の凝縮ダメージが15%アップ、HP回復効果が15%アップ、12秒間持続。</div>",
+      "name": "物言わぬ氷原"
+    },
+    "SequenceNode3VeritasLuxMea": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">雪を覆う流れ</span>発動時、HP上限が12%アップ、持続時間10秒。</div>",
+      "name": "真理への崇拝"
+    },
+    "SequenceNode4EternalVerity": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">刹那の願い</span>発動時、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">願いの欠片</span>が強化される：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">願いの欠片</span>回数+2、<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">願いの欠片</span>回復倍率が20%アップ、<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">願いの欠片</span>追加で白芷のHP上限1.20%の<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</div>",
+      "name": "問われた根源"
+    },
+    "SequenceNode5AWishAnswered": {
+      "details": "<div>白芷がチーム内にいる、かつ行動可能な場合、チーム内キャラクター（白芷を除く）が戦闘不能になると、即蘇生させ、HP上限の100%分のHPを回復。この効果は10分ごとに1回発動可能。</div>",
+      "name": "報われた祈り"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>固有スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">天の音</span>を拾うたびに、近くにいるチーム内全員の凝縮ダメージ12%アップ、20秒間持続。</div>",
+      "name": "探求者の覚悟"
+    }
+  },
+  "name": "白芷",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>優曇に最大4段の連続攻撃をさせ、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>継続的にスタミナを消費し、優曇を牽引しながら攻撃させ、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。重撃中は優曇を移動させることが可能。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費し、空中から優曇を召喚し落下攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>に成功後一定の時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を押すと、敵を攻撃し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 約束"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">優曇</span></span><br>白芷と共鳴できる反響生物であり、白芷と同様のステータスを有する。白芷が回避すると、優曇はその近くに戻る。<br> </span><br><br><span class=\"Title\">思念</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">応急処置</span>を使うと、すべての【思念】を消費し、近くにいるチーム内全員のHPを回復する。【思念】を1Pt消費するたびに、HPを1回回復する。回復の間隔は2秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>で【思念】を消費した時、白芷は協奏エネルギーと共鳴エネルギーを追加で獲得する。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">応急処置</span>で【思念】を消費した時、白芷は協奏エネルギーを追加で獲得する。<br> </span><br><br><span class=\"Title\">思念獲得方法</span></span><br>【思念】は最大4Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>で敵に命中する時、【思念】を1Pt獲得。</div>",
+      "name": "共鳴回路: 命の循環"
+    },
+    "introAttacks": {
+      "description": "<div>優曇を召喚し、急降下攻撃を行なわせ、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、即時近くにいるチーム内全員のHPを回復する。</div>",
+      "name": "変奏スキル: 雪を覆う流れ"
+    },
+    "liberationAttacks": {
+      "description": "<div>優曇を召喚し、近くにいるチーム内全員のHPを回復し、<span style=\"color:#ffd12f;\" class=\"font-bold\">願いの欠片</span>を4つ生成する。<br> </span><br><br><span class=\"Title\">願いの欠片</span></span><br>願いの欠片はチームメンバーについていき、2.5秒ごとに<span style=\"color:#ffd12f;\" class=\"font-bold\">願いの欠片</span>を1つ消費して協同攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。さらに、命中した敵を中心に、近くにいるチーム内全員のHPを回復する。</div>",
+      "name": "共鳴解放: 刹那の願い"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラのHPを継続的に回復する。3秒ごとに白芷HP上限1.54%分のHPを回復、30秒間持続。この回復効果を受けたキャラに15%の全ダメージブーストを付与、6秒間持続。</div>",
+      "name": "終奏スキル: 生命活性化"
+    },
+    "skillAttacks": {
+      "description": "<div>優曇を召喚し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、即時近くにいるチーム内全員のHPを回復する。</div>",
+      "name": "共鳴スキル: 応急処置"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・増幅器"
+    }
+  }
+}

@@ -143,7 +143,7 @@
             v-for="character in charactersList"
             :key="character.key"
             :name-key="character.key"
-            :name="character.name"
+            :name="characterDisplayName(character.key, character.name)"
             :rarity="character.rarity"
             :element="character.element"
             :weapon="character.weapon"
@@ -163,6 +163,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
 import {

@@ -1,0 +1,87 @@
+{
+  "attacks": {
+    "BasicAttackHecateStage1DMG": "普攻·赫卡忒第一段傷害",
+    "BasicAttackHecateStage2DMG": "普攻·赫卡忒第二段傷害",
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "EnhancedAttackHecateCadenzaDMG": "強化攻擊·彩樂·赫卡忒傷害",
+    "EnhancedAttackHecateStringsDMG": "強化攻擊·弦樂·赫卡忒傷害",
+    "EnhancedAttackHecateWindsDMG": "強化攻擊·管樂·赫卡忒傷害",
+    "HeavyAttackDMG": "重擊傷害",
+    "MidairAttackDMG": "空中攻擊傷害",
+    "MovementOfFateAndFinalityDMG": "亡與死的樂章傷害",
+    "MurmursInAHauntingDreamDMG": "永不消逝的夢囈傷害",
+    "ScarletCodaDMG": "譜曲終末傷害",
+    "Stage1DMG": "第一段傷害",
+    "Stage2DMG": "第二段傷害",
+    "Stage3DMG": "第三段傷害",
+    "SuiteofImmortalityDMG": "永生組歌傷害",
+    "SuiteofQuietusDMG": "致命組歌傷害"
+  },
+  "buffs": {
+    "InherentSkillAccidental": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能</span>時，抗打斷能力提升，受到傷害降低30%，持續15秒。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">致命組歌</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">永生組歌</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能</span>時，下一枚獲得的<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>會變為<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲·彩樂】</span>。</div>",
+      "name": "固有技能: 變音符"
+    },
+    "InherentSkillOctet": {
+      "details": "<div>進入戰鬥狀態獲得10層<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>，退出戰鬥狀態4秒內無法觸發該效果。<br>每擁有1層<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>，暴擊傷害提升2.5%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>層數達上限時，再次獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>，每溢出1層<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>，弗洛洛暴擊傷害提升1%，最多透過該方式提升100%，<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>層數清除時，同時清除該方式提供的暴擊傷害提升效果。</div>",
+      "name": "固有技能: 八重奏"
+    }
+  },
+  "chains": {
+    "SequenceNode1AKeytoNetherworldsSecrets": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">亡與死的樂章</span>傷害倍率提升80%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">永不消逝的夢囈</span>傷害倍率提升80%。<br>弗洛洛不處於<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>且不處於戰鬥狀態4秒後，若<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>少於2枚，獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲·彩樂】</span>，直至<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>不少於2枚。</div>",
+      "name": "鑰匙，通往冥界的奧秘"
+    },
+    "SequenceNode2ARopeTiedtoaLifeBeyond": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">譜曲終末</span>傷害倍率提升75%，<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>對<span style=\"color:#ffd12f;\" class=\"font-bold\">譜曲終末</span>的倍率增加效果提升75%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">譜曲終末</span>時可獲得14層<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>。</div>",
+      "name": "繩索，重生更新的紐帶"
+    },
+    "SequenceNode3ADaggertoCutCleanObsessions": {
+      "details": "<div>聲骸技能傷害加深80%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">譜曲終末</span>期間，所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>將依次轉化為<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲·彩樂】</span>。<br>被<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·彩樂·赫卡忒</span>命中的目標的攻擊降低20%，持續15秒。</div>",
+      "name": "匕首，消弭妄想的力量"
+    },
+    "SequenceNode4ATorchIlluminatingthePath": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能</span>時，隊伍中的角色全屬性傷害加成提升20%，持續30秒。</div>",
+      "name": "火炬，新徑啟行的引導"
+    },
+    "SequenceNode5AForkedRoadinFatesHeartland": {
+      "details": "<div>進入<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>時，生成領域停滯周圍的目標，領域持續4秒。結束<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>或切換至其他角色時，將提前清除停滯效果。<br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>時，受到傷害降低30%。</div>",
+      "name": "岔路，穿越生命的要地"
+    },
+    "SequenceNode6ANighttoDepartFromEternalRest": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·赫卡忒</span>傷害倍率提升24%。</span><br><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">亡與死的樂章</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">永不消逝的夢囈</span>期間，將召喚赫卡忒施放1次<span style=\"color:#ffd12f;\" class=\"font-bold\">重世幻象·赫卡忒</span>，造成弗洛洛攻擊216.42%的<span style=\"color:#fcc4db;\">湮滅傷害</span>，命中目標時獲得8層<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>。本次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能傷害</span>。</span><br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>時，若弗洛洛不為隊伍中登場角色，目標受到赫卡忒和弗洛洛的傷害提升40%。<br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>時，若弗洛洛為隊伍中登場角色，湮滅傷害加成提升60%。</div>",
+      "name": "深夜，走出安息與終結"
+    }
+  },
+  "name": "弗洛洛",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多3段的連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>時進入<span style=\"color:#ffd12f;\" class=\"font-bold\">重世</span>狀態。</span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br>施放該技能後在一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。</span><br><br><span class=\"Title\">譜曲終末</span></span><br>弗洛洛每25秒可啟用<span style=\"color:#ffd12f;\" class=\"font-bold\">譜曲</span>。<br>同時滿足下述3種條件時，<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">譜曲終末</span>。<br>·擁有6枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">譜曲</span>處於啟用狀態。<br>·不處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【定音】</span>狀態。</span><br><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">譜曲終末</span>，消耗耐力，停滯並牽引附近目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，本次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能傷害</span>。<br>每層<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>可使本次傷害倍率額外增加。<br>施放此技能時，同時視為施放<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能</span>。<br>施放此技能時，<span style=\"color:#ffd12f;\" class=\"font-bold\">譜曲</span>進入冷卻狀態，隨後獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【定音】</span>狀態。</span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。</span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br>施放該技能後在一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。</div>",
+      "name": "常態攻擊: 生與死的樂章"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">普攻·亡與死的樂章</span></span><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">重世</span>狀態時，地面短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">亡與死的樂章</span>，使命中的目標停滯，隨後對目標造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，本次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能傷害</span>。<br>施放時退出<span style=\"color:#ffd12f;\" class=\"font-bold\">重世</span>狀態。</span><br><br><span class=\"Title\">共鳴技能·永不消逝的夢囈</span></span><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">重世</span>狀態時，地面短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">永不消逝的夢囈</span>，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，本次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能傷害</span>。<br>施放時退出<span style=\"color:#ffd12f;\" class=\"font-bold\">重世</span>狀態。</span><br><br><span class=\"Title\">餘響獲取規則</span></span><br>餘響上限為24層。<br>弗洛洛不為隊伍中登場角色，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·弦樂·赫卡忒</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·管樂·赫卡忒</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·彩樂·赫卡忒</span>時，可獲得1層餘響。<br>弗洛洛處於非戰鬥狀態時，每30秒會清除全部餘響層數。</span><br><br><span class=\"Title\">【樂聲】獲取規則</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>上限6枚，達上限時，再次獲取<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>，所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>將左移1格，最左側<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲·弦樂】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲·管樂】</span>將被移除。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">亡與死的樂章</span>命中目標時，可獲取1枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲·弦樂】</span>。<br>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">稍縱即逝的夢囈</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">永不消逝的夢囈</span>命中目標時，可獲取1枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲·管樂】</span>。<br>啟用<span style=\"color:#ffd12f;\" class=\"font-bold\">固有技能·變音符</span>後，施放致命組歌、永生組歌、聲骸技能時，下一枚獲得的樂聲會變為<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲·彩樂】</span>。<br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【定音】</span>狀態時，無法獲取<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>。</div>",
+      "name": "共鳴回路: 新世界狂想曲"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">致命組歌</span></span><br>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br>施放該技能後在一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。</span><br><br><span class=\"Title\">永生組歌</span></span><br>進入<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>後，下次<span style=\"color:#ffd12f;\" class=\"font-bold\">致命組歌</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">永生組歌</span>，期間施放<span style=\"color:#ffd12f;\" class=\"font-bold\">謝幕</span>將取消本次替換。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">永生組歌</span>，停滯目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，本次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能傷害</span>。<br>施放該技能後在一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。</div>",
+      "name": "變奏技能: 致命組歌"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">往日深淵的圓舞曲</span></span><br>弗洛洛共鳴能量上限為0，<span style=\"color:#ffd12f;\" class=\"font-bold\">往日深淵的圓舞曲</span>不消耗共鳴能量。<br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【定音】</span>狀態時，解鎖<span style=\"color:#ffd12f;\" class=\"font-bold\">往日深淵的圓舞曲</span>。<br>施放後退出<span style=\"color:#ffd12f;\" class=\"font-bold\">【定音】</span>狀態，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>，持續24秒。</span><br><br><span class=\"Title\">指揮狀態</span></span><br>攻擊提升120%。<br>弗洛洛漂浮於空中，指揮赫卡忒進行戰鬥，赫卡忒將繼承弗洛洛的屬性。赫卡忒造成的傷害不會清除目標的迷夢狀態。<br>期間按獲取順序演奏<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>，每枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>演奏4秒。<br>若弗洛洛為隊伍中登場角色，可施放下列指令指揮赫卡忒發動攻擊，此時若赫卡忒受到攻擊，弗洛洛會受到傷害。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">指令·普攻</span>：點擊普攻，指揮赫卡忒施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·赫卡忒</span>。弗洛洛為隊伍中登場角色且赫卡忒累計施放2次普攻後，下次<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·赫卡忒</span>將替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·赫卡忒</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">指令·閃避</span>：點擊閃避，指揮赫卡忒閃避，成功閃避時將不受傷害。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">指令·復位</span>：點擊跳躍，重置赫卡忒位置。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">指令·謝幕</span>：點擊共鳴解放，結束<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>。<br>若弗洛洛不為隊伍中登場角色，赫卡忒不會受到傷害。赫卡忒將自動施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·赫卡忒</span>攻擊目標。隊伍中角色施放聲骸技能時，赫卡忒將施放<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·赫卡忒</span>攻擊目標。<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>期間，最多可觸發10次該效果，同名聲骸僅可觸發1次該效果。<br>若切換回弗洛洛，提前結束<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>。<br>結束<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>時，清除所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>。</span><br><br><span class=\"Title\">普攻·赫卡忒</span></span><br>進行最多2段的連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，本次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能傷害</span>。</span><br><br><span class=\"Title\">強化攻擊·弦樂·赫卡忒</span></span><br>弗洛洛演奏<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲·弦樂】</span>時，赫卡忒施放的<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·赫卡忒</span>為<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·弦樂·赫卡忒</span>，停滯目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，本次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能傷害</span>。</span><br><br><span class=\"Title\">強化攻擊·管樂·赫卡忒</span></span><br>弗洛洛演奏<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲·管樂】</span>時，赫卡忒施放的<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·赫卡忒</span>為<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·管樂·赫卡忒</span>，牽引附近目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，本次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能傷害</span>。</span><br><br><span class=\"Title\">強化攻擊·彩樂·赫卡忒</span></span><br>弗洛洛演奏<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲·彩樂】</span>時，赫卡忒施放的<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·赫卡忒</span>為<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·彩樂·赫卡忒</span>，停滯並牽引附近目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，本次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能傷害</span>。</span><br><br><span class=\"Title\">謝幕</span></span><br>可透過下述5種操作施放<span style=\"color:#ffd12f;\" class=\"font-bold\">謝幕</span>停滯目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br>·弗洛洛為隊伍中登場角色結束<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>。<br>·處於<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>時，弗洛洛非變奏技能登場。<br>·弗洛洛不為隊伍中登場角色結束<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>後，弗洛洛下一次登場為非變奏技能登場。<br>·處於<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>時，點擊共鳴解放。<br>·處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【定音】</span>狀態時，長按共鳴解放。<br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【定音】</span>狀態施放<span style=\"color:#ffd12f;\" class=\"font-bold\">謝幕</span>時，清除所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【樂聲】</span>並退出<span style=\"color:#ffd12f;\" class=\"font-bold\">【定音】</span>狀態。</div>",
+      "name": "共鳴解放: 往日深淵的圓舞曲"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色湮滅傷害加深20%，重擊傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。<br>弗洛洛處於<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>時施放此技能，此次<span style=\"color:#ffd12f;\" class=\"font-bold\">指揮狀態</span>期間，若從弗洛洛切換至其他角色，赫卡忒將額外施放2次<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻擊·赫卡忒</span>。</div>",
+      "name": "延奏技能: 未完成的曲目"
+    },
+    "skillAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br>施放時進入<span style=\"color:#ffd12f;\" class=\"font-bold\">重世</span>狀態。</div>",
+      "name": "共鳴技能: 稍縱即逝的夢囈"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·音感儀"
+    }
+  }
+}

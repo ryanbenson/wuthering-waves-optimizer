@@ -1,0 +1,76 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "FiveThundersSpellArrayContinuousDMG": "五雷蕩煞の陣継続ダメージ",
+    "FlashingThunderSpellDMG": "飛雷訣ダメージ",
+    "FlashingThunderSpellHarmonyDMG": "飛雷訣・帰一ダメージ",
+    "HeavyAttackMountainOverThunderDMG": "重撃・山雷頤ダメージ",
+    "HeavyAttackThunderOverMountainDMG": "重撃・雷山小過ダメージ",
+    "HeavyAttackTwinMountainsHealing": "重撃・艮為山HP回復量",
+    "HeavyAttackTwinThundersHealing": "重撃・震為雷HP回復量",
+    "MidairAttackDMG": "空中攻撃ダメージ",
+    "PullinEffectContinuousDMG": "牽引継続ダメージ",
+    "Stage1DMG": "1段目ダメージ",
+    "Stage2DMG": "2段目ダメージ",
+    "Stage3DMG": "3段目ダメージ",
+    "Stage4DMG": "4段目ダメージ",
+    "ThunderTalismanDMG": "引雷符ダメージ"
+  },
+  "chains": {
+    "SequenceNode1ExorcistGadgetsLendMeYourPower": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・飛雷訣・帰一</span>でダメージを与える時、このダメージのクリティカル率が20%アップ。</div>",
+      "name": "万の法宝で敵を制す"
+    },
+    "SequenceNode2TalismanBurnsSpiritsTurn": {
+      "details": "<div>卜霊が<span style=\"color:#ffd12f;\" class=\"font-bold\">【陰陽相生】</span>状態に入ると、共鳴エネルギーを25Pt獲得する。この効果は24秒ごとに1回発動可能。</div>",
+      "name": "鬼神よ聞け、法術の奥深さを"
+    },
+    "SequenceNode3SummonerofSpiritsSeekerofFate": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【五雷蕩煞の陣】</span>の持続期間中、チーム内キャラのHPが50%を下回ると、直ちに350＋卜霊の攻撃力150%分のHPを回復する。この効果は24秒ごとに1回発動可能。</div>",
+      "name": "霊を呼び、天機を覗く"
+    },
+    "SequenceNode4WandererofSolarisBlessedbyFortune": {
+      "details": "<div>卜霊のHP回復効果が20%アップ。</div>",
+      "name": "ソラリスを旅する身に気運を"
+    },
+    "SequenceNode5ForumBanNewAccount": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【五雷蕩煞の陣】</span>を展開時、直ちに範囲内にいるすべての目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>を6スタック付与する。</div>",
+      "name": "発言禁止になった、垢を変えないと"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法・三才合一】</span>が持続している間、チーム内登場キャラが獲得する<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>ダメージアップ効果が50%までアップ。</div>",
+      "name": "「天地混元雷符ゴミスレ天尊」"
+    }
+  },
+  "name": "卜霊",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">重撃・山雷頤</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を長押し</span>し、左から右への順にハイライト状態の【卦象・艮】と【卦象・震】を消費すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・山雷頤</span>を発動でき、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">重撃・雷山小過</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を長押し</span>し、左から右への順にハイライト状態の【卦象・震】と【卦象・艮】を消費すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・雷山小過</span>を発動でき、少量の<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与え、追加で共振度を削減する。</span><br><br><span class=\"Title\">重撃・艮為山</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を長押し</span>し、左から右への順にハイライト状態の【卦象・艮】と【卦象・艮】を消費すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・艮為山</span>を発動でき、近くにいるチーム内全員のHPを回復する。</span><br><br><span class=\"Title\">重撃・震為雷</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を長押し</span>し、左から右への順にハイライト状態の【卦象・震】から【卦象・震】を消費すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・震為雷</span>を発動でき、近くにいるチーム内全員のHPを持続的に回復する。1秒ごとに1回回復し、8秒間持続。</span><br><br><span class=\"Title\">重撃・鬼門での占い</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を長押し</span>した際、【卦象】が2枚未満の場合、卜霊は占い失敗状態に入り、すべての【卦象】を消費して現在のHPを20%失う。現在のHPが1%を下回る場合、HPを消費しない。</span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">回避反撃</span></span><br>回避成功後一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動して目標を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>を発動後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>を発動する。</span><br><br><span class=\"Title\">【卦象】の獲得方法</span></span><br>【卦象】は最大4枚。上限に達している状態で、さらに【卦象】を獲得した場合、全ての【卦象】が左に1スロット移動し、一番左の【卦象】は取り除かれる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>でダメージを与えると、【卦象・艮】を獲得。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>でダメージを与えると、【卦象・震】を獲得。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・影に潜みし雷</span>を発動時、【卦象・震】を獲得。</div>",
+      "name": "基本攻撃: 八卦に起こりし雷光"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">陰陽相生</span></span><br>【少陰】と【少陽】を所持している時、卜霊は<span style=\"color:#ffd12f;\" class=\"font-bold\">【陰陽相生】</span>状態に入り、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・飛雷訣</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・飛雷訣・帰一</span>に代わる。</span><br><br><span class=\"Title\">飛雷訣・帰一</span></span><br>目標を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与え、目標位置に<span style=\"color:#ffd12f;\" class=\"font-bold\">【五雷蕩煞の陣】</span>を展開し、2秒ごとに範囲内にいるすべての目標に24秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>を2スタック付与する。<span style=\"color:#ffd12f;\" class=\"font-bold\">【五雷蕩煞の陣】</span>の持続期間中、チーム内全員が<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法・一気初動】</span>状態を獲得する。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法・一気初動】</span>が持続している間、チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法・一気初動】</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法・両儀交泰】</span>に代わる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法・両儀交泰】</span>が持続している間、チーム内登場キャラの<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>ダメージが10%アップ。チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法・両儀交泰】</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法・三才合一】</span>に代わる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法・三才合一】</span>が持続している間、チーム内登場キャラの<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>ダメージが25%アップ。</span><br><br><span class=\"Title\">【少陽】と【少陰】の獲得方法</span></span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・山雷頤</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・雷山小過</span>を発動後【少陽】を獲得。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・艮為山</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・震為雷</span>を発動後【少陰】を獲得。</div>",
+      "name": "共鳴回路: 雷気化生"
+    },
+    "introAttacks": {
+      "description": "<div>目標を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与え、近くにいるチーム内全員のHPを回復する。</div>",
+      "name": "変奏スキル: 鬼神召劾"
+    },
+    "liberationAttacks": {
+      "description": "<div>目標を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br></span><br></div>",
+      "name": "共鳴解放: 飛雷訣"
+    },
+    "outroAttacks": {
+      "description": "<div>チーム内登場キャラのHPを持続的に回復し、1秒ごとに卜霊の攻撃力18%分のHPを回復、16秒間持続。近くにいるチーム内全員に15%の全ダメージブーストを付与する、30秒間持続。</div>",
+      "name": "終奏スキル: 仙人の魔除け"
+    },
+    "skillAttacks": {
+      "description": "<div>目標を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与え、周りの目標を持続的に牽引する。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を発動後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>を発動する。</div>",
+      "name": "共鳴スキル: 影に潜みし雷"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・増幅器"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "HeavyAttackDMG": "Daño de ATQ cargado",
+    "MidAirAttackDMG": "Daño de ATQ aéreo"
+  },
+  "buffs": {
+    "InherentSkillDeadlyFocus": {
+      "details": "<div>Al golpear a los objetivos que tengan la <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca del pecador</span>, el daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ejecución de rayo</span> aumenta en un 10%, y al activar este efecto, el ATQ aumenta en un 10% durante 4 s.</div>",
+      "name": "Habilidad inherente: Enfoque mortal"
+    },
+    "InherentSkillPainImmersion": {
+      "details": "<div>Tras usar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Rugido magnético</span>, la Prob. CRIT de Yinlin aumenta en 15% durante 5 s.</div>",
+      "name": "Habilidad inherente: Inmersión en el dolor"
+    }
+  },
+  "chains": {
+    "SequenceNode1MoralitysCrossroads": {
+      "details": "<div>Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Rugido magnético</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Ejecución de rayo</span> infligen 70% más de daño.</div>",
+      "name": "La encrucijada de la moralidad"
+    },
+    "SequenceNode3UnyieldingVerdict": {
+      "details": "<div>El multiplicador de daño de Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe de juicio</span> +55%.</div>",
+      "name": "Veredicto implacable"
+    },
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>Cuando Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe de juicio</span> golpea a un objetivo, el ATQ de todos los personajes del equipo se incrementa en un 20% durante 12 s.</div>",
+      "name": "Convicción firme"
+    },
+    "SequenceNode5ResoundingWill": {
+      "details": "<div>La liberación de Resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ira atronadora</span> inflige 100% de daño extra a los objetivos con la <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca del pecador</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca de castigo</span> del Circuito del Forte.</div>",
+      "name": "Voluntad rotunda"
+    },
+    "SequenceNode6PursuitofJustice": {
+      "details": "<div>En los primeros 30 s después de lanzar la liberación de Resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ira atronadora</span>, cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> de Yinlin golpea a un objetivo, se activará <span style=\"color:#ffd12f;\" class=\"font-bold\">Trueno furioso</span>, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span> igual al 419.59% del ATQ de Yinlin. Cada golpe de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> puede activar <span style=\"color:#ffd12f;\" class=\"font-bold\">Trueno furioso</span> 1 vez, hasta 4 veces. Esto se considera daño de Habilidad de resonancia.</div>",
+      "name": "Búsqueda de justicia"
+    }
+  },
+  "name": "Yinlin",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Yinlin controla el títere \"Cuerda\" para realizar hasta 4 ataques, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Yinlin consume resistencia para controlar \"Cuerda\", infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Yinlin consume resistencia para controlar \"Cuerda\" y realizar un Ataque descendente, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Ataque normal: Danza de Cuerda"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Cifrado camaleón</span></span><br>Cuando los \"Puntos de juicio\" de Yinlin están llenos, su <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> se reemplaza con <span style=\"color:#ffd12f;\" class=\"font-bold\">Cifrado camaleón</span>, que consume todos los \"Puntos de juicio\" para atacar al objetivo, causando <span style=\"color:#ebb0ff;\">Daño Electro</span>. Cuando golpea un objetivo marcado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca del pecador</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca del pecador</span> se reemplaza con una <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca de castigo</span> durante 18 s. El daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Cifrado camaleón</span> se considera daño de Ataque cargado.<br> </span><br><br><span class=\"Title\">Marca del pecador</span></span><br>El ataque normal <span style=\"color:#ffd12f;\" class=\"font-bold\">Danza de Cuerda</span>, Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ira atronadora</span> y la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta rugiente</span> aplicarán <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca del pecador</span> al acertar.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Marca del pecador</span> se elimina cuando Yinlin sale.<br> </span><br><br><span class=\"Title\">Marca de castigo</span></span><br>Cuando un objetivo marcado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca de castigo</span> está dañado, <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe de juicio</span> caerá, realizando Ataques coordinados y causando <span style=\"color:#ebb0ff;\">Daño Electro</span> a todos los objetivos marcados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca de castigo</span>. Esto se puede activar hasta una vez por segundo. El daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe de juicio</span> se considera daño de Habilidad de resonancia.<br> </span><br><br><span class=\"Title\">Puntos de juicio</span></span><br>Yinlin puede contener hasta 100 Puntos de juicio.<br>Cuando se lanza la Habilidad de Concierto <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta furiosa</span>, restaura \"Puntos de juicio\".<br>Cuando el ataque normal <span style=\"color:#ffd12f;\" class=\"font-bold\">Danza de Cuerda</span> golpea a un objetivo, restaura \"Puntos de juicio\".<br>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Rugido magnético</span> golpea a un objetivo, restaura \"Puntos de juicio\".<br>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Explosión electromagnética</span> golpea a un objetivo, restaura \"Puntos de juicio\".<br>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ejecución de rayo</span> golpea un objetivo, restaura \"Puntos de juicio\".<br>Cuando la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ira atronadora</span> golpea un objetivo, restaura \"Puntos de juicio\".</div>",
+      "name": "Circuito del Forte: Cifrado camaleón"
+    },
+    "introAttacks": {
+      "description": "<div>Ordena al títere \"Cuerda\" que ATQ, causando <span style=\"color:#ebb0ff;\">Daño Electro</span> en un amplio rango.</div>",
+      "name": "Habilidad Intro: Tormenta furiosa"
+    },
+    "liberationAttacks": {
+      "description": "<div>Ordena a \"Cuerda\" que llame a un trueno que caiga sobre un amplio rango, causando <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Liberación de resonancia: Ira atronadora"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene su daño de Electro amplificado en un 20% y el daño de la Liberación de resonancia amplificado en un 25% durante 14 s o hasta que se cambie.</div>",
+      "name": "Habilidad Outro: Estratega"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Rugido magnético</span></span><br>El títere \"Cuerda\" inflige <span style=\"color:#ebb0ff;\">Daño Electro</span> al objetivo, y pone a Yinlin en el <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo de Ejecución</span>.<br> </span><br><br><span class=\"Title\">Modo de Ejecución</span></span><br>El <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> y el <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo</span> desencadenarán 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Explosión electromagnética</span> al golpear.<br>Cada etapa de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo</span> solo puede desencadenar 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Explosión electromagnética</span>, hasta 4 veces.<br> </span><br><br><span class=\"Title\">Explosión electromagnética</span></span><br>Ataca a todos los objetivos marcados por el Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Marca del pecador</span>, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Ejecución de rayo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> poco después de lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Rugido magnético</span> para realizar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ejecución de rayo</span> e inflige <span style=\"color:#ebb0ff;\">Daño Electro</span> al objetivo.<br>Si la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ejecución de rayo</span> no se activa dentro de un tiempo determinado o se cambia de personaje, entrará en REU.</div>",
+      "name": "Habilidad de resonancia: Rugido magnético"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Rectificador"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "attacks": {
+    "ArborealFlourishHealing": "Soin : Epanouir",
+    "CultivationHeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "CultivationMidAirAttackStage1DMG": "Dégât (I) : Attaque aérienne",
+    "CultivationMidAirAttackStage2DMG": "Dégât (II) : Attaque aérienne",
+    "CultivationMidAirAttackStage3DMG": "Dégât (III) : Attaque aérienne",
+    "CultivationMidAirHeavyAttackDMG": "Dégâts (Attaque lourde aériennes)",
+    "CultivationNormalAttackStage1DMG": "Dégât (I)",
+    "CultivationNormalAttackStage2DMG": "Dégât (II)",
+    "CultivationNormalAttackStage3DMG": "Dégât (III)",
+    "CultivationNormalAttackStage4DMG": "Dégât (IV)",
+    "CultivationNormalAttackStage5DMG": "Dégât (V)",
+    "DodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "MidAirAttackStarflowerBloomsStage1DMG": "Dégât (I) : Attaque aérienne : Combinaison d'étoiles",
+    "MidAirAttackStarflowerBloomsStage2DMG": "Dégât (II) : Attaque aérienne : Combinaison d'étoiles",
+    "MidAirAttackStarflowerBloomsStage3DMG": "Dégât (III) : Attaque aérienne : Combinaison d'étoiles",
+    "StarflowerBloomsHealing": "Soin : Combinaison d'étoiles"
+  },
+  "buffs": {
+    "InherentSkillGiftofNature": {
+      "details": "<div>Quand vous utilisez l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span>, l'Attaque aérienne : <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span>, la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Epanouir</span> ou la Compétence d'Outro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurer</span>, l'ATQ des personnages de l'Équipe augmente de 20% pendant 20 secondes.</div>",
+      "name": "Compétence essentielle: Le cadeau de la nature"
+    },
+    "InherentSkillGraceofLife": {
+      "details": "<div>Quand un personnage du groupe subit des dégâts mortels, ces dégâts ne le font pas tomber et il gagne un bouclier équivalent à 120% de l'ATQ de Verina. Ce bouclier existe pendant 10 secondes. Cet effet peut être déclenché une fois toutes les 10 minutes.</div>",
+      "name": "Compétence essentielle: Le don de la vie"
+    }
+  },
+  "chains": {
+    "SequenceNode1MomentofEmergence": {
+      "details": "<div>Quand Verina utilise la Compétence d'Outro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurer</span>, les personnages de l'équipe obtiennent continuellement les PVs pendant 30 secondes. Les PVs récupérés : 20% de l'ATQ de Verina. Cet effet dure 5 secondes.</div>",
+      "name": "Moment de l'Émergence"
+    },
+    "SequenceNode2SproutingReflections": {
+      "details": "<div>Quand vous utilisez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Expériment botanique</span> », vous obtenez 1 points d' « Énergie photosynthétique » et 10 points d'Énergie concertante supplémentaires.</div>",
+      "name": "Reflets des feuilles"
+    },
+    "SequenceNode3TheChoicetoFlourish": {
+      "details": "<div>L'effet de soin de la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Marque photosynthétique</span> augmente de 12%.</div>",
+      "name": "Espoir de prospérité"
+    },
+    "SequenceNode4BlossomingEmbrace": {
+      "details": "<div>Quand vous utilisez l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span>, l'Attaque aérienne <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span>, la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Epanouir</span> ou la Compétence d'Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurer</span>, les Dégâts Spectro des personnages de l'équipe augmentent de 15% pendant 24 secondes.</div>",
+      "name": "Étreinte Florissante"
+    },
+    "SequenceNode5MiraculousBlooms": {
+      "details": "<div>Quand Verina soigne un personnage ayant moins de 50% PV, l'effet de soin augmente de 20%.</div>",
+      "name": "Résultats miraculeux"
+    },
+    "SequenceNode6JoyousHarvest": {
+      "details": "<div>Augmenter les dégâts de l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span> et l'Attaque aérienne <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span> de 20%. Quand ces attaques atteignent l'ennemi, Verina effectue 1 attaque coopérative et restaure les PVs de tous les personnages de l'équipe à proximité. Ces dégâts des attaques coopératives et les PVs récupérés sont équivalents à ceux de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Marque photosynthétique</span>.</div>",
+      "name": "Joie de la récolte"
+    }
+  },
+  "name": "Verina",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Cultiver les lianes pour attaquer l'ennemi 5 fois. Ces attaques infligent les <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer les points d'Endurance pour avancer et attaquer l'ennemi. Ces attaques infligent les <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer les points d'Endurance pour attaquer l'ennemi pour trois fois en infligeant les <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde aérienne</span></span><br>Appuyer longuement l'Attaque normale en l'air pour effectuer une Attaque plongeante qui inflige les <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'esquive </span></span><br>Appuyer brièvement sur l'Attaque normale après l'Esquive pour attaquer l'ennemi et infliger les <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</div>",
+      "name": "Attaques normales: Cultiver"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Attaque lourde : Combinaison d'étoiles</span></span><br>Quand vous effectuez une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span>, si vous possédez de l'« Énergie photosynthétique », vous consommez 1 de cette énergie pour récupérer de l'Énergie concertante et des PVs de tous les personnages de l'équipe à proximité. Cette Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span> inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Ces dégâts sont ceux de l'Attaque lourde.<br> </span><br><br><span class=\"Title\">Attaque aérienne : Combinaison d'étoiles</span></span><br>Quand vous effectuez une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span>, si vous avez l'« Énergie photosynthétique », vous consommez 1 de cette énergie pour récupérer de l'Énergie concertante et des PVs de tous les personnages de l'équipe à proximité. L'Attaque aérienne : <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span> inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Ces dégâts sont ceux de l'Attaque normale. <br>Tapez brièvement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après avoir effectué une Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span> pour utiliser l'Attaque aérienne : <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span>.<br> </span><br><br><span class=\"Title\">Règles de récupération de l'« Énergie photosynthétique »</span></span><br>« Énergie photosynthétique » maximale : 4. <br>Quand la cinquième attaque de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> atteint l'ennemi, vous obtenez 1 points de l'« Énergie de photosynthèse ».<br>Quand vous utilisez la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Expériment botanique</span>, vous obtenez 1 points de l'« Énergie de photosynthèse ».<br>Quand vous utilisez la Compétence d'Intro<span style=\"color:#ffd12f;\" class=\"font-bold\">Etendre</span>, vous obtenez 1 de l'« Énergie photosynthétique ».</div>",
+      "name": "Forte Circuit: Combinaison d'étoiles"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer l'adversaire et infliger les <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</div>",
+      "name": "Compétence d'Intro: Étendre"
+    },
+    "liberationAttacks": {
+      "description": "<div>Les plantes autours de Verina s'épanouissent rapidement et infligent des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Cela restaure les PVs de tous les personnages de l'équipe à proximité, et marque les adversaires avec le <span style=\"color:#ffd12f;\" class=\"font-bold\">Marque photosynthétique</span>.<br> </span><br><br><span class=\"Title\">Marque photosynthétique</span></span><br>Quand un membre de l'équipe attaque un adversaire avec la <span style=\"color:#ffd12f;\" class=\"font-bold\">Marque photosynthétique</span>, Verina effectue une attaque coopérative. Ses attaques infligent des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span> et restaurent le PV du personnage en combat qui a infligé les dégâts. Cet effet peut être déclenché une fois par seconde.</div>",
+      "name": "Libération résonatrice: Epanouir"
+    },
+    "outroAttacks": {
+      "description": "<div>Soigne le prochain membre actif de 19% de l'ATQ de Verina par seconde pendant 6 secondes, et augmente les dégâts des membres des équipes proches de 15% pendant 30 secondes.</div>",
+      "name": "Compétence d'Outro: Fleurer"
+    },
+    "skillAttacks": {
+      "description": "<div>Verina concentre son énergie vers l'avant, faisant pousser rapidement certaines plantes, causant des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span> dans la zone.</div>",
+      "name": "Compétence résonatrice: Expériment botanique"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Amplificateur"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "DeductionDMG": "演繹ダメージ",
+    "DimStarButterflyDMG": "暗黒星・蝶ダメージ",
+    "DiscernmentDMG": "慧眼ダメージ",
+    "DiscernmentHealing": "慧眼HP回復量",
+    "EnlightenmentDMG": "啓発ダメージ",
+    "EnlightenmentHealing": "啓発HP回復量",
+    "FlareStarButterflyDMG": "閃光星・蝶ダメージ",
+    "OriginCalculusHeavyAttackDMG": "重撃ダメージ",
+    "OriginCalculusPlungingAttackDMG": "落下攻撃ダメージ",
+    "OriginCalculusStage1DMG": "通常攻撃1段目ダメージ",
+    "OriginCalculusStage2DMG": "通常攻撃2段目ダメージ",
+    "OriginCalculusStage3DMG": "通常攻撃3段目ダメージ",
+    "OriginCalculusStage4DMG": "通常攻撃4段目ダメージ",
+    "TransmutationDMG": "変移ダメージ"
+  },
+  "buffs": {
+    "InherentSkillLifeEntwined": {
+      "details": "<div>ショアキーパー以外のチーム内キャラが戦闘不能に至るダメージを受けた場合、このダメージで戦闘不能にならない、同時にショアキーパーの現在HPの50%分を回復する。その代わりにショアキーパーは同量のHPが減少するが、HPが1以下にならない。この効果は10分ごとに1回発動可能。</div>",
+      "name": "固有スキル: 死生流転"
+    },
+    "InherentSkillSelfGravitation": {
+      "details": "<div>チーム内の登場キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>の効果範囲内にいる時、ショアキーパーの共鳴効率が10%アップ、漂泊者と同じチームに編成している場合、漂泊者の共鳴効率が10%アップ。</div>",
+      "name": "固有スキル: 自己重力"
+    }
+  },
+  "chains": {
+    "SequenceNode1UnspokenConjecture": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">終末ループ</span>によって展開された<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>に以下の効果を追加：<br>·HP回復効果・バフ効果の効果範囲が150%拡大する<br>·持続時間+10秒<br>·変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">慧眼</span>を発動しても、<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>は持続時間が切れるまで存在する</div>",
+      "name": "語らぬ者の空想"
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">浅き星域</span>に以下の効果を追加：近くにいるチーム内全員の攻撃力が40%アップ。</div>",
+      "name": "夜の贈与と拒絶"
+    },
+    "SequenceNode3InfinityAwaitsMe": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">終末ループ</span>発動時、ショアキーパーが追加で20Ptの協奏エネルギーを獲得する。この効果は25秒ごとに1回発動可能。</div>",
+      "name": "先に待ち受ける無限"
+    },
+    "SequenceNode4OverflowingQuietude": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">カオス理論</span>発動時、HP回復効果が70%アップ。</div>",
+      "name": "静まり返った万物"
+    },
+    "SequenceNode5EchoesinSilence": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>の牽引範囲が50%拡大し、共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">演繹</span>の牽引範囲が30%拡大する。</div>",
+      "name": "無音より生まれるエコー"
+    },
+    "SequenceNode6TotheNewWorldThusProved": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">慧眼</span>のダメージ倍率が42%アップ。変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">慧眼</span>発動時、ショアキーパーのクリティカルダメージが500%アップ。</div>",
+      "name": "新世界への航海"
+    }
+  },
+  "name": "ショアキーパー",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。攻撃が敵に命中すると<span style=\"color:#ffd12f;\" class=\"font-bold\">重力崩壊コア</span>を生成する。<br> </span><br><br><span class=\"Title\">重撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>長押しでスタミナを持続的に消費し、<span style=\"color:#ffd12f;\" class=\"font-bold\">超制限状態</span>に入る。この状態では：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">演算データ</span>を1秒ごとに1Pt獲得する。<br>·一定範囲内の植物系採取物が自動的に採取される。<br>·スタミナ切れまたは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>などの操作を行うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">超制限状態</span>を解除し、敵に<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。さらに、獲得した<span style=\"color:#ffd12f;\" class=\"font-bold\">演算データ</span>の1Ptにつき、1Ptの【実論データ】に変換される他、<span style=\"color:#ffd12f;\" class=\"font-bold\">重力崩壊コア</span>を1つ生成する。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して空中から落下攻撃を行う。攻撃が敵に命中すると<span style=\"color:#ffd12f;\" class=\"font-bold\">重力崩壊コア</span>を1つ生成する。その直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>が発動する。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br>回避成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、敵を攻撃して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 真源演算"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">閃光星・蝶</span></span><br>基本攻撃が敵に命中すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重力崩壊コア</span>が空中に生成され、6秒後に<span style=\"color:#ffd12f;\" class=\"font-bold\">閃光星・蝶</span>に転化する。<span style=\"color:#ffd12f;\" class=\"font-bold\">閃光星・蝶</span>は自動的に敵を追跡し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。その場に5つの<span style=\"color:#ffd12f;\" class=\"font-bold\">重力崩壊コア</span>が存在している場合、ショアキーパーの次の<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">重力崩壊コア</span>の転化を促し、通常よりはやく<span style=\"color:#ffd12f;\" class=\"font-bold\">閃光星・蝶</span>に転化させる。<br> </span><br><br><span class=\"Title\">演繹</span></span><br>【実論データ】5Pt獲得時、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>を行うと、【実論データ】をすべて消費して周囲の敵を牽引し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。同時に、すべての<span style=\"color:#ffd12f;\" class=\"font-bold\">重力崩壊コア</span>が直ちに<span style=\"color:#ffd12f;\" class=\"font-bold\">閃光星・蝶</span>に転化する。<br> </span><br><br><span class=\"Title\">変移</span></span><br>【実論データ】5Pt獲得時、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>を行うと、【実論データ】をすべて消費して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、同時にすべての<span style=\"color:#ffd12f;\" class=\"font-bold\">重力崩壊コア</span>を直ちに<span style=\"color:#ffd12f;\" class=\"font-bold\">閃光星・蝶</span>に転化させる。その直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>が発動する。<br> </span><br><br><span class=\"Title\">実論データの獲得方法</span></span><br>【実論データ】は最大5Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃1段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>が敵に命中すると、【実論データ】を1Pt獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>が敵に命中すると、【実論データ】を2Pt獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>が敵に命中すると、【実論データ】を1Pt獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>が敵に命中すると、【実論データ】を1Pt獲得。</div>",
+      "name": "共鳴回路: 星々のエコー"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">啓発</span></span><br>ショアキーパーが登場し、近くにいるチーム内全員のHPを回復させ、<span style=\"color:#ffd12f;\" class=\"font-bold\">暗黒星・蝶</span>を5匹召喚する。<span style=\"color:#ffd12f;\" class=\"font-bold\">暗黒星・蝶</span>が自動的に敵を追跡し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。<br> </span><br><br><span class=\"Title\">慧眼</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">超制限星域</span>発動中、ショアキーパーの変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">啓発</span>が変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">慧眼</span>に切り替わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">慧眼</span>を発動すると該当する星域が解除され、近くにいるチーム内全員のHPを回復させる他、敵を攻撃して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは共鳴解放ダメージと見なされ、必ずクリティカルヒットになる。<span style=\"color:#ffd12f;\" class=\"font-bold\">超制限星域</span>1つに付き、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">慧眼</span>は1回だけ発動できる。</div>",
+      "name": "変奏スキル: 存在証明"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">浅き星域</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">浅き星域</span>を展開する。近くにいるチーム内登場キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>範囲内にいると、そのHPを持続的に回復させる、3秒ごとに1回発動可能。<br> </span><br><br><span class=\"Title\">深き星域</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">浅き星域</span>発動中、近くにいるチームメンバーが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">深き星域</span>になる。<span style=\"color:#ffd12f;\" class=\"font-bold\">深き星域</span>範囲内では、近くにいるチーム内全員のクリティカル率がアップ：ショアキーパーの共鳴効率の0.2%につき、クリティカル率が0.01%アップ、最大12.5%まで。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">深き星域</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">浅き星域</span>のすべての効果を引き継ぐ。<br> </span><br><br><span class=\"Title\">超制限星域</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">深き星域</span>発動中、近くにいるチームメンバーが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">超制限星域</span>になる。<span style=\"color:#ffd12f;\" class=\"font-bold\">超制限星域</span>内では、近くにいるチーム内全員のクリティカルダメージがアップ：ショアキーパーの共鳴効率の0.1%につき、クリティカルダメージが0.01%アップ、最大25%まで。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">超制限星域</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">浅き星域</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">深き星域</span>のすべての効果を引き継ぐ。</div>",
+      "name": "共鳴解放: 終末ループ"
+    },
+    "outroAttacks": {
+      "description": "<div>ショアキーパーがチーム内登場キャラの傍に、最大30秒間存在可能な<span style=\"color:#ffd12f;\" class=\"font-bold\">閃光星・蝶</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">暗黒星・蝶</span>をそれぞれ1匹召喚し、以下の効果を付与する：<br>·チーム内登場キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>を行うと、被撃・ダウン状態を解除でき、回避成功と見なされる。低空にいる場合は地面に戻る。この効果は最大5回発動可能。<br>·チーム全員に全ダメージブーストが15%付与される。</div>",
+      "name": "終奏スキル: 双星合一"
+    },
+    "skillAttacks": {
+      "description": "<div>近くにいるチーム内全員のHPを回復し、<span style=\"color:#ffd12f;\" class=\"font-bold\">暗黒星・蝶</span>を5匹召喚する。<span style=\"color:#ffd12f;\" class=\"font-bold\">暗黒星・蝶</span>は自動的に敵を追跡し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。その直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>ボタンを押すと、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動できる。<br>空中で発動可能。</div>",
+      "name": "共鳴スキル: カオス理論"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・増幅器"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "attacks": {
+    "ConcentrationHealing": "念意治療量",
+    "DestinedPromiseDodgeCounterDMG": "閃避反擊傷害",
+    "DestinedPromiseHeavyAttackDMG": "重擊傷害",
+    "DestinedPromiseMidAirAttackDMG": "空中攻擊傷害",
+    "DestinedPromiseStage1DMG": "第一段傷害",
+    "DestinedPromiseStage3DMG": "第三段傷害",
+    "MomentaryUnionHealing": "刹那合彌治療量",
+    "OverflowingFrostHealing": "覆雪流盈治療量",
+    "RemnantEntitiesHealing": "頻隙迴響治療量"
+  },
+  "buffs": {
+    "InherentSkillHarmonicRange": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">應急預案</span>時，憂曇會留下一片<span style=\"color:#ffd12f;\" class=\"font-bold\">天籟</span>，存在時間15秒。<br> </span><br><br><span class=\"Title\">天籟</span></span><br>拾取天籟的角色攻擊提升15%，持續20秒。</div>",
+      "name": "固有技能: 泛音區間"
+    },
+    "InherentSkillStimulusFeedback": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>每次命中目標時，都能為附近隊伍中生命值最少的角色回復生命值，回復量為白芷自身0.25%生命上限。</div>",
+      "name": "固有技能: 激策回饋"
+    }
+  },
+  "chains": {
+    "SequenceNode1ComplexSimplicity": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">應急預案</span>時，每消耗1點【念意】，白芷額外回復2.5點共鳴能量。</div>",
+      "name": "極簡與繁複"
+    },
+    "SequenceNode2SilentTundra": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">應急預案</span>時，若有4點【念意】，白芷的冷凝傷害加成提升15%，治療效果加成提升15%，持續12秒。</div>",
+      "name": "沉默的冰原"
+    },
+    "SequenceNode3VeritasLuxMea": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">覆雪流盈</span>時，白芷的生命上限提升12%，持續10秒。</div>",
+      "name": "真理的崇奉"
+    },
+    "SequenceNode4EternalVerity": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">刹那合彌</span>時，共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">頻隙迴響</span>獲得强化：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">頻隙迴響</span>增加2段；<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">頻隙迴響</span>治療倍率提升20%；<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">頻隙迴響</span>額外造成白芷1.20%生命值上限的<span style=\"color:#a2fbfc;\">冷凝傷害</span>。</div>",
+      "name": "被追溯的本源"
+    },
+    "SequenceNode5AWishAnswered": {
+      "details": "<div>隊伍中的白芷存活時，若隊伍中的角色（不包含白芷）失去意識，立刻為該角色恢復意識並回復該角色生命上限100%的生命值，該效果每10分鐘可觸發1次。</div>",
+      "name": "被回應的祈願"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>角色拾取固有技能<span style=\"color:#ffd12f;\" class=\"font-bold\">天籟</span>時，附近隊伍中所有角色的冷凝傷害加成提升12%，持續20秒。</div>",
+      "name": "聞道者的覺悟"
+    }
+  },
+  "name": "白芷",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>指揮憂曇進行最多4段的連續攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>持續消耗耐力，牽引憂曇攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。 重擊期間可控制憂曇進行移動。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力，在空中召喚憂曇進行下落攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。</div>",
+      "name": "常態攻擊: 應許"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">憂曇</span></span><br>與白芷存在精神連結、能響應其意願的回音生物，繼承白芷的全部屬性。 白芷閃避時，憂曇會回到白芷身邊。<br> </span><br><br><span class=\"Title\">念意</span></span><br>透過施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>或共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">應急預案</span>時，消耗所有【念意】，持續為附近隊伍中所有角色回復生命值，每消耗1點【念意】則回復1次生命值，每次回復間隔2秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>消耗【念意】時，白芷額外回復協奏能量和共鳴能量。<br>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">應急預案</span>消耗【念意】時，白芷額外回復協奏能量。<br> </span><br><br><span class=\"Title\">念意獲取規則</span></span><br>【念意】上限4點。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>命中目標時，獲得1點【念意】。</div>",
+      "name": "共鳴回路: 溯生環復"
+    },
+    "introAttacks": {
+      "description": "<div>白芷召喚憂曇，進行1次俯衝攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，並為附近隊伍中所有角色回復生命值。</div>",
+      "name": "變奏技能: 覆雪流盈"
+    },
+    "liberationAttacks": {
+      "description": "<div>召喚憂曇瞬間為附近隊伍中所有角色回復生命值，並依次產生4段<span style=\"color:#ffd12f;\" class=\"font-bold\">頻隙迴響</span>。<br> </span><br><br><span class=\"Title\">頻隙迴響</span></span><br>頻隙迴響會跟隨隊伍中登場角色，每2.5秒會消耗1段<span style=\"color:#ffd12f;\" class=\"font-bold\">頻隙迴響</span>進行協同攻擊，命中目標時造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，並以命中點為中心，為附近隊伍中在場角色回復生命值。</div>",
+      "name": "共鳴解放: 刹那合彌"
+    },
+    "outroAttacks": {
+      "description": "<div>持續為下一位登場角色回復生命值，每3秒回復白芷1.54%生命上限的生命值，持續30秒。 受到此治療效果時，角色全傷害加深15%，持續6秒。</div>",
+      "name": "延奏技能: 命源輸送"
+    },
+    "skillAttacks": {
+      "description": "<div>呼喚憂曇攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，並立即為附近隊伍中所有角色回復生命值。</div>",
+      "name": "共鳴技能: 應急預案"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·音感儀"
+    }
+  }
+}

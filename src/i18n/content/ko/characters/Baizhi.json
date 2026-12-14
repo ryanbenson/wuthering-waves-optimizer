@@ -1,0 +1,80 @@
+{
+  "attacks": {
+    "ConcentrationHealing": "염원 치료량",
+    "DestinedPromiseDodgeCounterDMG": "회피 반격 피해",
+    "DestinedPromiseHeavyAttackDMG": "강공격 피해",
+    "DestinedPromiseMidAirAttackDMG": "공중 공격 피해",
+    "DestinedPromiseStage1DMG": "1단 피해",
+    "DestinedPromiseStage3DMG": "3단 피해",
+    "MomentaryUnionHealing": "찰나의 순간 치료량",
+    "OverflowingFrostHealing": "뒤덮인 눈꽃 치료량",
+    "RemnantEntitiesHealing": "빈틈의 울림 치료량"
+  },
+  "buffs": {
+    "InherentSkillHarmonicRange": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">응급대비책</span> 발동 시, 우담은 15초간 지속되는 <span style=\"color:#ffd12f;\" class=\"font-bold\">천뢰</span> 한 조각을 남긴다.<br> </span><br><br><span class=\"Title\">천뢰</span></span><br>천뢰를 줍는 캐릭터의 공격력이 15% 증가하며, 20초간 지속된다</div>",
+      "name": "고유 스킬: 하모닉 구간"
+    },
+    "InherentSkillStimulusFeedback": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>으로 목표 명중 시마다, 근처 파티 내의 HP가 가장 적은 캐릭터의 HP를 회복시키며, 회복량은 설지의 HP 최대치의 0.25%에 해당한다</div>",
+      "name": "고유 스킬: 격려의 피드백"
+    }
+  },
+  "chains": {
+    "SequenceNode1ComplexSimplicity": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">응급대비책</span> 발동 시 「염원」 1pt를 소모할 때마다 설지는 2.5pt의 공명 에너지를 추가로 회복한다</div>",
+      "name": "미니멀리즘 및 맥시멀리즘"
+    },
+    "SequenceNode2SilentTundra": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">응급대비책</span> 발동 시, 「염원」 4pt가 있을 경우, 설지의 응결 피해 보너스가 15% 증가되고, 치료 효과 보너스가 15% 증가되며, 12초간 지속된다</div>",
+      "name": "침묵의 빙원"
+    },
+    "SequenceNode3VeritasLuxMea": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">뒤덮인 눈꽃</span> 발동 시, 설지의 HP 최대치가 12% 증가한다 10초간 지속된다</div>",
+      "name": "진리의 추구"
+    },
+    "SequenceNode4EternalVerity": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">찰나의 순간</span> 발동 시, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">빈틈의 울림</span>이 강화된다. <br><span style=\"color:#ffd12f;\" class=\"font-bold\">빈틈의 울림</span> 2단 증가한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">빈틈의 울림</span> 치료 배율 20% 상승한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">빈틈의 울림</span>이 추가로 설지 HP 최대치 1.20%의 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다</div>",
+      "name": "근원을 찾아서"
+    },
+    "SequenceNode5AWishAnswered": {
+      "details": "<div>설지가 파티에 있을 때, 파티의 캐릭터가 의식을 잃은 경우(설지 제외), 즉시 해당 캐릭터의 의식을 회복하고 해당 캐릭터 HP 최대치 100%의 HP를 회복시키며, 10분마다 1회 발동된다</div>",
+      "name": "기원에서 받은 응답"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>캐릭터가 고유 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천뢰</span>를 주울 시, 근처 파티 내 모든 캐릭터의 응결 피해 보너스가 12% 증가되며, 20초간 지속된다</div>",
+      "name": "추구의 각오"
+    }
+  },
+  "name": "설지",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br> <br>우담을 지휘하여 최대 4단 연속 공격을 가하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">강공격</span></span><br> <br>스태미나를 소모하여, 우담을 끌어당겨 목표를 공격하면 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다. 강공격 기간 동안 우담의 움직임을 제어할 수 있다.<br> </span><br> <br><span class=\"Title\">공중 공격</span></span><br> <br>스태미나를 소모하여, 공중에서 우담을 소환한 뒤 낙하 공격을 가하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">회피 반격</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다</div>",
+      "name": "기본 공격: 승낙"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">우담</span></span><br>설지와 영적으로 연결되어 있고, 자신의 의사에 반응할 수 있는 울림 생물로서 설지의 모든 속성을 가지고 있다. 설지가 회피를 할 때 우담은 설지 곁으로 돌아간다.<br> </span><br><br><span class=\"Title\">염원</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>과 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">응급대비책</span>을 발동하면, 모든 「염원」을 소모하며, 지속적으로 파티 내의 모든 캐릭터의 HP를 회복시킨다.<br>「염원」 1pt 소모할 때마다 HP가 1회 회복되며 매회 회복 간격은 2초이다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>으로 「염원」을 소모할 때, 추가로 협주 에너지와 공명 에너지를 회복한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">응급대비책</span>으로 「염원」을 소모할 때, 추가로 협주 에너지를 회복한다.<br> </span><br><br><span class=\"Title\">「염원」 획득 규칙</span></span><br>「염원」 최대 누적 가능: 4pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>으로 목표를 명중 시 1pt의 「염원」을 획득한다</div>",
+      "name": "공명 회로: 소생 순환"
+    },
+    "introAttacks": {
+      "description": "<div>설지가 우담을 소환하여 1회의 급강하 공격으로 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히고 근처 파티 내 모든 캐릭터의 HP를 회복시킨다</div>",
+      "name": "변주 스킬: 뒤덮인 눈꽃"
+    },
+    "liberationAttacks": {
+      "description": "<div>우담을 소환하여 근처 파티 내 모든 캐릭터의 HP를 순식간에 회복시켜주고, 4단의 <span style=\"color:#ffd12f;\" class=\"font-bold\">빈틈의 울림</span>이 차례로 발생한다.</span><br><br><span class=\"Title\">빈틈의 울림</span></span><br>빈틈의 울림은 파티 내 등장 캐릭터를 따라다니며 2.5초마다 1단의 <span style=\"color:#ffd12f;\" class=\"font-bold\">빈틈의 울림</span>을 소모하여 협동 공격을 가하게 되며, 목표 명중 시 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히고 명중 포인트를 중심으로 근처 파티 내 모든 캐릭터의 HP를 회복시킨다</div>",
+      "name": "공명 해방: 찰나의 순간"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 HP를 지속적으로 회복시키고, 3초마다 설지 HP 최대치의 1.54%의 HP를 회복시키며, 30초간 지속된다. 이 치료 효과를 받을 시 캐릭터의 전체 피해가 15% 부스트하며, 6초간 지속된다</div>",
+      "name": "반주 스킬: 자원 수송"
+    },
+    "skillAttacks": {
+      "description": "<div>우담을 불러와 목표를 공격하면 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히며, 즉시 근처 파티 내 모든 캐릭터의 HP를 회복시킨다</div>",
+      "name": "공명 스킬: 응급대비책"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 증폭기"
+    }
+  }
+}

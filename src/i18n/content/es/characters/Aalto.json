@@ -1,0 +1,77 @@
+{
+  "attacks": {
+    "HalfTruthsAimedShotDMG": "Daño apuntado",
+    "HalfTruthsChargedAimedShotDMG": "Daño apuntado a máxima carga",
+    "HalfTruthsDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "HalfTruthsMidAirAttackDMG": "ATQ aéreo",
+    "HalfTruthsStage1DMG": "Daño de 1.ª etapa",
+    "HalfTruthsStage2DMG": "Daño de 2.ª etapa",
+    "HalfTruthsStage3DMG": "Daño de 3.ª etapa",
+    "HalfTruthsStage4DMG": "Daño de 4.ª etapa",
+    "HalfTruthsStage5DMG": "Daño de 5.ª etapa",
+    "MistBulletDMG": "Daño de Bala de niebla"
+  },
+  "buffs": {
+    "InherentSkillPerfectPerformance": {
+      "details": "<div>El <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> de Aalto siempre dará un golpe crítico, activado una vez cada 30 s.</div>",
+      "name": "Habilidad inherente: Rendimiento perfecto"
+    }
+  },
+  "chains": {
+    "SequenceNode1TrickstersOpeningShow": {
+      "details": "<div>La REU de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Truco de cambio</span> se reduce en 4 s.</div>",
+      "name": "Espectáculo de apertura del embaucador"
+    },
+    "SequenceNode2MistweaversDebut": {
+      "details": "<div>\"Avatar de niebla\" hereda 100% más PS de Aalto. Cuando Aalto ataca a objetivos provocados por el \"Avatar de niebla\", su ATQ se incrementa en 15%.</div>",
+      "name": "Debut de Mistweaver"
+    },
+    "SequenceNode3HazeyTransition": {
+      "details": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> o el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span> de Aalto pasa a través de la \"Niebla\", se generarán 2 balas más, infligiendo un 50% del daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span>.</div>",
+      "name": "Transición nebulosa"
+    },
+    "SequenceNode4BlakeBloomforFinale": {
+      "details": "<div>El daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Bala de niebla</span> se incrementa en 30%; Aalto recibe 30% menos de daño en su estado de Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Carrera en niebla</span>.</div>",
+      "name": "Flor negra para el final"
+    },
+    "SequenceNode5ApplauseoftheLost": {
+      "details": "<div>En el estado de Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Carrera en niebla</span>, la Bonif. de Daño Aero de Aalto se incrementa en 25% durante 6 s.</div>",
+      "name": "Aplausos de los perdidos"
+    },
+    "SequenceNode6BrokersSecrets": {
+      "details": "<div>La Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor en la niebla</span> ahora aumenta la Prob. CRIT un 8% adicional. Cuando el Ataque cargado de Aalto pasa a través de la \"Puerta del dilema\", el daño infligido aumenta un 50% adicional.</div>",
+      "name": "Los secretos del intermediario"
+    }
+  },
+  "name": "Aalto",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 5 disparos consecutivos que infligen <span style=\"color:#c7ffed\";>Daño Aero</span>. El 4.º Ataque básico dispersará una Niebla durante 1.5 s.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Activa el modo de apuntado, permitiendo disparos más fuertes.<br>Tras cargar, ataca al objetivo e inflige <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para atacar consecutivamente en el aire, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Tras una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión exitosa</span>, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después para atacar al objetivo e infligir <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Ataque normal: Medias verdades"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Cuando Aalto pasa a través de \"Niebla\" o \"Puerta del dilema\", entra en <span style=\"color:#ffd12f;\" class=\"font-bold\">Carrera en niebla</span>.<br> </span><br><br><span class=\"Title\">Carrera en niebla</span></span><br>Velocidad de movimiento incrementada;<br>Durante este periodo, las \"Gotas de niebla\" se consumen continuamente, y por cada 1 \"Gota de niebla\" consumida, se genera 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Bala de niebla</span>.<br> </span><br><br><span class=\"Title\">Gotas de niebla</span></span><br>Aalto puede contener hasta 6 Gotas de niebla.<br>Cuando <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span> pasa a través de \"Niebla\" y golpea el objetivo, se recupera 1 \"Gota de niebla\".</div>",
+      "name": "Circuito del Forte: Cubierta brumosa"
+    },
+    "introAttacks": {
+      "description": "<div>Aalto aparece de la nada para realizar disparos continuos rápidos, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Habilidad Intro: Disparo finta"
+    },
+    "liberationAttacks": {
+      "description": "<div>Genera una \"Puerta del dilema\" al frente, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>. Cuando las balas pasan a través de la \"Puerta del dilema\", el ATQ aumenta. \"Puerta del dilema\" dura 10 s.</div>",
+      "name": "Liberación de resonancia: Flor en la niebla"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene su Daño Aero amplificado en un 23% durante 14 s o hasta que se cambie.</div>",
+      "name": "Habilidad Outro: Niebla desvanecida"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Avatar de Niebla</span></span><br>Lanza \"Niebla\" y 1 \"Avatar de Niebla\" para provocar a los objetivos circundantes. El avatar heredan un porcentaje de los PS de Aalto y generan 6 Balas de Niebla a su alrededor, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Balas de Niebla</span></span><br>Inflige <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado daño de Habilidad de resonancia.</div>",
+      "name": "Habilidad de resonancia: Truco de cambio"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Pistolas"
+    }
+  }
+}

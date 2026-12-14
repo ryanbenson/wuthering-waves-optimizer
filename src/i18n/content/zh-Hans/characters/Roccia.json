@@ -1,0 +1,73 @@
+{
+  "attacks": {
+    "AerialAttackDMG": "空中攻击伤害",
+    "BasicAttackStage1DMG": "第一段伤害",
+    "BasicAttackStage2DMG": "第二段伤害",
+    "BasicAttackStage4DMG": "第四段伤害",
+    "DodgeCounterattackDMG": "闪避反击伤害",
+    "HeavyAttackDMG": "重击伤害"
+  },
+  "buffs": {
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "<div>施放延奏技能后，下一个登场角色的探索工具，替换为【珍奇箱】。<br> </span><br><br><span class=\"Title\">【珍奇箱】</span></span><br>·使用后以【珍奇箱】为中心牵引周围目标，造成共计100点的<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为探索工具伤害。该技能施放时，视为施放声骸技能。<br>·【珍奇箱】持续14秒，若切换至其他角色则【珍奇箱】提前消失。</div>",
+      "name": "固有技能: 无尽引力珍奇箱"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhenShadowsEngulftheHull": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">高难度设计</span>时，额外回复100点【想象力】与10点协奏能量。<br>普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照进现实</span>免疫打断。</div>",
+      "name": "沉闷的灰暗涌进船舱"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照进现实</span>时，队伍中的角色湮灭伤害加成提升10%，可叠加3层，持续30秒。满层时，队伍中的角色湮灭伤害加成额外提升10%，持续30秒。</div>",
+      "name": "海萤石闪烁着微弱光芒"
+    },
+    "SequenceNode3WhentheHeartSeesandHandsFeel": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">佩洛，来帮忙</span>时，洛可可暴击提升10%，暴击伤害提升30%，持续15秒。</div>",
+      "name": "用心观察，以手丈量"
+    },
+    "SequenceNode4WhenWondersGatherintheBox": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">高难度设计</span>时，普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照进现实</span>伤害倍率提升60%，持续12秒。</div>",
+      "name": "千万“奇藏”于箱中汇聚"
+    },
+    "SequenceNode5WhenDreamsAreRebornonStage": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">即兴喜剧，开场</span>伤害倍率提升20%，<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>伤害倍率提升80%。</div>",
+      "name": "重建乐土，在舞台上"
+    },
+    "SequenceNode6WhentheGoldenWingsFly": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">即兴喜剧，开场</span>时，获得如下效果，12秒内：<br>·普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照进现实</span>攻击目标时，无视对方60%的防御。<br>·普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照进现实</span>第3段落地后，会将洛可可送上空中，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">飞跃幻想</span>状态，此时短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">构筑现实</span>，普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">构筑现实</span>免疫打断，造成普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照进现实</span>第3段100%的伤害，此次伤害为重击伤害。<br>·普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">构筑现实</span>落地后，会将洛可可送上空中，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">飞跃幻想</span>状态。普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">构筑现实</span>需要在处于<span style=\"color:#ffd12f;\" class=\"font-bold\">飞跃幻想</span>状态时才可施放。</div>",
+      "name": "飞吧，乘着金色的翅膀"
+    }
+  },
+  "name": "洛可可",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力，攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，命中目标时若【想象力】至少有100点，则将洛可可送上空中，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">飞跃幻想</span>状态。可通过持续按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>进行蓄力，蓄力越久能获得越多的【想象力】，蓄力期间若耐力耗尽亦可继续蓄力。蓄力中途松开<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，或者达到蓄力的最大时间时，会自动施放重击。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。</div>",
+      "name": "常态攻击: 佩洛，悠着点"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">飞跃幻想</span></span><br>·洛可可处于<span style=\"color:#ffd12f;\" class=\"font-bold\">飞跃幻想</span>状态时，若至少拥有100点【想象力】，可短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，消耗100点【想象力】施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照进现实</span>。<br>·该状态会在洛可可不处于空中状态、或处于后台时解除。<br> </span><br><br><span class=\"Title\">普攻·幻想照进现实</span></span><br>·进行最多3段的连续攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为重击伤害。第1段、第2段攻击落地后，若【想象力】大于100点，会将洛可可送上空中，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">飞跃幻想</span>状态。<br> </span><br><br><span class=\"Title\">【想象力】获取规则</span></span><br>·【想象力】上限300点<br>·常态攻击造成伤害可回复【想象力】。<br>·持续按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>进行蓄力可获得【想象力】。<br>·施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">高难度设计</span>时，回复100点【想象力】<br>·施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">佩洛，来帮忙</span>时，回复100点【想象力】。</div>",
+      "name": "共鸣回路: 道具师的自我修养"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。施放该技能后在一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>。</div>",
+      "name": "变奏技能: 佩洛，来帮忙"
+    },
+    "liberationAttacks": {
+      "description": "<div>洛可可的即兴喜剧开场！对目标造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为重击伤害。洛可可暴击高于50%时，每多出0.1%暴击，施放该技能时，使队伍中的角色攻击提升1点，持续30秒。最高可提升200点。</div>",
+      "name": "共鸣解放: 即兴喜剧，开场"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登场角色湮灭伤害加深20%，普攻伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。</div>",
+      "name": "延奏技能: 掌声鼓励"
+    },
+    "skillAttacks": {
+      "description": "<div>洛可可投影出自己脑中的思维风暴，牵引附近目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，并且把洛可可送上空中，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">飞跃幻想</span>状态。</div>",
+      "name": "共鸣技能: 高难度设计"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·臂铠"
+    }
+  }
+}

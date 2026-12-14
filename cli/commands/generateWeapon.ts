@@ -14,6 +14,7 @@ import {
 import { toCharacterKey, toPluralWeapon } from "../lib/naming.js";
 import { createProgressSpinner, withSpinner } from "../lib/progress.js";
 import { printReviewChecklist } from "../lib/reviewNotices.js";
+import { refreshNames, updateTextAfterGenerate } from "./backfillText.js";
 import {
   buildWeaponData,
   extractWeaponBasicData,
@@ -165,5 +166,9 @@ export async function runGenerateWeapon(
 
   console.log(`Updated ${path.relative(projectRoot, weaponsRegistryPath)}`);
 
-  printReviewChecklist(getWeaponGenerationNotices());
+  const textNotices = await updateTextAfterGenerate("Updating names in other languages", async () => {
+    await refreshNames(["weapons"]);
+    return [];
+  });
+  printReviewChecklist([...textNotices, ...getWeaponGenerationNotices()]);
 }

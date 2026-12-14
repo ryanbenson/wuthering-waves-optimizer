@@ -1,0 +1,82 @@
+{
+  "attacks": {
+    "ResonatingEchoesStage1DMG": "浮聲千斬·回聲一段傷害",
+    "ResonatingEchoesStage2DMG": "浮聲千斬·回聲二段傷害",
+    "ResonatingSpinDMG": "浮聲千斬·旋音傷害",
+    "ResonatingWhirlDMG": "浮聲千斬·旋音飛輪傷害",
+    "VibrationManifestationBasicAttack1DMG": "第一段傷害",
+    "VibrationManifestationDodgeCounterDMG": "閃避反擊傷害",
+    "VibrationManifestationHeavyAttackAftertuneDMG": "餘音傷害",
+    "VibrationManifestationHeavyAttackDMG": "重擊傷害",
+    "VibrationManifestationMidAirAttackDMG": "空中攻擊傷害",
+    "VibrationManifestationStage3DMG": "第三段傷害",
+    "VibrationManifestationStage4DMG": "第四段傷害"
+  },
+  "buffs": {
+    "InherentSkillReticence": {
+      "details": "<div>普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">浮聲千斬·回聲</span>的傷害提升60%。</div>",
+      "name": "固有技能: 屏息"
+    },
+    "InherentSkillSilentListener": {
+      "details": "<div>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">鳴奏</span>後，漂泊者的攻擊提升15%，持續5秒。</div>",
+      "name": "固有技能: 靜聆"
+    }
+  },
+  "chains": {
+    "SequenceNode1OdysseyofBeginnings": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">浮聲千斬</span>或共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">浮聲千斬·旋音</span>後，自身暴擊提升15%，持續7秒。</div>",
+      "name": "始源紀行"
+    },
+    "SequenceNode2MicrocosmicMurmurs": {
+      "details": "<div>漂泊者的衍射傷害加成額外提升20%。</div>",
+      "name": "微物細語"
+    },
+    "SequenceNode3VisagesofDust": {
+      "details": "<div>漂泊者的共鳴效率額外提升20%。</div>",
+      "name": "塵聲百面"
+    },
+    "SequenceNode4ResonatingLamella": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">迴響奏鳴</span>時，為隊伍中的角色持續回復生命值，每秒回復量相當於自身攻擊的20%，持續5秒。</div>",
+      "name": "連音掃弦"
+    },
+    "SequenceNode5TemporalVirtuoso": {
+      "details": "<div>共鳴解放傷害加成提升40%。</div>",
+      "name": "回聲流轉"
+    },
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">浮聲千斬</span>或共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">浮聲千斬·旋音</span>命中目標時，目標衍射傷害抗性降低10%，持續20秒。</div>",
+      "name": "長路歸鳴"
+    }
+  },
+  "name": "漂泊者·衍射 ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多4段的連續攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br> </span><br><br><span class=\"Title\">重擊·鳴奏</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">第3段普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>後，恰當時機短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">鳴奏</span>攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br> </span><br><br><span class=\"Title\">重擊·餘音</span></span><br>重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">鳴奏</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>命中目標後短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">餘音</span>，攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。</div>",
+      "name": "常態攻擊: 化聲為形"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">共鳴技能·浮聲千斬·旋音</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>時，若【塵微之聲】超過50點，則消耗50點【塵微之聲】，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">浮聲千斬·旋音</span>，向前方發動迴旋攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此次傷害為共鳴技能傷害。<br> </span><br><br><span class=\"Title\">普攻·浮聲千斬·回聲</span></span><br>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">浮聲千斬·旋音</span>結束後，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">浮聲千斬·回聲</span>。<br>向前發動攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此次傷害為共鳴技能傷害。<br> </span><br><br><span class=\"Title\">塵微之聲獲取規則</span></span><br>【塵微之聲】上限100點。<br>常態攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">化聲為形</span>命中目標時，回復【塵微之聲】。<br>重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">餘音</span>命中目標時，回復【塵微之聲】。<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">震聲</span>時，回復【塵微之聲】。</div>",
+      "name": "共鳴回路: 萬物微塵"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。</div>",
+      "name": "變奏技能: 震聲"
+    },
+    "liberationAttacks": {
+      "description": "<div>聚集衍射能量攻擊目標區域，短暫延遲後，目標區域將發生爆炸，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。</div>",
+      "name": "共鳴解放: 迴響奏鳴"
+    },
+    "outroAttacks": {
+      "description": "<div>以下一位登場角色為中心，生成停滯區域，持續3秒。</div>",
+      "name": "延奏技能: 瞬刻"
+    },
+    "skillAttacks": {
+      "description": "<div>向前方發動攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。</div>",
+      "name": "共鳴技能: 浮聲千斬"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·迅刀"
+    }
+  }
+}

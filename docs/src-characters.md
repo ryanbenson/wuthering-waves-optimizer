@@ -27,12 +27,17 @@ All playable characters and their data (stats, attacks, buffs, resonance chains,
   List of characters by rating; each item has `key` and `name`.
 - Attack and buff structures are consistent across characters; exact types are defined in the respective files (e.g. attack objects with `key`, damage type, multipliers). The codebase is gradually adding explicit interfaces for these.
 
+## Names and keys
+
+A character's **key** (its folder name, e.g. `Carlotta`, `RoverAeroFemale`) is its identity everywhere: the character store, exports, rotations, workers. Its **name** is display text. `getCharacterRosterDisplayName(key)` gives the English name and stays English (the calculator, workers and assistant use it). Components show `characterDisplayName(key)` from `src/i18n/displayNames.ts` instead, which gives the name in the player's chosen language with English as the fallback ([src-i18n.md](./src-i18n.md)). Never store or compare a display name.
+
 ## Adding a new character
 
 1. Create a folder under `src/characters/<Name>/` (key format matches `getCharactersAvailable`).
 2. Add `character.ts` (base stats by level), `basic.ts`, and all required `*Attacks.ts` and `buffs.ts`, `resonanceChains.ts`, `presets.ts` as needed.
 3. Export everything via `index.ts` using `getData()`.
 4. Register the character in `characters.ts`: add to `getCharactersAvailable()` and `allCharactersList` with correct `element` and `weapon`.
+5. Write the other languages' text: `npm run cli -- generate character` does it; otherwise `npm run cli -- backfill text --character <Key>`.
 
 ## Usage
 

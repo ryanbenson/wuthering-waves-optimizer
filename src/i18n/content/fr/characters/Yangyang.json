@@ -1,0 +1,73 @@
+{
+  "attacks": {
+    "FeatherasBladeDodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "FeatherasBladeHeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "FeatherasBladeMidAirAttackDMG": "Dégâts (Attaque aérienne)",
+    "FeatherasBladeStage1DMG": "Dégât (I)",
+    "FeatherasBladeStage2DMG": "Dégât (II)",
+    "FeatherasBladeStage3DMG": "Dégât (III)"
+  },
+  "buffs": {
+    "InherentSkillLazulineMercy": {
+      "details": "<div>Après avoir utilisé la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Eloge bleu</span>, les dégâts d'Aero de Yangang augmentent de 8% pendant 8 secondes.</div>",
+      "name": "Compétence essentielle: Pitié"
+    }
+  },
+  "chains": {
+    "SequenceNode1SapphireSkiesSoaringSparrows": {
+      "details": "<div>Après avoir utilisé la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Éloge bleu</span>, les <span style=\"color:#c7ffed\";>Dégâts AERO</span> de Yangyang augmentent de 15% pendant 8 secondes.</div>",
+      "name": "Le bleu clair"
+    },
+    "SequenceNode2NestingTwigsinBeaksTheyHarrow": {
+      "details": "<div>Lorsque l' <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> atteint l'ennemi, Yangyang récupère 10 points d'Énergie résonatrice. L'effet peut être déclenché une fois toutes les 20 secondes.</div>",
+      "name": "L'oiseau portante la branche"
+    },
+    "SequenceNode3NatureSingsinSymphony": {
+      "details": "<div>Les dégâts de la Compétence résonatrice augmentent de 40%. L'effet d'attraction de la Zone du vent sur les ennemis à proximité est renforcé. Sa portée s'élargit de 33%.</div>",
+      "name": "Flux incessant"
+    },
+    "SequenceNode4CloseYourEyesandListenin": {
+      "details": "<div>Augmenter les dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne : Plumes libres</span> de 95%.</div>",
+      "name": "Si vous écoutez..."
+    },
+    "SequenceNode5WindsWhisperinHarmony": {
+      "details": "<div>Les dégâts de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Spirale</span> augmentent de 85%.</div>",
+      "name": "Les vents résonnent."
+    },
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>Après avoir utilisé l'Attaque aérienne <span style=\"color:#ffd12f;\" class=\"font-bold\">Plumes libres</span>, l'attaque des personnages dans l'équipe augmente de 20% pendant 20 secondes.</div>",
+      "name": "Ode à la beauté"
+    }
+  },
+  "name": "Yangyang",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaquer l'ennemi jusqu'à quatre fois, infligeant des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Attaquer l'ennemi en consommant votre endurance, infligeant des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde : Murmures du vent</span></span><br>Après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> ou une <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span>, effectuez une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Murmures du vent</span> qui inflige des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Attaquer l'ennemi en consommant votre endurance. Cette attaque inflige des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie, effectuez une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour infliger des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.</div>",
+      "name": "Attaques normales: Lame du vent"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Attaque lourde : Frappe du vent</span></span><br>Quand Yangyang possède 3 « Notes flottantes », utiliser <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\"> Contre-attaque en Esquivant</span> pour effectuer <span style=\"color:#ffd12f;\" class=\"font-bold\">Frappe du vent</span> qui inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne : Plumes libres</span></span><br>Quand Yangyang possède 3 « Notes flottantes », sauter et utiliser l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour effectuer une attaque consécutive. Cette attaque consomme toutes les « Notes flottantes », elle inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>. Ces dégâts sont considérés comme ceux de l'Attaque normale.<br> </span><br><br><span class=\"Title\">Règles de la récupération des « Notes flottantes »</span></span><br>« Notes flottantes »maximales : 3. <br>Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span> atteint l'ennemi, vous obtenez 1 « Notes flottantes ».<br>Quand l'Attaque lourde<span style=\"color:#ffd12f;\" class=\"font-bold\">Murmurs du vent</span> atteint l'ennemi, vous obtenez 1 « Notes flottantes ».<br>Quand la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Zone du vent</span> atteint l'ennemi, obtenez 1 « Notes flottantes ».<br>Quand Yangyang utilise la Compétence d'Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Eloge bleu</span>, obtenez 1 « Notes flottantes ».</div>",
+      "name": "Forte Circuit: Plume ondulante"
+    },
+    "introAttacks": {
+      "description": "<div>Utiliser le Sabre pour faire voler les ennemis, infliger les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.</div>",
+      "name": "Compétence d'Intro: Eloge bleu"
+    },
+    "liberationAttacks": {
+      "description": "<div>Utiliser le Sabre pour créer un tourbillon, attirer les ennemis vers le centre du tourbillon, infliger les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.</div>",
+      "name": "Libération résonatrice: Spirale"
+    },
+    "outroAttacks": {
+      "description": "<div>Restaure 4 points d'Énergie résonatrice par seconde pour le prochain membre actif. Cet effet dure 5 secondes.</div>",
+      "name": "Compétence d'Outro: Souffle reposante"
+    },
+    "skillAttacks": {
+      "description": "<div>Utiliser le Sabre pour créer une zone du vent et tirer les ennemis vers le centre pour infliger des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.</div>",
+      "name": "Compétence résonatrice: Zone du vent"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Sabre"
+    }
+  }
+}

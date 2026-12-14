@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "PowPowDodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "PowPowFullChargeHeavyAttackDMG": "Dégâts : Attaque lourde chargée",
+    "PowPowHeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "PowPowMidAirAttackDMG": "Dégâts (Attaque aérienne)",
+    "PowPowStage1DMG": "Dégât (I)",
+    "PowPowStage2DMG": "Dégât (II)",
+    "PowPowStage3DMG": "Dégât (III)",
+    "PowPowStage4DMG": "Dégât (IV)"
+  },
+  "buffs": {
+    "InherentSkillNumbinglySpicy": {
+      "details": "<div>Pendant la durée de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">DAKA DAKA! </span>, chaque <span style=\"color:#ffd12f;\" class=\"font-bold\">Balles thermobariques </span> qui atteint l'ennemi augmente l'ATQ de 1% pour 10 secondes. Cet effet peut être acumulé 30 fois.</div>",
+      "name": "Compétence essentielle: Piquant et paralysant !"
+    },
+    "InherentSkillScorchingMagazine": {
+      "details": "<div>Vous pouvez accumuler 10 Balles thermobariques supplémentaires. Les dégâts de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom !</span> augmentent de 50%.</div>",
+      "name": "Compétence essentielle: Chargeur thermique"
+    }
+  },
+  "chains": {
+    "SequenceNode1No1HeroPlayFan": {
+      "details": "<div>La Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom ! </span> de Chixia inflige toujours des dégâts critiques.</div>",
+      "name": "Admiratrice des Héros"
+    },
+    "SequenceNode2LeapingSparkles": {
+      "details": "<div>Durant la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Feu ardent</span>, chaque ennemi vaincu permet à Chixia de récupérer 1 points d'Énergie résonatrice, jusqu'à 5 points chaque fois.</div>",
+      "name": "Etincelle dansante"
+    },
+    "SequenceNode3EternalFlames": {
+      "details": "<div>Augmenter les dégâts de la Libération résonatrice :<span style=\"color:#ffd12f;\" class=\"font-bold\">Feu ardent</span>: contre si les PVs des ennemis sont inférieurs à 50%, les dégâts augmentent de 40%.</div>",
+      "name": "Le flambeau éternel"
+    },
+    "SequenceNode4HerosUltimateMove": {
+      "details": "<div>Utiliser la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Feu ardent</span> pour obtenir 60 <span style=\"color:#ffd12f;\" class=\"font-bold\">Balles thermobariques</span>. Réinitialiser immédiatement le temps de recharge de la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Esprit combattant</span> ».</div>",
+      "name": "La fatalité héroïque"
+    },
+    "SequenceNode5TriumphantExplosions": {
+      "details": "<div>Lorsque le buff de la Compétence essentielle <span style=\"color:#ffd12f;\" class=\"font-bold\">Piquant et paralysant !</span> accumule au maximum, l'ATQ est augmentée de 30%.</div>",
+      "name": "Explosion triomphante"
+    },
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div>La Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span> augmente des dégâts de l'Attaque normale des personnages de l'équipe de 25% pendant 15 secondes.</div>",
+      "name": "Easter Egg"
+    }
+  },
+  "name": "Chixia",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaquer l'ennemi successivement 4 fois en infligeant les <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Entrer en mode de visée pour effectuer une attaque plus puissante. Après avoir chargé l'attaque, infliger les <span style=\"color:#fbcaad;\">Dégâts Fusion</span> à l'ennemi.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer les points d'Endurance pour attaquer l'ennemi en l'air. Cette attaque inflige les <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'esquive</span></span><br>Après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie, appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire. Cette attaque inflige les <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.</div>",
+      "name": "Attaques normales: POW POW"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Compétence résonatrice : DAKA DAKA ! </span></span><br>Appuyer longuement sur la touche de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Esprit combattant</span> pour entrer dans le mode <span style=\"color:#ffd12f;\" class=\"font-bold\">DAKA DAKA !</span> :<br>- Consommer continuellement les <span style=\"color:#ffd12f;\" class=\"font-bold\">balles thermobariques</span> pour attaquer l'ennemi, infligeant <span style=\"color:#fbcaad;\">des Dégâts Fusion</span>. Ces dégâts sont ceux de la Compétence résonatrice.<br>- Appuyez brièvement sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span> qui inflige <span style=\"color:#fbcaad;\">des Dégâts Fusion</span>. Ces dégâts sont ceux de l'Attaque normale. Vous quitterez le mode DAKA DAKA ! <br>- Si vous avez consommé 30 <span style=\"color:#ffd12f;\" class=\"font-bold\">balles thermobariques</span> quand vous appuyez brièvement la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>, vous lancerez la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span> et quitter le mode DAKA DAKA ! <br>- Si vous avez consommé toutes les <span style=\"color:#ffd12f;\" class=\"font-bold\">balles thermobariques</span>, vous quitterez le mode DAKA DAKA ! .<br> </span><br><br><span class=\"Title\">Compétence résonatrice : Boom Boom !</span></span><br>Infliger <span style=\"color:#fbcaad;\">des Dégâts Fusion</span>. Ces dégâts sont ceux de la Compétence résonatrice.<br> </span><br><br><span class=\"Title\">Règles de la récupération des « balles thermobariques »</span></span><br>« Balles thermobariques » maximales : 60.<br>La Compétence essentielle <span style=\"color:#ffd12f;\" class=\"font-bold\">Chargeur thermique</span> peut augmenter la capacité maximale des « balles thermobariques » de 10.<br>Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale : POW POW</span> atteint l'ennemi, vous accumulez des « balles thermobariques ».<br>Lorsque vous utilisez la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Entrée passionante</span>, vous accumulez des « balles thermobariques ».<br>Lorsque vous utilisez la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Esprit combattant</span>, accumulez des « balles thermobariques ».</div>",
+      "name": "Forte Circuit: Bullets héroiques"
+    },
+    "introAttacks": {
+      "description": "<div>Faire une entrée dynamique et attaquer rapidement les adversaires. Cette attaque inflige les <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.</div>",
+      "name": "Compétence d'Intro: Entrée passionante"
+    },
+    "liberationAttacks": {
+      "description": "<div>Chixia attaque rapidement les cibles proches. Cette attaque inflige des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.</div>",
+      "name": "Libération résonatrice: Feu ardent"
+    },
+    "outroAttacks": {
+      "description": "<div>Chixia lance une onde de choc autour de la cible, infligeant des <span style=\"color:#fbcaad;\">Dégâts Fusion</span> équivalents à 530.00% de son ATQ à tous les ennemis à portée.</div>",
+      "name": "Compétence d'Outro: Flamme dansante"
+    },
+    "skillAttacks": {
+      "description": "<div>Tirer rapidement sur la cible pour infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br> </span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Esprit combattant</span> peut-être utilisé pour deux fois au début du combat.</div>",
+      "name": "Compétence résonatrice: Esprit combattant"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Pistolets"
+    }
+  }
+}

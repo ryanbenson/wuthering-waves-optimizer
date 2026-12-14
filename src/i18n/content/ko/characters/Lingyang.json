@@ -1,0 +1,72 @@
+{
+  "attacks": {
+    "FeralGyrateStage1DMG": "광폭·금사자의 곡예 1단 피해",
+    "FeralGyrateStage2DMG": "광폭·금사자의 곡예 2단 피해",
+    "MajesticFistDodgeCounterDMG": "회피 반격 피해",
+    "MajesticFistHeavyAttackDMG": "강공격 피해",
+    "MajesticFistMidAirAttackDMG": "공중 공격 피해",
+    "MajesticFistStage1DMG": "1단 피해",
+    "MajesticFistStage2DMG": "2단 피해",
+    "MajesticFistStage3DMG": "3단 피해",
+    "MajesticFistStage5DMG": "5단 피해"
+  },
+  "buffs": {
+    "InherentSkillDiligentPractice": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">사자의 길</span> 상태에서, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 발동 후 3초 내에 다음번의 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">질주 · 초원을 향해</span>는 추가로 <span style=\"color:#a2fbfc;\">응결 피해</span>를 1회 입히며, 피해량은 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">질주 · 초원을 향해</span>의 150%에 해당하며, 해당 피해는 공명 스킬 피해로 적용된다</div>",
+      "name": "고유 스킬: 꾸준한 수행"
+    },
+    "InherentSkillLionsPride": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">출동·사자의 기상</span>의 피해가 50% 증가한다</div>",
+      "name": "고유 스킬: 사자왕의 강림"
+    }
+  },
+  "chains": {
+    "SequenceNode3JawDroppingFeatsLoudandWide": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">사자의 질주</span> 지속 기간 동안, 능양의 일반 공격 피해 보너스가 20% 증가하며, 공명 스킬 피해 보너스가 10% 증가한다</div>",
+      "name": "모두의 축제"
+    },
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>능양이 반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">흔적 · 의지의 발자취</span>를 발동할 시, 파티 내 캐릭터의 응결 피해 보너스가 20% 증가하며, 30초간 지속된다</div>",
+      "name": "열정적인 춤사위"
+    },
+    "SequenceNode5SevenStarsShineSteppeduponHigh": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진 · 사자의 질주</span> 발동 시 추가로 능양의 200% <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다</div>",
+      "name": "울려퍼지는 칠성북"
+    },
+    "SequenceNode6DemonsTrembleDivinePowerNigh": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">사자의 길</span> 상태 시, 능양이 매번 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">질주 · 초원을 향해</span> 발동 후 3초 내 다음 1회의 일반 공격 피해 보너스가 100% 증가된다</div>",
+      "name": "사자의 위엄"
+    }
+  },
+  "name": "능양",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 5단 공격을 가하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">일반 공격·붕권·사자의 포효</span></span><br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">도약·분노의 추격</span>을 발동한 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">5단 일반 공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">붕권·사자의 포효</span>로 전환되며 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표에 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다</div>",
+      "name": "기본 공격: 일반·위풍당당한 펀치"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강공격 · 기세 · 대각선의 금빛</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 발동 시, 「사자의 혼」이 가득 차면 <span style=\"color:#ffd12f;\" class=\"font-bold\">기세 · 대각선의 금빛</span>이 발동하여 목표를 공격하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">공중 공격 · 등루 · 천근추</span></span><br>「사자의 혼」이 미만일 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>을 발동한 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">등루 · 천근추</span>가 발동하여 목표를 공격하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">사자의 길</span></span><br>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">기세 · 대각선의 금빛</span>이 발동한 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">사자의 길</span> 상태에 진입한다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">출동 · 사자의 기상</span> 혹은 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진 · 사자의 질주</span>가 발동한 후 「사자의 혼」이 가득 차면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 눌러 <span style=\"color:#ffd12f;\" class=\"font-bold\">사자의 길</span> 상태에 진입할 수 있다.<br>사자의 길 상태 속에서:<br>· 공중에서 공격을 진행할 수 있고 지상으로 착지하면 <span style=\"color:#ffd12f;\" class=\"font-bold\">기세·대각선의 금빛</span>을 발동하여 다시 공중으로 돌아갈 수 있다.<br>· 지속적으로 「사자의 혼」을 소모하고 전부 소모하면 <span style=\"color:#ffd12f;\" class=\"font-bold\">사자의 길</span>이 종료된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">사자의 길</span> 상태는 5초간 지속된다.<br>· 동시에 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">사자 분신</span> 상태에 진입 시 「사자의 혼」의 소모 속도는 50% 감소하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">사자의 길</span> 상태는 최대 10초까지 연장된다.<br>· 능양의 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">광폭 · 금사자의 곡예</span>로 대체되고 최대 2단 연속 공격을 가하여 <span style=\"color:#a2fbfc;\">응결 피해</span>을 입힌다.<br>· 능양의 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">질주 · 초원을 향해</span>로 대체되며 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다.<br>· 「사자의 혼」 소모가 10pt 미만일 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">능운 · 연환 발차기</span>를 발동하여 목표에 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다. 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">능운 · 연환 발차기</span> 발동 후, 공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">등루 · 천근추</span>를 발동한다.<br>· 「사자의 혼」 소모 시, 협주 에너지를 회복한다.<br> </span><br><br><span class=\"Title\">「사자의 혼」 획득 규칙</span></span><br>「사자의 혼」 최대 누적 가능: 100pt<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">도약·분노의 추격</span> 발동 시, 「사자의 혼」이 회복한다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">출동·사자의 기상</span> 발동 시, 「사자의 혼」이 회복한다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진·사자의 질주</span> 발동 시, 「사자의 혼」이 회복한다</div>",
+      "name": "공명 회로: 신형합일"
+    },
+    "introAttacks": {
+      "description": "<div>능양의 출전은 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 출동·사자의 기상"
+    },
+    "liberationAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히며, <span style=\"color:#ffd12f;\" class=\"font-bold\">사자 분신</span>의 축복을 받게 된다.<br> </span><br> <br><span class=\"Title\">사자 분신</span></span><br>능양의 <span style=\"color:#a2fbfc;\">응결 피해 보너스</span>가 50% 증가한다</div>",
+      "name": "공명 해방: 돌진·사자의 질주"
+    },
+    "outroAttacks": {
+      "description": "<div>스킬 목표를 중심으로 충격파를 방출하여 범위 내의 목표에게 능양 공격력 587.94%에 해당하는 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다</div>",
+      "name": "반주 스킬: 흔적·의지의 발자취"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">충권·반격</span></span><br> 목표를 공격하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다.<br>  </span><br><br> <span class=\"Title\">도약·분노의 추격</span></span><br> <span style=\"color:#ffd12f;\" class=\"font-bold\">3, 4, 5단 일반 공격</span> 또는 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">붕권·사자의 포효</span>가 목표에 명중 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">충권·반격</span>이 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">도약·분노의 추격</span>으로 대체된다.<br> 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">붕권·사자의 포효</span>를 발동한 후 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">도약·분노의 추격</span>을 발동하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">3단 일반 공격</span>이 발동한다.<br>  </span><br><br> 능양의 공명 스킬은 일반 공격의 순환 단수를 중단하지 않는다</div>",
+      "name": "공명 스킬: 충권·반격"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권갑"
+    }
+  }
+}

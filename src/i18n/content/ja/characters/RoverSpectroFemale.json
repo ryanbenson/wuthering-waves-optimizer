@@ -1,0 +1,82 @@
+{
+  "attacks": {
+    "ResonatingEchoesStage1DMG": "音の刃・響1段目ダメージ",
+    "ResonatingEchoesStage2DMG": "音の刃・響2段目ダメージ",
+    "ResonatingSpinDMG": "音の刃・旋ダメージ",
+    "ResonatingWhirlDMG": "音の刃・旋・輪刃ダメージ",
+    "VibrationManifestationBasicAttack1DMG": "1段目ダメージ",
+    "VibrationManifestationDodgeCounterDMG": "回避反撃ダメージ",
+    "VibrationManifestationHeavyAttackAftertuneDMG": "重撃：鳴り渡るダメージ",
+    "VibrationManifestationHeavyAttackDMG": "重撃ダメージ",
+    "VibrationManifestationMidAirAttackDMG": "空中攻撃ダメージ",
+    "VibrationManifestationStage3DMG": "3段目ダメージ",
+    "VibrationManifestationStage4DMG": "4段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillReticence": {
+      "details": "<div>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">音の刃・響</span>のダメージ60%アップ</div>",
+      "name": "固有スキル: 息を凝らす"
+    },
+    "InherentSkillSilentListener": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">鳴り響く</span>発動後、漂泊者の攻撃力が15%アップ、5秒間持続。</div>",
+      "name": "固有スキル: 傾聴"
+    }
+  },
+  "chains": {
+    "SequenceNode1OdysseyofBeginnings": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">音の刃</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">音の刃・旋</span>を発動すると、クリティカル率が15%アップ、持続時間7秒。</div>",
+      "name": "起源の旅路"
+    },
+    "SequenceNode2MicrocosmicMurmurs": {
+      "details": "<div>漂泊者の回折ダメージ20%アップ。</div>",
+      "name": "万物との繋がり"
+    },
+    "SequenceNode3VisagesofDust": {
+      "details": "<div>漂泊者の共鳴効率20%アップ。</div>",
+      "name": "人世との繋がり"
+    },
+    "SequenceNode4ResonatingLamella": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">奏鳴</span>発動時、チーム内全員のHPを持続的に回復し、回復量は1秒ごと攻撃力の20%、5秒間持続。</div>",
+      "name": "止まない旋律"
+    },
+    "SequenceNode5TemporalVirtuoso": {
+      "details": "<div>共鳴解放のダメージ40%アップ。</div>",
+      "name": "心に残る旋律"
+    },
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">音の刃</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">音の刃・旋</span>が敵に命中すると、敵の<span style=\"color:#ffd12f;\" class=\"font-bold\">回折ダメージ</span>耐性が10%ダウン、持続時間20秒。</div>",
+      "name": "帰郷の呼び声"
+    }
+  },
+  "name": "漂泊者・回折 ♀",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段で、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃：鳴り響く</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>で敵に命中後に適切なタイミングで<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃：鳴り響く</span>が発動され、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃：鳴り渡る</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃：鳴り響く</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>で敵に命中後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃：鳴り渡る</span>が発動され、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>に成功した後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、敵を攻撃し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 音の形"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">共鳴スキル・音の刃・旋</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を発動する際、微塵の声が50を超えていたら、微塵の声を50Pt消費し、<span style=\"color:#ffd12f;\" class=\"font-bold\">音の刃・旋</span>を発動する。前方に攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。<br> </span><br><br><span class=\"Title\">通常攻撃・音の刃・響</span></span><br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">音の刃・旋</span>終了後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">音の刃・響</span>を発動できる。<br>前方に攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。<br> </span><br><br><span class=\"Title\">微塵の声の獲得方法</span></span><br>【微塵の声】は最大100Pt。<br>基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">音の形</span>が敵に命中すると、【微塵の声】を獲得。<br>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">鳴り渡る</span>が敵に命中すると、【微塵の声】を獲得。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">轟音</span>を発動すると、【微塵の声】を獲得。</div>",
+      "name": "共鳴回路: 万物の音"
+    },
+    "introAttacks": {
+      "description": "<div>敵を攻撃して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 轟音"
+    },
+    "liberationAttacks": {
+      "description": "<div>回折エナジーを集中させ、短い遅延後、目標エリアに爆発を発生させ、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "共鳴解放: 奏鳴"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラを中心に、3秒間持続する停滞フィールドを生成する。</div>",
+      "name": "終奏スキル: 刹那"
+    },
+    "skillAttacks": {
+      "description": "<div>前方に攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "共鳴スキル: 音の刃"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・迅刀"
+    }
+  }
+}

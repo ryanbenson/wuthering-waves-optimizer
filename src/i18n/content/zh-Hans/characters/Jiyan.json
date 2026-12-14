@@ -1,0 +1,75 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "闪避反击伤害",
+    "HeavyAttackDMG2": "重击伤害",
+    "MidAirAttackDMG2": "空中攻击伤害",
+    "MidAirAttackFollowUpDMG": "空中攻击追击伤害"
+  },
+  "buffs": {
+    "InherentSkillHeavenlyBalance": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攻其不备</span>后，忌炎的攻击提升10%，持续15秒。</div>",
+      "name": "固有技能: 垂天平澜"
+    },
+    "InherentSkillTempestTaming": {
+      "details": "<div>攻击命中目标时，忌炎的暴击伤害提升12%，持续8秒。</div>",
+      "name": "固有技能: 蕴风集流"
+    }
+  },
+  "chains": {
+    "SequenceNode1Benevolence": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">枪扫风定</span>可使用次数增加1次。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">枪扫风定</span>时，消耗的【破阵值】减少15点。</div>",
+      "name": "济世"
+    },
+    "SequenceNode2Versatility": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攻其不备</span>后，忌炎积攒30点【破阵值】，忌炎的攻击提升28%，持续15秒，每15秒可触发1次。</div>",
+      "name": "通变"
+    },
+    "SequenceNode3Spectation": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">枪扫风定</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">苍躣八荒·谋定</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">苍躣八荒·后动</span>或变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攻其不备</span>时，忌炎的暴击提升16%、暴击伤害提升32%，持续8秒。</div>",
+      "name": "观势"
+    },
+    "SequenceNode4Prudence": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">苍躣八荒·谋定</span>或共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">苍躣八荒·后动</span>时，队伍中的角色重击伤害加成提升25%，效果持续30秒。</div>",
+      "name": "奇正"
+    },
+    "SequenceNode5ResolutionOutro": {
+      "details": "<div>延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">克己</span>伤害倍率增加120%。<br>攻击命中目标时，忌炎的攻击提升3%，效果持续8秒，可叠加15层；施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攻其不备</span>后叠加至满层。</div>",
+      "name": "明断"
+    },
+    "SequenceNode6Fortitude": {
+      "details": "<div>每次使用<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>、变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攻其不备</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">枪扫风定</span>时，获得1层【锐意之势】，最多可叠加2层。<br>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">苍躣八荒·后动</span>会消耗所有【锐意之势】，每层【锐意之势】使共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">苍躣八荒·后动</span>的伤害倍率提升120%。</div>",
+      "name": "移山"
+    }
+  },
+  "name": "忌炎",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行至多5段的连续攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力进行突刺攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">重击·凌空击</span></span><br>若在<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>期间按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，会在<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>结束后施放<span style=\"color:#ffd12f;\" class=\"font-bold\">凌空击</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">重击·潜渊斩</span></span><br>若在<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>期间松开<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，会在<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>结束后施放<span style=\"color:#ffd12f;\" class=\"font-bold\">潜渊斩</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br>在<span style=\"color:#ffd12f;\" class=\"font-bold\">下落攻击</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会追击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击·长空不坠</span></span><br>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">凌空击</span>或在空中施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">枪扫风定</span>一定时间内，可以进行浮空攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "常态攻击: 孤枪止戈"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">枪扫风定</span>时，若积攒30点以上【破阵值】，则消耗30点【破阵值】，此次共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">枪扫风定</span>伤害提升20%。<br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">破阵状态</span>时，共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">枪扫风定</span>伤害提升20%，且不再消耗【破阵值】。<br> </span><br><br><span class=\"Title\">共鸣解放·苍躣八荒·后动</span></span><br>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">苍躣八荒·谋定</span>时，若积攒30点以上【破阵值】，则消耗30点【破阵值】，施放苍躣八荒·后动，造成<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为重击伤害。<br>可在低空中施放苍躣八荒·后动。<br> </span><br><br><span class=\"Title\">破阵值的获取规则</span></span><br>【破阵值】上限60点。<br>常态攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">孤枪止戈</span>命中目标时积攒【破阵值】。<br>变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攻其不备</span>命中目标时积攒【破阵值】。<br>若在15秒内，忌炎没有命中目标，【破阵值】会逐渐减少。</div>",
+      "name": "共鸣回路: 苍龙破阵"
+    },
+    "introAttacks": {
+      "description": "<div>忌炎手持长枪，自空中刺向目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "变奏技能: 攻其不备"
+    },
+    "liberationAttacks": {
+      "description": "<div>施放苍躣八荒·谋定后，忌炎进入<span style=\"color:#ffd12f;\" class=\"font-bold\">破阵状态</span>。<br> </span><br><br><span class=\"Title\">破阵状态</span></span><br>·忌炎的抗打断能力提升;<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>替换为重击<span style=\"color:#ffd12f;\" class=\"font-bold\">破阵之枪</span>。<br> </span><br><br><span class=\"Title\">重击·破阵之枪</span></span><br>进行最多3段的连续攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为重击伤害。</div>",
+      "name": "共鸣解放: 苍躣八荒·谋定"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登场角色重击命中目标时，忌炎将召唤长枪协同攻击，造成忌炎313.40%攻击的<span style=\"color:#c7ffed\";>气动伤害</span>，该协同攻击效果持续8秒，每1秒可触发1次，最多可触发2次。</div>",
+      "name": "延奏技能: 克己"
+    },
+    "skillAttacks": {
+      "description": "<div>向前突进一定距离，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br>可在空中施放。</div>",
+      "name": "共鸣技能: 枪扫风定"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·长刃"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "attacks": {
+    "AwakeningGaleDMG": "Dégâts Rafale réveillante",
+    "CloudburstDanceHealing": "Soin Danse des nuées",
+    "CloudburstDanceStage1DMG": "Dégâts I Danse des nuées",
+    "CloudburstDanceStage2DMG": "Dégâts II Danse des nuées",
+    "DodgeCounterDMG": "Dégâts Contreattaque d'Esquive",
+    "HeavyAttackDMG": "Dégâts Attaque lourde",
+    "MidAirAttackDMG": "Dégâts Attaque aérienne",
+    "RazorWindDMG": "Dégâts Tourbillon tranchant",
+    "SkyfallSeveranceDMG": "Dégâts Coupure céleste",
+    "Stage1DMG": "Dégâts I",
+    "Stage2DMG": "Dégâts II",
+    "Stage3DMG": "Dégâts III",
+    "Stage4DMG": "Dégâts IV",
+    "UnboundFlowStage1DMG": "Dégâts I Courant indompté",
+    "UnboundFlowStage2DMG": "Dégâts II Courant indompté"
+  },
+  "buffs": {
+    "InherentSkillBoundlessWinds": {
+      "details": "<div>La Capacité de Soin de Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête ultime</span> » est augmentée de 20%.</div>",
+      "name": "Compétence essentielle: Vents infinis"
+    },
+    "InherentSkillSandintheStorm": {
+      "details": "<div>Quand vous lancez la compétence d'Outro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Bourrasque incessante</span> », l'ATQ est augmentée de 20% pendant 10 secondes.</div>",
+      "name": "Compétence essentielle: Sable dans l'orage"
+    }
+  },
+  "chains": {
+    "SequenceNode1StormSubsidesintheVoid": {
+      "details": "<div>Quand vous lancez l'Attaque aérienne «  <span style=\"color:#ffd12f;\" class=\"font-bold\">Danse des nuées</span> », vous résistez plus fortement à l'interruption pendant 3 secondes.</div>",
+      "name": "L'ouragan se dissipe dans le néant"
+    },
+    "SequenceNode2GlimmersFadeintotheDark": {
+      "details": "<div>Quand vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Courant indompté</span> », les PV du membre actif se restaurent continuellement et il obtient 20% de PV égal à l'ATQ de Nomade toutes les 3 secondes. L'effet dure 30 secondes.<br>Si les PV du membre ≤ 35%, vous restaurez 10% de PV perdus du membre actif, l'effet peut être déclenché 1 fois toutes les 10 secondes. Ces effets ne seront pas affectés par les bonus de soin.</div>",
+      "name": "Les lueurs s'éteignent au sein de la nuit"
+    },
+    "SequenceNode3IllusionsCollapseinaGrip": {
+      "details": "<div>Le Bonus de Dégâts Aero est augmenté de 15%.</div>",
+      "name": "Les illusions se brisent sous une prise"
+    },
+    "SequenceNode4BoundariesShatterinanInstant": {
+      "details": "<div>Quand l'Attaque aérienne « <span style=\"color:#ffd12f;\" class=\"font-bold\">Danse des nuées</span> » est lancée, le Bonus de Dégâts de Compétence résonatrice est augmenté de 15% pendant 5 secondes.</div>",
+      "name": "Les frontières se fracturent en un instant"
+    },
+    "SequenceNode5LifeandDeathIntertwine": {
+      "details": "<div>Le multiplicateur de dégâts de la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête ultime</span> » est augmenté de 20%.</div>",
+      "name": "La vie et la mort s'enlacent"
+    },
+    "SequenceNode6AllCrumbleintheWind": {
+      "details": "<div>Le multiplicateur de dégâts de la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Courant indompté</span> » est augmenté de 30%.</div>",
+      "name": "Tout s'effondre au vent"
+    }
+  },
+  "name": "Nomade-Aero ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br> Lancer jusqu'à 4 attaques consécutives pour infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.<br> </span><br><br> <span class=\"Title\">Attaque lourde</span></span><br> Consommer les points d'Endurance pour infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.<br> - Peu après le lancement de cette attaque, appuyer brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer directement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span>.</span><br><br> <span class=\"Title\">Attaque lourde « Tourbillon tranchant »</span></span><br> Appuyer longuement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> pour lancer l'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Tourbillon tranchant</span> ». Cela consomme les points d'Endurance pour infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.<br> </span><br><br> <span class=\"Title\">Attaque aérienne</span></span><br> Consommer les points de l'Endurance pour effectuer une attaque plongeante, qui inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span>. <br>- Appuyer brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après l'atterrissage pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span>.<br> - Quand les points de « Corde de vent » sont pleins, appuyer brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après l'atterrissage pour lancer la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Courant indompté</span> ».<br> </span><br><br> <span class=\"Title\">Contre-attaque d'esquive</span></span><br> Appuyer brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive réussie</span> pour attaquer la cible et infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.</div>",
+      "name": "Attaques normales: Crevasse de vent"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Attaque aérienne «Danse des nuées »</span></span><br> Cette compétence effectue jusqu'à 2 attaques consécutives pour infliger les <span style=\"color:#c7ffed\";>Dégâts Aero</span> et restaurer les PV de tous les membres de l'équipe à proximité. Ces dégâts sont considérés comme ceux de Compétence résonatrice.<br> Elle peut être lancée de 3 manières suivantes :<br> - Appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> peu après le lancement de la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rafale réveillante</span> ».<br> - Appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> peu après le lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span>.<br> - Appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> peu après le lancement de l'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Tourbillon tranchant</span> ».<br> Quand vous lancez l'Attaque aérienne « <span style=\"color:#ffd12f;\" class=\"font-bold\">Danse des nuées</span> », appuyez longuement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span>, qui est l'une des Attaques normales.<br> </span><br><br> <span class=\"Title\">Compétence résonatrice « Courant indompté »</span></span><br> - Quand les points de « Corde de vent » sont pleins, la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rafale réveillante</span> » devient une autre Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Courant indompté</span> ». Cela effectue jusqu'à 2 attaques consécutives, chaque coup consomme 60 points d'Énergie particulière et inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Ces dégâts sont considérés comme ceux de Compétence résonatrice.<br>Pendant un certain délai après le lancement du 1er coup, si le membre actif est changé, le 2ème sera lancé automatiquement.<br> </span><br><br> <span class=\"Title\">« Corde de vent »</span></span><br> Vous pouvez accumuler 120 points de « Corde de vent ».<br> Chaque fois qu'un coup de l'Attaque aérienne « <span style=\"color:#ffd12f;\" class=\"font-bold\">Danse des nuées</span> » touche la cible, vous obtenez 25 points de « Corde de vent ».<br> Quand vous lancez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span>, vous obtenez 20 point(s) de « Corde de vent ».<br> Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span> ou la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span> touche la cible, vous obtenez 10 points de « Corde de vent ».</div>",
+      "name": "Forte Circuit: Spirale de zéphyr"
+    },
+    "introAttacks": {
+      "description": "<div>Infliger les <span style=\"color:#c7ffed\";>Dégâts Aero</span>.</div>",
+      "name": "Compétence d'Intro: Bourrasque incessante"
+    },
+    "liberationAttacks": {
+      "description": "<div>Libérer la force d'Œil du cyclone pour infliger les <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Vous restaurez les PV de tous les membres de l'équipe à proximité.<br>Cette attaque peut être lancée en l'air près du sol.</div>",
+      "name": "Libération résonatrice: Tempête ultime"
+    },
+    "outroAttacks": {
+      "description": "<div>Tous les membres de l'équipe à proximité obtiennent l'effet de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Royaume d'Éole</span> » qui dure 30 secondes. Pendant le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Royaume d'Éole</span> » :<br> - Une fois l'attaque a touché la cible, les piles d'« Effet de l'érosion aéronautique » applicables à la cible sont augmentées de 3 pendant 10 secondes. Cet effet n'est pas cumulable.</div>",
+      "name": "Compétence d'Outro: Grondement orageux"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Rafale réveillante</span></span><br> Lancer une attaque en l'air pour infliger les <span style=\"color:#c7ffed\";>Dégâts Aero</span>.<br> </span><br><br> <span class=\"Title\">Coupure céleste</span></span><br> Lorsque vous êtes en l'air, lancez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> pour infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Après qu'elle a touché la cible, toutes les piles d'« Effet de la lumière spectro », « Effet de ravage Havoc », « Effet de l'explosion fusion », « Effet de givre glaçant » et « Effet électromagnétique » seront supprimées. Les piles supprimées sont ensuite remplacées par celles de l'« Effet de l'érosion aéronautique ».</div>",
+      "name": "Compétence résonatrice: Briseur d'illusions"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Sabre"
+    }
+  }
+}

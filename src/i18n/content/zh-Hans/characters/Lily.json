@@ -1,0 +1,89 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "普攻第一段伤害",
+    "BasicAttackStage2DMG": "普攻第二段伤害",
+    "BasicAttackStage3DMG": "普攻第三段伤害",
+    "BasicAttackStage4DMG": "普攻第四段伤害",
+    "DodgeCounterDMG": "闪避反击伤害",
+    "DreambindContinuousDMG": "梦缚持续伤害",
+    "HeavyAttackFairytaleSFinaleDMG": "重击·梦之童话的落幕伤害",
+    "HeavyAttackPhantasmSEndDMG": "重击·梦之魇影的终结伤害",
+    "HeavyAttackWovenFairytaleDMG": "重击·编织的梦之童话伤害",
+    "HeavyAttackWovenFairytaleHealing": "重击·编织的梦之童话治疗量",
+    "HeavyAttackWovenPhantasmDMG": "重击·编织的梦之魇影伤害",
+    "HeavyAttackWovenPhantasmHealing": "重击·编织的梦之魇影治疗量",
+    "IntroSkillEternalBloomDMG": "变奏技能·永绽伤害",
+    "IntroSkillFirstBloomDMG": "变奏技能·初绽伤害",
+    "PlungingAttackDMG": "下落攻击伤害",
+    "ResonanceSkillNightmareBlendDMG": "共鸣技能·梦魇调和伤害",
+    "ResonanceSkillReverieBlendDMG": "共鸣技能·美梦调和伤害",
+    "SlumberlandHealing": "梦乡治疗量"
+  },
+  "buffs": {
+    "InherentSkillFlowersForYou": {
+      "details": "<div>当附近队伍中登场角色生命值不低于50%时，莉莉为其提供10%伤害减免。<br>队伍中有角色受到致死伤害时，此次伤害不会使该角色倒下，并获得基于莉莉10%生命上限的护盾，护盾持续10秒，该效果每5分钟可触发1次。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之童话的落幕</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之魇影的终结</span>时，莉莉获得<span style=\"color:#ffd12f;\" class=\"font-bold\">花束的祝福</span>。</span><br><br><span class=\"Title\">花束的祝福</span></span><br>持续60秒。队伍中的存活角色当前生命值低于生命上限的50%时，回复该角色生命上限50%的生命值，并移除<span style=\"color:#ffd12f;\" class=\"font-bold\">花束的祝福</span>，该效果每120秒可触发1次。</div>",
+      "name": "固有技能: 献花予你"
+    },
+    "InherentSkillWovenScent": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·永绽</span>时，额外回复10点协奏能量，每20秒可触发1次。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之童话的落幕</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之魇影的终结</span>时，额外回复15点协奏能量，每20秒可触发1次。</div>",
+      "name": "固有技能: 织梦的芬芳"
+    }
+  },
+  "chains": {
+    "SequenceNode1LookWhiteFlowersFromTheRuinsOfDreams": {
+      "details": "<div>莉莉施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之童话的落幕</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之魇影的终结</span>期间免疫打断。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【摇篮的安魂语】</span>持续期间，当队伍中除莉莉以外的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>时，获取<span style=\"color:#ffd12f;\" class=\"font-bold\">【梦芳】</span>的层数提升至2层。</div>",
+      "name": "看啊，那梦的废墟生出的白花"
+    },
+    "SequenceNode2ListenARequiemFromTheDreamCradle": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【摇篮的安魂语】</span>持续期间，当队伍中除莉莉以外的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>时，每层<span style=\"color:#ffd12f;\" class=\"font-bold\">【梦芳】</span>额外提升2%暴击和6%暴击伤害。</div>",
+      "name": "听啊，那梦摇篮颂唱的安魂曲"
+    },
+    "SequenceNode3MayYourSoulWanderNoMore": {
+      "details": "<div>莉莉进入战斗状态时，额外获得170点<span style=\"color:#ffd12f;\" class=\"font-bold\">【绮梦香息】</span>，该效果每12秒可触发一次。莉莉施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·永绽</span>后，额外获得170点<span style=\"color:#ffd12f;\" class=\"font-bold\">【绮梦香息】</span>。<br>莉莉施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·坠于幻梦摇篮</span>时，额外回复10点协奏能量。<br>莉莉施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之童话的落幕</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之魇影的终结</span>造成伤害时，额外回复10点共鸣能量。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>持续期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">梦铃的祷声</span>获取效率提升。</div>",
+      "name": "愿您的灵魂不再迷惘"
+    },
+    "SequenceNode4MayYourPastSinkIntoSilence": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">梦乡</span>提供的治疗量提升30%。</div>",
+      "name": "愿您的过往沉入静港"
+    },
+    "SequenceNode5MayYouFindPeaceInEndlessLight": {
+      "details": "<div>莉莉进入<span style=\"color:#ffd12f;\" class=\"font-bold\">梦乡</span>期间，队伍中除莉莉以外的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>时，牵引目标的范围扩大50%。</div>",
+      "name": "愿您安息于无垠辉光"
+    },
+    "SequenceNode6MayMyReverieNeverEnd": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之童话的落幕</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之魇影的终结</span>造成的<span style=\"color:#f8e56cff;\">衍射伤害</span>提升100%，<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·永绽</span>造成的<span style=\"color:#f8e56cff;\">衍射伤害</span>提升700%。</div>",
+      "name": "愿我的美梦永不落幕"
+    }
+  },
+  "name": "莉莉",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>连续短按或按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>进行最多4段的连续攻击，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。</span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。</span><br><br><span class=\"Title\">闪避反击</span></span><br>成功闪避后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。施放该技能后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放普攻第4段。</div>",
+      "name": "常态攻击: 梦愈净瑕"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">绮梦香息</span></span><br>上限300点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>造成伤害时，回复<span style=\"color:#ffd12f;\" class=\"font-bold\">绮梦香息</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·美梦调和</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·梦魇调和</span>后，回复130点<span style=\"color:#ffd12f;\" class=\"font-bold\">绮梦香息</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·永绽</span>后，回复130点<span style=\"color:#ffd12f;\" class=\"font-bold\">绮梦香息</span>。</span><br><br><span class=\"Title\">梦铃的祷声</span></span><br>上限300点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>期间可持续获得。未被消耗的<span style=\"color:#ffd12f;\" class=\"font-bold\">梦铃的祷声</span>会被转换为同等值的<span style=\"color:#ffd12f;\" class=\"font-bold\">绮梦香息</span>。</span><br><br><span class=\"Title\">重击·编织的梦之童话</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮梦香息</span>满时，长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>，消耗全部<span style=\"color:#ffd12f;\" class=\"font-bold\">绮梦香息</span>，并获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">梦之庇佑</span>。技能期间莉莉牵引周围的目标，持续对周围目标造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，每秒为队伍中所有角色回复生命值，持续2秒。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>时，莉莉获得<span style=\"color:#ffd12f;\" class=\"font-bold\">祈梦之愿</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>期间切换至其他角色则提前退出。<br>技能期间莉莉持续获得<span style=\"color:#ffd12f;\" class=\"font-bold\">梦铃的祷声</span>，并开始持续回复协奏能量，至多回复30点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">梦铃的祷声</span>达到300点时，可以短按或按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>提前打断<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之童话的落幕</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>结束后，将会自动施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之童话的落幕</span>。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之童话的落幕</span>后，消耗所有<span style=\"color:#ffd12f;\" class=\"font-bold\">梦铃的祷声</span>。</span><br><br><span class=\"Title\">重击·梦之童话的落幕</span></span><br>攻击范围内的目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br>莉莉自身共鸣效率大于100%时，每超过1%的共鸣效率使该技能造成伤害的暴击提升0.5%，上限80%，并使造成的暴击伤害提升1%，上限160%。<br>施放该技能期间，自身获得<span style=\"color:#ffd12f;\" class=\"font-bold\">香尘</span>，持续6秒。施放延奏技能时，消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">香尘</span>并给队伍中的角色添加<span style=\"color:#ffd12f;\" class=\"font-bold\">【斑白眠梦】</span>，每20秒可触发1次。<br>施放该技能期间，不能切换角色。</span><br><br><span class=\"Title\">重击·编织的梦之魇影</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮梦香息</span>满时，长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>，消耗全部<span style=\"color:#ffd12f;\" class=\"font-bold\">绮梦香息</span>，并获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">梦之庇佑</span>。技能期间莉莉持续牵引周围的目标，对周围目标造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，每秒为队伍中所有角色回复生命值，持续2秒。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>时，莉莉获得<span style=\"color:#ffd12f;\" class=\"font-bold\">祈梦之愿</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>期间切换至其他角色则提前退出。<br>技能期间莉莉持续获得<span style=\"color:#ffd12f;\" class=\"font-bold\">梦铃的祷声</span>，并开始持续回复协奏能量，至多回复30点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">梦铃的祷声</span>达到300点时，可以短按或按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>提前打断<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之魇影的终结</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>结束后，将会自动施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之魇影的终结</span>。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之魇影的终结</span>后，消耗所有<span style=\"color:#ffd12f;\" class=\"font-bold\">梦铃的祷声</span>。</span><br><br><span class=\"Title\">重击·梦之魇影的终结</span></span><br>攻击范围内的目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br>莉莉自身共鸣效率大于100%时，每超过1%的共鸣效率使该技能造成伤害的暴击提升0.5%，上限80%，并使造成的暴击伤害提升1%，上限160%。<br>施放该技能期间，自身获得<span style=\"color:#ffd12f;\" class=\"font-bold\">香尘</span>，持续6秒。施放延奏技能时，消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">香尘</span>并给队伍中的角色添加<span style=\"color:#ffd12f;\" class=\"font-bold\">【斑白眠梦】</span>，每20秒可触发1次。<br>施放该技能期间，不能切换角色。</span><br><br><span class=\"Title\">斑白眠梦</span></span><br>持续30秒。<br>若该角色为队伍中登场角色且可响应同奏时，队伍每拥有1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，该角色提升攻击，莉莉自身共鸣效率大于190%时，每超过1%的共鸣效率计算为0.1%的攻击提升，上限7%，最多对4层<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>生效。<br>队伍中登场角色造成的声骸技能伤害的暴击和暴击伤害提升：莉莉自身共鸣效率大于190%时，每超过0.7%的共鸣效率计算为0.1%的声骸技能伤害的暴击提升，上限10%；每超过0.7%的共鸣效率计算为0.2%的声骸技能伤害的暴击伤害提升，上限20%。<br>队伍中所有角色抗打断提升。</span><br><br><span class=\"Title\">梦之庇佑</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>时，获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">梦之庇佑</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">梦之庇佑</span>上限为1层。<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之童话的落幕</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之魇影的终结</span>结束时，移除<span style=\"color:#ffd12f;\" class=\"font-bold\">梦之庇佑</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>被打断时，也会移除<span style=\"color:#ffd12f;\" class=\"font-bold\">梦之庇佑</span>。受到敌方怪物攻击造成的伤害时，可消耗1层<span style=\"color:#ffd12f;\" class=\"font-bold\">梦之庇佑</span>，使自身免疫打断且受到伤害降低60%，持续1秒。该效果每秒可触发1次。</span><br><br><span class=\"Title\">祈梦之愿</span></span><br>每25秒可获得1次。<br>拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">祈梦之愿</span>时，此次<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">祈梦之愿</span>将提供的治疗量提升400%。</div>",
+      "name": "共鸣回路: 花满梦土"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">初绽</span></span><br>攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，施放该技能后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放普攻第3段。</span><br><br><span class=\"Title\">永绽</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·坠于幻梦摇篮</span>后，莉莉的下一次变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">初绽</span>替换为变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">永绽</span>。施放时攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br>莉莉自身共鸣效率大于100%时，每超过1%的共鸣效率使该技能造成伤害的暴击提升0.5%，上限80%，并使造成的暴击伤害提升1%，上限160%。<br>施放该技能后，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">幽梦芳香</span>，持续8秒。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>时，可以消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">幽梦芳香</span>，并额外获得100点<span style=\"color:#ffd12f;\" class=\"font-bold\">梦铃的祷声</span>。<br>施放该技能后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放普攻第3段。</div>",
+      "name": "变奏技能: 绮梦绽香"
+    },
+    "liberationAttacks": {
+      "description": "<div>施放时，莉莉进入<span style=\"color:#ffd12f;\" class=\"font-bold\">梦乡</span>，同时获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【摇篮的安魂语】</span>。<br>施放时，获得一个自身生命上限100%的护盾，持续4秒，该护盾在切换至其他角色时不会继承。<br>可在低空中施放。</span><br><br><span class=\"Title\">梦乡</span></span><br>持续50秒。莉莉进入<span style=\"color:#ffd12f;\" class=\"font-bold\">梦乡</span>期间，每3秒为附近队伍中登场角色回复生命值，<span style=\"color:#ffd12f;\" class=\"font-bold\">梦乡</span>期间移动可以控制<span style=\"color:#ffd12f;\" class=\"font-bold\">梦缚</span>进行攻击，对周围的目标造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">梦缚</span>攻击期间每5秒将会牵引一定范围内的目标，<span style=\"color:#ffd12f;\" class=\"font-bold\">梦缚</span>在停止移动10秒后将会停止攻击。<span style=\"color:#ffd12f;\" class=\"font-bold\">梦乡</span>期间再次短按共鸣解放可以提前结束<span style=\"color:#ffd12f;\" class=\"font-bold\">梦乡</span>。<br>莉莉进入<span style=\"color:#ffd12f;\" class=\"font-bold\">梦乡</span>期间，队伍中除莉莉以外的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>时，牵引一定范围内的目标，每10秒可触发1次。莉莉在<span style=\"color:#ffd12f;\" class=\"font-bold\">梦乡</span>期间免疫受击，受到的伤害降低50%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">梦乡</span>期间，切换其他角色登场后，莉莉将持续在场，同时停止<span style=\"color:#ffd12f;\" class=\"font-bold\">梦缚</span>攻击。<span style=\"color:#ffd12f;\" class=\"font-bold\">梦乡</span>结束后莉莉将会离场，距离队伍中登场角色过远莉莉也会提前离场。莉莉施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·永绽</span>会提前打断<span style=\"color:#ffd12f;\" class=\"font-bold\">梦乡</span>。</span><br><br><span class=\"Title\">摇篮的安魂语</span></span><br>持续25秒。持续期间，当队伍中除莉莉以外的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>时，获取1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【梦芳】</span>，莉莉登场时移除<span style=\"color:#ffd12f;\" class=\"font-bold\">摇篮的安魂语</span>。</span><br><br><span class=\"Title\">梦芳</span></span><br>上限4层。每层提升队伍中所有角色攻击：莉莉自身共鸣效率大于190%时，每超过1%的共鸣效率计算为0.1%的攻击提升，上限7%。莉莉登场时移除该效果，<span style=\"color:#ffd12f;\" class=\"font-bold\">摇篮的安魂语</span>持续时间结束时，也会移除该效果。</div>",
+      "name": "共鸣解放: 坠于幻梦摇篮"
+    },
+    "outroAttacks": {
+      "description": "<div>队伍中的角色全伤害加深25%，持续30秒。</div>",
+      "name": "延奏技能: 熏香绽放"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">共鸣技能·梦魇调和</span></span><br>莉莉重击初始为<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>。重击为<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>时，短按共鸣技能，对周围目标造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。技能后重击切换至<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>。<br>该技能与<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·美梦调和</span>共享冷却时间。</span><br><br><span class=\"Title\">共鸣技能·美梦调和</span></span><br>重击为<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之魇影</span>时，短按共鸣技能，对周围目标造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。技能后重击切换至<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·编织的梦之童话</span>。<br>该技能与<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·梦魇调和</span>共享冷却时间。</div>",
+      "name": "共鸣技能: 幻梦调和"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·佩枪"
+    }
+  }
+}

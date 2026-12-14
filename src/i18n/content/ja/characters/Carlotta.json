@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "通常攻撃1段目ダメージ",
+    "ChromaticSplendorDMG": "燦然たる意志ダメージ",
+    "ContainmentTacticsDMG": "制約戦術ダメージ",
+    "CustomaryGreetingsDMG": "挨拶の一礼ダメージ",
+    "DeathKnellDMG": "デス・ネルダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "FatalFinaleDMG": "フェータル・フィナーレダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "ImminentOblivionDMG": "イミネントオブリビオンダメージ",
+    "MidairAttackDMG": "空中攻撃ダメージ",
+    "NecessaryMeasuresStage1DMG": "必要な仕置き1段目ダメージ",
+    "NecessaryMeasuresStage2DMG": "必要な仕置き2段目ダメージ",
+    "NecessaryMeasuresStage3DMG": "必要な仕置き3段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillArsGratiaArtis": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">冬のアリア</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">燦然たる意志</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">デス・ネル</span>、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">イミネントオブリビオン</span>が命中した目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">解離</span>効果を付与する。</div>",
+      "name": "固有スキル: 芸術至上"
+    },
+    "InherentSkillFlawlessPurity": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">燦然たる意志</span>発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>を行うと、そのダメージ発生までカルロッタへの攻撃が無効となる。<br>カルロッタをチームに編成した時、登場キャラの探索モジュール「ソアー」のスタミナ消費が20%減少する。</div>",
+      "name": "固有スキル: フローレス・ピュリティ"
+    }
+  },
+  "chains": {
+    "SequenceNode1BeautyBlazesBrightestBeforeItFades": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">解離</span>効果の付いた目標にダメージを与える時、このダメージのクリティカル率が12.5%アップ。共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">燦然たる意志</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">遊色</span>状態の目標に命中時、【サブスタンス】を追加で30Pt獲得。</div>",
+      "name": "散り際こそ美しく"
+    },
+    "SequenceNode2FallenPetalsGiveLifetoNewBlooms": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">フェータル・フィナーレ</span>のダメージ倍率が126%アップ。</div>",
+      "name": "暮れてなお新たな息吹"
+    },
+    "SequenceNode3AdelanteCortadoSpinninginGrace": {
+      "details": "<div>終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万華鏡の雫</span>：終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">クロージング・リマーク</span>発動後に追加攻撃を1回行い、カルロッタの攻撃力の1032.18%の凝縮ダメージを与える。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">バイオレンス・ロマン</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">燦然たる意志</span>のダメージ倍率が93%アップ。</div>",
+      "name": "完璧なアン、ドゥー、トロワ"
+    },
+    "SequenceNode4YesterdaysRaindropsMakeFinestWine": {
+      "details": "<div>重撃、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">制約戦術</span>、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">イミネントオブリビオン</span>発動時、チーム内全員の共鳴スキルダメージが25%アップ、30秒間持続。</div>",
+      "name": "過ぎし雨を汲みて杯満たす"
+    },
+    "SequenceNode5ToasttoPastTodayandEveryDaytoCome": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">イミネントオブリビオン</span>のダメージ倍率が47%アップ。</div>",
+      "name": "過去と未来に一献を"
+    },
+    "SequenceNode6AstheCurtainFallsIRemainWhatIAm": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">デス・ネル</span>の射撃のダメージがアップ、生成するプリズムの数が倍になる。これにより、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">デス・ネル</span>のダメージ倍率が合計で186.6%アップ。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">デス・ネル</span>の射撃が目標に命中時、目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">溢光</span>効果を付与：効果発動中、目標は行動不能となる。被ダメージまたは1.5秒経過後、この効果は消える。</div>",
+      "name": "幕が降りるまで我が道を"
+    }
+  },
+  "name": "カルロッタ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大2段の連続攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">通常攻撃・必要な仕置き</span></span><br>カルロッタが【モルダブルプリズム】を所持している場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">必要な仕置き</span>に代わる。<br>最大3段の連続攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">必要な仕置き</span>による連続攻撃は、1段につき【モルダブルプリズム】を1発消費する。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃・制約戦術</span></span><br>【サブスタンス】満タン時、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">制約戦術</span>に代わり、カルロッタはすべての【サブスタンス】を消費して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">バイオレンス・ロマン</span>のクールタイムを6秒短縮する。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して空中攻撃を発動し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。空中攻撃を発動して着地直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">挨拶の一礼</span>を発動する。<br> </span><br><br><span class=\"Title\">空中攻撃・挨拶の一礼</span></span><br>後方に宙返りして<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、【モルダブルプリズム】を1発消費して目標に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: サイレント・レクイエム"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重撃・イミネントオブリビオン</span></span><br>カルロッタは22秒間隔で<span style=\"color:#ffd12f;\" class=\"font-bold\">【ティンテッドプリズム】</span>を有効化する。<br>【サブスタンス】が満タン、かつ<span style=\"color:#ffd12f;\" class=\"font-bold\">【ティンテッドプリズム】</span>が有効時に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、すべての【サブスタンス】を消費して重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">イミネントオブリビオン</span>を発動する。発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ティンテッドプリズム】</span>がクールタイムに入る。このダメージは共鳴スキルダメージと見なされる。<br><span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える他、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">バイオレンス・ロマン</span>のクールタイムを6秒短縮する。<br> </span><br><br><span class=\"Title\">幕を開く者</span></span><br>【サブスタンス】満タン時、効果<span style=\"color:#ffd12f;\" class=\"font-bold\">幕を開く者</span>を獲得する：<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">ニューウェーブ・イーラ</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">デス・ネル</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">フェータル・フィナーレ</span>のダメージ倍率が80%アップする。<span style=\"color:#ffd12f;\" class=\"font-bold\">トワイライト・タンゴ</span>状態で他のキャラに切替、または<span style=\"color:#ffd12f;\" class=\"font-bold\">トワイライト・タンゴ</span>状態が解除されると、この効果は消える。<br> </span><br><br><span class=\"Title\">【サブスタンス】の獲得について</span></span><br>【サブスタンス】は最大120Pt。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">トワイライト・タンゴ</span>状態では、【サブスタンス】を獲得できない。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">冬のアリア</span>発動時、【サブスタンス】を30Pt獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">燦然たる意志</span>発動時、【モルダブルプリズム】を1発消費するたびに【サブスタンス】を10Pt獲得。<br>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">必要な仕置き</span>発動時、【モルダブルプリズム】を1発消費するたびに【サブスタンス】を10Pt獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>発動時、【モルダブルプリズム】を1発消費して【サブスタンス】を10Pt獲得。<br> </span><br><br><span class=\"Title\">【モルダブルプリズム】について</span></span><br>【モルダブルプリズム】は最大6発。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">トワイライト・タンゴ</span>状態では、【モルダブルプリズム】を獲得できない。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>発動時、【モルダブルプリズム】を3発獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>発動時、【モルダブルプリズム】を3発獲得。<br>空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">挨拶の一礼</span>発動時、【モルダブルプリズム】を3発獲得。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">冬のアリア</span>発動時、【モルダブルプリズム】を3発獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">バイオレンス・ロマン</span>発動時、【モルダブルプリズム】を3発獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功時、【モルダブルプリズム】を3発獲得。</div>",
+      "name": "共鳴回路: アート・オデッセイ"
+    },
+    "introAttacks": {
+      "description": "<div>目標に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 冬のアリア"
+    },
+    "liberationAttacks": {
+      "description": "<div>範囲内の目標に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える他、命中した目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">解離</span>効果を付与し、<span style=\"color:#ffd12f;\" class=\"font-bold\">トワイライト・タンゴ</span>状態に入る。このダメージは共鳴スキルダメージと見なされる。<br>低空で発動可能。<br> </span><br><br><span class=\"Title\">解離</span></span><br>カルロッタが<span style=\"color:#ffd12f;\" class=\"font-bold\">解離</span>効果の付いた目標に与えるダメージは、その防御力の18%を無視する。<br> </span><br><br><span class=\"Title\">トワイライト・タンゴ</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">トワイライト・タンゴ</span>状態で<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>を押すと、<span style=\"color:#ffd12f;\" class=\"font-bold\">デス・ネル</span>を発動する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">デス・ネル</span>を発動するたびに、【メタベクトル】を1Pt獲得する。<br>【メタベクトル】が4Ptに達する場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>を押すと、<span style=\"color:#ffd12f;\" class=\"font-bold\">フェータル・フィナーレ</span>を発動する。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">トワイライト・タンゴ</span>状態を開始・解除すると、サブスタンスがすべて消費される。<span style=\"color:#ffd12f;\" class=\"font-bold\">トワイライト・タンゴ</span>状態では、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">必要な仕置き</span>、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">制約戦術</span>と重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">イミネントオブリビオン</span>を発動できない。<br> </span><br><br><span class=\"Title\">デス・ネル</span></span><br>カルロッタはマスケット銃で射撃し、プリズムを4枚召喚して目標に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">デス・ネル</span>を発動するたびに、カルロッタは入力した方向に一定距離移動できる。<br> </span><br><br><span class=\"Title\">フェータル・フィナーレ</span></span><br>範囲内の目標に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">フェータル・フィナーレ</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">トワイライト・タンゴ</span>状態が解除される。</div>",
+      "name": "共鳴解放: ニューウェーブ・イーラ"
+    },
+    "outroAttacks": {
+      "description": "<div>カルロッタの攻撃力の794.2%の<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</div>",
+      "name": "終奏スキル: クロージング・リマーク"
+    },
+    "skillAttacks": {
+      "description": "<div><span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、命中した目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">遊色</span>効果を付与する。発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">燦然たる意志</span>を発動する。<br> </span><br><br><span class=\"Title\">遊色</span></span><br>遊色効果の付いた目標は1.5秒間行動不能となる。<br> </span><br><br><span class=\"Title\">燦然たる意志</span></span><br>カルロッタはすべての【モルダブルプリズム】を消費して目標に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br>他のキャラに切替、または一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">燦然たる意志</span>を発動しなかった場合、スキルクールタイムに入る。</div>",
+      "name": "共鳴スキル: バイオレンス・ロマン"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・拳銃"
+    }
+  }
+}

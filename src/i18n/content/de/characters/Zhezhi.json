@@ -1,0 +1,70 @@
+{
+  "attacks": {
+    "CreationsZenithDMG": "Gipfel der Schöpfung-Schaden",
+    "InklitSpiritDMG": "Tintengeist-Schaden",
+    "NormalAttackDodgeCounterDMG": "Ausweichangriff-SCH",
+    "NormalAttackStage1DMG": "SCH der Phase 1",
+    "NormalAttackStage2DMG": "SCH der Phase 2",
+    "NormalAttackStage3DMG": "SCH Phase 3",
+    "StrokeOfGeniusDMG": "Geniestreich-Schaden"
+  },
+  "buffs": {
+    "InherentSkillCalligraphersTouch": {
+      "details": "<div>Beim Ausführen des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Geniestreich</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Gipfel der Schöpfung</span> wird der ANG um 6% für 27 Sek. erhöht. Dies kann bis zu 3-mal gestapelt werden.</div>",
+      "name": "Angeborener Skill: Kalligraphieberührung"
+    }
+  },
+  "chains": {
+    "SequenceNode1BrushworkFinish": {
+      "details": "<div>Bei der Anwendung des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Gipfel der Schöpfung</span>, werden 15 Resonanzenergien wiederhergestellt und die eigene Krit. Rate um 10% für 27 Sek. erhöht.</div>",
+      "name": "Pinselstrichabschluss"
+    },
+    "SequenceNode3ReflectionsGrace": {
+      "details": "<div>Bei der Anwendung des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestation</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Geniestreich</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Gipfel der Schöpfung</span>, erhöht sich der ANG um 15% für 27 Sek.. Bis zu 3 Mal stapelbar.</div>",
+      "name": "Reflexionsgnade"
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>Bei der Anwendung der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Lebende Leinwand</span>, erhöht sich der ANG der Resonatoren im Team um 20% für 30 Sek.</div>",
+      "name": "Farbspektrum"
+    },
+    "SequenceNode5CompositionsClue": {
+      "details": "<div>Für alle 3 <span style=\"color:#ffd12f;\" class=\"font-bold\">Tintengeister</span>, die durch die Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Lebende Leinwand</span> beschworen werden, wird 1 zusätzlicher <span style=\"color:#ffd12f;\" class=\"font-bold\">Tintengeist</span> beschworen, um einen Koordinierten Angriff auszuführen, der 140% des Tintengeistschadens verursacht. Dieser Schaden gilt als Standardangriffsschaden und löst den Effekt von Tintengeist-Beschwörung nicht aus.</div>",
+      "name": "Zusammensetzungshinweis"
+    },
+    "SequenceNode6InfiniteLegacy": {
+      "details": "<div>Beim Ausführen des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Geniestreich</span> oder des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Gipfel der Schöpfung</span> wird ein zusätzlicher <span style=\"color:#ffd12f;\" class=\"font-bold\">Elfenbeinherold</span> beschworen, um 120% des Schadens von <span style=\"color:#ffd12f;\" class=\"font-bold\">Geniestreich</span> zu verursachen, der als Standardangriffsschaden gilt.</div>",
+      "name": "Unendliches Vermächtnis"
+    }
+  },
+  "name": "Zhezhi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Führe bis zu 3 aufeinanderfolgende Angriffe aus und verursache <span style=\"color:#a2fbfc;\">Glacio-Schaden</span>.</span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Verbrauche Ausdauer, um einen Angriff auszuführen und <span style=\"color:#a2fbfc;\">Glacio-Schaden</span> zu verursachen. Schwerer Angriff unterbricht die Standardangriffsserie nicht.</span><br><br><span class=\"Title\">Luftangriff</span></span><br>Verbrauche Ausdauer, um bis zu 2 aufeinanderfolgende Angriffe in der Luft auszuführen und <span style=\"color:#a2fbfc;\">Glacio-Schaden</span> zu verursachen.</span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Benutze <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span> und verursache <span style=\"color:#a2fbfc;\">Glacio-Schaden</span>.</div>",
+      "name": "Normaler Angriff: Dimmbürste"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Phantasmatischer Abdruck</span></span><br>Beim Einsatz von Zhezhis Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestation</span> oder dem Schweren Angriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Beschwörung</span> werden <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantasmatische Abdrücke</span> auf Kosten von „Afflatus“ beschworen.<br>Es gibt insgesamt 3 Arten von <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantasmatischen Abdrücken</span>:<span style=\"color:#ffd12f;\" class=\"font-bold\">Phantasmatischer Abdruck: Links</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantasmatischer Abdruck: Mitte</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantasmatischer Abdruck: Rechts</span>. Jede Art kann gleichzeitig nur 1 existieren und dauert für 15 Sek..</span><br><br><span class=\"Title\">Schwerer Angriff: Beschwörung</span></span><br>Die 5 nachfolgenden Aktionen verbrauchen Ausdauer, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Beschwörung</span> auszuführen und das Ziel anzugreifen, was <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht.<br>-nach <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff III</span> die <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriffstaste</span> gedrückt halten;<br>-nach dem Ausführen des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestation</span> auf den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> tippen;<br>-nach dem Ausführen des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Geniestreich</span> oder des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Gipfel der Schöpfung</span> den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt halten ;<br>-den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt halten, während du in der Luft bist; oder<br>-nach einem erfolgreichen Ausweichen den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt halten.<br>Wenn Zhezhi mindestens 30 „Afflatus“ hat, verbraucht sie beim Ausführen vom Schweren Angriff: Beschwörung 30 „Afflatus“, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantasmatischer Abdruck: Mitte</span> zu beschwören</span><br><br><span class=\"Title\">Resonanzskill: Geniestreich</span></span><br>Wenn ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantasmatischer Abdruck</span> in der Nähe ist, wird der Resonanzskill durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Geniestreich</span> ersetzt. Wenn diese ausgeführt wird, wird Zhezhi:<br>-zur Position des <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantasmatischen Abdrucks</span> teleportieren, ihn entfernen und einen Elfenbeinherold beschwören, um das Ziel anzugreifen, was <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht und als Standardangriffsschaden gilt. Die Ausweichchance wird zurückgesetzt, wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Ziel-Phantasmatischer Abdruck</span> in der Luft ist.<br>-Erhalte 1 Stapel von „Malerfreude“, der für 8 Sek. anhält und bis zu 2 Mal stapelbar.</span><br><br><span class=\"Title\">Resonanzskill: Gipfel der Schöpfung</span></span><br>Wenn ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantasmatischer Abdruck</span> in der Nähe ist und es 2 Stapel von „Malerfreude“ gibt, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Geniestreich</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Gipfel der Schöpfung</span> ersetzt, der auch in der Luft ausgeführt werden kann. Wenn er ausgeführt wird, werden alle Stapel „Malerfreude“ entfernt und Zhezhi wird:<br>-zur Position des <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantasmatischen Abdrucks</span> teleportieren, ihn entfernen und einen Elfenbeinherold beschwören, um das Ziel anzugreifen, was höheren <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht und als Standardangriffsschaden gilt. Erhöht dabei Zhezhis Standardangriffsschadensmultiplikator für 27 Sek. um 18%. Die Ausweichchance wird zurückgesetzt, wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Ziel-Phantasmatischer Abdruck</span> in der Luft ist.</span><br><br><span class=\"Title\">„Afflatus“</span></span><br>Zhezhi kann bis zu 90 „Afflatus“ angesammelt werden.<br>Standardangriffe gewähren „Afflatus“, wenn sie Schaden verursachen.<br>Das Ausführen der Outro-Skills gewährt „Afflatus“.</div>",
+      "name": "Kraftkreislauf: Tusche und Tinte"
+    },
+    "introAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>.</div>",
+      "name": "Intro-Skill: Strahlende Ruine"
+    },
+    "liberationAttacks": {
+      "description": "<div>Zhezhi beschwört <span style=\"color:#ffd12f;\" class=\"font-bold\">Tintengeister</span> zur Unterstützung.<br>Kann in der Luft  ausgelöst werden.<br> </span><br><br><span class=\"Title\">Tintengeist</span></span><br>Wenn der aktive Resonator im Team Schaden verursacht, wird ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Tintengeist</span> beschworen, um einen koordinierten Angriff auszuführen, der <span style=\"color:#a2fbfc;\">Glacio-Schaden</span> verursacht, der als Standardangriff-SCH gilt.<br>- 3 Sek. nachdem der Schaden verursacht wurde, kann jede Sekunde 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Tintengeist</span> beschworen werden.<br>- Dieser Effekt kann 1 Mal pro Sekunde ausgelöst werden. Von Tintengeistern verursachter Schaden löst diesen Effekt nicht aus.<br>- Bis zu 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Tintengeister</span> können pro Sekunde beschworen werden, und insgesamt bis zu 21.<br>- Dieser Effekt dauert 30 Sek. an, oder bis die maximalen <span style=\"color:#ffd12f;\" class=\"font-bold\">Tintengeister</span> beschworen sind.</div>",
+      "name": "Resonanzbefreiung: Lebende Leinwand"
+    },
+    "outroAttacks": {
+      "description": "<div>Erhöht den Glacio-SCH des als Nächstes eingewechselten Resonators um 20% und den Resonanzskill-SCH um 25%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>",
+      "name": "Outro-Skill: Schnitzen und Zeichnen"
+    },
+    "skillAttacks": {
+      "description": "<div>Verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>. Wenn Zhezhi mehr als 60 „Afflatus“ besitzt, werden 60 „Afflatus“ verbraucht, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantasmatischer Abdruck: Links</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantasmatischer Abdruck: Rechts</span> zu beschwören.  <br>· Kurzes Drücken auf dem Boden: Die Phantasmatischen Abdrücke werden auf dem Boden beschworen.  <br>· Kurzes Drücken in der Luft / Langes Drücken auf dem Boden: Die Phantasmatischen Abdrücke werden in der Luft beschworen.</div>",
+      "name": "Resonanzskill: Manifestation"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Gleichrichter"
+    }
+  }
+}

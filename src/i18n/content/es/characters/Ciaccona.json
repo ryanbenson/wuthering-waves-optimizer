@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "AimedShotDMG": "Daño apuntado",
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "FullyChargedAimedShotDMG": "Daño apuntado a máxima carga",
+    "HeavyAttackDMG": "Daño de ATQ cargado",
+    "ImprovisedSymphonicPoemSkillDMG": "Daño de Poema sinfónico improvisado",
+    "MidairAttackStage1DMG": "Daño del 1.º ATQ aéreo",
+    "MidairAttackStage2DMG": "Daño del 2.º ATQ aéreo",
+    "QuadrupleDownbeatDMG": "Daño de Tiempo fuerte cuádruple",
+    "Stage1DMG": "Daño de 1.ª etapa",
+    "Stage2DMG": "Daño de 2.ª etapa",
+    "Stage3DMG": "Daño de 3.ª etapa",
+    "Stage4DMG": "Daño de 4.ª etapa",
+    "SymphonicPoemTonicDMG": "Daño de Poema sinfónico: Tónica"
+  },
+  "buffs": {
+    "InherentSkillInterludeTune": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Triple cadenza de la cantante</span>, Ciaccona obtiene un escudo equivalente al 100% de sus PS máximos durante 4 s. El escudo no puede transferirse al personaje entrante.</div>",
+      "name": "Habilidad inherente: Melodía de interludio"
+    },
+    "InherentSkillWindsofRinascita": {
+      "details": "<div>Aumenta el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Tiempo fuerte cuádruple</span> en un 30%.</div>",
+      "name": "Habilidad inherente: Vientos de Rinascita"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhereWindSings": {
+      "details": "<div>Ciaccona se vuelve inmune a interrupciones durante 3 s al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Allegro armónico</span>. Al realizar un Ataque básico, el ATQ de Ciaccona aumenta en un 35% durante 10 s.</div>",
+      "name": "Donde canta el viento"
+    },
+    "SequenceNode2SongoftheFourSeasons": {
+      "details": "<div>Durante la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Triple cadenza de la cantante</span>, la Bonif. de Daño Aero de los personajes del equipo aumenta un 40%.</div>",
+      "name": "Canción de las cuatro estaciones"
+    },
+    "SequenceNode3StarlitImprov": {
+      "details": "<div>Al realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span>, Ciaccona obtiene 1 segmento adicional de Esencia musical y se habilita un uso extra de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Allegro armónico</span>.</div>",
+      "name": "Improvisación bajo las estrellas"
+    },
+    "SequenceNode4ToccataandFugue": {
+      "details": "<div>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Tiempo fuerte cuádruple</span> y el daño de Liberación de resonancia de Ciaccona ignoran un 45% de la DEF de los objetivos.</div>",
+      "name": "Toccata y fuga"
+    },
+    "SequenceNode5EternalIdylltoLastingSummer": {
+      "details": "<div>La Bonif. de daño de Liberación de resonancia de Ciaccona aumenta un 40%.<br>Durante el efecto de Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Triple cadenza de la cantante</span>, los personajes cercanos reciben un 30% menos de daño.</div>",
+      "name": "Idilio para un verano eterno"
+    },
+    "SequenceNode6UnendingCadence": {
+      "details": "<div>Cuando Ciaccona o su <span style=\"color:#ffd12f;\" class=\"font-bold\">Clon de sombra</span> entra en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Concierto en solitario</span>, inflige un 220% de <span style=\"color:#c7ffed\";>Daño Aero</span> a los objetivos cercanos, considerado daño de Liberación de resonancia.</div>",
+      "name": "Cadencia sin fin"
+    }
+  },
+  "name": "Ciaccona",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\"> Ataque básico</span></span><br>Realiza hasta 4 ataques consecutivos que infligen <span style=\"color:#c7ffed\";>Daño Aero</span>. El 4.º Ataque básico aplica 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión eólica</span> al objetivo golpeado.<br>· Si la evasión interrumpe los primeros 3 Ataques básicos, pulsa Ataque básico dentro de un tiempo determinado para reanudar desde la etapa correspondiente.<br>· Tras el 4.º Ataque básico, Ciaccona entra en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Concierto en solitario</span>. Si este ataque o <span style=\"color:#ffd12f;\" class=\"font-bold\">dicho estado</span> se interrumpen, se genera un <span style=\"color:#ffd12f;\" class=\"font-bold\">Clon de sombra</span>.<br><br><span class=\"Title\">Concierto en solitario</span></span><br> <br>Cuando Ciaccona o su clon de sombra entra en el estado Concierto en solitario, la Bonif. de Daño Aero de todos los aliados cercanos aumenta un 24%. Este efecto no se acumula.<br><br><span class=\"Title\">Clon de sombra</span></span><br>Máximo 2 clones de sombra en el campo.<br>Si el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span> se interrumpe, el clon de sombra lo ejecutará en lugar de Ciaccona y entrará en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Concierto en solitario</span>.<br>Si el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Concierto en solitario</span> se interrumpe, el clon de sombra lo activará en lugar de Ciaccona.<br>Salvo en los dos casos anteriores, el clon de sombra generado por la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> solo ejecutará el ataque sin entrar en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Concierto en solitario</span>.<br><br><span class=\"Title\">Ataque cargado</span></span><br>Consume resistencia y salta al aire para atacar al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br><br><span class=\"Title\">Ataque apuntado</span></span><br>Pulsa Apuntar para activar el apuntado y realizar un disparo.<br>Tras cargar, dispara al objetivo e inflige <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado <span style=\"color:#ffd12f;\" class=\"font-bold\">daño de Ataque cargado</span>.<br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar hasta 2 ataques que infligen <span style=\"color:#c7ffed\";>Daño Aero</span>. <br>Pulsa Ataque básico después del 2.º Ataque aéreo dentro de un tiempo determinado para realizar el 4.º Ataque básico. <br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Tras una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión exitosa</span>, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> dentro de un tiempo determinado para atacar al objetivo e infligir <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Ataque normal: Melodía en cuatro tiempos"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque cargado: Tiempo fuerte cuádruple</span></span><br>Cuando Ciaccona acumula 3 segmentos de Esencia musical, su Ataque cargado se convierte en <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Tiempo fuerte cuádruple</span>.<br>Dispara <span style=\"color:#ffd12f;\" class=\"font-bold\">Notas de tiempo fuerte</span> hacia el frente, consume toda la Esencia musical, inflige <span style=\"color:#c7ffed\";>Daño Aero</span>, aplica 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión eólica</span> al objetivo golpeado y atrae continuamente a los objetivos cercanos.<br>El <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Tiempo fuerte cuádruple</span> puede lanzarse a baja altura.<br><br><span class=\"Title\">Esencia musical</span></span><br>Máximo 3 segmentos.<br>Se obtiene 1 segmento al lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span> o la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>.</div>",
+      "name": "Circuito del Forte: Sinfonía de viento y verso"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo para infligir <span style=\"color:#c7ffed\";>Daño Aero</span> y aplicar 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión eólica</span> al objetivo.<br>Pulsa Ataque básico poco después para realizar el 3.º Ataque básico.</div>",
+      "name": "Habilidad Intro: Trovadora con el viento"
+    },
+    "liberationAttacks": {
+      "description": "<div>Ciaccona y su <span style=\"color:#ffd12f;\" class=\"font-bold\">Clon de sombra</span> interpretan juntas un <span style=\"color:#ffd12f;\" class=\"font-bold\">poema sinfónico improvisado</span>, infligen <span style=\"color:#c7ffed\";>Daño Aero</span> una vez a los objetivos cercanos y entran en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Recital</span>.<br><br><span class=\"Title\">Recital</span></span><br>  <br>Durante el Recital, pulsa el botón verde o amarillo cuando la onda sonora coincida con el indicador circular para generar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Poema sinfónico: Tónica</span> del color correspondiente y restaurar una cierta cantidad de Energía de Concierto.  <br>· Cambiar a otro personaje no termina el Recital. Se genera automáticamente un <span style=\"color:#ffd12f;\" class=\"font-bold\">Poema sinfónico: Tónica</span> del mismo color que la última Tónica creada antes del cambio. <span style=\"color:#ffd12f;\" class=\"font-bold\">Si no se realiza ninguna interacción</span>, se generará por defecto una Tónica verde.<br>· Durante el Recital, Ciaccona es inmune a las interrupciones y recibe un 50% menos de daño.<br>· El Recital finaliza al volver a pulsar la Liberación de resonancia o al cambiar de nuevo a Ciaccona.<br>· Durante el Recital, el <span style=\"color:#ffd12f;\" class=\"font-bold\">Clon de sombra</span> puede activar el efecto de Bonif. de Daño Aero del <span style=\"color:#ffd12f;\" class=\"font-bold\">Concierto en solitario</span>.<br><br><span class=\"Title\">Poema sinfónico: Tónica</span></span><br>Tónica verde: Inflige <span style=\"color:#c7ffed\";>Daño Aero</span> a los objetivos cercanos y aplica 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión eólica</span> al objetivo golpeado.<br>Tónica amarilla: Inflige <span style=\"color:#c7ffed\";>Daño Aero</span> a los objetivos cercanos y aplica 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> al objetivo golpeado.</div>",
+      "name": "Liberación de resonancia: Triple cadenza de la cantante"
+    },
+    "outroAttacks": {
+      "description": "<div>Se amplifica en un 100% el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión eólica</span> infligido a los objetivos cercanos al personaje activo durante 30 s.</div>",
+      "name": "Habilidad Outro: Armonía del viento"
+    },
+    "skillAttacks": {
+      "description": "<div>Se desplaza una cierta distancia, inflige <span style=\"color:#c7ffed\";>Daño Aero</span> y aplica 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión eólica</span> al objetivo golpeado.<br>Pulsa Ataque básico poco después para realizar el 2.º Ataque básico.<br>· Cuando la Habilidad de resonancia de Ciaccona interrumpe un Ataque básico, cargado, aéreo o el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Concierto en solitario</span>, se genera un <span style=\"color:#ffd12f;\" class=\"font-bold\">Clon de sombra</span>.<br>· La Habilidad de resonancia de Ciaccona puede lanzarse en el aire.</div>",
+      "name": "Habilidad de resonancia: Allegro armónico"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Pistolas"
+    }
+  }
+}

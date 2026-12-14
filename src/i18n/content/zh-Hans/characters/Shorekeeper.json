@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "DeductionDMG": "演绎伤害",
+    "DimStarButterflyDMG": "黯星·蝶伤害",
+    "DiscernmentDMG": "洞悉伤害",
+    "DiscernmentHealing": "洞悉治疗量",
+    "EnlightenmentDMG": "启迪伤害",
+    "EnlightenmentHealing": "启迪治疗量",
+    "FlareStarButterflyDMG": "耀星·蝶伤害",
+    "OriginCalculusHeavyAttackDMG": "重击伤害",
+    "OriginCalculusPlungingAttackDMG": "下落攻击伤害",
+    "OriginCalculusStage1DMG": "普攻第一段伤害",
+    "OriginCalculusStage2DMG": "普攻第二段伤害",
+    "OriginCalculusStage3DMG": "普攻第三段伤害",
+    "OriginCalculusStage4DMG": "普攻第四段伤害",
+    "TransmutationDMG": "衍变伤害"
+  },
+  "buffs": {
+    "InherentSkillLifeEntwined": {
+      "details": "<div>队伍中有守岸人自身以外的角色受到致死伤害时，此次伤害不会使该角色倒下并获得守岸人当前50%生命值，守岸人扣除等量生命值。守岸人最少保留1点生命值，该效果每10分钟可触发1次。</div>",
+      "name": "固有技能: 死生流溢"
+    },
+    "InherentSkillSelfGravitation": {
+      "details": "<div>队伍中登场角色处于<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>生效范围内时，守岸人共鸣效率提升10%，若漂泊者处于同一编队中，漂泊者共鸣效率提升10%。</div>",
+      "name": "固有技能: 自我引力"
+    }
+  },
+  "chains": {
+    "SequenceNode1UnspokenConjecture": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">终末回环</span>展开的<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>获得加强：<br>·治疗和增益效果生效范围增加150%。<br>·持续时间增加10秒。<br>·施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">洞悉</span>后不再结束<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>。</div>",
+      "name": "不语者假想"
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">浅析星域</span>新增额外效果：附近队伍中的角色攻击提升40%。</div>",
+      "name": "夜幕的赠予与拒绝"
+    },
+    "SequenceNode3InfinityAwaitsMe": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">终末回环</span>时，守岸人额外回复20点协奏能量，每25秒可触发1次。</div>",
+      "name": "无限正将我等待"
+    },
+    "SequenceNode4OverflowingQuietude": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">混沌理论</span>时，治疗效果加成提升70%。</div>",
+      "name": "万物寂静满溢"
+    },
+    "SequenceNode5EchoesinSilence": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第三段</span>牵引范围增加50%，共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">演绎</span>牵引范围增加30%。</div>",
+      "name": "来自缄默的回声"
+    },
+    "SequenceNode6TotheNewWorldThusProved": {
+      "details": "<div>变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">洞悉</span>伤害倍率提升42%。施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">洞悉</span>时，守岸人的暴击伤害提升500%。</div>",
+      "name": "我所驶向的新世界"
+    }
+  },
+  "name": "守岸人",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。攻击命中目标时生成<span style=\"color:#ffd12f;\" class=\"font-bold\">坍缩核</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>持续消耗耐力，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">解限状态</span>，在该状态下：<br>·每1秒积蓄1段<span style=\"color:#ffd12f;\" class=\"font-bold\">演算数据</span>。<br>·可以自动采集一定范围内的植物类采集物。<br>·耐力不足或通过点按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>等方式结束<span style=\"color:#ffd12f;\" class=\"font-bold\">解限状态</span>时，对目标造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，同时已积累的每1段<span style=\"color:#ffd12f;\" class=\"font-bold\">演算数据</span>转化为1段【实论数据】并生成1枚<span style=\"color:#ffd12f;\" class=\"font-bold\">坍缩核</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击。攻击命中目标时生成1枚<span style=\"color:#ffd12f;\" class=\"font-bold\">坍缩核</span>。一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功闪避后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。</div>",
+      "name": "常态攻击: 真源构演"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">耀星·蝶</span></span><br>常态攻击命中目标时，生成<span style=\"color:#ffd12f;\" class=\"font-bold\">坍缩核</span>悬浮在空中，并在6秒后演化为<span style=\"color:#ffd12f;\" class=\"font-bold\">耀星·蝶</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">耀星·蝶</span>将自动追踪目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。若场上<span style=\"color:#ffd12f;\" class=\"font-bold\">坍缩核</span>的数量已达到5枚，守岸人下一次<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>会催生<span style=\"color:#ffd12f;\" class=\"font-bold\">坍缩核</span>，使之提前演化为<span style=\"color:#ffd12f;\" class=\"font-bold\">耀星·蝶</span>。<br> </span><br><br><span class=\"Title\">演绎</span></span><br>持有5段【实论数据】时，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>将消耗所有【实论数据】，牵引周围的目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，并使所有<span style=\"color:#ffd12f;\" class=\"font-bold\">坍缩核</span>立即演化为<span style=\"color:#ffd12f;\" class=\"font-bold\">耀星·蝶</span>。<br> </span><br><br><span class=\"Title\">衍变</span></span><br>持有5段【实论数据】时，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>将消耗所有【实论数据】，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，并使所有<span style=\"color:#ffd12f;\" class=\"font-bold\">坍缩核</span>立即演化为<span style=\"color:#ffd12f;\" class=\"font-bold\">耀星·蝶</span>。一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。<br> </span><br><br><span class=\"Title\">实论数据获取规则</span></span><br>【实论数据】上限5段。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第1段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>命中目标时，获得1段【实论数据】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>命中目标时，获得2段【实论数据】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>命中目标时，获得1段【实论数据】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>命中目标时，获得1段【实论数据】。</div>",
+      "name": "共鸣回路: 群星漫响"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">启迪</span></span><br>守岸人出现，回复附近队伍中所有角色的生命值，并召唤5只<span style=\"color:#ffd12f;\" class=\"font-bold\">黯星·蝶</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">黯星·蝶</span>将自动追踪目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，此次伤害为共鸣技能伤害。<br> </span><br><br><span class=\"Title\">洞悉</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>持续期间，守岸人的变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">启迪</span>替换为变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">洞悉</span>。施放时对应星域状态结束，回复附近队伍中所有角色的生命值，并攻击目标造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。此次伤害为共鸣解放伤害，并且必定暴击。同一个<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>中仅可触发1次变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">洞悉</span>。</div>",
+      "name": "变奏技能: 故此证明"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">浅析星域</span></span><br>展开<span style=\"color:#ffd12f;\" class=\"font-bold\">浅析星域</span>，持续为处于<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>生效范围内的附近队伍中登场角色回复生命值，每3秒可触发1次。<br> </span><br><br><span class=\"Title\">深潜星域</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">浅析星域</span>持续期间，当附近队伍中的角色使用<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>时，将进入<span style=\"color:#ffd12f;\" class=\"font-bold\">深潜星域</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">深潜星域</span>生效范围内附近队伍中所有角色暴击提升：守岸人自身每0.2%共鸣效率计算为0.01%暴击提升，上限12.5%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">深潜星域</span>继承<span style=\"color:#ffd12f;\" class=\"font-bold\">浅析星域</span>的所有效果。<br> </span><br><br><span class=\"Title\">解限星域</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">深潜星域</span>持续期间，当附近队伍中的角色使用<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>时，将进入<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>生效范围内附近队伍中所有角色暴击伤害提升：守岸人自身每0.1%共鸣效率计算为0.01%暴击伤害提升，上限25%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>继承<span style=\"color:#ffd12f;\" class=\"font-bold\">浅析星域</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">深潜星域</span>的所有效果。</div>",
+      "name": "共鸣解放: 终末回环"
+    },
+    "outroAttacks": {
+      "description": "<div>守岸人召唤一只<span style=\"color:#ffd12f;\" class=\"font-bold\">耀星·蝶</span>和一只<span style=\"color:#ffd12f;\" class=\"font-bold\">黯星·蝶</span>环绕队伍中登场角色，最多存在30秒，并获得以下效果：<br>·若队伍中登场角色处于受击或被击飞状态中，点按<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>将脱离受击状态或被击飞状态，并视为闪避成功，若处于低空，则会回到地面。该效果最多可触发5次。<br>·队伍中的角色全伤害加深15%。</div>",
+      "name": "延奏技能: 双联合相"
+    },
+    "skillAttacks": {
+      "description": "<div>回复附近队伍中所有角色的生命值，并召唤5只<span style=\"color:#ffd12f;\" class=\"font-bold\">黯星·蝶</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">黯星·蝶</span>将自动追踪目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。<br>可在空中施放。</div>",
+      "name": "共鸣技能: 混沌理论"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·音感仪"
+    }
+  }
+}

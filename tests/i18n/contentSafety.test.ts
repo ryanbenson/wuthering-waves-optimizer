@@ -1,0 +1,115 @@
+// @vitest-environment jsdom
+import fs from "node:fs";
+import path from "node:path";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { createPinia, setActivePinia } from "pinia";
+import { effectScope } from "vue";
+import { buildCharacterCalculationContext, type TeamEnemyConfig } from "../../src/calculator/buildCharacterContext";
+import { resolveRotationActionToAttackData } from "../../src/calculator/resolveRotationAction";
+import { calcDamages } from "../../src/calculator/attacks";
+import { useSettingsStore } from "../../src/stores/settings";
+import { useCharacterStore } from "../../src/stores/character";
+import { useContentLanguageSync } from "../../src/composables/useContentLanguage";
+import { CONTENT_LANGUAGES, contentLanguage, setContentLanguage } from "../../src/i18n/contentLanguage";
+import { getExportData } from "../../src/utils/settingsBackup";
+import { CONTENT_LANGUAGE_LAB } from "../../src/utils/labs";
+import {
+  localEchoKeys,
+  localEnemyNames,
+  localSetKeys,
+  localWeaponKeys,
+} from "../../cli/commands/backfillText";
+
+const root = path.resolve(__dirname, "../..");
+const contentDir = path.join(root, "src/i18n/content");
+const OTHER_LANGUAGES = CONTENT_LANGUAGES.map((l) => l.code).filter((code) => code !== "en");
+
+afterEach(async () => {
+  await setContentLanguage("en");
+  localStorage.clear();
+});
+
+describe("generated game text (#783)", () => {
+  const characterKeys = new Set(
+    fs.readdirSync(path.join(root, "src/characters"), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name),
+  );
+  const appKeys: Record<string, Set<string>> = {
+    characters: characterKeys,
+    weapons: localWeaponKeys(),
+    echoes: localEchoKeys(),
+    sets: localSetKeys(),
+    enemies: new Set(localEnemyNames().keys()),
+  };
+
+  it.each(OTHER_LANGUAGES)("%s: every name belongs to something the app has, and none is blank", (lang) => {
+    const names = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "names.json"), "utf8")) as Record<string, Record<string, string>>;
+    expect(Object.keys(names).sort()).toEqual(["characters", "echoes", "enemies", "sets", "weapons"]);
+    for (const [area, entries] of Object.entries(names)) {
+      for (const [key, name] of Object.entries(entries)) {
+        expect(appKeys[area]!.has(key), `${lang} ${area}.${key}`).toBe(true);
+        expect(name.trim(), `${lang} ${area}.${key}`).not.toBe("");
+      }
+    }
+  });
+
+  it.each(OTHER_LANGUAGES)("%s: kit files are only for character folders", (lang) => {
+    for (const file of fs.readdirSync(path.join(contentDir, lang, "characters"))) {
+      expect(characterKeys.has(path.basename(file, ".json")), file).toBe(true);
+    }
+  });
+
+  it("stays out of the calculator and the workers, which use keys only", () => {
+    const files = fs.globSync("src/{calculator,workers}/**/*.ts", { cwd: root });
+    expect(files.length).toBeGreaterThan(10);
+    for (const file of files) {
+      expect(fs.readFileSync(path.join(root, file), "utf8"), file).not.toMatch(/i18n\//);
+    }
+  });
+});
+
+describe("switching language never touches saved data (#783)", () => {
+  it("leaves builds and the export identical", async () => {
+    setActivePinia(createPinia());
+    localStorage.setItem("character", JSON.stringify({ characters: { Carlotta: { weapon: "TheLastDance", level: "90" } } }));
+    localStorage.setItem("inventory", JSON.stringify({ echoes: [{ echoId: "e1", echo: "SentryConstruct" }] }));
+    localStorage.setItem("teamRotations", JSON.stringify({ rotations: [] }));
+    const characterStore = useCharacterStore();
+    const before = { export: JSON.stringify(getExportData()), state: JSON.stringify(characterStore.$state) };
+
+    const settings = useSettingsStore();
+    const scope = effectScope();
+    scope.run(() => useContentLanguageSync(() => ["ja"]));
+    settings.upsertLab({ [CONTENT_LANGUAGE_LAB]: { isEnabled: true } });
+    for (const lang of OTHER_LANGUAGES) {
+      settings.addToConfig({ language: lang });
+      await vi.waitFor(() => expect(contentLanguage()).toBe(lang));
+      expect(JSON.stringify(getExportData())).toBe(before.export);
+      expect(JSON.stringify(characterStore.$state)).toBe(before.state);
+    }
+    scope.stop();
+  });
+});
+
+describe("damage is the same in every language (#783)", () => {
+  const enemy: TeamEnemyConfig = { enemyLevel: 90, enemyResist: 0.1, enemyType: "Calamity" };
+
+  async function carlottaSkill() {
+    const built = await buildCharacterCalculationContext("Carlotta", { Carlotta: { weapon: "TheLastDance" } }, enemy);
+    const attack = resolveRotationActionToAttackData(
+      { id: "a1", order: 0, count: 1, type: "skill", key: "ChromaticSplendorDMG" },
+      built.chosenChar,
+      built.characterLevel,
+    );
+    built.context.rotationsList = [{ id: "r1", name: "r1", duration: 10, order: 0, attacks: [attack] }];
+    return calcDamages(built.context).rotations[0].attacks[0].damage;
+  }
+
+  it("gives identical numbers with any language showing", async () => {
+    const english = JSON.stringify(await carlottaSkill());
+    expect(english).toMatch(/\d/);
+    for (const lang of OTHER_LANGUAGES) {
+      await setContentLanguage(lang);
+      expect(JSON.stringify(await carlottaSkill()), lang).toBe(english);
+    }
+  });
+});

@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "DeductionDMG": "Dégâts d'Illation",
+    "DimStarButterflyDMG": "Dégâts Papillon d'étoile",
+    "DiscernmentDMG": "Dégâts du Discernement",
+    "DiscernmentHealing": "Soins du Discernement",
+    "EnlightenmentDMG": "Dégâts d'Éveil",
+    "EnlightenmentHealing": "Soins d'Éveil",
+    "FlareStarButterflyDMG": "Dégâts de Papillon d'étoile éclatante",
+    "OriginCalculusHeavyAttackDMG": "Dégâts Attaque lourde",
+    "OriginCalculusPlungingAttackDMG": "Dégâts Attaque plongeante",
+    "OriginCalculusStage1DMG": "Dégâts I",
+    "OriginCalculusStage2DMG": "Dégâts II",
+    "OriginCalculusStage3DMG": "Dégâts III",
+    "OriginCalculusStage4DMG": "Dégâts IV",
+    "TransmutationDMG": "Dégâts de Transmutation"
+  },
+  "buffs": {
+    "InherentSkillLifeEntwined": {
+      "details": "<div>Lorsqu'un autre membre de l'équipe subit des dégâts mortels, il ne sera pas vaincu mais recevra 50% de PV de Gardienne du littoral, qui perdra la même quantité de PV en réservant au moins 1 point de PV. Cet effet peut être déclenché une fois toutes les 10 minutes.</div>",
+      "name": "Compétence essentielle: Cycle de vie"
+    },
+    "InherentSkillSelfGravitation": {
+      "details": "<div>Quand un personnage actif de l'équipe est à l'intérieur de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Sphère d'étoiles</span>, l'efficacité de récupérer l'Énergie résonatrice de Gardienne du littoral augmente de 10%. Si ce personnage est Nomade, son efficacité de récupérer l'Énergie résonatrice est augmentée de 10%.</div>",
+      "name": "Compétence essentielle: Auto gravitation"
+    }
+  },
+  "chains": {
+    "SequenceNode1UnspokenConjecture": {
+      "details": "<div>La <span style=\"color:#ffd12f;\" class=\"font-bold\">Sphère d'étoiles</span> créée par la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Fin de la boucle </span> » est renforcée. <br>- La portée de soin et celle de buff s'étendent de 150%. <br>- L'effet dure plus de 10 secondes. <br>- Le lancement de la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Discernement</span> » ne termine plus la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Sphère d'étoiles</span> ».</div>",
+      "name": "Conjecture inexprimée"
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div>L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre primaire</span> peut augmenter l'ATQ des membres de l'équipe à proximité de 40%.</div>",
+      "name": "Dons et refus de la nuit"
+    },
+    "SequenceNode3InfinityAwaitsMe": {
+      "details": "<div>Gardienne du littoral obtient 20 points d'Énergie concertante supplémentaire quand elle lance la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Fin de la boucle</span> ». Cet effet peut être déclenché une fois toutes les 25 secondes.</div>",
+      "name": "L'Infini m'attend"
+    },
+    "SequenceNode4OverflowingQuietude": {
+      "details": "<div>Quand vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Théorie du Chaos</span> », le bonus de l'effet de soin augmente de 70%.</div>",
+      "name": "Quiétude débordante"
+    },
+    "SequenceNode5EchoesinSilence": {
+      "details": "<div>Étendre la portée effective de l'effet d'attraction de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span> de 50% et celle de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Illation</span> de 30%.</div>",
+      "name": "Échos dans le silence"
+    },
+    "SequenceNode6TotheNewWorldThusProved": {
+      "details": "<div>Augmenter le Multiplicateur de Dégâts de la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Discernement</span> » de 42%. Quand vous lancez la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Discernement</span> », le Dégât critique de Gardienne du littoral augmente de 500%.</div>",
+      "name": "Vers le Nouveau Monde"
+    }
+  },
+  "name": "Gardienne du littoral",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Effectuer jusqu'à 4 attaques consécutives pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Vous obtenez le <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau effondré</span> quand l'attaque atteint l'ennemi.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Maintenir la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour activer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Forme déliée</span>, qui consomme continuellement des points d'Endurance. Dans cet état, Gardienne du littoral va :<br>- Obtenir un segment de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnée spéculative</span> » chaque seconde ;<br>- Récupérer automatiquement les plantes à collecter près de vous.<br>- Quand vous avez peu d'Endurance ou vous quittez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Forme déliée</span> (par effectuer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>, etc.), vous infligez des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span> à la cible. Les <span style=\"color:#ffd12f;\" class=\"font-bold\">Données spéculatives</span> accumulées seront transformées en « Données réelles » et vous obtenez un <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau effondré</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommez des points d'Endurance pour effectuer une attaque plongeante, vous obtenez un <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau effondré</span> dès que l'attaque touche l'ennemi. Appuyez rapidement sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après cette attaque plongeante pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale II</span>.<br> </span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Appuyez sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une esquive réussie pour attaquer la cible et infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</div>",
+      "name": "Attaques normales: Calcul de l'origine"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Papillon d'étoile éclatante</span></span><br>Quand vous lancez une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>, un <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau effondré</span> sera créé et il est transformé en <span style=\"color:#ffd12f;\" class=\"font-bold\">Papillon étoile éclatante</span> dans 6 secondes. Les <span style=\"color:#ffd12f;\" class=\"font-bold\">Papillons d'étoile éclatante</span> attaquent automatiquement l'ennemi pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. S'il y a déjà 5 <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyaux effondrés</span>, le prochain coup d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> de Gardienne du littoral transformera instantanément un <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau effondré</span> en un <span style=\"color:#ffd12f;\" class=\"font-bold\">Papillon d'étoile éclatante</span>.<br> </span><br><br><span class=\"Title\">Illation</span></span><br>Quand vous avez 5 segments de « Données réelles », vous lancez une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> en consommant tous les segments pour attirer les cibles à proximité. Cette attaque inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Tous les <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyaux effondrés</span> se transforment immédiatement en <span style=\"color:#ffd12f;\" class=\"font-bold\">Papillons d'étoile éclatante</span>.<br> </span><br><br><span class=\"Title\">Transmutation</span></span><br>Quand vous avez 5 segments de « Données réelles », vous pouvez lancer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span> et consommer tous les segments pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Tous les <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyaux effondrés</span> se transforment immédiatement en <span style=\"color:#ffd12f;\" class=\"font-bold\">Papillons d'étoile éclatante</span>. Appuyez rapidement sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale II</span>.<br> </span><br><br><span class=\"Title\">Données réelles</span></span><br>Vous pouvez avoir jusqu'à 5 segments de « Données réelles ».<br>- Vous obtenez un segment de « Données réelles » quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale I</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale II</span> et <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span> atteignent la cible.<br>- Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span> atteint la cible, vous obtenez 2 segments de « Données réelles ». <br>Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span> atteint la cible, vous obtenez 1 « Donnée réelle ».<br>Quand la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span> atteint la cible, vous obtenez 1 « Donnée réelle ».</div>",
+      "name": "Forte Circuit: Accord astral"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">Éveil</span></span><br>Gardienne du littoral apparaît pour restaurer le PV de tous les membres de l'équipe à proximité et invoque 5 <span style=\"color:#ffd12f;\" class=\"font-bold\">Papillons d'étoile</span>, qui suivent et attaquent automatiquement une cible pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Ces dégâts sont considérés comme ceux de Compétence résonatrice.<br> </span><br><br><span class=\"Title\">Discernement</span></span><br>Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre libéré</span> existe, la Compétence d'Intro de Gardienne du littoral « <span style=\"color:#ffd12f;\" class=\"font-bold\">Éveil</span> » est remplacée par « <span style=\"color:#ffd12f;\" class=\"font-bold\">Discernement</span> ». La Sphère d'étoiles correspondante disparaît dès le lancement du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Discernement</span> ». Cela restaure le PV de tous les membres de l'équipe à proximité et inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span> aux cibles. Cette attaque est garantie d'être un coup critique qui inflige des Dégâts de Libération résonatrice. La Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Discernement</span> » peut être déclenchée une fois par la même <span style=\"color:#ffd12f;\" class=\"font-bold\">Astre libéré</span>.</div>",
+      "name": "Compétence d'Intro: Preuve d'existence"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">Astre primaire</span></span><br>Générez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre primaire</span> pour restaurer continuellement le PV du personnage actif de l'équipe à proximité qui se trouve à l'intérieur de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Sphère d'étoile</span>. Cet effet peut être déclenché une fois toutes les 3 secondes.<br> </span><br><br><span class=\"Title\">Astre sophistiqué</span></span><br>Quand un membre de l'équipe à proximité lance la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span> dans l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre primaire</span>, ce dernier devient l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre sophistiqué</span>. Le Taux critique de tous les membres dans la zone de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre sophistiqué</span> augmente : 0.2% de la Recharge résonante de Gardienne du littoral égale à 0.01% du Taux critique augmenté, jusqu'à 12.5%. <br>L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre sophistiqué</span> a tous les effets de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre primaire</span>.<br> </span><br><br><span class=\"Title\">Astre libéré</span></span><br>Quand un membre de l'équipe à proximité lance la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span> dans l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre sophistiqué</span>, ce dernier devient l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre libéré</span>. Dans la portée de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre libéré</span>, le dégât critique de tous les membres de l'équipe augmente : 0.1% de la Recharge résonante de Gardienne du littoral égale à 0.01% de dégât critique augmenté, jusqu'à 25%. <br>L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre libéré</span> a tous les effets de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre primaire</span> et ceux de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre sophistiqué</span>.</div>",
+      "name": "Libération résonatrice: Fin de la boucle"
+    },
+    "outroAttacks": {
+      "description": "<div>Invoque 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Papillon d'étoile éclatante</span> et 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Papillons d'étoile</span> pour entourer le membre actif de l'équipe. L'effet dure jusqu'à 30 secondes.<br>- Appuyer sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> permet au personnage actif à proximité de se libérer de l'étourdissement. Cette esquive est considérée comme réussie. Si le personnage est en l'air, il atterrira. Cet effet peut être déclenché jusqu'à 5 fois.<br>- Intensifie les dégâts de tous les membres de l'équipe de 15%.</div>",
+      "name": "Compétence d'Outro: Papillon binaire"
+    },
+    "skillAttacks": {
+      "description": "<div>Restaurer le PV de tous les membres de l'équipe à proximité et invoquer 5 <span style=\"color:#ffd12f;\" class=\"font-bold\">Papillons d'étoile</span>, qui suivent et attaquent automatiquement la cible pour infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Puis, appuyer brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale II</span>.<br>Cette attaque peut être lancée en l'air.</div>",
+      "name": "Compétence résonatrice: Théorie du Chaos"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Amplificateur"
+    }
+  }
+}

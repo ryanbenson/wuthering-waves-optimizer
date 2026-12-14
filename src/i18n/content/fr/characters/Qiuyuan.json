@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "DGT Contre-attaque d'esquive",
+    "HeavyAttackDMG": "DGT Attaque lourde",
+    "MidairAttackDMG": "DGT Attaque aérienne",
+    "Stage1DMG": "Dégâts I",
+    "Stage2DMG": "Dégâts II",
+    "Stage3DMG": "Dégâts III",
+    "ThusSpoketheBladeInkwashStage1DMG": "DGT Ainsi parle la lame Lavis d'encre I",
+    "ThusSpoketheBladeInkwashStage2DMG": "DGT Ainsi parle la lame Lavis d'encre II",
+    "ThusSpoketheBladeInkwashStage3DMG": "DGT Ainsi parle la lame Lavis d'encre III",
+    "ThusSpoketheBladeInkwashStage4DMG": "DGT Ainsi parle la lame Lavis d'encre IV",
+    "ThusSpoketheBladeToSacrificeDMG": "DGT Ainsi parle la lame : sacrifier",
+    "ThusSpoketheBladeToSaveDMG": "DGT Ainsi parle la lame : sauver",
+    "ThusSpoketheBladeToTeachDMG": "DGT Ainsi parle la lame : enseigner",
+    "UndauntedWayfarerDMG": "DGT Voyageur intrépide"
+  },
+  "buffs": {
+    "InherentSkillDrinkAwayWoesAgeOld": {
+      "details": "<div>Lorsque Qiuyuan lance sa Compétence d'Écho, sa Flasque en bambou transforme l'énergie débordante en <span style=\"color:#ffd12f;\" class=\"font-bold\">Courant de panacée</span>.<br>Le <span style=\"color:#ffd12f;\" class=\"font-bold\">Courant de panacée</span> sera consommé pour augmenter l'ATQ de Qiuyuan de 10% pendant 20 secondes la prochaine fois qu'il obtiendra le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Soliloque de l'épéiste</span>.</div>",
+      "name": "Compétence essentielle: Noyer les chagrins millénaires"
+    },
+    "InherentSkillQuietudeWithin": {
+      "details": "<div>Qiuyuan obtient le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Quiétude intérieure</span> qui dure 10 secondes lorsqu'il entre en état de Jet d'encre spirituel, cet effet peut être déclenché une fois toutes les 22 secondes.<br>Les Dégâts infligés à la cible par l'Attaque lourde de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : enseigner</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sauver</span> ou par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sacrifier</span> sont augmentés de 50%. 30 points d'énergie concertante supplémentaires sont accordés lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sacrifier</span> touche la cible. <br>Ce bonus disparaît lorsque le membre actif est changé.</div>",
+      "name": "Compétence essentielle: Quiétude intérieure"
+    }
+  },
+  "chains": {
+    "SequenceNode1SwordSheathedMindUnclouded": {
+      "details": "<div>L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : enseigner</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sauver</span> et l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sacrifier</span> sont immunisés contre l'interruption.<br>Le Taux critique de Qiuyuan est augmenté de 20%.</div>",
+      "name": "Lame au fourreau, esprit limpide"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>L'Ombre du bambou va intensifier les Dégâts de Compétence d'Écho de 30% de tous les membres de l'équipe à proximité.</div>",
+      "name": "Ô lame, moi qui n'enseigne plus"
+    },
+    "SequenceNode3OBladeIWhoSaveNoMore": {
+      "details": "<div>Le multiplicateur de dégâts de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup scindant</span> est augmenté de 500%.<br>Lorsque l'énergie concertante de Qiuyuan est pleine s'il n'est pas en état de « Jet d'encre spirituel », sa <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> devient la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Cape de paille sous la bruine</span> » qui est disponible une fois toutes les 20 secondes.<br>Quand la <span style=\"color:#ffd12f;\" class=\"font-bold\">Cape de paille sous la bruine</span> est lancée, l'effet de <span style=\"color:#ffd12f;\" class=\"font-bold\">Quiétude intérieure</span> sera annulé. 60 points d'énergie concertante seront consommés pour obtenir 400 points de <span style=\"color:#ffd12f;\" class=\"font-bold\">Soliloque de l'épéiste</span>. Cette compétence inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span> considérés comme ceux de Compétence d'Écho équivalents à 500% de l'ATQ de Qiuyuan. La prochaine Attaque normale des attaques normales devient le 3ème coup de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : Lavis d'encre</span>.<br>Après le lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Cape de paille sous la bruine</span>, Qiuyuan n'obtient pas le Bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Quiétude intérieure</span> la prochaine fois qu'il entrera en état de Jet d'encre spirituel. Les multiplicateurs de dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : enseigner</span>, de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sauver</span> et de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sacrifier</span> sont augmentés de 600%. 30 points d'énergie concertante supplémentaires sont accordés dès que l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sacrifier</span> touche une cible.<br>Après le lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Cape de paille sous la bruine</span>, si l'équipe n'est pas en co-op, la prochaine <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Outro</span> devient la Compétence d'Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Coquille de nouvelle pousse</span> qui inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span> considérés comme ceux des Dégâts de Compétence d'Écho équivalent à 500% de l'ATQ de Qiuyuan.</div>",
+      "name": "Ô lame, moi qui ne sauve plus"
+    },
+    "SequenceNode4OBladeIWhoSacrificeNoMore": {
+      "details": "<div>L'ATQ de Qiuyuan est augmentée de 20%.</div>",
+      "name": "Ô lame, moi qui ne me sacrifie plus"
+    },
+    "SequenceNode5OBladeIWhoAwaittobeWielded": {
+      "details": "<div>Les attaques de Qiuyuan ignorent 15% de la DEF des cibles.</div>",
+      "name": "Ô lame, moi qui attends d'être brandie"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpoke": {
+      "details": "<div>L'Attaque lourde de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : Lavis d'encre</span> rend les cibles à proximité immobiles pendant 5 secondes lorsqu'elle est lancée. Cet effet n'est pas activé en Mode Co-op et il est annulé si la cible subit des dégâts ou si le membre actif est changé.<br>Si Qiuyuan quitte l'état de Jet d'encre spirituel en tant que le membre de l'équipe, il inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span> équivalents à 600% de son ATQ qui sont ceux de Compétence d'Écho.<br>Lors du lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Cape de paille sous la bruine</span>, les Dégâts critiques de Qiuyuan sont augmentés de 100% pendant 6 secondes. Ce bonus disparaît lorsque le membre actif est changé.</div>",
+      "name": "Ainsi j'ai entendu, ainsi j'ai vu, ainsi j'ai dit"
+    }
+  },
+  "name": "Qiuyuan",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Lance jusqu'à 3 attaques consécutives qui infligent des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.</span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consomme des points d'endurance pour infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Dans un certain délai après cette attaque, appuyez sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer l'Attaque normale IV de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : Lavis d'encre</span>.</span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consomme des points d'endurance pour effectuer une attaque plongeante, qui inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.</span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie pour attaquer la cible et infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Ces dégâts sont considérés comme ceux d'Attaque lourde.<br>Dans un certain délai après que Qiuyuan a lancé une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> ou une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span>, s'il est touché par une attaque, il ne subit aucun dégât et lance une <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span>, infligeant des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.</div>",
+      "name": "Attaques normales: Lavis d'encre"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale - Ainsi parle la lame : Lavis d'encre</span></span><br>Si les points de Soliloque de l'épéiste atteignent 200, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> devient l'Attaque normale de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : Lavis d'encre</span> qui lance 4 attaques consécutives et inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Ces dégâts sont ceux d'Attaque lourde.</span><br><br></span><br><span class=\"Title\">Ombre du bambou</span></span><br>Lorsque les points de Soliloque de l'épéiste atteignent 400, le Bonus de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ombre du bambou</span> sera accordé et il augmente le Bonus de Dégâts de Compétence d'Écho du membre actif de l'équipe à proximité de 30% pendant 30 secondes.</span><br><br><span class=\"Title\">Jet d'encre spirituel</span></span><br>L'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Jet d'encre spirituel</span> de Qiuyuan est activé lorsque les points de Soliloque de l'épéiste sont pleins, son <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> devient l'Attaque lourde de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sauver</span> pendant 8 secondes.<br>Pendant le Jet d'encre spirituel, appuyez longuement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour consommer les points de Soliloque de l'épéiste et lancer successivement l'Attaque lourde de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : enseigner</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sauver</span> et l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sacrifier</span>. Ces attaques infligent des <span style=\"color:#c7ffed\";>Dégâts Aero</span> qui sont considérés comme ceux d'Attaque lourde.<br>- Le lancement de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : enseigner</span>, de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sauver</span> ou de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : sacrifier</span> est considéré comme un lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Écho</span>.<br>- L'état Jet d'encre spirituel se termine lorsque les points de Soliloque de l'épéiste sont épuisés.</span><br><br><span class=\"Title\">« Soliloque de l'épéiste »</span></span><br>La limite de « Soliloque de l'épéiste » est de 600 points.<br>- L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span> accorde 100 points de Soliloque de l'épéiste lorsqu'elle est lancée.<br>- Chaque coup de l'Attaque normale de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : Lavis d'encre</span> accorde 100 points de Soliloque de l'épéiste.<br>- La <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span> accorde 100 points de Soliloque de l'épéiste.<br>- La <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span> accorde 400 points de Soliloque de l'épéiste.<br>- Aucun point de Soliloque de l'épéiste ne sera accordé pendant l'état de Jet d'encre spirituel.<br>- Tous les points de Soliloque de l'épéiste seront supprimés lorsque l'état de Jet d'encre spirituel est terminé.</div>",
+      "name": "Forte Circuit: Tranchant verdoyant"
+    },
+    "introAttacks": {
+      "description": "<div>Lance une attaque qui inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Ces dégâts sont considérés comme ceux d'Attaque lourde.<br>Appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> au bon moment après le lancement de cette compétence pour lancer l'Attaque normale III de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ainsi parle la lame : Lavis d'encre</span>.</div>",
+      "name": "Compétence d'Intro: Frapper le point vital"
+    },
+    "liberationAttacks": {
+      "description": "<div>Inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span> aux cibles dans la zone. Ces dégâts sont considérés comme ceux de Compétence d'Écho.<br>Si le Taux critique de Qiuyuan excède 50%, quand cette compétence est lancée, chaque 1% du Taux critique excédé augmente les dégâts critiques du membre actif de l'équipe à proximité de 2% pendant 30 secondes, jusqu'à un maximum de 30%.</div>",
+      "name": "Libération résonatrice: Coup scindant"
+    },
+    "outroAttacks": {
+      "description": "<div>Lance une attaque qui inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span> équivalents à 100% de l'ATQ de Qiuyuan. Ces dégâts sont considérés comme ceux de Compétence d'Écho.<br>Les Dégâts de Compétence d'Écho du prochain membre actif sont intensifiés de 50% pendant 14 secondes. L'effet disparaît lorsque le membre actif est changé.</div>",
+      "name": "Compétence d'Outro: Coup de surprise"
+    },
+    "skillAttacks": {
+      "description": "<div>Lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> est lancée, Qiuyuan fonce vers l'avant pour attaquer et infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>, qui sont considérés comme ceux de Compétence d'Écho. Lancez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> avant que Qiuyuan ne soit touché par une attaque pour rendre les ennemis proches immobiles, il ne subit aucun dégât et cette fois, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> est immunisée contre l'interruption.<br>L'effet d'immobilisation est annulé lorsque le membre actif est changé.</span><br><br><span class=\"Title\">Voyageur intrépide</span></span><br>Appuyez longuement sur la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span>, Qiuyuan saute et avance, puis lance une attaque infligeant des <span style=\"color:#c7ffed\";>Dégâts Aero</span> qui sont ceux de Compétence d'Écho.<br>Maintenez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> en l'absence de cible pour que Qiuyuan bondisse et s'élance dans les airs pendant une certaine durée, cela consomme des points d'endurance jusqu'à leur épuisement. Quand Qiuyuan s'avance dans les airs, si ses points d'endurance sont épuisés ou si la touche de <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> a été relâchée, l'action prend fin. Si une cible est proche à ce moment-là, il lance une attaque infligeant des <span style=\"color:#c7ffed\";>Dégâts Aero</span> qui sont ceux de Compétence d'Écho. Cette compétence peut être lancée en l'air.</div>",
+      "name": "Compétence résonatrice: À travers la bambouseraie"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Sabre"
+    }
+  }
+}

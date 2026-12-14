@@ -1,0 +1,94 @@
+{
+  "attacks": {
+    "BanishBreakdownFormStage1DMG": "放逐·幻灭之形第一段伤害",
+    "BanishBreakdownFormStage2DMG": "放逐·幻灭之形第二段伤害",
+    "BasicAttackBreakdownFormStage1DMG": "普攻·幻灭之形第一段伤害",
+    "BasicAttackBreakdownFormStage2DMG": "普攻·幻灭之形第二段伤害",
+    "BasicAttackBreakdownFormStage3DMG": "普攻·幻灭之形第三段伤害",
+    "BasicAttackBreakdownFormStage4DMG": "普攻·幻灭之形第四段伤害",
+    "BasicAttackStagecraftFormStage1DMG": "普攻·布景之形第一段伤害",
+    "BasicAttackStagecraftFormStage2DMG": "普攻·布景之形第二段伤害",
+    "BasicAttackStagecraftFormStage3DMG": "普攻·布景之形第三段伤害",
+    "BasicAttackStagecraftFormStage4DMG": "普攻·布景之形第四段伤害",
+    "BeckonBreakdownFormDMG": "轻唤·幻灭之形伤害",
+    "DodgeCounterBreakdownFormDMG": "闪避反击·幻灭之形伤害",
+    "DodgeCounterStagecraftFormDMG": "闪避反击·布景之形伤害",
+    "ErosionFieldDMGPerTick": "蚀域每次伤害",
+    "FinalActBreakdownFormDMG": "帷幕终景·幻灭之形伤害",
+    "FinalActStagecraftFormDMG": "帷幕终景·布景之形伤害",
+    "HeavyAttackBreakdownFormDMG": "重击·幻灭之形伤害",
+    "HeavyAttackStagecraftFormDMG": "重击·布景之形伤害",
+    "ItsBeenAWhileDMG": "久疏问候！伤害",
+    "KnockKnockDMG": "轻叩门扉伤害",
+    "MidAirAttackBreakdownFormStage1DMG": "空中攻击·幻灭之形第一段伤害",
+    "MidAirAttackBreakdownFormStage2DMG": "空中攻击·幻灭之形第二段伤害",
+    "MidAirAttackBreakdownFormStage3DMG": "空中攻击·幻灭之形第三段伤害",
+    "MidAirAttackBreakdownFormStage4DMG": "空中攻击·幻灭之形第四段伤害",
+    "MidAirAttackStagecraftFormDMG": "空中攻击·布景之形伤害",
+    "MidAirHeavyAttackBreakdownFormDMG": "空中重击·幻灭之形伤害",
+    "PhantomBubbleStagecraftFormDMG": "拟态泡泡·布景之形伤害"
+  },
+  "buffs": {
+    "InherentSkillVestigesOfFalsehood": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">布景之形</span>进入战斗时，<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>不足2枚则回复至2枚，<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚质粒子】</span>不足20点则回复至20点。该效果每12秒可触发1次。</div>",
+      "name": "固有技能: 伪物弥留"
+    }
+  },
+  "chains": {
+    "SequenceNode1SilentGlowsinADimlitDream": {
+      "details": "<div>暴击伤害提升30%。</span><br><br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">拟态泡泡·布景之形</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">放逐·幻灭之形</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻灭之形第3段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻灭之形第4段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击·幻灭之形第3段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击·幻灭之形第4段</span>期间，免疫打断。</span><br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">布景之形</span>进入战斗时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化·布景之形</span>，持续30秒。<br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">幻灭之形</span>进入战斗时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化·幻灭之形</span>，持续12秒。</div>",
+      "name": "薄明梦中的寂静光辉"
+    },
+    "SequenceNode2TossedintheTidesofReality": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·聚爆</span>，队伍中的角色施加<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>后，该角色热熔伤害加成提升50%，持续15秒。登场角色附近的敌人触发<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>引爆后，达妮娅获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">简并虚质</span>，持续15秒，上限10层。每层<span style=\"color:#ffd12f;\" class=\"font-bold\">简并虚质</span>使达妮娅造成伤害无视目标1%热熔伤害抗性。<br>达妮娅切换模态时，该效果提前结束。</span><br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·集谐</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣回路</span>效果提升：队伍中的角色施加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>后，该角色谐度破坏增幅提升20点，持续15秒，目标将积累偏谐值上限100%的<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>，积累<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>效果对同一目标300秒内只能触发1次。<br>达妮娅切换模态时，该效果提前结束。</span><br><br>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">放逐·幻灭之形</span>伤害倍率提升40%。</div>",
+      "name": "坠入此世一片潮水"
+    },
+    "SequenceNode3ThroughDarkandWindtheErlkingFollows": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕终景·幻灭之形</span>伤害倍率提升80%。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>上限提升至5枚，处于<span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>的获取间隔缩短至6秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化·布景之形</span>效果获得强化：每秒获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚质粒子】</span>提升至4点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化·幻灭之形</span>效果获得强化：施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕终景·幻灭之形</span>时，额外回复30点协奏能量。</span><br><br>固有技能<span style=\"color:#ffd12f;\" class=\"font-bold\">伪物弥留</span>效果强化：<br>进入战斗时，<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>与<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚质粒子】</span>回复至上限。该效果每12秒可触发1次。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>数量达到上限时，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·布景之形第4段</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">拟态泡泡·布景之形</span>消耗所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>，使本次技能伤害倍率增加1200%，本次伤害为<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放伤害</span>。</div>",
+      "name": "黑夜与风中奔驰着赤杨"
+    },
+    "SequenceNode4FromtheFarBeyondtoFarBeyond": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">蚀域</span>攻击间隔缩短至3秒。</div>",
+      "name": "从远方，回到远方"
+    },
+    "SequenceNode5IfLiesPatchUpaHeart": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕终景·布景之形</span>造成的伤害提升100%。</div>",
+      "name": "若能以谎言缝补心脏"
+    },
+    "SequenceNode6MayYouFindYourSunintheSilence": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化</span>时，攻击提升60%，热熔伤害加成提升60%。</span><br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·聚爆</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">蚀域</span>对目标造成伤害后，根据<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>层数上限引爆<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>，本次引爆对<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>主目标的伤害倍率提升200%，且不移除<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>层数。同一目标最多可受到1次该效果，目标受到共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕终景·幻灭之形</span>的伤害后，重置该次数，重置效果对同一目标2秒内只能触发1次。</span><br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·集谐</span>时，队伍中的角色对拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>的<span style=\"color:#ffd12f;\" class=\"font-bold\">【失谐】</span>目标造成<span style=\"color:#ffd12f;\" class=\"font-bold\">谐度破坏伤害</span>时，将额外附加1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>，该效果对同一目标3秒内只能触发1次。</div>",
+      "name": "祝愿你于静默中，得到太阳"
+    }
+  },
+  "name": "达妮娅",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻·布景之形</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</span><br><br><span class=\"Title\">普攻·幻灭之形</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</span><br><br><span class=\"Title\">重击·布景之形</span></span><br>消耗耐力，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</span><br><br><span class=\"Title\">重击·幻灭之形</span></span><br>消耗耐力，牵引周围的目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</span><br><br><span class=\"Title\">空中攻击·布景之形</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</span><br><br><span class=\"Title\">空中攻击·幻灭之形</span></span><br>消耗耐力，在空中进行最多4段的连续攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</span><br><br><span class=\"Title\">空中重击·幻灭之形</span></span><br>在空中长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，消耗耐力进行空中下落攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</span><br><br><span class=\"Title\">闪避反击·布景之形</span></span><br>成功闪避后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>施放该技能后在一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·布景之形第4段</span>。</span><br><br><span class=\"Title\">闪避反击·幻灭之形</span></span><br>成功闪避后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>可在空中施放。<br>施放该技能后在一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻灭之形第4段</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击·幻灭之形第4段</span>。</div>",
+      "name": "常态攻击: 织梦的飨宴"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">蚀域</span></span><br>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕终景·幻灭之形</span>后，生成<span style=\"color:#ffd12f;\" class=\"font-bold\">蚀域</span>，持续30秒。自身生成的<span style=\"color:#ffd12f;\" class=\"font-bold\">蚀域</span>同时最多存在一个。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">蚀域</span>每4秒发动1次攻击，牵引周围的目标，对目标造成<span style=\"color:#fbcaad;\">热熔伤害</span>。该技能伤害为<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放伤害</span>。</span><br><br><span class=\"Title\">【虚质粒子】</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">幻灭之形</span>且<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚质粒子】</span>大于0时，<span style=\"color:#ffd12f;\" class=\"font-bold\">常态攻击</span>命中目标，消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚质粒子】</span>，使本次技能获得以下效果：<br>·伤害为<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放伤害</span>，且伤害倍率提升50%。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">【共形能量】</span>获取效率提升100%。</span><br><br><span class=\"Title\">共鸣模态·聚爆</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·聚爆</span>时，获得以下效果：<br>·以下技能造成伤害时，可为目标附加2次<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>，同一技能对同一目标2秒内只能触发1次。<br>变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">久疏问候！</span>、变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轻叩门扉</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕终景·布景之形</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕终景·幻灭之形</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">蚀域</span>。<br>·以下技能造成伤害时，可为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>，同一技能对同一目标2秒内只能触发1次。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·布景之形第3段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·布景之形第4段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻灭之形第3段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻灭之形第4段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击·幻灭之形第3段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击·幻灭之形第4段</span>。<br>·达妮娅处于编队时，敌人被<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>的伤害击败，本次击败将视为距离其最近的登场角色造成。</span><br><br><span class=\"Title\">共鸣模态·集谐</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·集谐</span>时，获得以下效果：<br>·以下技能造成伤害时，可为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>，刷新目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>的持续时间，同一技能对同一目标2秒内只能触发1次。<br>变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">久疏问候！</span>、变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轻叩门扉</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕终景·布景之形</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">帷幕终景·幻灭之形</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">蚀域</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·布景之形第3段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·布景之形第4段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻灭之形第3段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻灭之形第4段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击·幻灭之形第3段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击·幻灭之形第4段</span>。<br>·队伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>时，目标将积累偏谐值上限50%的<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>，该效果对同一目标300秒内只能触发1次。</span><br><br><span class=\"Title\">【黯核】获取规则</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>上限3枚。<br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化</span>时，每12秒获得1枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>。<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">久疏问候！</span>、变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轻叩门扉</span>获得1枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>。</span><br><br><span class=\"Title\">【虚质粒子】获取规则</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【虚质粒子】</span>上限100点。<br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">布景之形</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">常态攻击</span>造成伤害时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚质粒子】</span>。<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">久疏问候！</span>、变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轻叩门扉</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">拟态泡泡·布景之形</span>获得25点<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚质粒子】</span>。</span><br><br><span class=\"Title\">【共形能量】获取规则</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【共形能量】</span>上限100点。<br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">幻灭之形</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">常态攻击</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轻唤·幻灭之形</span>造成伤害时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【共形能量】</span>。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">放逐·幻灭之形第2段</span>获得40点<span style=\"color:#ffd12f;\" class=\"font-bold\">【共形能量】</span>。</div>",
+      "name": "共鸣回路: “天衣无缝”"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">久疏问候！</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">布景之形</span>时可施放该技能，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>施放该技能后在一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·布景之形第4段</span>。</span><br><br><span class=\"Title\">轻叩门扉</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">幻灭之形</span>时可施放该技能，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>施放该技能时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化·幻灭之形</span>，持续12秒。</div>",
+      "name": "变奏技能: 谨此致访"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">帷幕终景·布景之形</span></span><br>造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>施放该技能时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化·幻灭之形</span>，持续12秒。随后切换至<span style=\"color:#ffd12f;\" class=\"font-bold\">幻灭之形</span>。</span><br><br><span class=\"Title\">帷幕终景·幻灭之形</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【共形能量】</span>满时，可消耗所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【共形能量】</span>与<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚质粒子】</span>施放该技能。<br>造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>施放该技能后，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化·布景之形</span>，持续30秒。随后切换至<span style=\"color:#ffd12f;\" class=\"font-bold\">布景之形</span>。<br>可在空中施放。</span><br><br><span class=\"Title\">熵变强化·幻灭之形</span></span><br>攻击提升30%。<br>获得该效果时，移除<span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化·布景之形</span>。</span><br><br><span class=\"Title\">熵变强化·布景之形</span></span><br>每秒获得1点<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚质粒子】</span>。<br>获得该效果时，移除<span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化·幻灭之形</span>。</div>",
+      "name": "共鸣解放: 帷幕终景"
+    },
+    "outroAttacks": {
+      "description": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·聚爆</span>时，队伍中登场角色周围的目标受到聚爆效应伤害加深60%，持续30秒。<br>达妮娅切换模态时，该效果提前结束。</span><br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·集谐</span>时，下一个登场的角色全伤害加深15%，持续16秒。<br>效果持续期间，该角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>后，该全伤害加深效果提升至40%。<br>切换至其他角色或达妮娅切换模态时，该效果提前结束。</div>",
+      "name": "延奏技能: 未竟的谎言"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">拟态泡泡·布景之形</span></span><br>牵引周围的目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</span><br><br><span class=\"Title\">轻唤·幻灭之形</span></span><br>牵引周围的目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>该技能与<span style=\"color:#ffd12f;\" class=\"font-bold\">放逐·幻灭之形</span>共享冷却时间。<br>可在空中施放。</span><br><br><span class=\"Title\">放逐·幻灭之形</span></span><br>拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">轻唤·幻灭之形</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">放逐·幻灭之形</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">放逐·幻灭之形第1段</span>，牵引周围目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，施放后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">放逐·幻灭之形第2段</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">放逐·幻灭之形第2段</span>将消耗所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，本次攻击每消耗1枚<span style=\"color:#ffd12f;\" class=\"font-bold\">【黯核】</span>，伤害倍率提升150%。<br>该技能伤害为共鸣解放伤害。<br>该技能与<span style=\"color:#ffd12f;\" class=\"font-bold\">轻唤·幻灭之形</span>共享冷却时间。<br>可在空中施放。</div>",
+      "name": "共鸣技能: 泡沫蜜饵"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，达妮娅可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</span><br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·集谐</span>时，获得以下效果：<br>·达妮娅拥有为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>的能力。<br>·达妮娅拥有响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>的能力。<br>响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>：目标每有一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>效果，达妮娅自身的每点谐度破坏增幅会使自身对该目标造成的最终伤害提升0.12%。达妮娅在编队中时，目标的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>效果的层数上限增加1层。</div>",
+      "name": "谐度破坏: 计时的溃灭"
+    }
+  }
+}

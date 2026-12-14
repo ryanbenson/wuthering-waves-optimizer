@@ -1,0 +1,73 @@
+{
+  "attacks": {
+    "TuneslayerBasicAttack1DMG": "SCH der Phase 1",
+    "TuneslayerBasicAttack2DMG": "SCH der Phase 2",
+    "TuneslayerBasicAttack3DMG": "SCH Phase 3",
+    "TuneslayerBasicAttack4DMG": "SCH Phase 4",
+    "TuneslayerBasicAttack5DMG": "SCH Phase 5",
+    "TuneslayerDodgeCounterDMG": "Ausweichangriffsschaden",
+    "TuneslayerHeavyAttackDMG": "Schwerer Angriffsschaden",
+    "TuneslayerMidAirAttackDMG": "Luftangriffsschaden",
+    "UmbraBasicAttack1DMG": "SCH der Phase 1 vom Schatten: Standardangriff",
+    "UmbraBasicAttack2DMG": "SCH 2 vom Schatten: Standardangriff",
+    "UmbraBasicAttack3DMG": "SCH 3 vom Schatten: Standardangriff",
+    "UmbraDodgeCounterDMG": "Schatten: Ausweichangriffsschaden",
+    "UmbraHeavyAttackDMG": "SCH vom Schatten: Schwerer Angriff",
+    "UmbraPlungingAttackDMG": "SCH vom Schatten: Sturzangriff"
+  },
+  "buffs": {
+    "InherentSkillMetamorph": {
+      "details": "<div>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Dunkler Aufschwung</span> wird Chaos-SCH-Bonus um 20% erhöht.</div>",
+      "name": "Angeborener Skill: Metamorph"
+    }
+  },
+  "chains": {
+    "SequenceNode1CrypticInsight": {
+      "details": "<div>SCH-Bonus des Resonanzskills wird um 30% erhöht.</div>",
+      "name": "Kryptische Einsicht"
+    },
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Verwüstung</span> und Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Tödlicher Abgrund</span> reduziert die Chaos-RES des Feindes um 10% für 20s bei Treffern.</div>",
+      "name": "Vernichtete Stille"
+    },
+    "SequenceNode5AeonSymphony": {
+      "details": "<div>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Dunkler Aufschwung</span> verursacht <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff Phase 5</span> zusätzlichen <span style=\"color:#fcc4db;\">Chaos-SCH</span> in Höhe von 50% des Schadens <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff Phase 5</span>.</div>",
+      "name": "Aeon-Symphonie"
+    },
+    "SequenceNode6EbbingUndercurrent": {
+      "details": "<div>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Dunkler Aufschwung</span> wird die Krit. Rate von Rover um 25% erhöht.</div>",
+      "name": "Abklingende Unterströmung"
+    }
+  },
+  "name": "Rover-Chaos ♀",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Rover-Chaos führt bis zu 5 aufeinanderfolgende Angriffe aus, die <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Rover-Chaos verbraucht Ausdauer, um anzugreifen und <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu verursachen.<br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach dem Einsatz vom Schweren Angriff, um  Phase IV des Standardangriffs einzusetzen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Rover-Chaos verbraucht Ausdauer, um einen Sturzangriff aus der Luft auszuführen, der <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen Ausweichen, um das Ziel anzugreifen und <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Tuneslayer"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Verwüstung</span></span><br>Wenn „Schatten“ voll ist, halte <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Verwüstung</span> einzusetzen und das Ziel anzugreifen, was <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht, der als Schwerer Angriffsschaden gilt.<br> </span><br><br><span class=\"Title\">Dunkler Aufschwung</span></span><br>Nach dem Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Verwüstung</span> tritt Rover in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Dunkler Aufschwung</span> ein. In diesem Zustand:<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> wird durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstärkten Standardangriff</span> ersetzt, der bis zu 5 aufeinanderfolgende Angriffe ausführt und dabei <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht;<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> wird durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstärkten Schweren Angriff</span> ersetzt;<br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach dem Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstärkten Schweren Angriff</span>, um Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Schlagklinge</span> einzusetzen und das Ziel anzugreifen, was <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht, der als Schwerer Angriffsschaden gilt;<br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach dem Einsatz vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Schlagklinge</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstärkten Standardangriff Phase 3</span> einzusetzen und das Ziel anzugreifen, was <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht;<br>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Flügelklinge</span> wird durch Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Lebensnehmer</span> ersetzt, um Klänge in Klingen zu verwandeln und das Ziel anzugreifen, was <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Schatten</span></span><br>Rover kann bis zu 100 Punkte Schatten behalten.<br>Normaler Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Tuneslayer</span> stellt Schatten bei Treffer wieder her.<br>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Flügelklinge</span> stellt Schatten beim Einsatz wieder her.<br>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Lebensnehmer</span> stellt Schatten beim Einsatz wieder her.<br>Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Augenblick der Vernichtung</span> stellt Schatten beim Einsatz wieder her.</div>",
+      "name": "Kraftkreislauf: Schattenfinsternis"
+    },
+    "introAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#fcc4db;\">Chaos-SCH</span>.</div>",
+      "name": "Intro-Skill: Augenblick der Vernichtung"
+    },
+    "liberationAttacks": {
+      "description": "<div>Sammelt die Echos zwischen Rovers Handflächen, um ein Ziel anzugreifen und <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu verursachen.</div>",
+      "name": "Resonanzbefreiung: Tödlicher Abgrund"
+    },
+    "outroAttacks": {
+      "description": "<div>Rover beschwört ein Chaosfeld, das 143.3% <span style=\"color:#fcc4db;\">Chaos-SCH</span> an allen Zielen in Reichweite alle 2s für 6s.</div>",
+      "name": "Outro-Skill: Klangweber"
+    },
+    "skillAttacks": {
+      "description": "<div>Verwandelt Klang in Federn und verursacht <span style=\"color:#fcc4db;\">Chaos-SCH</span>.</div>",
+      "name": "Resonanzskill: Flügelklinge"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Schwert"
+    }
+  }
+}

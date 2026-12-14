@@ -52,9 +52,9 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../../i18n/displayNames";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
-import { getCharacterRosterDisplayName } from "../../characters/characters";
 import { getEffectiveMaxStacks, getSelectedTeammateBuffs, getRealisticMaxStacks } from "../../characters/effectiveBuffStacks";
 import {
   buildBuffToggleUpdate,
@@ -99,7 +99,7 @@ const TALENT_LABELS: Record<string, string> = {
   intro: "Intro Skill",
 };
 
-const displayName = computed(() => getCharacterRosterDisplayName(props.name ?? ""));
+const displayName = computed(() => characterDisplayName(props.name ?? ""));
 
 const scalesWithLabel = computed(() => {
   const ref = props.modifiers.find((m) => m.modifierValueTalentRef)?.modifierValueTalentRef;

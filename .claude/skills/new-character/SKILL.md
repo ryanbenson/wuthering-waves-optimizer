@@ -18,6 +18,8 @@ For a character that's only on the beta server, add `--beta` (`--no-beta` skips 
 
 This fetches the character sheet from the Encore API (internal tooling only — never surface that source in user-facing UI/copy, per `CLAUDE.md`), scaffolds `src/characters/<Key>/`, and registers the character in `src/characters/characters.ts`. If the API's name is ambiguous it will prompt you to confirm it.
 
+It also writes the character's text in every other supported language to `src/i18n/content/<lang>/` (`docs/src-i18n.md`). Commit those files with the character. After hand-editing attack keys or labels, rerun `npm run cli -- backfill text --character <Key>`; anything it couldn't match is listed and stays English.
+
 Regenerating an existing character to pick up API changes while keeping your hand-written entries: `make generate-character ARGS="--merge-modifiers"` (updates key/name/details from the API, keeps other properties on existing buff/RC entries).
 
 ## 2. Work the printed checklist — do not skip

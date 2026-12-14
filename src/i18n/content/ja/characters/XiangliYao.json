@@ -1,0 +1,81 @@
+{
+  "attacks": {
+    "CogitationModelDMG": "思考の羅列ダメージ",
+    "DecipherDMG": "応刀ダメージ",
+    "DivergenceDMG": "一相万殊ダメージ",
+    "LawofReignsDMG": "万方の法則ダメージ",
+    "PivotImpaleStage1DMG": "枢機·勘破1段目ダメージ",
+    "PivotImpaleStage2DMG": "枢機·勘破2段目ダメージ",
+    "PivotImpaleStage3DMG": "枢機·勘破3段目ダメージ",
+    "ProbeDodgeCounterDMG": "回避反撃ダメージ",
+    "ProbeMidAirAttackDMG": "空中攻撃ダメージ",
+    "ProbeStage1DMG": "1段目ダメージ",
+    "ProbeStage2DMG": "2段目ダメージ",
+    "ProbeStage3DMG": "3段目ダメージ",
+    "ProbeStage5DMG": "5段目ダメージ",
+    "RevampDMG": "分解再構築ダメージ"
+  },
+  "buffs": {
+    "InherentSkillKnowing": {
+      "details": "<div>共鳴スキル発動時、電導ダメージが5%アップ、8秒間持続、最大4スタック。</div>",
+      "name": "固有スキル: 叡智"
+    }
+  },
+  "chains": {
+    "SequenceNode1ProdigyofProteges": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万方の法則</span>を発動時、追加で6個の回旋マトリクスを生成して目標を攻撃、ダメージ倍率は共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万方の法則</span>の8%、このダメージは共鳴解放ダメージと見なされる。</div>",
+      "name": "卓越した教え子"
+    },
+    "SequenceNode2TracesofPredecessors": {
+      "details": "<div>共鳴スキルまたは共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思考の羅列</span>発動時、自身のクリティカルダメージが30%アップ、8秒間持続。</div>",
+      "name": "先駆けの足跡"
+    },
+    "SequenceNode3RuinsofAncient": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思考の羅列</span>発動後、以下の効果を獲得：共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">応刀</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">基礎演繹法</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">一相万殊</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万方の法則</span>のダメージが63%アップ、24秒間持続、この効果は最大5回発動可能。</div>",
+      "name": "古跡の残り香"
+    },
+    "SequenceNode4VesselofRebirth": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思考の羅列</span>発動時、チーム内全員の共鳴解放ダメージが25%アップ、30秒間持続。</div>",
+      "name": "再構築された体"
+    },
+    "SequenceNode5EndofStars": {
+      "details": "<div>終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">連鎖</span>のダメージ倍率+222%、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思考の羅列</span>のダメージ倍率が100%アップ。</div>",
+      "name": "星々の最果て"
+    },
+    "SequenceNode6SolaceoftheOrdinary": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思考の羅列</span>で獲得したキューブを強化し、以下の効果を獲得：共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万方の法則</span>のダメージ倍率が76%アップ。</div>",
+      "name": "賑やかな街並み"
+    }
+  },
+  "name": "相里要",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大5段の連続攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、敵を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 質疑討論"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">共鳴スキル・応刀</span></span><br>【演算力】が100Ptに達した時、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">基礎演繹法</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">応刀</span>に代わる。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">応刀</span>を発動すると、【演算力】を100Pt消費して敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは共鳴解放ダメージと見なされる。<br> </span><br><br><span class=\"Title\">共鳴スキル・万方の法則</span></span><br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">洞察</span>状態発動中、【超演算力】が5Ptに達した時、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">一相万殊</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">万方の法則</span>に代わる。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万方の法則</span>を発動すると、【超演算力】を5Pt消費して敵を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは共鳴解放ダメージと見なされる。<br> </span><br><br><span class=\"Title\">空中攻撃・分解再構築</span></span><br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">応刀</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">一相万殊</span>発動直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、スタミナを消費して空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">分解再構築</span>を発動し、敵に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは共鳴解放ダメージと見なされる。<br> </span><br><br><span class=\"Title\">【演算力】獲得方法</span></span><br>最大100Pt。<br>基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">質疑討論</span>が敵に命中すると【演算力】を獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">基礎演繹法</span>が敵に命中すると【演算力】を獲得。<br> </span><br><br><span class=\"Title\">【超演算力】獲得方法</span></span><br>最大5Pt。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">洞察</span>状態中：<br>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">枢機・勘破の1段目</span>が敵に命中すると【超演算力】を1Pt獲得。<br>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">枢機・勘破の2、3段目</span>が敵に命中すると【超演算力】を2Pt獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">一相万殊</span>を発動すると【超演算力】を2Pt獲得。<br>空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">分解再構築</span>が敵に命中すると【超演算力】を3Pt獲得。<br>回避反撃<span style=\"color:#ffd12f;\" class=\"font-bold\">無定形の知</span>が敵に命中すると【超演算力】を2Pt獲得。</div>",
+      "name": "共鳴回路: 分類探究"
+    },
+    "introAttacks": {
+      "description": "<div>敵を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 正理"
+    },
+    "liberationAttacks": {
+      "description": "<div>敵を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与えると同時に<span style=\"color:#ffd12f;\" class=\"font-bold\">洞察</span>状態に入る。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">洞察</span>状態発動中：<br>·キューブを3獲得、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">万方の法則</span>発動時、キューブを1消費、全てのキューブを消費すると<span style=\"color:#ffd12f;\" class=\"font-bold\">洞察</span>状態が終了する。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>が通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">枢機・勘破</span>に代わり、最大3段の連続攻撃を行い、敵に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>·共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">基礎演繹法</span>が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">一相万殊</span>に代わり、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>が回避反撃<span style=\"color:#ffd12f;\" class=\"font-bold\">無定形の知</span>に代わる。このダメージは共鳴解放ダメージと見なされる。</div>",
+      "name": "共鳴解放: 思考の羅列"
+    },
+    "outroAttacks": {
+      "description": "<div>次に登場するキャラの<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>が敵に命中した時、相里要がその敵を攻撃し、攻撃力の237.63%の<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える、8秒間持続、2秒ごとに1回、最大3回発動可能。</div>",
+      "name": "終奏スキル: 連鎖"
+    },
+    "skillAttacks": {
+      "description": "<div>敵を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "共鳴スキル: 基礎演繹法"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・手甲"
+    }
+  }
+}

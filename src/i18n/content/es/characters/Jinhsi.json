@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "BasicAttack1DMG": "Encarnación: Daño del 1.º ATQ básico",
+    "CrescentDivinityDMG": "Daño de Divinidad creciente",
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "HeavyAttackDMG": "Daño de ATQ cargado",
+    "MidAirAttackDMG": "Daño de ATQ aéreo",
+    "OverflowingRadianceDMG": "Daño de Resplandor desbordante",
+    "SolarFlareDMG": "Epifanía luminosa: Daño de Brillo solar",
+    "Stage1DMG": "Daño de 1.ª etapa",
+    "Stage2DMG": "Daño de 2.ª etapa",
+    "Stage3DMG": "Daño de 3.ª etapa",
+    "Stage4DMG": "Daño de 4.ª etapa",
+    "StarGlamourDMG": "Epifanía luminosa: Daño de Esplendor estelar"
+  },
+  "buffs": {
+    "InherentSkillConvergedFlash": {
+      "details": "<div>El multiplicador de daño de la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Halo de Loong</span> aumenta en un 50%.</div>",
+      "name": "Habilidad inherente: Destello convergente"
+    },
+    "InherentSkillRadiantSurge": {
+      "details": "<div>La Bonif. de Daño Espectro de Jinhsi aumenta en un 20%.</div>",
+      "name": "Habilidad inherente: Oleaje radiante"
+    }
+  },
+  "chains": {
+    "SequenceNode1AbyssalAscension": {
+      "details": "<div>Al lanzar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">\"Encarnación: Ataque básico\"</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Divinidad creciente</span>, Jinhsi gana una acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Heraldo del renacimiento</span>, acumulándose hasta 4 veces y durando 6 s. Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Epifanía luminosa</span>, Jinhsi consume todas las acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Heraldo del renacimiento</span>. Cada acumulación aumenta el daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Epifanía luminosa</span> en un 20%.</div>",
+      "name": "Ascenso abisal"
+    },
+    "SequenceNode2ChronofrostRepose": {
+      "details": "<div>Jinhsi restaura 50 de Incandescencia mientras no está en combate durante más de 4 s. Este efecto solo puede activarse 1 vez cada 4 s.</div>",
+      "name": "Reposo de cronohelado"
+    },
+    "SequenceNode3CelestialIncarnate": {
+      "details": "<div>Jinhsi gana una acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Descendencia del inmortal</span> después de lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Halo de Loong</span>. Cada acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Descendencia del inmortal</span> aumenta el ATQ de Jinhsi en un 25%, acumulándose hasta 2 veces durante 20 s.</div>",
+      "name": "Encarnado celestial"
+    },
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>Cuando Jinhsi lanza Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Purga de luz</span> o Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Epifanía iluminada</span>, la Bonif. de daño de todos los atributos de los aliados cercanos aumenta un 20% durante 20 s.</div>",
+      "name": "Gracia benévola"
+    },
+    "SequenceNode5FrostfireIllumination": {
+      "details": "<div>El multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Purga de luz</span> se incrementa en un 120%.</div>",
+      "name": "Iluminación de fuego helado"
+    },
+    "SequenceNode6ComesSpringwhenChillExhausts1": {
+      "details": "<div>El multiplicador de daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Epifanía luminosa</span> aumenta un 45%. Cuando se consume Incandescencia, el multiplicador de daño aumenta un 45% adicional.</div>",
+      "name": "Triunfo del deshielo"
+    }
+  },
+  "name": "Jinhsi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 4 golpes consecutivos, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Realiza un ataque consumiendo resistencia, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Realiza un Ataque descendente mientras estás en el aire consumiendo resistencia, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión</span> exitosa para contraatacar, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</div>",
+      "name": "Ataque normal: Corte del amanecer"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Encarnación</span></span><br>Mientras estás en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Encarnación</span>:<br>· El Ataque básico alternativo <span style=\"color:#ffd12f;\" class=\"font-bold\">Encarnación: Ataque básico</span> está disponible. Realiza hasta 4 golpes consecutivos, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>, considerado daño de Habilidad de resonancia. El combo no se reiniciará.<br>Se puede lanzar en el aire.<br>· La Habilidad de resonancia alternativa <span style=\"color:#ffd12f;\" class=\"font-bold\">Divinidad creciente</span> está disponible. Inflige <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br>Se puede lanzar en el aire.<br>· El Ataque cargado alternativo <span style=\"color:#ffd12f;\" class=\"font-bold\">Encarnación: Ataque cargado</span> está disponible. Ataca al objetivo en el aire a costa de resistencia, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br>· La evasión alternativa <span style=\"color:#ffd12f;\" class=\"font-bold\">Encarnación: evasión</span> está disponible mientras estás en el aire. Se puede lanzar varias veces a costa de resistencia.<br>· El contraataque evasivo alternativo <span style=\"color:#ffd12f;\" class=\"font-bold\">Encarnación: Contraataque evasivo</span> está disponible. Inflige <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br>Se puede lanzar en el aire.</span><br><br><span class=\"Title\">Habilidad de resonancia: Epifanía luminosa</span></span><br>Después de la etapa 4 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Encarnación: Ataque básico</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Encarnación</span> termina y Jinhsi gana <span style=\"color:#ffd12f;\" class=\"font-bold\">Resplandor de ordenación</span>. <br>Se puede lanzar en el aire.<br>Mientras <span style=\"color:#ffd12f;\" class=\"font-bold\">Resplandor de ordenación</span> dura:<br>· El Ataque básico se reemplaza por el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">\"Encarnación: Ataque cargado\"</span>. Ataca al objetivo en el aire a costa de resistencia, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br>· La Habilidad de resonancia se reemplaza por la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Epifanía luminosa</span>. Envía un <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillo solar</span> que detona como <span style=\"color:#ffd12f;\" class=\"font-bold\">Esplendor estelar</span>, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span> después de un breve retraso. Consume hasta 50 Incandescencias, con cada punto de Incandescencia otorgando un multiplicador de daño a <span style=\"color:#ffd12f;\" class=\"font-bold\">Esplendor estelar</span>, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br>Se puede lanzar en el aire.<br>· Después de lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Epifanía luminosa</span>, Jinhsi gana <span style=\"color:#ffd12f;\" class=\"font-bold\">Unísono</span>. Esto se puede activar una vez cada 25 s.</span><br><br><span class=\"Title\">Unísono</span></span><br>Cuando Jinhsi posee <span style=\"color:#ffd12f;\" class=\"font-bold\">Unísono</span>, al cambiar de personaje, el personaje entrante lanza la Habilidad Intro y Jinhsi lanza la Habilidad Outro y elimina su <span style=\"color:#ffd12f;\" class=\"font-bold\">Unísono</span>. Cuando la Energía de Concierto de Jinhsi alcanza el valor máximo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Unísono</span>, Jinhsi solo elimina <span style=\"color:#ffd12f;\" class=\"font-bold\">Unísono</span> sin consumir Energía de Concierto.</span><br><br><span class=\"Title\">Incandescencia</span></span><br>Máximo de 50 de Incandescencia.<br>Cuando Jinhsi está en el equipo, todos los aliados cercanos ganan <span style=\"color:#ffd12f;\" class=\"font-bold\">Eras en unidad</span>.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Eras en unidad</span> proporciona 2 efectos independientes:<br>Jinhsi gana 1 de Incandescencia cada vez que los aliados cercanos infligen daño de atributo. Este efecto puede activarse por daño del mismo atributo 1 vez cada 3 s.<br>Jinhsi gana 2 de Incandescencia cuando los aliados cercanos infligen daño con Ataques coordinados. Este efecto puede activarse por daño del mismo atributo 1 vez cada 3 s.</div>",
+      "name": "Circuito del Forte: Síntesis luminal"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</div>",
+      "name": "Habilidad Intro: Halo de Loong"
+    },
+    "liberationAttacks": {
+      "description": "<div>Desata el poder de la invocación para infligir <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br>Se puede lanzar en el aire.</div>",
+      "name": "Liberación de resonancia: Purga de luz"
+    },
+    "outroAttacks": {
+      "description": "<div>Invocando el poder homologado con la Centinela, Jinhsi puede ganar Incandescencia a través de <span style=\"color:#ffd12f;\" class=\"font-bold\">Eras en unidad</span> de daño del mismo Atributo de manera más efectiva, 1 vez cada 1 s durante 20 s.</div>",
+      "name": "Habilidad Outro: Dominador temporal"
+    },
+    "skillAttacks": {
+      "description": "<div>Avanza rápidamente y realiza golpes consecutivos que infligen <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</span><br><br><color=Title>Resplandor desbordante</span><br>Al lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span> o la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Halo de Loong</span> sin estar en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Encarnación</span>, la Habilidad de resonancia se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Resplandor desbordante</span> durante 5 s.<br>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Resplandor desbordante</span>, inflige <span style=\"color:#f8e56cff;\">Daño Espectro</span> y Jinhsi entra en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Encarnación</span>.<br>Se puede lanzar en el aire.</div>",
+      "name": "Habilidad de resonancia: Luces de eones"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Mandoble"
+    }
+  }
+}

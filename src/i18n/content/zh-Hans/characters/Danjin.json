@@ -1,0 +1,70 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "闪避反击伤害",
+    "HeavyAttackDMG2": "重击伤害",
+    "MidAirAttackDMG2": "空中攻击伤害"
+  },
+  "buffs": {
+    "InherentSkillCrimsonLight": {
+      "details": "<div>以<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·逐影</span>触发的共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蚀</span>伤害提升20%，且其消耗的生命值和回复的【彤华】翻倍。</div>",
+      "name": "固有技能: 绯光"
+    },
+    "InherentSkillOverflow": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">烬灭</span>后，丹瑾的重击伤害提升30%，效果持续5秒。</div>",
+      "name": "固有技能: 盈溢"
+    }
+  },
+  "chains": {
+    "SequenceNode1": {
+      "details": "<div>丹瑾攻击携带共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蚀之刻</span>的目标时，自身的攻击提升5%，持续6秒，可叠加6层，每次受到伤害时减少1层。</div>",
+      "name": "丹心本如鉴"
+    },
+    "SequenceNode2": {
+      "details": "<div>丹瑾攻击携带共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蚀之刻</span>的目标时，造成的伤害额外提升20%。</div>",
+      "name": "明镜却蒙尘"
+    },
+    "SequenceNode3": {
+      "details": "<div>共鸣解放伤害加成提升30%。</div>",
+      "name": "刹那芳华不长久"
+    },
+    "SequenceNode4": {
+      "details": "<div>【彤华】积攒60点以上时，丹瑾的暴击提升15%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·缭乱</span>消耗所有【彤华】后，此效果会被延续至<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·纷落</span>结束。</div>",
+      "name": "孤艳难红"
+    },
+    "SequenceNode6": {
+      "details": "<div>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">缭乱</span>时，队伍中的角色的攻击提升20%，持续20秒。</div>",
+      "name": "绯染碧玉岂堪留"
+    }
+  },
+  "name": "丹瑾",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多3段的连续攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，发动连续攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击·逐影</span></span><br>闪避反击成功后，丹瑾可使用共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱华残章</span>，施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蚀</span>。</div>",
+      "name": "常态攻击: 执刃"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重击·缭乱</span></span><br>【彤华】积攒60点以上时，长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会消耗所有【彤华】施放<span style=\"color:#ffd12f;\" class=\"font-bold\">缭乱</span>攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为重击伤害，并回复自身生命值。<br>若【彤华】积攒至120点时，则消耗120点【彤华】，此次<span style=\"color:#ffd12f;\" class=\"font-bold\">缭乱</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">纷落</span>的伤害倍率提升。<br> </span><br><br><span class=\"Title\">重击·纷落</span></span><br>重击<span style=\"color:#ffd12f;\" class=\"font-bold\">缭乱</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">纷落</span>攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为重击伤害。<br> </span><br><br><span class=\"Title\">彤华获取规则</span></span><br>【彤华】上限120点。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱华残章</span>时，回复【彤华】。</div>",
+      "name": "共鸣回路: 丹心昭瑾"
+    },
+    "introAttacks": {
+      "description": "<div>将战意托于刃上，发动攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。</div>",
+      "name": "变奏技能: 击雠"
+    },
+    "liberationAttacks": {
+      "description": "<div>对目标的敌意激增，狂乱中对目标挥舞双刃，进行多段快速连续攻击，及1段绯刹爆发攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。</div>",
+      "name": "共鸣解放: 绯红绽放"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登场角色湮灭伤害加深23%，效果持续14秒，若切换至其他角色则该效果提前结束。</div>",
+      "name": "延奏技能: 明晦"
+    },
+    "skillAttacks": {
+      "description": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">朱华残章</span>时，每次攻击消耗丹瑾生命上限3%的生命值；当丹瑾生命低于1%时，不消耗生命值。<br> </span><br><br><span class=\"Title\">赤华</span></span><br>攻击目标，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br> </span><br><br><span class=\"Title\">朱蚀</span></span><br>在<span style=\"color:#ffd12f;\" class=\"font-bold\">第2段普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>或变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">击雠</span>施放后，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>，可进行最多2段的连续攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">第2段朱蚀</span>命中时目标时，对目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蚀之刻</span>。<br> </span><br><br><span class=\"Title\">朱蚀之刻</span></span><br>丹瑾攻击携带<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蚀之刻</span>的目标时，造成的伤害提升20%。<br> </span><br><br><span class=\"Title\">烬灭</span></span><br>在<span style=\"color:#ffd12f;\" class=\"font-bold\">第3段普攻</span>后短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>，可进行最多3段的连续攻击，造成<span style=\"color:#fcc4db;\">湮灭伤害</span>。</div>",
+      "name": "共鸣技能: 朱华残章"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·迅刀"
+    }
+  }
+}

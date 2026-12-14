@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "AbsolutionLitanyDMG": "사죄의 기도 피해",
+    "ChamuelsStarDodgeCounterDMG": "샤무엘의 별 · 회피 반격 피해",
+    "ChamuelsStarStage1DMG": "샤무엘의 별 1단 피해",
+    "ChamuelsStarStage2DMG": "샤무엘의 별 2단 피해",
+    "ChamuelsStarStage3DMG": "샤무엘의 별 3단 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "HeavyAttackStarflashDMG": "강공격 · 별빛 피해",
+    "RingofMirrorsRefractedHolyLightDMG": "「거울의 고리」: 신성한 광채 반사 피해",
+    "Stage1DMG": "1단 피해",
+    "Stage2DMG": "2단 피해",
+    "Stage3DMG": "3단 피해",
+    "UtterConfessionDMG": "현명한 고해 피해"
+  },
+  "buffs": {
+    "InherentSkillPresence": {
+      "details": "<div>매번 공중 강공격 발동 가능 횟수가 1회 증가된다</div>",
+      "name": "고유 스킬: 존재"
+    },
+    "InherentSkillRevelation": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태, <span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태에 있을 시, 회절 피해 보너스가 12% 증가된다</div>",
+      "name": "고유 스킬: 계시"
+    }
+  },
+  "chains": {
+    "SequenceNode1WarmLightandBedsideWishesAbsolution": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에서는 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">샛별의 소원</span>의 피해 배율이 255%에서 480%로 상승된다. <br><span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태에서는 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">샛별의 소원</span>의 피해 배율이 90% 상승되며, 동시에 추가된 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span> 스택은 목표에게 추가 가능한 스택 최대치까지 증가된다</div>",
+      "name": "불빛과 베개의 축복"
+    },
+    "SequenceNode2ABoatAdriftinTearsAbsolution": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에서는 반주 스킬로 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>가 있는 목표에게 입히는 피해가 120% 부스트된다. <br><span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태에서는 <span style=\"color:#ffd12f;\" class=\"font-bold\">묵념</span>의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span> 피해 부스트 효과가 추가로 120% 증가된다</div>",
+      "name": "눈물 속에 흔들리는 외로운 배"
+    },
+    "SequenceNode3DaisyWreathsandDreamsAbsolution": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에서는 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별빛</span>의 피해 배율이 91% 상승된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태에서는 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별빛</span>의 피해 배율이 249% 상승된다</div>",
+      "name": "데이지로 만들어진 화환과 꿈"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">샤무엘의 별</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">샤무엘의 별 · 회피 반격</span>으로 목표 명중 시, 목표의 회절 피해 저항이 10% 감소되고, 30초간 지속된다</div>",
+      "name": "다시 울려 퍼지는 날갯짓의 종소리"
+    },
+    "SequenceNode5PrayertotheDistantLight": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">금빛의 은혜</span> 발동 시, 페비의 회절 피해 보너스가 12% 증가되고, 15초간 지속된다</div>",
+      "name": "머나먼 빛을 향한 기도"
+    },
+    "SequenceNode6WhisperingChirpsinSilence": {
+      "details": "<div>「거울의 고리」의 정체 효과가 2초 증가된다. 「거울의 고리」가 지속되는 동안, 「거울의 고리」에 진입하는 목표에게 정체 효과를 부여한다. 동일한 「거울의 고리」는 최대 12개의 목표에게 정체 효과를 부여할 수 있고, 목표마다 1회의 정체 효과만 부여할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태, <span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태에서 페비가 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 발동하여 「거울의 고리」를 소환 시, 공격력이 10% 증가되고, 20초간 지속되며, 동시에 「거울의 고리」 위치로 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별빛</span> 1회를 발동한다. 이번 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별빛</span>은 「복음」을 소모하지 않고, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 발동으로 간주되지 않는다</div>",
+      "name": "고요한 창가에서 들려오는 노랫소리"
+    }
+  },
+  "name": "페비",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>신성한 광채를 방출하여 최대 3단 연속 공격을 가하고, <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하고, <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 지팡이를 타고 아래로 급강하하며, 활공하면서 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">공중 강공격</span></span><br>스태미나를 소모하여 지팡이를 타고 전방으로 일정 거리를 활공한다.<br>· 공중에서 회피하거나 로프를 사용한 후 다시 발동할 수 있다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 시, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>· 페비가 「거울의 고리」 내에 있을 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">샤무엘의 별 · 회피 반격</span>으로 대체된다</div>",
+      "name": "기본 공격: 찬란한 빛을 내려주소서!"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>페비의 「기원」이 가득 찰 시, 모든 「기원」을 소모하여 다음 두 가지 스킬 중 하나를 선택하여 발동할 수 있다.<br>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">사죄의 기도</span>: <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 눌러 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, 명중된 목표에게 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>를 추가하며, 직접 대미지에 더 능한 <span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에 진입한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">현명한 고해</span>: <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 길게 눌러 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, 명중된 목표에게 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>를 추가하며, 「광학 효과」 활용에 더 능한 <span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태에 진입한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태, <span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태는 동시에 존재할 수 없으며, 새로운 상태에 진입 시 이전 상태는 종료된다.<br>· 「복음」을 모두 소모하지 않을 경우, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">사죄의 기도</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">현명한 고해</span>를 발동할 수 없다.<br>· 「복음」을 모두 소모할 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태는 종료되지 않는다.<br> </span><br><br><span class=\"Title\">강공격 · 별빛</span></span><br>페비가 「복음」을 보유할 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span> 발동 시, 다음 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>은 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별빛</span>으로 대체된다.<br>30pt의 「복음」을 소모하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태: 발동하는 데 소모되는 「복음」이 15pt 감소되며, <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>가 있는 목표를 명중할 때, 해당 피해는 256% 부스트된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태: 명중된 목표에게 5스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>를 추가한다.<br> </span><br><br><span class=\"Title\">「기원」 획득 규칙</span></span><br>「기원」 최대 누적 가능: 120pt<br>시간이 지남에 따라 지속적으로 획득하고, 1초마다 5pt를 획득한다.<br> </span><br><br><span class=\"Title\">「복음」 획득 규칙</span></span><br>「복음」 최대 누적 가능: 60pt<br>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">사죄의 기도</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">현명한 고해</span> 발동 시, 60pt를 회복한다</div>",
+      "name": "공명 회로: 얽혀 있는 별빛의 축복"
+    },
+    "introAttacks": {
+      "description": "<div>주변 목표를 밀치고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 금빛의 은혜"
+    },
+    "liberationAttacks": {
+      "description": "<div>페비가 손에 있는 빛을 모아 샛별의 거울로 만든 후, 힘차게 샛별의 거울을 깨뜨려 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태: 피해 배율이 255% 상승된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태: 명중된 목표에게 8스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>를 추가한다</div>",
+      "name": "공명 해방: 샛별의 소원"
+    },
+    "outroAttacks": {
+      "description": "<div>주변 목표에게 총 페비 공격력의 528.41%에 해당하는 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태: 피해 배율이 255% 상승된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태: 파티 내 등장 캐릭터는 <span style=\"color:#ffd12f;\" class=\"font-bold\">묵념</span> 효과를 획득한다. 해당 효과는 일정 범위 내에 있는 목표의 회절 피해 저항을 10% 감소시키고, 적이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>로부터 받는 피해를 100% 부스트하게 된다. 목표가 가진 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>가 목표에게 피해를 입힌 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>의 다음 피해를 입히는 주기가 50% 연장된다. 해당 효과는 30초간 지속되며, 페비가 <span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에 진입하면 해당 효과가 즉시 종료된다</div>",
+      "name": "반주 스킬: 경청하는 마음"
+    },
+    "skillAttacks": {
+      "description": "<div>목표 위치에 「거울의 고리」를 소환하여, 명중된 목표를 2초간 정체시키고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 동일한 「거울의 고리」는 최대 12개의 목표에게 정체 효과를 부여할 수 있다. 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르면, 「거울의 고리」 내로 전송되어 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>· 「거울의 고리」와 거리가 너무 멀 시, 전송이 불가하다.<br> </span><br><br><span class=\"Title\">「거울의 고리」</span></span><br> <br>· 「거울의 고리」는 30초간 지속된다. 페비가 새로운 「거울의 고리」를 소환하면 이전 「거울의 고리」는 사라진다.<br>· 페비가 「거울의 고리」 외에 있을 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>이 「거울의 고리」에 명중할 때 신성한 광채를 반사하여 「거울의 고리」 내에 있는 목표에게 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, 명중된 목표를 <span style=\"color:#ffd12f;\" class=\"font-bold\">「거울의 고리」</span> 중앙으로 끌어당긴다. 해당 피해는 일반 공격 피해로 적용되며, 0.5초마다 1회 발생할 수 있다.<br>· 페비가 「거울의 고리」 내에 있을 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">샤무엘의 별</span>로 대체되어 최대 3단 연속 공격을 가하고, <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 해당 피해는 일반 공격 피해로 적용된다</div>",
+      "name": "공명 스킬: 찬란한 빛을 찾아서"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 증폭기"
+    }
+  }
+}

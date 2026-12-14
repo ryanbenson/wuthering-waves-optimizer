@@ -1,0 +1,70 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "Ausweichangriff-SCH",
+    "HeavyAttackDMG2": "Schwerer Angriffsschaden",
+    "MidAirAttackDMG2": "Luftangriffsschaden"
+  },
+  "buffs": {
+    "InherentSkillCrimsonLight": {
+      "details": "<div>Der Schaden des durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff: Rubin-Schatten</span> ausgelösten Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Purpurrote Erosion</span> wird um 20% erhöht. Die verbrauchten LP und die wiederhergestellten Rubinblüten werden verdoppelt.</div>",
+      "name": "Angeborener Skill: Scharlachblitz"
+    },
+    "InherentSkillOverflow": {
+      "details": "<div>Nach dem Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Sanguinischer Puls</span> wird SCH von Danjins Schwerer Angriff um 30% für 5s erhöht.</div>",
+      "name": "Angeborener Skill: Überlauf"
+    }
+  },
+  "chains": {
+    "SequenceNode1": {
+      "details": "<div>Wenn Danjin ein Ziel mit dem Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Scharlachrote Durchdringung</span> angreift, erhöht sich ihr ANG um 5% für 6s, stapelbar bis zu 6-mal. Danjin verliert 1 Stapel dieses Effekts, jedes Mal, wenn sie Schaden nimmt.</div>",
+      "name": "Herz wie ein Spiegel"
+    },
+    "SequenceNode2": {
+      "details": "<div>Wenn Danjin ein Ziel mit dem Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Scharlachrote Durchdringung</span> angreift, erhöht sich ihr verursachter Schaden um 20%.</div>",
+      "name": "Der verstaubte Spiegel"
+    },
+    "SequenceNode3": {
+      "details": "<div>SCH-Bonus der Resonanzbefreiung wird um 30% erhöht.</div>",
+      "name": "Die flüchtige Blüte"
+    },
+    "SequenceNode4": {
+      "details": "<div>Wenn Danjin mehr als 60 „Rubinblüte“ hat, wird ihre Krit. Rate um 15% erhöht.<br>Dieser Effekt hält bis zum Ende vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Streublüten</span> an, auch wenn alle „Rubinblüte“ beim Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Chaoscleave</span> verbraucht wurden.</div>",
+      "name": "Die einsame Schönheit"
+    },
+    "SequenceNode6": {
+      "details": "<div>Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Rasende Schläge</span> erhöht den ANG aller Teammitglieder um 20% für 20s.</div>",
+      "name": "Ein Hauch von Rot auf der Jade"
+    }
+  },
+  "name": "Danjin",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Führt bis zu 3 aufeinanderfolgende Angriffe aus und verursacht <span style=\"color:#fcc4db;\">Chaos-SCH</span>.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Verbraucht Ausdauer, um aufeinanderfolgende Angriffe auszuführen, die <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Verbraucht Ausdauer, um einen Sturzangriff aus der Luft auszuführen und <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Drücke auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um einen Angriff zu starten, der <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff: Rubin-Schatten</span></span><br>Nach einem erfolgreichen Ausweichangriff kann Danjin den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Purpurfragment</span> verwenden, um den Resonanzskill: <span style=\"color:#ffd12f;\" class=\"font-bold\">Purpurrote Erosion</span> auszuführen.</div>",
+      "name": "Normaler Angriff: Ausführung"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Schwerer Angriff: Rasende Schläge</span></span><br>Nachdem 60 „Rubinblüte“ angesammelt wurde, drücke lange auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um alle „Rubinblüte“ zu verbrauchen und <span style=\"color:#ffd12f;\" class=\"font-bold\">Rasende Schläge</span> einzusetzen, was <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht, der als Schwerer Angriffsschaden gilt, und LP für Danjin wiederherstellt.<br>Wenn aktuelle „Rubinblüte“ über 120 erreicht, verbraucht dieser Skill 120 „Rubinblüte“, um den Schadensmultiplikator der <span style=\"color:#ffd12f;\" class=\"font-bold\">Rasenden Schläge</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Streublüte</span> zu erhöhen, die dieses Mal ausgeführt werden.<br> </span><br><br><span class=\"Title\">Schwerer Angriff: Streublüte</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach dem Einsatz vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Rasende Schläge</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Shatter</span> einzusetzen und das Ziel anzugreifen, was <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht, der als Schwerer Angriffsschaden gilt.<br> </span><br><br><span class=\"Title\">Rubinblüte</span></span><br>Danjin erhält „Rubinblüte“ bei Verwendung des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Purpurfragment</span>.</div>",
+      "name": "Kraftkreislauf: Ruhige Mahnwache"
+    },
+    "introAttacks": {
+      "description": "<div>Mit unerschütterlicher Entschlossenheit entfesselt Danjin einen Schlag, der <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht.</div>",
+      "name": "Intro-Skill: Vergeltung"
+    },
+    "liberationAttacks": {
+      "description": "<div>Danjins Wut intensiviert sich, während sie ihre Doppelklingen hektisch schwingt, mehrere schnelle aufeinanderfolgende Angriffe und 1 Angriff(e) vom Scharlachroten Ausbruch ausführt, die <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursachen.</div>",
+      "name": "Resonanzbefreiung: Purpurblüte"
+    },
+    "outroAttacks": {
+      "description": "<div>Erhöht den Chaos-SCH des als Nächstes eingewechselten Resonators um 23%. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro-Skill: Dualität"
+    },
+    "skillAttacks": {
+      "description": "<div>Beim Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Purpurfragment</span> verbraucht jeder Angriff 3% von Danjins max. LP. Wenn Danjins LP weniger als 1% sind, verbraucht dies keine LP mehr.<br> </span><br><br><span class=\"Title\">Scharlachblüte</span></span><br>Danjin greift das Ziel an und verursacht <span style=\"color:#fcc4db;\">Chaos-SCH</span>.<br> </span><br><br><span class=\"Title\">Purpurrote Erosion</span></span><br>Nach dem Einsatz von<span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 2 des Standardangriffs</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> oder Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Vergeltung</span> benutze <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span>, um bis zu 2 aufeinanderfolgende Angriffe auszuführen, die <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursachen.<br>Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 2 Purpurrote Erosion</span> ein Ziel trifft, wende <span style=\"color:#ffd12f;\" class=\"font-bold\">Scharlachrote Durchdringung</span> auf dieses an.<br> </span><br><br><span class=\"Title\">Scharlachrote Durchdringung</span></span><br>Danjins verursachter Schaden an Zielen, die mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Scharlachrote Durchdringung</span> markiert sind, wird um 20% erhöht.<br> </span><br><br><span class=\"Title\">Sanguinischer Puls</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> nach dem Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff Phase 3</span>, um bis zu 3 aufeinanderfolgende Angriffe auszuführen, die <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursachen.</div>",
+      "name": "Resonanzskill: Purpurfragment"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Schwert"
+    }
+  }
+}
