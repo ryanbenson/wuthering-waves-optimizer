@@ -82,7 +82,7 @@ describe("checkUserLimit (#776)", () => {
   });
 
   it("allows the message when the store fails", async () => {
-    const result = await checkUserLimit({ userId: "42", secret: "s", limits, store: { increment: () => Promise.reject(new Error("down")) } });
+    const result = await checkUserLimit({ userId: "42", secret: "s", limits, store: { increment: () => Promise.reject(new Error("down")), peek: () => Promise.reject(new Error("down")) } });
     expect(result).toEqual({ allowed: true, storeError: "down" });
   });
 

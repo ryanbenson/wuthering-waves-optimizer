@@ -8,6 +8,7 @@ import {
   type AgentChatMessage,
   type AgentErrorCode,
   type AgentEvent,
+  type AgentIntent,
   type AgentRemaining,
   type AgentSnapshot,
   type AgentUsage,
@@ -35,6 +36,8 @@ export type ChatTurn = {
   unverified?: string[];
   /** The reply hit the length limit and stops early (#776). */
   truncated?: boolean;
+  /** On a user turn from a suggested question the server recognises (#782). */
+  intent?: AgentIntent;
 };
 
 export type AgentChatDeps = {
@@ -188,12 +191,16 @@ export function createAgentChat(deps: AgentChatDeps) {
       turn().steps[0].done = true;
       if (signal.aborted) throw new DOMException("Aborted", "AbortError");
 
-      const messages = historyFor(turns.value.filter((t) => t.id < assistantId));
+      const earlier = turns.value.filter((t) => t.id < assistantId);
+      const messages = historyFor(earlier);
+      // Only the question this reply answers can carry an intent.
+      const question = earlier[earlier.length - 1];
+      const intent = question?.role === "user" ? question.intent : undefined;
       const response = await deps.fetchFn(AGENT_CHAT_PATH, {
         method: "POST",
         credentials: "same-origin",
         headers: { "Content-Type": "application/json", Accept: "text/event-stream" },
-        body: JSON.stringify({ messages, snapshot }),
+        body: JSON.stringify({ messages, snapshot, ...(intent ? { intent } : {}) }),
         signal,
       });
       if (!response.ok || !response.body) {
@@ -235,11 +242,14 @@ export function createAgentChat(deps: AgentChatDeps) {
     }
   }
 
-  /** Sends a message. Ignored while a reply is running or when empty/too long. */
-  async function send(text: string): Promise<void> {
+  /**
+   * Sends a message. Ignored while a reply is running or when empty/too long.
+   * `intent` marks a suggested question the server can answer from its cache (#782).
+   */
+  async function send(text: string, intent?: AgentIntent): Promise<void> {
     const content = text.trim();
     if (!content || content.length > AGENT_MAX_MESSAGE_CHARS || running.value) return;
-    turns.value.push({ id: nextId++, role: "user", text: content, cards: [], steps: [], status: "done" });
+    turns.value.push({ id: nextId++, role: "user", text: content, cards: [], steps: [], status: "done", ...(intent ? { intent } : {}) });
     const assistantId = nextId++;
     turns.value.push({ id: assistantId, role: "assistant", text: "", cards: [], steps: [], status: "pending" });
     await runTurn(assistantId);

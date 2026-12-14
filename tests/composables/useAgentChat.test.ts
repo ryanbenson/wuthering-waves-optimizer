@@ -155,6 +155,26 @@ describe("useAgentChat", () => {
     ]);
   });
 
+  it("sends a suggested question's intent with that message only, and again on retry (#782)", async () => {
+    const intent = { kind: "kitSummary", characterKey: "Carlotta" } as const;
+    const fetchFn = vi
+      .fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({ error: "upstream_error" }), { status: 502 }))
+      .mockImplementation(async () => sseResponse([{ type: "TEXT_MESSAGE_CONTENT", delta: "Hi" }, { type: "RUN_FINISHED", usage: USAGE }]));
+    const c = chat(fetchFn as unknown as typeof fetch);
+    const bodyOf = (call: number) => JSON.parse((fetchFn.mock.calls[call] as unknown as [string, RequestInit])[1].body as string);
+
+    await c.send("How does Carlotta work?", intent);
+    expect(bodyOf(0).intent).toEqual(intent);
+    await c.retry();
+    expect(bodyOf(1).intent).toEqual(intent);
+
+    // A typed follow-up in the same chat goes to the live assistant.
+    await c.send("And her best weapon?");
+    expect(bodyOf(2)).not.toHaveProperty("intent");
+    expect(bodyOf(2).messages[0]).toEqual({ role: "user", content: "How does Carlotta work?" });
+  });
+
   it("maps HTTP refusals to plain messages and can retry", async () => {
     const fetchFn = vi
       .fn()

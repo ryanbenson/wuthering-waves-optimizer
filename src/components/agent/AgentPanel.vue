@@ -44,13 +44,13 @@
         </p>
         <div class="flex flex-col gap-2">
           <button
-            v-for="prompt in starters"
-            :key="prompt"
+            v-for="question in starters"
+            :key="question.text"
             type="button"
             class="btn btn-outline btn-sm justify-start text-left h-auto py-2 normal-case font-normal"
             data-test-agent-starter
-            @click="ask(prompt)">
-            {{ prompt }}
+            @click="askSuggested(question)">
+            {{ question.text }}
           </button>
         </div>
         <p class="text-xs text-base-content/60">
@@ -71,13 +71,13 @@
       <!-- Follow-ups under the latest finished answer (#781): fixed questions, no model call. -->
       <div v-if="followUps.length" class="flex flex-col gap-2" aria-label="Suggested questions" role="group" data-test-agent-followups>
         <button
-          v-for="prompt in followUps"
-          :key="prompt"
+          v-for="question in followUps"
+          :key="question.text"
           type="button"
           class="btn btn-outline btn-sm justify-start text-left h-auto py-2 normal-case font-normal"
           data-test-agent-followup
-          @click="ask(prompt)">
-          {{ prompt }}
+          @click="askSuggested(question)">
+          {{ question.text }}
         </button>
       </div>
     </div>
@@ -103,7 +103,13 @@
 import { computed, nextTick, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { buildAgentSnapshot, snapshotFingerprint, type SnapshotInputs } from "../../agent/snapshot";
-import { NO_FOLLOW_UP_FACTS, pickFollowUps, type FollowUpFacts } from "../../agent/followUps";
+import {
+  NO_FOLLOW_UP_FACTS,
+  pickFollowUps,
+  starterQuestions,
+  type FollowUpFacts,
+  type SuggestedQuestion,
+} from "../../agent/followUps";
 import type { AgentSnapshot } from "../../agent/protocol";
 import { characterPortraitUrl, getCharacterRosterDisplayName } from "../../characters/characters";
 import { remainingNotice, useAgentChat } from "../../composables/useAgentChat";
@@ -171,18 +177,17 @@ const { turns, running, totalUsage, remaining, send, stop, retry, reset } = useA
 const remainingText = computed(() => remainingNotice(remaining.value));
 const lastTurn = computed(() => turns.value[turns.value.length - 1]);
 
-const starters = computed(() => {
-  const name = characterName.value;
-  if (!name) return ["What should I build next?", "Which of my characters are the strongest?"];
-  return [`How does ${name} work?`, "What should I upgrade next?", "Which substat should I roll for?", `Is my weapon good on ${name}?`];
-});
+const suggestionCharacter = computed(() =>
+  characterKey.value && characterName.value ? { key: characterKey.value, name: characterName.value } : null,
+);
+const starters = computed(() => starterQuestions(suggestionCharacter.value));
 
 // Only under a finished answer: not while one runs, after an error (limits included) or a stop.
 const followUps = computed(() => {
   const last = lastTurn.value;
   if (running.value || last?.role !== "assistant" || last.status !== "done" || !last.text.trim()) return [];
   const asked = turns.value.filter((t) => t.role === "user").map((t) => t.text);
-  return pickFollowUps(characterName.value, asked, followUpFacts.value);
+  return pickFollowUps(suggestionCharacter.value, asked, followUpFacts.value);
 });
 
 const scroller = ref<HTMLElement | null>(null);
@@ -190,6 +195,10 @@ const composer = ref<InstanceType<typeof AgentComposer> | null>(null);
 
 function ask(text: string) {
   void send(text);
+}
+
+function askSuggested(question: SuggestedQuestion) {
+  void send(question.text, question.intent);
 }
 
 function newChat() {

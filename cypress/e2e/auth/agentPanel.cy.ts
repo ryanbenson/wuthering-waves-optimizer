@@ -265,6 +265,34 @@ describe("Private build assistant", () => {
     cy.get("[data-test-agent-followups]").should("not.exist");
   });
 
+  it("marks the 'How does … work?' starter for the shared cache, and not a typed question (#782)", () => {
+    stubSession(SIGNED_IN);
+    cy.intercept("POST", "/api/agent/chat", {
+      statusCode: 200,
+      headers: { "content-type": "text/event-stream" },
+      body: sse([
+        { type: "RUN_STARTED" },
+        { type: "TEXT_MESSAGE_CONTENT", delta: "Here's how they play." },
+        { type: "RUN_FINISHED", usage: { requests: 0, inputTokens: 0, outputTokens: 0, costUsd: 0 } },
+      ]),
+    }).as("chat");
+    visit("/");
+    cy.wait("@session");
+    cy.get("[data-test-nav-agent]").click();
+    cy.get("[data-test-agent-starter]").first().should("contain.text", "How does").click();
+    cy.wait("@chat").its("request.body").should((body) => {
+      expect(body.intent).to.have.property("kind", "kitSummary");
+      // The open character's key, whatever the shown name is.
+      expect(body.intent.characterKey).to.equal(body.snapshot.characterKey);
+    });
+
+    cy.get("[data-test-agent-input]").type("How does their Forte work?{enter}");
+    cy.wait("@chat").its("request.body").should((body) => {
+      expect(body).not.to.have.property("intent");
+      expect(body.messages).to.have.length(3);
+    });
+  });
+
   it("shows an error with Retry, and sign in again on 401", () => {
     stubSession(SIGNED_IN);
     cy.intercept("POST", "/api/agent/chat", {

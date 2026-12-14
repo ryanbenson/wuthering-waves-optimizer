@@ -1,5 +1,29 @@
 import { z } from "zod";
+import type { GameCharacter } from "../../../../src/agent/gameData.js";
 import { contextCharacter, defineAgentTool, isToolError, ownedSequence } from "./shared.js";
+
+/**
+ * A character's kit as the app's data has it, with nothing about the user.
+ * The tool adds what the user owns; the cached kit summaries (#782) use it
+ * as it is, so one user's data never reaches another user's answer.
+ */
+export function kitFacts(character: GameCharacter) {
+  return {
+    key: character.key,
+    name: character.name,
+    rarity: character.rarity,
+    element: character.element,
+    weaponType: character.weaponType,
+    attacks: character.kit.groups,
+    effects: character.kit.effects,
+    statBonuses: character.kit.statBonuses,
+    resonanceChain: character.kit.chains,
+    rotations: character.kit.rotations,
+    substatPriorities: character.substatPriorities.map((p) => p.label),
+    signatureWeapon: character.signatureWeapon,
+    suggestedWeapons: character.suggestedWeapons,
+  };
+}
 
 /** How a character plays, from the app's own kit data. */
 export const getCharacterKit = defineAgentTool({
@@ -14,25 +38,15 @@ export const getCharacterKit = defineAgentTool({
     const found = contextCharacter(context, character);
     if (isToolError(found)) return found;
     const sequence = ownedSequence(context, found.key);
+    const facts = kitFacts(found);
     return {
-      key: found.key,
-      name: found.name,
-      rarity: found.rarity,
-      element: found.element,
-      weaponType: found.weaponType,
+      ...facts,
       owned: sequence !== null,
       sequence,
-      attacks: found.kit.groups,
-      effects: found.kit.effects,
-      statBonuses: found.kit.statBonuses,
-      resonanceChain: found.kit.chains.map((node) => ({
+      resonanceChain: facts.resonanceChain.map((node) => ({
         ...node,
         owned: sequence !== null ? node.node <= sequence : null,
       })),
-      rotations: found.kit.rotations,
-      substatPriorities: found.substatPriorities.map((p) => p.label),
-      signatureWeapon: found.signatureWeapon,
-      suggestedWeapons: found.suggestedWeapons,
     };
   },
 });

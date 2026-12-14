@@ -7,6 +7,10 @@
  * signed session with the `private` grant (ADR 0064), same-origin, JSON
  * content type, configured + AGENT_ENABLED, body size, schema, then the
  * user's message limit (#776), so a malformed request doesn't use it up.
+ *
+ * A suggested "How does {name} work?" (intent kitSummary, #782) is answered
+ * from the shared summary cache when it can be, without counting against
+ * the limit; only a miss counts and writes a new one.
  */
 import { getGlobalTraceProvider, type Runner } from "@openai/agents";
 import { AGENT_MAX_BODY_BYTES, encodeAgentEvent, type AgentErrorCode, type AgentEvent, type AgentRemaining } from "../../../src/agent/protocol.js";
@@ -16,9 +20,11 @@ import { isSameOrigin, requireGrant } from "../handlers.js";
 import { GRANT_PRIVATE } from "../session.js";
 import type { AgentModels } from "./agents/index.js";
 import type { AgentConfig } from "./config.js";
+import { decodeKitSummary, encodeKitSummary, isCacheable, kitSummaryInput, kitSummaryKey, replayKitSummary, runKitSummary } from "./kitSummary.js";
 import { runAgentTurn } from "./run.js";
 import { chatRequestSchema, type ChatRequest } from "./schema.js";
-import { checkUserLimit, userLimitMessage, type LimitStore } from "./userLimit.js";
+import type { SummaryCache } from "./summaryCache.js";
+import { checkUserLimit, peekUserLimit, userLimitMessage, type LimitStore } from "./userLimit.js";
 
 export { createOpenAIRunner, mapRunError } from "./run.js";
 
@@ -32,6 +38,8 @@ export type AgentChatDeps = {
   models?: AgentModels;
   /** Where per-user message counts live (#776); without one, no per-user limit is applied. */
   limitStore?: LimitStore;
+  /** The shared kit summaries (#782); without one, every summary is written fresh. */
+  summaryCache?: SummaryCache;
   log?: (line: Record<string, unknown>) => void;
 };
 
@@ -77,6 +85,34 @@ export async function handleAgentChat(request: Request, deps: AgentChatDeps): Pr
     return refuse(400, "bad_request", "Invalid JSON.");
   }
 
+  // Game data comes first: a summary request for a character it doesn't have is refused before it counts.
+  let gameData: AgentGameData;
+  try {
+    gameData = await deps.loadGameData();
+  } catch (error) {
+    deps.log?.({ event: "agent_game_data_missing", error: String(error) });
+    return refuse(503, "not_configured", "The assistant's game data is missing.");
+  }
+
+  let kitSummary: { facts: NonNullable<ReturnType<typeof kitSummaryInput>>; key: string } | null = null;
+  if (parsed.intent?.kind === "kitSummary") {
+    // The released roster only, so unreleased characters are never written or stored.
+    const facts = kitSummaryInput(gameData, parsed.intent.characterKey);
+    if (!facts) return refuse(400, "bad_request", "Unknown character.");
+    const model = (deps.models ?? { orchestrator: config.model }).orchestrator;
+    kitSummary = { facts, key: await kitSummaryKey(facts, model) };
+    const cached = await readSummary(deps, kitSummary.key);
+    if (cached) {
+      // Free: it doesn't count, so only read what's left.
+      const left =
+        deps.limitStore && deps.authConfig
+          ? await peekUserLimit({ userId: access.session.sub, secret: deps.authConfig.sessionSecret, limits: config.userLimits, store: deps.limitStore })
+          : null;
+      deps.log?.({ event: "agent_kit_summary", cache: "hit" });
+      return streamEvents(request, async (emit) => replayKitSummary(cached, emit, left ?? undefined));
+    }
+  }
+
   let remaining: AgentRemaining | undefined;
   if (deps.limitStore && deps.authConfig) {
     const limit = await checkUserLimit({
@@ -95,19 +131,115 @@ export async function handleAgentChat(request: Request, deps: AgentChatDeps): Pr
     else remaining = limit.remaining;
   }
 
-  let gameData: AgentGameData;
-  try {
-    gameData = await deps.loadGameData();
-  } catch (error) {
-    deps.log?.({ event: "agent_game_data_missing", error: String(error) });
-    return refuse(503, "not_configured", "The assistant's game data is missing.");
+  const startedAt = Date.now();
+
+  if (kitSummary) {
+    const { facts, key } = kitSummary;
+    return streamEvents(request, async (emit, signal) => {
+      const result = await runKitSummary({
+        createRunner: () => deps.createRunner(config),
+        config,
+        model: (deps.models ?? { orchestrator: config.model }).orchestrator,
+        facts,
+        emit,
+        signal,
+        remaining,
+      });
+      if (result.error) {
+        const cause = result.cause;
+        deps.log?.({ event: "agent_run_error", code: result.error.code, error: cause instanceof Error ? `${cause.name}: ${cause.message}` : String(cause) });
+      }
+      // Shared with everyone, so only a complete answer whose numbers all check out.
+      const stored = isCacheable(result) && (await writeSummary(deps, key, encodeKitSummary({ text: result.text, cards: result.cards })));
+      deps.log?.({
+        event: "agent_kit_summary",
+        cache: "miss",
+        stored,
+        ms: Date.now() - startedAt,
+        requests: result.usage.requests,
+        inputTokens: result.usage.inputTokens,
+        outputTokens: result.usage.outputTokens,
+        aborted: result.aborted,
+        truncated: result.truncated,
+        unverifiedCount: result.unverified.length,
+      });
+      await flushTraces(config);
+    });
   }
 
+  return streamEvents(request, async (emit, signal) => {
+    const turn = await runAgentTurn({
+      createRunner: () => deps.createRunner(config),
+      config,
+      models: deps.models ?? { orchestrator: config.model, advisor: config.advisorModel },
+      snapshot: parsed.snapshot,
+      gameData,
+      messages: parsed.messages,
+      emit,
+      signal,
+      remaining,
+    });
+    if (turn.error) {
+      const cause = turn.cause;
+      deps.log?.({ event: "agent_run_error", code: turn.error.code, error: cause instanceof Error ? `${cause.name}: ${cause.message}` : String(cause) });
+    }
+    // Counts and timings only, never message text or the numbers themselves.
+    deps.log?.({
+      event: "agent_run",
+      ms: Date.now() - startedAt,
+      requests: turn.usage.requests,
+      inputTokens: turn.usage.inputTokens,
+      outputTokens: turn.usage.outputTokens,
+      aborted: turn.aborted,
+      truncated: turn.truncated,
+      budgetHit: turn.budgetHit,
+      checked: turn.checked,
+      unverifiedCount: turn.unverified.length,
+    });
+    await flushTraces(config);
+  });
+}
+
+async function flushTraces(config: AgentConfig) {
+  if (config.tracingDisabled) return;
+  await getGlobalTraceProvider()
+    .forceFlush()
+    .catch(() => undefined);
+}
+
+/** A stored summary, or null on a miss or when the cache can't be read (then it's written fresh). */
+async function readSummary(deps: AgentChatDeps, key: string) {
+  if (!deps.summaryCache) return null;
+  try {
+    return decodeKitSummary(await deps.summaryCache.get(key));
+  } catch (error) {
+    deps.log?.({ event: "agent_summary_cache_error", op: "get", error: error instanceof Error ? error.message.slice(0, 120) : "failed" });
+    return null;
+  }
+}
+
+async function writeSummary(deps: AgentChatDeps, key: string, value: string): Promise<boolean> {
+  if (!deps.summaryCache) return false;
+  try {
+    await deps.summaryCache.set(key, value);
+    return true;
+  } catch (error) {
+    deps.log?.({ event: "agent_summary_cache_error", op: "set", error: error instanceof Error ? error.message.slice(0, 120) : "failed" });
+    return false;
+  }
+}
+
+/**
+ * Streams the events `work` emits as server-sent events. The request's own
+ * abort (the user pressing Stop, or closing the tab) reaches `work` as its signal.
+ */
+function streamEvents(
+  request: Request,
+  work: (emit: (event: AgentEvent) => void, signal: AbortSignal) => Promise<void>,
+): Response {
   const abort = new AbortController();
   request.signal?.addEventListener("abort", () => abort.abort(), { once: true });
   const encoder = new TextEncoder();
-  const startedAt = Date.now();
-
   const stream = new ReadableStream<Uint8Array>({
     async start(controller) {
       let closed = false;
@@ -119,40 +251,8 @@ export async function handleAgentChat(request: Request, deps: AgentChatDeps): Pr
           closed = true;
         }
       };
-      const turn = await runAgentTurn({
-        createRunner: () => deps.createRunner(config),
-        config,
-        models: deps.models ?? { orchestrator: config.model, advisor: config.advisorModel },
-        snapshot: parsed.snapshot,
-        gameData,
-        messages: parsed.messages,
-        emit,
-        signal: abort.signal,
-        remaining,
-      });
-      if (turn.error) {
-        const cause = turn.cause;
-        deps.log?.({ event: "agent_run_error", code: turn.error.code, error: cause instanceof Error ? `${cause.name}: ${cause.message}` : String(cause) });
-      }
-      // Counts and timings only, never message text or the numbers themselves.
-      deps.log?.({
-        event: "agent_run",
-        ms: Date.now() - startedAt,
-        requests: turn.usage.requests,
-        inputTokens: turn.usage.inputTokens,
-        outputTokens: turn.usage.outputTokens,
-        aborted: turn.aborted,
-        truncated: turn.truncated,
-        budgetHit: turn.budgetHit,
-        checked: turn.checked,
-        unverifiedCount: turn.unverified.length,
-      });
       try {
-        if (!config.tracingDisabled) {
-          await getGlobalTraceProvider()
-            .forceFlush()
-            .catch(() => undefined);
-        }
+        await work(emit, abort.signal);
       } finally {
         if (!closed) {
           closed = true;
@@ -174,4 +274,3 @@ export async function handleAgentChat(request: Request, deps: AgentChatDeps): Pr
     },
   });
 }
-
