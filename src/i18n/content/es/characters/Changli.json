@@ -12,6 +12,10 @@
     "MidAirHeavyAttackDMG": "Ataque cargado aéreo"
   },
   "buffs": {
+    "FieryFeather": {
+      "details": "<div>Al lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Sacrificio llameante</span> en 10 s, el ATQ de Changli aumenta en un 25%, y tras lanzarlo, el efecto termina.</div>",
+      "name": "Pluma ígnea"
+    },
     "InherentSkillSecretStrategist": {
       "details": "<div>Cuando Changli lanza Ataque básico: <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera: Conquista</span> o Ataque básico: <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera: Carga</span>, por cada acumulación de \"Manipulación de llamas\", la Bonif. de Daño Fusión de Changli aumenta en un 5%.</div>",
       "name": "Habilidad inherente: Estrategia secreta"

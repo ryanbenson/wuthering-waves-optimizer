@@ -15,10 +15,6 @@
     }
   },
   "chains": {
-    "SequenceNode1BrushworkFinish": {
-      "details": "<div>Quand vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de maestro</span> », restaurez 15 points d'Énergie résonatrice et augmentez le Taux critique de 10% pendant 27 secondes.</div>",
-      "name": "Finition du Pinceau"
-    },
     "SequenceNode3ReflectionsGrace": {
       "details": "<div>Quand Zhezhi lance la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestation</span> », la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de génie</span> » ou la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de maestro</span> », l'ATQ augmente de 15%. Cet effet peut être cumulé jusqu'à 3 fois, il dure 27 secondes.</div>",
       "name": "Grâce du Reflet"

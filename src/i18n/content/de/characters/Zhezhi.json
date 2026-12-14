@@ -15,10 +15,6 @@
     }
   },
   "chains": {
-    "SequenceNode1BrushworkFinish": {
-      "details": "<div>Bei der Anwendung des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Gipfel der Schöpfung</span>, werden 15 Resonanzenergien wiederhergestellt und die eigene Krit. Rate um 10% für 27 Sek. erhöht.</div>",
-      "name": "Pinselstrichabschluss"
-    },
     "SequenceNode3ReflectionsGrace": {
       "details": "<div>Bei der Anwendung des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestation</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Geniestreich</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Gipfel der Schöpfung</span>, erhöht sich der ANG um 15% für 27 Sek.. Bis zu 3 Mal stapelbar.</div>",
       "name": "Reflexionsgnade"

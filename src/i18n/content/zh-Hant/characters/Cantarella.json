@@ -47,16 +47,11 @@
       "name": "凝視著深淵"
     },
     "SequenceNode4PoreonYourOwnSoul": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">蜃境狀態</span>期間，治療效果加成提升25%。</div>",
-      "name": "就像凝視自己的靈魂"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">蜃境狀態</span>期間，治療效果加成提升25%。</div>"
     },
     "SequenceNode5RestinYourReflection": {
       "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">瀰漫</span>的<span style=\"color:#ffd12f;\" class=\"font-bold\">織夢水母</span>的最大召喚數增加5。</div>",
       "name": "投到倒影的懷裡"
-    },
-    "SequenceNode6FallFallandFallDeeperintotheDreamMultiplier": {
-      "details": "<div>普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蟄幻</span>的傷害倍率提升80%。施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">陷溺</span>時，坎特蕾拉的傷害無視目標30%防禦，持續10秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">迷夢</span>的前1.2秒，目標受到傷害時，若此次傷害沒有附加<span style=\"color:#ffd12f;\" class=\"font-bold\">迷夢</span>，則目標不會觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">驚醒</span>。</div>",
-      "name": "下墜、下墜……墜入更深的幻夢"
     }
   },
   "name": "坎特蕾拉",

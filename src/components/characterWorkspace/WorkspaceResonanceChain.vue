@@ -49,8 +49,9 @@
               <template v-else>S{{ group.level }}</template>
             </div>
             <div class="min-w-0 flex-1">
-              <h4 class="text-sm font-semibold leading-tight">{{ buff.name }}</h4>
-              <div class="text-xs opacity-70 mt-1 leading-relaxed" v-html="buff.details"></div>
+              <h4 class="text-sm font-semibold leading-tight">{{ chainText(buff).name }}</h4>
+              <div class="text-xs opacity-70 mt-1 leading-relaxed" v-html="chainText(buff).details"></div>
+              <KitUntranslatedNote v-if="chainText(buff).untranslated" />
             </div>
             <input
               type="checkbox"
@@ -100,6 +101,8 @@
 </template>
 
 <script setup lang="ts">
+import KitUntranslatedNote from "../KitUntranslatedNote.vue";
+import { kitChain } from "../../i18n/kitText";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
 import {
@@ -170,6 +173,11 @@ function stacksFor(key: string): number {
 type Group = ResonanceChainGroup<ResonanceChainBuffRow>;
 
 const groups = computed((): Group[] => groupChainBuffs(props.buffs));
+
+/** A node's name and details in the chosen language (#783), English otherwise. */
+function chainText(buff: { key: string; name?: string; details?: string }) {
+  return kitChain(props.character, { key: buff.key, name: buff.name ?? "", details: buff.details ?? "" });
+}
 
 function isGroupEnabled(group: Group): boolean {
   return isChainGroupEnabled(group, chains.value);

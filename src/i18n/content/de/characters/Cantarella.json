@@ -47,16 +47,11 @@
       "name": "In den Abgrund blicken"
     },
     "SequenceNode4PoreonYourOwnSoul": {
-      "details": "<div>Befindest sich Cantarella im <span style=\"color:#ffd12f;\" class=\"font-bold\">Trugbild-Zustand</span>, wird der Heilungsbonus um 25% erhöht.</div>",
-      "name": "Deine eigene Seele erforschen"
+      "details": "<div>Befindest sich Cantarella im <span style=\"color:#ffd12f;\" class=\"font-bold\">Trugbild-Zustand</span>, wird der Heilungsbonus um 25% erhöht.</div>"
     },
     "SequenceNode5RestinYourReflection": {
       "details": "<div>Die maximale Anzahl der <span style=\"color:#ffd12f;\" class=\"font-bold\">Traumweber</span>, die Cantarella durch Resonanzbefreiung: <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausbreitung</span> beschwören kann, steigt um 5.</div>",
       "name": "Ruhe in Deiner Reflektion"
-    },
-    "SequenceNode6FallFallandFallDeeperintotheDreamMultiplier": {
-      "details": "<div>Der Schadensmultiplikator des Standardangriffs: <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantomstich</span> wird um 80% erhöht. Der Einsatz von Resonanzbefreiung: <span style=\"color:#ffd12f;\" class=\"font-bold\">Fließende Erstickung</span> lässt Cantarellas Schaden 30% der VTD des Ziels für 10 Sek. ignorieren.<br>Wenn einem Ziel innerhalb der ersten 1,2 Sekunden des <span style=\"color:#ffd12f;\" class=\"font-bold\">Verschwommenen Traums</span> Schaden zugefügt wird, der jedoch den Effekt <span style=\"color:#ffd12f;\" class=\"font-bold\">Verschwommener Traum</span> nicht auslöst, wird der Effekt <span style=\"color:#ffd12f;\" class=\"font-bold\">Erweckung</span> bei diesem Ziel nicht aktiviert.</div>",
-      "name": "Fall, fall ... und fall tiefer in den Traum."
     }
   },
   "name": "Cantarella",

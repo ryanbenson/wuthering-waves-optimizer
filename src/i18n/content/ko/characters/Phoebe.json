@@ -15,6 +15,9 @@
     "UtterConfessionDMG": "현명한 고해 피해"
   },
   "buffs": {
+    "Confession": {
+      "details": "<div>· <span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태: 파티 내 등장 캐릭터는 <span style=\"color:#ffd12f;\" class=\"font-bold\">묵념</span> 효과를 획득한다. 해당 효과는 일정 범위 내에 있는 목표의 회절 피해 저항을 10% 감소시키고, 적이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>로부터 받는 피해를 100% 부스트하게 된다. 목표가 가진 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>가 목표에게 피해를 입힌 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>의 다음 피해를 입히는 주기가 50% 연장된다. 해당 효과는 30초간 지속되며, 페비가 <span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에 진입하면 해당 효과가 즉시 종료된다</div>"
+    },
     "InherentSkillPresence": {
       "details": "<div>매번 공중 강공격 발동 가능 횟수가 1회 증가된다</div>",
       "name": "고유 스킬: 존재"
@@ -26,16 +29,22 @@
   },
   "chains": {
     "SequenceNode1WarmLightandBedsideWishesAbsolution": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에서는 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">샛별의 소원</span>의 피해 배율이 255%에서 480%로 상승된다. <br><span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태에서는 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">샛별의 소원</span>의 피해 배율이 90% 상승되며, 동시에 추가된 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span> 스택은 목표에게 추가 가능한 스택 최대치까지 증가된다</div>",
-      "name": "불빛과 베개의 축복"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에서는 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">샛별의 소원</span>의 피해 배율이 255%에서 480%로 상승된다.</div>"
+    },
+    "SequenceNode1WarmLightandBedsideWishesConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태에서는 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">샛별의 소원</span>의 피해 배율이 90% 상승되며, 동시에 추가된 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span> 스택은 목표에게 추가 가능한 스택 최대치까지 증가된다</div>"
     },
     "SequenceNode2ABoatAdriftinTearsAbsolution": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에서는 반주 스킬로 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>가 있는 목표에게 입히는 피해가 120% 부스트된다. <br><span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태에서는 <span style=\"color:#ffd12f;\" class=\"font-bold\">묵념</span>의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span> 피해 부스트 효과가 추가로 120% 증가된다</div>",
-      "name": "눈물 속에 흔들리는 외로운 배"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에서는 반주 스킬로 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>가 있는 목표에게 입히는 피해가 120% 부스트된다.</div>"
+    },
+    "SequenceNode2ABoatAdriftinTearsConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태에서는 <span style=\"color:#ffd12f;\" class=\"font-bold\">묵념</span>의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span> 피해 부스트 효과가 추가로 120% 증가된다</div>"
     },
     "SequenceNode3DaisyWreathsandDreamsAbsolution": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에서는 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별빛</span>의 피해 배율이 91% 상승된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태에서는 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별빛</span>의 피해 배율이 249% 상승된다</div>",
-      "name": "데이지로 만들어진 화환과 꿈"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에서는 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별빛</span>의 피해 배율이 91% 상승된다.</div>"
+    },
+    "SequenceNode3DaisyWreathsandDreamsConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">고해</span> 상태에서는 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별빛</span>의 피해 배율이 249% 상승된다</div>"
     },
     "SequenceNode4RingingBellsonWingsAloft": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">샤무엘의 별</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">샤무엘의 별 · 회피 반격</span>으로 목표 명중 시, 목표의 회절 피해 저항이 10% 감소되고, 30초간 지속된다</div>",

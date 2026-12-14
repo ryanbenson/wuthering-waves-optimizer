@@ -6,6 +6,9 @@
     "MidAirAttackFollowUpDMG": "Daño de Seguimiento de ATQ aéreo"
   },
   "buffs": {
+    "ForteCircuitQingloongatWar2": {
+      "details": "<div>Cuando Jiyan está en <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo de Qingloong</span>, el daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Controlador de viento</span> aumenta en un 20% y ya no consume Obstinación.</div>"
+    },
     "InherentSkillHeavenlyBalance": {
       "details": "<div>Después de lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe táctico</span>, el ATQ de Jiyan se incrementa en un 10% durante 15 s.</div>",
       "name": "Habilidad inherente: Tenacidad celestial"
@@ -32,9 +35,8 @@
       "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Preludio</span> o la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Final</span>, la Bonif. de daño de Ataque cargado de todos los personajes del equipo aumenta en un 25% durante 30 s.</div>",
       "name": "Prudencia"
     },
-    "SequenceNode5ResolutionOutro": {
-      "details": "<div>El multiplicador de daño de la Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Autocontrol</span> se incrementa en un 120%.<br>Cuando los ataques de Jiyan dan en el blanco, su ATQ se incrementa en un 3% durante 8 s, acumulándose hasta 15 veces; este efecto se maximiza de inmediato después de que él lanza la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe táctico</span>.</div>",
-      "name": "Resolución"
+    "SequenceNode5ResolutionATK": {
+      "details": "<div>Cuando los ataques de Jiyan dan en el blanco, su ATQ se incrementa en un 3% durante 8 s, acumulándose hasta 15 veces; este efecto se maximiza de inmediato después de que él lanza la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe táctico</span>.</div>"
     },
     "SequenceNode6Fortitude": {
       "details": "<div>Cada vez que se usa el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span>, la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe táctico</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Controlador de viento</span>, Jiyan gana 1 acumulación de \"Ímpetu\", y se acumula hasta 2 veces.<br><br>La Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Final</span> consumirá todo el \"Ímpetu\", y cada acumulación consumida aumenta el multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Final</span> en 120%.</div>",

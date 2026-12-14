@@ -36,6 +36,12 @@
     "InherentSkillTagYoureIt": {
       "details": "<div>每次獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">小孩子才做選擇！</span>效果或者施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·噠噠噠！·獵手</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·砰砰砰！·鐵膽</span>時，攻擊提升10%，持續12秒，可疊加2層。<br>隊伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>時，諧度破壞增幅提升30點，持續30秒。</div>",
       "name": "固有技能: 該你了！"
+    },
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "<div>隊伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>時，諧度破壞增幅提升30點，持續30秒。</div>"
+    },
+    "PreemChoomLucy": {
+      "details": "<div>機槍塔可被露西強化，傷害倍率提升250%，但持續時間變為4秒。</div>"
     }
   },
   "chains": {
@@ -46,6 +52,9 @@
     "SequenceNode2OhHeyChoom": {
       "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">嗚呼，來發大的！</span>、變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">蠢貨，有本事來抓我！</span>或共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">狂歡時間！</span>時，隊伍中的角色全屬性傷害加成提升20%，持續30秒。<br>隊伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>時，全傷害加深15%，持續30秒。<br>處於非戰鬥狀態時，<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火熱】</span>回復速度翻倍。</div>",
       "name": "哦，原來是你啊！"
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "<div>隊伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>時，全傷害加深15%，持續30秒。<br>處於非戰鬥狀態時，<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火熱】</span>回復速度翻倍。</div>"
     },
     "SequenceNode3DontSweatYourSix": {
       "details": "<div>蕾貝卡共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">狂歡時間！</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">大煙火！</span>傷害倍率提升60%。<br>蕾貝卡共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">狂歡時間！</span>爆炸範圍增加30%。<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">嗚呼，來發大的！</span>、變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">蠢貨，有本事來抓我！</span>時，獲得120點<span style=\"color:#ffd12f;\" class=\"font-bold\">【手感火熱】</span>。</div>",

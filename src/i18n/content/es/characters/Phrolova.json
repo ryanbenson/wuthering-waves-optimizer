@@ -25,6 +25,10 @@
     "InherentSkillOctet": {
       "details": "<div>Se restauran 10 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Estela sonora</span> al entrar en combate. Este efecto no puede activarse durante 4 s tras salir del combate.<br>Por cada 1 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Estela sonora</span>, el Daño CRIT aumenta un 2.5%.<br>Cuando <span style=\"color:#ffd12f;\" class=\"font-bold\">Estela sonora</span> alcanza su límite, cada acumulación excedente aumenta el Daño CRIT de Phrolova en un 1%, hasta un máximo del 100%. Este efecto se elimina al perder las acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Estela sonora</span>.</div>",
       "name": "Habilidad inherente: Octeto"
+    },
+    "Maestro": {
+      "details": "<div>El ATQ aumenta un 120%.</div>",
+      "name": "Estado de maestra"
     }
   },
   "chains": {

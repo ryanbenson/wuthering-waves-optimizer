@@ -30,6 +30,9 @@
     "InherentSkillBeforeAllSounds": {
       "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">即刻響應</span>狀態時，<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·愛彌斯</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·機兵</span>造成的傷害加深200%。</div>",
       "name": "固有技能: 於萬籟之前"
+    },
+    "StardustResonance": {
+      "details": "<div>·處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聚爆</span>時，共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">光翼共奏</span>引爆的<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>，對<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>主目標的傷害倍率額外提升200%，該倍率提升效果與<span style=\"color:#ffd12f;\" class=\"font-bold\">聚爆軌跡</span>的倍率提升效果相互疊加。</span></div>"
     }
   },
   "chains": {
@@ -56,6 +59,12 @@
     "SequenceNode6AZephyrKissedJourneytoYou": {
       "details": "<div>目標受到愛彌斯的共鳴解放傷害提升40%。</span><br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·震諧</span>時，愛彌斯的震諧傷害可暴擊，暴擊固定為80%，暴擊傷害固定為275%。</span><br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聚爆</span>，並處於戰鬥狀態，隊伍中登場角色附近的敵人受到聚爆效應觸發的傷害可暴擊，暴擊固定為80%，暴擊傷害固定為275%。</span><br><br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">為寂靜賦形</span>為目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">震諧軌跡</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">聚爆軌跡</span>層數翻倍。</span><br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·震諧</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聚爆</span>，並處於戰鬥狀態，隊伍中登場角色附近的敵人<span style=\"color:#ffd12f;\" class=\"font-bold\">震諧軌跡</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">聚爆軌跡</span>層數上限提升至60層。愛彌斯施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">光翼共奏</span>期間，對附近目標附加10層<span style=\"color:#ffd12f;\" class=\"font-bold\">震諧軌跡</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">聚爆軌跡</span>，持續30秒。<br></span><br></div>",
       "name": "春風祝頌你的旅途"
+    },
+    "SequenceNode6AZephyrKissedJourneytoYouFusionBurst": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聚爆</span>，並處於戰鬥狀態，隊伍中登場角色附近的敵人受到聚爆效應觸發的傷害可暴擊，暴擊固定為80%，暴擊傷害固定為275%。</span></div>"
+    },
+    "SequenceNode6AZephyrKissedJourneytoYouTuneRupture": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·震諧</span>時，愛彌斯的震諧傷害可暴擊，暴擊固定為80%，暴擊傷害固定為275%。</span></div>"
     }
   },
   "name": "愛彌斯",

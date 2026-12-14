@@ -12,6 +12,10 @@
     "MidAirHeavyAttackDMG": "Attaque lourde aérienne"
   },
   "buffs": {
+    "FieryFeather": {
+      "details": "<div>Quand vous lancez l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Âme brûlée</span> dans 10 secondes après le lancement de la Libération résonatrice, votre ATQ augmente de 25%. L'effet de la « Plume Enflammée » se termine immédiatement lorsque cette attaque lourde est lancée.</div>",
+      "name": "Plume Enflammée"
+    },
     "InherentSkillSecretStrategist": {
       "details": "<div>Quand vous lancez l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit : Conquête</span> ou l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Œil de l'esprit : Charge</span>, chaque « Véhémence » augmente le bonus de dégâts Fusion de Changli de 5%.</div>",
       "name": "Compétence essentielle: Stratégie secrète"

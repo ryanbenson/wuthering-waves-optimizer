@@ -30,6 +30,9 @@
     "InherentSkillBeforeAllSounds": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">즉시 대응</span> 상태일 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 에이메스</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 메카스카우트</span>로 입히는 피해가 200% 부스트된다</div>",
       "name": "고유 스킬: 만물이 있기 전에"
+    },
+    "StardustResonance": {
+      "details": "<div>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 불꽃</span>에 있을 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">빛나는 날개의 합주</span>가 폭발시킨 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span>가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span>의 메인 목표에게 입히는 피해 배율을 추가로 200% 상승시킨다. 해당 배율 상승 효과는 <span style=\"color:#ffd12f;\" class=\"font-bold\">불꽃의 궤적</span>의 피해 배율 상승 효과와 서로 중첩된다.</span></div>"
     }
   },
   "chains": {
@@ -56,6 +59,12 @@
     "SequenceNode6AZephyrKissedJourneytoYou": {
       "details": "<div>목표가 받는 에이메스의 공명 해방 피해가 40% 증가된다.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 파동</span>에 있을 시, 에이메스의 조화 파동 피해는 크리티컬을 발생시킬 수 있으며, 크리티컬은 80%, 크리티컬 피해는 275%로 고정된다.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 불꽃</span>에 있는 동시에 전투 상태일 경우, 파티 내 등장 캐릭터의 주변 목표가 받는 불꽃 효과가 발생시킨 피해는 크리티컬을 발생시킬 수 있으며, 크리티컬은 80%, 크리티컬 피해는 275%로 고정된다.</span><br><br>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">적막을 깎아 빚어낸 형태</span>는 목표에게 추가하는 <span style=\"color:#ffd12f;\" class=\"font-bold\">조화 파동 궤적</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">불꽃의 궤적</span> 스택이 두 배가 된다.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 파동</span> / <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 불꽃</span>에 있는 동시에 전투 상태일 경우, 파티 내 등장 캐릭터의 주변 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">조화 파동 궤적</span> / <span style=\"color:#ffd12f;\" class=\"font-bold\">불꽃의 궤적</span>의 스택 최대치가 60스택으로 증가된다. 에이메스가 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">빛나는 날개의 합주</span>를 발동하는 기간 동안, 주변 목표에게 10스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">조화 파동 궤적</span> / <span style=\"color:#ffd12f;\" class=\"font-bold\">불꽃의 궤적</span>을 추가하고, 30초간 지속된다.<br></span><br></div>",
       "name": "봄바람이 그대의 여정을 축복하리"
+    },
+    "SequenceNode6AZephyrKissedJourneytoYouFusionBurst": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 불꽃</span>에 있는 동시에 전투 상태일 경우, 파티 내 등장 캐릭터의 주변 목표가 받는 불꽃 효과가 발생시킨 피해는 크리티컬을 발생시킬 수 있으며, 크리티컬은 80%, 크리티컬 피해는 275%로 고정된다.</span></div>"
+    },
+    "SequenceNode6AZephyrKissedJourneytoYouTuneRupture": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 파동</span>에 있을 시, 에이메스의 조화 파동 피해는 크리티컬을 발생시킬 수 있으며, 크리티컬은 80%, 크리티컬 피해는 275%로 고정된다.</span></div>"
     }
   },
   "name": "에이메스",

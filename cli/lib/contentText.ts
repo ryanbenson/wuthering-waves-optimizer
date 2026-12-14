@@ -39,10 +39,13 @@ export interface CharacterKitText {
   skills?: Record<string, { name: string; description: string }>;
   /** Attack labels by attack key. */
   attacks?: Record<string, string>;
-  /** Sequence nodes by key: the node's own name (no "Sequence Node N:" prefix) and its details. */
-  chains?: Record<string, { name: string; details: string }>;
-  /** Inherent skills by buff key. */
-  buffs?: Record<string, { name: string; details: string }>;
+  /**
+   * Sequence nodes by key: the node's own name (no "Sequence Node N:" prefix)
+   * and its details. A node split by hand may have details only.
+   */
+  chains?: Record<string, { name?: string; details: string }>;
+  /** Buffs by key: inherent skills, and hand-written buffs made of whole game paragraphs (name only when it's a game title). */
+  buffs?: Record<string, { name?: string; details: string }>;
 }
 
 /** One attack as the app has it: which attack file, its key, English label and level 1 multiplier. */
@@ -60,6 +63,69 @@ export interface CharacterLocalKeys {
   attacks: LocalAttack[];
   chains: Set<string>;
   buffs: Set<string>;
+  /** English name and details of each sequence entry and buff, for paragraph matching. */
+  chainTexts?: Map<string, { name: string; details: string }>;
+  buffTexts?: Map<string, { name: string; details: string }>;
+}
+
+/** A description's paragraphs: the raw HTML of each, and its plain text for comparing. */
+interface Paragraph {
+  html: string;
+  text: string;
+}
+
+const plain = (html: string) =>
+  html
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase()
+    .replace(/[.。]$/, "");
+
+/** Splits description HTML at line breaks, dropping the wrapper and empty lines. */
+export function paragraphs(html: string): Paragraph[] {
+  const inner = html.trim().replace(/^<div[^>]*>/i, "").replace(/<\/div>$/i, "");
+  return inner
+    .split(/<br\s*\/?>/i)
+    .map((part) => ({ html: part.trim(), text: plain(part) }))
+    .filter((part) => part.text.length > 0);
+}
+
+/** An English game description and the same description in the other language. */
+export interface DescriptionPair {
+  en: string;
+  other: string;
+}
+
+/**
+ * Text for a hand-written buff or split sequence entry (#783 PR 2): when every
+ * paragraph of its English text is a whole paragraph of one game description,
+ * the same paragraphs of that description in the other language. The two must
+ * have the same number of paragraphs, and only one description may match, so
+ * reworded or partial text stays English. The name comes along when it's a
+ * title line in that description.
+ */
+export function matchParagraphs(
+  entry: { name: string; details: string },
+  pairs: DescriptionPair[],
+): { name?: string; details: string } | null {
+  const wanted = paragraphs(entry.details).map((p) => p.text);
+  if (!wanted.length || wanted.join(" ").length < 15) return null;
+  const wantedName = plain(entry.name.replace(/^Sequence Node \d+:\s*/i, ""));
+  const results = new Map<string, { name?: string; details: string }>();
+  for (const pair of pairs) {
+    const en = paragraphs(pair.en);
+    const other = paragraphs(pair.other);
+    if (!en.length || en.length !== other.length) continue;
+    const indexes = wanted.map((text) => en.findIndex((p) => p.text === text));
+    if (indexes.some((i) => i < 0)) continue;
+    const details = `<div>${indexes.map((i) => other[i]!.html).join("<br>")}</div>`;
+    const titleIndex = en.findIndex((p) => p.text === wantedName);
+    const name = titleIndex >= 0 ? cleanName(other[titleIndex]!.html.replace(/<[^>]*>/g, " ")) : undefined;
+    results.set(details, name ? { name, details } : { details });
+  }
+  return results.size === 1 ? [...results.values()][0]! : null;
 }
 
 const TUNE_BREAK_EXPORT = "tuneBreakAttacks";
@@ -79,6 +145,11 @@ function skillHeading(skill: { SkillType: string; SkillName: string }): string {
 function exportForSkillType(skillType: string): string | undefined {
   if (skillType === "Tune Break") return TUNE_BREAK_EXPORT;
   return SKILL_TYPE_TO_EXPORT[skillType];
+}
+
+/** False for markup that could run script: script-like tags, `on…=` handlers, `javascript:` URLs. */
+export function isSafeHtml(html: string): boolean {
+  return !/<\s*(script|iframe|object|embed|link|meta|style)\b|\son[a-z]+\s*=|javascript:/i.test(html);
 }
 
 const sameKey = (a: string, b: string) => a.toLowerCase() === b.toLowerCase();
@@ -165,23 +236,69 @@ export function buildCharacterKitText(
   for (const attack of local.attacks) {
     if (!attacks[attack.key]) unmatched.push(`attack ${attack.key}`);
   }
-  for (const key of localBuffs.filter((buff) => buff.startsWith("InherentSkill"))) {
-    if (!buffs[key]) unmatched.push(`buff ${key}`);
-  }
 
-  // Sequence nodes by number: each node's key starts with "SequenceNode<n>".
+  // Sequence nodes by number, only while the app's key is still the API's
+  // node key (any case): a node split by hand into several toggles keeps its
+  // English, so a translation never describes more than its toggle does.
   const chains: NonNullable<CharacterKitText["chains"]> = {};
-  for (const node of other.ResonantChain ?? []) {
-    const key = [...local.chains].find((chain) => new RegExp(`^SequenceNode${node.GroupIndex}(?!\\d)`).test(chain));
-    if (key && node.NodeName?.trim()) {
+  const otherChains = new Map((other.ResonantChain ?? []).map((node) => [node.GroupIndex, node]));
+  const localChains = [...local.chains];
+  for (const node of en.ResonantChain ?? []) {
+    const key = localChains.find((chain) => sameKey(chain, `SequenceNode${node.GroupIndex}${toAttackKey(node.NodeName)}`));
+    const match = otherChains.get(node.GroupIndex);
+    if (key && match?.NodeName?.trim()) {
       chains[key] = {
-        name: cleanName(node.NodeName),
-        details: wrapDescriptionHtml(node.AttributesDescription ?? ""),
+        name: cleanName(match.NodeName),
+        details: wrapDescriptionHtml(match.AttributesDescription ?? ""),
       };
     }
   }
+
+  // Hand-written buffs and split sequence entries: whole game paragraphs only.
+  const pairs: DescriptionPair[] = [];
+  for (const skill of en.Skills as ApiSkillWithId[]) {
+    const match = skill.SkillId !== undefined ? otherSkills.get(skill.SkillId) : undefined;
+    if (skill.SkillDescribe && match?.SkillDescribe) {
+      pairs.push({ en: wrapDescriptionHtml(skill.SkillDescribe), other: wrapDescriptionHtml(match.SkillDescribe) });
+    }
+  }
+  for (const node of en.ResonantChain ?? []) {
+    const match = otherChains.get(node.GroupIndex);
+    if (node.AttributesDescription && match?.AttributesDescription) {
+      pairs.push({ en: wrapDescriptionHtml(node.AttributesDescription), other: wrapDescriptionHtml(match.AttributesDescription) });
+    }
+  }
+  for (const [key, entry] of local.buffTexts ?? []) {
+    if (buffs[key] || key.startsWith("StatBonus")) continue;
+    const found = matchParagraphs(entry, pairs);
+    if (found) buffs[key] = found;
+  }
+  for (const [key, entry] of local.chainTexts ?? []) {
+    if (chains[key]) continue;
+    const found = matchParagraphs(entry, pairs);
+    if (found) chains[key] = found;
+  }
+
+  // Descriptions are rendered as HTML, like the English: drop any that could run script.
+  for (const [group, entries] of [
+    ["skill", skills],
+    ["sequence", chains],
+    ["buff", buffs],
+  ] as const) {
+    for (const [key, entry] of Object.entries(entries)) {
+      const html = "description" in entry ? entry.description : entry.details;
+      if (!isSafeHtml(html)) {
+        delete entries[key];
+        unmatched.push(`${group} ${key} (unsafe HTML)`);
+      }
+    }
+  }
+
   for (const key of local.chains) {
     if (!chains[key]) unmatched.push(`sequence ${key}`);
+  }
+  for (const key of localBuffs.filter((buff) => !buff.startsWith("StatBonus"))) {
+    if (!buffs[key] && (key.startsWith("InherentSkill") || local.buffTexts?.has(key))) unmatched.push(`buff ${key}`);
   }
 
   if (Object.keys(skills).length) text.skills = skills;

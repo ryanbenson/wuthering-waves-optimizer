@@ -5,6 +5,10 @@
     "MidAirAttackDMG2": "공중 공격 피해"
   },
   "buffs": {
+    "IncineratingWill": {
+      "details": "<div>단근이 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식의 각인</span>을 보유한 목표를 공격할 시, 입히는 피해가 20% 증가한다.</div>",
+      "name": "주식의 각인"
+    },
     "InherentSkillCrimsonLight": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격·그림자 추격</span>을 통해 발생한 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식</span>의 피해가 20% 증가되며, 그에 따른 HP 소모량과 회복되는 「단화」가 두 배가 된다</div>",
       "name": "고유 스킬: 칼날의 빛"
@@ -16,24 +20,16 @@
   },
   "chains": {
     "SequenceNode1": {
-      "details": "<div>단근이 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식의 각인</span>을 가지고 있는 목표를 공격할 경우 자신의 공격력이 5% 증가되며, 6초간 지속된다. 최대 6스택 중첩이 가능하며, 피해를 입을 때마다 1스택 감소한다</div>",
-      "name": "일편단심"
+      "details": "<div>단근이 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식의 각인</span>을 가지고 있는 목표를 공격할 경우 자신의 공격력이 5% 증가되며, 6초간 지속된다. 최대 6스택 중첩이 가능하며, 피해를 입을 때마다 1스택 감소한다</div>"
     },
     "SequenceNode2": {
-      "details": "<div>단근이 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식의 각인</span>을 가지고 있는 목표를 공격할 경우, 목표에게 가한 피해가 추가로 20% 증가된다</div>",
-      "name": "먼지 묻은 거울"
+      "details": "<div>단근이 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식의 각인</span>을 가지고 있는 목표를 공격할 경우, 목표에게 가한 피해가 추가로 20% 증가된다</div>"
     },
     "SequenceNode3": {
-      "details": "<div>공명 해방 피해 보너스가 30% 증가한다</div>",
-      "name": "찰나의 적화"
-    },
-    "SequenceNode4": {
-      "details": "<div>「단화」 60pt 이상 적립 시, 단근의 크리티컬이 15% 증가한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 혼란</span> 발동 시, 모든 「단화」를 소모하고 해당 효과는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 분락</span> 때까지 이어진 후 사라진다</div>",
-      "name": "고독한 붉은 칼날"
+      "details": "<div>공명 해방 피해 보너스가 30% 증가한다</div>"
     },
     "SequenceNode6": {
-      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">혼란</span>을 발동 후 파티 내 캐릭터의 공격력이 20% 증가하며, 20초간 지속된다</div>",
-      "name": "남겨진 붉은빛 옥패"
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">혼란</span>을 발동 후 파티 내 캐릭터의 공격력이 20% 증가하며, 20초간 지속된다</div>"
     }
   },
   "name": "단근",

@@ -25,6 +25,10 @@
     "InherentSkillOctet": {
       "details": "<div>進入戰鬥狀態獲得10層<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>，退出戰鬥狀態4秒內無法觸發該效果。<br>每擁有1層<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>，暴擊傷害提升2.5%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>層數達上限時，再次獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>，每溢出1層<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>，弗洛洛暴擊傷害提升1%，最多透過該方式提升100%，<span style=\"color:#ffd12f;\" class=\"font-bold\">餘響</span>層數清除時，同時清除該方式提供的暴擊傷害提升效果。</div>",
       "name": "固有技能: 八重奏"
+    },
+    "Maestro": {
+      "details": "<div>攻擊提升120%。</div>",
+      "name": "指揮狀態"
     }
   },
   "chains": {

@@ -15,6 +15,10 @@
     "NecessaryMeasuresStage3DMG": "必要な仕置き3段目ダメージ"
   },
   "buffs": {
+    "FinalBow": {
+      "details": "<div><span class=\"Title\">幕を開く者</span></span><br>【サブスタンス】満タン時、効果<span style=\"color:#ffd12f;\" class=\"font-bold\">幕を開く者</span>を獲得する：<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">ニューウェーブ・イーラ</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">デス・ネル</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">フェータル・フィナーレ</span>のダメージ倍率が80%アップする。<span style=\"color:#ffd12f;\" class=\"font-bold\">トワイライト・タンゴ</span>状態で他のキャラに切替、または<span style=\"color:#ffd12f;\" class=\"font-bold\">トワイライト・タンゴ</span>状態が解除されると、この効果は消える。</div>",
+      "name": "幕を開く者"
+    },
     "InherentSkillArsGratiaArtis": {
       "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">冬のアリア</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">燦然たる意志</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">デス・ネル</span>、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">イミネントオブリビオン</span>が命中した目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">解離</span>効果を付与する。</div>",
       "name": "固有スキル: 芸術至上"

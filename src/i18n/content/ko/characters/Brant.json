@@ -29,9 +29,20 @@
     "InherentSkillVoyagersBlaze": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">파도의 갈채</span>의 치료량이 20% 증가된다</div>",
       "name": "고유 스킬: 인도의 불꽃"
+    },
+    "MyMoment": {
+      "details": "<div>공명 효율에 따라 브렌트의 공격력이 추가로 증가된다: 자신의 공명 효율이 150%를 초과할 경우, 초과한 공명 효율 1% 당, 자신의 공격력을 20pt 증가시키고, 최대 2600pt까지 증가시킬 수 있다</div>",
+      "name": "「나」의 인생"
+    },
+    "TheatricalMoment": {
+      "details": "<div>공명 효율에 따라 브렌트의 공격력이 추가로 증가된다: 자신의 공명 효율이 150%를 초과할 경우, 초과한 공명 효율 1% 당, 자신의 공격력을 12pt 증가시키고, 최대 1560pt까지 증가시킬 수 있다.</div>",
+      "name": "극중 인생"
     }
   },
   "chains": {
+    "Sequence1ByCurrentsandWinds": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">화염 귀멸의 서곡</span> 발동 기간 주변의 목표를 잠시 정체시킬 수 있으며, 이 기간에 다른 캐릭터로 전환하면 정체 효과가 즉시 종료된다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">나를 위하여!</span> 발동 후, 혹은 매번 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 공중 돌기</span> 시, 브렌트가 입히는 피해가 20% 증가되고, 5초간 지속되며, 최대 3스택 중첩이 가능하다</div>"
+    },
     "SequenceNode2ForSmilesandCheers": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 귀멸의 서곡</span> 발동 시 크리티컬이 30% 증가된다. <br>브렌트의  반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">항로 확정!</span>이 20초 내에 다음과 같은 추가 효과를 획득한다.<br>다음 등장 캐릭터 혹은 브렌트의 반주 스킬을 활성화하는 근처 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>로 목표 명중 시, 브렌트가 목표를 공격하여 폭발을 1회 일으키고, 브렌트 공격력의 440%에 해당하는 용융 피해를 입히며, 해당 피해는 일반 공격 피해로 적용된다. 폭발은 1초마다 1회 발생할 수 있으며, 최대 2회까지 발생할 수 있다.<br>· 해당 추가 효과는 다른 캐릭터로 전환해도 종료되지 않는다</div>",
       "name": "환호와 미소를 위하여"

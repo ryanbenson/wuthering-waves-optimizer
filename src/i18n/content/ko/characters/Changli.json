@@ -12,6 +12,10 @@
     "MidAirHeavyAttackDMG": "공중 강공격"
   },
   "buffs": {
+    "FieryFeather": {
+      "details": "<div>10초 이내에 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 화신</span>을 발동하면 공격력이 25% 증가하며, 발동 후 해당 효과는 즉시 종료된다</div>",
+      "name": "빨간 깃털"
+    },
     "InherentSkillSecretStrategist": {
       "details": "<div>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안 · 정복</span> 또는 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안 · 돌진</span> 발동 시 , 「이화」 1스택씩 보유할 때마다 장리의 용융 피해 보너스가 5% 증가된다</div>",
       "name": "고유 스킬: 은밀한 모략"

@@ -23,6 +23,9 @@
     "InherentSkillQuietudeWithin": {
       "details": "<div>【酔墨淋漓】状態に入ると、仇遠は<span style=\"color:#ffd12f;\" class=\"font-bold\">心は従容なり</span>效果を獲得、10秒間持続。この効果は22秒ごとに1回発動可能。<br>目標が受ける重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・伝承の音律</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・献身の決意</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・不変の忠節</span>のダメージが50%アップ。<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・不変の忠節</span>が目標に命中すると、追加で30Ptの協奏エネルギーを獲得。<br>· 他のキャラに切り替えると、この効果は消える。</div>",
       "name": "固有スキル: 心は従容なり"
+    },
+    "SunderingStrike": {
+      "details": "<div>スキル発動時、仇遠のクリティカル率が50%を上回った場合、超過分1%につき、近くにいるチーム内登場キャラのクリティカルダメージは2%アップ、30秒間持続、最大30%アップ可能。</div>"
     }
   },
   "chains": {
@@ -49,6 +52,9 @@
     "SequenceNode6ThusIHeardThusISawThusISpoke": {
       "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">応剣・不変の忠節</span>を発動時、周囲の目標を5秒間停滞させる。マルチプレイ中、この効果は発動しない。キャラを切り替える、または目標がダメージを受けると停滞効果は解除される。<br>チーム内登場キャラである仇遠が、【酔墨淋漓】状態を解除した時、範囲内の敵に自身の攻撃力600%分の<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">竹林より出づる<ano=みの>蓑</ano></span>発動時、仇遠のクリティカルダメージ+100%、6秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
       "name": "己を成す傾聴、心象、言葉"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpokeStrawCapeinDrizzlyRain": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">竹林より出づる<ano=みの>蓑</ano></span>発動時、仇遠のクリティカルダメージ+100%、6秒間持続。他のキャラに切り替えると、この効果は消える。</div>"
     }
   },
   "name": "仇遠",

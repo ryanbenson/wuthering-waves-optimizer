@@ -23,6 +23,13 @@
     "InherentSkillSelfGravitation": {
       "details": "<div>파티 내 등장 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역</span> 효과 범위 내에 있을 시 파수인의 공명 효율이 10% 증가된다. 방랑자가 같은 파티에 있는 경우, 방랑자의 공명 효율이 10% 증가된다</div>",
       "name": "고유 스킬: 자아의 이끌림"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 심층</span>이 지속되는 동안, 근처 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span>을 사용할 때 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 해금</span>에 진입한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 해금</span> 효과 범위 내에 있는 근처 파티 내 모든 캐릭터의 크리티컬 피해가 증가한다. 파수인의 공명 효율 0.1%마다 크리티컬 피해를 0.01% 증가시키며 최대치는 25%이다.</div>",
+      "name": "별의 영역 · 해금"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 표층</span>이 지속되는 동안, 근처 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span>을 사용할 때 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 심층</span>에 진입한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 심층</span> 효과 범위 내에 있는 근처 파티 내 모든 캐릭터의 크리티컬이 증가한다. 파수인의 공명 효율 0.2%마다 크리티컬을 0.01% 증가시키며 최대치는 12.5%이다.</div>"
     }
   },
   "chains": {
@@ -45,10 +52,6 @@
     "SequenceNode5EchoesinSilence": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>의 견인 범위가 50% 증가되며, 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">연역</span>의 견인 범위가 30% 증가된다</div>",
       "name": "침묵 속의 메아리"
-    },
-    "SequenceNode6TotheNewWorldThusProved": {
-      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">통찰</span>의 피해 배율이 42% 상승된다. 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">통찰</span> 발동 시, 파수인의 크리티컬 피해가 500% 증가된다</div>",
-      "name": "새로운 세상으로"
     }
   },
   "name": "파수인",

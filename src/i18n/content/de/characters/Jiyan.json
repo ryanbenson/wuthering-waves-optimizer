@@ -6,6 +6,9 @@
     "MidAirAttackFollowUpDMG": "Luftangriff-Folgeschaden"
   },
   "buffs": {
+    "ForteCircuitQingloongatWar2": {
+      "details": "<div>Wenn Jiyan im <span style=\"color:#ffd12f;\" class=\"font-bold\">Qingloong-Modus</span> ist, wird SCH des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Windqueller</span> um 20% erhöht und verbraucht kein „Lösen“ mehr.</div>"
+    },
     "InherentSkillHeavenlyBalance": {
       "details": "<div>Nach dem Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Taktischer Schlag</span> wird Jiyans ANG um 10% für 15s erhöht.</div>",
       "name": "Angeborener Skill: Himmlisches Gleichgewicht"
@@ -32,9 +35,8 @@
       "details": "<div>Beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Vorspiel</span> oder Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Finale</span> wird SCH-Bonus des Schweren Angriffs aller Teammitglieder um 25% für 30s erhöht.</div>",
       "name": "Unübliche Korrektur"
     },
-    "SequenceNode5ResolutionOutro": {
-      "details": "<div>Der SCH-Multiplikator des Outro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Disziplin</span> wird um 120% erhöht.<br>Wenn Jiyans Angriffe ein Ziel treffen, wird sein ANG um 3% für 8s erhöht, stapelbar bis zu 15-mal; dieser Effekt wird sofort auf das Maximum erhöht, nachdem er den Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Taktischer Schlag</span> einsetzt.</div>",
-      "name": "Auflösung"
+    "SequenceNode5ResolutionATK": {
+      "details": "<div>Wenn Jiyans Angriffe ein Ziel treffen, wird sein ANG um 3% für 8s erhöht, stapelbar bis zu 15-mal; dieser Effekt wird sofort auf das Maximum erhöht, nachdem er den Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Taktischer Schlag</span> einsetzt.</div>"
     },
     "SequenceNode6Fortitude": {
       "details": "<div>Jedes Mal, wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span>, Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Taktischer Schlag</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Windqueller</span> verwendet werden, erhält Jiyan 1 Stapel von „Momentum“, stapelbar bis zu 2-mal.<br>Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Finale</span> wird alle „Momentum“ verbrauchen, und jeder verbrauchte Stapel erhöht den SCH-Multiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Finale</span> um 120%.</div>",

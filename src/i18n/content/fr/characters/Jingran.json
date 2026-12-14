@@ -20,6 +20,10 @@
     "ShadowStepDMG": "DGT Pas de l'ombre"
   },
   "buffs": {
+    "FortuneInDisguise": {
+      "details": "<div><span class=\"Title\">Chance déguisée</span></span><br>La limite maximale de <span style=\"color:#ffd12f;\" class=\"font-bold\">Chance déguisée</span> est de 50. Chaque cumul de <span style=\"color:#ffd12f;\" class=\"font-bold\">Chance déguisée</span> accorde à Jingran un Bonus de Dégâts Fusion supplémentaire calculé selon ses PV maximum. Chaque tranche de 1000 PV max de Jingran augmente son Bonus de dégâts Fusion de 0.05%. Chaque cumul de cet effet peut augmenter le Bonus de Dégâts Fusion de Jingran jusqu'à 2.5%. L'effet dure 15 secondes.<br>L'effet se termine lorsque le membre actif est changé.</span></div>",
+      "name": "Chance déguisée"
+    },
     "InherentSkillHarkTheDust": {
       "details": "<div>Obtient le <span style=\"color:#ffd12f;\" class=\"font-bold\">Talisman de Terre</span> lors du lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro - Interroger les tombeaux</span>, de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice - Yin envahissant</span> ou de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice - Yang brûlant</span>.</span><br><br><span class=\"Title\">Talisman de Terre</span></span><br>Pendant 15 secondes, si Jingran est le membre actif de l'équipe, il obtient un bouclier équivalent à 700 + 1.6% de ses PV max lorsqu'il inflige des dégâts. L'effet ne se cumule pas. Il dure 5 secondes et peut être déclenché une fois toutes les 0.5 secondes. Ce bouclier ne sera pas transféré à un autre membre lors du changement de membre actif.<br>Pendant <span style=\"color:#ffd12f;\" class=\"font-bold\">Yinghuo</span>, si Jingran est le membre actif de l'équipe, il obtient un bouclier supplémentaire équivalent à 350 + 0.8% de ses PV max lorsqu'il inflige des Dégâts. L'effet ne se cumule pas. Il dure 5 secondes et peut être déclenché une fois toutes les 0.5 secondes. Ce bouclier ne sera pas transféré à un autre membre lors du changement de membre actif.</div>",
       "name": "Compétence essentielle: Écoute, la poussière"

@@ -23,6 +23,13 @@
     "InherentSkillSelfGravitation": {
       "details": "<div>隊伍中登場角色處於<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>生效範圍內時，守岸人共鳴效率提升10%，若漂泊者處於同一編隊中，漂泊者共鳴效率提升10%。</div>",
       "name": "固有技能: 自我引力"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>持續期間，當附近隊伍中的角色使用<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>時，將進入<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>生效范圍內附近隊伍中所有角色暴擊傷害提升：守岸人自身每0.1%共鳴效率計算為0.01%暴擊傷害提升，上限25%。</div>",
+      "name": "解限星域"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">淺析星域</span>持續期間，當附近隊伍中的角色使用<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>時，將進入<span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>生效范圍內附近隊伍中所有角色暴擊提升：守岸人自身每0.2%共鳴效率計算為0.01%暴擊提升，上限12.5%。</div>"
     }
   },
   "chains": {
@@ -45,10 +52,6 @@
     "SequenceNode5EchoesinSilence": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第三段</span>牽引範圍增加50%，共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">演繹</span>牽引範圍增加30%。</div>",
       "name": "來自緘默的回聲"
-    },
-    "SequenceNode6TotheNewWorldThusProved": {
-      "details": "<div>變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">洞悉</span>傷害倍率提升42%。施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">洞悉</span>時，守岸人的暴擊傷害提升500%。</div>",
-      "name": "我所駛向的新世界"
     }
   },
   "name": "守岸人",

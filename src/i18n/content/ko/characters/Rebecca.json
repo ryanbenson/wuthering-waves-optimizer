@@ -36,6 +36,12 @@
     "InherentSkillTagYoureIt": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">둘 다 내 거야!</span> 효과를 획득할 때마다 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 탕탕탕! · 헌트리스</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 콰과광! · 거츠</span> 발동 시, 공격력이 10% 증가되고 12초간 지속되며, 2스택 중첩이 가능하다. <br>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 조화도 파괴 증폭이 30pt 증가되고 30초간 지속된다</div>",
       "name": "고유 스킬: 네 차례야!"
+    },
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "<div>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 조화도 파괴 증폭이 30pt 증가되고 30초간 지속된다</div>"
+    },
+    "PreemChoomLucy": {
+      "details": "<div>터렛은 루시에 의해 강화가 가능하며, 피해 배율이 250% 상승되지만, 지속 시간이 4초로 변경된다</div>"
     }
   },
   "chains": {
@@ -46,6 +52,9 @@
     "SequenceNode2OhHeyChoom": {
       "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">훗, 이건 꽤 아플걸!</span>, 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">멍청아! 잡을 테면 잡아봐!</span> 혹은 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">파티 타임!</span> 발동 시, 파티 내 캐릭터의 전체 속성 피해 보너스가 20% 증가되고 30초간 지속된다.<br>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 전체 피해가 15% 부스트되고, 30초간 지속된다.<br>비전투 상태에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「나한테 딱이야」</span>의 회복 속도가 2배가 된다</div>",
       "name": "뭐야, 너구나!"
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "<div>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 전체 피해가 15% 부스트되고, 30초간 지속된다.<br>비전투 상태에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「나한테 딱이야」</span>의 회복 속도가 2배가 된다</div>"
     },
     "SequenceNode3DontSweatYourSix": {
       "details": "<div>레베카의 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">파티 타임!</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">화끈한 불꽃놀이!</span>의 피해 배율이 60% 상승된다.<br>레베카의 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">파티 타임!</span>의 폭발 범위가 30% 증가된다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">훗, 이건 꽤 아플걸!</span>, 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">멍청아! 잡을 테면 잡아봐!</span> 발동 시, 120pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「나한테 딱이야」</span>를 획득한다</div>",

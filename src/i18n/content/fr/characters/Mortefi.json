@@ -35,6 +35,9 @@
     "SequenceNode6ApoplecticInstrumental": {
       "details": "<div>Après avoir utilisé la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Finale violente</span>, l'ATQ des membres de l'Équipe augmente de 20% pendant 20 seconde.</div>",
       "name": "Rage sans parole"
+    },
+    "SequenceNodeFuneraryQuartet": {
+      "details": "<div>Lorsque la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\"> Variante passionnée</span> et la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Fugue Furieuse</span> atteignent l'adversaire, elles effectuent des attaques coopératives et déclenchent 4 coups de la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Note renforcée</span>. Cette attaque inflige des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>. Les dégâts de cette Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Note renforcée</span> réduisent : 50%.</div>"
     }
   },
   "name": "Mortefi",

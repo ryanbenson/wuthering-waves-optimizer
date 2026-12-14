@@ -12,6 +12,10 @@
     "MidAirHeavyAttackDMG": "Schwerer Angriff in der Luft"
   },
   "buffs": {
+    "FieryFeather": {
+      "details": "<div>Wenn Changli innerhalb von 10 Sekunden den Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Flammendes Opfer</span> ausführt, wird ihr ANG um 25% erhöht, danach endet der Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Feuerfeder</span>.</div>",
+      "name": "Feuerfeder"
+    },
     "InherentSkillSecretStrategist": {
       "details": "<div>Wenn Changli Standardangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick: Eroberung</span> oder Standardangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrer Blick: Aufladung</span> einsetzt, wird Changlis Fusion-SCH-Bonus für jeden Stapel Entflammung um 5% erhöht.</div>",
       "name": "Angeborener Skill: Geheimer Stratege"

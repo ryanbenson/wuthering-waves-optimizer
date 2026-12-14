@@ -22,6 +22,9 @@
     "TuneRuptureResponseParticleJetDMG": "震撃協和レスポンス・粒子射流ダメージ"
   },
   "buffs": {
+    "CriticalProtocol": {
+      "details": "<div>モーニエの共鳴効率が100%を上回る場合、超過分1%につき、このスキルの与ダメージのクリティカル率が0.5%アップ（最大80%）、クリティカルダメージが1%アップ（最大160%）。</div>"
+    },
     "InherentSkillBlueprint": {
       "details": "<div>モーニエの共鳴効率が10%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・収束</span>を発動時、自身は20Ptの協奏エネルギーを獲得、20秒ごとに1回発動可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・広域観測モード3段目</span>を発動時、自身は20Ptの協奏エネルギーを獲得、20秒ごとに1回発動可能。</div>",
       "name": "固有スキル: 青図"
@@ -29,6 +32,13 @@
     "InherentSkillBoundedness": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・期待誤差</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・分散型行列</span>を発動時、チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性証明</span>を獲得：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">有界性証明</span>は60秒間持続、5分ごとに1回獲得可能。<br>· チーム内登場キャラは、自身のHP上限の30%を超えるダメージを受けた場合、このダメージはHP上限の30%分に置き換えられる。この効果は最大3回発動でき、累計3回発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性証明</span>は解除される。<br>· チーム内登場キャラが戦闘不能に至るダメージを受けた場合、このダメージで戦闘不能にならない。この効果は最大1回発動でき、累計1回発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性証明</span>は解除される。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">有界性証明</span>が解除されると、チーム内登場キャラはモーニエの防御力の150%分のHPを回復する。</div>",
       "name": "固有スキル: 有界"
+    },
+    "InterferedMarker": {
+      "details": "<div>目標が<span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>状態時、近くにいるチーム内全員の目標への与ダメージが、次の値に応じてアップ：モーニエの共鳴効率が100%を上回る場合、超過分1%につき、ダメージが0.25%アップ、最大40%。</span></div>",
+      "name": "干渉マーク"
+    },
+    "OutroSkillRecursion": {
+      "details": "<div>チーム内キャラに25%の全ダメージブーストを付与。30秒間持続。</div>"
     }
   },
   "chains": {

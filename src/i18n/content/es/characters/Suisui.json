@@ -27,6 +27,9 @@
     "InherentSkillSkyOverWater": {
       "details": "<div>Al consumir <span style=\"color:#ffd12f;\" class=\"font-bold\">Enriquecimiento</span>, este personaje obtiene 10 acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Nacimiento de la primavera</span>, hasta un máximo de 10. Si los PS del personaje con <span style=\"color:#ffd12f;\" class=\"font-bold\">Nacimiento de la primavera</span> son inferiores a sus PS máximos, consume 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Nacimiento de la primavera</span> cada 2 s y recupera 62 + 0.34% de los PS máximos de Suisui.</span><br><br>Al golpear con la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Primavera del despertar</span> o la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Jade tintineante</span>, Suisui restaura 18 puntos de Energía de Concierto y 13 puntos de Energía de resonancia adicionales, y la Prob. CRIT y el Daño Gelio de este ataque aumentan un 80% y un 240%, respectivamente. Este efecto solo puede activarse una vez cada 25 s.</div>",
       "name": "Habilidad inherente: Cielo sobre el agua"
+    },
+    "OutroSkillRipplingWaters": {
+      "details": "<div>Todo el daño de los personajes del equipo se amplifica un 25% durante 30 s.</span></div>"
     }
   },
   "chains": {

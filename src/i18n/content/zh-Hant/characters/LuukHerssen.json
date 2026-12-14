@@ -22,6 +22,10 @@
     "MidairDodgeCounterDMG": "空中閃避反擊傷害"
   },
   "buffs": {
+    "EndnotesontheEndgame": {
+      "details": "<div>使共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">於永凍中釋義</span>傷害倍率提升25%，可疊加3層，施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">於永凍中釋義</span>或切換至下個角色後移除。</div>",
+      "name": "終局之釋義"
+    },
     "InherentSkillPulsesUndertheSnow": {
       "details": "<div>隊伍中的角色直接造成的傷害擊敗帶有<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>效果的目標時：<br>如果陸·赫斯沒有【續寫白晝】效果，則獲得【續寫白晝】效果，且層數與目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>層數相同。<br>如果陸·赫斯已有【續寫白晝】效果，且目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>層數大於陸·赫斯的【續寫白晝】層數，則使陸·赫斯的【續寫白晝】層數變為與目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>層數相同。</span><br><br><span class=\"Title\">【續寫白晝】</span></span><br>隊伍中的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>時，如果目標有<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>效果，則陸·赫斯失去所有【續寫白晝】層數，使目標額外獲得相同層數的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>，最高可疊加至當前目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>層數上限，該效果冷卻時間為1秒。<br>陸·赫斯失去意識時，不會繼續獲得【續寫白晝】效果，同時已有的【續寫白晝】效果失效。<br>【續寫白晝】效果最多可疊加2層。</div>",
       "name": "固有技能: 雪下的脈搏"
@@ -29,6 +33,9 @@
     "InherentSkillUncausedDiagnosis": {
       "details": "<div>自身施放的技能對有<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>的目標直接造成傷害時，陸·赫斯每擁有10點諧度破壞增幅，本次傷害加深5%，最高加深30%。<br>附近隊伍中所有角色為敵方怪物附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>或造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害後，陸·赫斯攻擊提升25%，持續20秒。</div>",
       "name": "固有技能: 無因的醫諭"
+    },
+    "InherentSkillUncausedDiagnosisATK": {
+      "details": "<div>附近隊伍中所有角色為敵方怪物附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>或造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害後，陸·赫斯攻擊提升25%，持續20秒。</div>"
     }
   },
   "chains": {

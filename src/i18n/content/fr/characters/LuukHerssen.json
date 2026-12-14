@@ -22,6 +22,10 @@
     "MidairDodgeCounterDMG": "DGT Contre-attaque d'esquive en l'air"
   },
   "buffs": {
+    "EndnotesontheEndgame": {
+      "details": "<div>Augmente le multiplicateur de dégâts de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Réécrit en marge de l'hiver</span> de 25%. L'effet peut être cumulé 3 fois. L'effet est annulé lorsque la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Réécrit en marge de l'hiver</span> a été lancée ou que le membre actif a été changé.</div>",
+      "name": "Épilogue du dénouement"
+    },
     "InherentSkillPulsesUndertheSnow": {
       "details": "<div>Lorsque les dégâts directement infligés par un membre de l'équipe vainquent une cible affectée par la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> :<br>Si Luuk Herssen n'a aucun cumul de « Jour perpétuel », il gagne un nombre de cumuls égal à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> de la cible.<br>Si Luuk Herssen possède le bonus de « Jour perpétuel » et que la cible a plus de cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> que de cumuls de « Jour perpétuel », les cumuls de « Jour perpétuel » deviennent égaux au nombre de cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> sur la cible.</span><br><br><span class=\"Title\">« Jour perpétuel »</span></span><br>Lorsqu'un membre de l'équipe lance l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>, si la cible touchée est affectée par la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Basculement</span>, tous les cumuls de « Jour perpétuel » de Luuk Herssen seront supprimés pour lui appliquer autant de cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span>, sans dépasser la limite maximale. Le Temps de recharge de l'effet est de 1 seconde.<br>L'effet de « Jour perpétuel » sera annulé et il ne sera pas accordé pendant que Luuk Herssen perd la connaissance.<br>L'effet de « Jour perpétuel » peut être cumulé jusqu'à 2 fois.</div>",
       "name": "Compétence essentielle: Pulsations sous la neige"
@@ -29,6 +33,9 @@
     "InherentSkillUncausedDiagnosis": {
       "details": "<div>Si les dégâts directement infligés par les compétences de Luuk Herssen touchent les cibles affectées par la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span>, chaque 10 points de son <span style=\"color:#ffd12f;\" class=\"font-bold\">Bonus de rupture</span> intensifie ses dégâts de cette attaque de 5% jusqu'à un maximum de 30%.<br>L'ATQ de Luuk Herssen est augmentée de 25% pendant 20 secondes après qu'un membre de l'équipe à proximité applique la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Basculement</span> ou inflige des dégâts d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>.</div>",
       "name": "Compétence essentielle: Diagnostic sans cause"
+    },
+    "InherentSkillUncausedDiagnosisATK": {
+      "details": "<div>L'ATQ de Luuk Herssen est augmentée de 25% pendant 20 secondes après qu'un membre de l'équipe à proximité applique la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Basculement</span> ou inflige des dégâts d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>.</div>"
     }
   },
   "chains": {

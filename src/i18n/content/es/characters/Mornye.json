@@ -22,6 +22,9 @@
     "TuneRuptureResponseParticleJetDMG": "Daño de Respuesta a Impacto de Tonalidad: Chorro de partículas"
   },
   "buffs": {
+    "CriticalProtocol": {
+      "details": "<div>Por cada 1% de Regen. de energía de Mornye que exceda el 100%, esta habilidad gana un 0.5% de Prob. CRIT adicional (hasta un 80%) y un 1% de Daño CRIT adicional (hasta un 160%).</div>"
+    },
     "InherentSkillBlueprint": {
       "details": "<div>Aumenta la Regen. de energía de Mornye en un 10%.<br>Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Convergencia</span>, Mornye restaura 20 de Energía de Concierto. Este efecto solo puede activarse una vez cada 20 s.<br>Al ejecutar la 3.ª etapa del <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico: Modo de observación de campo amplio</span>, Mornye restaura 20 de Energía de Concierto. Este efecto solo puede activarse una vez cada 20 s.</div>",
       "name": "Habilidad inherente: Plano"
@@ -29,6 +32,13 @@
     "InherentSkillBoundedness": {
       "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Error de expectativa</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Matriz distribuida</span>, los personajes del equipo obtienen el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Prueba de acotamiento</span>:<br><br>· La <span style=\"color:#ffd12f;\" class=\"font-bold\">Prueba de acotamiento</span> dura 60 s. Este efecto solo puede activarse una vez cada 5 min.<br>· Cuando el personaje activo recibe un daño superior al 30% de sus PS máximos, dicho daño se limita al 30% de sus PS máximos. Este efecto puede activarse hasta 3 veces y se elimina tras activarse 3 veces.<br>· Cuando el personaje activo recibe un daño letal, no es derrotado por este daño. Este efecto solo puede activarse 1 vez y se elimina tras activarse 1 vez.<br>· Al eliminarse el efecto, el personaje activo restaura PS equivalentes al 150% de la DEF de Mornye.</div>",
       "name": "Habilidad inherente: Acotamiento"
+    },
+    "InterferedMarker": {
+      "details": "<div>Aumenta el daño de todos los aliados cercanos a los objetivos afectados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Impacto de Tonalidad: Interferencia</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span>. Por cada 1% de Regen. de energía de Mornye que exceda el 100%, su daño aumenta un 0.25%, hasta un máximo del 40%.</span></div>",
+      "name": "Marcador de Interferencia"
+    },
+    "OutroSkillRecursion": {
+      "details": "<div>Todo el daño de los personajes del equipo se amplifica un 25% durante 30 s.</div>"
     }
   },
   "chains": {

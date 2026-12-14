@@ -27,6 +27,9 @@
     "InherentSkillWovenScent": {
       "details": "<div>Al lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro: Floración eterna</span>, se restauran 10 puntos adicionales de Energía de Concierto. Este efecto solo puede activarse 1 vez cada 20 s.<br>Al ejecutar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Final del cuento de hadas</span> o el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Fin del fantasma</span>, se restauran 15 puntos adicionales de Energía de Concierto. Este efecto solo puede activarse 1 vez cada 20 s.</div>",
       "name": "Habilidad inherente: Aroma tejido"
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>Todo el daño de los personajes del equipo se amplifica un 25% durante 30 s.</div>"
     }
   },
   "chains": {

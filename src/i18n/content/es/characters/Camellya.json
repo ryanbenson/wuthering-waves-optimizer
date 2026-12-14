@@ -29,6 +29,23 @@
       "name": "Habilidad inherente: Semillero"
     }
   },
+  "chains": {
+    "S1SomewhereNoOneTravelled": {
+      "details": "<div>Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor perpetua</span>, el Daño CRIT aumenta en un 28% durante 18 s. Este efecto se puede activar una vez cada 25 s.<br>Camellya es inmune a interrupciones al lanzar el Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor efímera</span>.</div>"
+    },
+    "S2CallingUpontheSilentRose": {
+      "details": "<div>El multiplicador de daño del Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor efímera</span> aumenta en un 120%.</div>"
+    },
+    "S4RootsSetDeepInEternity": {
+      "details": "<div>Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor perpetua</span>, la Bonif. de daño de Ataque básico de los personajes del equipo aumenta en un 25%, durante 30 s.</div>"
+    },
+    "S6BBloomForYouThousandTimesOverDeepSlumberBuff": {
+      "details": "<div>La bonificación del multiplicador de daño del Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Sueño dulce</span> aumenta adicionalmente en un 150%.<br>Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor perenne</span>: Al lanzar el Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor efímera</span>, si la energía de concierto se llena dentro de 15 s y <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor perenne</span> no está en REU, la Habilidad de resonancia se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor perenne</span>.<br>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor perenne</span>, consume 50 de energía de concierto, restaura 50 <span style=\"color:#ffd12f;\" class=\"font-bold\">Pistilos carmesís</span>, e inflige el 100% del <span style=\"color:#fcc4db;\">Daño Destrucción</span> del Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor efímera</span>. Este daño se considera daño de Ataque básico y puede lanzarse una vez cada 25 s.<br>Camellya es inmune a interrupciones al lanzar el Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor perenne</span>.</div>"
+    },
+    "S6BloomingforYouThousandsofTimesDeepSlumberEternalFlowerBuff": {
+      "details": "<div>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor perenne</span>, Camellya entra en <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo de brote</span>, eliminando todos los Capullos carmesís y aumentando la bonificación del multiplicador de daño del Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Sueño dulce</span> hasta un 250%.</div>"
+    }
+  },
   "name": "Camellya",
   "skills": {
     "basicAttacks": {

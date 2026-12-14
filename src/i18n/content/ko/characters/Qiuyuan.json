@@ -23,6 +23,9 @@
     "InherentSkillQuietudeWithin": {
       "details": "<div>「묵향에 물들어」 상태 진입 시, 구원은 <span style=\"color:#ffd12f;\" class=\"font-bold\">고요한 걸음으로</span> 효과를 획득하고 10초간 지속되며, 해당 효과는 22초마다 1회 발생할 수 있다.<br>목표가 받는 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 끝없는 음률</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 헌신의 서약</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 변치않는 충절</span> 피해가 50% 증가된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 변치않는 충절</span>로 목표 명중 시, 추가로 30pt의 협주 에너지를 회복한다.<br>· 다른 캐릭터로 전환 시, 해당 효과는 즉시 종료된다</div>",
       "name": "고유 스킬: 고요한 걸음으로"
+    },
+    "SunderingStrike": {
+      "details": "<div>해당 스킬 발동 시, 구원의 크리티컬이 50%를 초과할 경우, 초과한 크리티컬 1% 당 근처 파티 내 등장 캐릭터의 크리티컬 피해를 2% 증가시키고, 30초간 지속되며, 최대 30%까지 증가시킬 수 있다</div>"
     }
   },
   "chains": {
@@ -49,6 +52,9 @@
     "SequenceNode6ThusIHeardThusISawThusISpoke": {
       "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 변치않는 충절</span> 발동 시, 주변 목표를 정체시키고 5초간 지속되며, 해당 효과는 멀티플레이 모드에서 적용되지 않는다. 다른 캐릭터로 전환하거나 목표가 피해를 입을 시 정체 효과가 즉시 제거된다.<br>「묵향에 물들어」 상태가 종료되고 동시에 파티 내 등장 캐릭터일 경우, 범위 내의 목표에게 자신 공격력의 600%에 해당하는 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, 해당 피해는 에코 어빌리티 피해로 적용된다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">대나무숲의 은둔자</span> 발동 시, 구원의 크리티컬 피해가 100% 증가되고 6초간 지속된다. 다른 캐릭터로 전환 시, 해당 효과가 즉시 종료된다</div>",
       "name": "들은 대로, 본 대로, 말한 대로"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpokeStrawCapeinDrizzlyRain": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">대나무숲의 은둔자</span> 발동 시, 구원의 크리티컬 피해가 100% 증가되고 6초간 지속된다. 다른 캐릭터로 전환 시, 해당 효과가 즉시 종료된다</div>"
     }
   },
   "name": "구원",

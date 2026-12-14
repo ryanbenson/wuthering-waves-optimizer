@@ -62,8 +62,9 @@ export const updateEntries: UpdateEntry[] = [
     dateLabel: "December 14, 2026",
     items: [
       "New Lab: see character names in Chinese, Japanese, Korean, German, French or Spanish. Turn on Languages in Settings → Labs, then pick one in Preferences. Search still finds the English names, and your saved builds don't change",
+      "Languages lab: character skills, sequences and inherent skills now show in your language too. Anything still in English has a link to send us the in-game text",
     ],
-    itemDetails: { 0: { tag: "labs" } },
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" } },
   },
   {
     date: "2026-12-13",

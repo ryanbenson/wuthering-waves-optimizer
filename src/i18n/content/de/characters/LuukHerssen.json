@@ -22,6 +22,10 @@
     "MidairDodgeCounterDMG": "Ausweichangriff-SCH in der Luft"
   },
   "buffs": {
+    "EndnotesontheEndgame": {
+      "details": "<div>Erhöht den Schadensmultiplikator von Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Notiert im ewigen Winter</span> um 25%, bis zu 3-mal stapelbar. Dieser Effekt wird entfernt, wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Notiert im ewigen Winter</span> ausgeführt wird oder Luuk Herssen ausgewechselt wird.</div>",
+      "name": "Notizen zum Endspiel"
+    },
     "InherentSkillPulsesUndertheSnow": {
       "details": "<div>Wenn ein Resonator im Team direkt Schaden verursacht und Ziele besiegt, die von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> betroffen sind:<br>Wenn Luuk Herssen keinen „Ewiger Tag“-Stapel hat, erhält er die Stapel entsprechend der Stapelanzahl von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span>. <br>Wenn Luuk Herssen bereits „Ewiger Tag“-Stapel hat und die Stapel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> des Ziels die aktuellen Stapel von Ewiger Tag übersteigen, werden die Stapel von Ewiger Tag auf die Anzahl der Stapel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> des Ziels erhöht. </span><br><br><span class=\"Title\">Ewiger Tag</span></span><br>Wenn ein Resonator im Team <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> einsetzt und das Ziel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Verschiebung</span> betroffen ist, werden alle Stapel von Ewiger Tag entfernt. Danach wird das Ziel mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> belegt. Die Stapelanzahl von Klanglast: Störung entspricht der Anzahl der entfernten Stapel von Ewiger Tag, jedoch bis zum Stapellimit von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> beim Ziel. Abklingzeit: 1 Sek.<br>Wenn Luuk Herssen kampfunfähig wird, erhält er keinen Ewiger Tag-Effekt mehr, und alle vorhandenen Stapel von Ewiger Tag werden entfernt.<br>Ewiger Tag ist bis zu 2-mal stapelbar.</div>",
       "name": "Angeborener Skill: Puls unter dem Schnee"
@@ -29,6 +33,9 @@
     "InherentSkillUncausedDiagnosis": {
       "details": "<div>Wenn seine Skills direkten Schaden an Zielen verursachen, die von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> betroffen sind, erhöhen alle 10 Pkt. von <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch-Verstärkung</span> den verursachten Schaden um 5%, bis zu einem Maximum von 30%.<br>Wenn nahegelegene Resonatoren im Team dem Ziel <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Verschiebung</span> zufügt oder durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> Schaden verursachen, wird Luuk Herssens ANG um 25% für 20 Sek. erhöht.</div>",
       "name": "Angeborener Skill: Unbegründete Diagnose"
+    },
+    "InherentSkillUncausedDiagnosisATK": {
+      "details": "<div>Wenn nahegelegene Resonatoren im Team dem Ziel <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Verschiebung</span> zufügt oder durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> Schaden verursachen, wird Luuk Herssens ANG um 25% für 20 Sek. erhöht.</div>"
     }
   },
   "chains": {

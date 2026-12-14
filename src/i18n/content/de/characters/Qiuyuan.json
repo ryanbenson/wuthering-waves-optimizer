@@ -23,6 +23,9 @@
     "InherentSkillQuietudeWithin": {
       "details": "<div>Qiuyuan erhält beim Eintritt in den Zustand Tintenvers der Seele den Effekt <span style=\"color:#ffd12f;\" class=\"font-bold\">Innere Ruhe</span>, der 10 Sek. anhält. Dieser Effekt kann einmal alle 22 Sek. ausgelöst werden.<br>Ziele erleiden 50% mehr SCH durch die Schweren Angriffe <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Lehre</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Rettung</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Das Opfer</span>. <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Das Opfer</span> stellt beim Treffer zusätzlich 30 Pkt. Concerto-Energie wieder her.<br>– Dieser Effekt endet vorzeitig, wenn Qiuyuan ausgewechselt wird.</div>",
       "name": "Angeborener Skill: Innere Ruhe"
+    },
+    "SunderingStrike": {
+      "details": "<div>Für je 1% von Qiuyuans Krit. Rate über 50% erhöht das Wirken der Resonanzbefreiung den Krit. SCH aller aktiven Teammitglieder in der Nähe für 30 Sek. um 2%, bis zu 30%.</div>"
     }
   },
   "chains": {
@@ -49,6 +52,9 @@
     "SequenceNode6ThusIHeardThusISawThusISpoke": {
       "details": "<div>Wenn Qiuyuan den Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Das Opfer</span> wirkt, versetzt er umliegende Gegner für 5 Sek. in Stagnation. Dieser Effekt wirkt nicht im Koop-Modus. Beim Wechsel des Resonators oder wenn die Ziele Schaden erleiden, wird der Stagnationseffekt aufgehoben.<br>Wenn Qiuyuan den Zustand Tintenvers der Seele beendet und der aktive Resonator im Team ist, verursacht er an Gegnern im Umkreis <span style=\"color:#c7ffed\";>Aero-SCH</span> in Höhe von 600% seines ANG (gilt als Echo-Skill-SCH).<br>Beim Wirken des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Strohmantel im Nieselregen</span> erhöht sich Qiuyuans Krit. SCH für 6 Sek. um 100%. Dieser Effekt endet vorzeitig, wenn Qiuyuan ausgewechselt wird.</div>",
       "name": "So habe ich vernommen, gesehen und gesprochen"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpokeStrawCapeinDrizzlyRain": {
+      "details": "<div>Beim Wirken des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Strohmantel im Nieselregen</span> erhöht sich Qiuyuans Krit. SCH für 6 Sek. um 100%. Dieser Effekt endet vorzeitig, wenn Qiuyuan ausgewechselt wird.</div>"
     }
   },
   "name": "Qiuyuan",

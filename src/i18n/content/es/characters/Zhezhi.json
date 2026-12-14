@@ -15,10 +15,6 @@
     }
   },
   "chains": {
-    "SequenceNode1BrushworkFinish": {
-      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cenit de la Creación</span>, restaura 15 de Energía de resonancia y aumenta la Prob. CRIT en un 10% durante 27 s.</div>",
-      "name": "Acabado de pincelada"
-    },
     "SequenceNode3ReflectionsGrace": {
       "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestación</span>, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Trazo de genio</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cenit de la Creación</span>, el ATQ aumenta en un 15%, acumulándose hasta 3 veces durante 27 s.</div>",
       "name": "Gracia del reflejo"

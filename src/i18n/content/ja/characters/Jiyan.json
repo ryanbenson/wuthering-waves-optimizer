@@ -32,9 +32,8 @@
       "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・謀定</span>または共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・後手</span>を発動すると、チーム内全員の重撃ダメージが25%アップ、30秒間持続。</div>",
       "name": "奇正"
     },
-    "SequenceNode5ResolutionOutro": {
-      "details": "<div>終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">克己</span>のダメージ倍率+120%。<br>攻撃が敵に命中した時、忌炎の攻撃力が3%アップ、持続時間8秒、最大15スタック。変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">不意打</span>を発動すると、最大スタックになる。</div>",
-      "name": "明断"
+    "SequenceNode5ResolutionATK": {
+      "details": "<div>攻撃が敵に命中した時、忌炎の攻撃力が3%アップ、持続時間8秒、最大15スタック。変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">不意打</span>を発動すると、最大スタックになる。</div>"
     },
     "SequenceNode6Fortitude": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">不意打</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">定風</span>を発動すると、【鋭気】を1スタック獲得、最大2スタック。共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・後手</span>は全ての【鋭気】を消費し、1スタックごとに<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・後手</span>のダメージ倍率が120%アップ。</div>",

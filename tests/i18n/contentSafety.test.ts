@@ -13,6 +13,7 @@ import { useContentLanguageSync } from "../../src/composables/useContentLanguage
 import { CONTENT_LANGUAGES, contentLanguage, setContentLanguage } from "../../src/i18n/contentLanguage";
 import { getExportData } from "../../src/utils/settingsBackup";
 import { CONTENT_LANGUAGE_LAB } from "../../src/utils/labs";
+import { isSafeHtml } from "../../cli/lib/contentText";
 import {
   localEchoKeys,
   localEnemyNames,
@@ -55,6 +56,18 @@ describe("generated game text (#783)", () => {
   it.each(OTHER_LANGUAGES)("%s: kit files are only for character folders", (lang) => {
     for (const file of fs.readdirSync(path.join(contentDir, lang, "characters"))) {
       expect(characterKeys.has(path.basename(file, ".json")), file).toBe(true);
+    }
+  });
+
+  it.each(OTHER_LANGUAGES)("%s: kit text never holds markup that could run script (it's rendered as HTML)", (lang) => {
+    for (const file of fs.readdirSync(path.join(contentDir, lang, "characters"))) {
+      const kit = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "characters", file), "utf8"));
+      const html = [
+        ...Object.values(kit.skills ?? {}).map((s: { description: string }) => s.description),
+        ...Object.values(kit.chains ?? {}).map((c: { details: string }) => c.details),
+        ...Object.values(kit.buffs ?? {}).map((b: { details: string }) => b.details),
+      ];
+      for (const text of html) expect(isSafeHtml(text), `${lang}/${file}`).toBe(true);
     }
   });
 

@@ -27,6 +27,9 @@
     "InherentSkillAHeartsTruestWishes": {
       "details": "<div>Les membres de l'équipe, à l'exception de <span style=\"color:#ffd12f;\" class=\"font-bold\">Cartethyia</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurdelys</span>, reçoivent 20 % de PV en plus. Leur résistance à l'interruption est aussi améliorée. Si Nomade-Aero est dans l'équipe, quand la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête ultime</span> » est lancée, 25 points de <span style=\"color:#ffd12f;\" class=\"font-bold\">« Corde de vent »</span> seront restaurés de manière supplémentaire.</div>",
       "name": "Compétence essentielle: Les vœux purs d'un cœur"
+    },
+    "InherentSkillWindsIndelibleImprintFirstStacks": {
+      "details": "<div>Si la cible a été affectée par 1-3 piles de l'« <span style=\"color:#c7ffed\";>Effet de l'érosion aéronautique</span>», les Dégâts infligés à celle-ci par <span style=\"color:#ffd12f;\" class=\"font-bold\">Cartethyia</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurdelys</span> sont augmentés de 30 %. Si elle est affectée par plus de 3 piles de cet <span style=\"color:#c7ffed\";>effet</span>, chaque pile supplémentaire augmente les Dégâts infligés par <span style=\"color:#ffd12f;\" class=\"font-bold\">Cartethyia</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurdelys</span> de 10 % de manière additionnelle. L'effet peut être cumulé 3 fois.</div>"
     }
   },
   "chains": {

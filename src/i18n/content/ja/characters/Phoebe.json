@@ -26,16 +26,22 @@
   },
   "chains": {
     "SequenceNode1WarmLightandBedsideWishesAbsolution": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態中、共鳴解放 <span style=\"color:#ffd12f;\" class=\"font-bold\">光を導く誓い</span>のダメージ倍率アップ効果が255%から480%に変わる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態中、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">光を導く誓い</span>のダメージ倍率が90%アップし、付与する<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>のスタック数が目標に付与できる上限まで増加する。</div>",
-      "name": "灯りと枕もとの願い"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態中、共鳴解放 <span style=\"color:#ffd12f;\" class=\"font-bold\">光を導く誓い</span>のダメージ倍率アップ効果が255%から480%に変わる。</div>"
+    },
+    "SequenceNode1WarmLightandBedsideWishesConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態中、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">光を導く誓い</span>のダメージ倍率が90%アップし、付与する<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>のスタック数が目標に付与できる上限まで増加する。</div>"
     },
     "SequenceNode2ABoatAdriftinTearsAbsolution": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>が付与された目標に対して、終奏スキルに120%のダメージブーストが付く。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">黙祷</span>による<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>のダメージブースト効果が追加で120%アップする。</div>",
-      "name": "涙に揺れる孤舟"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>が付与された目標に対して、終奏スキルに120%のダメージブーストが付く。</div>"
+    },
+    "SequenceNode2ABoatAdriftinTearsConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">黙祷</span>による<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>のダメージブースト効果が追加で120%アップする。</div>"
     },
     "SequenceNode3DaisyWreathsandDreamsAbsolution": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態中、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">スターライト</span>のダメージ倍率が91%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態中、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">スターライト</span>のダメージ倍率が249%アップ。</div>",
-      "name": "デイジーで織りなす花冠と夢"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態中、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">スターライト</span>のダメージ倍率が91%アップ。</div>"
+    },
+    "SequenceNode3DaisyWreathsandDreamsConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態中、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">スターライト</span>のダメージ倍率が249%アップ。</div>"
     },
     "SequenceNode4RingingBellsonWingsAloft": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">チャミュエルの星</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">チャミュエルの星・回避反撃</span>が目標に命中時、目標の回折ダメージ耐性が10%ダウン、30秒間持続。</div>",

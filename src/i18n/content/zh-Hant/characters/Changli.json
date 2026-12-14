@@ -12,6 +12,10 @@
     "MidAirHeavyAttackDMG": "空中重擊"
   },
   "buffs": {
+    "FieryFeather": {
+      "details": "<div>10秒內施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">焚身以火</span>時攻擊提升25%，施放後效果提前結束。</div>",
+      "name": "焰羽"
+    },
     "InherentSkillSecretStrategist": {
       "details": "<div>施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼·征</span>或普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼·衝</span>時，每擁有1層【離火】，長離的熱熔傷害加成提升5%。</div>",
       "name": "固有技能: 潛謀"

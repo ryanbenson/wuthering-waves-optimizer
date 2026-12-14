@@ -15,6 +15,10 @@
     "NecessaryMeasuresStage3DMG": "必要性手段第三段傷害"
   },
   "buffs": {
+    "FinalBow": {
+      "details": "<div><span class=\"Title\">揭幕者</span></span><br>【靈萃】達到上限時，獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">揭幕者</span>效果。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">新浪潮時代</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">死兆</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">致死以終</span>的傷害倍率提升80%，<span style=\"color:#ffd12f;\" class=\"font-bold\">槍花輪舞</span>狀態時若切換至其他角色或<span style=\"color:#ffd12f;\" class=\"font-bold\">槍花輪舞</span>狀態結束時，效果結束。</div>",
+      "name": "揭幕者"
+    },
     "InherentSkillArsGratiaArtis": {
       "details": "<div>變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">入冬嘆調</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">示我璀璨</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">死兆</span>、重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">末路見行</span>可以為命中的目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">解離</span>效果。</div>",
       "name": "固有技能: 藝術至上"

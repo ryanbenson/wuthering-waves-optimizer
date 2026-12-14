@@ -30,6 +30,9 @@
     "InherentSkillBeforeAllSounds": {
       "details": "<div>En estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta instantánea</span>, el daño infligido por <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Aemeath</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Mecha</span> se amplifica un 200%.</div>",
       "name": "Habilidad inherente: Antes de todos los sonidos"
+    },
+    "StardustResonance": {
+      "details": "<div>· Cuando Aemeath está en <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Impacto de Tonalidad</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Dúo seráfico</span> inflige ahora <span style=\"color:#ffd12f;\" class=\"font-bold\">daño adicional de Impacto de Tonalidad</span> 10 veces.</div>"
     }
   },
   "chains": {
@@ -56,6 +59,12 @@
     "SequenceNode6AZephyrKissedJourneytoYou": {
       "details": "<div>El objetivo recibe un 40% más de daño de Liberación de resonancia de Aemeath.</span><br><br>Cuando Aemeath está en <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Impacto de Tonalidad</span>, el daño de Impacto de Tonalidad puede causar un golpe crítico con Prob. CRIT fija del 80% y Daño CRIT fijo del 275%.</span><br><br>Cuando Aemeath está en <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Estallido de fusión</span> y en combate, el daño de Estallido de fusión infligido a objetivos cercanos al personaje activo del equipo puede causar un golpe crítico con Prob. CRIT fija del 80% y Daño CRIT fijo del 275%.</span><br><br>Se duplican las acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rastro de Impacto de Tonalidad</span> y de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rastro de Estallido de fusión</span> aplicadas por Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Para esculpir el silencio</span>.</span><br><br>Cuando Aemeath está en combate, según su <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia</span> actual, el límite máximo de acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rastro de Impacto de Tonalidad</span> o de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rastro de Estallido de fusión</span> de los objetivos cercanos al personaje activo del equipo aumenta a 60. Al lanzar una de las Habilidades de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Dúo seráfico</span>, aplica 10 acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rastro de Impacto de Tonalidad</span> o de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rastro de Estallido de fusión</span> a los objetivos cercanos durante 30 s.</div>",
       "name": "Un viaje besado por el céfiro hacia ti"
+    },
+    "SequenceNode6AZephyrKissedJourneytoYouFusionBurst": {
+      "details": "<div>Cuando Aemeath está en <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Estallido de fusión</span> y en combate, el daño de Estallido de fusión infligido a objetivos cercanos al personaje activo del equipo puede causar un golpe crítico con Prob. CRIT fija del 80% y Daño CRIT fijo del 275%.</span></div>"
+    },
+    "SequenceNode6AZephyrKissedJourneytoYouTuneRupture": {
+      "details": "<div>Cuando Aemeath está en <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Impacto de Tonalidad</span>, el daño de Impacto de Tonalidad puede causar un golpe crítico con Prob. CRIT fija del 80% y Daño CRIT fijo del 275%.</span></div>"
     }
   },
   "name": "Aemeath",

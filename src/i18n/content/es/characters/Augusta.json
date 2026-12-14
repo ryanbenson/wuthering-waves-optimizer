@@ -21,6 +21,10 @@
     "SublimeistheSunSunborneDMG": "Daño de Sol sublime: Nacida del sol"
   },
   "buffs": {
+    "CrownofWills": {
+      "details": "<div>Cada acumulación aumenta la Bonif. de Daño Electro un 15%, hasta un máximo de 1. Al finalizar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Sol sublime: Protectora eterna</span>, se elimina toda la Corona de voluntades.</div>",
+      "name": "Corona de voluntades"
+    },
     "InherentSkillBlazingValor": {
       "details": "<div>Cuando Augusta permanece fuera de combate durante más de 4 s, obtiene los siguientes efectos, que se activan una vez cada 4 s:<br>· Si Majestad tiene menos de una acumulación, restaura una.<br>· Restaura por completo la Corona de voluntades.</div>",
       "name": "Habilidad inherente: Valor ardiente"

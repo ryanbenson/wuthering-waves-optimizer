@@ -15,10 +15,6 @@
     }
   },
   "chains": {
-    "SequenceNode1BrushworkFinish": {
-      "details": "<div>절지가 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">궁극 · 천재의 붓놀림</span>을 발동할 시 공명 에너지 15pt가 회복되고, 자신의 크리티컬이 10% 증가되며, 27초간 지속된다</div>",
-      "name": "골법용필(骨法用筆)"
-    },
     "SequenceNode3ReflectionsGrace": {
       "details": "<div>절지가 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">무형의 형상화</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천재의 붓놀림</span> 혹은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">궁극 · 천재의 붓놀림</span>을 발동할 시 공격력이 15% 증가되고, 최대 3스택 중첩이 가능하며, 27초간 지속된다</div>",
       "name": "응물상형(應物象形)"

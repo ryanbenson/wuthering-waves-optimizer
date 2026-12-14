@@ -23,6 +23,9 @@
     "InherentSkillQuietudeWithin": {
       "details": "<div>进入【淋漓醉墨】状态时，仇远获得<span style=\"color:#ffd12f;\" class=\"font-bold\">且从容</span>效果，持续10秒，该效果每22秒可触发1次。<br>目标受到重击<span style=\"color:#ffd12f;\" class=\"font-bold\">答剑·弦歌不辍</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">答剑·割股之心</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">答剑·忠烈死节</span>的伤害提升50%。<span style=\"color:#ffd12f;\" class=\"font-bold\">答剑·忠烈死节</span>在命中目标时，额外回复30点协奏能量。<br>·切换至其他角色时，效果提前结束。</div>",
       "name": "固有技能: 且从容"
+    },
+    "SunderingStrike": {
+      "details": "<div>仇远暴击高于50%时，每多出1%暴击，施放该技能时，附近队伍中的登场角色提升2%暴击伤害，持续30秒。最高可提升30%暴击伤害。</div>"
     }
   },
   "chains": {
@@ -49,6 +52,9 @@
     "SequenceNode6ThusIHeardThusISawThusISpoke": {
       "details": "<div>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">答剑·忠烈死节</span>时，停滞周围的敌人，持续5秒，该效果联机状态下不会生效。切换至其他角色或目标受到伤害时提前清除停滞效果。<br>退出【淋漓醉墨】状态且为队伍中登场角色时，对范围内敌人造成自身600%攻击的<span style=\"color:#c7ffed\";>气动伤害</span>，该伤害视为声骸技能伤害。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">荷蓑出林</span>时，仇远暴击伤害增加100%，持续6秒。切换至其他角色时，效果提前结束。</div>",
       "name": "如是我闻、我见、我言"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpokeStrawCapeinDrizzlyRain": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">荷蓑出林</span>时，仇远暴击伤害增加100%，持续6秒。切换至其他角色时，效果提前结束。</div>"
     }
   },
   "name": "仇远",

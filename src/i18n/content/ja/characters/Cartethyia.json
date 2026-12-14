@@ -27,6 +27,12 @@
     "InherentSkillAHeartsTruestWishes": {
       "details": "<div>チーム内キャラ（<span style=\"color:#ffd12f;\" class=\"font-bold\">【カルテジア】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【フルールドリス】</span>を除く）が受けるHP回復効果が20%アップ、中断耐性がアップ。漂泊者・気動と同じチームに編成している場合、漂泊者・気動が<span style=\"color:#ffd12f;\" class=\"font-bold\">寂れる万象</span>を発動すると、追加で<span style=\"color:#ffd12f;\" class=\"font-bold\">【風弦の息吹】</span>を25Pt獲得する。</div>",
       "name": "固有スキル: 心もて織りなす祈り"
+    },
+    "InherentSkillWindsIndelibleImprintFirstStacks": {
+      "details": "<div>目標に付与されている<span style=\"color:#c7ffed\";>【風蝕効果】</span>が1~3スタックの場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">【カルテジア】</span>および<span style=\"color:#ffd12f;\" class=\"font-bold\">【フルールドリス】</span>が目標に与えるダメージが30％アップ。目標に付与されている<span style=\"color:#c7ffed\";>【風蝕効果】</span>が3スタックを超えた場合、超えた分につき、<span style=\"color:#ffd12f;\" class=\"font-bold\">【カルテジア】</span>および<span style=\"color:#ffd12f;\" class=\"font-bold\">【フルールドリス】</span>が目標に与えるダメージが追加で10％アップ、最大3スタック。</div>"
+    },
+    "MandateofDivinity": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【顕現】</span>状態終了時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【人権の心髄】</span>を取り除く。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【フルールドリス】</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">【神権の意志】</span>を所持、かつ<span style=\"color:#ffd12f;\" class=\"font-bold\">【顕現】</span>状態中は、以下の効果を獲得する：</div>"
     }
   },
   "chains": {

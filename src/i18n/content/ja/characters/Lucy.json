@@ -33,6 +33,14 @@
     "InherentSkillGhostCyberware": {
       "details": "<div>ルーシーがチーム内登場キャラであり、かつ8秒間ダメージを受けなかった場合、自身に1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">光学トリック</span>効果を付与する。この効果の初期上限は1スタック。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">光学トリック</span>：攻撃を受けた時、そのダメージを100%軽減する。この攻撃によって自身が被撃・ダウン状態になった場合、即座に被撃・ダウン状態から回復する。この時、自身が地面にいる場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功効果を発動する。効果発動後、1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">光学トリック</span>を消費する。この効果は0.5秒以内に1回発動可能。</div>",
       "name": "固有スキル: ゴーストサイバーウェア"
+    },
+    "SpoofingProgramBreachProtocol": {
+      "details": "<div>4PtのRAMを消費する。すべてのマーク済み目標の防御力が5%ダウン、30秒間持続。</div>",
+      "name": "スプーフィングプログラム・ブリーチプロトコル"
+    },
+    "SpoofingProgramCyberwareMalfunction": {
+      "details": "<div>4PtのRAMを消費する。すべてのマーク済み目標の被ダメージが5%アップ、30秒間持続。</div>",
+      "name": "スプーフィングプログラム・サイバーウェア動作不良"
     }
   },
   "chains": {

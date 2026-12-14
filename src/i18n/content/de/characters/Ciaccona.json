@@ -22,6 +22,9 @@
     "InherentSkillWindsofRinascita": {
       "details": "<div>Erhöht den Schaden vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Vier-Takt-Downbeat</span> um 30%.</div>",
       "name": "Angeborener Skill: Wind in Rinascita"
+    },
+    "OutroSkillWindcallingTune": {
+      "details": "<div>Erhöht den Schaden durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Aero-Erosion</span> an Zielen in der Nähe vom aktiven Resonator um 100% für 30 s.</div>"
     }
   },
   "chains": {

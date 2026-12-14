@@ -30,6 +30,9 @@
     "InherentSkillBeforeAllSounds": {
       "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">即刻响应</span>状态时，<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·爱弥斯</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·机兵</span>造成的伤害加深200%。</div>",
       "name": "固有技能: 于万籁之前"
+    },
+    "StardustResonance": {
+      "details": "<div>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·聚爆</span>时，共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">光翼共奏</span>引爆的<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>，对<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>主目标的伤害倍率额外提升200%，该倍率提升效果与<span style=\"color:#ffd12f;\" class=\"font-bold\">聚爆轨迹</span>的倍率提升效果相互叠加。</span></div>"
     }
   },
   "chains": {
@@ -56,6 +59,12 @@
     "SequenceNode6AZephyrKissedJourneytoYou": {
       "details": "<div>目标受到爱弥斯的共鸣解放伤害提升40%。</span><br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·震谐</span>时，爱弥斯的震谐伤害可暴击，暴击固定为80%，暴击伤害固定为275%。</span><br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·聚爆</span>，并处于战斗状态，队伍中登场角色附近的敌人受到聚爆效应触发的伤害可暴击，暴击固定为80%，暴击伤害固定为275%。</span><br><br>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">为寂静赋形</span>为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">震谐轨迹</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">聚爆轨迹</span>层数翻倍。</span><br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·震谐</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·聚爆</span>，并处于战斗状态，队伍中登场角色附近的敌人<span style=\"color:#ffd12f;\" class=\"font-bold\">震谐轨迹</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">聚爆轨迹</span>层数上限提升至60层。爱弥斯施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">光翼共奏</span>期间，对附近目标附加10层<span style=\"color:#ffd12f;\" class=\"font-bold\">震谐轨迹</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">聚爆轨迹</span>，持续30秒。<br></span><br></div>",
       "name": "春风祝颂你的旅途"
+    },
+    "SequenceNode6AZephyrKissedJourneytoYouFusionBurst": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·聚爆</span>，并处于战斗状态，队伍中登场角色附近的敌人受到聚爆效应触发的伤害可暴击，暴击固定为80%，暴击伤害固定为275%。</span></div>"
+    },
+    "SequenceNode6AZephyrKissedJourneytoYouTuneRupture": {
+      "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·震谐</span>时，爱弥斯的震谐伤害可暴击，暴击固定为80%，暴击伤害固定为275%。</span></div>"
     }
   },
   "name": "爱弥斯",

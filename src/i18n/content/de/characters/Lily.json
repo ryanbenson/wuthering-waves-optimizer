@@ -27,6 +27,9 @@
     "InherentSkillWovenScent": {
       "details": "<div>Beim Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill – Ewige Blüte</span> werden zusätzlich 10 Pkt. Concerto-Energie wiederhergestellt. Dieser Effekt kann einmal alle 20 Sek. ausgelöst werden.<br>Beim Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff – Das Finale des Märchens</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff – Das Ende des Trugbilds</span> werden zusätzlich 15 Pkt. Concerto-Energie wiederhergestellt. Dieser Effekt kann einmal alle 20 Sek. ausgelöst werden.</div>",
       "name": "Angeborener Skill: Verwobener Duft"
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>Resonatoren im Team erhalten für 30 Sek. eine Verstärkung aller Schadenstypen von 25%.</div>"
     }
   },
   "chains": {

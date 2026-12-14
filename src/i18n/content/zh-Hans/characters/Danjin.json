@@ -5,6 +5,10 @@
     "MidAirAttackDMG2": "空中攻击伤害"
   },
   "buffs": {
+    "IncineratingWill": {
+      "details": "<div>丹瑾攻击携带<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蚀之刻</span>的目标时，造成的伤害提升20%。</div>",
+      "name": "朱蚀之刻"
+    },
     "InherentSkillCrimsonLight": {
       "details": "<div>以<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·逐影</span>触发的共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蚀</span>伤害提升20%，且其消耗的生命值和回复的【彤华】翻倍。</div>",
       "name": "固有技能: 绯光"
@@ -16,24 +20,16 @@
   },
   "chains": {
     "SequenceNode1": {
-      "details": "<div>丹瑾攻击携带共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蚀之刻</span>的目标时，自身的攻击提升5%，持续6秒，可叠加6层，每次受到伤害时减少1层。</div>",
-      "name": "丹心本如鉴"
+      "details": "<div>丹瑾攻击携带共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蚀之刻</span>的目标时，自身的攻击提升5%，持续6秒，可叠加6层，每次受到伤害时减少1层。</div>"
     },
     "SequenceNode2": {
-      "details": "<div>丹瑾攻击携带共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蚀之刻</span>的目标时，造成的伤害额外提升20%。</div>",
-      "name": "明镜却蒙尘"
+      "details": "<div>丹瑾攻击携带共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蚀之刻</span>的目标时，造成的伤害额外提升20%。</div>"
     },
     "SequenceNode3": {
-      "details": "<div>共鸣解放伤害加成提升30%。</div>",
-      "name": "刹那芳华不长久"
-    },
-    "SequenceNode4": {
-      "details": "<div>【彤华】积攒60点以上时，丹瑾的暴击提升15%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·缭乱</span>消耗所有【彤华】后，此效果会被延续至<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·纷落</span>结束。</div>",
-      "name": "孤艳难红"
+      "details": "<div>共鸣解放伤害加成提升30%。</div>"
     },
     "SequenceNode6": {
-      "details": "<div>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">缭乱</span>时，队伍中的角色的攻击提升20%，持续20秒。</div>",
-      "name": "绯染碧玉岂堪留"
+      "details": "<div>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">缭乱</span>时，队伍中的角色的攻击提升20%，持续20秒。</div>"
     }
   },
   "name": "丹瑾",

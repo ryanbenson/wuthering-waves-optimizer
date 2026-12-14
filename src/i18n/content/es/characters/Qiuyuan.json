@@ -23,6 +23,9 @@
     "InherentSkillQuietudeWithin": {
       "details": "<div>En estado Salpicadura de tinta, Qiuyuan obtiene el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Quietud interior</span> durante 10 s. Este efecto solo puede activarse una vez cada 22 s.<br>Los Ataques cargados <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A enseñar</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A salvar</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A sacrificar</span> infligen un 50% más de daño. Al golpear con <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A sacrificar</span>, se restauran 30 puntos adicionales de Energía de Concierto.<br>· Este efecto termina de forma anticipada al cambiar de personaje.</div>",
       "name": "Habilidad inherente: Quietud interior"
+    },
+    "SunderingStrike": {
+      "details": "<div>Por cada 1% de Prob. CRIT de Qiuyuan que exceda el 50%, esta habilidad aumenta en un 2% el Daño CRIT de los aliados activos cercanos durante 30 s, hasta un máximo acumulado del 30%.</div>"
     }
   },
   "chains": {
@@ -49,6 +52,9 @@
     "SequenceNode6ThusIHeardThusISawThusISpoke": {
       "details": "<div>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A sacrificar</span> estanca a los objetivos golpeados durante 5 s. En el modo co-op no surte efecto. Este efecto de estancamiento termina al cambiar de personaje o al infligirles daño de nuevo.<br>Si Qiuyuan es el personaje activo, al finalizar Salpicadura de tinta inflige <span style=\"color:#c7ffed\";>Daño Aero</span> equivalente al 600% de su ATQ a los objetivos del área, considerado daño de Habilidad de Eco.<br>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Capa de paja bajo la llovizna</span>, el Daño CRIT de Qiuyuan aumenta un 100% durante 6 s o hasta cambiar de personaje.</div>",
       "name": "Así lo oí, así lo vi, así lo hablé"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpokeStrawCapeinDrizzlyRain": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Capa de paja bajo la llovizna</span>, el Daño CRIT de Qiuyuan aumenta un 100% durante 6 s o hasta cambiar de personaje.</div>"
     }
   },
   "name": "Qiuyuan",

@@ -23,6 +23,13 @@
     "InherentSkillSelfGravitation": {
       "details": "<div>Wenn der aktive Resonator sich in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternen-Domäne</span> befindet, erhöht sich die Energiegeneration der Küstenwächterin um 10%. Wenn Rover auch im Team ist, erhöht sich Rovers Energiegeneration eben um 10%.</div>",
       "name": "Angeborener Skill: Selbstgravitation"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "<div>Wenn ein Gruppenmitglied in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Innen-Sternen-Domäne</span> den <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> einsetzt, wird die <span style=\"color:#ffd12f;\" class=\"font-bold\">Tiefen-Sternen-Domäne</span> aktiviert. Alle Teammitglieder in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Tiefen-Sternen-Domäne</span> erhalten einen Krit.SCH-Bonus: Jede 0.1% Energiegeneration der Küstenwächterin erhöht den Krit.SCH-Bonus um 0.01%, bis zu einem Maximum von 25%.</div>",
+      "name": "Tiefen-Sternen-Domäne"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "<div>Wenn ein Gruppenmitglied in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Außen-Sternen-Domäne</span> den <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> einsetzt, wird die <span style=\"color:#ffd12f;\" class=\"font-bold\">Innen-Sternen-Domäne</span> aktiviert. Alle Teammitglieder in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Innen-Sternen-Domäne</span> erhalten einen Krit.Rate-Bonus. Jede 0.2% Energiegeneration der Küstenwächterin erhöht den Krit.Rate-Bonus um 0.01%, bis zu einem Maximum von 12.5%.</div>"
     }
   },
   "chains": {
@@ -45,10 +52,6 @@
     "SequenceNode5EchoesinSilence": {
       "details": "<div>Erweitert die Ziehungsreichweite der <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase III des Standardangriffs</span> um 50% und der <span style=\"color:#ffd12f;\" class=\"font-bold\">Illation</span> um 30%.</div>",
       "name": "Echos in der Stille"
-    },
-    "SequenceNode6TotheNewWorldThusProved": {
-      "details": "<div>Erhöht den SCH-Multiplikator des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Einsicht</span> um 42%. Das Wirken des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Einsicht</span> erhöht den Krit. SCH der Küstenwächterin um 500%.</div>",
-      "name": "In die Neue Welt"
     }
   },
   "name": "Küstenwächterin",

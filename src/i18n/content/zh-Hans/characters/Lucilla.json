@@ -24,6 +24,28 @@
     "InherentSkillRemembrance": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">胶卷</span>的可叠加层数上限增加至10层，<span style=\"color:#ffd12f;\" class=\"font-bold\">变焦</span>的可叠加层数上限增加至4层。<br>洛瑟菈每次消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【照片】</span>时，若处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·霜渐</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·声骸</span>，获得2层<span style=\"color:#ffd12f;\" class=\"font-bold\">胶卷</span>/1层<span style=\"color:#ffd12f;\" class=\"font-bold\">变焦</span>。</div>",
       "name": "固有技能: 铭记"
+    },
+    "InherentSkillSlowMotionEcho": {
+      "details": "<div>洛瑟菈展开<span style=\"color:#ffd12f;\" class=\"font-bold\">聚焦环</span>期间，减缓拍摄范围内目标的时间流速。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·追光</span>时，洛瑟菈将根据<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态</span>提供不同的强化效果：<br>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·声骸</span>时，队伍中的角色声骸技能伤害加成提升25%，持续30秒。<br>洛瑟菈切换模态时，上述效果提前结束。</div>"
+    },
+    "InherentSkillSlowMotionGlacioChafe": {
+      "details": "<div>洛瑟菈展开<span style=\"color:#ffd12f;\" class=\"font-bold\">聚焦环</span>期间，减缓拍摄范围内目标的时间流速。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·追光</span>时，洛瑟菈将根据<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态</span>提供不同的强化效果：<br>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·霜渐</span>时，队伍中登场角色一定范围内的目标冷凝抗性降低8%，持续30秒。期间敌人被<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>的伤害击败，本次击败将视为距离其最近的登场角色造成。<br>洛瑟菈切换模态时，上述效果提前结束。</div>"
+    },
+    "LettingItGoEcho": {
+      "details": "<div>对范围内的目标造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，洛瑟菈处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·霜渐</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·声骸</span>时，此次伤害为<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻伤害</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">声骸技能伤害</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">断舍离</span>免疫伤害和受击，期间不能切换角色。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">断舍离</span>期间，洛瑟菈额外回复自身20点协奏能量。</div>",
+      "name": "断舍离"
+    },
+    "LettingItGoGlacioChafe": {
+      "details": "<div>对范围内的目标造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，洛瑟菈处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·霜渐</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·声骸</span>时，此次伤害为<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻伤害</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">声骸技能伤害</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">断舍离</span>免疫伤害和受击，期间不能切换角色。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">断舍离</span>期间，洛瑟菈额外回复自身20点协奏能量。</div>",
+      "name": "断舍离"
+    },
+    "OblivionEcho": {
+      "details": "<div><span class=\"Title\">遗忘</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·溯念留形第3段</span>期间，洛瑟菈每隔一段时间将消耗1张<span style=\"color:#ffd12f;\" class=\"font-bold\">【照片】</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">遗忘</span>造成1次<span style=\"color:#a2fbfc;\">冷凝伤害</span>:<br>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·声骸</span>时，此次伤害为<span style=\"color:#ffd12f;\" class=\"font-bold\">声骸技能伤害</span>。每次施放<span style=\"color:#ffd12f;\" class=\"font-bold\">遗忘</span>时，视为施放不同名的声骸技能。</div>",
+      "name": "遗忘"
+    },
+    "Zoom": {
+      "details": "<div>每层<span style=\"color:#ffd12f;\" class=\"font-bold\">变焦</span>使队伍中登场角色造成声骸技能伤害的暴击伤害提升10%。</div>",
+      "name": "变焦"
     }
   },
   "chains": {
@@ -31,9 +53,11 @@
       "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·幻象定帧</span>展开<span style=\"color:#ffd12f;\" class=\"font-bold\">聚焦环</span>期间，指针首次进入<span style=\"color:#ffd12f;\" class=\"font-bold\">完美焦距</span>时将立即使<span style=\"color:#ffd12f;\" class=\"font-bold\">完美焦距</span>充满<span style=\"color:#ffd12f;\" class=\"font-bold\">聚焦环</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·追光</span>时，洛瑟菈的暴击提升20%，持续10秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·幻象定帧</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·溯念留形第3段</span>免疫打断。</div>",
       "name": "遥远的晌午"
     },
+    "SequenceNode2SlumberingMoonlightEcho": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·历历在目</span>时，洛瑟菈将根据<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态</span>提供额外的强化效果：<br>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·声骸</span>时，队伍中角色的声骸技能伤害加成提升40%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">追忆状态</span>持续期间，上述效果持续存在。退出<span style=\"color:#ffd12f;\" class=\"font-bold\">追忆状态</span>后，上述效果保留30秒。<br>洛瑟菈切换模态时，上述效果提前结束。</div>"
+    },
     "SequenceNode2SlumberingMoonlightGlacioChafe": {
-      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·历历在目</span>时，洛瑟菈将根据<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态</span>提供额外的强化效果：<br>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·霜渐</span>时，队伍中登场角色一定范围内的目标受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>的伤害加深80%。<br>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·声骸</span>时，队伍中角色的声骸技能伤害加成提升40%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">追忆状态</span>持续期间，上述效果持续存在。退出<span style=\"color:#ffd12f;\" class=\"font-bold\">追忆状态</span>后，上述效果保留30秒。<br>洛瑟菈切换模态时，上述效果提前结束。</div>",
-      "name": "酣睡的月光"
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·历历在目</span>时，洛瑟菈将根据<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态</span>提供额外的强化效果：<br>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·霜渐</span>时，队伍中登场角色一定范围内的目标受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>的伤害加深80%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">追忆状态</span>持续期间，上述效果持续存在。退出<span style=\"color:#ffd12f;\" class=\"font-bold\">追忆状态</span>后，上述效果保留30秒。<br>洛瑟菈切换模态时，上述效果提前结束。</div>"
     },
     "SequenceNode3DaysFadeUnheard": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">断舍离</span>的伤害倍率提升100%。</div>",

@@ -47,16 +47,11 @@
       "name": "심연을 향한 응시"
     },
     "SequenceNode4PoreonYourOwnSoul": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">신기루 상태</span> 기간 동안, 치료 효과 보너스가 25% 증가된다</div>",
-      "name": "영혼을 들여다보듯"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">신기루 상태</span> 기간 동안, 치료 효과 보너스가 25% 증가된다</div>"
     },
     "SequenceNode5RestinYourReflection": {
       "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">자욱한 안개</span>로 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈을 엮는 해파리</span> 소환 가능한 수량을 5 증가시킨다</div>",
       "name": "그림자의 품에 안긴 채"
-    },
-    "SequenceNode6FallFallandFallDeeperintotheDreamMultiplier": {
-      "details": "<div>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">기이한 환상</span>의 피해 배율이 80% 증가한다. 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">함몰</span> 발동 시, 칸타렐라가 입히는 피해는 목표의 30% 방어력을 무시하고, 10초간 지속된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">환몽</span> 효과 발동 후 1.2초 이내, 목표가 피해를 입을 경우, 해당 피해가 <span style=\"color:#ffd12f;\" class=\"font-bold\">환몽</span> 효과를 추가하지 않으면, 목표는 <span style=\"color:#ffd12f;\" class=\"font-bold\">놀람</span>을 발생시킬 수 없다</div>",
-      "name": "추락, 추락... 더 깊은 환상 속으로"
     }
   },
   "name": "칸타렐라",

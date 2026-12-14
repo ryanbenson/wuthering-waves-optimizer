@@ -20,6 +20,10 @@
     "SoliskintotheAidDMG": "태양의 정령 도와줘 피해"
   },
   "buffs": {
+    "BlessingOfRunesEnergy": {
+      "details": "<div>시그리카 자신의 공명 효율이 125%를 초과할 경우, 초과한 공명 효율 1% 당, 자신의 에코 어빌리티 피해 보너스를 2% 증가시키고, 최대 50%까지 증가시킬 수 있다</div>",
+      "name": "함의의 축복"
+    },
     "InherentSkillTrueNamesAligned": {
       "details": "<div>파티 내 캐릭터가 에코 어빌리티 발동 시, 시그리카는 자신에게 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">함의의 축복</span>을 중첩하고, 최대 6스택까지 중첩이 가능하다. 같은 이름의 에코일 시 해당 효과는 1회만 발생할 수 있다.<br>캐릭터가 파티에 편성될 시, 해당 효과는 리셋된다.</span><br><br><span class=\"Title\">함의의 축복</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">함의의 축복</span> 1스택마다 파티 내 등장 캐릭터의 기류 피해 보너스를 3% 증가시키고, 에코 어빌리티 피해 보너스를 3% 증가시킨다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">함의의 축복</span>이 6스택에 도달 시, 시그리카의 기류 피해 보너스와 에코 어빌리티 피해 보너스가 추가로 30% 증가된다.</span><br><br>시그리카 자신의 공명 효율이 125%를 초과할 경우, 초과한 공명 효율 1% 당, 자신의 에코 어빌리티 피해 보너스를 2% 증가시키고, 최대 50%까지 증가시킬 수 있다</div>",
       "name": "고유 스킬: 함의의 공명"

@@ -11,16 +11,15 @@
     "InherentSkillSuperAttractiveMagicBox": {
       "details": "<div>Après le lancement de la Compétence d'Outro, la « Boîte Magique » de Roccia remplace l'Outil d'exploration du prochain membre actif.<br> </span><br><br>La « <span class=\"Title\">Boîte Magique</span></span><br> »<br>- La Boîte Magique attire les cibles proches et elle inflige 100 points de <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Ces dégâts sont considérés comme ceux d'Outils d'exploration. Le lancement de celle-ci est considéré comme un lancement de la Compétence d'Écho.<br>- La Boîte Magique dure 14 secondes ou jusqu'au membre actif est changé.</div>",
       "name": "Compétence essentielle: Super Boîte Magique"
+    },
+    "InheritSkillImmersivePerformance": {
+      "details": "<div>Quand Roccia lance la Compétence résonatrice ou l'Attaque lourde, son ATQ est augmentée de 20% pendant 12 secondes.</div>"
     }
   },
   "chains": {
     "SequenceNode1WhenShadowsEngulftheHull": {
       "details": "<div>Quand vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Acrobatie</span> », vous obtenez 100 points d'« Imagination » et 10 points d'Énergie concertante supplémentaires.<br>L'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve Réel</span> » est immunisée contre l'interruption.</div>",
       "name": "Quand les ombres envahissent la coque"
-    },
-    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
-      "details": "<div>Quand vous lancez l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve Réel</span> », le Bonus de dégâts Havoc de tous les membres de l'équipe est augmenté de 10%. L'effet peut être cumulé 3 fois et il dure 30 secondes. S'il atteint le maximum, le Bonus de Dégâts Havoc de tous les membres de l'équipe est augmenté de manière supplémentaire de 10% pendant 30 secondes.</div>",
-      "name": "Quand la Lucéanite brille"
     },
     "SequenceNode3WhentheHeartSeesandHandsFeel": {
       "details": "<div>Quand vous lancez la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Pero, aide-moi</span> » le taux critique de Roccia est augmenté de 10% et le Dégât critique est augmenté de 30% pendant 15 secondes.</div>",

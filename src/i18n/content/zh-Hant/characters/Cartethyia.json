@@ -27,6 +27,9 @@
     "InherentSkillAHeartsTruestWishes": {
       "details": "<div>隊伍中除<span style=\"color:#ffd12f;\" class=\"font-bold\">【卡提希婭】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【芙露德莉斯】</span>以外的角色受到的治療效果提升20%，抗打斷能力提升；若漂泊者·氣動處於同一編隊中，則漂泊者·氣動施放<span style=\"color:#ffd12f;\" class=\"font-bold\">萬象歸墟</span>時，額外獲得25點<span style=\"color:#ffd12f;\" class=\"font-bold\">【弦風息】</span>。</div>",
       "name": "固有技能: 以心織就頌願"
+    },
+    "InherentSkillWindsIndelibleImprintFirstStacks": {
+      "details": "<div>當目標擁有1到3層<span style=\"color:#c7ffed\";>【風蝕效應】</span>時，<span style=\"color:#ffd12f;\" class=\"font-bold\">【卡提希婭】</span>與<span style=\"color:#ffd12f;\" class=\"font-bold\">【芙露德莉斯】</span>對其造成的傷害提升30%；當目標擁有3層以上<span style=\"color:#c7ffed\";>【風蝕效應】</span>時，每層<span style=\"color:#c7ffed\";>【風蝕效應】</span>使<span style=\"color:#ffd12f;\" class=\"font-bold\">【卡提希婭】</span>與<span style=\"color:#ffd12f;\" class=\"font-bold\">【芙露德莉斯】</span>對其造成的傷害額外提升10%，該效果最多可疊加3層。</div>"
     }
   },
   "chains": {

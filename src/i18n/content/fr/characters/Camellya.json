@@ -29,6 +29,23 @@
       "name": "Compétence essentielle: Lit de semence"
     }
   },
+  "chains": {
+    "S1SomewhereNoOneTravelled": {
+      "details": "<div>Quand vous lancez la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur éternelle</span> », le Dégât critique est augmenté de 28% pendant 18 secondes. L'effet peut être déclenché 1 fois toutes les 25 secondes.<br>Le Forte circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span> est immunisé contre l'interruption.</div>"
+    },
+    "S2CallingUpontheSilentRose": {
+      "details": "<div>Le multiplicateur de dégâts du Forte circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span> » est augmenté de 120%.</div>"
+    },
+    "S4RootsSetDeepInEternity": {
+      "details": "<div>Après le lancement de la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur Éternelle</span> », le Bonus de Dégâts d'Attaque normale de tous les membres de l'équipe augmente de 25% pendant 30 secondes.</div>"
+    },
+    "S6BBloomForYouThousandTimesOverDeepSlumberBuff": {
+      "details": "<div>Le multiplicateur de dégâts du Forte circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Douce Rêverie</span> » est augmenté de 150% de manière additionnelle.<br>Le Forte circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur vivace</span> » : pendant 15 secondes après le lancement du Forte circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span> », si l'Énergie concertante est pleine et la <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur vivace</span> n'est pas en recharge, la Compétence résonatrice devient la <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur vivace</span>.<br>Quand vous lancez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur vivace</span>, vous consommez 50 points d'Énergie concertante pour obtenir 50 Pistils cramoisis. Cette attaque inflige les <span style=\"color:#fcc4db;\">Dégâts Havoc</span> équivalent à 100% du Forte circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span>. Cette attaque peut être lancée 1 fois toutes les 25 secondes et ses dégâts sont considérés comme ceux de l'Attaque normale.<br>Le Forte circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur vivace</span> est immunisé contre l'interruption.</div>"
+    },
+    "S6BloomingforYouThousandsofTimesDeepSlumberEternalFlowerBuff": {
+      "details": "<div>Après le lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur vivace</span>, le <span style=\"color:#ffd12f;\" class=\"font-bold\"> Mode Bourgeonnement</span> est activé et vous allez consommer tous les Bourgeons cramoisis pour augmenter le multiplicateur de dégâts du Forte circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Douce rêverie</span> jusqu'à 250%.</div>"
+    }
+  },
   "name": "Camellya",
   "skills": {
     "basicAttacks": {

@@ -36,6 +36,10 @@
     "InherentSkillInescapableFate": {
       "details": "<div>Cuando un personaje del equipo derrota a un objetivo marcado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Vacío asfixiante</span>, se reinicia la REU de la Habilidad de resonancia de Chisa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ojo del desenredo</span>. Este efecto solo puede activarse una vez cada 3 s.</div>",
       "name": "Habilidad inherente: Destino irresoluto"
+    },
+    "WovenMyriadConvergence": {
+      "details": "<div><span class=\"Title\">Convergencia de mil hilos</span></span><br>Aumenta un 120% el multiplicador de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rueda de sierra: Blitz</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Sierra: Contraataque evasivo</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Rueda de sierra: Golpe de gracia</span>.<br>Cuando <span style=\"color:#ffd12f;\" class=\"font-bold\">Rueda de sierra: Reverberación</span> es consumida por <span style=\"color:#ffd12f;\" class=\"font-bold\">Rueda de sierra: Blitz</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Sierra: Contraataque evasivo</span>, aumenta un 120% el multiplicador de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rueda de sierra: Golpe de gracia</span>.</div>",
+      "name": "Convergencia de mil hilos"
     }
   },
   "chains": {

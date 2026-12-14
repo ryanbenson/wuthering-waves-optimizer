@@ -24,6 +24,28 @@
     "InherentSkillRemembrance": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">필름</span>의 중첩 가능한 스택 최대치가 10스택까지 증가되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">줌</span>의 중첩 가능한 스택 최대치가 4스택까지 증가된다.<br>루실라가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「사진」</span>을 소모할 때마다 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 서리</span> / <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 에코</span>에 있을 시, 2스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">필름</span> / 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">줌</span>을 획득한다</div>",
       "name": "고유 스킬: 명심"
+    },
+    "InherentSkillSlowMotionEcho": {
+      "details": "<div>루실라가 <span style=\"color:#ffd12f;\" class=\"font-bold\">포커스 링</span>을 펼치는 기간 동안, 촬영 범위 내 목표의 시간 흐름을 늦춘다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 팔로우 스폿</span> 발동 시, 루실라는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드</span>에 따라 서로 다른 강화 효과를 제공한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 에코</span>에 있을 시, 파티 내 캐릭터의 에코 어빌리티 피해 보너스가 25% 증가되고, 30초간 지속된다.<br>루실라가 모드 전환 시, 위에 설명된 효과는 즉시 종료된다</div>"
+    },
+    "InherentSkillSlowMotionGlacioChafe": {
+      "details": "<div>루실라가 <span style=\"color:#ffd12f;\" class=\"font-bold\">포커스 링</span>을 펼치는 기간 동안, 촬영 범위 내 목표의 시간 흐름을 늦춘다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 팔로우 스폿</span> 발동 시, 루실라는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드</span>에 따라 서로 다른 강화 효과를 제공한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 서리</span>에 있을 시, 파티 내 등장 캐릭터의 일정 범위 내에 있는 목표의 응결 저항이 8% 감소되고, 30초간 지속된다. 해당 기간 동안 적군이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「서리 효과」</span>의 피해에 격파될 시, 이번 격파는 거리가 가장 가까운 등장 캐릭터가 격파한 것으로 간주된다.<br>루실라가 모드 전환 시, 위에 설명된 효과는 즉시 종료된다</div>"
+    },
+    "LettingItGoEcho": {
+      "details": "<div>범위 내에 있는 목표에게 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히고, 루실라가 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 서리</span> / <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 에코</span>에 있을 시, 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 피해</span> / <span style=\"color:#ffd12f;\" class=\"font-bold\">에코 어빌리티 피해</span>로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">내려놓기</span>는 피해와 공격에 면역되고, 해당 기간 동안 캐릭터를 전환할 수 없다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">내려놓기</span> 발동 기간 동안, 루실라 자신의 협주 에너지가 추가로 20pt 회복된다.</div>",
+      "name": "내려놓기"
+    },
+    "LettingItGoGlacioChafe": {
+      "details": "<div>범위 내에 있는 목표에게 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히고, 루실라가 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 서리</span> / <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 에코</span>에 있을 시, 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 피해</span> / <span style=\"color:#ffd12f;\" class=\"font-bold\">에코 어빌리티 피해</span>로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">내려놓기</span>는 피해와 공격에 면역되고, 해당 기간 동안 캐릭터를 전환할 수 없다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">내려놓기</span> 발동 기간 동안, 루실라 자신의 협주 에너지가 추가로 20pt 회복된다.</div>",
+      "name": "내려놓기"
+    },
+    "OblivionEcho": {
+      "details": "<div><span class=\"Title\">망각</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 플래시 백 3단</span> 발동 기간 동안, 루실라는 일정 시간마다 <span style=\"color:#ffd12f;\" class=\"font-bold\">「사진」</span> 1장을 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">망각</span>을 발동하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 1회 입힌다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 에코</span>에 있을 시, 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">에코 어빌리티 피해</span>로 적용된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">망각</span>을 발동할 때마다 서로 다른 이름의 에코 어빌리티를 발동한 것으로 간주한다.</div>",
+      "name": "망각"
+    },
+    "Zoom": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">줌</span> 1스택 당 파티 내 등장 캐릭터가 입히는 에코 어빌리티 피해의 크리티컬 피해를 10% 증가시킨다.</div>",
+      "name": "줌"
     }
   },
   "chains": {
@@ -31,9 +53,11 @@
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 환상 프레임</span>을 발동하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">포커스 링</span>을 펼치는 기간 동안, 바늘이 <span style=\"color:#ffd12f;\" class=\"font-bold\">완벽한 초점 거리</span>에 처음 진입 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">포커스 링</span>을 즉시 <span style=\"color:#ffd12f;\" class=\"font-bold\">완벽한 초점 거리</span>로 가득 채운다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 팔로우 스폿</span> 발동 시, 루실라의 크리티컬이 20% 증가되고, 10초간 지속된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 환상 프레임</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 플래시 백 3단</span>은 적의 공격에 의해 중단되지 않는다</div>",
       "name": "아득한 한낮"
     },
+    "SequenceNode2SlumberingMoonlightEcho": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 생생한 기억</span> 발동 시, 루실라는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드</span>에 따라 추가 강화 효과를 제공한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 에코</span>에 있을 시, 파티 내 캐릭터의 에코 어빌리티 피해 보너스가 40% 증가된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">추억 상태</span> 지속 기간 동안, 위에 설명된 효과가 지속적으로 유지된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">추억 상태</span> 종료 후, 위에 설명된 효과가 30초간 유지된다.<br>루실라가 모드 전환 시, 위에 설명된 효과가 즉시 종료된다</div>"
+    },
     "SequenceNode2SlumberingMoonlightGlacioChafe": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 생생한 기억</span> 발동 시, 루실라는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드</span>에 따라 추가 강화 효과를 제공한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 서리</span>에 있을 시, 파티 내 등장 캐릭터의 일정 범위 내에 있는 목표가 받는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「서리 효과」</span>의 피해가 80% 부스트된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 에코</span>에 있을 시, 파티 내 캐릭터의 에코 어빌리티 피해 보너스가 40% 증가된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">추억 상태</span> 지속 기간 동안, 위에 설명된 효과가 지속적으로 유지된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">추억 상태</span> 종료 후, 위에 설명된 효과가 30초간 유지된다.<br>루실라가 모드 전환 시, 위에 설명된 효과가 즉시 종료된다</div>",
-      "name": "깊이 잠든 달빛"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 생생한 기억</span> 발동 시, 루실라는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드</span>에 따라 추가 강화 효과를 제공한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 서리</span>에 있을 시, 파티 내 등장 캐릭터의 일정 범위 내에 있는 목표가 받는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「서리 효과」</span>의 피해가 80% 부스트된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">추억 상태</span> 지속 기간 동안, 위에 설명된 효과가 지속적으로 유지된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">추억 상태</span> 종료 후, 위에 설명된 효과가 30초간 유지된다.<br>루실라가 모드 전환 시, 위에 설명된 효과가 즉시 종료된다</div>"
     },
     "SequenceNode3DaysFadeUnheard": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">내려놓기</span>의 피해 배율이 100% 상승된다</div>",

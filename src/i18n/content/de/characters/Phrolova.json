@@ -25,6 +25,10 @@
     "InherentSkillOctet": {
       "details": "<div>Erhält beim Eintritt in den Kampf 10 Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Nachklang</span>. Dieser Effekt kann erst 4 s nach Verlassen des Kampfes erneut ausgelöst werden.<br>Jeder Stapel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Nachklang</span> erhöht den Krit. SCH um 2.5%.<br>Erhält Phrolova weitere <span style=\"color:#ffd12f;\" class=\"font-bold\">Nachklang</span>-Stapel, wenn bereits die maximale Stapelzahl erreicht ist, steigt ihr Krit. SCH für jeden weiteren Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Nachklang</span> um 1%, bis zu 100%. Der Bonus erlischt, sobald <span style=\"color:#ffd12f;\" class=\"font-bold\">Nachklang</span> entfernt wird.</div>",
       "name": "Angeborener Skill: Oktett"
+    },
+    "Maestro": {
+      "details": "<div>Erhöht den ANG um 120%.</div>",
+      "name": "Maestro-Zustand"
     }
   },
   "chains": {

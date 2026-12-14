@@ -47,16 +47,11 @@
       "name": "深淵を見詰めて"
     },
     "SequenceNode4PoreonYourOwnSoul": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">ミラージュ状態</span>中、HP回復効果が25%アップ。</div>",
-      "name": "己の魂を見詰めるがごとし"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">ミラージュ状態</span>中、HP回復効果が25%アップ。</div>"
     },
     "SequenceNode5RestinYourReflection": {
       "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">ディフュージョン</span>での<span style=\"color:#ffd12f;\" class=\"font-bold\">夢織りのクラゲ</span>の最大召喚数+5。</div>",
       "name": "逆さの影に抱かれて"
-    },
-    "SequenceNode6FallFallandFallDeeperintotheDreamMultiplier": {
-      "details": "<div>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">クラゲの幻</span>のダメージ倍率が80%アップ。共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">陥溺</span>発動時、カンタレラからの与ダメージは目標の30%の防御力を無視、10秒間持続。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">まどろみの夢</span>効果発動直後の1.2秒以内に、<span style=\"color:#ffd12f;\" class=\"font-bold\">まどろみの夢</span>効果を付与しない攻撃によって目標がダメージを受けても、<span style=\"color:#ffd12f;\" class=\"font-bold\">驚きの目覚め</span>は発動しない。</div>",
-      "name": "墜ちて、墜ちて……もっと深き夢へと墜ちてゆく"
     }
   },
   "name": "カンタレラ",

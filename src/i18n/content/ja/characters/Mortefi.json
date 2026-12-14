@@ -35,6 +35,9 @@
     "SequenceNode6ApoplecticInstrumental": {
       "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">猛烈な終曲（フィナーレ）</span>発動中、チーム内全員の攻撃力が20%アップ、20秒間持続。</div>",
       "name": "無言の最高潮（クライマックス）"
+    },
+    "SequenceNodeFuneraryQuartet": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">激昂の変奏曲</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">火の遁走曲</span>が敵に命中すると、協同攻撃を行い、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">マルカート</span>を4発撃ち、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。この方式で発動する<span style=\"color:#ffd12f;\" class=\"font-bold\">マルカート</span>のダメージは50%低下する。</div>"
     }
   },
   "name": "モルトフィー",

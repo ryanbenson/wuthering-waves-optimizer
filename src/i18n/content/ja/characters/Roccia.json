@@ -11,16 +11,15 @@
     "InherentSkillSuperAttractiveMagicBox": {
       "details": "<div>終奏スキル発動後、次の登場キャラの探索モジュールが【不思議ケース】に置き換わる。<br> </span><br><br><span class=\"Title\">【不思議ケース】</span></span><br>· 使用後、【不思議ケース】を中心に近くの目標を牽引し、合計100の<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは探索モジュールダメージと見なされる。このスキルの発動は、音骸スキルの発動と見なされる。<br>·【不思議ケース】は存在時間が14秒、他のキャラに切り替えると消える。</div>",
       "name": "固有スキル: 超引力・不思議ケース"
+    },
+    "InheritSkillImmersivePerformance": {
+      "details": "<div>共鳴スキルまたは重撃発動時、ロココの攻撃力が20%アップ、12秒間持続。</div>"
     }
   },
   "chains": {
     "SequenceNode1WhenShadowsEngulftheHull": {
       "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">至難の芸</span>発動時、追加で【想像力】を100Pt、協奏エネルギーを10Pt獲得。<br>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想具現</span>は中断されない。</div>",
       "name": "憂鬱の仄暗さに浸される船倉"
-    },
-    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
-      "details": "<div>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想具現</span>発動時、チーム内全員の消滅ダメージが10%アップ、最大3スタック、30秒間持続。最大スタック到達時、チーム内全員の消滅ダメージが追加で10%アップ、30秒間持続。</div>",
-      "name": "かすかに瞬くルーシャンナイト"
     },
     "SequenceNode3WhentheHeartSeesandHandsFeel": {
       "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">ペロ、手伝って</span>発動時、ロココのクリティカル率が10%アップ、クリティカルダメージが30%アップ、15秒間持続。</div>",

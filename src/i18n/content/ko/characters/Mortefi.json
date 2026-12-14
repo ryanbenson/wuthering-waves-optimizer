@@ -35,6 +35,9 @@
     "SequenceNode6ApoplecticInstrumental": {
       "details": "<div>공명 해방<span style=\"color:#ffd12f;\" class=\"font-bold\"> 격렬한 피날레</span>를 사용할 시, 파티 내 캐릭터의 공격력이 20% 상승하며, 20초간 지속된다</div>",
       "name": "극노의 침묵"
+    },
+    "SequenceNodeFuneraryQuartet": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">분노의 연주</span>와 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">분노의 후가</span>로 목표 명중 시 협동 공격을 가하게 되며, 4발의 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화음</span>을 발사하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 이번 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화음</span>의 피해가 50% 감소한다</div>"
     }
   },
   "name": "모르테피",

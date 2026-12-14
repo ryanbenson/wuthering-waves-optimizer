@@ -29,6 +29,23 @@
       "name": "固有スキル: 温床"
     }
   },
+  "chains": {
+    "S1SomewhereNoOneTravelled": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>発動時、クリティカルダメージが28%アップ、18秒間持続、25秒ごとに1回発動可能。<br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>は中断されない。</div>"
+    },
+    "S2CallingUpontheSilentRose": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>のダメージ倍率が120%アップ。</div>"
+    },
+    "S4RootsSetDeepInEternity": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>発動後、チーム内全員の通常攻撃ダメージが25%アップ、30秒間持続。</div>"
+    },
+    "S6BBloomForYouThousandTimesOverDeepSlumberBuff": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">安眠</span>のダメージ倍率アップ効果が追加で150%アップ。<br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる花</span>：共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>発動後の15秒以内に、協奏エネルギーが満タンになると、共鳴スキルが<span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる花</span>に代わる（<span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる花</span>がクールタイムに入っていない場合のみ）。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる花</span>を発動すると、協奏エネルギーを50Pt消費して、共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>の100%に相当する<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える他、【赤い椿・蕊】を50Pt獲得する。このダメージは通常攻撃ダメージと見なされ、25秒ごとに1回発動可能。<br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる花</span>は中断されない。</div>"
+    },
+    "S6BloomingforYouThousandsofTimesDeepSlumberEternalFlowerBuff": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる花</span>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">開花待ち状態</span>に入り、すべての【赤い椿・蕾】を消費し、共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">安眠</span>のダメージ倍率アップ効果を250%にアップ。</div>"
+    }
+  },
   "name": "ツバキ",
   "skills": {
     "basicAttacks": {

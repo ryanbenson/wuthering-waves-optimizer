@@ -24,6 +24,28 @@
     "InherentSkillRemembrance": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">フィルム</span>のスタック上限が10になり、<span style=\"color:#ffd12f;\" class=\"font-bold\">ズーム</span>のスタック上限が4になる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">【写真】</span>を消費するたびに、<span style=\"color:#ffd12f;\" class=\"font-bold\">フィルム</span>を2スタック/<span style=\"color:#ffd12f;\" class=\"font-bold\">ズーム</span>を1スタック獲得する。</div>",
       "name": "固有スキル: 銘記"
+    },
+    "InherentSkillSlowMotionEcho": {
+      "details": "<div>ルシラーが<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>を展開中、撮影範囲内にいる目標の時間の流れが遅くなる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・フォロースポット</span>発動時、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>に応じて異なる強化効果を付与する：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、チーム内キャラの音骸スキルダメージが25%アップ、30秒間持続。<br>ルシラーの共鳴モダリティを切り替えた時、上記効果は消える。</div>"
+    },
+    "InherentSkillSlowMotionGlacioChafe": {
+      "details": "<div>ルシラーが<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>を展開中、撮影範囲内にいる目標の時間の流れが遅くなる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・フォロースポット</span>発動時、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>に応じて異なる強化効果を付与する：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、チーム内登場キャラの一定範囲内にいる目標の凝縮耐性が8%ダウン、30秒間持続。期間中、敵が<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>ダメージによって倒された場合、その敵から最も近い登場キャラが倒したものと見なされる。<br>ルシラーの共鳴モダリティを切り替えた時、上記効果は消える。</div>"
+    },
+    "LettingItGoEcho": {
+      "details": "<div>範囲内にいる目標に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。ルシラーが<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃ダメージ</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<br>ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動中、受けた攻撃を無効化し、キャラを切り替えられない。<br>ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動中、追加で20Ptの協奏エネルギーを獲得する。</div>",
+      "name": "断捨離"
+    },
+    "LettingItGoGlacioChafe": {
+      "details": "<div>範囲内にいる目標に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。ルシラーが<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃ダメージ</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<br>ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動中、受けた攻撃を無効化し、キャラを切り替えられない。<br>ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動中、追加で20Ptの協奏エネルギーを獲得する。</div>",
+      "name": "断捨離"
+    },
+    "OblivionEcho": {
+      "details": "<div><span class=\"Title\">忘却</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック3段目</span>を発動中、ルシラーは一定時間ごとに<span style=\"color:#ffd12f;\" class=\"font-bold\">【写真】</span>を1枚消費し、<span style=\"color:#ffd12f;\" class=\"font-bold\">忘却</span>を発動して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を1回与える：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<span style=\"color:#ffd12f;\" class=\"font-bold\">忘却</span>を発動するたびに、異なる名称の音骸スキルを発動したものと見なされる。</div>",
+      "name": "忘却"
+    },
+    "Zoom": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">ズーム</span>1スタックごとに、チーム内登場キャラが与える音骸スキルダメージのクリティカルダメージが10%アップ。</div>",
+      "name": "ズーム"
     }
   },
   "chains": {
@@ -31,9 +53,11 @@
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・ファントム・フリーズフレーム</span>で<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>を展開中、指針が初めて<span style=\"color:#ffd12f;\" class=\"font-bold\">パーフェクトフォーカス</span>となった時、即座に<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>が埋め尽くされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・フォロースポット</span>を発動時、ルシラーのクリティカル率が20%アップ、10秒間持続。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・ファントム・フリーズフレーム</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック3段目</span>は中断されない。</div>",
       "name": "遥か過ぎし真昼"
     },
+    "SequenceNode2SlumberingMoonlightEcho": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・鮮やかな追憶</span>を発動時、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>に応じて追加の強化効果を付与する：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、チーム内キャラの音骸スキルダメージが40%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>が持続している間、上記効果は継続的に発動する。<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>終了後も、上記効果は30秒間持続する。<br>ルシラーの共鳴モダリティを切り替えた時、上記効果は消える。</div>"
+    },
     "SequenceNode2SlumberingMoonlightGlacioChafe": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・鮮やかな追憶</span>を発動時、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>に応じて追加の強化効果を付与する：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、チーム内登場キャラの一定範囲内にいる目標が受ける<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>ダメージに80%のダメージブーストを付与する。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、チーム内キャラの音骸スキルダメージが40%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>が持続している間、上記効果は継続的に発動する。<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>終了後も、上記効果は30秒間持続する。<br>ルシラーの共鳴モダリティを切り替えた時、上記効果は消える。</div>",
-      "name": "深き眠りの月光"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・鮮やかな追憶</span>を発動時、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>に応じて追加の強化効果を付与する：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、チーム内登場キャラの一定範囲内にいる目標が受ける<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>ダメージに80%のダメージブーストを付与する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>が持続している間、上記効果は継続的に発動する。<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>終了後も、上記効果は30秒間持続する。<br>ルシラーの共鳴モダリティを切り替えた時、上記効果は消える。</div>"
     },
     "SequenceNode3DaysFadeUnheard": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>のダメージ倍率が100%アップ。</div>",

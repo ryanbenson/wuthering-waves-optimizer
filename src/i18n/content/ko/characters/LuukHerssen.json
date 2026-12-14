@@ -22,6 +22,10 @@
     "MidairDodgeCounterDMG": "공중 회피 반격 피해"
   },
   "buffs": {
+    "EndnotesontheEndgame": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">얼음 속의 의미</span>의 피해 배율을 25% 상승시키고, 3스택 중첩이 가능하며, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">얼음 속의 의미</span>를 발동하거나 다음 캐릭터로 전환 후 제거된다</div>",
+      "name": "최후의 해석"
+    },
     "InherentSkillPulsesUndertheSnow": {
       "details": "<div>파티 내 캐릭터가 직접 입히는 피해로 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>이 있는 목표 격파 시:<br>루크 · 헤르센이 「연이어 쓰여진 한낮」 효과가 없을 경우, 「연이어 쓰여진 한낮」 효과를 획득하고, 스택은 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 스택과 동일하다.<br>루크 · 헤르센이 「연이어 쓰여진 한낮」 효과가 있고, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 스택이 루크 · 헤르센의 「연이어 쓰여진 한낮」 스택보다 많을 경우, 루크 · 헤르센의 「연이어 쓰여진 한낮」 스택은 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 스택과 동일한 스택으로 변한다.</span><br><br><span class=\"Title\">「연이어 쓰여진 한낮」</span></span><br>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 발동 시, 목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>이 있을 경우, 루크 · 헤르센은 「연이어 쓰여진 한낮」의 모든 스택을 잃게 되고, 목표가 동일한 스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>을 추가로 획득하게 된다. 현재 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 스택 최대치까지 중첩이 가능하고, 해당 효과의 쿨타임은 1초이다.<br>루크 · 헤르센이 의식을 잃을 시, 더 이상 「연이어 쓰여진 한낮」 효과를 획득할 수 없고, 동시에 이미 보유한 「연이어 쓰여진 한낮」 효과도 종료된다.<br>「연이어 쓰여진 한낮」 효과는 최대 2스택 중첩이 가능하다</div>",
       "name": "고유 스킬: 눈속에 묻힌 맥박"
@@ -29,6 +33,9 @@
     "InherentSkillUncausedDiagnosis": {
       "details": "<div>자신이 발동한 스킬이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>이 있는 목표에게 직접 피해를 입힐 시, 루크 · 헤르센이 조화도 파괴 증폭을 10pt 보유할 때마다,해당 피해는 5% 부스트되고, 최대 30%까지 부스트된다.<br>근처 파티 내 모든 캐릭터가 적에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하거나 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입힌 후, 루크 · 헤르센의 공격력이 25% 증가되고, 20초간 지속된다</div>",
       "name": "고유 스킬: 이유 없이 찾아온 치유의 계시"
+    },
+    "InherentSkillUncausedDiagnosisATK": {
+      "details": "<div>근처 파티 내 모든 캐릭터가 적에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하거나 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입힌 후, 루크 · 헤르센의 공격력이 25% 증가되고, 20초간 지속된다</div>"
     }
   },
   "chains": {

@@ -30,6 +30,9 @@
     "InherentSkillBeforeAllSounds": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">インスタント・レスポンス</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・エイメス</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・メカスカウト</span>に200%のダメージブーストが付与される。</div>",
       "name": "固有スキル: 始まりの静寂"
+    },
+    "StardustResonance": {
+      "details": "<div>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・斉爆</span>状態中、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">輝く翼のアンサンブル</span>で起爆した<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>の、メイン目標に与えるダメージ倍率が追加で200%アップする。この倍率アップ効果は、<span style=\"color:#ffd12f;\" class=\"font-bold\">斉爆トレース</span>の倍率アップ効果と重ね掛けできる。</span></div>"
     }
   },
   "chains": {
@@ -56,6 +59,12 @@
     "SequenceNode6AZephyrKissedJourneytoYou": {
       "details": "<div>目標が受けるエイメスの共鳴解放ダメージが40%アップ。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・震撃協和</span>状態時、エイメスの震撃協和ダメージはクリティカルヒットするようになり、クリティカル率は80%、クリティカルダメージは275%に固定される。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・斉爆</span>状態時、戦闘中にチーム内登場キャラの近くにいる敵は、斉爆効果の発動によって受けるダメージがクリティカルヒットするようになり、クリティカル率は80%、クリティカルダメージは275%に固定される。</span><br><br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">無音に形を</span>が目標に付与する<span style=\"color:#ffd12f;\" class=\"font-bold\">震撃協和トレース</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">斉爆トレース</span>のスタック数が2倍になる。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・震撃協和</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・斉爆</span>状態時、戦闘中にチーム内登場キャラの近くにいる敵の<span style=\"color:#ffd12f;\" class=\"font-bold\">震撃協和トレース</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">斉爆トレース</span>最大スタック数が60まで増加。エイメスが共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">輝く翼のアンサンブル</span>を発動している間、近くにいる目標に10スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">震撃協和トレース</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">斉爆トレース</span>を付与する、30秒間持続。<br></span><br></div>",
       "name": "旅立ちの時、春風の祝福"
+    },
+    "SequenceNode6AZephyrKissedJourneytoYouFusionBurst": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・斉爆</span>状態時、戦闘中にチーム内登場キャラの近くにいる敵は、斉爆効果の発動によって受けるダメージがクリティカルヒットするようになり、クリティカル率は80%、クリティカルダメージは275%に固定される。</span></div>"
+    },
+    "SequenceNode6AZephyrKissedJourneytoYouTuneRupture": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・震撃協和</span>状態時、エイメスの震撃協和ダメージはクリティカルヒットするようになり、クリティカル率は80%、クリティカルダメージは275%に固定される。</span></div>"
     }
   },
   "name": "エイメス",

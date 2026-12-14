@@ -29,6 +29,23 @@
       "name": "고유 스킬: 온실"
     }
   },
+  "chains": {
+    "S1SomewhereNoOneTravelled": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">팔천의 춘추</span> 발동 시, 크리티컬 피해가 28% 증가되며, 18초간 지속되고, 25초마다 1회 발생할 수 있다.<br>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span> 상태는 적의 공격에 의해 중단되지 않는다</div>"
+    },
+    "S2CallingUpontheSilentRose": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span>의 피해 배율이 120% 상승된다</div>"
+    },
+    "S4RootsSetDeepInEternity": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">팔천의 춘추</span>를 발동 후, 파티 내 캐릭터의 일반 공격 피해 보너스가 25% 증가하며, 30초간 지속된다</div>"
+    },
+    "S6BBloomForYouThousandTimesOverDeepSlumberBuff": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">달콤한 꿈</span>의 피해 배율 상승 효과가 추가로 150% 상승된다.<br>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">시들지 않는 꽃</span>: 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span> 발동 후 15초 이내에 협주 에너지가 가득 찰 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">시들지 않는 꽃</span>이 사용 가능한 상태일 경우, 공명 스킬은 <span style=\"color:#ffd12f;\" class=\"font-bold\">시들지 않는 꽃</span>으로 대체된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">시들지 않는 꽃</span> 발동 시, 협주 에너지 50pt를 소모하고, 「붉은 동백꽃 · 꽃술」 50pt를 회복하며, 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span> 피해량의 100%에 해당하는 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히고, 해당 피해는 일반 공격 피해로 적용되며, 25초마다 1회 발동한다.<br>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">시들지 않는 꽃</span> 상태는 적의 공격에 의해 중단되지 않는다</div>"
+    },
+    "S6BloomingforYouThousandsofTimesDeepSlumberEternalFlowerBuff": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">시들지 않는 꽃</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">만개 직전 상태</span>에 진입하여, 모든 「붉은 동백꽃 · 꽃망울」을 제거하고, 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">달콤한 꿈</span>의 피해 배율 상승 효과를 250%까지 상승시킨다.</div>"
+    }
+  },
   "name": "카멜리아",
   "skills": {
     "basicAttacks": {

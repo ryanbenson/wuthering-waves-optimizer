@@ -12,7 +12,7 @@
         v-if="chosenChar.value?.basicAttacks?.icon"
         :src="chosenChar.value?.basicAttacks?.icon"
         class="size-6" />
-      {{ chosenChar.value?.basicAttacks?.name ?? "Basic Attacks" }}
+      {{ skillText('basicAttacks').name ?? "Basic Attacks" }}
     </span>
     <span class="damage__title__button" @click="toggleBasicDetails">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
@@ -27,7 +27,7 @@
     class="card card-bordered card-compact shadow my-6 bg-base-100">
     <div
       class="card-body"
-      v-html="chosenChar.value?.basicAttacks?.description"></div>
+      v-html="skillText('basicAttacks').description"></div>
   </div>
   <table class="calculator__damages table table-zebra">
     <thead>
@@ -57,7 +57,7 @@
         v-if="chosenChar.value?.skillAttacks?.icon"
         :src="chosenChar.value?.skillAttacks?.icon"
         class="size-6" />
-      {{ chosenChar.value?.skillAttacks?.name ?? "Skill Attacks" }}
+      {{ skillText('skillAttacks').name ?? "Skill Attacks" }}
     </span>
     <span class="damage__title__button" @click="toggleSkillDetails">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
@@ -72,7 +72,7 @@
     class="card card-bordered card-compact shadow my-6 bg-base-100">
     <div
       class="card-body"
-      v-html="chosenChar.value?.skillAttacks?.description"></div>
+      v-html="skillText('skillAttacks').description"></div>
   </div>
   <table class="calculator__damages table table-zebra table-sm">
     <thead>
@@ -102,7 +102,7 @@
         v-if="chosenChar.value?.liberationAttacks?.icon"
         :src="chosenChar.value?.liberationAttacks?.icon"
         class="size-6" />
-      {{ chosenChar.value?.liberationAttacks?.name ?? "Liberation Attacks" }}
+      {{ skillText('liberationAttacks').name ?? "Liberation Attacks" }}
     </span>
     <span class="damage__title__button" @click="toggleLiberationDetails">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
@@ -117,7 +117,7 @@
     class="card card-bordered card-compact shadow my-6 bg-base-100">
     <div
       class="card-body"
-      v-html="chosenChar.value?.liberationAttacks?.description"></div>
+      v-html="skillText('liberationAttacks').description"></div>
   </div>
   <table class="calculator__damages table table-zebra table-sm">
     <thead>
@@ -148,7 +148,7 @@
         :src="chosenChar.value?.forteCircuitAttacks?.icon"
         class="size-6" />
       {{
-        chosenChar.value?.forteCircuitAttacks?.name ?? "Forte Circuit Attacks"
+        skillText('forteCircuitAttacks').name ?? "Forte Circuit Attacks"
       }}
     </span>
     <span class="damage__title__button" @click="toggleForteCircuitDetails">
@@ -164,7 +164,7 @@
     class="card card-bordered card-compact shadow my-6 bg-base-100">
     <div
       class="card-body"
-      v-html="chosenChar.value?.forteCircuitAttacks?.description"></div>
+      v-html="skillText('forteCircuitAttacks').description"></div>
   </div>
   <table class="calculator__damages table table-zebra table-sm">
     <thead>
@@ -194,7 +194,7 @@
         v-if="chosenChar.value?.introAttacks?.icon"
         :src="chosenChar.value?.introAttacks?.icon"
         class="size-6" />
-      {{ chosenChar.value?.introAttacks?.name ?? "Intro Attacks" }}
+      {{ skillText('introAttacks').name ?? "Intro Attacks" }}
     </span>
     <span class="damage__title__button" @click="toggleIntroDetails">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
@@ -209,7 +209,7 @@
     class="card card-bordered card-compact shadow my-6 bg-base-100">
     <div
       class="card-body"
-      v-html="chosenChar.value?.introAttacks?.description"></div>
+      v-html="skillText('introAttacks').description"></div>
   </div>
   <table class="calculator__damages table table-zebra table-sm">
     <thead>
@@ -240,7 +240,7 @@
         v-if="chosenChar.value?.outroAttacks?.icon"
         :src="chosenChar.value?.outroAttacks?.icon"
         class="size-6" />
-      {{ chosenChar.value?.outroAttacks?.name ?? "Outro Attacks" }}
+      {{ skillText('outroAttacks').name ?? "Outro Attacks" }}
     </span>
     <span class="damage__title__button" @click="toggleOutroDetails">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
@@ -255,7 +255,7 @@
     class="card card-bordered card-compact shadow my-6 bg-base-100">
     <div
       class="card-body"
-      v-html="chosenChar.value?.outroAttacks?.description"></div>
+      v-html="skillText('outroAttacks').description"></div>
   </div>
   <table class="calculator__damages table table-zebra table-sm">
     <thead>
@@ -295,7 +295,7 @@
         v-if="chosenChar.value?.tuneBreakAttacks?.icon"
         :src="chosenChar.value?.tuneBreakAttacks?.icon"
         class="size-6" />
-      {{ chosenChar.value?.tuneBreakAttacks?.name ?? "Tune Break Attacks" }}
+      {{ skillText('tuneBreakAttacks').name ?? "Tune Break Attacks" }}
     </span>
     <span class="damage__title__button" @click="toggleTuneBreakDetails">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
@@ -310,7 +310,7 @@
     class="card card-bordered card-compact shadow my-6 bg-base-100">
     <div
       class="card-body"
-      v-html="chosenChar.value?.tuneBreakAttacks?.description"></div>
+      v-html="skillText('tuneBreakAttacks').description"></div>
   </div>
   <table class="calculator__damages table table-zebra table-sm">
     <thead>
@@ -338,7 +338,7 @@
   <template v-if="allDamages?.value?.echoSetAttacks?.length">
     <h4 class="damage__title pt-8">
       <span class="text-lg font-bold">
-        {{ chosenChar.value?.echoSetAttacks?.name ?? "Echo Set Attacks" }}
+        {{ skillText('echoSetAttacks').name ?? "Echo Set Attacks" }}
       </span>
       <span
         v-if="false"
@@ -356,7 +356,7 @@
       class="card card-bordered card-compact shadow my-6 bg-base-100">
       <div
         class="card-body"
-        v-html="chosenChar.value?.outroAttacks?.description"></div>
+        v-html="skillText('outroAttacks').description"></div>
     </div>
     <table class="calculator__damages table table-zebra table-sm">
       <thead>
@@ -395,7 +395,7 @@
   <template v-if="allDamages?.value?.utilityAttacks?.length">
     <h4 class="damage__title pt-8">
       <span class="text-lg font-bold">
-        {{ chosenChar.value?.utilityAttacks?.name ?? "Utility Attacks" }}
+        {{ skillText('utilityAttacks').name ?? "Utility Attacks" }}
       </span>
       <span
         v-if="false"
@@ -413,7 +413,7 @@
       class="card card-bordered card-compact shadow my-6 bg-base-100">
       <div
         class="card-body"
-        v-html="chosenChar.value?.utilityAttacks?.description"></div>
+        v-html="skillText('utilityAttacks').description"></div>
     </div>
     <table class="calculator__damages table table-zebra table-sm">
       <thead>
@@ -472,7 +472,7 @@
       class="card card-bordered card-compact shadow my-6 bg-base-100">
       <div
         class="card-body"
-        v-html="chosenChar.value?.elementalReactions?.description"></div>
+        v-html="skillText('elementalReactions').description"></div>
     </div>
     <div
       v-if="isMissingSpectroData"
@@ -690,6 +690,7 @@
 
 <script setup lang="ts">
 import { characterDisplayName } from "../i18n/displayNames";
+import { kitSkill } from "../i18n/kitText";
 import { computed, ref } from "vue";
 import { displayDamage } from "../utils/numbers";
 import { getEchoData } from "../echoes";
@@ -738,6 +739,11 @@ const echoData = computed(() => {
 });
 const echoName = computed(() => echoData.value?.name ?? null);
 const echoDetails = computed(() => echoData.value?.details ?? null);
+/** A skill tab's heading and description, in the chosen language when there is one (#783). */
+function skillText(exportName: string): { name?: string; description?: string } {
+  return kitSkill(props.character, exportName, props.chosenChar?.value?.[exportName] ?? {});
+}
+
 const charName = computed(() => {
   const basic = props.chosenChar?.value?.basic;
   return basic?.name ? characterDisplayName(props.character, basic.name) : null;

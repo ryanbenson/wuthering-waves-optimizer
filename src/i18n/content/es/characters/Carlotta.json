@@ -15,6 +15,10 @@
     "NecessaryMeasuresStage3DMG": "Daño de 3.ª Medidas necesarias"
   },
   "buffs": {
+    "FinalBow": {
+      "details": "<div><span class=\"Title\">Gran inauguración</span></span><br>Cuando las Sustancias alcanzan su máximo, obtienes el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Gran inauguración</span>.<br>Aumenta en un 80% el multiplicador de daño de las Liberaciones de resonancia: <span style=\"color:#ffd12f;\" class=\"font-bold\">Era de la nueva ola</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentencia de muerte</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Final fatal</span>. El efecto finaliza al cambiar de personaje o al concluir el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ballet Crepuscular</span>.</div>",
+      "name": "Gran inauguración"
+    },
     "InherentSkillArsGratiaArtis": {
       "details": "<div>Pueden aplicar <span style=\"color:#ffd12f;\" class=\"font-bold\">Deconstrucción</span> al objetivo las siguientes habilidades: Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Aria invernal</span>, Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Esplendor cromático</span>, Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Sentencia de muerte</span> y Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Olvido inminente</span>.</div>",
       "name": "Habilidad inherente: Ars gratia artis"

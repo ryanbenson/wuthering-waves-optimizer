@@ -20,6 +20,10 @@
     "SoliskintotheAidDMG": "DGT Solisien à la rescousse"
   },
   "buffs": {
+    "BlessingOfRunesEnergy": {
+      "details": "<div>Si la Recharge résonante de Sigrika dépasse 125%, 1% de Recharge résonante dépassé augmente 2% de Bonus de Dégâts de Compétence d'Écho, jusqu'à un maximum de 50%.</div>",
+      "name": "Bénédiction des runes"
+    },
     "InherentSkillTrueNamesAligned": {
       "details": "<div>Lorsqu'un membre de l'équipe lance une Compétence d'Écho, Sigrika obtient 1 cumul de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bénédiction des runes</span>, jusqu'à 6 cumuls. L'effet peut être déclenché 1 fois par les Échos de même nom.<br>L'effet est réinitialisé une fois qu'un nouveau membre a été déployé dans l'équipe. </span><br><br><span class=\"Title\">Bénédiction des runes</span></span><br>Chaque cumul de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bénédiction des runes</span> augmente le Bonus de Dégâts Aero de 3% du membre actif et son Bonus de Dégâts de Compétence d'Écho de 3%.<br>Lorsqu'il y a 6 cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bénédiction des runes</span>, le Bonus de Dégâts Aero et celui de Dégâts de Compétence d'Écho sont augmentés de 30% de manière additionnelle.</span><br><br>Si la Recharge résonante de Sigrika dépasse 125%, 1% de Recharge résonante dépassé augmente 2% de Bonus de Dégâts de Compétence d'Écho, jusqu'à un maximum de 50%.</div>",
       "name": "Compétence essentielle: Vrais sens alignés"

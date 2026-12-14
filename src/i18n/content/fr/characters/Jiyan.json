@@ -32,9 +32,8 @@
       "details": "<div>Quand vous utilisez la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude I</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude II</span>, les dégâts de l'Attaque lourde des personnages dans l'équipe augmentent de 25% pendant 30 secondes.</div>",
       "name": "Prudence"
     },
-    "SequenceNode5ResolutionOutro": {
-      "details": "<div>Le multiplicateur de dégâts de la Compétence d'Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Discipline</span> est augmenté de 120%.<br><br>Dès que ces attaques de Jiyan atteignent l'ennemi, son ATQ est augmentée de 3% pendant 8 secondes. Cette effet peut être cumulé pour 15 fois. Après l'utilisation de la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque surprise</span>, il est cumulé automatiquement au maximum.</div>",
-      "name": "Détermination"
+    "SequenceNode5ResolutionATK": {
+      "details": "<div>Dès que ces attaques de Jiyan atteignent l'ennemi, son ATQ est augmentée de 3% pendant 8 secondes. Cette effet peut être cumulé pour 15 fois. Après l'utilisation de la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque surprise</span>, il est cumulé automatiquement au maximum.</div>"
     },
     "SequenceNode6Fortitude": {
       "details": "<div>Chaque fois vous effectuez une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span>, utiliser la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup imprévisible</span> ou la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Lance du vent</span>, vous récupétez 1 point de « fermeté ». Elle peut être cumulée jusqu'à 2 fois.<br><br>La Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude II </span> consomme toutes les « Fermetés ». Chaque point de « Fermeté » augmente le taux de dégâts de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude II</span> de 120%.</div>",

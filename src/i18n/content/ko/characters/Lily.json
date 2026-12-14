@@ -27,6 +27,9 @@
     "InherentSkillWovenScent": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 영원한 피어남</span> 발동 시, 협주 에너지 10pt를 추가로 회복하고, 20초마다 1회 발생할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화의 종막</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽의 종말</span> 발동 시, 협주 에너지 15pt를 추가로 회복하고, 20초마다 1회 발생할 수 있다</div>",
       "name": "고유 스킬: 꿈을 엮는 향기"
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>파티 내 캐릭터의 전체 피해가 25% 부스트되고, 30초간 지속된다</div>"
     }
   },
   "chains": {

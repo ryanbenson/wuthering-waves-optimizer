@@ -15,6 +15,9 @@
     "UtterConfessionDMG": "顯明告解傷害"
   },
   "buffs": {
+    "Confession": {
+      "details": "<div>·<span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態：隊伍中登場角色獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">默禱</span>效果：使一定範圍內的目標衍射傷害抗性減少10%，<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>傷害加深100%。目標身上的<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>觸發傷害後，<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>下一次造成傷害的週期延長50%。效果持續30秒，若菲比進入<span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態則該效果提前結束。</div>"
+    },
     "InherentSkillPresence": {
       "details": "<div>空中重擊每次可施放的次數增加1次。</div>",
       "name": "固有技能: 臨在"
@@ -26,16 +29,22 @@
   },
   "chains": {
     "SequenceNode1WarmLightandBedsideWishesAbsolution": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態下共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">啟明之誓願</span>傷害倍率提升效果從255%變為480%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態下共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">啟明之誓願</span>傷害倍率提升90%，並且附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>層數提升至目標可附加層數的上限。</div>",
-      "name": "暖燈與枕邊的祝願"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態下共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">啟明之誓願</span>傷害倍率提升效果從255%變為480%。</div>"
+    },
+    "SequenceNode1WarmLightandBedsideWishesConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態下共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">啟明之誓願</span>傷害倍率提升90%，並且附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>層數提升至目標可附加層數的上限。</div>"
     },
     "SequenceNode2ABoatAdriftinTearsAbsolution": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態下，延奏技能對擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>的目標傷害加深120%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態下，<span style=\"color:#ffd12f;\" class=\"font-bold\">默禱</span>的<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>傷害加深效果額外提升120%。</div>",
-      "name": "淚水中飄搖的孤船"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態下，延奏技能對擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>的目標傷害加深120%。</div>"
+    },
+    "SequenceNode2ABoatAdriftinTearsConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態下，<span style=\"color:#ffd12f;\" class=\"font-bold\">默禱</span>的<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>傷害加深效果額外提升120%。</div>"
     },
     "SequenceNode3DaisyWreathsandDreamsAbsolution": {
-      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態下，重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星輝</span>傷害倍率提升91%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態下，重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星輝</span>傷害倍率提升249%。</div>",
-      "name": "雛菊編織花環與夢"
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態下，重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星輝</span>傷害倍率提升91%。</div>"
+    },
+    "SequenceNode3DaisyWreathsandDreamsConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態下，重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星輝</span>傷害倍率提升249%。</div>"
     },
     "SequenceNode4RingingBellsonWingsAloft": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">夏彌爾之星</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">夏彌爾之星·閃避反擊</span>命中目標時，目標衍射傷害抗性降低10%，持續30秒。</div>",

@@ -5,6 +5,10 @@
     "MidAirAttackDMG2": "Dégâts (Attaque aérienne)"
   },
   "buffs": {
+    "IncineratingWill": {
+      "details": "<div>Quand Danjin attaque l'ennemi qui porte l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte flamboyante</span>, ses dégâts infligés augmentent de 20%.</div>",
+      "name": "Empreinte flamboyante"
+    },
     "InherentSkillCrimsonLight": {
       "details": "<div>Les dégâts de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclipse vermillon</span> déclenchée par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive : Ombre écarlate</span> augmentent de 20%. De plus, le PV consommé et les « Pétales rouges » récupérés sont doublés.</div>",
       "name": "Compétence essentielle: Lumière cramoisie"
@@ -16,24 +20,16 @@
   },
   "chains": {
     "SequenceNode1": {
-      "details": "<div>Quand Danjin attaque l'adversaire marquée par la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte flamboyante</span> », son ATQ est augmentée de 5% pendant 6 secondes. Cet effet peut être cumulé 6 fois. Chaque fois qu'elle subit des dégâts, l'effet est réduit de 1 fois.</div>",
-      "name": "Un cœur de miroir"
+      "details": "<div>Quand Danjin attaque l'adversaire marquée par la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte flamboyante</span> », son ATQ est augmentée de 5% pendant 6 secondes. Cet effet peut être cumulé 6 fois. Chaque fois qu'elle subit des dégâts, l'effet est réduit de 1 fois.</div>"
     },
     "SequenceNode2": {
-      "details": "<div>Quand Danjin attaque l'ennemi affecté par la Compétence résonatrice :  <span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte flamboyante</span>, ses dégâts sont augmentés de 20%.</div>",
-      "name": "Le reflet poussiéreux"
+      "details": "<div>Quand Danjin attaque l'ennemi affecté par la Compétence résonatrice :  <span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte flamboyante</span>, ses dégâts sont augmentés de 20%.</div>"
     },
     "SequenceNode3": {
-      "details": "<div>Augmenter les dégâts de la Libération résonatrice de 30%.</div>",
-      "name": "La fleur éphémère"
-    },
-    "SequenceNode4": {
-      "details": "<div>Si Danjin a accumulé plus de 60 points de « Pétale rouge », son Taux critique augmente de 15%.<br><br>Après avoir consommé tous les points de « Pétale rouge » en utilisant <span style=\"color:#ffd12f;\" class=\"font-bold\">l'Attaque lourde : Confusion</span>, cet effet dure jusqu'à l'utilisation de <span style=\"color:#ffd12f;\" class=\"font-bold\">l'Attaque lourde : Fleurs dispersées</span>.</div>",
-      "name": "Œillet Solitaire"
+      "details": "<div>Augmenter les dégâts de la Libération résonatrice de 30%.</div>"
     },
     "SequenceNode6": {
-      "details": "<div>Après avoir effectué une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde : Confusion</span>, l'ATQ des membres de l'équipe augmente de 20% pendant 20 secondes.</div>",
-      "name": "Le sang sur le jade"
+      "details": "<div>Après avoir effectué une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde : Confusion</span>, l'ATQ des membres de l'équipe augmente de 20% pendant 20 secondes.</div>"
     }
   },
   "name": "Danjin",

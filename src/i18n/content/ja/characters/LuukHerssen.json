@@ -22,6 +22,10 @@
     "MidairDodgeCounterDMG": "空中回避反撃ダメージ"
   },
   "buffs": {
+    "EndnotesontheEndgame": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">凍土よりの審判</span>のダメージ倍率を25%アップ、最大3スタック。共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">凍土よりの審判</span>を発動、または他のキャラに切り替えるとこの効果は消える。</div>",
+      "name": "終局の定義"
+    },
     "InherentSkillPulsesUndertheSnow": {
       "details": "<div>チーム内キャラによる直接ダメージで、<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果が付与されている目標を倒した場合：<br>· リューク・ヘルセンは、【白昼の続編】効果を持っていない場合、目標が持つ<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>のスタック数と同じ数だけ、【白昼の続編】効果を獲得する。<br>· リューク・ヘルセンが【白昼の続編】効果を持っていて、且つ目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>スタック数より少ない場合、リューク・ヘルセンの【白昼の続編】スタック数は目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>と同じになる。</span><br><br><span class=\"Title\">【白昼の続編】</span></span><br>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動時、目標が<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>効果を持つ場合、リューク・ヘルセンは【白昼の続編】のスタックをすべて失い、それと同数の<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>を目標に追加で付与する。目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>スタック上限までスタック可能、クールタイム1秒。<br>リューク・ヘルセンは戦闘不能になると、【白昼の続編】効果を獲得できず、すでに獲得している【白昼の続編】効果も無効となる。<br>【白昼の続編】効果は最大2スタック。</div>",
       "name": "固有スキル: 雪に埋もれた鼓動"
@@ -29,6 +33,9 @@
     "InherentSkillUncausedDiagnosis": {
       "details": "<div>自身が発動したスキルが、<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果を付与されている目標に直接ダメージを与えた時、リューク・ヘルセンが所持している協和破壊増強の10Ptごとに、今回の与ダメージに5%のダメージブーストを付与する。最大30%。<br>近くにいるチーム内キャラが敵に<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与、または<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与えた後、リューク・ヘルセンの攻撃力が25%アップ、20秒間持続。</div>",
       "name": "固有スキル: 医者の切な意見"
+    },
+    "InherentSkillUncausedDiagnosisATK": {
+      "details": "<div>近くにいるチーム内キャラが敵に<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与、または<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与えた後、リューク・ヘルセンの攻撃力が25%アップ、20秒間持続。</div>"
     }
   },
   "chains": {

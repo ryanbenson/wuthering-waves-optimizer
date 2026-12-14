@@ -22,6 +22,9 @@
     "TuneRuptureResponseParticleJetDMG": "SCH von Klangriss-Reaktion: Partikelstrahl"
   },
   "buffs": {
+    "CriticalProtocol": {
+      "details": "<div>Überschreitet Mornyes Energieregeneration den Wert von 100%, erhöht jeder weitere Wert von 1% die Krit. Rate dieses Skills um 0.5% (max. 80%) und den Krit. SCH um 1% (max. 160%).</div>"
+    },
     "InherentSkillBlueprint": {
       "details": "<div>Mornyes Energieregeneration wird um 10% erhöht.  <br>Beim Wirken des <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skills: Konvergenz</span> werden 20 Pkt. Concerto-Energie wiederhergestellt. Dieser Effekt kann einmal alle 20 Sek. ausgelöst werden.  <br>Beim Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 3 des Standardangriffs: Weitfeld-Beobachtungsmodus</span> werden 20 Pkt. Concerto-Energie wiederhergestellt. Dieser Effekt kann einmal alle 20 Sek. ausgelöst werden.</div>",
       "name": "Angeborener Skill: Blaupause"
@@ -29,6 +32,9 @@
     "InherentSkillBoundedness": {
       "details": "<div>Beim Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Erwartungsfehler</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Verteiltes Array</span> erhalten alle Resonatoren im Team den <span style=\"color:#ffd12f;\" class=\"font-bold\">Beschränktheitsnachweis</span>:<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Beschränktheitsnachweis</span> hält 60 Sek. an und kann einmal alle 5 Min. erhalten werden.  <br>- Erleidet der aktive Resonator Schaden, der 30% seiner maximalen LP überschreitet, erleidet er stattdessen Schaden in Höhe von 30% seiner maximalen LP. Dieser Effekt kann bis zu 3-mal ausgelöst werden. Nach insgesamt 3 Auslösungen wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Beschränktheitsnachweis</span> entfernt.<br>- Erleidet der aktive Resonator tödlichen Schaden, führt dieser Schadensfall nicht dazu, dass der Resonator kampfunfähig wird. Dieser Effekt kann 1-mal ausgelöst werden und danach wird der <span style=\"color:#ffd12f;\" class=\"font-bold\">Beschränktheitsnachweis</span> entfernt.<br>- Wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Beschränktheitsnachweis</span> entfernt, stellt der aktive Resonator LP in Höhe von 150% von Mornyes VTD wieder her.</div>",
       "name": "Angeborener Skill: Beschränktheit"
+    },
+    "OutroSkillRecursion": {
+      "details": "<div>Alle Resonatoren im Team verursachen für 30 Sek. 25% mehr Schaden aller Schadensarten.</div>"
     }
   },
   "chains": {

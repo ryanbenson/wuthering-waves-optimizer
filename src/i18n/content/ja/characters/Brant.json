@@ -29,9 +29,20 @@
     "InherentSkillVoyagersBlaze": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">大喝采</span>のHP回復量が20%アップ。</div>",
       "name": "固有スキル: 航海者の焔"
+    },
+    "MyMoment": {
+      "details": "<div>ブラントは共鳴効率に基づき攻撃力がアップ：自身の共鳴効率が150%を超えると、超えた分の共鳴効率1%につき、攻撃力が20アップ、最大2600まで。</div>",
+      "name": "マイモーメント"
+    },
+    "TheatricalMoment": {
+      "details": "<div>ブラントは共鳴効率に基づき攻撃力がアップ：自身の共鳴効率が150%を超えると、超えた分の共鳴効率1％につき、攻撃力が12アップ、最大1560まで。</div>",
+      "name": "ステージモーメント"
     }
   },
   "chains": {
+    "Sequence1ByCurrentsandWinds": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">帰りし者の調べ</span>発動時、近くの目標を一時的に停滞させる。その間に他のキャラに切り替えると、停滞効果は消える。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">俺に拍手を！</span>発動後、または<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃で回転</span>する時、ブラントの与ダメージが20%アップ、5秒間持続、最大3スタック。</div>"
+    },
     "SequenceNode2ForSmilesandCheers": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">帰りし者の調べ</span>発動時、クリティカル率が30%アップ。<br>ブラントの終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">航路確定！</span>に20秒間持続する追加効果を付与：<br>次の登場キャラ、またはブラントの終奏スキルを発動させた近くにいるキャラの<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>が目標に命中すると、ブラントは目標を攻撃し、爆発を1回起こす。ブラントの攻撃力の440%の焦熱ダメージを与え、このダメージは通常攻撃ダメージと見なされる。爆発は1秒ごとに1回発生可能、最大2回まで。<br>·他のキャラに切り替えても、この追加効果は消えない。</div>",
       "name": "歓声と笑顔を奪う"

@@ -27,6 +27,9 @@
     "InherentSkillAHeartsTruestWishes": {
       "details": "<div>Los personajes del equipo, excepto <span style=\"color:#ffd12f;\" class=\"font-bold\">Cartethyia</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurdelys</span>, reciben un 20% más de curación y su Anti-interrupción aumenta.<br>Si Errante: Aero está en el mismo equipo, al lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta omega</span>, obtiene 25 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuerda de viento</span> adicionalmente.</div>",
       "name": "Habilidad inherente: Corazón que teje anhelos"
+    },
+    "InherentSkillWindsIndelibleImprintFirstStacks": {
+      "details": "<div>Cuando el objetivo tiene entre 1 y 3 acumulaciones de <span style=\"color:#c7ffed\";>Erosión eólica</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Cartethyia</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurdelys</span> infligen un 30% más de daño. Si el objetivo tiene más de 3 acumulaciones de <span style=\"color:#c7ffed\";>Erosión eólica</span>, cada una aumenta el daño infligido por <span style=\"color:#ffd12f;\" class=\"font-bold\">Cartethyia</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurdelys</span> en un 10% adicionalmente, hasta un máximo de 3 acumulaciones.</div>"
     }
   },
   "chains": {

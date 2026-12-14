@@ -36,6 +36,12 @@
     "InherentSkillTagYoureIt": {
       "details": "<div>Cada vez que se obtiene el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Yo me quedo con todo!</span> o se ejecuta uno de los Ataques cargados <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Ra-ta-ta!: Cazadora</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Bang-bang-bang!: Agallas</span>, el ATQ aumenta un 10% durante 12 s, acumulable hasta 2 veces.<br>Cuando un personaje del equipo aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Transición</span>, el Impulso de Ruptura de Tonalidad de este personaje aumenta en 30 puntos durante 30 s.</div>",
       "name": "Habilidad inherente: ¡Tú la llevas!"
+    },
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "<div>Cuando un personaje del equipo aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Transición</span>, el Impulso de Ruptura de Tonalidad de este personaje aumenta en 30 puntos durante 30 s.</div>"
+    },
+    "PreemChoomLucy": {
+      "details": "<div>La torreta de Rebecca puede potenciarse con Lucy, aumentando el multiplicador de daño de la torreta un 250% a cambio de reducir su duración a 4 s.</div>"
     }
   },
   "chains": {
@@ -46,6 +52,9 @@
     "SequenceNode2OhHeyChoom": {
       "details": "<div>Al lanzar Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Toma, esto te va a doler!</span>, Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Cabeza hueca, ¡ven a por mí!</span> o Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Hora de desmelenarse!</span>, la Bonif. de daño de todos los atributos del equipo aumenta un 20% durante 30 s.<br>Cuando un personaje del equipo aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Transición</span>, todo el daño de este personaje se amplifica un 15% durante 30 s.<br>Cuando Rebecca no está en combate, la velocidad de restauración de <span style=\"color:#ffd12f;\" class=\"font-bold\">Buena racha</span> se duplica.</div>",
       "name": "¡Ey, eres tú!"
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "<div>Cuando un personaje del equipo aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Transición</span>, todo el daño de este personaje se amplifica un 15% durante 30 s.<br>Cuando Rebecca no está en combate, la velocidad de restauración de <span style=\"color:#ffd12f;\" class=\"font-bold\">Buena racha</span> se duplica.</div>"
     },
     "SequenceNode3DontSweatYourSix": {
       "details": "<div>Aumenta en un 60% los multiplicadores de daño de Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Hora de desmelenarse!</span> y Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Fuegos artificiales!</span>.<br>La Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Hora de desmelenarse!</span> aumenta en un 30% su radio de explosión.<br>Se restauran 120 puntos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Buena racha</span> al lanzar Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Toma, esto te va a doler!</span>, Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Cabeza hueca, ¡ven a por mí!</span></div>",

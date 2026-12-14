@@ -21,6 +21,10 @@
     "SublimeistheSunSunborneDMG": "[Schaden] Erhabene Sonne: Sonnenkind"
   },
   "buffs": {
+    "CrownofWills": {
+      "details": "<div>Jeder Stapel gewährt 15% Electro-SCH-Bonus, bis zu 1-mal stapelbar. Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzbefreiung: Erhabene Sonne - Ewige Beschützerin</span> endet, werden alle Stapel Krone des Willens entfernt.</div>",
+      "name": "Krone des Willens"
+    },
     "InherentSkillBlazingValor": {
       "details": "<div>Wenn Augusta länger als 4 Sek. nicht im Kampf ist, erhält sie folgende Effekte (einmal pro 4 Sek. auslösbar):  <br>- Wenn Majestät weniger als ein Stapel hat, wird einer wiederhergestellt.  <br>- Krone des Willens wird vollständig wiederhergestellt.</div>",
       "name": "Angeborener Skill: Lodernder Mut"

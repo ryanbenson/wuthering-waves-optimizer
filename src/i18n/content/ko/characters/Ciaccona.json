@@ -22,6 +22,9 @@
     "InherentSkillWindsofRinascita": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 네박자 중주</span>가 입히는 피해가 30% 증가된다</div>",
       "name": "고유 스킬: 리나시타의 바람"
+    },
+    "OutroSkillWindcallingTune": {
+      "details": "<div>파티 내 등장 캐릭터의 주변 목표가 받는 <span style=\"color:#ffd12f;\" class=\"font-bold\">풍식 효과</span> 피해가 100% 부스트되고, 30초간 지속된다</div>"
     }
   },
   "chains": {

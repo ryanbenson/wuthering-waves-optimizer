@@ -35,6 +35,9 @@
     "SequenceNode6ApoplecticInstrumental": {
       "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">暴烈终曲</span>时，队伍中的角色攻击提升20%，持续20秒。</div>",
       "name": "盛怒的无言歌"
+    },
+    "SequenceNodeFuneraryQuartet": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">激昂变奏</span>和共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">怒火赋格</span>命中目标时，进行协同攻击，打出4发共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">加强音</span>，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">加强音</span>伤害降低50%。</div>"
     }
   },
   "name": "莫特斐",

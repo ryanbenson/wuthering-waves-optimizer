@@ -16,8 +16,7 @@
       "name": "Esencia de tranquilidad"
     },
     "SequenceNode2SilentStrengthCR": {
-      "details": "<div>La Prob. CRIT y el Daño CRIT de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Inamovible</span> se incrementa por 20% y 20%, respectivamente.</div>",
-      "name": "Fuerza silenciosa"
+      "details": "<div>La Prob. CRIT y el Daño CRIT de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Inamovible</span> se incrementa por 20% y 20%, respectivamente.</div>"
     },
     "SequenceNode3KeeneyedObserver": {
       "details": "<div>La duración de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudo Rocafirme</span> aumenta a 30 s.</div>",

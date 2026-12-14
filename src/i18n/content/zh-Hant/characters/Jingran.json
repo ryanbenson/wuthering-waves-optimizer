@@ -20,6 +20,10 @@
     "ShadowStepDMG": "潛影傷害"
   },
   "buffs": {
+    "FortuneInDisguise": {
+      "details": "<div><span class=\"Title\">禍兮福兮</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">禍兮福兮</span>上限為50層，每層<span style=\"color:#ffd12f;\" class=\"font-bold\">禍兮福兮</span>使得景燃基於生命上限獲得額外熱熔傷害加成提升：景燃每1000生命上限獲得0.05%熱熔傷害加成提升，每層最多以此方式使得景燃獲得2.5%熱熔傷害加成提升，持續15秒。<br>若切換至其他角色則該效果提前結束。</span></div>",
+      "name": "禍兮福兮"
+    },
     "InherentSkillHarkTheDust": {
       "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·挑燈問塚</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·陰蝕骨</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·陽焚身</span>時可獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">畫地</span>。</span><br><br><span class=\"Title\">畫地</span></span><br>15秒內，若景燃為隊伍中登場角色，造成傷害時獲得生命上限1.6%+700的護盾，不可疊加，持續5秒，每0.5秒可生效一次。該護盾在切換至其他角色時不會繼承。<br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">熒惑</span>狀態時，若景燃為隊伍中登場角色，造成傷害時額外獲得生命上限0.8%+350的護盾，不可疊加，持續5秒，每0.5秒可生效一次。該護盾在切換至其他角色時不會繼承。</div>",
       "name": "固有技能: 貼壁聽塵"

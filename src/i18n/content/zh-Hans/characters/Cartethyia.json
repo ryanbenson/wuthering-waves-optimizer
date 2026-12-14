@@ -27,6 +27,9 @@
     "InherentSkillAHeartsTruestWishes": {
       "details": "<div>队伍中除<span style=\"color:#ffd12f;\" class=\"font-bold\">【卡提希娅】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【芙露德莉斯】</span>以外的角色受到的治疗效果提升20%，抗打断能力提升；若漂泊者·气动处于同一编队中，则漂泊者·气动施放<span style=\"color:#ffd12f;\" class=\"font-bold\">万象归墟</span>时，额外获得25点<span style=\"color:#ffd12f;\" class=\"font-bold\">【弦风息】</span>。</div>",
       "name": "固有技能: 以心织就颂愿"
+    },
+    "InherentSkillWindsIndelibleImprintFirstStacks": {
+      "details": "<div>当目标拥有1到3层<span style=\"color:#c7ffed\";>【风蚀效应】</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">【卡提希娅】</span>与<span style=\"color:#ffd12f;\" class=\"font-bold\">【芙露德莉斯】</span>对其造成的伤害提升30%；当目标拥有3层以上<span style=\"color:#c7ffed\";>【风蚀效应】</span>时，每层<span style=\"color:#c7ffed\";>【风蚀效应】</span>使<span style=\"color:#ffd12f;\" class=\"font-bold\">【卡提希娅】</span>与<span style=\"color:#ffd12f;\" class=\"font-bold\">【芙露德莉斯】</span>对其造成的伤害额外提升10%，该效果最多可叠加3层。</div>"
     }
   },
   "chains": {

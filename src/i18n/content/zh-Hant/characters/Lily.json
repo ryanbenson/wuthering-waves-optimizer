@@ -27,6 +27,9 @@
     "InherentSkillWovenScent": {
       "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·永綻</span>時，額外回復10點協奏能量，每20秒可觸發1次。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·夢之童話的落幕</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·夢之魘影的終結</span>時，額外回復15點協奏能量，每20秒可觸發1次。</div>",
       "name": "固有技能: 織夢的芬芳"
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>隊伍中的角色全傷害加深25%，持續30秒。</div>"
     }
   },
   "chains": {

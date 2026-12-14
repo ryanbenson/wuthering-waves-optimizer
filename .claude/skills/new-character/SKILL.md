@@ -45,6 +45,17 @@ The CLI copies numbers and keys faithfully, but it guesses at meaning. Read ever
 - **Keys.** Generated keys come from names. If a name has punctuation or spaces, make the key plain alphanumeric now: once it ships, renaming it needs a migration (`src/migrations/`).
 - **Off-field and conditional effects.** A buff that's removed when the character swaps in, or only reaches certain hits, needs that limit spelled out in `details` and usually `alwaysEnabled: false`.
 
+## 2c. Keep hand-written buff text translatable
+
+Splitting one inherent skill or sequence node into several buffs or toggles is fine (one effect per toggle). Its text is translated only when it can be matched to the game's text (`matchParagraphs`, `docs/src-i18n.md`):
+
+- **Copy whole paragraphs, unchanged.** A split buff's or split node's `details` should be one or more complete paragraphs (the lines between `<br>`) of a single skill or sequence description, word for word, markup included. Choosing which paragraphs is fine; rewording a sentence or cutting part of a paragraph keeps that whole buff English.
+- **Name it after a heading where there is one.** When the paragraphs sit under a heading in the description (e.g. "Feathered Oath"), use that heading as the buff's `name` so the name translates too.
+- **Don't add your own wording to copied text.** If a clarification is truly needed (an off-field limit, which hits it reaches), accept that the buff stays English, and say so in the PR.
+- **Real errors still get fixed.** A typo or `{7}s` placeholder fix is worth it; that paragraph then stays English.
+
+After the buffs are final, run `npm run cli -- backfill text --character <Key>` and read its "left in English" list. Each entry should be either reworded on purpose or a copy that drifted from the game text: fix the drift, and rerun.
+
 ## 3. Hand-write custom modifiers using the pattern catalog
 
 Buffs the CLI can't infer (multiplier overrides, talent replacements, stacking conditions, stat-based scaling) need to be written by hand. `docs/creating-new-character.md` has a catalog of the common modifier shapes with real examples — base talent multiplier, additive multiplier, talent override, base talent addition, specific-skill multiplier, stat-based additional buffs, etc. Find the closest existing pattern there or in a similar character's `buffs.ts`/`resonanceChains.ts` before inventing a new modifier key.

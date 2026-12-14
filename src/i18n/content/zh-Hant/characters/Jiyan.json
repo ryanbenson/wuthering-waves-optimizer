@@ -6,6 +6,9 @@
     "MidAirAttackFollowUpDMG": "空中攻擊追擊傷害"
   },
   "buffs": {
+    "ForteCircuitQingloongatWar2": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">破陣狀態</span>時，共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">槍掃風定</span>傷害提升20%，且不再消耗【破陣值】。</div>"
+    },
     "InherentSkillHeavenlyBalance": {
       "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攻其不備</span>後，忌炎的攻擊提升10%，持續15秒。</div>",
       "name": "固有技能: 垂天平瀾"
@@ -32,9 +35,8 @@
       "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼躣八荒·謀定</span>或共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼躣八荒·後動</span>時，隊伍中的角色重擊傷害加成提升25%，效果持續30秒。</div>",
       "name": "奇正"
     },
-    "SequenceNode5ResolutionOutro": {
-      "details": "<div>延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">克己</span>傷害倍率增加120%。<br>攻擊命中目標時，忌炎的攻擊提升3%，效果持續8秒，可疊加15層； 施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攻其不備</span>後疊加至滿層。</div>",
-      "name": "明斷"
+    "SequenceNode5ResolutionATK": {
+      "details": "<div>攻擊命中目標時，忌炎的攻擊提升3%，效果持續8秒，可疊加15層； 施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攻其不備</span>後疊加至滿層。</div>"
     },
     "SequenceNode6Fortitude": {
       "details": "<div>每次使用<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>、變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攻其不備</span>或共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">槍掃風定</span>時，獲得1層【銳意之勢】，最多可疊加2層。<br>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼躣八荒·後動</span>會消耗所有【銳意之勢】，每層【銳意之勢】使共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼躣八荒·後動</span>的傷害倍率提升120%。</div>",

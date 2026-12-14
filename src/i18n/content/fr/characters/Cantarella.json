@@ -47,16 +47,11 @@
       "name": "Le regard dans l'abîme"
     },
     "SequenceNode4PoreonYourOwnSoul": {
-      "details": "<div>Pendant le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Mirage</span> », le Bonus de l'effet de soin est augmenté de 25%.</div>",
-      "name": "Médite sur ton âme"
+      "details": "<div>Pendant le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Mirage</span> », le Bonus de l'effet de soin est augmenté de 25%.</div>"
     },
     "SequenceNode5RestinYourReflection": {
       "details": "<div>Le nombre maximum de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Tisseur de rêves</span> » peut être invoqué par la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Diffusion</span> » est augmenté de 5.</div>",
       "name": "Repose dans ton reflet"
-    },
-    "SequenceNode6FallFallandFallDeeperintotheDreamMultiplier": {
-      "details": "<div>Le multiplicateur de dégâts de l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Piqûre spectrale</span> » est augmenté de 80%. Quand la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Étouffement insidieux</span> » est lancée, les Dégâts infligés par Cantarella ignorent 30% de DEF de la cible, l'effet dure 10 secondes.<br>Pendant les 1,2 première(s) seconde(s) du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve brumeux</span> », si le dégât subi par la cible n'impose pas le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve brumeux</span> », l'effet de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Sursaut</span> » imposé à la cible ne sera pas déclenché.</div>",
-      "name": "Descends, descends… jusqu'aux confins du songe"
     }
   },
   "name": "Cantarella",
