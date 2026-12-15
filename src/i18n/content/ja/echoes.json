@@ -105,7 +105,8 @@
     "details": "<span class=\"description\">音骸スキルを発動すると、アイスグリントダンサーに変身し、敵に<span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span>の凝縮ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
   },
   "ImpermanenceHeron": {
-    "details": "<span class=\"description\">音骸スキルを発動すると、無情のサギに変身して下に突進し、<span class=\"param\">194.10%/223.22%/252.33%/281.45%/310.56%</span>の消滅ダメージを与える；\n音骸スキルを長押しすると、変身続け、飛翔後に下に消滅の炎を降り注ぎ、各段の攻撃が<span class=\"param\">34.83%/40.05%/45.28%/50.50%/55.73%</span>の消滅ダメージを与える。\n変身後、初めて敵に命中すると、自身が共鳴エネルギーを10Pt獲得。その後15秒間、自身が終奏スキルを発動すると、次に登場するキャラのダメージが12%アップ、15秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+    "details": "<span class=\"description\">音骸スキルを発動すると、無情のサギに変身して下に突進し、<span class=\"param\">194.10%/223.22%/252.33%/281.45%/310.56%</span>の消滅ダメージを与える；\n音骸スキルを長押しすると、変身続け、飛翔後に下に消滅の炎を降り注ぎ、各段の攻撃が<span class=\"param\">34.83%/40.05%/45.28%/50.50%/55.73%</span>の消滅ダメージを与える。\n変身後、初めて敵に命中すると、自身が共鳴エネルギーを10Pt獲得。その後15秒間、自身が終奏スキルを発動すると、次に登場するキャラのダメージが12%アップ、15秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>",
+    "teamBuff": "その後15秒間、自身が終奏スキルを発動すると、次に登場するキャラのダメージが12%アップ、15秒間持続。"
   },
   "JadeNetherSerpent": {
     "details": "<span class=\"description\">音骸スキルを発動すると、機玉の冥蛇を召喚する。火球を連続で放ち、5段にわたって敵にそれぞれ<span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span>の焦熱ダメージを与えた後、さらに<span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span>の焦熱ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
@@ -239,7 +240,8 @@
     "details": "<span class=\"description\">音骸スキルを発動すると、霄巡りの槍衛を召喚し、6段にわたって敵にそれぞれ<span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span>の気動ダメージを与える。\nクールタイム：<span class=\"param\">15</span>秒</span>"
   },
   "Soulfrayer": {
-    "details": "<span class=\"description\">音骸スキルを発動すると、息絶えの亡霊を召喚し、敵に3段の<span class=\"param\">50.66%/60.79%/70.92%/81.05%/91.18%</span>の電導ダメージを与える。\nその後<span class=\"param\">15</span>秒以内に自身が終奏スキルを発動すると、次に変奏スキルで登場するキャラの電導ダメージが<span class=\"param\">12.00%</span>アップし、<span class=\"param\">15</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+    "details": "<span class=\"description\">音骸スキルを発動すると、息絶えの亡霊を召喚し、敵に3段の<span class=\"param\">50.66%/60.79%/70.92%/81.05%/91.18%</span>の電導ダメージを与える。\nその後<span class=\"param\">15</span>秒以内に自身が終奏スキルを発動すると、次に変奏スキルで登場するキャラの電導ダメージが<span class=\"param\">12.00%</span>アップし、<span class=\"param\">15</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>",
+    "teamBuff": "その後<span class=\"param\">15</span>秒以内に自身が終奏スキルを発動すると、次に変奏スキルで登場するキャラの電導ダメージが<span class=\"param\">12.00%</span>アップし、<span class=\"param\">15</span>秒間持続。"
   },
   "SpacetrekExplorer": {
     "details": "<span class=\"description\">音骸スキルを発動すると、トレックシーカーを召喚し、チーム内の登場キャラは召喚者HP上限の<span class=\"param\">10%</span>のシールドを獲得し、<span class=\"param\">4</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"

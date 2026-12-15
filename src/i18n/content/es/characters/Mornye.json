@@ -97,5 +97,21 @@
       "description": "<div>Mornye puede responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Impacto de Tonalidad: Interferencia</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span>.</span><br><br>· Responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Impacto de Tonalidad: Interferencia</span>: Cuando un personaje del equipo inflige daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> y aplica el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Impacto de Tonalidad: Interferencia</span> a los objetivos, Mornye lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta a Impacto de Tonalidad: Chorro de partículas</span>. Este daño solo puede infligirse al mismo objetivo una vez cada 8 s.<br>· Responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span>: Por cada acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span> en un objetivo, cada punto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Impulso de Ruptura de Tonalidad</span> de Mornye aumenta su daño final contra ese objetivo en un 0.12%. Cuando Mornye forma parte del equipo, el límite máximo de acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span> del objetivo aumenta en 1.</span><br><br>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, Mornye puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Desacoplamiento"
     }
+  },
+  "teamBuffs": {
+    "HighSyntonyField": {
+      "details": "El <span style=\"color:#ffd12f;\" class=\"font-bold\">Campo de alta sintonía</span> dura 25 s. Los aliados cercanos dentro del campo aumentan su DEF en un 20%."
+    },
+    "InterferedMarker": {
+      "details": "Por cada 1% de Regen. de energía de Mornye que exceda el 100%, su daño aumenta un 0.25%, hasta un máximo del 40%.</span>"
+    },
+    "Recursion": {
+      "details": "<div>Todo el daño de los personajes del equipo se amplifica un 25% durante 30 s.</div>",
+      "name": "Outro Skill: Recursión"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "Por cada 1% de Regen. de energía de Mornye que exceda el 100%, su Daño CRIT aumenta un 0.2%, hasta un máximo del 32%.",
+      "name": "Sequence Node 2: Estrella del alba de la entropía"
+    }
   }
 }

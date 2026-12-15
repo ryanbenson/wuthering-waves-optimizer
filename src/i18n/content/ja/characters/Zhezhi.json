@@ -62,5 +62,14 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・増幅器"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWhitening": {
+      "details": "<div>次の登場キャラに20%の凝縮ダメージブーストと25%の共鳴スキルダメージブーストを付与する。14秒間持続。"
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>折枝が共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">虚実の雅趣</span>を発動する時、チーム内全員の攻撃力が20%アップし、30秒間持続。",
+      "name": "Sequence Node 4: 随類賦彩"
+    }
   }
 }

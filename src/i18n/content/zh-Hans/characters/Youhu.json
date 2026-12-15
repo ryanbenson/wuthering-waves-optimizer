@@ -75,5 +75,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·臂铠"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillTimelessClassics": {
+      "details": "<div>下一位登场角色的协同攻击伤害加深100%，效果持续28秒。",
+      "name": "Outro Skill: 鉴珍"
+    }
   }
 }

@@ -85,5 +85,11 @@
       "description": "<div>청초가 스킬 피해를 입힌 후, 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하고, 스킬마다 동일한 목표에게 1회만 발생할 수 있다.<br>청초는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>에 대응하는 능력을 지니고 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 대응: 목표가 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 효과를 보유할 때마다, 청초 자신의 조화도 파괴 증폭 1pt 당 자신이 해당 목표에게 입히는 최종 피해를 0.12% 증가시킨다. 청초가 파티에 있을 시, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 효과의 스택 최대치가 1스택 증가된다.<br>이외에, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 청초는 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다. 지면에 있고 <span style=\"color:#ffd12f;\" class=\"font-bold\">선인의 몸</span> 상태가 아닐 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 현검(弦劍) 3단</span>을 발동한다</div>",
       "name": "조화도 파괴: 만법을 깨는 검"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereverTheRoadLeadsSideBySide": {
+      "details": "<div>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span> 추가 후, 해당 캐릭터의 공격력이 20% 증가되고, 8초간 지속된다</div>",
+      "name": "Sequence Node 4: 아득한 속세와 나란히 나아가니"
+    }
   }
 }

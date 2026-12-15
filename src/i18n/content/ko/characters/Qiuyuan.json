@@ -87,5 +87,22 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 직검"
     }
+  },
+  "teamBuffs": {
+    "BamboosShade": {
+      "details": "「검의 독백」이 400pt 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「대나무 빛」</span> 효과를 획득하고 근처 파티 내 등장 캐릭터의 에코 어빌리티 피해 보너스가 30% 증가되며 30초간 지속된다.</span>"
+    },
+    "OutroSkillStrikeBeforeReady": {
+      "details": "다음 등장 캐릭터의 에코 어빌리티 피해가 50% 부스트되고 14초간 지속되며, 다른 캐릭터로 전환 시 해당 효과는 즉시 종료된다</div>",
+      "name": "Outro Skill: 달아나지 않는 마음"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>「대나무 빛」 획득 시 다음 효과 추가: 근처 파티 내 캐릭터의 에코 어빌리티 피해가 30% 부스트된다</div>",
+      "name": "Sequence Node 2: 검아, 이젠 끝없는 음률을 부르지 않는구나"
+    },
+    "SunderingStrike": {
+      "details": "해당 스킬 발동 시, 구원의 크리티컬이 50%를 초과할 경우, 초과한 크리티컬 1% 당 근처 파티 내 등장 캐릭터의 크리티컬 피해를 2% 증가시키고, 30초간 지속되며, 최대 30%까지 증가시킬 수 있다</div>",
+      "name": "진중한 한 수"
+    }
   }
 }

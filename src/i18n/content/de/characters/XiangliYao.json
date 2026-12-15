@@ -76,5 +76,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Armpanzerung"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4VesselofRebirth": {
+      "details": "<div>Nach dem Ausführen der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Denkmodell</span>, erhalten alle Teammitglieder einen 25% Schadensbonus für ihre Resonanzbefreiung für 30s.</div>",
+      "name": "Sequence Node 4: Gefäß der Wiedergeburt"
+    }
   }
 }

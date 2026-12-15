@@ -87,5 +87,22 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Espada"
     }
+  },
+  "teamBuffs": {
+    "BamboosShade": {
+      "details": "Al alcanzar 400 puntos de Soliloquio del espadachín, se obtiene el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Sombra del bambú</span>, que aumenta en un 30% durante 30 s la Bonif. de daño de Habilidad de Eco de los aliados activos cercanos.</span>"
+    },
+    "OutroSkillStrikeBeforeReady": {
+      "details": "El personaje entrante tiene su daño de Habilidad de Eco amplificado en un 50% durante 14 s o hasta cambiar de personaje.</div>",
+      "name": "Outro Skill: Golpear por sorpresa"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>Sombra del bambú adquiere un efecto adicional: Los aliados cercanos tienen su daño de Habilidad de Eco amplificado en un 30%.</div>",
+      "name": "Sequence Node 2: Oh espada, yo, que ya no enseño"
+    },
+    "SunderingStrike": {
+      "details": "Por cada 1% de Prob. CRIT de Qiuyuan que exceda el 50%, esta habilidad aumenta en un 2% el Daño CRIT de los aliados activos cercanos durante 30 s, hasta un máximo acumulado del 30%.</div>",
+      "name": "Golpe hendiente"
+    }
   }
 }

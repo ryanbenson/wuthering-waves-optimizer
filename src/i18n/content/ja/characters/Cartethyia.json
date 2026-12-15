@@ -91,5 +91,15 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・迅刀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWindsDivineBlessing": {
+      "details": "<div>【異常効果】が付与されている目標に対して、チーム内登場キャラ（<span style=\"color:#ffd12f;\" class=\"font-bold\">【カルテジア】</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">【フルールドリス】</span>を除く）による<span style=\"color:#c7ffed\";>気動ダメージ</span>に17.5%のダメージブーストを付与、20秒間持続。",
+      "name": "Outro Skill: 風と潮の祝祷を聴け"
+    },
+    "SequenceNode4SacrificeMadeforSalvation": {
+      "details": "<div>チーム内キャラが目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚滅効果】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【風蝕効果】</span>を付与した後、チーム内全員の全属性ダメージが20%アップ、20秒間持続。",
+      "name": "Sequence Node 4: 救済のために、己が形を滅ぼす"
+    }
   }
 }

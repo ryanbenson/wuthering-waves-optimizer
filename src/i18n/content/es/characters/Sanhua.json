@@ -75,5 +75,15 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Espada"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>Después de que un Prisma de hielo o un Glaciar es detonado, el ATQ de todos los personajes del equipo aumenta un 10% durante 20 s, acumulándose hasta 2 veces.</div>",
+      "name": "Sequence Node 6: Resplandor del amanecer"
+    },
+    "Silversnow": {
+      "details": "<div>El personaje entrante tiene su daño de Ataque básico amplificado en un 38% durante 14 s o hasta que se cambie.</div>",
+      "name": "Outro: Nieve plateada"
+    }
   }
 }

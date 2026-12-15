@@ -55,5 +55,17 @@
     "VoidThunder2SetElectro": "電導ダメージが<span class=\"Param\">10%</span>アップ",
     "WindwardPilgrimage2Set": "気動ダメージが<span class=\"Param\">10%</span>アップ",
     "WishesofQuietSnowfall2Set": "凝縮ダメージ<span class=\"Param\">10%</span>アップ"
+  },
+  "teamBuffs": {
+    "EmpyreanAnthem": "協同攻撃がクリティカル時、チーム内の登場キャラの攻撃力を<span class=\"Param\">20%</span>アップさせ、<span class=\"Param\">4</span>秒間持続。",
+    "FlashofElectricReflection": "キャラが敵に【電磁効果】を付与すると、自身の電導ダメージが<span class=\"Param\">10%</span>アップ、<span class=\"Param\">15</span>秒間持続。効果時間中に終奏スキルを発動すると、次に変奏スキルで登場するキャラの電導ダメージが<span class=\"Param\">25%</span>アップ、<span class=\"Param\">15</span>秒間持続。",
+    "FlowerofTingedYearning": "キャラがチーム内キャラのHPを回復すると、チーム内キャラの攻撃力が<span class=\"Param\">10%</span>アップ、<span class=\"Param\">30</span>秒間持続。",
+    "FlowerofTingedYearningUnison": "この効果の持続中、キャラが同奏を獲得するか、同奏にレスポンスすると、攻撃力が追加で<span class=\"Param\">15%</span>アップ。",
+    "HaloofStarryRadiance": "チーム内キャラのHPを回復時、自身の不協和値蓄積効率の<span class=\"Param\">1%</span>につき、チーム内キャラの攻撃力が<span class=\"Param\">0.2%</span>アップ、最大<span class=\"Param\">25%</span>アップ可能、<span class=\"Param\">4</span>秒間持続、同名効果を重複発動できない。",
+    "MoonlitClouds": "終奏スキルが発動されると、次に登場するキャラの攻撃力が<span class=\"Param\">22.5%</span>アップ、この効果は15秒間持続する",
+    "ReelofSplicedMemories": "キャラが敵に【震撃協和・オフセット】または【密集協和・オフセット】を付与時、チーム内キャラの協和破壊増強が<span class=\"Param\">20</span>Ptアップ、<span class=\"Param\">30</span>秒間持続。",
+    "RejuvenatingGlow": "味方を回復後、チーム内全員の攻撃力が<span class=\"Param\">15%</span>アップ、30秒間持続",
+    "SongofFeatheredTrace": "キャラが敵に【結霜効果】を付与時、【重明の羽】を獲得：自身の共鳴効率<span class=\"Param\">1%</span>ごとに、チーム内キャラの攻撃力が<span class=\"Param\">0.1%</span>アップ、最大<span class=\"Param\">25%</span>、<span class=\"Param\">10</span>秒間持続。",
+    "WishesofQuietSnowfall": "· キャラが終奏スキルを発動時、【降雪】効果を消費して、次の変奏スキルで登場するキャラの凝縮ダメージを<span class=\"Param\">25%</span>アップ、<span class=\"Param\">15</span>秒間持続。"
   }
 }

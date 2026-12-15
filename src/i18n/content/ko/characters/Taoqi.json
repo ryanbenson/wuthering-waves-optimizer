@@ -65,5 +65,15 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 대검"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">철벽의 실드</span>가 지속되는 동안 캐릭터의 방어력이 15% 증가한다</div>",
+      "name": "Inherent Skill: 마음 보호"
+    },
+    "IronWill": {
+      "details": "<div>다음 등장 캐릭터의 공명 스킬 피해가 38% 부스트하며, 14초간 지속된다.",
+      "name": "위기의 일순"
+    }
   }
 }

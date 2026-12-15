@@ -90,5 +90,15 @@
       "description": "<div>Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkt</span> des Ziels voll ist, kann Hiyuki <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf das Ziel wirken. </span><br><br>Während Hiyuki sich in <span style=\"color:#ffd12f;\" class=\"font-bold\">Gegenwärtiges Selbst</span> befindet, {Cus:Ipt,Touch=tippe auf PC=drücke Gamepad=drücke} oder halte <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt kurz nach dem Ausführen von <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Gegenwärtiges Selbst-Phase 3</span> zu wirken.<br>Während Hiyuki sich in <span style=\"color:#ffd12f;\" class=\"font-bold\">Vorbestimmtes Selbst</span> befindet, {Cus:Ipt,Touch=tippe auf PC=drücke Gamepad=drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> kurz nach dem Ausführen von <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Vorbestimmtes Selbst-Phase 3</span> zu wirken.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillSnowlightBlessing": {
+      "details": "<div>Erhöht den Glacio-Schaden durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Glacio-Reibung</span> von nahegelegenen Resonatoren im Team (außer Hiyuki) an Zielen um 20% für 20 Sek.</div>",
+      "name": "Outro Skill: Schneelichtsegen"
+    },
+    "SequenceNode4LikeReedsonTides": {
+      "details": "<div>Das Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill: Gegenwärtiges Selbst</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Frostfäule: Jade-Spaltung</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Frostfäule: Blütenfall</span> erhöht den Schaden, der von allen nahegelegenen Resonatoren im Team verursacht wird, um 20% für 30 Sek. </span> Stellt 18% der maximalen LP wieder her, wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Frostfäule: Jade-Spaltung</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Frostfäule: Blütenfall</span> ausgeführt wird.</div>",
+      "name": "Sequence Node 4: Wie Schilfrohre im Strom"
+    }
   }
 }

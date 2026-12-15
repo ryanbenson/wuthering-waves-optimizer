@@ -115,5 +115,28 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, Denia puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</span><br><br>En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Tensión de Tonalidad</span>, Denia obtiene los siguientes efectos:<br>· Denia puede aplicar <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Transición</span> a los objetivos.<br>· Denia puede responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span>.<br>Responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span>: Por cada acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span> en un objetivo, cada punto de Impulso de Ruptura de Tonalidad de Denia aumenta su daño final contra ese objetivo en un 0.12%. Cuando Denia forma parte del equipo, el límite máximo de acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span> del objetivo aumenta en 1.</div>",
       "name": "Ruptura de Tonalidad: Horas destrozadas"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillEtchedColorsOffTuneBuildupRate": {
+      "details": "· En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Tensión de Tonalidad</span>, el Impulso de Ruptura de Tonalidad de los personajes del equipo aumenta en 10 puntos. Por cada 10% de Eficiencia de Desentono que un personaje del equipo exceda el 100%, su propio Impulso de Ruptura de Tonalidad aumenta en 8 puntos, hasta un máximo de 40 puntos.</div>"
+    },
+    "InherentSkillEtchedColorsTuneStrain": {
+      "details": "· En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Tensión de Tonalidad</span>, el Impulso de Ruptura de Tonalidad de los personajes del equipo aumenta en 10 puntos."
+    },
+    "OutroSkillUnfinishedLiesFusionBurst": {
+      "details": "<div>En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Estallido de fusión</span>, el daño de Estallido de fusión que reciben los objetivos cercanos al personaje activo se amplifica un 60% durante 30 s."
+    },
+    "OutroSkillUnfinishedLiesTuneStrain": {
+      "details": "En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Tensión de Tonalidad</span>, el personaje entrante tiene todo el daño amplificado en un 15% durante 16 s."
+    },
+    "OutroSkillUnfinishedLiesTuneStrain2": {
+      "details": "En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Tensión de Tonalidad</span>, el personaje entrante tiene todo el daño amplificado en un 15% durante 16 s. Si este personaje aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Transición</span> durante este efecto, dicha Amplificación aumenta ahora un 40%."
+    },
+    "SequenceNode2TossedintheTidesofRealityFusionBurst": {
+      "details": "<div>En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Estallido de fusión</span>, cuando un personaje del equipo aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Estallido de fusión</span>, la Bonif. de Daño Fusión de ese personaje aumenta un 50% durante 15 s."
+    },
+    "SequenceNode2TossedintheTidesofRealityTuneStrain": {
+      "details": "En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Tensión de Tonalidad</span>, se mejora el efecto del <span style=\"color:#ffd12f;\" class=\"font-bold\">Circuito del Forte</span>: cuando un personaje del equipo aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Transición</span> a un objetivo, el Impulso de Ruptura de Tonalidad de ese personaje aumenta en 20 puntos durante 15 s, y el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo aumenta un 100% de su valor máximo. Este efecto del <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> solo puede activarse en el mismo objetivo una vez cada 300 s."
+    }
   }
 }

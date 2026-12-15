@@ -75,5 +75,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Gantelets"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillTimelessClassics": {
+      "details": "<div>Intensifie les dégâts de l'attaque coopérative du prochain membre actif de 100% pendant 28 secondes.</div>",
+      "name": "Outro Skill: Classiques intemporels"
+    }
   }
 }

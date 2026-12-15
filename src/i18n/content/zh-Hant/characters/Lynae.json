@@ -96,5 +96,22 @@
       "description": "<div>琳奈擁有為目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·偏移】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>的能力。<br>琳奈擁有響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>的能力。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>：隊伍中的角色對目標造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害並使其進入<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>狀態時，琳奈將施放<span style=\"color:#ffd12f;\" class=\"font-bold\">震諧響應·光譜解析</span>，同一目標每8秒僅可受到1次該傷害。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>：目標每有一層<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>效果，琳奈自身的每點諧度破壞增幅會使自身對該目標造成的最終傷害提升0.12%。琳奈在編隊中時，目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>效果的層數上限增加1層。<br>此外，目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，琳奈可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞: 光譜解析"
     }
+  },
+  "teamBuffs": {
+    "LetsHittheRoad": {
+      "details": "下一個登場的角色全傷害加深15%，共鳴解放傷害加深25%，持續14秒，若切換至其他角色則該效果提前結束。",
+      "name": "Outro Skill: 有空一起兜風！"
+    },
+    "PrismaticOverblast": {
+      "details": "施放時使附近隊伍中所有角色造成的傷害提升24%，持續30秒。",
+      "name": "爆炸噴塗"
+    },
+    "SequenceNode2IntoLightsVanishingPoint": {
+      "details": "施放延奏技能時，使下一個登場的角色全傷害加深25%，持續14秒，若切換至其他角色則該效果提前結束。",
+      "name": "Sequence Node 2: 駛向光彩交繪的彼方"
+    },
+    "TuneBreakBoost": {
+      "details": "施放時消耗3點<span style=\"color:#ffd12f;\" class=\"font-bold\">【本色】</span>，並使附近隊伍中所有角色的諧度破壞增幅提升40點，持續30秒。"
+    }
   }
 }

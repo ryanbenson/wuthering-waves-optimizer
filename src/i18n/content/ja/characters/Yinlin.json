@@ -66,5 +66,15 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・増幅器"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">裁判の雷</span>命中時、チーム内全員の攻撃力が20%アップ、12秒間持続。",
+      "name": "Sequence Node 4: 進める勇気"
+    },
+    "Strategist": {
+      "details": "<div>次の登場キャラに20%の電導ダメージブーストと25%の共鳴解放ダメージブーストを付与する。14秒間持続。",
+      "name": "Outro: 電導の操手"
+    }
   }
 }

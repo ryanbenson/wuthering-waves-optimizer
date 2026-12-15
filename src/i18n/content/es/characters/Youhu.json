@@ -75,5 +75,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Brazales"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillTimelessClassics": {
+      "details": "<div>El personaje entrante tiene su daño de Ataque coordinado amplificado en un 100% durante 28 s.</div>",
+      "name": "Outro Skill: Clásicos eternos"
+    }
   }
 }

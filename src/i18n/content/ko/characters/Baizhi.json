@@ -76,5 +76,18 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 증폭기"
     }
+  },
+  "teamBuffs": {
+    "Euphonia": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">응급대비책</span> 발동 시, 우담은 15초간 지속되는 <span style=\"color:#ffd12f;\" class=\"font-bold\">천뢰</span> 한 조각을 남긴다. <span class=\"Title\">천뢰</span></span> 천뢰를 줍는 캐릭터의 공격력이 15% 증가하며, 20초간 지속된다</div>"
+    },
+    "RejuvinatingFlow": {
+      "details": "<div>다음 등장 캐릭터의 HP를 지속적으로 회복시키고, 3초마다 설지 HP 최대치의 1.54%의 HP를 회복시키며, 30초간 지속된다. 이 치료 효과를 받을 시 캐릭터의 전체 피해가 15% 부스트하며, 6초간 지속된다</div>",
+      "name": "자원 수송"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>캐릭터가 고유 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천뢰</span>를 주울 시, 근처 파티 내 모든 캐릭터의 응결 피해 보너스가 12% 증가되며, 20초간 지속된다</div>",
+      "name": "Sequence Node 6: 추구의 각오"
+    }
   }
 }

@@ -83,5 +83,15 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Epée"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillEscorting": {
+      "details": "<div>Intensifie les Dégâts de la Compétence résonatrice de 38% du prochain membre actif pendant 10 secondes.",
+      "name": "Outro Skill: Escorte"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>Quand vous lancez la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Squeakie Express</span>, l'ATQ de tous les membres de l'équipe est augmenté de 20% pendant 20 secondes.</div>",
+      "name": "Sequence Node 6: Donne-moi une Évaluation Cinq Étoiles"
+    }
   }
 }

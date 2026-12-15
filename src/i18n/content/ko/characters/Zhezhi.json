@@ -62,5 +62,14 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 증폭기"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWhitening": {
+      "details": "<div>다음 등장 캐릭터의 응결 피해를 20% 부스트하고, 공명 스킬 피해를 25% 부스트하며, 14초간 지속된다."
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>절지가 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">상상과 현실</span>을 발동할 시 파티 내 캐릭터의 공격력이 20% 증가되며, 30초간 지속된다</div>",
+      "name": "Sequence Node 4: 수류부채(隨類賦彩)"
+    }
   }
 }

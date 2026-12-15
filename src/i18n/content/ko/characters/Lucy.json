@@ -99,5 +99,17 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 루시는 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 간섭」</span> 대응: 파티 내 캐릭터가 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입히고, 해당 목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 간섭」</span> 상태에 진입 시, 루시는 <span style=\"color:#ffd12f;\" class=\"font-bold\">해킹 대응 · 데이터 크래시</span> 효과를 발생시킨다. 해당 효과는 동일한 목표에게 8초마다 1회만 적용된다</div>",
       "name": "조화도 파괴: 데이터 크래시"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillCountermeasureProgram": {
+      "details": "<div>다음 등장 캐릭터의 일반 공격 피해가 25% 부스트되고, 14초간 지속된다."
+    },
+    "OutroSkillCountermeasureProgramHack": {
+      "details": "파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">카운터 프로그램</span> 효과를 획득하고, 25초간 지속된다. 효과 지속 기간 동안, 파티 내 루시를 제외한 등장 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 해당 캐릭터의 전체 피해가 20% 부스트된다. 효과 지속 기간 동안, 파티 내 루시를 제외한 캐릭터가 피해를 받은 후 해당 캐릭터에게 30%의 받는 피해 감소 효과를 추가하고, 3초간 지속되며 공격자에게 일시적인 정체 효과를 추가하며, 1초간 지속된다. 해당 효과는 <span style=\"color:#ffd12f;\" class=\"font-bold\">카운터 프로그램</span> 지속 기간 내에 1회만 적용된다."
+    },
+    "SequenceNode4NoLivingLegendsinNightCity": {
+      "details": "<div>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 후, 파티 내 캐릭터의 전체 속성 피해 보너스를 20% 증가시키고, 20초간 지속된다</div>",
+      "name": "Sequence Node 4: 나이트 시티에 살아있는 전설은 없다"
+    }
   }
 }

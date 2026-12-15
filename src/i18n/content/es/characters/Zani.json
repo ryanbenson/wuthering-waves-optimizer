@@ -85,5 +85,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Brazales"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBeaconFortheFuture": {
+      "details": "Si el objetivo está afectado por Ascuas helíacas, el Daño Espectro infligido al objetivo por los demás personajes del equipo se amplifica en un 20% durante 20 s.</div>",
+      "name": "Outro Skill: Faro para el futuro"
+    }
   }
 }

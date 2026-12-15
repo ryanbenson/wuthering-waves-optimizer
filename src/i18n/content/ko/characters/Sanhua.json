@@ -75,5 +75,15 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 직검"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>「얼음 기둥」 또는 「얼음산」을 폭발시킨 후, 파티 내 캐릭터의 공격력이 10% 증가되고, 최대 2스택 중첩이 가능하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 6: 새벽의 햇빛"
+    },
+    "Silversnow": {
+      "details": "<div>다음 등장 캐릭터의 일반 공격 피해가 38% 부스트하며, 14초간 지속된다.",
+      "name": "Outro: 차가운 눈꽃"
+    }
   }
 }

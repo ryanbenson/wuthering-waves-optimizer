@@ -93,5 +93,14 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible sont au maximum, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée pour l'attaquer.</div>",
       "name": "Interruption de tonalité - Sabre"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillRumblingThunders": {
+      "details": "<div>Le prochain membre actif obtient le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau Electro</span> qui dure 20 secondes, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau Electro</span> sera annulé lorsque le membre actif est changé. Après qu'un membre actif qui a le <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau Electro</span> a appliqué l'effet négatif, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau Electro</span> sera consommé pour intensifier les dégâts de tous les attributs de 25 % pendant 14 secondes.",
+      "name": "Outro Skill: Tonnerres grondants"
+    },
+    "Overshock": {
+      "details": "Appuyez brièvement sur la Compétence résonatrice pour lancer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Surtension</span> et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>, puis, tous les cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Surcharge électrique</span> obtenus seront consommés, ce qui augmente le bonus d'ATQ de tous les membres de l'équipe de 10 % pendant 20 secondes."
+    }
   }
 }

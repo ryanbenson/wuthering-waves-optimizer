@@ -86,5 +86,31 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 대검"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillApplauseofVictoryFullFusionTeam": {
+      "details": "파티 내에 3명의 용융 속성 캐릭터가 존재할 경우 용융 저항 무시 효과를 추가로 6% 증가시킨다</div>"
+    },
+    "OutroSkillStandbyMeWarrior": {
+      "details": "<div>다음 등장 캐릭터의 용융 피해가 20% 부스트되고, 일반 공격 피해가 25% 부스트되며, 14초간 지속된다.",
+      "name": "Outro Skill: 함께 싸우자 파트너!"
+    },
+    "PackHunt": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">추적 사냥</span>을 보유한 캐릭터의 공격력이 6% 증가되고, 노도급 혹은 해일급 목표를 공격할 시 용융 피해 보너스가 10% 증가되며, 중첩이 불가하다."
+    },
+    "PackHuntFusionEnhanced": {
+      "details": "파티 내 등장 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 시 추적 사냥 효과가 강화되며, 파티 내 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">추적 사냥</span>의 공격력 증가 효과를 추가로 6% 증가시키며, 최대 18%까지 증가시킬 수 있다."
+    },
+    "PackHuntFusionTeam": {
+      "details": "파티 내에 3명의 용융 속성 캐릭터가 존재할 경우, 노도급 혹은 해일급 목표를 공격할 시 용융 피해 보너스 효과가 추가로 10% 증가된다."
+    },
+    "SequenceNode2EveryGroundHerHuntingField": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광이 그려내는 불꽃의 단꿈</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 늑대의 송곳니</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 예리한 발톱</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불의 습격</span> 발동 시 파티 내 캐릭터의 용융 피해 보너스가 20% 증가되고 30초간 지속되며, 최대 2스택 중첩이 가능하다</div>",
+      "name": "Sequence Node 2: 발 딛는 곳마다 사냥터"
+    },
+    "SequenceNode3WolflameHowlsinHerWake": {
+      "details": "공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광이 그려내는 불꽃의 단꿈</span> 발동 시 추가로 35초 동안 지속되는 <span style=\"color:#ffd12f;\" class=\"font-bold\">영광</span> 효과를 획득한다: 파티 내 캐릭터가 공격을 가할 시 15%의 용융 저항을 무시한다</div>",
+      "name": "Sequence Node 3: 이글거리는 늑대의 포효"
+    }
   }
 }

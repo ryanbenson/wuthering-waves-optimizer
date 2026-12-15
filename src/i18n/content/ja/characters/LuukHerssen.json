@@ -94,5 +94,11 @@
       "description": "<div>リューク・ヘルセンは目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与する能力を持つ。<br>リューク・ヘルセンは<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>にレスポンスする能力を持つ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>へのレスポンス：目標に付与されている<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果1スタックごとに、リューク・ヘルセンがその目標に与える最終ダメージが、自身の協和破壊増強×0.12%分アップする。リューク・ヘルセンをチームに編成している場合、目標に付与できる<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果の最大スタック数が1増加する。<br>また、目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、リューク・ヘルセンはその目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。</div>",
       "name": "協和破壊: 光に関する弁論"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4PulseThrummingUnderRime": {
+      "details": "<div>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与えた後、チーム内全員の与ダメージが20%アップ、20秒間持続、スタック不可。",
+      "name": "Sequence Node 4: 凍土の下より新たに生まれ変わり"
+    }
   }
 }

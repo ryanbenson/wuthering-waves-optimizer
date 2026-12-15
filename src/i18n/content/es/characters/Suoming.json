@@ -91,5 +91,18 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Espada"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillCanopyRumble": {
+      "details": "<div>El ATQ de Suoming aumenta un 20%.</div>",
+      "name": "Outro Skill: Estruendo del dosel"
+    },
+    "S2BreakingThunderSlayingEvil": {
+      "details": "Al lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Outro</span>, el Daño CRIT del personaje entrante aumenta un 10%. Por cada acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de Unísono</span>, el Daño CRIT aumenta un 6% adicional, hasta un máximo del 24%. Este efecto dura 30 s o hasta cambiar de personaje.</div>"
+    },
+    "SequenceNode6NineShadowsAtHerSide": {
+      "details": "<div>El efecto de cada acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de Unísono</span> de los personajes del equipo aumenta un 50%, hasta un máximo de 4 acumulaciones.",
+      "name": "Sequence Node 6: Compañía de nueve sombras"
+    }
   }
 }

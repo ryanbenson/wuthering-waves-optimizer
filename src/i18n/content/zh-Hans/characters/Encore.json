@@ -79,5 +79,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·音感仪"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">黑咩·暴走之炎</span>时，队伍中的角色热熔伤害加成提升20%，效果持续30秒。",
+      "name": "Sequence Node 4: 冒险？好有趣！"
+    }
   }
 }

@@ -91,5 +91,17 @@
       "description": "<div>Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkt</span> des Ziels voll ist, kann Lucy dem Ziel <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> zufügen.<br>Reaktion auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Störung</span>: Wenn Resonatoren im Team dem Ziel <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span>-SCH zufügen und es in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Störung</span>-Zustand versetzen, führt Lucy <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack-Reaktion – Datenabsturz</span> aus. Jedem Ziel wird dieser Effekt 1-mal alle 8 Sekunden zugefügt.</div>",
       "name": "Harmoniebruch: Datenabsturz"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillCountermeasureProgram": {
+      "details": "<div>Gewährt dem als Nächstes eingewechselten Resonator einen 25 % Standardangriff-SCH-Bonus für 14 Sek. Beim Charakterwechsel endet dieser Effekt vorzeitig."
+    },
+    "OutroSkillCountermeasureProgramHack": {
+      "details": "Gewährt allen Resonatoren im Team für 25 s <span style=\"color:#ffd12f;\" class=\"font-bold\">Gegenmaßnahmenprogramm</span>. Während der Effekt aktiv ist und ein Resonator im Team außer Lucy <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Verschiebung</span> zufügt, erhält dieser Resonator 20 % SCH-Verstärkung aller Typen. Während der Effekt aktiv ist und ein Resonator im Team außer Lucy Schaden erleidet, erleidet er für 3 s 30 % weniger Schaden und fügt seinem Angreifer einen Stillstand für 1 Sek. zu. Dieser Effekt kann im <span style=\"color:#ffd12f;\" class=\"font-bold\">Gegenmaßnahmenprogramm</span>-Zustand bis zu 1-mal ausgelöst werden."
+    },
+    "SequenceNode4NoLivingLegendsinNightCity": {
+      "details": "<div>Wenn Resonatoren im Team <span style=\"color:#ffd12f;\" class=\"font-bold\"><word>Hack – Verschiebung</word></span> zufügen, erhalten Teammitglieder für 20 Sek. 20 % SCH-Bonus aller Typen.</div>",
+      "name": "Sequence Node 4: Keine lebenden Legenden in Night City"
+    }
   }
 }

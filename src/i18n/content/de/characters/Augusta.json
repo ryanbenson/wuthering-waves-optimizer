@@ -90,5 +90,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Breitschwert"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBattlesongoftheUnyielding": {
+      "details": "<div>Der als Nächstes eingewechselte Resonator erhält für 14 Sek. folgende Effekte, die sofort enden, wenn er ausgewechselt wird: – Der Schaden für alle Attribute wird um 15% erhöht.",
+      "name": "Outro Skill: Lied der Unerschütterlichen"
+    },
+    "SequenceNode4AscentinSunandGlory": {
+      "details": "<div>Beim Ausführen des <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skills: Schritt des Goldglanzes</span> wird der ANG aller Teammitglieder um 20% für 30 Sek. erhöht.</div>",
+      "name": "Sequence Node 4: Aufgestiegen in Sonne und Glanz"
+    }
   }
 }

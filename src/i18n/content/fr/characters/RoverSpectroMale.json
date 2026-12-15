@@ -78,5 +78,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Sabre"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>Quand la Compétence résonatrice :<span style=\"color:#ffd12f;\" class=\"font-bold\">Coups résonants</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\">Voix échoïque</span> atteint l'adversaire, la résistance de l'adversaire aux dégâts Spectro réduit : 10% pendant 20 secondes.</div>",
+      "name": "Sequence Node 6: Esprit audacieux"
+    }
   }
 }

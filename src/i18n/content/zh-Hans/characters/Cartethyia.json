@@ -88,5 +88,15 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·迅刀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWindsDivineBlessing": {
+      "details": "<div>队伍中除<span style=\"color:#ffd12f;\" class=\"font-bold\">【卡提希娅】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【芙露德莉斯】</span>以外的登场角色对拥有【异常效应】的目标造成的<span style=\"color:#c7ffed\";>气动伤害</span>加深17.5%，持续20秒。",
+      "name": "Outro Skill: 听风潮为你祝颂"
+    },
+    "SequenceNode4SacrificeMadeforSalvation": {
+      "details": "<div>队伍中的角色为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚湮效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>后，使队伍中所有角色全属性伤害加成提升20%，持续20秒。",
+      "name": "Sequence Node 4: 为拯救舍弃其身"
+    }
   }
 }

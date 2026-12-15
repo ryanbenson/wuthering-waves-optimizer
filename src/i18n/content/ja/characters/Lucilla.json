@@ -106,5 +106,25 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・増幅器"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSlowMotionEcho": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、チーム内キャラの音骸スキルダメージが25%アップ、30秒間持続。"
+    },
+    "InherentSkillSlowMotionGlacioChafe": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、チーム内登場キャラの一定範囲内にいる目標の凝縮耐性が8%ダウン、30秒間持続。"
+    },
+    "MontageEcho": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、次の登場キャラの音骸スキルダメージに50%のダメージブーストを付与し、14秒間持続。",
+      "name": "Outro Skill: モンタージュ"
+    },
+    "MontageGlacioChafe": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、チーム内登場キャラの一定範囲内にいる目標が受ける<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>ダメージに60%のダメージブーストを付与し、30秒間持続。",
+      "name": "Outro Skill: モンタージュ"
+    },
+    "SequenceNode2SlumberingMoonlightEcho": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、チーム内キャラの音骸スキルダメージが40%アップ。<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>が持続している間、上記効果は継続的に発動する。<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>終了後も、上記効果は30秒間持続する。",
+      "name": "Sequence Node 2: 深き眠りの月光"
+    }
   }
 }

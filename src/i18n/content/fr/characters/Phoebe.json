@@ -89,5 +89,15 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Amplificateur"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "La Résistance aux Dégâts Spectro des ennemis dans une certaine zone est réduite de 10%. Les dégâts de l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> » sont intensifiés de 100%. Après que l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> de la cible a infligé le dégât, le prochain dégât infligé par cet <span style=\"color:#ffd12f;\" class=\"font-bold\">effet</span> sera retardé de 50%. Ces effets durent 30 secondes et ils seront annulés si l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span> » de Phoebe est activée.</div>",
+      "name": "Outro Skill: Cœur bienveillant"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div>Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>, l'Attaquer normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Étoile de Chamuel</span> », la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span> et l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Étoile de Chamuel : Contre-attaque d'esquive</span> atteignent la cible, la résistance aux Dégâts Spectro de cette dernière est réduite de 10% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: Carillons sur ailes célestes"
+    }
   }
 }

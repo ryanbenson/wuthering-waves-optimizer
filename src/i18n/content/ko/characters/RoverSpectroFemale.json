@@ -25,5 +25,11 @@
       "name": "먼길의 결말"
     }
   },
-  "name": "방랑자 ♀"
+  "name": "방랑자 ♀",
+  "teamBuffs": {
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격·선음</span>이 목표에 명중 시, 목표의 회절 피해 저항이 10% 감소하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 6: 먼길의 결말"
+    }
+  }
 }

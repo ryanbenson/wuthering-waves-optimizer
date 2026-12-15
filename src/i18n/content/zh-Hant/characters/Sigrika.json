@@ -89,5 +89,15 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·臂鎧"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillTrueNamesAligned": {
+      "details": "<div>隊伍中的角色施放聲骸技能時，西格莉卡為自身疊加一層<span style=\"color:#ffd12f;\" class=\"font-bold\">語義的祝福</span>，最多疊加6層，同名聲骸僅可觸發一次該效果。角色編入隊伍時，重置該效果。<span class=\"Title\">語義的祝福</span></span> 每層<span style=\"color:#ffd12f;\" class=\"font-bold\">語義的祝福</span>使隊伍中登場角色氣動傷害加成提升3%，聲骸技能傷害加成提升3%。",
+      "name": "Inherent Skill: 語義共鳴"
+    },
+    "SequenceNode4ILoseYetIGain": {
+      "details": "<div>隊伍中的角色施放聲骸技能時，使隊伍中的角色攻擊提升20%，持續20秒。",
+      "name": "Sequence Node 4: 失去著，收獲著"
+    }
   }
 }

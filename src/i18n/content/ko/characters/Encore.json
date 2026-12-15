@@ -79,5 +79,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 증폭기"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">그늘이·폭주하는 화염</span> 발동 시, 파티 내의 캐릭터 용융 피해가 추가로 20% 증가하며, 30초간 지속된다</div>",
+      "name": "Sequence Node 4: 모험? 재밌어!"
+    }
   }
 }

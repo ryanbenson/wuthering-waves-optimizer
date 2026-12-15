@@ -99,5 +99,17 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が満タン時、ルーシーはその目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・インターフェア】</span>へのレスポンス：チーム内キャラが目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・インターフェア】</span>状態を付与した場合、ルーシーは<span style=\"color:#ffd12f;\" class=\"font-bold\">ハックレスポンス・データクラッシュ</span>効果を発動する。この効果は、同じ目標に対して8秒ごとに1回しか適用されない。</div>",
       "name": "協和破壊: データクラッシュ"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillCountermeasureProgram": {
+      "details": "<div>次に登場するキャラに25%の通常攻撃ダメージブーストを付与、14秒間持続。"
+    },
+    "OutroSkillCountermeasureProgramHack": {
+      "details": "チーム内キャラは<span style=\"color:#ffd12f;\" class=\"font-bold\">カウンターメジャープログラム</span>効果を獲得、25秒間持続。効果の持続時間中、ルーシー以外のチーム内登場キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、そのキャラに20%の全ダメージブーストを付与する。効果の持続時間中、ルーシー以外のチーム内キャラがダメージを受けた時、そのキャラに30%のダメージ軽減効果を付与する、3秒間持続。さらに、攻撃してきた敵を1秒間停滞させる。この効果は<span style=\"color:#ffd12f;\" class=\"font-bold\">カウンターメジャープログラム</span>の持続時間中、1回まで発動可能。"
+    },
+    "SequenceNode4NoLivingLegendsinNightCity": {
+      "details": "<div>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した後、チーム内キャラの全属性ダメージが20%アップ、20秒間持続。",
+      "name": "Sequence Node 4: ナイトシティに生ける伝説なし"
+    }
   }
 }

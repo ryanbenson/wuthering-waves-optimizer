@@ -62,5 +62,14 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·音感儀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWhitening": {
+      "details": "<div>下一位登場角色冷凝傷害加深20%，共鳴技能傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。"
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>折枝施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">虛實境趣</span>時，隊伍中角色攻擊提升20%，持續30秒。",
+      "name": "Sequence Node 4: 隨類賦彩"
+    }
   }
 }

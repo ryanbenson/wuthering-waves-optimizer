@@ -68,5 +68,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·臂鎧"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>凌陽施放延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">留痕·踏雪點星</span>時，隊伍中的角色冷凝傷害加成提升20%，持續30秒。",
+      "name": "Sequence Node 4: 一跳三叫，眾仙折腰"
+    }
   }
 }

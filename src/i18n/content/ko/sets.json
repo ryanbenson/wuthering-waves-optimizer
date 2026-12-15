@@ -56,5 +56,17 @@
     "VoidThunder5SetElectro": "강공격 또는 공명 스킬 사용 시, 전도 피해가 <span class=\"Param\">15%</span> 증가된다, 해당 효과는 2스택 중첩이 가능하다, 각 스택당 15초 동안 지속된다",
     "WindwardPilgrimage2Set": "기류 피해가 <span class=\"Param\">10%</span> 증가된다",
     "WishesofQuietSnowfall2Set": "응결 피해가 <span class=\"Param\">10%</span> 증가된다"
+  },
+  "teamBuffs": {
+    "EmpyreanAnthem": "협동 공격으로 적을 명중하여 크리티컬이 발생할 경우, 파티 내 등장 캐릭터의 공격력이 <span class=\"Param\">20%</span> 증가되고, <span class=\"Param\">4</span>초간 지속된다",
+    "FlashofElectricReflection": "전도 피해가 <span class=\"Param\">10%</span> 증가되고, <span class=\"Param\">15</span>초간 지속된다. 지속 시간 내에 반주 스킬 발동 후, 다음 변주 스킬을 발동하여 등장하는 캐릭터의 전도 피해를 <span class=\"Param\">25%</span> 증가시키고, <span class=\"Param\">15</span>초간 지속된다",
+    "FlowerofTingedYearning": "캐릭터가 파티원 치료 시, 파티 내 캐릭터의 공격력이 <span class=\"Param\">10%</span> 증가되고, <span class=\"Param\">30</span>초간 지속된다.",
+    "FlowerofTingedYearningUnison": "해당 효과 지속 기간 동안, 캐릭터가 합일을 획득하거나 합일에 대응할 시, 공격력이 추가로 <span class=\"Param\">15%</span> 증가된다",
+    "HaloofStarryRadiance": "캐릭터가 파티원 치료 시, 자신의 부조화 수치 누적 효율 <span class=\"Param\">1%</span> 당 파티 내 캐릭터의 공격력을 <span class=\"Param\">0.2%</span> 증가시키고, 최대 <span class=\"Param\">25%</span>까지 증가시키며, <span class=\"Param\">4</span>초간 지속된다.",
+    "MoonlitClouds": "반주 스킬을 사용한 후, 다음에 등장하는 공명자의 공격력이 <span class=\"Param\">22.5%</span> 증가하며, 15초 동안 지속된다",
+    "ReelofSplicedMemories": "캐릭터가 목표에게 「조화 파동 · 이탈」 혹은 「조화 밀집 · 이탈」 추가 시, 파티 내 캐릭터의 조화도 파괴 증폭이 <span class=\"Param\">20</span> 증가되고, <span class=\"Param\">30</span>초간 지속된다.",
+    "RejuvenatingGlow": "파티원 치료 시, 파티 전체의 공격력이 <span class=\"Param\">15%</span> 증가하며, 30초간 지속된다",
+    "SongofFeatheredTrace": "자신의 공명 효율 <span class=\"Param\">1%</span> 당 파티 내 캐릭터의 공격력을 <span class=\"Param\">0.1%</span> 증가시키고, 최대 <span class=\"Param\">25%</span>까지 증가시키며, <span class=\"Param\">10</span>초간 지속된다",
+    "WishesofQuietSnowfall": "· 캐릭터가 반주 스킬 발동 시, 「강설」 효과를 제거하고 다음번 변주 스킬로 등장하는 캐릭터의 응결 피해를 <span class=\"Param\">25%</span> 증가시키며 <span class=\"Param\">15</span>초간 지속된다."
   }
 }

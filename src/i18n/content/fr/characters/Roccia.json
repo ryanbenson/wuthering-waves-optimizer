@@ -68,5 +68,26 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Gantelets"
     }
+  },
+  "teamBuffs": {
+    "CommediaImprovvisoATK": {
+      "details": "Si le taux critique de Roccia est supérieur à 50%, quand elle lance cette compétence, 0.1% de Taux critique augmenté va augmenter 1 point(s) de l'ATQ des membres de l'équipe pendant 30 secondes. 200 points de l'ATQ peuvent être augmentés par cet effet de manière supplémentaire.</div>",
+      "name": "Commedia Improvviso !"
+    },
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "- La Boîte Magique attire les cibles proches et elle inflige 100 points de <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Ces dégâts sont considérés comme ceux d'Outils d'exploration. Le lancement de celle-ci est considéré comme un lancement de la Compétence d'Écho. - La Boîte Magique dure 14 secondes ou jusqu'au membre actif est changé.</div>",
+      "name": "Inherent Skill: Super Boîte Magique"
+    },
+    "OutroSkillApplausePlease": {
+      "details": "<div>Les Dégâts Havoc du prochain membre actif sont intensifiés de 20% et ceux de l'Attaque normale sont intensifiés de 25% pendant 14 secondes."
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>Quand vous lancez l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rêve Réel</span> », le Bonus de dégâts Havoc de tous les membres de l'équipe est augmenté de 10%. L'effet peut être cumulé 3 fois et il dure 30 secondes.",
+      "name": "Sequence Node 2: Quand la Lucéanite brille"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavocMaxed": {
+      "details": "S'il atteint le maximum, le Bonus de Dégâts Havoc de tous les membres de l'équipe est augmenté de manière supplémentaire de 10% pendant 30 secondes.</div>",
+      "name": "Sequence Node 2: Quand la Lucéanite brille"
+    }
   }
 }

@@ -65,5 +65,15 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·長刃"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磐岩護壁</span>持續期間，角色的防禦提升15%。",
+      "name": "Inherent Skill: 護心"
+    },
+    "IronWill": {
+      "details": "<div>下一位登場角色共鳴技能傷害加深38%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+      "name": "千鈞"
+    }
   }
 }

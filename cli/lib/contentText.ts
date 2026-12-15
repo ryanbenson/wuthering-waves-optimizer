@@ -48,6 +48,12 @@ export interface CharacterKitText {
   chains?: Record<string, { name?: string; details: string }>;
   /** Buffs by key: inherent skills, and hand-written buffs made of whole game paragraphs (name only when it's a game title). */
   buffs?: Record<string, { name?: string; details: string }>;
+  /**
+   * The character's team buffs (what they give teammates, src/buffs/index.ts)
+   * by key, matched by value (PR 3e). The name only when it's a skill or
+   * sequence node's own, after the app's English prefix ("Outro: ").
+   */
+  teamBuffs?: Record<string, { name?: string; details: string }>;
 }
 
 /** One attack as the app has it: which attack file, its key, English label and level 1 multiplier. */
@@ -68,6 +74,8 @@ export interface CharacterLocalKeys {
   /** English name and details of each sequence entry and buff, for paragraph matching. */
   chainTexts?: Map<string, { name: string; details: string }>;
   buffTexts?: Map<string, { name: string; details: string }>;
+  /** The character's team buffs (src/buffs/index.ts), by key. */
+  teamBuffTexts?: Map<string, { name: string; details: string }>;
 }
 
 /** A description's paragraphs: the raw HTML of each, and its plain text for comparing. */
@@ -293,11 +301,26 @@ export function buildCharacterKitText(
     if (found) chains[key] = found;
   }
 
+  // Team buffs (PR 3e): by value against every description, one answer only.
+  const teamBuffs: NonNullable<CharacterKitText["teamBuffs"]> = {};
+  for (const [key, entry] of local.teamBuffTexts ?? []) {
+    const found = new Set(
+      pairs.map((pair) => matchToggleText(entry.details, pair.en, pair.other)).filter((text): text is string => !!text),
+    );
+    if (found.size !== 1) {
+      unmatched.push(`team buff ${key}`);
+      continue;
+    }
+    const name = teamBuffName(entry.name, en, other);
+    teamBuffs[key] = name ? { name, details: [...found][0]! } : { details: [...found][0]! };
+  }
+
   // Descriptions are rendered as HTML, like the English: drop any that could run script.
   for (const [group, entries] of [
     ["skill", skills],
     ["sequence", chains],
     ["buff", buffs],
+    ["team buff", teamBuffs],
   ] as const) {
     for (const [key, entry] of Object.entries(entries)) {
       const html = "description" in entry ? entry.description : entry.details;
@@ -319,7 +342,31 @@ export function buildCharacterKitText(
   if (Object.keys(attacks).length) text.attacks = attacks;
   if (Object.keys(chains).length) text.chains = chains;
   if (Object.keys(buffs).length) text.buffs = buffs;
+  if (Object.keys(teamBuffs).length) text.teamBuffs = teamBuffs;
   return { text, unmatched };
+}
+
+/**
+ * A team buff's name in the other language, when it names a skill or
+ * sequence node: "Outro: Silversnow" → "Outro: " + the outro's name there,
+ * "Sequence Node 6: X" likewise (the prefixes are the app's text, #784), or a
+ * skill's name on its own. Otherwise undefined (the English shows).
+ */
+export function teamBuffName(name: string, en: ApiCharacterDetail, other: ApiCharacterDetail): string | undefined {
+  const node = /^(Sequence Node (\d+):)\s*(.+)$/.exec(name);
+  if (node) {
+    const index = Number(node[2]);
+    const enNode = (en.ResonantChain ?? []).find((n) => n.GroupIndex === index);
+    const otherNode = (other.ResonantChain ?? []).find((n) => n.GroupIndex === index);
+    return enNode && otherNode?.NodeName?.trim() && sameText(enNode.NodeName, node[3]!) ? `${node[1]} ${cleanName(otherNode.NodeName)}` : undefined;
+  }
+  const prefixed = /^([A-Za-z ]+:)\s*(.+)$/.exec(name);
+  const prefix = prefixed ? `${prefixed[1]} ` : "";
+  const bare = prefixed ? prefixed[2]! : name;
+  const otherById = new Map((other.Skills as ApiSkillWithId[]).map((skill) => [skill.SkillId, skill]));
+  const skill = (en.Skills as ApiSkillWithId[]).find((s) => s.SkillName && sameText(s.SkillName, bare));
+  const match = skill?.SkillId !== undefined ? otherById.get(skill.SkillId) : undefined;
+  return match?.SkillName?.trim() ? `${prefix}${cleanName(match.SkillName)}` : undefined;
 }
 
 /**
@@ -624,11 +671,15 @@ export function fillSetTemplate(template: string, values: Record<string, string>
 export interface WeaponsText {
   weapons: Record<string, { description?: string; passiveName?: string }>;
   passives: Record<string, Record<string, string>>;
+  /** Team buff text (src/buffs/index.ts `allWeaponTeamBuffs`) by weapon key, then buff key (PR 3e). */
+  teamBuffs?: Record<string, Record<string, string>>;
 }
 
 /** `<lang>/sets.json`: set effect toggle text by passive key. */
 export interface SetsText {
   passives: Record<string, string>;
+  /** Set team buff text (src/buffs/index.ts `allEchoBuffs`) by buff key (PR 3e). */
+  teamBuffs?: Record<string, string>;
 }
 
 /** What the app has for one weapon, read from its file. */
@@ -637,6 +688,8 @@ export interface LocalWeaponText {
   description?: string;
   passiveName?: string;
   passives: Array<{ key: string; details: string }>;
+  /** Team buffs this weapon gives (PR 3e). */
+  teamBuffs?: Array<{ key: string; details: string }>;
 }
 
 /**
@@ -648,7 +701,12 @@ export function buildWeaponText(
   local: LocalWeaponText,
   en: { BgDescription?: string; ResonName?: string; Desc?: string },
   other: { BgDescription?: string; ResonName?: string; Desc?: string },
-): { weapon: { description?: string; passiveName?: string }; passives: Record<string, string>; unmatched: string[] } {
+): {
+  weapon: { description?: string; passiveName?: string };
+  passives: Record<string, string>;
+  teamBuffs: Record<string, string>;
+  unmatched: string[];
+} {
   const weapon: { description?: string; passiveName?: string } = {};
   if (local.description && en.BgDescription && other.BgDescription && flat(local.description) === flat(en.BgDescription)) {
     weapon.description = cleanName(other.BgDescription);
@@ -665,7 +723,13 @@ export function buildWeaponText(
     if (text && isSafeHtml(text)) passives[passive.key] = text;
     else unmatched.push(passive.key);
   }
-  return { weapon, passives, unmatched };
+  const teamBuffs: Record<string, string> = {};
+  for (const buff of local.teamBuffs ?? []) {
+    const text = enDesc && otherDesc ? matchToggleText(buff.details, enDesc, otherDesc) : null;
+    if (text && isSafeHtml(text)) teamBuffs[buff.key] = text;
+    else unmatched.push(`team buff ${buff.key}`);
+  }
+  return { weapon, passives, teamBuffs, unmatched };
 }
 
 /** One set bonus as the app has it ("Frosty Resolve 5 Set"): its full English text and its toggles. */
@@ -685,7 +749,8 @@ export function buildSetsText(
   locals: LocalSetBonus[],
   en: ApiEchoListItem[],
   other: ApiEchoListItem[],
-): { passives: Record<string, string>; unmatched: string[] } {
+  teamBuffs: LocalTeamBuff[] = [],
+): { passives: Record<string, string>; teamBuffs: Record<string, string>; unmatched: string[] } {
   const groups = (list: ApiEchoListItem[]) => {
     const byId = new Map<number, { Name: string; Fetters: ApiEchoFetter[] }>();
     for (const echo of list) {
@@ -699,6 +764,9 @@ export function buildSetsText(
   const otherGroups = groups(other);
   const passives: Record<string, string> = {};
   const unmatched: string[] = [];
+  // A set's team buff (src/buffs/index.ts, named after the set) is matched
+  // against each of that set's effects; it needs one answer.
+  const teamFound = new Map<string, Set<string>>(teamBuffs.map((buff) => [buff.key, new Set()]));
   for (const local of locals) {
     const label = /^(.+) (\d+) Set$/.exec(local.label);
     const groupId = label
@@ -715,8 +783,26 @@ export function buildSetsText(
       if (text && isSafeHtml(text)) passives[passive.key] = text;
       else unmatched.push(passive.key);
     }
+    for (const buff of teamBuffs) {
+      if (!label || !sameText(buff.name.replace(/\s*\(.*\)$/, ""), label[1]!)) continue;
+      const text = enText && otherText ? matchToggleText(buff.details, enText, otherText) : null;
+      if (text) teamFound.get(buff.key)!.add(text);
+    }
   }
-  return { passives, unmatched };
+  const teamTexts: Record<string, string> = {};
+  for (const [key, found] of teamFound) {
+    const text = found.size === 1 ? [...found][0]! : null;
+    if (text && isSafeHtml(text)) teamTexts[key] = text;
+    else unmatched.push(`team buff ${key}`);
+  }
+  return { passives, teamBuffs: teamTexts, unmatched };
+}
+
+/** A team buff from src/buffs/index.ts: its key, English name and text. */
+export interface LocalTeamBuff {
+  key: string;
+  name: string;
+  details: string;
 }
 
 export function weaponsTextFilePath(lang: ContentLanguage): string {
@@ -796,6 +882,8 @@ export interface LocalEchoText {
   details: string;
   /** Buffs whose `details` differ from the echo's (hand-written). */
   buffs: Array<{ key: string; details: string }>;
+  /** Its team buff's text (src/buffs/index.ts `allEchoBuffs`), if it gives one (PR 3e). */
+  teamBuff?: string;
 }
 
 /**
@@ -810,10 +898,10 @@ export function buildEchoText(
   local: LocalEchoText,
   en: ApiEchoDetail,
   other: ApiEchoDetail,
-): { text: { details?: string; buffs?: Record<string, string> }; unmatched: string[] } {
+): { text: { details?: string; buffs?: Record<string, string>; teamBuff?: string }; unmatched: string[] } {
   const enText = echoSkillText(en);
   const otherText = echoSkillText(other);
-  const text: { details?: string; buffs?: Record<string, string> } = {};
+  const text: { details?: string; buffs?: Record<string, string>; teamBuff?: string } = {};
   const unmatched: string[] = [];
   if (
     enText &&
@@ -832,11 +920,16 @@ export function buildEchoText(
     if (match && isSafeHtml(match)) (text.buffs ??= {})[buff.key] = match;
     else unmatched.push(`${local.key}: ${buff.key}`);
   }
+  if (local.teamBuff) {
+    const match = enText && otherText ? matchToggleText(local.teamBuff, enText, otherText) : null;
+    if (match && isSafeHtml(match)) text.teamBuff = match;
+    else unmatched.push(`${local.key} (team buff)`);
+  }
   return { text, unmatched };
 }
 
-/** `<lang>/echoes.json`: echo skill text and hand-written buff text by echo key. */
-export type EchoesText = Record<string, { details?: string; buffs?: Record<string, string> }>;
+/** `<lang>/echoes.json`: echo skill text, hand-written buff text and team buff text by echo key. */
+export type EchoesText = Record<string, { details?: string; buffs?: Record<string, string>; teamBuff?: string }>;
 
 export function echoesTextFilePath(lang: ContentLanguage): string {
   return path.join(CONTENT_TEXT_DIR, lang, "echoes.json");

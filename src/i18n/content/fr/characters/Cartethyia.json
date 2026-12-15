@@ -88,5 +88,15 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Sabre"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWindsDivineBlessing": {
+      "details": "<div>Les <span style=\"color:#c7ffed\";>Dégâts Aero</span> infligés par le membre actif de l'équipe autre que <span style=\"color:#ffd12f;\" class=\"font-bold\">Cartethyia</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurdelys</span> aux cibles affectées par les « Effets négatifs » sont intensifiés de 17,5 % pendant 20 secondes.</div>",
+      "name": "Outro Skill: Grâce du vent"
+    },
+    "SequenceNode4SacrificeMadeforSalvation": {
+      "details": "<div>Après qu'un membre de l'équipe a imposé l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de ravage havoc</span> », l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'explosion fusion</span> », l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> », l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Effet électromagnétique</span> », l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de givre glaçant</span> » ou l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'érosion aéronautique</span> » à une cible, le Bonus de dégâts de tous les attributs de tous les membres de l'équipe est augmenté de 20% pendant 20 secondes.</div>",
+      "name": "Sequence Node 4: La finale de la salvatrice"
+    }
   }
 }

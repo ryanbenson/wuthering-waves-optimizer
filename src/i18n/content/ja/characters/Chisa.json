@@ -106,5 +106,14 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・長刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6ThusHopeisRekindledwiththeRisingDawn": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">虚無の絞め痕・終焉</span>が付与された目標が受ける異常効果ダメージに、30%のダメージブーストを付与する。",
+      "name": "Sequence Node 6: 失われた希望と光を、今ここに"
+    },
+    "ThreadofBane": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">虚無の絞め痕</span>が付与された目標にダメージを与える時、目標の防御力を18%無視する。"
+    }
   }
 }

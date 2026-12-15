@@ -96,5 +96,22 @@
       "description": "<div>琳奈拥有为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·偏移】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>的能力。<br>琳奈拥有响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>的能力。<br>响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>：队伍中的角色对目标造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>伤害并使其进入<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>状态时，琳奈将施放<span style=\"color:#ffd12f;\" class=\"font-bold\">震谐响应·光谱解析</span>，同一目标每8秒仅可受到1次该伤害。<br>响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>：目标每有一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>效果，琳奈自身的每点谐度破坏增幅会使自身对该目标造成的最终伤害提升0.12%。琳奈在编队中时，目标的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>效果的层数上限增加1层。<br>此外，目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，琳奈可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏: 光谱解析"
     }
+  },
+  "teamBuffs": {
+    "LetsHittheRoad": {
+      "details": "下一个登场的角色全伤害加深15%，共鸣解放伤害加深25%，持续14秒，若切换至其他角色则该效果提前结束。",
+      "name": "Outro Skill: 有空一起兜风！"
+    },
+    "PrismaticOverblast": {
+      "details": "施放时使附近队伍中所有角色造成的伤害提升24%，持续30秒。",
+      "name": "爆炸喷涂"
+    },
+    "SequenceNode2IntoLightsVanishingPoint": {
+      "details": "施放延奏技能时，使下一个登场的角色全伤害加深25%，持续14秒，若切换至其他角色则该效果提前结束。",
+      "name": "Sequence Node 2: 驶向光彩交绘的彼方"
+    },
+    "TuneBreakBoost": {
+      "details": "施放时消耗3点<span style=\"color:#ffd12f;\" class=\"font-bold\">【本色】</span>，并使附近队伍中所有角色的谐度破坏增幅提升40点，持续30秒。"
+    }
   }
 }

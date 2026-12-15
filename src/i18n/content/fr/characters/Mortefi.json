@@ -70,5 +70,15 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Pistolets"
     }
+  },
+  "teamBuffs": {
+    "RageTransposition": {
+      "details": "<div>Les dégâts de l'Attaque lourde du prochain personnage qui entre dans le combat sont intensifiés de 38%. Cet effet dure 14 secondes.",
+      "name": "Outro: Transposition rageuse"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>Après avoir utilisé la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Finale violente</span>, l'ATQ des membres de l'Équipe augmente de 20% pendant 20 seconde.</div>",
+      "name": "Sequence Node 6: Rage sans parole"
+    }
   }
 }

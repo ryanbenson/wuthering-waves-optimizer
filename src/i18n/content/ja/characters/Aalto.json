@@ -73,5 +73,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・拳銃"
     }
+  },
+  "teamBuffs": {
+    "DissolvingMist": {
+      "details": "<div>次の登場キャラに23%の気動ダメージブーストを付与する。14秒間持続。",
+      "name": "霧解"
+    }
   }
 }

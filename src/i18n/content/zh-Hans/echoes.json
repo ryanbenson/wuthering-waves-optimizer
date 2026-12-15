@@ -237,7 +237,8 @@
     "details": "<span class=\"description\">使用声骸技能，召唤巡霄枪卫，攻击敌人造成六段<span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span>的气动伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
   },
   "Soulfrayer": {
-    "details": "<span class=\"description\">使用声骸技能，召唤绝息魄，对敌人造成三段<span class=\"param\">50.66%/60.79%/70.92%/81.05%/91.18%</span>的导电伤害。\n在此后<span class=\"param\">15</span>秒内，若自身施放延奏技能，使下一个变奏技能登场的角色导电伤害加成提升<span class=\"param\">12.00%</span>，持续<span class=\"param\">15</span>秒。\n技能冷却：<span class=\"param\">20</span>秒</span>"
+    "details": "<span class=\"description\">使用声骸技能，召唤绝息魄，对敌人造成三段<span class=\"param\">50.66%/60.79%/70.92%/81.05%/91.18%</span>的导电伤害。\n在此后<span class=\"param\">15</span>秒内，若自身施放延奏技能，使下一个变奏技能登场的角色导电伤害加成提升<span class=\"param\">12.00%</span>，持续<span class=\"param\">15</span>秒。\n技能冷却：<span class=\"param\">20</span>秒</span>",
+    "teamBuff": "在此后<span class=\"param\">15</span>秒内，若自身施放延奏技能，使下一个变奏技能登场的角色导电伤害加成提升<span class=\"param\">12.00%</span>，持续<span class=\"param\">15</span>秒。"
   },
   "SpacetrekExplorer": {
     "details": "<span class=\"description\">使用声骸技能，召唤探隧重机，使附近队伍中登场角色获得召唤者生命上限<span class=\"param\">10%</span>的护盾，持续<span class=\"param\">4</span>秒。\n技能冷却：<span class=\"param\">20</span>秒</span>"

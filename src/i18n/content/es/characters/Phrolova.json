@@ -87,5 +87,15 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Rectificador"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillUnfinishedPiece": {
+      "details": "<div>El personaje entrante tiene su Daño Destrucción amplificado en un 20% y el daño de Ataque cargado amplificado en un 25% durante 14 s o hasta cambiar de personaje.",
+      "name": "Outro Skill: Pieza inacabada"
+    },
+    "SequenceNode4ATorchIlluminatingthePath": {
+      "details": "<div>Al lanzar una <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de Eco</span>, la Bonif. de daño de todos los atributos del equipo aumenta un 20% durante 30 s.</div>",
+      "name": "Sequence Node 4: Una antorcha que ilumina el camino"
+    }
   }
 }

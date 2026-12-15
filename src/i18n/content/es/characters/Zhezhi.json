@@ -62,5 +62,14 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Rectificador"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWhitening": {
+      "details": "<div>El personaje entrante tiene su Daño Gelio amplificado en un 20% y el daño de la Habilidad de resonancia amplificado en un 25% durante 14 s o hasta que se cambie a otro personaje.</div>"
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Lienzo Viviente</span>, el ATQ de los personajes del equipo aumenta un 20% durante 30 s.</div>",
+      "name": "Sequence Node 4: Espectro del tono"
+    }
   }
 }

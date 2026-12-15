@@ -83,5 +83,19 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Rectificador"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillGiftofNature": {
+      "details": "<div>Cuando Verina lanza un Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Flores de estrella</span>, Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Flores de estrella</span>, Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Florecimiento arbóreo</span> o Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Florecer</span>, el ATQ de todos los miembros del grupo se incrementa en un 20% durante 20 s.</div>",
+      "name": "Inherent Skill: Regalo de la naturaleza"
+    },
+    "OutroSkillBlossom": {
+      "details": "<div>Restaura al personaje entrante del equipo un 19% del ATQ de Verina en PS cada segundo durante 6 s. Todo el daño de los aliados cercanos se amplifica un 15% durante 30 s.</div>",
+      "name": "Outro Skill: Florecer"
+    },
+    "SequenceNode4BlossomingEmbrace": {
+      "details": "<div>Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Flores de estrella</span>, Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Flores de estrella</span>, Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Florecimiento arbóreo</span> o Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Florecer</span> aumenta la Bonif. de Daño Espectro de todos los personajes del equipo en un 15% durante 24 s.</div>",
+      "name": "Sequence Node 4: Abrazo floreciente"
+    }
   }
 }

@@ -84,5 +84,25 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Amplificateur"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSelfGravitation": {
+      "details": "<div>Quand un personnage actif de l'équipe est à l'intérieur de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Sphère d'étoiles</span>, l'efficacité de récupérer l'Énergie résonatrice de Gardienne du littoral augmente de 10%. Si ce personnage est Nomade, son efficacité de récupérer l'Énergie résonatrice est augmentée de 10%.</div>",
+      "name": "Inherent Skill: Auto gravitation"
+    },
+    "OutroSkillBinaryButterfly": {
+      "details": "- Intensifie les dégâts de tous les membres de l'équipe de 15%.</div>",
+      "name": "Outro Skill: Papillon binaire"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "Dans la portée de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre libéré</span>, le dégât critique de tous les membres de l'équipe augmente : 0.1% de la Recharge résonante de Gardienne du littoral égale à 0.01% de dégât critique augmenté, jusqu'à 25%."
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div>L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre primaire</span> peut augmenter l'ATQ des membres de l'équipe à proximité de 40%.</div>",
+      "name": "Sequence Node 2: Dons et refus de la nuit"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "Le Taux critique de tous les membres dans la zone de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Astre sophistiqué</span> augmente : 0.2% de la Recharge résonante de Gardienne du littoral égale à 0.01% du Taux critique augmenté, jusqu'à 12.5%."
+    }
   }
 }

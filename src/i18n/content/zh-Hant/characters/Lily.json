@@ -88,5 +88,21 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·佩槍"
     }
+  },
+  "teamBuffs": {
+    "DreamAroma": {
+      "details": "持續期間，當隊伍中除莉莉以外的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>時，獲取1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【夢芳】</span>，莉莉登場時移除<span style=\"color:#ffd12f;\" class=\"font-bold\">搖籃的安魂語</span>。<span class=\"Title\">夢芳</span></span> 上限4層。每層提升隊伍中所有角色攻擊：莉莉自身共鳴效率大於190%時，每超過1%的共鳴效率計算為0.1%的攻擊提升，上限7%。"
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>隊伍中的角色全傷害加深25%，持續30秒。",
+      "name": "Outro Skill: 薰香綻放"
+    },
+    "SequenceNode2ListenARequiemFromTheDreamCradle": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【搖籃的安魂語】</span>持續期間，當隊伍中除莉莉以外的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>時，每層<span style=\"color:#ffd12f;\" class=\"font-bold\">【夢芳】</span>額外提升2%暴擊和6%暴擊傷害。",
+      "name": "Sequence Node 2: 聽啊，那夢搖籃頌唱的安魂曲"
+    },
+    "SilveredDreamATK": {
+      "details": "上限4層。每層提升隊伍中所有角色攻擊：莉莉自身共鳴效率大於190%時，每超過1%的共鳴效率計算為0.1%的攻擊提升，上限7%。"
+    }
   }
 }

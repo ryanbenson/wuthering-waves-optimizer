@@ -76,5 +76,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4RootsSetDeepInEternity": {
+      "details": "<div>Nach dem Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Wiedergeburt</span> erhöht sich der Standardangriffsschaden-Bonus für alle Teammitglieder um 25% für 30 Sekunden.</div>",
+      "name": "Sequence Node 4: Wurzeln verankern sich tief in der Ewigkeit"
+    }
   }
 }

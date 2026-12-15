@@ -86,5 +86,35 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Breitschwert"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillApplauseofVictory": {
+      "details": "Innerhalb von 35 s: Alle Teammitglieder ignorieren 3% Fusion-RES des Ziels. Für jeden Fusion-Resonator im Team, außer Lupa, erhöht sich dieser Effekt um 3%, maximal bis zu 9%.",
+      "name": "Inherent Skill: Applaus des Sieges"
+    },
+    "InherentSkillApplauseofVictoryFullFusionTeam": {
+      "details": "Wenn es 3 Fusion-Resonatoren im Team gibt, ignorieren sie zusätzlich 6% Fusion-RES.</div>"
+    },
+    "OutroSkillStandbyMeWarrior": {
+      "details": "<div>Der Fusion-SCH und der Standardangriffsschaden des als Nächste eingewechselten Resonators werden jeweils um 20% und 25% für 14 Sek. erhöht.",
+      "name": "Outro Skill: Steh bei mir, Krieger"
+    },
+    "PackHunt": {
+      "details": "Resonatoren mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Wildjagd</span> erhalten einen 6% ANG-Bonus und einen 10% Fusion-SCH-Bonus beim Angriff auf Gegner der Oberherren- oder Kalamitätsklasse."
+    },
+    "PackHuntFusionEnhanced": {
+      "details": "Wenn das aktive Teammitglied einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> ausführt, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Wildjagd</span> verstärkt und gewährt allen Teammitgliedern einen zusätzlichen 6% ANG-Bonus, maximal bis zu 18%."
+    },
+    "PackHuntFusionTeam": {
+      "details": "Wenn es 3 Fusion-Resonatoren im Team gibt, steigt der Fusion-Schaden-Bonus für Ziele der Oberherren- oder Kalamitätsklasse zusätzlich um 10%."
+    },
+    "SequenceNode2EveryGroundHerHuntingField": {
+      "details": "<div>Beim Ausführen der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruhm aus dem Feuer</span>, des <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriffs: Wolfskauen</span>, des <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriffs: Wolfskralle</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff: Feuerstoß</span> erhalten alle Resonatoren im Team 20% Fusion-Schaden-Bonus für 30 Sek., bis zu 2-fach stapelbar.</div>",
+      "name": "Sequence Node 2: Überall ist Jagdgebiet"
+    },
+    "SequenceNode3WolflameHowlsinHerWake": {
+      "details": "Angriffe aller Resonatoren im Team ignorieren 15% Fusion-Resistenz für 35 Sek.</div>",
+      "name": "Sequence Node 3: Wolfsflamme heult in ihrer Spur"
+    }
   }
 }

@@ -86,5 +86,15 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・増幅器"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">黙祷</span>効果：一定範囲内にいる目標に回折ダメージ耐性を10%ダウンさせる他、100%の<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>のダメージブーストが付与される。目標に付与されている<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>がダメージ発生後、次のダメージ発生周期が50%延長する。この効果は30秒間持続し、フィービーが<span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態に入ると消える。",
+      "name": "Outro Skill: 傾聴の心"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">チャミュエルの星</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">チャミュエルの星・回避反撃</span>が目標に命中時、目標の回折ダメージ耐性が10%ダウン、30秒間持続。",
+      "name": "Sequence Node 4: 羽ばたきの鐘を鳴らす時"
+    }
   }
 }

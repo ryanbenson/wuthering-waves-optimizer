@@ -58,5 +58,15 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·迅刀"
     }
+  },
+  "teamBuffs": {
+    "Duality": {
+      "details": "<div>下一位登場角色湮滅傷害加深23%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+      "name": "明晦"
+    },
+    "SequenceNode6BloodiedJade": {
+      "details": "<div>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">繚亂</span>時，隊伍中的角色的攻擊提升20%，持續20秒。",
+      "name": "Sequence Node 6: 緋染碧玉豈堪留"
+    }
   }
 }

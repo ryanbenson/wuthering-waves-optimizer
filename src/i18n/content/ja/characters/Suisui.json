@@ -85,5 +85,17 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・増幅器"
     }
+  },
+  "teamBuffs": {
+    "CarelessLandscape": {
+      "details": "<div>このスキルを発動すると、フィールド上に30秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">山河の水境</span>を展開する。<span style=\"color:#ffd12f;\" class=\"font-bold\">山河の水境</span>の持続期間中に穂穂が<span style=\"color:#ffd12f;\" class=\"font-bold\">終奏スキル・揺らめくさざ波</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">碧落の舞い</span>状態に入る。<span style=\"color:#ffd12f;\" class=\"font-bold\">山河の水境</span>の範囲内では、近くにいるチーム内全員が以下の効果を獲得： · 目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【斉爆効果】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【風蝕効果】</span>を付与した際、または対応する異常効果ダメージを与えた際、目標の対応する<span style=\"color:#ffd12f;\" class=\"font-bold\">【異常効果】</span>のスタック上限が+3、15秒間持続、この効果は重複発動不可。· 目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>を付与した際、または対応する異常効果ダメージを与えた際、目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁効果】</span>及び<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁バースト】</span>のスタック上限が+3、15秒間持続、この効果は重複発動不可。· 目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚滅効果】</span>のスタックを消費した際、自身が与える消滅ダメージは目標の防御力を6%、消滅耐性を12%無視する、30秒間持続、この効果は重複発動不可。"
+    },
+    "OutroSkillRipplingWaters": {
+      "details": "<div>チーム内キャラに25%の全ダメージブーストを付与、30秒間持続。",
+      "name": "Outro Skill: 揺らめくさざ波"
+    },
+    "OutroSkillRipplingWaters400FloralEpistle": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">【草花のリズム】</span>を400Pt以上消費した場合： · 今回の<span style=\"color:#ffd12f;\" class=\"font-bold\">碧落の舞い</span>状態の持続期間中、<span style=\"color:#ffd12f;\" class=\"font-bold\">山河の水境</span>範囲内にいる登場キャラは、<span style=\"color:#ffd12f;\" class=\"font-bold\">影を照らす重明</span>を所持している場合、次の値に応じて与ダメージがアップ：穂穂の共鳴効率が200%を上回る場合、超過分1%につき、与ダメージが0.2%アップ、最大12%。"
+    }
   }
 }

@@ -106,5 +106,28 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Rectificador"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSlowMotionEcho": {
+      "details": "· En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Eco</span>, la Bonif. de daño de Habilidad de Eco de los personajes del equipo aumenta un 25% durante 30 s."
+    },
+    "InherentSkillSlowMotionGlacioChafe": {
+      "details": "· En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Rozadura gélida</span>, la RES a Gelio de los objetivos dentro de un alcance determinado alrededor del personaje activo del equipo se reduce en un 8% durante 30 s."
+    },
+    "MontageEcho": {
+      "details": "En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Eco</span>, el personaje entrante tiene su daño de Habilidad de Eco amplificado en un 50% durante 14 s.",
+      "name": "Outro Skill: Montaje"
+    },
+    "MontageGlacioChafe": {
+      "details": "<div>En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Rozadura gélida</span>, el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rozadura gélida</span> que reciben los objetivos dentro de un alcance determinado alrededor del personaje activo del equipo se amplifica un 60% durante 30 s.",
+      "name": "Outro Skill: Montaje"
+    },
+    "SequenceNode2SlumberingMoonlightEcho": {
+      "details": "· En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Eco</span>, la Bonif. de daño de Habilidad de Eco de los personajes del equipo aumenta un 40%. Durante el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Reminiscencia</span>, estas mejoras permanecen activas y continúan durante 30 s tras salir de dicho estado.",
+      "name": "Sequence Node 2: Luz lunar adormecida"
+    },
+    "Zoom": {
+      "details": "Cada acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Zoom</span> aumenta el Daño CRIT del daño de Habilidad de Eco del personaje activo del equipo en un 10%."
+    }
   }
 }

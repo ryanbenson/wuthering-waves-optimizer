@@ -95,5 +95,18 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Brazales"
     }
+  },
+  "teamBuffs": {
+    "BlessingoftheWanLight": {
+      "details": "Cuando el personaje entrante obtiene un escudo, recibe 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de la luz tenue</span>. Este efecto puede activarse una vez cada 0.5 s. <span class=\"Title\">Bendición de la luz tenue</span></span> El personaje afectado tiene todo el daño amplificado en un 4% durante 10 s, acumulándose hasta 10 veces."
+    },
+    "OutroSkillFromGloomtoGleam": {
+      "details": "El personaje entrante tiene su daño de Ataque cargado amplificado en un 50% durante 14 s o hasta cambiar de personaje.",
+      "name": "Outro Skill: Del oscuro al claro"
+    },
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>Si un personaje del equipo tiene 10 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de la luz tenue</span>, todo su daño se amplifica un 40% adicional.</div>",
+      "name": "Sequence Node 2: Día y noche, eterno se llama"
+    }
   }
 }

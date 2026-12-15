@@ -88,5 +88,15 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 직검"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWindsDivineBlessing": {
+      "details": "<div>파티에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">「카르티시아」</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">「플뢰르 드 리스」</span> 외의 등장 캐릭터가 「이상 효과」를 보유한 목표에게 입히는 <span style=\"color:#c7ffed\";>기류 피해</span>가 17.5% 부스트되고 20초간 지속된다</div>",
+      "name": "Outro Skill: 폭풍에 실린 축복"
+    },
+    "SequenceNode4SacrificeMadeforSalvation": {
+      "details": "<div>파티 내 캐릭터가 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「암흑 효과」</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">「전자 효과」</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">「서리 효과」</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">「풍식 효과」</span> 추가 후, 파티 내 모든 캐릭터의 전체 속성 피해 보너스를 20% 증가시키고 20초간 지속된다</div>",
+      "name": "Sequence Node 4: 구원을 위한 희생"
+    }
   }
 }

@@ -85,5 +85,11 @@
       "description": "<div>Applique la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Basculement</span> après qu'une compétence de Qingxiao a infligé des dégâts. Cet effet ne peut se déclencher qu'une seule fois par cible à chaque utilisation de compétence.<br>- Qingxiao a la capacité de réagir à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span>.<br>Réaction à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> : Pour chaque cumul de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> qui affecte la cible, chaque point de Bonus de rupture de Qingxiao augmente ses dégâts totaux infligés de 0.12%. Si Qingxiao est dans l'équipe, la limite de cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> augmente de 1.<br>D'ailleurs, si la limite maximale des <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible est atteinte, Qingxiao peut l'attaquer avec l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>. Si l'état d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Illumination éphémère</span> n'est pas activé quand Qingxiao est au sol, appuyez brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> dans un certain délai après le lancement d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Lame à cordes III</span>.</div>",
       "name": "Interruption de tonalité: Dégainer et fendre"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereverTheRoadLeadsSideBySide": {
+      "details": "<div>Après qu'un membre de l'équipe a appliqué la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Basculement</span>, son ATQ augmente de 20% pendant 8 secondes.</div>",
+      "name": "Sequence Node 4: Où que la route mène, côte à côte"
+    }
   }
 }

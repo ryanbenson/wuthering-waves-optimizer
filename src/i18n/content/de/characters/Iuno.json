@@ -95,5 +95,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Armpanzerung"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillFromGloomtoGleam": {
+      "details": "Der als Nächstes eingewechselte Resonator erhält 50% Schwerer Angriff-SCH-Bonus für 14 Sek. Dieser Effekt endet vorzeitig, wenn er ausgewechselt wird.",
+      "name": "Outro Skill: Von Düsternis zu Glanz"
+    },
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>Erreicht <span style=\"color:#ffd12f;\" class=\"font-bold\">Segen des schwindenden Lichts</span> eines Resonators im Team 10 Stapel, verursacht er zusätzlich 40% mehr Schaden.</div>",
+      "name": "Sequence Node 2: Tag oder Nacht, es sei ewig"
+    }
   }
 }

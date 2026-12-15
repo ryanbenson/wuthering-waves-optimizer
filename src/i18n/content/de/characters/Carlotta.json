@@ -80,5 +80,10 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Pistolen"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WithOldRainaHymnofBitterWine": {
+      "details": "<div>Das Ausführen vom Schweren Angriff, Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Eindämmungstaktiken</span> oder Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Beinahe Vergessenheit</span> gewährt allen Teammitgliedern 25% Resonanzskill-SCH-Bonus für 30s.</div>"
+    }
   }
 }

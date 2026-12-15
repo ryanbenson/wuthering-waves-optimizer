@@ -70,5 +70,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・長刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4Prudence": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・謀定</span>または共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・後手</span>を発動すると、チーム内全員の重撃ダメージが25%アップ、30秒間持続。",
+      "name": "Sequence Node 4: 奇正"
+    }
   }
 }

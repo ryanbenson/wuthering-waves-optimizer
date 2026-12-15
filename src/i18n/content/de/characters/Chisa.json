@@ -98,5 +98,14 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Breitschwert"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6ThusHopeisRekindledwiththeRisingDawn": {
+      "details": "– Ziele mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Schlinge des Nichts: Endgültigkeit</span> erleiden <span style=\"color:#ffd12f;\" class=\"font-bold\">30%</span> mehr Schaden durch Abnorme Effekte.",
+      "name": "Sequence Node 6: So wird die Hoffnung mit dem Morgenlicht neu entfacht"
+    },
+    "ThreadofBane": {
+      "details": "Beim Verursachen von Schaden an einem von <span style=\"color:#ffd12f;\" class=\"font-bold\">Schlinge des Nichts</span> betroffenen Ziel ignorieren Angreifer 18% der VTD des Ziels.</span>"
+    }
   }
 }

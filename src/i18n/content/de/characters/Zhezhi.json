@@ -62,5 +62,14 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Gleichrichter"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWhitening": {
+      "details": "<div>Erhöht den Glacio-SCH des als Nächstes eingewechselten Resonators um 20% und den Resonanzskill-SCH um 25%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>"
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>Bei der Anwendung der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Lebende Leinwand</span>, erhöht sich der ANG der Resonatoren im Team um 20% für 30 Sek.</div>",
+      "name": "Sequence Node 4: Farbspektrum"
+    }
   }
 }

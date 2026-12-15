@@ -75,5 +75,15 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·迅刀"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>引爆【冰稜】或【冰川】後，隊伍中的角色攻擊提升10%，持續20秒，可疊加2層。",
+      "name": "Sequence Node 6: 曙色天光"
+    },
+    "Silversnow": {
+      "details": "<div>下一位登場角色普攻傷害加深38%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+      "name": "Outro: 凜絜"
+    }
   }
 }

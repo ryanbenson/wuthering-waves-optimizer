@@ -69,5 +69,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Espada"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Devastación</span> y la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Abismo amortiguante</span> reduce la RES a Destrucción del enemigo en 10% durante 20 s al acertar.</div>",
+      "name": "Sequence Node 4: Silencio aniquilado"
+    }
   }
 }

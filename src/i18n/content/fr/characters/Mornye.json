@@ -97,5 +97,21 @@
       "description": "<div>Mornye peut réagir à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Rupture d'accord - Interférence</span> et à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span>.<br>Dans le cas de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rupture d'accord - Interférence</span> : Lorsqu'un membre de l'équipe inflige des dégâts d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> à une cible et lui applique l'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rupture d'accord - Interférence</span>, Mornye lancera la <span style=\"color:#ffd12f;\" class=\"font-bold\">Réaction de rupture - Flux particulaire</span>. Ces dégâts peuvent être infligés à une cible une fois toutes les 8 secondes.<br>Dans le cas de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> : Chaque cumul de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> augmente les dégâts totaux infligés par Mornye. Chaque point de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bonus de rupture</span> augmente ses dégâts totaux de 0.12%. Si Mornye est dans l'équipe, les cumuls max de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> de la cible sont augmentés de 1.<br>D'ailleurs, si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent leur maximum, Mornye peut l'attaquer avec l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>.</div>",
       "name": "Interruption de tonalité: Découplage"
     }
+  },
+  "teamBuffs": {
+    "HighSyntonyField": {
+      "details": "- Le <span style=\"color:#ffd12f;\" class=\"font-bold\">Champ d'hypersyntonie</span> dure 25 secondes. - La DEF de tous les membres à portée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Champ d'hypersyntonie</span> est augmentée de 20%."
+    },
+    "InterferedMarker": {
+      "details": "Si la Recharge résonante de Mornye dépasse 100%, 1% de Recharge résonante dépassée devient 0.25% de dégâts augmentés, jusqu'à un maximum de 40%.</span>"
+    },
+    "Recursion": {
+      "details": "<div>Tous les dégâts des membres de l'équipe sont intensifiés de 25% pendant 30 secondes.</div>",
+      "name": "Outro Skill: Récursivité"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "<div>Les dégâts critiques infligés par tous les membres de l'équipe à proximité à la cible affectée par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Marqueur d'interférence</span> sont augmentés : Si la Recharge résonante de Mornye dépasse 100%, 1% de Recharge résonante dépassée devient 0.2% de dégâts critiques augmentés, jusqu'à un maximum de 32%.",
+      "name": "Sequence Node 2: Étoile du matin de l'entropie"
+    }
   }
 }

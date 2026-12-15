@@ -109,5 +109,14 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Amplificateur"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillGleaningSimpleJoysUnison": {
+      "details": "La <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro - Forme de réponse</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro - Forme d'illumination</span> et l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde - Forme de réponse : Gardienne des domaines</span> appliquent 1 cumuls de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet électromagnétique</span>. <span class=\"Title\">Unisson</span></span> Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Unisson</span>, si le membre actif est changé quand Hsin a l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Unisson</span>, le prochain membre actif lance sa Compétence d'Intro, Hsin lance sa Compétence d'Outro et son effet d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Unisson</span> se termine. Si l'énergie concertante de Hsin est pleine quand elle a l'effet d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Unisson</span>, seul l'effet d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Unisson</span> sera annulé. <span class=\"Title\">Répondre à l'Unisson</span></span> Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Unisson</span>, si le membre actif de l'équipe a l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Unisson</span> et que Hsin devient le membre actif, elle <span style=\"color:#ffd12f;\" class=\"font-bold\">répond à l'Unisson</span> lorsqu'elle lance la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span>. Les membres de l'équipe obtiennent 1 cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Faveur de l'Unisson</span> qui durent 30 secondes. Hsin peut accorder jusqu'à 1 cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Faveur de l'Unisson</span>.",
+      "name": "Inherent Skill: Cueillir les joies simples"
+    },
+    "OutroSkillHerselfaThousandLanternsElectroFlare": {
+      "details": "- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Électromagnétique</span>, les Dégâts Electro des autres membres de l'équipe sont intensifiés de 20% pendant 20 secondes."
+    }
   }
 }

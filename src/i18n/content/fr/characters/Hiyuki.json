@@ -90,5 +90,15 @@
       "description": "<div>Maximisez les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>.</span><br><br>Pendant <span style=\"color:#ffd12f;\" class=\"font-bold\">le Soi présent</span>, lancez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>, puis appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> ou maintenez-la dans un certain délai après le lancement de cette compétence pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Le soi présent III</span>.<br>Pendant <span style=\"color:#ffd12f;\" class=\"font-bold\">le Soi prédestiné</span>, lancez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>, puis appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> dans un certain délai après le lancement de cette compétence pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Le soi prédestiné III</span>.</div>",
       "name": "Interruption de tonalité - Sabre"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillSnowlightBlessing": {
+      "details": "<div>Intensifie les Dégâts Glacio infligés par les membres de l'équipe à proximité autres que Hiyuki aux cibles affectées par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de givre glaçant</span> de 20% pendant 20 secondes.</div>",
+      "name": "Outro Skill: Bénédiction de la lueur neigeuse"
+    },
+    "SequenceNode4LikeReedsonTides": {
+      "details": "<div>Lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice - Le soi présent</span>, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Fléau de givre : Jade tranchant</span> ou le <span style=\"color:#ffd12f;\" class=\"font-bold\">Fléau de givre : Chute de pétales</span> est lancée, les dégâts infligés par tous les membres de l'équipe à proximité augmentent de 20% pendant 30 secondes.</span> Chaque fois que le <span style=\"color:#ffd12f;\" class=\"font-bold\">Fléau de givre : Jade tranchant</span> ou le <span style=\"color:#ffd12f;\" class=\"font-bold\">Fléau de givre : Chute de pétales</span> est lancé, Hiyuki récupère des PV équivalents à 18% de ses PV max.</div>",
+      "name": "Sequence Node 4: Comme des roseaux sur les marées"
+    }
   }
 }

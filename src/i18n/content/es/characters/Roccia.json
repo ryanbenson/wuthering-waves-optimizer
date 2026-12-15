@@ -68,5 +68,26 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Brazales"
     }
+  },
+  "teamBuffs": {
+    "CommediaImprovvisoATK": {
+      "details": "Por cada 0.1% de Prob. CRIT de Roccia que exceda el 50%, esta habilidad aumenta el ATQ de todo el equipo en 1 durante 30 s, con un máximo acumulable de 200.</div>",
+      "name": "¡Comedia improvisada!"
+    },
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "· Al activarla, atrae a los objetivos cercanos hacia su centro e inflige 100 de <span style=\"color:#fcc4db;\">Daño Destrucción</span>. Esta habilidad se considera una Habilidad de Eco que inflige daño de Utilidad. · Permanece activa durante 14 s.",
+      "name": "Inherent Skill: Caja de gravedad infinita"
+    },
+    "OutroSkillApplausePlease": {
+      "details": "<div>El personaje entrante tiene su Daño Destrucción amplificado en un 20% y el daño de Ataque básico amplificado en un 25% durante 14 s o hasta cambiar de personaje.</div>"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>Al usar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasía real</span>, la Bonif. de Daño Destrucción de todo el equipo aumenta un 10% durante 30 s, acumulándose hasta 3 vez.",
+      "name": "Sequence Node 2: Cuando brilla la Luceanita"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavocMaxed": {
+      "details": "Al alcanzar el máximo de acumulaciones, esta bonificación aumenta un 10% durante 30 s.</div>",
+      "name": "Sequence Node 2: Cuando brilla la Luceanita"
+    }
   }
 }

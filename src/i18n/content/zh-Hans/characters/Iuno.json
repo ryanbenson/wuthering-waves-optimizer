@@ -95,5 +95,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·臂铠"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>队伍中的角色的<span style=\"color:#ffd12f;\" class=\"font-bold\">苍白死光的祝颂</span>叠加至10层时，其额外获得40%全伤害加深。",
+      "name": "Sequence Node 2: 昼或夜，且以它为永恒"
+    }
   }
 }

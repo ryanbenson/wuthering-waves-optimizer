@@ -62,5 +62,15 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・迅刀"
     }
+  },
+  "teamBuffs": {
+    "Duality": {
+      "details": "<div>次の登場キャラに23%の消滅ダメージブーストを付与する。14秒間持続。",
+      "name": "晦冥"
+    },
+    "SequenceNode6BloodiedJade": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">繚乱</span>を行うと、チーム内全員の攻撃力が20%アップ、20秒間持続。",
+      "name": "Sequence Node 6: 赤く染められた玉"
+    }
   }
 }

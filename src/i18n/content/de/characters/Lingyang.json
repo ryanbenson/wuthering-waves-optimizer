@@ -68,5 +68,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Armpanzerung"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>Outro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Frostige Zeichen</span> erhöht den Glacio-SCH-Bonus aller Teammitglieder um 20% für 30s.</div>",
+      "name": "Sequence Node 4: Ein Sprung, drei Schreie, die Götter verneigen sich"
+    }
   }
 }

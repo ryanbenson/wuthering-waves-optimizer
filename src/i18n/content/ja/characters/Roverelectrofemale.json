@@ -93,5 +93,14 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">不協和値</span>が満タン時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。</div>",
       "name": "協和破壊・迅刀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillRumblingThunders": {
+      "details": "<div>次に登場するキャラは、20秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">電髄</span>を獲得する。他のキャラに切り替えると、<span style=\"color:#ffd12f;\" class=\"font-bold\">電髄</span>は消える。<span style=\"color:#ffd12f;\" class=\"font-bold\">電髄</span>を所持しているキャラは、異常効果を付与した時に<span style=\"color:#ffd12f;\" class=\"font-bold\">電髄</span>を消費し、25%の全ダメージブーストを獲得、14秒間持続。",
+      "name": "Outro Skill: 雷鳴万鈞"
+    },
+    "Overshock": {
+      "details": "その後、<span style=\"color:#ffd12f;\" class=\"font-bold\">【電涌】</span>をすべて消費し、チーム内キャラの攻撃力が10%アップ、20秒間持続。"
+    }
   }
 }

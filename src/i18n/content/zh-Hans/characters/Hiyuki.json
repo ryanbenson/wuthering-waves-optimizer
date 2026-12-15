@@ -90,5 +90,15 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">常世身</span>期间，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>后在一定时间内短按或按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·常世身第3段</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">预求身</span>期间，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>后在一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·预求身第3段</span>。</div>",
       "name": "谐度破坏·迅刀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillSnowlightBlessing": {
+      "details": "<div>附近队伍中除绯雪以外的角色对拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>的敌人造成的冷凝伤害加深20%，持续20秒。",
+      "name": "Outro Skill: 挽雪照身"
+    },
+    "SequenceNode4LikeReedsonTides": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·常世身</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">霜罚·白玉切</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">霜罚·落华</span>时，使附近队伍中所有角色造成的伤害提升20%，持续30秒。每次施放<span style=\"color:#ffd12f;\" class=\"font-bold\">霜罚·白玉切</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">霜罚·落华</span>时，回复自身生命上限18%的生命值。",
+      "name": "Sequence Node 4: 有如苇草浮沉"
+    }
   }
 }

@@ -65,5 +65,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Breitschwert"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>Während der Wirkungsdauer des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Schild</span> erhöht sich die VTD um 15%.</div>",
+      "name": "Inherent Skill: Standhafte Verteidigung"
+    },
+    "IronWill": {
+      "details": "<div>Erhöht den Resonanzskill-SCH des als Nächstes eingewechselten Resonators um 38%. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Eiserner Wille"
+    }
   }
 }

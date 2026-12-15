@@ -90,5 +90,15 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Mandoble"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBattlesongoftheUnyielding": {
+      "details": "<div>El personaje entrante obtiene los siguientes efectos durante 14 s o hasta cambiar de personaje: · Todo el daño se amplifica un 15%.",
+      "name": "Outro Skill: Canción de batalla"
+    },
+    "SequenceNode4AscentinSunandGlory": {
+      "details": "<div>Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Paso del brillo dorado</span>, el ATQ de los personajes del equipo aumenta un 20% durante 30 s.</div>",
+      "name": "Sequence Node 4: Alzada en sol y gloria"
+    }
   }
 }

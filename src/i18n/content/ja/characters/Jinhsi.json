@@ -79,5 +79,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・長刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>今汐が共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">邪を潰す歳月の重さ</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">天幕を突き破る驚龍</span>を発動時、近くにいるチーム内全員の全属性ダメージが20%アップ、20秒間持続。",
+      "name": "Sequence Node 4: 蒼生を守る決意"
+    }
   }
 }

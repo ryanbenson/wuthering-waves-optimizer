@@ -72,5 +72,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Armpanzerung"
     }
+  },
+  "teamBuffs": {
+    "Transcendence": {
+      "details": "<div>Der als Nächstes eingewechselte Resonator erhält eine 38% Resonanzbefreiungs-Schadensverstärkung. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Transzendenz"
+    }
   }
 }

@@ -79,5 +79,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·長刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>今汐施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">移歲誅邪</span>或共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">驚龍破空</span>時，附近隊伍中所有角色全屬性傷害加成提升20%，持續20秒。",
+      "name": "Sequence Node 4: 自甘佑凡塵"
+    }
   }
 }

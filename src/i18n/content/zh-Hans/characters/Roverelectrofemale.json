@@ -93,5 +93,14 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">偏谐值</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·迅刀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillRumblingThunders": {
+      "details": "<div>下一位登场角色获得<span style=\"color:#ffd12f;\" class=\"font-bold\">电髓</span>，持续20秒，切换至其他角色时，移除<span style=\"color:#ffd12f;\" class=\"font-bold\">电髓</span>；持有<span style=\"color:#ffd12f;\" class=\"font-bold\">电髓</span>的角色附加异常效应后，消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">电髓</span>并获得全伤害加深25%，持续14秒，切换至其他角色时，该效果提前结束。",
+      "name": "Outro Skill: 殷殷其雷"
+    },
+    "Overshock": {
+      "details": "短按施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">超负荷</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，随后清空<span style=\"color:#ffd12f;\" class=\"font-bold\">【电涌】</span>并使队伍中的角色获得10%攻击加成，持续20秒。"
+    }
   }
 }

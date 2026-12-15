@@ -88,5 +88,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Pistolen"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>Resonatoren im Team erhalten für 30 Sek. eine Verstärkung aller Schadenstypen von 25%.</div>",
+      "name": "Outro Skill: Aufblühender Duft"
+    },
+    "SequenceNode2ListenARequiemFromTheDreamCradle": {
+      "details": "<div>Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Wiegenlied der Träumerei</span> aktiv ist, erhöht jeder Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Traumduft</span> beim Einsatz eines <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skills</span> durch einen anderen Resonator im Team zusätzlich die Krit. Rate um 2% und den Krit. SCH um 6%.</div>",
+      "name": "Sequence Node 2: Hör nur, das Requiem aus der Wiege der Träume"
+    }
   }
 }

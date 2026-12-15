@@ -65,5 +65,15 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Mandoble"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>Durante la duración de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudo Rocafirme</span>, la DEF del Personaje aumenta en un 15%.</div>",
+      "name": "Inherent Skill: Protección firme"
+    },
+    "IronWill": {
+      "details": "<div>El personaje entrante tiene el daño de su Habilidad de resonancia amplificado en un 38% durante 14 s o hasta que se cambie.</div>",
+      "name": "Mil de peso"
+    }
   }
 }

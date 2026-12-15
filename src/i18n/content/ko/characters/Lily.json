@@ -88,5 +88,17 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 권총"
     }
+  },
+  "teamBuffs": {
+    "DreamAroma": {
+      "details": "스택 최대치는 4스택이다. 1스택 당 파티 내 모든 캐릭터의 공격력을 증가시킨다. 릴리 자신의 공명 효율이 190%를 초과할 경우, 초과한 공명 효율 1% 당 공격력을 0.1% 증가시키고, 최대 7%까지 증가시킨다."
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>파티 내 캐릭터의 전체 피해가 25% 부스트되고, 30초간 지속된다</div>",
+      "name": "Outro Skill: 향이여, 피어나라"
+    },
+    "SilveredDreamATK": {
+      "details": "릴리 자신의 공명 효율이 190%를 초과할 경우, 초과한 공명 효율 1% 당 공격력을 0.1% 증가시키고, 최대 7%까지 증가시키며, 최대 4스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「합일 버프」</span>에 적용된다."
+    }
   }
 }

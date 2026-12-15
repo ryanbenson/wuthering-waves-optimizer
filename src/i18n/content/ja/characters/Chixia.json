@@ -75,5 +75,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・拳銃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6EasterEggPerformance": {
+      "details": "</span>発動後、チーム内全員の通常攻撃ダメージが25%アップ、持続時間15秒。",
+      "name": "Sequence Node 6: 大詰めのおまけ"
+    }
   }
 }

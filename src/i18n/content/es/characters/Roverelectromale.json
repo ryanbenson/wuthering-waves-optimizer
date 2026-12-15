@@ -93,5 +93,14 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Espada"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillRumblingThunders": {
+      "details": "<div>El personaje entrante obtiene el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo eléctrico</span>, que finaliza tras 20 s o al cambiar de personaje. Tras aplicar Efectos Negativos, el personaje con <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo eléctrico</span> agota el <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo eléctrico</span> y todo el daño que inflige se amplifica un 25% durante 14 s o hasta cambiar de personaje.",
+      "name": "Outro Skill: Truenos retumbantes"
+    },
+    "Overshock": {
+      "details": "A continuación, agota la <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrecarga eléctrica</span> y otorga un 10% de Bonif. de ATQ a todos los personajes del equipo durante 20 s."
+    }
   }
 }

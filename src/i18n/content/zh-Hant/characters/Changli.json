@@ -81,5 +81,15 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·迅刀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillStrategyofDuality": {
+      "details": "<div>下一位登場角色熱熔傷害加深20%，共鳴解放傷害加深25%，效果持續10秒，若切換至其他角色則該效果提前結束。",
+      "name": "Outro Skill: 奇正相生"
+    },
+    "SequenceNode4PolishedWords": {
+      "details": "<div>施放變奏技能後，隊伍中的角色攻擊提升20%，持續30秒。",
+      "name": "Sequence Node 4: 飾我所言"
+    }
   }
 }

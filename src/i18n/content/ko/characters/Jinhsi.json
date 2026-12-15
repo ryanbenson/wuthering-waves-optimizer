@@ -79,5 +79,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 대검"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>금희가 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">만물의 정화</span> 또는 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 용</span> 발동 시, 근처에 있는 파티 내 모든 캐릭터의 전체 속성 피해 보너스가 20% 증가하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 4: 인간 세상의 수호자"
+    }
   }
 }

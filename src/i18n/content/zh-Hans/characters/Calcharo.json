@@ -71,5 +71,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·长刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>施放延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">掠影奇袭</span>时，队伍中的角色导电伤害加成提升20%，持续30秒。",
+      "name": "Sequence Node 4: 集群威胁"
+    }
   }
 }

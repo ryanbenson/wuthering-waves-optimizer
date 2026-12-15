@@ -95,5 +95,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 권갑"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>파티 내 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">창백한 달빛의 축복</span>이 10스택까지 중첩 시, 해당 캐릭터의 전체 피해가 추가로 40% 부스트된다</div>",
+      "name": "Sequence Node 2: 밤이든 낮이든, 나는 그 자체로 영원히 변함없이"
+    }
   }
 }

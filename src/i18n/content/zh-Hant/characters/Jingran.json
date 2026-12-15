@@ -89,5 +89,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。<br>若景燃處於<span style=\"color:#ffd12f;\" class=\"font-bold\">負陰狀態</span>，施放該技能後的一定時間內，按下<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·攝召第2段</span>。<br>若景燃處於<span style=\"color:#ffd12f;\" class=\"font-bold\">抱陽狀態</span>，施放該技能後的一定時間內，按下<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·滅煞第2段</span>。</div>",
       "name": "諧度破壞·長刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereRealityMeetsIllusionWhereLivingMeetDead": {
+      "details": "<div>隊伍中的角色獲得護盾時，使隊伍中的角色全屬性傷害加成提升20%，持續30秒。",
+      "name": "Sequence Node 4: 虛實莫辨，人鬼無間"
+    }
   }
 }

@@ -81,5 +81,15 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Espada"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillStrategyofDuality": {
+      "details": "<div>El personaje entrante tiene su Daño Fusión amplificado en un 20% y el daño de Liberación de resonancia amplificado en un 25% durante 10 s o hasta cambiar de personaje.</div>",
+      "name": "Outro Skill: Estrategia de dualidad"
+    },
+    "SequenceNode4PolishedWords": {
+      "details": "<div>Después de lanzar la Habilidad Intro, el ATQ de todos los personajes del equipo se incrementa en un 20% durante 30 s.</div>",
+      "name": "Sequence Node 4: Palabras pulidas"
+    }
   }
 }

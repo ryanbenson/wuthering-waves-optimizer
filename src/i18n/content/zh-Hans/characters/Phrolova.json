@@ -87,5 +87,15 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·音感仪"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillUnfinishedPiece": {
+      "details": "<div>下一位登场角色湮灭伤害加深20%，重击伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+      "name": "Outro Skill: 未完成的曲目"
+    },
+    "SequenceNode4ATorchIlluminatingthePath": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">声骸技能</span>时，队伍中的角色全属性伤害加成提升20%，持续30秒。",
+      "name": "Sequence Node 4: 火炬，新径启行的引导"
+    }
   }
 }

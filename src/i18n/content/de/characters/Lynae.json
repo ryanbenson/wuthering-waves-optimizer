@@ -96,5 +96,22 @@
       "description": "<div>Lynae kann bei Zielen <span style=\"color:#ffd12f;\" class=\"font-bold\">Klangriss: Verschiebung</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Verschiebung</span> verursachen.  <br>Lynae kann auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klangriss: Störung</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> reagieren.<br>Reaktion auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klangriss: Störung</span>: Wenn Resonatoren im Team einem Ziel <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span>-SCH zufügt und es mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Klangriss: Störung</span> belegt, führt Lynae <span style=\"color:#ffd12f;\" class=\"font-bold\">Klangriss-Reaktion: Spektralanalyse</span> aus; jedes Ziel erleidet dadurch alle 8 Sek. einmal Schaden.  <br>Reaktion auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span>: Für jeden Stapel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> auf dem Ziel erhöht jeder Punkt von Lynaes Harmoniebruch-Verstärkung ihren finalen Schaden gegen dieses Ziel um 0.12%. Befindet sich Lynae im Team, steigt das Stapellimit von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> beim Ziel um 1.<br>Erreicht das Ziel die maximale Anzahl an <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkten</span>, kann Lynae <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf das Ziel anwenden.</div>",
       "name": "Harmoniebruch: Spektralanalyse"
     }
+  },
+  "teamBuffs": {
+    "LetsHittheRoad": {
+      "details": "Der als Nächstes eingewechselte Resonator erhält für 14 s eine Schadensverstärkung von 15% auf alle Schadensarten sowie eine Verstärkung von 25% auf den Schaden der Resonanzbefreiung.",
+      "name": "Outro Skill: Ab auf die Piste!"
+    },
+    "PrismaticOverblast": {
+      "details": "Der Einsatz des Skills erhöht den Schaden aller Teammitglieder in der Nähe für 30 s um 24%.",
+      "name": "Prismatischer Farbrausch"
+    },
+    "SequenceNode2IntoLightsVanishingPoint": {
+      "details": "Beim Ausführen des Outro-Skills erhält der als Nächstes eingewechselte Resonator eine Schadensverstärkung für alle Schadensarten von 25%. Dieser Effekt hält 14 s lang an oder bis der Resonator ausgewechselt wird.</div>",
+      "name": "Sequence Node 2: Bis zum Fluchtpunkt des Lichts"
+    },
+    "TuneBreakBoost": {
+      "details": "Der Einsatz von Standardangriff: Visueller Impact verbraucht 3 Pkt. <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahre Farbe</span> und erhöht den Harmoniebruch-Schadensbonus aller Teammitglieder in der Nähe für 30 s um 40 Punkte."
+    }
   }
 }

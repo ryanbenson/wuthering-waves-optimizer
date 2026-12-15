@@ -103,5 +103,19 @@
       "description": "<div>Sind die <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span> eines Ziels voll, kann Rebecca bei ihm <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auslösen.</span><br><br>Rebecca kann Ziele mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Verschiebung</span> belegen und auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Störung</span> reagieren.<br>Reaktion auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Störung</span>: Wenn ein Resonator im Team einem Ziel <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span>-SCH zufügt und es mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Störung</span> belegt, löst Rebecca den Effekt <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack-Reaktion: Überhitzung</span> aus. Dasselbe Ziel kann nur 1-mal alle 8 Sek. Schaden durch diesen Skill erleiden.</div>",
       "name": "Harmoniebruch: Hack: Überhitzung"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "Wenn ein Resonator im Team <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Verschiebung</span> verursacht, erhöht sich die Harmoniebruch-Verstärkung 30 Sek. lang um 30 Pkt.</div>"
+    },
+    "PreemChoomAmplify": {
+      "details": "Der als Nächstes eingewechselte Resonator erhält <span style=\"color:#ffd12f;\" class=\"font-bold\">Bindungen der Edgerunner</span>, wodurch sein Schaden aller Typen 14 Sek. lang um 15% verstärkt wird."
+    },
+    "PreemChoomHeavyAmplify": {
+      "details": "Resonatoren mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Bindungen der Edgerunner</span> erhalten alle 0.2 Sek. 1 Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Überlimit</span>; jeder Stapel erhöht die <span style=\"color:#ffd12f;\" class=\"font-bold\">Schadensverstärkung für Schwere Angriffe</span> um 0.5%, bis zu 35%."
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "Wenn Resonatoren im Team Ziele mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Hack – Verschiebung</span> belegen, wird ihr Schaden aller Schadenstypen 30 Sek. lang um 15% verstärkt."
+    }
   }
 }

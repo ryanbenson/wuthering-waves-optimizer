@@ -89,5 +89,11 @@
       "description": "<div>Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkt</span> des Ziels voll ist, kann <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf das Ziel gewirkt werden.<br>Befindet sich Jingran im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Yin-Träger</span>, {Cus:Ipt,Touch=tippe PC=drücke Gamepad=drücke} innerhalb kurzer Zeit nach dem Ausführen dieses Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Seelenzehrung Phase 2</span> auszuführen.<br>Befindet sich Jingran im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Yang-Quell</span>, {Cus:Ipt,Touch=tippe PC=drücke Gamepad=drücke} innerhalb kurzer Zeit nach dem Ausführen dieses Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Dämonenbann Phase 2</span> auszuführen.</div>",
       "name": "Harmoniebruch: Breitschwert"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereRealityMeetsIllusionWhereLivingMeetDead": {
+      "details": "<div>Wenn ein Resonator im Team einen Schild erhält, wird der Bonus auf Schaden aller Schadenstypen für alle Resonatoren im Team um 20% erhöht. Dauer: 30 Sek.</div>",
+      "name": "Sequence Node 4: Wo Wirklichkeit und Trug verschwimmen, wo Lebende und Tote einander begegnen"
+    }
   }
 }

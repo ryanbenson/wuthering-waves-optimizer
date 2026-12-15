@@ -109,5 +109,14 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Rectificador"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillGleaningSimpleJoysUnison": {
+      "details": "La <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro: Forma de respuesta</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro: Forma iluminadora</span> o el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Forma de respuesta: Protectora del dominio</span> aplica 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamarada eléctrica</span> a los objetivos golpeados. <span class=\"Title\">Unísono</span></span> En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Unísono</span> con <span style=\"color:#ffd12f;\" class=\"font-bold\">Unísono</span>, al cambiar de personaje, el personaje entrante lanza la Habilidad Intro y Hsin lanza la Habilidad Outro y elimina su <span style=\"color:#ffd12f;\" class=\"font-bold\">Unísono</span>. Cuando la Energía de Concierto de Hsin alcanza el valor máximo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Unísono</span>, Hsin solo elimina <span style=\"color:#ffd12f;\" class=\"font-bold\">Unísono</span> sin consumir Energía de Concierto. <span class=\"Title\">Respuesta a Unísono</span></span> En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Unísono</span>, cuando el personaje activo del equipo posee <span style=\"color:#ffd12f;\" class=\"font-bold\">Unísono</span> y cambias de personaje a Hsin, Hsin lanza la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span> y activa <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta a Unísono</span>: los personajes del equipo obtienen 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de Unísono</span> durante 30 s. De esta manera, Hsin solo puede otorgar 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de Unísono</span> como máximo.",
+      "name": "Inherent Skill: Cosechar pequeñas alegrías"
+    },
+    "OutroSkillHerselfaThousandLanternsElectroFlare": {
+      "details": "· En <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo Resonancia: Llamarada eléctrica</span>, el Daño Electro de los personajes del equipo, excepto Hsin, se amplifica un 20% durante 20 s."
+    }
   }
 }

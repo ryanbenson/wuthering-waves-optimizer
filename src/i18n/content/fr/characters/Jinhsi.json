@@ -79,5 +79,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Epée"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>Lors du lancement de la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Épuration illuminante</span> » ou de la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Epiphanie lumineuse</span> », tous les membres de l'équipe à proximité gagnent un bonus de dégâts de tous les attributs de 20%. Cet effet dure 20 secondes.</div>",
+      "name": "Sequence Node 4: Grâce bienveillante"
+    }
   }
 }

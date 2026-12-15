@@ -83,5 +83,15 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・長刃"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillEscorting": {
+      "details": "<div>次の登場キャラに38%の共鳴スキルダメージブーストが付与される、10秒間持続。",
+      "name": "Outro Skill: 護送"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">キュキュ配達</span>発動時、チーム内全員の攻撃力が20%アップ、20秒間持続。",
+      "name": "Sequence Node 6: 高評価お願いしますね"
+    }
   }
 }

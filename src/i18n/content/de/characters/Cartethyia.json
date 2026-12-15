@@ -85,5 +85,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWindsDivineBlessing": {
+      "details": "<div>Der aktive Resonator (außer <span style=\"color:#ffd12f;\" class=\"font-bold\">Cartethyia</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurdelys</span>) fügt Zielen, die unter Abnormalen Effekten stehen, 17,5 % mehr <span style=\"color:#c7ffed\";>Aero-SCH</span> zu. Dauer: 20 s</div>",
+      "name": "Outro Skill: Göttlicher Segen des Windes"
+    },
+    "SequenceNode4SacrificeMadeforSalvation": {
+      "details": "<div>Nachdem ein Resonator im Team dem Ziel <span style=\"color:#ffd12f;\" class=\"font-bold\">Chaosfluch-Effekt</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Fusionsausbruch-Effekt</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektroflamme-Effekt</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Glacio-Reibung-Effekt</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Aeroerosions-Effekt</span> zugefügt hat, erhalten alle Team-Resonatoren 20% SCH-Bonus für alle Attribute, Dauer: 20 s.</div>",
+      "name": "Sequence Node 4: Selbstopfer für die Erlösung"
+    }
   }
 }

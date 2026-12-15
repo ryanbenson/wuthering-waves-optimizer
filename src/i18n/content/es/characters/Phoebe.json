@@ -89,5 +89,15 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Rectificador"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "· Estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>: El personaje entrante obtiene el efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración silenciosa</span>: Reduce en un 10% la RES a Espectro de los objetivos en un área determinada y amplifica el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> en un 100%. Después de que el <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> de un objetivo inflija el daño, el ciclo del siguiente daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> se extiende en un 50%. Este efecto dura 30 s.",
+      "name": "Outro Skill: Corazón atento"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div>Al golpear al objetivo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Estrella de Chamuel</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo: Estrella de Chamuel</span>, la RES a Espectro del objetivo se reduce en un 10%, durante 30 s.</div>",
+      "name": "Sequence Node 4: Campanas resonando en las alturas"
+    }
   }
 }

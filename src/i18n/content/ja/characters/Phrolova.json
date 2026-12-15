@@ -87,5 +87,15 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・増幅器"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillUnfinishedPiece": {
+      "details": "<div>次に登場するキャラに20%の消滅ダメージブーストと25%の重撃ダメージブーストを付与する、14秒間持続。",
+      "name": "Outro Skill: 未完成の楽曲"
+    },
+    "SequenceNode4ATorchIlluminatingthePath": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキル</span>を発動時、チーム内全員の全属性ダメージが20%アップ。この効果は30秒間持続。",
+      "name": "Sequence Node 4: 灯火、其は未知なる旅路の標"
+    }
   }
 }

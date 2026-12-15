@@ -76,5 +76,18 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Gleichrichter"
     }
+  },
+  "teamBuffs": {
+    "Euphonia": {
+      "details": "<div>Wenn Baizhi den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Notfallplan</span> einsetzt, erzeugt You'tan ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Euphonie</span>-Feld, das für 15s anhält. <span class=\"Title\">Euphonie</span></span> ANG der Resonatoren, die die Euphonie aufnehmen, wird für 20s um 15% erhöht.</div>"
+    },
+    "RejuvinatingFlow": {
+      "details": "<div>Heile den als Nächstes eingewechselten Resonator um 1.54% der maximalen LP von Baizhi alle 3 s für 30 s. Der geheilte Resonator erhält eine 15%-Schadensverstärkung für alle Typ-Attribute für 6 s.</div>",
+      "name": "Belebender Strom"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Euphonie</span> aufgehoben wird, erhöht sich der Glacio-SCH-Bonus aller nahegelegenen Charaktere um 12% für 20s.</div>",
+      "name": "Sequence Node 6: Erwachte Erkenntnis"
+    }
   }
 }

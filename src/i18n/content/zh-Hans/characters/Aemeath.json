@@ -97,5 +97,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，爱弥斯可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>后在一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。</span><br><br>响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>：队伍中的角色对目标造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>伤害并使其进入<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>状态时，爱弥斯将触发<span style=\"color:#ffd12f;\" class=\"font-bold\">震谐响应·星爆</span>效果，同一目标每8秒仅可受到1次该伤害。</div>",
       "name": "谐度破坏: 尚未落地的旋律"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4EtherealWaltzonBinaryTides": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">以旋律穿越长空</span>、变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">携星辉降临于此</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">合击·突刺</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">光翼共奏</span>时，队伍中的角色全属性伤害加成提升20%，持续30秒。",
+      "name": "Sequence Node 4: 于无垠电子海间轻舞"
+    }
   }
 }

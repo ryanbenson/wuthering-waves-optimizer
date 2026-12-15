@@ -90,5 +90,11 @@
       "description": "<div>Luuk Herssen puede aplicar <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Transición</span> a los objetivos.<br>Luuk Herssen puede responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span>.</span><br><br>Responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span>: Por cada acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span> en un objetivo, cada punto de Impulso de Ruptura de Tonalidad de Luuk Herssen aumenta su daño final contra ese objetivo en un 0.12%. Cuando Luuk Herssen forma parte del equipo, el límite máximo de acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span> del objetivo aumenta en 1.</span><br><br>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, Luuk Herssen puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Debate silencioso de la luz"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4PulseThrummingUnderRime": {
+      "details": "<div>Cuando un personaje del equipo inflige daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span>, el daño infligido por los personajes del equipo aumenta un 20% durante 20 s.",
+      "name": "Sequence Node 4: Pulso vibrante bajo la escarcha"
+    }
   }
 }

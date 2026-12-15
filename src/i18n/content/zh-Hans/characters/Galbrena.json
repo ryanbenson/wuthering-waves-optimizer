@@ -99,5 +99,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·佩枪"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4CarryForthThisFadingSpark": {
+      "details": "<div>队伍中的角色施放声骸技能时，使队伍中所有角色全属性伤害加成提升20%，持续20秒。",
+      "name": "Sequence Node 4: 承负无薪孤惧苦火"
+    }
   }
 }

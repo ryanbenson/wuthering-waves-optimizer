@@ -89,5 +89,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が満タン時、その目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。<br>景燃が<span style=\"color:#ffd12f;\" class=\"font-bold\">陰状態</span>中、このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を押すと、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・摂召2段目</span>を発動する。<br>景燃が<span style=\"color:#ffd12f;\" class=\"font-bold\">陽状態</span>中、このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を押すと、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・滅煞2段目</span>を発動する。</div>",
       "name": "協和破壊・長刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereRealityMeetsIllusionWhereLivingMeetDead": {
+      "details": "<div>チーム内キャラがシールドを獲得時、チーム内キャラの全属性ダメージが20%アップ、30秒間持続。",
+      "name": "Sequence Node 4: 曖昧模糊、冥界と人の世"
+    }
   }
 }

@@ -85,5 +85,11 @@
       "description": "<div>清宵技能造成伤害后，对目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>，每次技能对同一目标只能触发1次。<br>清宵拥有响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>的能力。<br>响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>：目标每有一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>效果，清宵自身的每点谐度破坏增幅会使自身对该目标造成的最终伤害提升0.12%。清宵在编队中时，目标的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>效果的层数上限增加1层。<br>此外，目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，清宵可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。处于地面且不处于<span style=\"color:#ffd12f;\" class=\"font-bold\">昙体仙身</span>状态时，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>后在一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·弦剑第3段</span>。</div>",
       "name": "谐度破坏: 引剑破万法"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereverTheRoadLeadsSideBySide": {
+      "details": "<div>队伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>后，该角色攻击提升20%，持续8秒。",
+      "name": "Sequence Node 4: 红尘杳渺且偕行"
+    }
   }
 }

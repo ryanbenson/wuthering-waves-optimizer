@@ -69,5 +69,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Verwüstung</span> und Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Tödlicher Abgrund</span> reduziert die Chaos-RES des Feindes um 10% für 20s bei Treffern.</div>",
+      "name": "Sequence Node 4: Vernichtete Stille"
+    }
   }
 }

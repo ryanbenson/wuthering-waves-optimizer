@@ -73,5 +73,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·长刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4Prudence": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">苍躣八荒·谋定</span>或共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">苍躣八荒·后动</span>时，队伍中的角色重击伤害加成提升25%，效果持续30秒。",
+      "name": "Sequence Node 4: 奇正"
+    }
   }
 }

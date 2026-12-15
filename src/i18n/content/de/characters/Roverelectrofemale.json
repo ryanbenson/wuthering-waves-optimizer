@@ -93,5 +93,14 @@
       "description": "<div>Löst bei Zielen mit max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkten</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> aus.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillRumblingThunders": {
+      "details": "<div>Der als Nächstes eingewechselte Resonator erhält für 20 Sek. <span style=\"color:#ffd12f;\" class=\"font-bold\">Electrokern</span>. Beim Wechsel zu einem anderen Resonator wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Electrokern</span> entfernt. Nachdem ein Resonator mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Electrokern</span> einen abnormalen Effekt zugefügt hat, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Electrokern</span> verbraucht, und dieser Resonator erhält eine Verstärkung aller Schadenstypen von 25 %. Dieser Effekt hält 14 Sek. an und endet beim Wechsel zu einem anderen Resonator vorzeitig.",
+      "name": "Outro Skill: Grollendes Gewitter"
+    },
+    "Overshock": {
+      "details": "{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} Resonanzskill, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Überladen</span> auszuführen, <span style=\"color:#ebb0ff;\">Electro-Schaden</span> zu verursachen, <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektrischer Impuls</span> zu leeren und Resonatoren im Team 10 % ANG-Bonus für 20 Sek. zu gewähren."
+    }
   }
 }

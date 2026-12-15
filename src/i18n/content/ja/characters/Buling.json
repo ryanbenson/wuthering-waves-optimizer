@@ -72,5 +72,21 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・増幅器"
     }
+  },
+  "teamBuffs": {
+    "ExorcismSpell": {
+      "details": "近くにいるチーム内全員に15%の全ダメージブーストを付与する、30秒間持続。",
+      "name": "仙人の魔除け"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法・三才合一】</span>が持続している間、チーム内登場キャラが獲得する<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>ダメージアップ効果が50%までアップ。",
+      "name": "Sequence Node 6: 「天地混元雷符ゴミスレ天尊」"
+    },
+    "ThunderSpellHeavenEarthMind": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法・三才合一】</span>が持続している間、チーム内登場キャラの<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>ダメージが25%アップ。"
+    },
+    "ThunderSpellYinandYang": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法・両儀交泰】</span>が持続している間、チーム内登場キャラの<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>ダメージが10%アップ。"
+    }
   }
 }

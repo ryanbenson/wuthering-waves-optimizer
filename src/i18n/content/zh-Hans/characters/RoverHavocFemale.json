@@ -69,5 +69,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·迅刀"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>重击<span style=\"color:#ffd12f;\" class=\"font-bold\">灭音</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">临渊死寂</span>命中目标时，目标的湮灭抗性降低10%，持续20秒。",
+      "name": "Sequence Node 4: 尘声湮灭"
+    }
   }
 }

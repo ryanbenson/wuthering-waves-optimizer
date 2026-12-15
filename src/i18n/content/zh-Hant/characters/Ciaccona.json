@@ -83,5 +83,14 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·佩槍"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWindcallingTune": {
+      "details": "<div>隊伍中登場角色周圍的目標受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【風蝕效應】</span>的傷害加深100%，持續30秒。",
+      "name": "Outro Skill: 和聲引風"
+    },
+    "SoloConcert": {
+      "details": "夏空或合奏音影在進入音律獨奏狀態時能夠以自身為中心，使附近隊伍中所有角色的氣動傷害加成提升24%，該效果不可疊加。"
+    }
   }
 }

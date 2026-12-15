@@ -74,5 +74,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 권갑"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥의 쐐기</span>의 범위 내에 있는 전체 파티원의 방어력이 32% 증가하며 3초간 지속된다</div>",
+      "name": "Sequence Node 6: 평화를 위하여"
+    }
   }
 }

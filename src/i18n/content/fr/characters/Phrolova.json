@@ -87,5 +87,15 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Amplificateur"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillUnfinishedPiece": {
+      "details": "<div>Les Dégâts Havoc du prochain membre actif sont intensifiés de 20% et ceux de l'Attaque lourde sont intensifiés de 25%. L'effet dure 14 secondes, il disparaît quand le membre actif est changé.",
+      "name": "Outro Skill: Morceau à finir"
+    },
+    "SequenceNode4ATorchIlluminatingthePath": {
+      "details": "<div>Le Bonus de Dégâts de tous les attributs des membres de l'équipe est augmenté de 20% quand la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Écho</span> est lancée. L'effet dure 30 secondes.</div>",
+      "name": "Sequence Node 4: Torche illuminant le chemin"
+    }
   }
 }

@@ -84,5 +84,25 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Rectificador"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSelfGravitation": {
+      "details": "<div>Cuando los personajes del equipo estén dentro del área de efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar</span>, la Regen. de energía de la Guardacostas aumenta en un 10%. Si Errante está en el mismo equipo, la Regen. de energía de Errante también aumenta en un 10%.</div>",
+      "name": "Inherent Skill: Autogravitación"
+    },
+    "OutroSkillBinaryButterfly": {
+      "details": "- Todo el daño de los personajes del equipo se amplifica un 15%.</div>",
+      "name": "Outro Skill: Mariposa binaria"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "En el rango de efecto del <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar supremo</span>, el Daño CRIT de los aliados cercanos aumenta: cada 0.1% de la regen. de resonancia de la Guardacostas se considera como 0.01% de aumento en el Daño CRIT, hasta un máximo de 25%."
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Reino estelar exterior</span> aumenta el ATQ de los aliados cercanos un 40%.</div>",
+      "name": "Sequence Node 2: Obsequio y rechazo de la noche"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "CRIT de los aliados cercanos aumenta: cada 0.2% de la Regen. de energía de la Guardacostas se considera como 0.01% de aumento en la Prob. CRIT, hasta un máximo de 12.5%."
+    }
   }
 }

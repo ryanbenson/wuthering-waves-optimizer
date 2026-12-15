@@ -14,7 +14,7 @@
       :data-test-team-buffs-buff-enabled="def.key" />
     <div class="flex-1 min-w-0 text-xs leading-relaxed">
       <div class="flex items-center gap-2 flex-wrap">
-        <span class="font-semibold text-[.8rem]">{{ def.name }}</span>
+        <span class="font-semibold text-[.8rem]">{{ shownText.name }}</span>
         <img
           v-if="def.imageUrl"
           :src="def.imageUrl"
@@ -25,7 +25,8 @@
           sequenceNodeRequirement
         }}</span>
       </div>
-      <div class="opacity-70 mt-0.5" v-html="def.details"></div>
+      <div class="opacity-70 mt-0.5" v-html="shownText.details"></div>
+      <KitUntranslatedNote v-if="shownText.untranslated" />
       <div v-if="def.hasStacks || def.hasRefinements || def.inputBase" class="flex flex-wrap items-center gap-2 mt-1.5" @click.stop>
         <template v-if="def.hasStacks">
           <span class="text-[.6rem] font-bold uppercase opacity-40">Stacks</span>
@@ -90,8 +91,12 @@
 import { computed } from "vue";
 import { getSequenceNodeRequirement } from "../../buffs/teamBuffs";
 import type { PartyBuffDef } from "../CalculatorTeamBuffsWorkspace.vue";
+import { teamBuffText, type TeamBuffSource } from "../../i18n/teamBuffText";
+import KitUntranslatedNote from "../KitUntranslatedNote.vue";
 
 const props = defineProps<{
+  /** Where the buff comes from, to show its text in the chosen language (#783). Display only. */
+  textSource?: TeamBuffSource;
   def: PartyBuffDef;
   enabled: boolean;
   stacks: number;
@@ -99,6 +104,11 @@ const props = defineProps<{
   baseAttrValue: number;
   contribution: string;
 }>();
+
+// In the chosen language (#783 PR 3e); keys and state never change.
+const shownText = computed(() =>
+  props.textSource ? teamBuffText(props.textSource, props.def) : { name: props.def.name, details: props.def.details, untranslated: false },
+);
 
 const emit = defineEmits<{
   toggle: [];

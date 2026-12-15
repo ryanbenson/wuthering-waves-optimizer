@@ -96,5 +96,22 @@
       "description": "<div>린네는 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 이탈」</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하는 능력을 지니고 있다.<br>린네는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>에 대응하는 능력을 지니고 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 대응: 파티 내 캐릭터가 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입히고, 목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 상태에 진입 시, 린네는 <span style=\"color:#ffd12f;\" class=\"font-bold\">조화 파동 대응 · 스펙트럼 분석</span>을 발동한다. 해당 피해는 동일한 목표에게 8초마다 최대 1회만 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 대응: 목표가 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 효과를 보유할 때마다, 린네 자신의 조화도 파괴 증폭 1pt 당 자신이 해당 목표에게 입히는 최종 피해를 0.12% 증가시킨다. 린네가 파티에 있을 시, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 효과의 스택 최대치가 1스택 증가된다.<br>이외에, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 린네는 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다</div>",
       "name": "조화도 파괴: 스펙트럼 분석"
     }
+  },
+  "teamBuffs": {
+    "LetsHittheRoad": {
+      "details": "다음 등장 캐릭터의 전체 피해가 15% 부스트되고, 공명 해방 피해가 25% 부스트되며, 14초간 지속된다.",
+      "name": "Outro Skill: 시간 날땐 함께 드라이브!"
+    },
+    "PrismaticOverblast": {
+      "details": "발동 시, 근처 파티 내 모든 캐릭터가 입히는 피해를 24% 증가시키고, 30초간 지속된다.</span>",
+      "name": "컬러 스프레이 폭발"
+    },
+    "SequenceNode2IntoLightsVanishingPoint": {
+      "details": "· 반주 스킬 발동 시, 다음 등장 캐릭터의 전체 피해가 25% 부스트되고, 14초간 지속된다.",
+      "name": "Sequence Node 2: 빛이 엮이는 저편을 향해"
+    },
+    "TuneBreakBoost": {
+      "details": "발동 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「본연의 색」</span> 3pt를 소모하고, 근처 파티 내 모든 캐릭터의 조화도 파괴 증폭을 40pt 증가시키며 30초간 지속된다."
+    }
   }
 }

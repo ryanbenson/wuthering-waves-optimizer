@@ -96,5 +96,22 @@
       "description": "<div>Lynae peut appliquer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Rupture d'accord - Basculement</span> et la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Basculement</span> à la cible.<br>Lynae peut réagir à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Rupture d'accord - Interférence</span> et à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span>.<br>Dans le cas de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rupture d'accord - Interférence</span> : lorsqu'un membre de l'équipe inflige des dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> et impose l'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rupture d'accord - Interférence</span> à la cible, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Réaction de rupture - Analyse spectrale</span> de Lynae sera déclenchée et son dégât peut être infligé à la même cible toutes les 8 secondes.<br>Dans le cas de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> : Pour chaque cumul de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> de la cible, chaque point de Bonus de rupture de Lynae augmente les dégâts totaux infligés par Lynae de 0.12%. Si Lynae est dans l'équipe, les cumuls max de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> de la cible sont augmentés de 1.<br>D'ailleurs, si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible sont pleins, Lynae peut l'attaquer avec l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>.</div>",
       "name": "Interruption de tonalité: Analyse spectrale"
     }
+  },
+  "teamBuffs": {
+    "LetsHittheRoad": {
+      "details": "Les dégâts du prochain membre actif sont intensifiés de 15%, les Dégâts de Libération résonatrice sont intensifiés de 25% pendant 14 secondes.",
+      "name": "Outro Skill: On taille la route !"
+    },
+    "PrismaticOverblast": {
+      "details": "Lorsque cette compétence est lancée, les dégâts infligés par tous les membres de l'équipe à proximité augmentent de 24% pendant 30 secondes.</span>",
+      "name": "Surcharge prismatique"
+    },
+    "SequenceNode2IntoLightsVanishingPoint": {
+      "details": "Lorsque la Compétence d'Outro est lancée, tous les dégâts du prochain membre actif sont intensifiés de 25% pendant 14 secondes.",
+      "name": "Sequence Node 2: Vers le point de fuite lumineux"
+    },
+    "TuneBreakBoost": {
+      "details": "3 points de <span style=\"color:#ffd12f;\" class=\"font-bold\">Couleur pure</span> seront consommés pour lancer cette compétence et le Bonus de rupture de tous les membres de l'équipe à proximité sera augmenté de 40 points pendant 30 secondes."
+    }
   }
 }

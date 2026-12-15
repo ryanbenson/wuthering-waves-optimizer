@@ -71,5 +71,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·長刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>施放延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">掠影奇襲</span>時，隊伍中的角色導電傷害加成提升20%，持續30秒。",
+      "name": "Sequence Node 4: 集群威脅"
+    }
   }
 }

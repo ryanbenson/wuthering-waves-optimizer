@@ -75,5 +75,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Pistolas"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span> aumenta la Bonif. de daño de Ataque básico de todos los personajes del equipo en un 25% durante 15 s.</div>",
+      "name": "Sequence Node 6: Escena extra"
+    }
   }
 }

@@ -84,5 +84,25 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·音感儀"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSelfGravitation": {
+      "details": "<div>隊伍中登場角色處於<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>生效範圍內時，守岸人共鳴效率提升10%，若漂泊者處於同一編隊中，漂泊者共鳴效率提升10%。",
+      "name": "Inherent Skill: 自我引力"
+    },
+    "OutroSkillBinaryButterfly": {
+      "details": "·隊伍中的角色全傷害加深15%。",
+      "name": "Outro Skill: 雙聯合相"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>生效范圍內附近隊伍中所有角色暴擊傷害提升：守岸人自身每0.1%共鳴效率計算為0.01%暴擊傷害提升，上限25%。"
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">淺析星域</span>新增額外效果：附近隊伍中的角色攻擊提升40%。",
+      "name": "Sequence Node 2: 夜幕的贈予與拒絕"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>生效范圍內附近隊伍中所有角色暴擊提升：守岸人自身每0.2%共鳴效率計算為0.01%暴擊提升，上限12.5%。"
+    }
   }
 }

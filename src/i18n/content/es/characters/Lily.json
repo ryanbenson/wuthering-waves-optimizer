@@ -88,5 +88,21 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Pistolas"
     }
+  },
+  "teamBuffs": {
+    "DreamAroma": {
+      "details": "Con este efecto activo, cuando un personaje del equipo, excepto Lily, lanza la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>, obtiene 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Aroma onírico</span>. Cuando Lily es el personaje entrante, <span style=\"color:#ffd12f;\" class=\"font-bold\">Arrullo dulce de la cuna</span> se elimina.</span> <span class=\"Title\">Aroma onírico</span></span> Máximo de 4 acumulaciones. Cada acumulación aumenta el ATQ de los personajes del equipo: por cada 1% de Regen. de energía de Lily que exceda el 190%, el ATQ de los personajes del equipo aumenta un 0.1%, hasta un máximo del 7%."
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>Todo el daño de los personajes del equipo se amplifica un 25% durante 30 s.</div>",
+      "name": "Outro Skill: Fragancia floreciente"
+    },
+    "SequenceNode2ListenARequiemFromTheDreamCradle": {
+      "details": "CRIT y el Daño CRIT un 2% y un 6% adicionales, respectivamente.</div>",
+      "name": "Sequence Node 2: Escucha, réquiem de la cuna de los sueños"
+    },
+    "SilveredDreamEchoCrit": {
+      "details": "Por cada 0.7% de Regen. de energía de Lily que exceda el 190%, la Prob. CRIT y el Daño CRIT del daño de Habilidad de Eco que inflija el personaje activo del equipo aumentan un 0.1% y un 0.2%, hasta un máximo del 10% y del 20%, respectivamente."
+    }
   }
 }

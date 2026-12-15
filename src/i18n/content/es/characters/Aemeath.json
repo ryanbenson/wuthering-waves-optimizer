@@ -97,5 +97,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, Aemeath puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.<br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> para realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span>.</span><br><br>Responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Impacto de Tonalidad: Interferencia</span>: Cuando un personaje del equipo inflige daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> y aplica el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Impacto de Tonalidad: Interferencia</span> a los objetivos, Aemeath activa el efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta a Impacto de Tonalidad: Explosión estelar</span>. Este daño solo puede infligirse al mismo objetivo una vez cada 8 s.</div>",
       "name": "Ruptura de Tonalidad: Melodía sin aterrizar"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4EtherealWaltzonBinaryTides": {
+      "details": "<div>Al lanzar Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Canciones a través del universo</span>, Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Debut de resplandor meteórico</span>, Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe combinado</span> o Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Dúo seráfico</span>, la Bonif. de daño de todos los atributos del equipo aumenta un 20% durante 30 s.</div>",
+      "name": "Sequence Node 4: Vals etéreo en mareas binarias"
+    }
   }
 }

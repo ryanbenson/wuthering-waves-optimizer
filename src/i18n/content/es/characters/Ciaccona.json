@@ -83,5 +83,14 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Pistolas"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWindcallingTune": {
+      "details": "<div>Se amplifica en un 100% el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión eólica</span> infligido a los objetivos cercanos al personaje activo durante 30 s.</div>",
+      "name": "Outro Skill: Armonía del viento"
+    },
+    "SoloConcert": {
+      "details": "Cuando Ciaccona o su clon de sombra entra en el estado Concierto en solitario, la Bonif. de Daño Aero de todos los aliados cercanos aumenta un 24%."
+    }
   }
 }

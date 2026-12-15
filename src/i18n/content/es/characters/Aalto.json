@@ -73,5 +73,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Pistolas"
     }
+  },
+  "teamBuffs": {
+    "DissolvingMist": {
+      "details": "<div>El personaje entrante tiene su Daño Aero amplificado en un 23% durante 14 s o hasta que se cambie.</div>",
+      "name": "Niebla desvanecida"
+    }
   }
 }

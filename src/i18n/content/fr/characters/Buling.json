@@ -72,5 +72,21 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Amplificateur"
     }
+  },
+  "teamBuffs": {
+    "ExorcismSpell": {
+      "details": "Les dégâts de tous les membres de l'équipe à proximité sont intensifiés de 15% pendant 30 secondes.</div>",
+      "name": "Sort d'exorcisme"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div>Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Ciel, terre, esprit</span>, l'effet d'amélioration des Bonus de Dégâts de <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> du membre actif de l'équipe est augmenté jusqu'à 50%.</div>",
+      "name": "Sequence Node 6: « Tout-puissant maître du forum et des sorts foudroyants »"
+    },
+    "ThunderSpellHeavenEarthMind": {
+      "details": "- Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Ciel, terre, esprit</span>, le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">dégâts de Compétence résonatrice</span> du membre actif est augmenté de 25%.</span>"
+    },
+    "ThunderSpellYinandYang": {
+      "details": "- Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Yin et yang</span>, le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">dégâts de Compétence résonatrice</span> du membre actif est augmenté de 10%."
+    }
   }
 }

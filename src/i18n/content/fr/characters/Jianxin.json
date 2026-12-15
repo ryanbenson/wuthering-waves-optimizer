@@ -72,5 +72,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Gantelets"
     }
+  },
+  "teamBuffs": {
+    "Transcendence": {
+      "details": "<div>Intensifie les dégâts de la Libération résonatrice du prochain membre actif de 38%. Cet effet dure 14 secondes.",
+      "name": "Illumination"
+    }
   }
 }

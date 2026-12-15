@@ -76,5 +76,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・迅刀"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4RootsSetDeepInEternity": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>発動後、チーム内全員の通常攻撃ダメージが25%アップ、30秒間持続。",
+      "name": "Sequence Node 4: 未来永劫まで届く根系"
+    }
   }
 }

@@ -85,5 +85,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·臂鎧"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBeaconFortheFuture": {
+      "details": "隊伍中除贊妮以外的角色對擁有【烈陽餘燼】的目標造成的衍射傷害加深20%，持續20秒。",
+      "name": "Outro Skill: 來日道標"
+    }
   }
 }

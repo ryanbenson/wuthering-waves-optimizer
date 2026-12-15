@@ -76,5 +76,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·臂铠"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4VesselofRebirth": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思维矩阵</span>时，队伍中的角色共鸣解放伤害加成提升25%，持续30秒。",
+      "name": "Sequence Node 4: 再塑的躯骸"
+    }
   }
 }

@@ -75,5 +75,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Armpanzerung"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillTimelessClassics": {
+      "details": "<div>Der als Nächstes eingewechselte Resonator erhält eine 100% Schadensverstärkung für die Koordinierten Angriffe für 28s.</div>",
+      "name": "Outro Skill: Zeitlose Klassiker"
+    }
   }
 }

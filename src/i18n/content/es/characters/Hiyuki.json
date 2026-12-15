@@ -90,5 +90,15 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, Hiyuki puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</span><br><br>En <span style=\"color:#ffd12f;\" class=\"font-bold\">El ser actual</span>, pulsa o mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> para realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico: El ser actual</span>.<br>En <span style=\"color:#ffd12f;\" class=\"font-bold\">El ser anticipado</span>, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> para realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico: El ser anticipado</span>.</div>",
       "name": "Ruptura de Tonalidad: Espada"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillSnowlightBlessing": {
+      "details": "<div>El Daño Gelio infligido por los aliados cercanos, excepto Hiyuki, se amplifica un 20% contra los objetivos afectados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Rozadura gélida</span> durante 20 s.</div>",
+      "name": "Outro Skill: Bendición de la luz nívea"
+    },
+    "SequenceNode4LikeReedsonTides": {
+      "details": "<div>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia: El ser actual</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Plaga de escarcha: Mella de jade</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Plaga de escarcha: Caída de pétalos</span>, el daño infligido por los aliados cercanos aumenta un 20% durante 30 s.</span> Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Plaga de escarcha: Mella de jade</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Plaga de escarcha: Caída de pétalos</span>, Hiyuki restaura el 18% de los PS máximos.</div>",
+      "name": "Sequence Node 4: Como cañas en la marea"
+    }
   }
 }

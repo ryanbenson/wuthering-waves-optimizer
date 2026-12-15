@@ -66,5 +66,15 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Rectificador"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>Cuando Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe de juicio</span> golpea a un objetivo, el ATQ de todos los personajes del equipo se incrementa en un 20% durante 12 s.</div>",
+      "name": "Sequence Node 4: Convicción firme"
+    },
+    "Strategist": {
+      "details": "<div>El personaje entrante tiene su daño de Electro amplificado en un 20% y el daño de la Liberación de resonancia amplificado en un 25% durante 14 s o hasta que se cambie.</div>",
+      "name": "Outro: Estratega"
+    }
   }
 }

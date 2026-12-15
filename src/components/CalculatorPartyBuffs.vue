@@ -184,6 +184,7 @@
             :key="buff.key"
             :character="character"
             :unique-key="buff.key"
+            :text-source="{ kind: 'character', characterKey: selectedCharacter1 }"
             :name="buff.name"
             :details="buff.details"
             :always-enabled="buff.alwaysEnabled"
@@ -226,6 +227,7 @@
             :key="buff.key"
             :character="character"
             :unique-key="buff.key"
+            :text-source="{ kind: 'character', characterKey: selectedCharacter2 }"
             :name="buff.name"
             :details="buff.details"
             :always-enabled="buff.alwaysEnabled"
@@ -261,6 +263,7 @@
           :key="buff.key"
           :character="character"
           :unique-key="buff.key"
+          :text-source="{ kind: 'echo' }"
           :name="buff.name"
           :details="buff.details"
           :always-enabled="buff.alwaysEnabled"
@@ -296,6 +299,7 @@
           :key="buff.key"
           :character="character"
           :unique-key="buff.key"
+          :text-source="{ kind: 'weapon', weaponKey: teamBuffWeaponKey(buff.imageUrl) }"
           :name="buff.name"
           :details="buff.details"
           :always-enabled="buff.alwaysEnabled"
@@ -318,6 +322,7 @@
 </template>
 
 <script setup lang="ts">
+import { teamBuffWeaponKey } from "../i18n/teamBuffText";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { storeToRefs } from "pinia";

@@ -62,5 +62,15 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Espada"
     }
+  },
+  "teamBuffs": {
+    "Duality": {
+      "details": "<div>El personaje entrante tiene su daño de Destrucción amplificado en un 23% durante 14 s o hasta que se cambie.</div>",
+      "name": "Lúmenes"
+    },
+    "SequenceNode6BloodiedJade": {
+      "details": "<div>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Hendidura del caos</span> aumenta el ATQ de todos los personajes del equipo en un 20% durante 20 s.</div>",
+      "name": "Sequence Node 6: Jade ensangrentado"
+    }
   }
 }

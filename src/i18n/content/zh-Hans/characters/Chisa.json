@@ -106,5 +106,14 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·长刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6ThusHopeisRekindledwiththeRisingDawn": {
+      "details": "·拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">虚无绞痕·终焉</span>的目标受到异常效应伤害加深30%。",
+      "name": "Sequence Node 6: 由此重铸希望，与天光"
+    },
+    "ThreadofBane": {
+      "details": "对拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">虚无绞痕</span>的目标造成伤害时，可无视其18%防御。"
+    }
   }
 }

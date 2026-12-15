@@ -70,5 +70,15 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Pistolas"
     }
+  },
+  "teamBuffs": {
+    "RageTransposition": {
+      "details": "<div>El personaje entrante tiene su daño cargado amplificado en un 38% durante 14 s o hasta que se cambie.</div>",
+      "name": "Outro: Transposición de ira"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>Cuando se lanza la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Final violento</span>, el ATQ de todos los personajes del equipo se incrementa en un 20% durante 20 s.</div>",
+      "name": "Sequence Node 6: Instrumental Apopléjico"
+    }
   }
 }

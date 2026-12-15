@@ -76,5 +76,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·臂鎧"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4VesselofRebirth": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思維矩陣</span>時，隊伍中的角色共鳴解放傷害加成提升25%，持續30秒。",
+      "name": "Sequence Node 4: 再塑的軀骸"
+    }
   }
 }

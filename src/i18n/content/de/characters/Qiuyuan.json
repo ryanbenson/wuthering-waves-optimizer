@@ -87,5 +87,22 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "BamboosShade": {
+      "details": "Hält Qiuyuan 400 Pkt. Schwertmonolog, erhält er den Effekt <span style=\"color:#ffd12f;\" class=\"font-bold\">Bambusschatten</span>, der den Echo-Skill-Schadensbonus aller aktiven Teammitglieder in der Nähe 30 s lang um 30% erhöht.</span>"
+    },
+    "OutroSkillStrikeBeforeReady": {
+      "details": "Der als Nächstes eingewechselte Resonator verursacht 14 Sek. lang 50% mehr Echo-Skill-SCH.",
+      "name": "Outro Skill: Schlage, ehe du bereit bist"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>Bambusschatten gewährt beim Erhalt einen zusätzlichen Effekt: Erhöht den Echo-Skill-SCH aller Teammitglieder in der Nähe um 30%.</div>",
+      "name": "Sequence Node 2: O Klinge, ich lehre nicht mehr"
+    },
+    "SunderingStrike": {
+      "details": "Für je 1% von Qiuyuans Krit. Rate über 50% erhöht das Wirken der Resonanzbefreiung den Krit. SCH aller aktiven Teammitglieder in der Nähe für 30 Sek. um 2%, bis zu 30%.</div>",
+      "name": "Spaltender Hieb"
+    }
   }
 }

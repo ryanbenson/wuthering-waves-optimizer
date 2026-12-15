@@ -85,5 +85,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Armpanzerung"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBeaconFortheFuture": {
+      "details": "Der <span style=\"color:#f8e56cff;\">Spectro‑SCH</span>, den andere Resonatoren deines Teams gegen ein von <span style=\"color:#ffd12f;\" class=\"font-bold\">Heliakal‑Glut</span> markiertes Ziel verursachen, wird für 20 s um 20% verstärkt.</div>",
+      "name": "Outro Skill: Leuchtfeuer der Zukunft"
+    }
   }
 }

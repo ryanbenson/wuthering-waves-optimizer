@@ -89,5 +89,15 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·臂铠"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillTrueNamesAligned": {
+      "details": "<div>队伍中的角色施放声骸技能时，西格莉卡为自身叠加一层<span style=\"color:#ffd12f;\" class=\"font-bold\">语义的祝福</span>，最多叠加6层，同名声骸仅可触发一次该效果。角色编入队伍时，重置该效果。<span class=\"Title\">语义的祝福</span></span> 每层<span style=\"color:#ffd12f;\" class=\"font-bold\">语义的祝福</span>使队伍中登场角色气动伤害加成提升3%，声骸技能伤害加成提升3%。",
+      "name": "Inherent Skill: 语义共鸣"
+    },
+    "SequenceNode4ILoseYetIGain": {
+      "details": "<div>队伍中的角色施放声骸技能时，使队伍中的角色攻击提升20%，持续20秒。",
+      "name": "Sequence Node 4: 失去着，收获着"
+    }
   }
 }

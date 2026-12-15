@@ -89,5 +89,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Armpanzerung"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillTrueNamesAligned": {
+      "details": "Dieser Effekt ist bis zu 6 Mal stapelbar. Echos mit demselben Namen können diesen Effekt nur einmal auslösen. Bei der Änderung der Teamaufstellung wird der Effekt zurückgesetzt.</span> <span class=\"Title\">Segen des Wahren Namens</span></span> Jeder Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Segen des Wahren Namens</span> erhöht den Schadensbonus der aktiven Resonatoren für Aero- und Echo-Skill-Schaden jeweils um 3% und 3%.",
+      "name": "Inherent Skill: Wahre Namen im Einklang"
+    },
+    "SequenceNode4ILoseYetIGain": {
+      "details": "<div>Wenn ein Resonator im Team einen Echo-Skill einsetzt, erhöht sich der ANG aller Teammitglieder um 20% für 20 Sek.</div>",
+      "name": "Sequence Node 4: Ich verliere und gewinne zugleich"
+    }
   }
 }

@@ -69,5 +69,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·迅刀"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>施放空中攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">釋羽</span>後，隊伍中的角色的攻擊提升20%，效果持續20秒。",
+      "name": "Sequence Node 6: 致美好以頌歌"
+    }
   }
 }

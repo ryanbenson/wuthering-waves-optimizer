@@ -88,5 +88,10 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・拳銃"
     }
+  },
+  "teamBuffs": {
+    "DreamAroma": {
+      "details": "最大4スタック。1スタックにつき、チーム内全員は次の値に応じて攻撃力がアップ：リリー自身の共鳴効率が190%を上回る場合、超過分1%につき、攻撃力が0.1%アップ、最大7%。"
+    }
   }
 }

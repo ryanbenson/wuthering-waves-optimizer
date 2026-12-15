@@ -109,5 +109,10 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·音感儀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillHerselfaThousandLanternsElectroFlare": {
+      "details": "·處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·電磁</span>時，隊伍中除心之外的角色導電傷害加深20%，持續20秒。"
+    }
   }
 }

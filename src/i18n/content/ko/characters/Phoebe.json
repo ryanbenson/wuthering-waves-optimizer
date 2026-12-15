@@ -89,5 +89,15 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 증폭기"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "해당 효과는 일정 범위 내에 있는 목표의 회절 피해 저항을 10% 감소시키고, 적이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>로부터 받는 피해를 100% 부스트하게 된다. 목표가 가진 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>가 목표에게 피해를 입힌 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>의 다음 피해를 입히는 주기가 50% 연장된다. 해당 효과는 30초간 지속되며, 페비가 <span style=\"color:#ffd12f;\" class=\"font-bold\">사죄</span> 상태에 진입하면 해당 효과가 즉시 종료된다</div>",
+      "name": "Outro Skill: 경청하는 마음"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">샤무엘의 별</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">샤무엘의 별 · 회피 반격</span>으로 목표 명중 시, 목표의 회절 피해 저항이 10% 감소되고, 30초간 지속된다</div>",
+      "name": "Sequence Node 4: 다시 울려 퍼지는 날갯짓의 종소리"
+    }
   }
 }

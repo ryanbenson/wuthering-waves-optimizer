@@ -90,5 +90,15 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">현세의 나</span> 기간 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르거나 혹은 길게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 현세의 나 3단</span>을 발동한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">선견력</span> 기간 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 선견력 3단</span>을 발동한다</div>",
       "name": "조화도 파괴 · 직검"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillSnowlightBlessing": {
+      "details": "<div>근처 파티 내 히유키를 제외한 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「서리 효과」</span>를 보유한 목표에게 입히는 응결 피해가 20% 부스트되며, 20초간 지속된다</div>",
+      "name": "Outro Skill: 눈에 비춰진 모습"
+    },
+    "SequenceNode4LikeReedsonTides": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 현세의 나</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">서리의 징벌 · 찰나의 백옥빛</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">서리의 징벌 · 낙화</span> 발동 시, 근처 파티 내 모든 캐릭터가 입히는 피해를 20% 증가시키고, 30초간 지속된다.</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">서리의 징벌 · 찰나의 백옥빛</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">서리의 징벌 · 낙화</span>를 발동할 때마다 자신 HP 최대치의 18%에 해당하는 HP를 회복한다</div>",
+      "name": "Sequence Node 4: 물결 사이에 떠다니는 갈대처럼"
+    }
   }
 }

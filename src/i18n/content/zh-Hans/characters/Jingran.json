@@ -89,5 +89,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。<br>若景燃处于<span style=\"color:#ffd12f;\" class=\"font-bold\">负阴状态</span>，施放该技能后的一定时间内，按下<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·摄召第2段</span>。<br>若景燃处于<span style=\"color:#ffd12f;\" class=\"font-bold\">抱阳状态</span>，施放该技能后的一定时间内，按下<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·灭煞第2段</span>。</div>",
       "name": "谐度破坏·长刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereRealityMeetsIllusionWhereLivingMeetDead": {
+      "details": "<div>队伍中的角色获得护盾时，使队伍中的角色全属性伤害加成提升20%，持续30秒。",
+      "name": "Sequence Node 4: 虚实莫辨，人鬼无间"
+    }
   }
 }

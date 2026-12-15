@@ -79,5 +79,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Mandoble"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>Cuando Jinhsi lanza Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Purga de luz</span> o Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Epifanía iluminada</span>, la Bonif. de daño de todos los atributos de los aliados cercanos aumenta un 20% durante 20 s.</div>",
+      "name": "Sequence Node 4: Gracia benévola"
+    }
   }
 }

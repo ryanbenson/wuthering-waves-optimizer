@@ -72,5 +72,21 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 증폭기"
     }
+  },
+  "teamBuffs": {
+    "ExorcismSpell": {
+      "details": "근처 파티 내 모든 캐릭터의 전체 피해가 15% 부스트되고 30초간 지속된다</div>",
+      "name": "삿된 것을 몰아내라!"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">「뇌법(雷法) · 천지인 합일」</span> 상태 지속 기간 동안, 파티 내 등장 캐릭터가 획득하는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span> 피해 보너스 효과가 50%로 증가된다</div>",
+      "name": "Sequence Node 6: 「천지 혼원 뇌부 도배 요정 천존」"
+    },
+    "ThunderSpellHeavenEarthMind": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">「뇌법(雷法) · 천지인 합일」</span> 상태가 지속되는 동안, 파티 내 등장 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span> 피해 보너스를 25% 증가시킨다.</span>"
+    },
+    "ThunderSpellYinandYang": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">「뇌법(雷法) · 음양의 조화」</span> 상태가 지속되는 동안, 파티 내 등장 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span> 피해 보너스를 10% 증가시킨다."
+    }
   }
 }

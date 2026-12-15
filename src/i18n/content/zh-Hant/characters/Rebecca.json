@@ -103,5 +103,19 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，蕾貝卡可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</span><br><br>蕾貝卡擁有為目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>以及響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·干涉】</span>的能力。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·干涉】</span>：隊伍中的角色對目標造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害並使其進入<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·干涉】</span>狀態時，蕾貝卡將觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">駭破響應·熔觸</span>效果，同一目標每8秒僅可受到1次該傷害。</div>",
       "name": "諧度破壞: 駭破·熔觸"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "隊伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>時，諧度破壞增幅提升30點，持續30秒。"
+    },
+    "PreemChoomAmplify": {
+      "details": "下一位登場角色獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羈絆</span>，全傷害加深15%，持續14秒。"
+    },
+    "PreemChoomHeavyAmplify": {
+      "details": "持有<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羈絆</span>的角色每0.2秒會獲得1層<span style=\"color:#ffd12f;\" class=\"font-bold\">超限</span>，造成重擊傷害加深0.5%（若是露西持有<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羈絆</span>，則直接獲得滿層），上限為35%。"
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "隊伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>時，全傷害加深15%，持續30秒。"
+    }
   }
 }

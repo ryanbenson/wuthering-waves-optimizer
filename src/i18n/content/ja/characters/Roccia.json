@@ -68,5 +68,26 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・手甲"
     }
+  },
+  "teamBuffs": {
+    "CommediaImprovvisoATK": {
+      "details": "このスキル発動時、ロココのクリティカル率が50%を上回る場合、超過分0.1%につき、チーム内全員の攻撃力を1アップ、30秒間持続、最大200アップ可能。",
+      "name": "即興喜劇、開幕"
+    },
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "· 使用後、【不思議ケース】を中心に近くの目標を牽引し、合計100の<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは探索モジュールダメージと見なされる。このスキルの発動は、音骸スキルの発動と見なされる。·【不思議ケース】は存在時間が14秒、他のキャラに切り替えると消える。",
+      "name": "Inherent Skill: 超引力・不思議ケース"
+    },
+    "OutroSkillApplausePlease": {
+      "details": "<div>次の登場キャラに20%の消滅ダメージブースト、25%の通常攻撃ダメージブーストを付与する、14秒間持続。"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想具現</span>発動時、チーム内全員の消滅ダメージが10%アップ、最大3スタック、30秒間持続。",
+      "name": "Sequence Node 2: かすかに瞬くルーシャンナイト"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavocMaxed": {
+      "details": "最大スタック到達時、チーム内全員の消滅ダメージが追加で10%アップ、30秒間持続。",
+      "name": "Sequence Node 2: かすかに瞬くルーシャンナイト"
+    }
   }
 }

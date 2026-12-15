@@ -66,5 +66,15 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·音感儀"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">審判之雷</span>命中時，隊伍中的角色攻擊提升20%，持續12秒。",
+      "name": "Sequence Node 4: 前行的鼓舞"
+    },
+    "Strategist": {
+      "details": "<div>下一位登場角色導電傷害加深20%，共鳴解放傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+      "name": "Outro: 策電"
+    }
   }
 }

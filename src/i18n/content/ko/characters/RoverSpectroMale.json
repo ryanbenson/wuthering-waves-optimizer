@@ -78,5 +78,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 직검"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격·선음</span>이 목표에 명중 시, 목표의 회절 피해 저항이 10% 감소하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 6: 먼길의 결말"
+    }
   }
 }

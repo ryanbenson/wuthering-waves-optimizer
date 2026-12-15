@@ -76,5 +76,15 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・増幅器"
     }
+  },
+  "teamBuffs": {
+    "RejuvinatingFlow": {
+      "details": "3秒ごとに白芷HP上限1.54%分のHPを回復、30秒間持続。この回復効果を受けたキャラに15%の全ダメージブーストを付与、6秒間持続。",
+      "name": "生命活性化"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>固有スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">天の音</span>を拾うたびに、近くにいるチーム内全員の凝縮ダメージ12%アップ、20秒間持続。",
+      "name": "Sequence Node 6: 探求者の覚悟"
+    }
   }
 }

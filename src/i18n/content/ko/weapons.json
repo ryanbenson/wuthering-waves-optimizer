@@ -314,6 +314,51 @@
       "WoodlandAriaAeroShred": "공격으로 「풍식 효과」가 있는 목표 명중 시, 목표의 기류 저항을 <span class=\"param\">10%/11.5%/13%/14.5%/16%</span> 감소시키고, <span class=\"param\">20</span>초간 지속된다."
     }
   },
+  "teamBuffs": {
+    "BloodpactsPledge": {
+      "BloodpactsPledgeAeroDeepen": "방랑자 · 기류가 공명 스킬 · 허무맹랑 발동 시, 근처 파티 내 등장 캐릭터의 기류 피해가 <span class=\"param\">10%/14%/18%/22%/26%</span> 부스트되고, <span class=\"param\">30</span>초간 지속된다"
+    },
+    "EmeraldSentence": {
+      "EmeraldSentenceEchoDMGBonus": "변주 스킬 발동 시, 파티 내 캐릭터의 에코 어빌리티 피해 보너스가 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가되고 <span class=\"param\">30</span>초간 지속되며, 같은 이름의 효과는 중첩이 불가하다"
+    },
+    "FirstlightsHerald": {
+      "DewImbiberATKBonus": "서리 효과를 추가할 때마다 「물들은 하얀 눈」을 획득하고, 6초간 지속된다. 치료 효과를 제공할 때마다 「생생한 잔물결」을 획득하고, 6초간 지속된다. 자신이 파티 내 등장 캐릭터일 시 서리 효과를 추가하고 치료 효과를 제공한 적이 있다면, 다음 반주 스킬 발동 시 6초간 지속되는 「물들은 하얀 눈」과 「생생한 잔물결」을 획득한다. 자신이 「물들은 하얀 눈」과 「생생한 잔물결」을 동시에 보유하고 있을 경우, 근처 파티 내 모든 캐릭터의 공격력이 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가된다."
+    },
+    "ForgedDwarfStar": {
+      "ForgedDwarfStarATKBonus": "불꽃 효과 혹은 조화 밀집 · 이탈 추가 후, 공명 해방 피해 보너스가 <span class=\"param\">36%/45%/54%/63%/72%</span> 증가되고 <span class=\"param\">5</span>초간 지속된다. 해당 효과 적용 기간 동안, 파티 내 캐릭터가 불꽃 효과 혹은 조화 밀집 · 이탈 추가 후, 해당 캐릭터의 공격력이 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고 <span class=\"param\">15</span>초간 지속된다."
+    },
+    "Kumokiri": {
+      "ThreadofFateAllAttribute": "해당 효과가 스택 최대치까지 중첩될 경우, 파티 내 캐릭터가 「이상 효과」 추가 시 해당 캐릭터의 전체 속성 피해 보너스가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고, <span class=\"param\">15</span>초간 지속된다."
+    },
+    "Lullaby": {
+      "LullabyATK": "강공격이 치료 효과 발동 시, 파티 내 캐릭터가 「꿈으로 돌아간 영혼」 상태를 획득하고, <span class=\"param\">30</span>초간 지속된다. 「꿈으로 돌아간 영혼」 지속 기간 동안, 해당 캐릭터가 합일을 획득하거나 혹은 합일 대응하면, 해당 캐릭터의 공격력이 <span class=\"param\">16%/20%/24%/28%/32%</span> 증가되고, <span class=\"param\">30</span>초간 지속된다.",
+      "LullabyEchoDMG": "강공격이 치료 효과 발동 시, 파티 내 등장 캐릭터는 <span class=\"param\">24%/30%/36%/42%/48%</span>의 에코 어빌리티 피해 보너스를 획득하고, <span class=\"param\">30</span>초간 지속된다."
+    },
+    "LuminousHymn": {
+      "LuminousHymnSpectroFrazzle": "반주 스킬 발동 시, 파티 내 등장 캐릭터 주변의 목표에게 주는 「광학 효과」 피해가 <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> 부스트되고, <span class=\"param\">30</span>초간 지속된다."
+    },
+    "SpectrumBlaster": {
+      "SpectrumBlasterAllDMG": "자신이 일반 공격 스킬을 발동하는 기간마다 목표에게 「조화 파동 · 이탈」 혹은 「조화 밀집 · 이탈」을 추가 시, 파티 내 캐릭터가 입히는 피해를 <span class=\"param\">8%/10%/12%/14%/16%</span> 증가시키고, 최대 <span class=\"param\">3</span>스택까지 중첩 가능하며, <span class=\"param\">30</span>초간 지속된다."
+    },
+    "StarfieldCalibrator": {
+      "StarfieldCalibratorCritDMG": "치료 효과 발동 시, 근처 파티 내 모든 캐릭터의 크리티컬 피해를 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가시키며, <span class=\"param\">4</span>초간 지속된다."
+    },
+    "StaticMist": {
+      "StaticMistATK": "반주 스킬 발동 후, 등장 캐릭터의 공격력이 <span class=\"param\">10%/12.5%/15%/17.5%/20%</span> 증가하고, 최대 <span class=\"param\">1</span>스택 중첩이 가능하며, <span class=\"param\">14</span>초간 지속된다"
+    },
+    "StellarSymphony": {
+      "StellarSymphonyATK": "공명 해방 발동 시, 자신의 협주 에너지를 <span class=\"param\">8/10/12/14/16</span>pt 회복시키며, <span class=\"param\">20</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다. 공명 스킬로 치료 효과 발동 시, 근처 파티 내 모든 캐릭터의 공격력을 <span class=\"param\">14%/17.5%/21%/24.5%/28%</span> 증가시키며, 해당 효과는 <span class=\"param\">30</span>초간 지속된다."
+    },
+    "UnspokenRue": {
+      "UnspokenRue": "합일을 보유하지 않은 상태에서 합일 획득 시, 파티 내 캐릭터는 「못다 한 그리움」 효과를 획득하고 「애틋한 그리움」이 제거되며, 전도 피해 보너스가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고, <span class=\"param\">30</span>초간 지속된다."
+    },
+    "WildfireMark": {
+      "WildfireMarkDMGBonus": "효과 연장에 성공 시, 파티 내 캐릭터의 용융 피해 보너스가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고 <span class=\"param\">30</span>초간 지속된다."
+    },
+    "WoodlandAria": {
+      "WoodlandAriaAeroShred": "공격으로 「풍식 효과」가 있는 목표 명중 시, 목표의 기류 저항을 <span class=\"param\">10%/11.5%/13%/14.5%/16%</span> 감소시키고, <span class=\"param\">20</span>초간 지속된다."
+    }
+  },
   "weapons": {
     "AbyssSurges": {
       "description": "반응 — 강력한 권갑을 통해 마치 알 수 없는 깊은 연못에서 밀려오는 성난 파도가 느껴지며, 그 느낌은 말로 표현할 수 없다. 이 권갑을 착용하면 적에게 내면의 분노를 표출할 수 있다",

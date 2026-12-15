@@ -86,5 +86,31 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・長刃"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillApplauseofVictoryFullFusionTeam": {
+      "details": "チーム内の焦熱属性キャラが3人に達すると、焦熱耐性無視効果が追加で+6%。"
+    },
+    "OutroSkillStandbyMeWarrior": {
+      "details": "<div>次の登場キャラに20%の焦熱ダメージブースト、25%の通常攻撃ダメージブーストを付与する、14秒間持続。",
+      "name": "Outro Skill: 相棒、共に行こうぜ"
+    },
+    "PackHunt": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果を持つキャラの攻撃力が6%アップ、怒涛級または津波級の目標を攻撃時、焦熱ダメージが10%アップ、スタック不可。"
+    },
+    "PackHuntFusionEnhanced": {
+      "details": "チーム内登場キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動時、ハンティング効果が強化され、<span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果による攻撃力アップ効果が追加で+6%、最大18%増加可能。"
+    },
+    "PackHuntFusionTeam": {
+      "details": "チーム内の焦熱属性キャラが3人に達した場合、怒涛級または津波級の目標を攻撃時、焦熱ダメージアップ効果が追加で+10%。"
+    },
+    "SequenceNode2EveryGroundHerHuntingField": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">炎と歓ぶ栄光</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・噛み付く</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・引き裂く</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・炎衝</span>を発動時、チーム内全員の焦熱ダメージが20%アップ、30秒間持続、最大2スタック。",
+      "name": "Sequence Node 2: 狩場を駆け巡り"
+    },
+    "SequenceNode3WolflameHowlsinHerWake": {
+      "details": "共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">炎と歓ぶ栄光</span>を発動時、追加で35秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">栄光</span>効果を獲得：チーム内キャラによる攻撃が目標の焦熱耐性を15%無視。",
+      "name": "Sequence Node 3: 狼は炎で咆哮し"
+    }
   }
 }

@@ -74,5 +74,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·臂鎧"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>處在共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>範圍內的附近隊伍中所有角色將持續獲得效果：防禦提升32%，該效果持續時間3秒。",
+      "name": "Sequence Node 6: 保八方平安"
+    }
   }
 }

@@ -347,6 +347,51 @@
       "WoodlandAriaAeroShred": "Al golpear enemigos afectados por Erosión eólica, su RES a Aero se reduce en un <span class=\"param\">10%/11.5%/13%/14.5%/16%</span> durante <span class=\"param\">20</span> s."
     }
   },
+  "teamBuffs": {
+    "BloodpactsPledge": {
+      "BloodpactsPledgeAeroDeepen": "Cuando Errante: Aero lanza la Habilidad de resonancia: Flujo desatado, el Daño Aero infligido por los aliados cercanos en el campo se amplifica en un <span class=\"param\">10%/14%/18%/22%/26%</span> durante <span class=\"param\">30</span> s."
+    },
+    "EmeraldSentence": {
+      "EmeraldSentenceEchoDMGBonus": "Al lanzar la Habilidad Intro, la Bonif. de daño de Habilidad de Eco de todo el equipo aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">30</span> s."
+    },
+    "FirstlightsHerald": {
+      "DewImbiberATKBonus": "Al aplicar Rozadura gélida, obtiene el efecto Mácula de nieve durante 6 s. Al provocar curación, obtiene el efecto Ondas durante 6 s. Si el portador, como personaje activo del equipo, ha aplicado Rozadura gélida y ha provocado curación, la siguiente Habilidad Outro otorga los efectos Mácula de nieve y Ondas durante 6 s. Mientras ambos efectos estén activos, el ATQ de los aliados cercanos aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span>."
+    },
+    "ForgedDwarfStar": {
+      "ForgedDwarfStarATKBonus": "Tras aplicar Estallido de fusión o Tensión de Tonalidad: Transición, la Bonif. de daño de Liberación de resonancia aumenta un <span class=\"param\">36%/45%/54%/63%/72%</span> durante <span class=\"param\">5</span> s. Durante este efecto, cuando un personaje del equipo aplica Estallido de fusión o Tensión de Tonalidad: Transición, aumenta su propio ATQ un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">15</span> s."
+    },
+    "Kumokiri": {
+      "ThreadofFateAllAttribute": "Al alcanzar el número máximo de acumulaciones, aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> la Bonif. de daño de todos los atributos del personaje del equipo que aplica Efectos Negativos durante <span class=\"param\">15</span> s."
+    },
+    "Lullaby": {
+      "LullabyATK": "Cuando un Ataque cargado provoca curación, los personajes del equipo obtienen Alma aliviada durante <span class=\"param\">30</span> s. Mientras Alma aliviada esté activa, si un personaje del equipo obtiene Unísono o activa Respuesta a Unísono, el ATQ de este personaje aumenta un <span class=\"param\">16%/20%/24%/28%/32%</span> durante <span class=\"param\">30</span> s.",
+      "LullabyEchoDMG": "Cuando un Ataque cargado provoca curación, el personaje activo del equipo obtiene un <span class=\"param\">24%/30%/36%/42%/48%</span> de Bonif. de daño de Habilidad de Eco durante <span class=\"param\">30</span> s."
+    },
+    "LuminousHymn": {
+      "LuminousHymnSpectroFrazzle": "Al lanzar la Habilidad Outro, el daño de Espectro estridente a los objetivos cercanos al personaje entrante se amplifica en un <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> durante <span class=\"param\">30</span> s."
+    },
+    "SpectrumBlaster": {
+      "SpectrumBlasterAllDMG": "Cada vez que el portador aplica Impacto de Tonalidad: Transición o Tensión de Tonalidad: Transición durante sus Ataques básicos, el daño infligido por los personajes del equipo aumenta un <span class=\"param\">8%/10%/12%/14%/16%</span> durante <span class=\"param\">30</span> s, acumulable hasta <span class=\"param\">3</span> veces."
+    },
+    "StarfieldCalibrator": {
+      "StarfieldCalibratorCritDMG": "Al provocar curación, el Daño CRIT de todos los aliados cercanos aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">4</span> s."
+    },
+    "StaticMist": {
+      "StaticMistATK": "Cuando se libera la Habilidad Outro, aumenta el ATQ del Resonador entrante un <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, acumulándose hasta <span class=\"param\">1</span> veces. Este efecto dura <span class=\"param\">14</span> s."
+    },
+    "StellarSymphony": {
+      "StellarSymphonyATK": "Al lanzar la Liberación de resonancia, restaura <span class=\"param\">8/10/12/14/16</span> de Energía de Concierto. Este efecto puede activarse <span class=\"param\">1</span> vez cada <span class=\"param\">20</span> s. Cuando la Habilidad de resonancia provoca curación, el ATQ de todos los aliados cercanos aumenta un <span class=\"param\">14%/17.5%/21%/24.5%/28%</span> durante <span class=\"param\">30</span> s."
+    },
+    "UnspokenRue": {
+      "UnspokenRue": "La Bonif. de Daño Electro de los personajes del equipo aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">30</span> s."
+    },
+    "WildfireMark": {
+      "WildfireMarkDMGBonus": "Si se extiende con éxito, la Bonif. de Daño Fusión de los personajes del equipo aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">30</span> s."
+    },
+    "WoodlandAria": {
+      "WoodlandAriaAeroShred": "Al golpear enemigos afectados por Erosión eólica, su RES a Aero se reduce en un <span class=\"param\">10%/11.5%/13%/14.5%/16%</span> durante <span class=\"param\">20</span> s."
+    }
+  },
   "weapons": {
     "AbyssSurges": {
       "description": "Los Brazales pulsan con una fuerza incontrolable, emanando una ira inenarrable desde las profundidades del lago desconocido. Al ponértelos, desata tu furia sobre los enemigos indefensos. Siente su poder fluir a través de ti.",

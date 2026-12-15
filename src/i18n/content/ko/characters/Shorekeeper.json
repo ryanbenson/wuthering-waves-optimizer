@@ -84,5 +84,25 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 증폭기"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSelfGravitation": {
+      "details": "<div>파티 내 등장 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역</span> 효과 범위 내에 있을 시 파수인의 공명 효율이 10% 증가된다. 방랑자가 같은 파티에 있는 경우, 방랑자의 공명 효율이 10% 증가된다</div>",
+      "name": "Inherent Skill: 자아의 이끌림"
+    },
+    "OutroSkillBinaryButterfly": {
+      "details": "· 파티 내 캐릭터의 전체 피해가 15% 부스트된다</div>",
+      "name": "Outro Skill: 합쳐진 별"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "파수인의 공명 효율 0.1%마다 크리티컬 피해를 0.01% 증가시키며 최대치는 25%이다."
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">별의 영역 · 표층</span> 신규 효과 추가: 근처 파티 내 캐릭터의 공격력이 40% 증가된다</div>",
+      "name": "Sequence Node 2: 야밤의 선물과 거절"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "파수인의 공명 효율 0.2%마다 크리티컬을 0.01% 증가시키며 최대치는 12.5%이다."
+    }
   }
 }

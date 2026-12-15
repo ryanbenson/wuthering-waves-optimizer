@@ -90,5 +90,15 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·長刃"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBattlesongoftheUnyielding": {
+      "details": "<div>下一位登場角色獲得如下效果，持續14秒，若切換至其他角色則如下效果提前結束： ·全傷害加深15%。",
+      "name": "Outro Skill: 不屈的戰歌"
+    },
+    "SequenceNode4AscentinSunandGlory": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·灼金的巡行</span>時，隊伍中的角色的攻擊提升20%，持續30秒。",
+      "name": "Sequence Node 4: 於榮輝中孤行"
+    }
   }
 }

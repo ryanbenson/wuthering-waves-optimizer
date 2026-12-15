@@ -89,5 +89,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Gleichrichter"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beicht-Zustand</span>: Gewährt dem aktiven Charakter den <span style=\"color:#ffd12f;\" class=\"font-bold\">Stilles Gebet</span>-Effekt, der die Spectro-SCH-Resistenz der nahen Ziele um 10% verringert. Der <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> erhält eine Schadensverstärkung von 100%. Verursacht der <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> Schaden, wird dessen Dauer für den nächsten Schaden um 50% verlängert. Dieser Effekt hält 30 Sekunden an oder endet, sobald Phoebe in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> wechselt.</div>",
+      "name": "Outro Skill: Aufmerksames Herz"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div>Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> oder der Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Chamuels Stern</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Chamuels Stern: Ausweichangriff</span> ein Ziel trifft, wird die Spectro-Ressistenz des Ziels für 30 s um 10% verringert.</div>",
+      "name": "Sequence Node 4: Glockenspiel auf fliegenden Flügeln"
+    }
   }
 }

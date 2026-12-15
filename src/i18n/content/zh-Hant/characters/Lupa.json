@@ -86,5 +86,28 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·長刃"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillStandbyMeWarrior": {
+      "details": "<div>下一位登場角色熱熔傷害加深20%，普攻傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+      "name": "Outro Skill: 搭檔啊，與我並肩"
+    },
+    "PackHunt": {
+      "details": "持有<span style=\"color:#ffd12f;\" class=\"font-bold\">追獵</span>的角色攻擊提升6%，且攻擊怒濤級或海嘯級目標時熱熔傷害加成提升10%，無法疊加。"
+    },
+    "PackHuntFusionEnhanced": {
+      "details": "隊伍中登場角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>時，會強化追獵效果，隊伍中的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">追獵</span>的攻擊提升效果額外增加6%，上限為18%。"
+    },
+    "PackHuntFusionTeam": {
+      "details": "若隊伍中的熱熔屬性角色達到3名時，攻擊怒濤級或海嘯級目標時的熱熔傷害加成效果額外增加10%。"
+    },
+    "SequenceNode2EveryGroundHerHuntingField": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光歡酣於火</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·狼咬</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·銳爪</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·焰襲</span>時，隊伍中的角色熱熔傷害加成提升20%，持續30秒，可疊加2層。",
+      "name": "Sequence Node 2: 所處皆為獵場"
+    },
+    "SequenceNode3WolflameHowlsinHerWake": {
+      "details": "施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光歡酣於火</span>時，額外獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">榮光</span>效果，35秒內：隊伍中的角色攻擊時無視15%熱熔抗性。",
+      "name": "Sequence Node 3: 狼影隨焰咆哮"
+    }
   }
 }

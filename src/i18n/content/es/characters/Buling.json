@@ -72,5 +72,21 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Rectificador"
     }
+  },
+  "teamBuffs": {
+    "ExorcismSpell": {
+      "details": "Todo el daño de los aliados cercanos se amplifica un 15% durante 30 s.</div>",
+      "name": "Hechizo de exorcismo"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div>Mientras dure <span style=\"color:#ffd12f;\" class=\"font-bold\">Electro: Cielo, tierra y humanidad</span>, la Bonif. de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> de los personajes activos del equipo aumenta ahora un 50%.</div>",
+      "name": "Sequence Node 6: «Señor del Foro, Todopoderoso del Trueno»"
+    },
+    "ThunderSpellHeavenEarthMind": {
+      "details": "· Mientras dure <span style=\"color:#ffd12f;\" class=\"font-bold\">Electro: Cielo, tierra y humanidad</span>, aumenta un 25% la Bonif. de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> de los personajes activos del equipo.</span>"
+    },
+    "ThunderSpellYinandYang": {
+      "details": "· Mientras dure <span style=\"color:#ffd12f;\" class=\"font-bold\">Electro: Yin y Yang</span>, aumenta un 10% la Bonif. de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> de los personajes activos del equipo."
+    }
   }
 }

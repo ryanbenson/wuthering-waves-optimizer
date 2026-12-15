@@ -83,5 +83,19 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·音感仪"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillGiftofNature": {
+      "details": "<div>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花绽放</span>、空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花绽放</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">草木生长</span>或延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">盛放</span>时，队伍中的角色攻击提升20%，持续20秒。",
+      "name": "Inherent Skill: 自然的献礼"
+    },
+    "OutroSkillBlossom": {
+      "details": "<div>持续为下一位登场角色回复生命值，每秒回复维里奈19%攻击的生命值，持续6秒。附近队伍中所有角色全伤害加深15%，持续30秒。",
+      "name": "Outro Skill: 盛放"
+    },
+    "SequenceNode4BlossomingEmbrace": {
+      "details": "<div>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花绽放</span>、空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花绽放</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">草木生长</span>或延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">盛放</span>时，队伍中的角色衍射伤害加成提升15%，持续24秒。",
+      "name": "Sequence Node 4: 盛放的拥抱"
+    }
   }
 }

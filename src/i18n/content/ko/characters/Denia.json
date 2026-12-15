@@ -115,5 +115,25 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 데니아는 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 밀집</span>에 있을 시, 다음과 같은 효과를 획득한다.<br>· 데니아는 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하는 능력을 지니고 있다.<br>· 데니아는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>에 대응하는 능력을 지니고 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 대응: 목표가 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 효과를 보유할 때마다, 데니아 자신의 조화도 파괴 증폭 1pt 당 자신이 해당 목표에게 입히는 최종 피해를 0.12% 증가시킨다. 데니아가 파티에 있을 시, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 효과의 스택 최대치가 1스택 증가된다</div>",
       "name": "조화도 파괴: 시간의 궤멸"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillEtchedColorsOffTuneBuildupRate": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 밀집</span>에 있을 시, 파티 내 캐릭터의 조화도 파괴 증폭이 10pt 증가된다. 파티 내 캐릭터의 부조화 수치 누적 효율이 100%를 초과 시, 초과한 부조화 수치 누적 효율 10% 당, 해당되는 캐릭터의 조화도 파괴 증폭을 8pt 증가시키고, 최대 40pt까지 증가시킬 수 있다</div>"
+    },
+    "InherentSkillEtchedColorsTuneStrain": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 밀집</span>에 있을 시, 파티 내 캐릭터의 조화도 파괴 증폭이 10pt 증가된다."
+    },
+    "OutroSkillUnfinishedLiesFusionBurst": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 불꽃</span>에 있을 시, 파티 내 등장 캐릭터의 주변 목표가 받는 불꽃 효과 피해가 60% 부스트되고, 30초간 지속된다."
+    },
+    "OutroSkillUnfinishedLiesTuneStrain": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 밀집</span>에 있을 시, 다음 등장 캐릭터의 전체 피해가 15% 부스트되고, 16초간 지속된다."
+    },
+    "OutroSkillUnfinishedLiesTuneStrain2": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 조화 밀집</span>에 있을 시, 다음 등장 캐릭터의 전체 피해가 15% 부스트되고, 16초간 지속된다. 효과 지속 기간 동안, 해당 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span> 추가 후, 해당 전체 피해 부스트 효과가 40%까지 증가된다."
+    },
+    "SequenceNode2TossedintheTidesofRealityFusionBurst": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 모드 · 불꽃</span>에 있을 시, 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「불꽃 효과」</span>를 추가한 후, 해당 캐릭터의 용융 피해 보너스가 50% 증가되고, 15초간 지속된다."
+    }
   }
 }

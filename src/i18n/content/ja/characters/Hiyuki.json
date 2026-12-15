@@ -90,5 +90,15 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が満タン時、その目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">現世の御身</span>形態の場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しまたは押したままにすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・現世の御身3段目</span>を発動する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">予求の御身</span>形態の場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・予求の御身3段目</span>を発動する。</div>",
       "name": "協和破壊・迅刀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillSnowlightBlessing": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>を持つ目標に対して、近くにいるチーム内キャラ（緋雪を除く）による凝縮ダメージに20%のダメージブーストを付与、20秒間持続。",
+      "name": "Outro Skill: 輝雪まといの身"
+    },
+    "SequenceNode4LikeReedsonTides": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・現世の御身</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">霜の報い・白玉一閃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">霜の報い・花散らし</span>を発動時、近くにいるチーム内全員の与ダメージが20%アップ、30秒間持続。<span style=\"color:#ffd12f;\" class=\"font-bold\">霜の報い・白玉一閃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">霜の報い・花散らし</span>を発動するたび、自身のHP上限18%分のHPを回復する。",
+      "name": "Sequence Node 4: 波間にたゆたう葦のごとし"
+    }
   }
 }

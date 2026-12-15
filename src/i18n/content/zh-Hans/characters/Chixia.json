@@ -75,5 +75,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·佩枪"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div>触发共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轰轰</span>后，队伍中的角色普攻伤害加成提升25%，持续15秒。",
+      "name": "Sequence Node 6: 剧终的回归彩蛋"
+    }
   }
 }

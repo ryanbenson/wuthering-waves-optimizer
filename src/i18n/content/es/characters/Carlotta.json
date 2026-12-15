@@ -84,5 +84,10 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Pistolas"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WithOldRainaHymnofBitterWine": {
+      "details": "<div>Cuando Carlotta lanza el Ataque cargado, los ataques cargados <span style=\"color:#ffd12f;\" class=\"font-bold\">Tácticas de contención</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Olvido inminente</span>, la Bonif. de Habilidad de resonancia de todo el equipo aumenta un 25% durante 30 s.</div>"
+    }
   }
 }

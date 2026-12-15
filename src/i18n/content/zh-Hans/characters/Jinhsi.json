@@ -79,5 +79,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·长刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>今汐施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">移岁诛邪</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">惊龙破空</span>时，附近队伍中所有角色全属性伤害加成提升20%，持续20秒。",
+      "name": "Sequence Node 4: 自甘佑凡尘"
+    }
   }
 }

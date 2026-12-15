@@ -95,5 +95,14 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・手甲"
     }
+  },
+  "teamBuffs": {
+    "BlessingoftheWanLight": {
+      "details": "この効果は0.5秒ごとに1回発動可能。<span class=\"Title\">蒼白なる死光の祝詞</span></span> キャラに4%の全ダメージブーストを付与し、10秒間持続、最大10スタック。"
+    },
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>チーム内キャラの<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼白なる死光の祝詞</span>が10スタックに達した時、そのキャラに追加で40%の全ダメージブーストを付与する。",
+      "name": "Sequence Node 2: 昼も夜も、姿変わらず"
+    }
   }
 }

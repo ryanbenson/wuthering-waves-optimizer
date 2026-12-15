@@ -85,5 +85,17 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·音感仪"
     }
+  },
+  "teamBuffs": {
+    "CarelessLandscape": {
+      "details": "<div>施放时，在场上展开<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>，持续30秒。<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>存在期间，穗穗施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能·渌水盈盈</span>时，会进入<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态。<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>内附近队伍中所有角色获得以下效果： ·为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>，或造成对应异常效应伤害后，使目标对应的<span style=\"color:#ffd12f;\" class=\"font-bold\">【异常效应】</span>层数上限增加3层，持续15秒，该效果无法叠加。·为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>，或造成对应异常效应伤害后，使目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁爆发】</span>的层数上限增加3层，持续15秒，该效果无法叠加。·消耗目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚湮效应】</span>层数后，使自身造成的湮灭伤害无视目标6%防御，且无视目标12%湮灭抗性，持续30秒，该效果无法叠加。"
+    },
+    "OutroSkillRipplingWaters": {
+      "details": "<div>队伍中的角色全伤害加深25%，持续30秒。",
+      "name": "Outro Skill: 渌水盈盈"
+    },
+    "OutroSkillRipplingWaters400FloralEpistle": {
+      "details": "消耗至少400点<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>： ·本次<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>内登场角色获得额外效果：若持有<span style=\"color:#ffd12f;\" class=\"font-bold\">重明照影</span>，则造成的伤害提升：穗穗自身共鸣效率大于200%时，每超过1%的共鸣效率计算为0.2%的伤害提升，上限12%。"
+    }
   }
 }

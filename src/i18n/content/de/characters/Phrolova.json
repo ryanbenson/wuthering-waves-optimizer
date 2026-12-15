@@ -87,5 +87,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Gleichrichter"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillUnfinishedPiece": {
+      "details": "<div>Der als nächstes eingewechselte Resonator erhält 20% Chaos-SCH-Bonus und 25% Schwerer Angriffs-SCH-Bonus für 14 s.",
+      "name": "Outro Skill: Unvollendetes Werk"
+    },
+    "SequenceNode4ATorchIlluminatingthePath": {
+      "details": "<div>Erhöht beim Wirken des <span style=\"color:#ffd12f;\" class=\"font-bold\">Echo-Skills</span> den SCH-Bonus aller Attribute für alle Resonatoren im Team für 30 Sek. um 20%.</div>",
+      "name": "Sequence Node 4: Eine Fackel zur Erhellung des Weges"
+    }
   }
 }
