@@ -127,6 +127,7 @@
           class="weapon__passive"
           :key="weaponPassive.key"
           :character="character"
+          :weapon-key="weapon"
           :passive-key="weaponPassive.key"
           :has-stacks="weaponPassive.hasStacks"
           :modifier="weaponPassive.modifier"
@@ -153,6 +154,7 @@
 </template>
 
 <script setup lang="ts">
+import { weaponInfoText } from "../i18n/passiveText";
 import { weaponDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
@@ -391,8 +393,9 @@ const hasWeaponPassive = computed(
   () => weaponPassives.value && weaponPassives.value.length > 0,
 );
 
+// In the chosen language (#783).
 const weaponDescription = computed(
-  () => chosenWeapon.value?.info?.description ?? null,
+  () => weaponInfoText(weapon.value, { description: chosenWeapon.value?.info?.description }).description ?? null,
 );
 
 const weaponRarity = computed(

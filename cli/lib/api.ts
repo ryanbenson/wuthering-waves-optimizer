@@ -237,6 +237,7 @@ export interface ApiWeaponDetail {
   WeaponTypeName: string;
   ResonName: string;
   Desc: string;
+  DescParams?: Array<{ ArrayString: string[] }>;
   ObtainedShowDescription?: string;
   BgDescription?: string;
   AttributesDescription?: string;
@@ -306,9 +307,12 @@ export function getWeaponName(detail: ApiWeaponDetail): string {
   return name;
 }
 
-export async function fetchWeaponDetail(id: number): Promise<ApiWeaponDetail> {
+export async function fetchWeaponDetail(
+  id: number,
+  options: { lang?: ApiLanguage } = {},
+): Promise<ApiWeaponDetail> {
   const data = await fetchJson<ApiWeaponDetail & { weapons?: unknown }>(
-    `${WEAPON_API_BASE}/${id}?v=Beta`,
+    `${options.lang ? apiBase("weapon", options.lang) : WEAPON_API_BASE}/${id}?v=Beta`,
   );
 
   if (data.weapons !== undefined) {
@@ -318,9 +322,19 @@ export async function fetchWeaponDetail(id: number): Promise<ApiWeaponDetail> {
   return data;
 }
 
+export interface ApiEchoFetter {
+  Id: number;
+  /** Pieces needed: 2, 3, 5 (1 for one-piece sets). */
+  Key: number;
+  Name: string;
+  /** A template: values are `{0}`, `{1}`... (older sets have them inline). */
+  EffectDescription?: string;
+}
+
 export interface ApiEchoFetterGroup {
   Id: number;
   Name: string;
+  Fetters?: ApiEchoFetter[];
 }
 
 export interface ApiEchoListItem {

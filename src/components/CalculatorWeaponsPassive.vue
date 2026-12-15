@@ -5,7 +5,8 @@
     :data-test-weapon-passive="passiveKey">
     <div class="card-body">
       <div :class="{ 'weapon-passive': !alwaysEnabled }" @click="toggleEnabled">
-        <div v-html="details"></div>
+        <div v-html="shownText.details"></div>
+        <KitUntranslatedNote v-if="shownText.untranslated" />
         <div class="flex gap-2 items-center">
           <div class="form-control" @click.stop>
             <label
@@ -43,6 +44,8 @@
 </template>
 
 <script setup lang="ts">
+import { weaponPassiveText } from "../i18n/passiveText";
+import KitUntranslatedNote from "./KitUntranslatedNote.vue";
 import { computed, onBeforeUnmount, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { buildBuffToggleUpdate, type MutuallyExclusiveRef } from "../characters/mutuallyExclusiveBuffs";
@@ -61,6 +64,8 @@ const props = withDefaults(
     alwaysEnabled?: boolean;
     refinement?: string;
     passiveKey?: string;
+    /** The weapon's key, for its text in another language (#783). */
+    weaponKey?: string | null;
     mutuallyExclusiveWith?: MutuallyExclusiveRef[];
   }>(),
   {
@@ -71,6 +76,9 @@ const props = withDefaults(
     alwaysEnabled: false,
   },
 );
+
+// The toggle's text in the chosen language (#783), English as the fallback.
+const shownText = computed(() => weaponPassiveText(props.weaponKey, props.passiveKey, props.details ?? ""));
 
 const emit = defineEmits<{
   "updated-weapon-stats": [

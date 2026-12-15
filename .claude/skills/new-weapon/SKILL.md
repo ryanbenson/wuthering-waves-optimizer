@@ -20,6 +20,8 @@ The command always prints one review item: `passiveData` is left empty by defaul
 
 Split the passive into one `passiveData` entry per separate effect, each with its own key: always-on parts (e.g. Max HP) get `alwaysEnabled: true`; conditional parts get `alwaysEnabled: false`. Fix leftover placeholders (`{7}s`) and typos in `passiveValue` and `details` while you're there.
 
+**Other languages (#783):** each toggle's `details` should be whole sentences of the passive, copied unchanged with their values (as `<span class="param">…</span>`). A toggle's text in other languages is matched by those values: when they pick out exactly one run of whole sentences in the game text, the same sentences show translated. Reworded or partial-sentence text stays English with a "Not translated yet" note. When the toggles are written, run `npm run cli -- backfill text` (the generator's own text step ran before they existed).
+
 ## 2b. Team buffs
 
 Any part of the passive that reaches teammates ("all Resonators in the team gain…", "the active Resonator gains…" when the wielder triggers it) also needs an entry in `allWeaponTeamBuffs` in `src/buffs/index.ts`: same key as the matching `passiveData` entry, `weaponType` (singular, e.g. `"Pistol"`), `imageUrl`, and `modifierByRefinement`. `tests/buffs/buffFilters.test.ts` checks `weaponType` against the registry. See `docs/src-buffs.md`.

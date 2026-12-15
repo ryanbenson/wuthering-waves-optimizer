@@ -197,4 +197,36 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-echo-picker-search]").type("Sentry Construct", { force: true });
     cy.get('[data-test-echo-picker-option="SentryConstruct"]').should("contain.text", "Sentry Construct");
   });
+
+  it("shows weapon passive and echo set effect text in the chosen language (PR 3c)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+
+    cy.get('[data-test-calculator-nav="weapon"]').click();
+    cy.get("[data-test-workspace-weapon-browse]").click();
+    cy.get("[data-test-workspace-weapon-browser-search]").type("Static Mist", { force: true });
+    cy.get("[data-test-workspace-weapon-browser-equip='StaticMist']").click({ force: true });
+    cy.get('[data-test-weapon-passive="StaticMistEnergyRegen"]').should("contain.text", "共鳴効率").and("contain.text", "12.8%");
+    cy.get("[data-test-workspace-weapon-passives]").should("contain.text", "侵食");
+
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get("[data-test-set-override-toggle]").scrollIntoView().contains("Manual override").click();
+    cy.richSelect('[data-test-echo-set-bonus-slot="setBonusOne"] [data-test-echo-set-bonus-picker]', "Freezing Frost 2 Set", {
+      search: "Freezing Frost",
+    });
+    cy.get('[data-test-echo-set-passive="FreezingFrost2SetGlacio"]').should("contain.text", "凝縮ダメージ").and("contain.text", "10%");
+  });
+
+  it("keeps weapon passive text English with the lab off", () => {
+    visit("/", { config: { language: "ja" }, labs: {} });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="weapon"]').click();
+    cy.get("[data-test-workspace-weapon-browse]").click();
+    cy.get("[data-test-workspace-weapon-browser-search]").type("Static Mist", { force: true });
+    cy.get("[data-test-workspace-weapon-browser-equip='StaticMist']").click({ force: true });
+    cy.get('[data-test-weapon-passive="StaticMistEnergyRegen"]').should("contain.text", "Increases Energy Regen");
+    cy.get("[data-test-kit-untranslated]").should("not.exist");
+  });
 });

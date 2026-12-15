@@ -13,13 +13,23 @@ import {
   fetchCharacterList,
   fetchEchoList,
   fetchMonsterList,
+  fetchWeaponDetail,
   fetchWeaponList,
   type ApiCharacterListItem,
   type ContentLanguage,
 } from "../lib/api.js";
 import { getCharacterFolderKeys, resolveCharacterIds, sleep } from "../lib/characterIds.js";
+import { toCharacterKey } from "../lib/naming.js";
 import {
   buildCharacterKitText,
+  buildSetsText,
+  buildWeaponText,
+  setsTextFilePath,
+  weaponsTextFilePath,
+  type LocalSetBonus,
+  type LocalWeaponText,
+  type SetsText,
+  type WeaponsText,
   characterNames,
   echoNames,
   enemyNames,
@@ -106,6 +116,100 @@ export function localEnemyNames(): Map<string, string> {
       (m) => [m[1]!, m[2]!] as [string, string],
     ),
   );
+}
+
+/** Each weapon's flavor text, passive name and passive toggles, read from its own module. */
+export async function loadLocalWeaponTexts(): Promise<LocalWeaponText[]> {
+  const texts: LocalWeaponText[] = [];
+  for (const file of fs.globSync("weapons/*/*.ts", { cwd: srcDir })) {
+    const mod = await import(pathToFileURL(path.join(srcDir, file)).href);
+    if (typeof mod.getWeapon !== "function") continue;
+    const info = (await mod.getWeapon())?.info as
+      | { description?: string; passiveName?: string; passiveData?: Array<{ key?: string; details?: string }> }
+      | undefined;
+    if (!info) continue;
+    texts.push({
+      key: path.basename(file, ".ts"),
+      description: info.description,
+      passiveName: info.passiveName,
+      passives: (info.passiveData ?? []).flatMap((p) => (p.key && p.details ? [{ key: p.key, details: p.details }] : [])),
+    });
+  }
+  return texts;
+}
+
+/** Every set bonus ("Frosty Resolve 5 Set") with its English text and toggles, from src/echoes/sets.ts. */
+export async function loadLocalSetBonuses(): Promise<LocalSetBonus[]> {
+  const mod = await import(pathToFileURL(path.join(srcDir, "echoes/sets.ts")).href);
+  const effects = mod.setBonusEffectsTwo as Record<string, { details?: string; passives?: Array<{ key?: string; details?: string }> }>;
+  return Object.entries(effects).map(([label, entry]) => ({
+    label,
+    details: entry.details ?? "",
+    passives: (entry.passives ?? []).flatMap((p) => (p.key && p.details ? [{ key: p.key, details: p.details }] : [])),
+  }));
+}
+
+/**
+ * Weapon passive and echo set effect text in every language (#783 PR 3c):
+ * one weapon detail request per weapon and language. Returns what changed
+ * and the toggles left in English.
+ */
+export async function refreshPassiveText(
+  options: { weaponKey?: string; setsOnly?: boolean } = {},
+): Promise<{ changed: string[]; unmatched: string[] }> {
+  const changed: string[] = [];
+  const unmatched = new Set<string>();
+  const locals = options.setsOnly
+    ? []
+    : (await loadLocalWeaponTexts()).filter((w) => !options.weaponKey || w.key === options.weaponKey);
+  const byKey = new Map(locals.map((w) => [w.key.toLowerCase(), w]));
+  const ids = new Map<string, number>();
+  for (const entry of locals.length ? await fetchWeaponList() : []) {
+    const local = byKey.get(toCharacterKey(entry.Name).toLowerCase());
+    if (local && !ids.has(local.key)) ids.set(local.key, entry.Id);
+  }
+  const enDetails = new Map<string, Awaited<ReturnType<typeof fetchWeaponDetail>>>();
+  for (const [key, id] of ids) {
+    enDetails.set(key, await fetchWeaponDetail(id));
+    await sleep(REQUEST_GAP_MS);
+  }
+  const setLocals = options.weaponKey ? [] : await loadLocalSetBonuses();
+  const enEchoes = options.weaponKey ? [] : await fetchEchoList();
+  for (const lang of CONTENT_LANGUAGES) {
+    const file = weaponsTextFilePath(lang);
+    const current: WeaponsText = fs.existsSync(file)
+      ? (JSON.parse(fs.readFileSync(file, "utf8")) as WeaponsText)
+      : { weapons: {}, passives: {} };
+    // One weapon (or none) keeps the rest of the file; a full run rewrites it.
+    const partial = options.weaponKey || options.setsOnly;
+    const next: WeaponsText = partial ? { weapons: { ...current.weapons }, passives: { ...current.passives } } : { weapons: {}, passives: {} };
+    for (const local of locals) {
+      const id = ids.get(local.key);
+      const en = enDetails.get(local.key);
+      if (id === undefined || !en) {
+        unmatched.add(`${local.key} (no API weapon)`);
+        continue;
+      }
+      const other = await fetchWeaponDetail(id, { lang });
+      await sleep(REQUEST_GAP_MS);
+      const built = buildWeaponText(local, en, other);
+      delete next.weapons[local.key];
+      delete next.passives[local.key];
+      if (built.weapon.description || built.weapon.passiveName) next.weapons[local.key] = built.weapon;
+      if (Object.keys(built.passives).length) next.passives[local.key] = built.passives;
+      for (const key of built.unmatched) unmatched.add(`${local.key}: ${key}`);
+    }
+    if (!options.setsOnly && writeIfChanged(file, stableJson(next))) changed.push(`${lang}/weapons.json`);
+
+    if (!options.weaponKey) {
+      const sets = buildSetsText(setLocals, enEchoes, await fetchEchoList({ lang }));
+      for (const key of sets.unmatched) unmatched.add(`set: ${key}`);
+      const text: SetsText = { passives: sets.passives };
+      if (writeIfChanged(setsTextFilePath(lang), stableJson(text))) changed.push(`${lang}/sets.json`);
+      await sleep(REQUEST_GAP_MS);
+    }
+  }
+  return { changed, unmatched: [...unmatched] };
 }
 
 type NamesArea = "weapons" | "echoes" | "sets" | "enemies";
@@ -226,6 +330,14 @@ export async function runBackfillText(options: BackfillTextOptions = {}): Promis
       () => refreshNames(["weapons", "echoes", "sets", "enemies"]),
       (result) => (result.length ? `Updated ${result.join(", ")}` : "Names already up to date"),
     );
+    const passives = await withSpinner(
+      "Writing weapon passive and echo set text",
+      () => refreshPassiveText(),
+      (result) => (result.changed.length ? `Updated ${result.changed.join(", ")}` : "Passive text already up to date"),
+    );
+    if (passives.unmatched.length) {
+      notices.push(`Weapon and set toggles left in English (reworded, or no unique match): ${passives.unmatched.length}`);
+    }
   }
 
   let updated = 0;

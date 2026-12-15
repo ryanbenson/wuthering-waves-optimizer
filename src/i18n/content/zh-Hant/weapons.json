@@ -1,0 +1,765 @@
+{
+  "passives": {
+    "AbyssSurges": {
+      "AbyssSurgesEnergyRegen": "共鳴效率提升<span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>。"
+    },
+    "AgesOfHarvest": {
+      "AgesofHarvestAllElementAttributeBonus": "全屬性傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "AgesofHarvestResonanceSkillDMGBonus": "施放變奏技能時，自身獲得【歲蘊】，使共鳴技能傷害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持續<span class=\"param\">12</span>秒。施放共鳴技能時，自身獲得【福澤】，使共鳴技能傷害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持續<span class=\"param\">12</span>秒。"
+    },
+    "AmityAccord": {
+      "AmityAccordResonanceLiberationDMGBonus": "施放變奏技能時，自身共鳴解放傷害提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持續<span class=\"param\">15</span>秒。"
+    },
+    "Augment": {
+      "AugmentATK": "施放共鳴解放時，自身攻擊提升<span class=\"param\">15%/23.25%/31.5%/39.75%/48%</span>，持續<span class=\"param\">15</span>秒。"
+    },
+    "AzureOath": {
+      "AzureOathAllElementAttributeBonus": "全屬性傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "BlazingBrilliance": {
+      "BlazingBrillianceATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "BlazingJustice": {
+      "BlazingJusticeATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "BloodpactsPledge": {
+      "BloodpactsPledgeAeroDeepen": "漂泊者·氣動施放共鳴技能·縹緲無相時，附近隊伍中登場角色氣動傷害加深<span class=\"param\">10%/14%/18%/22%/26%</span>，持續<span class=\"param\">30</span>秒。",
+      "BloodpactsPledgeSkillDMG": "造成治療時，自身共鳴技能傷害提升<span class=\"param\">10%/14%/18%/22%/26%</span>，持續<span class=\"param\">6</span>秒。"
+    },
+    "BloomingJadehaven": {
+      "BloomingsJadehavenAllElementAttributeBonus": "全屬性傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "BosonAstrolabe": {
+      "BosonAstrolabeATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "BroadbladeOfNight": {
+      "BroadbladeofNightATK": "施放變奏技能時，攻擊提升<span class=\"param\">8%/10%/12%/14%/16%</span>，持續<span class=\"param\">10</span>秒。"
+    },
+    "Cadenza": {
+      "CadenzaConcertoEnergy": "施放共鳴技能時，回復<span class=\"param\">8/10/12/14/16</span>點協奏能量，每<span class=\"param\">20</span>秒可觸發<span class=\"param\">1</span>次。"
+    },
+    "CalloftheAbyss": {
+      "PoleoftheCelestialDomeHealingBonus": "施放共鳴解放時，自身治療效果加成提升<span class=\"param\">16%/20%/24%/28%/32%</span>，持續<span class=\"param\">15</span>秒。"
+    },
+    "CommandoOfConviction": {
+      "CommandoofConvictionATK": "施放變奏技能時，自身攻擊提升<span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span>。持續<span class=\"param\">15</span>秒。"
+    },
+    "CosmicRipples": {
+      "CosmicRipplesBasicAttackDMGBonus": "造成普攻傷害時，普攻傷害加成提升<span class=\"param\">3.2%/4%/4.8%/5.6%/6.4%</span>，可疊加<span class=\"param\">5</span>層，持續<span class=\"param\">8</span>秒，每<span class=\"param\">0.5</span>秒可觸發<span class=\"param\">1</span>次。",
+      "CosmicRipplesEnergyRegen": "共鳴效率提升<span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>。"
+    },
+    "DauntlessEvernight": {
+      "DauntlessPassiveATK": "施放變奏技能時，自身攻擊提升<span class=\"param\">8%/10%/12%/14%/16%</span>，防禦提升<span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span>，持續<span class=\"param\">15</span>秒。",
+      "DauntlessPassiveDEF": "施放變奏技能時，自身攻擊提升<span class=\"param\">8%/10%/12%/14%/16%</span>，防禦提升<span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span>，持續<span class=\"param\">15</span>秒。"
+    },
+    "DaybreakersSpine": {
+      "DaybreakersSpineATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "DaybreakersSpineSpectro": "造成普攻傷害後，衍射傷害加成提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持續<span class=\"param\">4</span>秒。"
+    },
+    "DefiersThorn": {
+      "DefiersThornHP": "生命提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "Discord": {
+      "DiscordConcertoEnergy": "施放共鳴技能時，回復<span class=\"param\">8/10/12/14/16</span>點協奏能量，每<span class=\"param\">20</span>秒可觸發<span class=\"param\">1</span>次。"
+    },
+    "EmeraldOfGenesis": {
+      "EmeraldofGenesisATK": "施放共鳴技能時，攻擊提升<span class=\"param\">6%/7.5%/9%/10.5%/12%</span>，可疊加<span class=\"param\">2</span>層，持續<span class=\"param\">10</span>秒。",
+      "EmeraldofGenesisEnergyRegen": "共鳴效率提升<span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>。"
+    },
+    "EmeraldSentence": {
+      "WhenAHeartSettlesATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "WhenAHeartSettlesEcho": "施放變奏技能時，隊伍中的角色聲骸技能傷害加成提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持續<span class=\"param\">30</span>秒，同名效果之間不可疊加。"
+    },
+    "EverbrightPolestar": {
+      "EverbrightPolestarAllElementAttributeBonus": "全屬性傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "FablesofWisdom": {
+      "RhetoricATK": "對帶有【異常效應】的怪物造成傷害時，自身攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>，持續<span class=\"param\">10</span>秒，每秒可觸發1次，可疊加<span class=\"param\">4</span>層。"
+    },
+    "FirstlightsHerald": {
+      "FirstlightsHeraldIntroSkillResonatorATKBonus": "每次附加霜漸效應時，獲得【染雪色】，持續6秒；每次造成治療時，獲得【生漪】，持續6秒。若自身為隊伍中登場角色時附加過霜漸效應且造成過治療，則下次施放延奏技能時獲得6秒的【染雪色】與【生漪】。自身同時持有【染雪色】和【生漪】時，附近隊伍中所有角色攻擊提升<span class=\"param\">20%/25%/30%/35%/40%</span>。",
+      "FirstlightsHeraldMaxHP": "生命提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "ForgedDwarfStar": {
+      "ForgedDwarfStarATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "ForgedDwarfStarATKBonus": "該效果生效期間，隊伍中的角色附加聚爆效應或集諧·偏移後，該角色攻擊提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持續<span class=\"param\">15</span>秒，同名效果之間不可疊加。",
+      "ForgedDwarfStarResonanceLiberationDMGBonus": "附加聚爆效應或集諧·偏移後，共鳴解放傷害加成提升<span class=\"param\">36%/45%/54%/63%/72%</span>，持續<span class=\"param\">5</span>秒。"
+    },
+    "FreezeFrame": {
+      "FreezeFrameATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "Frostburn": {
+      "FrostburnATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "GauntletsOfNight": {
+      "GauntletsofNightATK": "施放變奏技能時，攻擊提升<span class=\"param\">8%/10%/12%/14%/16%</span>，持續<span class=\"param\">10</span>秒。"
+    },
+    "GlintOfClouds": {
+      "CloudJasperATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "GuardianBroadblade": {
+      "GuardianBroadbladeBasicAttackDMGBonus": "普攻和重擊傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "GuardianBroadbladeHeavyAttackDMGBonus": "普攻和重擊傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "GuardianGauntlets": {
+      "GuardianGauntletsResonanceLiberationDMGBonus": "共鳴解放傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "GuardianPistols": {
+      "GuardianPistolsResonanceSkillDMGBonus": "共鳴技能傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "GuardianRectifier": {
+      "GuardianRectifierBasicAttackDMGBonus": "普攻和重擊傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "GuardianRectifierHeavyAttackDMGBonus": "普攻和重擊傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "GuardianSword": {
+      "GuardianSwordResonanceSkillDMGBonus": "共鳴技能傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "HeliosCleaver": {
+      "HeliosCleaverATK": "施放共鳴技能後<span class=\"param\">12</span>秒內，每<span class=\"param\">2</span>秒攻擊提升<span class=\"param\">3%/3.75%/4.5%/5.25%/6%</span>，可疊加<span class=\"param\">4</span>層。每<span class=\"param\">12</span>秒可觸發<span class=\"param\">1</span>次。"
+    },
+    "Kumokiri": {
+      "ThreadofFateATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "ThreadofFateAllAttribute": "該效果疊加至滿層時，隊伍中的角色附加【異常效應】時，該角色全屬性傷害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持續<span class=\"param\">15</span>秒，同名效果之間不可疊加。",
+      "ThreadofFateLiberation": "施放變奏技能或附加【異常效應】時，自身共鳴解放傷害加成提升<span class=\"param\">8%/10%/12%/14%/16%</span>，可疊加<span class=\"param\">3</span>層，持續<span class=\"param\">15</span>秒。"
+    },
+    "LaserShearer": {
+      "LaserShearerATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "LaserShearerSkill": "對處於【集諧·干涉】狀態的敵人造成傷害後，共鳴技能傷害加成提升<span class=\"param\">24%/27%/30%/33%/36%</span>，持續<span class=\"param\">3</span>秒，重複觸發時刷新持續時間。"
+    },
+    "LegendofDrunkenHero": {
+      "RhetoricATK": "對帶有【異常效應】的怪物造成傷害時，自身攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>，持續<span class=\"param\">10</span>秒，每秒可觸發1次，可疊加<span class=\"param\">4</span>層。"
+    },
+    "LetheanElegy": {
+      "LetheanElegyATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "Lullaby": {
+      "LullabyATK": "重擊造成治療時，隊伍中的角色獲得【落夢歸魂】狀態，持續<span class=\"param\">30</span>秒。【落夢歸魂】持續期間，若該角色獲得同奏或響應同奏，該角色攻擊提升<span class=\"param\">16%/20%/24%/28%/32%</span>，持續<span class=\"param\">30</span>秒，【落夢歸魂】持續時間結束時移除該效果。",
+      "LullabyEchoDMG": "重擊造成治療時，隊伍中的登場角色獲得<span class=\"param\">24%/30%/36%/42%/48%</span>聲骸技能傷害加成，持續<span class=\"param\">30</span>秒。",
+      "LullabyHP": "生命值提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "Lumingloss": {
+      "LuminglossBasicAttackDMGBonus": "施放共鳴技能時，自身普攻和重擊傷害加成提升<span class=\"param\">20%/31%/42%/53%/64%</span>，可疊加<span class=\"param\">1</span>層，持續<span class=\"param\">10</span>秒。每<span class=\"param\">1</span>秒可觸發<span class=\"param\">1</span>次。",
+      "LuminglossHeavyAttackDMGBonus": "施放共鳴技能時，自身普攻和重擊傷害加成提升<span class=\"param\">20%/31%/42%/53%/64%</span>，可疊加<span class=\"param\">1</span>層，持續<span class=\"param\">10</span>秒。每<span class=\"param\">1</span>秒可觸發<span class=\"param\">1</span>次。"
+    },
+    "LuminousHymn": {
+      "LuminousHymnATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "LuminousHymnSpectroFrazzle": "施放延奏技能時，使隊伍中登場角色周圍的目標受到【光噪效應】傷害加深<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持續<span class=\"param\">30</span>秒，同名效果之間不可疊加。"
+    },
+    "LunarCutter": {
+      "LunarCutterATK": "角色登場後獲得<span class=\"param\">6</span>層【守誓】效果，每層使攻擊提升<span class=\"param\">2%/2.5%/3%/3.5%/4%</span>，可疊加<span class=\"param\">6</span>層，每<span class=\"param\">12</span>秒可觸發<span class=\"param\">1</span>次。每<span class=\"param\">2</span>秒該狀態减少<span class=\"param\">1</span>層，擊敗目標時，額外獲得<span class=\"param\">6</span>層【守誓】效果。"
+    },
+    "LustrousRazor": {
+      "LustrousRazorEnergyRegen": "共鳴效率提升<span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>。",
+      "LustrousRazorResonanceLiberationDMGBonus": "施放共鳴技能時，共鳴解放傷害加成提升<span class=\"param\">7%/8.75%/10.5%/12.25%/14%</span>，可疊加<span class=\"param\">3</span>層，持續<span class=\"param\">12</span>秒。"
+    },
+    "LuxUmbra": {
+      "ToFireSheReturnsATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "ToFireSheReturnsDefIgnore": "同時擁有兩種效果時，造成傷害時無視目標<span class=\"param\">8%/10%/12%/14%/16%</span>防禦。"
+    },
+    "Marcato": {
+      "MarcatoConcertoEnergy": "施放共鳴技能時，回復<span class=\"param\">8/10/12/14/16</span>點協奏能量，每<span class=\"param\">20</span>秒可觸發<span class=\"param\">1</span>次。"
+    },
+    "MeditationsonMercy": {
+      "RhetoricATK": "對帶有【異常效應】的怪物造成傷害時，自身攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>，持續<span class=\"param\">10</span>秒，每秒可觸發1次，可疊加<span class=\"param\">4</span>層。"
+    },
+    "MoongazersSigil": {
+      "PleniluneRadianceATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "PleniluneRadianceResLibBonus": "施放變奏技能或共鳴解放時，共鳴解放傷害提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持續<span class=\"param\">15</span>秒。"
+    },
+    "Novaburst": {
+      "NovaburstATK": "角色衝刺或閃避時，攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>，持續<span class=\"param\">8</span>秒，最多疊加<span class=\"param\">3</span>層。"
+    },
+    "Overture": {
+      "OvertureConcertoEnergy": "施放共鳴技能時，回復<span class=\"param\">8/10/12/14/16</span>點協奏能量，每<span class=\"param\">20</span>秒可觸發<span class=\"param\">1</span>次。"
+    },
+    "PhasicHomogenizer": {
+      "PhasicHomogenizerATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "PhasicHomogenizerAllAttribute": "隊伍中的角色施放【諧度破壞技】後，自身全屬性傷害加成提升<span class=\"param\">20%/22.5%/25%/27.5%/30%</span>，持續<span class=\"param\">14</span>秒。"
+    },
+    "PistolsOfNight": {
+      "PistolsofNightATK": "施放變奏技能時，攻擊提升<span class=\"param\">8%/10%/12%/14%/16%</span>，持續<span class=\"param\">10</span>秒。"
+    },
+    "PulsationBracer": {
+      "PulsationBracerATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "RadianceCleaver": {
+      "RadianceCleaverATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "RadianceCleaverLiberation": "對處於【集諧·干涉】狀態的敵人造成傷害後，共鳴解放傷害加成提升<span class=\"param\">24%/27%/30%/33%/36%</span>，持續<span class=\"param\">3</span>秒，重複觸發時刷新持續時間。"
+    },
+    "RectifierOfNight": {
+      "RectifierofNightATK": "施放變奏技能時，攻擊提升<span class=\"param\">8%/10%/12%/14%/16%</span>，持續<span class=\"param\">10</span>秒。"
+    },
+    "RimeDrapedSprouts": {
+      "RimeDrapedSproutsBasicAtkBonus1": "施放共鳴技能時，獲得效果：自身在場時普攻傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。該效果可疊加<span class=\"param\">3</span>層，持續<span class=\"param\">6</span>秒。",
+      "RimeDrapedSproutsBasicAtkBonus2": "施放延奏技能時，若已累積<span class=\"param\">3</span>層效果，則移除全部層數，使自身不在場時普攻傷害加成提升<span class=\"param\">52%/65%/78%/91%/104%</span>，持續<span class=\"param\">27</span>秒。"
+    },
+    "RomanceinFarewell": {
+      "RhetoricATK": "對帶有【異常效應】的怪物造成傷害時，自身攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>，持續<span class=\"param\">10</span>秒，每秒可觸發1次，可疊加<span class=\"param\">4</span>層。"
+    },
+    "SkullThrasher": {
+      "SkullThrasherATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "SkullThrasherIntroSkillBonus": "施放變奏技能時，自身普攻傷害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持續<span class=\"param\">14</span>秒。"
+    },
+    "SolswornCiphers": {
+      "SolswornCiphersATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "SolswornCiphersDefIgnore": "造成聲骸技能傷害時，氣動傷害無視目標<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>防禦，持續<span class=\"param\">6</span>秒。",
+      "SolswornCiphersDmgDeepen": "施放變奏技能或聲骸技能時，聲骸技能傷害加深<span class=\"param\">32%/40%/48%/56%/64%</span>，持續<span class=\"param\">15</span>秒。"
+    },
+    "SomnoireAnchor": {
+      "MeowCR": "【凶猛】為<span class=\"param\">10</span>層時，自身暴擊提升<span class=\"param\">6%/7.5%/9%/10.5%/12%</span>。"
+    },
+    "SpectralTrigger": {
+      "SpectralTriggerATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "SpectralTriggerSpectroDMGBonus": "施放共鳴技能時，自身衍射傷害加成提升<span class=\"param\">20%/25%/30%/35%/40%</span>，最多疊加<span class=\"param\">2</span>層，持續<span class=\"param\">14</span>秒。"
+    },
+    "SpectrumBlaster": {
+      "SpectrumBlasterATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "SpectrumBlasterAllDMG": "每次自身施放普攻技能期間為目標附加【震諧·偏移】或【集諧·偏移】時，使隊伍中的角色造成的傷害提升<span class=\"param\">8%/10%/12%/14%/16%</span>，最多疊加<span class=\"param\">3</span>層，持續<span class=\"param\">30</span>秒，同名效果之間不可疊加。",
+      "SpectrumBlasterBasic": "施放變奏技能或普攻傷害命中時，使自身普攻傷害加成提升<span class=\"param\">36%/45%/54%/63%/72%</span>，持續<span class=\"param\">4</span>秒。"
+    },
+    "StarfieldCalibrator": {
+      "DefiniteSolutionCritDMG": "造成治療時，使附近隊伍中所有角色的暴擊傷害提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持續<span class=\"param\">4</span>秒，同名效果之間不可疊加。",
+      "DefiniteSolutionDEF": "防禦提升<span class=\"param\">16%/20%/24%/28%/32%</span>。"
+    },
+    "StaticMist": {
+      "StaticMistEnergyRegen": "共鳴效率提升<span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>。"
+    },
+    "StellarSymphony": {
+      "StellarSymphonyATK": "施放共鳴解放時，回復自身<span class=\"param\">8/10/12/14/16</span>點協奏能量，每<span class=\"param\">20</span>秒可觸發<span class=\"param\">1</span>次。共鳴技能造成治療時，使附近隊伍中所有角色的攻擊提升<span class=\"param\">14%/17.5%/21%/24.5%/28%</span>，持續<span class=\"param\">30</span>秒，同名效果之間不可疊加。",
+      "StellarSymphonyHP": "生命提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "Stonard": {
+      "StonardResonanceLiberationDMGBonus": "施放共鳴技能時，自身共鳴解放傷害加成提升<span class=\"param\">18%/27%/36%/45%/54%</span>，效果持續<span class=\"param\">15</span>秒。"
+    },
+    "SwordOfNight": {
+      "SwordofNightATK": "施放變奏技能時，攻擊提升<span class=\"param\">8%/10%/12%/14%/16%</span>，持續<span class=\"param\">10</span>秒。"
+    },
+    "TheLastDance": {
+      "TheLastDanceATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "TheLastDanceSKillBonus": "施放變奏技能或共鳴解放時，自身共鳴技能傷害加成提升<span class=\"param\">48%/60%/72%/84%/96%</span>，持續<span class=\"param\">5</span>秒。"
+    },
+    "ThousandfoldDeliverance": {
+      "CallUponStarsAndGhostsAllElementAttributeBonus": "全屬性傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "CallUponStarsAndGhostsNaturesOrder": "承天：暴擊傷害提升<span class=\"param\">4%/5%/6%/7%/8%</span>，最多提升<span class=\"param\">24%/30%/36%/42%/48%</span>。",
+      "CallUponStarsAndGhostsNaturesOrderCritRate": "【承天】達到<span class=\"param\">6</span>層時，重擊傷害的暴擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "ThunderflareDominion": {
+      "ThunderblazeEminenceATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "Tragicomedy": {
+      "TragicomedyATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "TragicomedyHeavyDMGBonus": "施放普攻或變奏技能時，自身重擊傷害加成提升<span class=\"param\">48%/60%/72%/84%/96%</span>，持續<span class=\"param\">3</span>秒。"
+    },
+    "TrainingBroadblade": {
+      "TrainingBroadbladeATK": "攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>。"
+    },
+    "TrainingGauntlets": {
+      "TrainingGauntletsATK": "攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>。"
+    },
+    "TrainingPistols": {
+      "TrainingPistolsATK": "攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>。"
+    },
+    "TrainingRectifier": {
+      "TrainingRectifierATK": "攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>。"
+    },
+    "TrainingSword": {
+      "TrainingSwordATK": "攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>。"
+    },
+    "TyroGauntlets": {
+      "TyroGauntletsATK": "攻擊提升<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>。"
+    },
+    "TyroPistols": {
+      "TyroPistolsATK": "攻擊提升<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>。"
+    },
+    "TyroRectifier": {
+      "TyroRectifierATK": "攻擊提升<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>。"
+    },
+    "TyroSword": {
+      "TyroSwordATK": "攻擊提升<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>。"
+    },
+    "UndyingFlame": {
+      "UndyingFlameResonanceSkillDMGBonus": "施放變奏技能時，自身共鳴技能傷害提升<span class=\"param\">20%/25%/30%/35%/40%</span>。持續<span class=\"param\">15</span>秒。"
+    },
+    "UnflickeringValor": {
+      "UnflickeringValorBasicAttackDMGBonus": "施放共鳴解放後，普攻傷害加成提高<span class=\"param\">24%/30%/36%/42%/48%</span>，持續<span class=\"param\">10</span>秒。",
+      "UnflickeringValorBasicAttackDMGBonus2": "造成普攻傷害時，普攻傷害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持續<span class=\"param\">4</span>秒。",
+      "UnflickeringValorCritRate": "暴擊提升<span class=\"param\">8%/10%/12%/14%/16%</span>。"
+    },
+    "UnspokenRue": {
+      "UnspokenRueAtk": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "UnspokenRueElectro": "未擁有並獲得同奏時，導電傷害提升<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持續<span class=\"param\">30</span>秒。",
+      "UnspokenRueElectro2": "未擁有並獲得同奏時，隊伍中角色獲得【羈念】效果並移除【悵念】，導電傷害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持續<span class=\"param\">30</span>秒。"
+    },
+    "Variation": {
+      "VariationConcertoEnergy": "施放共鳴技能時，回復<span class=\"param\">8/10/12/14/16</span>點協奏能量，每<span class=\"param\">20</span>秒可觸發<span class=\"param\">1</span>次。"
+    },
+    "VerdantSummit": {
+      "VerdantSummitAllElementAttributeBonus": "全屬性傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "VerdantSummitHeavyAttackDMGBonus": "每次施放變奏技能或共鳴解放時，自身重擊傷害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，可疊加<span class=\"param\">2</span>層，效果持續<span class=\"param\">14</span>秒。"
+    },
+    "VeritysHandle": {
+      "VeritysHandleAllAttributeDMGBonus": "全屬性傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "VeritysHandleResonanceLiberationDMGBonus": "施放共鳴解放時，自身共鳴解放傷害加成提升<span class=\"param\">48%/60%/72%/84%/96%</span>，持續<span class=\"param\">8</span>秒； 施放共鳴技能時，該效果延長<span class=\"param\">5</span>秒，最多可延長<span class=\"param\">3</span>次。"
+    },
+    "WaltzinMasquerade": {
+      "RhetoricATK": "對帶有【異常效應】的怪物造成傷害時，自身攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>，持續<span class=\"param\">10</span>秒，每秒可觸發1次，可疊加<span class=\"param\">4</span>層。"
+    },
+    "WhispersofSirens": {
+      "WhispersofSirensATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
+    "WildfireMark": {
+      "WildfireMarkATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "WildfireMarkDMGBonus": "成功延長效果時，使隊伍中的角色熱熔傷害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持續<span class=\"param\">30</span>秒，同名效果之間不可疊加。",
+      "WildfireMarkResonanceLiberationDMG": "施放變奏技能或共鳴解放時，共鳴解放傷害提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持續<span class=\"param\">6</span>秒；造成重擊傷害時，該效果延長<span class=\"param\">4</span>秒，最多可延長<span class=\"param\">1</span>次。"
+    },
+    "WoodlandAria": {
+      "WoodlandAriaATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "WoodlandAriaAero": "為目標添加【風蝕效應】後，自身氣動傷害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持續<span class=\"param\">10</span>秒。",
+      "WoodlandAriaAeroShred": "攻擊命中帶有【風蝕效應】的敵人時，降低對方<span class=\"param\">10%/11.5%/13%/14.5%/16%</span>的氣動抗性，持續<span class=\"param\">20</span>秒，同名效果之間不可疊加。"
+    }
+  },
+  "weapons": {
+    "AbyssSurges": {
+      "description": "感受它——在暴烈的臂鎧之上，仿佛能感受到來自湖底未知深潭的翻湧怒濤，不可名狀，不可消解。咆哮著戴上此臂鎧，向敵人宣洩無處可去的憤怒。",
+      "passiveName": "噬淵淪亡"
+    },
+    "AetherStrike": {
+      "description": "七丘授予傑出角鬥士的臂鎧。武器上的雕紋以狩王鷲為原型設計。狩王鷲是天生的獵手，也是七丘人在這片土地上最初的伙伴。這份情誼無需用筆墨錨定，它永不蒙塵，永遠如灼日般璀璨高潔。",
+      "passiveName": "狩潮之誓"
+    },
+    "AmityAccord": {
+      "description": "為紀念夜歸戰士的同袍之義而打造的臂鎧。有詩贊曰「薄衣難抵霜晨月，鐵甲能斷星垂寒。」",
+      "passiveName": "無衣長歌"
+    },
+    "Augment": {
+      "passiveName": "剛柔並出"
+    },
+    "AureateZenith": {
+      "description": "七丘授予傑出角鬥士的長刃。武器上的雕紋以狩王鷲為原型設計。狩王鷲是天生的獵手，也是七丘人在這片土地上最初的伙伴。這份情誼無需用筆墨錨定，它永不蒙塵，永遠如灼日般璀璨高潔。",
+      "passiveName": "狩潮之誓"
+    },
+    "Autumntrace": {
+      "passiveName": "鋒芒所向"
+    },
+    "AzureOath": {
+      "description": "流風鑄刃，蒼天為鞘，劍鋒既出，萬籟俱寂。 永不褪色的那抹青藍，是她的決意、誓言與理想。",
+      "passiveName": "千仞無枝"
+    },
+    "BeguilingMelody": {
+      "description": "據說是由角褪下的龍鱗打造而成的禮器，比起刀劍，更像是一把樂器。"
+    },
+    "BlazingBrilliance": {
+      "description": "據傳由靈鳥的心血與飛翎化火凝鑄。 持縱橫玄素，引萬象流明，離火蔓延之處，鋒芒赫奕，諸惡形消神滅，不留塵埃。",
+      "passiveName": "丹煌灼羽"
+    },
+    "BlazingJustice": {
+      "description": "它宣告報應終至，如鐘錶般精確、穩定且毫不留情——一切罪愆終將消弭於焰光，如同晨曦逐散夜幕。",
+      "passiveName": "破暗者"
+    },
+    "BloodpactsPledge": {
+      "description": "此即為血盟之證——永不背叛，永不放棄，直至最後一滴血流盡。",
+      "passiveName": "和鳴諧振"
+    },
+    "BloomingJadehaven": {
+      "description": "琢玉為闕，鑄金為樞，百巧相銜，花影方寸間萬象迭生，亦不過是祂掌中之物。 城闕機樞本無情，只因有所眷戀，遂有歲月可托。",
+      "passiveName": "百巧琢鋒"
+    },
+    "BosonAstrolabe": {
+      "passiveName": "觀測者"
+    },
+    "Broadblade41": {
+      "passiveName": "兼收並蓄"
+    },
+    "BroadbladeOfNight": {
+      "description": "夜歸常用長刃，經過歷代軍士改進，如今是戰場上最常見的武器。「穿越長夜，勝利歸來」不僅是必勝的決心，更是守護的誓言。"
+    },
+    "BroadbladeOfVoyager": {
+      "description": "先行公約為遠行者提供的長刃，色澤鮮明，不易丟失，質地堅硬，能長期應對多種極端環境，在探險家群體中極受歡迎。",
+      "passiveName": "遠涉"
+    },
+    "Cadenza": {
+      "description": "以樂譜頻率為靈感創作的佩槍。音階上行，手持此槍，將以破空之勢貫穿雷霆，演繹絕妙樂章。",
+      "passiveName": "詠歎之音"
+    },
+    "CalloftheAbyss": {
+      "description": "用於奴役宏偉造物的權柄，而看護它的人也曾手捧王冠，指點星河。 在黎那汐塔洋溢著管風琴聲的漫長時光中，它早已遺失了原本的形貌。",
+      "passiveName": "天星瞭望"
+    },
+    "CelestialSpiral": {
+      "description": "黑海岸為資深戰鬥人員研發的實驗型武器，以耀變體的悲憫為名的臂鎧。「耀變」是特殊類星體的名字，它們迸發的光輝僅僅投向此處——即使相隔百億光年，也能觀測到它們的痕跡。",
+      "passiveName": "彼岸眼瞳"
+    },
+    "CometFlare": {
+      "passiveName": "重光護持"
+    },
+    "CommandoOfConviction": {
+      "description": "為紀念夜歸戰士的一往無前而打造的迅刀。有詩贊曰：「千音萬闕傳驚鼓，百兵一心出雲陵。」",
+      "passiveName": "一往無前"
+    },
+    "CosmicRipples": {
+      "description": "觸碰它——在冰寒的矩陣之間，仿佛能觸碰到圍繞在天地之間的那片湖，它將指引你找到一切答案。 懷抱此音感儀，消滅所有阻擋在你與真理之間的敵人。",
+      "passiveName": "浮波萬頃"
+    },
+    "DauntlessEvernight": {
+      "description": "為紀念夜歸戰士的常備不懈而打造的長刃。有詩贊曰：「漫漫長夜秋蕭瑟，點點星光負長纓。」",
+      "passiveName": "枕戈待旦"
+    },
+    "DaybreakersSpine": {
+      "description": "那不是山巒，是大地背負黑夜的脊骨。它撕開長夜的腹腔，天空在創口處淌出新生的光。 你的影子被釘在昨夜，而肉身將於尖銳的破曉中重新澆築。 它會替你質問所有闔上的門。",
+      "passiveName": "縫合晨昏"
+    },
+    "DefiersThorn": {
+      "description": "浪海欲讓騎士戴上命定的冠冕，而騎士只將冠冕收入劍中。 那冠冕不會成為騎士的束縛，那浪海也無法停下騎士的腳步。",
+      "passiveName": "自由騎士之舞"
+    },
+    "Discord": {
+      "description": "以樂譜頻率為靈感創作的長刃。音階下行，手持此刃，將以異響之力引領戰局，佳作永不落幕。",
+      "passiveName": "詠歎之音"
+    },
+    "EmeraldOfGenesis": {
+      "passiveName": "流渦無垠"
+    },
+    "EmeraldSentence": {
+      "description": "竹以虛而實，人因實而虛。 竹不虛言，不虛行，不虛名。竹能如此，人未必實。",
+      "passiveName": "人定"
+    },
+    "EndlessCollapse": {
+      "description": "黑海岸為資深戰鬥人員研發的實驗型武器，以耀變體的心臟為名的迅刀。「耀變」是特殊類星體的名字，它們迸發的光輝僅僅投向此處——即使相隔百億光年，也能觀測到它們的痕跡。",
+      "passiveName": "彼岸眼瞳"
+    },
+    "EverbrightPolestar": {
+      "description": "你在寂靜的星海中飛行，星屑在身側崩解，時間在身後消亡。漫漫孤寂並未消失，它只是被拉伸、稀釋、重塑，最終成為你羽翼的一部分。宇宙以沉默考驗你，而你持續前行，以明亮的輝光作答。",
+      "passiveName": "逐星"
+    },
+    "FablesofWisdom": {
+      "passiveName": "修辭"
+    },
+    "FeatherEdge": {
+      "description": "七丘授予傑出角鬥士的迅刀。武器上的雕紋以狩王鷲為原型設計。狩王鷲是天生的獵手，也是七丘人在這片土地上最初的伙伴。這份情誼無需用筆墨錨定，它永不蒙塵，永遠如灼日般璀璨高潔。",
+      "passiveName": "狩潮之誓"
+    },
+    "FirstlightsHerald": {
+      "description": "朝霞作紙，晨露為墨，既已執筆，總該鋪一卷山河。 傳聞神鳥垂眸時，群山靜默，江流止息； 待它再度引頸長鳴時，沉寂的日輪將自雲海盡頭升起。",
+      "passiveName": "簪春"
+    },
+    "ForgedDwarfStar": {
+      "description": "如泡沫消解般，褪去夢幻，只留下沉寂的矮星。 可即便如此，那曾點亮宇宙的光輝卻並未消逝。 她靜靜地等待著，將那借來的光明還給主序星的時刻。"
+    },
+    "FreezeFrame": {
+      "description": "我記得夕陽西斜，溫室中的花鳥蟲鳴。 我記得夜深人靜，新月下的踽踽獨行。 我是我的定幀，也是我的餘像。",
+      "passiveName": "光殉"
+    },
+    "Frostburn": {
+      "description": "一把刀，到底要多鋒利，才能劃破不見盡頭的長夜？ 她向前求索，那些無處寄託的願望，都被揉碎於她的血液中流淌燃燒。",
+      "passiveName": "再無我"
+    },
+    "FusionAccretion": {
+      "description": "黑海岸為資深戰鬥人員研發的實驗型武器，以耀變體的罪業為名的音感儀。「耀變」是特殊類星體的名字，它們迸發的光輝僅僅投向此處——即使相隔百億光年，也能觀測到它們的痕跡。",
+      "passiveName": "彼岸眼瞳"
+    },
+    "Gauntlets21D": {
+      "description": "華胥研究院在此前源能武器的基礎上進行自主改進、研發的第一套極具實用性的高性能臂鎧，代表著研究院的關懷與溫情，穩固持久。",
+      "passiveName": "謀定入微"
+    },
+    "GauntletsOfVoyager": {
+      "description": "先行公約為遠行者提供的臂鎧，色澤鮮明，不易丟失，質地堅硬，能長期應對多種極端環境，在探險家群體中極受歡迎。",
+      "passiveName": "遠涉"
+    },
+    "GlintOfClouds": {
+      "description": "雲煙繚繞，凝水天一碧；疏影橫斜，伴落英繽紛。 願執玉鋒入塵間，滌蕩濁歲，斬卻諸邪。",
+      "passiveName": "卻邪"
+    },
+    "GuardianBroadblade": {
+      "description": "初代今州令尹為紀念守住邊關、幫助建城的神秘人，根據其指導打造出戍關係列。如今，它已成為新型武器研發繞不開的基石。",
+      "passiveName": "合意"
+    },
+    "GuardianGauntlets": {
+      "passiveName": "眾力"
+    },
+    "GuardianPistols": {
+      "description": "初代今州令尹為紀念守住邊關、幫助建城的神秘人，根據其指導打造出戍關係列。如今，它已成為新型武器研發繞不開的基石。",
+      "passiveName": "同心"
+    },
+    "GuardianRectifier": {
+      "passiveName": "相行"
+    },
+    "GuardianSword": {
+      "description": "初代今州令尹為紀念守住邊關、幫助建城的神秘人，根據其指導打造出戍關係列。如今，它已成為新型武器研發繞不開的基石。",
+      "passiveName": "共濟"
+    },
+    "HeliosCleaver": {
+      "description": "因空中奇象而生的長刃。鍛造者將目睹異星的感受融於武器之中，使它看起來鏤空輕盈、卻能發揮出星隕時那般無敵重力。",
+      "passiveName": "潛能蘊蓄"
+    },
+    "HollowMirage": {
+      "description": "因空中奇象而生的臂鎧。鍛造者將目睹異星的感受融於武器之中，使它看起來鏤空輕盈、卻能在保護使用者的同時揮出萬鈞氣勢。",
+      "passiveName": "旋星相佑"
+    },
+    "JinzhouKeeper": {
+      "passiveName": "忠誠衛士"
+    },
+    "Kumokiri": {
+      "description": "緋紅絲縷浮現於虛空，彷彿將萬物的骨架牽引在同一根弦線之上。 永無止境的漫長季節在她的指尖被拉緊、剪斷、繼而重新編織，支離的軌跡終於再度匯入這一時間線。",
+      "passiveName": "命弦"
+    },
+    "LaserShearer": {
+      "passiveName": "先覺者"
+    },
+    "LegendofDrunkenHero": {
+      "description": "武器的設計靈感取材自劇目——《酩酊的英雄志》。 那杯中之物，鼓舞靈魂，賜予勇氣，以臂鎧之膂力逆轉命運與戰局；或是那同樣的禍釀——醉意迷離之時，英雄失去警惕，敵人則趁虛而入。如此，勝利與毀滅常被書寫在那酒漬斑駁的傳奇篇章中。",
+      "passiveName": "修辭"
+    },
+    "LetheanElegy": {
+      "description": "我不在那裡，也沒有死去。 我將追隨死亡，用享受掩蓋恐懼，以未來換回過去。",
+      "passiveName": "安魂曲"
+    },
+    "Lullaby": {
+      "description": "快被揉碎的花沉醉於夢的溫柔，凍結了思緒，凝結了願景，最後凋零於綺麗的幻夢搖籃。 它等待，等待……一直等待著，從一聲祈禱、一場意外、一種可能性裡，再次綻放，得到安息。",
+      "passiveName": "幻夢安魂語"
+    },
+    "Lumingloss": {
+      "passiveName": "白刃疾風"
+    },
+    "LuminousHymn": {
+      "description": "「歲主恩典，何等甘甜，家園今得尋見；銜枝踏浪，以愛相連，聖輝化作冠冕。」",
+      "passiveName": "銜枝者讚詩"
+    },
+    "LunarCutter": {
+      "description": "因空中奇象而生的迅刀。鍛造者將目睹異星的感受融於武器之中，使它看起來輕快鋒利，卻能發揮出利破長空、削鐵如泥的能量。",
+      "passiveName": "天時引動"
+    },
+    "LuxUmbra": {
+      "passiveName": "復歸於火"
+    },
+    "Marcato": {
+      "description": "以樂譜頻率為靈感創作的臂鎧。音階下行，臂有此鎧，以巨浪之音呼嘯狂怒，鍛造高昂交響。",
+      "passiveName": "詠歎之音"
+    },
+    "MeditationsonMercy": {
+      "description": "武器的設計靈感取材自劇目——《容赦的沉思錄》。 武夫揮擊長刃的間隙，思忖著沉重的寬恕之責——是終結他人罪惡的命運，抑或施予憐憫，將靈魂從深淵中解救？每一次揮劍的背後，皆隱藏著審判的痛苦，是憤怒與寬恕的搏鬥。",
+      "passiveName": "修辭"
+    },
+    "MoongazersSigil": {
+      "description": "萬物以何持存？以光熱、以實質、以言語，以推演偶合的運作，以破碎沉沒的輕吻，以彷彿永續的瞬間……萬物往復更迭，均有各自的注解，而她的，就在此處，就握在自己手中。",
+      "passiveName": "晝月綴界"
+    },
+    "Novaburst": {
+      "description": "因空中奇象而生的佩槍。鍛造者將目睹異星的感受融於武器之中，使它看起來鏤空輕盈、卻穩定性極強，出槍彈雨有雷霆威力。",
+      "passiveName": "一息萬變"
+    },
+    "OceansGift": {
+      "description": "大海是漁民的麥田，收穫和希望等同。",
+      "passiveName": "漁獲"
+    },
+    "OriginiteTypeI": {
+      "passiveName": "急療"
+    },
+    "OriginiteTypeII": {
+      "passiveName": "復甦"
+    },
+    "OriginiteTypeIII": {
+      "passiveName": "迅生"
+    },
+    "OriginiteTypeIV": {
+      "passiveName": "癒合"
+    },
+    "OriginiteTypeV": {
+      "passiveName": "扶助"
+    },
+    "Overture": {
+      "description": "以樂譜頻率為靈感創作的迅刀。音階上行，手持此刃，以悅耳之鳴，譜寫華麗序曲。",
+      "passiveName": "詠歎之音"
+    },
+    "PhasicHomogenizer": {
+      "passiveName": "洞見者"
+    },
+    "Pistols26": {
+      "passiveName": "窮理洞徹"
+    },
+    "PistolsOfNight": {
+      "description": "夜歸常用佩槍，經過歷代軍士改進，如今是戰場上最常見的武器。「穿越長夜，勝利歸來」不僅是必勝的決心，更是守護的誓言。"
+    },
+    "PistolsOfVoyager": {
+      "description": "先行公約為遠行者提供的佩槍，色澤鮮明，不易丟失，質地堅硬，能長期應對多種極端環境，在探險家群體中極受歡迎。",
+      "passiveName": "遠涉"
+    },
+    "PulsationBracer": {
+      "passiveName": "攻關者"
+    },
+    "RadianceCleaver": {
+      "description": "深空聯合「共生武裝」系列，型號-SCSA-LHRi-BB325042- 刃身採用隧者生物化構件與黑石複合工藝製造，實現「頻率自適應」與「使用者綁定」兩項核心特性。「共生武裝」的性能上限取決於使用者的異能力，通過對異能力的訓練與開發，可進一步提升武裝的輸出表現。 刃面的光譜隨使用者頻率流轉而流變，將理性化作研精殫力之勢，既是割裂障礙的工具，也是開闢未知的尺規，適合以一力當先的拓界者。",
+      "passiveName": "拓界者"
+    },
+    "RadiantDawn": {
+      "description": "七丘授予傑出角鬥士的音感儀。武器上的雕紋以狩王鷲為原型設計。狩王鷲是天生的獵手，也是七丘人在這片土地上最初的伙伴。這份情誼無需用筆墨錨定，它永不蒙塵，永遠如灼日般璀璨高潔。",
+      "passiveName": "狩潮之誓"
+    },
+    "Rectifier25": {
+      "passiveName": "創制開先"
+    },
+    "RectifierOfNight": {
+      "description": "夜歸常用音感儀，經歷代軍士改進，如今是戰場上最常見的武器。「穿越長夜，勝利歸來」不僅是必勝的決心，更是守護的誓言。",
+      "passiveName": "無歸"
+    },
+    "RectifierOfVoyager": {
+      "description": "先行公約為遠行者提供的音感儀，色澤鮮明，不易丟失，質地堅硬，能長期應對多種極端環境，在探險家群體中極受歡迎。",
+      "passiveName": "遠涉"
+    },
+    "RedSpring": {
+      "description": "靜寂抽枝的椿花之種。她將如約綻放的無限世界盛在掌心，讓細小的赤色藤蔓與指尖纏繞相連。 恰似沙礫廝磨心臟的隱約痛楚，即是彼此相遇的證明。",
+      "passiveName": "終始之外"
+    },
+    "RelativisticJet": {
+      "description": "黑海岸為資深戰鬥人員研發的實驗型武器，以耀變體的偏執為名的佩槍。「耀變」是特殊類星體的名字，它們迸發的光輝僅僅投向此處——即使相隔百億光年，也能觀測到它們的痕跡。",
+      "passiveName": "彼岸眼瞳"
+    },
+    "RimeDrapedSprouts": {
+      "description": "奇峰搜盡，遍覽山林，玉印見證了無數勝景離躍紙上的生機，攀援而出的花枝指向即將新生的又一處深遠畫境。"
+    },
+    "RomanceinFarewell": {
+      "description": "武器的設計靈感取材自劇目——《敘別的羅曼史》。 手中緊握的佩槍，是爭奪名利的承諾，是不得之愛的沉重，是未言的詞句、顫抖中的沉默，更是永遠無法實現的愛的陰影。終幕，它竟成了那最後的告別——扳機扣響，幕布落下時的轟然震動，徒留一片無法言說的哀傷，迴盪在未亡人的心頭。",
+      "passiveName": "修辭"
+    },
+    "SkullThrasher": {
+      "description": "死亡的事實無法改變。既然如此，便沒有什麼好猶豫的。 她扣下扳機，親手摧毀依存的夢。",
+      "passiveName": "獨醒"
+    },
+    "SolarFlame": {
+      "description": "七丘授予傑出角鬥士的佩槍。武器上的雕紋以狩王鷲為原型設計。狩王鷲是天生的獵手，也是七丘人在這片土地上最初的伙伴。這份情誼無需用筆墨錨定，它永不蒙塵，永遠如灼日般璀璨高潔。",
+      "passiveName": "狩潮之誓"
+    },
+    "SolswornCiphers": {
+      "description": "所有的陽光照耀著你，於是答案呼之欲出。 有一些事必須去做，有些事只有你能做到。 你邁出一步，向著那近日的端點。",
+      "passiveName": "近日點"
+    },
+    "SomnoireAnchor": {
+      "passiveName": "喵嗚！"
+    },
+    "SpectralTrigger": {
+      "description": "記憶編織的囚牢依然閃爍著昔日的霓虹。 我漫步於這座城市，去見那些存於記憶的朋友，去說那些錯過時機的話語。 雖然很想在此停留，但我知道，夢終將醒來。",
+      "passiveName": "沉夢"
+    },
+    "SpectrumBlaster": {
+      "description": "斑斕熒輝在指間躍動，虹色勾勒炫目的光跡。 所有奔流的顏色最終於此瞄準，她終於抵達一片無需再遠望的晴空。",
+      "passiveName": "考勤豁免協議"
+    },
+    "StarfieldCalibrator": {
+      "description": "一切規律皆可被觀測，一切現象皆可被析解。 正如理想遠在光年之外，抵達的方法卻在雙手咫尺之間。",
+      "passiveName": "定解"
+    },
+    "StaticMist": {
+      "description": "抓住它——在淒清的槍身之中，仿佛能抓住那宛若靜止的萬里湖煙，瞬間凍結的冰礫停於指縫。握住這佩槍的扳機，讓噴吐出的濃厚湖煙，蔓延在戰場的每一個角落。",
+      "passiveName": "削肉蝕骨"
+    },
+    "Stonard": {
+      "passiveName": "破壁攻堅"
+    },
+    "Stringmaster": {
+      "passiveName": "密電增幅"
+    },
+    "Sword18": {
+      "passiveName": "踔時之進"
+    },
+    "SwordOfNight": {
+      "description": "夜歸常用迅刀，經過歷代軍士改進，如今是戰場上最常見的武器。「穿越長夜，勝利歸來」不僅是必勝的決心，更是守護的誓言。"
+    },
+    "SwordOfVoyager": {
+      "description": "先行公約為遠行者提供的迅刀，色澤鮮明，不易丟失，質地堅硬，能長期應對多種極端環境，在探險家群體中極受歡迎。",
+      "passiveName": "遠涉"
+    },
+    "TheLastDance": {
+      "passiveName": "緘默悼詞"
+    },
+    "Thunderbolt": {
+      "passiveName": "銳不可當"
+    },
+    "ThunderflareDominion": {
+      "description": "雷霆會灼淨她的沉疴與軟弱，在那由血與砂鑄成的熔爐中，她將不再是塵埃，而是輝煌奪目的太陽。",
+      "passiveName": "熾烈權霆"
+    },
+    "Tragicomedy": {
+      "description": "人世間的哀樂變幻無端， 痛苦轉瞬就變成了狂歡。",
+      "passiveName": "愚人歡歌"
+    },
+    "TrainingBroadblade": {
+      "description": "用於訓練與教學的長刃，只具備基礎的功能。",
+      "passiveName": "刻苦"
+    },
+    "TrainingGauntlets": {
+      "description": "用於訓練與教學的臂鎧，只具備基礎的功能。",
+      "passiveName": "刻苦"
+    },
+    "TrainingPistols": {
+      "description": "用於訓練與教學的佩槍，只具備基礎的功能。",
+      "passiveName": "刻苦"
+    },
+    "TrainingRectifier": {
+      "description": "用於訓練與教學的音感儀，只具備基礎的功能。",
+      "passiveName": "刻苦"
+    },
+    "TrainingSword": {
+      "description": "用於訓練與教學的迅刀，只具備基礎的功能。",
+      "passiveName": "刻苦"
+    },
+    "TyroBroadblade": {
+      "description": "專為新手共鳴者特製的長刃，低調樸實的外表下，蘊含著不容小覷的戰鬥力。",
+      "passiveName": "啟程"
+    },
+    "TyroGauntlets": {
+      "description": "專為新手共鳴者特製的臂鎧，低調樸實的外表下，蘊含著不容小覷的戰鬥力。",
+      "passiveName": "啟程"
+    },
+    "TyroPistols": {
+      "description": "專為新手共鳴者特製的佩槍，低調樸實的外表下，蘊含著不容小覷的戰鬥力。",
+      "passiveName": "啟程"
+    },
+    "TyroRectifier": {
+      "description": "專為新手共鳴者特製的音感儀，低調樸實的外表下，蘊含著不容小覷的戰鬥力。",
+      "passiveName": "啟程"
+    },
+    "TyroSword": {
+      "description": "專為新手共鳴者特製的迅刀，低調樸實的外表下，蘊含著不容小覷的戰鬥力。",
+      "passiveName": "啟程"
+    },
+    "UndyingFlame": {
+      "description": "為紀念夜歸戰士的捨生忘死而打造的佩槍。有詩贊曰：「會燃殘軀成烈火，焚焰灼盡天下安。」",
+      "passiveName": "赤膽丹心"
+    },
+    "UnflickeringValor": {
+      "description": "狂風呼嘯，浪濤洶湧。大海將一切吞沒其中，唯有船燈大笑！ 前進吧，前進吧！一直航行到世界盡頭！",
+      "passiveName": "歡笑海"
+    },
+    "UnspokenRue": {
+      "description": "以此傘庇眾生，以此傘鎖「惡瘴」。 淒雨既歇，瘴雷已寂，唯餘一片深暗囚於傘面。 而無法歸來的故影，隱於傘下，隨她走過漫漫長路，從未遠去。",
+      "passiveName": "囚雷困雨"
+    },
+    "Variation": {
+      "description": "以樂譜頻率為靈感創作的音感儀。音階下行，手持此器，將以洞悉之態尋覓戰策，協奏就此變調。",
+      "passiveName": "詠歎之音"
+    },
+    "VerdantSummit": {
+      "description": "千年高山為脊，萬載江水為刃，天地自化，凝成此器。利刃出鞘，龍吟破空，頃刻間白波若山，海水震盪，聲侔鬼神，憚赫千里。",
+      "passiveName": "金戈鐵馬"
+    },
+    "WaltzinMasquerade": {
+      "description": "武器的設計靈感取材自劇目——《虛飾的華爾滋》。 華爾滋，形式而非實質之舞，恢弘的交響掩蓋了耳鬢的密謀和私語，飛旋的衣襬遮蔽了悄然交換的字據與書信——心照不宣，如同腳下的舞步般默契，一切悄然流轉，猶如音感儀的無聲協音。",
+      "passiveName": "修辭"
+    },
+    "WaningRedshift": {
+      "description": "黑海岸為資深戰鬥人員研發的實驗型武器，以耀變體的命運為名的長刃。「耀變」是特殊類星體的名字，它們迸發的光輝僅僅投向此處——即使相隔百億光年，也能觀測到它們的痕跡。",
+      "passiveName": "彼岸眼瞳"
+    },
+    "WhispersofSirens": {
+      "description": "在海中，有人看到星星，有人撈到月亮，也有人聽到無數細語和呢喃。 那些呢喃沁入她的毒裡，流淌過每一條蜿蜒的河流。 最後，那些呢喃將她包裹，像水母的傘，像海。",
+      "passiveName": "在海中"
+    },
+    "WildfireMark": {
+      "description": "幼狼奔於山野，將那些困住自己的陰影盡數拋下； 孤狼行於賽場，把那些阻擋自己的難題一一斬斷。 她奪得勝利，她摘得榮耀，她高舉自己的一切，她屬於賽場——更屬於自己！",
+      "passiveName": "閃耀星火"
+    },
+    "WoodlandAria": {
+      "description": "萬物皆於詩行之中，萬物之聲皆於音律之中。 林間的樂聲攀著無形天梯螺旋向上。月光為旋律沐浴銀輝，夜鶯為和聲伴唱。當最後一個音符墜入寂靜的大地上，完美的回聲在大地胸腔永恆迴響。",
+      "passiveName": "長夏詠頌"
+    }
+  }
+}

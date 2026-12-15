@@ -23,7 +23,8 @@ The issue proposed moving all display text out of the logic files into per-langu
 7. **Behind the Languages lab** until kits, weapons, echoes, sets and enemies are shown and at least the main UI areas from #784 are translated.
 8. **Search matches both** the chosen language and English.
 9. **Sequence names keep the app's English "Sequence Node N:" prefix** (added 2026-12-14, PR 2): the game data names only the node, and the prefix is UI text, translated with #784. A node split by hand into several toggles keeps its English text.
-10. **Kept English:** the build assistant, the echo scanner and Wavescan's `scanner-data.json` (they match English game screenshots), hand-written buff text, team buffs and presets.
+10. **Toggle text is matched by its values** (added 2026-12-15, PR 3c). Weapon passives and echo set effects are split by hand into toggles, often reworded. A toggle is translated only when its numbers (normalized: "22.50%" = "22,5 %", a repeated rank list read once) pick out exactly one run of whole sentences in the game's English and exactly one in the other language. Numbers read the same in every language, so the translated run states the same values; anything else stays English with the "Not translated yet" note. Set effects come as templates (`{0}`); their values are read from the app's English. Weapon toggles are keyed by weapon then passive key, since a weapon series shares passive keys.
+11. **Kept English:** the build assistant, the echo scanner and Wavescan's `scanner-data.json` (they match English game screenshots), hand-written buff text, team buffs and presets.
 
 ## Consequences
 

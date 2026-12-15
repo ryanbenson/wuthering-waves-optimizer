@@ -14,6 +14,7 @@ import { fileURLToPath } from "url";
 import type {
   ApiCharacterDetail,
   ApiCharacterListItem,
+  ApiEchoFetter,
   ApiEchoListItem,
   ApiMonsterListItem,
   ApiWeaponListItem,
@@ -435,4 +436,289 @@ export function readNames(lang: ContentLanguage): ContentNames {
 export function writeNamesArea(lang: ContentLanguage, area: ContentArea, names: Record<string, string>): boolean {
   const current = readNames(lang);
   return writeIfChanged(namesFilePath(lang), stableJson({ ...current, [area]: names }));
+}
+
+// ---------------------------------------------------------------------------
+// Passive text: weapon passives and echo set effects (#783 PR 3c).
+//
+// The app splits a passive into toggles, each holding part of the game's
+// description, often reworded. A toggle is translated only when its numbers
+// pick out exactly one run of whole sentences in the game's English and
+// exactly one in the other language. Numbers read the same in every language,
+// so a run with the same numbers states the same values; a reworded toggle,
+// or a language that merges or splits the sentences differently, stays
+// English.
+// ---------------------------------------------------------------------------
+
+/** One value as it reads on screen: decimal comma to dot, trailing zeros dropped ("22.50%" → "22.5%"). */
+function normalizeNumber(raw: string): string {
+  const compact = raw.replace(/\s+/g, "").replace(/(\d),(\d)/g, "$1.$2");
+  return compact.replace(/(\.\d*?)0+(?=%|$)/, "$1").replace(/\.(?=%|$)/, "");
+}
+
+/** A rank list ("14/14/14/14/14") of one repeated value reads as that value, as the app writes it. */
+function collapseRankList(raw: string): string {
+  const parts = raw.split("/").map((part) => normalizeNumber(part));
+  return parts.every((part) => part === parts[0]) ? parts[0]! : parts.join("/");
+}
+
+const NUMBER_TOKEN = /\d+(?:[.,]\d+)?\s?%?(?:\s?\/\s?\d+(?:[.,]\d+)?\s?%?)*/g;
+
+const textOf = (html: string) => html.replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ");
+
+/** The values a piece of text states, sorted: what has to agree between languages. */
+export function numberTokens(html: string): string[] {
+  return [...textOf(html).matchAll(NUMBER_TOKEN)].map((m) => collapseRankList(m[0])).sort();
+}
+
+/**
+ * Splits description HTML into sentences (pieces of the original HTML).
+ * Breaks after 。！？ and line breaks, and after . ! ? followed by a space or
+ * the end; never inside a tag, never before a lowercase letter, and never
+ * after a known abbreviation ("Crit. Rate", "Krit. SCH"): a split there would
+ * let a run start mid-sentence. Not splitting only ever means fewer matches.
+ */
+export function sentences(html: string): string[] {
+  const pieces: string[] = [];
+  let start = 0;
+  let inTag = false;
+  for (let i = 0; i < html.length; i += 1) {
+    const ch = html[i]!;
+    if (ch === "<") {
+      const br = /^<br\s*\/?>/i.exec(html.slice(i));
+      if (br) {
+        pieces.push(html.slice(start, i));
+        start = i + br[0].length;
+        i = start - 1;
+        continue;
+      }
+      inTag = true;
+    } else if (ch === ">") {
+      inTag = false;
+    } else if (
+      !inTag &&
+      ("。！？".includes(ch) ||
+        (".!?".includes(ch) && (i + 1 >= html.length || /\s/.test(html[i + 1]!)) && !(ch === "." && notSentenceEnd(html, i))))
+    ) {
+      pieces.push(html.slice(start, i + 1));
+      start = i + 1;
+    }
+  }
+  pieces.push(html.slice(start));
+  return pieces.map((piece) => piece.trim()).filter((piece) => textOf(piece).trim().length > 0);
+}
+
+/** Words shortened with a period in the game's text, in any language. */
+const ABBREVIATION = /(?:^|[^\p{L}])(?:crit|krit|crít|sek|seg|max|min|ca|bzw|usw|etc|lv|lvl|nr|niv|nv|approx|env|pt|pkt|stk|std)$/iu;
+
+/** A period that doesn't end a sentence: after an abbreviation, or followed by a lowercase word. */
+function notSentenceEnd(html: string, dot: number): boolean {
+  if (ABBREVIATION.test(textOf(html.slice(Math.max(0, dot - 12), dot)).trimEnd())) return true;
+  const next = /^\s+(?:<[^>]*>)*(\p{L})/u.exec(html.slice(dot + 1));
+  return !!next && next[1] !== next[1]!.toUpperCase();
+}
+
+const sameTokens = (a: string[], b: string[]) => a.length === b.length && a.every((token, i) => token === b[i]);
+
+/** The one run of sentences, starting and ending on a sentence with a value, whose values are `wanted`; null if none or several. */
+function uniqueRun(description: string, wanted: string[]): string | null {
+  const parts = sentences(description);
+  const tokens = parts.map((part) => numberTokens(part));
+  const runs: string[] = [];
+  for (let i = 0; i < parts.length; i += 1) {
+    if (!tokens[i]!.length) continue;
+    for (let j = i; j < parts.length; j += 1) {
+      if (!tokens[j]!.length) continue;
+      const together = tokens.slice(i, j + 1).flat().sort();
+      if (sameTokens(together, wanted)) runs.push(parts.slice(i, j + 1).join(" "));
+    }
+  }
+  return runs.length === 1 ? runs[0]! : null;
+}
+
+/**
+ * A toggle's text in the other language, or null. `en` and `other` are the
+ * same game description in English and the other language. CJK sentences are
+ * joined without the space `uniqueRun` puts between them.
+ */
+export function matchToggleText(toggleEnglish: string, en: string, other: string): string | null {
+  const wanted = numberTokens(toggleEnglish);
+  if (!wanted.length) return null;
+  if (!uniqueRun(en, wanted)) return null;
+  const run = uniqueRun(other, wanted);
+  return run ? run.replace(/([。！？])\s+/g, "$1") : null;
+}
+
+/**
+ * A weapon description as the app writes it: each value span becomes
+ * `<span class="param">`, with a repeated rank list shown once; other spans
+ * keep only their text.
+ */
+export function formatWeaponDescription(html: string): string {
+  return html
+    .replace(/<span[^>]*>([^<]*)<\/span>/g, (_, inner: string) =>
+      /\d/.test(inner) ? `<span class="param">${collapseRankList(inner)}</span>` : inner,
+    )
+    .replace(/\s*\n\s*/g, " ")
+    .trim();
+}
+
+/** Plain text for comparing a template with the app's English. */
+const flat = (html: string) =>
+  textOf(html).replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim().replace(/[.。]$/, "");
+
+const PLACEHOLDER = /\{(\d+)\}/g;
+const escapeRegExp = (text: string) => text.replace(/[.*+?^$()|[\]\\]/g, "\\$&");
+const wrapSetValue = (value: string) => `<span class="Param">${value.trim()}</span>`;
+
+/**
+ * Placeholder values for a set effect, read from the app's English (the
+ * echo list gives templates like "Resonance Skill DMG + {0}"):
+ * - when the English template matches the app's text, by placeholder number;
+ * - else, when there's one placeholder and the app's text has one value, that value.
+ * Null when neither holds; `{}` for a template without placeholders.
+ */
+export function setTemplateValues(enTemplate: string, appEnglish: string): Record<string, string> | null {
+  const placeholders = [...enTemplate.matchAll(PLACEHOLDER)].map((m) => m[1]!);
+  if (!placeholders.length) return {};
+  const pattern = escapeRegExp(flat(enTemplate)).replace(/\\\{(\d+)\\\}|\{(\d+)\}/g, "(.+?)");
+  const match = new RegExp(`^${pattern}$`, "i").exec(flat(appEnglish));
+  if (match) {
+    const values: Record<string, string> = {};
+    for (const [i, id] of placeholders.entries()) {
+      const value = match[i + 1]!;
+      if (values[id] !== undefined && values[id] !== value) return null;
+      values[id] = value;
+    }
+    return values;
+  }
+  const ids = new Set(placeholders);
+  const appValues = [...textOf(appEnglish).matchAll(NUMBER_TOKEN)].map((m) => m[0].trim());
+  return ids.size === 1 && appValues.length === 1 ? { [placeholders[0]!]: appValues[0]! } : null;
+}
+
+/** A set template with its values filled in (and shown as values); inline percentages get the same look. */
+export function fillSetTemplate(template: string, values: Record<string, string>): string | null {
+  let missing = false;
+  const filled = template.replace(PLACEHOLDER, (_, id: string) => {
+    if (values[id] === undefined) missing = true;
+    return values[id] !== undefined ? `\u0000${values[id]}\u0001` : "";
+  });
+  if (missing) return null;
+  return filled
+    .replace(/(\d+(?:[.,]\d+)?\s?%)(?![^\u0000]*\u0001)/g, (value) => wrapSetValue(value))
+    .replace(/\u0000([^\u0001]*)\u0001/g, (_, value: string) => wrapSetValue(value))
+    .replace(/\s*\n\s*/g, " ")
+    .trim();
+}
+
+/**
+ * `<lang>/weapons.json`: weapon flavor text and passive names by weapon key;
+ * passive toggle text by weapon key, then passive key (a weapon series shares
+ * passive keys, e.g. `RhetoricATK`).
+ */
+export interface WeaponsText {
+  weapons: Record<string, { description?: string; passiveName?: string }>;
+  passives: Record<string, Record<string, string>>;
+}
+
+/** `<lang>/sets.json`: set effect toggle text by passive key. */
+export interface SetsText {
+  passives: Record<string, string>;
+}
+
+/** What the app has for one weapon, read from its file. */
+export interface LocalWeaponText {
+  key: string;
+  description?: string;
+  passiveName?: string;
+  passives: Array<{ key: string; details: string }>;
+}
+
+/**
+ * One weapon's text in another language. The flavor text and passive name
+ * only while the app's English is still the API's; each toggle by
+ * `matchToggleText`.
+ */
+export function buildWeaponText(
+  local: LocalWeaponText,
+  en: { BgDescription?: string; ResonName?: string; Desc?: string },
+  other: { BgDescription?: string; ResonName?: string; Desc?: string },
+): { weapon: { description?: string; passiveName?: string }; passives: Record<string, string>; unmatched: string[] } {
+  const weapon: { description?: string; passiveName?: string } = {};
+  if (local.description && en.BgDescription && other.BgDescription && flat(local.description) === flat(en.BgDescription)) {
+    weapon.description = cleanName(other.BgDescription);
+  }
+  if (local.passiveName && en.ResonName && other.ResonName && sameText(local.passiveName, en.ResonName)) {
+    weapon.passiveName = cleanName(other.ResonName);
+  }
+  const passives: Record<string, string> = {};
+  const unmatched: string[] = [];
+  const enDesc = formatWeaponDescription(en.Desc ?? "");
+  const otherDesc = formatWeaponDescription(other.Desc ?? "");
+  for (const passive of local.passives) {
+    const text = enDesc && otherDesc ? matchToggleText(passive.details, enDesc, otherDesc) : null;
+    if (text && isSafeHtml(text)) passives[passive.key] = text;
+    else unmatched.push(passive.key);
+  }
+  return { weapon, passives, unmatched };
+}
+
+/** One set bonus as the app has it ("Frosty Resolve 5 Set"): its full English text and its toggles. */
+export interface LocalSetBonus {
+  label: string;
+  details: string;
+  passives: Array<{ key: string; details: string }>;
+}
+
+/**
+ * Set effect toggles in another language, from the echo lists' set templates
+ * (joined by set id and piece count). The English template is filled from the
+ * app's own English (`setTemplateValues`), the other language's with the same
+ * values, then each toggle by `matchToggleText`.
+ */
+export function buildSetsText(
+  locals: LocalSetBonus[],
+  en: ApiEchoListItem[],
+  other: ApiEchoListItem[],
+): { passives: Record<string, string>; unmatched: string[] } {
+  const groups = (list: ApiEchoListItem[]) => {
+    const byId = new Map<number, { Name: string; Fetters: ApiEchoFetter[] }>();
+    for (const echo of list) {
+      for (const group of echo.FetterGroups ?? []) {
+        if (!byId.has(group.Id)) byId.set(group.Id, { Name: group.Name, Fetters: group.Fetters ?? [] });
+      }
+    }
+    return byId;
+  };
+  const enGroups = groups(en);
+  const otherGroups = groups(other);
+  const passives: Record<string, string> = {};
+  const unmatched: string[] = [];
+  for (const local of locals) {
+    const label = /^(.+) (\d+) Set$/.exec(local.label);
+    const groupId = label
+      ? [...enGroups.entries()].find(([, group]) => sameText(group.Name, label[1]!))?.[0]
+      : undefined;
+    const pieces = label ? Number(label[2]) : NaN;
+    const enFetter = groupId !== undefined ? enGroups.get(groupId)?.Fetters.find((f) => f.Key === pieces) : undefined;
+    const otherFetter = groupId !== undefined ? otherGroups.get(groupId)?.Fetters.find((f) => f.Key === pieces) : undefined;
+    const values = enFetter?.EffectDescription ? setTemplateValues(enFetter.EffectDescription, local.details) : null;
+    const enText = values && enFetter?.EffectDescription ? fillSetTemplate(enFetter.EffectDescription, values) : null;
+    const otherText = values && otherFetter?.EffectDescription ? fillSetTemplate(otherFetter.EffectDescription, values) : null;
+    for (const passive of local.passives) {
+      const text = enText && otherText ? matchToggleText(passive.details, enText, otherText) : null;
+      if (text && isSafeHtml(text)) passives[passive.key] = text;
+      else unmatched.push(passive.key);
+    }
+  }
+  return { passives, unmatched };
+}
+
+export function weaponsTextFilePath(lang: ContentLanguage): string {
+  return path.join(CONTENT_TEXT_DIR, lang, "weapons.json");
+}
+
+export function setsTextFilePath(lang: ContentLanguage): string {
+  return path.join(CONTENT_TEXT_DIR, lang, "sets.json");
 }

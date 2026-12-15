@@ -1,0 +1,760 @@
+{
+  "passives": {
+    "AbyssSurges": {
+      "AbyssSurgesEnergyRegen": "共鳴効率<span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>アップ。"
+    },
+    "AgesOfHarvest": {
+      "AgesofHarvestAllElementAttributeBonus": "全属性ダメージ<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "AgesofHarvestResonanceSkillDMGBonus": "変奏スキルを発動する時、自身が共鳴スキルダメージ<span class=\"param\">24%/30%/36%/42%/48%</span>アップする【歳月の重み】効果を獲得し、<span class=\"param\">12</span>秒間持続。共鳴スキルを発動する時、自身が共鳴スキルダメージ<span class=\"param\">24%/30%/36%/42%/48%</span>アップする【月日の恵み】効果を獲得し、<span class=\"param\">12</span>秒間持続。"
+    },
+    "AmityAccord": {
+      "AmityAccordResonanceLiberationDMGBonus": "変奏スキル発動時、自身の共鳴解放ダメージが<span class=\"param\">20%/25%/30%/35%/40%</span>アップ、この効果は<span class=\"param\">15</span>秒間持続。"
+    },
+    "Augment": {
+      "AugmentATK": "共鳴解放発動時、自身の攻撃力が<span class=\"param\">15%/23.25%/31.5%/39.75%/48%</span>アップ、この効果は<span class=\"param\">15</span>秒間持続。"
+    },
+    "AzureOath": {
+      "AzureOathAllElementAttributeBonus": "全属性ダメージ<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "BlazingBrilliance": {
+      "BlazingBrillianceATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "BlazingJustice": {
+      "BlazingJusticeATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "BloodpactsPledge": {
+      "BloodpactsPledgeAeroDeepen": "漂泊者・気動が共鳴スキル・無形無相の朧を発動時、近くにいるチーム内の登場キャラに<span class=\"param\">10%/14%/18%/22%/26%</span>の気動ダメージブーストを付与、<span class=\"param\">30</span>秒間持続。",
+      "BloodpactsPledgeSkillDMG": "HP回復効果を発動時、自身の共鳴スキルダメージが<span class=\"param\">10%/14%/18%/22%/26%</span>アップ、<span class=\"param\">6</span>秒間持続。"
+    },
+    "BloomingJadehaven": {
+      "BloomingsJadehavenAllElementAttributeBonus": "全属性ダメージ<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "BosonAstrolabe": {
+      "BosonAstrolabeATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "BroadbladeOfNight": {
+      "BroadbladeofNightATK": "変奏スキル発動時、攻撃力が<span class=\"param\">8%/10%/12%/14%/16%</span>アップ、この効果は<span class=\"param\">10</span>秒間持続。"
+    },
+    "Cadenza": {
+      "CadenzaConcertoEnergy": "共鳴スキル発動時、協奏エネルギーを<span class=\"param\">8/10/12/14/16</span>Pt獲得する。この効果は<span class=\"param\">20</span>秒ごとに<span class=\"param\">1</span>回発動可能。"
+    },
+    "CalloftheAbyss": {
+      "PoleoftheCelestialDomeHealingBonus": "共鳴解放発動時、自身のHP回復効果が<span class=\"param\">16%/20%/24%/28%/32%</span>アップ、<span class=\"param\">15</span>秒間持続。"
+    },
+    "CommandoOfConviction": {
+      "CommandoofConvictionATK": "変奏スキル発動時、自身の攻撃力が<span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span>アップ。この効果は<span class=\"param\">15</span>秒間持続。"
+    },
+    "CosmicRipples": {
+      "CosmicRipplesBasicAttackDMGBonus": "通常攻撃ダメージを与える時、通常攻撃ダメージが<span class=\"param\">3.2%/4%/4.8%/5.6%/6.4%</span>アップ、この効果は最大<span class=\"param\">5</span>スタック、<span class=\"param\">8</span>秒間持続、<span class=\"param\">0.5</span>秒ごとに<span class=\"param\">1</span>回発動可能。",
+      "CosmicRipplesEnergyRegen": "共鳴効率<span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>アップ。"
+    },
+    "DauntlessEvernight": {
+      "DauntlessPassiveATK": "変奏スキル発動時、自身の攻撃力が<span class=\"param\">8%/10%/12%/14%/16%</span>、防御力が<span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span>アップ、<span class=\"param\">15</span>秒間持続。",
+      "DauntlessPassiveDEF": "変奏スキル発動時、自身の攻撃力が<span class=\"param\">8%/10%/12%/14%/16%</span>、防御力が<span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span>アップ、<span class=\"param\">15</span>秒間持続。"
+    },
+    "DaybreakersSpine": {
+      "DaybreakersSpineATK": "攻撃力が<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "DaybreakersSpineSpectro": "通常攻撃ダメージを与えた後、回折ダメージが<span class=\"param\">20%/25%/30%/35%/40%</span>アップ、<span class=\"param\">4</span>秒間持続。"
+    },
+    "DefiersThorn": {
+      "DefiersThornAmplify": "目標に付与されている風蝕効果が1スタック以上の場合、その目標への与ダメージに<span class=\"param\">20%/25%/30%/35%/40%</span>のダメージブーストを付与する。",
+      "DefiersThornDEFIgnore": "変奏スキルまたは通常攻撃発動後<span class=\"param\">15</span>秒間、自身によるダメージが目標の防御力を<span class=\"param\">8%/10%/12%/14%/16%</span>無視する。",
+      "DefiersThornHP": "HP上限<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "Discord": {
+      "DiscordConcertoEnergy": "共鳴スキル発動時、協奏エネルギーを<span class=\"param\">8/10/12/14/16</span>Pt獲得する。この効果は<span class=\"param\">20</span>秒ごとに<span class=\"param\">1</span>回発動可能。"
+    },
+    "EmeraldOfGenesis": {
+      "EmeraldofGenesisATK": "共鳴スキル発動時、攻撃力が<span class=\"param\">6%/7.5%/9%/10.5%/12%</span>アップ、この効果は最大<span class=\"param\">2</span>スタック、<span class=\"param\">10</span>秒間持続。",
+      "EmeraldofGenesisEnergyRegen": "共鳴効率<span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>アップ。"
+    },
+    "EmeraldSentence": {
+      "WhenAHeartSettlesATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "WhenAHeartSettlesEcho": "変奏スキル発動時、チーム内全員の音骸スキルダメージが<span class=\"param\">20%/25%/30%/35%/40%</span>アップ、<span class=\"param\">30</span>秒間持続。"
+    },
+    "EverbrightPolestar": {
+      "EverbrightPolestarAllElementAttributeBonus": "全属性ダメージ<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "FirstlightsHerald": {
+      "FirstlightsHeraldIntroSkillResonatorATKBonus": "結霜効果を付与するたびに6秒間持続する【雪色染め】を獲得し、HP回復効果を発動するたびに6秒間持続する【さざ波】を獲得する。自身がチーム内登場キャラである際、結霜効果の付与とHP回復効果の発動の両方を行っている場合、次の終奏スキルを発動時に6秒間持続する【雪色染め】と【さざ波】を獲得する。自身が【雪色染め】と【さざ波】を同時に所持している時、近くにいるチーム内全員の攻撃力が<span class=\"param\">20%/25%/30%/35%/40%</span>アップする。",
+      "FirstlightsHeraldMaxHP": "HP上限<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "ForgedDwarfStar": {
+      "ForgedDwarfStarATK": "攻撃力が<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "ForgedDwarfStarATKBonus": "この効果の持続時間内に、チーム内キャラが斉爆効果または密集協和・オフセットを付与すると、そのキャラの攻撃力が<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">15</span>秒間持続。",
+      "ForgedDwarfStarResonanceLiberationDMGBonus": "斉爆効果または密集協和・オフセットを付与後、共鳴解放ダメージが<span class=\"param\">36%/45%/54%/63%/72%</span>アップ、<span class=\"param\">5</span>秒間持続。"
+    },
+    "FreezeFrame": {
+      "FreezeFrameATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "Frostburn": {
+      "FrostburnATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "GauntletsOfNight": {
+      "GauntletsofNightATK": "変奏スキル発動時、攻撃力が<span class=\"param\">8%/10%/12%/14%/16%</span>アップ、この効果は<span class=\"param\">10</span>秒間持続。"
+    },
+    "GlintOfClouds": {
+      "CloudJasperATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "GuardianBroadblade": {
+      "GuardianBroadbladeBasicAttackDMGBonus": "通常攻撃ダメージと重撃ダメージが<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "GuardianBroadbladeHeavyAttackDMGBonus": "通常攻撃ダメージと重撃ダメージが<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "GuardianGauntlets": {
+      "GuardianGauntletsResonanceLiberationDMGBonus": "共鳴解放ダメージ<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "GuardianPistols": {
+      "GuardianPistolsResonanceSkillDMGBonus": "共鳴スキルダメージ<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "GuardianRectifier": {
+      "GuardianRectifierBasicAttackDMGBonus": "通常攻撃ダメージと重撃ダメージが<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "GuardianRectifierHeavyAttackDMGBonus": "通常攻撃ダメージと重撃ダメージが<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "GuardianSword": {
+      "GuardianSwordResonanceSkillDMGBonus": "共鳴スキルダメージが<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "HeliosCleaver": {
+      "HeliosCleaverATK": "共鳴スキル発動後の<span class=\"param\">12</span>秒間、<span class=\"param\">2</span>秒ごとに攻撃力が<span class=\"param\">3%/3.75%/4.5%/5.25%/6%</span>アップ、この効果は最大<span class=\"param\">4</span>スタック。<span class=\"param\">12</span>秒ごとに最大<span class=\"param\">1</span>回発動可能。"
+    },
+    "Kumokiri": {
+      "ThreadofFateATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "ThreadofFateAllAttribute": "スタックが最大になった状態で、チーム内キャラが【異常効果】を付与した時、付与したキャラの全属性ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">15</span>秒間持続。",
+      "ThreadofFateLiberation": "変奏スキルを発動、または【異常効果】を付与時、自身の共鳴解放ダメージが<span class=\"param\">8%/10%/12%/14%/16%</span>アップ、最大<span class=\"param\">3</span>スタック、<span class=\"param\">15</span>秒間持続。"
+    },
+    "LaserShearer": {
+      "LaserShearerATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "LaserShearerSkill": "【密集協和・インターフェア】状態の敵にダメージを与えると、共鳴スキルダメージが<span class=\"param\">24%/27%/30%/33%/36%</span>アップ、<span class=\"param\">3</span>秒間持続。"
+    },
+    "LetheanElegy": {
+      "LetheanElegyATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "Lullaby": {
+      "LullabyATK": "重撃によるHP回復効果を発動時、チーム内キャラが<span class=\"param\">30</span>秒間持続する【魂を導く夢】を獲得する。【魂を導く夢】の持続時間中、そのキャラが同奏を獲得する、または同奏にレスポンスすると、そのキャラの攻撃力が<span class=\"param\">16%/20%/24%/28%/32%</span>アップ、<span class=\"param\">30</span>秒間持続。",
+      "LullabyEchoDMG": "重撃によるHP回復効果を発動時、チーム内登場キャラの音骸スキルダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">30</span>秒間持続。",
+      "LullabyHP": "HP上限<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "Lumingloss": {
+      "LuminglossBasicAttackDMGBonus": "共鳴スキル発動時、自身の通常攻撃ダメージと重撃ダメージが<span class=\"param\">20%/31%/42%/53%/64%</span>アップ、この効果は最大<span class=\"param\">1</span>スタック、<span class=\"param\">10</span>秒間持続、<span class=\"param\">1</span>秒ごとに<span class=\"param\">1</span>回発動可能。",
+      "LuminglossHeavyAttackDMGBonus": "共鳴スキル発動時、自身の通常攻撃ダメージと重撃ダメージが<span class=\"param\">20%/31%/42%/53%/64%</span>アップ、この効果は最大<span class=\"param\">1</span>スタック、<span class=\"param\">10</span>秒間持続、<span class=\"param\">1</span>秒ごとに<span class=\"param\">1</span>回発動可能。"
+    },
+    "LuminousHymn": {
+      "LuminousHymnATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "LuminousHymnSpectroFrazzle": "終奏スキル発動時、【騒光効果】がチーム内登場キャラ近くの目標に与えるダメージに<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>のダメージブーストが付き、<span class=\"param\">30</span>秒間持続。"
+    },
+    "LunarCutter": {
+      "LunarCutterATK": "登場後、【誓い】を<span class=\"param\">6</span>スタック獲得。スタックごとに攻撃力が<span class=\"param\">2%/2.5%/3%/3.5%/4%</span>アップ、この効果は最大<span class=\"param\">6</span>スタック、<span class=\"param\">12</span>秒ごとに最大<span class=\"param\">1</span>回発動可能。【誓い】は<span class=\"param\">2</span>秒ごとに<span class=\"param\">1</span>スタック失うが、敵を倒すと追加で<span class=\"param\">6</span>スタックを獲得する。"
+    },
+    "LustrousRazor": {
+      "LustrousRazorEnergyRegen": "共鳴効率<span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>アップ。",
+      "LustrousRazorResonanceLiberationDMGBonus": "共鳴スキル発動時、共鳴解放ダメージが<span class=\"param\">7%/8.75%/10.5%/12.25%/14%</span>アップ、この効果は最大<span class=\"param\">3</span>スタック、<span class=\"param\">12</span>秒間持続。"
+    },
+    "LuxUmbra": {
+      "ToFireSheReturnsATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "ToFireSheReturnsDefIgnore": "両方の効果を持つ間、与ダメージは目標の防御力を<span class=\"param\">8%/10%/12%/14%/16%</span>無視。"
+    },
+    "Marcato": {
+      "MarcatoConcertoEnergy": "共鳴スキル発動時、協奏エネルギーを<span class=\"param\">8/10/12/14/16</span>Pt獲得する。この効果は<span class=\"param\">20</span>秒ごとに<span class=\"param\">1</span>回発動可能。"
+    },
+    "MoongazersSigil": {
+      "PleniluneRadianceATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "PleniluneRadianceResLibBonus": "変奏スキルまたは共鳴解放を発動時、共鳴解放ダメージが<span class=\"param\">20%/25%/30%/35%/40%</span>アップ、<span class=\"param\">15</span>秒間持続。"
+    },
+    "Novaburst": {
+      "NovaburstATK": "ダッシュ・回避時、攻撃力が<span class=\"param\">4%/5%/6%/7%/8%</span>アップ、この効果は<span class=\"param\">8</span>秒間持続、最大<span class=\"param\">3</span>スタック。"
+    },
+    "Overture": {
+      "OvertureConcertoEnergy": "共鳴スキル発動時、協奏エネルギーを<span class=\"param\">8/10/12/14/16</span>Pt獲得する。この効果は<span class=\"param\">20</span>秒ごとに<span class=\"param\">1</span>回発動可能。"
+    },
+    "PhasicHomogenizer": {
+      "PhasicHomogenizerATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "PhasicHomogenizerAllAttribute": "チーム内キャラが【協和破壊スキル】を発動後、自身の全属性ダメージが<span class=\"param\">20%/22.5%/25%/27.5%/30%</span>アップ、<span class=\"param\">14</span>秒間持続。"
+    },
+    "PistolsOfNight": {
+      "PistolsofNightATK": "変奏スキル発動時、攻撃力が<span class=\"param\">8%/10%/12%/14%/16%</span>アップ。この効果は<span class=\"param\">10</span>秒間持続。"
+    },
+    "PulsationBracer": {
+      "PulsationBracerATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "RadianceCleaver": {
+      "RadianceCleaverATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "RadianceCleaverLiberation": "【密集協和・インターフェア】状態の敵にダメージを与えると、共鳴解放ダメージが<span class=\"param\">24%/27%/30%/33%/36%</span>アップ、<span class=\"param\">3</span>秒間持続。"
+    },
+    "Rectifier25": {
+      "Rectifier25ATK": "HPが<span class=\"param\">60%</span>以上の場合、攻撃力が<span class=\"param\">12%/15%/18%/21%/24%</span>アップ、この効果は<span class=\"param\">10</span>秒間持続。"
+    },
+    "RectifierOfNight": {
+      "RectifierofNightATK": "変奏スキル発動時、攻撃力が<span class=\"param\">8%/10%/12%/14%/16%</span>アップ、この効果は<span class=\"param\">10</span>秒間持続。"
+    },
+    "RedSpring": {
+      "BeyondtheCycleBasicBonusOutro": "自身が協奏エネルギーを消費する時、自身の通常攻撃ダメージが<span class=\"param\">40%/50%/60%/70%/80%</span>アップ、<span class=\"param\">10</span>秒間持続。"
+    },
+    "RimeDrapedSprouts": {
+      "RimeDrapedSproutsBasicAtkBonus1": "共鳴スキル発動時に以下の効果を獲得：自身登場時、通常攻撃ダメージが<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。この効果は最大<span class=\"param\">3</span>スタック、<span class=\"param\">6</span>秒間持続。",
+      "RimeDrapedSproutsBasicAtkBonus2": "終奏スキル発動時、<span class=\"param\">3</span>スタックに達した場合、全てのスタックを消費し、自身未登場時の通常攻撃ダメージが<span class=\"param\">52%/65%/78%/91%/104%</span>アップ、<span class=\"param\">27</span>秒間持続。"
+    },
+    "SkullThrasher": {
+      "SkullThrasherATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "SkullThrasherIntroSkillBonus": "変奏スキルを発動時、自身の通常攻撃ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">14</span>秒間持続。"
+    },
+    "SolswornCiphers": {
+      "SolswornCiphersATK": "攻撃力が<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "SolswornCiphersDefIgnore": "音骸スキルダメージを与えると、気動ダメージは目標の防御力を<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>無視する、<span class=\"param\">6</span>秒間持続。",
+      "SolswornCiphersDmgDeepen": "変奏スキルまたは音骸スキルを発動すると、音骸スキルダメージに<span class=\"param\">32%/40%/48%/56%/64%</span>のダメージブーストを付与、<span class=\"param\">15</span>秒間持続。"
+    },
+    "SomnoireAnchor": {
+      "MeowATK": "<span class=\"param\">1</span>秒ごとに<span class=\"param\">1</span>スタック獲得可能。【獰猛】：1スタックごとに自身の攻撃力が<span class=\"param\">2%/2.5%/3%/3.5%/4%</span>アップし、<span class=\"param\">3</span>秒間持続、最大<span class=\"param\">10</span>スタック。",
+      "MeowCR": "【獰猛】が<span class=\"param\">10</span>スタックに達した時、自身のクリティカル率が<span class=\"param\">6%/7.5%/9%/10.5%/12%</span>アップ。"
+    },
+    "SpectralTrigger": {
+      "SpectralTriggerATK": "攻撃力が<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "SpectralTriggerSpectroDMGBonus": "共鳴スキルを発動時、自身の回折ダメージが<span class=\"param\">20%/25%/30%/35%/40%</span>アップ、最大<span class=\"param\">2</span>スタック、<span class=\"param\">14</span>秒間持続。"
+    },
+    "SpectrumBlaster": {
+      "SpectrumBlasterATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "SpectrumBlasterAllDMG": "自身が通常攻撃スキルを発動中に目標に【震撃協和・オフセット】または【密集協和・オフセット】を付与するたび、チーム内キャラの与ダメージが<span class=\"param\">8%/10%/12%/14%/16%</span>アップ、最大<span class=\"param\">3</span>スタック、<span class=\"param\">30</span>秒間持続。",
+      "SpectrumBlasterBasic": "変奏スキルを発動、または通常攻撃ダメージが命中時、自身の通常攻撃ダメージが<span class=\"param\">36%/45%/54%/63%/72%</span>アップ、<span class=\"param\">4</span>秒間持続。"
+    },
+    "StarfieldCalibrator": {
+      "DefiniteSolutionCritDMG": "HP回復効果を発動時、近くにいるチーム内全員のクリティカルダメージが<span class=\"param\">20%/25%/30%/35%/40%</span>アップ、<span class=\"param\">4</span>秒間持続。",
+      "DefiniteSolutionDEF": "防御力<span class=\"param\">16%/20%/24%/28%/32%</span>アップ。"
+    },
+    "StaticMist": {
+      "StaticMistEnergyRegen": "共鳴効率<span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>アップ。"
+    },
+    "StellarSymphony": {
+      "StellarSymphonyATK": "共鳴解放発動時、自身が協奏エネルギーを<span class=\"param\">8/10/12/14/16</span>Pt獲得する、<span class=\"param\">20</span>秒ごとに<span class=\"param\">1</span>回発動可能。共鳴スキルによるHP回復効果発生時、近くにいるチーム内全員の攻撃力を<span class=\"param\">14%/17.5%/21%/24.5%/28%</span>アップ、<span class=\"param\">30</span>秒間持続。",
+      "StellarSymphonyHP": "HP上限<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "Stonard": {
+      "StonardResonanceLiberationDMGBonus": "共鳴スキル発動時、自身の共鳴解放ダメージが<span class=\"param\">18%/27%/36%/45%/54%</span>アップ、この効果は<span class=\"param\">15</span>秒間持続。"
+    },
+    "SwordOfNight": {
+      "SwordofNightATK": "変奏スキル使用時、攻撃力が<span class=\"param\">8%/10%/12%/14%/16%</span>アップ。この効果は<span class=\"param\">10</span>秒間持続。"
+    },
+    "TheLastDance": {
+      "TheLastDanceATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "TheLastDanceSKillBonus": "変奏スキルまたは共鳴解放発動時、自身の共鳴スキルダメージが<span class=\"param\">48%/60%/72%/84%/96%</span>アップ、<span class=\"param\">5</span>秒間持続。"
+    },
+    "ThousandfoldDeliverance": {
+      "CallUponStarsAndGhostsAllElementAttributeBonus": "全属性ダメージ<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "CallUponStarsAndGhostsNaturesOrder": "順天：クリティカルダメージが<span class=\"param\">4%/5%/6%/7%/8%</span>アップ、最大<span class=\"param\">24%/30%/36%/42%/48%</span>。",
+      "CallUponStarsAndGhostsNaturesOrderCritRate": "【順天】が<span class=\"param\">6</span>スタックに達すると、重撃ダメージのクリティカル率が<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "ThunderflareDominion": {
+      "ThunderblazeEminenceATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "ThunderblazeEminenceHeavy": "共鳴スキルまたは変奏スキルを発動時、重撃ダメージが<span class=\"param\">20%/25%/30%/35%/40%</span>アップ、<span class=\"param\">15</span>秒間持続。"
+    },
+    "Tragicomedy": {
+      "TragicomedyATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "TragicomedyHeavyDMGBonus": "通常攻撃または変奏スキル発動時、自身の重撃ダメージが<span class=\"param\">48%/60%/72%/84%/96%</span>アップ、<span class=\"param\">3</span>秒間持続。"
+    },
+    "TrainingBroadblade": {
+      "TrainingBroadbladeATK": "攻撃力<span class=\"param\">4%/5%/6%/7%/8%</span>アップ。"
+    },
+    "TrainingGauntlets": {
+      "TrainingGauntletsATK": "攻撃力<span class=\"param\">4%/5%/6%/7%/8%</span>アップ。"
+    },
+    "TrainingPistols": {
+      "TrainingPistolsATK": "攻撃力<span class=\"param\">4%/5%/6%/7%/8%</span>アップ。"
+    },
+    "TrainingRectifier": {
+      "TrainingRectifierATK": "攻撃力<span class=\"param\">4%/5%/6%/7%/8%</span>アップ。"
+    },
+    "TrainingSword": {
+      "TrainingSwordATK": "攻撃力<span class=\"param\">4%/5%/6%/7%/8%</span>アップ。"
+    },
+    "TyroGauntlets": {
+      "TyroGauntletsATK": "攻撃力<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>アップ。"
+    },
+    "TyroPistols": {
+      "TyroPistolsATK": "攻撃力<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>アップ。"
+    },
+    "TyroRectifier": {
+      "TyroRectifierATK": "攻撃力<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>アップ。"
+    },
+    "TyroSword": {
+      "TyroSwordATK": "攻撃力<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>アップ。"
+    },
+    "UndyingFlame": {
+      "UndyingFlameResonanceSkillDMGBonus": "変奏スキル発動時、自身の共鳴スキルダメージが<span class=\"param\">20%/25%/30%/35%/40%</span>アップ、<span class=\"param\">15</span>秒間持続。"
+    },
+    "UnflickeringValor": {
+      "UnflickeringValorBasicAttackDMGBonus": "共鳴解放発動後、通常攻撃ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">10</span>秒間持続。",
+      "UnflickeringValorBasicAttackDMGBonus2": "通常攻撃ダメージを与える時、通常攻撃ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">4</span>秒間持続。",
+      "UnflickeringValorCritRate": "クリティカル率<span class=\"param\">8%/10%/12%/14%/16%</span>アップ。"
+    },
+    "UnspokenRue": {
+      "UnspokenRueAtk": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "UnspokenRueElectro": "同奏を所持していない状態で獲得した時、電導ダメージが<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>アップ、<span class=\"param\">30</span>秒間持続。",
+      "UnspokenRueElectro2": "チーム内キャラの電導ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">30</span>秒間持続。"
+    },
+    "Variation": {
+      "VariationConcertoEnergy": "共鳴スキル発動時、協奏エネルギーを<span class=\"param\">8/10/12/14/16</span>Pt獲得する。この効果は<span class=\"param\">20</span>秒ごとに<span class=\"param\">1</span>回発動可能。"
+    },
+    "VerdantSummit": {
+      "VerdantSummitAllElementAttributeBonus": "全属性ダメージ<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "VerdantSummitHeavyAttackDMGBonus": "変奏スキル・共鳴解放発動時、自身の重撃ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、この効果は最大<span class=\"param\">2</span>スタック、<span class=\"param\">14</span>秒間持続。"
+    },
+    "VeritysHandle": {
+      "VeritysHandleAllAttributeDMGBonus": "全属性ダメージ<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "VeritysHandleResonanceLiberationDMGBonus": "共鳴解放発動時、自身の共鳴解放ダメージが<span class=\"param\">48%/60%/72%/84%/96%</span>アップ、<span class=\"param\">8</span>秒間持続。共鳴スキル発動時、この効果の持続時間が<span class=\"param\">5</span>秒延長、最大<span class=\"param\">3</span>回延長可能。"
+    },
+    "WhispersofSirens": {
+      "WhispersofSirensATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
+    "WildfireMark": {
+      "WildfireMarkATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "WildfireMarkDMGBonus": "効果の持続時間が延長された時、チーム内キャラの焦熱ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">30</span>秒間持続。",
+      "WildfireMarkResonanceLiberationDMG": "変奏スキルまたは共鳴解放を発動時、共鳴解放ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">6</span>秒間持続。重撃ダメージを与えた時、この効果は<span class=\"param\">4</span>秒延長され、最大<span class=\"param\">1</span>回延長可能。"
+    },
+    "WoodlandAria": {
+      "WoodlandAriaATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "WoodlandAriaAero": "目標に【風蝕効果】を付与した後、自身の気動ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">10</span>秒間持続。",
+      "WoodlandAriaAeroShred": "【風蝕効果】が付与されている目標への攻撃が命中時、目標の気動耐性が<span class=\"param\">10%/11.5%/13%/14.5%/16%</span>ダウン、<span class=\"param\">20</span>秒間持続。"
+    }
+  },
+  "weapons": {
+    "AbyssSurges": {
+      "description": "肌身で感じよう——手甲の内には、今にも暴れだしそうな滾る深淵。名状し難い、抑えきれぬ深淵。さあ、装着し、咆哮せよ。そして狂気を以て敵を潰すのだ。",
+      "passiveName": "沈溺"
+    },
+    "AetherStrike": {
+      "description": "セブン・ヒルズから優れたグラディエーターに贈られる手甲。武器に彫られている文様はグリフェックスをモチーフにしてデザインされたもの。グリフェックスは生まれながらの狩人であり、セブン・ヒルズ人がこの地での最初の仲間でもあった。この誼は、筆で書き記す必要もなく、埃に塗れることもない、烈日のように気高く輝いているものなのである。",
+      "passiveName": "潮狩りの誓い"
+    },
+    "AmityAccord": {
+      "description": "夜帰の戦士たちの、同志との固い絆に応えて、夜帰のために鍛え上げた武器。",
+      "passiveName": "裸の戦歌"
+    },
+    "Augment": {
+      "passiveName": "鋼と柔の調和"
+    },
+    "AureateZenith": {
+      "description": "セブン・ヒルズから優れたグラディエーターに贈られる長刃。武器に彫られている文様はグリフェックスをモチーフにしてデザインされたもの。グリフェックスは生まれながらの狩人であり、セブン・ヒルズ人がこの地での最初の仲間でもあった。この誼は、筆で書き記す必要もなく、埃に塗れることもない、烈日のように気高く輝いているものなのである。",
+      "passiveName": "潮狩りの誓い"
+    },
+    "Autumntrace": {
+      "passiveName": "刃の先に"
+    },
+    "AzureOath": {
+      "description": "流れる風で刃を打ち、広がる空を鞘とする。その剣が抜かれれば、すべての音は消え去る。 決して褪せることのないその深蒼は、彼女の決意であり、誓いであり、そして理想そのものだ。",
+      "passiveName": "天を衝く孤木"
+    },
+    "BeguilingMelody": {
+      "description": "「角」が剥がれ落ちた龍鱗から作られたと言われている、剣よりもむしろ楽器に見える。"
+    },
+    "BlazingBrilliance": {
+      "description": "伝説の霊鳥の心血と羽根で鋳造された武具。盤上の碁石を自由に動かし、万象に宿る熱を自在に操る。矛先に赫く離火に触れた諸悪は、跡形もなく塵と化す。",
+      "passiveName": "赫く煌く焔羽"
+    },
+    "BlazingJustice": {
+      "description": "それは感情を持たぬ精確な時計の如く、着実に、容赦なく、裁きの到来を告げている――全ての罪を呑み込む焔光にして、夜の闇を打ち払う暁の光。",
+      "passiveName": "闇を打ち破る者"
+    },
+    "BloodpactsPledge": {
+      "description": "血の盟約をここに示さん――裏切りも諦めもなし、最後の血の一滴が流れ尽きるまで、この誓いは決して破れぬ。",
+      "passiveName": "響き合う風鳴り"
+    },
+    "BloomingJadehaven": {
+      "description": "玉を磨いて楼閣を築き、黄金を鋳て機巧の要とする。幾百のからくりが噛み合えば、わずかな花影の中に万象が生まれ、幾重にも移ろってゆく。だが、そのすべてさえ、歳主の掌中にあるものにすぎない。 楼閣も機巧も、もとより心なきもの。されど、愛しきものを想えばこそ、そこに歳月を託すことができる。",
+      "passiveName": "百錬の鋒"
+    },
+    "BosonAstrolabe": {
+      "passiveName": "観測者"
+    },
+    "Broadblade41": {
+      "passiveName": "寛容"
+    },
+    "BroadbladeOfNight": {
+      "description": "夜帰の制式長刃。長い間改良を重ねられ、今では主力武器となった。「夜を抜け、帰還する」という守りの誓いは、戦士の決心でもあった。"
+    },
+    "BroadbladeOfVoyager": {
+      "description": "先駆条約が支給する長刃。鮮やかな色が特徴で、硬度も高い。過酷な環境でも役に立つ良品である。とくに冒険者に愛用されている。",
+      "passiveName": "遠征"
+    },
+    "Cadenza": {
+      "description": "楽譜にインスパイアされ作成した拳銃。音階は、昇順。空を切り裂き雷霆を貫き、絶妙な楽章を紡ぐ。",
+      "passiveName": "詠嘆"
+    },
+    "CalloftheAbyss": {
+      "description": "とある偉大な存在を支配していた力の権化。その守護者も、かつては王冠を戴き、星月の巡りを手中に収めた者であった。オルガンの調べがリナシータに響き渡る幾星霜を経て、その姿はとうにかつての面影を失っていた。",
+      "passiveName": "星連なる天穹"
+    },
+    "CelestialSpiral": {
+      "description": "ブラックショアがベテラン戦闘員のために開発したプロトタイプ武器。ブレーザーの憐れみをモチーフに名付けられた手甲。「ブレーザー」とは特殊なクエーサーの一種で、その輝きはここだけに注がれている。たとえ百億光年離れていても、その痕跡は観測できる。",
+      "passiveName": "遙か彼方の瞳"
+    },
+    "CometFlare": {
+      "passiveName": "光の祝福"
+    },
+    "CommandoOfConviction": {
+      "description": "夜帰の戦士たちの、いかなる敵にも挑む勇気に応えて、夜帰のために鍛え上げた武器。",
+      "passiveName": "突き破る勇気"
+    },
+    "CosmicRipples": {
+      "description": "触れよう——酷寒のマトリックスに触れれば、天と地の狭間にある、真理を導く湖に繋がりそうだ。行く手を阻む敵を一切合切殲滅せよ。そう、それは真理に辿り着くための道。",
+      "passiveName": "浮沈"
+    },
+    "DauntlessEvernight": {
+      "description": "夜帰の戦士たちの、万事に備える心構えに応えて、夜帰のために鍛え上げた武器。",
+      "passiveName": "抑えきれぬ衝動"
+    },
+    "DaybreakersSpine": {
+      "description": "あれは山々ではなく、大地が背負う暗夜の背骨である。長き夜の腹を引き裂き、空はその傷口から新生の光を零した。 あなたの影は昨日に釘付けされるも、肉体は鋭い夜明けの中で再構築される。 それはあなたの代わりに、閉ざされたすべての門に問いただすだろう。",
+      "passiveName": "縫い合わせられた朝夕"
+    },
+    "DefiersThorn": {
+      "description": "逆巻く海は騎士に運命の冠を授けようとした。しかし騎士は、その冠を己が剣へと宿したのだ。 その冠が騎士を縛る枷とならぬよう、怒涛もまた騎士の歩みを止めることはできない。",
+      "passiveName": "自由の騎士の踊り"
+    },
+    "Discord": {
+      "description": "楽譜にインスパイアされ作成した長刃。音階は、降順。異響の力を以て、戦局を制する終わらぬ名作となる。",
+      "passiveName": "詠嘆"
+    },
+    "EmeraldOfGenesis": {
+      "passiveName": "無辺"
+    },
+    "EmeraldSentence": {
+      "description": "竹は虚にして実、人は実にして虚。 竹に虚言なく、虚行なく、虚名なし。竹は斯くの如くなれど、人、必ずしも実にあらず。",
+      "passiveName": "人の成す業"
+    },
+    "EndlessCollapse": {
+      "description": "ブラックショアがベテラン戦闘員のために開発したプロトタイプ武器。ブレーザーの心臓をモチーフに名付けられた迅刀。「ブレーザー」とは特殊なクエーサーの一種で、その輝きはここだけに注がれている。たとえ百億光年離れていても、その痕跡は観測できる。",
+      "passiveName": "遙か彼方の瞳"
+    },
+    "EverbrightPolestar": {
+      "description": "静寂に包まれた星の海を、あなたは征く。星屑は傍らで散り、時間は背後へと流れ去る。果てなき孤独は、消え去ったわけではない。それは薄く引き伸ばされ、形を変え―― いつしか、あなたの翼の一部となったのだ。宇宙は沈黙をもって、あなたを試すだろう。けれど、あなたは止まらない。その眩い輝きこそが、答えなのだから。",
+      "passiveName": "星を追う者"
+    },
+    "FablesofWisdom": {
+      "passiveName": "レトリック"
+    },
+    "FeatherEdge": {
+      "description": "セブン・ヒルズから優れたグラディエーターに贈られる迅刀。武器に彫られている文様はグリフェックスをモチーフにしてデザインされたもの。グリフェックスは生まれながらの狩人であり、セブン・ヒルズ人がこの地での最初の仲間でもあった。この誼は、筆で書き記す必要もなく、埃に塗れることもない、烈日のように気高く輝いているものなのである。",
+      "passiveName": "潮狩りの誓い"
+    },
+    "FirstlightsHerald": {
+      "description": "朝焼けを紙に、露を墨に。筆を執った以上、山河を書き出さなければならない。 神の鳥がまぶたを閉じた時、山々は静まり、川の流れも止むと聞く。 そして再び鳴きだす時、静寂の太陽は、雲海の果てより昇る。",
+      "passiveName": "髪に挿す春"
+    },
+    "ForgedDwarfStar": {
+      "description": "泡沫のように溶け、消え去る幻。残るは物言わぬ矮星のみ。 しかしそれでも、かつて宇宙を照らした輝きは消えたわけではない。 彼女はただ静かに待っているだけ——借りてきた光を主系列星へと返す瞬間を。"
+    },
+    "FreezeFrame": {
+      "description": "沈みゆく夕日と、温室に響く鳥や虫のさえずりを、記憶に写し込む私。 人けのない深夜に、ひとり新月の下を歩んだことを、記憶に写し込む私。 私とは、私自身を切り取った1フレームであり、「余像」そのもの。",
+      "passiveName": "フェードアウト"
+    },
+    "Frostburn": {
+      "description": "たった一振りの刃で、この果てしない夜を切り裂くことは叶うのか。彼女はただ答えを求め、ひたすらに前へと歩み続ける。 行き場を失い、細かく砕かれた無数の願い。それは彼女の血へと溶け込み、今も熱く燃え滾りながら、その鼓動を刻んでいる。",
+      "passiveName": "「我」の宿らない刃"
+    },
+    "FusionAccretion": {
+      "description": "ブラックショアがベテラン戦闘員のために開発したプロトタイプ武器。ブレーザーの罪業をモチーフに名付けられた増幅器。「ブレーザー」とは特殊なクエーサーの一種で、その輝きはここだけに注がれている。たとえ百億光年離れていても、その痕跡は観測できる。",
+      "passiveName": "遙か彼方の瞳"
+    },
+    "Gauntlets21D": {
+      "description": "華胥研究院が源流シリーズを元に改造し作成した、実用的な高性能手甲、人類への愛情と思いやりを象徴している。",
+      "passiveName": "入念な策謀"
+    },
+    "GauntletsOfVoyager": {
+      "description": "先駆条約が支給する手甲。鮮やかな色が特徴で、硬度も高い。過酷な環境でも役に立つ良品である。とくに冒険者に愛用されている。",
+      "passiveName": "遠征"
+    },
+    "GlintOfClouds": {
+      "description": "雲霞はたなびき、澄みわたる水面は天の青と溶け合う。 枝葉の影は斜めに差し、舞い散る花びらがそっと寄り添う。 麗しき剣を携え、俗世の塵へと足を踏み入れよう。 濁世を清め、あらゆる妖魔を斬り捨てるために。",
+      "passiveName": "破邪"
+    },
+    "GuardianBroadblade": {
+      "description": "辺守シリーズは、初代今州令尹が国境守護と城づくりを助けたある謎の人物を記念すべく、その指導に基づいて開発した武器シリーズである。今では、新型兵器の開発には欠かせない礎となっている。",
+      "passiveName": "連合"
+    },
+    "GuardianGauntlets": {
+      "passiveName": "集合"
+    },
+    "GuardianPistols": {
+      "description": "辺守シリーズは、初代今州令尹が国境守護と城づくりを助けたある謎の人物を記念すべく、その指導に基づいて開発した武器シリーズである。今では、新型兵器の開発には欠かせない礎となっている。",
+      "passiveName": "同心"
+    },
+    "GuardianRectifier": {
+      "passiveName": "同行"
+    },
+    "GuardianSword": {
+      "description": "辺守シリーズは、初代今州令尹が国境守護と城づくりを助けたある謎の人物を記念すべく、その指導に基づいて開発した武器シリーズである。今では、新型兵器の開発には欠かせない礎となっている。",
+      "passiveName": "協力"
+    },
+    "HeliosCleaver": {
+      "description": "空に発生する奇象で誕生した長刃。その鍛造者は星々を見た時に感じた情緒をそれと融合させたおかげで、軽やかな見た目に反して、実は隕石墜落如きの重さで敵を潰せる。",
+      "passiveName": "潜在能力"
+    },
+    "HollowMirage": {
+      "description": "空に発生する奇象で誕生した手甲。その鍛造者は星々を見た時に感じた情緒をそれと融合させたおかげで、軽やかな見た目に反して、実は防護性能に優れて、怪力で敵をねじ伏せられる。",
+      "passiveName": "群星の庇護"
+    },
+    "JinzhouKeeper": {
+      "passiveName": "忠誠の心"
+    },
+    "Kumokiri": {
+      "description": "深紅の糸が、虚空に浮かび上がる。 それは、あらゆる存在を成すフレームワークを、ただ一本の弦へと収束させるかのようだった。 終わりなき長い季節は、彼女が指先で、張り詰め、断ち切り、そしてまた新しく織り上げる。 こうして離れ離れとなった軌跡は、ついに再び正しい時間線へと、合流を果たした。",
+      "passiveName": "命を繋ぐ弦"
+    },
+    "LaserShearer": {
+      "passiveName": "先覚者"
+    },
+    "LegendofDrunkenHero": {
+      "description": "演劇『酩酊のエポス』から着想を得た武器。 酒は勇気と戦意をかき立てる触媒であり、手甲を嵌めた戦士に危機一髪の局面を打開する知恵を授ける。時には英雄を災厄へと誘い、敵に付け入る隙を与える存在でもある。一献を交わす間に、勝利と壊滅の行方は簡単に覆される。",
+      "passiveName": "レトリック"
+    },
+    "LetheanElegy": {
+      "description": "私はそこにはいないし、死んでもいない。 これから死を追いかけ、悦楽を以て恐怖を覆い隠し、そして未来と引き換えに過去を取り戻す。",
+      "passiveName": "レクイエム"
+    },
+    "Lullaby": {
+      "description": "今にも砕け散りそうな花は、夢の優しさに包まれていた。やがて心は凍てつき、願いも結晶となる。そして最後には、絢爛たる幻の揺り籠の中で散っていった。 花は待ち続ける……祈りや思いがけない出来事、そして新たな可能性をきっかけに、再び花開き、安らぎを得るその時を。",
+      "passiveName": "夢のレクイエム"
+    },
+    "Lumingloss": {
+      "passiveName": "剣に乗る疾風"
+    },
+    "LuminousHymn": {
+      "description": "「慈しみ深き、我が歳主。聖光放つ冠に導かれ、恵みの潮に身を委ねて。今こそ愛に応えて進み、枝を啣みて我が故郷へ。」",
+      "passiveName": "枝を啣む小鳥のアンセム"
+    },
+    "LunarCutter": {
+      "description": "空に発生する奇象で誕生した迅刀。その鍛造者は星々を見た時に感じた情緒をそれと融合させたおかげで、頼らない見た目に反して、実は鋼を紙のように削って行ける。",
+      "passiveName": "天が呼ぶ鳴動"
+    },
+    "LuxUmbra": {
+      "passiveName": "再び炎に抱かれて"
+    },
+    "Marcato": {
+      "description": "楽譜にインスパイアされ作成した手甲。音階は、降順。津波の音を以て怒りを奔出させ、高鳴る交響を作る。",
+      "passiveName": "詠嘆"
+    },
+    "MeditationsonMercy": {
+      "description": "演劇『寛恕のタ・エイス・ヘアウトン』から着想を得た武器。 利刃を振り下ろす瞬間、それを握る者は迷うだろう。——罪を背負う者の宿命を断つべきか、それとも深淵を彷徨う魂に慈悲を与えるべきか。理性と感性が交錯する中、決断を下す者にはいつも苦しみが付きまとう。",
+      "passiveName": "レトリック"
+    },
+    "MoongazersSigil": {
+      "description": "万物は何を以て存在しているのだろうか。光や熱に、実体や言葉、演算された作動や沈んだ口付けに、永遠に続きそうな一瞬……それらを以て、万物は絶えず変わり続け、それぞれの運命を宿している。そして、彼女の運命もまたここに、自分の手の中にある。",
+      "passiveName": "万物を綴る月"
+    },
+    "Novaburst": {
+      "description": "空に発生する奇象で誕生した拳銃。その鍛造者は星々を見た時に感じた情緒をそれと融合させたおかげで、軽やかな見た目に反して、実は安定性が高く、銃弾の雨を敵に降らせられる。",
+      "passiveName": "一瞬の変化"
+    },
+    "OceansGift": {
+      "description": "海原は、漁民たちの麦畑。その収穫は、希望が実った果実。",
+      "passiveName": "魚の力"
+    },
+    "OriginiteTypeI": {
+      "passiveName": "緊急回復"
+    },
+    "OriginiteTypeII": {
+      "passiveName": "立ち直り"
+    },
+    "OriginiteTypeIII": {
+      "passiveName": "迅速"
+    },
+    "OriginiteTypeIV": {
+      "passiveName": "快復"
+    },
+    "OriginiteTypeV": {
+      "passiveName": "手助け"
+    },
+    "Overture": {
+      "description": "楽譜にインスパイアされ作成した迅刀。音階は、昇順。抑揚の響を以て華麗なる序曲を奏でる。",
+      "passiveName": "詠嘆"
+    },
+    "PhasicHomogenizer": {
+      "passiveName": "洞察者"
+    },
+    "Pistols26": {
+      "passiveName": "探求に捧ぐ人生"
+    },
+    "PistolsOfNight": {
+      "description": "夜帰の制式拳銃。長い間改良を重ねられ、今では主力武器となった。「夜を抜け、帰還する」という守りの誓いは、戦士の決心でもあった。"
+    },
+    "PistolsOfVoyager": {
+      "description": "先駆条約が支給する拳銃。鮮やかな色が特徴で、硬度も高い。過酷な環境でも役に立つ良品である。とくに冒険者に愛用されている。",
+      "passiveName": "遠征"
+    },
+    "PulsationBracer": {
+      "passiveName": "挑戦者"
+    },
+    "RadianceCleaver": {
+      "description": "スペーストレック・コレクティブ「シンビオーシス武装」シリーズ。 型番-SCSA-LHRi-BB325042- 刃はエクソストライダーの生物化部材と黒石との複合材料によってできており、「周波数の自己適応」及び「使用者とのバインディング」という二つのコア特性を実現している。「シンビオーシス武装」の性能上限は使用者の共鳴能力に依存しているため、共鳴能力の訓練や開発によって、武装の能力をより一層引き出すことができる。 表面のスペクトルは使用者の周波数の流れに従って変わり、理性を思慮の力へと変えられるこの武装は、障害を打ち砕く道具であり、未知を切り拓く定規でもあるため、一騎当千の開拓者が持つに相応しい。",
+      "passiveName": "開拓者"
+    },
+    "RadiantDawn": {
+      "description": "セブン・ヒルズから優れたグラディエーターに贈られる増幅器。武器に彫られている文様はグリフェックスをモチーフにしてデザインされたもの。グリフェックスは生まれながらの狩人であり、セブン・ヒルズ人がこの地での最初の仲間でもあった。この誼は、筆で書き記す必要もなく、埃に塗れることもない、烈日のように気高く輝いているものなのである。",
+      "passiveName": "潮狩りの誓い"
+    },
+    "Rectifier25": {
+      "passiveName": "創造"
+    },
+    "RectifierOfNight": {
+      "description": "夜を抜け、帰還する。増幅器に刻まれた守りの誓いは、長明の信念でもあった。",
+      "passiveName": "奮い立たす"
+    },
+    "RectifierOfVoyager": {
+      "description": "先駆条約が支給する増幅器。鮮やかな色が特徴で、硬度も高い。過酷な環境でも役に立つ良品である。とくに冒険者に愛用されている。",
+      "passiveName": "遠征"
+    },
+    "RedSpring": {
+      "description": "静かに育つツバキの種。彼女は約束通りに咲いた無限世界を手のひらに乗せ、小さな赤い蔓を指先に絡ませた。 砂を心臓にすり合わせているかのようなかすかな痛み、それこそが互いの出会った証となった。",
+      "passiveName": "ループの外側"
+    },
+    "RelativisticJet": {
+      "description": "ブラックショアがベテラン戦闘員のために開発したプロトタイプ武器。ブレーザーの固執をモチーフに名付けられた拳銃。「ブレーザー」とは特殊なクエーサーの一種で、その輝きはここだけに注がれている。たとえ百億光年離れていても、その痕跡は観測できる。",
+      "passiveName": "遙か彼方の瞳"
+    },
+    "RimeDrapedSprouts": {
+      "description": "この玉印は絵巻に命を宿された数多なる奇峰と林野を見届けてきた。上に付く花の枝が、まるでこれから生まれる深遠な画境に届かんばかりに伸びている。"
+    },
+    "RomanceinFarewell": {
+      "description": "演劇『別れのメロス』から着想を得た武器。 幕が降りると、別れの言葉が届かないあの世界は、果てしない沈黙と悲哀に沈んでゆく。運命に翻弄され、実らぬ愛に苦しむ物語において、権力と金銭は何よりも無力な存在であり、愛こそが最後の一発を込めた拳銃を手にする勝利者である。",
+      "passiveName": "レトリック"
+    },
+    "SkullThrasher": {
+      "description": "死は決して覆らない現実だ。ならば、もはや迷う理由もない。 彼女は引き金を引き、すがりついていた夢を自らの手で撃ち砕く。",
+      "passiveName": "アンプラグド"
+    },
+    "SolarFlame": {
+      "description": "セブン・ヒルズから優れたグラディエーターに贈られる拳銃。武器に彫られている文様はグリフェックスをモチーフにしてデザインされたもの。グリフェックスは生まれながらの狩人であり、セブン・ヒルズ人がこの地での最初の仲間でもあった。この誼は、筆で書き記す必要もなく、埃に塗れることもない、烈日のように気高く輝いているものなのである。",
+      "passiveName": "潮狩りの誓い"
+    },
+    "SolswornCiphers": {
+      "description": "すべての陽の光があなたを照らした。答えはすぐそこにある。 やらなければならないことがあるのだ、あなたにしか成し遂げられないことが。 一歩踏み出そう、太陽のもっと近くへ。",
+      "passiveName": "近日点"
+    },
+    "SomnoireAnchor": {
+      "passiveName": "ニャー！"
+    },
+    "SpectralTrigger": {
+      "description": "記憶の檻には、今もあの日のネオンがちらついている。 街を歩き、過ぎ去った影を追う。伝えられなかった思いを、今さら届けるために。 できることなら、ずっと彷徨っていたい。でも、夢はいつか覚めるもの――そんなこと、とっくに分かっている。",
+      "passiveName": "サンケンドリーム"
+    },
+    "SpectrumBlaster": {
+      "description": "極彩色が指先で躍り、虹が目の眩むような軌跡を描く。 溢れ出す色のすべてが、ここに集う。彼女はついに届いたのだ。いつも遠くから眺めていた、あの晴れ空に。",
+      "passiveName": "出席フリーパスプロトコル"
+    },
+    "StarfieldCalibrator": {
+      "description": "すべての規則は観測可能、すべての現象は分析可能。 何光年も遠くにある理想に、この両手が届き得るのと同じように。",
+      "passiveName": "定解"
+    },
+    "StaticMist": {
+      "description": "手に取ってみよう——その銃身は、万里の湖を跨ぐ煙を秘めている。撃鉄を起こす指から伝わる極寒。ならば、すべての煙を敵に吐き出そう。戦場の隅々まで。",
+      "passiveName": "侵食"
+    },
+    "Stonard": {
+      "passiveName": "壁破り"
+    },
+    "Stringmaster": {
+      "passiveName": "電能増幅"
+    },
+    "Sword18": {
+      "passiveName": "前進"
+    },
+    "SwordOfNight": {
+      "description": "夜帰の制式迅刀。長い間改良を重ねられ、今では主力武器となった。「夜を抜け、帰還する」という守りの誓いは、戦士の決心でもあった。"
+    },
+    "SwordOfVoyager": {
+      "description": "先駆条約が支給する迅刀。鮮やかな色が特徴で、硬度も高い。過酷な環境でも役に立つ良品である。とくに冒険者に愛用されている。",
+      "passiveName": "遠征"
+    },
+    "TheLastDance": {
+      "passiveName": "無声の弔辞"
+    },
+    "Thunderbolt": {
+      "passiveName": "我に敵なし"
+    },
+    "ThunderflareDominion": {
+      "description": "雷が、彼女の古傷と弱さを焼き清めるだろう。血と砂の炉は、生まれ変わるための揺り籠。故に彼女は、塵の眠りから覚め、赫々たる太陽として君臨する。",
+      "passiveName": "ケラウノス・プロミネンス"
+    },
+    "Tragicomedy": {
+      "description": "喜怒哀楽が果てしなく巡る人の世では、苦痛も狂喜もただ刹那の幻。",
+      "passiveName": "愚者の讃歌"
+    },
+    "TrainingBroadblade": {
+      "description": "訓練と学習のために使う長刃。最低限の機能しか備わってない。",
+      "passiveName": "鍛錬"
+    },
+    "TrainingGauntlets": {
+      "description": "訓練と学習のために使う手甲。最低限の機能しか備わってない。",
+      "passiveName": "鍛錬"
+    },
+    "TrainingPistols": {
+      "description": "訓練と学習のために使う拳銃。最低限の機能しか備わってない。",
+      "passiveName": "鍛錬"
+    },
+    "TrainingRectifier": {
+      "description": "訓練と学習のために使う増幅器。最低限の機能しか備わってない。",
+      "passiveName": "鍛錬"
+    },
+    "TrainingSword": {
+      "description": "訓練と学習のために使う迅刀。最低限の機能しか備わってない。",
+      "passiveName": "鍛錬"
+    },
+    "TyroBroadblade": {
+      "description": "未熟な共鳴者のために作られた長刃、地味な見た目のわりに侮れない戦闘力を秘めている。",
+      "passiveName": "最初の一歩"
+    },
+    "TyroGauntlets": {
+      "description": "未熟な共鳴者のために作られた手甲。地味な見た目のわりに侮れない戦闘力を秘めている。",
+      "passiveName": "最初の一歩"
+    },
+    "TyroPistols": {
+      "description": "未熟な共鳴者のために作られた拳銃。地味な見た目のわりに侮れない戦闘力を秘めている。",
+      "passiveName": "最初の一歩"
+    },
+    "TyroRectifier": {
+      "description": "未熟な共鳴者のために作られた増幅器。地味な見た目のわりに侮れない戦闘力を秘めている。",
+      "passiveName": "最初の一歩"
+    },
+    "TyroSword": {
+      "description": "未熟な共鳴者のために作られた迅刀。地味な見た目のわりに侮れない戦闘力を秘めている。",
+      "passiveName": "最初の一歩"
+    },
+    "UndyingFlame": {
+      "description": "夜帰の戦士たちの、身を挺する尽力に応えて、夜帰のために鍛え上げた武器。",
+      "passiveName": "熱い血潮"
+    },
+    "UnflickeringValor": {
+      "description": "吠え猛る荒海を凌ぐ、ただ一点の明かり。 進め、航海灯が指し示すその先へ。進め、世界の果てまで。",
+      "passiveName": "歓声満ち溢れる海"
+    },
+    "UnspokenRue": {
+      "description": "この傘もて衆生を庇い、この傘もて「悪瘴」を封ぜん。 冷雨は止み、瘴雷は鎮まりて、ただ深き闇のみ傘面に囚われ残れり。 帰らぬ故影は傘下に潜み、彼女とともに長き道を行く。いまだ、去りゆくことなく。",
+      "passiveName": "雷雨の檻"
+    },
+    "Variation": {
+      "description": "楽譜にインスパイアされ作成した増幅器。音階は、降順。智慧の眼光を以て策を見出し、協奏は急転直下する。",
+      "passiveName": "詠嘆"
+    },
+    "VerdantSummit": {
+      "description": "連なる山を棟に、途切れぬ川を刃に。自然が自ら生み出した傑作である。鞘から抜かれし際は、空を貫く龍の声と相まって、山も海も激変し、鬼神をも退ける。",
+      "passiveName": "戦の声"
+    },
+    "WaltzinMasquerade": {
+      "description": "演劇『虚飾のワルツ』から着想を得た武器。 密談の囁きはオーケストラに溶け込み、秘かな交信は舞曲に揺れる裾に覆い隠される。増幅器が奏でる協和音の中、影に隠す踊り手は完璧なステップを刻みながら策略を巡らす。",
+      "passiveName": "レトリック"
+    },
+    "WaningRedshift": {
+      "description": "ブラックショアがベテラン戦闘員のために開発したプロトタイプ武器。ブレーザーの定めをモチーフに名付けられた長刃。「ブレーザー」とは特殊なクエーサーの一種で、その輝きはここだけに注がれている。たとえ百億光年離れていても、その痕跡は観測できる。",
+      "passiveName": "遙か彼方の瞳"
+    },
+    "WhispersofSirens": {
+      "description": "ある人は海で星を見た。ある人は海で月を拾った。ある人は、海で無数の囁きを聞いていた。 その囁きは彼女の毒に溶け込み、曲がりくねった川を流れゆく。 果てには、その囁きが彼女を包み込んだ。クラゲの傘のように、そして海のように。",
+      "passiveName": "深海の中で"
+    },
+    "WildfireMark": {
+      "description": "子狼は山野を駆け巡り、かつて己を閉じ込めた闇を振り払う。 一匹狼は試合場を駆け巡り、目の前に立ちはだかる難題を全て断ち切る。 彼女は勝利を奪い、栄光を掴み、自分の全てを高く掲げた。闘技は彼女を裏切らない、そして、自分自身も裏切らない！",
+      "passiveName": "星々と煌めく狼炎"
+    },
+    "WoodlandAria": {
+      "description": "世界は詩で織られ、その声は音楽となる。 木々の間を流れる楽の音、見えぬ螺旋の階段に沿って天へと昇る。月光は調べに銀の衣を、ナイチンゲールは和声に合わせて歌う。最後の音符が静寂に落ちる時、完成された作品は、大地の胸に永遠にこだまする。",
+      "passiveName": "常夏のオード"
+    }
+  }
+}

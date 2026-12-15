@@ -1,0 +1,761 @@
+{
+  "passives": {
+    "AbyssSurges": {
+      "AbyssSurgesEnergyRegen": "공명 효율 <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span> 증가."
+    },
+    "AgesOfHarvest": {
+      "AgesofHarvestAllElementAttributeBonus": "전체 속성 피해 보너스가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가한다.",
+      "AgesofHarvestResonanceSkillDMGBonus": "변주 스킬 발동 시, 자신이 「가호」를 획득하게 되고, 공명 스킬 피해 보너스를 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가시키며, <span class=\"param\">12</span>초간 지속된다. 공명 스킬 발동 시, 자신이 「축복」을 획득하게 되고, 공명 스킬 피해 보너스를 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가시키며, <span class=\"param\">12</span>초간 지속된다"
+    },
+    "AmityAccord": {
+      "AmityAccordResonanceLiberationDMGBonus": "변주 스킬 발동 시, 자신의 공명 해방 피해 보너스가 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가하며, <span class=\"param\">15</span>초간 지속된다"
+    },
+    "Augment": {
+      "AugmentATK": "공명 해방 발동 시, 자신의 공격력이 <span class=\"param\">15%/23.25%/31.5%/39.75%/48%</span> 증가하고, <span class=\"param\">15</span>초간 지속된다"
+    },
+    "AzureOath": {
+      "AzureOathAllElementAttributeBonus": "전체 속성 피해 보너스가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "BlazingBrilliance": {
+      "BlazingBrillianceATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가한다."
+    },
+    "BlazingJustice": {
+      "BlazingJusticeATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "BloodpactsPledge": {
+      "BloodpactsPledgeAeroDeepen": "방랑자 · 기류가 공명 스킬 · 허무맹랑 발동 시, 근처 파티 내 등장 캐릭터의 기류 피해가 <span class=\"param\">10%/14%/18%/22%/26%</span> 부스트되고, <span class=\"param\">30</span>초간 지속된다",
+      "BloodpactsPledgeSkillDMG": "치료 효과 발동 시, 자신의 공명 스킬 피해가 <span class=\"param\">10%/14%/18%/22%/26%</span> 증가되고, <span class=\"param\">6</span>초간 지속된다."
+    },
+    "BloomingJadehaven": {
+      "BloomingsJadehavenAllElementAttributeBonus": "전체 속성 피해 보너스가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "BosonAstrolabe": {
+      "BosonAstrolabeATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "BroadbladeOfNight": {
+      "BroadbladeofNightATK": "변주 스킬 발동 시, 공격력이 <span class=\"param\">8%/10%/12%/14%/16%</span> 증가하며, <span class=\"param\">10</span>초간 지속된다"
+    },
+    "Cadenza": {
+      "CadenzaConcertoEnergy": "공명 스킬 발동 시, 협주 에너지 <span class=\"param\">8/10/12/14/16</span>pt를 회복하며, <span class=\"param\">20</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다"
+    },
+    "CalloftheAbyss": {
+      "PoleoftheCelestialDomeHealingBonus": "공명 해방 발동 시, 자신의 치료 효과 보너스가 <span class=\"param\">16%/20%/24%/28%/32%</span> 증가하며, <span class=\"param\">15</span>초간 지속된다"
+    },
+    "CommandoOfConviction": {
+      "CommandoofConvictionATK": "변주 스킬 발동 시, 자신의 공격력이 <span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span> 증가하며, <span class=\"param\">15</span>초간 지속된다"
+    },
+    "CosmicRipples": {
+      "CosmicRipplesBasicAttackDMGBonus": "일반 공격을 사용하여 피해를 입힐 경우, 일반 공격 피해 보너스가 <span class=\"param\">3.2%/4%/4.8%/5.6%/6.4%</span> 증가하고, 최대 <span class=\"param\">5</span>스택 중첩이 가능하며, <span class=\"param\">8</span>초간 지속되고, <span class=\"param\">0.5</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다",
+      "CosmicRipplesEnergyRegen": "공명 효율 <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span> 증가."
+    },
+    "DauntlessEvernight": {
+      "DauntlessPassiveATK": "변주 스킬 발동 시, 자신의 공격력이 <span class=\"param\">8%/10%/12%/14%/16%</span> 증가하고, 방어력이 <span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span> 증가하며, <span class=\"param\">15</span>초간 지속된다",
+      "DauntlessPassiveDEF": "변주 스킬 발동 시, 자신의 공격력이 <span class=\"param\">8%/10%/12%/14%/16%</span> 증가하고, 방어력이 <span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span> 증가하며, <span class=\"param\">15</span>초간 지속된다"
+    },
+    "DaybreakersSpine": {
+      "DaybreakersSpineATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "DaybreakersSpineSpectro": "일반 공격 피해를 입힌 후, 회절 피해 보너스가 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가되고, <span class=\"param\">4</span>초간 지속된다."
+    },
+    "DefiersThorn": {
+      "DefiersThornHP": "HP가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "Discord": {
+      "DiscordConcertoEnergy": "공명 스킬 발동 시, 협주 에너지 <span class=\"param\">8/10/12/14/16</span>pt를 회복하며, <span class=\"param\">20</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다"
+    },
+    "EmeraldOfGenesis": {
+      "EmeraldofGenesisATK": "공명 스킬 발동 시, 공격력이 <span class=\"param\">6%/7.5%/9%/10.5%/12%</span> 증가하고, 최대 <span class=\"param\">2</span>스택 중첩이 가능하며, <span class=\"param\">10</span>초간 지속된다",
+      "EmeraldofGenesisEnergyRegen": "공명 효율 <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span> 증가."
+    },
+    "EmeraldSentence": {
+      "WhenAHeartSettlesATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "WhenAHeartSettlesEcho": "변주 스킬 발동 시, 파티 내 캐릭터의 에코 어빌리티 피해 보너스가 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가되고 <span class=\"param\">30</span>초간 지속되며, 같은 이름의 효과는 중첩이 불가하다"
+    },
+    "EverbrightPolestar": {
+      "EverbrightPolestarAllElementAttributeBonus": "전체 속성 피해 보너스가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "FirstlightsHerald": {
+      "FirstlightsHeraldIntroSkillResonatorATKBonus": "서리 효과를 추가할 때마다 「물들은 하얀 눈」을 획득하고, 6초간 지속된다. 치료 효과를 제공할 때마다 「생생한 잔물결」을 획득하고, 6초간 지속된다. 자신이 파티 내 등장 캐릭터일 시 서리 효과를 추가하고 치료 효과를 제공한 적이 있다면, 다음 반주 스킬 발동 시 6초간 지속되는 「물들은 하얀 눈」과 「생생한 잔물결」을 획득한다. 자신이 「물들은 하얀 눈」과 「생생한 잔물결」을 동시에 보유하고 있을 경우, 근처 파티 내 모든 캐릭터의 공격력이 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가된다.",
+      "FirstlightsHeraldMaxHP": "HP가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "ForgedDwarfStar": {
+      "ForgedDwarfStarATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "ForgedDwarfStarATKBonus": "해당 효과 적용 기간 동안, 파티 내 캐릭터가 불꽃 효과 혹은 조화 밀집 · 이탈 추가 후, 해당 캐릭터의 공격력이 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고 <span class=\"param\">15</span>초간 지속된다.",
+      "ForgedDwarfStarResonanceLiberationDMGBonus": "불꽃 효과 혹은 조화 밀집 · 이탈 추가 후, 공명 해방 피해 보너스가 <span class=\"param\">36%/45%/54%/63%/72%</span> 증가되고 <span class=\"param\">5</span>초간 지속된다."
+    },
+    "FreezeFrame": {
+      "FreezeFrameATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "Frostburn": {
+      "FrostburnATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "GauntletsOfNight": {
+      "GauntletsofNightATK": "변주 스킬 발동 시, 공격력이 <span class=\"param\">8%/10%/12%/14%/16%</span> 증가하며, <span class=\"param\">10</span>초간 지속된다"
+    },
+    "GlintOfClouds": {
+      "CloudJasperATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "GuardianBroadblade": {
+      "GuardianBroadbladeBasicAttackDMGBonus": "일반 공격과 강공격 피해 보너스가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가한다",
+      "GuardianBroadbladeHeavyAttackDMGBonus": "일반 공격과 강공격 피해 보너스가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가한다"
+    },
+    "GuardianGauntlets": {
+      "GuardianGauntletsResonanceLiberationDMGBonus": "공명 해방 피해 보너스 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가"
+    },
+    "GuardianPistols": {
+      "GuardianPistolsResonanceSkillDMGBonus": "공명 스킬 피해 보너스 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가"
+    },
+    "GuardianRectifier": {
+      "GuardianRectifierBasicAttackDMGBonus": "일반 공격과 강공격 피해 보너스 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가",
+      "GuardianRectifierHeavyAttackDMGBonus": "일반 공격과 강공격 피해 보너스 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가"
+    },
+    "GuardianSword": {
+      "GuardianSwordResonanceSkillDMGBonus": "공명 스킬 피해 보너스 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가"
+    },
+    "HollowMirage": {
+      "HollowMirageATK": "공명 해방 발동 시, <span class=\"param\">3</span>스택의 「철갑」 효과를 획득하고, 각 스택마다 공격력과 방어력을 <span class=\"param\">3%/3.5%/4%/4.5%/5%</span> 증가시키며, 최대 <span class=\"param\">3</span>스택 중첩이 가능하다.",
+      "HollowMirageDEF": "공명 해방 발동 시, <span class=\"param\">3</span>스택의 「철갑」 효과를 획득하고, 각 스택마다 공격력과 방어력을 <span class=\"param\">3%/3.5%/4%/4.5%/5%</span> 증가시키며, 최대 <span class=\"param\">3</span>스택 중첩이 가능하다."
+    },
+    "Kumokiri": {
+      "ThreadofFateATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "ThreadofFateAllAttribute": "해당 효과가 스택 최대치까지 중첩될 경우, 파티 내 캐릭터가 「이상 효과」 추가 시 해당 캐릭터의 전체 속성 피해 보너스가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고, <span class=\"param\">15</span>초간 지속된다.",
+      "ThreadofFateLiberation": "변주 스킬 발동 혹은 「이상 효과」 추가 시, 자신의 공명 해방 피해 보너스가 <span class=\"param\">8%/10%/12%/14%/16%</span> 증가되고 최대 <span class=\"param\">3</span>스택까지 중첩이 가능하며 <span class=\"param\">15</span>초간 지속된다."
+    },
+    "LaserShearer": {
+      "LaserShearerATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "LaserShearerSkill": "「조화 밀집 · 간섭」 상태에 있는 목표에게 피해를 입힌 후, 공명 스킬 피해 보너스가 <span class=\"param\">24%/27%/30%/33%/36%</span> 증가되고 <span class=\"param\">3</span>초간 지속된다."
+    },
+    "LetheanElegy": {
+      "LetheanElegyATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "Lullaby": {
+      "LullabyATK": "강공격이 치료 효과 발동 시, 파티 내 캐릭터가 「꿈으로 돌아간 영혼」 상태를 획득하고, <span class=\"param\">30</span>초간 지속된다. 「꿈으로 돌아간 영혼」 지속 기간 동안, 해당 캐릭터가 합일을 획득하거나 혹은 합일 대응하면, 해당 캐릭터의 공격력이 <span class=\"param\">16%/20%/24%/28%/32%</span> 증가되고, <span class=\"param\">30</span>초간 지속된다.",
+      "LullabyEchoDMG": "강공격이 치료 효과 발동 시, 파티 내 등장 캐릭터는 <span class=\"param\">24%/30%/36%/42%/48%</span>의 에코 어빌리티 피해 보너스를 획득하고, <span class=\"param\">30</span>초간 지속된다.",
+      "LullabyHP": "HP가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "Lumingloss": {
+      "LuminglossBasicAttackDMGBonus": "공명 스킬 발동 시, 자신의 일반 공격 피해 보너스와 강공격 피해 보너스가 <span class=\"param\">20%/31%/42%/53%/64%</span> 증가하고, 최대 <span class=\"param\">1</span>스택 중첩이 가능하며, <span class=\"param\">10</span>초간 지속된다. <span class=\"param\">1</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다",
+      "LuminglossHeavyAttackDMGBonus": "공명 스킬 발동 시, 자신의 일반 공격 피해 보너스와 강공격 피해 보너스가 <span class=\"param\">20%/31%/42%/53%/64%</span> 증가하고, 최대 <span class=\"param\">1</span>스택 중첩이 가능하며, <span class=\"param\">10</span>초간 지속된다. <span class=\"param\">1</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다"
+    },
+    "LuminousHymn": {
+      "LuminousHymnATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "LuminousHymnSpectroFrazzle": "반주 스킬 발동 시, 파티 내 등장 캐릭터 주변의 목표에게 주는 「광학 효과」 피해가 <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> 부스트되고, <span class=\"param\">30</span>초간 지속된다."
+    },
+    "LunarCutter": {
+      "LunarCutterATK": "캐릭터가 등장한 후 <span class=\"param\">6</span>스택의 「맹세」 효과를 얻게 되고, 각 스택은 공격력이 <span class=\"param\">2%/2.5%/3%/3.5%/4%</span> 증가시키며, 최대 <span class=\"param\">6</span>스택 중첩이 가능하고, <span class=\"param\">12</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다. <span class=\"param\">2</span>초마다 이 효과가 <span class=\"param\">1</span>스택 감소하게 되며, 목표를 격파할 시 추가로 <span class=\"param\">6</span>스택의 「맹세」 효과를 얻게 된다"
+    },
+    "LustrousRazor": {
+      "LustrousRazorEnergyRegen": "공명 효율 <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span> 증가.",
+      "LustrousRazorResonanceLiberationDMGBonus": "공명 스킬 발동 시, 공명 해방 피해 보너스가 <span class=\"param\">7%/8.75%/10.5%/12.25%/14%</span> 증가하고, 최대 <span class=\"param\">3</span>스택 중첩이 가능하며, <span class=\"param\">12</span>초간 지속된다"
+    },
+    "LuxUmbra": {
+      "ToFireSheReturnsATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "ToFireSheReturnsDefIgnore": "두 가지 효과를 동시에 보유한 경우, 피해를 입힐 시 목표의 <span class=\"param\">8%/10%/12%/14%/16%</span> 방어력을 무시한다",
+      "ToFireSheReturnsDmgDeepenEcho": "강공격 피해를 입힐 시, 에코 어빌리티 피해가 <span class=\"param\">24%/30%/36%/42%/48%</span> 부스트되고, <span class=\"param\">6</span>초간 지속된다. 단일 공격으로 최대 <span class=\"param\">24%/30%/36%/42%/48%</span>의 피해 부스트 효과를 얻는다.",
+      "ToFireSheReturnsDmgDeepenHeavy": "강공격 피해를 입힐 시, 에코 어빌리티 피해가 <span class=\"param\">24%/30%/36%/42%/48%</span> 부스트되고, <span class=\"param\">6</span>초간 지속된다. 단일 공격으로 최대 <span class=\"param\">24%/30%/36%/42%/48%</span>의 피해 부스트 효과를 얻는다."
+    },
+    "Marcato": {
+      "MarcatoConcertoEnergy": "공명 스킬 발동 시, 협주 에너지 <span class=\"param\">8/10/12/14/16</span>pt를 회복하며, <span class=\"param\">20</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다"
+    },
+    "MoongazersSigil": {
+      "PleniluneRadianceATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "PleniluneRadianceResLibBonus": "변주 스킬 혹은 공명 해방 발동 시, 공명 해방 피해가 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가되고, <span class=\"param\">15</span>초간 지속된다."
+    },
+    "Novaburst": {
+      "NovaburstATK": "캐릭터가 돌진하거나 회피할 시, 공격력이 <span class=\"param\">4%/5%/6%/7%/8%</span> 증가하고, <span class=\"param\">8</span>초간 지속되며, 최대 <span class=\"param\">3</span>스택 중첩이 가능하다"
+    },
+    "Overture": {
+      "OvertureConcertoEnergy": "공명 스킬 발동 시, 협주 에너지 <span class=\"param\">8/10/12/14/16</span>pt를 회복하며, <span class=\"param\">20</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다"
+    },
+    "PhasicHomogenizer": {
+      "PhasicHomogenizerATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "PhasicHomogenizerAllAttribute": "파티 내 캐릭터가 「조화도 파괴 스킬」을 발동한 후, 자신의 전체 속성 피해 보너스가 <span class=\"param\">20%/22.5%/25%/27.5%/30%</span> 증가되고, <span class=\"param\">14</span>초간 지속된다"
+    },
+    "PistolsOfNight": {
+      "PistolsofNightATK": "변주 스킬 발동 시, 공격력이 <span class=\"param\">8%/10%/12%/14%/16%</span> 증가하며, <span class=\"param\">10</span>초간 지속된다"
+    },
+    "PulsationBracer": {
+      "PulsationBracerATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "RadianceCleaver": {
+      "RadianceCleaverATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "RadianceCleaverLiberation": "「조화 밀집 · 간섭」 상태에 있는 목표에게 피해를 입힌 후, 공명 해방 피해 보너스가 <span class=\"param\">24%/27%/30%/33%/36%</span> 증가되고 <span class=\"param\">3</span>초간 지속된다."
+    },
+    "Rectifier25": {
+      "Rectifier25ATK": "캐릭터의 HP가 <span class=\"param\">60%</span> 이상일 경우 공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가하며, <span class=\"param\">10</span>초간 지속된다"
+    },
+    "RectifierOfNight": {
+      "RectifierofNightATK": "변주 스킬 발동 시, 공격력이 <span class=\"param\">8%/10%/12%/14%/16%</span> 증가하며, <span class=\"param\">10</span> 초간 지속된다"
+    },
+    "RedSpring": {
+      "BeyondtheCycleBasicBonusOutro": "자신의 협주 에너지 소모 시, 자신의 일반 공격 피해 보너스가 <span class=\"param\">40%/50%/60%/70%/80%</span> 증가되며, <span class=\"param\">10</span>초간 지속된다."
+    },
+    "RimeDrapedSprouts": {
+      "RimeDrapedSproutsATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "RimeDrapedSproutsBasicAtkBonus1": "공명 스킬 발동 시 획득 효과: 자신이 출전 상태일 시 일반 공격 피해 보너스가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가되며, 해당 효과가 최대 <span class=\"param\">3</span>스택 중첩이 가능하고, <span class=\"param\">6</span>초간 지속된다.",
+      "RimeDrapedSproutsBasicAtkBonus2": "반주 스킬 발동 시 이미 <span class=\"param\">3</span>스택의 효과가 누적된 경우, 모든 스택을 소모하여 자신이 출전 상태가 아닐 시의 일반 공격 피해 보너스를 <span class=\"param\">52%/65%/78%/91%/104%</span> 증가시키며, <span class=\"param\">27</span>초간 지속된다"
+    },
+    "SkullThrasher": {
+      "SkullThrasherATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "SkullThrasherIntroSkillBonus": "변주 스킬 발동 시, 자신의 일반 공격 피해 보너스가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고, <span class=\"param\">14</span>초간 지속된다."
+    },
+    "SolswornCiphers": {
+      "SolswornCiphersATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "SolswornCiphersDefIgnore": "에코 어빌리티 피해를 입힐 시, 기류 피해는 목표의 <span class=\"param\">10%/12.5%/15%/17.5%/20%</span> 방어력을 무시하고, <span class=\"param\">6</span>초간 지속된다",
+      "SolswornCiphersDmgDeepen": "변주 스킬 혹은 에코 어빌리티 발동 시, 에코 어빌리티 피해가 <span class=\"param\">32%/40%/48%/56%/64%</span> 부스트되고, <span class=\"param\">15</span>초간 지속된다."
+    },
+    "SomnoireAnchor": {
+      "MeowCR": "「포악」이 <span class=\"param\">10</span>스택 중첩 시, 자신의 크리티컬이 <span class=\"param\">6%/7.5%/9%/10.5%/12%</span> 증가된다"
+    },
+    "SpectralTrigger": {
+      "SpectralTriggerATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "SpectralTriggerSpectroDMGBonus": "공명 스킬 발동 시, 자신의 회절 피해 보너스가 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가되고 최대 <span class=\"param\">2</span>스택 중첩이 가능하며, <span class=\"param\">14</span>초간 지속된다."
+    },
+    "SpectrumBlaster": {
+      "SpectrumBlasterATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "SpectrumBlasterAllDMG": "자신이 일반 공격 스킬을 발동하는 기간마다 목표에게 「조화 파동 · 이탈」 혹은 「조화 밀집 · 이탈」을 추가 시, 파티 내 캐릭터가 입히는 피해를 <span class=\"param\">8%/10%/12%/14%/16%</span> 증가시키고, 최대 <span class=\"param\">3</span>스택까지 중첩 가능하며, <span class=\"param\">30</span>초간 지속된다.",
+      "SpectrumBlasterBasic": "변주 스킬 발동 혹은 일반 공격 피해로 목표 명중 시, 자신의 일반 공격 피해 보너스를 <span class=\"param\">36%/45%/54%/63%/72%</span> 증가시키고, <span class=\"param\">4</span>초간 지속된다."
+    },
+    "StarfieldCalibrator": {
+      "DefiniteSolutionCritDMG": "치료 효과 발동 시, 근처 파티 내 모든 캐릭터의 크리티컬 피해를 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가시키며, <span class=\"param\">4</span>초간 지속된다.",
+      "DefiniteSolutionDEF": "방어력이 <span class=\"param\">16%/20%/24%/28%/32%</span> 증가된다."
+    },
+    "StaticMist": {
+      "StaticMistEnergyRegen": "공명 효율이 <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span> 증가한다."
+    },
+    "StellarSymphony": {
+      "StellarSymphonyATK": "공명 해방 발동 시, 자신의 협주 에너지를 <span class=\"param\">8/10/12/14/16</span>pt 회복시키며, <span class=\"param\">20</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다. 공명 스킬로 치료 효과 발동 시, 근처 파티 내 모든 캐릭터의 공격력을 <span class=\"param\">14%/17.5%/21%/24.5%/28%</span> 증가시키며, 해당 효과는 <span class=\"param\">30</span>초간 지속된다.",
+      "StellarSymphonyHP": "HP가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가한다."
+    },
+    "Stonard": {
+      "StonardResonanceLiberationDMGBonus": "공명 스킬 발동 시, 자신의 공명 해방 피해 보너스가 <span class=\"param\">18%/27%/36%/45%/54%</span> 증가하며, <span class=\"param\">15</span>초간 지속된다"
+    },
+    "SwordOfNight": {
+      "SwordofNightATK": "변주 스킬 발동 시, 공격력이 <span class=\"param\">8%/10%/12%/14%/16%</span> 증가하며, <span class=\"param\">10</span>초간 지속된다"
+    },
+    "TheLastDance": {
+      "TheLastDanceATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "TheLastDanceSKillBonus": "변주 스킬 혹은 공명 해방 발동 시, 자신의 공명 스킬 피해 보너스가 <span class=\"param\">48%/60%/72%/84%/96%</span> 증가되며, <span class=\"param\">5</span>초간 지속된다"
+    },
+    "ThousandfoldDeliverance": {
+      "CallUponStarsAndGhostsAllElementAttributeBonus": "전체 속성 피해 보너스가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "CallUponStarsAndGhostsNaturesOrder": "봉천: 크리티컬 피해가 <span class=\"param\">4%/5%/6%/7%/8%</span> 증가되고, 최대 <span class=\"param\">24%/30%/36%/42%/48%</span>까지 증가된다.",
+      "CallUponStarsAndGhostsNaturesOrderCritRate": "「봉천」이 <span class=\"param\">6</span>스택에 도달 시, 강공격 피해의 크리티컬이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "ThunderflareDominion": {
+      "ThunderblazeEminenceATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "ThunderblazeEminenceHeavy": "변주 스킬 혹은 공명 스킬 발동 시, 강공격 피해가 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가되고 <span class=\"param\">15</span>초간 지속된다."
+    },
+    "Tragicomedy": {
+      "TragicomedyATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "TragicomedyHeavyDMGBonus": "일반 공격 혹은 변주 스킬 발동 시, 자신의 강공격 피해 보너스가 <span class=\"param\">48%/60%/72%/84%/96%</span> 증가되며, <span class=\"param\">3</span>초간 지속된다"
+    },
+    "TrainingBroadblade": {
+      "TrainingBroadbladeATK": "공격력 <span class=\"param\">4%/5%/6%/7%/8%</span> 증가"
+    },
+    "TrainingGauntlets": {
+      "TrainingGauntletsATK": "공격력 <span class=\"param\">4%/5%/6%/7%/8%</span> 증가"
+    },
+    "TrainingPistols": {
+      "TrainingPistolsATK": "공격력 <span class=\"param\">4%/5%/6%/7%/8%</span> 증가"
+    },
+    "TrainingRectifier": {
+      "TrainingRectifierATK": "공격력 <span class=\"param\">4%/5%/6%/7%/8%</span> 증가"
+    },
+    "TrainingSword": {
+      "TrainingSwordATK": "공격력 <span class=\"param\">4%/5%/6%/7%/8%</span> 증가"
+    },
+    "TyroGauntlets": {
+      "TyroGauntletsATK": "공격력 <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span> 증가"
+    },
+    "TyroPistols": {
+      "TyroPistolsATK": "공격력 <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span> 증가"
+    },
+    "TyroRectifier": {
+      "TyroRectifierATK": "공격력 <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span> 증가"
+    },
+    "TyroSword": {
+      "TyroSwordATK": "공격력 <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span> 증가"
+    },
+    "UndyingFlame": {
+      "UndyingFlameResonanceSkillDMGBonus": "변주 스킬 발동 시, 자신의 공명 스킬 피해 보너스가 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가하며, <span class=\"param\">15</span>초간 지속된다"
+    },
+    "UnflickeringValor": {
+      "UnflickeringValorBasicAttackDMGBonus": "공명 해방 발동 후, 일반 공격 피해 보너스가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고, <span class=\"param\">10</span>초간 지속된다.",
+      "UnflickeringValorBasicAttackDMGBonus2": "일반 공격 피해를 입힐 시, 일반 공격 피해 보너스가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고, <span class=\"param\">4</span>초간 지속된다",
+      "UnflickeringValorCritRate": "크리티컬이 <span class=\"param\">8%/10%/12%/14%/16%</span> 증가된다."
+    },
+    "UnspokenRue": {
+      "UnspokenRueAtk": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "UnspokenRueElectro": "합일을 보유하지 않은 상태에서 합일 획득 시 전도 피해가 <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> 증가되고, <span class=\"param\">30</span>초간 지속된다.",
+      "UnspokenRueElectro2": "합일을 보유하지 않은 상태에서 합일 획득 시, 파티 내 캐릭터는 「못다 한 그리움」 효과를 획득하고 「애틋한 그리움」이 제거되며, 전도 피해 보너스가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고, <span class=\"param\">30</span>초간 지속된다."
+    },
+    "Variation": {
+      "VariationConcertoEnergy": "공명 스킬 발동 시, 협주 에너지 <span class=\"param\">8/10/12/14/16</span>pt를 회복하며, <span class=\"param\">20</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다"
+    },
+    "VerdantSummit": {
+      "VerdantSummitAllElementAttributeBonus": "전체 속성 피해 보너스가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가한다.",
+      "VerdantSummitHeavyAttackDMGBonus": "변주 스킬 또는 공명 해방을 발동할 때마다, 자신의 강공격 피해 보너스가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가하고, <span class=\"param\">2</span>스택 중첩이 가능하며, <span class=\"param\">14</span>초간 지속된다"
+    },
+    "VeritysHandle": {
+      "VeritysHandleAllAttributeDMGBonus": "전체 속성 피해 보너스가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "VeritysHandleResonanceLiberationDMGBonus": "공명 해방 발동 시,  자신의 공명 해방 피해 보너스가 <span class=\"param\">48%/60%/72%/84%/96%</span> 증가되며, <span class=\"param\">8</span>초간 지속된다. 공명 스킬 발동 시, 해당 효과가 <span class=\"param\">5</span>초 연장되며, 최대 <span class=\"param\">3</span>회 연장이 가능하다"
+    },
+    "WhispersofSirens": {
+      "WhispersofSirensATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
+    "WildfireMark": {
+      "WildfireMarkATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "WildfireMarkDMGBonus": "효과 연장에 성공 시, 파티 내 캐릭터의 용융 피해 보너스가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고 <span class=\"param\">30</span>초간 지속된다.",
+      "WildfireMarkResonanceLiberationDMG": "변주 스킬 혹은 공명 해방 발동 시, 공명 해방 피해가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고 <span class=\"param\">6</span>초간 지속된다. 강공격 피해를 입힐 시, 해당 효과는 <span class=\"param\">4</span>초간 연장되며 최대 <span class=\"param\">1</span>회 연장할 수 있다."
+    },
+    "WoodlandAria": {
+      "WoodlandAriaATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "WoodlandAriaAero": "목표에게 「풍식 효과」를 추가한 후, 자신의 기류 피해 보너스가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고 <span class=\"param\">10</span>초간 지속된다.",
+      "WoodlandAriaAeroShred": "공격으로 「풍식 효과」가 있는 목표 명중 시, 목표의 기류 저항을 <span class=\"param\">10%/11.5%/13%/14.5%/16%</span> 감소시키고, <span class=\"param\">20</span>초간 지속된다."
+    }
+  },
+  "weapons": {
+    "AbyssSurges": {
+      "description": "반응 — 강력한 권갑을 통해 마치 알 수 없는 깊은 연못에서 밀려오는 성난 파도가 느껴지며, 그 느낌은 말로 표현할 수 없다. 이 권갑을 착용하면 적에게 내면의 분노를 표출할 수 있다",
+      "passiveName": "죽음의 심연"
+    },
+    "AetherStrike": {
+      "description": "일곱 언덕이 걸출한 검투사에게 수여하는 권갑. 무기에 조각된 문양은 그리펙을 모티브로 디자인되었다. 그리펙은 타고난 사냥꾼이자 일곱 언덕 사람이 이 땅에서 만난 최초의 파트너이기도 하다. 이 우정은 글로 표현할 필요가 없으며, 세월이 흘러도 결코 흐려지지 않는 고결한 태양처럼 찬란하게 빛난다",
+      "passiveName": "흑조(黑潮) 사냥의 맹세"
+    },
+    "AmityAccord": {
+      "description": "야귀군을 위해 특별히 제작된 권갑. 야귀 전사의 전우에 대한 의리를 담고 있다. 한 시에서는 이를 「얇은 옷은 서리달의 추위 앞에 무릎을 굽히고, 권갑은 서리별의 추위를 감싸안는다.」라고 찬양한다",
+      "passiveName": "출정의 의식"
+    },
+    "Augment": {
+      "passiveName": "강유병존"
+    },
+    "AureateZenith": {
+      "description": "일곱 언덕이 걸출한 검투사에게 수여하는 대검. 무기에 조각된 문양은 그리펙을 모티브로 디자인되었다. 그리펙은 타고난 사냥꾼이자 일곱 언덕 사람이 이 땅에서 만난 최초의 파트너이기도 하다. 이 우정은 글로 표현할 필요가 없으며, 세월이 흘러도 결코 흐려지지 않는 고결한 태양처럼 찬란하게 빛난다",
+      "passiveName": "흑조(黑潮) 사냥의 맹세"
+    },
+    "Autumntrace": {
+      "passiveName": "검이 가리키는 곳"
+    },
+    "AzureOath": {
+      "description": "흐르는 바람에 검날을 다듬고, 푸른 하늘을 검집으로 삼으리. 검이 이미 모습을 드러냈으니, 만물이 고요해지리. 영원히 바래지 않을 그 푸른빛, 그녀의 결의이자 맹세이며, 품어 온 이상이 되었네",
+      "passiveName": "홀로 솟은 깃"
+    },
+    "BeguilingMelody": {
+      "description": "수호신에게서 빠진 용비늘로 만든 예기라고 전해지며, 칼보다는 악기에 가깝다"
+    },
+    "BlazingBrilliance": {
+      "description": "전설에 따르면 불사조의 깃털과 심장의 피를 불에 녹여 만든 검이라고 한다. 종횡무진하여 만물을 빛나게 할 수 있으며, 이화가 번지는 곳은 불이 활활 타오르고 모든 악이 소멸된다",
+      "passiveName": "불사조의 깃털"
+    },
+    "BlazingJustice": {
+      "description": "그것은 시계처럼 정확하고 안정적이며, 가차없는 업보의 종말을 고한다——모든 죄는 새벽빛이 어둠을 흩날리는 것처럼 불빛 속에서 사라질 것이다",
+      "passiveName": "어둠을 파괴하는 자"
+    },
+    "BloodpactsPledge": {
+      "description": "이것이 바로 혈맹의 증거다——마지막 한 방울의 피가 마를 때까지 절대 배신하지 않으며, 포기하지도 않는다",
+      "passiveName": "화음 공진"
+    },
+    "BloomingJadehaven": {
+      "description": "옥을 다듬어 궁궐을 세우고, 금을 부어 그 중추를 삼았다. 온갖 정교한 장치가 서로 맞물려, 꽃 그림자가 어린 그 한 뼘 안에서 만상이 잇달아 피어나지만, 그저 수호신 손안에 담긴 것에 불과할 뿐. 궁궐과 그 기틀은 본디 무정하나, 마음 두고 아끼는 것이 있기에 비로소 세월을 의탁할 수 있게 되었다",
+      "passiveName": "무수한 기예의 날"
+    },
+    "BosonAstrolabe": {
+      "passiveName": "관측자"
+    },
+    "Broadblade41": {
+      "passiveName": "포용의 힘"
+    },
+    "BroadbladeOfNight": {
+      "description": "야귀군이 자주 사용하는 대검. 역대 군사들의 개선을 통해 오늘날 전쟁터에서 가장 흔히 볼 수 있는 무기이다. 「기나긴 밤을 건너, 승리로 돌아오다」에는 필승의 결심일 뿐 아니라 수호의 서약이란 의미도 담겨 있다"
+    },
+    "BroadbladeOfVoyager": {
+      "description": "선행 공약이 원정자에게 제공하는 대검. 색깔이 선명하여 쉽게 잃어버리지 않으며, 재질이 단단해, 장기간 동안 다양한 극한 환경에서도 대처할 수 있어 탐험가 사이에서 매우 인기가 많다",
+      "passiveName": "기나긴 여정"
+    },
+    "Cadenza": {
+      "description": "음계가 상승한 권총을 손에 쥐면 파공의 기세로 하늘을 찌르며 절묘한 악장을 연출한다",
+      "passiveName": "끝없는 메아리"
+    },
+    "CalloftheAbyss": {
+      "description": "위대한 창작물을 조종하는 권력의 도구, 그것을 지키는 이 역시 한때 왕관을 쥐고 별들을 지배하던 자였다. 오르간 소리가 울려 퍼지는 리나시타의 긴 세월 속에서, 그것은 이미 본래의 모습을 잃어버렸다",
+      "passiveName": "은하수 조망"
+    },
+    "CelestialSpiral": {
+      "description": "검은 해안이 베테랑 전투원을 위해 개발한 실험용 무기로, 블레이자의 자비에서 이름을 지은 권갑. 「블레이자」는 특수 천체의 이름으로서, 뿜어내는 빛은 오로지 이곳만을 향하고 있어 백억 광년의 거리를 두고서도 그것들의 흔적을 관측할 수 있다",
+      "passiveName": "피안의 눈동자"
+    },
+    "CometFlare": {
+      "passiveName": "빛의 비호"
+    },
+    "CommandoOfConviction": {
+      "description": "야귀군을 위해 특별히 제작된 직검. 야귀 전사의 용감한 전진에 대한 신념을 담고 있다. 한 시에서는 이를 「전쟁을 알리는 북소리가 울려퍼지며, 전사들은 필사즉생의 각오로 협곡을 건넌다.」라고 찬양한다",
+      "passiveName": "정면돌파"
+    },
+    "CosmicRipples": {
+      "description": "감지 — 차가운 매트릭스를 통해 마치 하늘과 땅을 둘러싸고 있는 호수를 만지는 듯한 느낌이 든다. 모든 답을 찾을 수 있도록 안내하는 이 증폭기를 사용하면 진실 추구를 방해하는 모든 적을 처치할 수 있다",
+      "passiveName": "끝없는 물결"
+    },
+    "DauntlessEvernight": {
+      "description": "야귀군을 위해 특별히 제작된 대검. 야귀 전사의 꾸준한 양성에 대한 신념을 담고 있다. 한 시에서는 이를 「끝없이 긴 가을밤에, 서러운 바람이 쌩쌩 불고, 희미한 별빛 아래, 출정 준비를 마쳤다.」라고 찬양한다",
+      "passiveName": "만반의 준비"
+    },
+    "DaybreakersSpine": {
+      "description": "그것은 산맥이 아니라 밤을 등에 업은 대지의 척추이다. 그것은 긴밤의 배를 찢고, 하늘은 그 상처에서 새로운 빛을 내려주었다. 당신의 그림자는 어젯밤에 못박혀 있지만, 육신은 예리한 새벽 속에 다시 세워질 것이다. 그것은 당신을 대신해, 모든 닫힌 문에게 질문을 던질 것이다",
+      "passiveName": "봉합된 새벽과 황혼"
+    },
+    "DefiersThorn": {
+      "description": "파도는 기사에게 운명의 면류관을 씌우려 했지만, 기사는 면류관을 검 안에 봉인해버렸다. 면류관은 기사를 속박할 수 없었고, 파도는 기사의 발걸음을 막지 못했다",
+      "passiveName": "자유기사의 독무"
+    },
+    "Discord": {
+      "description": "악보의 주파수를 영감으로 제작한 대검. 음계가 내려앉은 칼을 들면 굉음의 힘으로 전장을 지배한다. 걸작은 영원히 막을 내리지 않는다",
+      "passiveName": "끝없는 메아리"
+    },
+    "EmeraldOfGenesis": {
+      "passiveName": "무한의 소용돌이"
+    },
+    "EmeraldSentence": {
+      "description": "대나무는 비어 있기에 그 실재(實在)를 채우고, 사람은 채우려 하기에 도리어 공허해진다. 대나무는 헛된 말을 하지도, 헛된 행동을 하지도, 헛된 이름을 구하지 않는다. 대나무가 이처럼 실재할지라도, 사람은 반드시 그러하지 않다",
+      "passiveName": "굳건한 의지"
+    },
+    "EndlessCollapse": {
+      "description": "검은 해안이 베테랑 전투원을 위해 개발한 실험용 무기로, 블레이자의 심장에서 이름을 지은 직검. 「블레이자」는 특수 천체의 이름으로서, 뿜어내는 빛은 오로지 이곳만을 향하고 있어 백억 광년의 거리를 두고서도 그것들의 흔적을 관측할 수 있다",
+      "passiveName": "피안의 눈동자"
+    },
+    "EverbrightPolestar": {
+      "description": "고요한 별바다 속 뭇별이 그대 곁에 무너지고, 시간이 그대 뒤로 사라진다. 긴 고독만이 남아, 그저 번지고, 희석되고, 재구성되어, 결국 그대 날개의 일부가 되었다. 우주가 침묵으로 그대를 시험해도, 그대는 계속 나아가 밝은 빛으로 답하리",
+      "passiveName": "별을 좇아서"
+    },
+    "FablesofWisdom": {
+      "passiveName": "수식"
+    },
+    "FeatherEdge": {
+      "description": "일곱 언덕이 걸출한 검투사에게 수여하는 직검. 무기에 조각된 문양은 그리펙을 모티브로 디자인되었다. 그리펙은 타고난 사냥꾼이자 일곱 언덕 사람이 이 땅에서 만난 최초의 파트너이기도 하다. 이 우정은 글로 표현할 필요가 없으며, 세월이 흘러도 결코 흐려지지 않는 고결한 태양처럼 찬란하게 빛난다",
+      "passiveName": "흑조(黑潮) 사냥의 맹세"
+    },
+    "FirstlightsHerald": {
+      "description": "아침노을을 종이 삼고, 새벽이슬을 먹 삼아 붓을 들면, 붓끝에서 장대한 산하가 깨어나네. 전하기를, 전설의 새가 내려다보면 뭇 산이 숨죽이고 강물마저 흐름을 멈추는데, 이윽고 새가 긴 목을 들어 울음을 터뜨릴 때, 잠들어 있던 해가 구름 바다 너머로 떠오르네",
+      "passiveName": "비녀에 깃든 봄"
+    },
+    "ForgedDwarfStar": {
+      "description": "꿈은 거품처럼 사라지고, 고요한 작은별만 홀로 남았다. 그럼에도, 한때 우주를 밝혔던 그 찬란한 빛은 조금도 바래지 않았다. 그녀는 조용히 기다린다. 빌려온 빛을 주계열성에게 돌려줄 순간을"
+    },
+    "FreezeFrame": {
+      "description": "석양이 서쪽으로 기울고, 온실 속의 꽃과 새와 벌레가 울던 모습을 기억한다. 인기척 없는 조용한 밤, 초승달 아래 혼자서 걷던 모습을 기억한다. 난 나의 프레임이자, 나의 잔상이다",
+      "passiveName": "페이드 아웃"
+    },
+    "Frostburn": {
+      "description": "얼마나 날카로운 칼이어야, 이 끝없는 밤을 단숨에 가를 수 있을까? 그녀는 답을 찾으며 앞으로 나아간다. 기댈 곳 없이 부서진 소원들은 그녀의 피에 스며들어 타오른다",
+      "passiveName": "다시는 나란 존재가 없기를"
+    },
+    "FusionAccretion": {
+      "description": "검은 해안이 베테랑 전투원을 위해 개발한 실험용 무기로, 블레이자의 죄에서 이름을 지은 증폭기. 「블레이자」는 특수 천체의 이름으로서, 뿜어내는 빛은 오로지 이곳만을 향하고 있어 백억 광년의 거리를 두고서도 그것들의 흔적을 관측할 수 있다",
+      "passiveName": "피안의 눈동자"
+    },
+    "Gauntlets21D": {
+      "description": "화서연구원이 이전의 원능 무기를 기반으로 개발한 첫 번째 실용적인 고성능 권갑. 연구원의 관심과 따뜻한 마음을 대표하며, 매우 견고하여 오랫동안 끄떡없다",
+      "passiveName": "주도면밀"
+    },
+    "GauntletsOfVoyager": {
+      "description": "선행 공약이 원정자에게 제공하는 권갑. 색깔이 선명하여 쉽게 잃어버리지 않으며, 재질이 단단해, 장기간 동안 다양한 극한 환경에서도 대처할 수 있어 탐험가 사이에서 매우 인기가 많다",
+      "passiveName": "기나긴 여정"
+    },
+    "GlintOfClouds": {
+      "description": "구름과 안개 아득히 감돌고, 물과 하늘은 푸르게 어우러져. 성긴 그림자 켜켜이 기울고, 찬란한 꽃잎 드넓게 흩어지네. 바라건대 옥검을 쥐고 속세에 발을 내디뎌, 흐린 세월 씻어내고, 삿된 것을 베어내리",
+      "passiveName": "벽사"
+    },
+    "GuardianBroadblade": {
+      "description": "초대 금주 영윤은 변경을 지키고 성을 건설하는 데 도움을 준 신비한 사람을 기리기 위해 그의 지시에 따라 수호자 시리즈를 만들었으며, 이는 오늘날에 새로운 무기 개발의 초석이 되었다",
+      "passiveName": "합일"
+    },
+    "GuardianGauntlets": {
+      "passiveName": "합력"
+    },
+    "GuardianPistols": {
+      "description": "초대 금주 영윤은 변경을 지키고 성을 건설하는 데 도움을 준 신비한 사람을 기리기 위해 그의 지시에 따라 수호자 시리즈를 만들었으며, 이는 오늘날에 새로운 무기 개발의 초석이 되었다",
+      "passiveName": "동심"
+    },
+    "GuardianRectifier": {
+      "passiveName": "상성"
+    },
+    "GuardianSword": {
+      "description": "초대 금주 영윤은 변경을 지키고 성을 건설하는 데 도움을 준 신비한 사람을 기리기 위해 그의 지시에 따라 수호자 시리즈를 만들었으며, 이는 오늘날에 새로운 무기 개발의 초석이 되었다",
+      "passiveName": "공제"
+    },
+    "HeliosCleaver": {
+      "description": "공중에서의 기이한 현상으로 탄생한 대검. 제작자가 이상한 별을 목격한 느낌을 무기에 녹였다. 펀칭이 들어가 가볍게 보이지만 별이 떨어질 때 그만한 무적의 중력을 발휘한다",
+      "passiveName": "잠재력의 상한"
+    },
+    "HollowMirage": {
+      "description": "공중에서의 기이한 현상으로 탄생한 권갑. 제작자가 이상한 별을 목격한 느낌을 무기에 녹였다. 펀칭이 들어가 가볍게 보이지만 사용자를 보호하는 동시에 그 위력을 발휘한다",
+      "passiveName": "별의 동반"
+    },
+    "JinzhouKeeper": {
+      "passiveName": "전사의 충정"
+    },
+    "Kumokiri": {
+      "description": "허공에 나타난 진홍빛 실은 마치 모든 존재의 골격을 하나의 현으로 꿰어 놓은 듯하다. 끝없이 이어지던 긴 계절은 그녀의 손끝에서 팽팽히 당겨져, 재단되어 다시 엮였고, 산산이 흩어진 궤적도 마침내 이 시간선으로 다시 모여들었다",
+      "passiveName": "생명의 현"
+    },
+    "LaserShearer": {
+      "passiveName": "선지자"
+    },
+    "LegendofDrunkenHero": {
+      "description": "무기의 디자인은 연극 「만취의 영웅지」에서 영감을 받았다. 잔 속의 그것은 기운을 북돋우고 용기를 주며, 권갑의 힘으로 운명과 전투의 흐름을 뒤바꾼다. 혹은 그만큼의 재앙을 초래한다 —— 술에 취해 정신이 흐려질 때, 영웅은 경계를 잃고 적은 그 틈을 타 공격한다. 그리하여 승리와 파멸이 쓰여 있는 전설은 종종 술 얼룩으로 물들곤 한다",
+      "passiveName": "수식"
+    },
+    "LetheanElegy": {
+      "description": "나는 그곳에 있지 않아. 게다가 아직 살아있어. 난 죽음을 쫓으며 쾌락으로 공포를 가리고 미래로 과거를 맞바꿀 거야",
+      "passiveName": "진혼곡"
+    },
+    "Lullaby": {
+      "description": "짓이겨져 바스러지기 직전의 꽃은 부드러운 꿈의 품에 취해, 생각을 얼리고 소망을 굳힌 끝에 찬란한 환몽의 요람 속에서 스러졌다. 꽃은 기다린다... 한 자락의 기도 속에서, 뜻밖의 우연 속에서, 한 줄기 가능성 속에서 다시금 피어나 안식을 얻기를 하염없이 기다린다",
+      "passiveName": "꿈의 레퀴엠"
+    },
+    "Lumingloss": {
+      "passiveName": "칼날의 질풍"
+    },
+    "LuminousHymn": {
+      "description": "「자애로운 수호신의 은혜 덕분에, 새 보금자리를 찾게 되었다. 사랑으로 단결을 이뤄 파도를 헤치니, 마침내 신성한 광채가 면류관으로 변했다」",
+      "passiveName": "단결자의 찬가"
+    },
+    "LunarCutter": {
+      "description": "공중에서의 기이한 현상으로 탄생한 직검. 제작자가 이상한 별을 목격한 느낌을 무기에 녹였다. 가볍고 날카로워 공중을 가르고 강철을 썰어버리는 힘을 발휘한다",
+      "passiveName": "천시의 끌림"
+    },
+    "LuxUmbra": {
+      "passiveName": "불의 귀환"
+    },
+    "Marcato": {
+      "description": "권갑을 감싸고 내려가듯 거센 파도가 울부짖으며 격노하니 웅장한 교향곡이 시작된다",
+      "passiveName": "끝없는 메아리"
+    },
+    "MeditationsonMercy": {
+      "description": "무기의 디자인은 연극 「용서의 명상록」에서 영감을 받았다. 무사는 대검을 휘두르는 간격마다에, 무거운 용서의 책임을 고려하게 된다—— 타인의 죄악적인 운명을 끝내버릴까, 아니면 자비를 베풀어 그 영혼을 심연에서 구해낼까? 검을 휘두를 때마다 그의 마음속엔 심판의 고통이 도사렸다. 그건 분명 분노와 용서의 전쟁이다",
+      "passiveName": "수식"
+    },
+    "MoongazersSigil": {
+      "description": "만물은 무엇으로 존재를 이어가는가? 빛과 열, 실체, 언어, 추론과 우연히 맞물려 돌아가는 흐름, 부서져 가라앉는 가벼운 입맞춤, 영원할 듯 이어지는 찰나로... 만물은 반복되고 변화하며, 각자의 해석을 지닌다. 그리고 그녀의 해석은 바로 이곳, 자신의 손에 쥐어져 있다",
+      "passiveName": "만물을 연결하는 달"
+    },
+    "Novaburst": {
+      "description": "공중에서의 기이한 현상으로 탄생한 권총. 제작자가 이상한 별을 목격한 느낌을 무기에 녹였다. 펀칭이 들어가 가볍게 보이지만 안정성이 매우 높고 총알이 발사될 때 마치 천둥과 같은 위력을 발휘한다",
+      "passiveName": "천변만화"
+    },
+    "OceansGift": {
+      "description": "바다는 어민들에게 있어 농부의 밀밭과 같고, 수확이 많을수록 희망도 더 커진다",
+      "passiveName": "어획"
+    },
+    "OriginiteTypeI": {
+      "passiveName": "응급 치료"
+    },
+    "OriginiteTypeII": {
+      "passiveName": "재생"
+    },
+    "OriginiteTypeIII": {
+      "passiveName": "성장의 속도"
+    },
+    "OriginiteTypeIV": {
+      "passiveName": "유합"
+    },
+    "OriginiteTypeV": {
+      "passiveName": "도움의 손길"
+    },
+    "Overture": {
+      "description": "악보의 주파수를 영감으로 제작한 직검. 음계가 올라간 검을 손에 쥐면 아름다운 소리로 화려한 서곡을 작곡할 수 있다",
+      "passiveName": "끝없는 메아리"
+    },
+    "PhasicHomogenizer": {
+      "passiveName": "통찰자"
+    },
+    "Pistols26": {
+      "passiveName": "끝없는 탐구"
+    },
+    "PistolsOfNight": {
+      "description": "야귀군이 자주 사용하는 권총. 역대 군사들의 개선을 통해 오늘날 전쟁터에서 가장 흔히 볼 수 있는 무기이다. 「기나긴 밤을 건너, 승리로 돌아오다」에는 필승의 결심일 뿐 아니라 수호의 서약이란 의미도 담겨 있다"
+    },
+    "PistolsOfVoyager": {
+      "description": "선행 공약이 원정자에게 제공하는 권총. 색깔이 선명하여 쉽게 잃어버리지 않으며, 재질이 단단해, 장기간 동안 다양한 극한 환경에서도 대처할 수 있어 탐험가 사이에서 매우 인기가 많다",
+      "passiveName": "기나긴 여정"
+    },
+    "PulsationBracer": {
+      "passiveName": "돌파자"
+    },
+    "RadianceCleaver": {
+      "description": "스페이스트렉 콜렉티브 「공생 장비」 시리즈. 모델명 -SCSA-LHRi-BB325042- 검신은 엑소스트라이더의 생물화 부품과 흑석을 융합한 복합 가공 기술로 제조되어, 「주파수 자동 적응」과 「사용자 연동」이라는 두 가지 핵심 특성을 구현한다. 「공생 장비」의 최대 성능은 사용자의 어빌리티에 따라 결정되며, 어빌리티의 훈련과 개발을 통해 장비의 출력 성능을 향상시킬 수 있다. 검날의 스펙트럼은 사용자 주파수의 흐름에 따라 변하며, 이성을 전심전력의 힘으로 변화시킨다. 장애물을 가르는 도구이자, 미지의 길을 개척하는 척도로서, 확고한 결의로 나아가며 방향을 이끄는 개척자에게 적합하다",
+      "passiveName": "개척자"
+    },
+    "RadiantDawn": {
+      "description": "일곱 언덕이 걸출한 검투사에게 수여하는 증폭기. 무기에 조각된 문양은 그리펙을 모티브로 디자인되었다. 그리펙은 타고난 사냥꾼이자 일곱 언덕 사람이 이 땅에서 만난 최초의 파트너이기도 하다. 이 우정은 글로 표현할 필요가 없으며, 세월이 흘러도 결코 흐려지지 않는 고결한 태양처럼 찬란하게 빛난다",
+      "passiveName": "흑조(黑潮) 사냥의 맹세"
+    },
+    "Rectifier25": {
+      "passiveName": "새로운 법칙"
+    },
+    "RectifierOfNight": {
+      "description": "야귀군이 자주 사용하는 증폭기. 역대 군사들의 개선을 통해 오늘날 전쟁터에서 가장 흔히 볼 수 있는 무기이다. 「기나긴 밤을 건너, 승리로 돌아오다」에는 필승의 결심일 뿐 아니라 수호의 서약이란 의미도 담겨 있다",
+      "passiveName": "필사의 결심"
+    },
+    "RectifierOfVoyager": {
+      "description": "선행 공약이 원정자에게 제공하는 증폭기. 색깔이 선명하여 쉽게 잃어버리지 않으며, 재질이 단단해, 장기간 동안 다양한 극한 환경에서도 대처할 수 있어 탐험가 사이에서 매우 인기가 많다",
+      "passiveName": "기나긴 여정"
+    },
+    "RedSpring": {
+      "description": "조용히 가지를 뻗는 동백꽃의 씨앗. 그녀는 약속대로 피어난 무한한 세상을 손바닥에 담아, 여린 붉은색 넝쿨과 손끝을 뒤엉켜 연결하게 만들었다. 모래와 자갈이 심장을 갈듯이 은은한 통증을 느끼게 하는 것이야말로 서로가 만났다는 증거이다",
+      "passiveName": "시작과 끝"
+    },
+    "RelativisticJet": {
+      "description": "검은 해안이 베테랑 전투원을 위해 개발한 실험용 무기로, 블레이자의 집념에서 이름을 지은 권총. 「블레이자」는 특수 천체의 이름으로서, 뿜어내는 빛은 오로지 이곳만을 향하고 있어 백억 광년의 거리를 두고서도 그것들의 흔적을 관측할 수 있다",
+      "passiveName": "피안의 눈동자"
+    },
+    "RimeDrapedSprouts": {
+      "description": "신기한 봉우리와 숲을 샅샅이 뒤지며, 옥인은 수많은 종이 너머의 아름다운 경치의 활기를 겪어왔다. 뻗어 나온 꽃가지들은 곧 새로 탄생할 또 하나의 그윽한 그림의 경치를 가리킨다"
+    },
+    "RomanceinFarewell": {
+      "description": "무기의 디자인은 연극 「작별의 로맨스」에서 영감을 받았다. 손에 꽉 쥐인 권총은 명예와 권리를 쟁취하겠다는 승낙이자 얻을 수 없는 사랑의 묵직함이며, 꺼내지 못한 말이면서 떨림 속의 침묵인 동시에 더더욱 영영 실현될 수 없는 사랑의 어두운 그림자다. 그리고 결국, 손에 쥔 것이 마지막의 작별이 되었다—— 방아쇠를 당겨 막이 내릴 때의 진동소리와 함께 말할 수 없는 슬픔만 남긴 채 살아남은 자의 마음속에서 메아리친다",
+      "passiveName": "수식"
+    },
+    "SkullThrasher": {
+      "description": "죽었다는 사실을 바꿀 수 없다면, 망설일 이유는 없다. 그녀는 방아쇠를 당겨 자신의 꿈을 직접 파괴한다",
+      "passiveName": "홀로 깨어난 자"
+    },
+    "SolarFlame": {
+      "description": "일곱 언덕이 걸출한 검투사에게 수여하는 권총. 무기에 조각된 문양은 그리펙을 모티브로 디자인되었다. 그리펙은 타고난 사냥꾼이자 일곱 언덕 사람이 이 땅에서 만난 최초의 파트너이기도 하다. 이 우정은 글로 표현할 필요가 없으며, 세월이 흘러도 결코 흐려지지 않는 고결한 태양처럼 찬란하게 빛난다",
+      "passiveName": "흑조(黑潮) 사냥의 맹세"
+    },
+    "SolswornCiphers": {
+      "description": "모든 햇빛이 당신을 비추니, 답이 보일 것이다. 해야만 하는 일들이 있고, 당신만이 할 수 있는 일들이 있다. 크게 한 걸음 내디뎌 보자, 태양의 끝에 더 가까이",
+      "passiveName": "근일점"
+    },
+    "SomnoireAnchor": {
+      "passiveName": "냐앙!"
+    },
+    "SpectralTrigger": {
+      "description": "기억으로 엮어낸 감옥에서는 과거의 네온 불빛이 여전히 반짝인다. 도시를 거닐며 과거의 동료에게 하지 못했던 말들을 뒤늦게 건넨다. 이곳에 영원히 남을 수 있다면 얼마나 좋을까. 하지만 결국, 꿈에서 깨어나야만 한다는 걸 잘 안다",
+      "passiveName": "가라앉은 꿈"
+    },
+    "SpectrumBlaster": {
+      "description": "오색찬란한 빛이 손끝에서 춤추고, 눈부신 무지개가 빛의 궤적을 그린다. 넘쳐나는 모든 색이 한곳에 모이면, 언제나 멀리서 바라봤던 맑은 하늘에 마침내 그녀는 도착한다",
+      "passiveName": "출석 면제 프로토콜"
+    },
+    "StarfieldCalibrator": {
+      "description": "모든 법칙은 관측 가능하고, 모든 현상은 해석 가능하다. 수만 광년 너머에 있는 이상에, 두 손이 닿을 수 있듯이",
+      "passiveName": "운명의 해답"
+    },
+    "StaticMist": {
+      "description": "파악 — 차가운 총신을 통해 마치 호수의 안개를 잡는 순간 얼어붙은 얼음 조각이 손가락 사이에 멎는 듯한 느낌이 든다. 이 권총의 방아쇠를 당기면 뿜어져 나오는 짙은 안개가 전쟁터 곳곳에 퍼지게 된다",
+      "passiveName": "지옥의 징벌"
+    },
+    "Stonard": {
+      "passiveName": "불굴의 권갑"
+    },
+    "Stringmaster": {
+      "passiveName": "뇌전의 증폭"
+    },
+    "Sword18": {
+      "passiveName": "전진의 발걸음"
+    },
+    "SwordOfNight": {
+      "description": "야귀군이 자주 사용하는 직검. 역대 군사들의 개선을 통해 오늘날 전쟁터에서 가장 흔히 볼 수 있는 무기이다. 「기나긴 밤을 건너, 승리로 돌아오다」에는 필승의 결심일 뿐 아니라 수호의 서약이란 의미도 담겨 있다"
+    },
+    "SwordOfVoyager": {
+      "description": "선행 공약이 원정자에게 제공하는 직검. 색깔이 선명하여 쉽게 잃어버리지 않으며, 재질이 단단해, 장기간 동안 다양한 극한 환경에서도 대처할 수 있어 탐험가 사이에서 매우 인기가 많다",
+      "passiveName": "기나긴 여정"
+    },
+    "TheLastDance": {
+      "passiveName": "침묵 속의 추도사"
+    },
+    "Thunderbolt": {
+      "passiveName": "거침없는 기세"
+    },
+    "ThunderflareDominion": {
+      "description": "뇌전은 그녀의 옛 상처와 연약함을 씻어낼 것이다. 그 피와 모래로 만들어진 용광로에서 그녀는 더 이상 먼지가 아니라 찬란하고 눈부신 태양이 될 것이다",
+      "passiveName": "불타오른 권력"
+    },
+    "Tragicomedy": {
+      "description": "슬픔과 기쁨이 끝없이 반복되는 인간 세상에서는 고통도 순식간에 카니발로 바뀌게 된다",
+      "passiveName": "우인의 노래"
+    },
+    "TrainingBroadblade": {
+      "description": "훈련과 교육에 사용되는 대검. 기본적인 기능만 있다",
+      "passiveName": "각고의 힘"
+    },
+    "TrainingGauntlets": {
+      "description": "훈련과 교육에 사용되는 권갑. 기본적인 기능만 있다",
+      "passiveName": "각고의 힘"
+    },
+    "TrainingPistols": {
+      "description": "훈련과 교육에 사용되는 권총. 기본적인 기능만 있다",
+      "passiveName": "각고의 힘"
+    },
+    "TrainingRectifier": {
+      "description": "훈련과 교육에 사용되는 증폭기. 기본적인 기능만 있다",
+      "passiveName": "각고의 힘"
+    },
+    "TrainingSword": {
+      "description": "훈련과 교육에 사용되는 직검. 기본적인 기능만 있다",
+      "passiveName": "각고의 힘"
+    },
+    "TyroBroadblade": {
+      "description": "초보 공명자를 위해 특별히 제작된 대검. 수수한 외형과 다르게 만만치 않은 전투력이 잠재되어 있다",
+      "passiveName": "시작의 발걸음"
+    },
+    "TyroGauntlets": {
+      "description": "초보 공명자를 위해 특별히 제작된 권갑. 수수한 외형과 다르게 만만치 않은 전투력이 잠재되어 있다",
+      "passiveName": "시작의 발걸음"
+    },
+    "TyroPistols": {
+      "description": "초보 공명자를 위해 특별히 제작된 권총. 수수한 외형과 다르게 만만치 않은 전투력이 잠재되어 있다",
+      "passiveName": "시작의 발걸음"
+    },
+    "TyroRectifier": {
+      "description": "초보 공명자를 위해 특별히 제작된 증폭기. 수수한 외형과 다르게 만만치 않은 전투력이 잠재되어 있다",
+      "passiveName": "시작의 발걸음"
+    },
+    "TyroSword": {
+      "description": "초보 공명자를 위해 특별히 제작된 직검. 수수한 외형과 다르게 만만치 않은 전투력이 잠재되어 있다",
+      "passiveName": "시작의 발걸음"
+    },
+    "UndyingFlame": {
+      "description": "야귀군을 위해 특별히 제작된 권총. 야귀 전사의 사생결단에 대한 신념을 담고 있다. 한 시에서는 이를 「찬란한 세상의 빛을 위해, 이 한 몸 기꺼이 불태우리라!」라고 찬양한다",
+      "passiveName": "일편단심"
+    },
+    "UnflickeringValor": {
+      "description": "거센 바람이 미친 듯이 몰아치고, 사나운 파도가 하늘 높이 치솟는다. 바다가 모든 것을 삼켜버렸지만, 선등만이 흔들리지 않고 웃고 있다! 거침없이 나아가라! 세상의 끝을 보기 위해!",
+      "passiveName": "웃음 바다"
+    },
+    "UnspokenRue": {
+      "description": "이 우산에 뭇 생명을 감싸고, 이 우산에 「<ano=악한 기운>악장</ano>」을 가둔다. 스산한 비가 그치고 악한 우레도 잠잠해지자, 우산 천에는 짙은 어둠 한 자락만 갇혀있다. 돌아올 수 없는 옛 그림자는 우산 아래 깃들어, 그녀와 함께 기나긴 길을 걸어나간다. 단 한 번도 떠나지 않고",
+      "passiveName": "뇌우 감옥"
+    },
+    "Variation": {
+      "description": "공명이 내려앉는 무기를 손에 쥐고 모든 것을 꿰뚫어 전략을 찾으니 협주의 변화가 일어난다",
+      "passiveName": "끝없는 메아리"
+    },
+    "VerdantSummit": {
+      "description": "천년 산맥의 기운이 칼자루에, 만년 강물의 기운이 칼날에 천지 만물의 기운을 담아 만든 병기이다. 날카로운 칼날이 뽑히면 용의 포효가 하늘까지 울려 퍼지니, 그 포효에 파도가 울렁이고, 세상만물을 놀라게 한다",
+      "passiveName": "용맹무쌍"
+    },
+    "WaltzinMasquerade": {
+      "description": "무기의 디자인은 연극 「허위의 왈츠」에서 영감을 받았다. 형식일 뿐 본질이 없는 왈츠, 그의 웅장한 교향악은 귓가에 들리는 음모와 속삭임을 덮고, 휘날리는 치맛자락은 몰래 교환된 문서와 서신을 가린다 —— 완벽하게 호흡을 맞추는 스텝과 함께 모두가 서로의 마음을 안다. 모든 것이 소리없는 증폭기처럼 자연스레 흐르고 있다",
+      "passiveName": "수식"
+    },
+    "WaningRedshift": {
+      "description": "검은 해안이 베테랑 전투원을 위해 개발한 실험용 무기로, 블레이자의 운명에서 이름을 지은 대검. 「블레이자」는 특수 천체의 이름으로서, 뿜어내는 빛은 오로지 이곳만을 향하고 있어 백억 광년의 거리를 두고서도 그것들의 흔적을 관측할 수 있다",
+      "passiveName": "피안의 눈동자"
+    },
+    "WhispersofSirens": {
+      "description": "바다에서 누군가는 별을 보고, 누군가는 달을 건져내며, 또 다른 누군가는 수많은 속삭임을 듣는다. 그 속삭임들은 그녀의 독에 스며들어, 휘어진 강줄기를 타고 흘러간다. 마지막엔 마치 해파리 양산처럼, 바다처럼 그녀를 감싸안는다",
+      "passiveName": "바닷속에서"
+    },
+    "WildfireMark": {
+      "description": "어린 늑대는 산과 들로 달려가 자신을 가두는 그림자를 모두 내던졌다. 외로운 늑대는 경기장에서 자신을 가로막는 장애물을 하나하나 잘라냈다. 그녀는 승리를 쟁취하고, 영광을 차지하며 자신의 모든 것을 높이 추켜세웠다. 그녀는 경기장의 주인공—— 더 나아가 자기 자신의 주인이다",
+      "passiveName": "눈부신 불빛"
+    },
+    "WoodlandAria": {
+      "description": "만물은 모두 시에 있고, 만물의 소리는 모두 음률에 있다. 숲속의 음악 소리가 보이지 않는 사다리를 타고 나선형으로 올라간다. 달빛은 선율에게 은빛을 선사하고 밤꾀꼬리는 화음에 맞추어 노래한다. 마지막 음표가 고요한 대지에 떨어질 때, 완벽한 메아리가 대지의 가슴에서 영원히 울려 퍼진다",
+      "passiveName": "한여름의 찬송가"
+    }
+  }
+}
