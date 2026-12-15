@@ -15,6 +15,8 @@ import { getExportData } from "../../src/utils/settingsBackup";
 import { CONTENT_LANGUAGE_LAB } from "../../src/utils/labs";
 import { isSafeHtml } from "../../cli/lib/contentText";
 import {
+  loadLocalSetBonuses,
+  loadLocalWeaponTexts,
   localEchoKeys,
   localEnemyNames,
   localSetKeys,
@@ -69,6 +71,34 @@ describe("generated game text (#783)", () => {
       ];
       for (const text of html) expect(isSafeHtml(text), `${lang}/${file}`).toBe(true);
     }
+  });
+
+  it.each(OTHER_LANGUAGES)("%s: weapon and set text belongs to weapons and toggles the app has, and is safe HTML (PR 3c)", async (lang) => {
+    const [weapons, sets] = await Promise.all([loadLocalWeaponTexts(), loadLocalSetBonuses()]);
+    const weaponPassiveKeys = new Map(weapons.map((w) => [w.key, new Set(w.passives.map((p) => p.key))]));
+    const setPassiveKeys = new Set(sets.flatMap((s) => s.passives.map((p) => p.key)));
+    const weaponsText = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "weapons.json"), "utf8"));
+    const setsText = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "sets.json"), "utf8"));
+    for (const [key, info] of Object.entries(weaponsText.weapons as Record<string, { description?: string; passiveName?: string }>)) {
+      expect(appKeys.weapons!.has(key), `${lang} weapons.${key}`).toBe(true);
+      expect(isSafeHtml(`${info.description ?? ""}${info.passiveName ?? ""}`), `${lang} weapons.${key}`).toBe(true);
+    }
+    for (const [weaponKey, toggles] of Object.entries(weaponsText.passives as Record<string, Record<string, string>>)) {
+      for (const [key, text] of Object.entries(toggles)) {
+        expect(weaponPassiveKeys.get(weaponKey)?.has(key), `${lang} weapon passive ${weaponKey}.${key}`).toBe(true);
+        expect(isSafeHtml(text) && text.trim() !== "", `${lang} weapon passive ${weaponKey}.${key}`).toBe(true);
+      }
+    }
+    for (const [key, text] of Object.entries(setsText.passives as Record<string, string>)) {
+      expect(setPassiveKeys.has(key), `${lang} set passive ${key}`).toBe(true);
+      expect(isSafeHtml(text) && text.trim() !== "", `${lang} set passive ${key}`).toBe(true);
+    }
+  });
+
+  it("set passive keys are unique, since set text is looked up by passive key alone (PR 3c)", async () => {
+    const setKeys = (await loadLocalSetBonuses()).flatMap((s) => s.passives.map((p) => p.key));
+    const duplicates = setKeys.filter((key, i) => setKeys.indexOf(key) !== i);
+    expect(duplicates).toEqual([]);
   });
 
   it("stays out of the calculator and the workers, which use keys only", () => {

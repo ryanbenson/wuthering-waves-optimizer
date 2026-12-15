@@ -136,7 +136,7 @@
         <p
           v-if="chosenWeapon.info?.description"
           class="text-xs italic opacity-60 px-1">
-          {{ chosenWeapon.info.description }}
+          {{ shownInfo.description }}
         </p>
 
         <div
@@ -145,12 +145,13 @@
           :key="weapon"
           data-test-workspace-weapon-passives>
           <span class="text-sm font-medium">
-            Passive — {{ chosenWeapon.info?.passiveName }}
+            Passive — {{ shownInfo.passiveName }}
           </span>
           <CalculatorWeaponsPassive
             v-for="weaponPassive in weaponPassives"
             :key="weaponPassive.key"
             :character="character"
+            :weapon-key="weapon"
             :passive-key="weaponPassive.key"
             :has-stacks="weaponPassive.hasStacks"
             :modifier="weaponPassive.modifier"
@@ -267,6 +268,7 @@
 </template>
 
 <script setup lang="ts">
+import { weaponInfoText } from "../../i18n/passiveText";
 import { weaponDisplayName } from "../../i18n/displayNames";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
@@ -389,6 +391,14 @@ const weapon = computed({
     void setCharacterData(props.character, { weapon: value });
   },
 });
+// Flavor text and passive name in the chosen language (#783).
+const shownInfo = computed(() =>
+  weaponInfoText(weapon.value, {
+    description: chosenWeapon.value?.info?.description,
+    passiveName: chosenWeapon.value?.info?.passiveName,
+  }),
+);
+
 
 const weaponLevelOptions = computed((): string[] => {
   const defaultOption = [

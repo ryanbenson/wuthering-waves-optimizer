@@ -27,7 +27,7 @@
             class="rounded-full border-2 bg-cover bg-center size-24 mx-auto"
             :class="rarityBorderClasses(rarity)"
             :style="{ backgroundImage: `url(${chosenWeapon.info?.image ?? `${WEAPON_IMAGE_BASE}/${weaponKey}.png`})` }"></div>
-          <p class="text-xs italic opacity-60">{{ chosenWeapon.info?.description }}</p>
+          <p class="text-xs italic opacity-60">{{ shownInfo.description }}</p>
         </div>
 
         <div class="flex flex-col gap-3">
@@ -51,7 +51,7 @@
           </div>
 
           <div v-if="passiveList.length" class="flex flex-col gap-2">
-            <span class="text-sm font-medium">Passive — {{ chosenWeapon.info?.passiveName }}</span>
+            <span class="text-sm font-medium">Passive — {{ shownInfo.passiveName }}</span>
             <div
               v-for="passive in passiveList"
               :key="passive.key"
@@ -60,7 +60,7 @@
                 <div class="flex items-center justify-between">
                   <span class="text-xs font-semibold">{{ passive.alwaysEnabled ? "Always active" : "Conditional" }}</span>
                 </div>
-                <p class="text-xs opacity-70" v-html="passive.details"></p>
+                <p class="text-xs opacity-70" v-html="weaponPassiveText(weaponKey, passive.key, passive.details ?? '').details"></p>
               </div>
             </div>
           </div>
@@ -112,6 +112,7 @@
 </template>
 
 <script setup lang="ts">
+import { weaponInfoText, weaponPassiveText } from "../../i18n/passiveText";
 import { weaponDisplayName } from "../../i18n/displayNames";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
@@ -173,6 +174,13 @@ const modifierLabel = computed(() =>
     : null,
 );
 const passiveList = computed(() => chosenWeapon.value?.info?.passiveData ?? []);
+// Flavor text and passive name in the chosen language (#783).
+const shownInfo = computed(() =>
+  weaponInfoText(weaponKey.value, {
+    description: chosenWeapon.value?.info?.description,
+    passiveName: chosenWeapon.value?.info?.passiveName,
+  }),
+);
 
 function rarityBorderClasses(r: number) {
   return {

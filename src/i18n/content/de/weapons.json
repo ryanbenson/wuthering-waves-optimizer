@@ -1,0 +1,782 @@
+{
+  "passives": {
+    "AbyssSurges": {
+      "AbyssSurgesEnergyRegen": "Erhöht Energieregeneration um <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>."
+    },
+    "AgesOfHarvest": {
+      "AgesofHarvestAllElementAttributeBonus": "Erhöht den SCH-Bonus um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "AgesofHarvestResonanceSkillDMGBonus": "Beim Ausführen des Intro-Skills erhältst du „Segen der Zeitalter“, was den Resonanzskill-SCH-Bonus für <span class=\"param\">12</span>s um <span class=\"param\">24%/30%/36%/42%/48%</span> erhöht. Beim Ausführen des Resonanzskills erhältst du „Göttlichen Segen“, was den Resonanzskill-SCH-Bonus für <span class=\"param\">12</span>s um <span class=\"param\">24%/30%/36%/42%/48%</span> erhöht."
+    },
+    "AmityAccord": {
+      "AmityAccordResonanceLiberationDMGBonus": "Wenn Intro-Skill eingesetzt wird, erhöht sich SCH-Bonus der Resonanzbefreiung um <span class=\"param\">20%/25%/30%/35%/40%</span> für <span class=\"param\">15</span>s."
+    },
+    "Augment": {
+      "AugmentATK": "Setzt der Träger eine Resonanzbefreiung ein, erhöht sich sein ANG um <span class=\"param\">15%/23.25%/31.5%/39.75%/48%</span> für <span class=\"param\">15</span>s."
+    },
+    "Autumntrace": {
+      "AutumntraceATK": "Erhöht ANG um <span class=\"param\">4%/6.2%/8.4%/10.6%/12.8%</span>, wenn Standardangriffs-SCH oder Schwerer Angriffs-SCH verursacht wird, stapelbar bis zu <span class=\"param\">5</span>-mal."
+    },
+    "AzureOath": {
+      "AzureOathAllElementAttributeBonus": "Erhöht den SCH-Bonus aller Attribute um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "BlazingBrilliance": {
+      "BlazingBrillianceATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "BlazingJustice": {
+      "BlazingJusticeATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "BloodpactsPledge": {
+      "BloodpactsPledgeAeroDeepen": "Wenn Rover: Aero den Resonanzskill Ungebundener Fluss einsetzt, erhöht sich der Aero-Schaden nahegelegener Resonatoren um <span class=\"param\">10%/14%/18%/22%/26%</span> für <span class=\"param\">30</span> Sekunden.",
+      "BloodpactsPledgeSkillDMG": "Wirkt der Träger Heilung, steigt sein Resonanzskill-Schaden um <span class=\"param\">10%/14%/18%/22%/26%</span> für <span class=\"param\">6</span> Sekunden."
+    },
+    "BloomingJadehaven": {
+      "BloomingsJadehavenAllElementAttributeBonus": "Gewährt <span class=\"param\">12%/15%/18%/21%/24%</span> SCH-Bonus auf alle Attribute."
+    },
+    "BosonAstrolabe": {
+      "BosonAstrolabeATK": "Erhöht ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "BroadbladeOfNight": {
+      "BroadbladeofNightATK": "Wenn Intro-Skill eingesetzt wird, wird ANG um <span class=\"param\">8%/10%/12%/14%/16%</span> für <span class=\"param\">10</span>s erhöht."
+    },
+    "CalloftheAbyss": {
+      "PoleoftheCelestialDomeHealingBonus": "Das Ausführen der Resonanzbefreiung erhöht den Heilungsbonus des Resonators um <span class=\"param\">16%/20%/24%/28%/32%</span> für <span class=\"param\">15</span>s."
+    },
+    "CelestialSpiral": {
+      "CelestialSpiralATK": "Das Ausführen des Resonanzskills gewährt <span class=\"param\">6/7/8/9/10</span> Resonanzenergie und erhöht den ANG um <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, was für <span class=\"param\">16</span>s anhält. Dieser Effekt kann einmal alle <span class=\"param\">20</span>s ausgelöst werden."
+    },
+    "CommandoOfConviction": {
+      "CommandoofConvictionATK": "Wenn Intro-Skill eingesetzt wird, wird ANG um <span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span> für <span class=\"param\">15</span>s erhöht."
+    },
+    "CosmicRipples": {
+      "CosmicRipplesBasicAttackDMGBonus": "Fügt der Träger Standardangriffs-SCH zu, erhöht sich der SCH-Bonus des Standardangriffs um <span class=\"param\">3.2%/4%/4.8%/5.6%/6.4%</span>, stapelbar bis zu <span class=\"param\">5</span>-mal. Dieser Effekt hält <span class=\"param\">8</span>s an und kann <span class=\"param\">1</span>-mal alle <span class=\"param\">0.5</span>s ausgelöst werden.",
+      "CosmicRipplesEnergyRegen": "Erhöht Energieregeneration um <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>."
+    },
+    "DauntlessEvernight": {
+      "DauntlessPassiveATK": "Wenn Intro-Skill eingesetzt wird, werden ANG und VTD jeweils um <span class=\"param\">8%/10%/12%/14%/16%</span> und <span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span> für <span class=\"param\">15</span>s erhöht.",
+      "DauntlessPassiveDEF": "Wenn Intro-Skill eingesetzt wird, werden ANG und VTD jeweils um <span class=\"param\">8%/10%/12%/14%/16%</span> und <span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span> für <span class=\"param\">15</span>s erhöht."
+    },
+    "DaybreakersSpine": {
+      "DaybreakersSpineATK": "Erhöht ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "DefiersThorn": {
+      "DefiersThornAmplify": "Hat das Ziel nicht weniger als 1 Stapel Aero-Erosion, erleidet es <span class=\"param\">20%/25%/30%/35%/40%</span> mehr Schaden.",
+      "DefiersThornDEFIgnore": "Innerhalb von <span class=\"param\">15</span> Sek. nach dem Einsatz eines Intro-Skills oder eines Standardangriffs ignoriert der Schaden, den der Träger verursacht, <span class=\"param\">8%/10%/12%/14%/16%</span> VTD des Ziels.",
+      "DefiersThornHP": "+<span class=\"param\">12%/15%/18%/21%/24%</span> LP."
+    },
+    "EmeraldOfGenesis": {
+      "EmeraldofGenesisATK": "Wenn Resonanzskill eingesetzt wird, erhöht sich ANG um <span class=\"param\">6%/7.5%/9%/10.5%/12%</span> für <span class=\"param\">10</span>s, stapelbar bis zu <span class=\"param\">2</span>-mal.",
+      "EmeraldofGenesisEnergyRegen": "Erhöht Energieregeneration um <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>."
+    },
+    "EmeraldSentence": {
+      "WhenAHeartSettlesATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "WhenAHeartSettlesEcho": "Beim Wirken des Intro-Skills erhöht sich der Echo-Skill-Schadensbonus aller Teammitglieder <span class=\"param\">30</span> Sek. lang um <span class=\"param\">20%/25%/30%/35%/40%</span>."
+    },
+    "EndlessCollapse": {
+      "EndlessCollapseATK": "Das Ausführen des Resonanzskills gewährt <span class=\"param\">6/7/8/9/10</span> Resonanzenergie und erhöht den ANG um <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, was für <span class=\"param\">16</span>s anhält. Dieser Effekt kann einmal alle <span class=\"param\">20</span>s ausgelöst werden."
+    },
+    "EverbrightPolestar": {
+      "EverbrightPolestarAllElementAttributeBonus": "Erhöht den SCH-Bonus aller Attribute um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "FirstlightsHerald": {
+      "FirstlightsHeraldIntroSkillResonatorATKBonus": "Das Verursachen von Glacio-Reibung gewährt 6 Sek. lang Schneemakel. Wenn der Träger Teammitglieder heilt, erhält er Welle für 6 Sek. Wenn der Träger der aktive Resonator ist und beide obengenannten Effekte ausgelöst hat, erhält er beim Ausführen des nächsten Outro-Skills Schneemakel und Welle für 6 Sek. Wenn der Träger Schneemakel und Welle besitzt, wird der ANG aller nahegelegenen Resonatoren im Team um <span class=\"param\">20%/25%/30%/35%/40%</span> erhöht.",
+      "FirstlightsHeraldMaxHP": "Erhöht die Max. LP um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "ForgedDwarfStar": {
+      "ForgedDwarfStarATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "ForgedDwarfStarATKBonus": "Während dieser Effekt aktiv ist, erhöht sich der ANG von Resonatoren im Team für <span class=\"param\">15</span> s um <span class=\"param\">24%/30%/36%/42%/48%</span>, nachdem sie den Fusionsausbruch-Effekt oder Klanglast: Verschiebung verursacht haben.",
+      "ForgedDwarfStarResonanceLiberationDMGBonus": "Nachdem der Träger den Fusionsausbruch-Effekt oder Klanglast: Verschiebung verursacht hat, wird der Bonus für Resonanzbefreiungs-SCH für <span class=\"param\">5</span> s um <span class=\"param\">36%/45%/54%/63%/72%</span> erhöht."
+    },
+    "FreezeFrame": {
+      "FreezeFrameATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "Frostburn": {
+      "FrostburnATK": "Der ANG wird um <span class=\"param\">12%/15%/18%/21%/24%</span> erhöht."
+    },
+    "FusionAccretion": {
+      "FusionAccretionATK": "Das Ausführen des Resonanzskills gewährt <span class=\"param\">6/7/8/9/10</span> Resonanzenergie und erhöht den ANG um <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, was für <span class=\"param\">16</span>s anhält. Dieser Effekt kann einmal alle <span class=\"param\">20</span>s ausgelöst werden."
+    },
+    "Gauntlets21D": {
+      "Gauntlets21DATK": "Wenn der Resonator sprintet oder ausweicht, erhöht sich ANG um <span class=\"param\">8%/10%/12%/14%/16%</span>.",
+      "Gauntlets21DCounterAttackDmg": "Erhöht den Ausweichangriffs-SCH um <span class=\"param\">50%/62.5%/75%/87.5%/100%</span> für <span class=\"param\">8</span>s.",
+      "Gauntlets21DHP": "Wenn ein Ausweichangriff freigesetzt wird, wird die LP des Resonators um <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span> wiederhergestellt."
+    },
+    "GauntletsOfNight": {
+      "GauntletsofNightATK": "Setzt der Träger einen Intro-Skill ein, erhöht sich sein ANG um <span class=\"param\">8%/10%/12%/14%/16%</span> für <span class=\"param\">10</span> s."
+    },
+    "GlintOfClouds": {
+      "CloudJasperATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "CloudJasperAeroDMGBonus": "Nach dem Zufügen von Klanglast: Verschiebung wird der Aero-SCH-Bonus für <span class=\"param\">2</span> Sek. um <span class=\"param\">11.2%/14%/16.8%/19.6%/22.4%</span> erhöht, bis zu <span class=\"param\">5</span>-mal stapelbar. Dieser Effekt kann einmal alle <span class=\"param\">0.5</span> Sek. ausgelöst werden."
+    },
+    "GuardianBroadblade": {
+      "GuardianBroadbladeBasicAttackDMGBonus": "SCH-Bonus des Standardangriffs und Schweren Angriffs wird um <span class=\"param\">12%/15%/18%/21%/24%</span> erhöht.",
+      "GuardianBroadbladeHeavyAttackDMGBonus": "SCH-Bonus des Standardangriffs und Schweren Angriffs wird um <span class=\"param\">12%/15%/18%/21%/24%</span> erhöht."
+    },
+    "GuardianGauntlets": {
+      "GuardianGauntletsResonanceLiberationDMGBonus": "SCH-Bonus der Resonanzbefreiung wird um <span class=\"param\">12%/15%/18%/21%/24%</span> erhöht."
+    },
+    "GuardianPistols": {
+      "GuardianPistolsResonanceSkillDMGBonus": "SCH-Bonus des Resonanzskills wird um <span class=\"param\">12%/15%/18%/21%/24%</span> erhöht."
+    },
+    "GuardianRectifier": {
+      "GuardianRectifierBasicAttackDMGBonus": "SCH-Bonus des Standardangriffs und Schweren Angriffs wird um <span class=\"param\">12%/15%/18%/21%/24%</span> erhöht.",
+      "GuardianRectifierHeavyAttackDMGBonus": "SCH-Bonus des Standardangriffs und Schweren Angriffs wird um <span class=\"param\">12%/15%/18%/21%/24%</span> erhöht."
+    },
+    "GuardianSword": {
+      "GuardianSwordResonanceSkillDMGBonus": "SCH-Bonus des Resonanzskills wird um <span class=\"param\">12%/15%/18%/21%/24%</span> erhöht."
+    },
+    "HeliosCleaver": {
+      "HeliosCleaverATK": "Innerhalb von <span class=\"param\">12</span>s nach der Freisetzung des Resonanzskills erhöht sich ANG um <span class=\"param\">3%/3.75%/4.5%/5.25%/6%</span> alle <span class=\"param\">2</span>s, stapelbar bis zu <span class=\"param\">4</span>-mal. Wenn die Anzahl der Stapel <span class=\"param\">12</span> erreicht, werden alle Stapel innerhalb von <span class=\"param\">1</span>s zurückgesetzt."
+    },
+    "HollowMirage": {
+      "HollowMirageATK": "Setzt der Träger eine Resonanzbefreiung ein, erhält er <span class=\"param\">3</span> Stapel Eisenpanzerung. Jeder Stapel erhöht ANG und VTD um <span class=\"param\">3%/3.5%/4%/4.5%/5%</span> und kann bis zu <span class=\"param\">3</span>-mal gestapelt werden.",
+      "HollowMirageDEF": "Setzt der Träger eine Resonanzbefreiung ein, erhält er <span class=\"param\">3</span> Stapel Eisenpanzerung. Jeder Stapel erhöht ANG und VTD um <span class=\"param\">3%/3.5%/4%/4.5%/5%</span> und kann bis zu <span class=\"param\">3</span>-mal gestapelt werden."
+    },
+    "Kumokiri": {
+      "ThreadofFateATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "ThreadofFateAllAttribute": "Bei maximalen Stapeln erhält der Träger <span class=\"param\">24%/30%/36%/42%/48%</span> All-Attribut-Schadensbonus für <span class=\"param\">15</span> Sek., wenn ein Resonator im Team Abnormale Effekte zufügt.",
+      "ThreadofFateLiberation": "Setzt der Träger einen Intro-Skill ein oder fügt Abnormale Effekte zu, wird sein Resonanzbefreiungs-SCH-Bonus um <span class=\"param\">8%/10%/12%/14%/16%</span> erhöht, bis zu <span class=\"param\">3</span>-mal stapelbar und hält <span class=\"param\">15</span> Sek. an."
+    },
+    "LaserShearer": {
+      "LaserShearerATK": "Erhöht ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "LaserShearerSkill": "Verursachst du Schaden an Zielen unter Klanglast: Störung, erhältst du <span class=\"param\">24%/27%/30%/33%/36%</span> Resonanzskill-Bonus für <span class=\"param\">3</span> Sek. Wird der Effekt erneut ausgelöst, wird seine Dauer zurückgesetzt."
+    },
+    "LetheanElegy": {
+      "LetheanElegyATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "Lullaby": {
+      "LullabyATK": "Wenn die Schweren Angriffe des Trägers Heilung gewähren, erhalten alle Resonatoren im Team für <span class=\"param\">30</span> Sek. den Effekt Seelenruhe. Wenn ein Resonator während Seelenruhe Unisono erhält oder eine Unisono-Reaktion auslöst, erhält er für <span class=\"param\">30</span> Sek. einen ANG-Bonus von <span class=\"param\">16%/20%/24%/28%/32%</span>.",
+      "LullabyEchoDMG": "Wenn die Schweren Angriffe des Trägers Heilung gewähren, erhält der aktive Resonator im Team für <span class=\"param\">30</span> Sek. einen Echo-Skill-SCH-Bonus von <span class=\"param\">24%/30%/36%/42%/48%</span>.",
+      "LullabyHP": "Erhöht die max. LP um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "Lumingloss": {
+      "LuminglossBasicAttackDMGBonus": "Wenn Resonanzskill eingesetzt wird, wird SCH-Bonus des Standardangriffs und Schweren Angriffs um <span class=\"param\">20%/31%/42%/53%/64%</span> erhöht, stapelbar bis zu <span class=\"param\">1</span>-mal. Dieser Effekt hält <span class=\"param\">10</span>s an und kann <span class=\"param\">1</span>-mal alle <span class=\"param\">1</span>s ausgelöst werden.",
+      "LuminglossHeavyAttackDMGBonus": "Wenn Resonanzskill eingesetzt wird, wird SCH-Bonus des Standardangriffs und Schweren Angriffs um <span class=\"param\">20%/31%/42%/53%/64%</span> erhöht, stapelbar bis zu <span class=\"param\">1</span>-mal. Dieser Effekt hält <span class=\"param\">10</span>s an und kann <span class=\"param\">1</span>-mal alle <span class=\"param\">1</span>s ausgelöst werden."
+    },
+    "LuminousHymn": {
+      "LuminousHymnATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "LuminousHymnSpectroFrazzle": "Beim Einsatz des Outro-Skills erhöht sich die Schadensverstärkung gegen Ziele mit dem „Spectro-Frazzle-Effekt“ um <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> für <span class=\"param\">30</span> Sekunden."
+    },
+    "LunarCutter": {
+      "LunarCutterATK": "Ausgerüsteter Resonator erhält <span class=\"param\">6</span> Stapel [Eid] beim Betreten des Schlachtfelds. Jeder Stapel erhöht ANG um <span class=\"param\">2%/2.5%/3%/3.5%/4%</span>, stapelbar bis zu <span class=\"param\">6</span>. Dieser Effekt kann <span class=\"param\">1</span>-mal alle <span class=\"param\">12</span>s ausgelöst werden. Der Eid reduziert sich um <span class=\"param\">1</span> Stapel alle <span class=\"param\">2</span>s. Der ausgerüstete Resonator erhält zusätzlich <span class=\"param\">6</span> Stapel [Eid] beim Besiegen eines Feindes."
+    },
+    "LustrousRazor": {
+      "LustrousRazorEnergyRegen": "Erhöht Energieregeneration um <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>.",
+      "LustrousRazorResonanceLiberationDMGBonus": "Wenn Resonanzskill eingesetzt wird, erhöht sich SCH-Bonus der Resonanzbefreiung um <span class=\"param\">7%/8.75%/10.5%/12.25%/14%</span> für <span class=\"param\">12</span>s, stapelbar bis zu <span class=\"param\">3</span>-mal."
+    },
+    "LuxUmbra": {
+      "ToFireSheReturnsATK": "ANG + <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "ToFireSheReturnsDefIgnore": "Wenn beide Effekte aktiv sind, ignoriert der Träger <span class=\"param\">8%/10%/12%/14%/16%</span> Verteidigung des Ziels.",
+      "ToFireSheReturnsDmgDeepenEcho": "Wenn der Träger Schwerer Angriff-Schaden verursacht, wird Echo-Skill-Schaden um <span class=\"param\">24%/30%/36%/42%/48%</span> für <span class=\"param\">6</span> Sek. erhöht. Die SCH-Verstärkung bei jedem Angriff ist auf <span class=\"param\">24%/30%/36%/42%/48%</span> begrenzt.",
+      "ToFireSheReturnsDmgDeepenHeavy": "Wenn der Träger Schwerer Angriff-Schaden verursacht, wird Echo-Skill-Schaden um <span class=\"param\">24%/30%/36%/42%/48%</span> für <span class=\"param\">6</span> Sek. erhöht. Die SCH-Verstärkung bei jedem Angriff ist auf <span class=\"param\">24%/30%/36%/42%/48%</span> begrenzt."
+    },
+    "MoongazersSigil": {
+      "BlazingJusticeDefIgnore": "Erhält der Träger einen Schild, ignoriert sein Resonanzbefreiungs-SCH <span class=\"param\">7.2%/8.4%/9.6%/10.8%/12%</span> der VTD des Ziels. Dieser durch den Schild ausgelöste Effekt kann einmal alle <span class=\"param\">0.5</span> Sek. ausgelöst werden, dauert <span class=\"param\">7</span> Sek. an und ist bis zu <span class=\"param\">5</span>-fach stapelbar. Wird der Intro-Skill gewirkt, gilt der VTD-Ignorieren-Effekt als voll gestapelt und hält <span class=\"param\">3</span> Sek. an.",
+      "PleniluneRadianceATK": "Erhöht ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "PleniluneRadianceResLibBonus": "Wirkt der Träger den Intro-Skill oder die Resonanzbefreiung, erhöht sich sein Resonanzbefreiungs-SCH für <span class=\"param\">15</span> Sek. um <span class=\"param\">20%/25%/30%/35%/40%</span>."
+    },
+    "Novaburst": {
+      "NovaburstATK": "Wenn der Träger sprint oder ausweicht, erhöht sich ANG um <span class=\"param\">4%/5%/6%/7%/8%</span> für <span class=\"param\">8</span> s, stapelbar bis zu <span class=\"param\">3</span>-mal."
+    },
+    "PhasicHomogenizer": {
+      "PhasicHomogenizerATK": "Erhöht ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "PhasicHomogenizerAllAttribute": "Nachdem ein Resonator im Team einen Harmoniebruch ausgeführt hat, erhält der Träger <span class=\"param\">20%/22.5%/25%/27.5%/30%</span> All-Attribut-SCH-Bonus für <span class=\"param\">14</span> Sek."
+    },
+    "Pistols26": {
+      "Pistols26ATK": "Wenn der Resonator keinen Schaden nimmt, erhöht sich ANG um <span class=\"param\">6%/7.5%/9%/10.5%/12%</span> alle <span class=\"param\">5</span>s, stapelbar bis zu <span class=\"param\">2</span>-mal."
+    },
+    "PistolsOfNight": {
+      "PistolsofNightATK": "Wenn Intro-Skill eingesetzt wird, wird ANG um <span class=\"param\">8%/10%/12%/14%/16%</span> für <span class=\"param\">10</span>s erhöht."
+    },
+    "PulsationBracer": {
+      "PulsationBracerATK": "Erhöht ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "RadianceCleaver": {
+      "RadianceCleaverATK": "Erhöht ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "RadianceCleaverLiberation": "Verursachst du Schaden an Zielen unter Klanglast: Störung, erhältst du <span class=\"param\">24%/27%/30%/33%/36%</span> Resonanzbefreiungs-Bonus für <span class=\"param\">3</span> Sek. Wird der Effekt erneut ausgelöst, wird seine Dauer zurückgesetzt."
+    },
+    "RectifierOfNight": {
+      "RectifierofNightATK": "Setzt der Träger einen Intro-Skill ein, erhöht sich sein ANG um <span class=\"param\">8%/10%/12%/14%/16%</span> für <span class=\"param\">10</span> s."
+    },
+    "RedSpring": {
+      "BeyondtheCycleBasicBonus": "Beim Verursachen von Standardangriff-Schaden steigt der eigene Standardangriff-Schaden-Bonus um <span class=\"param\">10%/12.5%/15%/17.5%/20%</span> für <span class=\"param\">14</span> Sekunden. Kann einmal pro Sekunde ausgelöst werden und ist bis zu <span class=\"param\">3</span>-mal stapelbar.",
+      "BeyondtheCycleBasicBonusOutro": "Wenn der Träger Concerto-Energie verbraucht, wird sein Standardangriffsschaden-Bonus um <span class=\"param\">40%/50%/60%/70%/80%</span> für <span class=\"param\">10</span> Sekunden erhöht, einmal pro Sekunde auslösbar."
+    },
+    "RelativisticJet": {
+      "RelativisticJetATK": "Das Ausführen des Resonanzskills gewährt <span class=\"param\">6/7/8/9/10</span> Resonanzenergie und erhöht den ANG um <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, was für <span class=\"param\">16</span>s anhält. Dieser Effekt kann einmal alle <span class=\"param\">20</span>s ausgelöst werden."
+    },
+    "RimeDrapedSprouts": {
+      "RimeDrapedSproutsATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "RimeDrapedSproutsBasicAtkBonus1": "Gewährt beim Einsatz des Resonanzskills den Effekt: Wenn der Träger auf dem Feld ist, erhöht sich der SCH-Bonus für Standardangriffe um <span class=\"param\">12%/15%/18%/21%/24%</span> für <span class=\"param\">6</span> Sek. Dieser Bonus ist bis zu <span class=\"param\">3</span> Mal stapelbar.",
+      "RimeDrapedSproutsBasicAtkBonus2": "Nach Erreichen von <span class=\"param\">3</span> Stapeln werden alle Stapel beim Ausführen der Outro-Skills entfernt und gewährt es dem Träger <span class=\"param\">52%/65%/78%/91%/104%</span> Standardangriff-SCH-Bonus für <span class=\"param\">27</span> Sek., wenn der Träger außer dem Feld ist."
+    },
+    "SkullThrasher": {
+      "SkullThrasherATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "SkullThrasherIntroSkillBonus": "Der Einsatz des Intro-Skills erhöht den SCH-Bonus für Standardangriffe des Trägers <span class=\"param\">14</span> Sek. lang um <span class=\"param\">24%/30%/36%/42%/48%</span>."
+    },
+    "SolswornCiphers": {
+      "SolswornCiphersATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "SolswornCiphersDefIgnore": "Beim Verursachen von Echo-Skill-Schaden ignoriert der Aero-SCH für <span class=\"param\">6</span> Sek. <span class=\"param\">10%/12.5%/15%/17.5%/20%</span> der VTD des Ziels.",
+      "SolswornCiphersDmgDeepen": "Beim Einsatz des Intro-Skills oder Echo-Skills wird der Echo-Skill-Schaden für <span class=\"param\">15</span> Sek. um <span class=\"param\">32%/40%/48%/56%/64%</span> erhöht."
+    },
+    "SomnoireAnchor": {
+      "MeowATK": "Wenn der Träger dem Ziel Schaden zufügt, erhält er <span class=\"param\">1</span> Stapel von Zischen, je <span class=\"param\">1</span> s <span class=\"param\">1</span>-mal stapelbar. Zischen: Jeder Stapel erhöht den ANG des Trägers um <span class=\"param\">2%/2.5%/3%/3.5%/4%</span> für <span class=\"param\">3</span> s, bis zu <span class=\"param\">10</span>-mal stapelbar.",
+      "MeowCR": "Wenn Zischen <span class=\"param\">10</span> Stapel erreicht, wird die Krit. Rate des Trägers um <span class=\"param\">6%/7.5%/9%/10.5%/12%</span> erhöht."
+    },
+    "SpectralTrigger": {
+      "SpectralTriggerATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "SpectralTriggerSpectroDMGBonus": "Der Einsatz des Resonanzskills gewährt dem Träger <span class=\"param\">14</span> Sek. lang einen Spectro-SCH-Bonus von <span class=\"param\">20%/25%/30%/35%/40%</span>, bis zu <span class=\"param\">2</span>-fach stapelbar."
+    },
+    "SpectrumBlaster": {
+      "SpectrumBlasterATK": "Erhöht ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "StarfieldCalibrator": {
+      "DefiniteSolutionCritDMG": "Beim Heilen wird der Krit. SCH aller nahegelegenen Resonatoren im Team um <span class=\"param\">20%/25%/30%/35%/40%</span> für <span class=\"param\">4</span> Sek. erhöht.",
+      "DefiniteSolutionDEF": "Erhöht die VTD um <span class=\"param\">16%/20%/24%/28%/32%</span>."
+    },
+    "StaticMist": {
+      "StaticMistEnergyRegen": "Erhöht Energieregeneration um <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>."
+    },
+    "StellarSymphony": {
+      "StellarSymphonyATK": "Bei Aktivierung der Resonanzbefreiung stellt der Träger <span class=\"param\">8/10/12/14/16</span> Concerto-Energie für sich wieder her (<span class=\"param\">1</span> Mal alle <span class=\"param\">20</span> Sekunden auslösbar). Bewirkt der Resonanzskill eine Heilung, wird der ANG aller Teammitglieder um <span class=\"param\">14%/17.5%/21%/24.5%/28%</span> für <span class=\"param\">30</span> Sekunden erhöht.",
+      "StellarSymphonyHP": "Erhöht die LP um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "Stonard": {
+      "StonardResonanceLiberationDMGBonus": "Wenn Resonanzskill eingesetzt wird, erhöht sich der SCH-Bonus der Resonanzbefreiung des Trägers um <span class=\"param\">18%/27%/36%/45%/54%</span> für <span class=\"param\">15</span>s."
+    },
+    "Stringmaster": {
+      "StringmasterATK1": "Wenn Resonanzskill ein Ziel trifft, erhöht sich ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>, stapelbar bis zu <span class=\"param\">2</span>-mal."
+    },
+    "SwordOfNight": {
+      "SwordofNightATK": "Wenn Intro-Skill eingesetzt wird, wird ANG um <span class=\"param\">8%/10%/12%/14%/16%</span> für <span class=\"param\">10</span>s erhöht."
+    },
+    "TheLastDance": {
+      "TheLastDanceATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "TheLastDanceSKillBonus": "Jedes Mal, wenn der Träger den Intro-Skill oder eine Resonanzbefreiung ausführt, erhöht sich sein Schadensbonus für den Resonanzskill um <span class=\"param\">48%/60%/72%/84%/96%</span> für <span class=\"param\">5</span> s."
+    },
+    "ThousandfoldDeliverance": {
+      "CallUponStarsAndGhostsAllElementAttributeBonus": "Der SCH-Bonus aller Schadenstypen wird um <span class=\"param\">12%/15%/18%/21%/24%</span> erhöht.",
+      "CallUponStarsAndGhostsNaturesOrder": "Ordnung des Himmels: Erhöht den Krit. SCH um <span class=\"param\">4%/5%/6%/7%/8%</span>, bis zu <span class=\"param\">24%/30%/36%/42%/48%</span>.",
+      "CallUponStarsAndGhostsNaturesOrderCritRate": "Wenn Ordnung des Himmels <span class=\"param\">6</span> Stapel erreicht, wird die Krit. Rate von Schwerer Angriff-SCH um <span class=\"param\">12%/15%/18%/21%/24%</span> erhöht."
+    },
+    "Thunderbolt": {
+      "ThunderboltResonanceSkillDMGBonus": "Fügt der Träger Standardangriffs-SCH oder Schweren Angriffs-SCH zu, wird Resonanzskill-Schadensbonus um <span class=\"param\">7%/11%/15%/19%/23%</span> erhöht, stapelbar bis zu <span class=\"param\">3</span>-mal."
+    },
+    "ThunderflareDominion": {
+      "ThunderblazeEminenceATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "ThunderblazeEminenceDefIgnore": "Wenn der Träger einen Schild erhält, ignoriert der Schaden des Schweren Angriffs <span class=\"param\">7.2%/8.4%/9.6%/10.8%/12%</span> der Verteidigung des Ziels für <span class=\"param\">7</span> Sek. Dieser Effekt ist einmal pro 0,5 Sek. auslösbar und bis zu <span class=\"param\">5</span>-fach stapelbar.",
+      "ThunderblazeEminenceHeavy": "Beim Ausführen des Intro-Skills oder Resonanzskills wird der Schaden des Schweren Angriffs um <span class=\"param\">20%/25%/30%/35%/40%</span> für <span class=\"param\">15</span> Sek. erhöht."
+    },
+    "Tragicomedy": {
+      "TragicomedyATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "TragicomedyHeavyDMGBonus": "Jedes Mal, wenn der Träger einen Standardangriff oder der Intro-Skill ausführt, erhöht sich sein Schadensbonus für schwere Angriffe um <span class=\"param\">48%/60%/72%/84%/96%</span> für <span class=\"param\">3</span> s."
+    },
+    "TrainingBroadblade": {
+      "TrainingBroadbladeATK": "Erhöht ANG um <span class=\"param\">4%/5%/6%/7%/8%</span>."
+    },
+    "TrainingGauntlets": {
+      "TrainingGauntletsATK": "Erhöht ANG um <span class=\"param\">4%/5%/6%/7%/8%</span>."
+    },
+    "TrainingPistols": {
+      "TrainingPistolsATK": "Erhöht ANG um <span class=\"param\">4%/5%/6%/7%/8%</span>."
+    },
+    "TrainingRectifier": {
+      "TrainingRectifierATK": "Erhöht ANG um <span class=\"param\">4%/5%/6%/7%/8%</span>."
+    },
+    "TrainingSword": {
+      "TrainingSwordATK": "Erhöht ANG um <span class=\"param\">4%/5%/6%/7%/8%</span>."
+    },
+    "TyroGauntlets": {
+      "TyroGauntletsATK": "Erhöht ANG um <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>."
+    },
+    "TyroPistols": {
+      "TyroPistolsATK": "Erhöht ANG um <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>."
+    },
+    "TyroRectifier": {
+      "TyroRectifierATK": "Erhöht ANG um <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>."
+    },
+    "TyroSword": {
+      "TyroSwordATK": "Erhöht ANG um <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>."
+    },
+    "UndyingFlame": {
+      "UndyingFlameResonanceSkillDMGBonus": "Wenn Intro-Skill eingesetzt wird, wird SCH-Bonus des Resonanzskills um <span class=\"param\">20%/25%/30%/35%/40%</span> für <span class=\"param\">15</span>s erhöht."
+    },
+    "UnflickeringValor": {
+      "UnflickeringValorBasicAttackDMGBonus": "Nach dem Ausführen der Resonanzbefreiung wird der Standardangriff-SCH-Bonus um <span class=\"param\">24%/30%/36%/42%/48%</span> für <span class=\"param\">10</span> Sekunden erhöht.",
+      "UnflickeringValorBasicAttackDMGBonus2": "Beim Verursachen des Standardangriffsschaden wird der Standardangriff-SCH-Bonus um <span class=\"param\">24%/30%/36%/42%/48%</span> für <span class=\"param\">4</span> Sekunden erhöht.",
+      "UnflickeringValorCritRate": "Erhöht Krit. Rate um <span class=\"param\">8%/10%/12%/14%/16%</span>."
+    },
+    "UnspokenRue": {
+      "UnspokenRueAtk": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "UnspokenRueElectro": "Wenn der Träger kein Unisono besitzt, wird beim Erhalt von Unisono der Electro-SCH um <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> für <span class=\"param\">30</span> Sek. erhöht.",
+      "UnspokenRueElectro2": "Wenn der Träger kein Unisono besitzt, erhalten Resonatoren im Team beim Erhalt von Unisono den Effekt „Bindender Gedanke“ und „Sehnender Gedanke“ wird entfernt: Electro-SCH-Bonus wird für <span class=\"param\">30</span> Sek. um <span class=\"param\">24%/30%/36%/42%/48%</span> erhöht."
+    },
+    "VerdantSummit": {
+      "VerdantSummitAllElementAttributeBonus": "Erhöht SCH-Bonus aller Resonanz-Attribute um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "VerdantSummitHeavyAttackDMGBonus": "Jedes Mal, wenn Intro-Skill oder Resonanzbefreiung eingesetzt wird, erhöht sich SCH-Bonus des Schweren Angriffs um <span class=\"param\">24%/30%/36%/42%/48%</span>, stapelbar bis zu <span class=\"param\">2</span>-mal. Dieser Effekt hält <span class=\"param\">14</span>s an."
+    },
+    "VeritysHandle": {
+      "VeritysHandleAllAttributeDMGBonus": "Gewährt einen <span class=\"param\">12%/15%/18%/21%/24%</span> SCH-Bonus für Arten von Resonanzattributen.",
+      "VeritysHandleResonanceLiberationDMGBonus": "Beim Ausführen der Resonanzbefreiung erhält der Träger einen <span class=\"param\">48%/60%/72%/84%/96%</span> Resonanzbefreiungs-SCH-Bonus für <span class=\"param\">8</span> Sekunden. Die Dauer dieses Effekts kann durch den Einsatz von Resonanzskills jeweils um <span class=\"param\">5</span> Sek. verlängert werden, bis zu <span class=\"param\">3</span> Mal."
+    },
+    "WaningRedshift": {
+      "WaningRedshiftATK": "Das Ausführen des Resonanzskills gewährt <span class=\"param\">6/7/8/9/10</span> Resonanzenergie und erhöht den ANG um <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, was für <span class=\"param\">16</span>s anhält. Dieser Effekt kann einmal alle <span class=\"param\">20</span>s ausgelöst werden."
+    },
+    "WhispersofSirens": {
+      "WhispersofSirensATK": "Erhöht ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "WildfireMark": {
+      "WildfireMarkATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "WildfireMarkDMGBonus": "Jede erfolgreiche Verlängerung gewährt allen Resonatoren im Team einen SCH-Bonus von <span class=\"param\">24%/30%/36%/42%/48%</span> für <span class=\"param\">30</span> Sek. Effekte mit demselben Namen können nicht gestapelt werden.",
+      "WildfireMarkResonanceLiberationDMG": "Beim Ausführen des Intro-Skills oder der Resonanzbefreiung wird der Resonanzbefreiungsschaden um <span class=\"param\">24%/30%/36%/42%/48%</span> für <span class=\"param\">6</span> Sek. erhöht. Wenn der Träger den Schaden des Schweren Angriffs verursacht, wird dieser Effekt um <span class=\"param\">4</span> Sek. verlängert, bis zu <span class=\"param\">1</span>-mal wirksam."
+    },
+    "WoodlandAria": {
+      "WoodlandAriaATK": "Erhöht den ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "WoodlandAriaAero": "Wenn dem Ziel Aero-Erosion zugefügt wird, wird der Aero-Schaden-Bonus des Trägers um <span class=\"param\">24%/30%/36%/42%/48%</span> für <span class=\"param\">10</span> s erhöht.",
+      "WoodlandAriaAeroShred": "Beim Treffer auf Ziele mit Aero-Erosion wird die Aero-RES der Ziele um <span class=\"param\">10%/11.5%/13%/14.5%/16%</span> für <span class=\"param\">20</span> s verringert."
+    }
+  },
+  "weapons": {
+    "AbyssSurges": {
+      "description": "Die Armpanzerung pulsiert mit einer unkontrollierbaren Kraft, die unbeschreibliche Wut aus den Tiefen des unbekannten Sees ausstrahlt. Wenn du sie anlegst, entfessle deinen Zorn auf wehrlose Feinde. Spüre, wie ihre Kraft durch dich durchströmt.",
+      "passiveName": "Stürmische Auflösung"
+    },
+    "AetherStrike": {
+      "description": "Eine Armpanzerung, verliehen an Gladiatoren von außerordentlichem Verdienst. Ihre Ziergravuren sind den Königsgreifen nachempfunden – geborenen Jägern und ersten Verbündeten der Septimontianer in diesem Land. Ihre Bindung kommt ohne Worte aus, strahlend und rein wie die lodernde Sonne, die über allem wacht.",
+      "passiveName": "Eid der Gezeitenjäger"
+    },
+    "AmityAccord": {
+      "description": "Eine Waffe zum Gedenken an die Kameradschaft der Mitternachtsranger. „Dünne Kleidungsstücke weichen eisigen Monden, während Rüstungen der Kälte der Sterne standhalten.“",
+      "passiveName": "Kameradschaft"
+    },
+    "Augment": {
+      "passiveName": "Taktisch"
+    },
+    "AureateZenith": {
+      "description": "Ein Breitschwert, verliehen an Gladiatoren von außerordentlichem Verdienst. Ihre Ziergravuren sind den Königsgreifen nachempfunden – geborenen Jägern und ersten Verbündeten der Septimontianer in diesem Land. Ihre Bindung kommt ohne Worte aus, strahlend und rein wie die lodernde Sonne, die über allem wacht.",
+      "passiveName": "Eid der Gezeitenjäger"
+    },
+    "Autumntrace": {
+      "passiveName": "Prägnant"
+    },
+    "AzureOath": {
+      "description": "Der Wind schmiedet die Klinge, der Himmel wird zur Scheide. Sobald das Schwert gezogen ist, verstummt alles. Dieses nie verblassende Zyanblau ist ihr Entschluss, ihr Schwur und ihr Ideal.",
+      "passiveName": "Unbeugsam"
+    },
+    "BeguilingMelody": {
+      "description": "Geschmiedet aus der Loongs Schuppe von Jué, ähnelt diese Waffe eher einem Musikinstrument als einem Werkzeug der Zerstörung."
+    },
+    "BlazingBrilliance": {
+      "description": "Geschmiedet aus der Essenz und den Federn eines legendären Vogels, lodert diese Waffe mit einer Intensität, die die Welt in ihr leuchtendes Glühen taucht. Mit jedem feurigen Schub verschlingt sie alles auf ihrem Weg und hinterlässt nur Asche.",
+      "passiveName": "Blutroter Phönix"
+    },
+    "BlazingJustice": {
+      "description": "Es verkündet, dass die Vergeltung schließlich kommen wird – so präzise, stabil und unerbittlich wie eine Uhr. Alle Sünden werden im Flammenlicht verschwinden, wie der Morgengrauen die Nacht vertreibt.",
+      "passiveName": "Dunkelbrecher"
+    },
+    "BloodpactsPledge": {
+      "description": "Diese Waffe ist ein Zeugnis des unzerbrechlichen Blutpakts: Niemals soll man verraten, niemals kapitulieren und bis zum letzten Tropfen Blut kämpfen.",
+      "passiveName": "Harmonische Vibration"
+    },
+    "BloomingJadehaven": {
+      "description": "Jade wird zu Säulen, Gold zum Nexus; hundert Mechanismen greifen ineinander und vereinen sich zu einem einzigen Werk. Unzählige Formen teilen und vervielfältigen sich zwischen den Blüten – und doch passt all dies noch in ihre Handfläche. Mauern und Mechanismen haben keine Gefühle. Ein Lebenswerk erhält seinen Wert nicht dadurch, dass es vollendet wird, sondern durch das, was einem daran wirklich am Herzen liegt.",
+      "passiveName": "Meisterschliff"
+    },
+    "BosonAstrolabe": {
+      "passiveName": "Pfadbeobachter"
+    },
+    "Broadblade41": {
+      "passiveName": "Innovation"
+    },
+    "BroadbladeOfNight": {
+      "description": "Möge der Sieg die lange Nacht vorherrschen. Neben dem geschworenen Schutzgelöbnis trägt dieses Breitschwert auch die Entschlossenheit der kämpfenden Seelen."
+    },
+    "BroadbladeOfVoyager": {
+      "description": "Das von der Pioneer Association für die Entdecker bereitgestellte Breitschwert ist leuchtend gefärbt, nicht leicht zu verlieren, hart in der Textur und kann für lange Zeit mit verschiedenen extremen Umgebungen umgehen und ist sehr beliebt bei den Entdeckern.",
+      "passiveName": "Reise"
+    },
+    "Cadenza": {
+      "description": "Ein aufsteigendes Crescendo. Diese Pistolen entfesseln Kugeln mit der Kraft des Donners, die den Himmel wie eine Symphonie der Zerstörung durchreißen.",
+      "passiveName": "Unaufhörliche Arie"
+    },
+    "CalloftheAbyss": {
+      "description": "Dieses Zepter, das von den Hütern dieses Landes gehalten wird, war einmal ein Symbol der Herrschaft über seine Menschen und die architektonischen Wunder, die sie vollbrachten. Es hat jedoch längst seinen Glanz verloren, und seine Pracht mischt sich in die Melodien der Orgel in Rinascita.",
+      "passiveName": "Pol der Himmelskuppel"
+    },
+    "CelestialSpiral": {
+      "description": "Ein Prototyp-Waffe, entworfen von den Schwarzen Küsten für Elite-Kämpfer. Diese Armpanzerung erhält ihren Namen vom Schicksal eines Blazars—eines galaktischen Kerns, dessen blendende Strahlung das Kosmos durchdringt und über Milliarden Lichtjahre hinweg unverkennbar leuchtet.",
+      "passiveName": "Galaktischer Blick"
+    },
+    "CometFlare": {
+      "passiveName": "Himmlisch"
+    },
+    "CommandoOfConviction": {
+      "description": "Eine Waffe, die entworfen wurde, um den Mut der Mitternachtsranger zu gedenken. „Tausend Echos tragen die Geschichte des Krieges, während die Geister in den hallenden Schluchten des Mutes vereint sind.“",
+      "passiveName": "Unnachgiebig"
+    },
+    "CosmicRipples": {
+      "description": "Ergreife den gefrorenen Gleichrichter, ein mächtiges Werkzeug, das mit der Energie des himmlischen Sees durchdrungen ist. Lass es dich zur ultimativen Erkenntnis führen und alle Hindernisse auf deinem Weg besiegen.",
+      "passiveName": "Stürmische Auflösung"
+    },
+    "DauntlessEvernight": {
+      "description": "Eine Waffe, die entworfen wurde, um die Bereitschaft der Mitternachtsranger zu gedenken. „Der Herbst verblasst in endlosen Nächten, bereite Klingen leuchten mit stiller Macht.“",
+      "passiveName": "Kampfgebunden"
+    },
+    "DaybreakersSpine": {
+      "description": "Das sind keine Berge, sondern das Rückgrat der Erde, das die Nacht auf sich trägt. Es reißt den Leib der langen Finsternis auf, und aus der Wunde des Himmels strömt neugeborenes Licht. Dein Schatten ist an die vergangene Nacht genagelt, doch im scharfen Anbruch des Morgens wird dein Leib neu gegossen. Es wird für dich jede verschlossene Tür befragen.",
+      "passiveName": "Die Naht des Anbruchs"
+    },
+    "DefiersThorn": {
+      "description": "Die tosenden Gezeiten zwingen der Ritterin die Dornenkrone auf – aus ihr schmiedet sie ein Schwert von unermesslicher Stärke. Ohne die Last der Krone schreitet sie unbeirrt durch die Wellen.",
+      "passiveName": "Tarantella einer freien Ritterin"
+    },
+    "Discord": {
+      "description": "Ein absteigendes Adagio. Dieses Breitschwert dominiert das Schlachtfeld mit der Kraft der Dissonanz. Der Vorhang fällt nie auf ein Meisterwerk.",
+      "passiveName": "Unaufhörliche Arie"
+    },
+    "EmeraldOfGenesis": {
+      "passiveName": "Stürmische Auflösung"
+    },
+    "EmeraldSentence": {
+      "description": "Bambus – leer und doch erfüllt. Menschen – ganz und doch selten wahr. Bambus spricht ohne Trug, handelt ohne Stolz, sucht keine Eitelkeit. Nur wenige vermögen, seiner Reinheit zu nahen.",
+      "passiveName": "Wenn ein Herz sich beruhigt"
+    },
+    "EndlessCollapse": {
+      "description": "Ein Prototyp-Waffen, entworfen von den Schwarzen Küsten für Elite-Kämpfer. Dieses Schwert erhält ihren Namen vom Schicksal eines Blazars—eines galaktischen Kerns, dessen blendende Strahlung das Kosmos durchdringt und über Milliarden Lichtjahre hinweg unverkennbar leuchtet.",
+      "passiveName": "Galaktischer Blick"
+    },
+    "EverbrightPolestar": {
+      "description": "Während du über das stille Meer der Sterne treibst, verweht Sternenstaub an deiner Seite, und die Zeit zerbricht in deinem Kielwasser. Übrig bleibt nur die unerbittliche Einsamkeit, verzerrt, verdünnt und neu erschaffen in den Federn deiner Flügel. Das Universum schickt dich auf eine Prüfung der Stille, doch du reist weiter und zahlst mit strahlendem Licht.",
+      "passiveName": "Sternenjäger"
+    },
+    "FablesofWisdom": {
+      "passiveName": "Rhetorik"
+    },
+    "FeatherEdge": {
+      "description": "Ein Schwert, verliehen an Gladiatoren von außerordentlichem Verdienst. Ihre Ziergravuren sind den Königsgreifen nachempfunden – geborenen Jägern und ersten Verbündeten der Septimontianer in diesem Land. Ihre Bindung kommt ohne Worte aus, strahlend und rein wie die lodernde Sonne, die über allem wacht.",
+      "passiveName": "Eid der Gezeitenjäger"
+    },
+    "FirstlightsHerald": {
+      "description": "Der Morgenschein ist wie Papier, der Morgentau wie Tinte. Den Pinsel schon in der Hand, werde ich eine ganze Bildrolle voller Landschaften malen. Legenden erzählen, dass, wenn der göttliche Vogel seinen Blick senkt, die Berge verstummen und die Flüsse still werden. Und wenn er den Hals wieder hebt und laut ruft, geht die Sonne aus der Ferne über dem Wolkenmeer auf.",
+      "passiveName": "Frühlingskranz"
+    },
+    "ForgedDwarfStar": {
+      "description": "Die Illusionen vergehen wie platzende Seifenblasen und lassen nur einen stillen Zwergstern zurück. Dennoch ist jener Glanz, der einst das Universum erleuchtete, keinesfalls erloschen. Sie wartet still auf jenen Moment, in dem sie dem Hauptreihenstern das geliehene Licht zurückgeben wird."
+    },
+    "FreezeFrame": {
+      "description": "Ich erinnere mich an den Sonnenuntergang, an Vögel und Insekten, die ihre kleinen Lieder durch das Gewächshaus trugen. Ich erinnere mich an die stillen Nächte, an meine einsamen Schritte, die dem Bogen der Mondsichel folgten. Ich bin mein eigenes Standbild. Ich bin mein eigenes Nachbild.",
+      "passiveName": "Lichtopfer"
+    },
+    "Frostburn": {
+      "description": "Wie scharf muss das Schwert sein, um diese unbarmherzige Nacht zu durchdringen? Sie drängt weiter vorwärts auf die Antwort, während die ungebundenen Wünsche in ihren Adern toben.",
+      "passiveName": "Kein Selbst mehr"
+    },
+    "FusionAccretion": {
+      "description": "Ein Prototyp-Waffe, entworfen von den Schwarzen Küsten für Elite-Kämpfer. Dieser Gleichrichter erhält ihren Namen vom Schicksal eines Blazars—eines galaktischen Kerns, dessen blendende Strahlung das Kosmos durchdringt und über Milliarden Lichtjahre hinweg unverkennbar leuchtet.",
+      "passiveName": "Galaktischer Blick"
+    },
+    "Gauntlets21D": {
+      "description": "Die Huaxu-Akademie hat eigenständig die ersten hochpraktischen Hochleistungs-Armpanzerungen auf der Grundlage der vorherigen Quellenergiewaffen verbessert und entwickelt, die die Fürsorge und Wärme der Akademie, stabil und dauerhaft, repräsentieren.",
+      "passiveName": "Innovation"
+    },
+    "GauntletsOfVoyager": {
+      "description": "Die von der Pioneer Association für die Fernwanderer bereitgestellte Armpanzerung hat leuchtende Farben, ist nicht leicht zu verlieren, hat eine harte Textur, kann für eine lange Zeit mit verschiedenen extremen Umgebungen umgehen und ist sehr beliebt in der Gruppe der Entdecker.",
+      "passiveName": "Reise"
+    },
+    "GlintOfClouds": {
+      "description": "Von Nebel und Wolken umhüllt, verschmilzt das stille Wasser mit dem endlosen Blau des Himmels. Zarte Schatten ziehen sich darüber, während Blütenblätter wie Regen herabfallen. Möge ich diese Jadeklinge in die Welt der Sterblichen tragen, ein verdorbenes Zeitalter läutern und die Frevler mit dem Schwert richten.",
+      "passiveName": "Böses vertreiben"
+    },
+    "GuardianBroadblade": {
+      "description": "Der erste Magistrat von Jinzhou, in Erinnerung an die mysteriöse Person, die half, die Grenze zu verteidigen und die Stadt zu bauen, schuf die Wächter-Serie unter seiner Anleitung. Heute ist sie zu einer unverzichtbaren Grundlage in der Entwicklung von neuen Waffen geworden.",
+      "passiveName": "Koordination"
+    },
+    "GuardianGauntlets": {
+      "passiveName": "Kohäsion"
+    },
+    "GuardianPistols": {
+      "description": "Der erste Magistrat von Jinzhou, in Erinnerung an die mysteriöse Person, die half, die Grenze zu verteidigen und die Stadt zu bauen, schuf die Wächter-Serie unter seiner Anleitung. Heute ist sie zu einer unverzichtbaren Grundlage in der Entwicklung von neuen Waffen geworden.",
+      "passiveName": "Teamarbeit"
+    },
+    "GuardianRectifier": {
+      "passiveName": "Vereinigung"
+    },
+    "GuardianSword": {
+      "description": "Der erste Magistrat von Jinzhou, in Erinnerung an die mysteriöse Person, die half, die Grenze zu verteidigen und die Stadt zu bauen, schuf die Wächter-Serie unter seiner Anleitung. Heute ist sie zu einer unverzichtbaren Grundlage in der Entwicklung von neuen Waffen geworden.",
+      "passiveName": "Reziprozität"
+    },
+    "HeliosCleaver": {
+      "description": "Das Breitschwert, geboren aus dem Luftphänomen. Der Schmied verarbeitet die Gefühle, die er beim Anblick des fremden Sterns hatte, in die Waffe, sodass sie hohl und leicht aussieht, aber die unbesiegbare Schwerkraft des Sternenfalls ausüben kann.",
+      "passiveName": "Himmlisch"
+    },
+    "HollowMirage": {
+      "description": "Die Armpanzerung, die aus dem seltsamen Phänomen am Himmel entstanden ist. Der Schmied hat die Gefühle, die er beim Anblick des seltsamen Sterns hatte, in die Waffe eingeflößt, sodass sie hohl und leicht aussieht, aber beim Schutz des Benutzers eine gewaltige Wucht entfalten kann.",
+      "passiveName": "Himmlische Segnung"
+    },
+    "JinzhouKeeper": {
+      "passiveName": "Wächter"
+    },
+    "Kumokiri": {
+      "description": "Ein purpurner Faden entfaltet sich im Nichts, als wolle er die Strukturen aller Dinge auf eine einzige Linie binden. An ihren Fingerspitzen spannt sich die endlose Jahreszeit, wird durchschnitten und neu verwoben – bis sich der zerstreute Pfad schließlich wieder in dieser Zeitlinie vereint.",
+      "passiveName": "Faden des Schicksals"
+    },
+    "LaserShearer": {
+      "passiveName": "Erstseher"
+    },
+    "LegendofDrunkenHero": {
+      "description": "Diese Waffe ist inspiriert von dem Theaterstück „Legende des betrunkenen Helden“. Aus dem Becher fließt die Flüssigkeit, die dem Helden den Mut verleiht, gegen das Schicksal zu kämpfen und die Ereignisse in seiner Hand zu wenden. Doch in der berauschenden Freude lauert die Gefahr – die Sinne stumpfen ab, die Orientierung geht verloren, und der Held wird unaufmerksam, wenn die Feinde näher rücken. In den weinbefleckten Seiten der Geschichte sind Triumphe und Niederlagen untrennbar miteinander verbunden.",
+      "passiveName": "Rhetorik"
+    },
+    "LetheanElegy": {
+      "description": "Ich bin nicht dort. Ich sterbe nicht. Ich werde dem Tode folgen, meine Furcht im Rausch süßer Ekstase ertränken und die kommenden Tage gegen die Vergangenheit eintauschen.",
+      "passiveName": "Requiem der Unterwelt"
+    },
+    "Lullaby": {
+      "description": "Kurz davor, zu zerbrechen, verlor sich die Blume in der Sanftheit ihrer Träume. Dort kamen ihre Gedanken zum Stillstand, ihre Hoffnungen erstarrten, und schließlich verwelkte sie in der trügerischen Geborgenheit ihrer Traumwelt. Sie wartet. Und wartet … Auf ein Gebet, einen Zufall, irgendeine Gelegenheit, noch einmal aufzublühen und endlich Frieden zu finden.",
+      "passiveName": "Trost im Traumland"
+    },
+    "Lumingloss": {
+      "passiveName": "Vivace"
+    },
+    "LuminousHymn": {
+      "description": "„Die Gnade des Hütenden, wie süß du bist. Unser Heim war verloren, doch nun endlich gefunden. Mit Zweigen zwischen meinen Schnäbeln trotze ich den Wellen. Gebunden durch Liebe, sind wir mit heiligem Licht gekrönt.“",
+      "passiveName": "Hymne des Hausbauers"
+    },
+    "LunarCutter": {
+      "description": "Das Schwert, geboren aus dem Luftphänomen. Der Schmied integriert die Gefühle des Zeugens des fremden Sterns in die Waffe, was sie leicht und scharf aussehen lässt, aber sie kann die Energie des Himmelsbruchs und des Eisenschneidens wie Schlamm ausüben.",
+      "passiveName": "Vorherbestimmt"
+    },
+    "LuxUmbra": {
+      "passiveName": "Zurück zum Feuer"
+    },
+    "Marcato": {
+      "description": "Ein absteigendes Adagio. Diese Armpanzerungen pulsieren mit der Kraft aufsteigender Wellen und zerschmettern alles auf ihrem Weg wie eine tödliche Hymne.",
+      "passiveName": "Unaufhörliche Arie"
+    },
+    "MeditationsonMercy": {
+      "description": "Diese Waffe ist inspiriert von dem Theaterstück Meditationen über Barmherzigkeit. In den kurzen Atemzügen zwischen jedem Schwung kämpft der Krieger mit sich selbst: Soll er die gerechte Strafe vollstrecken oder die Hand zur Erlösung ausstrecken? Hinter jedem Stahlgewitter brodelt der innere Konflikt zwischen Zorn und Barmherzigkeit.",
+      "passiveName": "Rhetorik"
+    },
+    "MoongazersSigil": {
+      "description": "Wodurch bestehen alle Dinge? Durch Licht und Glut, durch Stoff und Wort, durch das Räderwerk sich kreuzender Zufälle, durch das sanfte Vergehen ins Schweigen, durch einen Moment, der das Ewige nachahmt ... Alles erhebt sich und fällt im endlosen Rhythmus, und jedes trägt darin seinen Sinn. Der ihre liegt hier – in ihren Händen.",
+      "passiveName": "Glanz des Vollmonds"
+    },
+    "Novaburst": {
+      "description": "Pistolen, geboren aus den seltsamen Phänomenen am Himmel. Der Schmied hat die Waffe mit den Gefühlen aus der Beobachtung des seltsamen Sterns durchdrungen, was sie hohl und leicht, aber extrem stabil aussehen lässt, mit der Kraft des Donners, wenn sie feuert.",
+      "passiveName": "Himmlisch"
+    },
+    "OceansGift": {
+      "description": "Für Fischer ist das Meer ihr Erntefeld. Ernte bedeutet Hoffnung.",
+      "passiveName": "Fang"
+    },
+    "OriginiteTypeI": {
+      "passiveName": "Erholung"
+    },
+    "OriginiteTypeII": {
+      "passiveName": "Wiederbeleben"
+    },
+    "OriginiteTypeIII": {
+      "passiveName": "Wiederbelebung"
+    },
+    "OriginiteTypeIV": {
+      "passiveName": "Verjüngen"
+    },
+    "OriginiteTypeV": {
+      "passiveName": "Rehabilitieren"
+    },
+    "Overture": {
+      "description": "Ein aufsteigendes Crescendo. Dieses bezaubernde Schwert schneidet mühelos durch alles auf seinem Weg, wie ein glorreiches Präludium.",
+      "passiveName": "Unaufhörliche Arie"
+    },
+    "PhasicHomogenizer": {
+      "passiveName": "Einsichtsweber"
+    },
+    "Pistols26": {
+      "passiveName": "Innovation"
+    },
+    "PistolsOfNight": {
+      "description": "Möge der Sieg die lange Nacht vorherrschen. Diese Art von Pistolen trägt nicht nur den Eid des Schutzes, sondern enthält auch die Hoffnung auf Verjüngung."
+    },
+    "PistolsOfVoyager": {
+      "description": "Die von der Pioneer Association für die Fernwanderer bereitgestellten Pistolen, mit leuchtenden Farben, nicht leicht zu verlieren, harter Textur, können für lange Zeit mit verschiedenen extremen Umgebungen umgehen und sind sehr beliebt in der Gruppe der Entdecker.",
+      "passiveName": "Reise"
+    },
+    "PulsationBracer": {
+      "passiveName": "Barrierenbrecher"
+    },
+    "RadianceCleaver": {
+      "description": "Spacetrek-Kollektiv – Sync-Bewaffnung – Modell SCSA-LHRi-BB325042- Gefertigt aus biomorphen Exoschreiter-Komponenten und Tacetit-Verbundtechnik, verfügt diese Waffe über zwei Kernfunktionen: Frequenz-Selbstadaption und Bindung an den Nutzenden. Die Leistungsobergrenze der Sync-Bewaffnung skaliert mit der Kraft des Trägers; stetiges Training und Ausbau der Kraft verbessern die Ausgabe. Das Spektrum entlang der Klinge reagiert auf Frequenzschwankungen des Trägers. Sie bündeln Rationalität zu einer einzigen, konzentrierten Kraft – ein Werkzeug, das Hindernisse durchtrennt und zugleich das Unbekannte vermisst. Besonders geeignet für Schneisenbereiter, die ihren Weg mit unbeirrbarer Entschlossenheit formen.",
+      "passiveName": "Schneisenbereiter"
+    },
+    "RadiantDawn": {
+      "description": "Ein Gleichrichter, verliehen an Gladiatoren von außerordentlichem Verdienst. Ihre Ziergravuren sind den Königsgreifen nachempfunden – geborenen Jägern und ersten Verbündeten der Septimontianer in diesem Land. Ihre Bindung kommt ohne Worte aus, strahlend und rein wie die lodernde Sonne, die über allem wacht.",
+      "passiveName": "Eid der Gezeitenjäger"
+    },
+    "Rectifier25": {
+      "passiveName": "Innovation"
+    },
+    "RectifierOfNight": {
+      "description": "Möge der Sieg die lange Nacht vorherrschen. Neben dem geschworenen Schutzgelübde symbolisiert dieser Gleichrichter das Vertrauen der kämpfenden Seelen.",
+      "passiveName": "Keine Rückkehr"
+    },
+    "RectifierOfVoyager": {
+      "description": "Der von der Pioneer Association für die Entdecker bereitgestellte Gleichrichter, mit leuchtenden Farben, nicht leicht zu verlieren, harter Textur, kann für lange Zeit mit verschiedenen extremen Umgebungen umgehen, ist sehr beliebt bei den Entdeckern.",
+      "passiveName": "Reise"
+    },
+    "RedSpring": {
+      "description": "Eine Kamelienknospe entfaltet sich still. Wie versprochen hält sie diese unendliche Welt in voller Blüte in ihren Handflächen, wo feine karmesinrote Ranken sich um ihre Fingerspitzen winden. Der dumpfe Schmerz, wie Sand, der am Herzen kratzt, ist der Beweis eurer schicksalhaften Begegnung.",
+      "passiveName": "Über den Zyklus hinweg"
+    },
+    "RelativisticJet": {
+      "description": "Ein Prototyp-Waffe, entworfen von den Schwarzen Küsten für Elite-Kämpfer. Diese Pistole erhält ihren Namen vom Schicksal eines Blazars—eines galaktischen Kerns, dessen blendende Strahlung das Kosmos durchdringt und über Milliarden Lichtjahre hinweg unverkennbar leuchtet.",
+      "passiveName": "Galaktischer Blick"
+    },
+    "RimeDrapedSprouts": {
+      "description": "Mit der verlorenen Kunst von Jiting geschaffen, sind diese Handschuhe trotz ihres leichten Materials solide und unzerbrechlich. Sie sind keine Werkzeuge der Gewalt oder Aggression, sondern Instrumente zum Lösen von Rätseln und zur Wahrheitssuche."
+    },
+    "RomanceinFarewell": {
+      "description": "Diese Waffe ist inspiriert von dem Theaterstück „Romantik im Abschied“. Diese Pistole war einst das Symbol für den Wunsch nach Ruhm, das Gewicht der unerwiderten Liebe und die Beben der unausgesprochenen Worte. Der Abzug – ein letztes Aufbegehren vor der unerreichbaren Sehnsucht. Wenn der Vorhang fiel, verwandelte sich der Schuss in einen letzten, langen Abschied und ließ in den Herzen der Zurückgebliebenen eine nie verheilende Trauer zurück.",
+      "passiveName": "Rhetorik"
+    },
+    "SkullThrasher": {
+      "description": "Der Tod lässt sich nicht rückgängig machen. Zögern hat keinen Sinn. Sie drückt selbst den Abzug und zerreißt diese gespenstische Illusion.",
+      "passiveName": "Schlaflose Lonerin"
+    },
+    "SolarFlame": {
+      "description": "Pistolen, verliehen an Gladiatoren von außerordentlichem Verdienst. Ihre Ziergravuren sind den Königsgreifen nachempfunden – geborenen Jägern und ersten Verbündeten der Septimontianer in diesem Land. Ihre Bindung kommt ohne Worte aus, strahlend und rein wie die lodernde Sonne, die über allem wacht.",
+      "passiveName": "Eid der Gezeitenjäger"
+    },
+    "SolswornCiphers": {
+      "description": "Das Sonnenlicht sammelt sich. Die Antwort tritt klar hervor. Was getan werden muss, steht bereit. Die Zügel liegen in deiner Hand. Schreite voran – dem Ende im Sonnenlicht entgegen.",
+      "passiveName": "Perihel"
+    },
+    "SomnoireAnchor": {
+      "passiveName": "Miau!"
+    },
+    "SpectralTrigger": {
+      "description": "Neonlicht vergoldet diesen Käfig der Erinnerungen – wie immer. Ich wandere durch die alten Straßen und flüstere den längst verschwundenen Schatten all die Worte zu, die unausgesprochen blieben. Am liebsten würde ich für immer hierbleiben. Doch der Traum beginnt zu zerreißen, und ich muss erwachen.",
+      "passiveName": "Versunkener Traum"
+    },
+    "SpectrumBlaster": {
+      "description": "Prismatisches Licht tanzt über ihre Fingerspitzen, Farbbögen ziehen strahlende Spuren. Alle eilenden Nuancen bündeln sich in ihrem Ziel – und schließlich erreicht sie einen Himmel, der nichts mehr vor ihrem Blick verbirgt.",
+      "passiveName": "Protokoll zur Anwesenheitsbefreiung"
+    },
+    "StarfieldCalibrator": {
+      "description": "Alle Muster sind erfassbar, alle Phänomene analysierbar. Das angestrebte Ideal mag lichtjahreweit entfernt sein, doch der Weg dorthin liegt in ihrer eigenen Kontrolle.",
+      "passiveName": "Endgültige Lösung"
+    },
+    "StaticMist": {
+      "description": "Greife den schlanken Rahmen und fühle seine kühle Oberfläche, während du das Ziel anvisierst. Mit einem Abzug der Pistolen, entfessle eine dicke Rauchwand auf dem Schlachtfeld.",
+      "passiveName": "Stürmische Auflösung"
+    },
+    "Stonard": {
+      "passiveName": "Unbesiegbar"
+    },
+    "Stringmaster": {
+      "passiveName": "Kryptische Überladung"
+    },
+    "Sword18": {
+      "passiveName": "Tagesanbruch"
+    },
+    "SwordOfNight": {
+      "description": "Möge der Sieg die lange Nacht vorherrschen. Neben dem geschworenen Schutzgelöbnis repräsentiert dieses Schwert auch den Ehrgeiz der mutigen Seelen."
+    },
+    "SwordOfVoyager": {
+      "description": "Das von der Pioneer Association für die Reisenden bereitgestellte Schwert ist hell in der Farbe, nicht leicht zu verlieren, hart in der Textur und kann für eine lange Zeit mit verschiedenen extremen Umgebungen umgehen und ist sehr beliebt in der Gruppe der Entdecker.",
+      "passiveName": "Reise"
+    },
+    "TheLastDance": {
+      "passiveName": "Stille Grabrede"
+    },
+    "Thunderbolt": {
+      "passiveName": "Akuleat"
+    },
+    "ThunderflareDominion": {
+      "description": "Donner wird ihr den Schmerz und die Schwäche ausbrennen. Im Schmelztiegel aus Blut und Sand wird sie nicht länger Staub sein, sondern die strahlende Sonne.",
+      "passiveName": "Donnerflamme der Hoheit"
+    },
+    "Tragicomedy": {
+      "description": "Freuden und Leiden des Lebens wirbeln in einem endlosen Reigen; Schmerz und Tränen verwandeln sich im Nu in einen lebhaften Karneval.",
+      "passiveName": "Narrengesang"
+    },
+    "TrainingBroadblade": {
+      "description": "Dieses Breitschwert ist speziell für Training und Unterricht konzipiert und bietet nur die grundlegenden Funktionen.",
+      "passiveName": "Durchhalten"
+    },
+    "TrainingGauntlets": {
+      "description": "Diese Armpanzerung ist speziell für Training und Unterricht konzipiert und bietet nur die grundlegendsten Funktionen.",
+      "passiveName": "Durchhalten"
+    },
+    "TrainingPistols": {
+      "description": "Diese Pistolen sind speziell für Training und Unterricht konzipiert und bieten nur die grundlegenden Funktionen.",
+      "passiveName": "Durchhalten"
+    },
+    "TrainingRectifier": {
+      "description": "Dieser Gleichrichter ist speziell für Training und Unterricht konzipiert und bietet nur die grundlegenden Funktionen.",
+      "passiveName": "Durchhalten"
+    },
+    "TrainingSword": {
+      "description": "Dieses Schwert ist speziell für Training und Unterricht konzipiert und bietet nur die grundlegenden Funktionen.",
+      "passiveName": "Durchhalten"
+    },
+    "TyroBroadblade": {
+      "description": "Der Beginn der Spitzenverfolgung. Ein Breitschwert, das für Anfänger-Resonatoren konzipiert ist. Enthält eine nicht zu unterschätzende Kraft unter seinem einfachen Aussehen.",
+      "passiveName": "Prolog"
+    },
+    "TyroGauntlets": {
+      "description": "Der Beginn eines beständigen Bestrebens. Ein Paar Armpanzerungen, entworfen für Anfänger-Resonatoren. Enthält eine nicht zu unterschätzende Kraft unter seinem einfachen Aussehen.",
+      "passiveName": "Prolog"
+    },
+    "TyroPistols": {
+      "description": "Der Beginn eines mutigen Unterfangens. Ein Paar Pistolen, die für Anfänger-Resonatoren konzipiert sind. Unter ihrem einfachen Aussehen verbirgt sich eine nicht zu unterschätzende Kraft.",
+      "passiveName": "Prolog"
+    },
+    "TyroRectifier": {
+      "description": "Der Ursprung der universellen Genesis. Ein Gleichrichter, der für Anfänger-Resonatoren konzipiert ist. Enthält eine nicht zu unterschätzende Kraft unter seinem einfachen Aussehen.",
+      "passiveName": "Prolog"
+    },
+    "TyroSword": {
+      "description": "Die Geburt revolutionärer Strömungen. Ein Schwert, das für Anfänger-Resonatoren konzipiert ist. Enthält eine nicht zu unterschätzende Kraft unter seinem einfachen Aussehen.",
+      "passiveName": "Prolog"
+    },
+    "UndyingFlame": {
+      "description": "Eine Waffe, die zum Gedenken an den Einsatz der Mitternachtsranger entworfen wurde. „Lass meinen Körper brennen, Flammen tanzen, um den Dunst allen Bösen zu vertreiben.“",
+      "passiveName": "Treue"
+    },
+    "UnflickeringValor": {
+      "description": "Heftige Winde und tosende Wellen, das Meer verschlingt alles. Nur eine einsame Bootslampe bleibt erleuchtet! Weiter! Bis an den Rand der Welt!",
+      "passiveName": "Lachen-Sieg"
+    },
+    "UnspokenRue": {
+      "description": "Mit diesem Schirm schützte sie alles Leben und bannte das Böse Miasma. Der Seuchenregen versiegte, der Miasma-Donner verstummte, und eine tiefe Dunkelheit blieb auf der Oberfläche des Schirms gefangen. Unter ihm verweilen die Schatten ohne Wiederkehr, die ihr stets zur Seite stehen.",
+      "passiveName": "Versiegelter Donner, gefangener Regen"
+    },
+    "Variation": {
+      "description": "Ein absteigendes Adagio. Dieser Gleichrichter öffnet ein aufschlussreiches Fenster zur Situation und ändert die Melodie des intensiven Schlacht-Concertos.",
+      "passiveName": "Unaufhörliche Arie"
+    },
+    "VerdantSummit": {
+      "description": "Der alte Berg ragt hoch auf, seine Spitze reicht bis zum Himmel. Ein Fluss fließt tausende von Jahren, bildet die Klinge einer mächtigen Waffe. Wird sie gezogen, hallt das mächtige Brüllen eines Drachen durch Himmel und Erde und bringt das Meer zum Kochen. Diese ehrfurchtgebietende Waffe flößt allen, die ihre Macht bezeugen, Furcht ein.",
+      "passiveName": "Bereit für den Krieg"
+    },
+    "WaltzinMasquerade": {
+      "description": "Diese Waffe ist inspiriert von dem Theaterstück „Walzer in der Maskerade“. Ein Walzer – ein Tanz aus Pracht und Maskerade, in dem die grandiose Symphonie die geflüsterten Geheimnisse ertränkt und wirbelnde Kleider den Austausch von Briefen und Versprechen verborgen halten. Die Tänzer sprechen eine stille Sprache, so glatt und präzise wie die perfekte Resonanz eines Gleichrichters.",
+      "passiveName": "Rhetorik"
+    },
+    "WaningRedshift": {
+      "description": "Ein Prototyp-Waffen, entworfen von den Schwarzen Küsten für Elite-Kämpfer. Dieses Breitschwert erhält ihren Namen vom Schicksal eines Blazars—eines galaktischen Kerns, dessen blendende Strahlung das Kosmos durchdringt und über Milliarden Lichtjahre hinweg unverkennbar leuchtet.",
+      "passiveName": "Galaktischer Blick"
+    },
+    "WhispersofSirens": {
+      "description": "Aus der Tiefe sehen manche die Sterne, fangen einige den Mond, und hören die anderen unzählige Flüstern. Diese Flüstern sickern in ihr Gift, fließen durch jeden gewundenen Fluss. Am Ende umhüllen die Murmeln, wie der Schirm einer Qualle, wie das Meer.",
+      "passiveName": "Aus der Tiefe"
+    },
+    "WildfireMark": {
+      "description": "Der junge Wolf stürmt durch die Wildnis, lässt jeden Schatten hinter sich, der ihn je zurückgehalten hat. Der einsame Wolf betritt die Arena, räumt jedes Hindernis aus dem Weg. Sie nimmt den Sieg, sie fordert den Ruhm und hebt alles, was sie hat, empor. Sie gehört der Arena, doch vor allem gehört sie sich selbst.",
+      "passiveName": "Blitzende Sternenflammen"
+    },
+    "WoodlandAria": {
+      "description": "Alles ist in den Versen verwoben, ihre Stimmen hallen in schimmernden Melodien wider. Im Wald steigen diese Melodien empor, eine unsichtbare Treppe hinauf, spiralenförmig und voller Anmut. Das Mondlicht taucht sie in silbernen Glanz, während Nachtigallen in makelloser Harmonie emporsteigen. Und wenn der letzte Ton sanft auf die Erde fällt, wird ein unvergängliches Echo ewig im Herzen dieses endlosen Reiches widerhallen.",
+      "passiveName": "Sommergesang"
+    }
+  }
+}

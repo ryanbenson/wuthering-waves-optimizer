@@ -14,7 +14,7 @@ import {
 import { toCharacterKey, toPluralWeapon } from "../lib/naming.js";
 import { createProgressSpinner, withSpinner } from "../lib/progress.js";
 import { printReviewChecklist } from "../lib/reviewNotices.js";
-import { refreshNames, updateTextAfterGenerate } from "./backfillText.js";
+import { refreshNames, refreshPassiveText, updateTextAfterGenerate } from "./backfillText.js";
 import {
   buildWeaponData,
   extractWeaponBasicData,
@@ -166,9 +166,14 @@ export async function runGenerateWeapon(
 
   console.log(`Updated ${path.relative(projectRoot, weaponsRegistryPath)}`);
 
-  const textNotices = await updateTextAfterGenerate("Updating names in other languages", async () => {
+  const textNotices = await updateTextAfterGenerate("Updating names and text in other languages", async () => {
     await refreshNames(["weapons"]);
+    await refreshPassiveText({ weaponKey: key });
     return [];
   });
+  // Passive toggles are written by hand after this, so their text comes later.
+  textNotices.push(
+    `After writing ${key}'s passive toggles, run \`npm run cli -- backfill text\` so their text shows in other languages (toggles that reword the game's text stay English).`,
+  );
   printReviewChecklist([...textNotices, ...getWeaponGenerationNotices()]);
 }

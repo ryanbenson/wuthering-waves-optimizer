@@ -12,7 +12,8 @@
       :resolved="resolved"
       :has-stacks="hasStacks"
       @use-calculator-setting="useCalculatorSetting"></OptimizerWorkspaceBuffStatus>
-    <div v-html="details"></div>
+    <div v-html="shownText.details"></div>
+    <KitUntranslatedNote v-if="shownText.untranslated" />
     <div class="flex gap-2 items-center">
       <div class="form-control" @click.stop>
         <label
@@ -50,6 +51,8 @@
 </template>
 
 <script setup lang="ts">
+import { setPassiveText } from "../i18n/passiveText";
+import KitUntranslatedNote from "./KitUntranslatedNote.vue";
 import { computed, onBeforeUnmount, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../stores/character";
@@ -108,6 +111,9 @@ const props = withDefaults(
     calculatorFallback: false,
   },
 );
+
+// The toggle's text in the chosen language (#783), English as the fallback.
+const shownText = computed(() => setPassiveText(props.passiveKey, props.details ?? ""));
 
 const emit = defineEmits<{
   "updated-optimizer-echo-passive-stats": [
