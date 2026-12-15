@@ -229,4 +229,16 @@ describe("Game text language (Labs)", () => {
     cy.get('[data-test-weapon-passive="StaticMistEnergyRegen"]').should("contain.text", "Increases Energy Regen");
     cy.get("[data-test-kit-untranslated]").should("not.exist");
   });
+
+  it("shows the main echo's skill text in the chosen language (PR 3d)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get('[data-test-echo-item="0"]').click();
+    cy.get("[data-test-echo-edit-find]").click();
+    cy.get("[data-test-echo-picker-search]").type("Sentry Construct", { force: true });
+    cy.get('[data-test-echo-picker-option="SentryConstruct"]').click();
+    cy.get(".main-echo__details").first().should("contain.text", "凝縮ダメージ").and("contain.text", "225.00%/270.00%/315.00%/360.00%/405.00%");
+  });
 });

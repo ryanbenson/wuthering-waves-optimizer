@@ -1,6 +1,14 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { setContentLanguage } from "../../src/i18n/contentLanguage";
-import { loadPassiveText, setPassiveText, weaponInfoText, weaponPassiveText } from "../../src/i18n/passiveText";
+import {
+  echoSkillText,
+  loadPassiveText,
+  mainEchoBuffText,
+  setPassiveText,
+  weaponInfoText,
+  weaponPassiveText,
+} from "../../src/i18n/passiveText";
+import { getEchoData } from "../../src/echoes/index";
 
 const ENERGY = 'Increases Energy Regen by <span class="param">12.8%/16%/19.2%/22.4%/25.6%</span>.';
 
@@ -39,5 +47,16 @@ describe("weapon and set text (#783 PR 3c)", () => {
     expect(shown.untranslated).toBe(false);
     expect(shown.details).toContain("10%");
     expect(shown.details).not.toContain("Glacio");
+  });
+
+  it("translates echo skill text, and main echo buffs that show it (PR 3d)", async () => {
+    const english = getEchoData("SentryConstruct").details;
+    expect(echoSkillText("SentryConstruct", english)).toEqual({ details: english, untranslated: false });
+    await setContentLanguage("ja");
+    await loadPassiveText("echoes", "ja");
+    expect(echoSkillText("SentryConstruct", english).details).toContain("凝縮ダメージ");
+    expect(mainEchoBuffText("SentryConstruct", "SentryConstruct", english, english).details).toContain("凝縮ダメージ");
+    // A buff with text of its own, and nothing in the file: English with the note.
+    expect(mainEchoBuffText("SentryConstruct", "Other", "Own text", english)).toEqual({ details: "Own text", untranslated: true });
   });
 });

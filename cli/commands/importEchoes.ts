@@ -57,5 +57,9 @@ export async function runImportEchoes(options: {
     await refreshPassiveText({ setsOnly: true });
     return [];
   });
+  // Echo skill text takes one request per echo and language, too many for every import.
+  textNotices.push(
+    "If echoes were added or their text changed, run `npm run cli -- backfill text` so their skill text shows in other languages.",
+  );
   printReviewChecklist([...textNotices, ...getEchoImportNotices(result)]);
 }

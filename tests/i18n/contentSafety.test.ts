@@ -15,6 +15,7 @@ import { getExportData } from "../../src/utils/settingsBackup";
 import { CONTENT_LANGUAGE_LAB } from "../../src/utils/labs";
 import { isSafeHtml } from "../../cli/lib/contentText";
 import {
+  loadLocalEchoTexts,
   loadLocalSetBonuses,
   loadLocalWeaponTexts,
   localEchoKeys,
@@ -92,6 +93,19 @@ describe("generated game text (#783)", () => {
     for (const [key, text] of Object.entries(setsText.passives as Record<string, string>)) {
       expect(setPassiveKeys.has(key), `${lang} set passive ${key}`).toBe(true);
       expect(isSafeHtml(text) && text.trim() !== "", `${lang} set passive ${key}`).toBe(true);
+    }
+  });
+
+  it.each(OTHER_LANGUAGES)("%s: echo text belongs to echoes and buffs the app has, and is safe HTML (PR 3d)", async (lang) => {
+    const echoes = new Map((await loadLocalEchoTexts()).map((e) => [e.key, new Set(e.buffs.map((b) => b.key))]));
+    const text = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "echoes.json"), "utf8")) as Record<string, { details?: string; buffs?: Record<string, string> }>;
+    for (const [key, entry] of Object.entries(text)) {
+      expect(echoes.has(key), `${lang} echoes.${key}`).toBe(true);
+      if (entry.details !== undefined) expect(isSafeHtml(entry.details) && entry.details.trim() !== "", `${lang} echoes.${key}`).toBe(true);
+      for (const [buff, html] of Object.entries(entry.buffs ?? {})) {
+        expect(echoes.get(key)!.has(buff), `${lang} echoes.${key}.${buff}`).toBe(true);
+        expect(isSafeHtml(html) && html.trim() !== "", `${lang} echoes.${key}.${buff}`).toBe(true);
+      }
     }
   });
 

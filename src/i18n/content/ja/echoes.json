@@ -1,0 +1,274 @@
+{
+  "AbyssalPatricius": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、アビサル・パトリシウスに変身し、突進して敵に<span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>の凝縮ダメージを与える。\nメイン音骸スロットに装備時、自身の凝縮ダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "AeroPredator": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、徘徊の狩人を召喚。徘徊の狩人は敵に武器を投げ、命中するとバウンスする。最大3回までバウンス可能。毎回<span class=\"param\">18.00%/20.70%/23.40%/26.10%/28.80%</span>の気動ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "AeroPrism": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、気動のプリズムを召喚。気動のプリズムは持続攻撃を行い、<span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span>の気動ダメージを与える。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "AutopuppetScout": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、巡回のカラクリに変身し周囲に<span class=\"param\">170.00%/195.50%/221.00%/246.50%/272.00%</span>の凝縮ダメージを与え、最大3つの氷の壁を作り敵を阻む。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "BellBorneGeochelone": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、鳴鐘の亀の加護が発生し、周囲の敵に自身防御力の<span class=\"param\">91.20%/104.88%/118.56%/132.24%/145.92%</span>の凝縮ダメージを与え、鳴鐘の盾が付与され、<span class=\"param\">15</span>秒間持続。\n鳴鐘の盾は操作中のキャラに<span class=\"param\">50.00%</span>の被ダメージ軽減効果と<span class=\"param\">10.00%</span>のダメージアップ効果を付与する。<span class=\"param\">3</span>回の攻撃を受けた後に無効化される。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "BloomburstPuppet": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、花咲かの奇傀を召喚し、敵に1段の<span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span>の凝縮ダメージを与えた後、2段の<span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span>の凝縮ダメージと1段の<span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span>の凝縮ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "CalcifiedJunrock": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ミカーレの岩塊を召喚。ミカーレの岩塊は共鳴を発生し、近くにいるチームメンバーに<span class=\"param\">1.40%/1.68%/1.96%/2.24%/2.52%</span>のHPを回復させる、最大5回まで。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "ChasmGuardian": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、冥淵の守り手に変身してジャンプ攻撃を行う。敵に<span class=\"param\">171.00%/196.65%/222.30%/247.95%/273.60%</span>の消滅ダメージを与える。敵に命中した後、自身のHPを<span class=\"param\">10.00%</span>減らし、<span class=\"param\">5</span>秒後に継続的に登場キャラクターのHPを回復し、合計HP上限の<span class=\"param\">10.00%</span>のHPを回復する。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "Chirpuff": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ジュルッポを召喚し、前方に気流を<span class=\"param\">3</span>回吹き出し、毎回<span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span>の気動ダメージを与え、敵を撃退する。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "Corrosaurus": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、コロサウルスを召喚し、敵に<span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>の焦熱ダメージを与える。\nメイン音骸スロットに装備時、自身の焦熱ダメージが<span class=\"param\">12.00%</span>、音骸スキルダメージが<span class=\"param\">20.00%</span>アップ。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "Crownless": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、無冠者に変身して最大4段の攻撃を行う。前の2段は毎段1ヒット<span class=\"param\">83.80%/96.37%/108.94%/121.51%/134.08%</span>、3段目は2ヒット<span class=\"param\">62.85%/72.28%/81.71%/91.13%/100.56%</span>、4段目は3ヒット<span class=\"param\">41.90%/48.19%/54.47%/60.76%/67.04%</span>の消滅ダメージを与える。\n変身後、自身の消滅ダメージが<span class=\"param\">12.00%</span>、共鳴スキルダメージが<span class=\"param\">12.00%</span>アップ、<span class=\"param\">15</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "Cruisewing": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、遊弋蝶を召喚する。遊弋蝶は登場キャラにHP上限の<span class=\"param\">1%/1.20%/1.40%/1.60%/1.80%</span>+<span class=\"param\">80</span>のHPを最大4回回復する。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "CyanFeatheredHeron": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、青羽サギに変身し、旋風を起こして突進し、<span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span>の気動ダメージを与える、<color=Highlight>特殊技</color>を使おうとする敵に命中すると、相手の<color=Highlight>特殊技</color>を中断可能。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "DevoteesFlesh": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、狂信者の血肉を召喚して<span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span>の気動ダメージを3回与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "DragonofDirge": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、嘆きのドレイクに変身し、5秒間持続する「嘆き領域」を設置して範囲内の敵に<span class=\"param\">20.45%/24.54%/28.63%/32.72%/36.81%</span>の焦熱ダメージを周期的に与える。\nメイン音骸スロットに装備時、自身の焦熱ダメージが<span class=\"param\">12.00%</span>アップ、通常攻撃ダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">25</span>秒</span>"
+  },
+  "Dreamless": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、無妄者に変身し、前方の目標を6回連続攻撃する。前の<span class=\"param\">5</span>回はそれぞれ<span class=\"param\">33.80%/38.87%/43.94%/49.01%/54.08%</span>の消滅ダメージを与え、最後の1回は<span class=\"param\">169.00%/194.35%/219.70%/245.05%/270.40%</span>の消滅ダメージを与える。\n漂泊者・消滅が【共鳴解放・淵の静寂】を発動後5秒以内に、この音骸スキルで与えるダメージ<span class=\"param\">50.00%</span>アップ。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "DwarfCassowary": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、地駝鳥を召喚して敵を追跡して攻撃させ、<span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span>の物理ダメージを<span class=\"param\">3</span>回与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "ElectroPredator": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、春雷の狩人を召喚。春雷の狩人は敵に5回射撃。前の4回は<span class=\"param\">10.80%/12.42%/14.04%/15.66%/17.28%</span>の電導ダメージ、最後の1回は<span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span>の電導ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "Excarat": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、モグロンに変身し、前に移動。変身中前進方向を変更可能、ダメージを受けない。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "FallacyOfNoReturn": {
+    "details": "<span class=\"description\">音骸スキルを発動し、フェイタルエラーの一部の権能を召喚して、周囲の敵に対して自身のHP上限の<span class=\"param\">9.91%/11.40%/12.88%/14.37%/15.86%</span>相当の回折ダメージを1回与える。自身の共鳴効率を10％アップ、チーム内全員の攻撃力を10％アップ、<span class=\"param\">20</span>秒間持続。\n音骸スキルを長押しすると、震撃終了後にスタミナを消費して持続的に攻撃を発動する。1回につき自身のHP上限の<span class=\"param\">0.99%/1.14%/1.29%/1.44%/1.58%</span>相当の回折ダメージを与える。長押しをやめると、最後の一撃が発動し、自身のHP上限の<span class=\"param\">12.39%/14.25%/16.11%/17.97%/19.82%</span>相当の回折ダメージを与える。\nクールタイム：20秒</span>"
+  },
+  "FeilianBeringal": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、飛廉の大猿に変身し蹴り攻撃を行う。蹴りが命中すると追加攻撃を行う。蹴りは<span class=\"param\">144.90%/166.64%/188.37%/210.11%/231.84%</span>、追加攻撃は<span class=\"param\">177.10%/203.67%/230.23%/256.80%/283.36%</span>の気動ダメージを与える。\n追加攻撃が命中した後、自身の気動ダメージが<span class=\"param\">12.00%</span>、重撃ダメージが<span class=\"param\">12.00%</span>アップ、<span class=\"param\">15</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "FissionJunrock": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、壊れかけ岩塊を召喚。壊れかけ岩塊は共鳴を発生し、毎回味方<span class=\"param\">2%</span>のHPを回復する。\n戦闘離脱状態で発動すると、周りの鉱石と植物を採取してくれる。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "FusionDrake": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ドレイクの幼体・焦熱を召喚して<span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span>の焦熱ダメージを5回与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "FusionWarrior": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、慟哭の戦士に変身し、攻撃をガード。ガード成功時、即時にこのスキルのクールタイムを<span class=\"param\">70.00%</span>秒短縮し、<span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span>の焦熱ダメージを与える。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "GlacioDreadmane": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、雪鬣狼に変身して最大2回の攻撃を行う。毎回敵に<span class=\"param\">134.00%/154.10%/174.20%/194.30%/214.40%</span>の凝縮ダメージを与える。空中で発動した場合、ダメージが<span class=\"param\">20.00%</span>アップ、さらに着地時追加で「氷柱」を6つ生成する。「氷柱」は1つにつき<span class=\"param\">20.00%/23.00%/26.00%/29.00%/32.00%</span>の凝縮ダメージを与える。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "GoldenJunrock": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、愚者のゴールドの岩塊を召喚。愚者のゴールドの岩塊は前に撲ち攻撃を行う。攻撃範囲内の敵に<span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>の回折ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "HavocDrake": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ドレイクの幼体・消滅を召喚して<span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>の消滅ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "HavocDreadmane": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、闇鬣狼に変身し、尻尾で最大2回の攻撃を行う。毎回敵に<span class=\"param\">72.90%/83.84%/94.77%/105.71%/116.64%</span>の消滅ダメージを与え、敵に命中すると<span class=\"param\">48.60%/55.89%/63.18%/70.47%/77.76%</span>の消滅ダメージを1回追加。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "HavocPrism": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、消滅のプリズムを召喚。消滅のプリズムは前に結晶を5枚射出。1枚につき、<span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span>の消滅ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "HavocWarrior": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、審判の戦士に変身し、最大3回の攻撃を行う。毎回敵に<span class=\"param\">107.33%/123.43%/139.53%/155.63%/171.73%</span>の消滅ダメージを与える。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "Hecate": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、踊り続ける「冥月の侍女」を3名召喚する。「冥月の侍女」はブレードで敵に<span class=\"param\">25.33%/30.40%/35.46%/40.53%/45.59%</span>の消滅ダメージを与える。ブレードでパリィに成功時、「冥月の侍女」の存在時間をリセット。\nメイン音骸スロットに装備時、自身の協同攻撃によるダメージが<span class=\"param\">40.00%</span>アップ。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "Hoartoise": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、寒霜亀に変身し、HPを徐々に回復。変身中に再度音骸スキルを発動すると変身を終了。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "Hoochief": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、いたずら猿に変身し前に向かって叩き、<span class=\"param\">149%/178.80%/208.60%/238.40%/268.20%</span>の気動ダメージを与える。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "Hurriclaw": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ハリケーン熊に変身して突進する。命中すると<span class=\"param\">87.00%/104.40%/121.80%/139.20%/156.60%</span>の気動ダメージを与え、終了時に振り下ろし攻撃を発動し、<span class=\"param\">87.00%/104.40%/121.80%/139.20%/156.60%</span>の気動ダメージを与える。\n音骸スキルを長押しで突進状態を持続させ、突進中に再度音骸スキルを発動すると、振り下ろし攻撃を発動できる。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "IceglintDancer": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、アイスグリントダンサーに変身し、敵に<span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span>の凝縮ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "ImpermanenceHeron": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、無情のサギに変身して下に突進し、<span class=\"param\">194.10%/223.22%/252.33%/281.45%/310.56%</span>の消滅ダメージを与える；\n音骸スキルを長押しすると、変身続け、飛翔後に下に消滅の炎を降り注ぎ、各段の攻撃が<span class=\"param\">34.83%/40.05%/45.28%/50.50%/55.73%</span>の消滅ダメージを与える。\n変身後、初めて敵に命中すると、自身が共鳴エネルギーを10Pt獲得。その後15秒間、自身が終奏スキルを発動すると、次に登場するキャラのダメージが12%アップ、15秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "JadeNetherSerpent": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、機玉の冥蛇を召喚する。火球を連続で放ち、5段にわたって敵にそれぞれ<span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span>の焦熱ダメージを与えた後、さらに<span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span>の焦熱ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "LampylumenMyriad": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、輝き蛍の軍勢に変身し、最大3回までの攻撃を行う。\n空中から前方に強く叩き込み、広範囲の衝撃を与える。前の2回はそれぞれ<span class=\"param\">125.10%/143.87%/162.63%/181.40%/200.16%</span>と<span class=\"param\">125.10%/143.87%/162.63%/181.40%/200.16%</span>の凝縮ダメージ、最後の1回は<span class=\"param\">166.80%/191.82%/216.84%/241.86%/266.88%</span>の凝縮ダメージを与える。衝撃に波及された敵は凍結される。\n毎回衝撃が命中した後、自身の凝縮ダメージが<span class=\"param\">4.00%</span>、共鳴スキルダメージが<span class=\"param\">4.00%</span>アップ、<span class=\"param\">15</span>秒間持続。最大3スタック。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "LavaLarva": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、溶岩虫を召喚し、持続攻撃を行う。攻撃は毎回<span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span>の焦熱ダメージを与える。召喚したキャラが退場・または溶岩虫から一定の距離を離れると溶岩虫が消える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "Lightcrusher": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、光踏獣に変身して前に飛びかかって攻撃し、<span class=\"param\">84.60%/97.29%/109.98%/122.67%/135.36%</span>の回折ダメージを1回与える。敵に命中する時、「残光」を<span class=\"param\">6</span>つ生成する。「残光」は爆発して<span class=\"param\">9.40%/10.81%/12.22%/13.63%/15.04%</span>の回折ダメージを与える。\n音骸スキルを長押しで使うと、変身を維持し、飛びかかり攻撃後、しばらく空中を駆けていく。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "Lorelei": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ローレライに変身し、周囲の敵に<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>の消滅ダメージを与える。\nメイン音骸スロットに装備時、自身の消滅ダメージが<span class=\"param\">12.00%</span>アップ、通常攻撃ダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">25</span>秒</span>"
+  },
+  "MechAbomination": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、周りの敵に<span class=\"param\">30.40%/34.96%/39.52%/44.08%/48.64%</span>の電導ダメージを与え、ジャンクを召喚して敵に攻撃する。ジャンクが命中した敵に<span class=\"param\">200.00%/230.00%/260.00%/290.00%/320.00%</span>の電導ダメージを与え、しばらくして爆発し、<span class=\"param\">100.00%/115.00%/130.00%/145.00%/160.00%</span>の電導ダメージを与える。\n音骸スキル発動後、自身の攻撃力が<span class=\"param\">12.00%</span>アップ、<span class=\"param\">15</span>秒間持続。ジャンクによるダメージは終奏スキルのダメージと見なされる。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "MourningAix": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、哀切の凶鳥に変身し2回連続掻き攻撃を行い、それぞれ<span class=\"param\">98.40%/113.16%/127.92%/142.68%/157.44%</span>と<span class=\"param\">147.60%/169.74%/191.88%/214.02%/236.16%</span>の回折ダメージを与える。\n変身後、自身の回折ダメージが<span class=\"param\">12.00%</span>、共鳴解放ダメージが<span class=\"param\">12.00%</span>アップ、<span class=\"param\">15</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "NightmareAeroPredator": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、徘徊の狩人を召喚。徘徊の狩人は敵に武器を投げ、命中するとバウンスする。最大3回までバウンス可能。毎回<span class=\"param\">18.00%/20.70%/23.40%/26.10%/28.80%</span>の気動ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "NightmareChirpuff": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ジュルッポを召喚し、前方に気流を<span class=\"param\">3</span>回吹き出し、毎回<span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span>の気動ダメージを与え、敵を撃退する。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "NightmareCrownless": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ナイトメア・無冠者に変身し、前方の敵に<span class=\"param\">147.00%/176.40%/205.80%/235.20%/264.60%</span>の消滅ダメージを与える。\nメイン音骸スロットに装備時、自身の消滅ダメージが<span class=\"param\">12.00%</span>アップ、通常攻撃ダメージが<span class=\"param\">12.00%</span>アップ。\n初期使用回数は<span class=\"param\">3</span>回で、<span class=\"param\">12</span>秒ごとに使用回数が1回増加し、最大<span class=\"param\">3</span>回まで増加可能。ナイトメア・無冠者が敵に命中後、この音骸スキルによるダメージが<span class=\"param\">20.00%</span>アップ、<span class=\"param\">2</span>秒間持続、スタック不可。\nクールタイム：12秒</span>"
+  },
+  "NightmareCyanFeatheredHeron": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、青羽サギに変身し、旋風を起こして突進し、<span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span>の気動ダメージを与える、<color=Highlight>特殊技</color>を使おうとする敵に命中すると、相手の<color=Highlight>特殊技</color>を中断可能。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "NightmareElectroPredator": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、春雷の狩人を召喚。春雷の狩人は敵に5回射撃。前の4回は<span class=\"param\">10.80%/12.42%/14.04%/15.66%/17.28%</span>の電導ダメージ、最後の1回は<span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span>の電導ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "NightmareFeilianBeringal": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ナイトメア・飛廉の大猿を召喚して敵に<span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span>の気動ダメージを与える。その場に残る「風巻きのガジュマル」は、持続的に周囲の敵を攻撃して<span class=\"param\">12.16%/14.59%/17.02%/19.46%/21.89%</span>の気動ダメージを与える、最大5段。\nメイン音骸スロットに装備時、自身の気動ダメージが<span class=\"param\">12.00%</span>アップ、重撃ダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "NightmareGulpuff": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、グルッポを召喚。グルッポは前に泡を<span class=\"param\">5</span>回吹き出し、毎回<span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span>の凝縮ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "NightmareHavocWarrior": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、審判の戦士に変身し、最大3回の攻撃を行う。毎回敵に<span class=\"param\">107.33%/123.43%/139.53%/155.63%/171.73%</span>の消滅ダメージを与える。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "NightmareImpermanenceHeron": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ナイトメア・無情のサギに変身し、周囲の敵に<span class=\"param\">22.50%/27.00%/31.50%/36.00%/40.50%</span>の消滅ダメージを与える、最大10段。\nメイン音骸スロットに装備時、自身の消滅ダメージが<span class=\"param\">12.00%</span>アップ、重撃ダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">25</span>秒</span>"
+  },
+  "NightmareInfernoRider": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ナイトメア・燎原の炎騎に変身し、ジャンプして前方の敵に<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>の焦熱ダメージを与える。\nメイン音骸スロットに装備時、自身の焦熱ダメージが<span class=\"param\">12.00%</span>アップ、共鳴スキルダメージが<span class=\"param\">12.00%</span>アップ。\n音骸スキルを長押しすると、継続的に騎行する燎原の炎騎に変身。終了時、前方の敵に<span class=\"param\">157.50%/189.00%/220.50%/252.00%/283.50%</span>の焦熱ダメージを1回与える。\nクールタイム：<span class=\"param\">25</span>秒</span>"
+  },
+  "NightmareMourningAix": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ナイトメア・哀切の凶鳥を召喚して周囲の敵に<span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>の回折ダメージを与える。敵に「騒光効果」が付与されている場合、哀切の凶鳥の与ダメージが<span class=\"param\">100.00%</span>アップ。\nメイン音骸スロットに装備時、自身の回折ダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "NightmareTambourinist": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、金鈴の楽手を召喚。金鈴の楽手は一定の間隔で消滅のエコーを発生し、命中したチーム内キャラに「最大10回の攻撃に<span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span>の消滅ダメージが追加される」の効果を付与。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "NightmareTempestMephis": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ナイトメア・雷刹のウロコに変身し、周囲の敵に<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>の電導ダメージを与える。\nメイン音骸スロットに装備時、自身の電導ダメージが<span class=\"param\">12.00%</span>アップ、共鳴スキルダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">25</span>秒</span>"
+  },
+  "NightmareThunderingMephis": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ナイトメア・雲閃のウロコに変身し、前方の敵に<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>の電導ダメージを与える。\nメイン音骸スロットに装備時、自身の電導ダメージが<span class=\"param\">12.00%</span>アップ、共鳴解放ダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">25</span>秒</span>"
+  },
+  "NightmareVioletFeatheredHeron": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、紫羽サギに変身し攻撃をガード、一定時間後に反撃を行い、<span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span>の電導ダメージを与える。パリィ中に攻撃を受けると即時に反撃し、追加で<span class=\"param\">5</span>Ptの協奏エネルギーを獲得する。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "PhantomCrownless": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、無冠者に変身して最大4段の攻撃を行う。前の2段は毎段1ヒット<span class=\"param\">83.80%/96.37%/108.94%/121.51%/134.08%</span>、3段目は2ヒット<span class=\"param\">62.85%/72.28%/81.71%/91.13%/100.56%</span>、4段目は3ヒット<span class=\"param\">41.90%/48.19%/54.47%/60.76%/67.04%</span>の消滅ダメージを与える。\n変身後、自身の消滅ダメージが<span class=\"param\">12.00%</span>、共鳴スキルダメージが<span class=\"param\">12.00%</span>アップ、<span class=\"param\">15</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "PhantomDreamless": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、無妄者に変身し、前方の目標を6回連続攻撃する。前の<span class=\"param\">5</span>回はそれぞれ<span class=\"param\">33.80%/38.87%/43.94%/49.01%/54.08%</span>の消滅ダメージを与え、最後の1回は<span class=\"param\">169.00%/194.35%/219.70%/245.05%/270.40%</span>の消滅ダメージを与える。\n漂泊者・消滅が【共鳴解放・淵の静寂】を発動後5秒以内に、この音骸スキルで与えるダメージ<span class=\"param\">50.00%</span>アップ。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "PhantomFallacyOfNoReturn": {
+    "details": "<span class=\"description\">音骸スキルを発動し、フェイタルエラーの一部の権能を召喚して、周囲の敵に対して自身のHP上限の<span class=\"param\">9.91%/11.40%/12.88%/14.37%/15.86%</span>相当の回折ダメージを1回与える。自身の共鳴効率を10％アップ、チーム内全員の攻撃力を10％アップ、<span class=\"param\">20</span>秒間持続。\n音骸スキルを長押しすると、震撃終了後にスタミナを消費して持続的に攻撃を発動する。1回につき自身のHP上限の<span class=\"param\">0.99%/1.14%/1.29%/1.44%/1.58%</span>相当の回折ダメージを与える。長押しをやめると、最後の一撃が発動し、自身のHP上限の<span class=\"param\">12.39%/14.25%/16.11%/17.97%/19.82%</span>相当の回折ダメージを与える。\nクールタイム：20秒</span>"
+  },
+  "PhantomGulpuff": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、グルッポを召喚。グルッポは前に泡を<span class=\"param\">5</span>回吹き出し、毎回<span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span>の凝縮ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "PhantomIceglintDancer": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、アイスグリントダンサーに変身し、敵に<span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span>の凝縮ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "PhantomImpermanenceHeron": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、無情のサギに変身して下に突進し、<span class=\"param\">194.10%/223.22%/252.33%/281.45%/310.56%</span>の消滅ダメージを与える；\n音骸スキルを長押しすると、変身続け、飛翔後に下に消滅の炎を降り注ぎ、各段の攻撃が<span class=\"param\">34.83%/40.05%/45.28%/50.50%/55.73%</span>の消滅ダメージを与える。\n変身後、初めて敵に命中すると、自身が共鳴エネルギーを10Pt獲得。その後15秒間、自身が終奏スキルを発動すると、次に登場するキャラのダメージが12%アップ、15秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "PhantomLightcrusher": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、光踏獣に変身して前に飛びかかって攻撃し、<span class=\"param\">84.60%/97.29%/109.98%/122.67%/135.36%</span>の回折ダメージを1回与える。敵に命中する時、「残光」を<span class=\"param\">6</span>つ生成する。「残光」は爆発して<span class=\"param\">9.40%/10.81%/12.22%/13.63%/15.04%</span>の回折ダメージを与える。\n音骸スキルを長押しで使うと、変身を維持し、飛びかかり攻撃後、しばらく空中を駆けていく。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "PhantomLorelei": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ローレライに変身し、周囲の敵に<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>の消滅ダメージを与える。\nメイン音骸スロットに装備時、自身の消滅ダメージが<span class=\"param\">12.00%</span>アップ、通常攻撃ダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">25</span>秒</span>"
+  },
+  "PhantomMourningAix": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、哀切の凶鳥に変身し2回連続掻き攻撃を行い、それぞれ<span class=\"param\">98.40%/113.16%/127.92%/142.68%/157.44%</span>と<span class=\"param\">147.60%/169.74%/191.88%/214.02%/236.16%</span>の回折ダメージを与える。\n変身後、自身の回折ダメージが<span class=\"param\">12.00%</span>、共鳴解放ダメージが<span class=\"param\">12.00%</span>アップ、<span class=\"param\">15</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "PhantomNightmareCrownless": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ナイトメア・無冠者に変身し、前方の敵に<span class=\"param\">147.00%/176.40%/205.80%/235.20%/264.60%</span>の消滅ダメージを与える。\nメイン音骸スロットに装備時、自身の消滅ダメージが<span class=\"param\">12.00%</span>アップ、通常攻撃ダメージが<span class=\"param\">12.00%</span>アップ。\n初期使用回数は<span class=\"param\">3</span>回で、<span class=\"param\">12</span>秒ごとに使用回数が1回増加し、最大<span class=\"param\">3</span>回まで増加可能。ナイトメア・無冠者が敵に命中後、この音骸スキルによるダメージが<span class=\"param\">20.00%</span>アップ、<span class=\"param\">2</span>秒間持続、スタック不可。\nクールタイム：12秒</span>"
+  },
+  "PhantomNightmareInfernoRider": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ナイトメア・燎原の炎騎に変身し、ジャンプして前方の敵に<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>の焦熱ダメージを与える。\nメイン音骸スロットに装備時、自身の焦熱ダメージが<span class=\"param\">12.00%</span>アップ、共鳴スキルダメージが<span class=\"param\">12.00%</span>アップ。\n音骸スキルを長押しすると、継続的に騎行する燎原の炎騎に変身。終了時、前方の敵に<span class=\"param\">157.50%/189.00%/220.50%/252.00%/283.50%</span>の焦熱ダメージを1回与える。\nクールタイム：<span class=\"param\">25</span>秒</span>"
+  },
+  "PhantomSentryConstruct": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ゼノコロッサスに変身し、前方の敵を攻撃して<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>の凝縮ダメージを与える。装備キャラが共鳴解放発動時、「強襲エネルギー」を持続的に獲得できる。\n「強襲エネルギー」満タン時、音骸スキルのクールタイムはリセットされる。発動するとゼノコロッサスに変身し、昇空後に敵の位置にダイブして<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>の凝縮ダメージを与え、さらに敵を凍結する。\nメイン音骸スロットに装備時、自身の凝縮ダメージが<span class=\"param\">12.00%</span>アップ、共鳴スキルダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">25</span>秒</span>"
+  },
+  "PhantomSkywatchLancer": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、霄巡りの槍衛を召喚し、6段にわたって敵にそれぞれ<span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span>の気動ダメージを与える。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "PhantomThunderingMephis": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、雲閃のウロコに変身し、最大6回まで飛び攻撃を行う。前の5回は毎回<span class=\"param\">82.88%/95.31%/107.74%/120.18%/132.61%</span>の電導ダメージ、最後の1回は<span class=\"param\">118.40%/136.16%/153.92%/171.68%/189.44%</span>の電導ダメージ、落雷は<span class=\"param\">19.73%/22.69%/25.65%/28.61%/31.57%</span>の電導ダメージを与える。\n最後の一撃命中後、自身の電導ダメージが<span class=\"param\">12.00%</span>アップ、共鳴解放ダメージが<span class=\"param\">12.00%</span>アップ、<span class=\"param\">15</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "PhantomVitreumDancer": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ヴィトルムダンサーに変身し、周囲の敵を攻撃して<span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span>の電導ダメージを与える。\nメイン音骸スロットに装備時、自身の電導ダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "RageAgainsttheStatue": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、彫像を再構築する岩拳に変身し、<span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span>の回折ダメージを与える。\n音骸スキルを長押しで変身状態を持続させ、前に突進して目標に<span class=\"param\">261.00%/313.20%/365.40%/417.60%/469.80%</span>の回折ダメージを与える。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "ReminiscenceSuhsintheInevitable": {
+    "buffs": {
+      "ReminiscenceSuhsintheInevitableElectro2": "自身が目標に【電磁効果】を付与した時、または自身が同奏を獲得した時や、同奏にレスポンスした時、自身の電導ダメージが追加で<span class=\"param\">10.00%</span>アップし、<span class=\"param\">30</span>秒間持続。"
+    }
+  },
+  "Roseshroom": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、トゲバラタケを召喚。トゲバラタケはビームを射出し、命中した敵に<span class=\"param\">35.67%/41.02%/46.37%/51.72%/57.07%</span>の消滅ダメージを最大<span class=\"param\">3</span>回与える。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "SentryConstruct": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ゼノコロッサスに変身し、前方の敵を攻撃して<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>の凝縮ダメージを与える。装備キャラが共鳴解放発動時、「強襲エネルギー」を持続的に獲得できる。\n「強襲エネルギー」満タン時、音骸スキルのクールタイムはリセットされる。発動するとゼノコロッサスに変身し、昇空後に敵の位置にダイブして<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>の凝縮ダメージを与え、さらに敵を凍結する。\nメイン音骸スロットに装備時、自身の凝縮ダメージが<span class=\"param\">12.00%</span>アップ、共鳴スキルダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">25</span>秒</span>"
+  },
+  "ShadowStepper": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、シャドウステッパーを召喚し、敵に<span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>の消滅ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "SkywatchLancer": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、霄巡りの槍衛を召喚し、6段にわたって敵にそれぞれ<span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span>の気動ダメージを与える。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "Soulfrayer": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、息絶えの亡霊を召喚し、敵に3段の<span class=\"param\">50.66%/60.79%/70.92%/81.05%/91.18%</span>の電導ダメージを与える。\nその後<span class=\"param\">15</span>秒以内に自身が終奏スキルを発動すると、次に変奏スキルで登場するキャラの電導ダメージが<span class=\"param\">12.00%</span>アップし、<span class=\"param\">15</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "SpacetrekExplorer": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、トレックシーカーを召喚し、チーム内の登場キャラは召喚者HP上限の<span class=\"param\">10%</span>のシールドを獲得し、<span class=\"param\">4</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "Spearback": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、黒棘熊を召喚。黒棘熊は敵に掻き攻撃を5回行う。前の4回は<span class=\"param\">18.73%/21.53%/24.34%/27.15%/29.96%</span>の物理ダメージ、最後の1回は<span class=\"param\">32.10%/36.92%/41.73%/46.55%/51.36%</span>の物理ダメージを与える。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "SpectroDrake": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ドレイクの幼体・回折を召喚して<span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span>の回折ダメージを3回与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "SpectroPrism": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、回折のプリズムを召喚。回折稜鏡は前にビームを射出。ビームが命中した敵に最大<span class=\"param\">8</span>回、毎回<span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span>の回折ダメージを与える。\nクールタイム：<span class=\"param\">8</span>秒</span>"
+  },
+  "StonewallBracer": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、巨岩の闘士に変身して突進する。命中すると<span class=\"param\">70.40%/80.96%/91.52%/102.08%/112.64%</span>の物理ダメージを与え、叩きつけで<span class=\"param\">105.60%/121.44%/137.28%/153.12%/168.96%</span>の物理ダメージを与える同時にHP上限<span class=\"param\">10.00%</span>のシールドを獲得、持続時間<span class=\"param\">7</span>秒。変身期間内再度音骸スキルを発動すると変身状態を解除。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "TempestMephis": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、雷刹のウロコに変身し、最大2回まで攻撃を行う。尻尾による攻撃は毎回<span class=\"param\">64.05%/73.66%/83.27%/92.87%/102.48%</span>の電導ダメージ、爪による攻撃は<span class=\"param\">109.80%/126.27%/142.74%/159.21%/175.68%</span>の電導ダメージを与える。\n爪による攻撃が命中した後、自身の電導ダメージが<span class=\"param\">12.00%</span>、重撃ダメージが<span class=\"param\">12.00%</span>アップ、<span class=\"param\">15</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "ThunderingMephis": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、雲閃のウロコに変身し、最大6回まで飛び攻撃を行う。前の5回は毎回<span class=\"param\">82.88%/95.31%/107.74%/120.18%/132.61%</span>の電導ダメージ、最後の1回は<span class=\"param\">118.40%/136.16%/153.92%/171.68%/189.44%</span>の電導ダメージ、落雷は<span class=\"param\">19.73%/22.69%/25.65%/28.61%/31.57%</span>の電導ダメージを与える。\n最後の一撃命中後、自身の電導ダメージが<span class=\"param\">12.00%</span>アップ、共鳴解放ダメージが<span class=\"param\">12.00%</span>アップ、<span class=\"param\">15</span>秒間持続。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  },
+  "TrafficIlluminator": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、信号機モドキを召喚する。信号機モドキは敵を最大<span class=\"param\">1</span>秒間行動不能状態にする。攻撃されると、行動不能状態は解除される。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "VioletFeatheredHeron": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、紫羽サギに変身し攻撃をガード、一定時間後に反撃を行い、<span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span>の電導ダメージを与える。パリィ中に攻撃を受けると即時に反撃し、追加で<span class=\"param\">5</span>Ptの協奏エネルギーを獲得する。\nクールタイム：<span class=\"param\">15</span>秒</span>"
+  },
+  "VitreumDancer": {
+    "details": "<span class=\"description\">音骸スキルを発動すると、ヴィトルムダンサーに変身し、周囲の敵を攻撃して<span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span>の電導ダメージを与える。\nメイン音骸スロットに装備時、自身の電導ダメージが<span class=\"param\">12.00%</span>アップ。\nクールタイム：<span class=\"param\">20</span>秒</span>"
+  }
+}

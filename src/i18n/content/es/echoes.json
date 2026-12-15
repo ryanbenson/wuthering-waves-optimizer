@@ -1,0 +1,277 @@
+{
+  "AbyssalPatricius": {
+    "details": "<span class=\"description\">Transfórmate en Patricius Abisal y avanza para atacar a los enemigos, infligiendo un <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Daño Gelio.\nEl personaje con este Eco equipado en la ranura principal aumenta la Bonif. de Daño Gelio en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "AeroPredator": {
+    "details": "<span class=\"description\">Invoca un Depredador Eólico que lanza un dardo hacia adelante. El dardo rebotará entre los enemigos hasta 3 veces, causando <span class=\"param\">18.00%/20.70%/23.40%/26.10%/28.80%</span> de Daño Aero cada vez que golpea.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "AeroPrism": {
+    "details": "<span class=\"description\">Invoca a Prisma Eólico para atacar a los enemigos, infligiendo un <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span> de Daño Aero.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "AutopuppetScout": {
+    "details": "<span class=\"description\">Transfórmate en Explorador Autómata, infligiendo un <span class=\"param\">170.00%/195.50%/221.00%/246.50%/272.00%</span> de Daño Gelio al entorno, y generando hasta 3 Muros de Hielo para bloquear a los enemigos.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "BellBorneGeochelone": {
+    "details": "<span class=\"description\">Activa la protección de la Geochelone Portacampana, infligiendo Daño Gelio equivalente al <span class=\"param\">91.20%/104.88%/118.56%/132.24%/145.92%</span> de la DEF del personaje a los enemigos cercanos y obteniendo un Escudo de Campana durante <span class=\"param\">15</span> s.\nEl Escudo de Campana reduce el daño recibido en un <span class=\"param\">50.00%</span> y aumenta el daño infligido por el personaje activo en un <span class=\"param\">10.00%</span>. Desaparece tras recibir <span class=\"param\">3</span> golpes.\nREU: <span class=\"param\">20</span> s.</span>"
+  },
+  "BloomburstPuppet": {
+    "details": "<span class=\"description\">Invoca a Títere Floral para asustar a los enemigos e infligir Daño Gelio, un <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> una vez, un <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span> dos veces y un <span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span> una vez.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "CalcifiedJunrock": {
+    "details": "<span class=\"description\">Invoca a Junroca Calcificada que restaura un <span class=\"param\">1.40%/1.68%/1.96%/2.24%/2.52%</span> de los PS máximos de todos los aliados cercanos, hasta 5 veces.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "ChasmGuardian": {
+    "details": "<span class=\"description\">Transfórmate en Guardián del Abismo y realiza un ataque de salto que inflige un <span class=\"param\">171.00%/196.65%/222.30%/247.95%/273.60%</span> de Daño Destrucción al acertar. El personaje actual pierde un <span class=\"param\">10.00%</span> PS después de que el golpe aterriza. Restaura periódicamente los PS del personaje actual después de <span class=\"param\">5</span> s hasta un <span class=\"param\">10.00%</span> de sus PS máximos.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "Chirpuff": {
+    "details": "<span class=\"description\">Invoca a un Chirriajín que se infla a sí mismo y lanza una potente ráfaga de viento hacia adelante <span class=\"param\">3</span> veces. Cada ráfaga inflige <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> de Daño Aero y empuja a los enemigos hacia atrás.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "Corrosaurus": {
+    "details": "<span class=\"description\">Invoca a Corrosaurio, infligiendo un <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Daño Fusión a los enemigos.\nCuando está equipado en la primera ranura, la Bonif. de Daño Fusión del portador aumenta un <span class=\"param\">12.00%</span> y la Bonif. de daño de Habilidad de Eco, un <span class=\"param\">20.00%</span>.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "Crownless": {
+    "details": "<span class=\"description\">Transfórmate en Destronado y realiza hasta 4 ataques consecutivos. Los primeros 2 ataques infligen un <span class=\"param\">83.80%/96.37%/108.94%/121.51%/134.08%</span> de Daño Destrucción cada uno, el 3.º ataque inflige un <span class=\"param\">62.85%/72.28%/81.71%/91.13%/100.56%</span> de Daño Destrucción 2 veces, y el 4.º ataque inflige un <span class=\"param\">41.90%/48.19%/54.47%/60.76%/67.04%</span> de Daño Destrucción 3 veces.\nDespués de la transformación, aumenta el Daño Destrucción del personaje actual en un <span class=\"param\">12.00%</span> y el Daño de la Habilidad de resonancia en un <span class=\"param\">12.00%</span> durante <span class=\"param\">15</span> s.\nREU: <span class=\"param\">20</span> s.</span>"
+  },
+  "Cruisewing": {
+    "details": "<span class=\"description\">Invoca una Alitaveloz que restaura los PS de todos los personajes del equipo actual en un <span class=\"param\">1%/1.20%/1.40%/1.60%/1.80%</span> de sus PS máx. más un adicional de <span class=\"param\">80</span> puntos de PS, hasta 4 veces.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "CyanFeatheredHeron": {
+    "details": "<span class=\"description\">Transfórmate en Garza Plumacian y carga contra los enemigos, infligiendo un <span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span> de Daño Aero; Esta Habilidad de Eco interrumpe las <color=Highlight>Habilidades Especiales</color> del enemigo al infligir daño.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "DevoteesFlesh": {
+    "details": "<span class=\"description\">Invoca a un Devoto Corrupto que inflige tres golpes de <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span> de Daño Aero cada uno.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "DragonofDirge": {
+    "details": "<span class=\"description\">Transfórmate en el Dragón de Elegía e invoca la Grieta de Pena durante 5 s, que inflige un <span class=\"param\">20.45%/24.54%/28.63%/32.72%/36.81%</span> de Daño Fusión periódico a los enemigos dentro de su área.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Fusión en un <span class=\"param\">12.00%</span> y la Bonif. de Ataque básico en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">25</span> s</span>"
+  },
+  "Dreamless": {
+    "details": "<span class=\"description\">Transfórmate en Insomne y realiza 6 ataques consecutivos. Los primeros <span class=\"param\">5</span> ataques infligen un <span class=\"param\">33.80%/38.87%/43.94%/49.01%/54.08%</span> de Daño Destrucción cada uno, y el último ataque inflige un <span class=\"param\">169.00%/194.35%/219.70%/245.05%/270.40%</span> de Daño Destrucción.\nEl Daño de esta Habilidad de Eco se incrementa en un <span class=\"param\">50.00%</span> durante los primeros 5 s después de que «Errante: Destrucción» lanza Liberación de resonancia.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "DwarfCassowary": {
+    "details": "<span class=\"description\">Invoca un Casuario Enano que rastrea y ataca al enemigo, infligiendo un <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> de Daño Físico <span class=\"param\">3</span> veces.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "ElectroPredator": {
+    "details": "<span class=\"description\">Invoca a un Depredador Eléctrico para disparar al enemigo 5 veces. Los primeros 4 disparos infligen <span class=\"param\">10.80%/12.42%/14.04%/15.66%/17.28%</span> de Daño Electro, y el último inflige <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span> de Daño Electro.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "Excarat": {
+    "details": "<span class=\"description\">Transfórmate en Excarrata y excava bajo tierra para avanzar. En este estado, puede cambiar de dirección y es inmune al daño.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "FallacyOfNoReturn": {
+    "details": "<span class=\"description\">Activa la habilidad de Eco para invocar una fracción del poder de la Falacia sin Regresión, infligiendo Daño Espectro a los enemigos cercanos equivalente al <span class=\"param\">9.91%/11.40%/12.88%/14.37%/15.86%</span> de los PS máximos. Luego, el personaje gana un 10% de Regen. de energía adicional y todos los personajes del equipo reciben un 10% de ATQ extra durante <span class=\"param\">20</span> s.\nMantén pulsada la habilidad de Eco para desatar una serie de asaltos rápidos a costa de resistencia, cada uno infligiendo Daño Espectro equivalente al <span class=\"param\">0.99%/1.14%/1.29%/1.44%/1.58%</span> de los PS máximos; suelta para terminar el asalto con un golpe poderoso, infligiendo Daño Espectro equivalente al <span class=\"param\">12.39%/14.25%/16.11%/17.97%/19.82%</span> de los PS máximos.\nREU: 20 s</span>"
+  },
+  "FeilianBeringal": {
+    "details": "<span class=\"description\">Transfórmate en Beringal del Bosque para realizar una patada poderosa. Si la patada impacta en un enemigo, realizar inmediatamente un golpe de seguimiento. La patada inflige un <span class=\"param\">144.90%/166.64%/188.37%/210.11%/231.84%</span> de Daño Aero, y el golpe de seguimiento inflige un <span class=\"param\">177.10%/203.67%/230.23%/256.80%/283.36%</span> de Daño Aero.\nDespués de que el golpe de seguimiento impacta, el Daño Aero del personaje actual aumenta en un <span class=\"param\">12.00%</span>, y el daño del ataque cargado aumenta en un <span class=\"param\">12.00%</span> durante <span class=\"param\">15</span> s\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "FissionJunrock": {
+    "details": "<span class=\"description\">Invoca a Junroca Fisión. Genera un efecto de resonancia que restaura <span class=\"param\">2%</span> PS a las unidades amigas cada vez. Si no estás en combate, puedes recoger minerales o plantas cercanas.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "FusionDrake": {
+    "details": "<span class=\"description\">Invoca a Draco Fusión para atacar a los objetivos e infligir un <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> de Daño Fusión 5 veces.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "FusionWarrior": {
+    "details": "<span class=\"description\">Transfórmate en Guerrero de Fusión para realizar un Contraataque. Si el Contraataque es exitoso, la REU de esta habilidad se reducirá en un <span class=\"param\">70.00%</span>, y se infligirá un <span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span> de Daño Fusión.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "GlacioDreadmane": {
+    "details": "<span class=\"description\">Transfórmate en un Lobo Gélido hasta 2 veces consecutivas, infligiendo <span class=\"param\">134.00%/154.10%/174.20%/194.30%/214.40%</span> de Daño Gelio cada vez. Usar esta habilidad de Eco en el aire aumenta el daño en un <span class=\"param\">20.00%</span>. Al aterrizar, genera 6 Carámbanos, cada uno infligiendo <span class=\"param\">20.00%/23.00%/26.00%/29.00%/32.00%</span> de Daño Gelio.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "GoldenJunrock": {
+    "details": "<span class=\"description\">Invoca a Junroca Dorada que avanza a la carga, infligiendo <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Daño Espectro a los enemigos en su camino.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "HavocDrake": {
+    "details": "<span class=\"description\">Invoca a Draco Destrucción para atacar a los objetivos e infligir un <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Daño Destrucción.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "HavocDreadmane": {
+    "details": "<span class=\"description\">Transfórmate en Lobo de Destrucción y realiza golpes de cola hasta 2 veces. Cada golpe inflige <span class=\"param\">72.90%/83.84%/94.77%/105.71%/116.64%</span> de Daño Destrucción. Se realizará un golpe adicional al acertar, infligiendo un <span class=\"param\">48.60%/55.89%/63.18%/70.47%/77.76%</span> de Daño Destrucción.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "HavocPrism": {
+    "details": "<span class=\"description\">Invoca un Prisma de Destrucción para disparar cinco fragmentos de cristal, cada uno inflige <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> de Daño Destrucción.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "HavocWarrior": {
+    "details": "<span class=\"description\">Transfórmate en Guerrero de Destrucción para atacar hasta 3 veces, infligiendo un <span class=\"param\">107.33%/123.43%/139.53%/155.63%/171.73%</span> de Daño Destrucción cada vez.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "Hecate": {
+    "details": "<span class=\"description\">Invoca 3 Sirvientas de Medialuna giratorias a tu alrededor. Estas atacan a los enemigos con sus filos, infligiendo un <span class=\"param\">25.33%/30.40%/35.46%/40.53%/45.59%</span> de Daño Destrucción. Si los filos activan un Contraataque, se reinicia la duración de la invocación.\nEl personaje con este Eco equipado en su ranura principal aumenta su daño de Ataque coordinado en un <span class=\"param\">40.00%</span>.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "Hoartoise": {
+    "details": "<span class=\"description\">Transfórmate en Escartuga y restaura lentamente los PS. Usa la Habilidad de Eco nuevamente para salir del estado de transformación.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "Hoochief": {
+    "details": "<span class=\"description\">Transfórmate en Jefemico Ciclón y golpea a los enemigos, infligiendo un <span class=\"param\">149%/178.80%/208.60%/238.40%/268.20%</span> de Daño Aero.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "Hurriclaw": {
+    "details": "<span class=\"description\">Se transforma en Ciclógarra y lanza un ataque hacia adelante, infligiendo <span class=\"param\">87.00%/104.40%/121.80%/139.20%/156.60%</span> de Daño Aero al golpear, además de un ataque barrido de <span class=\"param\">87.00%/104.40%/121.80%/139.20%/156.60%</span> de Daño Aero. Mantén presionada la habilidad de Eco para seguir cargando hacia adelante. Durante la carga vuelve a usar la habilidad de Eco para realizar un ataque barrido.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "IceglintDancer": {
+    "details": "<span class=\"description\">Transfórmate en Bailarina Geliófila para infligir un <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> de Daño Gelio.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "ImpermanenceHeron": {
+    "details": "<span class=\"description\">Transfórmate en Garza Impermanencia para volar y golpear hacia abajo, causando un <span class=\"param\">194.10%/223.22%/252.33%/281.45%/310.56%</span> de Daño Destrucción.\nMantén pulsado para permanecer como Garza Impermanencia y escupir llamas continuamente, cada ATQ causa un <span class=\"param\">34.83%/40.05%/45.28%/50.50%/55.73%</span> de Daño Destrucción.\nUna vez que el ATQ inicial impacta en cualquier enemigo, el personaje actual recupera 10 de de Energía de resonancia. Si el personaje actual usa su Habilidad Outro en los próximos 15 s, el daño causado por el siguiente personaje se incrementará en un 12% durante 15 s.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "JadeNetherSerpent": {
+    "details": "<span class=\"description\">Invoca a Serpiente de Jade para lanzar bolas de fuego continuamente, infligiendo un <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span> de Daño Fusión 5 veces. Después, inflige un <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span> de Daño Fusión.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "LampylumenMyriad": {
+    "details": "<span class=\"description\">Transfórmate en Engendro de Lampilumen. Realizar hasta 3 ataques consecutivos.\nSoltar un choque congelante realizando golpes consecutivos hacia adelante, con los dos primeros golpes infligiendo un <span class=\"param\">125.10%/143.87%/162.63%/181.40%/200.16%</span> y <span class=\"param\">125.10%/143.87%/162.63%/181.40%/200.16%</span> de Daño Gelio respectivamente, y el golpe final infligiendo un <span class=\"param\">166.80%/191.82%/216.84%/241.86%/266.88%</span> de Daño Gelio. Los enemigos serán congelados al ser golpeados.\nCada choque aumenta el Daño Gelio del personaje actual en un <span class=\"param\">4.00%</span> y el Daño de la Habilidad de resonancia infligido en un <span class=\"param\">4.00%</span> durante <span class=\"param\">15</span> s, acumulándose hasta 3 veces.\nREU: <span class=\"param\">20</span> s.</span>"
+  },
+  "LavaLarva": {
+    "details": "<span class=\"description\">Invoca un Bichofuego para atacar a los enemigos continuamente, cada ataque inflige <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> de daño Fusión. El Bichofuego desaparece cuando el invocador es cambiado o se aleja demasiado.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "Lightcrusher": {
+    "details": "<span class=\"description\">Transfórmate en Correluces que se lanza hacia adelante, infligiendo un <span class=\"param\">84.60%/97.29%/109.98%/122.67%/135.36%</span> de Daño Espectro. Genera <span class=\"param\">6</span> de Ablucencia al golpear. Cada explosión de Ablucencia inflige un <span class=\"param\">9.40%/10.81%/12.22%/13.63%/15.04%</span> de Daño Espectro.\nMantén pulsada la habilidad de Eco para permanecer en la forma de Correluces, permitiéndote lanzarte hacia adelante y caminar en el aire por una corta distancia.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "Lorelei": {
+    "details": "<span class=\"description\">Transfórmate en Lorelei y ataca a los enemigos cercanos, infligiendo un <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Daño Destrucción.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Destrucción en un <span class=\"param\">12.00%</span> y la Bonif. de Ataque básico en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">25</span> s</span>"
+  },
+  "MechAbomination": {
+    "details": "<span class=\"description\">Ataca a los enemigos en frente, infligiendo <span class=\"param\">30.40%/34.96%/39.52%/44.08%/48.64%</span> de Daño Electro. Invoca a Residuos de Abominación Mecánica para atacar a los enemigos. Residuos de Abominación Mecánica infligen <span class=\"param\">200.00%/230.00%/260.00%/290.00%/320.00%</span> de Daño Electro al acertar y explota después de un tiempo para infligir <span class=\"param\">100.00%/115.00%/130.00%/145.00%/160.00%</span> de Daño Electro.\nDespués de lanzar esta Habilidad de Eco, aumenta el ATQ del personaje actual en <span class=\"param\">12.00%</span> durante <span class=\"param\">15</span> s.\nEl daño infligido por Residuos de Abominación Mecánica se considera daño de Habilidad Outro del personaje.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "MourningAix": {
+    "details": "<span class=\"description\">Transfórmate en Aix del Lamento y realizar 2 ataques de garra consecutivos, cada ATQ inflige un <span class=\"param\">98.40%/113.16%/127.92%/142.68%/157.44%</span> y <span class=\"param\">147.60%/169.74%/191.88%/214.02%/236.16%</span> de Daño Espectro respectivamente.\nDespués de la transformación, aumenta el Daño Espectro del personaje actual en un <span class=\"param\">12.00%</span> y el daño de Liberación de resonancia en un <span class=\"param\">12.00%</span> durante <span class=\"param\">15</span> s.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "NightmareAeroPredator": {
+    "details": "<span class=\"description\">Invoca un Depredador Eólico que lanza un dardo hacia adelante. El dardo rebotará entre los enemigos hasta 3 veces, causando <span class=\"param\">18.00%/20.70%/23.40%/26.10%/28.80%</span> de Daño Aero cada vez que golpea.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "NightmareChirpuff": {
+    "details": "<span class=\"description\">Invoca a un Chirriajín que se infla a sí mismo y lanza una potente ráfaga de viento hacia adelante <span class=\"param\">3</span> veces. Cada ráfaga inflige <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> de Daño Aero y empuja a los enemigos hacia atrás.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "NightmareCrownless": {
+    "details": "<span class=\"description\">Transfórmate en Pesadilla: Destronado y ataca a los enemigos al frente, infligiendo un <span class=\"param\">147.00%/176.40%/205.80%/235.20%/264.60%</span> de Daño Destrucción.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Destrucción en un <span class=\"param\">12.00%</span> y la Bonif. de Ataque básico en un <span class=\"param\">12.00%</span>.\nComienzas con <span class=\"param\">3</span> usos, que aumentan en 1 cada <span class=\"param\">12</span> s hasta un máximo de <span class=\"param\">3</span>. Cuando Pesadilla: Destronado golpea a un objetivo, su daño aumenta un <span class=\"param\">20.00%</span> durante <span class=\"param\">2</span> s, sin posibilidad de acumulación.\nREU: 12 s</span>"
+  },
+  "NightmareCyanFeatheredHeron": {
+    "details": "<span class=\"description\">Transfórmate en Garza Plumacian y carga contra los enemigos, infligiendo un <span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span> de Daño Aero; Esta Habilidad de Eco interrumpe las <color=Highlight>Habilidades Especiales</color> del enemigo al infligir daño.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "NightmareElectroPredator": {
+    "details": "<span class=\"description\">Invoca a un Depredador Eléctrico para disparar al enemigo 5 veces. Los primeros 4 disparos infligen <span class=\"param\">10.80%/12.42%/14.04%/15.66%/17.28%</span> de Daño Electro, y el último inflige <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span> de Daño Electro.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "NightmareFeilianBeringal": {
+    "details": "<span class=\"description\">Invoca una Pesadilla: Beringal del Bosque para atacar a los enemigos, infligiendo un <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span> de Daño Aero. El Rayo torbellino restante atacará hasta 5 veces a los enemigos cercanos, infligiendo un <span class=\"param\">12.16%/14.59%/17.02%/19.46%/21.89%</span> de Daño Aero por golpe.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Aero en un <span class=\"param\">12.00%</span> y la Bonif. de Ataque cargado en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "NightmareGulpuff": {
+    "details": "<span class=\"description\">Invoca a un Burbujín que lanza burbujas <span class=\"param\">5</span> veces, cada vez infligiendo <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> de Daño Gelio.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "NightmareHavocWarrior": {
+    "details": "<span class=\"description\">Transfórmate en Guerrero de Destrucción para atacar hasta 3 veces, infligiendo un <span class=\"param\">107.33%/123.43%/139.53%/155.63%/171.73%</span> de Daño Destrucción cada vez.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "NightmareImpermanenceHeron": {
+    "details": "<span class=\"description\">Transfórmate en Pesadilla: Garza Impermanencia y ataca hasta 10 veces a los enemigos cercanos, infligiendo un <span class=\"param\">22.50%/27.00%/31.50%/36.00%/40.50%</span> de Daño Destrucción por golpe.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Destrucción en un <span class=\"param\">12.00%</span> y la Bonif. de Ataque cargado en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">25</span> s</span>"
+  },
+  "NightmareInfernoRider": {
+    "details": "<span class=\"description\">Transfórmate en Pesadilla: Jinete Infernal y salta para atacar a los enemigos al frente, infligiendo un <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Daño Fusión.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Fusión en un <span class=\"param\">12.00%</span> y la Bonif. de Habilidad de resonancia en un <span class=\"param\">12.00%</span>.\nMantén pulsada la Habilidad de Eco para transformarte en Pesadilla: Jinete Infernal y activar el modo de montar. Al salir de este modo, infliges un <span class=\"param\">157.50%/189.00%/220.50%/252.00%/283.50%</span> de Daño Fusión a los enemigos al frente.\nREU: <span class=\"param\">25</span> s</span>"
+  },
+  "NightmareLampylumenMyriad": {
+    "details": "<span class=\"description\">Invoca a Pesadilla: Engendro de Lampilumen y ataca a los enemigos cercanos, infligiendo un <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Daño Gelio.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Gelio en un <span class=\"param\">12.00%</span> y el daño de Ataque coordinado en un <span class=\"param\">30.00%</span>.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "NightmareMourningAix": {
+    "details": "<span class=\"description\">Se transforma en Pesadilla: Aix del Lamento y ataca a los enemigos cercanos, infligiendo un <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Daño Espectro. Aumenta un <span class=\"param\">100.00%</span> el daño infligido a enemigos bajo el efecto de Espectro estridente.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Espectro en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "NightmareTambourinist": {
+    "details": "<span class=\"description\">Invoca a un Panderista. Cuando los personajes del equipo recojan Melodías de destrucción, recibirán un efecto mejorado que durará 10 s: cuando el ataque golpea al objetivo, Panderista infligirá un <span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span> de Daño Destrucción, hasta 10 veces.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "NightmareTempestMephis": {
+    "details": "<span class=\"description\">Transfórmate en Pesadilla: Mephis Tempestad y ataca a los enemigos cercanos, infligiendo un <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Daño Electro.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Electro en un <span class=\"param\">12.00%</span> y la Bonif. de Habilidad de resonancia en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">25</span> s</span>"
+  },
+  "NightmareThunderingMephis": {
+    "details": "<span class=\"description\">Transfórmate en Pesadilla: Mephis Trueno y ataca a los enemigos al frente, infligiendo un <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Daño Electro.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Electro en un <span class=\"param\">12.00%</span> y la Bonif. de Liberación de resonancia en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">25</span> s</span>"
+  },
+  "NightmareVioletFeatheredHeron": {
+    "details": "<span class=\"description\">Transfórmate en Garza Plumavioleta y entra en una postura de desvío. Contraataca cuando la postura de desvío termine, infligiendo un <span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span> de Daño Electro. Si se ataca durante la postura de desvío, puedes contraatacar de antemano y adicionalmente recuperar <span class=\"param\">5</span> de Energía de Concierto.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "PhantomCrownless": {
+    "details": "<span class=\"description\">Transfórmate en Destronado y realiza hasta 4 ataques consecutivos. Los primeros 2 ataques infligen un <span class=\"param\">83.80%/96.37%/108.94%/121.51%/134.08%</span> de Daño Destrucción cada uno, el 3.º ataque inflige un <span class=\"param\">62.85%/72.28%/81.71%/91.13%/100.56%</span> de Daño Destrucción 2 veces, y el 4.º ataque inflige un <span class=\"param\">41.90%/48.19%/54.47%/60.76%/67.04%</span> de Daño Destrucción 3 veces.\nDespués de la transformación, aumenta el Daño Destrucción del personaje actual en un <span class=\"param\">12.00%</span> y el Daño de la Habilidad de resonancia en un <span class=\"param\">12.00%</span> durante <span class=\"param\">15</span> s.\nREU: <span class=\"param\">20</span> s.</span>"
+  },
+  "PhantomDreamless": {
+    "details": "<span class=\"description\">Transfórmate en Insomne y realiza 6 ataques consecutivos. Los primeros <span class=\"param\">5</span> ataques infligen un <span class=\"param\">33.80%/38.87%/43.94%/49.01%/54.08%</span> de Daño Destrucción cada uno, y el último ataque inflige un <span class=\"param\">169.00%/194.35%/219.70%/245.05%/270.40%</span> de Daño Destrucción.\nEl Daño de esta Habilidad de Eco se incrementa en un <span class=\"param\">50.00%</span> durante los primeros 5 s después de que «Errante: Destrucción» lanza Liberación de resonancia.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "PhantomFallacyOfNoReturn": {
+    "details": "<span class=\"description\">Activa la habilidad de Eco para invocar una fracción del poder de la Falacia sin Regresión, infligiendo Daño Espectro a los enemigos cercanos equivalente al <span class=\"param\">9.91%/11.40%/12.88%/14.37%/15.86%</span> de los PS máximos. Luego, el personaje gana un 10% de Regen. de energía adicional y todos los personajes del equipo reciben un 10% de ATQ extra durante <span class=\"param\">20</span> s.\nMantén pulsada la habilidad de Eco para desatar una serie de asaltos rápidos a costa de resistencia, cada uno infligiendo Daño Espectro equivalente al <span class=\"param\">0.99%/1.14%/1.29%/1.44%/1.58%</span> de los PS máximos; suelta para terminar el asalto con un golpe poderoso, infligiendo Daño Espectro equivalente al <span class=\"param\">12.39%/14.25%/16.11%/17.97%/19.82%</span> de los PS máximos.\nREU: 20 s</span>"
+  },
+  "PhantomGulpuff": {
+    "details": "<span class=\"description\">Invoca a un Burbujín que lanza burbujas <span class=\"param\">5</span> veces, cada vez infligiendo <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> de Daño Gelio.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "PhantomIceglintDancer": {
+    "details": "<span class=\"description\">Transfórmate en Bailarina Geliófila para infligir un <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> de Daño Gelio.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "PhantomImpermanenceHeron": {
+    "details": "<span class=\"description\">Transfórmate en Garza Impermanencia para volar y golpear hacia abajo, causando un <span class=\"param\">194.10%/223.22%/252.33%/281.45%/310.56%</span> de Daño Destrucción.\nMantén pulsado para permanecer como Garza Impermanencia y escupir llamas continuamente, cada ATQ causa un <span class=\"param\">34.83%/40.05%/45.28%/50.50%/55.73%</span> de Daño Destrucción.\nUna vez que el ATQ inicial impacta en cualquier enemigo, el personaje actual recupera 10 de de Energía de resonancia. Si el personaje actual usa su Habilidad Outro en los próximos 15 s, el daño causado por el siguiente personaje se incrementará en un 12% durante 15 s.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "PhantomLightcrusher": {
+    "details": "<span class=\"description\">Transfórmate en Correluces que se lanza hacia adelante, infligiendo un <span class=\"param\">84.60%/97.29%/109.98%/122.67%/135.36%</span> de Daño Espectro. Genera <span class=\"param\">6</span> de Ablucencia al golpear. Cada explosión de Ablucencia inflige un <span class=\"param\">9.40%/10.81%/12.22%/13.63%/15.04%</span> de Daño Espectro.\nMantén pulsada la habilidad de Eco para permanecer en la forma de Correluces, permitiéndote lanzarte hacia adelante y caminar en el aire por una corta distancia.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "PhantomLorelei": {
+    "details": "<span class=\"description\">Transfórmate en Lorelei y ataca a los enemigos cercanos, infligiendo un <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Daño Destrucción.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Destrucción en un <span class=\"param\">12.00%</span> y la Bonif. de Ataque básico en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">25</span> s</span>"
+  },
+  "PhantomMourningAix": {
+    "details": "<span class=\"description\">Transfórmate en Aix del Lamento y realizar 2 ataques de garra consecutivos, cada ATQ inflige un <span class=\"param\">98.40%/113.16%/127.92%/142.68%/157.44%</span> y <span class=\"param\">147.60%/169.74%/191.88%/214.02%/236.16%</span> de Daño Espectro respectivamente.\nDespués de la transformación, aumenta el Daño Espectro del personaje actual en un <span class=\"param\">12.00%</span> y el daño de Liberación de resonancia en un <span class=\"param\">12.00%</span> durante <span class=\"param\">15</span> s.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "PhantomNightmareCrownless": {
+    "details": "<span class=\"description\">Transfórmate en Pesadilla: Destronado y ataca a los enemigos al frente, infligiendo un <span class=\"param\">147.00%/176.40%/205.80%/235.20%/264.60%</span> de Daño Destrucción.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Destrucción en un <span class=\"param\">12.00%</span> y la Bonif. de Ataque básico en un <span class=\"param\">12.00%</span>.\nComienzas con <span class=\"param\">3</span> usos, que aumentan en 1 cada <span class=\"param\">12</span> s hasta un máximo de <span class=\"param\">3</span>. Cuando Pesadilla: Destronado golpea a un objetivo, su daño aumenta un <span class=\"param\">20.00%</span> durante <span class=\"param\">2</span> s, sin posibilidad de acumulación.\nREU: 12 s</span>"
+  },
+  "PhantomNightmareInfernoRider": {
+    "details": "<span class=\"description\">Transfórmate en Pesadilla: Jinete Infernal y salta para atacar a los enemigos al frente, infligiendo un <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Daño Fusión.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Fusión en un <span class=\"param\">12.00%</span> y la Bonif. de Habilidad de resonancia en un <span class=\"param\">12.00%</span>.\nMantén pulsada la Habilidad de Eco para transformarte en Pesadilla: Jinete Infernal y activar el modo de montar. Al salir de este modo, infliges un <span class=\"param\">157.50%/189.00%/220.50%/252.00%/283.50%</span> de Daño Fusión a los enemigos al frente.\nREU: <span class=\"param\">25</span> s</span>"
+  },
+  "PhantomSentryConstruct": {
+    "details": "<span class=\"description\">Transfórmate en un Constructo Guardia y ataca a los enemigos al frente, infligiendo un <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Daño Gelio. Cada vez que el personaje equipado usa la Liberación de resonancia, el Condensador de golpe se mejora.\nCuando el Condensador de golpe alcanza el nivel máximo, la REU de la Habilidad de Eco se reinicia. Usa la Habilidad de Eco para transformarte en un Constructo Guardia y lanzarte sobre el objetivo desde el aire, infligiendo un <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Daño Gelio y congelando al objetivo.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Gelio en un <span class=\"param\">12.00%</span> y la Bonif. de Habilidad de resonancia en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">25</span> s</span>"
+  },
+  "PhantomSkywatchLancer": {
+    "details": "<span class=\"description\">Invoca a Lancero Vigilante para atacar a los enemigos, infligiendo un <span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span> de Daño Aero 6 veces.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "PhantomThunderingMephis": {
+    "details": "<span class=\"description\">Transfórmate en Mephis Trueno, realizando un rápido asalto de hasta 6 golpes. Los primeros 5 golpes infligen un <span class=\"param\">82.88%/95.31%/107.74%/120.18%/132.61%</span> de Daño Electro cada uno, mientras que el golpe final inflige un <span class=\"param\">118.40%/136.16%/153.92%/171.68%/189.44%</span> de Daño Electro, con un adicional de un <span class=\"param\">19.73%/22.69%/25.65%/28.61%/31.57%</span> de Daño Electro proveniente del trueno.\nDespués del golpe final, aumenta el Daño Electro del personaje actual en un <span class=\"param\">12.00%</span> y el daño de Liberación de resonancia en un <span class=\"param\">12.00%</span> durante <span class=\"param\">15</span> s.\nREU: <span class=\"param\">20</span> s.</span>"
+  },
+  "PhantomVitreumDancer": {
+    "details": "<span class=\"description\">Transfórmate en Bailarina Vítrea y ataca a los enemigos cercanos, infligiendo un <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> de Daño Electro.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Electro en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "RageAgainsttheStatue": {
+    "details": "<span class=\"description\">Transfórmate en Brazal Escarpado para atacar a los enemigos, infligiendo un <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> de Daño Espectro. Mantén presionada la habilidad de Eco para mantener la forma de Eco y embestir a los enemigos, infligiendo un <span class=\"param\">261.00%/313.20%/365.40%/417.60%/469.80%</span> de Daño Espectro.\nREU: <span class=\"param\">20</span> s.</span>"
+  },
+  "ReminiscenceSuhsintheInevitable": {
+    "buffs": {
+      "ReminiscenceSuhsintheInevitableElectro2": "Tras aplicar Llamarada eléctrica a un objetivo o al obtener Unísono o activar Respuesta a Unísono, aumenta aún más el Daño Electro propio un <span class=\"param\">10.00%</span> durante <span class=\"param\">30</span> s."
+    }
+  },
+  "Roseshroom": {
+    "details": "<span class=\"description\">Invoca un Champirosa que dispara un láser, causando <span class=\"param\">35.67%/41.02%/46.37%/51.72%/57.07%</span> de Daño Destrucción hasta <span class=\"param\">3</span> veces.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "SentryConstruct": {
+    "details": "<span class=\"description\">Transfórmate en un Constructo Guardia y ataca a los enemigos al frente, infligiendo un <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Daño Gelio. Cada vez que el personaje equipado usa la Liberación de resonancia, el Condensador de golpe se mejora.\nCuando el Condensador de golpe alcanza el nivel máximo, la REU de la Habilidad de Eco se reinicia. Usa la Habilidad de Eco para transformarte en un Constructo Guardia y lanzarte sobre el objetivo desde el aire, infligiendo un <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Daño Gelio y congelando al objetivo.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Gelio en un <span class=\"param\">12.00%</span> y la Bonif. de Habilidad de resonancia en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">25</span> s</span>"
+  },
+  "ShadowStepper": {
+    "details": "<span class=\"description\">Invoca a Caminante Sombrío para infligir un <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Daño Destrucción.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "SkywatchLancer": {
+    "details": "<span class=\"description\">Invoca a Lancero Vigilante para atacar a los enemigos, infligiendo un <span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span> de Daño Aero 6 veces.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "Soulfrayer": {
+    "details": "<span class=\"description\">Invoca a Desgarralmas para infligir un <span class=\"param\">50.66%/60.79%/70.92%/81.05%/91.18%</span> de Daño Electro tres veces a los enemigos.\nDurante los siguientes <span class=\"param\">15</span> s, si el portador lanza la Habilidad Outro, la Bonif. de Daño Electro del siguiente personaje que entre al campo con su Habilidad Intro aumenta un <span class=\"param\">12.00%</span> durante <span class=\"param\">15</span> s.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "SpacetrekExplorer": {
+    "details": "<span class=\"description\">Invoca a un Explorador Intergaláctico para otorgar a los personajes activos cercanos del equipo un escudo equivalente al <span class=\"param\">10%</span> de los PS máximos del invocador durante <span class=\"param\">4</span> s.\nREU: <span class=\"param\">20</span> s</span>"
+  },
+  "Spearback": {
+    "details": "<span class=\"description\">Invoca a un Osezno Aflechado para realizar 5 ataques consecutivos. Los primeros 4 ataques infligen <span class=\"param\">18.73%/21.53%/24.34%/27.15%/29.96%</span> de Daño Físico, y el último inflige <span class=\"param\">32.10%/36.92%/41.73%/46.55%/51.36%</span> de Daño Físico.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "SpectroDrake": {
+    "details": "<span class=\"description\">Invoca a Draco Espectro para atacar a los objetivos e infligir un <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span> de Daño Espectro 3 veces.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "SpectroPrism": {
+    "details": "<span class=\"description\">Invoca un Prisma de Espectro para emitir un láser que golpea al enemigo hasta <span class=\"param\">8</span> veces, causando <span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span> de Daño Espectro cada vez.\nREU: <span class=\"param\">8</span> s</span>"
+  },
+  "StonewallBracer": {
+    "details": "<span class=\"description\">Transfórmate en Brazal Pétreo y avanza, infligiendo un <span class=\"param\">70.40%/80.96%/91.52%/102.08%/112.64%</span> de Daño Físico al acertar, luego golpear para infligir un <span class=\"param\">105.60%/121.44%/137.28%/153.12%/168.96%</span> de Daño Físico, y obtener un escudo del <span class=\"param\">10.00%</span> de los PS máx. del personaje actual durante <span class=\"param\">7</span> s. Usa la Habilidad de Eco de nuevo para salir del estado de transformación.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "TempestMephis": {
+    "details": "<span class=\"description\">Transfórmate en Mephis Tempestad para realizar ataques con el movimiento de la cola seguidos de un ATQ de garra. El golpe de rayo invocado por el movimiento de la cola inflige un <span class=\"param\">64.05%/73.66%/83.27%/92.87%/102.48%</span> de Daño Electro cada vez, mientras que el ATQ de garra inflige un <span class=\"param\">109.80%/126.27%/142.74%/159.21%/175.68%</span> de Daño Electro.\nDespués del golpe de garra, aumenta el Daño Electro del personaje actual en un <span class=\"param\">12.00%</span> y el daño de Ataque cargado en un <span class=\"param\">12.00%</span> por <span class=\"param\">15</span> s.\nREU: <span class=\"param\">20</span> s.</span>"
+  },
+  "ThunderingMephis": {
+    "details": "<span class=\"description\">Transfórmate en Mephis Trueno, realizando un rápido asalto de hasta 6 golpes. Los primeros 5 golpes infligen un <span class=\"param\">82.88%/95.31%/107.74%/120.18%/132.61%</span> de Daño Electro cada uno, mientras que el golpe final inflige un <span class=\"param\">118.40%/136.16%/153.92%/171.68%/189.44%</span> de Daño Electro, con un adicional de un <span class=\"param\">19.73%/22.69%/25.65%/28.61%/31.57%</span> de Daño Electro proveniente del trueno.\nDespués del golpe final, aumenta el Daño Electro del personaje actual en un <span class=\"param\">12.00%</span> y el daño de Liberación de resonancia en un <span class=\"param\">12.00%</span> durante <span class=\"param\">15</span> s.\nREU: <span class=\"param\">20</span> s.</span>"
+  },
+  "TrafficIlluminator": {
+    "details": "<span class=\"description\">Invoca un Semaforoide, inmovilizando a los enemigos por hasta <span class=\"param\">1</span> s. La inmovilización se levantará una vez que el enemigo sea golpeado.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "VioletFeatheredHeron": {
+    "details": "<span class=\"description\">Transfórmate en Garza Plumavioleta y entra en una postura de desvío. Contraataca cuando la postura de desvío termine, infligiendo un <span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span> de Daño Electro. Si se ataca durante la postura de desvío, puedes contraatacar de antemano y adicionalmente recuperar <span class=\"param\">5</span> de Energía de Concierto.\nREU: <span class=\"param\">15</span> s</span>"
+  },
+  "VitreumDancer": {
+    "details": "<span class=\"description\">Transfórmate en Bailarina Vítrea y ataca a los enemigos cercanos, infligiendo un <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> de Daño Electro.\nEl personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Electro en un <span class=\"param\">12.00%</span>.\nREU: <span class=\"param\">20</span> s</span>"
+  }
+}

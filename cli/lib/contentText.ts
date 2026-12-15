@@ -14,6 +14,7 @@ import { fileURLToPath } from "url";
 import type {
   ApiCharacterDetail,
   ApiCharacterListItem,
+  ApiEchoDetail,
   ApiEchoFetter,
   ApiEchoListItem,
   ApiMonsterListItem,
@@ -495,6 +496,9 @@ export function sentences(html: string): string[] {
       inTag = true;
     } else if (ch === ">") {
       inTag = false;
+    } else if (ch === "\n" && !inTag) {
+      pieces.push(html.slice(start, i));
+      start = i + 1;
     } else if (
       !inTag &&
       ("。！？".includes(ch) ||
@@ -721,4 +725,119 @@ export function weaponsTextFilePath(lang: ContentLanguage): string {
 
 export function setsTextFilePath(lang: ContentLanguage): string {
   return path.join(CONTENT_TEXT_DIR, lang, "sets.json");
+}
+
+// ---------------------------------------------------------------------------
+// Main echo text (#783 PR 3d): the echo skill text and main echo buffs.
+// ---------------------------------------------------------------------------
+
+/**
+ * An echo skill's text with every rank's values, as the app writes it
+ * ("225.00%/270.00%/…/405.00%" in a `param` span; a value the same at every
+ * rank shown once). The game gives the text with rank 5 values filled in and
+ * each rank's values separately: each value in the text takes the first
+ * unused parameter with that rank 5 value. Paragraphs are joined with newlines
+ * inside `<span class="description">`, like the app's English. Null when a
+ * value can't be placed.
+ */
+export function echoSkillText(detail: ApiEchoDetail): string | null {
+  const text = detail.Skill?.DescriptionEx;
+  const ranks = detail.Skill?.LevelDescStrArray?.map((rank) => rank.ArrayString) ?? [];
+  if (!text || !ranks.length) return null;
+  const top = ranks[ranks.length - 1]!;
+  const used = new Set<number>();
+  let failed = false;
+  const filled = text.replace(/\d+(?:[.,]\d+)?%?/g, (value) => {
+    const index = top.findIndex((candidate, i) => !used.has(i) && candidate === value);
+    if (index < 0) return value;
+    used.add(index);
+    const list = ranks.map((rank) => rank[index] ?? "");
+    if (list.some((entry) => !entry)) failed = true;
+    return `<span class="param">${list.every((entry) => entry === list[0]) ? list[0] : list.join("/")}</span>`;
+  });
+  if (failed) return null;
+  const parts = filled.split(/<br\s*\/?>|\n/i).map((part) => part.trim()).filter(Boolean);
+  return `<span class="description">${parts.join("\n")}</span>`;
+}
+
+/** An echo text's paragraphs (newlines or `<br>`), without the description wrapper. */
+function echoParagraphs(html: string): string[] {
+  const inner = html.trim().replace(/^<span class="description">/, "").replace(/<\/span>$/, "");
+  return inner.split(/<br\s*\/?>|\n/i).map((part) => part.trim()).filter((part) => textOf(part).trim());
+}
+
+/**
+ * Same paragraphs, each stating the same values. With `rankFiveOnly`, a value
+ * in `a` may also be just the rank 5 value of a rank list in `b` (some of the
+ * app's English lists only that).
+ */
+function sameValuesByParagraph(a: string, b: string, rankFiveOnly = false): boolean {
+  const left = echoParagraphs(a);
+  const right = echoParagraphs(b);
+  if (left.length !== right.length) return false;
+  return left.every((part, i) => {
+    const wanted = numberTokens(part);
+    const given = numberTokens(right[i]!);
+    if (sameTokens(wanted, given)) return true;
+    if (!rankFiveOnly) return false;
+    const lastRank = given.map((token) => (wanted.includes(token) ? token : token.split("/").pop()!)).sort();
+    return sameTokens(wanted, lastRank);
+  });
+}
+
+/** The skill's values (the `param` spans `echoSkillText` placed), sorted. */
+function paramTokens(html: string): string[] {
+  return [...html.matchAll(/<span class="param">([^<]*)<\/span>/g)].map((m) => m[1]!).sort();
+}
+
+/** What the app has for one echo: its skill text and the buffs with text of their own. */
+export interface LocalEchoText {
+  key: string;
+  details: string;
+  /** Buffs whose `details` differ from the echo's (hand-written). */
+  buffs: Array<{ key: string; details: string }>;
+}
+
+/**
+ * One echo's text in another language. The skill text is the game's, used
+ * when the game's English has the same paragraphs as the app's English, each
+ * with the same values (the app's wording may be older, never its numbers),
+ * and the other language states every one of the skill's values (its
+ * paragraph breaks and hit-count wording may differ). Hand-written buff text
+ * by `matchToggleText`.
+ */
+export function buildEchoText(
+  local: LocalEchoText,
+  en: ApiEchoDetail,
+  other: ApiEchoDetail,
+): { text: { details?: string; buffs?: Record<string, string> }; unmatched: string[] } {
+  const enText = echoSkillText(en);
+  const otherText = echoSkillText(other);
+  const text: { details?: string; buffs?: Record<string, string> } = {};
+  const unmatched: string[] = [];
+  if (
+    enText &&
+    otherText &&
+    isSafeHtml(otherText) &&
+    sameValuesByParagraph(local.details, enText, true) &&
+    paramTokens(enText).length > 0 &&
+    sameTokens(paramTokens(enText), paramTokens(otherText))
+  ) {
+    text.details = otherText;
+  } else {
+    unmatched.push(`${local.key} (skill text)`);
+  }
+  for (const buff of local.buffs) {
+    const match = enText && otherText ? matchToggleText(buff.details, enText, otherText) : null;
+    if (match && isSafeHtml(match)) (text.buffs ??= {})[buff.key] = match;
+    else unmatched.push(`${local.key}: ${buff.key}`);
+  }
+  return { text, unmatched };
+}
+
+/** `<lang>/echoes.json`: echo skill text and hand-written buff text by echo key. */
+export type EchoesText = Record<string, { details?: string; buffs?: Record<string, string> }>;
+
+export function echoesTextFilePath(lang: ContentLanguage): string {
+  return path.join(CONTENT_TEXT_DIR, lang, "echoes.json");
 }
