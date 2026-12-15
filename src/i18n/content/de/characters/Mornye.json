@@ -93,5 +93,21 @@
       "description": "<div>Mornye besitzt die Fähigkeit, auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klangriss: Störung</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> zu reagieren.<br>Reaktion auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klangriss: Störung</span>:  <br>Fügen Resonatoren im Team einem Ziel <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span>-Schaden zu, versetzen sie es in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Klangriss: Störung</span>, wirkt Mornye dann automatisch <span style=\"color:#ffd12f;\" class=\"font-bold\">Klangriss-Reaktion: Partikelstrahl</span>. Dasselbe Ziel kann diesen Schaden nur einmal alle 8 Sek. erleiden.<br>Reaktion auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span>:  <br>Jede Stapelung von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> auf dem Ziel erhöht den von Mornye verursachten finalen Schaden gegen dieses Ziel. Jeder Punkt von Mornyes <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch-Verstärkung</span> wird dabei als 0.12% Bonus auf den finalen Schaden angerechnet. Befindet sich Mornye im Team, erhöht sich die maximale Stapelanzahl von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> auf einem Ziel um 1. Zusätzlich kann Mornye <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> gegen Ziele einsetzen, deren <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkt</span> vollständig gefüllt ist.</div>",
       "name": "Harmoniebruch: Entkopplung"
     }
+  },
+  "teamBuffs": {
+    "HighSyntonyField": {
+      "details": "- <span style=\"color:#ffd12f;\" class=\"font-bold\">Hochsynthonie-Feld</span> hält 25 Sek. an. - Erhöht die VTD aller nahegelegenen Resonatoren im Team innerhalb des Wirkungsbereichs von <span style=\"color:#ffd12f;\" class=\"font-bold\">Hochsynthonie-Feld</span> um 20%."
+    },
+    "InterferedMarker": {
+      "details": "Für alle 1% von Mornyes Energieregeneration, die 100% übersteigen, fügt sie 0.25% mehr Schaden zu, bis zu 40%."
+    },
+    "Recursion": {
+      "details": "<div>Alle Resonatoren im Team verursachen für 30 Sek. 25% mehr Schaden aller Schadensarten.</div>",
+      "name": "Outro Skill: Rekursion"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "Übersteigt Mornyes Energieregeneration den Wert von 100%, zählt jeder weitere Wert von 1% als 0.2% Krit. SCH, bis zu 32%.",
+      "name": "Sequence Node 2: Morgenstern der Entropie"
+    }
   }
 }

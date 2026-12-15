@@ -106,5 +106,28 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·音感儀"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSlowMotionEcho": {
+      "details": "·處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聲骸</span>時，隊伍中的角色聲骸技能傷害加成提升25%，持續30秒。"
+    },
+    "InherentSkillSlowMotionGlacioChafe": {
+      "details": "·處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·霜漸</span>時，隊伍中登場角色一定範圍內的目標冷凝抗性降低8%，持續30秒。"
+    },
+    "MontageEcho": {
+      "details": "處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聲骸</span>時，下一個登場角色聲骸技能傷害加深50%，持續14秒。",
+      "name": "Outro Skill: 蒙太奇"
+    },
+    "MontageGlacioChafe": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·霜漸</span>時，隊伍中登場角色一定範圍內的目標受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜漸效應】</span>的傷害加深60%，持續30秒。",
+      "name": "Outro Skill: 蒙太奇"
+    },
+    "SequenceNode2SlumberingMoonlightEcho": {
+      "details": "·處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聲骸</span>時，隊伍中角色的聲骸技能傷害加成提升40%。<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶狀態</span>持續期間，上述效果持續存在。退出<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶狀態</span>後，上述效果保留30秒。",
+      "name": "Sequence Node 2: 酣睡的月光"
+    },
+    "Zoom": {
+      "details": "每層<span style=\"color:#ffd12f;\" class=\"font-bold\">變焦</span>使隊伍中登場角色造成聲骸技能傷害的暴擊傷害提升10%。"
+    }
   }
 }

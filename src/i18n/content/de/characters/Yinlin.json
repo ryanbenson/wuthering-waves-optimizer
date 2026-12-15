@@ -66,5 +66,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Gleichrichter"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>Wenn der Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Urteilsstreik</span> ein Ziel trifft, wird der ANG aller Teammitglieder um 20% für 12s erhöht.</div>",
+      "name": "Sequence Node 4: Standfeste Überzeugung"
+    },
+    "Strategist": {
+      "details": "<div>Der als Nächstes eingewechselte Resonator erhält eine 20% Electro-Schadensverstärkung und eine 25% Resonanzbefreiungs-Schadensverstärkung. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro: Stratege"
+    }
   }
 }

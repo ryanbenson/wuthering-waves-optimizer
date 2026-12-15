@@ -68,5 +68,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·臂铠"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>凌阳施放延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">留痕·踏雪点星</span>时，队伍中的角色冷凝伤害加成提升20%，持续30秒。",
+      "name": "Sequence Node 4: 一跳三叫，众仙折腰"
+    }
   }
 }

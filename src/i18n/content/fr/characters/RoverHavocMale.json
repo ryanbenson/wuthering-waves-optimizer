@@ -69,5 +69,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Sabre"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>Quand l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Silence</span> ou la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Silence de l'abîme</span> atteint l'ennemi, la résistance de l'ennemi aux <span style=\"color:#fcc4db;\">Dégâts Havoc</span> diminue de 10% pendant 20 secondes.</div>",
+      "name": "Sequence Node 4: Le Néant silencieux"
+    }
   }
 }

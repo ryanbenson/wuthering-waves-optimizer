@@ -95,5 +95,18 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Gantelets"
     }
+  },
+  "teamBuffs": {
+    "BlessingoftheWanLight": {
+      "details": "Lorsqu'un membre actif qui se trouve dans ce domaine obtient un bouclier, il obtient aussi 1 « <span style=\"color:#ffd12f;\" class=\"font-bold\">Bénédiction de la blafarde lumière</span> ». L'effet peut être déclenché une fois toutes les 0,5 secondes. <span class=\"Title\">Bénédiction de la blafarde lumière</span></span> Tous les Dégâts infligés par le personnage sont intensifiés de 4 % pendant 10 secondes. L'effet peut être cumulé 10 fois et sa durée est réinitialisée lorsqu'il est activé de manière répétitive."
+    },
+    "OutroSkillFromGloomtoGleam": {
+      "details": "Les dégâts d'Attaque lourde du prochain membre actif sont intensifiés de 50% pendant 14 seconde(s).",
+      "name": "Outro Skill: De l'ombre à la lumière"
+    },
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>Si les points de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Bénédiction de la blafarde lumière</span> » des membres de l'équipe ≥ 10, ses dégâts sont intensifiés de 40% de manière supplémentaire.</div>",
+      "name": "Sequence Node 2: Jour ou nuit, que cela soit éternel"
+    }
   }
 }

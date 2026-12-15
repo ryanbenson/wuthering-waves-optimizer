@@ -99,5 +99,17 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，露西可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。<br>响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·干涉】</span>：队伍中的角色对目标造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>伤害并使其进入<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·干涉】</span>状态时，露西将触发<span style=\"color:#ffd12f;\" class=\"font-bold\">骇破响应·数据崩解</span>效果，同一目标每8秒仅可受到1次该效果。</div>",
       "name": "谐度破坏: 数据崩解"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillCountermeasureProgram": {
+      "details": "<div>下一名登场角色普攻伤害加深25%，持续14秒，若切换至其他角色则该效果提前结束。"
+    },
+    "OutroSkillCountermeasureProgramHack": {
+      "details": "队伍中的角色获得<span style=\"color:#ffd12f;\" class=\"font-bold\">反制程序</span>效果，持续25秒。效果持续期间，队伍中除露西以外的登场角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·偏移】</span>时，该角色全伤害加深20%。效果持续期间，队伍中除露西以外的角色受到伤害后，为其附加受到伤害降低30%的效果，持续3秒，并为攻击方附加短暂的停滞效果，持续1秒。该效果在<span style=\"color:#ffd12f;\" class=\"font-bold\">反制程序</span>持续时间内仅生效1次。"
+    },
+    "SequenceNode4NoLivingLegendsinNightCity": {
+      "details": "<div>队伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·偏移】</span>后，使队伍中的角色全属性伤害加成提升20%，持续20秒。",
+      "name": "Sequence Node 4: 夜之城没有活着的传奇"
+    }
   }
 }

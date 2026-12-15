@@ -68,5 +68,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Brazales"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>La Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcas heladas</span> aumenta la Bonif. de Daño Gelio de todos los personajes del equipo en un 20% durante 30 s.</div>",
+      "name": "Sequence Node 4: Arco de los Inmortales, en Reverencia Defectuosa"
+    }
   }
 }

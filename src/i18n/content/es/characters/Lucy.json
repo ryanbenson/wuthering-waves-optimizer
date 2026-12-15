@@ -99,5 +99,17 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, Lucy puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.<br>Responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Interferencia</span>: Cuando un personaje del equipo inflige daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> y aplica el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Interferencia</span> a los objetivos, Lucy activa el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de hackeo: Colapso de datos</span>. Este efecto solo puede aplicarse al mismo objetivo 1 vez cada 8 s.</div>",
       "name": "Ruptura de Tonalidad: Colapso de datos"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillCountermeasureProgram": {
+      "details": "<div>El personaje entrante tiene su daño de Ataque básico amplificado en un 25% durante 14 s o hasta cambiar de personaje."
+    },
+    "OutroSkillCountermeasureProgramHack": {
+      "details": "Los personajes del equipo obtienen el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Programa de contramedidas</span> durante 25 s: · Cuando un personaje activo del equipo, excepto Lucy, aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Transición</span>, todo el daño de ese personaje se amplifica un 20%. · Cuando un personaje del equipo, excepto Lucy, recibe daño, ese personaje recibe un 30% menos de daño durante 3 s y estanca al enemigo que lo inflige durante 1 s. Este efecto solo puede activarse 1 vez mientras <span style=\"color:#ffd12f;\" class=\"font-bold\">Programa de contramedidas</span> esté activo y reinicia su límite de activación al volver a obtener <span style=\"color:#ffd12f;\" class=\"font-bold\">Programa de contramedidas</span>."
+    },
+    "SequenceNode4NoLivingLegendsinNightCity": {
+      "details": "<div>Cuando un personaje del equipo aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Transición</span> a los objetivos, la Bonif. de daño de todos los atributos de los personajes del equipo aumenta un 20% durante 20 s.</div>",
+      "name": "Sequence Node 4: No hay leyendas vivas en Night City"
+    }
   }
 }

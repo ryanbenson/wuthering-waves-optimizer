@@ -84,5 +84,10 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 권총"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WithOldRainaHymnofBitterWine": {
+      "details": "<div>카를로타가 강공격, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">제한 전략</span>, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">마지막 길</span> 발동 시, 파티 내 캐릭터의 공명 스킬 피해 보너스가 25% 증가되고, 30초간 지속된다</div>"
+    }
   }
 }

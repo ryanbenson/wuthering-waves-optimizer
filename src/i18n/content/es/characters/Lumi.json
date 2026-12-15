@@ -83,5 +83,15 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Mandoble"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillEscorting": {
+      "details": "<div>El personaje entrante tiene el daño de su Habilidad de resonancia amplificado en un 38% durante 10 s o hasta que se cambie.</div>",
+      "name": "Outro Skill: Escolta"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Squeakie Express</span>, el ATQ de los personajes del equipo aumenta un 20% durante 20 s.</div>",
+      "name": "Sequence Node 6: Calificación de cinco estrellas"
+    }
   }
 }

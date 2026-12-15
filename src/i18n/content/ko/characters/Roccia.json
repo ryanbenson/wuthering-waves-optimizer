@@ -68,5 +68,26 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 권갑"
     }
+  },
+  "teamBuffs": {
+    "CommediaImprovvisoATK": {
+      "details": "해당 스킬 발동 시, 로코코의 크리티컬이 50%를 초과할 경우, 초과한 크리티컬 0.1% 당, 파티 내 캐릭터의 공격력을 1pt 증가시키고, 30초간 지속되며, 최대 200pt까지 증가시킬 수 있다</div>",
+      "name": "즉흥 공연, 시작"
+    },
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "· 사용 후 「진기한 상자」를 중심으로 주변 목표를 끌어당기고, 총 100pt의 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히며, 해당 피해는 탐색 도구 피해로 적용된다. 해당 스킬 발동 시, 에코 어빌리티를 발동한 것으로 간주된다. · 「진기한 상자」는 14초간 지속된다.",
+      "name": "Inherent Skill: 끌리는 진기한 상자"
+    },
+    "OutroSkillApplausePlease": {
+      "details": "<div>다음 등장 캐릭터의 인멸 피해가 20% 부스트되고, 일반 공격 피해가 25% 부스트되며, 해당 효과는 14초간 지속된다."
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현실에 비추는 환상</span> 발동 시, 파티 내 캐릭터의 인멸 피해 보너스가 10% 증가되고, 최대 3스택 중첩이 가능하며, 30초간 지속된다.",
+      "name": "Sequence Node 2: 미약하게 반짝이는 바다반디석"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavocMaxed": {
+      "details": "스택 최대치까지 중첩 시, 파티 내 캐릭터의 인멸 피해 보너스가 추가로 10% 증가되며, 30초간 지속된다</div>",
+      "name": "Sequence Node 2: 미약하게 반짝이는 바다반디석"
+    }
   }
 }

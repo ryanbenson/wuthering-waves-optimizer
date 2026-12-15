@@ -115,5 +115,25 @@
       "description": "<div>Sind die <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span> eines Ziels voll, kann Denia <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf das Ziel anwenden.</span><br><br>Wenn sich Denia im <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Klanglast</span> befindet, erhält sie folgende Effekte:<br>– Denia kann <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Verschiebung</span> auf Ziele anwenden.<br>– Denia kann auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> reagieren.<br>Bei Reaktion auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span>: Für jeden Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> auf dem Ziel erhöht jeder Punkt von Denias Harmoniebruch-Verstärkung ihren finalen SCH gegen das Ziel um 0.12%. Solange Denia im Team ist, wird das maximale Stapellimit von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> auf Zielen um 1 erhöht.</div>",
       "name": "Harmoniebruch: Zersplitterte Stunden"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillEtchedColorsOffTuneBuildupRate": {
+      "details": "- Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Klanglast</span>: Erhöht die Harmoniebruch-Verstärkung der Resonatoren im Team um 10 Pkt. Überschreitet die Ansammlungseffizienz der Verstimmungspunkte eines Teammitglieds 100%, erhöht jeder Überschuss von 10% die Harmoniebruch-Verstärkung dieses Resonators um 8 Pkt., bis zu maximal 40 Pkt.</div>"
+    },
+    "OutroSkillUnfinishedLiesFusionBurst": {
+      "details": "<div>Wenn sich Denia im <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Fusionsausbruch</span> befindet, wird der Fusionsausbruch-SCH bei Zielen in der Nähe des aktiven Resonators im Team für 30 s um 60% verstärkt."
+    },
+    "OutroSkillUnfinishedLiesTuneStrain": {
+      "details": "Wenn sich Denia im <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Klanglast</span> befindet, wird der gesamte SCH des als Nächstes eingewechselten Resonators für 16 s um 15% verstärkt."
+    },
+    "OutroSkillUnfinishedLiesTuneStrain2": {
+      "details": "Wenn sich Denia im <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Klanglast</span> befindet, wird der gesamte SCH des als Nächstes eingewechselten Resonators für 16 s um 15% verstärkt. Fügt dieser Resonator während der Dauer einem Ziel <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Verschiebung</span> zu, wird dieser Bonus auf den gesamten SCH weiter auf 40% erhöht."
+    },
+    "SequenceNode2TossedintheTidesofRealityFusionBurst": {
+      "details": "<div>Befindet sich Denia im <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Fusionsausbruch</span>, wird nach dem Zufügen des <span style=\"color:#ffd12f;\" class=\"font-bold\">Fusionsausbruch-Effekts</span> durch einen Resonator im Team der Fusion-SCH-Bonus dieses Resonators für 15 s um 50% erhöht."
+    },
+    "SequenceNode2TossedintheTidesofRealityTuneStrain": {
+      "details": "Befindet sich Denia im <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Klanglast</span>, werden ihre <span style=\"color:#ffd12f;\" class=\"font-bold\">Kraftkreislauf</span>-Effekte verstärkt: Nachdem ein Resonator im Team einem Ziel <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Verschiebung</span> zugefügt hat, wird dessen Harmoniebruch-Verstärkung für 15 s um 20 Pkt. erhöht und das Ziel sammelt zusätzlich <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span> in Höhe von 100% des Maximums an. Dieser Effekt kann gegen dasselbe Ziel nur einmal alle 300 s ausgelöst werden."
+    }
   }
 }

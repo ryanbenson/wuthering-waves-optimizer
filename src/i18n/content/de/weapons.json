@@ -335,6 +335,48 @@
       "WoodlandAriaAeroShred": "Beim Treffer auf Ziele mit Aero-Erosion wird die Aero-RES der Ziele um <span class=\"param\">10%/11.5%/13%/14.5%/16%</span> für <span class=\"param\">20</span> s verringert."
     }
   },
+  "teamBuffs": {
+    "BloodpactsPledge": {
+      "BloodpactsPledgeAeroDeepen": "Wenn Rover: Aero den Resonanzskill Ungebundener Fluss einsetzt, erhöht sich der Aero-Schaden nahegelegener Resonatoren um <span class=\"param\">10%/14%/18%/22%/26%</span> für <span class=\"param\">30</span> Sekunden."
+    },
+    "EmeraldSentence": {
+      "EmeraldSentenceEchoDMGBonus": "Beim Wirken des Intro-Skills erhöht sich der Echo-Skill-Schadensbonus aller Teammitglieder <span class=\"param\">30</span> Sek. lang um <span class=\"param\">20%/25%/30%/35%/40%</span>."
+    },
+    "FirstlightsHerald": {
+      "DewImbiberATKBonus": "Das Verursachen von Glacio-Reibung gewährt 6 Sek. lang Schneemakel. Wenn der Träger Teammitglieder heilt, erhält er Welle für 6 Sek. Wenn der Träger der aktive Resonator ist und beide obengenannten Effekte ausgelöst hat, erhält er beim Ausführen des nächsten Outro-Skills Schneemakel und Welle für 6 Sek. Wenn der Träger Schneemakel und Welle besitzt, wird der ANG aller nahegelegenen Resonatoren im Team um <span class=\"param\">20%/25%/30%/35%/40%</span> erhöht."
+    },
+    "ForgedDwarfStar": {
+      "ForgedDwarfStarATKBonus": "Nachdem der Träger den Fusionsausbruch-Effekt oder Klanglast: Verschiebung verursacht hat, wird der Bonus für Resonanzbefreiungs-SCH für <span class=\"param\">5</span> s um <span class=\"param\">36%/45%/54%/63%/72%</span> erhöht. Während dieser Effekt aktiv ist, erhöht sich der ANG von Resonatoren im Team für <span class=\"param\">15</span> s um <span class=\"param\">24%/30%/36%/42%/48%</span>, nachdem sie den Fusionsausbruch-Effekt oder Klanglast: Verschiebung verursacht haben."
+    },
+    "Kumokiri": {
+      "ThreadofFateAllAttribute": "Bei maximalen Stapeln erhält der Träger <span class=\"param\">24%/30%/36%/42%/48%</span> All-Attribut-Schadensbonus für <span class=\"param\">15</span> Sek., wenn ein Resonator im Team Abnormale Effekte zufügt."
+    },
+    "Lullaby": {
+      "LullabyATK": "Wenn die Schweren Angriffe des Trägers Heilung gewähren, erhalten alle Resonatoren im Team für <span class=\"param\">30</span> Sek. den Effekt Seelenruhe. Wenn ein Resonator während Seelenruhe Unisono erhält oder eine Unisono-Reaktion auslöst, erhält er für <span class=\"param\">30</span> Sek. einen ANG-Bonus von <span class=\"param\">16%/20%/24%/28%/32%</span>.",
+      "LullabyEchoDMG": "Wenn die Schweren Angriffe des Trägers Heilung gewähren, erhält der aktive Resonator im Team für <span class=\"param\">30</span> Sek. einen Echo-Skill-SCH-Bonus von <span class=\"param\">24%/30%/36%/42%/48%</span>."
+    },
+    "LuminousHymn": {
+      "LuminousHymnSpectroFrazzle": "Beim Einsatz des Outro-Skills erhöht sich die Schadensverstärkung gegen Ziele mit dem „Spectro-Frazzle-Effekt“ um <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> für <span class=\"param\">30</span> Sekunden."
+    },
+    "StarfieldCalibrator": {
+      "StarfieldCalibratorCritDMG": "Beim Heilen wird der Krit. SCH aller nahegelegenen Resonatoren im Team um <span class=\"param\">20%/25%/30%/35%/40%</span> für <span class=\"param\">4</span> Sek. erhöht."
+    },
+    "StaticMist": {
+      "StaticMistATK": "Wenn Outro-Skill eingesetzt wird, erhöht sich ANG des als Nächstes eingewechselten Resonators um <span class=\"param\">10%/12.5%/15%/17.5%/20%</span> für <span class=\"param\">14</span>s, stapelbar bis zu <span class=\"param\">1</span>-mal."
+    },
+    "StellarSymphony": {
+      "StellarSymphonyATK": "Bei Aktivierung der Resonanzbefreiung stellt der Träger <span class=\"param\">8/10/12/14/16</span> Concerto-Energie für sich wieder her (<span class=\"param\">1</span> Mal alle <span class=\"param\">20</span> Sekunden auslösbar). Bewirkt der Resonanzskill eine Heilung, wird der ANG aller Teammitglieder um <span class=\"param\">14%/17.5%/21%/24.5%/28%</span> für <span class=\"param\">30</span> Sekunden erhöht."
+    },
+    "UnspokenRue": {
+      "UnspokenRue": "Wenn der Träger kein Unisono besitzt, erhalten Resonatoren im Team beim Erhalt von Unisono den Effekt „Bindender Gedanke“ und „Sehnender Gedanke“ wird entfernt: Electro-SCH-Bonus wird für <span class=\"param\">30</span> Sek. um <span class=\"param\">24%/30%/36%/42%/48%</span> erhöht."
+    },
+    "WildfireMark": {
+      "WildfireMarkDMGBonus": "Jede erfolgreiche Verlängerung gewährt allen Resonatoren im Team einen SCH-Bonus von <span class=\"param\">24%/30%/36%/42%/48%</span> für <span class=\"param\">30</span> Sek. Effekte mit demselben Namen können nicht gestapelt werden."
+    },
+    "WoodlandAria": {
+      "WoodlandAriaAeroShred": "Beim Treffer auf Ziele mit Aero-Erosion wird die Aero-RES der Ziele um <span class=\"param\">10%/11.5%/13%/14.5%/16%</span> für <span class=\"param\">20</span> s verringert."
+    }
+  },
   "weapons": {
     "AbyssSurges": {
       "description": "Die Armpanzerung pulsiert mit einer unkontrollierbaren Kraft, die unbeschreibliche Wut aus den Tiefen des unbekannten Sees ausstrahlt. Wenn du sie anlegst, entfessle deinen Zorn auf wehrlose Feinde. Spüre, wie ihre Kraft durch dich durchströmt.",

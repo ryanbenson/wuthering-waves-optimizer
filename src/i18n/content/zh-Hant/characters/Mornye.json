@@ -97,5 +97,21 @@
       "description": "<div>莫寧擁有響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>的能力。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>：隊伍中的角色對目標造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害並使其進入<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>狀態時，莫寧將施放<span style=\"color:#ffd12f;\" class=\"font-bold\">震諧響應·粒子射流</span>，同一目標每8秒僅可受到1次該傷害。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>：目標每有一層<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>可使莫寧對其造成的最終傷害提升，莫寧的每點<span style=\"color:#ffd12f;\" class=\"font-bold\">諧度破壞增幅</span>計入0.12%的最終傷害提升。莫寧處於編隊中時，目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>層數上限增加1層。<br>此外，目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，莫寧可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞: 解耦"
     }
+  },
+  "teamBuffs": {
+    "HighSyntonyField": {
+      "details": "·<span style=\"color:#ffd12f;\" class=\"font-bold\">強諧振場</span>持續25秒。·<span style=\"color:#ffd12f;\" class=\"font-bold\">強諧振場</span>生效範圍內附近隊伍中所有角色防禦提升20%。"
+    },
+    "InterferedMarker": {
+      "details": "若目標處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>狀態，則附近隊伍中所有角色對其造成的傷害提升：莫寧自身共鳴效率大於100%時，每超過1%的共鳴效率計算為0.25%的傷害提升，上限40%。"
+    },
+    "Recursion": {
+      "details": "<div>隊伍中的角色全傷害加深25%，持續30秒。",
+      "name": "Outro Skill: 遞迴"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "<div>附近隊伍中所有角色對擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉標記</span>的目標造成的暴擊傷害提升：莫寧自身共鳴效率大於100%時，每超過1%的共鳴效率計算為0.2%的暴擊傷害提升，上限32%。",
+      "name": "Sequence Node 2: 熵增的啟明星"
+    }
   }
 }

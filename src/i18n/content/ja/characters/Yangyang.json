@@ -69,5 +69,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・迅刀"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">羽乱舞</span>発動後、チーム内全員の攻撃力が20%アップ、20秒間持続。",
+      "name": "Sequence Node 6: 美しさに賛歌を"
+    }
   }
 }

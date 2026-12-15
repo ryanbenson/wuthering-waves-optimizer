@@ -68,5 +68,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Gantelets"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>Quand Lingyang utilise la Compétence d'Outro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Marque glacée</span>, augmenter les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> de tous les personnages de l'équipe de 20% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: Le hurle étonnant"
+    }
   }
 }

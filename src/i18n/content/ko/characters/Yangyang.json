@@ -69,5 +69,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 직검"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">날개의 뜻</span> 발동 후, 파티 내의 모든 캐릭터의 공격력이 20% 증가하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 6: 아름다움에게 바치는 찬가"
+    }
   }
 }

@@ -72,5 +72,17 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Gleichrichter"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzauber: Himmel, Erde, Geist</span> wird SCH-Bonus von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> des aktiven Resonators auf 50% erhöht.</div>",
+      "name": "Sequence Node 6: „Allmächtiger Forumsherr des Donnerzaubers“"
+    },
+    "ThunderSpellHeavenEarthMind": {
+      "details": "- Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzauber: Himmel, Erde, Geist</span> wird SCH-Bonus von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> des aktiven Teammitglieds um 25% erhöht."
+    },
+    "ThunderSpellYinandYang": {
+      "details": "- Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerzauber: Yin und Yang</span> wird SCH-Bonus von <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> des aktiven Teammitglieds um 10% erhöht."
+    }
   }
 }

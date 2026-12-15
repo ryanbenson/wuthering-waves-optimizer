@@ -72,5 +72,21 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·音感仪"
     }
+  },
+  "teamBuffs": {
+    "ExorcismSpell": {
+      "details": "附近队伍中所有角色全伤害加深15%，持续30秒。",
+      "name": "役将驱邪"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·三才合一】</span>状态持续期间，队伍中登场的角色获得的<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>伤害加成效果提升至50%。",
+      "name": "Sequence Node 6: “天地混元雷符水帖天尊”"
+    },
+    "ThunderSpellHeavenEarthMind": {
+      "details": "·<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·三才合一】</span>状态持续期间，使队伍中登场的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>伤害加成提升25%。"
+    },
+    "ThunderSpellYinandYang": {
+      "details": "·<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·两仪交泰】</span>状态持续期间，使队伍中登场的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>伤害加成提升10%。"
+    }
   }
 }

@@ -94,5 +94,10 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·迅刀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "<div>下一位登場角色熱熔傷害加深20%，共鳴技能傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。"
+    }
   }
 }

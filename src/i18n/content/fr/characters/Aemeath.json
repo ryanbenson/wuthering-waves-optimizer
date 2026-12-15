@@ -97,5 +97,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible sont pleins, Aemeath peut lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>.<br>Après avoir lancé l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>, appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> dans un certain délai pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span>.</span><br><br>Réaction à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Rupture d'accord - Interférence</span> : Lorsqu'un membre attaque une cible avec l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> et lui applique l'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rupture d'accord - Interférence</span>, Aemeath déclenche l'effet de <span style=\"color:#ffd12f;\" class=\"font-bold\">Réaction à la rupture - Explosion stellaire</span>. Ce dégât ne peut être infligé qu'une fois à la même cible toutes les 8 secondes.</div>",
       "name": "Interruption de tonalité: Mélodie en apesanteur"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4EtherealWaltzonBinaryTides": {
+      "details": "<div>Lorsque la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Chants de l'univers</span>, la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Éclat météore inaugural</span>, la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Frappe synchro</span> ou la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Duo de plumes séraphiques</span> est lancée, le bonus de dégâts de tous les attributs de tous les membres de l'équipe sont augmentés de 20% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: Valse éthérée sur les marées binaires"
+    }
   }
 }

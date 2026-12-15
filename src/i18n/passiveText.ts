@@ -1,7 +1,8 @@
 /**
  * Weapon, echo set and main echo text in the chosen language (#783 PR 3c,
- * 3d): weapon flavor text, passive names, the text of each weapon passive and
- * set effect toggle, and echo skill and main echo buff text. One file per area and language, fetched the first time something
+ * 3d, 3e): weapon flavor text, passive names, the text of each weapon passive
+ * and set effect toggle, echo skill and main echo buff text, and echo, set and
+ * weapon team buff text. One file per area and language, fetched the first time something
  * from it is shown. English is the fallback, and shows while it loads.
  *
  * Display only, like contentLanguage.ts: keys never change, and the
@@ -15,15 +16,18 @@ export interface WeaponsText {
   weapons?: Record<string, { description?: string; passiveName?: string }>;
   /** Toggle text by weapon key, then passive key (a weapon series shares passive keys). */
   passives?: Record<string, Record<string, string>>;
+  /** Team buff text by weapon key, then buff key (PR 3e). */
+  teamBuffs?: Record<string, Record<string, string>>;
 }
 
-/** `content/<lang>/sets.json`: set effect toggle text by passive key. */
+/** `content/<lang>/sets.json`: set effect toggle text by passive key, and set team buff text by buff key. */
 export interface SetsText {
   passives?: Record<string, string>;
+  teamBuffs?: Record<string, string>;
 }
 
-/** `content/<lang>/echoes.json`: echo skill text, and hand-written main echo buff text, by echo key. */
-export type EchoesText = Record<string, { details?: string; buffs?: Record<string, string> }>;
+/** `content/<lang>/echoes.json`: echo skill text, hand-written main echo buff text and team buff text, by echo key. */
+export type EchoesText = Record<string, { details?: string; buffs?: Record<string, string>; teamBuff?: string }>;
 
 type Area = "weapons" | "sets" | "echoes";
 
@@ -126,4 +130,19 @@ export function mainEchoBuffText(
   const entry = echoKey ? file?.[echoKey] : undefined;
   const text = entry?.buffs?.[buffKey] ?? (echoEnglish && english === echoEnglish ? entry?.details : undefined);
   return shown(file, text, english);
+}
+
+/** An echo or echo set team buff's text, by buff key (an echo's key, or a set's). */
+export function echoTeamBuffText(buffKey: string, english: string): PassiveEntryText {
+  const echoes = areaText("echoes");
+  const sets = areaText("sets");
+  const text = echoes?.[buffKey]?.teamBuff ?? sets?.teamBuffs?.[buffKey];
+  // Untranslated only once both files are in: the buff may be in either.
+  return shown(echoes && sets, text, english);
+}
+
+/** A weapon team buff's text, by weapon key and buff key. */
+export function weaponTeamBuffText(weaponKey: string | null | undefined, buffKey: string, english: string): PassiveEntryText {
+  const file = areaText("weapons");
+  return shown(file, weaponKey ? file?.teamBuffs?.[weaponKey]?.[buffKey] : undefined, english);
 }

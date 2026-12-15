@@ -62,5 +62,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "Duality": {
+      "details": "<div>Erhöht den Chaos-SCH des als Nächstes eingewechselten Resonators um 23%. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Dualität"
+    },
+    "SequenceNode6BloodiedJade": {
+      "details": "<div>Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Rasende Schläge</span> erhöht den ANG aller Teammitglieder um 20% für 20s.</div>",
+      "name": "Sequence Node 6: Ein Hauch von Rot auf der Jade"
+    }
   }
 }

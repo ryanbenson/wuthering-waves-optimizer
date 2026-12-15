@@ -74,5 +74,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Brazales"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>Todos los aliados cercanos dentro del rango de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de trueno</span> obtendrán un incremento de DEF de 32% durante 3 s.</div>",
+      "name": "Sequence Node 6: Defensor de todos los reinos"
+    }
   }
 }

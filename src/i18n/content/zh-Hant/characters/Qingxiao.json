@@ -85,5 +85,11 @@
       "description": "<div>清宵技能造成傷害後，對目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>，每次技能對同一目標只能觸發1次。<br>清宵擁有響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>的能力。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>：目標每有一層<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>效果，清宵自身的每點諧度破壞增幅會使自身對該目標造成的最終傷害提升0.12%。清宵在編隊中時，目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>效果的層數上限增加1層。<br>此外，目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，清宵可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。處於地面且不處於<span style=\"color:#ffd12f;\" class=\"font-bold\">曇體仙身</span>狀態時，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>後在一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·弦劍第3段</span>。</div>",
       "name": "諧度破壞: 引劍破萬法"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereverTheRoadLeadsSideBySide": {
+      "details": "<div>隊伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>後，該角色攻擊提升20%，持續8秒。",
+      "name": "Sequence Node 4: 紅塵杳渺且偕行"
+    }
   }
 }

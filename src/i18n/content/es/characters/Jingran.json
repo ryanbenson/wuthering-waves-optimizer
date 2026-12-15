@@ -89,5 +89,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, Jingran puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.<br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Portar el Yin</span>, pulsa/mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de lanzar esta habilidad para ejecutar el <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º Ataque básico: Invocar almas</span>.<br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Abrazar el Yang</span>, pulsa/mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de lanzar esta habilidad para ejecutar el <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º Ataque básico: Expulsar el mal</span>.</div>",
       "name": "Ruptura de Tonalidad: Mandoble"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereRealityMeetsIllusionWhereLivingMeetDead": {
+      "details": "<div>Cuando un personaje del equipo obtiene un escudo, la Bonif. de daño de todos los atributos de los personajes del equipo aumenta un 20% durante 30 s.</div>",
+      "name": "Sequence Node 4: Ilusión y realidad entrelazadas, vida y muerte reunidas"
+    }
   }
 }

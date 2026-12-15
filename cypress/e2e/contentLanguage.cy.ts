@@ -241,4 +241,22 @@ describe("Game text language (Labs)", () => {
     cy.get('[data-test-echo-picker-option="SentryConstruct"]').click();
     cy.get(".main-echo__details").first().should("contain.text", "凝縮ダメージ").and("contain.text", "225.00%/270.00%/315.00%/360.00%/405.00%");
   });
+
+  it("shows team buff text in the chosen language, and English with the lab off (PR 3e)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="team"]').click();
+    cy.selectTeamBuffsSlotCharacter(1, "Shorekeeper");
+    cy.get("[data-test-team-buffs-hide-impossible]").uncheck();
+    cy.get('[data-test-team-buffs-buff-row="OutroSkillBinaryButterfly"]').should("contain.text", "Outro").and("not.contain.text", "Binary Butterfly");
+    cy.get('[data-test-team-buffs-buff-row="MoonlitClouds"]').should("not.contain.text", "Moonlit Clouds");
+
+    visit("/", { config: { language: "ja" }, labs: {} });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="team"]').click();
+    cy.selectTeamBuffsSlotCharacter(1, "Shorekeeper");
+    cy.get("[data-test-team-buffs-hide-impossible]").uncheck();
+    cy.get('[data-test-team-buffs-buff-row="OutroSkillBinaryButterfly"]').should("contain.text", "Binary Butterfly");
+    cy.get("[data-test-kit-untranslated]").should("not.exist");
+  });
 });

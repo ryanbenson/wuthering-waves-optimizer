@@ -68,5 +68,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・手甲"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">着痕・雪に星々</span>発動時、チーム内全員の凝縮ダメージが20%アップ、持続時間30秒。",
+      "name": "Sequence Node 4: 大胆不敵、獅子躍起"
+    }
   }
 }

@@ -76,5 +76,18 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·音感仪"
     }
+  },
+  "teamBuffs": {
+    "Euphonia": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">应急预案</span>时，忧昙会留下一片<span style=\"color:#ffd12f;\" class=\"font-bold\">天籁</span>，存在时间15秒。<span class=\"Title\">天籁</span></span> 拾取天籁的角色攻击提升15%，持续20秒。"
+    },
+    "RejuvinatingFlow": {
+      "details": "<div>持续为下一位登场角色回复生命值，每3秒回复白芷1.54%生命上限的生命值，持续30秒。受到此治疗效果时，角色全伤害加深15%，持续6秒。",
+      "name": "命源输送"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>角色拾取固有技能<span style=\"color:#ffd12f;\" class=\"font-bold\">天籁</span>时，附近队伍中所有角色的冷凝伤害加成提升12%，持续20秒。",
+      "name": "Sequence Node 6: 闻道者的觉悟"
+    }
   }
 }

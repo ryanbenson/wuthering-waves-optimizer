@@ -81,5 +81,15 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・迅刀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillStrategyofDuality": {
+      "details": "<div>次の登場キャラに20%の焦熱ダメージブースト、25%の共鳴解放ダメージブーストを付与する。10秒間持続。",
+      "name": "Outro Skill: 奇正相生"
+    },
+    "SequenceNode4PolishedWords": {
+      "details": "<div>変奏スキル発動後、チーム内全員の攻撃力が20%アップ、30秒間持続。",
+      "name": "Sequence Node 4: 幾重にも飾られた言葉"
+    }
   }
 }

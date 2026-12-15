@@ -68,5 +68,26 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·臂铠"
     }
+  },
+  "teamBuffs": {
+    "CommediaImprovvisoATK": {
+      "details": "洛可可暴击高于50%时，每多出0.1%暴击，施放该技能时，使队伍中的角色攻击提升1点，持续30秒。最高可提升200点。",
+      "name": "即兴喜剧，开场"
+    },
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "·使用后以【珍奇箱】为中心牵引周围目标，造成共计100点的<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为探索工具伤害。该技能施放时，视为施放声骸技能。·【珍奇箱】持续14秒，若切换至其他角色则【珍奇箱】提前消失。",
+      "name": "Inherent Skill: 无尽引力珍奇箱"
+    },
+    "OutroSkillApplausePlease": {
+      "details": "<div>下一位登场角色湮灭伤害加深20%，普攻伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照进现实</span>时，队伍中的角色湮灭伤害加成提升10%，可叠加3层，持续30秒。",
+      "name": "Sequence Node 2: 海萤石闪烁着微弱光芒"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavocMaxed": {
+      "details": "满层时，队伍中的角色湮灭伤害加成额外提升10%，持续30秒。",
+      "name": "Sequence Node 2: 海萤石闪烁着微弱光芒"
+    }
   }
 }

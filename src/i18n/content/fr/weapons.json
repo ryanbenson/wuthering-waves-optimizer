@@ -366,6 +366,51 @@
       "WoodlandAriaAeroShred": "Quand l'attaque touche une cible affectée par l'Effet de l'érosion aéronautique, sa Résistance aux Dégâts Aero est diminuée de <span class=\"param\">10%/11.5%/13%/14.5%/16%</span> pendant <span class=\"param\">20</span> seconde(s)."
     }
   },
+  "teamBuffs": {
+    "BloodpactsPledge": {
+      "BloodpactsPledgeAeroDeepen": "Quand Nomade-Aero lance la Compétence résonatrice « Courant indompté », les Dégâts Aero du membre actif de l'équipe à proximité sont intensifiés de <span class=\"param\">10%/14%/18%/22%/26%</span> pendant <span class=\"param\">30</span> secondes."
+    },
+    "EmeraldSentence": {
+      "EmeraldSentenceEchoDMGBonus": "Lorsque la Compétence d'Intro est lancée, le Bonus de Dégâts de Compétence d'Écho de tous les membres de l'équipe est augmenté de <span class=\"param\">20%/25%/30%/35%/40%</span> pendant <span class=\"param\">30</span> secondes."
+    },
+    "FirstlightsHerald": {
+      "DewImbiberATKBonus": "Chaque fois que l'Effet de givre glaçant est appliqué, le personnage obtient le bonus de « Neige teintée » qui dure 6 secondes. Chaque fois qu'il restaure des PV, il obtient le bonus d'« Ondes » qui dure 6 secondes. S'il a appliqué l'Effet de givre glaçant et restauré des PV quand il est le membre actif, il obtient le bonus de Neige teintée et d'Ondes qui dure 6 secondes lorsqu'il lance la prochaine Compétence d'Outro. L'ATQ de tous les membres de l'équipe à proximité augmente de <span class=\"param\">20%/25%/30%/35%/40%</span> s'il a simultanément le bonus de Neige teintée et d'Ondes."
+    },
+    "ForgedDwarfStar": {
+      "ForgedDwarfStarATKBonus": "Après que l'Effet de l'explosion fusion ou la Tension d'accord - Basculement a été appliquée, le Bonus de dégâts de Libération résonatrice augmente de <span class=\"param\">36%/45%/54%/63%/72%</span> pendant <span class=\"param\">5</span> secondes. Si cet effet est actif, après que l'Effet de l'explosion fusion ou la Tension d'accord - Basculement a été appliquée, l'ATQ du personnage augmente de <span class=\"param\">24%/30%/36%/42%/48%</span> pendant <span class=\"param\">15</span> secondes."
+    },
+    "Kumokiri": {
+      "ThreadofFateAllAttribute": "Si ce bonus est cumulé jusqu'à son maximum, le bonus de dégâts de tous les attributs du personnage est augmenté de <span class=\"param\">24%/30%/36%/42%/48%</span> pendant <span class=\"param\">15</span> secondes lorsqu'un membre de l'équipe impose un effet négatif."
+    },
+    "Lullaby": {
+      "LullabyATK": "Lorsqu'il restaure des PV avec l'Attaque lourde, les membres de l'équipe obtiennent l'effet Âme apaisée qui dure <span class=\"param\">30</span> secondes. Pendant la durée de l'Âme apaisée, si le personnage qui a ce bonus obtient l'Unisson ou répond à l'Unisson, son ATQ augmente de <span class=\"param\">16%/20%/24%/28%/32%</span> pendant <span class=\"param\">30</span> secondes.",
+      "LullabyEchoDMG": "Lorsque le personnage qui équipe cette arme restaure des PV avec l'Attaque lourde, le Bonus de Dégâts de Compétence d'Écho du membre actif augmente de <span class=\"param\">24%/30%/36%/42%/48%</span> pendant <span class=\"param\">30</span> secondes."
+    },
+    "LuminousHymn": {
+      "LuminousHymnSpectroFrazzle": "Quand la Compétence d'Outro est lancée, les dégâts infligés par l'Effet de la lumière spectro aux cibles autour du membre actif sont intensifiés de <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> pendant <span class=\"param\">30</span> secondes."
+    },
+    "SpectrumBlaster": {
+      "SpectrumBlasterAllDMG": "Chaque fois que la Rupture d'accord - Basculement ou la Tension d'accord - Basculement est appliquée par l'Attaque normale du personnage, les dégâts de tous les membres de l'équipe augmentent de <span class=\"param\">8%/10%/12%/14%/16%</span>. L'effet peut être cumulé <span class=\"param\">3</span> fois et il dure <span class=\"param\">30</span> secondes."
+    },
+    "StarfieldCalibrator": {
+      "StarfieldCalibratorCritDMG": "Quand le personnage restaure les PV, les dégâts critiques infligés par tous les membres de l'équipe à proximité sont augmentés de <span class=\"param\">20%/25%/30%/35%/40%</span> pendant <span class=\"param\">4</span> secondes."
+    },
+    "StaticMist": {
+      "StaticMistATK": "Après le lancement de Compétence d'Outro, l'ATQ du nouveau membre actif est augmenté de <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>. L'effet peut être cumulé <span class=\"param\">1</span> fois et il dure <span class=\"param\">14</span> seconde(s)."
+    },
+    "StellarSymphony": {
+      "StellarSymphonyATK": "Vous obtenez <span class=\"param\">8/10/12/14/16</span> points d'Énergie concertante lors du lancement de la Libération résonatrice. L'effet peut être déclenché <span class=\"param\">1</span> fois toutes les <span class=\"param\">20</span> secondes. Si la compétence résonatrice lancée restaure le PV, l'ATQ de tous les membres de l'équipe à proximité augmente de <span class=\"param\">14%/17.5%/21%/24.5%/28%</span>. Cet effet dure <span class=\"param\">30</span> secondes."
+    },
+    "UnspokenRue": {
+      "UnspokenRue": "Lorsque le personnage qui ne possède pas l'Unisson l'obtient, les membres de l'équipe obtiennent le « Lien spirituel », annulent l'« Envie profonde », le bonus de Dégâts Electro augmente de <span class=\"param\">24%/30%/36%/42%/48%</span> pendant <span class=\"param\">30</span> secondes."
+    },
+    "WildfireMark": {
+      "WildfireMarkDMGBonus": "Si l'effet est prolongé, le Bonus de Dégâts Fusion de tous les membres de l'équipe est augmenté de <span class=\"param\">24%/30%/36%/42%/48%</span> pendant <span class=\"param\">30</span> secondes."
+    },
+    "WoodlandAria": {
+      "WoodlandAriaAeroShred": "Quand l'attaque touche une cible affectée par l'Effet de l'érosion aéronautique, sa Résistance aux Dégâts Aero est diminuée de <span class=\"param\">10%/11.5%/13%/14.5%/16%</span> pendant <span class=\"param\">20</span> seconde(s)."
+    }
+  },
   "weapons": {
     "AbyssSurges": {
       "description": "Ces Gantelets pulsent d'une force incontrôlable, émanant une colère indicible des profondeurs du lac inconnu. Déchaînez votre fureur sur les ennemis et ressentez sa puissance qui vous traverse.",

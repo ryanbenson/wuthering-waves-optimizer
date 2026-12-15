@@ -106,5 +106,14 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 대검"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6ThusHopeisRekindledwiththeRisingDawn": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">공허히 얽힌 흔적 · 종말</span>이 있는 목표가 받는 이상 효과 피해가 30% 부스트된다.",
+      "name": "Sequence Node 6: 이제 잃었던 희망의 빛을 되찾으리"
+    },
+    "ThreadofBane": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">공허히 얽힌 흔적</span>이 있는 목표에게 피해를 입힐 시, 목표의 18% 방어력을 무시할 수 있다.</span>"
+    }
   }
 }

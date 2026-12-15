@@ -83,5 +83,14 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Pistolets"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWindcallingTune": {
+      "details": "<div>Les Dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'érosion aéronautique</span> subis par les cibles à proximité du membre actif sont intensifiés de 100% pendant 30 seconde(s).</div>",
+      "name": "Outro Skill: Appel du vent"
+    },
+    "SoloConcert": {
+      "details": "Si Ciaccona ou l'Ombre d'ensemble entre en état de « Concert Solo », le Bonus de Dégâts Aero de tous les membres de l'équipe à proximité autour d'elles est augmenté de 24 %."
+    }
   }
 }

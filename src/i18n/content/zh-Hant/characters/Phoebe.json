@@ -89,5 +89,15 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·音感儀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "·<span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>狀態：隊伍中登場角色獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">默禱</span>效果：使一定範圍內的目標衍射傷害抗性減少10%，<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>傷害加深100%。目標身上的<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>觸發傷害後，<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>下一次造成傷害的週期延長50%。效果持續30秒，若菲比進入<span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>狀態則該效果提前結束。",
+      "name": "Outro Skill: 傾聽之心"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">夏彌爾之星</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">夏彌爾之星·閃避反擊</span>命中目標時，目標衍射傷害抗性降低10%，持續30秒。",
+      "name": "Sequence Node 4: 再次敲響振翅的鐘聲"
+    }
   }
 }

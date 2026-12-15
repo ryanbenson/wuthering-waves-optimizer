@@ -115,5 +115,28 @@
       "description": "<div>Accumulez les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> sur la cible jusqu'au maximum pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> de Denia.</span><br><br>Les bonus suivants sont accordés pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Tension d'accord</span> :<br>- Denia a la capacité d'appliquer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Basculement</span> à la cible.<br>- Denia a la capacité de réagir à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span>.<br>Réaction à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> : Pour chaque cumul de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> qui affecte la cible, chaque point de Bonus de rupture de Denia augmente ses dégâts totaux infligés sur cette cible de 0.12%. Si Denia est dans l'équipe, la limite de cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> sur la cible augmente de 1.</div>",
       "name": "Interruption de tonalité: Heures brisées"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillEtchedColorsOffTuneBuildupRate": {
+      "details": "- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Tension d'accord</span>, le Bonus de rupture de tous les membres de l'équipe augmente de 10 points. Lorsque l'Efficacité de Dissonance d'un membre de l'équipe dépasse 100%, tous les 10% supplémentaires augmentent son Bonus de rupture de 8 points, jusqu'à un maximum de 40 points.</div>"
+    },
+    "InherentSkillEtchedColorsTuneStrain": {
+      "details": "- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Tension d'accord</span>, le Bonus de rupture de tous les membres de l'équipe augmente de 10 points."
+    },
+    "OutroSkillUnfinishedLiesFusionBurst": {
+      "details": "<div>- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Explosion fusion</span>, les dégâts de l'Effet de l'explosion fusion subis par les cibles à proximité du membre actif de l'équipe sont intensifiés de 60% pendant 30 secondes."
+    },
+    "OutroSkillUnfinishedLiesTuneStrain": {
+      "details": "- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Tension d'accord</span>, tous les dégâts infligés par le prochain membre actif de l'équipe sont intensifiés de 15% pendant 16 secondes."
+    },
+    "OutroSkillUnfinishedLiesTuneStrain2": {
+      "details": "- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Tension d'accord</span>, tous les dégâts infligés par le prochain membre actif de l'équipe sont intensifiés de 15% pendant 16 secondes. Pendant la durée de cet effet, l'intensification des dégâts est augmentée à 40% après que ce membre a appliqué la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Basculement</span>."
+    },
+    "SequenceNode2TossedintheTidesofRealityFusionBurst": {
+      "details": "<div>Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Explosion fusion</span>, le bonus de dégâts Fusion d'un membre de l'équipe augmente de 50% pendant 15 secondes après qu'il a appliqué l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'explosion fusion</span>."
+    },
+    "SequenceNode2TossedintheTidesofRealityTuneStrain": {
+      "details": "Après qu'un membre de l'équipe applique la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Basculement</span>, son Bonus de rupture augmente de 20 points pendant 15 secondes. La cible accumule 100% de ses <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> max, cet <span style=\"color:#ffd12f;\" class=\"font-bold\">effet</span> peut être appliqué une fois à la même cible toutes les 300 secondes."
+    }
   }
 }

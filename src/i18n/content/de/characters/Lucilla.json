@@ -106,5 +106,28 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Gleichrichter"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSlowMotionEcho": {
+      "details": "- Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Echo</span> aktiv ist, wird der Echo-Skill-SCH-Bonus der Teammitglieder um 25% für 30 Sek. erhöht."
+    },
+    "InherentSkillSlowMotionGlacioChafe": {
+      "details": "- Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Glacio-Reibung</span> aktiv ist, wird die Glacio-RES nahegelegener Ziele des aktiven Resonators für 30 s um 8% verringert."
+    },
+    "MontageEcho": {
+      "details": "- Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Echo</span> aktiv ist, wird der Echo-Skill-SCH des als Nächstes eingewechselten Resonators um 50% für 14 Sek. erhöht.",
+      "name": "Outro Skill: Montage"
+    },
+    "MontageGlacioChafe": {
+      "details": "<div>- Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Glacio-Reibung</span> aktiv ist, wird der Schaden durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Glacio-Reibung-Effekt</span> an den nahegelegenen Zielen des aktiven Resonators um 60% für 30 Sek. erhöht.",
+      "name": "Outro Skill: Montage"
+    },
+    "SequenceNode2SlumberingMoonlightEcho": {
+      "details": "- Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Echo</span> aktiv ist, wird der Echo-Skill-Schadenbonus der Teammitglieder um 40% erhöht. Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Reminiszenz</span> bleibt dieser Effekt wirksam. Nach dem Beenden des Zustands <span style=\"color:#ffd12f;\" class=\"font-bold\">Reminiszenz</span> hält dieser Effekt 30 Sek. länger an.",
+      "name": "Sequence Node 2: Schlummerndes Mondlicht"
+    },
+    "Zoom": {
+      "details": "Jeder Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Zoom</span> erhöht den Krit. SCH des Echo-Skills des aktiven Resonators um 10%."
+    }
   }
 }

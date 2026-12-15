@@ -106,5 +106,14 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Epée"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6ThusHopeisRekindledwiththeRisingDawn": {
+      "details": "- Les dégâts des effets négatifs subis par une cible marquée par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Piège invisible - Final</span> sont intensifiés de 30%.",
+      "name": "Sequence Node 6: Ainsi, l'espoir renaît avec l'aube nouvelle"
+    },
+    "ThreadofBane": {
+      "details": "Les dégâts infligés à une cible marquée par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Piège invisible</span> ignorent 18% de sa DEF.</span>"
+    }
   }
 }

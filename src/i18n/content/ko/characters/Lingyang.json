@@ -68,5 +68,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 권갑"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>능양이 반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">흔적 · 의지의 발자취</span>를 발동할 시, 파티 내 캐릭터의 응결 피해 보너스가 20% 증가하며, 30초간 지속된다</div>",
+      "name": "Sequence Node 4: 열정적인 춤사위"
+    }
   }
 }

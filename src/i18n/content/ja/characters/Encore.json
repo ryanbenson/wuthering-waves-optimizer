@@ -79,5 +79,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・増幅器"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">黒メェ・暴走の炎</span>を使う時、チーム内全員の焦熱ダメージが20%アップ、30秒間持続。",
+      "name": "Sequence Node 4: 冒険？楽しい！"
+    }
   }
 }

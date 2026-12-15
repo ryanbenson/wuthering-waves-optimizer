@@ -99,5 +99,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Pistolen"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4CarryForthThisFadingSpark": {
+      "details": "<div>Erhöht beim Wirken des Echo-Skills der Teammitglieder den SCH-Bonus aller Attribute für alle Resonatoren im Team um 20% für 20 Sek.</div>",
+      "name": "Sequence Node 4: Trage den sterbenden Funken weiter"
+    }
   }
 }

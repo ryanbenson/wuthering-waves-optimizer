@@ -83,5 +83,19 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Amplificateur"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillGiftofNature": {
+      "details": "<div>Quand vous utilisez l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span>, l'Attaque aérienne : <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span>, la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Epanouir</span> ou la Compétence d'Outro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurer</span>, l'ATQ des personnages de l'Équipe augmente de 20% pendant 20 secondes.</div>",
+      "name": "Inherent Skill: Le cadeau de la nature"
+    },
+    "OutroSkillBlossom": {
+      "details": "<div>Soigne le prochain membre actif de 19% de l'ATQ de Verina par seconde pendant 6 secondes, et augmente les dégâts des membres des équipes proches de 15% pendant 30 secondes.</div>",
+      "name": "Outro Skill: Fleurer"
+    },
+    "SequenceNode4BlossomingEmbrace": {
+      "details": "<div>Quand vous utilisez l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span>, l'Attaque aérienne <span style=\"color:#ffd12f;\" class=\"font-bold\">Combinaison d'étoiles</span>, la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Epanouir</span> ou la Compétence d'Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurer</span>, les Dégâts Spectro des personnages de l'équipe augmentent de 15% pendant 24 secondes.</div>",
+      "name": "Sequence Node 4: Étreinte Florissante"
+    }
   }
 }

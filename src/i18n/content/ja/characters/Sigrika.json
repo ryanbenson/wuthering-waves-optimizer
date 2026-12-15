@@ -89,5 +89,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・手甲"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4ILoseYetIGain": {
+      "details": "<div>チーム内キャラが音骸スキルを発動時、チーム内キャラの攻撃力が20%アップ、20秒間持続。",
+      "name": "Sequence Node 4: 失って、手に入れて"
+    }
   }
 }

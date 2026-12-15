@@ -94,5 +94,10 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "<div>Erhöht den Fusion-SCH des als Nächstes eingewechselten Resonators um 20% und verstärkt den Resonanzskill-SCH um 25%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>"
+    }
   }
 }

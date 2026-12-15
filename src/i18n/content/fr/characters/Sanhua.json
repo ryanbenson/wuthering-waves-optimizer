@@ -75,5 +75,15 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Sabre"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>Après avoir fait exploser les « Prisme glacier » ou « Glacier », l'ATQ des membres de l'équipe augmente de 10% pendant 20 secondes. Cette effet peut être cumulé 2 fois.</div>",
+      "name": "Sequence Node 6: Aube éclatante"
+    },
+    "Silversnow": {
+      "details": "<div>Intensifie les dégâts de l'Attaque normale du prochain membre actif de 38%. Cet effet dure 14 secondes.",
+      "name": "Outro: Neige argentée"
+    }
   }
 }

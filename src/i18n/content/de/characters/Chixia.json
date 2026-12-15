@@ -75,5 +75,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Pistolen"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span> erhöht SCH-Bonus des Standardangriffs aller Teammitglieder um 25% für 15s.</div>",
+      "name": "Sequence Node 6: Ostereierschau"
+    }
   }
 }

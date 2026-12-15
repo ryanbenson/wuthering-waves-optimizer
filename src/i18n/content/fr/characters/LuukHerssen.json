@@ -94,5 +94,11 @@
       "description": "<div>Luuk Herssen a la capacité d'appliquer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Basculement</span> à la cible.<br>Il peut réagir à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span>.<br>Réaction à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> : Pour chaque cumul de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> sur la cible, chaque point de Bonus de rupture de Luuk Herssen augmente ses dégâts totaux infligés de 0.12%. Si Luuk Herssen est dans l'équipe, la limite de cumuls de l'effet de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tension d'accord - Interférence</span> sur la cible est augmentée de 1.<br>D'ailleurs, si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible sont pleins, Luuk Herssen peut l'attaquer avec l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>.</div>",
       "name": "Interruption de tonalité: Débat silencieux de lumière"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4PulseThrummingUnderRime": {
+      "details": "<div>Les dégâts infligés par tous les membres de l'équipe sont augmentés de 20% pendant 20 secondes après qu'un membre de l'équipe a infligé des dégâts d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>.",
+      "name": "Sequence Node 4: Pouls battant sous le givre"
+    }
   }
 }

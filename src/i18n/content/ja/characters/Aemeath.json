@@ -97,5 +97,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、エイメスはその目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動する。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>へのレスポンス：チーム内キャラが目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>状態を付与した場合、エイメスは<span style=\"color:#ffd12f;\" class=\"font-bold\">震撃協和レスポンス・スターブラスト</span>効果を発動する。この効果によるダメージは、同じ目標に対して8秒ごとに1回しか適用されない。</div>",
       "name": "協和破壊: 宙ぶらりんの旋律"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4EtherealWaltzonBinaryTides": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">天を巡るハーモニー</span>、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">スターライト・ディセント</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">コンビネーション攻撃・穿ち</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">輝く翼のアンサンブル</span>を発動時、チーム内キャラの全属性ダメージが20%アップ、30秒間持続。",
+      "name": "Sequence Node 4: 電子の海原、幽かな円舞"
+    }
   }
 }

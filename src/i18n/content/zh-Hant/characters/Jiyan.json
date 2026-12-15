@@ -73,5 +73,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·長刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4Prudence": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼躣八荒·謀定</span>或共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼躣八荒·後動</span>時，隊伍中的角色重擊傷害加成提升25%，效果持續30秒。",
+      "name": "Sequence Node 4: 奇正"
+    }
   }
 }

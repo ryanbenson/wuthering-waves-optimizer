@@ -79,5 +79,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Breitschwert"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4BenevolentGrace": {
+      "details": "<div>Nachdem Jinhsi die Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Läuterung des Lichts</span> oder den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtende Offenbarung</span> eingesetzt hat, wird der SCH-Bonus aller Attribute von umliegenden Resonatoren im Team für 20s um 20% erhöht.</div>",
+      "name": "Sequence Node 4: Segne alle mit gesegneter Kraft"
+    }
   }
 }

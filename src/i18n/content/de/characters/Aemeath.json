@@ -94,5 +94,11 @@
       "description": "<div>Wenn die <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span> des Ziels das Maximum erreichen, kann Aemeath <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> gegen es einsetzen. {Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} kurz darauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 3 des Standardangriffs</span> einzusetzen.</span><br><br>Reaktion auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klangriss: Störung</span>: Wenn Resonatoren im Team beim Ziel <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span>-SCH verursachen und es dadurch mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Klangriss: Störung</span> belegen, löst Aemeath den Effekt von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klangriss-Reaktion: Sternenausbruch</span> aus. Dasselbe Ziel kann nur einmal alle 8 s auf diese Weise Schaden erleiden.</div>",
       "name": "Harmoniebruch: Unvollendete Melodie"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4EtherealWaltzonBinaryTides": {
+      "details": "<div>Beim Wirken des Intro-Skills: <span style=\"color:#ffd12f;\" class=\"font-bold\">Lieder durchs Universum</span>, des Intro-Skills: <span style=\"color:#ffd12f;\" class=\"font-bold\">Debüt des Meteorstrahlens</span>, des Resonanzskills: <span style=\"color:#ffd12f;\" class=\"font-bold\">Synchronstoß</span> oder des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Seraphisches Duett</span> erhalten Resonatoren im Team für 30 s einen 20% Schadensbonus für alle Schadensarten.</div>",
+      "name": "Sequence Node 4: Ätherischer Walzer binärer Gezeiten"
+    }
   }
 }

@@ -109,5 +109,10 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・増幅器"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillHerselfaThousandLanternsElectroFlare": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・電磁</span>状態中、チーム内の心以外のキャラは20%の電導ダメージブーストを獲得する。20秒間持続。"
+    }
   }
 }

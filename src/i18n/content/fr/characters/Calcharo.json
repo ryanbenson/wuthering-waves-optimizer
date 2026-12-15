@@ -71,5 +71,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Epée"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>Quand vous utilisez la Compétence d'Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Le Raid orageux</span>, les dégâts d'Electro infligés par les personnages dans l'Équipe augmentent de 20% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: L'alliance ténèbre"
+    }
   }
 }

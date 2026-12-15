@@ -85,5 +85,23 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Amplificateur"
     }
+  },
+  "teamBuffs": {
+    "CarelessLandscape": {
+      "details": "<div>Génère le <span style=\"color:#ffd12f;\" class=\"font-bold\">Paysage éternel</span> qui dure 30 secondes lors du lancement de cette compétence. Si le <span style=\"color:#ffd12f;\" class=\"font-bold\">Paysage éternel</span> existe, Suisui peut lancer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Outro - Eaux ondulantes</span> pour entrer en état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Transcendance errante</span>. Tous les membres de l'équipe à proximité dans la portée de <span style=\"color:#ffd12f;\" class=\"font-bold\">Paysage éternel</span> obtiennent les bonus suivants : - Dès qu'il applique l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'explosion fusion</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de givre glaçant</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'érosion aéronautique</span> à la cible, ou qu'il a infligé des dégâts de ces effets négatifs, la limite max de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">effet négatif</span> correspondant augmente de 3 pendant 15 secondes. L'effet n'est pas cumulable. - Après qu'il a appliqué l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet électromagnétique</span> ou qu'il a infligé des dégâts de ces effets négatifs, la limite max de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet électromagnétique</span> et de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Explosion électromagnétique</span> augmente de 3 pendant 15 secondes. L'effet n'est pas cumulable. - Après avoir consommé des cumuls de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de ravage havoc</span>, ses Dégâts Havoc infligés à la cible ignorent 6% de la DEF de la cible et 12% de la Résistance aux Dégâts Havoc pendant 30 secondes."
+    },
+    "OutroSkillRipplingWaters": {
+      "details": "<div>Les Dégâts de tous les types de tous les membres de l'équipe sont intensifiés de 25% pendant 30 secondes.</span>",
+      "name": "Outro Skill: Eaux ondulantes"
+    },
+    "OutroSkillRipplingWaters400FloralEpistle": {
+      "details": "Consommation d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Épître florale</span> ≥ 400 : - Pendant l'état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Transcendance errante</span> de cette fois, le membre actif obtient le bonus pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Paysage éternel</span> : S'il a le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Miroir des ombres</span>, il inflige plus de dégâts : Si la Recharge résonante de Suisui dépasse 200%, chaque point de Recharge résonante qui a dépassé 1% devient 0.2% des dégâts augmentés, jusqu'à un maximum de 12%."
+    },
+    "OutroSkillRipplingWaters600FloralEpistle": {
+      "details": "Consommation d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Épître florale</span> ≥ 600 : - Pendant la première <span style=\"color:#ffd12f;\" class=\"font-bold\">Foulée de plume</span>, le membre actif de l'équipe à proximité dans la portée de <span style=\"color:#ffd12f;\" class=\"font-bold\">Paysage éternel</span> obtient le bonus pendant cette <span style=\"color:#ffd12f;\" class=\"font-bold\">Transcendance errante</span>: Le prochain membre actif obtient le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Brume ondulante</span> qui dure 14 secondes lors du lancement de la prochaine Compétence d'Outro. L'ATQ du personnage qui a le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Brume ondulante</span> augmente lorsqu'il consomme des cumuls d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effets négatifs</span> ou des cumuls d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Explosion électromagnétique</span> de la cible. Si la Recharge résonante de Suisui dépasse 200%, chaque point de Recharge résonante qui a dépassé 0.12% devient 0.1% points de l'ATQ augmentés, jusqu'à un maximum de 50% pendant 6 secondes."
+    },
+    "S2CloudsPourLikeMoltenGold": {
+      "details": "<div>Les PV restaurés par <span style=\"color:#ffd12f;\" class=\"font-bold\">Luxuriance</span> et par <span style=\"color:#ffd12f;\" class=\"font-bold\">Naissance du printemps</span> sont augmentés de 50%.</div>"
+    }
   }
 }

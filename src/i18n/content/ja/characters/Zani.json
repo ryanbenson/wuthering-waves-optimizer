@@ -85,5 +85,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・手甲"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBeaconFortheFuture": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">【烈日の残光】</span>が付いている目標に対し、チーム内キャラ（ザンニーを除く）による回折ダメージに20%のダメージブーストを付与、20秒間持続。",
+      "name": "Outro Skill: 来る日の道標"
+    }
   }
 }

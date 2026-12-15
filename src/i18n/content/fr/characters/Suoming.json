@@ -91,5 +91,18 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible sont pleins, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Sabre"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillCanopyRumble": {
+      "details": "<div>L'ATQ de Suoming est augmentée de 20%.</div>",
+      "name": "Outro Skill: Grondement de l'ombrelle"
+    },
+    "S2BreakingThunderSlayingEvil": {
+      "details": "Lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Outro</span> est lancée, les dégâts critiques du prochain membre actif augmentent de 10%. Pour chaque cumul de <span style=\"color:#ffd12f;\" class=\"font-bold\">Faveur de l'Unisson</span> obtenu, les dégâts critiques augmentent de 6% de manière additionnelle, jusqu'à un maximum de 24%. L'effet dure 30 secondes, il disparaît lorsque le membre actif est changé.</div>"
+    },
+    "SequenceNode6NineShadowsAtHerSide": {
+      "details": "<div>L'effet de chaque cumul de <span style=\"color:#ffd12f;\" class=\"font-bold\">Faveur de l'Unisson</span> pour les membres de l'équipe est amélioré de 50%, il peut être appliqué jusqu'à un maximum de 4 cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Faveur de l'Unisson</span>.",
+      "name": "Sequence Node 6: Neuf ombres à ses côtés"
+    }
   }
 }

@@ -106,5 +106,28 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Amplificateur"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSlowMotionEcho": {
+      "details": "- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Écho</span>, le bonus de Dégâts de Compétence d'Écho de tous les membres de l'équipe augmente de 25% pendant 30 secondes."
+    },
+    "InherentSkillSlowMotionGlacioChafe": {
+      "details": "- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Givre glaçant</span>, la résistance aux Dégâts Glacio des cibles dans une certaine portée autour du membre actif est réduite de 8% pendant 30 secondes."
+    },
+    "MontageEcho": {
+      "details": "Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Écho</span>, les Dégâts de Compétence d'Écho du prochain membre actif sont intensifiés de 50% pendant 14 secondes.",
+      "name": "Outro Skill: Montage"
+    },
+    "MontageGlacioChafe": {
+      "details": "<div>Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Givre glaçant</span>, les dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de givre glaçant</span> subis par les cibles dans une certaine portée autour du membre actif de l'équipe sont intensifiés de 60% pendant 30 secondes.",
+      "name": "Outro Skill: Montage"
+    },
+    "SequenceNode2SlumberingMoonlightEcho": {
+      "details": "- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode de résonance - Écho</span>, le bonus de Dégâts de Compétence d'Écho des membres de l'équipe augmente de 40%. Le bonus reste actif pendant la <span style=\"color:#ffd12f;\" class=\"font-bold\">Réminiscence</span>, il persiste pendant 30 secondes après que la <span style=\"color:#ffd12f;\" class=\"font-bold\">Réminiscence</span> est terminée.",
+      "name": "Sequence Node 2: Clair de lune endormi"
+    },
+    "Zoom": {
+      "details": "Chaque cumul de <span style=\"color:#ffd12f;\" class=\"font-bold\">Zoom</span> augmente les Dégâts critiques de Compétence d'Écho du membre actif de l'équipe de 10%."
+    }
   }
 }

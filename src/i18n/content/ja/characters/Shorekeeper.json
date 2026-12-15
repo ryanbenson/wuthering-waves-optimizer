@@ -84,5 +84,25 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・増幅器"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSelfGravitation": {
+      "details": "<div>チーム内の登場キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>の効果範囲内にいる時、ショアキーパーの共鳴効率が10%アップ、漂泊者と同じチームに編成している場合、漂泊者の共鳴効率が10%アップ。",
+      "name": "Inherent Skill: 自己重力"
+    },
+    "OutroSkillBinaryButterfly": {
+      "details": "·チーム全員に全ダメージブーストが15%付与される。",
+      "name": "Outro Skill: 双星合一"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">超制限星域</span>内では、近くにいるチーム内全員のクリティカルダメージがアップ：ショアキーパーの共鳴効率の0.1%につき、クリティカルダメージが0.01%アップ、最大25%まで。"
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">浅き星域</span>に以下の効果を追加：近くにいるチーム内全員の攻撃力が40%アップ。",
+      "name": "Sequence Node 2: 夜の贈与と拒絶"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">深き星域</span>範囲内では、近くにいるチーム内全員のクリティカル率がアップ：ショアキーパーの共鳴効率の0.2%につき、クリティカル率が0.01%アップ、最大12.5%まで。"
+    }
   }
 }

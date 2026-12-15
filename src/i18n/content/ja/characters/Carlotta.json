@@ -84,5 +84,10 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・拳銃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WithOldRainaHymnofBitterWine": {
+      "details": "<div>重撃、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">制約戦術</span>、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">イミネントオブリビオン</span>発動時、チーム内全員の共鳴スキルダメージが25%アップ、30秒間持続。"
+    }
   }
 }

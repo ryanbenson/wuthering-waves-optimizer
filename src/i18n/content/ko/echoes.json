@@ -242,7 +242,8 @@
     "details": "<span class=\"description\">에코 어빌리티를 사용하여 순소창위를 소환한 후, 적을 공격하고 6단 <span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
   },
   "Soulfrayer": {
-    "details": "<span class=\"description\">에코 어빌리티를 사용하여 절식백을 소환해 적에게 3단 <span class=\"param\">50.66%/60.79%/70.92%/81.05%/91.18%</span>의 전도 피해를 입힌다.\n이후 <span class=\"param\">15</span>초 내에 자신이 반주 스킬을 발동하면, 다음 변주 스킬로 등장하는 캐릭터의 전도 피해 보너스를 <span class=\"param\">12.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 절식백을 소환해 적에게 3단 <span class=\"param\">50.66%/60.79%/70.92%/81.05%/91.18%</span>의 전도 피해를 입힌다.\n이후 <span class=\"param\">15</span>초 내에 자신이 반주 스킬을 발동하면, 다음 변주 스킬로 등장하는 캐릭터의 전도 피해 보너스를 <span class=\"param\">12.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>",
+    "teamBuff": "이후 <span class=\"param\">15</span>초 내에 자신이 반주 스킬을 발동하면, 다음 변주 스킬로 등장하는 캐릭터의 전도 피해 보너스를 <span class=\"param\">12.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다."
   },
   "SpacetrekExplorer": {
     "details": "<span class=\"description\">에코 어빌리티를 사용하여 스페이스트렉 탐색기를 소환한 후, 근처 파티 내 등장 캐릭터는 소환자의 HP 최대치의 <span class=\"param\">10%</span>에 해당하는 실드를 획득하며 <span class=\"param\">4</span>초간 지속된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"

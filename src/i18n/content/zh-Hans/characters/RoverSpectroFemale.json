@@ -78,5 +78,11 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·迅刀"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">浮声千斩</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">浮声千斩·旋音</span>命中目标时，目标衍射伤害抗性降低10%，持续20秒。",
+      "name": "Sequence Node 6: 长路归鸣"
+    }
   }
 }

@@ -62,5 +62,14 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Amplificateur"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWhitening": {
+      "details": "<div>Intensifier 20% de Dégâts Glacio du personnage entrant et 25% de ceux de la Compétence résonatrice pendant 14 secondes."
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>Quand vous lancez la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Toile vivante</span>, l'ATQ des personnages dans l'équipe augmente de 20% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: Spectre de la Teinte"
+    }
   }
 }

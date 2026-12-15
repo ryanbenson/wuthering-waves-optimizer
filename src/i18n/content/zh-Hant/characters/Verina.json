@@ -83,5 +83,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·音感儀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBlossom": {
+      "details": "<div>持續為下一位登場角色回復生命值，每秒回復維里奈19%攻擊的生命值，持續6秒。附近隊伍中所有角色全傷害加深15%，持續30秒。",
+      "name": "Outro Skill: 盛放"
+    }
   }
 }

@@ -83,5 +83,14 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・拳銃"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWindcallingTune": {
+      "details": "<div>チーム内登場キャラ近くの目標が受ける<span style=\"color:#ffd12f;\" class=\"font-bold\">【風蝕効果】</span>ダメージに、100%のダメージブーストを付与、30秒間持続。",
+      "name": "Outro Skill: 風を呼ぶハーモニー"
+    },
+    "SoloConcert": {
+      "details": "シャコンヌまたは<span style=\"color:#ffd12f;\" class=\"font-bold\">共奏の影</span>がソロ演奏状態に入ると、その近くにいるチーム内全員の気動ダメージが24%アップする。"
+    }
   }
 }

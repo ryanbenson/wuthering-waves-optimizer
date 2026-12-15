@@ -79,5 +79,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Rectificador"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Cosmos</span> aumenta la Bonif. de Daño Fusión de todos los personajes del equipo en un 20% durante 30 s.</div>",
+      "name": "Sequence Node 4: ¿Aventura? ¡Vamos!"
+    }
   }
 }

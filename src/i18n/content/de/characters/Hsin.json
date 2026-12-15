@@ -109,5 +109,14 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Gleichrichter"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillGleaningSimpleJoysUnison": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill: Antwortende Form</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill: Erhellende Form</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Antwortende Form – Welthüterin</span> fügen getroffenen Zielen jeweils 1 Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektroflamme-Effekt</span> zu. <span class=\"Title\">Unisono</span></span> Wenn Hsin im <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Unisono</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono</span> besitzt, wird beim Wechsel zu einem anderen Resonator Hsins <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono</span> entfernt, wodurch der eingewechselte Resonator seinen Intro-Skill und Hsin ihren Outro-Skill ausführt. Wenn Hsins Concerto-Energie das Maximum erreicht hat und sie <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono</span> besitzt, wird nur <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono</span> verbraucht, um diesen Effekt auszulösen. <span class=\"Title\">Unisono-Reaktion</span></span> Wenn Hsin sich im <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Unisono</span> befindet und der aktive Resonator im Team <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono</span> besitzt, führt sie beim Einwechseln ihren <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> aus und löst eine <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono-Reaktion</span> aus, die allen Resonatoren im Team für 30 Sek. 1 Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono-Bonus</span> gewährt. Hsin kann auf diese Weise höchstens 1 Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono-Bonus</span> gewähren.",
+      "name": "Inherent Skill: Unbeschwerte Freude"
+    },
+    "OutroSkillHerselfaThousandLanternsElectroFlare": {
+      "details": "- Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzmodus: Elektroflamme</span> wird der Electro-SCH von Resonatoren im Team (außer Hsin) um 20% verstärkt. Dauer: 20 Sek."
+    }
   }
 }

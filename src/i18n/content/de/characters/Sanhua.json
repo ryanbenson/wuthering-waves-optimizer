@@ -75,5 +75,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>Nachdem ein Eiskristall oder ein Gletscher gesprengt wurde, wird ANG aller Teammitglieder um 10% für 20s erhöht, stapelbar bis zu 2-mal.</div>",
+      "name": "Sequence Node 6: Morgendämmerungshimmel"
+    },
+    "Silversnow": {
+      "details": "<div>Erhöht den Standardangriffs-SCH des Resonators, der als nächstes einzuwechseln ist, um 38%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>",
+      "name": "Outro: Silberschnee"
+    }
   }
 }

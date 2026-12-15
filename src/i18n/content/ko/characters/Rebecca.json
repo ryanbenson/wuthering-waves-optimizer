@@ -103,5 +103,19 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 레베카는 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다.</span><br><br>레베카는 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span>을 추가하는 능력 및 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 간섭」</span>에 대응하는 능력을 지니고 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 간섭」</span> 대응: 파티 내 캐릭터가 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입히고, 해당 목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 간섭」</span> 상태에 진입 시, 레베카는 <span style=\"color:#ffd12f;\" class=\"font-bold\">해킹 대응 · 멜트다운</span> 효과를 발생시킨다. 해당 피해는 동일한 목표에게 8초마다 최대 1회만 적용된다</div>",
       "name": "조화도 파괴: 해킹 · 멜트다운"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 조화도 파괴 증폭이 30pt 증가되고 30초간 지속된다</div>"
+    },
+    "PreemChoomAmplify": {
+      "details": "다음 등장 캐릭터는 <span style=\"color:#ffd12f;\" class=\"font-bold\">엣지러너의 유대</span>를 획득하고 전체 피해가 15% 부스트되며, 14초간 지속된다."
+    },
+    "PreemChoomHeavyAmplify": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">엣지러너의 유대</span>를 보유한 캐릭터는 0.2초마다 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">오버리미트</span>를 획득하고, 입히는 강공격 피해가 0.5% 부스트되며 최대치는 35%이다 (루시가 <span style=\"color:#ffd12f;\" class=\"font-bold\">엣지러너의 유대</span>를 보유할 경우, 즉시 최대 스택을 획득한다)."
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 전체 피해가 15% 부스트되고, 30초간 지속된다."
+    }
   }
 }

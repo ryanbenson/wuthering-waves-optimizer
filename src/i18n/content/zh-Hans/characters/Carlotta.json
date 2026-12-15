@@ -84,5 +84,10 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·佩枪"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WithOldRainaHymnofBitterWine": {
+      "details": "<div>珂莱塔施放重击、重击<span style=\"color:#ffd12f;\" class=\"font-bold\">限制性策略</span>、重击<span style=\"color:#ffd12f;\" class=\"font-bold\">末路见行</span>时，队伍中的角色共鸣技能伤害加成提升25%，持续30秒。"
+    }
   }
 }

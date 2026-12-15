@@ -106,5 +106,14 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·長刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6ThusHopeisRekindledwiththeRisingDawn": {
+      "details": "·擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">虛無絞痕·終焉</span>的目標受到異常效應傷害加深30%。",
+      "name": "Sequence Node 6: 由此重鑄希望，與天光"
+    },
+    "ThreadofBane": {
+      "details": "對擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">虛無絞痕</span>的目標造成傷害時，可無視其18%防禦。"
+    }
   }
 }

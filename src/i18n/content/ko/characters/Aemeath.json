@@ -97,5 +97,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 에이메스는 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 발동 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>을 발동한다.</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 대응: 파티 내 캐릭터가 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입히고, 목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 상태에 진입 시, 에이메스는 <span style=\"color:#ffd12f;\" class=\"font-bold\">조화 파동 대응 · 초신성</span> 효과를 발생시킨다. 해당 피해는 동일한 목표에게 8초마다 최대 1회만 적용된다</div>",
       "name": "조화도 파괴: 불리지 못한 멜로디"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4EtherealWaltzonBinaryTides": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">먼하늘에 울려퍼지는 멜로디</span>, 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">별빛을 품고 나타난 곳</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">협공 · 돌진</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">빛나는 날개의 합주</span> 발동 시, 파티 내 캐릭터의 전체 속성 피해 보너스가 20% 증가되고, 30초간 지속된다</div>",
+      "name": "Sequence Node 4: 끝없는 전자 바다에서 추는 춤"
+    }
   }
 }

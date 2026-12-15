@@ -79,5 +79,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Gleichrichter"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos: Riss</span> erhöht den Fusion-SCH-Bonus aller Teammitglieder um 20% für 30s.</div>",
+      "name": "Sequence Node 4: Abenteuer? Auf geht's!"
+    }
   }
 }

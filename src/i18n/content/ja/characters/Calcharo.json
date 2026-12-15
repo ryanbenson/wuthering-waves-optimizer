@@ -71,5 +71,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・長刃"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">残影奇襲</span>を発動すると、チーム内全員の電導ダメージが20%アップ、持続時間30秒。",
+      "name": "Sequence Node 4: 数の暴力"
+    }
   }
 }

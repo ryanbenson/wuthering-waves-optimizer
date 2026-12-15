@@ -94,5 +94,11 @@
       "description": "<div>陸·赫斯擁有為目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>的能力。<br>陸·赫斯擁有響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>的能力。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>：目標每有一層<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>效果，陸·赫斯自身的每點諧度破壞增幅會使自身對該目標造成的最終傷害提升0.12%。陸·赫斯在編隊中時，目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>效果的層數上限增加1層。<br>此外，目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，陸·赫斯可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞: 一場關於光的默辯"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4PulseThrummingUnderRime": {
+      "details": "<div>隊伍中的角色造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害後，使隊伍中所有角色造成的傷害提升20%，持續20秒，無法疊加。",
+      "name": "Sequence Node 4: 凍土之下，亦有新生"
+    }
   }
 }

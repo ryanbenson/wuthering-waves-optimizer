@@ -85,5 +85,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 권갑"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBeaconFortheFuture": {
+      "details": "파티 내 젠니를 제외한 캐릭터의 「강렬한 불기운」을 보유한 목표에 대한 회절 피해가 20% 부스트되고, 20초간 지속된다</div>",
+      "name": "Outro Skill: 미래 목표"
+    }
   }
 }

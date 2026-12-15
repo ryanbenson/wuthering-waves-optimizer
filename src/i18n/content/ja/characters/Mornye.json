@@ -97,5 +97,21 @@
       "description": "<div>モーニエは<span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>にレスポンスする能力を持つ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>へのレスポンス：チーム内キャラが目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>状態を付与した場合、モーニエは<span style=\"color:#ffd12f;\" class=\"font-bold\">震撃協和レスポンス・粒子射流</span>を発動する。この効果によるダメージは、同じ目標に対して8秒ごとに1回しか適用されない。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>へのレスポンス：目標に付与されている<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果1スタックごとに、モーニエがその目標に与える最終ダメージが、自身の協和破壊増強×0.12%分アップする。モーニエをチームに編成している場合、目標に付与できる<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果の最大スタック数が1増加する。<br>また、目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、モーニエはその目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。</div>",
       "name": "協和破壊: デカップリング"
     }
+  },
+  "teamBuffs": {
+    "HighSyntonyField": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">強化型共振フィールド</span>は25秒間持続。· <span style=\"color:#ffd12f;\" class=\"font-bold\">強化型共振フィールド</span>の効果範囲内では、近くにいるチーム内全員の防御力が20%アップ。"
+    },
+    "InterferedMarker": {
+      "details": "目標が<span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>状態時、近くにいるチーム内全員の目標への与ダメージが、次の値に応じてアップ：モーニエの共鳴効率が100%を上回る場合、超過分1%につき、ダメージが0.25%アップ、最大40%。"
+    },
+    "Recursion": {
+      "details": "<div>チーム内キャラに25%の全ダメージブーストを付与。30秒間持続。",
+      "name": "Outro Skill: リカーシブ"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "<div>近くにいるチーム内全員の、<span style=\"color:#ffd12f;\" class=\"font-bold\">干渉マーク</span>の付与されている目標へのクリティカルダメージが、次の値に応じてアップする：モーニエの共鳴効率が100%を上回る場合、超過分1%につき、クリティカルダメージが0.2%アップ、最大32%。",
+      "name": "Sequence Node 2: エントロピー増大の明星"
+    }
   }
 }

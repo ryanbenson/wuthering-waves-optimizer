@@ -91,5 +91,18 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillCanopyRumble": {
+      "details": "<div>Suomings ANG wird um 20% erhöht.</div>",
+      "name": "Outro Skill: Sturm vom Schirm und Donner"
+    },
+    "S2BreakingThunderSlayingEvil": {
+      "details": "Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Outro-Skill</span> eingesetzt wird, erhöht sich der Krit. SCH des als Nächstes eingewechselten Resonators um 10%. Für jeden Stapel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono-Bonus</span> wird Krit. SCH zusätzlich um 6% erhöht, bis zu 24%. Dauer: 30 Sek. Beim Charakterwechsel endet dieser Effekt vorzeitig.</div>"
+    },
+    "SequenceNode6NineShadowsAtHerSide": {
+      "details": "<div>Der Effekt jedes Stapels von <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono-Bonus</span> der Resonatoren im Team wird um 50% erhöht, bis zu 4 Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Unisono-Bonus</span>.",
+      "name": "Sequence Node 6: Neun Schatten an ihrer Seite"
+    }
   }
 }

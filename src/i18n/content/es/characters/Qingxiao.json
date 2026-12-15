@@ -85,5 +85,11 @@
       "description": "<div>Tras infligir daño con una habilidad de Qingxiao, Qingxiao aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Transición</span> al objetivo. Cada lanzamiento de una habilidad solo puede activar este efecto una vez sobre el mismo objetivo.</span><br><br>Qingxiao puede responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span>.<br>Responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span>: Por cada acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span> en un objetivo, cada punto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Impulso de Ruptura de Tonalidad</span> de Qingxiao aumenta su daño final contra ese objetivo en un 0.12%. Cuando Qingxiao forma parte del equipo, el límite máximo de acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span> del objetivo aumenta en 1.</span><br><br>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, Qingxiao puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él. Si está en el suelo y no está en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Trascendencia efímera</span>, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> para realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico: Espada de cuerda</span>.</div>",
       "name": "Ruptura de Tonalidad: Desenvainar y dividir"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereverTheRoadLeadsSideBySide": {
+      "details": "<div>Después de que un personaje del equipo aplique <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Transición</span>, el ATQ de ese personaje aumenta un 20% durante 8 s.</div>",
+      "name": "Sequence Node 4: Juntos, a todas partes"
+    }
   }
 }

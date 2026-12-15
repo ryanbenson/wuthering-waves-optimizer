@@ -87,5 +87,22 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・迅刀"
     }
+  },
+  "teamBuffs": {
+    "BamboosShade": {
+      "details": "【灯りにかざす剣舞】が400Ptに達すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【竹映】</span>効果を獲得し、近くにいるチーム内登場キャラの音骸スキルダメージが30%アップ、30秒間持続。"
+    },
+    "OutroSkillStrikeBeforeReady": {
+      "details": "次の登場キャラに50%の音骸スキルダメージブーストを付与し、14秒間持続。",
+      "name": "Outro Skill: 不意を突く"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>【竹映】が追加効果を獲得：近くにいるチーム内キャラに30%の音骸スキルダメージブーストを付与する。",
+      "name": "Sequence Node 2: 剣よ、某を伝承の音律を断ち切った者と謂うか"
+    },
+    "SunderingStrike": {
+      "details": "スキル発動時、仇遠のクリティカル率が50%を上回った場合、超過分1%につき、近くにいるチーム内登場キャラのクリティカルダメージは2%アップ、30秒間持続、最大30%アップ可能。",
+      "name": "万鈞の一振り"
+    }
   }
 }

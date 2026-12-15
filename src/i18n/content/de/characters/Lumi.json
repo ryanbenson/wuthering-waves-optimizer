@@ -83,5 +83,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Breitschwert"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillEscorting": {
+      "details": "<div>Erhöht den Resonanzskill-SCH des als Nächstes eingewechselten Resonators um 38%. Dauer: 10 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro Skill: Begleitung"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>Beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Squeakie-Express</span> wird der ANG aller Teammitglieder um 20% für 20 s erhöht.</div>",
+      "name": "Sequence Node 6: Gib mir eine Fünf-Sterne-Bewertung"
+    }
   }
 }

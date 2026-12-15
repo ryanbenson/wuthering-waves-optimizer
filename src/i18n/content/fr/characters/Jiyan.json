@@ -70,5 +70,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Epée"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4Prudence": {
+      "details": "<div>Quand vous utilisez la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude I</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude II</span>, les dégâts de l'Attaque lourde des personnages dans l'équipe augmentent de 25% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: Prudence"
+    }
   }
 }

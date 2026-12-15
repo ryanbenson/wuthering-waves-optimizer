@@ -70,5 +70,15 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・拳銃"
     }
+  },
+  "teamBuffs": {
+    "RageTransposition": {
+      "details": "<div>次の登場キャラに38%の重撃ダメージブーストを付与する。14秒間持続。",
+      "name": "Outro: 憤怒の移調"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">猛烈な終曲（フィナーレ）</span>発動中、チーム内全員の攻撃力が20%アップ、20秒間持続。",
+      "name": "Sequence Node 6: 無言の最高潮（クライマックス）"
+    }
   }
 }

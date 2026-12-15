@@ -88,5 +88,18 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Pistolets"
     }
+  },
+  "teamBuffs": {
+    "DreamAroma": {
+      "details": "Pendant sa durée, lorsqu'un membre de l'équipe autre que Lily lance sa <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span>, il obtient 1 cumul d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effluve onirique</span>. Le <span style=\"color:#ffd12f;\" class=\"font-bold\">Chant du berceau</span> est annulé lorsque Lily devient le membre actif.</span> <span class=\"Title\">Effluve onirique</span></span> La limite maximale d'Effluve onirique est de 4 cumuls. Chaque cumul augmente l'ATQ de tous les membres de l'équipe. Si la Recharge résonante de Lily dépasse 190 %, chaque 1 % de Recharge résonante au-delà de ce seuil augmente l'ATQ de 0,1 %, jusqu'à un maximum de 7 %."
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>Les Dégâts de tous les types de tous les membres de l'équipe sont intensifiés de 25 % pendant 30 secondes.</div>",
+      "name": "Outro Skill: Éclosion parfumée"
+    },
+    "SequenceNode2ListenARequiemFromTheDreamCradle": {
+      "details": "<div>Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Chant du berceau</span>, lorsqu'un membre de l'équipe autre que Lily lance sa <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span>, chaque cumul d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effluve onirique</span> augmente le Taux critique de 2% et les Dégâts critiques de 6% de manière additionnelle.</div>",
+      "name": "Sequence Node 2: Écoute, un requiem venu du berceau onirique"
+    }
   }
 }

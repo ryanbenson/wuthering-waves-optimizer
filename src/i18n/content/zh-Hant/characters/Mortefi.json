@@ -70,5 +70,15 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·佩槍"
     }
+  },
+  "teamBuffs": {
+    "RageTransposition": {
+      "details": "<div>下一位登場角色重擊傷害加深38%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+      "name": "Outro: 怒意移調"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">暴烈終曲</span>時，隊伍中的角色攻擊提升20%，持續20秒。",
+      "name": "Sequence Node 6: 盛怒的無言歌"
+    }
   }
 }

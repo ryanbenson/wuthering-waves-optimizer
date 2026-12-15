@@ -65,5 +65,15 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Epée"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>Pendant la durée de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\"> Mur de protection</span>, la DEF du personnage augmente de 15%.</div>",
+      "name": "Inherent Skill: Protection du Coeur"
+    },
+    "IronWill": {
+      "details": "<div>Intensifie les dégâts de Compétence résonatrice du prochain membre actif de 38% pendant 14 secondes.",
+      "name": "Coup lourd"
+    }
   }
 }

@@ -84,5 +84,25 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Gleichrichter"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSelfGravitation": {
+      "details": "<div>Wenn der aktive Resonator sich in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternen-Domäne</span> befindet, erhöht sich die Energiegeneration der Küstenwächterin um 10%. Wenn Rover auch im Team ist, erhöht sich Rovers Energiegeneration eben um 10%.</div>",
+      "name": "Inherent Skill: Selbstgravitation"
+    },
+    "OutroSkillBinaryButterfly": {
+      "details": "-Alle Resonatoren im Team erhalten eine Schadensverstärkung von 15%.</div>",
+      "name": "Outro Skill: Binärer Schmetterling"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "Alle Teammitglieder in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Tiefen-Sternen-Domäne</span> erhalten einen Krit.SCH-Bonus: Jede 0.1% Energiegeneration der Küstenwächterin erhöht den Krit.SCH-Bonus um 0.01%, bis zu einem Maximum von 25%."
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Außen-Sternen-Domäne</span> hat einen neuen Effekt: Erhöht den ANG der Teammitglieder um 40%.</div>",
+      "name": "Sequence Node 2: Geschenk und Ablehnung der Nacht"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "Jede 0.2% Energiegeneration der Küstenwächterin erhöht den Krit.Rate-Bonus um 0.01%, bis zu einem Maximum von 12.5%."
+    }
   }
 }

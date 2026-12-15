@@ -53,5 +53,16 @@
     "VoidThunder2SetElectro": "導電傷害提升<span class=\"Param\">10%</span>",
     "WindwardPilgrimage2Set": "氣動傷害提升<span class=\"Param\">10%</span>",
     "WishesofQuietSnowfall2Set": "冷凝傷害提升<span class=\"Param\">10%</span>"
+  },
+  "teamBuffs": {
+    "FlashofElectricReflection": "角色為敵人添加【電磁效應】時，自身獲得下述效果：導電傷害提升<span class=\"Param\">10%</span>，持續<span class=\"Param\">15</span>秒。持續期間內施放延奏技能後，下一個變奏技能登場的角色導電傷害提升<span class=\"Param\">25%</span>，持續<span class=\"Param\">15</span>秒。",
+    "FlowerofTingedYearning": "為隊伍中角色提供治療時，隊伍中角色攻擊提升<span class=\"Param\">10%</span>，持續<span class=\"Param\">30</span>秒，同名效果之間不可疊加。",
+    "FlowerofTingedYearningUnison": "上述效果持續期間，若角色獲得同奏、響應同奏，攻擊額外提升<span class=\"Param\">15%</span>。",
+    "HaloofStarryRadiance": "為隊伍中角色提供治療時，自身每<span class=\"Param\">1%</span>的偏諧值累積效率使隊伍中角色攻擊提升<span class=\"Param\">0.2%</span>，上限<span class=\"Param\">25%</span>，持續<span class=\"Param\">4</span>秒，同名效果之間不可疊加。",
+    "MoonlitClouds": "使用延奏技能後，下一個登場的共鳴者攻擊提升<span class=\"Param\">22.5%</span>，持續15秒",
+    "ReelofSplicedMemories": "角色為敵人添加【震諧·偏移】或【集諧·偏移】時，隊伍中角色諧度破壞增幅提升<span class=\"Param\">20</span>點，持續<span class=\"Param\">30</span>秒，同名效果之間不可疊加。",
+    "RejuvenatingGlow": "自身為友方提供治療時，全隊共鳴者攻擊提升<span class=\"Param\">15%</span>，持續30秒",
+    "SongofFeatheredTrace": "角色為敵人添加【霜漸效應】時，獲得【重明之羽】：自身每<span class=\"Param\">1%</span>的共鳴效率使隊伍中角色攻擊提升<span class=\"Param\">0.1%</span>，上限<span class=\"Param\">25%</span>，持續<span class=\"Param\">10</span>秒。",
+    "WishesofQuietSnowfall": "·角色施放延奏技能時，將清除【落雪】效果，使下一個變奏技能登場的角色冷凝傷害提升<span class=\"Param\">25%</span>，持續<span class=\"Param\">15</span>秒。"
   }
 }

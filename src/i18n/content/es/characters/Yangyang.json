@@ -69,5 +69,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Espada"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>Después de lanzar el Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Liberación de plumas</span>, el ATQ de todos los personajes del equipo se incrementa en un 20% durante 20 s.</div>",
+      "name": "Sequence Node 6: Un tributo al dulce himno de la vida"
+    }
   }
 }

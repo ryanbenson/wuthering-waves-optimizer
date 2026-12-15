@@ -69,6 +69,7 @@ describe("generated game text (#783)", () => {
         ...Object.values(kit.skills ?? {}).map((s: { description: string }) => s.description),
         ...Object.values(kit.chains ?? {}).map((c: { details: string }) => c.details),
         ...Object.values(kit.buffs ?? {}).map((b: { details: string }) => b.details),
+        ...Object.values(kit.teamBuffs ?? {}).map((b: { details: string }) => b.details),
       ];
       for (const text of html) expect(isSafeHtml(text), `${lang}/${file}`).toBe(true);
     }
@@ -107,6 +108,40 @@ describe("generated game text (#783)", () => {
         expect(isSafeHtml(html) && html.trim() !== "", `${lang} echoes.${key}.${buff}`).toBe(true);
       }
     }
+  });
+
+  it.each(OTHER_LANGUAGES)("%s: team buff text belongs to team buffs the app has (PR 3e)", async (lang) => {
+    const { buffsByCharacter, allEchoBuffs, allWeaponTeamBuffs } = await import("../../src/buffs/index");
+    const keysOf = (list: Array<{ key: string }> | undefined) => new Set((list ?? []).map((b) => b.key));
+    for (const file of fs.readdirSync(path.join(contentDir, lang, "characters"))) {
+      const character = path.basename(file, ".json");
+      const kit = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "characters", file), "utf8"));
+      const own = keysOf((buffsByCharacter as Record<string, Array<{ key: string }>>)[character]);
+      for (const key of Object.keys(kit.teamBuffs ?? {})) expect(own.has(key), `${lang} ${character} team buff ${key}`).toBe(true);
+    }
+    const echoBuffKeys = keysOf(allEchoBuffs);
+    const echoes = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "echoes.json"), "utf8")) as Record<string, { teamBuff?: string }>;
+    for (const [key, entry] of Object.entries(echoes)) {
+      if (entry.teamBuff !== undefined) expect(echoBuffKeys.has(key) && isSafeHtml(entry.teamBuff), `${lang} echo team buff ${key}`).toBe(true);
+    }
+    const sets = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "sets.json"), "utf8"));
+    for (const [key, html] of Object.entries((sets.teamBuffs ?? {}) as Record<string, string>)) {
+      expect(echoBuffKeys.has(key) && isSafeHtml(html), `${lang} set team buff ${key}`).toBe(true);
+    }
+    const weaponBuffKeys = keysOf(allWeaponTeamBuffs as Array<{ key: string }>);
+    const weapons = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "weapons.json"), "utf8"));
+    for (const [weaponKey, buffs] of Object.entries((weapons.teamBuffs ?? {}) as Record<string, Record<string, string>>)) {
+      for (const [key, html] of Object.entries(buffs)) {
+        expect(weaponBuffKeys.has(key) && isSafeHtml(html), `${lang} weapon team buff ${weaponKey}.${key}`).toBe(true);
+      }
+    }
+  });
+
+  it("team buff keys are unique within each lookup (PR 3e)", async () => {
+    const { allEchoBuffs, allWeaponTeamBuffs } = await import("../../src/buffs/index");
+    const dupes = (keys: string[]) => keys.filter((key, i) => keys.indexOf(key) !== i);
+    expect(dupes((allEchoBuffs as Array<{ key: string }>).map((b) => b.key))).toEqual([]);
+    expect(dupes((allWeaponTeamBuffs as Array<{ key: string }>).map((b) => b.key))).toEqual([]);
   });
 
   it("set passive keys are unique, since set text is looked up by passive key alone (PR 3c)", async () => {

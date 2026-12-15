@@ -76,5 +76,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 직검"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4RootsSetDeepInEternity": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">팔천의 춘추</span>를 발동 후, 파티 내 캐릭터의 일반 공격 피해 보너스가 25% 증가하며, 30초간 지속된다</div>",
+      "name": "Sequence Node 4: 영원한 생명력을 가진 뿌리"
+    }
   }
 }

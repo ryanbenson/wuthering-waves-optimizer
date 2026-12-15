@@ -318,6 +318,51 @@
       "WoodlandAriaAeroShred": "攻击命中带有【风蚀效应】的敌人时，降低对方<span class=\"param\">10%/11.5%/13%/14.5%/16%</span>的气动抗性，持续<span class=\"param\">20</span>秒，同名效果之间不可叠加。"
     }
   },
+  "teamBuffs": {
+    "BloodpactsPledge": {
+      "BloodpactsPledgeAeroDeepen": "漂泊者·气动施放共鸣技能·缥缈无相时，附近队伍中登场角色气动伤害加深<span class=\"param\">10%/14%/18%/22%/26%</span>，持续<span class=\"param\">30</span>秒。"
+    },
+    "EmeraldSentence": {
+      "EmeraldSentenceEchoDMGBonus": "施放变奏技能时，队伍中的角色声骸技能伤害加成提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持续<span class=\"param\">30</span>秒，同名效果之间不可叠加。"
+    },
+    "FirstlightsHerald": {
+      "DewImbiberATKBonus": "每次附加霜渐效应时，获得【染雪色】，持续6秒；每次造成治疗时，获得【生漪】，持续6秒。若自身为队伍中登场角色时附加过霜渐效应且造成过治疗，则下次施放延奏技能时获得6秒的【染雪色】与【生漪】。自身同时持有【染雪色】和【生漪】时，附近队伍中所有角色攻击提升<span class=\"param\">20%/25%/30%/35%/40%</span>。"
+    },
+    "ForgedDwarfStar": {
+      "ForgedDwarfStarATKBonus": "附加聚爆效应或集谐·偏移后，共鸣解放伤害加成提升<span class=\"param\">36%/45%/54%/63%/72%</span>，持续<span class=\"param\">5</span>秒。该效果生效期间，队伍中的角色附加聚爆效应或集谐·偏移后，该角色攻击提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续<span class=\"param\">15</span>秒，同名效果之间不可叠加。"
+    },
+    "Kumokiri": {
+      "ThreadofFateAllAttribute": "该效果叠加至满层时，队伍中的角色附加【异常效应】时，该角色全属性伤害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续<span class=\"param\">15</span>秒，同名效果之间不可叠加。"
+    },
+    "Lullaby": {
+      "LullabyATK": "重击造成治疗时，队伍中的角色获得【落梦归魂】状态，持续<span class=\"param\">30</span>秒。【落梦归魂】持续期间，若该角色获得同奏或响应同奏，该角色攻击提升<span class=\"param\">16%/20%/24%/28%/32%</span>，持续<span class=\"param\">30</span>秒，【落梦归魂】持续时间结束时移除该效果。",
+      "LullabyEchoDMG": "重击造成治疗时，队伍中的登场角色获得<span class=\"param\">24%/30%/36%/42%/48%</span>声骸技能伤害加成，持续<span class=\"param\">30</span>秒。"
+    },
+    "LuminousHymn": {
+      "LuminousHymnSpectroFrazzle": "施放延奏技能时，使队伍中登场角色周围的目标受到【光噪效应】伤害加深<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持续<span class=\"param\">30</span>秒，同名效果之间不可叠加。"
+    },
+    "SpectrumBlaster": {
+      "SpectrumBlasterAllDMG": "每次自身施放普攻技能期间为目标附加【震谐·偏移】或【集谐·偏移】时，使队伍中的角色造成的伤害提升<span class=\"param\">8%/10%/12%/14%/16%</span>，最多叠加<span class=\"param\">3</span>层，持续<span class=\"param\">30</span>秒，同名效果之间不可叠加。"
+    },
+    "StarfieldCalibrator": {
+      "StarfieldCalibratorCritDMG": "造成治疗时，使附近队伍中所有角色的暴击伤害提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持续<span class=\"param\">4</span>秒，同名效果之间不可叠加。"
+    },
+    "StaticMist": {
+      "StaticMistATK": "施放延奏技能后，入场角色攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，可叠加<span class=\"param\">1</span>层，持续<span class=\"param\">14</span>秒。"
+    },
+    "StellarSymphony": {
+      "StellarSymphonyATK": "施放共鸣解放时，回复自身<span class=\"param\">8/10/12/14/16</span>点协奏能量，每<span class=\"param\">20</span>秒可触发<span class=\"param\">1</span>次。共鸣技能造成治疗时，使附近队伍中所有角色的攻击提升<span class=\"param\">14%/17.5%/21%/24.5%/28%</span>，持续<span class=\"param\">30</span>秒，同名效果之间不可叠加。"
+    },
+    "UnspokenRue": {
+      "UnspokenRue": "未拥有并获得同奏时，队伍中角色获得【羁念】效果并移除【怅念】，导电伤害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续<span class=\"param\">30</span>秒。"
+    },
+    "WildfireMark": {
+      "WildfireMarkDMGBonus": "成功延长效果时，使队伍中的角色热熔伤害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续<span class=\"param\">30</span>秒，同名效果之间不可叠加。"
+    },
+    "WoodlandAria": {
+      "WoodlandAriaAeroShred": "攻击命中带有【风蚀效应】的敌人时，降低对方<span class=\"param\">10%/11.5%/13%/14.5%/16%</span>的气动抗性，持续<span class=\"param\">20</span>秒，同名效果之间不可叠加。"
+    }
+  },
   "weapons": {
     "AbyssSurges": {
       "description": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",

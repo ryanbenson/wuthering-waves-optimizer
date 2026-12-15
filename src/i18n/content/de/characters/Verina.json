@@ -83,5 +83,19 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Gleichrichter"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillGiftofNature": {
+      "details": "<div>Wenn Verina Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternblumenblüten</span>, den Luftangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternblumenblüten</span>, die Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Baumhaftes Erblühen</span> oder den Outro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Blüte</span> einsetzt, wird der ANG aller Teammitglieder um 20% für 20s erhöht.</div>",
+      "name": "Inherent Skill: Geschenk der Natur"
+    },
+    "OutroSkillBlossom": {
+      "details": "<div>Heilt den als Nächstes eingewechselten Resonator um 19% von Verinas ANG pro Sekunde für 6 s. Zudem erhalten alle nahegelegenen Resonatoren im Team eine 15%-Schadensverstärkung für alle Typ-Attribute für 30 Sek.</div>",
+      "name": "Outro Skill: Blüte"
+    },
+    "SequenceNode4BlossomingEmbrace": {
+      "details": "<div>Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternblumenblüten</span>, Luftangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternblumenblüten</span>, Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Baumhaftes Erblühen</span> oder Outro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Blüte</span> erhöhen den Spectro-SCH-Bonus aller Teammitglieder um 15% für 24s.</div>",
+      "name": "Sequence Node 4: Blühende Umarmung"
+    }
   }
 }

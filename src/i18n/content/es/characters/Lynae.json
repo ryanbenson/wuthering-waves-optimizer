@@ -96,5 +96,22 @@
       "description": "<div>Lynae puede aplicar <span style=\"color:#ffd12f;\" class=\"font-bold\">Impacto de Tonalidad: Transición</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Transición</span> a los objetivos.<br>Lynae puede responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Impacto de Tonalidad: Interferencia</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span>.</span><br><br>· Responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Impacto de Tonalidad: Interferencia</span>: Cuando un personaje del equipo inflige daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> y aplica el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Impacto de Tonalidad: Interferencia</span> a los objetivos, Lynae lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta a Impacto de Tonalidad: Análisis espectral</span>. Este daño solo puede infligirse al mismo objetivo una vez cada 8 s.<br>· Responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span>: Por cada acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span> en un objetivo, cada punto de Impulso de Ruptura de Tonalidad de Lynae aumenta su daño final contra ese objetivo en un 0.12%. Cuando Lynae forma parte del equipo, el límite máximo de acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Tensión de Tonalidad: Interferencia</span> del objetivo aumenta en 1.</span><br><br>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, Lynae puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Análisis espectral"
     }
+  },
+  "teamBuffs": {
+    "LetsHittheRoad": {
+      "details": "El personaje entrante tiene todo el daño amplificado en un 15% y el daño de Liberación de resonancia amplificado en un 25% durante 14 s o hasta cambiar de personaje.",
+      "name": "Outro Skill: ¡Vamos a la carretera!"
+    },
+    "PrismaticOverblast": {
+      "details": "Al lanzar esta habilidad, el daño infligido por los aliados cercanos aumenta un 24% durante 30 s.</span>",
+      "name": "Sobreexplosión prismática"
+    },
+    "SequenceNode2IntoLightsVanishingPoint": {
+      "details": "Al lanzar la Habilidad Outro, el personaje entrante obtiene un 25% adicional de Amplificación de todo el daño durante 14 s o hasta cambiar de personaje.</div>",
+      "name": "Sequence Node 2: Hacia el punto de fuga de las luces"
+    },
+    "TuneBreakBoost": {
+      "details": "Esta habilidad consume 3 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Color verdadero</span>y otorga 40 puntos de Impulso de Ruptura de Tonalidad a los aliados cercanos durante 30 s."
+    }
   }
 }

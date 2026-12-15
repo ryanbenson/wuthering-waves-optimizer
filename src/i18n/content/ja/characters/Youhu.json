@@ -75,5 +75,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・手甲"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillTimelessClassics": {
+      "details": "<div>次の登場キャラに100%の協同攻撃ダメージブーストを付与する、28秒間持続。",
+      "name": "Outro Skill: 鑑定"
+    }
   }
 }

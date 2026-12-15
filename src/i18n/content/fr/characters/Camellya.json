@@ -76,5 +76,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Sabre"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4RootsSetDeepInEternity": {
+      "details": "<div>Après le lancement de la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur Éternelle</span> », le Bonus de Dégâts d'Attaque normale de tous les membres de l'équipe augmente de 25% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: Racines Enracinées Dans l'Éternité"
+    }
   }
 }

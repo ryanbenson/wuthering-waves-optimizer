@@ -103,5 +103,19 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、レベッカはその目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。</span><br><br>レベッカは目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与する能力と、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・インターフェア】</span>にレスポンスする能力を持つ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・インターフェア】</span>へのレスポンス：チーム内キャラが目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・インターフェア】</span>状態を付与した場合、レベッカは<span style=\"color:#ffd12f;\" class=\"font-bold\">ハックレスポンス・メルトダウン</span>を発動する。この効果によるダメージは、同じ目標に対して8秒ごとに1回しか適用されない。</div>",
       "name": "協和破壊: ハック・メルトダウン"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、協和破壊増強が30Ptアップ、30秒間持続。"
+    },
+    "PreemChoomAmplify": {
+      "details": "次に登場するキャラは<span style=\"color:#ffd12f;\" class=\"font-bold\">エッジランナーの絆</span>を獲得し、15%の全ダメージブーストを獲得する。この効果は14秒間持続する。"
+    },
+    "PreemChoomHeavyAmplify": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">エッジランナーの絆</span>を持つキャラは<span style=\"color:#ffd12f;\" class=\"font-bold\">オーバーリミット</span>を0.2秒ごとに1スタック獲得し、0.5%の重撃ダメージブーストを獲得する（ルーシーが<span style=\"color:#ffd12f;\" class=\"font-bold\">エッジランナーの絆</span>を持っている場合、即座に最大スタックを獲得する）、最大35%。"
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、15%の全ダメージブーストを獲得、30秒間持続。"
+    }
   }
 }

@@ -313,6 +313,51 @@
       "WoodlandAriaAeroShred": "【風蝕効果】が付与されている目標への攻撃が命中時、目標の気動耐性が<span class=\"param\">10%/11.5%/13%/14.5%/16%</span>ダウン、<span class=\"param\">20</span>秒間持続。"
     }
   },
+  "teamBuffs": {
+    "BloodpactsPledge": {
+      "BloodpactsPledgeAeroDeepen": "漂泊者・気動が共鳴スキル・無形無相の朧を発動時、近くにいるチーム内の登場キャラに<span class=\"param\">10%/14%/18%/22%/26%</span>の気動ダメージブーストを付与、<span class=\"param\">30</span>秒間持続。"
+    },
+    "EmeraldSentence": {
+      "EmeraldSentenceEchoDMGBonus": "変奏スキル発動時、チーム内全員の音骸スキルダメージが<span class=\"param\">20%/25%/30%/35%/40%</span>アップ、<span class=\"param\">30</span>秒間持続。"
+    },
+    "FirstlightsHerald": {
+      "DewImbiberATKBonus": "結霜効果を付与するたびに6秒間持続する【雪色染め】を獲得し、HP回復効果を発動するたびに6秒間持続する【さざ波】を獲得する。自身がチーム内登場キャラである際、結霜効果の付与とHP回復効果の発動の両方を行っている場合、次の終奏スキルを発動時に6秒間持続する【雪色染め】と【さざ波】を獲得する。自身が【雪色染め】と【さざ波】を同時に所持している時、近くにいるチーム内全員の攻撃力が<span class=\"param\">20%/25%/30%/35%/40%</span>アップする。"
+    },
+    "ForgedDwarfStar": {
+      "ForgedDwarfStarATKBonus": "斉爆効果または密集協和・オフセットを付与後、共鳴解放ダメージが<span class=\"param\">36%/45%/54%/63%/72%</span>アップ、<span class=\"param\">5</span>秒間持続。この効果の持続時間内に、チーム内キャラが斉爆効果または密集協和・オフセットを付与すると、そのキャラの攻撃力が<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">15</span>秒間持続。"
+    },
+    "Kumokiri": {
+      "ThreadofFateAllAttribute": "スタックが最大になった状態で、チーム内キャラが【異常効果】を付与した時、付与したキャラの全属性ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">15</span>秒間持続。"
+    },
+    "Lullaby": {
+      "LullabyATK": "重撃によるHP回復効果を発動時、チーム内キャラが<span class=\"param\">30</span>秒間持続する【魂を導く夢】を獲得する。【魂を導く夢】の持続時間中、そのキャラが同奏を獲得する、または同奏にレスポンスすると、そのキャラの攻撃力が<span class=\"param\">16%/20%/24%/28%/32%</span>アップ、<span class=\"param\">30</span>秒間持続。",
+      "LullabyEchoDMG": "重撃によるHP回復効果を発動時、チーム内登場キャラの音骸スキルダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">30</span>秒間持続。"
+    },
+    "LuminousHymn": {
+      "LuminousHymnSpectroFrazzle": "終奏スキル発動時、【騒光効果】がチーム内登場キャラ近くの目標に与えるダメージに<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>のダメージブーストが付き、<span class=\"param\">30</span>秒間持続。"
+    },
+    "SpectrumBlaster": {
+      "SpectrumBlasterAllDMG": "自身が通常攻撃スキルを発動中に目標に【震撃協和・オフセット】または【密集協和・オフセット】を付与するたび、チーム内キャラの与ダメージが<span class=\"param\">8%/10%/12%/14%/16%</span>アップ、最大<span class=\"param\">3</span>スタック、<span class=\"param\">30</span>秒間持続。"
+    },
+    "StarfieldCalibrator": {
+      "StarfieldCalibratorCritDMG": "HP回復効果を発動時、近くにいるチーム内全員のクリティカルダメージが<span class=\"param\">20%/25%/30%/35%/40%</span>アップ、<span class=\"param\">4</span>秒間持続。"
+    },
+    "StaticMist": {
+      "StaticMistATK": "終奏スキル後に登場するキャラの攻撃力が<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>アップ、最大<span class=\"param\">1</span>スタック、<span class=\"param\">14</span>秒間持続。"
+    },
+    "StellarSymphony": {
+      "StellarSymphonyATK": "共鳴解放発動時、自身が協奏エネルギーを<span class=\"param\">8/10/12/14/16</span>Pt獲得する、<span class=\"param\">20</span>秒ごとに<span class=\"param\">1</span>回発動可能。共鳴スキルによるHP回復効果発生時、近くにいるチーム内全員の攻撃力を<span class=\"param\">14%/17.5%/21%/24.5%/28%</span>アップ、<span class=\"param\">30</span>秒間持続。"
+    },
+    "UnspokenRue": {
+      "UnspokenRue": "チーム内キャラの電導ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">30</span>秒間持続。"
+    },
+    "WildfireMark": {
+      "WildfireMarkDMGBonus": "効果の持続時間が延長された時、チーム内キャラの焦熱ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">30</span>秒間持続。"
+    },
+    "WoodlandAria": {
+      "WoodlandAriaAeroShred": "【風蝕効果】が付与されている目標への攻撃が命中時、目標の気動耐性が<span class=\"param\">10%/11.5%/13%/14.5%/16%</span>ダウン、<span class=\"param\">20</span>秒間持続。"
+    }
+  },
   "weapons": {
     "AbyssSurges": {
       "description": "肌身で感じよう——手甲の内には、今にも暴れだしそうな滾る深淵。名状し難い、抑えきれぬ深淵。さあ、装着し、咆哮せよ。そして狂気を以て敵を潰すのだ。",

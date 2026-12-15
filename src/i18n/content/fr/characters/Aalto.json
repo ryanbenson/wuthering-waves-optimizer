@@ -73,5 +73,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Pistolets"
     }
+  },
+  "teamBuffs": {
+    "DissolvingMist": {
+      "details": "<div>Intensifie les Dégâts Aero du prochain membre actif de 23% pendant 14 secondes.",
+      "name": "Désmasquer"
+    }
   }
 }

@@ -95,5 +95,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·臂鎧"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>隊伍中的角色的<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼白死光的祝頌</span>疊加至10層時，其額外獲得40%全傷害加深。",
+      "name": "Sequence Node 2: 晝或夜，且以它為永恆"
+    }
   }
 }

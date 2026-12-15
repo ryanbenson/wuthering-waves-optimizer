@@ -90,5 +90,15 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Epée"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBattlesongoftheUnyielding": {
+      "details": "<div>Le prochain membre actif obtient les bonus suivants qui durent 14 secondes. Ces effets disparaissent lorsque le membre actif est changé. - Tous les Dégâts sont intensifiés de 15%.",
+      "name": "Outro Skill: Chant de bataille de l'Inébranlable"
+    },
+    "SequenceNode4AscentinSunandGlory": {
+      "details": "<div>Dès le lancement de Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Foulée de l'éclat doré</span> », l'ATQ de tous les membres dans l'équipe est augmentée de 20% pendant 30 seconde(s).</div>",
+      "name": "Sequence Node 4: Ascension dans le soleil et la gloire"
+    }
   }
 }

@@ -87,5 +87,22 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·迅刀"
     }
+  },
+  "teamBuffs": {
+    "BamboosShade": {
+      "details": "【挑灯问剑】达到400点时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【竹照】</span>效果，附近队伍中的登场角色声骸技能伤害加成提升30%，持续30秒。"
+    },
+    "OutroSkillStrikeBeforeReady": {
+      "details": "下一个登场角色声骸技能伤害加深50%，持续14秒，若切换至其他角色则该效果提前结束。",
+      "name": "Outro Skill: 出其不趋"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>【竹照】获得时增加额外效果：附近队伍中的角色声骸技能伤害加深30%。",
+      "name": "Sequence Node 2: 剑啊，谓我弃绝弦歌不辍"
+    },
+    "SunderingStrike": {
+      "details": "仇远暴击高于50%时，每多出1%暴击，施放该技能时，附近队伍中的登场角色提升2%暴击伤害，持续30秒。最高可提升30%暴击伤害。",
+      "name": "万钧一断"
+    }
   }
 }

@@ -20,6 +20,8 @@ export interface CharacterKitText {
   chains?: Record<string, { name?: string; details: string }>;
   /** Inherent skills, and hand-written buffs made of whole game paragraphs (name only when it's a game title). */
   buffs?: Record<string, { name?: string; details: string }>;
+  /** The character's team buffs (what they give teammates), matched by value (PR 3e). */
+  teamBuffs?: Record<string, { name?: string; details: string }>;
 }
 
 const kitLoaders = import.meta.glob<CharacterKitText>("./content/*/characters/*.json", { import: "default" });

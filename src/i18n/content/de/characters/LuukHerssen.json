@@ -94,5 +94,11 @@
       "description": "<div>Luuk Herssen kann <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Verschiebung</span> auf Ziele wirken.<br>Luuk Herssen kann auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> reagieren.<br>Wenn er auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> reagiert: Für jeden Stapel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> auf dem Ziel erhöht jeder Punkt von Luuk Herssens Harmoniebruch-Verstärkung seinen finalen Schaden gegen das Ziel um 0.12%.<br>Solange Luuk Herssen im Team ist, wird das maximale Stapellimit von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> auf einem Ziel um 1 erhöht. <br>Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkt</span> des Ziels voll ist, kann Luuk Herssen <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf das Ziel wirken.</div>",
       "name": "Harmoniebruch: Stille Debatte des Lichts"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4PulseThrummingUnderRime": {
+      "details": "<div>Nachdem ein Resonator im Team <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span>-Schaden verursacht hat, verursachen alle Teammitglieder 20% mehr Schaden für 20 Sek. Dieser Effekt ist nicht stapelbar.</div>",
+      "name": "Sequence Node 4: Puls unter Raureif"
+    }
   }
 }

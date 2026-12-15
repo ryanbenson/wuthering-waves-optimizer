@@ -86,5 +86,35 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Epée"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillApplauseofVictory": {
+      "details": "Pendant 35 secondes : - Les attaques des membres de l'équipe ignorent 3% de la résistance aux Dégâts Fusion. Cet effet sera amélioré de 3% chaque fois qu'un membre d'attribut Fusion autre que Lupa est dans l'équipe, jusqu'à 9%.",
+      "name": "Inherent Skill: Ovation triomphale"
+    },
+    "InherentSkillApplauseofVictoryFullFusionTeam": {
+      "details": "S'il y a 3 membres d'attribut Fusion dans l'équipe, les attaques des membres ignorent 6% de résistance aux Dégâts Fusion de manière additionnelle.</div>"
+    },
+    "OutroSkillStandbyMeWarrior": {
+      "details": "<div>Les Dégâts Fusion du prochain membre actif sont intensifiés de 20% et ceux de l'Attaque normale sont intensifiés de 25% pendant 14 secondes.",
+      "name": "Outro Skill: À mes côtés, Combattant"
+    },
+    "PackHunt": {
+      "details": "L'ATQ des personnages qui ont le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Chasse fantastique</span> est augmentée de 6%. De plus, le Bonus de Dégâts Fusion est augmenté de 10% quand la cible est du Niveau Marée ou Séisme."
+    },
+    "PackHuntFusionEnhanced": {
+      "details": "Il va augmenter le bonus d'ATQ des membres qui ont cette amélioration de manière additionnelle de 6%, jusqu'à 18%."
+    },
+    "PackHuntFusionTeam": {
+      "details": "S'il y a 3 membres d'attribut Fusion dans l'équipe, le Bonus de Dégâts Fusion est augmenté de 10% de manière additionnelle quand la cible est du Niveau Marée ou Séisme."
+    },
+    "SequenceNode2EveryGroundHerHuntingField": {
+      "details": "<div>Quand la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Gloire embrasée par le feu</span> », l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Morsure de la louve »</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Griffe de la louve »</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne « Impact de feu »</span> est lancée, le Bonus de Dégâts Fusion de tous les membres de l'équipe est augmenté de 20% pendant 30 secondes. L'effet peut être cumulé 2 fois.</div>",
+      "name": "Sequence Node 2: Par où ses pas, partout ses proies"
+    },
+    "SequenceNode3WolflameHowlsinHerWake": {
+      "details": "Quand la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Gloire embrasée par le feu</span> » est lancée, l'effet de <span style=\"color:#ffd12f;\" class=\"font-bold\">Gloire</span> sera appliqué, les attaques des membres de l'équipe ignorent 15% de Résistance aux dégâts Fusion des cibles pendant 35 secondes.</div>",
+      "name": "Sequence Node 3: La flamme rugit sur ses pas"
+    }
   }
 }

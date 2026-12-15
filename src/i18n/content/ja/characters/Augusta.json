@@ -90,5 +90,15 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・長刃"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBattlesongoftheUnyielding": {
+      "details": "<div>次の登場キャラが以下の効果を獲得、14秒間持続。他のキャラに切り替えると効果は消える： · 15%の全ダメージブーストを付与。",
+      "name": "Outro Skill: 不屈の戦歌"
+    },
+    "SequenceNode4AscentinSunandGlory": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・灼ける黄金の進軍</span>を発動時、チーム内全員の攻撃力が20%アップ、30秒間持続。",
+      "name": "Sequence Node 4: 栄光の只中に、その道は孤独に定められる"
+    }
   }
 }

@@ -76,5 +76,18 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Rectificador"
     }
+  },
+  "teamBuffs": {
+    "Euphonia": {
+      "details": "<div>Cuando Baizhi lanza la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan de emergencia</span>, You'tan genera un campo de <span style=\"color:#ffd12f;\" class=\"font-bold\">Eufonía</span> durante 15 s. <span class=\"Title\">Eufonía</span></span> El ATQ de los Resonadores que recogen la Eufonía se incrementa en un 15% durante 20 s.</div>"
+    },
+    "RejuvinatingFlow": {
+      "details": "<div>Restaura al personaje entrante del equipo un 1.54% de los PS máx. de Baizhi cada 3 s durante 30 s. Todo el daño del personaje curado se amplifica un 15% durante 6 s.</div>",
+      "name": "Flujo rejuvenecedor"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>Cuando se recoge <span style=\"color:#ffd12f;\" class=\"font-bold\">Eufonía</span>, aumenta la Bonif. de Daño Gelio de todos los aliados cercanos un 12% durante 20 s.</div>",
+      "name": "Sequence Node 6: La devoción del buscador"
+    }
   }
 }

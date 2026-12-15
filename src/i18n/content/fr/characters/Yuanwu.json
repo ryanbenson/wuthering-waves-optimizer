@@ -74,5 +74,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Gantelets"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>Les membres de l'équipe à proximité qui sont dans la portée de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span> obtiennent un buff, qui augmente la DEF de 32% pendant 3 secondes.</div>",
+      "name": "Sequence Node 6: Le défenseur noble"
+    }
   }
 }

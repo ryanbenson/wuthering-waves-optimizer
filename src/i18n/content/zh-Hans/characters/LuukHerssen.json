@@ -94,5 +94,11 @@
       "description": "<div>陆·赫斯拥有为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>的能力。<br>陆·赫斯拥有响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>的能力。<br>响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>：目标每有一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>效果，陆·赫斯自身的每点谐度破坏增幅会使自身对该目标造成的最终伤害提升0.12%。陆·赫斯在编队中时，目标的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>效果的层数上限增加1层。<br>此外，目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，陆·赫斯可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏: 一场关于光的默辩"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4PulseThrummingUnderRime": {
+      "details": "<div>队伍中的角色造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>伤害后，使队伍中所有角色造成的伤害提升20%，持续20秒，无法叠加。",
+      "name": "Sequence Node 4: 冻土之下，亦有新生"
+    }
   }
 }

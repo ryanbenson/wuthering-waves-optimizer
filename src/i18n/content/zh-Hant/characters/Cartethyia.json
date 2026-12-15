@@ -88,5 +88,15 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·迅刀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWindsDivineBlessing": {
+      "details": "<div>隊伍中除<span style=\"color:#ffd12f;\" class=\"font-bold\">【卡提希婭】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【芙露德莉斯】</span>以外的登場角色對擁有【異常效應】的目標造成的<span style=\"color:#c7ffed\";>氣動傷害</span>加深17.5%，持續20秒。",
+      "name": "Outro Skill: 聽風潮為你祝頌"
+    },
+    "SequenceNode4SacrificeMadeforSalvation": {
+      "details": "<div>隊伍中的角色為目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【虛湮效應】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效應】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜漸效應】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【風蝕效應】</span>後，使隊伍中所有角色全屬性傷害加成提升20%，持續20秒。",
+      "name": "Sequence Node 4: 為拯救捨棄其身"
+    }
   }
 }

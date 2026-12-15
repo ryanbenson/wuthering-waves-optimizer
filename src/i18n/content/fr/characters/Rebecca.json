@@ -103,5 +103,19 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, Rebecca peut lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>.</span><br><br>Rebecca a la capacité d'appliquer <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Basculement</span> à la cible et de réagir à <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Interférence</span>.<br>Réaction à <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Interférence</span> : Lorsqu'un membre de l'équipe inflige des dégâts d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> et applique <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Interférence</span> à la cible, l'effet de <span style=\"color:#ffd12f;\" class=\"font-bold\">Réponse de piratage - Défaillance</span> de Rebecca se déclenche. Ces dégâts peuvent être infligés à une cible une fois toutes les 8 secondes.</div>",
       "name": "Interruption de tonalité: Piratage - Défaillance"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "Le bonus de rupture augmente de 30 points pendant 30 secondes lorsqu'un membre de l'équipe applique <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Basculement</span>.</div>"
+    },
+    "PreemChoomAmplify": {
+      "details": "Le prochain membre actif obtient le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Liens des edgerunners</span>, qui intensifie ses dégâts de 15% pendant 14 secondes."
+    },
+    "PreemChoomHeavyAmplify": {
+      "details": "Le membre qui a le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Liens des edgerunners</span> obtient 1 cumul de <span style=\"color:#ffd12f;\" class=\"font-bold\">Dépassement</span> toutes les 0.2 secondes, ses Dégâts d'Attaque lourde infligés sont intensifiés de 0.5%, jusqu'à un maximum de 35%."
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "Lorsqu'un membre de l'équipe applique <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Basculement</span>, ses Dégâts de tous les attributs intensifient de 15% pendant 30 secondes."
+    }
   }
 }

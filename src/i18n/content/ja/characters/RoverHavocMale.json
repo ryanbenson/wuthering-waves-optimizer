@@ -69,5 +69,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・迅刀"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">滅びの音</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">淵の静寂</span>が敵に命中した時、敵の消滅耐性が10%ダウン。20秒間持続する。",
+      "name": "Sequence Node 4: 滅ぶ塵の鳴き"
+    }
   }
 }

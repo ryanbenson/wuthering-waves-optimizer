@@ -83,5 +83,11 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・増幅器"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillGiftofNature": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">綺羅花咲き</span>、空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">綺羅花咲き</span>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">急速成長</span>または終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">開花</span>を使うと、チームメンバーの攻撃力が20%アップ。この効果は20秒間持続。",
+      "name": "Inherent Skill: 自然の恵み"
+    }
   }
 }

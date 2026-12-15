@@ -85,5 +85,11 @@
       "description": "<div>清宵のスキルでダメージを与えた後、目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与する。この効果は、スキル1回の発動につき、同一目標に対して1回まで発動可能。<br>清宵は<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>にレスポンスする能力を持つ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>へのレスポンス：目標に付与されている<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果1スタックごとに、清宵がその目標に与える最終ダメージが、自身の協和破壊増強Pt数×0.12%分アップする。清宵をチームに編成している場合、目標に付与できる<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果の最大スタック数が1増加する。<br>また、目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が満タン時、清宵はその目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。地面にいて、かつ<span style=\"color:#ffd12f;\" class=\"font-bold\">曇体仙身</span>状態でない場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・奏弦の剣3段目</span>を発動する。</div>",
       "name": "協和破壊: 万法を滅する剣舞"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereverTheRoadLeadsSideBySide": {
+      "details": "<div>チーム内キャラは<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・オフセット】</span>を付与した時、攻撃力が20%アップ、8秒間持続。",
+      "name": "Sequence Node 4: 果てなき浮世を、ただ肩を並べて歩まん"
+    }
   }
 }

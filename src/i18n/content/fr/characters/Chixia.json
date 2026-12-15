@@ -75,5 +75,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Pistolets"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div>La Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Boom Boom</span> augmente des dégâts de l'Attaque normale des personnages de l'équipe de 25% pendant 15 secondes.</div>",
+      "name": "Sequence Node 6: Easter Egg"
+    }
   }
 }

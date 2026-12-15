@@ -97,5 +97,21 @@
       "description": "<div>모니에는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>에 대응하는 능력을 지니고 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 대응: 파티 내 캐릭터가 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입히고, 목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 상태에 진입 시, 모니에는 <span style=\"color:#ffd12f;\" class=\"font-bold\">조화 파동 대응 · 입자 분사</span>를 발동한다. 해당 피해는 동일한 목표에게 8초마다 최대 1회만 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 대응: 목표가 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>을 보유할 때마다, 모니에가 해당 목표에게 입히는 최종 피해를 증가시키고, 모니에의 <span style=\"color:#ffd12f;\" class=\"font-bold\">조화도 파괴 증폭</span> 1pt당 최종 피해를 0.12% 증가시킨다. 모니에가 파티에 있을 시, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>의 스택 최대치가 1스택 증가된다.<br>이외에, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 모니에는 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴: 디커플링"
     }
+  },
+  "teamBuffs": {
+    "HighSyntonyField": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">강력 공진 필드</span>는 25초간 지속된다. · <span style=\"color:#ffd12f;\" class=\"font-bold\">강력 공진 필드</span> 효과 범위 내에 있는 근처 파티 내 모든 캐릭터의 방어력이 20% 증가된다."
+    },
+    "InterferedMarker": {
+      "details": "목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 상태에 있을 경우, 근처 파티 내 모든 캐릭터가 해당 목표에게 입히는 피해가 증가된다: 모니에 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당 피해를 0.25% 증가시키며, 최대 40%까지 증가시킬 수 있다.</span>"
+    },
+    "Recursion": {
+      "details": "<div>파티 내 캐릭터의 전체 피해가 25% 부스트되고, 30초간 지속된다</div>",
+      "name": "Outro Skill: 리커젼"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "<div>근처 파티 내 모든 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">간섭 표기</span>가 있는 목표에게 입히는 크리티컬 피해가 증가된다: 모니에 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당 크리티컬 피해를 0.2% 증가시키고, 최대 32%까지 증가시킬 수 있다.",
+      "name": "Sequence Node 2: 엔트로피의 샛별"
+    }
   }
 }

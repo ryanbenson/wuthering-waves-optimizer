@@ -65,5 +65,15 @@
       "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
       "name": "協和破壊・長刃"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">磐石の庇護</span>発動中、防御力が15%アップ。",
+      "name": "Inherent Skill: 守備"
+    },
+    "IronWill": {
+      "details": "<div>次の登場キャラに38%の共鳴スキルダメージブーストを付与する。14秒間持続。",
+      "name": "千鈞"
+    }
   }
 }

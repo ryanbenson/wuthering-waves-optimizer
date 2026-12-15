@@ -78,5 +78,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanz-Hiebe</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzschläge</span> reduzieren die Spectro-SCH-RES des Ziels um 10% bei Treffer für 20s.</div>",
+      "name": "Sequence Node 6: Echos der Wanderlust"
+    }
   }
 }

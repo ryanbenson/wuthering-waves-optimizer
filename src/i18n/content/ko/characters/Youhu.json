@@ -75,5 +75,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 권갑"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillTimelessClassics": {
+      "details": "<div>다음 등장 캐릭터의 협동 공격 피해가 100% 부스트하며, 28초간 지속된다</div>",
+      "name": "Outro Skill: 감진"
+    }
   }
 }

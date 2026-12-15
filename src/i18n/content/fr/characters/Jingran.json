@@ -89,5 +89,11 @@
       "description": "<div>Si la limite des <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible est atteinte, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.<br>Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Réceptacle du yin</span>, appuyez sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> dans un certain délai après le lancement de cette compétence pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Boire l'âme II</span>.<br>Pendant la <span style=\"color:#ffd12f;\" class=\"font-bold\">Source de Yang</span>, appuyez sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> dans un certain délai après le lancement de cette compétence pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Fléau des démons II</span>.</div>",
       "name": "Interruption de tonalité - Epée"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereRealityMeetsIllusionWhereLivingMeetDead": {
+      "details": "<div>Quand un membre de l'équipe obtient un bouclier, le bonus de dégâts de tous les attributs des membres de l'équipe augmente de 20% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: Là où la réalité rencontre l’illusion, là où les vivants rencontrent les morts"
+    }
   }
 }

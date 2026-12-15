@@ -66,5 +66,15 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Amplificateur"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>Lorsque le Forte Circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Verdict du foudre</span> atteint l'adversaire, augmenter l'ATQ de tous les personnages dans l'équipe de 20% pendant 12 secondes.</div>",
+      "name": "Sequence Node 4: Conviction Inébranlable"
+    },
+    "Strategist": {
+      "details": "<div>Intensifier les Dégâts Electro du prochain personnage qui entre dans le combat : 20%. Intensifier les dégâts de la Libération résonatrice : 25%. Cet effet dure 14 secondes.",
+      "name": "Outro: La tacticienne"
+    }
   }
 }

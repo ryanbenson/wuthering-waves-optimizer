@@ -85,5 +85,11 @@
       "description": "<div>Qingxiao fügt dem Ziel nach dem Verursachen von Schaden durch ihre Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Verschiebung</span> zu. Jeder Skill kann dies pro Ziel nur einmal auslösen.<br>Qingxiao kann auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> reagieren.<br>Bei Reaktion auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span>: Für jeden Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> auf dem Ziel erhöht jeder Punkt von Qingxiaos Harmoniebruch-Verstärkung ihren finalen SCH gegen das Ziel um 0.12%. Solange Qingxiao im Team ist, wird das maximale Stapellimit von <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Störung</span> auf Zielen um 1 erhöht.<br>Sind die <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span> des Ziels voll, kann Qingxiao dem Ziel zusätzlich <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> zufügen. Wenn sie sich auf dem Boden und nicht im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Flüchtige Transzendenz</span> befindet, {Cus:Ipt,Touch=tippe auf PC=drücke Gamepad=drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> innerhalb einer bestimmten Zeit nach dem Zufügen von <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff: Saitenschwert – Phase 3</span> auszuführen.</div>",
       "name": "Harmoniebruch: Ziehen und Spalten"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereverTheRoadLeadsSideBySide": {
+      "details": "<div>Nachdem ein Resonator im Team <span style=\"color:#ffd12f;\" class=\"font-bold\">Klanglast: Verschiebung</span> zugefügt hat, erhöht sich der ANG dieses Resonators für 8 s um 20%.</div>",
+      "name": "Sequence Node 4: Wohin der Weg auch führt, Seite an Seite"
+    }
   }
 }

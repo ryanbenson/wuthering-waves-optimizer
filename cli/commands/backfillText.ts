@@ -89,7 +89,28 @@ export async function loadCharacterLocalKeys(characterKey: string): Promise<Char
     keys.buffs.add(buff.key);
     keys.buffTexts.set(buff.key, { name: buff.name ?? "", details: buff.details ?? "" });
   }
+  keys.teamBuffTexts = new Map();
+  for (const buff of (await loadTeamBuffs()).byCharacter[characterKey] ?? []) {
+    if (buff.key && buff.details) keys.teamBuffTexts.set(buff.key, { name: buff.name ?? "", details: buff.details });
+  }
   return keys;
+}
+
+type TeamBuffEntry = { key?: string; name?: string; details?: string; imageUrl?: string };
+
+/** The team buffs (src/buffs/index.ts): by character, and the echo and weapon ones. */
+export async function loadTeamBuffs(): Promise<{
+  byCharacter: Record<string, TeamBuffEntry[]>;
+  echoes: TeamBuffEntry[];
+  weapons: TeamBuffEntry[];
+}> {
+  const mod = await import(pathToFileURL(path.join(srcDir, "buffs/index.ts")).href);
+  return { byCharacter: mod.buffsByCharacter, echoes: mod.allEchoBuffs, weapons: mod.allWeaponTeamBuffs };
+}
+
+/** A weapon team buff's weapon: its picture's file name is the weapon key. */
+export function teamBuffWeaponKey(buff: TeamBuffEntry): string | undefined {
+  return buff.imageUrl?.split("/").pop()?.replace(/\.[a-z]+$/i, "");
 }
 
 function read(relative: string): string {
@@ -140,6 +161,11 @@ export async function loadLocalWeaponTexts(): Promise<LocalWeaponText[]> {
       passives: (info.passiveData ?? []).flatMap((p) => (p.key && p.details ? [{ key: p.key, details: p.details }] : [])),
     });
   }
+  const teamBuffs = (await loadTeamBuffs()).weapons;
+  for (const text of texts) {
+    const own = teamBuffs.filter((buff) => buff.key && buff.details && teamBuffWeaponKey(buff) === text.key);
+    if (own.length) text.teamBuffs = own.map((buff) => ({ key: buff.key!, details: buff.details! }));
+  }
   return texts;
 }
 
@@ -179,6 +205,13 @@ export async function refreshPassiveText(
     await sleep(REQUEST_GAP_MS);
   }
   const setLocals = options.weaponKey ? [] : await loadLocalSetBonuses();
+  // Echo team buffs not named after an echo are set buffs.
+  const echoKeys = new Set((await loadLocalEchoTexts()).map((echo) => echo.key));
+  const setTeamBuffs = options.weaponKey
+    ? []
+    : (await loadTeamBuffs()).echoes.flatMap((buff) =>
+        buff.key && buff.details && !echoKeys.has(buff.key) ? [{ key: buff.key, name: buff.name ?? "", details: buff.details }] : [],
+      );
   const enEchoes = options.weaponKey ? [] : await fetchEchoList();
   for (const lang of CONTENT_LANGUAGES) {
     const file = weaponsTextFilePath(lang);
@@ -187,7 +220,9 @@ export async function refreshPassiveText(
       : { weapons: {}, passives: {} };
     // One weapon (or none) keeps the rest of the file; a full run rewrites it.
     const partial = options.weaponKey || options.setsOnly;
-    const next: WeaponsText = partial ? { weapons: { ...current.weapons }, passives: { ...current.passives } } : { weapons: {}, passives: {} };
+    const next: WeaponsText = partial
+      ? { weapons: { ...current.weapons }, passives: { ...current.passives }, teamBuffs: { ...current.teamBuffs } }
+      : { weapons: {}, passives: {}, teamBuffs: {} };
     for (const local of locals) {
       const id = ids.get(local.key);
       const en = enDetails.get(local.key);
@@ -200,16 +235,20 @@ export async function refreshPassiveText(
       const built = buildWeaponText(local, en, other);
       delete next.weapons[local.key];
       delete next.passives[local.key];
+      delete next.teamBuffs![local.key];
       if (built.weapon.description || built.weapon.passiveName) next.weapons[local.key] = built.weapon;
       if (Object.keys(built.passives).length) next.passives[local.key] = built.passives;
+      if (Object.keys(built.teamBuffs).length) next.teamBuffs![local.key] = built.teamBuffs;
       for (const key of built.unmatched) unmatched.add(`${local.key}: ${key}`);
     }
+    if (!Object.keys(next.teamBuffs ?? {}).length) delete next.teamBuffs;
     if (!options.setsOnly && writeIfChanged(file, stableJson(next))) changed.push(`${lang}/weapons.json`);
 
     if (!options.weaponKey) {
-      const sets = buildSetsText(setLocals, enEchoes, await fetchEchoList({ lang }));
+      const sets = buildSetsText(setLocals, enEchoes, await fetchEchoList({ lang }), setTeamBuffs);
       for (const key of sets.unmatched) unmatched.add(`set: ${key}`);
       const text: SetsText = { passives: sets.passives };
+      if (Object.keys(sets.teamBuffs).length) text.teamBuffs = sets.teamBuffs;
       if (writeIfChanged(setsTextFilePath(lang), stableJson(text))) changed.push(`${lang}/sets.json`);
       await sleep(REQUEST_GAP_MS);
     }
@@ -221,7 +260,9 @@ export async function refreshPassiveText(
 export async function loadLocalEchoTexts(): Promise<LocalEchoText[]> {
   const mod = await import(pathToFileURL(path.join(srcDir, "echoes/index.ts")).href);
   const echoes = mod.mainEchoesData as Record<string, { key: string; details?: string; modifiers?: Array<{ key?: string; details?: string }> }>;
+  const teamBuffs = new Map((await loadTeamBuffs()).echoes.map((buff) => [buff.key, buff.details]));
   return Object.values(echoes).map((echo) => ({
+    ...(teamBuffs.get(echo.key) ? { teamBuff: teamBuffs.get(echo.key) } : {}),
     key: echo.key,
     details: echo.details ?? "",
     buffs: (echo.modifiers ?? []).every((m) => m.key)

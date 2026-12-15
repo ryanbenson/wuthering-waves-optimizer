@@ -87,5 +87,22 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·迅刀"
     }
+  },
+  "teamBuffs": {
+    "BamboosShade": {
+      "details": "【挑燈問劍】達到400點時，獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【竹照】</span>效果，附近隊伍中的登場角色聲骸技能傷害加成提升30%，持續30秒。"
+    },
+    "OutroSkillStrikeBeforeReady": {
+      "details": "下一個登場角色聲骸技能傷害加深50%，持續14秒，若切換至其他角色則該效果提前結束。",
+      "name": "Outro Skill: 出其不趨"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>【竹照】獲得時增加額外效果：附近隊伍中的角色聲骸技能傷害加深30%。",
+      "name": "Sequence Node 2: 劍啊，謂我棄絕弦歌不輟"
+    },
+    "SunderingStrike": {
+      "details": "仇遠暴擊高於50%時，每多出1%暴擊，施放該技能時，附近隊伍中的登場角色提升2%暴擊傷害，持續30秒。最高可提升30%暴擊傷害。",
+      "name": "萬鈞一斷"
+    }
   }
 }

@@ -91,5 +91,18 @@
       "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
       "name": "谐度破坏·迅刀"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillCanopyRumble": {
+      "details": "<div>锁暝攻击提升20%。",
+      "name": "Outro Skill: 伞机鸣动"
+    },
+    "S2BreakingThunderSlayingEvil": {
+      "details": "施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能</span>时，下一位登场的角色暴击伤害提升10%，每拥有一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，暴击伤害额外提升6%，最多额外提升24%，持续30秒。"
+    },
+    "SequenceNode6NineShadowsAtHerSide": {
+      "details": "<div>队伍中的角色每层<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>的效果提升50%，最多对4层<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>生效。",
+      "name": "Sequence Node 6: 九影相随"
+    }
   }
 }

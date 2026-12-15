@@ -69,5 +69,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
       "name": "조화도 파괴 · 직검"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">멸음</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">임연사적</span>을 사용하여 목표에 명중 시, 목표의 인멸 저항이 10% 감소하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 4: 인멸의 먼지 소리"
+    }
   }
 }

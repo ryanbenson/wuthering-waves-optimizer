@@ -76,5 +76,11 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Brazales"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4VesselofRebirth": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Modelo de cogitación</span>, la Bonif. de daño de Liberación de resonancia de todos los personajes del equipo aumenta un 25%, durante 30 s.</div>",
+      "name": "Sequence Node 4: Vasija del renacimiento"
+    }
   }
 }

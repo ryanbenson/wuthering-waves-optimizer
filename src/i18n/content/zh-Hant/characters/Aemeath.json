@@ -97,5 +97,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，愛彌斯可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>後在一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。</span><br><br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>：隊伍中的角色對目標造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害並使其進入<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>狀態時，愛彌斯將觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">震諧響應·星爆</span>效果，同一目標每8秒僅可受到1次該傷害。</div>",
       "name": "諧度破壞: 尚未落地的旋律"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4EtherealWaltzonBinaryTides": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">以旋律穿越長空</span>、變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攜星輝降臨於此</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">合擊·突刺</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">光翼共奏</span>時，隊伍中的角色全屬性傷害加成提升20%，持續30秒。",
+      "name": "Sequence Node 4: 於無垠電子海間輕舞"
+    }
   }
 }

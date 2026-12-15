@@ -68,5 +68,26 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Armpanzerung"
     }
+  },
+  "teamBuffs": {
+    "CommediaImprovvisoATK": {
+      "details": "Für jede 0.1% zusätzliche Krit. Rate von Roccia über 50% erhöht dieser Skill den Angriff aller Teammitglieder um 1 Punkt(e) für 30 Sekunden, bis zu 200 Punkten.</div>",
+      "name": "Improvisierte Komödie"
+    },
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "- Der Resonator zieht nahegelegene Ziele zum Zauberkoffer, und verursacht insgesamt 100 Punkte <span style=\"color:#fcc4db;\">Chaos-SCH</span>. Dieser Schaden gilt als Ausstattungsschaden und dieser Skill gilt als Echo-Skill. - Der Zauberkoffer bleibt aktiv für 14s, oder bis der Resonator ausgewechselt wird.</div>",
+      "name": "Inherent Skill: Mega Zauberkoffer"
+    },
+    "OutroSkillApplausePlease": {
+      "details": "<div>Erhöht den Chaos-SCH des Resonators, der als Nächstes einzuwechseln ist, um 20% und seinen Standardangriff-SCH um 25%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>Der Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Reale Fantasie</span> gewährt allen Teammitgliedern 10% Chaos-Schaden-Bonus für 30 Sekunden, der bis zu 3 gestapelt werden kann.",
+      "name": "Sequence Node 2: Wenn der Luceanit erstrahlt"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavocMaxed": {
+      "details": "Sobald die maximalen Stapel erreicht sind, erhalten alle Teammitglieder 10% zusätzlichen Chaos-Schaden-Bonus für 30 Sekunden.</div>",
+      "name": "Sequence Node 2: Wenn der Luceanit erstrahlt"
+    }
   }
 }

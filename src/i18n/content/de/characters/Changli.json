@@ -81,5 +81,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillStrategyofDuality": {
+      "details": "<div>Erhöht den Fusion-SCH des Resonators, der als nächstes einzuwechseln ist, um 20% und seinen Resonanzbefreiungs-SCH um 25%. Dauer: 10 Sekunden oder bis er ausgewechselt wird.</div>",
+      "name": "Outro Skill: Strategie der Dualität"
+    },
+    "SequenceNode4PolishedWords": {
+      "details": "<div>Intro-Skill erhöht den ANG aller Teammitglieder um 20% für 30s.</div>",
+      "name": "Sequence Node 4: Polierte Worte"
+    }
   }
 }

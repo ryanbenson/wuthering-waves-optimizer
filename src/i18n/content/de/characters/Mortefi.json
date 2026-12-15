@@ -70,5 +70,15 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Pistolen"
     }
+  },
+  "teamBuffs": {
+    "RageTransposition": {
+      "details": "<div>Der als Nächstes eingewechselte Resonator erhält 38% Schadensverstärkung für schwere Angriffe. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro: Wutübertragung"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>Wenn Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Gewaltvolles Finale</span> eingestzt wird, erhöht sich der ANG aller Teammitglieder um 20% für 20s.</div>",
+      "name": "Sequence Node 6: Schweigendes Wutlied"
+    }
   }
 }

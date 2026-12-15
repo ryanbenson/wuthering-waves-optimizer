@@ -99,5 +99,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·佩槍"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4CarryForthThisFadingSpark": {
+      "details": "<div>隊伍中的角色施放聲骸技能時，使隊伍中所有角色全屬性傷害加成提升20%，持續20秒。",
+      "name": "Sequence Node 4: 承負無薪孤懼苦火"
+    }
   }
 }

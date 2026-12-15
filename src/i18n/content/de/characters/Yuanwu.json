@@ -74,5 +74,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Armpanzerung"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>Alle Teammitglieder in der Nähe innerhalb des Bereichs des Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span> erhalten eine 32% VTD-Erhöhung für 3s.</div>",
+      "name": "Sequence Node 6: Bewahrung des Friedens in allen Richtungen"
+    }
   }
 }

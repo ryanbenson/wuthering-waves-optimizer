@@ -83,5 +83,14 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Pistolen"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWindcallingTune": {
+      "details": "<div>Erhöht den Schaden durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Aero-Erosion</span> an Zielen in der Nähe vom aktiven Resonator um 100% für 30 s.</div>",
+      "name": "Outro Skill: Windklang"
+    },
+    "SoloConcert": {
+      "details": "Nachdem der Solo-Konzert-Zustand aktiviert wurde, erhöht Ciaccona oder ihr Ensemble-Schatten den Aero-Schaden-Bonus um 24 % für alle nahegelegenen Teammitglieder."
+    }
   }
 }

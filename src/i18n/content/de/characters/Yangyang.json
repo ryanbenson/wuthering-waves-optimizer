@@ -69,5 +69,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Schwert"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>Nach dem Einsatz des Luftangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Federfreigabe</span> wird der ANG aller Teammitglieder um 20% für 20s erhöht.</div>",
+      "name": "Sequence Node 6: Eine Hymne an die Schönheit"
+    }
   }
 }

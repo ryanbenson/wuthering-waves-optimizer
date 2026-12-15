@@ -103,5 +103,19 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, Rebecca puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</span><br><br>Rebecca puede aplicar <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Transición</span> a los objetivos y responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Interferencia</span>.<br>Responder a <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Interferencia</span>: Cuando un personaje del equipo inflige daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> y aplica el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Interferencia</span> a los objetivos, Rebecca activa el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de hackeo: Colapso</span>. Este daño solo puede infligirse al mismo objetivo una vez cada 8 s.</div>",
       "name": "Ruptura de Tonalidad: Hackeo: Colapso"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "Cuando un personaje del equipo aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Transición</span>, el Impulso de Ruptura de Tonalidad de este personaje aumenta en 30 puntos durante 30 s.</div>"
+    },
+    "PreemChoomAmplify": {
+      "details": "El personaje entrante obtiene <span style=\"color:#ffd12f;\" class=\"font-bold\">Lazos de edgerunners</span>, lo que amplifica todo el daño un 15% durante 14 s."
+    },
+    "PreemChoomHeavyAmplify": {
+      "details": "Los personajes con <span style=\"color:#ffd12f;\" class=\"font-bold\">Lazos de edgerunners</span> obtienen 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Más allá del límite</span> cada 0.2 s, amplificando el daño de Ataque cargado un 0.5%, hasta un máximo de 35%."
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "Cuando un personaje del equipo aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Hackeo: Transición</span>, todo el daño de este personaje se amplifica un 15% durante 30 s."
+    }
   }
 }

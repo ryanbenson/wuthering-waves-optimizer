@@ -73,5 +73,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Breitschwert"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4Prudence": {
+      "details": "<div>Beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Vorspiel</span> oder Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Finale</span> wird SCH-Bonus des Schweren Angriffs aller Teammitglieder um 25% für 30s erhöht.</div>",
+      "name": "Sequence Node 4: Unübliche Korrektur"
+    }
   }
 }

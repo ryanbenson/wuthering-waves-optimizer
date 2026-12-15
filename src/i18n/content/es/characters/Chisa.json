@@ -98,5 +98,14 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Mandoble"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6ThusHopeisRekindledwiththeRisingDawn": {
+      "details": "· Los objetivos marcados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Vacío asfixiante: Fin</span> reciben un 30% más de daño de Efecto Negativo.",
+      "name": "Sequence Node 6: Renacer bajo el astro rey"
+    },
+    "ThreadofBane": {
+      "details": "Al infligir daño, ignora un 18% de la DEF del objetivo marcado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Vacío asfixiante</span>.</span>"
+    }
   }
 }

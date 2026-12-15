@@ -89,5 +89,11 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다.<br>경연이 <span style=\"color:#ffd12f;\" class=\"font-bold\">음 상태</span>에 있을 경우, 해당 스킬 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 혼백 소환 2단</span>을 발동한다.<br>경연이 <span style=\"color:#ffd12f;\" class=\"font-bold\">양 상태</span>에 있을 경우, 해당 스킬 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 악귀 퇴치 2단</span>을 발동한다</div>",
       "name": "조화도 파괴 · 대검"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WhereRealityMeetsIllusionWhereLivingMeetDead": {
+      "details": "<div>파티 내 캐릭터가 실드를 획득할 시, 파티 내 캐릭터의 전체 속성 피해 보너스를 20% 증가시키고, 30초간 지속된다</div>",
+      "name": "Sequence Node 4: 거짓과 참을 가리지 못해, 사람과 귀신 경계가 사라져"
+    }
   }
 }

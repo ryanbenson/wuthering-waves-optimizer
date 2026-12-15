@@ -84,5 +84,10 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·佩槍"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WithOldRainaHymnofBitterWine": {
+      "details": "<div>珂萊塔施放重擊、重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">限制性策略</span>、重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">末路見行</span>時，隊伍中的角色共鳴技能傷害加成提升25%，持續30秒。"
+    }
   }
 }

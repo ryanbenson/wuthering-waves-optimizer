@@ -84,5 +84,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Amplificateur"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillGentleTentacles": {
+      "details": "<div>Les Dégâts Havoc du prochain membre actif sont intensifiés de 20%, ceux de Compétence résonatrice sont intensifiés de 25%. Cet effet dure 14 secondes, il disparaît quand le membre actif est changé.</div>",
+      "name": "Outro Skill: Tentacules doux"
+    }
   }
 }

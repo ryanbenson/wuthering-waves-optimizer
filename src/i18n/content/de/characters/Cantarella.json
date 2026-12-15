@@ -84,5 +84,11 @@
       "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
       "name": "Harmoniebruch: Gleichrichter"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillGentleTentacles": {
+      "details": "<div>Erhöht den Chaos-SCH des Resonators, der als nächstes einzuwechseln ist, um 20% und seinen Resonanzskill-SCH um 25%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>",
+      "name": "Outro Skill: Sanfte Tentakel"
+    }
   }
 }

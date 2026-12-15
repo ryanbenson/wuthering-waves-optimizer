@@ -115,5 +115,25 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，達妮婭可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</span><br><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·集諧</span>時，獲得以下效果：<br>·達妮婭擁有為目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>的能力。<br>·達妮婭擁有響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>的能力。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>：目標每有一層<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>效果，達妮婭自身的每點諧度破壞增幅會使自身對該目標造成的最終傷害提升0.12%。達妮婭在編隊中時，目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>效果的層數上限增加1層。</div>",
       "name": "諧度破壞: 計時的潰滅"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillEtchedColorsOffTuneBuildupRate": {
+      "details": "·若處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·集諧</span>，隊伍中的角色諧度破壞增幅提升10點。隊伍中的角色偏諧值累積效率超過100%時，每超過10%的偏諧值累積效率使對應角色諧度破壞增幅提升8點，上限40點。"
+    },
+    "InherentSkillEtchedColorsTuneStrain": {
+      "details": "·若處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·集諧</span>，隊伍中的角色諧度破壞增幅提升10點。"
+    },
+    "OutroSkillUnfinishedLiesFusionBurst": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聚爆</span>時，隊伍中登場角色周圍的目標受到聚爆效應傷害加深60%，持續30秒。"
+    },
+    "OutroSkillUnfinishedLiesTuneStrain": {
+      "details": "處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·集諧</span>時，下一個登場的角色全傷害加深15%，持續16秒。"
+    },
+    "OutroSkillUnfinishedLiesTuneStrain2": {
+      "details": "處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·集諧</span>時，下一個登場的角色全傷害加深15%，持續16秒。效果持續期間，該角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>後，該全傷害加深效果提升至40%。"
+    },
+    "SequenceNode2TossedintheTidesofRealityFusionBurst": {
+      "details": "<div>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴模態·聚爆</span>，隊伍中的角色施加<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效應】</span>後，該角色熱熔傷害加成提升50%，持續15秒。"
+    }
   }
 }

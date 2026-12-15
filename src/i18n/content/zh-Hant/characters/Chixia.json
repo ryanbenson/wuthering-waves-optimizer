@@ -75,5 +75,11 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
       "name": "諧度破壞·佩槍"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div>觸發共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轟轟</span>後，隊伍中的角色普攻傷害加成提升25%，持續15秒。",
+      "name": "Sequence Node 6: 劇終的回歸彩蛋"
+    }
   }
 }

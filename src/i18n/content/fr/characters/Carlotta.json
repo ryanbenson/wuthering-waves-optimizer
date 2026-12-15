@@ -80,5 +80,10 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Pistolets"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4WithOldRainaHymnofBitterWine": {
+      "details": "<div>Quand Carlotta lance l'Attaque lourde, l'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Tactique de limitation</span> », l'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Oubli Imminent</span> », le Bonus de dégâts de Compétence résonatrice de tous les membres de l'équipe est augmenté de 25% pendant 30 secondes.</div>"
+    }
   }
 }

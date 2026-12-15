@@ -94,5 +94,11 @@
       "description": "<div>루크 · 헤르센은 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하는 능력이 있다.<br>루크 · 헤르센은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>에 대응하는 능력이 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 대응:<br>목표가 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>이 있을 때마다, 루크 · 헤르센 자신의 조화도 파괴 증폭 1pt당 자신이 해당 목표에게 입히는 최종 피해를 0.12% 증가시킨다. 루크 · 헤르센이 파티에 있을 시, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>의 스택 최대치가 1스택 증가된다.<br>그외, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 루크 · 헤르센은 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다</div>",
       "name": "조화도 파괴: 빛에 대한 무언의 논쟁"
     }
+  },
+  "teamBuffs": {
+    "SequenceNode4PulseThrummingUnderRime": {
+      "details": "<div>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입힌 후, 파티 내 모든 캐릭터가 입히는 피해를 20% 증가시키고, 20초간 지속되며, 중첩이 불가하다</div>",
+      "name": "Sequence Node 4: 얼어붙은 땅 아래에도, 새 생명은 움트니"
+    }
   }
 }

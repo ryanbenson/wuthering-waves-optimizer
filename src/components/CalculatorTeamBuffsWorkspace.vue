@@ -199,6 +199,7 @@
             <BuffRow
               v-for="def in section1"
               :key="def.key"
+              :text-source="{ kind: 'character', characterKey: selectedCharacter1 }"
               :ref="(el) => setRowRef(def.key, el)"
               :def="def"
               :enabled="isBuffEnabled(def)"
@@ -319,6 +320,7 @@
             <BuffRow
               v-for="def in section2"
               :key="def.key"
+              :text-source="{ kind: 'character', characterKey: selectedCharacter2 }"
               :ref="(el) => setRowRef(def.key, el)"
               :def="def"
               :enabled="isBuffEnabled(def)"
@@ -377,6 +379,7 @@
             <BuffRow
               v-for="def in sectionEcho"
               :key="def.key"
+              :text-source="{ kind: 'echo' }"
               :ref="(el) => setRowRef(def.key, el)"
               :def="def"
               :enabled="isBuffEnabled(def)"
@@ -427,6 +430,7 @@
             <BuffRow
               v-for="def in sectionWeapon"
               :key="def.key"
+              :text-source="{ kind: 'weapon', weaponKey: teamBuffWeaponKey(def.imageUrl) }"
               :ref="(el) => setRowRef(def.key, el)"
               :def="def"
               :enabled="isBuffEnabled(def)"
@@ -525,6 +529,7 @@
 </template>
 
 <script setup lang="ts">
+import { teamBuffText, teamBuffWeaponKey, type TeamBuffSource } from "../i18n/teamBuffText";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, nextTick, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
@@ -802,10 +807,13 @@ function activeCount(defs: PartyBuffDef[]): number {
   return defs.filter(isBuffEnabled).length;
 }
 
-function trayEntriesFor(defs: PartyBuffDef[]) {
+function trayEntriesFor(defs: PartyBuffDef[], source: TeamBuffSource | ((def: PartyBuffDef) => TeamBuffSource)) {
   return defs.filter(isBuffEnabled).map((def) => ({
     key: def.key,
-    label: def.name.replace(/^Sequence Node \d+: /, "").replace(/^Outro( Skill)?:\s*/, ""),
+    // In the chosen language (#783 PR 3e).
+    label: teamBuffText(typeof source === "function" ? source(def) : source, def)
+      .name.replace(/^Sequence Node \d+: /, "")
+      .replace(/^Outro( Skill)?:\s*/, ""),
     contributions: resolvedContributions(def),
   }));
 }
@@ -821,16 +829,16 @@ const activeTrayGroups = computed(() =>
       id: "team1",
       label: partyMember1DisplayName.value,
       image: selectedCharacter1.value ? getCharacterImage(selectedCharacter1.value) : null,
-      entries: trayEntriesFor(char1Buffs.value),
+      entries: trayEntriesFor(char1Buffs.value, { kind: "character", characterKey: selectedCharacter1.value }),
     },
     {
       id: "team2",
       label: partyMember2DisplayName.value,
       image: selectedCharacter2.value ? getCharacterImage(selectedCharacter2.value) : null,
-      entries: trayEntriesFor(char2Buffs.value),
+      entries: trayEntriesFor(char2Buffs.value, { kind: "character", characterKey: selectedCharacter2.value }),
     },
-    { id: "echo", label: "Echo Buffs", image: null, entries: trayEntriesFor(echoBuffList) },
-    { id: "weapon", label: "Weapon Buffs", image: null, entries: trayEntriesFor(weaponTeamBuffList) },
+    { id: "echo", label: "Echo Buffs", image: null, entries: trayEntriesFor(echoBuffList, { kind: "echo" }) },
+    { id: "weapon", label: "Weapon Buffs", image: null, entries: trayEntriesFor(weaponTeamBuffList, (def) => ({ kind: "weapon", weaponKey: teamBuffWeaponKey(def.imageUrl) })) },
   ].filter((group) => group.entries.length > 0),
 );
 

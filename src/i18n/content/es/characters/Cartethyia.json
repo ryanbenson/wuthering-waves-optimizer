@@ -88,5 +88,15 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Espada"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillWindsDivineBlessing": {
+      "details": "<div>El <span style=\"color:#c7ffed\";>Daño Aero</span> infligido por los personajes activos que no sean <span style=\"color:#ffd12f;\" class=\"font-bold\">Cartethyia</span> ni <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleurdelys</span> a objetivos afectados por Efecto Negativo se amplifica en un 17.5% durante 20 s.</div>",
+      "name": "Outro Skill: Bendición divina del viento"
+    },
+    "SequenceNode4SacrificeMadeforSalvation": {
+      "details": "<div>Después de que los personajes del equipo apliquen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruina de destrucción</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Estallido de fusión</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamarada eléctrica</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Rozadura gélida</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión eólica</span> al objetivo, la Bonif. de daño de todos los atributos del equipo aumentará un 20% durante 20 s.</div>",
+      "name": "Sequence Node 4: Sacrificio en nombre de la salvación"
+    }
   }
 }

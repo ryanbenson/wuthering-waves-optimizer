@@ -93,5 +93,14 @@
       "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">부조화 수치</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다</div>",
       "name": "조화도 파괴 · 직검"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillRumblingThunders": {
+      "details": "<div>다음 등장 캐릭터는 <span style=\"color:#ffd12f;\" class=\"font-bold\">번개의 정수</span>를 획득하고, 20초간 지속된다. 다른 캐릭터로 전환 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">번개의 정수</span>가 제거된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">번개의 정수</span>를 보유한 캐릭터가 이상 효과 추가 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">번개의 정수</span>를 소모하고 전체 피해를 25% 부스트시키며, 14초간 지속된다.",
+      "name": "Outro Skill: 천둥의 울림"
+    },
+    "Overshock": {
+      "details": "공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">과부하</span>를 짧게 눌러 발동하면, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌 후 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「솟구치는 번개」</span>를 제거하고 파티 내 캐릭터가 10%의 공격력 보너스를 획득하게 되며, 20초간 지속된다."
+    }
   }
 }

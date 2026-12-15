@@ -90,5 +90,10 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Espada"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "<div>El personaje entrante tiene su Daño Fusión amplificado en un 20% y el daño de Habilidad de resonancia amplificado en un 25% durante 14 s."
+    }
   }
 }

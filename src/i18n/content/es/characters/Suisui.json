@@ -88,5 +88,20 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Rectificador"
     }
+  },
+  "teamBuffs": {
+    "CarelessLandscape": {
+      "details": "<div>Al lanzar esta habilidad, Suisui activa el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Paisaje incesante</span> durante 30 s. Con este efecto activo, al lanzar la Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Aguas ondulantes</span>, Suisui entra el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Deambular trascendente</span>.</span> Dentro del <span style=\"color:#ffd12f;\" class=\"font-bold\">Paisaje incesante</span>, los aliados cercanos obtienen los siguientes efectos: · Tras aplicar <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Estallido de fusión</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Rozadura gélida</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión eólica</span>, o tras infligir daño de esos Efectos Negativos, el límite máximo de acumulaciones del <span style=\"color:#ffd12f;\" class=\"font-bold\">Efecto Negativo</span> correspondiente en el objetivo aumenta en 3 durante 15 s. Este efecto no se acumula. · Tras aplicar <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamarada eléctrica</span> o tras infligir el daño de Llamarada eléctrica, el límite máximo de acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamarada eléctrica</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Detonación electromagnética</span> en el objetivo aumenta en 3 durante 15 s. Este efecto no se acumula. · Tras consumir las acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruina de destrucción</span> del objetivo, el Daño Destrucción de este personaje ignora un 6% de la DEF y un 12% de la RES a Destrucción del objetivo durante 30 s."
+    },
+    "OutroSkillRipplingWaters": {
+      "details": "<div>Todo el daño de los personajes del equipo se amplifica un 25% durante 30 s.</span>",
+      "name": "Outro Skill: Aguas ondulantes"
+    },
+    "OutroSkillRipplingWaters400FloralEpistle": {
+      "details": "Si consume al menos 400 puntos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Epístola floral</span>: · En este <span style=\"color:#ffd12f;\" class=\"font-bold\">Deambular trascendente</span>, por cada 1% de Regen. de energía de Suisui que exceda el 200%, el daño que inflige el personaje activo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Sombras reflectantes</span> dentro del <span style=\"color:#ffd12f;\" class=\"font-bold\">Paisaje incesante</span> aumenta un 0.2%, hasta un máximo del 12%."
+    },
+    "OutroSkillRipplingWaters600FloralEpistle": {
+      "details": "Si consume al menos 600 puntos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Epístola floral</span>: · Al ejecutar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Paso de la pluma</span> por primera vez, los aliados activos cercanos dentro del <span style=\"color:#ffd12f;\" class=\"font-bold\">Paisaje incesante</span> obtienen un efecto adicional durante este <span style=\"color:#ffd12f;\" class=\"font-bold\">Deambular trascendente</span> de Suisui: la próxima vez que se lance la Habilidad Outro, el personaje entrante obtiene el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Niebla ondulante</span> durante 14 s o hasta cambiar de personaje. Por cada 0.12% de Regen. de energía de Suisui que exceda el 200%, el ATQ del personaje con <span style=\"color:#ffd12f;\" class=\"font-bold\">Niebla ondulante</span> que consuma acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Efecto Negativo</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Detonación electromagnética</span> aumenta un 0.1% durante 6 s, hasta un máximo del 50%."
+    }
   }
 }

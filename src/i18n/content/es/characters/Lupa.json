@@ -86,5 +86,35 @@
       "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
       "name": "Ruptura de Tonalidad: Mandoble"
     }
+  },
+  "teamBuffs": {
+    "InherentSkillApplauseofVictory": {
+      "details": "Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Gloria bañada en llamas</span>, se obtiene el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Gloria</span> durante 35 s: · Los personajes del equipo ignoran un 3% de la RES a Fusión del objetivo. · Por cada personaje adicional de Fusión en el equipo, el porcentaje de RES a Fusión ignorado aumenta un 3%, hasta un máximo de 9%.",
+      "name": "Inherent Skill: Aplauso de la victoria"
+    },
+    "InherentSkillApplauseofVictoryFullFusionTeam": {
+      "details": "· Si hay 3 personajes de Fusión en el equipo, se ignora un 6% adicional de RES a Fusión.</div>"
+    },
+    "OutroSkillStandbyMeWarrior": {
+      "details": "<div>El personaje entrante tiene su Daño Fusión amplificado en un 20% y el daño de Ataque básico amplificado en un 25% durante 14 s o hasta cambiar de personaje.</div>",
+      "name": "Outro Skill: Lucha a mi lado"
+    },
+    "PackHunt": {
+      "details": "El ATQ de los personajes con <span style=\"color:#ffd12f;\" class=\"font-bold\">Caza en manada</span> aumenta un 6%, y la Bonif. de Daño Fusión aumenta un 10% al atacar a objetivos de clase de marea o tsunami."
+    },
+    "PackHuntFusionEnhanced": {
+      "details": "Cuando el personaje activo del equipo lanza una <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>, el ATQ de los personajes con <span style=\"color:#ffd12f;\" class=\"font-bold\">Caza en manada</span> aumenta un 6% adicional, hasta un máximo de 18%."
+    },
+    "PackHuntFusionTeam": {
+      "details": "Si hay 3 personajes de Fusión en el equipo, aumentan la Bonif. de Daño Fusión un 10% adicional al atacar a objetivos de clase de marea o de tsunami."
+    },
+    "SequenceNode2EveryGroundHerHuntingField": {
+      "details": "<div>Al lanzar Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Gloria bañada en llamas</span>, Ataques cargados <span style=\"color:#ffd12f;\" class=\"font-bold\">Roedura de lobo / Garra de lobo</span> o Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe de fuego</span>, la Bonif. de Daño Fusión de los personajes del equipo aumenta un 20% durante 30 s. Se puede acumular hasta 2 veces.</div>",
+      "name": "Sequence Node 2: Cada territorio, su campo de caza"
+    },
+    "SequenceNode3WolflameHowlsinHerWake": {
+      "details": "Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Gloria bañada en llamas</span>, se obtiene el efecto adicional <span style=\"color:#ffd12f;\" class=\"font-bold\">Gloria</span> durante 35 s. Mientras esté activo, los personajes del equipo ignoran un 15% de la RES a Fusión del objetivo.</div>",
+      "name": "Sequence Node 3: Aúllan las llamas a su paso"
+    }
   }
 }

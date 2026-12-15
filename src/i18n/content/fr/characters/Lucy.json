@@ -99,5 +99,17 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, Lucy peut lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span>.<br>Réaction à <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Interférence</span> : Lorsqu'un membre de l'équipe inflige des dégâts d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> et applique <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Interférence</span> à la cible, l'effet de <span style=\"color:#ffd12f;\" class=\"font-bold\">Réponse de piratage - Plantage de données</span> se déclenche, il peut affecter une cible 1 fois toutes les 8 secondes.</div>",
       "name": "Interruption de tonalité: Plantage de données"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillCountermeasureProgram": {
+      "details": "<div>Intensifie des dégâts d'Attaque normale du prochain membre actif de 25 % pendant 14 secondes."
+    },
+    "OutroSkillCountermeasureProgramHack": {
+      "details": "Les membres de l'équipe obtiennent l'effet de <span style=\"color:#ffd12f;\" class=\"font-bold\">Programme de contre-mesures</span> qui dure 25 secondes. Pendant la durée de cet effet, lorsque le membre actif de l'équipe autre que Lucy applique <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Basculement</span> à la cible, tous ses dégâts sont intensifiés de 20 %. Pendant sa durée, lorsqu'un membre autre que Lucy subit des dégâts, il bénéficie d'un bonus réduisant les dégâts subis de 30 % pendant 3 secondes, et l'attaquant sera immobilisé brièvement pendant 1 seconde. L'effet peut être activé 1 fois pendant la durée de <span style=\"color:#ffd12f;\" class=\"font-bold\">Programme de contre-mesures</span>, ce compteur se réinitialise à chaque nouvelle obtention de l'effet du <span style=\"color:#ffd12f;\" class=\"font-bold\">Programme de contre-mesures</span>."
+    },
+    "SequenceNode4NoLivingLegendsinNightCity": {
+      "details": "<div>Après qu'un membre de l'équipe a appliqué <span style=\"color:#ffd12f;\" class=\"font-bold\">Piratage - Basculement</span>, le Bonus de dégâts de tous les attributs de tous les membres de l'équipe augmente de 20 % pendant 20 secondes.</div>",
+      "name": "Sequence Node 4: À Night City, les légendes vivantes n'existent pas"
+    }
   }
 }

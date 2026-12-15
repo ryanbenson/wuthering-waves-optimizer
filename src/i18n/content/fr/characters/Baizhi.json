@@ -76,5 +76,18 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Amplificateur"
     }
+  },
+  "teamBuffs": {
+    "Euphonia": {
+      "details": "<div>Quand Baizhi utilise la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan d'urgence</span>, Youtan laissera une <span style=\"color:#ffd12f;\" class=\"font-bold\">Note céleste</span>, cette dernière existe pendant 15 secondes. <span class=\"Title\">Note célèste</span></span> Dès qu'un personnage récupère une Note céleste, son ATQ est augmentée de 15%. Cet effet dure 20 secondes.</div>"
+    },
+    "RejuvinatingFlow": {
+      "details": "<div>Restaure continuellement les PV du prochain membre actif équivalents à 1.54% de PV max de Baizhi toutes les 3 secondes. L'effet dure 30 secondes. Pendant ce temps, tous ses dégâts sont intensifiés de 15% pendant 6 secondes.</div>",
+      "name": "Flux de rajeunissement"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>Lorsque les personnages de l'équipe récupère les <span style=\"color:#ffd12f;\" class=\"font-bold\">Notes célestes</span>, ses dégâts de Glacio augmentent de 12% pendant 20 secondes.</div>",
+      "name": "Sequence Node 6: Dévotion aspirante"
+    }
   }
 }

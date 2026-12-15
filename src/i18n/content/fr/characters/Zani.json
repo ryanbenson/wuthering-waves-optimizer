@@ -85,5 +85,11 @@
       "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
       "name": "Interruption de tonalité - Gantelets"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillBeaconFortheFuture": {
+      "details": "Les Dégâts Spectro infligés aux cibles avec les « Cendres enflammées » par les membres de l'équipe autres que Zani seront intensifiés de 20% pendant 20 seconde(s).</div>",
+      "name": "Outro Skill: Ancre de l'avenir"
+    }
   }
 }

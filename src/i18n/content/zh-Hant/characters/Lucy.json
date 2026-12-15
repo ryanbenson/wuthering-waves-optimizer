@@ -99,5 +99,17 @@
       "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，露西可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·干涉】</span>：隊伍中的角色對目標造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害並使其進入<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·干涉】</span>狀態時，露西將觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">駭破響應·數據崩解</span>效果，同一目標每8秒僅可受到1次該效果。</div>",
       "name": "諧度破壞: 數據崩解"
     }
+  },
+  "teamBuffs": {
+    "OutroSkillCountermeasureProgram": {
+      "details": "<div>下一名登場角色普攻傷害加深25%，持續14秒，若切換至其他角色則該效果提前結束。"
+    },
+    "OutroSkillCountermeasureProgramHack": {
+      "details": "隊伍中的角色獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">反制程式</span>效果，持續25秒。效果持續期間，隊伍中除露西以外的登場角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>時，該角色全傷害加深20%。效果持續期間，隊伍中除露西以外的角色受到傷害後，為其附加受到傷害降低30%的效果，持續3秒，並為攻擊方附加短暫的停滯效果，持續1秒。該效果在<span style=\"color:#ffd12f;\" class=\"font-bold\">反制程式</span>持續時間內僅生效1次。"
+    },
+    "SequenceNode4NoLivingLegendsinNightCity": {
+      "details": "<div>隊伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【駭破·偏移】</span>後，使隊伍中的角色全屬性傷害加成提升20%，持續20秒。",
+      "name": "Sequence Node 4: 夜城沒有活著的傳奇"
+    }
   }
 }
