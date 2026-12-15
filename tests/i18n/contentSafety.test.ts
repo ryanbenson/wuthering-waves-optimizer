@@ -83,7 +83,10 @@ describe("generated game text (#783)", () => {
 describe("switching language never touches saved data (#783)", () => {
   it("leaves builds and the export identical", async () => {
     setActivePinia(createPinia());
-    localStorage.setItem("character", JSON.stringify({ characters: { Carlotta: { weapon: "TheLastDance", level: "90" } } }));
+    localStorage.setItem("character", JSON.stringify({
+      // Set bonus labels are saved as English text; only the screen translates them (PR 3a).
+      characters: { Carlotta: { weapon: "TheLastDance", level: "90", echoSetBonus: { setBonusOne: "Celestial Light 5 Set", setBonusTwo: "Freezing Frost 2 Set" } } },
+    }));
     localStorage.setItem("inventory", JSON.stringify({ echoes: [{ echoId: "e1", echo: "SentryConstruct" }] }));
     localStorage.setItem("teamRotations", JSON.stringify({ rotations: [] }));
     const characterStore = useCharacterStore();
@@ -98,6 +101,7 @@ describe("switching language never touches saved data (#783)", () => {
       await vi.waitFor(() => expect(contentLanguage()).toBe(lang));
       expect(JSON.stringify(getExportData())).toBe(before.export);
       expect(JSON.stringify(characterStore.$state)).toBe(before.state);
+      expect(before.export).toContain("Celestial Light 5 Set");
     }
     scope.stop();
   });

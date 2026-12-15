@@ -15,6 +15,7 @@ import {
 } from "../characters/characters";
 import { getEchoData, mainEchoesData } from "../echoes";
 import { echoSetImageMap, echoSetLabelMap, subStatLabelMap } from "../echoes/stats";
+import { setDisplayName } from "../i18n/displayNames";
 import type { WavescanMeta } from "../wavescan/format";
 import {
   planWavescanEchoImport,
@@ -261,7 +262,8 @@ export function useWavescanLoadouts(options: {
           name: echoLabel(echo?.echo),
           image: echoImage(echo?.echo),
           cost: Number(echo?.type ?? 0),
-          setName: (echo && echoSetLabelMap[echo.echoSet]) || echo?.echoSet || "",
+          // In the chosen language (#783).
+          setName: echo ? setDisplayName(echo.echoSet, echoSetLabelMap[echo.echoSet] || echo.echoSet || "") : "",
           setIcon: (echo && echoSetImageMap[echo.echoSet]) || null,
           stat: (echo && subStatLabelMap[echo.stat]) || echo?.stat || "",
           chip: append ? (owned ? "Already in inventory" : "New echo") : null,

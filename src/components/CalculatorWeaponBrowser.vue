@@ -73,7 +73,7 @@
           <CalculatorWeaponCard
             v-for="weapon in weaponsListed"
             :key="weapon.key"
-            :name="weapon.name"
+            :name="weaponDisplayName(weapon.key, weapon.name)"
             :name-key="weapon.key"
             :rarity="weapon.rarity ?? 1"
             :is-active="false"
@@ -96,6 +96,7 @@
 </template>
 
 <script setup lang="ts">
+import { weaponDisplayName } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import CalculatorWeaponCard from "./CalculatorWeaponCard.vue";
 import AppFilterPanel from "./AppFilterPanel.vue";

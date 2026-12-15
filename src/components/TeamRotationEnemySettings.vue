@@ -32,14 +32,14 @@
                 selectedEnemyEntry?.imageUrl ??
                 'https://ryanbenson.github.io/wuthering-waves-assets/images/enemy.png'
               "
-              :alt="selectedEnemyEntry?.name"
+              :alt="selectedEnemyName ?? undefined"
               class="w-full h-full object-cover" />
           </figure>
           <div class="min-w-0 flex flex-col justify-center gap-2">
             <h4
-              v-if="selectedEnemyEntry?.name"
+              v-if="selectedEnemyName"
               class="font-bold text-lg text-primary my-0 py-0">
-              {{ selectedEnemyEntry?.name }}
+              {{ selectedEnemyName }}
             </h4>
             <p v-if="selectedEnemyEntry?.type" class="text-sm opacity-80">
               Type: {{ mapEnemyTypeToBrowserCategory(selectedEnemyEntry.type) }}
@@ -320,6 +320,7 @@
 </template>
 
 <script setup lang="ts">
+import { enemyDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import CalculatorEnemyBrowser from "./CalculatorEnemyBrowser.vue";
 import EnemySettingsPanel, { type EnemyStatusRelevance } from "./EnemySettingsPanel.vue";
@@ -488,12 +489,17 @@ const selectedEnemyEntry = computed((): Enemy | null => {
   if (!k) return null;
   return enemiesCatalog[k] ?? null;
 });
+// The selected enemy's name in the chosen language (#783).
+const selectedEnemyName = computed(() =>
+  selectedEnemyEntry.value ? enemyDisplayName(enemyBrowserKey.value, selectedEnemyEntry.value.name) : null,
+);
+
 
 // Split across two lines (name, then the rest) rather than one long joined
 // string — a single line long enough to include the enemy's name plus all
 // metadata can run under the collapse-arrow icon on narrow/mobile widths.
 const enemySummaryName = computed(
-  () => selectedEnemyEntry.value?.name ?? "Enemy Settings",
+  () => selectedEnemyName.value ?? "Enemy Settings",
 );
 
 const enemySummaryMeta = computed(() => {

@@ -153,6 +153,7 @@
 </template>
 
 <script setup lang="ts">
+import { weaponDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { getWeaponsByType, getWeaponByName } from "../weapons/weapons";
@@ -247,7 +248,9 @@ const weaponSelectOptions = computed((): AppRichSelectOption[] => {
   ): AppRichSelectOption[] =>
     weapons.map((weap) => ({
       value: weap.key,
-      label: weap.name,
+      // In the chosen language (#783); the search still finds the English name.
+      label: weaponDisplayName(weap.key, weap.name),
+      searchText: weap.name,
       group,
       image: `${WEAPON_IMAGE_BASE}/${weap.key}.png`,
     }));

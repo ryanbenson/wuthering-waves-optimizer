@@ -1,7 +1,7 @@
 <template>
   <AppModal
     ref="modalRef"
-    :title="chosenWeapon?.info?.name"
+    :title="weaponDisplayName(weaponKey, chosenWeapon?.info?.name ?? '')"
     box-class="max-w-2xl"
     close-test-attr="data-test-workspace-weapon-preview-close"
     data-test-workspace-weapon-preview>
@@ -112,6 +112,7 @@
 </template>
 
 <script setup lang="ts">
+import { weaponDisplayName } from "../../i18n/displayNames";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../../stores/character";

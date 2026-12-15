@@ -101,7 +101,7 @@
               }"></div>
             <div class="flex-1 min-w-0">
               <div class="flex items-center gap-2 flex-wrap">
-                <span class="font-semibold text-sm">{{ weaponRow.name }}</span>
+                <span class="font-semibold text-sm">{{ weaponDisplayName(weaponRow.key, weaponRow.name) }}</span>
                 <span class="text-xs" :class="rarityTextClasses(weaponRow.rarity)">
                   {{ "★".repeat(weaponRow.rarity) }}
                 </span>
@@ -145,6 +145,7 @@
 </template>
 
 <script setup lang="ts">
+import { weaponDisplayName, weaponMatches } from "../../i18n/displayNames";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../../stores/character";
@@ -239,8 +240,8 @@ const weaponsFiltered = computed(() => {
     list = list.filter((w) => w.mainStat === mainStatFilter.value);
   }
   if (search.value.trim()) {
-    const needle = search.value.trim().toLowerCase();
-    list = list.filter((w) => w.name.toLowerCase().includes(needle));
+    // The shown name or the English one (#783).
+    list = list.filter((w) => weaponMatches(w, search.value));
   }
   return list;
 });

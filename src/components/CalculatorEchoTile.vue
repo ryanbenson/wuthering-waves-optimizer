@@ -433,6 +433,7 @@
 </template>
 
 <script setup lang="ts">
+import { setDisplayName } from "../i18n/displayNames";
 // Labs-flagged replacement for CalculatorEcho.vue's per-slot card, used only
 // when the liveResultBar flag is on (see docs/adr/0014). CalculatorEcho.vue
 // itself is untouched and still renders when the flag is off — this is a
@@ -603,7 +604,10 @@ function slotValueDisplay(slot: EchoSubstatSlot) {
   return slot.type.value.includes("FLAT") ? slot.value.value : `${slot.value.value}%`;
 }
 
-const echoSetLabel = computed(() => (echoSet.value ? getEchoSetLabelByType(echoSet.value) : ""));
+// In the chosen language (#783).
+const echoSetLabel = computed(() =>
+  echoSet.value ? setDisplayName(echoSet.value, getEchoSetLabelByType(echoSet.value)) : "",
+);
 const echoSetIcon = computed(() => (echoSet.value ? getEchoSetIcon(echoSet.value) : ""));
 
 const rankBorderClass = computed(() => ({

@@ -81,6 +81,8 @@
 </template>
 
 <script setup lang="ts">
+import { weaponDisplayName } from "../../i18n/displayNames";
+import { getWeaponRegistryName } from "../../weapons/weapons";
 import { computed, nextTick, ref, watch, watchEffect } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../../stores/character";
@@ -152,7 +154,12 @@ const weaponKey = computed(
   () => (currentCharacter.value as { weapon?: string | null }).weapon ?? null,
 );
 
-const weaponName = computed(() => weaponKey.value ?? "No weapon assigned");
+// The weapon's name (in the chosen language, #783), not its key.
+const weaponName = computed(() =>
+  weaponKey.value
+    ? weaponDisplayName(weaponKey.value, getWeaponRegistryName(weaponKey.value) ?? weaponKey.value)
+    : "No weapon assigned",
+);
 
 const weaponRefinement = computed(() => {
   if (!weaponKey.value) return null;

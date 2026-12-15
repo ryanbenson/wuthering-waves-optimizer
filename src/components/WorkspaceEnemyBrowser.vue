@@ -62,13 +62,13 @@
         <div class="card-body flex-row items-center gap-3 py-2">
           <img
             :src="enemy.imageUrl"
-            :alt="enemy.name"
+            :alt="enemyDisplayName(enemy.key, enemy.name)"
             class="w-16 h-12 object-cover rounded shrink-0 bg-base-300"
             loading="lazy" />
 
           <div class="flex-1 min-w-0">
             <div class="flex items-center gap-2 flex-wrap">
-              <span class="font-semibold text-sm">{{ enemy.name }}</span>
+              <span class="font-semibold text-sm">{{ enemyDisplayName(enemy.key, enemy.name) }}</span>
               <span class="badge badge-sm" :class="typeBadgeClass(enemy.browserType)">
                 {{ enemy.browserType }}
               </span>
@@ -109,6 +109,7 @@
 </template>
 
 <script setup lang="ts">
+import { enemyDisplayName, enemyMatches } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import {
   ENEMY_BROWSER_UI_TYPES,
@@ -150,7 +151,8 @@ const enemiesFilteredSorted = computed((): ListedEnemy[] => {
   const q = filterName.value.trim().toLowerCase();
   let list = allEnemiesList.slice();
   if (q) {
-    list = list.filter((e) => e.name.toLowerCase().includes(q));
+    // The shown name or the English one (#783).
+    list = list.filter((e) => enemyMatches(e, q));
   }
   if (filterType.value) {
     list = list.filter((e) => e.browserType === filterType.value);
