@@ -544,7 +544,7 @@
               }"
               @click="handleOpenModal"></div>
             <h2 class="card-title text-center text-lg">
-              {{ echoesToChoose.name }}
+              {{ echoDisplayName(echoesToChoose.key, echoesToChoose.name) }}
             </h2>
             <h3 class="text-sm">{{ echoesToChoose.class }}</h3>
             <div
@@ -571,6 +571,7 @@
 </template>
 
 <script setup lang="ts">
+import { echoDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useInventoryStore } from "../stores/inventory";

@@ -1,6 +1,8 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { setContentLanguage } from "../../src/i18n/contentLanguage";
 import {
+  echoDisplayName,
+  echoMatches,
   enemyDisplayName,
   enemyMatches,
   setBonusDisplayName,
@@ -49,5 +51,14 @@ describe("weapon, set and enemy names (#783 PR 3a)", () => {
   it("can find a weapon's English name by key", () => {
     expect(getWeaponRegistryName("AgesOfHarvest")).toBe("Ages Of Harvest");
     expect(getWeaponRegistryName("NotAWeapon")).toBeNull();
+  });
+
+  it("echo names show the chosen language and are found by either name (PR 3b)", async () => {
+    expect(echoDisplayName("AeroDrake", "Aero Drake")).toBe("Aero Drake");
+    await setContentLanguage("ja");
+    expect(echoDisplayName("AeroDrake", "Aero Drake")).toBe("ドレイクの幼体・気動");
+    expect(echoDisplayName("NotAnEcho", "Mystery")).toBe("Mystery");
+    expect(echoMatches({ key: "AeroDrake", name: "Aero Drake" }, "drake")).toBe(true);
+    expect(echoMatches({ key: "AeroDrake", name: "Aero Drake" }, "ドレイク")).toBe(true);
   });
 });

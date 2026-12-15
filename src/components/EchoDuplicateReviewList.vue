@@ -102,7 +102,7 @@
 </template>
 
 <script setup lang="ts">
-import { setDisplayName } from "../i18n/displayNames";
+import { echoDisplayName, setDisplayName } from "../i18n/displayNames";
 import { computed } from "vue";
 import {
   getEchoSetIconByType,
@@ -135,7 +135,8 @@ function getEchoDisplayName(echo: MappedEcho) {
   if (!echo.echo) {
     return "Unknown echo";
   }
-  return getEchoData(echo.echo)?.name ?? echo.echo;
+  // In the chosen language (#783).
+  return echoDisplayName(echo.echo, getEchoData(echo.echo)?.name ?? echo.echo);
 }
 
 function getEchoImage(echo: MappedEcho) {

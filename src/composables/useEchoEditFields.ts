@@ -1,3 +1,4 @@
+import { echoDisplayName } from "../i18n/displayNames";
 import { computed, watch, type WritableComputedRef } from "vue";
 import { useCharacterStore } from "../stores/character";
 import { useInventoryStore } from "../stores/inventory";
@@ -145,7 +146,11 @@ export function useEchoEditFields(getTarget: () => EchoEditTarget) {
     })),
   ]);
 
-  const echoName = computed(() => (echo.value ? getEchoData(echo.value)?.name ?? null : null));
+  // Shown in the chosen language (#783); only the edit UI reads it.
+  const echoName = computed(() => {
+    const english = echo.value ? getEchoData(echo.value)?.name : null;
+    return english ? echoDisplayName(echo.value, english) : null;
+  });
   const echoImage = computed(() => {
     const defaultImageUrl =
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/monsters.png";

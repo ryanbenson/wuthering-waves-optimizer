@@ -1,3 +1,4 @@
+import { echoMatches } from "../i18n/displayNames";
 import { mainEchoesData } from "../echoes/index.ts";
 
 /**
@@ -13,6 +14,6 @@ export function echoMatchesNameSearch(
   const needle = search.trim().toLowerCase();
   if (!needle) return true;
   if (!echoKey) return false;
-  const name = mainEchoesData[echoKey]?.name ?? echoKey;
-  return name.toLowerCase().includes(needle);
+  // The shown name or the English one (#783).
+  return echoMatches({ key: echoKey, name: mainEchoesData[echoKey]?.name ?? echoKey }, search);
 }

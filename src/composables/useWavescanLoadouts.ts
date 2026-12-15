@@ -1,4 +1,4 @@
-import { characterDisplayName } from "../i18n/displayNames";
+import { characterDisplayName, echoDisplayName } from "../i18n/displayNames";
 /**
  * Review state and apply step for the loadouts in a Wavescan export
  * (`equippedBy`). The grouping and helpers are pure (src/wavescan/loadouts.ts);
@@ -86,7 +86,8 @@ export function pluralEchoes(count: number) {
 }
 
 function echoLabel(echoKey: string | undefined | null) {
-  return (echoKey && mainEchoesData[echoKey]?.name) || echoKey || "Unknown echo";
+  // In the chosen language (#783).
+  return (echoKey && mainEchoesData[echoKey]?.name && echoDisplayName(echoKey, mainEchoesData[echoKey]!.name)) || echoKey || "Unknown echo";
 }
 
 function echoImage(echoKey: string | undefined | null) {

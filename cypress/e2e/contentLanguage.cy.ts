@@ -174,4 +174,27 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-workspace-weapon-browser-search]").type("Static Mist", { force: true });
     cy.get("[data-test-workspace-weapon-browser-row='StaticMist']").should("contain.text", "Static Mist");
   });
+
+  it("shows echo names in the chosen language, and the picker search finds the English (PR 3b)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get('[data-test-echo-item="0"]').click();
+    cy.get("[data-test-echo-edit-find]").click();
+    cy.get("[data-test-echo-picker-search]").type("Sentry Construct", { force: true });
+    cy.get('[data-test-echo-picker-option="SentryConstruct"]').should("contain.text", "ゼノコロッサス").click();
+    cy.get('[data-test-echo-item="0"]').should("contain.text", "ゼノコロッサス");
+  });
+
+  it("keeps echo names English with the lab off", () => {
+    visit("/", { config: { language: "ja" }, labs: {} });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get('[data-test-echo-item="0"]').click();
+    cy.get("[data-test-echo-edit-find]").click();
+    cy.get("[data-test-echo-picker-search]").type("Sentry Construct", { force: true });
+    cy.get('[data-test-echo-picker-option="SentryConstruct"]').should("contain.text", "Sentry Construct");
+  });
 });

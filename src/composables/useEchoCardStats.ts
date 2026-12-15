@@ -8,6 +8,7 @@ import {
   getSubstatRollValue,
 } from "../echoes/stats";
 import { getEchoData } from "../echoes/index.ts";
+import { echoDisplayName } from "../i18n/displayNames";
 
 export interface EchoCardStatsProps {
   rank: number | string;
@@ -228,7 +229,12 @@ export function useEchoCardStats(props: EchoCardStatsProps) {
         null)
       : null,
   );
+  // English: build cards use it (#783 keeps them English).
   const echoName = computed(() => getEchoData(props.echo)?.name ?? null);
+  /** The name in the chosen language, for the app's own cards and tiles (#783). */
+  const echoShownName = computed(() =>
+    echoName.value ? echoDisplayName(props.echo, echoName.value) : null,
+  );
   const echoImage = computed(() => {
     const defaultImageUrl =
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/monsters.png";
@@ -350,6 +356,7 @@ export function useEchoCardStats(props: EchoCardStatsProps) {
     mainStatValue,
     echoFreeSubStatValue,
     echoName,
+    echoShownName,
     echoImage,
     hasSubStats,
     isEchoIncomplete,

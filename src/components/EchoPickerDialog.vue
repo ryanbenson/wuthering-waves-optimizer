@@ -69,7 +69,7 @@
             <div
               class="echo__item__image rounded-full border border-solid neutral-content size-20 mb-2 bg-cover cursor-pointer mx-auto lg:m-0"
               :style="{ backgroundImage: `url(${echoesToChoose.image})` }"></div>
-            <h2 class="card-title text-center text-lg">{{ echoesToChoose.name }}</h2>
+            <h2 class="card-title text-center text-lg">{{ echoDisplayName(echoesToChoose.key, echoesToChoose.name) }}</h2>
             <h3 class="flex items-center gap-1.5">
               <span class="badge badge-sm badge-ghost">{{ echoesToChoose.class }}</span>
               <span class="badge badge-sm font-mono">
@@ -95,6 +95,7 @@
 </template>
 
 <script setup lang="ts">
+import { echoDisplayName, echoMatches } from "../i18n/displayNames";
 // Echo/set picker dialog extracted from CalculatorEchoEditPanel.vue — see
 // docs/adr/0030-echoes-tab-v3-redesign.md decision #6. Self-sources via
 // useEchoEditFields(target), same as EchoEditFields.vue, and exposes
@@ -196,13 +197,13 @@ const allEchoesListFiltered = computed((): EchoListEntry[] => {
       (e) => getCostByClass(e.class) === echoCostFilter.value,
     );
   }
-  const needle = echoSearch.value.trim().toLowerCase();
-  if (needle) {
-    allEchoes = allEchoes.filter((e) => e.name.toLowerCase().includes(needle));
+  // The shown name or the English one, sorted by the shown name (#783).
+  if (echoSearch.value.trim()) {
+    allEchoes = allEchoes.filter((e) => echoMatches(e, echoSearch.value));
   }
   return [...allEchoes].sort((a, b) => {
     const cmp = classOrder[a.class] - classOrder[b.class];
-    return cmp === 0 ? a.name.localeCompare(b.name) : cmp;
+    return cmp === 0 ? echoDisplayName(a.key, a.name).localeCompare(echoDisplayName(b.key, b.name)) : cmp;
   });
 });
 

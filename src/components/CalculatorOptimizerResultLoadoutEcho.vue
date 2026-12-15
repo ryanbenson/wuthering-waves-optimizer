@@ -44,7 +44,7 @@
                   'text-blue-500': rank === '3' || rank === 3,
                   'text-green-500': rank === '2' || rank === 2,
                 }">
-                {{ echoName }}
+                {{ echoShownName }}
               </span>
             </div>
             <div class="flex items-center gap-1 flex-wrap mt-0.5">
@@ -265,7 +265,7 @@ const {
   mainStatValue,
   echoFreeSubStatType,
   echoFreeSubStatValue,
-  echoName,
+  echoShownName,
   echoImage,
   hasSubStats,
   echoSubStatsValue1Display,
