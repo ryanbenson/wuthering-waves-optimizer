@@ -1,6 +1,6 @@
 import type { AppRichSelectOption } from "../components/AppRichSelect.vue";
 import { echoSetLabelMap, getEchoSetIconByType } from "../echoes/stats";
-import { setBonusDisplayName, setDisplayName } from "../i18n/displayNames";
+import { echoDisplayName, setBonusDisplayName, setDisplayName } from "../i18n/displayNames";
 
 type EchoListItem = {
   key: string;
@@ -19,7 +19,9 @@ export function buildEchoSelectOptions(
   return ECHO_GROUPS.flatMap((group) =>
     (buckets[group] ?? []).map((echo) => ({
       value: echo.key,
-      label: echo.name,
+      // In the chosen language (#783); the search still finds the English name.
+      label: echoDisplayName(echo.key, echo.name),
+      searchText: echo.name,
       group,
       image: echo.image ?? null,
     })),

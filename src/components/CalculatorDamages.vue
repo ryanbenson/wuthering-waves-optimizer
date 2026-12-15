@@ -701,7 +701,7 @@
 </template>
 
 <script setup lang="ts">
-import { characterDisplayName } from "../i18n/displayNames";
+import { characterDisplayName, echoDisplayName } from "../i18n/displayNames";
 import { kitAttack, kitSkill } from "../i18n/kitText";
 import { computed, ref } from "vue";
 import { displayDamage } from "../utils/numbers";
@@ -749,7 +749,10 @@ const echoData = computed(() => {
   if (!props.chosenEchoName) return null;
   return getEchoData(props.chosenEchoName);
 });
-const echoName = computed(() => echoData.value?.name ?? null);
+// In the chosen language (#783).
+const echoName = computed(() =>
+  echoData.value?.name ? echoDisplayName(props.chosenEchoName, echoData.value.name) : null,
+);
 const echoDetails = computed(() => echoData.value?.details ?? null);
 /** An attack row's name, in the chosen language when there is one (#783). */
 function attackName(damage: { key?: string; label?: string }): string {

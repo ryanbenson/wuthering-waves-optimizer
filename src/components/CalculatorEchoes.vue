@@ -315,6 +315,7 @@
 </template>
 
 <script setup lang="ts">
+import { echoDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { mainEchoesData, getEchoData, getMainEchoBuffs, mergeMainEchoBuffStats } from "../echoes/index.ts";
 import { getSetBonusEffects } from "../echoes/sets.ts";
@@ -471,7 +472,11 @@ const chosenMainEchoData = computed(() =>
 );
 const mainEchoBuffList = computed(() => getMainEchoBuffs(chosenMainEchoData.value));
 const mainEchoBuffStats = ref<Record<string, Record<string, any>>>({});
-const echoName = computed(() => (mainEcho.value ? getEchoData(mainEcho.value)?.name ?? null : null));
+// In the chosen language (#783).
+const echoName = computed(() => {
+  const english = mainEcho.value ? getEchoData(mainEcho.value)?.name : null;
+  return english ? echoDisplayName(mainEcho.value, english) : null;
+});
 
 
 const totalEchoCost = computed(() => echoCosts.value.reduce((total, cost) => total + cost, 0));

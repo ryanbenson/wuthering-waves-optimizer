@@ -63,8 +63,9 @@ export const updateEntries: UpdateEntry[] = [
     items: [
       "Languages lab: weapon, echo set and enemy names now show in your language too. Searching still finds the English names",
       "The build summary now shows your weapon's name instead of its internal ID",
+      "Languages lab: echo names now show in your language too. Searching still finds the English names",
     ],
-    itemDetails: { 0: { tag: "labs" }, 1: { tag: "fix" } },
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "fix" }, 2: { tag: "labs" } },
   },
   {
     date: "2026-12-14",

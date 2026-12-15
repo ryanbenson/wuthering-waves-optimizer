@@ -744,6 +744,7 @@
 </template>
 
 <script setup lang="ts">
+import { echoDisplayName } from "../i18n/displayNames";
 import { computed, onMounted, ref, watch } from "vue";
 import GuideChevron from "./guides/GuideChevron.vue";
 import { useRoute, useRouter } from "vue-router";
@@ -1288,7 +1289,8 @@ function bulkIgnoreOptimizer(ignore: boolean) {
 
 function describeEcho(e: { echo?: string | null; type?: unknown; rank?: number }) {
   const key = e.echo ? String(e.echo) : null;
-  const name = (key && mainEchoesData[key as keyof typeof mainEchoesData]?.name) || key || "Unknown echo";
+  // In the chosen language (#783).
+  const name = key ? echoDisplayName(key, mainEchoesData[key as keyof typeof mainEchoesData]?.name || key) : "Unknown echo";
   const cost = e.type != null && e.type !== "" ? `${e.type} Cost` : null;
   const rank = e.rank != null ? `Rank ${e.rank}` : null;
   const details = [cost, rank].filter(Boolean).join(", ");

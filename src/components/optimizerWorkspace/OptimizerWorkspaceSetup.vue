@@ -123,7 +123,7 @@
               <div
                 class="rounded-full border border-solid neutral-content size-12 mb-2 bg-cover cursor-pointer"
                 :style="{ backgroundImage: `url(${echo.image})` }"></div>
-              <div class="text-center text-sm grow">{{ echo.name }}</div>
+              <div class="text-center text-sm grow">{{ echoDisplayName(echo.key, echo.name) }}</div>
               <div class="card-actions">
                 <button class="btn btn-xs btn-outline mt-1" @click="removeMainEcho(echo.key)">
                   Remove
@@ -255,7 +255,7 @@
             :key="echo.key"
             :character="character"
             :echo-key="echo.key"
-            :name="echo.name"
+            :name="echoDisplayName(echo.key, echo.name)"
             :echo-class="echo.class"
             :image="echo.image"
             :sets="echo.sets"
@@ -276,6 +276,7 @@
 </template>
 
 <script setup lang="ts">
+import { echoDisplayName } from "../../i18n/displayNames";
 import { computed, nextTick, onMounted, reactive, ref, toRef } from "vue";
 import { echoSetLabelMap, getEchoSetIconByType } from "../../echoes/stats";
 import {

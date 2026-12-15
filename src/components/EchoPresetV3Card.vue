@@ -105,7 +105,7 @@
 </template>
 
 <script setup lang="ts">
-import { setDisplayName } from "../i18n/displayNames";
+import { echoDisplayName, setDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { getEchoData } from "../echoes/index";
@@ -173,7 +173,8 @@ function echoImage(echo: any): string {
   return (getEchoData(echo.echo) as { image?: string } | null)?.image ?? DEFAULT_ECHO_IMAGE;
 }
 function getEchoName(echo: any): string {
-  return (getEchoData(echo.echo) as { name?: string } | null)?.name ?? echo.echo;
+  // In the chosen language (#783).
+  return echoDisplayName(echo.echo, (getEchoData(echo.echo) as { name?: string } | null)?.name ?? echo.echo);
 }
 function rankBorderClass(echo: any) {
   const rank = Number(echo?.rank ?? 5);

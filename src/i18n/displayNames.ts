@@ -57,3 +57,13 @@ export function setBonusDisplayName(label: string): string {
   const key = match ? getEchoSetKeyFromBonusLabel(label) : null;
   return match && key ? `${setDisplayName(key, match[1]!)} ${match[2]}` : label;
 }
+
+/** An echo's name in the chosen language (#783 PR 3b), by echo key. */
+export function echoDisplayName(key: string | null | undefined, english: string): string {
+  return key ? contentName("echoes", key, english) : english;
+}
+
+/** Search for an echo by its shown or English name. */
+export function echoMatches(echo: { key: string; name: string }, query: string): boolean {
+  return matchesContentName("echoes", echo.key, echo.name, query);
+}

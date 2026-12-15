@@ -29,7 +29,7 @@
         <div class="flex-1 min-w-0">
           <div class="flex items-center gap-2 flex-wrap">
             <span class="font-bold text-sm truncate" :class="rankTextClass">
-              {{ echoName || "Select echo" }}
+              {{ echoShownName || "Select echo" }}
             </span>
           </div>
           <div class="flex items-center gap-1.5 flex-wrap mt-0.5">
@@ -207,7 +207,7 @@ const {
   mainStatValue,
   echoFreeSubStatType,
   echoFreeSubStatValue,
-  echoName,
+  echoShownName,
   echoImage,
   hasSubStats,
   isEchoIncomplete,
