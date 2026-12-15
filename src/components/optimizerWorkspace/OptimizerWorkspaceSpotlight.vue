@@ -111,6 +111,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../../i18n/kitText";
 import OptimizerEquipButton from "../OptimizerEquipButton.vue";
 import type { CurrentStatParts } from "../../utils/statDeltas";
 import { computed, ref } from "vue";
@@ -161,8 +162,10 @@ const contextTargetType = computed(() => context.value.targetType as string | un
 
 const attackLabel = computed(() => {
   if (contextTargetType.value !== "Attack") return undefined;
-  const attacks = context.value.attacks as Array<{ label?: string }> | undefined;
-  return attacks?.[0]?.label;
+  const attacks = context.value.attacks as Array<{ key?: string; label?: string }> | undefined;
+  const label = attacks?.[0]?.label;
+  // In the chosen language (#783).
+  return label ? kitAttack(props.character, attacks?.[0]?.key, label) : label;
 });
 
 type AttackResultRow = Record<string, unknown> & { damage: Record<string, unknown> };

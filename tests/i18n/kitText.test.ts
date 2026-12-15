@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { setContentLanguage } from "../../src/i18n/contentLanguage";
-import { kitBuff, kitChain, kitSkill, kitText, loadKitText } from "../../src/i18n/kitText";
+import { kitAttack, kitBuff, kitChain, kitSkill, kitText, loadKitText } from "../../src/i18n/kitText";
 
 const chain = {
   key: "SequenceNode1BeautyBlazesBrightestBeforeItFades",
@@ -79,5 +79,16 @@ describe("kit text (#783 PR 2)", () => {
     expect(kitChain("Carlotta", chain).name).not.toBe(chain.name);
     await setContentLanguage("en");
     expect(kitChain("Carlotta", chain).name).toBe(chain.name);
+  });
+
+  it("names a character's attacks by key, and leaves anything else English (PR 2b)", async () => {
+    expect(kitAttack("Carlotta", "ChromaticSplendorDMG", "Chromatic Splendor DMG")).toBe("Chromatic Splendor DMG");
+    await setContentLanguage("ja");
+    await loadKitText("ja", "Carlotta");
+    expect(kitAttack("Carlotta", "ChromaticSplendorDMG", "Chromatic Splendor DMG")).toBe("燦然たる意志ダメージ");
+    // An echo attack, a missing key, or no character: English.
+    expect(kitAttack("Carlotta", "NightmareHeckerAttack", "Heckler")).toBe("Heckler");
+    expect(kitAttack("Carlotta", undefined, "Chromatic Splendor DMG")).toBe("Chromatic Splendor DMG");
+    expect(kitAttack(null, "ChromaticSplendorDMG", "Chromatic Splendor DMG")).toBe("Chromatic Splendor DMG");
   });
 });

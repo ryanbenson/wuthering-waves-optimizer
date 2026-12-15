@@ -65,8 +65,9 @@ export const updateEntries: UpdateEntry[] = [
       "Languages lab: character skills, sequences and inherent skills now show in your language too. Anything still in English has a link to send us the in-game text",
       "Languages lab: change the language from the new Language button in the side bar (on phones: More → Language)",
       "Jinhsi's plain Heavy Attack now uses its own timing in rotations (it was borrowing the Incarnation one's). Your saved rotations, pins and optimizer targets are updated automatically",
+      "Languages lab: attack names in damage results, rotations and the optimizer now show in your language too. Searching still finds the English names",
     ],
-    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" }, 2: { tag: "labs" }, 3: { tag: "fix" } },
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" }, 2: { tag: "labs" }, 3: { tag: "fix" }, 4: { tag: "labs" } },
   },
   {
     date: "2026-12-13",

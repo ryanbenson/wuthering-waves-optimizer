@@ -501,6 +501,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../i18n/kitText";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, nextTick, onMounted, ref } from "vue";
 import { storeToRefs } from "pinia";
@@ -721,6 +722,7 @@ const customizedActionsCount = computed(
 // timing in the data model to plot honestly.
 type RotationDamageAttack = {
   id: string;
+  key?: string;
   label?: string;
   type?: string;
   damage?: {
@@ -838,7 +840,7 @@ const timelineStrip = computed<TimelineStrip | null>(() => {
       return {
         id: attack.id,
         value: actionDamageById.value[attack.id] ?? 0,
-        label: attack.label,
+        label: attack.label ? kitAttack(props.character, attack.key, attack.label) : attack.label,
         // The ability the action comes from (intro, outro, forteCircuit, …),
         // not the damage type: an Outro can deal Basic Attack DMG.
         type: action?.type as string | undefined,
@@ -963,7 +965,10 @@ const isEquippedEchoSameAsRotationEcho = computed(() => {
   return currentCharacterMainEcho.value === echoValue.value;
 });
 
-const characterActionList = useCharacterActionList(computed(() => props.characterData));
+const characterActionList = useCharacterActionList(
+  computed(() => props.characterData),
+  () => props.character,
+);
 
 function handleAddActions(entries: Array<{ key: string; type: string; count: number }>) {
   if (!entries.length) return;

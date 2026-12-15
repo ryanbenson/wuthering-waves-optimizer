@@ -331,6 +331,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../i18n/kitText";
 import { computed, nextTick, onMounted, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../stores/character";
@@ -688,7 +689,11 @@ const damageSubType = computed(() => {
   return ad?.subType ?? null;
 });
 
-const attackLabel = computed(() => attackData.value?.label ?? null);
+// In the chosen language (#783); echo and negative status attacks stay English.
+const attackLabel = computed(() => {
+  const label = attackData.value?.label;
+  return label ? kitAttack(props.character, attackData.value?.key, label) : null;
+});
 
 const buffsCount = computed(() => buffData.value.length);
 
@@ -725,7 +730,8 @@ function mapAttacksToSelectOptions(
 ): AttackSelectOption[] {
   return attacks.map((attack) => ({
     value: attack.key,
-    label: attack.label ?? attack.key,
+    label: kitAttack(props.character, attack.key, attack.label ?? attack.key),
+    searchText: attack.label ?? attack.key,
     group: groupLabel,
     skillType,
     disabled: isAttackDisabled(attack),

@@ -1,5 +1,6 @@
 import { computed, type ComputedRef, type Ref } from "vue";
 import type { MatchableAction } from "../utils/actionTextMatch";
+import { kitAttack } from "../i18n/kitText";
 
 type AttackRow = { key?: string; label?: string; [key: string]: unknown };
 
@@ -27,6 +28,8 @@ const GROUP_KEY_TO_ACTION_TYPE: Record<string, string> = {
  */
 export function useCharacterActionList(
   characterData: Ref<Record<string, unknown> | null | undefined> | ComputedRef<Record<string, unknown> | null | undefined>,
+  /** The character's key, for attack names in the chosen language (#783). */
+  characterKey: () => string | null | undefined = () => null,
 ): ComputedRef<MatchableAction[]> {
   return computed<MatchableAction[]>(() => {
     const data = characterData.value;
@@ -36,7 +39,12 @@ export function useCharacterActionList(
       const group = data[groupKey] as { attacks?: AttackRow[] } | undefined;
       for (const attack of group?.attacks ?? []) {
         if (!attack?.key || !attack?.label) continue;
-        out.push({ key: attack.key, label: attack.label, group: actionType });
+        const label = kitAttack(characterKey(), attack.key, attack.label);
+        out.push(
+          label === attack.label
+            ? { key: attack.key, label, group: actionType }
+            : { key: attack.key, label, altLabel: attack.label, group: actionType },
+        );
       }
     }
     return out;

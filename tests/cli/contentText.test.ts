@@ -107,6 +107,16 @@ describe("buildCharacterKitText (#783)", () => {
     expect(buildCharacterKitText(en, detail("de"), local({ attacks })).text.attacks).toBeUndefined();
   });
 
+  it("leaves an attack key English when it has two English names in two groups (#783 PR 2b)", () => {
+    const attacks = [
+      { group: "skillAttacks", key: "ChromaticSplendorDMG", label: "Chromatic Splendor DMG", talent1: "56.70%" },
+      { group: "forteCircuitAttacks", key: "ChromaticSplendorDMG", label: "Empowered Chromatic Splendor DMG", talent1: "90%" },
+    ];
+    const { text, unmatched } = buildCharacterKitText(detail("en"), detail("de"), local({ attacks }));
+    expect(text.attacks).toBeUndefined();
+    expect(unmatched).toContain("attack ChromaticSplendorDMG (two English names)");
+  });
+
   it("skips what the app doesn't have and text the other language lacks", () => {
     const de = detail("de");
     de.Skills[1]!.SkillName = "";

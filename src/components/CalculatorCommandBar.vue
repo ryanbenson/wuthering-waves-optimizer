@@ -359,6 +359,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../i18n/kitText";
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref } from "vue";
 import { storeToRefs } from "pinia";
 import CalculatorOptimizerTarget from "./CalculatorOptimizerTarget.vue";
@@ -376,6 +377,7 @@ import { statShare, type StatShare } from "../calculator/statSplit";
 import {
   LIVE_RESULT_BAR_STAT_META,
   resolveLiveResultBarTarget,
+  attackIdForTarget,
   type LiveResultBarDamageType,
 } from "../calculator/liveResultBar";
 import { resolveActiveStance } from "../calculator/stances";
@@ -537,7 +539,13 @@ const resolved = computed(() =>
   ),
 );
 
-const heroLabel = computed(() => resolved.value?.label ?? "No target selected");
+// An attack target's name in the chosen language (#783); rotation and stat names are the user's or the app's.
+const heroLabel = computed(() => {
+  const label = resolved.value?.label;
+  if (!label) return "No target selected";
+  const attackId = attackIdForTarget(props.target);
+  return attackId ? kitAttack(props.character, attackId.slice(attackId.indexOf("|") + 1), label) : label;
+});
 // Reads as "unresolved" (no delta flash on the value that eventually
 // lands) while a character switch is still settling, rather than flashing
 // a spurious delta between two transient in-flight computations.

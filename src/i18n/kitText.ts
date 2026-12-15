@@ -119,3 +119,14 @@ export function kitBuff(
     untranslated: !!kit && !translated && !buff.key.startsWith("StatBonus"),
   };
 }
+
+/**
+ * A character's attack name (`label`) by attack key (#783 PR 2b). Only the
+ * character's own attacks are in the file; echo, set and weapon attacks, and
+ * names renamed by hand, stay English.
+ */
+export function kitAttack(characterKey: string | null | undefined, attackKey: string | null | undefined, english: string): string {
+  if (!attackKey) return english;
+  const text = kitText(characterKey)?.attacks?.[attackKey];
+  return text?.trim() ? text : english;
+}

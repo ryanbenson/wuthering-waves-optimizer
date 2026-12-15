@@ -71,6 +71,8 @@ export interface SubstatRollValues {
   baseline: number;
   /** What was measured: the rotation's name, or the attack's label. */
   label: string;
+  /** The attack's key when one attack was measured, so the panel can show its name in another language (#783). */
+  attackKey?: string;
   damageType: LiveResultBarDamageType;
   /** One entry per key in `subStats`. */
   values: Record<string, SubstatValue>;
@@ -84,6 +86,7 @@ export type SubstatRollValueOptions = ComparisonTargetOptions & {
 export interface SubstatMeasurer {
   baseline: number;
   label: string;
+  attackKey?: string;
   damageType: LiveResultBarDamageType;
   /** False when the target is one attack rather than a rotation. */
   isRotation: boolean;
@@ -159,7 +162,8 @@ export async function createSubstatMeasurer(
     return Math.abs(delta) < 1e-6 ? 0 : delta;
   };
 
-  return { baseline, label, damageType, isRotation: !isSingleAttack, attacks: baselineResult.attacks ?? [], measure };
+  const attackKey = isSingleAttack ? (baselineResult.attacks?.[0]?.key ?? rotation.actions[0]?.key) : undefined;
+  return { baseline, label, attackKey, damageType, isRotation: !isSingleAttack, attacks: baselineResult.attacks ?? [], measure };
 }
 
 /**
@@ -189,8 +193,8 @@ export async function measureSubstatValues(measurer: SubstatMeasurer): Promise<S
       ];
     }),
   );
-  const { baseline, label, damageType } = measurer;
-  return { baseline, label, damageType, values: Object.fromEntries(entries) };
+  const { baseline, label, attackKey, damageType } = measurer;
+  return { baseline, label, attackKey, damageType, values: Object.fromEntries(entries) };
 }
 
 /** `createSubstatMeasurer` and `measureSubstatValues` in one call. */

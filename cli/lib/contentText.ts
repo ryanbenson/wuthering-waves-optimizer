@@ -233,8 +233,20 @@ export function buildCharacterKitText(
       if (label) attacks[attack.key] = label;
     }
   }
+  // Names are looked up by attack key alone: a key with two English names
+  // (in two groups) would show one translation for both, so it stays English.
+  const englishByKey = new Map<string, Set<string>>();
   for (const attack of local.attacks) {
-    if (!attacks[attack.key]) unmatched.push(`attack ${attack.key}`);
+    englishByKey.set(attack.key, (englishByKey.get(attack.key) ?? new Set()).add(attack.label));
+  }
+  for (const [key, labels] of englishByKey) {
+    if (labels.size > 1 && attacks[key]) {
+      delete attacks[key];
+      unmatched.push(`attack ${key} (two English names)`);
+    }
+  }
+  for (const attack of local.attacks) {
+    if (!attacks[attack.key] && (englishByKey.get(attack.key)?.size ?? 0) <= 1) unmatched.push(`attack ${attack.key}`);
   }
 
   // Sequence nodes by number, only while the app's key is still the API's
