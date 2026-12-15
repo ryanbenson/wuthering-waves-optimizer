@@ -1,5 +1,6 @@
 import type { AppRichSelectOption } from "../components/AppRichSelect.vue";
 import { echoSetLabelMap, getEchoSetIconByType } from "../echoes/stats";
+import { setBonusDisplayName, setDisplayName } from "../i18n/displayNames";
 
 type EchoListItem = {
   key: string;
@@ -29,11 +30,17 @@ export function buildEchoSelectOptions(
 export function buildEchoSetSelectOptions(
   setKeys: string[],
 ): AppRichSelectOption[] {
-  return setKeys.map((key) => ({
-    value: key,
-    label: echoSetLabelMap[key] ?? key,
-    image: getEchoSetIconByType(key) || null,
-  }));
+  // Set keys or full bonus labels ("Freezing Frost 5 Set"); shown in the
+  // chosen language (#783), and the search still finds the English.
+  return setKeys.map((key) => {
+    const english = echoSetLabelMap[key] ?? key;
+    return {
+      value: key,
+      label: echoSetLabelMap[key] ? setDisplayName(key, english) : setBonusDisplayName(key),
+      searchText: english,
+      image: getEchoSetIconByType(key) || null,
+    };
+  });
 }
 
 /** Simple label/value options (levels, costs, refinements, etc.). */

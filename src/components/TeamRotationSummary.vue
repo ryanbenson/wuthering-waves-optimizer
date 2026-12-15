@@ -123,7 +123,7 @@
           <CalculatorWeaponCard
             v-if="weaponInfoForSlot[slot]"
             class="mb-3"
-            :name="weaponInfoForSlot[slot]!.name"
+            :name="weaponDisplayName(weaponInfoForSlot[slot]!.nameKey, weaponInfoForSlot[slot]!.name)"
             :name-key="weaponInfoForSlot[slot]!.nameKey"
             :rarity="weaponInfoForSlot[slot]!.rarity">
             <div class="text-sm opacity-70">
@@ -192,6 +192,7 @@
 </template>
 
 <script setup lang="ts">
+import { weaponDisplayName } from "../i18n/displayNames";
 import { kitAttack } from "../i18n/kitText";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";

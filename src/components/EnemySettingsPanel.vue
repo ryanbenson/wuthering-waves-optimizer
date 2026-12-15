@@ -28,7 +28,7 @@
             @click="openEnemyBrowser">
             <img
               :src="portraitUrl"
-              :alt="selectedEnemyEntry?.name ?? 'No enemy selected'"
+              :alt="selectedEnemyName ?? 'No enemy selected'"
               class="w-full h-full object-cover" />
           </button>
           <div class="min-w-0 flex flex-col justify-center gap-1.5">
@@ -36,7 +36,7 @@
               <h4
                 class="font-bold text-lg leading-tight truncate"
                 data-test-enemy-workspace-name>
-                {{ selectedEnemyEntry?.name ?? "No enemy selected" }}
+                {{ selectedEnemyName ?? "No enemy selected" }}
               </h4>
               <span class="badge badge-sm" :class="enemyTypeBadgeClass" data-test-enemy-workspace-type-badge>
                 {{ enemyType }}
@@ -71,12 +71,12 @@
               type="button"
               class="w-9 h-9 rounded-lg overflow-hidden border-2 shrink-0"
               :class="key === enemyBrowserKey ? 'border-primary' : 'border-transparent'"
-              :title="enemiesCatalog[key]?.name"
+              :title="enemyDisplayName(key, enemiesCatalog[key]?.name ?? '')"
               :data-test-enemy-workspace-recent="key"
               @click="applyEnemyEntry(key)">
               <img
                 :src="enemiesCatalog[key]?.imageUrl"
-                :alt="enemiesCatalog[key]?.name"
+                :alt="enemyDisplayName(key, enemiesCatalog[key]?.name ?? '')"
                 class="w-full h-full object-cover" />
             </button>
           </div>
@@ -326,6 +326,7 @@
 </template>
 
 <script setup lang="ts">
+import { enemyDisplayName } from "../i18n/displayNames";
 /**
  * The enemy settings panel (v3 UI), shared by the calculator's Enemy tab
  * (CalculatorEnemyWorkspace.vue, saved on the character) and the Teams tab
@@ -438,6 +439,11 @@ const selectedEnemyEntry = computed((): Enemy | null => {
   const key = enemyBrowserKey.value;
   return key ? (enemiesCatalog[key] ?? null) : null;
 });
+// The selected enemy's name in the chosen language (#783).
+const selectedEnemyName = computed(() =>
+  selectedEnemyEntry.value ? enemyDisplayName(enemyBrowserKey.value, selectedEnemyEntry.value.name) : null,
+);
+
 
 const portraitUrl = computed(
   () =>

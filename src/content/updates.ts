@@ -58,6 +58,15 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-15",
+    dateLabel: "December 15, 2026",
+    items: [
+      "Languages lab: weapon, echo set and enemy names now show in your language too. Searching still finds the English names",
+      "The build summary now shows your weapon's name instead of its internal ID",
+    ],
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "fix" } },
+  },
+  {
     date: "2026-12-14",
     dateLabel: "December 14, 2026",
     items: [

@@ -42,6 +42,8 @@ export interface BuildPreviewStats {
 }
 
 export interface BuildPreview {
+  /** The weapon's key, for its name in another language on screen (#783). */
+  weaponKey: string | null;
   weaponName: string | null;
   weaponIcon: string | null;
   echoSets: BuildPreviewEchoSet[];
@@ -138,5 +140,5 @@ export async function computeBuildPreview(
     stats = null;
   }
 
-  return { weaponName, weaponIcon, echoSets, teammates, stats, stance };
+  return { weaponKey, weaponName, weaponIcon, echoSets, teammates, stats, stance };
 }

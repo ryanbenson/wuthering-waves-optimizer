@@ -55,13 +55,13 @@
             <figure class="w-24 shrink-0 bg-base-300 m-0 self-stretch">
               <img
                 :src="enemy.imageUrl"
-                :alt="enemy.name"
+                :alt="enemyDisplayName(enemy.key, enemy.name)"
                 class="h-full w-full object-cover min-h-[5.5rem]"
                 loading="lazy" />
             </figure>
             <div class="card-body p-3 gap-2 flex-1 min-w-0">
               <h3 class="card-title text-base leading-tight line-clamp-2">
-                {{ enemy.name }}
+                {{ enemyDisplayName(enemy.key, enemy.name) }}
               </h3>
               <p class="text-xs opacity-70">{{ enemy.browserType }}</p>
               <button
@@ -80,6 +80,7 @@
 </template>
 
 <script setup lang="ts">
+import { enemyDisplayName, enemyMatches } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import {
   ENEMY_BROWSER_UI_TYPES,
@@ -123,7 +124,8 @@ const enemiesFilteredSorted = computed((): ListedEnemy[] => {
   const q = filterName.value.trim().toLowerCase();
   let list = allEnemiesList.slice();
   if (q) {
-    list = list.filter((e) => e.name.toLowerCase().includes(q));
+    // The shown name or the English one (#783).
+    list = list.filter((e) => enemyMatches(e, q));
   }
   if (filterType.value) {
     list = list.filter((e) => e.browserType === filterType.value);

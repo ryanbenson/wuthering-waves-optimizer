@@ -105,6 +105,7 @@
 </template>
 
 <script setup lang="ts">
+import { setDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { getEchoData } from "../echoes/index";
@@ -205,7 +206,7 @@ const echoSets = computed(() => {
     .map(([key, count]) => ({
       key,
       count,
-      label: getEchoSetLabelByType(key),
+      label: setDisplayName(key, getEchoSetLabelByType(key)),
       icon: getEchoSetIconByType(key),
     }));
 });

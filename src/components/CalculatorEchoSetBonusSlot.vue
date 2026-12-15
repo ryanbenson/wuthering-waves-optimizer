@@ -67,6 +67,7 @@
 </template>
 
 <script setup lang="ts">
+import { setBonusDisplayName, setDisplayName } from "../i18n/displayNames";
 // v3-only redesign of CalculatorEchoesSetBonusOnePiece/One/Two.vue (see
 // docs/adr/0028) — those three legacy components stay byte-identical and
 // still render when the liveResultBar flag is off. This single generic
@@ -131,7 +132,11 @@ const pickerModel = computed<AppRichSelectValue>({
   },
 });
 
-const setName = computed(() => (type.value ? props.effectsMap[type.value]?.name ?? "" : ""));
+// In the chosen language (#783).
+const setName = computed(() => {
+  const name = type.value ? (props.effectsMap[type.value]?.name ?? "") : "";
+  return name ? setDisplayName(getEchoSetKeyFromBonusLabel(type.value!), name) : "";
+});
 const setPassives = computed(() => props.effectsMap[type.value]?.passives ?? []);
 
 const setKey = computed(() => (type.value ? getEchoSetKeyFromBonusLabel(type.value) : null));
@@ -150,7 +155,7 @@ const tierBadge = computed(() => {
 const selectOptions = computed((): AppRichSelectOption[] =>
   [...props.candidateSets].sort().map((label) => {
     const key = getEchoSetKeyFromBonusLabel(label);
-    return { value: label, label, image: key ? getEchoSetIconByType(key) : null };
+    return { value: label, label: setBonusDisplayName(label), searchText: label, image: key ? getEchoSetIconByType(key) : null };
   }),
 );
 

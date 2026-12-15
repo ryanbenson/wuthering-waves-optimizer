@@ -134,4 +134,44 @@ describe("Game text language (Labs)", () => {
     cy.contains("h4", "Sequence Node 1: Beauty Blazes Brightest Before It Fades").should("exist");
     cy.get("[data-test-kit-untranslated]").should("not.exist");
   });
+
+  it("shows weapon, echo set and enemy names in the chosen language, and search finds the English (PR 3a)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+
+    // Weapon: the picker shows Japanese and an English search still finds it.
+    cy.get('[data-test-calculator-nav="weapon"]').click();
+    cy.get("[data-test-workspace-weapon-browse]").click();
+    cy.get("[data-test-workspace-weapon-browser-search]").type("Static Mist", { force: true });
+    cy.get("[data-test-workspace-weapon-browser-row='StaticMist']").should("contain.text", "不変の湖煙");
+    cy.get("[data-test-workspace-weapon-browser-equip='StaticMist']").click({ force: true });
+    cy.get("[data-test-workspace-weapon-equipped]").should("contain.text", "不変の湖煙");
+
+    // Echo set: picked by its English name, shown in Japanese; "5 Set" is the app's text.
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get("[data-test-set-override-toggle]").scrollIntoView().contains("Manual override").click();
+    cy.richSelect('[data-test-echo-set-bonus-slot="setBonusTwo"] [data-test-echo-set-bonus-picker]', "Freezing Frost 5 Set", {
+      search: "Freezing Frost",
+    });
+    cy.get('[data-test-echo-set-bonus-slot="setBonusTwo"]').should("contain.text", "夜にこびり付く白霜");
+
+    // Enemy: the browser and the chosen enemy.
+    cy.get('[data-test-calculator-nav="enemy"]').click();
+    cy.get("[data-test-enemy-workspace-browse-open]").click();
+    cy.get("[data-test-enemy-browser-search]").type("Bell-Borne", { force: true });
+    cy.get("[data-test-enemy-browser-list]").should("contain.text", "鳴鐘の亀");
+    cy.get("[data-test-enemy-browser-choose='bellBorneGeochelone']").click({ force: true });
+    cy.contains("鳴鐘の亀").should("exist");
+  });
+
+  it("keeps weapon names English with the lab off", () => {
+    visit("/", { config: { language: "ja" }, labs: {} });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="weapon"]').click();
+    cy.get("[data-test-workspace-weapon-browse]").click();
+    cy.get("[data-test-workspace-weapon-browser-search]").type("Static Mist", { force: true });
+    cy.get("[data-test-workspace-weapon-browser-row='StaticMist']").should("contain.text", "Static Mist");
+  });
 });

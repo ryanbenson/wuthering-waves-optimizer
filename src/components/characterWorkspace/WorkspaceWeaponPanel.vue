@@ -46,7 +46,7 @@
             <div class="min-w-0">
               <div class="flex items-baseline gap-1.5">
                 <h4 class="font-bold text-lg leading-tight truncate">
-                  {{ chosenWeapon.info?.name }}
+                  {{ weaponDisplayName(weapon, chosenWeapon.info?.name ?? "") }}
                 </h4>
                 <span
                   class="text-xs font-semibold"
@@ -267,6 +267,7 @@
 </template>
 
 <script setup lang="ts">
+import { weaponDisplayName } from "../../i18n/displayNames";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { getWeaponsByType, getWeaponByName } from "../../weapons/weapons";
@@ -677,8 +678,9 @@ const recommendedEntries = computed(() => {
     ...weaponsList.value.two,
     ...weaponsList.value.one,
   ];
+  // In the chosen language (#783).
   const lookupName = (key: string) =>
-    allWeapons.find((w) => w.key === key)?.name ?? key;
+    weaponDisplayName(key, allWeapons.find((w) => w.key === key)?.name ?? key);
   const lookupRarity = (key: string): number => {
     if (weaponsList.value.five.some((w) => w.key === key)) return 5;
     if (weaponsList.value.four.some((w) => w.key === key)) return 4;
