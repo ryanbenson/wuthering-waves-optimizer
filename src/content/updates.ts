@@ -67,8 +67,9 @@ export const updateEntries: UpdateEntry[] = [
       "Languages lab: weapon passives and echo set effects now show in your language too. Anything still in English has a link to send us the in-game text",
       "Languages lab: main echo skills and their buffs now show in your language too",
       "Languages lab: team buffs from teammates, echoes, sets and weapons now show in your language too",
+      "Main echo damage now matches the game at every echo rank: Hecate, Capitaneus and Reminiscence: Suhsin (when equipped by Hsin) were using old values, and many echoes had the wrong rank 1 value",
     ],
-    itemDetails: { 0: { tag: "labs" }, 1: { tag: "fix" }, 2: { tag: "labs" }, 3: { tag: "labs" }, 4: { tag: "labs" }, 5: { tag: "labs" } },
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "fix" }, 2: { tag: "labs" }, 3: { tag: "labs" }, 4: { tag: "labs" }, 5: { tag: "labs" }, 6: { tag: "fix" } },
   },
   {
     date: "2026-12-14",

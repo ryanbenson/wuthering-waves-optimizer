@@ -34,6 +34,8 @@ After the summary line (`Added N, Updated N, Kept N missing from API`), each not
 - `Unknown echo set "<Name>" — add it to echoSetLabelMap in stats.ts` — a new set the API returned that isn't mapped yet. Add it to `echoSetLabelMap` in `src/echoes/stats.ts` (and the 2/3/5-set bonus lists there) before its echoes' `sets` arrays will resolve correctly; re-run the import afterward so the new echoes pick up the mapped key.
 - `New <Class> echo "Phantom: <Name>" (<key>) — Phantom skin of <BaseKey>; copy its details, modifiers, and actions` — a Phantom is a cosmetic skin that shares its base echo's effect. Copy the base entry's `details`/`modifiers`/`actions`.
 - `New echo "<Name>" (<key>) has no Icon in the API response — set its image manually`.
+- `Echo <Key>.<Attack>: rank N differ from the game (…)` — an attack's value at a lower echo rank isn't the game's. Run `npm run cli -- check echo-values --fix` to write the game's ranks 1-4 (rank 5 is never changed automatically), and review the diff.
+- `Echo <Key>.<Attack>: check in game — rank 5 value … is not in the game data` — the attack's rank 5 value isn't one of the game's numbers. Either it's derived on purpose (a buffed hit, a combined value) or the game changed it; check in game and fix by hand. See `docs/src-echoes.md` for the known exceptions.
 - `Echo "<Name>" (<key>) was not found in API response and was kept` — informational; confirm the echo wasn't legitimately removed/renamed upstream before leaving it as-is.
 
 Common-rarity echoes are not flagged even when new, since they don't carry set bonuses or unique effects worth reviewing.

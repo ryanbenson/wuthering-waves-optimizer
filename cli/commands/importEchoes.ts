@@ -11,6 +11,7 @@ import {
 import { withSpinner } from "../lib/progress.js";
 import { printReviewChecklist } from "../lib/reviewNotices.js";
 import { refreshNames, refreshPassiveText, updateTextAfterGenerate } from "./backfillText.js";
+import { checkAllEchoValues, echoValueNotices } from "./checkEchoValues.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(__dirname, "../..");
@@ -61,5 +62,11 @@ export async function runImportEchoes(options: {
   textNotices.push(
     "If echoes were added or their text changed, run `npm run cli -- backfill text` so their skill text shows in other languages.",
   );
-  printReviewChecklist([...textNotices, ...getEchoImportNotices(result)]);
+  // Hand-written attack values against the game's, per echo rank (#801).
+  const valueNotices = await withSpinner(
+    "Comparing echo attack values with the game",
+    async () => echoValueNotices(await checkAllEchoValues({ beta }), false),
+    (notices) => `${notices.length} echo attack values to review`,
+  );
+  printReviewChecklist([...textNotices, ...getEchoImportNotices(result), ...valueNotices]);
 }

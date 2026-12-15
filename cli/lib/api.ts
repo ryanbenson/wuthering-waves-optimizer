@@ -370,8 +370,11 @@ export interface ApiEchoDetail {
   };
 }
 
-export async function fetchEchoDetail(id: number, options: { lang?: ApiLanguage } = {}): Promise<ApiEchoDetail> {
-  return fetchJson<ApiEchoDetail>(`${apiBase("echo", options.lang)}/${id}`);
+export async function fetchEchoDetail(
+  id: number,
+  options: { lang?: ApiLanguage; beta?: boolean } = {},
+): Promise<ApiEchoDetail> {
+  return fetchJson<ApiEchoDetail>(withBetaParam(`${apiBase("echo", options.lang)}/${id}`, options.beta ?? false));
 }
 
 const MONSTER_API_BASE = apiBase("monster");
