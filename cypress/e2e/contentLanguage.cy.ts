@@ -96,6 +96,37 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-character-browser-close]").click({ force: true });
   });
 
+  it("shows Carlotta's attack names in the chosen language, in the live result bar and its breakdown (PR 2b)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    // The target picker shows the Japanese name, and searching the English one still finds it.
+    cy.get("[data-test-live-result-bar-settings-trigger]").click();
+    cy.richSelect("[data-test-live-result-bar-settings] .app-rich-select__trigger", "Attack:skillAttacks|ChromaticSplendorDMG", {
+      search: "Chromatic Splendor",
+    });
+    cy.get("[data-test-live-result-bar-label]").should("contain.text", "燦然たる意志ダメージ");
+    cy.get("body").type("{esc}");
+
+    cy.get("[data-test-live-result-bar-toggle]").click();
+    cy.get("[data-test-live-result-detail-tab-attacks]").click();
+    cy.get('[data-test-live-result-attack-row="skillAttacks|ChromaticSplendorDMG"]')
+      .should("contain.text", "燦然たる意志ダメージ")
+      // The row class stays the English name's slug, whatever the language.
+      .and("have.class", "chromatic-splendor-dmg");
+  });
+
+  it("keeps attack names English with the lab off", () => {
+    visit("/", { config: { language: "ja" }, labs: {} });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get("[data-test-live-result-bar-settings-trigger]").click();
+    cy.richSelect("[data-test-live-result-bar-settings] .app-rich-select__trigger", "Attack:skillAttacks|ChromaticSplendorDMG", {
+      search: "Chromatic Splendor",
+    });
+    cy.get("[data-test-live-result-bar-label]").should("contain.text", "Chromatic Splendor DMG");
+  });
+
   it("shows the kit in English with the lab off", () => {
     visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");

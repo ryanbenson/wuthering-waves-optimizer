@@ -65,7 +65,8 @@
             :character="actionResult.characterId"
             :character-avatar-url="characterImage(actionResult.characterId)"
             :type="actionResult.attack.type"
-            :label="actionResult.attack.label"
+            :label="kitAttack(actionResult.characterId, actionResult.attack.key, actionResult.attack.label)"
+            :english-label="actionResult.attack.label"
             :damage="actionResult.attack.damage"
             :count="actionResult.attack.count ?? 1"
             :is-enabled="actionResult.attack.isEnabled"
@@ -85,6 +86,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../i18n/kitText";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
 import { displayDamage } from "../utils/numbers";

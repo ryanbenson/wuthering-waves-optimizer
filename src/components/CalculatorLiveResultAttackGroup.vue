@@ -66,7 +66,8 @@
             :attack-key="row.attack.key"
             :character="character"
             :type="row.attack.type"
-            :label="row.attack.label"
+            :label="row.name"
+            :english-label="row.attack.label"
             :damage="row.attack.damage"
             :always-crit="row.attack.alwaysCrit"
             :class="{ 'is-target-attack': row.isTarget }"
@@ -74,13 +75,13 @@
             @selected-attack="(...args) => emit('selected-attack', ...args)">
             <template v-if="pinSide === 'left'" #before-label>
               <CalculatorLiveResultAttackPin
-                :label="row.attack.label"
+                :label="row.name"
                 :pinned="row.isPinned"
                 @toggle="emit('toggle-pin', row.pinId)"></CalculatorLiveResultAttackPin>
             </template>
             <template v-else #row-end>
               <CalculatorLiveResultAttackPin
-                :label="row.attack.label"
+                :label="row.name"
                 :pinned="row.isPinned"
                 @toggle="emit('toggle-pin', row.pinId)"></CalculatorLiveResultAttackPin>
             </template>
@@ -103,6 +104,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../i18n/kitText";
 import { computed } from "vue";
 import CalculatorDamage from "./CalculatorDamage.vue";
 import CalculatorLiveResultAttackPin from "./CalculatorLiveResultAttackPin.vue";
@@ -157,6 +159,8 @@ const rows = computed(() =>
       attack,
       pinId,
       isPinned: props.pinnedIds.has(pinId),
+      // In the chosen language (#783); echo and set rows aren't in the file and stay English.
+      name: kitAttack(props.character, attack.key, attack.label ?? ""),
       isTarget: pinId === props.targetAttackId,
       sourceLabel: attack.sourceLabel ?? null,
     };

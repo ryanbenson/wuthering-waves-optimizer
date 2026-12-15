@@ -45,7 +45,8 @@
         :attack-key="damageInstance.key"
         :character="character"
         :type="damageInstance.type"
-        :label="damageInstance.label"
+        :label="attackName(damageInstance)"
+        :english-label="damageInstance.label"
         :damage="damageInstance.damage"
         :always-crit="damageInstance.alwaysCrit"
         @selected-attack="handleSelectedAttack"></CalculatorDamage>
@@ -90,7 +91,8 @@
         :attack-key="damageInstance.key"
         :character="character"
         :type="damageInstance.type"
-        :label="damageInstance.label"
+        :label="attackName(damageInstance)"
+        :english-label="damageInstance.label"
         :damage="damageInstance.damage"
         :always-crit="damageInstance.alwaysCrit"
         @selected-attack="handleSelectedAttack"></CalculatorDamage>
@@ -135,7 +137,8 @@
         :attack-key="damageInstance.key"
         :character="character"
         :type="damageInstance.type"
-        :label="damageInstance.label"
+        :label="attackName(damageInstance)"
+        :english-label="damageInstance.label"
         :damage="damageInstance.damage"
         :always-crit="damageInstance.alwaysCrit"
         @selected-attack="handleSelectedAttack"></CalculatorDamage>
@@ -182,7 +185,8 @@
         :attack-key="damageInstance.key"
         :character="character"
         :type="damageInstance.type"
-        :label="damageInstance.label"
+        :label="attackName(damageInstance)"
+        :english-label="damageInstance.label"
         :damage="damageInstance.damage"
         :always-crit="damageInstance.alwaysCrit"
         @selected-attack="handleSelectedAttack"></CalculatorDamage>
@@ -227,7 +231,8 @@
         :attack-key="damageInstance.key"
         :character="character"
         :type="damageInstance.type"
-        :label="damageInstance.label"
+        :label="attackName(damageInstance)"
+        :english-label="damageInstance.label"
         :damage="damageInstance.damage"
         :always-crit="damageInstance.alwaysCrit"
         @selected-attack="handleSelectedAttack"></CalculatorDamage>
@@ -281,7 +286,8 @@
           :key="damageInstance.key"
           :character="character"
           :type="damageInstance.type"
-          :label="damageInstance.label"
+          :label="attackName(damageInstance)"
+        :english-label="damageInstance.label"
           :damage="damageInstance.damage"
           :always-crit="damageInstance.alwaysCrit"
           @selected-attack="handleSelectedAttack"></CalculatorDamage>
@@ -328,7 +334,8 @@
         :attack-key="damageInstance.key"
         :character="character"
         :type="damageInstance.type"
-        :label="damageInstance.label"
+        :label="attackName(damageInstance)"
+        :english-label="damageInstance.label"
         :damage="damageInstance.damage"
         :always-crit="damageInstance.alwaysCrit"
         @selected-attack="handleSelectedAttack"></CalculatorDamage>
@@ -383,7 +390,8 @@
             :attack-key="damageInstance.key"
             :character="character"
             :type="damageInstance.type"
-            :label="damageInstance.label"
+            :label="attackName(damageInstance)"
+        :english-label="damageInstance.label"
             :damage="damageInstance.damage"
             :always-crit="damageInstance.alwaysCrit"
             @selected-attack="handleSelectedAttack"></CalculatorDamage>
@@ -439,7 +447,8 @@
             :key="damageInstance.key"
             :character="character"
             :type="damageInstance.type"
-            :label="damageInstance.label"
+            :label="attackName(damageInstance)"
+        :english-label="damageInstance.label"
             :damage="damageInstance.damage"
             :always-crit="damageInstance.alwaysCrit"
             @selected-attack="handleSelectedAttack"></CalculatorDamage>
@@ -516,7 +525,8 @@
             :key="damageInstance.key"
             :character="character"
             :type="damageInstance.type"
-            :label="damageInstance.label"
+            :label="attackName(damageInstance)"
+        :english-label="damageInstance.label"
             :damage="damageInstance.damage"
             :always-crit="damageInstance.alwaysCrit"
             @selected-attack="handleSelectedAttack"></CalculatorDamage>
@@ -562,7 +572,8 @@
           :attack-key="damageInstance.key"
           :character="character"
           :type="damageInstance.type"
-          :label="damageInstance.label"
+          :label="attackName(damageInstance)"
+        :english-label="damageInstance.label"
           :damage="damageInstance.damage"
           :always-crit="damageInstance.alwaysCrit"
           @selected-attack="handleSelectedAttack"></CalculatorDamage>
@@ -642,7 +653,8 @@
               :attack-key="damageInstance.key"
               :character="character"
               :type="damageInstance.type"
-              :label="damageInstance.label"
+              :label="attackName(damageInstance)"
+        :english-label="damageInstance.label"
               :damage="damageInstance.damage"
               :count="damageInstance.count ?? 1"
               :is-enabled="damageInstance.isEnabled"
@@ -690,7 +702,7 @@
 
 <script setup lang="ts">
 import { characterDisplayName } from "../i18n/displayNames";
-import { kitSkill } from "../i18n/kitText";
+import { kitAttack, kitSkill } from "../i18n/kitText";
 import { computed, ref } from "vue";
 import { displayDamage } from "../utils/numbers";
 import { getEchoData } from "../echoes";
@@ -739,6 +751,11 @@ const echoData = computed(() => {
 });
 const echoName = computed(() => echoData.value?.name ?? null);
 const echoDetails = computed(() => echoData.value?.details ?? null);
+/** An attack row's name, in the chosen language when there is one (#783). */
+function attackName(damage: { key?: string; label?: string }): string {
+  return kitAttack(props.character, damage.key, damage.label ?? "");
+}
+
 /** A skill tab's heading and description, in the chosen language when there is one (#783). */
 function skillText(exportName: string): { name?: string; description?: string } {
   return kitSkill(props.character, exportName, props.chosenChar?.value?.[exportName] ?? {});

@@ -142,6 +142,8 @@ const props = withDefaults(
     character: string;
     type: string;
     label: string;
+    /** The English name, when `label` is translated: the row class is built from it. */
+    englishLabel?: string;
     damage: DamageData;
     attackKey?: string;
     isEnabled?: boolean;
@@ -178,7 +180,8 @@ const currentCharacter = computed(
 const currentCharacterMainEcho = computed(
   () => currentCharacter.value?.mainEcho?.echo ?? null,
 );
-const slugifiedLabel = computed(() => slugify(props.label) ?? "");
+// The row's class stays the English name's slug in every language (#783): specs and styles select by it.
+const slugifiedLabel = computed(() => slugify(props.englishLabel ?? props.label) ?? "");
 const countLabel = computed(() => {
   if (props.count === null || props.count === undefined || props.count === "") {
     return null;

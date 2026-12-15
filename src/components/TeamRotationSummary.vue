@@ -50,7 +50,7 @@
         <div class="text-sm">Crit: {{ displayDamage(strongestHit.crit).toLocaleString() }}</div>
         <div v-if="strongestHit.strongestAction" class="text-xs opacity-60 mt-1 truncate">
           {{ displayName(strongestHit.strongestAction.characterId) }} —
-          {{ strongestHit.strongestAction.attack.label }}
+          {{ kitAttack(strongestHit.strongestAction.characterId, strongestHit.strongestAction.attack.key, strongestHit.strongestAction.attack.label) }}
         </div>
       </div>
       <div v-if="result.total.healing" class="card bg-base-200 p-3">
@@ -192,6 +192,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../i18n/kitText";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";

@@ -1,4 +1,5 @@
 import { displayDamage, displayInt, displayPercentage } from "../../utils/numbers";
+import { kitAttack } from "../../i18n/kitText";
 
 const STAT_LABELS: Record<string, string> = {
   totalHp: "HP",
@@ -16,6 +17,8 @@ export function getTargetLabel(
   targetType: string,
   targetValue: string,
   context: Record<string, unknown> | undefined,
+  /** For an attack's name in the chosen language (#783). */
+  characterKey?: string | null,
 ): string {
   if (targetType === "Stat") {
     return STAT_LABELS[targetValue] ?? targetValue;
@@ -24,8 +27,9 @@ export function getTargetLabel(
   if (targetType === "Rotation") {
     return (ctx.rotation as { name?: string } | undefined)?.name ?? "Rotation damage";
   }
-  const attacks = ctx.attacks as Array<{ label?: string }> | undefined;
-  return attacks?.[0]?.label ?? "Attack damage";
+  const attacks = ctx.attacks as Array<{ key?: string; label?: string }> | undefined;
+  const label = attacks?.[0]?.label;
+  return label ? kitAttack(characterKey, attacks?.[0]?.key, label) : "Attack damage";
 }
 
 /** Formats a raw targetValue number the way its target type expects. */

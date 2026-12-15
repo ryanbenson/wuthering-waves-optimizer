@@ -58,7 +58,7 @@
               "
               :data-test-optimizer-workspace-target-attack="attack.key"
               @click="chooseTarget(`Attack:${group.attackKey}|${attack.key}`)">
-              <div class="card-body py-2 px-3">{{ attack.label }}</div>
+              <div class="card-body py-2 px-3">{{ kitAttack(character, attack.key, attack.label) }}</div>
             </button>
           </div>
         </div>
@@ -129,6 +129,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../../i18n/kitText";
 import { computed, onMounted, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../../stores/character";
@@ -203,8 +204,11 @@ const filteredAttackGroups = computed(() => {
   return attackGroups.value
     .map((group) => ({
       ...group,
-      attacks: group.attacks.filter((a) =>
-        a.label.toLowerCase().includes(search),
+      // The English name or the one in the chosen language (#783).
+      attacks: group.attacks.filter(
+        (a) =>
+          a.label.toLowerCase().includes(search) ||
+          kitAttack(props.character, a.key, a.label).toLowerCase().includes(search),
       ),
     }))
     .filter((group) => group.attacks.length > 0);

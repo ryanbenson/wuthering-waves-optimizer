@@ -24,7 +24,8 @@
           :attack-id="damageInstance.id"
           :character="character"
           :type="damageInstance.type"
-          :label="damageInstance.label"
+          :label="kitAttack(character, damageInstance.key, damageInstance.label)"
+          :english-label="damageInstance.label"
           :damage="damageInstance.damage"
           :count="damageInstance.count ?? 1"
           :is-enabled="damageInstance.isEnabled"
@@ -82,6 +83,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../i18n/kitText";
 import AppDeltaPercent from "./AppDeltaPercent.vue";
 import { computed, ref } from "vue";
 import { displayDamage } from "../utils/numbers";
@@ -91,6 +93,7 @@ defineOptions({ name: "CalculatorOptimizerResultRotationDamage" });
 
 export type RotationAttack = {
   id: string;
+  key?: string;
   type: string;
   label: string;
   damage: Record<string, unknown>;

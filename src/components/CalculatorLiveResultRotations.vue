@@ -112,7 +112,8 @@
                   :attack-key="damageInstance.key"
                   :character="character"
                   :type="damageInstance.type"
-                  :label="damageInstance.label"
+                  :label="kitAttack(character, damageInstance.key, damageInstance.label)"
+                  :english-label="damageInstance.label"
                   :damage="damageInstance.damage"
                   :count="damageInstance.count ?? 1"
                   :is-enabled="damageInstance.isEnabled"
@@ -161,6 +162,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../i18n/kitText";
 import { computed } from "vue";
 import { displayDamage } from "../utils/numbers";
 import { rotationDpsReadings } from "../calculator/teamRotation";

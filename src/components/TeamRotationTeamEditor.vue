@@ -422,6 +422,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../i18n/kitText";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { useRouter } from "vue-router";
@@ -988,6 +989,7 @@ watch(
 );
 const quickAddActionList = useCharacterActionList(
   computed(() => (chosenChars.value[quickAddSlot.value] as Record<string, unknown>) ?? {}),
+  () => team.value?.characterIds?.[quickAddSlot.value] ?? null,
 );
 
 function handleQuickAddActions(entries: Array<{ key: string; type: string; count: number }>) {
@@ -1118,7 +1120,7 @@ const timelineStrip = computed<TimelineStrip | null>(() => {
       return {
         id,
         value: actionDamageById.value[id] ?? 0,
-        label: entry.attack?.label,
+        label: entry.attack?.label ? kitAttack(entry.characterId, entry.attack.key, entry.attack.label) : entry.attack?.label,
         // The ability the action comes from, not the damage type.
         type: (action as { type?: string } | undefined)?.type,
         isDamage: entry.attack?.type !== "Healing" && entry.attack?.type !== "Shield",
