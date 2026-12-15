@@ -24,6 +24,7 @@
         :key="buff.key"
         :character="character"
         :buff-key="buff.key"
+        :text-echo-key="mainEchoKey"
         :details="buff.details"
         :effects="buff.effects"
         :has-stacks="buff.hasStacks"

@@ -13,15 +13,20 @@ import {
   fetchCharacterList,
   fetchEchoList,
   fetchMonsterList,
+  fetchEchoDetail,
   fetchWeaponDetail,
   fetchWeaponList,
   type ApiCharacterListItem,
   type ContentLanguage,
 } from "../lib/api.js";
 import { getCharacterFolderKeys, resolveCharacterIds, sleep } from "../lib/characterIds.js";
-import { toCharacterKey } from "../lib/naming.js";
+import { toCharacterKey, toEchoKey } from "../lib/naming.js";
 import {
   buildCharacterKitText,
+  buildEchoText,
+  echoesTextFilePath,
+  type EchoesText,
+  type LocalEchoText,
   buildSetsText,
   buildWeaponText,
   setsTextFilePath,
@@ -212,6 +217,63 @@ export async function refreshPassiveText(
   return { changed, unmatched: [...unmatched] };
 }
 
+/** Each echo's skill text and its hand-written buff text, from src/echoes/index.ts. */
+export async function loadLocalEchoTexts(): Promise<LocalEchoText[]> {
+  const mod = await import(pathToFileURL(path.join(srcDir, "echoes/index.ts")).href);
+  const echoes = mod.mainEchoesData as Record<string, { key: string; details?: string; modifiers?: Array<{ key?: string; details?: string }> }>;
+  return Object.values(echoes).map((echo) => ({
+    key: echo.key,
+    details: echo.details ?? "",
+    buffs: (echo.modifiers ?? []).every((m) => m.key)
+      ? (echo.modifiers ?? []).flatMap((m) => (m.details && m.details !== echo.details ? [{ key: m.key!, details: m.details }] : []))
+      : [],
+  }));
+}
+
+/**
+ * Main echo skill and buff text in every language (#783 PR 3d): one echo
+ * detail request per echo and language. `echoKeys` limits it to some echoes
+ * (the rest of each file is kept).
+ */
+export async function refreshEchoText(options: { echoKeys?: string[] } = {}): Promise<{ changed: string[]; unmatched: string[] }> {
+  const changed: string[] = [];
+  const unmatched = new Set<string>();
+  const wanted = options.echoKeys ? new Set(options.echoKeys) : null;
+  const locals = (await loadLocalEchoTexts()).filter((e) => !wanted || wanted.has(e.key));
+  const byKey = new Map(locals.map((e) => [e.key.toLowerCase(), e]));
+  const ids = new Map<string, number>();
+  for (const entry of await fetchEchoList()) {
+    const local = byKey.get(toEchoKey(entry.Name).toLowerCase());
+    if (local && !ids.has(local.key)) ids.set(local.key, entry.Id);
+  }
+  const enDetails = new Map<string, Awaited<ReturnType<typeof fetchEchoDetail>>>();
+  for (const [key, id] of ids) {
+    enDetails.set(key, await fetchEchoDetail(id));
+    await sleep(REQUEST_GAP_MS);
+  }
+  for (const lang of CONTENT_LANGUAGES) {
+    const file = echoesTextFilePath(lang);
+    const current: EchoesText = fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as EchoesText) : {};
+    const next: EchoesText = wanted ? { ...current } : {};
+    for (const local of locals) {
+      delete next[local.key];
+      const id = ids.get(local.key);
+      const en = enDetails.get(local.key);
+      if (id === undefined || !en) {
+        unmatched.add(`${local.key} (no API echo)`);
+        continue;
+      }
+      const other = await fetchEchoDetail(id, { lang });
+      await sleep(REQUEST_GAP_MS);
+      const built = buildEchoText(local, en, other);
+      if (built.text.details || built.text.buffs) next[local.key] = built.text;
+      for (const item of built.unmatched) unmatched.add(item);
+    }
+    if (writeIfChanged(file, stableJson(next))) changed.push(`${lang}/echoes.json`);
+  }
+  return { changed, unmatched: [...unmatched] };
+}
+
 type NamesArea = "weapons" | "echoes" | "sets" | "enemies";
 
 /** Rewrites the given names areas (not characters) in every language. Used by `generate weapon`, `import echoes` and `generate enemies` too. */
@@ -335,6 +397,14 @@ export async function runBackfillText(options: BackfillTextOptions = {}): Promis
       () => refreshPassiveText(),
       (result) => (result.changed.length ? `Updated ${result.changed.join(", ")}` : "Passive text already up to date"),
     );
+    const echoText = await withSpinner(
+      "Writing main echo text",
+      () => refreshEchoText(),
+      (result) => (result.changed.length ? `Updated ${result.changed.join(", ")}` : "Echo text already up to date"),
+    );
+    if (echoText.unmatched.length) {
+      notices.push(`Echo skill and buff text left in English (values differ, or no unique match): ${echoText.unmatched.length}`);
+    }
     if (passives.unmatched.length) {
       notices.push(`Weapon and set toggles left in English (reworded, or no unique match): ${passives.unmatched.length}`);
     }

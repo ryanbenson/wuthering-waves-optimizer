@@ -359,6 +359,21 @@ export async function fetchEchoList(
   return data.Echo;
 }
 
+/** The parts of an echo's detail used for its text in other languages (#783 PR 3d). */
+export interface ApiEchoDetail {
+  MonsterId?: number;
+  Skill?: {
+    /** The skill text with rank 5 values filled in; paragraphs split by `<br>`. */
+    DescriptionEx?: string;
+    /** Each rank's values, in the order the text uses them. */
+    LevelDescStrArray?: Array<{ ArrayString: string[] }>;
+  };
+}
+
+export async function fetchEchoDetail(id: number, options: { lang?: ApiLanguage } = {}): Promise<ApiEchoDetail> {
+  return fetchJson<ApiEchoDetail>(`${apiBase("echo", options.lang)}/${id}`);
+}
+
 const MONSTER_API_BASE = apiBase("monster");
 
 export interface ApiMonsterListItem {

@@ -1,7 +1,7 @@
 /**
- * Weapon and echo set text in the chosen language (#783 PR 3c): weapon flavor
- * text, passive names, and the text of each weapon passive and set effect
- * toggle. One file per area and language, fetched the first time something
+ * Weapon, echo set and main echo text in the chosen language (#783 PR 3c,
+ * 3d): weapon flavor text, passive names, the text of each weapon passive and
+ * set effect toggle, and echo skill and main echo buff text. One file per area and language, fetched the first time something
  * from it is shown. English is the fallback, and shows while it loads.
  *
  * Display only, like contentLanguage.ts: keys never change, and the
@@ -22,15 +22,19 @@ export interface SetsText {
   passives?: Record<string, string>;
 }
 
-type Area = "weapons" | "sets";
+/** `content/<lang>/echoes.json`: echo skill text, and hand-written main echo buff text, by echo key. */
+export type EchoesText = Record<string, { details?: string; buffs?: Record<string, string> }>;
+
+type Area = "weapons" | "sets" | "echoes";
 
 const loaders = {
   weapons: import.meta.glob<WeaponsText>("./content/*/weapons.json", { import: "default" }),
   sets: import.meta.glob<SetsText>("./content/*/sets.json", { import: "default" }),
+  echoes: import.meta.glob<EchoesText>("./content/*/echoes.json", { import: "default" }),
 };
 
 /** `<area>/<lang>` → loaded file. Replaced (not mutated) on each load so readers update. */
-const loaded = shallowRef<ReadonlyMap<string, WeaponsText | SetsText>>(new Map());
+const loaded = shallowRef<ReadonlyMap<string, WeaponsText | SetsText | EchoesText>>(new Map());
 const requested = new Set<string>();
 
 /** Loads one area's text in one language. Resolves once it's showable (or there's none). */
@@ -53,7 +57,8 @@ export async function loadPassiveText(area: Area, lang: ContentLanguage): Promis
 /** The area's file in the language now showing, or null (English, still loading, or none). Reading starts the load. */
 function areaText(area: "weapons"): WeaponsText | null;
 function areaText(area: "sets"): SetsText | null;
-function areaText(area: Area): WeaponsText | SetsText | null {
+function areaText(area: "echoes"): EchoesText | null;
+function areaText(area: Area): WeaponsText | SetsText | EchoesText | null {
   const lang = contentLanguage();
   if (lang === "en") return null;
   const text = loaded.value.get(`${area}/${lang}`);
@@ -98,4 +103,27 @@ export function weaponInfoText(
     description: text?.description?.trim() ? text.description : english.description,
     passiveName: text?.passiveName?.trim() ? text.passiveName : english.passiveName,
   };
+}
+
+/** An echo's skill text, by echo key. */
+export function echoSkillText(echoKey: string | null | undefined, english: string): PassiveEntryText {
+  const file = areaText("echoes");
+  return shown(file, echoKey ? file?.[echoKey]?.details : undefined, english);
+}
+
+/**
+ * A main echo buff's text. Most buffs show the echo's skill text
+ * (`echoEnglish`), so they get its translation; a buff with text of its own
+ * has its own entry.
+ */
+export function mainEchoBuffText(
+  echoKey: string | null | undefined,
+  buffKey: string,
+  english: string,
+  echoEnglish: string | null | undefined,
+): PassiveEntryText {
+  const file = areaText("echoes");
+  const entry = echoKey ? file?.[echoKey] : undefined;
+  const text = entry?.buffs?.[buffKey] ?? (echoEnglish && english === echoEnglish ? entry?.details : undefined);
+  return shown(file, text, english);
 }

@@ -301,6 +301,7 @@
           :key="buff.key"
           :character="character"
           :buff-key="buff.key"
+          :text-echo-key="mainEcho"
           :details="buff.details"
           :effects="buff.effects"
           :has-stacks="buff.hasStacks"
