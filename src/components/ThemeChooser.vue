@@ -1,6 +1,6 @@
 <template>
   <div
-    title="Change Theme"
+    :title="t('settings.changeTheme')"
     class="dropdown dropdown-end block"
     :class="{ 'dropdown-right': placement === 'right' }"
     @mousedown="closeDropdownOnTriggerReclick">
@@ -8,7 +8,7 @@
       tabindex="0"
       role="button"
       class="btn group btn-ghost btn-square"
-      aria-label="Change Theme">
+      :aria-label="t('settings.changeTheme')">
       <div
         class="bg-base-100 group-hover:border-base-content/20 border-base-content/10 grid size-6 shrink-0 grid-cols-[repeat(2,auto)] place-content-center gap-1 rounded-md border transition-colors">
         <div class="bg-base-content size-1.5 rounded-full"></div>
@@ -27,8 +27,11 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import ThemeOptions from "./ThemeOptions.vue";
 import { closeDropdownOnTriggerReclick } from "../utils/dropdownToggle";
+
+const { t } = useUiText();
 
 defineOptions({ name: "ThemeChooser" });
 

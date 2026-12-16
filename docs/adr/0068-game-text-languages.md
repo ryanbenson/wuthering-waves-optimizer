@@ -2,6 +2,7 @@
 status: accepted
 date: 2026-12-14
 tags: [i18n, cli, data, components, ui]
+superseded_by: [0069]
 ---
 
 # 68. Game text in other languages: per-language files over the inline English
@@ -21,6 +22,9 @@ The issue proposed moving all display text out of the logic files into per-langu
 5. **Loaded per language.** Each `names.json` is its own lazy chunk, fetched only when chosen. Kit files will load with their character.
 6. **One setting**, `settings.config.language`, which #784's UI translation will also read. Default English; the first time the lab is on, the browser's language is guessed and saved once. No migration, as `config` is free-form.
 7. **Behind the Languages lab** until kits, weapons, echoes, sets and enemies are shown and at least the main UI areas from #784 are translated.
+
+   **Superseded 2026-12-15:** the lab stays until every UI area from #784 is translated (templates and scripts), not only the main ones; the guides follow after it. See ADR [0069](./0069-app-text-languages.md).
+
 8. **Search matches both** the chosen language and English.
 9. **Sequence names keep the app's English "Sequence Node N:" prefix** (added 2026-12-14, PR 2): the game data names only the node, and the prefix is UI text, translated with #784. A node split by hand into several toggles keeps its English text.
 10. **Toggle text is matched by its values** (added 2026-12-15, PR 3c). Weapon passives and echo set effects are split by hand into toggles, often reworded. A toggle is translated only when its numbers (normalized: "22.50%" = "22,5 %", a repeated rank list read once) pick out exactly one run of whole sentences in the game's English and exactly one in the other language. Numbers read the same in every language, so the translated run states the same values; anything else stays English with the "Not translated yet" note. Set effects come as templates (`{0}`); their values are read from the app's English. Weapon toggles are keyed by weapon then passive key, since a weapon series shares passive keys. Echo skill text (PR 3d) is the game's own, rebuilt with every rank's values, and used when each paragraph states the same values as the app's English, even where the app's wording is older. Team buffs (PR 3e) are matched the same way against their source's game text.

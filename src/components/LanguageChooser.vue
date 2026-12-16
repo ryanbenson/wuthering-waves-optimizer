@@ -2,13 +2,13 @@
   <!-- Same focus-driven dropdown as ThemeChooser.vue. Only while the Languages lab is on (#783). -->
   <div
     v-if="enabled"
-    title="Language"
+    :title="t('common.language')"
     class="dropdown dropdown-end block"
     :class="{ 'dropdown-right': placement === 'right' }"
     data-test-language-chooser
     @mousedown="closeDropdownOnTriggerReclick">
     <slot name="trigger">
-      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="Language">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" :aria-label="t('common.language')">
         <LanguageIcon class="size-5" />
       </div>
     </slot>
@@ -22,10 +22,13 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import LanguageIcon from "./LanguageIcon.vue";
 import LanguageOptions from "./LanguageOptions.vue";
 import { useContentLanguage } from "../composables/useContentLanguage";
 import { closeDropdownOnTriggerReclick } from "../utils/dropdownToggle";
+
+const { t } = useUiText();
 
 defineOptions({ name: "LanguageChooser" });
 

@@ -1,0 +1,15 @@
+{
+  "home": "Accueil de Wuthering Tools",
+  "appName": "Wuthering Tools",
+  "mainNav": "Principal",
+  "more": "Plus",
+  "newHidden": "(nouveau)",
+  "new": "Nouveau",
+  "language": "Langue",
+  "dismiss": "Fermer",
+  "damage": {
+    "normal": "Normal",
+    "average": "Moyenne",
+    "crit": "Critique"
+  }
+}

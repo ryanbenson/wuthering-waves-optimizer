@@ -1,0 +1,15 @@
+{
+  "home": "Wuthering Tools 首頁",
+  "appName": "Wuthering Tools",
+  "mainNav": "主選單",
+  "more": "更多",
+  "newHidden": "（新）",
+  "new": "新",
+  "language": "語言",
+  "dismiss": "關閉",
+  "damage": {
+    "normal": "普通",
+    "average": "期望",
+    "crit": "暴擊"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "seeWhatsNew": "Neuigkeiten ansehen",
+  "title": "Neu in der v3-Oberfläche",
+  "fullChangelog": "Alle Neuigkeiten",
+  "switchToClassic": "Zur klassischen Oberfläche wechseln",
+  "switchToV3": "Zur v3-Oberfläche wechseln",
+  "intro": "Die v3-Oberfläche ist jetzt Standard: ein Redesign der App mit Fokus auf schnelle Einblicke und Aktionen. Hier die Highlights:",
+  "classicNote": "Lieber das vorherige Layout? Die klassische Oberfläche gibt es vorerst weiterhin: Wechsle hier, über das Design-Menü oder in den Einstellungen. Deine Builds und Echos werden von beiden geteilt. Wenn du Probleme findest oder Vorschläge hast, schreib sie in den Discord.",
+  "viewFullSize": "In voller Größe ansehen: {name}",
+  "features": {
+    "characterPanel": {
+      "title": "Charakter-Steuerung",
+      "description": "Verwalte die wichtigsten Infos eines Charakters in einem Bedienfeld, das du überall in seinem Build erreichst."
+    },
+    "detailPanel": {
+      "title": "Einklappbares Detailfeld",
+      "description": "Blende die vollständige Aufschlüsselung von Werten, Angriffen und Rotationen in einem übersichtlichen Feld ein oder aus – und hefte es an, wenn es offen bleiben soll."
+    },
+    "damageMonitor": {
+      "title": "Schadensmonitor",
+      "description": "Sieh live, wie sich der Schaden eines Angriffs oder einer Rotation ändert, während du deinen Build anpasst – mit +/- Differenz und einer laufenden Übersicht deiner wichtigsten Werte."
+    },
+    "buffsChains": {
+      "title": "Buffs & Resonanzketten",
+      "description": "Charakter-Buffs und Resonanzketten liegen jetzt direkt auf der Charakterseite und sind so leichter zu finden und zu verwalten."
+    },
+    "weapons": {
+      "title": "Waffen",
+      "description": "Sieh die Wirkung jeder Waffe auf einen Blick, dazu eine Rangliste empfohlener Waffen pro Charakter, damit du schnell die beste ausrüstest."
+    },
+    "echoes": {
+      "title": "Echos",
+      "description": "Wirklich wichtige Nebenwerte werden hervorgehoben, mit einer Zusammenfassung deiner Nebenwerte und Rolls, einem Echo-Score und einem Echo-Browser, der den Schadenseinfluss jedes Echos auf einen Blick zeigt."
+    },
+    "rotations": {
+      "title": "Rotationen",
+      "description": "Sieh den Schaden jeder Rotation und eine Aufschlüsselung pro Aktion, dazu schnellere Einrichtung – füge eine Text-Rotation ein und ordne sie direkt Aktionen zu."
+    },
+    "customTeamBuffs": {
+      "title": "Eigene & Team-Buffs",
+      "description": "Eigene und Team-Buffs zeigen jetzt Live-Vorschauen und Zusammenfassungen ihrer Werte, damit du die Wirkung siehst, bevor du sie übernimmst."
+    },
+    "inventory": {
+      "title": "Inventar",
+      "description": "Das Inventar wurde von Grund auf neu gestaltet."
+    }
+  },
+  "images": {
+    "characterControlPanel": "Charakter-Steuerung",
+    "collapsibleDetailPanelBeingShownHiddenAndPinnedOpen": "Detailfeld beim Ein- und Ausblenden und Anheften",
+    "damageMonitorShowingItsNormalAndDeltaStates": "Schadensmonitor im Normal- und +/- Differenz-Zustand",
+    "buffsAndResonanceChains": "Buffs und Resonanzketten",
+    "weapons": "Waffen",
+    "echoPanel": "Echo-Feld",
+    "echoBrowser": "Echo-Browser",
+    "rotations": "Rotationen",
+    "customBuffs": "Eigene Buffs",
+    "teamBuffs": "Team-Buffs",
+    "inventory": "Inventar"
+  }
+}

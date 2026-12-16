@@ -9,6 +9,7 @@ import { createPinia } from "pinia";
 import { createPersistedState } from "pinia-plugin-persistedstate";
 import { runMigrations } from "./migrations";
 import { injectAnalytics } from "./utils/analytics";
+import { i18n } from "./i18n/ui";
 
 import HomeView from "./pages/HomeView.vue";
 import UpdatesView from "./pages/UpdatesView.vue";
@@ -96,7 +97,7 @@ pinia.use(
   }),
 );
 
-const app = createApp(App).use(pinia).use(router).use(FloatingVue);
+const app = createApp(App).use(pinia).use(router).use(FloatingVue).use(i18n);
 
 import { useCharacterStore } from "./stores/character";
 const characterStore = useCharacterStore();

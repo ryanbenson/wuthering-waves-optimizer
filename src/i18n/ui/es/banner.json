@@ -1,0 +1,61 @@
+{
+  "seeWhatsNew": "Ver novedades",
+  "title": "Novedades de la interfaz v3",
+  "fullChangelog": "Todas las novedades",
+  "switchToClassic": "Cambiar a la interfaz clásica",
+  "switchToV3": "Cambiar a la interfaz v3",
+  "intro": "La interfaz v3 es ahora la predeterminada: un rediseño de la aplicación centrado en datos y acciones rápidas. Estos son los puntos clave:",
+  "classicNote": "¿Prefieres el diseño anterior? La interfaz clásica sigue disponible por ahora: cámbiala aquí, desde el menú de temas o en Ajustes. Tus builds y ecos se comparten entre ambas. Si encuentras problemas o tienes sugerencias, déjalos en el Discord.",
+  "viewFullSize": "Ver a tamaño completo: {name}",
+  "features": {
+    "characterPanel": {
+      "title": "Panel de control del personaje",
+      "description": "Gestiona la información clave de un personaje desde un solo panel de control, accesible desde cualquier parte de su build."
+    },
+    "detailPanel": {
+      "title": "Panel de detalles plegable",
+      "description": "Muestra u oculta el desglose completo de estadísticas, ataques y rotaciones en un solo panel ordenado, y fíjalo abierto si quieres que se quede."
+    },
+    "damageMonitor": {
+      "title": "Monitor de daño",
+      "description": "Mira en directo cómo cambia el daño de un ataque o rotación mientras ajustas tu build, con la diferencia +/- y un resumen continuo de tus estadísticas clave."
+    },
+    "buffsChains": {
+      "title": "Mejoras y cadenas de resonancia",
+      "description": "Las mejoras y cadenas de resonancia del personaje están ahora en su propia página, más fáciles de encontrar y gestionar."
+    },
+    "weapons": {
+      "title": "Armas",
+      "description": "Mira el impacto de cada arma de un vistazo, con una clasificación de armas recomendadas por personaje para equipar la mejor rápidamente."
+    },
+    "echoes": {
+      "title": "Ecos",
+      "description": "Se destacan las subestadísticas que de verdad importan, con un resumen de tus subestadísticas y mejoras, una puntuación de eco y un explorador de ecos que muestra el impacto de cada eco en el daño de un vistazo."
+    },
+    "rotations": {
+      "title": "Rotaciones",
+      "description": "Mira el daño de cada rotación y el desglose por acción, con una configuración más rápida: pega una rotación en texto y asígnala directamente a acciones."
+    },
+    "customTeamBuffs": {
+      "title": "Mejoras personalizadas y de equipo",
+      "description": "Las mejoras personalizadas y de equipo ahora muestran una vista previa en directo y un resumen de sus estadísticas, para que veas el efecto antes de confirmar."
+    },
+    "inventory": {
+      "title": "Inventario",
+      "description": "El inventario se ha rediseñado por completo."
+    }
+  },
+  "images": {
+    "characterControlPanel": "Panel de control del personaje",
+    "collapsibleDetailPanelBeingShownHiddenAndPinnedOpen": "Panel de detalles mostrándose, ocultándose y fijado",
+    "damageMonitorShowingItsNormalAndDeltaStates": "Monitor de daño en estado normal y de diferencia +/-",
+    "buffsAndResonanceChains": "Mejoras y cadenas de resonancia",
+    "weapons": "Armas",
+    "echoPanel": "Panel de ecos",
+    "echoBrowser": "Explorador de ecos",
+    "rotations": "Rotaciones",
+    "customBuffs": "Mejoras personalizadas",
+    "teamBuffs": "Mejoras de equipo",
+    "inventory": "Inventario"
+  }
+}

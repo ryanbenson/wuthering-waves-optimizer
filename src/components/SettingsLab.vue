@@ -3,7 +3,7 @@
     <div class="flex flex-col gap-1">
       <div class="flex items-center gap-2">
         <span class="font-bold text-base">{{ label }}</span>
-        <span class="badge badge-sm badge-primary badge-outline">Labs</span>
+        <span class="badge badge-sm badge-primary badge-outline">{{ t("nav.labs") }}</span>
       </div>
       <p class="text-sm opacity-70 max-w-xl">{{ details }}</p>
     </div>
@@ -29,9 +29,12 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
 import { useSettingsStore } from "../stores/settings";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

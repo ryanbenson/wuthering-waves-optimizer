@@ -35,8 +35,8 @@
     <RouterLink
       to="/"
       class="flex shrink-0 px-1.5 text-base-content"
-      aria-label="Wuthering Tools home"
-      title="Wuthering Tools"
+      :aria-label="t('common.home')"
+      :title="t('common.appName')"
       data-test-nav-logo
       @click="emit('home')">
       <span class="nav-logo !size-8" aria-hidden="true"></span>
@@ -51,7 +51,7 @@
       v-if="agentPanel.canUse.value"
       type="button"
       class="btn btn-ghost btn-square shrink-0 -mr-2"
-      aria-label="Build assistant"
+      :aria-label="t('nav.buildAssistant')"
       :aria-pressed="agentPanel.isOpen.value"
       data-test-nav-agent-phone
       @click="agentPanel.toggle()">
@@ -61,11 +61,14 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { computed } from "vue";
 import NavIcon from "./NavIcon.vue";
 import { NAV_ICONS, pageLabel, type NavSections } from "./navSections";
 import { closeDropdownOnTriggerReclick } from "../../utils/dropdownToggle";
 import { useAgentPanel } from "../../composables/useAgentPanel";
+
+const { t } = useUiText();
 
 // The v3 phone header (ADR 0045): a hamburger with the page's sections, the
 // logo and the current section (or page) name. The main sections and the

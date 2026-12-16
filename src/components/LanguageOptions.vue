@@ -1,6 +1,6 @@
 <template>
   <ul class="menu w-56" data-test-language-options>
-    <li class="menu-title text-xs">Game text language</li>
+    <li class="menu-title text-xs">{{ t("settings.languageMenuTitle") }}</li>
     <li v-for="option in CONTENT_LANGUAGES" :key="option.code">
       <button
         type="button"
@@ -26,10 +26,13 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 // The language list, shared by LanguageChooser.vue and the phone options menu (#783).
 // Same setting as Settings → Preferences → Language.
 import { useContentLanguage } from "../composables/useContentLanguage";
 import { CONTENT_LANGUAGES } from "../i18n/contentLanguage";
+
+const { t } = useUiText();
 
 defineOptions({ name: "LanguageOptions" });
 

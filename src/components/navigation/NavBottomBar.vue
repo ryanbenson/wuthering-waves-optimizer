@@ -1,7 +1,7 @@
 <template>
   <nav
     ref="barRef"
-    aria-label="Main"
+    :aria-label="t('common.mainNav')"
     class="nav-bottom-bar fixed inset-x-0 bottom-0 z-40 bg-base-300 border-t border-base-content/10 grid grid-cols-5 px-1 pt-1.5"
     :class="{ 'nav-bottom-bar--tucked': isTucked }"
     data-test-nav-bottom-bar
@@ -27,7 +27,7 @@
           role="button"
           class="nav-bottom-bar__item w-full"
           :class="{ 'nav-bottom-bar__item--active': isMorePage(curPage) }"
-          aria-label="More"
+          :aria-label="t('common.more')"
           data-test-nav-bottom-more>
           <span class="nav-bottom-bar__pill"><NavIcon :icon="NAV_ICONS.more" class="size-6" /></span>
           <span class="truncate max-w-full">{{ isMorePage(curPage) ? pageLabel(curPage) : "More" }}</span>
@@ -38,12 +38,15 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { computed, ref } from "vue";
 import NavIcon from "./NavIcon.vue";
 import NavUtilityMenu from "./NavUtilityMenu.vue";
 import { MAIN_SECTIONS, NAV_ICONS, isMorePage, pageLabel } from "./navSections";
 import { useSizeCssVar } from "../../composables/useSizeCssVar";
 import { useScrollCollapse } from "../../composables/useScrollCollapse";
+
+const { t } = useUiText();
 
 // The v3 phone bottom bar (ADR 0045): the main sections, then More.
 defineOptions({ name: "NavBottomBar" });

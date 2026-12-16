@@ -122,7 +122,7 @@ Unlike Calculator.vue, this page does **not** own a single character's reactive 
 
 ## Nav.vue, Settings, Updates, Info — utility pages
 
-These sit outside the Calculator/TeamRotations pipeline entirely — no shared calculation state, no store beyond `useSettingsStore`. Each gained a `liveResultBar`-flagged v3.0 redesign (ADRs [0021](./adr/0021-utility-nav-dropdown-redesign.md)–[0025](./adr/0025-privacy-legal-formatting-consistency.md)), following the same shared-flag convention as the Calculator tabs above.
+Navigation, the update banner and Settings show their text in the chosen language (#784): see [src-i18n.md](./src-i18n.md#app-text-784). These sit outside the Calculator/TeamRotations pipeline entirely — no shared calculation state, no store beyond `useSettingsStore`. Each gained a `liveResultBar`-flagged v3.0 redesign (ADRs [0021](./adr/0021-utility-nav-dropdown-redesign.md)–[0025](./adr/0025-privacy-legal-formatting-consistency.md)), following the same shared-flag convention as the Calculator tabs above.
 
 **Page titles:** every page sets its own tab title and meta description with `composables/useDocumentTitle.ts` (`"<Page> — Wuthering Waves Calculator & Optimizer"`), except the calculator, which uses the site-wide one in `index.html`. On unmount the composable puts the site-wide ones back, unless the next page has already set its own, so a page without a title never shows the last page's. Sections within a page (calculator screens, Settings sections) don't change the title. A new page should call it. `/optimizer` redirects to `/`; the optimizer is a calculator section.
 

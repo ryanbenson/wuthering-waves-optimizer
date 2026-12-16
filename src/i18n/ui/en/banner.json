@@ -1,0 +1,61 @@
+{
+  "seeWhatsNew": "See what's new",
+  "title": "What's new in the v3 UI",
+  "fullChangelog": "Full changelog",
+  "switchToClassic": "Switch to the classic UI",
+  "switchToV3": "Switch to the v3 UI",
+  "intro": "The v3 UI is now the default: a redesign of the app focused on quick insights and actions. Here are the highlights:",
+  "classicNote": "Prefer the previous layout? The classic UI is still available for now: switch to it here, from the theme menu, or in Settings. Your builds and echoes are shared between both. If you find issues or have suggestions, drop them in the Discord.",
+  "viewFullSize": "View full size: {name}",
+  "features": {
+    "characterPanel": {
+      "title": "Character control panel",
+      "description": "Manage a character's core info from one control panel, reachable anywhere in their build."
+    },
+    "detailPanel": {
+      "title": "Collapsible detail panel",
+      "description": "Show or hide the full breakdown of stats, attacks, and rotations in one organized panel - and pin it open if you want it to stay put."
+    },
+    "damageMonitor": {
+      "title": "Damage monitor",
+      "description": "See how an attack or rotation's damage changes live as you tweak your build, with a +/- delta callout and a running view of your key stats."
+    },
+    "buffsChains": {
+      "title": "Buffs & resonance chains",
+      "description": "Character buffs and resonance chains are streamlined right on the character page, so they're easier to find and manage."
+    },
+    "weapons": {
+      "title": "Weapons",
+      "description": "See every weapon's impact at a glance, plus a ranked list of recommended weapons per character so you can equip the best one fast."
+    },
+    "echoes": {
+      "title": "Echoes",
+      "description": "Substats that actually matter are called out, with a rollup of your substats and rolls, an Echo Score, and an Echo Browser that shows each echo's damage impact at a glance."
+    },
+    "rotations": {
+      "title": "Rotations",
+      "description": "See damage for each rotation and a per-action damage breakdown, plus faster setup - paste a text rotation and map it straight to actions."
+    },
+    "customTeamBuffs": {
+      "title": "Custom & team buffs",
+      "description": "Custom and team buffs now show live previews and summaries of their stats, so you can see the effect before you commit."
+    },
+    "inventory": {
+      "title": "Inventory",
+      "description": "The inventory has been redesigned end to end."
+    }
+  },
+  "images": {
+    "characterControlPanel": "Character control panel",
+    "collapsibleDetailPanelBeingShownHiddenAndPinnedOpen": "Collapsible detail panel being shown, hidden, and pinned open",
+    "damageMonitorShowingItsNormalAndDeltaStates": "Damage monitor showing its normal and +/- delta states",
+    "buffsAndResonanceChains": "Buffs and resonance chains",
+    "weapons": "Weapons",
+    "echoPanel": "Echo panel",
+    "echoBrowser": "Echo browser",
+    "rotations": "Rotations",
+    "customBuffs": "Custom buffs",
+    "teamBuffs": "Team buffs",
+    "inventory": "Inventory"
+  }
+}

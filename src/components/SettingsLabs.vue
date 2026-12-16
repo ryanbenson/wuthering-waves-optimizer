@@ -1,8 +1,7 @@
 <template>
   <template v-if="variant === 'v3'">
     <p class="text-sm opacity-60 mb-4 max-w-xl">
-      Features that are still in progress. Turn any of these on to try them
-      early — expect rough edges, and drop what you find in the Discord.
+      {{ t("settings.labs.intro") }}
     </p>
     <div class="flex flex-col gap-3">
       <SettingsLab
@@ -16,23 +15,18 @@
         class="bg-base-200/50 rounded-xl p-4 border border-dashed border-base-300"
         data-test-settings-labs-empty>
         <p class="text-xs opacity-40 text-center">
-          {{
-            labsFeatures.length
-              ? "More experiments will land here as they're ready."
-              : "No experiments running right now. New ones will land here as they're ready."
-          }}
+          {{ labsFeatures.length ? t("settings.labs.more") : t("settings.labs.none") }}
         </p>
       </div>
     </div>
   </template>
   <template v-else>
-    <h3 class="text-2xl font-bold mb-4">Labs</h3>
-    <h4 class="text-lg">Features that are in progress</h4>
+    <h3 class="text-2xl font-bold mb-4">{{ t("nav.labs") }}</h3>
+    <h4 class="text-lg">{{ t("settings.labs.legacyTitle") }}</h4>
     <p>
-      Enable any of these features if you want to test them out. Know that they
-      are a in progress and may have bugs or issues.
+      {{ t("settings.labs.legacyIntro") }}
       <br />
-      If you find anything, communicate them in the Discord.
+      {{ t("settings.labs.legacyDiscord") }}
     </p>
     <template v-if="!labsFeatures.length">
       <div role="alert" class="alert shadow-lg mt-4">
@@ -49,7 +43,7 @@
         </svg>
         <div>
           <h3 class="font-bold">
-            No labs are currently running, check back soon!
+            {{ t("settings.labs.legacyNone") }}
           </h3>
         </div>
       </div>
@@ -66,9 +60,12 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { ref } from "vue";
 import SettingsLab from "./SettingsLab.vue";
 import { CONTENT_LANGUAGE_LAB, RECOMMENDED_TEAMS_LAB } from "../utils/labs";
+
+const { t } = useUiText();
 
 withDefaults(defineProps<{ variant?: "legacy" | "v3" }>(), {
   variant: "legacy",
@@ -83,15 +80,21 @@ type LabFeature = { key: string; label: string; details: string };
 const labsFeatures = ref<LabFeature[]>([
   {
     key: RECOMMENDED_TEAMS_LAB,
-    label: "Recommended teams",
-    details:
-      "Adds suggested teams to the Team Buffs tab. Pick one to fill both teammate slots in one click. Only a few characters have teams so far.",
+    get label() {
+      return t("settings.labs.recommendedTeams.label");
+    },
+    get details() {
+      return t("settings.labs.recommendedTeams.details");
+    },
   },
   {
     key: CONTENT_LANGUAGE_LAB,
-    label: "Languages",
-    details:
-      "Shows game names in Chinese, Japanese, Korean, German, French or Spanish. Pick one in Settings → Preferences. Character names come first; kits, weapons, echoes and the app's own text will follow.",
+    get label() {
+      return t("settings.labs.languages.label");
+    },
+    get details() {
+      return t("settings.labs.languages.details");
+    },
   },
 ]);
 </script>

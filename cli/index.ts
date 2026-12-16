@@ -7,6 +7,7 @@ import { runImportFrames } from "./commands/importFrames.js";
 import { runGenerateEchoPreset } from "./commands/generateEchoPreset.js";
 import { runGenerateEnemies, type EnemyGeneratorMode } from "./commands/generateEnemies.js";
 import { runBackfillIcons } from "./commands/backfillIcons.js";
+import { runBackfillGlossary } from "./commands/backfillGlossary.js";
 import { runBackfillText } from "./commands/backfillText.js";
 import { runEditTeamData } from "./commands/editTeamData.js";
 import { runCheckEchoValues } from "./commands/checkEchoValues.js";
@@ -184,6 +185,19 @@ backfill
   .action(async (commandOptions: { character?: string }) => {
     try {
       await runBackfillText({ character: commandOptions.character });
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      console.error(`Error: ${message}`);
+      process.exit(1);
+    }
+  });
+
+backfill
+  .command("glossary")
+  .description("Write src/i18n/ui/glossary.json: the game's words for elements, weapon types, skill types and stats in every language")
+  .action(async () => {
+    try {
+      await runBackfillGlossary();
     } catch (error) {
       const message = error instanceof Error ? error.message : String(error);
       console.error(`Error: ${message}`);

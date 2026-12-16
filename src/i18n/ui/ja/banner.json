@@ -1,0 +1,61 @@
+{
+  "seeWhatsNew": "新機能を見る",
+  "title": "v3 UIの新機能",
+  "fullChangelog": "すべての更新履歴",
+  "switchToClassic": "クラシックUIに切り替え",
+  "switchToV3": "v3 UIに切り替え",
+  "intro": "v3 UIが標準になりました。すばやく状況を把握して操作できるよう、アプリをデザインし直しました。主な変更点はこちら：",
+  "classicNote": "以前のレイアウトがお好みですか？クラシックUIは当面利用できます。ここ、テーマメニュー、または設定から切り替えてください。ビルドと音骸は両方で共有されます。問題や提案があればDiscordで教えてください。",
+  "viewFullSize": "拡大表示：{name}",
+  "features": {
+    "characterPanel": {
+      "title": "キャラクターのコントロールパネル",
+      "description": "キャラクターの基本情報を1つのコントロールパネルで管理できます。ビルドのどこからでも開けます。"
+    },
+    "detailPanel": {
+      "title": "折りたたみ式の詳細パネル",
+      "description": "ステータス、攻撃、ローテーションの内訳を1つのパネルにまとめて表示・非表示できます。開いたまま固定することもできます。"
+    },
+    "damageMonitor": {
+      "title": "ダメージモニター",
+      "description": "ビルドを調整すると、攻撃やローテーションのダメージの変化がその場でわかります。+/-の差分表示と主要ステータスの一覧付きです。"
+    },
+    "buffsChains": {
+      "title": "バフと共鳴チェーン",
+      "description": "キャラクターのバフと共鳴チェーンをキャラクターページにまとめ、見つけやすく管理しやすくしました。"
+    },
+    "weapons": {
+      "title": "武器",
+      "description": "各武器の効果がひと目でわかり、キャラクターごとのおすすめ武器ランキングで最適な武器をすぐに装備できます。"
+    },
+    "echoes": {
+      "title": "音骸",
+      "description": "本当に重要なサブステータスを強調表示し、サブステータスと強化回数のまとめ、音骸スコア、各音骸のダメージへの影響がひと目でわかる音骸ブラウザーを用意しました。"
+    },
+    "rotations": {
+      "title": "ローテーション",
+      "description": "ローテーションごとのダメージと行動ごとの内訳を確認できます。テキストのローテーションを貼り付けて行動に割り当てられるので、設定もすばやくできます。"
+    },
+    "customTeamBuffs": {
+      "title": "カスタムバフとチームバフ",
+      "description": "カスタムバフとチームバフのステータスをプレビューとまとめで表示するので、確定する前に効果を確認できます。"
+    },
+    "inventory": {
+      "title": "所持品",
+      "description": "所持品を全面的にデザインし直しました。"
+    }
+  },
+  "images": {
+    "characterControlPanel": "キャラクターのコントロールパネル",
+    "collapsibleDetailPanelBeingShownHiddenAndPinnedOpen": "詳細パネルの表示、非表示、固定",
+    "damageMonitorShowingItsNormalAndDeltaStates": "ダメージモニターの通常表示と+/-差分表示",
+    "buffsAndResonanceChains": "バフと共鳴チェーン",
+    "weapons": "武器",
+    "echoPanel": "音骸パネル",
+    "echoBrowser": "音骸ブラウザー",
+    "rotations": "ローテーション",
+    "customBuffs": "カスタムバフ",
+    "teamBuffs": "チームバフ",
+    "inventory": "所持品"
+  }
+}
