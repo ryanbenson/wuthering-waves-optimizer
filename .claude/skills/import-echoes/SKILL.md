@@ -30,7 +30,7 @@ This rewrites `src/echoes/index.ts` (`mainEchoesData`) from the Encore API (inte
 
 After the summary line (`Added N, Updated N, Kept N missing from API`), each notice needs action:
 
-- `New <Class> echo "<Name>" (<key>) — fill in details, modifiers, and actions` — write the echo's buff text (`details`) and, if it has a combat effect, its `modifiers`/`actions`. Check `docs/src-echoes.md` for the `Echo`/`EchoModifier`/`EchoAction` shapes, and set `alwaysEnabled: true` only if the effect text is an unconditional main-slot bonus with no combat trigger (see `resolveMainEchoBuffStats` in `src/echoes/mainEcho.ts`).
+- `New <Class> echo "<Name>" (<key>) — fill in details, modifiers, and actions` — run `npm run cli -- refresh echo-text --echo <key>` for its skill text (`details`, the game's own) and, if it has a combat effect, its `modifiers`/`actions`. Check `docs/src-echoes.md` for the `Echo`/`EchoModifier`/`EchoAction` shapes, and set `alwaysEnabled: true` only if the effect text is an unconditional main-slot bonus with no combat trigger (see `resolveMainEchoBuffStats` in `src/echoes/mainEcho.ts`).
 - `Unknown echo set "<Name>" — add it to echoSetLabelMap in stats.ts` — a new set the API returned that isn't mapped yet. Add it to `echoSetLabelMap` in `src/echoes/stats.ts` (and the 2/3/5-set bonus lists there) before its echoes' `sets` arrays will resolve correctly; re-run the import afterward so the new echoes pick up the mapped key.
 - `New <Class> echo "Phantom: <Name>" (<key>) — Phantom skin of <BaseKey>; copy its details, modifiers, and actions` — a Phantom is a cosmetic skin that shares its base echo's effect. Copy the base entry's `details`/`modifiers`/`actions`.
 - `New echo "<Name>" (<key>) has no Icon in the API response — set its image manually`.

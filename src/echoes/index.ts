@@ -89,7 +89,9 @@ export const mainEchoesData: MainEchoes = {
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/AbyssalGladius.webp",
-    details: `A humanoid Tacet Discord born from the abyssal sea that assumes the semblance of an aristocratic knight, a fully differentiated form of Primordia Bloom.`,
+    details: `<span class="description">Transform into Abyssal Gladius and attack enemies in front of you with the sword, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Glacio DMG.
+    Hold the Echo Skill to maintain the Echo form for a while to slash enemies and cast a ranged attack forward, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> and <span class="param">372.50%/447.00%/521.50%/596.00%/670.50%</span> Glacio DMG respectively.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["TidebreakingCourage", "MidnightVeil", "ThreadofSeveredFate"],
@@ -100,7 +102,8 @@ export const mainEchoesData: MainEchoes = {
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/AbyssalMercator.webp",
-    details: `A humanoid Tacet Discord born from the abyssal sea that assumes the semblance of an aristocratic merchant, a fully differentiated form of Primordia Bloom.`,
+    details: `<span class="description">Transform into Abyssal Mercator and summon 3 Ice Spikes to attack enemies, each dealing <span class="param">49.66%/59.59%/69.52%/79.46%/89.39%</span> Glacio DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["FrostyResolve", "EternalRadiance"],
@@ -112,9 +115,9 @@ export const mainEchoesData: MainEchoes = {
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/AbyssalPatricius.webp",
-    details: `Transform into Abyssal Patricius and charge forward to attack enemies, dealing 268.20% Glacio DMG.
-The Resonator with this Echo equipped in the main slot gains 12.00% Glacio DMG Bonus.
-CD: 15s.`,
+    details: `<span class="description">Transform into Abyssal Patricius and charge forward to attack enemies, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Glacio DMG.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Glacio DMG Bonus.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [
       {
         modifier: "Glacio",
@@ -145,7 +148,8 @@ CD: 15s.`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/AeroDrake.webp",
-    details: ``,
+    details: `<span class="description">Summon an Aero Drake to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Aero DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["GustsofWelkin", "TidebreakingCourage", "FlamingClawprint"],
@@ -184,7 +188,7 @@ CD: 15s.`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/AeroPrism.webp",
     details: `<span class="description">Summon an Aero Prism to attack enemies, dealing <span class="param">10.70%/12.84%/14.98%/17.12%/19.26%</span> Aero DMG.
-CD: <span class="param">15</span>s.</span>`,
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -211,7 +215,8 @@ CD: <span class="param">15</span>s.`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/AureatePicket.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to transform into an Aureate Picket, immediately recover <span class="param">0.31%/0.37%/0.43%/0.49%/0.55%</span> HP times plus an additional instance of <span class="param">24</span> points of HP, then bash into enemies and deal <span class="param">85.50%/102.60%/119.70%/136.80%/153.90%</span> Aero DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["HeartofEvilsPurge", "FlashofElectricReflection"],
@@ -249,7 +254,8 @@ CD: <span class="param">15</span>s.`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/BabyViridblazeSaurian.webp",
-    details: `Transform into Baby Viridblaze Saurian to rest in place, and slowly restore HP.`,
+    details: `<span class="description">Transform into Baby Viridblaze Saurian to rest in place, and slowly restore HP.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["LingeringTunes", "VoidThunder", "MoltenRift"],
@@ -261,10 +267,8 @@ CD: <span class="param">15</span>s.`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/BellBorneGeochelone.webp",
     details: `<span class="description">Activate the protection of Bell-Borne Geochelone. Deal Glacio DMG based on <span class="param">91.20%/104.88%/118.56%/132.24%/145.92%</span> of the current character's DEF to nearby enemies, and obtain a Bell-Borne Shield that lasts for <span class="param">15</span>s
-
-The Bell-Borne Shield provides <span class="param">50.00%</span> DMG Reduction and <span class="param">10.00%</span> DMG Boost for the current team members, and disappears after the current character is hit for <span class="param">3</span> times.
-
-CD: <span class="param">20</span>s</span>`,
+    The Bell-Borne Shield provides <span class="param">50.00%</span> DMG Reduction and <span class="param">10.00%</span> DMG Boost for the current team members, and disappears after the current character is hit for <span class="param">3</span> times.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "DMGBonus",
@@ -299,8 +303,8 @@ CD: <span class="param">20</span>s</span>`,
     name: "Bloomburst Puppet",
     class: "Common",
     image: "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31104_UI.webp",
-    details: `<span>Summon a Bloomburst Puppet to startle the target, dealing 1 instance of 25.92% Glacio DMG, followed by 2 instances of 12.96% Glacio DMG and 1 instance of 77.76% Glacio DMG.
-CD: 8s</span>`,
+    details: `<span class="description">Summon a Bloomburst Puppet to startle the target, dealing 1 instance of <span class="param">14.40%/17.28%/20.16%/23.04%/25.92%</span> Glacio DMG, followed by 2 instances of <span class="param">7.20%/8.64%/10.08%/11.52%/12.96%</span> Glacio DMG and 1 instance of <span class="param">43.20%/51.84%/60.48%/69.12%/77.76%</span> Glacio DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["HeartofSwornVigil"],
@@ -311,9 +315,9 @@ CD: 8s</span>`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/CalamityEffigy.webp",
-    details: `Transform into Calamity Effigy to deal 63.00%/72.00%/81.00% Aero DMG.
-The Resonator with this Echo equipped in the main slot gains 10.00% Aero DMG Bonus, and additionally gains 10.00% Aero DMG Bonus for 15s when inflicting Tune Strain - Shifting on the target.
-CD: 15s`,
+    details: `<span class="description">Transform into Calamity Effigy to deal <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Aero DMG.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">10.00%</span> Aero DMG Bonus, and additionally gains <span class="param">10.00%</span> Aero DMG Bonus for <span class="param">15</span>s when inflicting Tune Strain - Shifting on the target.
+    CD: <span class="param">25</span>s</span>`,
     modifiers: [
       {
         key: "CalamityEffigyAero",
@@ -354,7 +358,7 @@ CD: 15s`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/CalcifiedJunrock.webp",
     details: `<span class="description">Summon a Calcified Junrock that restores HP for nearby Resonators in the team by <span class="param">1.40%/1.68%/1.96%/2.24%/2.52%</span> of their Max HP, up to 5 times.
-CD: <span class="param">15</span>s</span>`,
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["TidebreakingCourage", "EmpyreanAnthem", "CrownofValor"],
@@ -366,9 +370,9 @@ CD: <span class="param">15</span>s</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Capitaneus.webp",
-    details: `Summon a Capitaneus to jump up and smash enemies, dealing 79.20% Spectro DMG. This attack generates 4 extra Merciless Judgements, each dealing 39.60% Spectro DMG.<br>
-The Resonator with this Echo equipped in their main slot gains 12.00% Spectro DMG Bonus and 12.00% Heavy Attack DMG Bonus.<br>
-CD: 20s.`,
+    details: `<span class="description">Summon a Capitaneus to jump up and smash enemies, dealing <span class="param">66.00%/79.20%/92.40%/105.60%/118.80%</span> Spectro DMG. This attack generates 4 extra Merciless Judgements, each dealing <span class="param">33.00%/39.60%/46.20%/52.80%/59.40%</span> Spectro DMG.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Spectro DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "Spectro",
@@ -403,8 +407,8 @@ CD: 20s.`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Carapace.webp",
-    details: `Transform into Carapace to perform a spinning attack that deals 80.50%/91.00%/101.50%/112.00% Aero DMG, followed by a slash that deals 120.75%/136.50%/152.25%/168.00% Aero DMG.
-    CD: 15s`,
+    details: `<span class="description">Transform into Carapace to perform a spinning attack that deals <span class="param">70.00%/80.50%/91.00%/101.50%/112.00%</span> Aero DMG, followed by a slash that deals <span class="param">105.00%/120.75%/136.50%/152.25%/168.00%</span> Aero DMG.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -457,7 +461,8 @@ CD: 20s.`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ChestMimic.webp",
-    details: `A deceptive Tacet Discord disguised as a supply chest, preying on the greed of its victims and devouring those who approach.`,
+    details: `<span class="description">Summon a Chest Mimic to attack enemies with 3 consecutive strikes, each dealing <span class="param">35.66%/42.79%/49.92%/57.06%/64.19%</span> Spectro DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["MidnightVeil", "EmpyreanAnthem", "FrostyResolve"],
@@ -495,7 +500,8 @@ CD: 20s.`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ChopChop.webp",
-    details: `A Tacet Discord often seen hovering atop large structures, feigning an imposing posture as if the buildings are extensions of its body. Its silhouette blends with the architecture, towering like a menacing giant.`,
+    details: `<span class="description">Summon a Chop Chop to perform a series of consecutive attacks. The first 6 strikes each deal <span class="param">10.70%/12.84%/14.98%/17.12%/19.26%</span> Fusion DMG and finishing strike deals <span class="param">42.80%/51.36%/59.92%/68.48%/77.04%</span> Fusion DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["TidebreakingCourage", "EmpyreanAnthem", "DreamoftheLost"],
@@ -506,7 +512,8 @@ CD: 20s.`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ChopChopHeadless.webp",
-    details: `A Tacet Discord that functions as the "head" of Chop Chop.`,
+    details: `<span class="description">Summon a Chop Chop: Headless to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Fusion DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["EternalRadiance", "TidebreakingCourage"],
@@ -517,7 +524,8 @@ CD: 20s.`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ChopChopLeftless.webp",
-    details: `A Tacet Discord that functions as the "left hand" of Chop Chop.`,
+    details: `<span class="description">Summon a Chop Chop: Leftless to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Spectro DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["FrostyResolve", "TidebreakingCourage"],
@@ -528,7 +536,8 @@ CD: 20s.`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ChopChopRightless.webp",
-    details: `A Tacet Discord that functions as the "right hand" of Chop Chop.`,
+    details: `<span class="description">Summon a Chop Chop: Rightless to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Havoc DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["TidebreakingCourage", "FrostyResolve"],
@@ -552,9 +561,9 @@ CD: 20s.`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Corrosaurus.webp",
-    details: `<span class="description">Summon a Corrosaurus to attack enemies, dealing <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Fusion DMG.<br><br>
-The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Fusion DMG Bonus and <span class="param">20.00%</span> Echo Skill DMG Bonus.<br><br>
-CD: <span class="param">20</span>s</span>`,
+    details: `<span class="description">Summon a Corrosaurus to attack enemies, dealing <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Fusion DMG.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Fusion DMG Bonus and <span class="param">20.00%</span> Echo Skill DMG Bonus.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "Fusion",
@@ -654,7 +663,8 @@ CD: <span class="param">20</span>s</span>`,
     class: "Elite",
     image:
       "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32030_UI.webp",
-    details: `An incorporeal Tacet Discord inhabiting the body of a large, ragged plushie.`,
+    details: `<span class="description">Transform into Cuddle Wuddle and attack enemies with 4 strikes dealing <span class="param">26.10%/31.32%/36.54%/41.76%/46.98%</span> Physical DMG and 1 strike dealing <span class="param">69.60%/83.52%/97.44%/111.36%/125.28%</span> Physical DMG.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["FrostyResolve", "MidnightVeil"],
@@ -665,8 +675,8 @@ CD: <span class="param">20</span>s</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/CyanFeatheredHeron.webp",
-    details: `<span class="description">Transform into Cyan-Feathered Heron and charge at the enemies, dealing <span class="param">148.00%/170.20%/192.40%/214.60%/236.80%</span> Aero DMG; This Echo Skill interrupts enemy <color=highlight>Special Skills upon dealing damage.
-    CD: <span class="param">15</span>s</color=highlight></span>`,
+    details: `<span class="description">Transform into Cyan-Feathered Heron and charge at the enemies, dealing <span class="param">148.00%/170.20%/192.40%/214.60%/236.80%</span> Aero DMG; This Echo Skill interrupts enemy Special Skills upon dealing damage.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -692,7 +702,8 @@ CD: <span class="param">20</span>s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/DevoteesFlesh.webp",
-    details: `Summon a Devotee's Flesh to attack enemies, dealing 43.20% Aero DMG 3 times.<br>CD: 8s`,
+    details: `<span class="description">Summon a Devotee's Flesh to attack enemies, dealing <span class="param">24.00%/28.80%/33.60%/38.40%/43.20%</span> Aero DMG 3 times.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["GustsofWelkin", "WindwardPilgrimage", "FlamingClawprint"],
@@ -715,7 +726,8 @@ CD: <span class="param">20</span>s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/DiggyDuggy.webp",
-    details: `An incorporeal Tacet Discord inhabiting the body of a sturdy, diligent plushie.`,
+    details: `<span class="description">Transform into Diggy Duggy and jump up into the air to smash onto enemies, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Physical DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["EternalRadiance", "TidebreakingCourage"],
@@ -726,7 +738,8 @@ CD: <span class="param">20</span>s</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/DiurnusKnight.webp",
-    details: `A humanoid Tacet Discord clad in fine attire, wielding a sharp blade. Seen only in the radiance of the sun.`,
+    details: `<span class="description">Transform into Diurnus Knight and charge forward to attack enemies with the sword, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Spectro DMG. DMG dealt to enemies inflicted by Spectro Frazzle is increased by <span class="param">100.00%</span>.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["EternalRadiance", "TidebreakingCourage"],
@@ -739,8 +752,8 @@ CD: <span class="param">20</span>s</span>`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/DragonofDirge.webp",
     details: `<span class="description">Transform into Dragon of Dirge and summon a Grief Rift lasting for 5s. Periodically deal <span class="param">20.45%/24.54%/28.63%/32.72%/36.81%</span> Fusion DMG to enemies within the area of effect.
-The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Fusion DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus.
-CD: <span class="param">25</span>s.</span>`,
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Fusion DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus.
+    CD: <span class="param">25</span>s.</span>`,
     modifiers: [
       {
         modifier: "Fusion",
@@ -775,8 +788,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Calamity",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Dreamless.webp",
-    details: `<span class="description">Transform into Dreamless and perform 6 consecutive strikes. The first 5 strikes deal <span class="param">33.80%/38.87%/43.94%/49.01%/54.08%</span> Havoc DMG each, and the last strike deal <span class="param">169.00%/194.35%/219.70%/245.05%/270.40%</span> Havoc DMG.
-    The DMG of this Echo Skill is increased by <span class="param">50.00%</span> during the first <span class="param">5</span>s after Rover: Havoc casts Resonance Liberation: Deadening Abyss.
+    details: `<span class="description">Transform into Dreamless and perform 6 consecutive strikes. The first <span class="param">5</span> strikes deal <span class="param">33.80%/38.87%/43.94%/49.01%/54.08%</span> Havoc DMG each, and the last strike deal <span class="param">169.00%/194.35%/219.70%/245.05%/270.40%</span> Havoc DMG.
+    The DMG of this Echo Skill is increased by <span class="param">50.00%</span> during the first 5s after Rover: Havoc casts Resonance Liberation: Deadening Abyss.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
@@ -838,7 +851,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ElectroDrake.webp",
-    details: ``,
+    details: `<span class="description">Summon an Electro Drake to attack enemies, dealing <span class="param">24.00%/28.80%/33.60%/38.40%/43.20%</span> Electro DMG 3 times.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["GustsofWelkin", "MidnightVeil", "FlamingClawprint"],
@@ -873,7 +887,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/FaeIgnis.webp",
-    details: `An avian Tacet Discord prowling the Penitent's End. In darkness, its form blends into shadow, leaving only its mask flickering like ignis fatuus.`,
+    details: `<span class="description">Summon a Fae Ignis to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Havoc DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["MidnightVeil", "EternalRadiance", "DreamoftheLost"],
@@ -884,9 +899,9 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/FallacyOfNoReturn.webp",
-    details: `<span class="description">Activate the Echo Skill to summon a fraction of the Fallacy of No Return's power and deal a blast to the surrounding area, inflicting Spectro DMG equal to <span class="param">9.91%/11.40%/12.88%/14.37%/15.86%</span> of max HP, after which the Resonator gains 10% bonus Energy Regen and all team members 10% bonus ATK for 20s.<br><br>
-Hold Echo Skill to unleash a series of flurry assaults at the cost of STA, each dealing Spectro DMG equal to <span class="param">0.99%/1.14%/1.29%/1.44%/1.58%</span> of max HP; Release to end the assail in a powerful blow, dealing Spectro DMG equal to <span class="param">12.39%/14.25%/16.11%/17.97%/19.82%</span> of max HP.<br><br>
-CD: <span class="param">20</span>s</span>`,
+    details: `<span class="description">Activate the Echo Skill to summon a fraction of the Fallacy of No Return's power and deal a blast to the surrounding area, inflicting Spectro DMG equal to <span class="param">9.91%/11.40%/12.88%/14.37%/15.86%</span> of max HP, after which the Resonator gains 10% bonus Energy Regen and all team members 10% bonus ATK for <span class="param">20</span>s.
+    Hold Echo Skill to unleash a series of flurry assaults at the cost of STA, each dealing Spectro DMG equal to <span class="param">0.99%/1.14%/1.29%/1.44%/1.58%</span> of max HP; Release to end the assail in a powerful blow, dealing Spectro DMG equal to <span class="param">12.39%/14.25%/16.11%/17.97%/19.82%</span> of max HP.
+    CD: 20s</span>`,
     modifiers: [
       {
         modifier: "EnergyRegen",
@@ -1042,7 +1057,8 @@ CD: <span class="param">20</span>s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/FloraDrone.webp",
-    details: `<span class="description">Summon a Flora Drone, dealing 43.20%/50.40%/57.60%/64.80% Aero DMG to enemies and healing Resonators within range by 2.40%/2.80%/3.20%/3.60% of their Max HP plus an additional 160 HP.</span>.`,
+    details: `<span class="description">Summon a Flora Drone, dealing <span class="param">36.00%/43.20%/50.40%/57.60%/64.80%</span> Aero DMG to enemies and healing Resonators within range by <span class="param">2.00%/2.40%/2.80%/3.20%/3.60%</span> of their Max HP plus an additional <span class="param">160</span> HP.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["PactofNeonlightLeap", "RiteofGildedRevelation", "SoundofTrueName", "ReelofSplicedMemories"],
@@ -1053,7 +1069,8 @@ CD: <span class="param">20</span>s</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/FloraReindeer.webp",
-    details: `Summon a Flora Reindeer to attack enemies within a large range, dealing <span class="Highlight">128.40%/149.80%/171.20%/192.60%</span> Aero DMG.<br><br>CD: 15s.`,
+    details: `<span class="description">Summon a Flora Reindeer to attack enemies within a large range, dealing <span class="param">107.00%/128.40%/149.80%/171.20%/192.60%</span> Aero DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -1079,7 +1096,8 @@ CD: <span class="param">20</span>s</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/FogLionarch.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon Fog Lionarch to spit fire toward enemies, dealing 7 stages of <span class="param">18.85%/22.62%/26.39%/30.16%/33.93%</span> Fusion DMG.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["SongofFeatheredTrace", "HeartofEvilsPurge", "LampofNetherRoad"],
@@ -1090,7 +1108,8 @@ CD: <span class="param">20</span>s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/FogLionarchBody.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon Fog Lionarch: Body to ram into enemies, dealing <span class="param">107.00%/128.40%/149.80%/171.20%/192.60%</span> Fusion DMG.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["SongofFeatheredTrace", "HeartofSwornVigil"],
@@ -1101,7 +1120,8 @@ CD: <span class="param">20</span>s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/FogLionarchHead.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon Fog Lionarch: Head to dart toward enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Fusion DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["SongofFeatheredTrace", "HeartofSwornVigil"],
@@ -1113,10 +1133,9 @@ CD: <span class="param">20</span>s</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ForbiddenBastion.webp",
-    details: `Use Echo Skill to summon Forbidden Bastion to bash over enemies, dealing 158.40%/184.80%/211.20%/237.60% Glacio DMG.<br><br>
-    Resonators with this Echo equipped in the main slot gain 10.00% Healing Bonus.
-<br><br>
-CD: 20s`,
+    details: `<span class="description">Use Echo Skill to summon Forbidden Bastion to bash over enemies, dealing <span class="param">132.00%/158.40%/184.80%/211.20%/237.60%</span> Glacio DMG.
+    Resonators with this Echo equipped in the main slot gain <span class="param">10.00%</span> Healing Bonus.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "HealingBonus",
@@ -1146,9 +1165,9 @@ CD: 20s`,
     name: "Formrender",
     class: "Elite",
     image: "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32070_UI.webp",
-    details: `<span>Use Echo Skill to summon a Formrender, dealing 182.40%/212.80%/243.20%/273.60% Fusion DMG.
-The Resonator with this Echo equipped in the main slot gains 10.00% Energy Regen.
-CD: 20s</span>`,
+    details: `<span class="description">Use Echo Skill to summon a Formrender, dealing <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Fusion DMG.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">10.00%</span> Energy Regen.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         key: "FormrenderER",
@@ -1193,7 +1212,8 @@ CD: 20s</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/FrostbiteColeoid.webp",
-    details: `Summon a Frostbite Coleoid to punch enemies, dealing <span class="Highlight">128.40%/149.80%/171.20%/192.60%</span> Glacio DMG.<br><br>CD: 15s.`,
+    details: `<span class="description">Summon a Frostbite Coleoid to punch enemies, dealing <span class="param">107.00%/128.40%/149.80%/171.20%/192.60%</span> Glacio DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -1219,7 +1239,8 @@ CD: 20s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/FrostscourgeStalker.webp",
-    details: `A wolf-like Tacet Discord ravaging frostbitten regions, known for its cold-blooded and ruthless nature.`,
+    details: `<span class="description">Summon a Frostscourge Stalker to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Glacio DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["MidnightVeil", "EternalRadiance"],
@@ -1230,7 +1251,8 @@ CD: 20s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/FusionDrake.webp",
-    details: `Summon a Fusion Drake to attack enemies, dealing 25.92% Fusion DMG 3 times.<br>CD: 8s`,
+    details: `<span class="description">Summon a Fusion Drake to attack enemies, dealing <span class="param">14.40%/17.28%/20.16%/23.04%/25.92%</span> Fusion DMG 3 times.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["FlamingClawprint", "WindwardPilgrimage"],
@@ -1277,7 +1299,8 @@ CD: 20s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/GalescourgeStalker.webp",
-    details: `A wolf-like Tacet Discord dominating high-altitude regions, notorious for its relentless predation.`,
+    details: `<span class="description">Summon a Galescourge Stalker that restores nearby party members' HP by <span class="param">1.50%/1.80%/2.10%/2.40%/2.70%</span> of their Max HP, up to 3 times.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["FrostyResolve", "EmpyreanAnthem"],
@@ -1288,7 +1311,8 @@ CD: 20s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/GeospiderS4.webp",
-    details: `<span class="description">Summon a Geospider S4 to attack enemies, dealing an instance of <span class="Highlight">34.56%/40.32%/46.08%/51.84%</span> Spectro DMG and an instance of <span class="Highlight">51.84%/60.48%/69.12%/77.76%</span> Spectro DMG.<br><br>CD: 8s.</span>.`,
+    details: `<span class="description">Summon a Geospider S4 to attack enemies, dealing <span class="param">28.80%/34.56%/40.32%/46.08%/51.84%</span> Spectro DMG once and <span class="param">43.20%/51.84%/60.48%/69.12%/77.76%</span> Spectro DMG once.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["PactofNeonlightLeap", "HaloofStarryRadiance", "TrailblazingStar"],
@@ -1299,7 +1323,8 @@ CD: 20s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/GlacioDrake.webp",
-    details: ``,
+    details: `<span class="description">Summon a Glacio Drake to attack enemies, dealing <span class="param">14.40%/17.28%/20.16%/23.04%/25.92%</span> Glacio DMG 5 times.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["GustsofWelkin", "WindwardPilgrimage"],
@@ -1368,7 +1393,8 @@ CD: 20s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/GlacioPredator.webp",
-    details: `<span class="description">Summon a Glacio Predator that throws an ice spear, dealing <span class="param">28.80%/33.12%/37.44%/41.76%/46.08%</span> Glacio DMG on hit. Deal <span class="param">2.88%/3.31%/3.74%/4.18%/4.61%</span> Glacio DMG up to 10 times during the charging time, and <span class="param">14.40%/16.56%/18.72%/20.88%/23.04%</span> Glacio DMG when the spear explodes. CD: <span class="param">8</span>s</span>`,
+    details: `<span class="description">Summon a Glacio Predator that throws an ice spear, dealing <span class="param">28.80%/33.12%/37.44%/41.76%/46.08%</span> Glacio DMG on hit. Deal <span class="param">2.88%/3.31%/3.74%/4.18%/4.61%</span> Glacio DMG up to 10 times during the charging time, and <span class="param">14.40%/16.56%/18.72%/20.88%/23.04%</span> Glacio DMG when the spear explodes.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["CelestialLight", "FreezingFrost"],
@@ -1379,7 +1405,8 @@ CD: 20s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/GlacioPrism.webp",
-    details: `<span class="description">Summon a Glacio Prism that continuously fires three crystal shards, each dealing <span class="param">24.00%/27.60%/31.20%/34.80%/38.40%</span> Glacio DMG. CD: <span class="param">8</span>s</span>`,
+    details: `<span class="description">Summon a Glacio Prism that continuously fires three crystal shards, each dealing <span class="param">24.00%/27.60%/31.20%/34.80%/38.40%</span> Glacio DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["HavocEclipse", "MoonlitClouds", "FreezingFrost"],
@@ -1390,9 +1417,9 @@ CD: 20s</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Glommoth.webp",
-    details: `<span class="description">Summon a Glommoth to stomp enemies, dealing 212.80%/212.80%/243.20%/273.60% Glacio DMG.
-Casting Outro Skill within 15s after summoning Glommoth grants 12.00% Glacio DMG Bonus to the incoming Resonator for 15s.
-CD: 20s.</span>`,
+    details: `<span class="description">Summon a Glommoth to stomp enemies, dealing <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Glacio DMG.
+    Casting Outro Skill within <span class="param">15</span>s after summoning Glommoth grants <span class="param">12.00%</span> Glacio DMG Bonus to the incoming Resonator for <span class="param">15</span>s.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -1419,7 +1446,7 @@ CD: 20s.</span>`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/GoldenJunrock.webp",
     details: `<span class="description">Summon a Golden Junrock that charges forward, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Spectro DMG to enemies in its path.
-CD: <span class="param">8</span>s</span>`,
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -1458,7 +1485,8 @@ CD: <span class="param">8</span>s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/HavocDrake.webp",
-    details: `Summon a Havoc Drake to attack enemies, dealing 129.60% Havoc DMG 3 times.<br>CD: 8s`,
+    details: `<span class="description">Summon a Havoc Drake to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Havoc DMG 3 times.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["FlamingClawprint", "WindwardPilgrimage", "ThreadofSeveredFate"],
@@ -1506,9 +1534,9 @@ CD: <span class="param">8</span>s`,
     class: "Calamity",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Hecate.webp",
-    details: `<span class="description">Summon 3 twirling Crescent Servants around you. Crescent Servants attack enemies with their spinning blades, dealing <span class="param">25.33%/30.40%/35.46%/40.53%/45.59%</span> Havoc DMG. Triggering a Counterattack with the Echo attacks extends the Crescent Servants’ summon duration.
-The Resonator with this Echo equipped in the main slot has their Coordinated Attack DMG increased by <span class="param">40.00%</span>.
-CD: <span class="param">20</span>s.</span>`,
+    details: `<span class="description">Summon 3 twirling Crescent Servants around you. Crescent Servants attack enemies with their spinning blades, dealing <span class="param">25.33%/30.40%/35.46%/40.53%/45.59%</span> Havoc DMG. Triggering a Counterattack with the Echo attacks resets the Crescent Servants' duration.
+    The Resonator with this Echo equipped in the main slot has their Coordinated Attack DMG increased by <span class="param">40.00%</span>.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "CoordinatedDMGBonus",
@@ -1559,7 +1587,8 @@ CD: <span class="param">20</span>s.</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/HocusPocus.webp",
-    details: `An incorporeal Tacet Discord inhabiting the body of a charming, dashing plushie.>`,
+    details: `<span class="description">Summon a Hocus Pocus to attack enemies with 3 consecutive strikes, each dealing <span class="param">24.00%/28.80%/33.60%/38.40%/43.20%</span> Havoc DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["FrostyResolve", "EmpyreanAnthem"],
@@ -1570,7 +1599,7 @@ CD: <span class="param">20</span>s.</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Hoochief.webp",
-    details: `<span class="description">Transform into Hoochief Cyclone and smack the enemies, dealing <span class="param">149%/178.80%/208.60%/238.40%/268.20%</span> Aero DMG.
+    details: `<span class="description">Transform into Hoochief and smack the enemies, dealing <span class="param">149%/178.80%/208.60%/238.40%/268.20%</span> Aero DMG.
     CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [
@@ -1610,7 +1639,7 @@ CD: <span class="param">20</span>s.</span>`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Hurriclaw.webp",
     details: `<span class="description">Transform into Hurriclaw and charge forward, dealing <span class="param">87.00%/104.40%/121.80%/139.20%/156.60%</span> Aero DMG upon hit plus <span class="param">87.00%/104.40%/121.80%/139.20%/156.60%</span> Aero DMG with a sweep attack. Hold the Echo Skill to continue charging forward. Use Echo Skill again while charging to perform a sweep attack.
-CD: <span class="param">20</span>s.</span>`,
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -1636,9 +1665,9 @@ CD: <span class="param">20</span>s.</span>`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Hyvatia.webp",
-    details: `<span class="description">Summon Hyvatia to fire lasers at enemies from mid-air, dealing <span class="Highlight">18.24%/21.28%/24.32%/27.36%</span> Spectro DMG 10 times.<br><br>
-Casting Outro Skill within 15s after summoning Hyvatia grants <span class="Highlight">10.00%</span> All-Attribute DMG Bonus to the next Resonator using Intro Skill for 15s.<br><br>
-CD: 20s.</span>`,
+    details: `<span class="description">Summon Hyvatia to fire lasers at enemies from mid-air, dealing <span class="param">15.20%/18.24%/21.28%/24.32%/27.36%</span> Spectro DMG 10 times.
+    Casting Outro Skill within <span class="param">15</span>s after summoning Hyvatia grants <span class="param">10.00%</span> All-Attribute DMG Bonus to the next Resonator using Intro Skill for <span class="param">15</span>s.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -1664,8 +1693,8 @@ CD: 20s.</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/IceglintDancer.webp",
-    details: `<span class="description">Transform into an Iceglint Dancer to attack enemies, dealing 205.20% Glacio DMG.
-CD: 8s.</span>`,
+    details: `<span class="description">Transform into an Iceglint Dancer to attack enemies, dealing <span class="param">114.00%/136.80%/159.60%/182.40%/205.20%</span> Glacio DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["TrailblazingStar", "WishesofQuietSnowfall", "ReelofSplicedMemories"],
@@ -1678,7 +1707,7 @@ CD: 8s.</span>`,
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ImpermanenceHeron.webp",
     details: `<span class="description">Transform into Impermanence Heron to fly up and smack down, dealing <span class="param">194.10%/223.22%/252.33%/281.45%/310.56%</span> Havoc DMG.
     Long press to stay as Impermanence Heron and continuously spit flames, each attack dealing <span class="param">34.83%/40.05%/45.28%/50.50%/55.73%</span> Havoc DMG.
-    Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character’s damage dealt will be boosted by 12% for 15s.
+    Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character's damage dealt will be boosted by 12% for 15s.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [],
     actions: [
@@ -1719,9 +1748,9 @@ CD: 8s.</span>`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/InfernoRider.webp",
-    details: `<span class="description">Transform into Inferno Rider to launch up to 3 consecutive slashes in a row, each slash dealing <span class="param">151.50%/174.23%/196.95%/219.68%/242.40%</span>, <span class="param">176.75%/203.26%/229.78%/256.29%/282.80%</span>, and <span class="param">176.75%/203.26%/229.78%/256.29%/282.80%</span> Fusion DMG respectively.
-    After the final hit, increase the current character’s Fusion DMG by <span class="param">12.00%</span> and Basic Attack DMG by <span class="param">12.00%</span> for <span class="param">15</span>s.
-    Long press the Echo Skill to transform into Inferno Rider and enter the Riding Mode. When exiting the Riding Mode, deal <span class="param">176.75%/203.26%/229.78%/256.29%/282.80%</span> Fusion DMG to enemies in front.
+    details: `<span class="description">Transform into the Inferno Rider to launch up to 3 consecutive slashes in a row, each slash dealing <span class="param">151.50%/174.23%/196.95%/219.68%/242.40%</span>, <span class="param">176.75%/203.26%/229.78%/256.29%/282.80%</span>, and <span class="param">176.75%/203.26%/229.78%/256.29%/282.80%</span> Fusion DMG respectively.
+    After the final hit, increase the current Resonator's Fusion DMG by <span class="param">12.00%</span> and Basic Attack DMG by <span class="param">12.00%</span> for <span class="param">15</span>s.
+    Long press the Echo Skill to transform into the Inferno Rider and enter Riding Mode. When exiting Riding Mode, deal 282.80% Fusion DMG to enemies in front.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
@@ -1771,7 +1800,8 @@ CD: 8s.</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Ironhoof.webp",
-    details: `Transform into an Ironhoof to charge at enemies, dealing <span class="Highlight">35.76%/41.72%/47.68%/53.64%</span> Fusion DMG. At the end of the charge, unleash a goring attack that deals <span class="Highlight">8.94%/10.43%/11.92%/13.41%</span> Fusion DMG 3 times and <span class="Highlight">116.22%/135.59%/154.96%/174.33%</span> Fusion DMG once.<br><br>CD: 15s.`,
+    details: `<span class="description">Transform into an Ironhoof to charge at enemies, dealing <span class="param">29.80%/35.76%/41.72%/47.68%/53.64%</span> Fusion DMG. At the end of the charge, unleash a goring attack that deals <span class="param">7.45%/8.94%/10.43%/11.92%/13.41%</span> Fusion DMG 3 times and <span class="param">96.85%/116.22%/135.59%/154.96%/174.33%</span> Fusion DMG once.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -1797,8 +1827,8 @@ CD: 8s.</span>`,
     class: "Common",
     image:
       "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31103_UI.webp",
-    details: `Summon a Jade Nether Serpent that bombards the target with fireballs, dealing 12.96% Fusion DMG 5 times, then 64.80% Fusion DMG once.
-CD: 8s`,
+    details: `<span class="description">Summon a Jade Nether Serpent that bombards the target with fireballs, dealing <span class="param">7.20%/8.64%/10.08%/11.52%/12.96%</span> Fusion DMG 5 times, then <span class="param">36.00%/43.20%/50.40%/57.60%/64.80%</span> Fusion DMG once.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["HeartofSwornVigil"],
@@ -1889,7 +1919,9 @@ CD: 8s`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Kerasaur.webp",
-    details: `Transform into Kerasaur to leap into the air and slam down, dealing 178.80%/208.60%/238.40%/268.20% Aero DMG. Shortly after hitting the target, cast Echo Skill again to charge at the target, dealing 178.80%/208.60%/238.40%/268.20% Aero DMG.<br>The Resonator with this Echo equipped in the main slot gains 12.00% Aero DMG Bonus and 12.00% Resonance Liberation DMG Bonus.<br>CD: 15s`,
+    details: `<span class="description">Transform into Kerasaur to leap into the air and slam down, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Aero DMG. Shortly after hitting the target, cast Echo Skill again to charge at the target, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Aero DMG.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Aero DMG Bonus and <span class="param">12.00%</span> Resonance Liberation DMG Bonus.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [
       {
         modifier: "Aero",
@@ -1938,7 +1970,8 @@ CD: 8s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/KernelPuppetAnger.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon Kernel Puppet: Worry to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Fusion DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["HeartofEvilsPurge", "FlowerofTingedYearning"],
@@ -1949,7 +1982,8 @@ CD: 8s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/KernelPuppetFright.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon Kernel Puppet: Fright to attack enemies, dealing an instance of <span class="param">28.80%/34.56%/40.32%/46.08%/51.84%</span> Havoc DMG and an instance of <span class="param">43.20%/51.84%/60.48%/69.12%/77.76%</span> Havoc DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["LampofNetherRoad", "FlowerofTingedYearning"],
@@ -1960,7 +1994,8 @@ CD: 8s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/KernelPuppetGrief.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon Kernel Puppet: Grief to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Spectro DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["LampofNetherRoad", "FlowerofTingedYearning"],
@@ -1971,7 +2006,8 @@ CD: 8s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/KernelPuppetJoy.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon Kernel Puppet: Joy to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Physical DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["SongofFeatheredTrace", "HeartofSwornVigil"],
@@ -1982,7 +2018,8 @@ CD: 8s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/KernelPuppetReflection.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon Kernel Puppet: Reflection to attack enemies, dealing <span class="param">36.00%/43.20%/50.40%/57.60%/64.80%</span> Electro DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["HeartofEvilsPurge", "FlowerofTingedYearning"],
@@ -1993,7 +2030,8 @@ CD: 8s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/KernelPuppetWorry.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon Kernel Puppet: Worry to attack enemies, dealing <span class="param">36.00%/43.20%/50.40%/57.60%/64.80%</span> Glacio DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["HeartofEvilsPurge", "FlashofElectricReflection"],
@@ -2004,8 +2042,8 @@ CD: 8s`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Kronablight.webp",
-    details: `<span class="description">Transform into a Kronablight, soar into the air, and dive to deal 67.05% Electro DMG to the enemies.
-CD: 134.10%s</span>`,
+    details: `<span class="description">Transform into a Kronablight, soar into the air, and dive to deal <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Electro DMG to the enemies.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["TrailblazingStar", "ChromaticFoam"],
@@ -2017,9 +2055,9 @@ CD: 134.10%s</span>`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/LadyoftheSea.webp",
-    details: `<span class="description">Summon a Tidestorm to deal <span class="param">9.12%/12.16%/13.68%</span> Aero DMG ten times and <span class="param">109.44%/127.68%/145.92%/164.16%</span> Aero DMG one time to enemies.<br><br>
-The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Aero DMG Bonus and <span class="param">12%.00</span> Resonance Liberation DMG Bonus.
-CD: 20s</span>`,
+    details: `<span class="description">Summon a Tidestorm to deal <span class="param">7.60%/9.12%/10.64%/12.16%/13.68%</span> Aero DMG ten times and <span class="param">91.20%/109.44%/127.68%/145.92%/164.16%</span> Aero DMG one time to enemies.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Aero DMG Bonus and <span class="param">12.00%</span> Resonance Liberation DMG Bonus.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "Aero",
@@ -2054,7 +2092,9 @@ CD: 20s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/LaGuardia.webp",
-    details: ``,
+    details: `<span class="description">Transform into La Guardia and attack nearby targets, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Physical DMG.
+    Hold the Echo Skill to maintain the Echo form for a while to slash enemies and cast a ranged attack forward. The slash deals <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Physical DMG, and the ranged attack deals <span class="param">9.93%/11.92%/13.90%/15.89%/17.87%</span> Physical DMG up to <span class="param">15</span> times.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["GustsofWelkin", "MidnightVeil", "FlamingClawprint"],
@@ -2067,7 +2107,7 @@ CD: 20s</span>`,
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/LampylumenMyriad.webp",
     details: `<span class="description">Transform into Lampylumen Myriad. Perform up to 3 consecutive attacks.
     Unleash a freezing shock by performing consecutive forward strikes, with the initial two strikes inflicting <span class="param">125.10%/143.87%/162.63%/181.40%/200.16%</span> and <span class="param">125.10%/143.87%/162.63%/181.40%/200.16%</span> Glacio DMG respectively, and the final strike dealing <span class="param">166.80%/191.82%/216.84%/241.86%/266.88%</span> Glacio DMG. Enemies will be frozen on hit.
-    Each shock increases the current character’s Glacio DMG by <span class="param">4.00%</span> and Resonance Skill DMG dealt by <span class="param">4.00%</span> for <span class="param">15</span>s, stacking up to 3 times
+    Each shock increases the current character's Glacio DMG by <span class="param">4.00%</span> and Resonance Skill DMG dealt by <span class="param">4.00%</span> for <span class="param">15</span>s, stacking up to 3 times
     CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
@@ -2163,7 +2203,9 @@ CD: 20s</span>`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/LionessofGlory.webp",
-    details: `Summon the Halberd of Glory to crush an area, dealing 54.72%/63.84%/2.96%/82.08% Fusion DMG to nearby targets, and then blast off after a short delay, dealing 127.68%/148.96%/170.24%/191.52% Fusion DMG.<br>The Resonator with this Echo equipped in the main slot gains 12.00% Fusion DMG Bonus and 12.00% Resonance Liberation DMG Bonus.<br>CD: 20s`,
+    details: `<span class="description">Summon the Halberd of Glory to crush an area, dealing <span class="param">45.60%/54.72%/63.84%/72.96%/82.08%</span> Fusion DMG to nearby targets, and then blast off after a short delay, dealing <span class="param">106.40%/127.68%/148.96%/170.24%/191.52%</span> Fusion DMG.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Fusion DMG Bonus and <span class="param">12.00%</span> Resonance Liberation DMG Bonus.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "Fusion",
@@ -2214,8 +2256,8 @@ CD: 20s</span>`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Lorelei.webp",
     details: `<span class="description">Transform into Lorelei and attack surrounding enemies, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Havoc DMG.
-The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Havoc DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus.
-CD: <span class="param">25</span>s.</span>`,
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Havoc DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus.
+    CD: <span class="param">25</span>s.</span>`,
     modifiers: [
       {
         modifier: "Havoc",
@@ -2250,7 +2292,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/LottieLost.webp",
-    details: `An incorporeal Tacet Discord inhabiting the body of a quiet, compassionate plushie.`,
+    details: `<span class="description">Summon a Lottie Lost to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Spectro DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["TidebreakingCourage", "FrostyResolve"],
@@ -2261,8 +2304,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/LumiscaleConstruct.webp",
-    details: `<span class="description">Transform into a Lumiscale Construct and enter a Parry Stance. If you are not attacked during the Parry Stance, slash to deal <span class="param">346.00%/397.90%/449.80%/501.70%/553.60%</span> Glacio DMG when the stance finishes. If attacked, counterattack instantly, dealing <span class="param">346.00%+173.00%/397.90%+198.95%/449.80%+224.90%/501.70%+250.85%/553.60%+276.80%</span> Glacio DMG. When hit with a <color=highlight>Special Skill attack while in the Parry Stance, break the <color=highlight>Special Skill and counterattack, dealing <span class="param">346.00%+173.00%/397.90%+198.95%/449.80%+224.90%/501.70%+250.85%/553.60%+276.80%</span> Glacio DMG.
-    CD: <span class="param">15</span>s</color=highlight></color=highlight></span>`,
+    details: `<span class="description">Transform into a Lumiscale Construct and enter a Parry Stance. If you are not attacked during the Parry Stance, slash to deal <span class="param">346.00%/397.90%/449.80%/501.70%/553.60%</span> Glacio DMG when the stance finishes. If attacked, counterattack instantly, dealing <span class="param">346.00%+173.00%/397.90%+198.95%/449.80%+224.90%/501.70%+250.85%/553.60%+276.80%</span> Glacio DMG. When hit with a Special Skill attack while in the Parry Stance, break the Special Skill and counterattack, dealing 553.60%+276.80% Glacio DMG.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -2317,8 +2360,8 @@ CD: <span class="param">25</span>s.</span>`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/MechAbomination.webp",
     details: `<span class="description">Strike enemies in front, dealing <span class="param">30.40%/34.96%/39.52%/44.08%/48.64%</span> Electro DMG, and summon Mech Waste to attack. Mech Waste deals <span class="param">200.00%/230.00%/260.00%/290.00%/320.00%</span> Electro DMG on hit and explodes after a while, dealing <span class="param">100.00%/115.00%/130.00%/145.00%/160.00%</span> Electro DMG.
-    After casting this Echo Skill, increase the current character's ATK by <span class="param">12.00%</span> for <span class="param">15</span>s. 
-    Damage dealt by Mech Waste equals to the Resonator's Outro Skill DMG. 
+    After casting this Echo Skill, increase the current character's ATK by <span class="param">12.00%</span> for <span class="param">15</span>s.
+    Damage dealt by Mech Waste equals to the Resonator's Outro Skill DMG.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
@@ -2378,7 +2421,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/MiningDrone.webp",
-    details: `<span class="description">Transform into a Mining Drone to attack enemies, dealing 68.40%/79.80%/91.20%/102.60% Havoc DMG twice.<br><br>CD: 8s.</span>.`,
+    details: `<span class="description">Transform into a Mining Drone to attack enemies, dealing <span class="param">57.00%/68.40%/79.80%/91.20%/102.60%</span> Havoc DMG twice.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["HaloofStarryRadiance", "RiteofGildedRevelation", "SoundofTrueName", "ReelofSplicedMemories"],
@@ -2389,7 +2433,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/MiningReindeer.webp",
-    details: `Summon a Mining Reindeer to launch a charged attack at enemies, dealing <span class="Highlight">158.40%/184.80%/211.20%/237.60%</span> Electro DMG.<br><br>CD: 20s.`,
+    details: `<span class="description">Summon a Mining Reindeer to launch a charged attack at enemies, dealing <span class="param">132.00%/158.40%/184.80%/211.20%/237.60%</span> Electro DMG.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -2453,10 +2498,9 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/MyriadSnareRustfireChassis.webp",
-    details: `Summon Myriad Snare: Rustfire Chassis, dealing Fusion DMG equal to 6.80%/7.93%/9.07%/10.20% of the Max HP on initial impact. During its duration, it repeatedly crushes enemies along its path up to 19 times, dealing Fusion DMG equal to 0.24%/0.29%/0.33%/0.37% of the Max HP each time.<br><br>
-    Resonators with this Echo equipped in the main slot gain 12.00% Fusion DMG Bonus and 12.00% Heavy Attack DMG Bonus.
-<br><br>
-CD: 20s`,
+    details: `<span class="description">Summon Myriad Snare: Rustfire Chassis, dealing Fusion DMG equal to <span class="param">5.67%/6.80%/7.93%/9.07%/10.20%</span> of the Max HP on initial impact. During its duration, it repeatedly crushes enemies along its path up to <span class="param">19</span> times, dealing Fusion DMG equal to <span class="param">0.20%/0.24%/0.29%/0.33%/0.37%</span> of the Max HP each time.
+    Resonators with this Echo equipped in the main slot gain <span class="param">12.00%</span> Fusion DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "Fusion",
@@ -2493,9 +2537,9 @@ CD: 20s`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NamelessExplorer.webp",
-    details: `<span class="description">Summon Nameless Explorer to attack enemies along its path, dealing 182.40%/212.80%/243.20%/273.60% Aero DMG.
-The Resonator with this Echo equipped in their main slot gains 12.00% Aero DMG Bonus and 20.00% Echo Skill DMG Bonus.
-CD: 20s.</span>`,
+    details: `<span class="description">Summon Nameless Explorer to attack enemies along its path, dealing <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Aero DMG.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Aero DMG Bonus and <span class="param">20.00%</span> Echo Skill DMG Bonus.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "Aero",
@@ -2530,8 +2574,8 @@ CD: 20s.</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareAeroPredator.webp",
-    details: `<span class="description">Summon an Aero Predator that throws a dart forward. The dart will bounce between enemies up to three times, dealing <span class="param">18.00%/20.70%/23.40%/26.10%/28.80%</span> Aero DMG each time it hits.<br><br>
-CD: <span class="param">8</span>s</span>`,
+    details: `<span class="description">Summon an Aero Predator that throws a dart forward. The dart will bounce between enemies up to three times, dealing <span class="param">18.00%/20.70%/23.40%/26.10%/28.80%</span> Aero DMG each time it hits.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -2557,7 +2601,8 @@ CD: <span class="param">8</span>s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareBabyRoseshroom.webp",
-    details: `<span class="description">Summon a Baby Roseshroom that fires a laser, dealing 32.00%+64 Havoc DMG.</span>`,
+    details: `<span class="description">Summon a Baby Roseshroom that fires a laser, dealing <span class="param">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> Havoc DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["FlamewingsShadow"],
@@ -2568,7 +2613,8 @@ CD: <span class="param">8</span>s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareBabyViridblazeSaurian.webp",
-    details: `<span class="description">Transform into Baby Viridblaze Saurian to rest in place, and slowly restore HP.</span>`,
+    details: `<span class="description">Transform into Baby Viridblaze Saurian to rest in place, and slowly restore HP.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["FlamewingsShadow"],
@@ -2579,8 +2625,8 @@ CD: <span class="param">8</span>s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareChirpuff.webp",
-    details: `<span class="description">Summon a Chirpuff that self-inflates and blasts a powerful gust of wind forward <span class="param">3</span> times. Each blast inflicts <span class="param">24.00%/27.60%/31.20%/34.80%/38.40%</span> Aero DMG and pushes enemies backwards.<br>
-CD: <span class="param">8</span>s</span>`,
+    details: `<span class="description">Summon a Chirpuff that self-inflates and blasts a powerful gust of wind forward <span class="param">3</span> times. Each blast inflicts <span class="param">24.00%/27.60%/31.20%/34.80%/38.40%</span> Aero DMG and pushes enemies backwards.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["LawofHarmony"],
@@ -2593,8 +2639,8 @@ CD: <span class="param">8</span>s</span>`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareCrownless.webp",
     details: `<span class="description">Transform into Nightmare: Crownless and attack enemies in front, dealing <span class="param">147.00%/176.40%/205.80%/235.20%/264.60%</span> Havoc DMG. The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Havoc DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus.
-This skill has <span class="param">3</span> initial charges, replenished once every <span class="param">12</span>s, max <span class="param">3</span> charges. When Nightmare: Crownless hits a target, DMG dealt by this skill is increased by <span class="param">20.00%</span>. This effect lasts for <span class="param">2</span>s and does not stack.
-CD: <span class="param">12</span>s.</span>`,
+    This skill has <span class="param">3</span> initial charges, replenished once every <span class="param">12</span>s, max <span class="param">3</span> charges. When Nightmare: Crownless hits a target, DMG dealt by this skill is increased by <span class="param">20.00%</span>. This effect lasts for <span class="param">2</span>s and does not stack.
+    CD: 12s.</span>`,
     modifiers: [
       {
         modifier: "Havoc",
@@ -2629,8 +2675,8 @@ CD: <span class="param">12</span>s.</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareCyanFeatheredHeron.webp",
-    details: `<span class="description">Transform into Cyan-Feathered Heron and charge at the enemies, dealing <span class="param">148.00%/170.20%/192.40%/214.60%/236.80%</span> Aero DMG; This Echo Skill interrupts enemy Special Skills upon dealing damage.<br><br>
-CD: <span class="param">15</span>s</span>`,
+    details: `<span class="description">Transform into Cyan-Feathered Heron and charge at the enemies, dealing <span class="param">148.00%/170.20%/192.40%/214.60%/236.80%</span> Aero DMG; This Echo Skill interrupts enemy Special Skills upon dealing damage.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -2656,7 +2702,8 @@ CD: <span class="param">15</span>s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareDwarfCassowary.webp",
-    details: `<span class="description">Summon a Dwarf Cassowary that tracks and attacks the enemy, dealing 38.40% Physical DMG 3 time(s).</span>`,
+    details: `<span class="description">Summon a Dwarf Cassowary that tracks and attacks the enemy, dealing <span class="param">24.00%/27.60%/31.20%/34.80%/38.40%</span> Physical DMG <span class="param">3</span> time(s).
+    Cooldown: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["ThreadofSeveredFate"],
@@ -2667,8 +2714,8 @@ CD: <span class="param">15</span>s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareElectroPredator.webp",
-    details: `<span class="description">Summon an Electro Predator to shoot the enemy 5 times. The first 4 shots deals <span class="param">10.80%/12.42%/14.04%/15.66%/17.28%</span> Electro DMG, and the last deals <span class="param">28.80%/33.12%/37.44%/41.76%/46.08%</span> Electro DMG.<br><br>
-CD: <span class="param">8</span>s</span>`,
+    details: `<span class="description">Summon an Electro Predator to shoot the enemy 5 times. The first 4 shots deals <span class="param">10.80%/12.42%/14.04%/15.66%/17.28%</span> Electro DMG, and the last deals <span class="param">28.80%/33.12%/37.44%/41.76%/46.08%</span> Electro DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -2696,8 +2743,8 @@ CD: <span class="param">8</span>s</span>`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareFeilianBeringal.webp",
     details: `<span class="description">Summon a Nightmare: Feilian Beringal to attack enemies, dealing <span class="param">91.20%/109.44%/127.68%/145.92%/164.16%</span> Aero DMG. The remaining Whirlwind Beam will continuously attack surrounding enemies up to 5 times, each dealing <span class="param">12.16%/14.59%/17.02%/19.46%/21.89%</span> Aero DMG.
-The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Aero DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus.
-CD: <span class="param">20</span>s.</span>`,
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Aero DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "Aero",
@@ -2746,7 +2793,8 @@ CD: <span class="param">20</span>s.</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareGlacioPredator.webp",
-    details: `Summon a Glacio Predator that throws an ice spear, dealing 46.08% Glacio DMG on hit. Deal 4.61% Glacio DMG up to 10 times during the charging time, and 23.04% Glacio DMG when the spear explodes.`,
+    details: `<span class="description">Summon a Glacio Predator that throws an ice spear, dealing <span class="param">28.80%/33.12%/37.44%/41.76%/46.08%</span> Glacio DMG on hit. Deal <span class="param">2.88%/3.31%/3.74%/4.18%/4.61%</span> Glacio DMG up to 10 times during the charging time, and <span class="param">14.40%/16.56%/18.72%/20.88%/23.04%</span> Glacio DMG when the spear explodes.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["DreamoftheLost"],
@@ -2757,8 +2805,8 @@ CD: <span class="param">20</span>s.</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareGulpuff.webp",
-    details: `<span class="description">Summon a Gulpuff that blows bubbles <span class="param">5</span> times, each time dealing <span class="param">14.40%/16.56%/18.72%/20.88%/23.04%</span> Glacio DMG.<br>
-CD: <span class="param">8</span>s</span>`,
+    details: `<span class="description">Summon a Gulpuff that blows bubbles <span class="param">5</span> times, each time dealing <span class="param">14.40%/16.56%/18.72%/20.88%/23.04%</span> Glacio DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["LawofHarmony"],
@@ -2769,8 +2817,8 @@ CD: <span class="param">8</span>s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareHavocWarrior.webp",
-    details: `Transform into Havoc Warrior to attack up to 3 times, dealing 171.73% Havoc DMG each time.<br>
-CD: 15s`,
+    details: `<span class="description">Transform into Havoc Warrior to attack up to 3 times, dealing <span class="param">107.33%/123.43%/139.53%/155.63%/171.73%</span> Havoc DMG each time.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["DreamoftheLost"],
@@ -2782,9 +2830,9 @@ CD: 15s`,
     class: "Calamity",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareHecate.webp",
-    details: `Transform into Nightmare: Hecate. Leap up and smash down, dealing 3 stages of damage, each dealing Havoc DMG equal to 101.59%/118.52%/135.46%/152.39% of her ATK.<br>
-The Resonator with the Echo equipped in the main slot gains 12.00% Havoc DMG Bonus and 20.00% Echo Skill DMG Bonus.<br>
-CD: 25s`,
+    details: `<span class="description">Transform into Nightmare: Hecate. Leap up and smash down, dealing 3 stages of damage, each dealing Havoc DMG equal to <span class="param">84.66%/101.59%/118.52%/135.46%/152.39%</span> of her ATK.
+    The Resonator with the Echo equipped in the main slot gains <span class="param">12.00%</span> Havoc DMG Bonus and <span class="param">20.00%</span> Echo Skill DMG Bonus.
+    CD: <span class="param">25</span>s</span>`,
     modifiers: [
       {
         modifier: "Havoc",
@@ -2821,8 +2869,8 @@ CD: 25s`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareImpermanenceHeron.webp",
     details: `<span class="description">Transform into Nightmare: Impermanence Heron and deliver up to 10 consecutive strikes to surrounding enemies, each dealing <span class="param">22.50%/27.00%/31.50%/36.00%/40.50%</span> Havoc DMG.
-The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Havoc DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus.
-CD: <span class="param">25</span>s.</span>`,
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Havoc DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus.
+    CD: <span class="param">25</span>s.</span>`,
     modifiers: [
       {
         modifier: "Havoc",
@@ -2859,9 +2907,9 @@ CD: <span class="param">25</span>s.</span>`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareInfernoRider.webp",
     details: `<span class="description">Transform into Nightmare: Inferno Rider and jump to attack enemies in front, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Fusion DMG.
-The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Fusion DMG Bonus and <span class="param">12.00%</span> Resonance Skill DMG Bonus.
-Hold Echo Skill to transform into Nightmare: Inferno Rider and enter Riding Mode. When exiting Riding Mode, deal <span class="param">157.50%/189.00%/220.50%/252.00%/283.50%</span> Fusion DMG to enemies in front.
-CD: <span class="param">25</span>s.</span>`,
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Fusion DMG Bonus and <span class="param">12.00%</span> Resonance Skill DMG Bonus.
+    Hold Echo Skill to transform into Nightmare: Inferno Rider and enter Riding Mode. When exiting Riding Mode, deal <span class="param">157.50%/189.00%/220.50%/252.00%/283.50%</span> Fusion DMG to enemies in front.
+    CD: <span class="param">25</span>s.</span>`,
     modifiers: [
       {
         modifier: "Fusion",
@@ -2911,7 +2959,9 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareKelpie.webp",
-    details: `Transform into Nightmare: Kelpie to attack nearby targets, dealing 270.00%/315.00%/360.00%/405.00% Glacio DMG.<br>The Resonator with this Echo equipped in the main slot gains 12.00% Glacio DMG Bonus and 12.00% Aero DMG Bonus. Switching out the Resonator with Outro Skill summons Nightmares: Kelpie to deal 270.00%/315.00%/360.00%/405.00% Aero DMG.<br>CD: 25s`,
+    details: `<span class="description">Transform into Nightmare: Kelpie to attack nearby targets, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio DMG.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Glacio DMG Bonus and <span class="param">12.00%</span> Aero DMG Bonus. Switching out the Resonator with Outro Skill summons Nightmare: Kelpie to deal <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Aero DMG.
+    CD: <span class="param">25</span>s</span>`,
     modifiers: [
       {
         modifier: "Glacio",
@@ -2961,9 +3011,9 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareLampylumenMyriad.webp",
-    details: `<span class="description">Summon a Nightmare: Lampylumen Myriad and attack nearby enemies, dealing <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Glacio DMG.<br>
-The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Glacio DMG Bonus and has their Coordinated Attack DMG increased by <span class="param">30.00%</span>.<br>
-CD: <span class="param">20</span>s.</span>`,
+    details: `<span class="description">Summon Nightmare: Lampylumen Myriad and attack surrounding enemies, dealing <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Glacio DMG.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Glacio DMG Bonus and deals <span class="param">30.00%</span> more Coordinated Attack DMG.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "Glacio",
@@ -3000,8 +3050,8 @@ CD: <span class="param">20</span>s.</span>`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareMourningAix.webp",
     details: `<span class="description">Summon a Nightmare: Mourning Aix to attack surrounding enemies, dealing <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Spectro DMG. DMG dealt to enemies inflicted by Spectro Frazzle is increased by <span class="param">100.00%</span>.
-The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Spectro DMG Bonus.
-CD: <span class="param">20</span>s.</span>`,
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Spectro DMG Bonus.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "Spectro",
@@ -3046,7 +3096,8 @@ CD: <span class="param">20</span>s.</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareRoseshroom.webp",
-    details: `<span class="description">Summon a Roseshroom that fires a laser, dealing 57.07% Havoc DMG up to 3 times.</span>`,
+    details: `<span class="description">Summon a Roseshroom that fires a laser, dealing <span class="param">35.67%/41.02%/46.37%/51.72%/57.07%</span> Havoc DMG up to <span class="param">3</span> times.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["ThreadofSeveredFate"],
@@ -3057,8 +3108,8 @@ CD: <span class="param">20</span>s.</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareTambourinist.webp",
-    details: `Summon a Tambourinist that plays out Melodies of Annihilation. Any Resonator on the team gains the following effect for 10s upon obtaining a Melody of Annihilation: When the Resonator hits a target, the Tambourinist deals 14.40% Havoc DMG to the target, up to 10 times.<br>
-CD: 15s`,
+    details: `<span class="description">Summon a Tambourinist that plays out Melodies of Annihilation. Any Resonator on the team gains the following effect for 10s upon obtaining a Melody of Annihilation: When the Resonator hits a target, the Tambourinist deals <span class="param">9.00%/10.35%/11.70%/13.05%/14.40%</span> Havoc DMG to the target, up to 10 times.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["DreamoftheLost"],
@@ -3071,8 +3122,8 @@ CD: 15s`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareTempestMephis.webp",
     details: `<span class="description">Transform into Nightmare: Tempest Mephis and attack surrounding enemies, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Electro DMG.
-The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Electro DMG Bonus and <span class="param">12.00%</span> Resonance Skill DMG Bonus.
-CD: <span class="param">25</span>s.</span>`,
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Electro DMG Bonus and <span class="param">12.00%</span> Resonance Skill DMG Bonus.
+    CD: <span class="param">25</span>s.</span>`,
     modifiers: [
       {
         modifier: "Electro",
@@ -3109,8 +3160,8 @@ CD: <span class="param">25</span>s.</span>`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareThunderingMephis.webp",
     details: `<span class="description">Transform into Nightmare: Thundering Mephis and attack enemies in front, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Electro DMG.
-The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Electro DMG Bonus and <span class="param">12.00%</span> Resonance Liberation DMG Bonus.
-CD: <span class="param">25</span>s.</span>`,
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Electro DMG Bonus and <span class="param">12.00%</span> Resonance Liberation DMG Bonus.
+    CD: <span class="param">25</span>s.</span>`,
     modifiers: [
       {
         modifier: "Electro",
@@ -3145,7 +3196,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareTickTack.webp",
-    details: `<span class="description">Summon a Tick Tack that charges and bites the enemy. The charge from Tick Tack will deal 68.48% Havoc DMG to the enemy, and the bite will deal 102.72% Havoc DMG to the enemy. Reduces enemy Vibration Strength by up to 5.00% during 5s. </span>`,
+    details: `<span class="description">Summon a Tick Tack that charges and bites the enemy. The charge from Tick Tack will deal <span class="param">42.80%/49.22%/55.64%/62.06%/68.48%</span> Havoc DMG to the enemy, and the bite will deal <span class="param">64.20%/73.83%/83.46%/93.09%/102.72%</span> Havoc DMG to the enemy. Reduces enemy Vibration Strength by up to <span class="param">5.00%</span> during <span class="param">5</span>s.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["ThreadofSeveredFate"],
@@ -3156,8 +3208,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareVioletFeatheredHeron.webp",
-    details: `<span class="description">Transform into Violet-Feathered Heron and enter a Parry Stance. Counterattack when the Parry stance is over, dealing <span class="param">180.00%/207.00%/234.00%/261.00%/288.00%</span> Electro DMG. If attacked during Parry Stance, you can counterattack in advance and additionally recover <span class="param">5</span> Concerto Energy.<br><br>
-CD: <span class="param">15</span>s</span>`,
+    details: `<span class="description">Transform into Violet-Feathered Heron and enter a Parry Stance. Counterattack when the Parry stance is over, dealing <span class="param">180.00%/207.00%/234.00%/261.00%/288.00%</span> Electro DMG. If attacked during Parry Stance, you can counterattack in advance and additionally recover <span class="param">5</span> Concerto Energy.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -3183,7 +3235,8 @@ CD: <span class="param">15</span>s</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NightmareViridblazeSaurian.webp",
-    details: `<span class="description">Summon a Viridblaze Saurian to continuously spit fire, dealing 17.12% Fusion DMG 10 times.</span>`,
+    details: `<span class="description">Summon a Viridblaze Saurian to continuously spit fire, dealing <span class="param">10.70%/12.31%/13.91%/15.52%/17.12%</span> Fusion DMG 10 times.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["FlamewingsShadow"],
@@ -3194,7 +3247,8 @@ CD: <span class="param">15</span>s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NimbusWraith.webp",
-    details: `Once a remnant creature in Nimbus Sanctum, it decayed into a Tacet Discord as its frequency wanes, leaving it wandering in perpetual sorrow.`,
+    details: `<span class="description">Summon a Nimbus Wraith that restores the active Resonator's HP by <span class="param">1.50%/1.80%/2.10%/2.40%/2.70%</span> of their Max HP, up to 4 times.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["EmpyreanAnthem", "MidnightVeil", "FlamewingsShadow"],
@@ -3205,7 +3259,8 @@ CD: <span class="param">15</span>s</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/NocturnusKnight.webp",
-    details: `A humanoid Tacet Discord clad in fine attire, wielding a sharp blade. Seen only in the pale glow of the moon.`,
+    details: `<span class="description">Transform into Nocturnus Knight and strike enemies in front of you from the air, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Havoc DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["MidnightVeil", "EmpyreanAnthem"],
@@ -3217,9 +3272,9 @@ CD: <span class="param">15</span>s</span>`,
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_32033_1_UI.webp",
     alwaysEnabled: true,
-    details: `Summon a Capitaneus to jump up and smash enemies, dealing 79.20% Spectro DMG. This attack generates 4 extra Merciless Judgements, each dealing 39.60% Spectro DMG.<br>
-The Resonator with this Echo equipped in their main slot gains 12.00% Spectro DMG Bonus and 12.00% Heavy Attack DMG Bonus.<br>
-CD: 20s.`,
+    details: `<span class="description">Summon a Capitaneus to jump up and smash enemies, dealing <span class="param">66.00%/79.20%/92.40%/105.60%/118.80%</span> Spectro DMG. This attack generates 4 extra Merciless Judgements, each dealing <span class="param">33.00%/39.60%/46.20%/52.80%/59.40%</span> Spectro DMG.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Spectro DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "Spectro",
@@ -3254,7 +3309,8 @@ CD: 20s.`,
     class: "Common",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_31048_UI.webp",
-    details: `A deceptive Tacet Discord disguised as a supply chest, preying on the greed of its victims and devouring those who approach.`,
+    details: `<span class="description">Summon a Chest Mimic to attack enemies with 3 consecutive strikes, each dealing <span class="param">35.66%/42.79%/49.92%/57.06%/64.19%</span> Spectro DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["MidnightVeil", "EmpyreanAnthem", "FrostyResolve"],
@@ -3265,7 +3321,8 @@ CD: 20s.`,
     class: "Elite",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32028_UI.webp",
-    details: `A Tacet Discord often seen hovering atop large structures, feigning an imposing posture as if the buildings are extensions of its body. Its silhouette blends with the architecture, towering like a menacing giant.`,
+    details: `<span class="description">Summon a Chop Chop to perform a series of consecutive attacks. The first 6 strikes each deal <span class="param">10.70%/12.84%/14.98%/17.12%/19.26%</span> Fusion DMG and finishing strike deals <span class="param">42.80%/51.36%/59.92%/68.48%/77.04%</span> Fusion DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["TidebreakingCourage", "EmpyreanAnthem", "DreamoftheLost"],
@@ -3325,7 +3382,8 @@ CD: 20s.`,
     class: "Elite",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32030_UI.webp",
-    details: `An incorporeal Tacet Discord inhabiting the body of a large, ragged plushie.`,
+    details: `<span class="description">Transform into Cuddle Wuddle and attack enemies with 4 strikes dealing <span class="param">26.10%/31.32%/36.54%/41.76%/46.98%</span> Physical DMG and 1 strike dealing <span class="param">69.60%/83.52%/97.44%/111.36%/125.28%</span> Physical DMG.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["MidnightVeil", "FrostyResolve"],
@@ -3336,7 +3394,8 @@ CD: 20s.`,
     class: "Common",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_31047_UI.webp",
-    details: `An incorporeal Tacet Discord inhabiting the body of a sturdy, diligent plushie.`,
+    details: `<span class="description">Transform into Diggy Duggy and jump up into the air to smash onto enemies, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Physical DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["EternalRadiance", "TidebreakingCourage"],
@@ -3347,8 +3406,8 @@ CD: 20s.`,
     class: "Calamity",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_998_1_UI.webp",
-    details: `<span class="description">Transform into Dreamless and perform 6 consecutive strikes. The first 5 strikes deal <span class="param">33.80%/38.87%/43.94%/49.01%/54.08%</span> Havoc DMG each, and the last strike deal <span class="param">169.00%/194.35%/219.70%/245.05%/270.40%</span> Havoc DMG.
-    The DMG of this Echo Skill is increased by <span class="param">50.00%</span> during the first <span class="param">5</span>s after Rover: Havoc casts Resonance Liberation: Deadening Abyss.
+    details: `<span class="description">Transform into Dreamless and perform 6 consecutive strikes. The first <span class="param">5</span> strikes deal <span class="param">33.80%/38.87%/43.94%/49.01%/54.08%</span> Havoc DMG each, and the last strike deal <span class="param">169.00%/194.35%/219.70%/245.05%/270.40%</span> Havoc DMG.
+    The DMG of this Echo Skill is increased by <span class="param">50.00%</span> during the first 5s after Rover: Havoc casts Resonance Liberation: Deadening Abyss.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
@@ -3398,7 +3457,8 @@ CD: 20s.`,
     class: "Common",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_31043_UI.webp",
-    details: `An avian Tacet Discord prowling the Penitent's End. In darkness, its form blends into shadow, leaving only its mask flickering like ignis fatuus.`,
+    details: `<span class="description">Summon a Fae Ignis to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Havoc DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["MidnightVeil", "EternalRadiance", "DreamoftheLost"],
@@ -3409,9 +3469,9 @@ CD: 20s.`,
     class: "Overlord",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_350_UI.webp",
-    details: `<span class="description">Activate the Echo Skill to summon a fraction of the Fallacy of No Return's power and deal a blast to the surrounding area, inflicting Spectro DMG equal to <span class="param">9.91%/11.40%/12.88%/14.37%/15.86%</span> of max HP, after which the Resonator gains 10% bonus Energy Regen and all team members 10% bonus ATK for 20s.<br><br>
-Hold Echo Skill to unleash a series of flurry assaults at the cost of STA, each dealing Spectro DMG equal to <span class="param">0.99%/1.14%/1.29%/1.44%/1.58%</span> of max HP; Release to end the assail in a powerful blow, dealing Spectro DMG equal to <span class="param">12.39%/14.25%/16.11%/17.97%/19.82%</span> of max HP.<br><br>
-CD: <span class="param">20</span>s</span>`,
+    details: `<span class="description">Activate the Echo Skill to summon a fraction of the Fallacy of No Return's power and deal a blast to the surrounding area, inflicting Spectro DMG equal to <span class="param">9.91%/11.40%/12.88%/14.37%/15.86%</span> of max HP, after which the Resonator gains 10% bonus Energy Regen and all team members 10% bonus ATK for <span class="param">20</span>s.
+    Hold Echo Skill to unleash a series of flurry assaults at the cost of STA, each dealing Spectro DMG equal to <span class="param">0.99%/1.14%/1.29%/1.44%/1.58%</span> of max HP; Release to end the assail in a powerful blow, dealing Spectro DMG equal to <span class="param">12.39%/14.25%/16.11%/17.97%/19.82%</span> of max HP.
+    CD: 20s</span>`,
     modifiers: [
       {
         modifier: "EnergyRegen",
@@ -3529,10 +3589,9 @@ CD: <span class="param">20</span>s</span>`,
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32068_UI.webp",
     alwaysEnabled: true,
-    details: `Use Echo Skill to summon Forbidden Bastion to bash over enemies, dealing 158.40%/184.80%/211.20%/237.60% Glacio DMG.<br><br>
-    Resonators with this Echo equipped in the main slot gain 10.00% Healing Bonus.
-<br><br>
-CD: 20s`,
+    details: `<span class="description">Use Echo Skill to summon Forbidden Bastion to bash over enemies, dealing <span class="param">132.00%/158.40%/184.80%/211.20%/237.60%</span> Glacio DMG.
+    Resonators with this Echo equipped in the main slot gain <span class="param">10.00%</span> Healing Bonus.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "HealingBonus",
@@ -3563,9 +3622,9 @@ CD: 20s`,
     class: "Elite",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32061_UI.webp",
-    details: `<span class="description">Summon a Glommoth to stomp enemies, dealing 212.80%/212.80%/243.20%/273.60% Glacio DMG.
-Casting Outro Skill within 15s after summoning Glommoth grants 12.00% Glacio DMG Bonus to the incoming Resonator for 15s.
-CD: 20s.</span>`,
+    details: `<span class="description">Summon a Glommoth to stomp enemies, dealing <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Glacio DMG.
+    Casting Outro Skill within <span class="param">15</span>s after summoning Glommoth grants <span class="param">12.00%</span> Glacio DMG Bonus to the incoming Resonator for <span class="param">15</span>s.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -3615,8 +3674,8 @@ CD: 20s.</span>`,
     class: "Common",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_31083_UI.webp",
-    details: `<span class="description">Transform into an Iceglint Dancer to attack enemies, dealing 205.20% Glacio DMG.
-CD: 8s.</span>`,
+    details: `<span class="description">Transform into an Iceglint Dancer to attack enemies, dealing <span class="param">114.00%/136.80%/159.60%/182.40%/205.20%</span> Glacio DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["TrailblazingStar", "WishesofQuietSnowfall", "ReelofSplicedMemories"],
@@ -3629,7 +3688,7 @@ CD: 8s.</span>`,
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_1014_UI.webp",
     details: `<span class="description">Transform into Impermanence Heron to fly up and smack down, dealing <span class="param">194.10%/223.22%/252.33%/281.45%/310.56%</span> Havoc DMG.
     Long press to stay as Impermanence Heron and continuously spit flames, each attack dealing <span class="param">34.83%/40.05%/45.28%/50.50%/55.73%</span> Havoc DMG.
-    Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character’s damage dealt will be boosted by 12% for 15s.
+    Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character's damage dealt will be boosted by 12% for 15s.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [],
     actions: [
@@ -3670,9 +3729,9 @@ CD: 8s.</span>`,
     class: "Overlord",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_325_1_UI.webp",
-    details: `<span class="description">Transform into Inferno Rider to launch up to 3 consecutive slashes in a row, each slash dealing <span class="param">151.50%/174.23%/196.95%/219.68%/242.40%</span>, <span class="param">176.75%/203.26%/229.78%/256.29%/282.80%</span>, and <span class="param">176.75%/203.26%/229.78%/256.29%/282.80%</span> Fusion DMG respectively.
-    After the final hit, increase the current character’s Fusion DMG by <span class="param">12.00%</span> and Basic Attack DMG by <span class="param">12.00%</span> for <span class="param">15</span>s.
-    Long press the Echo Skill to transform into Inferno Rider and enter the Riding Mode. When exiting the Riding Mode, deal <span class="param">176.75%/203.26%/229.78%/256.29%/282.80%</span> Fusion DMG to enemies in front.
+    details: `<span class="description">Transform into the Inferno Rider to launch up to 3 consecutive slashes in a row, each slash dealing <span class="param">151.50%/174.23%/196.95%/219.68%/242.40%</span>, <span class="param">176.75%/203.26%/229.78%/256.29%/282.80%</span>, and <span class="param">176.75%/203.26%/229.78%/256.29%/282.80%</span> Fusion DMG respectively.
+    After the final hit, increase the current Resonator's Fusion DMG by <span class="param">12.00%</span> and Basic Attack DMG by <span class="param">12.00%</span> for <span class="param">15</span>s.
+    Long press the Echo Skill to transform into the Inferno Rider and enter Riding Mode. When exiting Riding Mode, deal 282.80% Fusion DMG to enemies in front.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
@@ -3723,7 +3782,9 @@ CD: 8s.</span>`,
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_31062_UI.webp",
     alwaysEnabled: true,
-    details: `Transform into Kerasaur to leap into the air and slam down, dealing 178.80%/208.60%/238.40%/268.20% Aero DMG. Shortly after hitting the target, cast Echo Skill again to charge at the target, dealing 178.80%/208.60%/238.40%/268.20% Aero DMG.<br>The Resonator with this Echo equipped in the main slot gains 12.00% Aero DMG Bonus and 12.00% Resonance Liberation DMG Bonus.<br>CD: 15s`,
+    details: `<span class="description">Transform into Kerasaur to leap into the air and slam down, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Aero DMG. Shortly after hitting the target, cast Echo Skill again to charge at the target, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Aero DMG.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Aero DMG Bonus and <span class="param">12.00%</span> Resonance Liberation DMG Bonus.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [
       {
         modifier: "Aero",
@@ -3772,8 +3833,8 @@ CD: 8s.</span>`,
     class: "Elite",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32060_UI.webp",
-    details: `<span class="description">Transform into a Kronaclaw and soar into the air to deal 8.04% Aero DMG up to 8 times and 24.13% Aero DMG 2 times, then dive to deal 131.41% Aero DMG 1 time.
-CD: 15s</span>`,
+    details: `<span class="description">Transform into a Kronaclaw and soar into the air to deal <span class="param">4.47%/5.36%/6.25%/7.15%/8.04%</span> Aero DMG up to 8 times and <span class="param">13.41%/16.09%/18.77%/21.45%/24.13%</span> Aero DMG 2 times, then dive to deal <span class="param">86.42%/103.70%/120.98%/138.27%/155.55%</span> Aero DMG 1 time.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["TrailblazingStar", "ChromaticFoam"],
@@ -3828,8 +3889,8 @@ CD: 15s</span>`,
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_33011_UI.webp",
     alwaysEnabled: true,
     details: `<span class="description">Transform into Lorelei and attack surrounding enemies, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Havoc DMG.
-The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Havoc DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus.
-CD: <span class="param">25</span>s.</span>`,
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Havoc DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus.
+    CD: <span class="param">25</span>s.</span>`,
     modifiers: [
       {
         modifier: "Havoc",
@@ -3864,8 +3925,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Elite",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_329_1_UI.webp",
-    details: `<span class="description">Transform into a Lumiscale Construct and enter a Parry Stance. If you are not attacked during the Parry Stance, slash to deal <span class="param">346.00%/397.90%/449.80%/501.70%/553.60%</span> Glacio DMG when the stance finishes. If attacked, counterattack instantly, dealing <span class="param">346.00%+173.00%/397.90%+198.95%/449.80%+224.90%/501.70%+250.85%/553.60%+276.80%</span> Glacio DMG. When hit with a <color=highlight>Special Skill attack while in the Parry Stance, break the <color=highlight>Special Skill and counterattack, dealing <span class="param">346.00%+173.00%/397.90%+198.95%/449.80%+224.90%/501.70%+250.85%/553.60%+276.80%</span> Glacio DMG.
-    CD: <span class="param">15</span>s</color=highlight></color=highlight></span>`,
+    details: `<span class="description">Transform into a Lumiscale Construct and enter a Parry Stance. If you are not attacked during the Parry Stance, slash to deal <span class="param">346.00%/397.90%/449.80%/501.70%/553.60%</span> Glacio DMG when the stance finishes. If attacked, counterattack instantly, dealing <span class="param">346.00%+173.00%/397.90%+198.95%/449.80%+224.90%/501.70%+250.85%/553.60%+276.80%</span> Glacio DMG. When hit with a Special Skill attack while in the Parry Stance, break the Special Skill and counterattack, dealing 553.60%+276.80% Glacio DMG.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -3957,10 +4018,9 @@ CD: <span class="param">25</span>s.</span>`,
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_34030_UI.webp",
     alwaysEnabled: true,
-    details: `Summon Myriad Snare: Rustfire Chassis, dealing Fusion DMG equal to 6.80%/7.93%/9.07%/10.20% of the Max HP on initial impact. During its duration, it repeatedly crushes enemies along its path up to 19 times, dealing Fusion DMG equal to 0.24%/0.29%/0.33%/0.37% of the Max HP each time.<br><br>
-    Resonators with this Echo equipped in the main slot gain 12.00% Fusion DMG Bonus and 12.00% Heavy Attack DMG Bonus.
-<br><br>
-CD: 20s`,
+    details: `<span class="description">Summon Myriad Snare: Rustfire Chassis, dealing Fusion DMG equal to <span class="param">5.67%/6.80%/7.93%/9.07%/10.20%</span> of the Max HP on initial impact. During its duration, it repeatedly crushes enemies along its path up to <span class="param">19</span> times, dealing Fusion DMG equal to <span class="param">0.20%/0.24%/0.29%/0.33%/0.37%</span> of the Max HP each time.
+    Resonators with this Echo equipped in the main slot gain <span class="param">12.00%</span> Fusion DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "Fusion",
@@ -3998,8 +4058,8 @@ CD: 20s`,
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_33018_UI.webp",
     alwaysEnabled: true,
     details: `<span class="description">Transform into Nightmare: Crownless and attack enemies in front, dealing <span class="param">147.00%/176.40%/205.80%/235.20%/264.60%</span> Havoc DMG. The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Havoc DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus.
-This skill has <span class="param">3</span> initial charges, replenished once every <span class="param">12</span>s, max <span class="param">3</span> charges. When Nightmare: Crownless hits a target, DMG dealt by this skill is increased by <span class="param">20.00%</span>. This effect lasts for <span class="param">2</span>s and does not stack.
-CD: <span class="param">12</span>s.</span>`,
+    This skill has <span class="param">3</span> initial charges, replenished once every <span class="param">12</span>s, max <span class="param">3</span> charges. When Nightmare: Crownless hits a target, DMG dealt by this skill is increased by <span class="param">20.00%</span>. This effect lasts for <span class="param">2</span>s and does not stack.
+    CD: 12s.</span>`,
     modifiers: [
       {
         modifier: "Havoc",
@@ -4036,9 +4096,9 @@ CD: <span class="param">12</span>s.</span>`,
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_33019_UI.webp",
     alwaysEnabled: true,
     details: `<span class="description">Transform into Nightmare: Inferno Rider and jump to attack enemies in front, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Fusion DMG.
-The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Fusion DMG Bonus and <span class="param">12.00%</span> Resonance Skill DMG Bonus.
-Hold Echo Skill to transform into Nightmare: Inferno Rider and enter Riding Mode. When exiting Riding Mode, deal <span class="param">157.50%/189.00%/220.50%/252.00%/283.50%</span> Fusion DMG to enemies in front.
-CD: <span class="param">25</span>s.</span>`,
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Fusion DMG Bonus and <span class="param">12.00%</span> Resonance Skill DMG Bonus.
+    Hold Echo Skill to transform into Nightmare: Inferno Rider and enter Riding Mode. When exiting Riding Mode, deal <span class="param">157.50%/189.00%/220.50%/252.00%/283.50%</span> Fusion DMG to enemies in front.
+    CD: <span class="param">25</span>s.</span>`,
     modifiers: [
       {
         modifier: "Fusion",
@@ -4087,7 +4147,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Common",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_31044_UI.webp",
-    details: `Once a remnant creature in Nimbus Sanctum, it decayed into a Tacet Discord as its frequency wanes, leaving it wandering in perpetual sorrow.`,
+    details: `<span class="description">Summon a Nimbus Wraith that restores the active Resonator's HP by <span class="param">1.50%/1.80%/2.10%/2.40%/2.70%</span> of their Max HP, up to 4 times.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["EmpyreanAnthem", "MidnightVeil", "FlamewingsShadow"],
@@ -4098,7 +4159,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Elite",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32022_UI.webp",
-    details: `A humanoid Tacet Discord clad in fine attire, wielding a sharp blade and extraordinary might existing only in legends.`,
+    details: `<span class="description">Transform into Questless Knight and smash the surrounding enemies, dealing <span class="param">174.00%/208.80%/243.60%/278.40%/313.20%</span> Electro DMG.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["FrostyResolve", "MidnightVeil"],
@@ -4110,11 +4172,9 @@ CD: <span class="param">25</span>s.</span>`,
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_34022_UI.webp",
     alwaysEnabled: true,
-    details: `<span class="description">Transform into Reactor Husk, jumping into the air and unleashing a heavy slash that deals <span class="Highlight">234.00%/273.00%/312.00%/351.00%</span> Fusion DMG to enemies.
-<br><br>
-The Resonator with this Echo equipped in their main slot gain 10.00% Energy Regen.
-<br><br>
-CD: 20s.</span>`,
+    details: `<span class="description">Transform into a Reactor Husk, jumping into the air and unleashing a heavy slash that deals <span class="param">195.00%/234.00%/273.00%/312.00%/351.00%</span> Fusion DMG to enemies.
+    The Resonator with this Echo equipped in their main slot gain <span class="param">10.00%</span> Energy Regen.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "EnergyRegen",
@@ -4145,10 +4205,10 @@ CD: 20s.</span>`,
     class: "Elite",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_1007_UI.webp",
-    details: `<span class="description">Transform into Rocksteady Guardian and enter a Parry State. Upon being attacked, deal Spectro DMG equal to <span class="param">5.18%/5.96%/6.73%/7.51%/8.29%</span> of the Resonator's Max HP, and perform a follow-up attack that deals Spectro DMG equal to <span class="param">5.18%/5.96%/6.73%/7.51%/8.29%</span> of the Resonator's Max HP.
+    details: `<span class="description">Transform into Rocksteady Guardian and enter a Parry State. Upon being attacked, deal Spectro DMG equal to <span class="param">5.18%/5.96%/6.73%/7.51%/8.29%</span> of the Resonator's Max HP, and perform a follow-up attack that deals Spectro DMG equal to 8.29% of the Resonator's Max HP.
     Use the Echo Skill again to exit the transformation.
-    If the attack received is a <color=highlight>Special Skill attack, interrupt the enemy's <color=highlight>Special Skill, gain a Shield equal to 30% Max HP, and perform a two-stage follow-up attack, each dealing Spectro DMG equal to <span class="param">3.45%/3.97%/4.49%/5.00%/5.52%</span> of the Resonator's Max HP. These follow-up attacks simultaneously launch three ground-breaking waves, each dealing Spectro DMG equal to <span class="param">2.87%/3.30%/3.73%/4.16%/4.59%</span> of the Resonator's Max HP.
-    CD: <span class="param">15</span>s</color=highlight></color=highlight></span>`,
+    If the attack received is a Special Skill attack, interrupt the enemy's Special Skill, gain a Shield equal to 30% Max HP, and perform a two-stage follow-up attack, each dealing Spectro DMG equal to <span class="param">3.45%/3.97%/4.49%/5.00%/5.52%</span> of the Resonator's Max HP. These follow-up attacks simultaneously launch three ground-breaking waves, each dealing Spectro DMG equal to <span class="param">2.87%/3.30%/3.73%/4.16%/4.59%</span> of the Resonator's Max HP.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -4206,10 +4266,10 @@ CD: 20s.</span>`,
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_33009_UI.webp",
     alwaysEnabled: true,
-    details: `<span class="description">Transform into Sentry Construct and attack enemies in front, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio DMG. Each time the Resonator with this Echo casts Resonance Liberation, it enhances the Strike Capacitor.
-Once Strike Capacitor is at max level, the Echo Skill cooldown will be reset. Use Echo Skill to transform into Sentry Construct and dive into enemies from the air, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio DMG and freezing the target.
-The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Glacio DMG Bonus and <span class="param">12.00%</span> Resonance Skill DMG Bonus.
-CD: <span class="param">25</span>s.</span>`,
+    details: `<span class="description">Transform into Sentry Construct and attack enemies in front, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio DMG. Each time the Resonator with this Echo casts Resonance Liberation, it charges the Strike Capacitor.
+    Once Strike Capacitor is at max level, the Echo Skill cooldown will be reset. Use Echo Skill to transform into Sentry Construct and dive into enemies from the air, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio DMG and freezing the target.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Glacio DMG Bonus and <span class="param">12.00%</span> Resonance Skill DMG Bonus.
+    CD: <span class="param">25</span>s.</span>`,
     modifiers: [
       {
         modifier: "Glacio",
@@ -4259,9 +4319,9 @@ CD: <span class="param">25</span>s.</span>`,
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_34025_UI.webp",
     alwaysEnabled: true,
-    details: `<span class="description">Summon Sigillum to unleash two attacks, dealing 45.60%/53.20%/60.80%/68.40% and 136.80%/159.60%/182.40%/205.20% Fusion DMG respectively.
-When equipped in the main slot by Aemeath, it grants 25.00% Resonance Liberation DMG Bonus.
-CD: 20s</span>`,
+    details: `<span class="description">Summon Sigillum to unleash two attacks, dealing <span class="param">38.00%/45.60%/53.20%/60.80%/68.40%</span> and <span class="param">114.00%/136.80%/159.60%/182.40%/205.20%</span> Fusion DMG respectively.
+    When equipped in the main slot by Aemeath, it grants <span class="param">25.00%</span> Resonance Liberation DMG Bonus.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "ResonanceLiberationDMGBonus",
@@ -4293,8 +4353,8 @@ CD: 20s</span>`,
     class: "Elite",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32069_UI.webp",
-    details: `Summon a Skywatch Lancer to attack the target, dealing 32.09% Aero DMG 6 times.
-CD: 15s`,
+    details: `<span class="description">Summon a Skywatch Lancer to attack the target, dealing <span class="param">17.83%/21.39%/24.96%/28.52%/32.09%</span> Aero DMG 6 times.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["FlashofElectricReflection", "FlowerofTingedYearning"],
@@ -4305,7 +4365,8 @@ CD: 15s`,
     class: "Common",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_31090_UI.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon a Smiter to jab at enemies, dealing 7 instances of <span class="param">10.70%/12.84%/14.98%/17.12%/19.26%</span> Spectro DMG, and finish with an uppercut, dealing <span class="param">32.10%/38.52%/44.94%/51.36%/57.78%</span> Spectro DMG.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["SongofFeatheredTrace"],
@@ -4316,7 +4377,8 @@ CD: 15s`,
     class: "Common",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_31102_UI.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon Smolder to hurl fireballs toward enemies, dealing <span class="param">107.00%/128.40%/149.80%/171.20%/192.60%</span> Fusion DMG. If the fireball hits the ground, it explodes to deal 192.60% Fusion DMG to all enemies within the range.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["SongofFeatheredTrace"],
@@ -4328,10 +4390,10 @@ CD: 15s`,
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_34017_UI.webp",
     alwaysEnabled: true,
-    details: `<span class="description">Transform into the False Sovereign and dash forward in a spinning strike, dealing <span class="param">36.90%/43.05%/49.20%/55.35%K</span> Electro DMG 4 times.
-The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Electro DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus. Upon casting Intro Skill, the False Sovereign is also summoned to deal <span class="param">270.00%/315.00%/360.00%/405.00%</span> Electro DMG.
-Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.
-CD: 8s</span>`,
+    details: `<span class="description">Transform into the False Sovereign and dash forward in a spinning strike, dealing <span class="param">30.75%/36.90%/43.05%/49.20%/55.35%</span> Electro DMG 4 times.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Electro DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus. Upon casting Intro Skill, the False Sovereign is also summoned to deal <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Electro DMG.
+    Start with <span class="param">2</span> charges. Gain 1 charge every <span class="param">8</span>s, up to <span class="param">2</span> charges.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [
       {
         modifier: "Electro",
@@ -4382,7 +4444,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_1008_UI.webp",
     details: `<span class="description">Transform into Thundering Mephis, engaging in a rapid assault of up to 6 strikes. The first 5 strikes deal <span class="param">82.88%/95.31%/107.74%/120.18%/132.61%</span> Electro DMG each, while the final strike inflicts <span class="param">118.40%/136.16%/153.92%/171.68%/189.44%</span> Electro DMG, with an additional <span class="param">19.73%/22.69%/25.65%/28.61%/31.57%</span> Electro DMG from the thunder.
-    After the final hit, increase the current character’s Electro DMG by <span class="param">12.00%</span> and Resonance Liberation DMG by <span class="param">12.00%</span> for <span class="param">15</span>s.
+    After the final hit, increase the current character's Electro DMG by <span class="param">12.00%</span> and Resonance Liberation DMG by <span class="param">12.00%</span> for <span class="param">15</span>s.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
@@ -4419,14 +4481,14 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32050_UI.webp",
     alwaysEnabled: true,
-    details: `<span class="skilldescription">Transform into Twin Nova: Collapsar Blade to rapidly fire at enemies for 5s, with each attack dealing <span class="Highlight">1.34%/1.56%/1.79%/2.01%</span> Electro DMG.<br><br>
-The Resonator with this Echo equipped in the main slot gains 12.00% Electro DMG Bonus and 12.00% Basic Attack DMG Bonus.<br><br>
-CD: 8s.<br><br>
-If Twin Nova: Nebulous Cannon is equipped in another slot on the Resonator:<br>
-- Casting Echo Skill unleashes both Nebulous Cannon and Collapsar Blade skills in quick succession, but is still considered performing the same Echo Skill.<br>
-- DMG dealt by Twin Nova: Collapsar Blade becomes Spectro DMG. The Electro DMG Bonus gained from equipping it in the main slot is turned into Spectro DMG Bonus.<br>
-- Casting Basic Attacks grants 1 stack of Dyad Origins. Casting Resonance Skill grants 3 stacks of Dyad Origins. Dyad Origins can stack up to 6 times and lasts for 8s. Each stack increases Echo Skill DMG by 10%, and all stacks are cleared after this Echo Skill ends.<br>
-- This skill is capped at 2 uses. Initially, this skill can be used 2 times, with 1 use added every 8s.</span>`,
+    details: `<span class="description">Transform into a Twin Nova: Collapsar Blade to rapidly fire at enemies for 5s, with each attack dealing <span class="param">1.12%/1.34%/1.56%/1.79%/2.01%</span> Electro DMG.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Electro DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus.
+    CD: <span class="param">8</span>s.
+    If Twin Nova: Nebulous Cannon is equipped in another slot on the Resonator:
+    - Casting Echo Skill in succession transforms you into Collapsar Blade and Nebulous Cannon alternately and is considered casting Echo skills of the same name.
+    - DMG dealt by Twin Nova: Collapsar Blade becomes Spectro DMG. The Electro DMG Bonus gained from equipping it in the main slot is turned into Spectro DMG Bonus.
+    - Casting Basic Attacks grants <span class="param">1</span> stack of Dyad Origins. Casting Resonance Skill grants <span class="param">3</span> stacks of Dyad Origins. Dyad Origins can stack up to <span class="param">6</span> times and lasts for <span class="param">8</span>s. Each stack increases Echo Skill DMG by <span class="param">10%</span>, and all stacks are cleared after this Echo Skill ends.
+    - This skill is capped at <span class="param">2</span> uses. Initially, this skill can be used <span class="param">2</span> times, with 1 use added every <span class="param">8</span>s.</span>`,
     modifiers: [
       {
         modifier: "Electro",
@@ -4462,14 +4524,14 @@ If Twin Nova: Nebulous Cannon is equipped in another slot on the Resonator:<br>
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32049_UI.webp",
     alwaysEnabled: true,
-    details: `<span class="skilldescription">Transform into a Twin Nova: Nebulous Cannon to slash enemies twice, with each attack dealing <span class="Highlight">53.67%/62.62%/71.56%/80.51%</span> Spectro DMG.<br><br>
-The Resonator with this Echo equipped in the main slot gains <span class="Highlight">12.00%</span> Spectro DMG Bonus and <span class="Highlight">12.00%</span> Basic Attack DMG Bonus.<br><br>
-CD: 8s.<br><br>
-If Twin Nova: Collapsar Blade is equipped in another slot on the Resonator:<br>
-- Casting Echo Skill unleashes both Nebulous Cannon and Collapsar Blade skills in quick succession, but the DMG Bonus from the Echo in the main slot remains unchanged.<br>
-- DMG dealt by Twin Nova: Collapsar Blade becomes Spectro DMG.<br>
-- Casting Basic Attacks grants 1 stack of Dyad Origins. Casting Resonance Skill grants 3 stacks of Dyad Origins. Dyad Origins can stack up to 6 times and lasts for 8s. Each stack increases Echo Skill DMG by 10%, and all stacks are cleared after this Echo Skill ends.<br>
--This skill is capped at 2 uses. Initially, this skill can be used 2 times, with 1 use added every 8s.</span>`,
+    details: `<span class="description">Transform into a Twin Nova: Nebulous Cannon to slash enemies twice, with each attack dealing <span class="param">44.73%/53.67%/62.62%/71.56%/80.51%</span> Spectro DMG.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Spectro DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus.
+    CD: <span class="param">8</span>s.
+    If Twin Nova: Collapsar Blade is equipped in another slot on the Resonator:
+    - Casting Echo Skill in succession transforms you into Nebulous Cannon and Collapsar Blade alternately and is considered casting Echo skills of the same name. The DMG Bonus from the Echo in the main slot remains unchanged.
+    - DMG dealt by Twin Nova: Collapsar Blade becomes Spectro DMG.
+    - Casting Basic Attacks grants <span class="param">1</span> stack of Dyad Origins. Casting Resonance Skill grants <span class="param">3</span> stacks of Dyad Origins. Dyad Origins can stack up to <span class="param">6</span> times and lasts for <span class="param">8</span>s. Each stack increases Echo Skill DMG by <span class="param">10%</span>, and all stacks are cleared after this Echo Skill ends.
+    -This skill is capped at <span class="param">2</span> uses. Initially, this skill can be used <span class="param">2</span> times, with 1 use added every <span class="param">8</span>s.</span>`,
     modifiers: [
       {
         modifier: "Spectro",
@@ -4505,9 +4567,9 @@ If Twin Nova: Collapsar Blade is equipped in another slot on the Resonator:<br>
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32029_UI.webp",
     alwaysEnabled: true,
-    details: `Transform into Vitreum Dancer and attack surrounding enemies, dealing 313.20% Electro DMG.
-The Resonator with this Echo equipped in their main slot gains 12.00% Electro DMG Bonus.
-CD: 20s.`,
+    details: `<span class="description">Transform into Vitreum Dancer and attack surrounding enemies, dealing <span class="param">174.00%/208.80%/243.60%/278.40%/313.20%</span> Electro DMG.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Electro DMG Bonus.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "Electro",
@@ -4538,7 +4600,8 @@ CD: 20s.`,
     class: "Common",
     image:
       "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_31082_UI.webp",
-    details: `<span class="description">Summon a Zip Zap to launch spinning attacks at enemies, dealing <span class="Highlight">17.28%/20.16%/23.04%/25.92%</span> Electro DMG 5 times.<br><br>CD: 8s.</span>.`,
+    details: `<span class="description">Summon a Zip Zap to launch spinning attacks at enemies, dealing <span class="param">14.40%/17.28%/20.16%/23.04%/25.92%</span> Electro DMG 5 times.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["PactofNeonlightLeap", "RiteofGildedRevelation", "ChromaticFoam", "SoundofTrueName"],
@@ -4549,7 +4612,8 @@ CD: 20s.`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/PilgrimsShell.webp",
-    details: `Transform into a Pilgrim's Shell to attack nearby enemies, dealing 178.80%/208.60%/238.40%/268.20% Aero DMG.<br>CD: 15s`,
+    details: `<span class="description">Transform into a Pilgrim's Shell to attack nearby enemies, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Aero DMG.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -4575,7 +4639,8 @@ CD: 20s.`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/PorcelainPicket.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon a Porcelain Picket to slash forward, dealing 2 instances of <span class="param">10.80%/12.96%/15.12%/17.28%/19.44%</span> Aero DMG and 7 instances of <span class="param">7.20%/8.64%/10.08%/11.52%/12.96%</span> Aero DMG to enemies along the path.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["LampofNetherRoad", "FlashofElectricReflection"],
@@ -4586,7 +4651,8 @@ CD: 20s.`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/QuestlessKnight.webp",
-    details: `A humanoid Tacet Discord clad in fine attire, wielding a sharp blade and extraordinary might existing only in legends.`,
+    details: `<span class="description">Transform into Questless Knight and smash the surrounding enemies, dealing <span class="param">174.00%/208.80%/243.60%/278.40%/313.20%</span> Electro DMG.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["FrostyResolve", "MidnightVeil"],
@@ -4598,7 +4664,7 @@ CD: 20s.`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/RageAgainsttheStatue.webp",
     details: `<span class="description">Transform into Rage Against the Statue to attack enemies, dealing <span class="param">174.00%/208.80%/243.60%/278.40%/313.20%</span> Spectro DMG. Hold the Echo Skill to maintain the Echo form and charge towards enemies, dealing <span class="param">261.00%/313.20%/365.40%/417.60%/469.80%</span> Spectro DMG.
-CD: <span class="param">20</span>s.</span>`,
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -4639,11 +4705,9 @@ CD: <span class="param">20</span>s.</span>`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ReactorHusk.webp",
-    details: `<span class="description">Transform into Reactor Husk, jumping into the air and unleashing a heavy slash that deals <span class="Highlight">234.00%/273.00%/312.00%/351.00%</span> Fusion DMG to enemies.
-<br><br>
-The Resonator with this Echo equipped in their main slot gain 10.00% Energy Regen.
-<br><br>
-CD: 20s.</span>`,
+    details: `<span class="description">Transform into a Reactor Husk, jumping into the air and unleashing a heavy slash that deals <span class="param">195.00%/234.00%/273.00%/312.00%/351.00%</span> Fusion DMG to enemies.
+    The Resonator with this Echo equipped in their main slot gain <span class="param">10.00%</span> Energy Regen.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "EnergyRegen",
@@ -4674,8 +4738,8 @@ CD: 20s.</span>`,
     class: "Calamity",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ReminiscenceDenia.webp",
-    details: `Summon "Trickster" to deal 182.40%/212.80%/243.20%/273.60% Fusion DMG to enemies. Within the next 15s, casting Outro Skill grants the incoming Resonator 12.00% Fusion DMG Bonus for 15s.
-CD: 20s`,
+    details: `<span class="description">Summon "Trickster" to deal <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Fusion DMG to enemies. Within the next <span class="param">15</span>s, casting Outro Skill grants the incoming Resonator <span class="param">12.00%</span> Fusion DMG Bonus for <span class="param">15</span>s.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -4702,9 +4766,9 @@ CD: 20s`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ReminiscenceFenrico.webp",
-    details: `Summon the Talons of Decree to attack nearby enemies, dealing 182.40%/212.80%/243.20%/273.60% Aero DMG.<br>
-The Resonator with this Echo equipped in their main slot gains 12.00% Aero DMG Bonus and 12.00% Heavy Attack DMG Bonus.<br>
-CD: 20s.`,
+    details: `<span class="description">Summon the Talons of Decree to attack nearby enemies, dealing <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Aero DMG.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Aero DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "Aero",
@@ -4740,9 +4804,9 @@ CD: 20s.`,
     class: "Calamity",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ReminiscenceFleurdelys.webp",
-    details: `Summon the Windcleaver to attack the target, dealing 18.24%/21.28%/24.32%/27.36% Aero DMG 8 times and 106.40%/121.60%/136.80% Aero DMG once.<br>
-The Resonator with this Echo equipped in their main slot gains 10.00% Aero DMG Bonus. If this Resonator is Rover: Aero or Cartethyia, grant another 10.00% Aero DMG Bonus.<br>
-CD: 20s.`,
+    details: `<span class="description">Summon Windcleaver and attack the target, dealing <span class="param">15.20%/18.24%/21.28%/24.32%/27.36%</span> Aero DMG 8 times and <span class="param">76.00%/91.20%/106.40%/121.60%/136.80%</span> Aero DMG once.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">10.00%</span> Aero DMG Bonus. When Resonator: Aero or Cartethyia equips this Echo, they gain <span class="param">10.00%</span> more Aero DMG Bonus.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "Aero",
@@ -4778,8 +4842,8 @@ CD: 20s.`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ReminiscenceKronaclaw.webp",
-    details: `<span class="description">Transform into a Kronaclaw and soar into the air to deal 8.04% Aero DMG up to 8 times and 24.13% Aero DMG 2 times, then dive to deal 131.41% Aero DMG 1 time.
-CD: 15s</span>`,
+    details: `<span class="description">Transform into a Kronaclaw and soar into the air to deal <span class="param">4.47%/5.36%/6.25%/7.15%/8.04%</span> Aero DMG up to 8 times and <span class="param">13.41%/16.09%/18.77%/21.45%/24.13%</span> Aero DMG 2 times, then dive to deal <span class="param">86.42%/103.70%/120.98%/138.27%/155.55%</span> Aero DMG 1 time.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["TrailblazingStar", "ChromaticFoam"],
@@ -4791,16 +4855,14 @@ CD: 15s</span>`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ReminiscenceNightmareAdamSmasher.webp",
-    details: `Cast Echo Skill to deal 16 instances of Physical DMG equal to 6.84%/7.98%/9.12%/10.26% of ATK to enemies within range.<br><br>
-When Lucy or Rebecca has this Echo equipped in the main slot, their Crit. Rate is increased by 15% and they unlock special Echo Skills.
-<br><br>
-If equipped by Lucy:<br>
-- Press the Echo Skill button to deal Spectro DMG equal to 182.40%/212.80%/243.20%/273.60% of ATK to nearby enemies.<br>
-- Hold the Echo Skill button to deal Spectro DMG equal to 182.40%/212.80%/243.20%/273.60% of ATK to nearby enemies and enter a special moving state, increasing Lucy's movement speed while slowing nearby enemies.
-<br><br>
-If equipped by Rebecca:<br>
-- Cast Echo Skill to fire missiles, dealing 16 instances of Electro DMG equal to 11.40%/13.30%/15.12%/17.10% of ATK to enemies.<br>
-CD: 20s`,
+    details: `<span class="description">Cast Echo Skill to deal 16 instances of Physical DMG equal to <span class="param">5.70%/6.84%/7.98%/9.12%/10.26%</span> of ATK to enemies within range.
+    When Lucy or Rebecca has this Echo equipped in the main slot, their Crit. Rate is increased by <span class="param">15%</span> and they unlock special Echo Skills.
+    If equipped by Lucy:
+    - {Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} the Echo Skill button to deal Spectro DMG equal to <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> of ATK to nearby enemies.
+    - Hold the Echo Skill button to deal Spectro DMG equal to 273.60% of ATK to nearby enemies and enter a special moving state, increasing Lucy's movement speed while slowing nearby enemies.
+    If equipped by Rebecca:
+    - Cast Echo Skill to fire missiles, dealing 16 instances of Electro DMG equal to <span class="param">9.50%/11.40%/13.30%/15.20%/17.10%</span> of ATK to enemies.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "CritRate",
@@ -4877,7 +4939,10 @@ CD: 20s`,
     name: "Reminiscence: Suhsin the Inevitable",
     class: "Calamity",
     image: "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34033_2_UI.webp",
-    details: `<span>Cast Echo Skill to deal 4 instances of 27.36% Electro DMG and 1 instance of 164.16% Electro DMG.<br>When equipped by Hsin, the Echo Skill instead deals 5 instances of 13.68% Electro DMG and 1 instance of 232.56% Electro DMG to targets within a larger range.<br>The Resonator with this Echo equipped in their main slot gains 10.00% Electro DMG Bonus. Inflicting Electro Flare, gaining Unison, or triggering Unison Response grants the Resonator an extra 10.00% Electro DMG Bonus for 30s.<br>CD: 20s</span>`,
+    details: `<span class="description">Cast Echo Skill to deal 4 instances of <span class="param">15.20%/18.24%/21.28%/24.32%/27.36%</span> Electro DMG and 1 instance of <span class="param">91.20%/109.44%/127.68%/145.92%/164.16%</span> Electro DMG.
+    When equipped by Hsin, the Echo Skill instead deals 5 instances of <span class="param">4.56%/5.47%/6.38%/7.29%/8.20%</span> Electro DMG and 1 instance of <span class="param">129.20%/155.04%/180.88%/206.72%/232.56%</span> Electro DMG to targets within a larger range.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">10.00%</span> Electro DMG Bonus. Inflicting Electro Flare, gaining Unison, or triggering Unison Response grants the Resonator an extra <span class="param">10.00%</span> Electro DMG Bonus for <span class="param">30</span>s.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         key: "ReminiscenceSuhsintheInevitableElectro1",
@@ -4932,13 +4997,10 @@ CD: 20s`,
     class: "Calamity",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ReminiscenceThrenodianLeviathan.webp",
-    details: `Summon a Collapsing Horizon, dealing two instances of 87.36%/101.92%/116.48%/131.04% Havoc DMG to the nearby enemies and obtaining the Core of Collapse for 15s.
-<br><br>
-While it lasts, Core of Collapse deals 24.57% Havoc DMG when the active Resonator in the team deals damage. This effect can be triggered once every 0.5s, up to 8 times. Enemies with Havoc Bane take 100% more DMG from this effect.
-<br><br>
-The Resonator with this Echo equipped in the main slot gains 12.00% Havoc DMG Bonus and 12.00% Resonance Liberation DMG Bonus.
-<br><br>
-CD: 25s`,
+    details: `<span class="description">Summon a Collapsing Horizon, dealing two instances of <span class="param">72.80%/87.36%/101.92%/116.48%/131.04%</span> Havoc DMG to the nearby enemies and obtaining the Core of Collapse for <span class="param">15</span>s.
+    While it lasts, Core of Collapse deals <span class="param">24.57%</span> Havoc DMG when the active Resonator in the team deals damage. This effect can be triggered once every <span class="param">0.5</span>s, up to <span class="param">8</span> time. Enemies with Havoc Bane take <span class="param">100%</span> more DMG from this effect.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Havoc DMG Bonus and <span class="param">12.00%</span> Resonance Liberation DMG Bonus.
+    CD: <span class="param">25</span>s</span>`,
     modifiers: [
       {
         modifier: "Havoc",
@@ -4988,9 +5050,9 @@ CD: 25s`,
     class: "Calamity",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ReminiscenceThrenodianVoidborneConstruct.webp",
-    details: `Summon Aleph-1's Creation to deal 14.59%/17.02%/19.45%/21.88% Glacio DMG 5 times and 109.44%/127.68%/145.92%/164.16% Glacio DMG 1 time to enemies.<br>
-The Resonator with this Echo equipped in the main slot gains 12.00% Glacio DMG Bonus and 12.00% Resonance Liberation DMG Bonus.<br>
-CD: 20s`,
+    details: `<span class="description">Summon Aleph-1's Creation to deal <span class="param">12.16%/14.59%/17.02%/19.45%/21.88%</span> Glacio DMG 5 times and <span class="param">91.20%/109.44%/127.68%/145.92%/164.16%</span> Glacio DMG 1 time to enemies.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Glacio DMG Bonus and <span class="param">12.00%</span> Resonance Liberation DMG Bonus.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "Glacio",
@@ -5025,10 +5087,10 @@ CD: 20s`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/RocksteadyGuardian.webp",
-    details: `<span class="description">Transform into Rocksteady Guardian and enter a Parry State. Upon being attacked, deal Spectro DMG equal to <span class="param">5.18%/5.96%/6.73%/7.51%/8.29%</span> of the Resonator's Max HP, and perform a follow-up attack that deals Spectro DMG equal to <span class="param">5.18%/5.96%/6.73%/7.51%/8.29%</span> of the Resonator's Max HP.
+    details: `<span class="description">Transform into Rocksteady Guardian and enter a Parry State. Upon being attacked, deal Spectro DMG equal to <span class="param">5.18%/5.96%/6.73%/7.51%/8.29%</span> of the Resonator's Max HP, and perform a follow-up attack that deals Spectro DMG equal to 8.29% of the Resonator's Max HP.
     Use the Echo Skill again to exit the transformation.
-    If the attack received is a <color=highlight>Special Skill attack, interrupt the enemy's <color=highlight>Special Skill, gain a Shield equal to 30% Max HP, and perform a two-stage follow-up attack, each dealing Spectro DMG equal to <span class="param">3.45%/3.97%/4.49%/5.00%/5.52%</span> of the Resonator's Max HP. These follow-up attacks simultaneously launch three ground-breaking waves, each dealing Spectro DMG equal to <span class="param">2.87%/3.30%/3.73%/4.16%/4.59%</span> of the Resonator's Max HP.
-    CD: <span class="param">15</span>s</color=highlight></color=highlight></span>`,
+    If the attack received is a Special Skill attack, interrupt the enemy's Special Skill, gain a Shield equal to 30% Max HP, and perform a two-stage follow-up attack, each dealing Spectro DMG equal to <span class="param">3.45%/3.97%/4.49%/5.00%/5.52%</span> of the Resonator's Max HP. These follow-up attacks simultaneously launch three ground-breaking waves, each dealing Spectro DMG equal to <span class="param">2.87%/3.30%/3.73%/4.16%/4.59%</span> of the Resonator's Max HP.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -5112,7 +5174,8 @@ CD: 20s`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/SabercatProwler.webp",
-    details: `Summon a Sabercat Prowler to attack enemies, dealing 128.40%/149.80%/171.20%/192.60% Fusion DMG.<br><Br>CD: 15s.`,
+    details: `<span class="description">Summon a Sabercat Prowler to fire beams at enemies, dealing <span class="param">107.00%/128.40%/149.80%/171.20%/192.60%</span> Havoc DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -5138,7 +5201,8 @@ CD: 20s`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/SabercatReaver.webp",
-    details: `Summon a Sabercat Reaver to attack enemies, dealing 128.40%/149.80%/171.20%/192.60% Fusion DMG.<br><Br>CD: 15s.`,
+    details: `<span class="description">Summon a Sabercat Reaver to attack enemies, dealing <span class="param">107.00%/128.40%/149.80%/171.20%/192.60%</span> Fusion DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -5176,7 +5240,8 @@ CD: 20s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Sacerdos.webp",
-    details: ``,
+    details: `<span class="description">Summon a Sacerdos to attack enemies, dealing <span class="param">36.00%/43.20%/50.40%/57.60%/64.80%</span> Aero DMG 2 times.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["GustsofWelkin", "WindwardPilgrimage"],
@@ -5187,7 +5252,9 @@ CD: 20s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Sagittario.webp",
-    details: ``,
+    details: `<span class="description">Transform into Sagittario to move a certain distance and perform a ranged attack, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Spectro DMG.
+    Getting attacked while moving in the Sagittario form triggers form triggers a damage avoiding enhanced Dodge Counter, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Spectro DMG once and <span class="param">29.80%/35.76%/41.72%/47.68%/53.64%</span> Spectro DMG 5 times.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["GustsofWelkin", "EternalRadiance", "FlamingClawprint"],
@@ -5199,10 +5266,10 @@ CD: 20s`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/SentryConstruct.webp",
-    details: `<span class="description">Transform into Sentry Construct and attack enemies in front, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio DMG. Each time the Resonator with this Echo casts Resonance Liberation, it enhances the Strike Capacitor.
-Once Strike Capacitor is at max level, the Echo Skill cooldown will be reset. Use Echo Skill to transform into Sentry Construct and dive into enemies from the air, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio DMG and freezing the target.
-The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Glacio DMG Bonus and <span class="param">12.00%</span> Resonance Skill DMG Bonus.
-CD: <span class="param">25</span>s.</span>`,
+    details: `<span class="description">Transform into Sentry Construct and attack enemies in front, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio DMG. Each time the Resonator with this Echo casts Resonance Liberation, it charges the Strike Capacitor.
+    Once Strike Capacitor is at max level, the Echo Skill cooldown will be reset. Use Echo Skill to transform into Sentry Construct and dive into enemies from the air, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio DMG and freezing the target.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Glacio DMG Bonus and <span class="param">12.00%</span> Resonance Skill DMG Bonus.
+    CD: <span class="param">25</span>s.</span>`,
     modifiers: [
       {
         modifier: "Glacio",
@@ -5251,8 +5318,8 @@ CD: <span class="param">25</span>s.</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ShadowStepper.webp",
-    details: `<span class="description">Summon a Shadow Stepper to attack enemies, dealing 129.60% Havoc DMG.
-CD: 8s.</span>`,
+    details: `<span class="description">Summon a Shadow Stepper to attack enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Havoc DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["TrailblazingStar", "ChromaticFoam", "WishesofQuietSnowfall"],
@@ -5264,9 +5331,9 @@ CD: 8s.</span>`,
     class: "Calamity",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Sigillum.webp",
-    details: `<span class="description">Summon Sigillum to unleash two attacks, dealing 45.60%/53.20%/60.80%/68.40% and 136.80%/159.60%/182.40%/205.20% Fusion DMG respectively.
-When equipped in the main slot by Aemeath, it grants 25.00% Resonance Liberation DMG Bonus.
-CD: 20s</span>`,
+    details: `<span class="description">Summon Sigillum to unleash two attacks, dealing <span class="param">38.00%/45.60%/53.20%/60.80%/68.40%</span> and <span class="param">114.00%/136.80%/159.60%/182.40%/205.20%</span> Fusion DMG respectively.
+    When equipped in the main slot by Aemeath, it grants <span class="param">25.00%</span> Resonance Liberation DMG Bonus.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "ResonanceLiberationDMGBonus",
@@ -5297,8 +5364,8 @@ CD: 20s</span>`,
     name: "Skywatch Lancer",
     class: "Elite",
     image: "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32069_UI.webp",
-    details: `Summon a Skywatch Lancer to attack the target, dealing 32.09% Aero DMG 6 times.
-CD: 15s`,
+    details: `<span class="description">Summon a Skywatch Lancer to attack the target, dealing <span class="param">17.83%/21.39%/24.96%/28.52%/32.09%</span> Aero DMG 6 times.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["FlashofElectricReflection", "FlowerofTingedYearning"],
@@ -5309,7 +5376,8 @@ CD: 15s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Smiter.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon a Smiter to jab at enemies, dealing 7 instances of <span class="param">10.70%/12.84%/14.98%/17.12%/19.26%</span> Spectro DMG, and finish with an uppercut, dealing <span class="param">32.10%/38.52%/44.94%/51.36%/57.78%</span> Spectro DMG.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["SongofFeatheredTrace"],
@@ -5320,7 +5388,8 @@ CD: 15s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Smolder.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon Smolder to hurl fireballs toward enemies, dealing <span class="param">107.00%/128.40%/149.80%/171.20%/192.60%</span> Fusion DMG. If the fireball hits the ground, it explodes to deal 192.60% Fusion DMG to all enemies within the range.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["SongofFeatheredTrace"],
@@ -5342,9 +5411,9 @@ CD: 15s`,
     name: "Soulfrayer",
     class: "Elite",
     image: "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32071_UI.webp",
-    details: `<span>Use Echo Skill to summon a Soulfrayer, dealing 91.18% Electro DMG 3 times.
-Casting Outro Skill within 15s after summoning Soulfrayer grants 12.00% Electro DMG Bonus to the incoming Resonator for 15s.
-CD: 20s</span>`,
+    details: `<span class="description">Use Echo Skill to summon a Soulfrayer, dealing <span class="param">50.66%/60.79%/70.92%/81.05%/91.18%</span> Electro DMG 3 times.
+    Casting Outro Skill within <span class="param">15</span>s after summoning Soulfrayer grants <span class="param">12.00%</span> Electro DMG Bonus to the incoming Resonator for <span class="param">15</span>s.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -5372,7 +5441,8 @@ CD: 20s`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/SpacetrekExplorer.webp",
-    details: `Summon a Spacetrek Explorer to grant nearby active Resonators in the team a Shield equal to <span class="Highlight">10%</span> of the summoner's Max HP for 4s.<br><br>CD: 20s.`,
+    details: `<span class="description">Summon a Spacetrek Explorer to grant nearby active Resonators in the team a Shield equal to <span class="param">10%</span> of the summoner's Max HP for <span class="param">4</span>s.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -5426,7 +5496,8 @@ CD: 20s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/SpectroDrake.webp",
-    details: `Summon a Spectro Drake to attack enemies, dealing 43.20% Spectro DMG 3 times.<br>CD: 8s`,
+    details: `<span class="description">Summon a Spectro Drake to attack enemies, dealing <span class="param">24.00%/28.80%/33.60%/38.40%/43.20%</span> Spectro DMG 3 times.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["FlamingClawprint", "WindwardPilgrimage"],
@@ -5449,7 +5520,8 @@ CD: 20s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/StonePicket.webp",
-    details: ``,
+    details: `<span class="description">Use Echo Skill to summon a Stone Picket, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Aero DMG.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["LampofNetherRoad", "FlashofElectricReflection"],
@@ -5502,7 +5574,8 @@ CD: 20s`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/Tambourinist.webp",
-    details: `<span class="description">Summon a Tambourinist that periodically emits Melodies of Annihilation. Friendly units hit with Melodies of Annihilation deal an extra Havoc DMG of <span class="param">10.35%/11.70%/13.05%/14.40%</span> with their attacks, up to 10 times.</span>`,
+    details: `<span class="description">Summon a Tambourinist that plays out Melodies of Annihilation. Any Resonator on the team gains the following effect for 10s upon obtaining a Melody of Annihilation: When the Resonator hits a target, the Tambourinist deals <span class="param">9.00%/10.35%/11.70%/13.05%/14.40%</span> Havoc DMG to the target, up to 10 times.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -5529,7 +5602,7 @@ CD: 20s`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/TempestMephis.webp",
     details: `<span class="description">Transform into Tempest Mephis to perform tail swing attacks followed by a claw attack. The lightning strike summoned by the tail swing deals <span class="param">64.05%/73.66%/83.27%/92.87%/102.48%</span> Electro DMG each time, while the claw attack deals <span class="param">109.80%/126.27%/142.74%/159.21%/175.68%</span> Electro DMG.
-    After the claw hit, increase the current character’s Electro DMG by <span class="param">12.00%</span> and Heavy Attack DMG by <span class="param">12.00%</span> for <span class="param">15</span>s.
+    After the claw hit, increase the current character's Electro DMG by <span class="param">12.00%</span> and Heavy Attack DMG by <span class="param">12.00%</span> for <span class="param">15</span>s.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
@@ -5580,10 +5653,10 @@ CD: 20s`,
     class: "Overlord",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/TheFalseSovereign.webp",
-    details: `<span class="description">Transform into the False Sovereign and dash forward in a spinning strike, dealing <span class="param">36.90%/43.05%/49.20%/55.35%K</span> Electro DMG 4 times.
-The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Electro DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus. Upon casting Intro Skill, the False Sovereign is also summoned to deal <span class="param">270.00%/315.00%/360.00%/405.00%</span> Electro DMG.
-Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.
-CD: 8s</span>`,
+    details: `<span class="description">Transform into the False Sovereign and dash forward in a spinning strike, dealing <span class="param">30.75%/36.90%/43.05%/49.20%/55.35%</span> Electro DMG 4 times.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Electro DMG Bonus and <span class="param">12.00%</span> Heavy Attack DMG Bonus. Upon casting Intro Skill, the False Sovereign is also summoned to deal <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Electro DMG.
+    Start with <span class="param">2</span> charges. Gain 1 charge every <span class="param">8</span>s, up to <span class="param">2</span> charges.
+    CD: <span class="param">8</span>s</span>`,
     modifiers: [
       {
         modifier: "Electro",
@@ -5634,13 +5707,10 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     class: "Calamity",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ThousandPuppetPavilion.webp",
-    details: `Use Echo Skill to attack nearby enemies, dealing 72.96%/85.12%/97.28%/109.44% Havoc DMG and summoning 4 Blades of Thousand Memories that last 15s.<br>
-<br>
-While Blades of Thousand Memories last, when the Resonator inflicts Havoc Bane, consume 1 Blade of Thousand Memories to deal 27.36%/31.92%/36.48%/41.04% Havoc DMG once to the target. This effect can be triggered once every 1s.<br>
-<br>
-Resonators with this Echo equipped in the main slot gain 12.00% Havoc DMG and 12.00% Heavy Attack DMG.<br>
-<br>
-CD: 20s`,
+    details: `<span class="description">Use Echo Skill to attack nearby enemies, dealing <span class="param">60.80%/72.96%/85.12%/97.28%/109.44%</span> Havoc DMG and summoning 4 Blades of Thousand Memories that last <span class="param">15</span>s.
+    While Blades of Thousand Memories last, when the Resonator inflicts Havoc Bane, consume <span class="param">1</span> Blade of Thousand Memories to deal <span class="param">22.80%/27.36%/31.92%/36.48%/41.04%</span> Havoc DMG once to the target. This effect can be triggered once every 1s.
+    Resonators with this Echo equipped in the main slot gain <span class="param">12.00%</span> Havoc DMG and <span class="param">12.00%</span> Heavy Attack DMG bonuses.
+    CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
         modifier: "Havoc",
@@ -5690,7 +5760,7 @@ CD: 20s`,
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ThunderingMephis.webp",
     details: `<span class="description">Transform into Thundering Mephis, engaging in a rapid assault of up to 6 strikes. The first 5 strikes deal <span class="param">82.88%/95.31%/107.74%/120.18%/132.61%</span> Electro DMG each, while the final strike inflicts <span class="param">118.40%/136.16%/153.92%/171.68%/189.44%</span> Electro DMG, with an additional <span class="param">19.73%/22.69%/25.65%/28.61%/31.57%</span> Electro DMG from the thunder.
-    After the final hit, increase the current character’s Electro DMG by <span class="param">12.00%</span> and Resonance Liberation DMG by <span class="param">12.00%</span> for <span class="param">15</span>s.
+    After the final hit, increase the current character's Electro DMG by <span class="param">12.00%</span> and Resonance Liberation DMG by <span class="param">12.00%</span> for <span class="param">15</span>s.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [
       {
@@ -5750,7 +5820,8 @@ CD: 20s`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/TremorWarrior.webp",
-    details: `<span class="description">Transform into a Tremor Warrior and viciously attack enemies in the front, dealing <span class="Highlight">136.80%/159.60%/182.40%/205.20%</span> Electro DMG.<br><br>CD 8s.</span>.`,
+    details: `<span class="description">Transform into a Tremor Warrior and viciously attack enemies in the front, dealing <span class="param">114.00%/136.80%/159.60%/182.40%/205.20%</span> Electro DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["HaloofStarryRadiance", "ChromaticFoam", "WishesofQuietSnowfall"],
@@ -5762,14 +5833,14 @@ CD: 20s`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/TwinNovaCollapsarBlade.webp",
-    details: `<span class="skilldescription">Transform into Twin Nova: Collapsar Blade to rapidly fire at enemies for 5s, with each attack dealing <span class="Highlight">1.34%/1.56%/1.79%/2.01%</span> Electro DMG.<br><br>
-The Resonator with this Echo equipped in the main slot gains 12.00% Electro DMG Bonus and 12.00% Basic Attack DMG Bonus.<br><br>
-CD: 8s.<br><br>
-If Twin Nova: Nebulous Cannon is equipped in another slot on the Resonator:<br>
-- Casting Echo Skill unleashes both Nebulous Cannon and Collapsar Blade skills in quick succession, but is still considered performing the same Echo Skill.<br>
-- DMG dealt by Twin Nova: Collapsar Blade becomes Spectro DMG. The Electro DMG Bonus gained from equipping it in the main slot is turned into Spectro DMG Bonus.<br>
-- Casting Basic Attacks grants 1 stack of Dyad Origins. Casting Resonance Skill grants 3 stacks of Dyad Origins. Dyad Origins can stack up to 6 times and lasts for 8s. Each stack increases Echo Skill DMG by 10%, and all stacks are cleared after this Echo Skill ends.<br>
-- This skill is capped at 2 uses. Initially, this skill can be used 2 times, with 1 use added every 8s.</span>`,
+    details: `<span class="description">Transform into a Twin Nova: Collapsar Blade to rapidly fire at enemies for 5s, with each attack dealing <span class="param">1.12%/1.34%/1.56%/1.79%/2.01%</span> Electro DMG.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Electro DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus.
+    CD: <span class="param">8</span>s.
+    If Twin Nova: Nebulous Cannon is equipped in another slot on the Resonator:
+    - Casting Echo Skill in succession transforms you into Collapsar Blade and Nebulous Cannon alternately and is considered casting Echo skills of the same name.
+    - DMG dealt by Twin Nova: Collapsar Blade becomes Spectro DMG. The Electro DMG Bonus gained from equipping it in the main slot is turned into Spectro DMG Bonus.
+    - Casting Basic Attacks grants <span class="param">1</span> stack of Dyad Origins. Casting Resonance Skill grants <span class="param">3</span> stacks of Dyad Origins. Dyad Origins can stack up to <span class="param">6</span> times and lasts for <span class="param">8</span>s. Each stack increases Echo Skill DMG by <span class="param">10%</span>, and all stacks are cleared after this Echo Skill ends.
+    - This skill is capped at <span class="param">2</span> uses. Initially, this skill can be used <span class="param">2</span> times, with 1 use added every <span class="param">8</span>s.</span>`,
     modifiers: [
       {
         modifier: "Electro",
@@ -5805,14 +5876,14 @@ If Twin Nova: Nebulous Cannon is equipped in another slot on the Resonator:<br>
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/TwinNovaNebulousCannon.webp",
-    details: `<span class="skilldescription">Transform into a Twin Nova: Nebulous Cannon to slash enemies twice, with each attack dealing <span class="Highlight">53.67%/62.62%/71.56%/80.51%</span> Spectro DMG.<br><br>
-The Resonator with this Echo equipped in the main slot gains <span class="Highlight">12.00%</span> Spectro DMG Bonus and <span class="Highlight">12.00%</span> Basic Attack DMG Bonus.<br><br>
-CD: 8s.<br><br>
-If Twin Nova: Collapsar Blade is equipped in another slot on the Resonator:<br>
-- Casting Echo Skill unleashes both Nebulous Cannon and Collapsar Blade skills in quick succession, but the DMG Bonus from the Echo in the main slot remains unchanged.<br>
-- DMG dealt by Twin Nova: Collapsar Blade becomes Spectro DMG.<br>
-- Casting Basic Attacks grants 1 stack of Dyad Origins. Casting Resonance Skill grants 3 stacks of Dyad Origins. Dyad Origins can stack up to 6 times and lasts for 8s. Each stack increases Echo Skill DMG by 10%, and all stacks are cleared after this Echo Skill ends.<br>
--This skill is capped at 2 uses. Initially, this skill can be used 2 times, with 1 use added every 8s.</span>`,
+    details: `<span class="description">Transform into a Twin Nova: Nebulous Cannon to slash enemies twice, with each attack dealing <span class="param">44.73%/53.67%/62.62%/71.56%/80.51%</span> Spectro DMG.
+    The Resonator with this Echo equipped in the main slot gains <span class="param">12.00%</span> Spectro DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus.
+    CD: <span class="param">8</span>s.
+    If Twin Nova: Collapsar Blade is equipped in another slot on the Resonator:
+    - Casting Echo Skill in succession transforms you into Nebulous Cannon and Collapsar Blade alternately and is considered casting Echo skills of the same name. The DMG Bonus from the Echo in the main slot remains unchanged.
+    - DMG dealt by Twin Nova: Collapsar Blade becomes Spectro DMG.
+    - Casting Basic Attacks grants <span class="param">1</span> stack of Dyad Origins. Casting Resonance Skill grants <span class="param">3</span> stacks of Dyad Origins. Dyad Origins can stack up to <span class="param">6</span> times and lasts for <span class="param">8</span>s. Each stack increases Echo Skill DMG by <span class="param">10%</span>, and all stacks are cleared after this Echo Skill ends.
+    -This skill is capped at <span class="param">2</span> uses. Initially, this skill can be used <span class="param">2</span> times, with 1 use added every <span class="param">8</span>s.</span>`,
     modifiers: [
       {
         modifier: "Spectro",
@@ -5886,7 +5957,8 @@ If Twin Nova: Collapsar Blade is equipped in another slot on the Resonator:<br>
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ViridblazeSaurian.webp",
-    details: `<span class="description">Summon a Viridblaze Saurian to continuously spit fire, dealing <span class="param">10.70%/12.31%/13.91%/15.52%/17.12%</span> Fusion DMG 10 times. CD: <span class="param">15</span>s</span>`,
+    details: `<span class="description">Summon a Viridblaze Saurian to continuously spit fire, dealing <span class="param">10.70%/12.31%/13.91%/15.52%/17.12%</span> Fusion DMG 10 times.
+    CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
     sets: ["MoonlitClouds", "MoltenRift"],
@@ -5898,9 +5970,9 @@ If Twin Nova: Collapsar Blade is equipped in another slot on the Resonator:<br>
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/VitreumDancer.webp",
-    details: `Transform into Vitreum Dancer and attack surrounding enemies, dealing 313.20% Electro DMG.
-The Resonator with this Echo equipped in their main slot gains 12.00% Electro DMG Bonus.
-CD: 20s.`,
+    details: `<span class="description">Transform into Vitreum Dancer and attack surrounding enemies, dealing <span class="param">174.00%/208.80%/243.60%/278.40%/313.20%</span> Electro DMG.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Electro DMG Bonus.
+    CD: <span class="param">20</span>s.</span>`,
     modifiers: [
       {
         modifier: "Electro",
@@ -5931,10 +6003,10 @@ CD: 20s.`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/VoidwingMoth.webp",
-    details: `<span class="description">Press Echo Skill to transform into Voidwing Moth, dealing 270.00%/315.00%/360.00%/405.00% Spectro DMG to nearby enemies.<br>
-Hold Echo Skill to continuously attack, dealing up to 12 instances of 32.89%/38.37%/43.85%/49.33% Spectro DMG.<br>
-Within 15s after using this Echo skill, casting Outro Skill increases the incoming Resonator's ATK by 12.00% for 15s.<br>
-CD: 25s</span>`,
+    details: `<span class="description">{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Echo Skill to transform into Voidwing Moth, dealing <span class="param">225.00%/270.00%/315.00%/360.00%/405.00%</span> Spectro DMG to nearby enemies.
+    Hold Echo Skill to continuously attack, dealing up to 12 instances of <span class="param">27.41%/32.89%/38.37%/43.85%/49.33%</span> Spectro DMG.
+    Within <span class="param">15</span>s after using this Echo skill, casting Outro Skill increases the incoming Resonator's ATK by <span class="param">12.00%</span> for <span class="param">15</span>s.
+    CD: <span class="param">25</span>s</span>`,
     modifiers: [],
     actions: [
       {
@@ -5974,7 +6046,8 @@ CD: 25s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/VoltscourgeStalker.webp",
-    details: `A wolf-like Tacet Discord prowling storm-stricken regions, known for its aggressiveness and lightning speed.`,
+    details: `<span class="description">Summon a Voltscourge Stalker to perform 3 stages of attacks on enemies, each dealing <span class="param">24.00%/28.80%/33.60%/38.40%/43.20%</span> Electro DMG.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["EmpyreanAnthem", "MidnightVeil"],
@@ -5997,7 +6070,8 @@ CD: 25s</span>`,
     class: "Elite",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/WindlashColeoid.webp",
-    details: `Transform into a Windlash Coleoid to kick enemies, dealing <span class="Highlight">178.80%/208.60%/238.40%/268.20%</span> Aero DMG.`,
+    details: `<span class="description">Transform into a Windlash Coleoid to kick enemies, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Aero DMG.
+    CD: <span class="param">15</span>s.</span>`,
     modifiers: [],
     actions: [
       {
@@ -6035,7 +6109,7 @@ CD: 25s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ZigZag.webp",
-    details: `<span class="description">Summon a Zig Zag that denotates Spectro energy, dealing <span class="param">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span> Spectro DMG and creating a Stagnation Zone that lasts 1.8s.
+    details: `<span class="description">Summon a Zig Zag that detonates Spectro energy, dealing <span class="param">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span> Spectro DMG and creating a Stagnation Zone that lasts 1.8s.
     CD: <span class="param">15</span>s</span>`,
     modifiers: [],
     actions: [],
@@ -6047,7 +6121,8 @@ CD: 25s</span>`,
     class: "Common",
     image:
       "https://ryanbenson.github.io/wuthering-waves-assets/images/echoes/ZipZap.webp",
-    details: `<span class="description">Summon a Zip Zap to launch spinning attacks at enemies, dealing <span class="Highlight">17.28%/20.16%/23.04%/25.92%</span> Electro DMG 5 times.<br><br>CD: 8s.</span>.`,
+    details: `<span class="description">Summon a Zip Zap to launch spinning attacks at enemies, dealing <span class="param">14.40%/17.28%/20.16%/23.04%/25.92%</span> Electro DMG 5 times.
+    CD: <span class="param">8</span>s.</span>`,
     modifiers: [],
     actions: [],
     sets: ["PactofNeonlightLeap", "RiteofGildedRevelation", "ChromaticFoam", "SoundofTrueName"],

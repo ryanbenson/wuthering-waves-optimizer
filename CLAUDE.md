@@ -27,6 +27,7 @@ npm run cli -- edit team-data       # fill in Recommended teams + teammates' typ
 npm run cli -- generate enemies         # --mode fill|overwrite to skip the prompt
 npm run cli -- import echoes
 npm run cli -- check echo-values     # echo attack values per rank vs the game's; --fix writes ranks 1-4 (#801)
+npm run cli -- refresh echo-text     # echo skill text (details) from the game, every rank's values (#801)
 npm run cli -- import frames          # per-attack frame data from wuwalab (ADR 0047); --character <Name>
 npm run fixtures:wuwalab             # fetch the gitignored reference rotations the timing tests check against
 npm run agent:eval                   # build assistant evals against the real model (spends tokens; needs OPENAI_API_KEY)

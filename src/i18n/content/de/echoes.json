@@ -1,6 +1,15 @@
 {
+  "AbyssalGladius": {
+    "details": "<span class=\"description\">Verwandle dich in einen Tiefen Gladius und greife die Feinde vor dir mit einem Schwert an, wodurch <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> Glacio-Schaden verursacht wird.\nHalte den Echo-Skill gedrückt, um die Verwandlung für eine bestimmte Zeit aufrechtzuerhalten. Danach führst du einen Vorwärtsschlag aus und löst einen Fernhieb aus, der <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> bzw. <span class=\"param\">372.50%/447.00%/521.50%/596.00%/670.50%</span> Glacio-Schaden verursacht.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
+  },
+  "AbyssalMercator": {
+    "details": "<span class=\"description\">Verwandle dich in einen Tiefen Merkator und beschwöre 3 Eiszapfen, die jeweils <span class=\"param\">49.66%/59.59%/69.52%/79.46%/89.39%</span> Glacio-Schaden an Feinden verursachen.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
+  },
   "AbyssalPatricius": {
     "details": "<span class=\"description\">Verwandle dich in einen Tiefen Patrizier und greife Feinde an, indem du nach vorne stürmst, wodurch <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> Glacio-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten <span class=\"param\">12.00%</span> Glacio-Schaden-Bonus.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
+  },
+  "AeroDrake": {
+    "details": "<span class=\"description\">Beschwöre einen Drachling: Aero, um Gegner anzugreifen und <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Aero-Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
   },
   "AeroPredator": {
     "details": "<span class=\"description\">Beschwöre einen Aero Predator, der einen Dart nach vorne wirft. Der Dart wird bis zu dreimal zwischen den Feinden hin und her springen und jedes Mal, wenn er trifft, wird <span class=\"param\">18.00%/20.70%/23.40%/26.10%/28.80%</span> Aero-SCH verursacht.\nCD: <span class=\"param\">8</span>s</span>"
@@ -8,8 +17,14 @@
   "AeroPrism": {
     "details": "<span class=\"description\">Beschwöre einen Aero-Prisma, um Gegner kontinuierlich anzugreifen und <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span> Aero-Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
   },
+  "AureatePicket": {
+    "details": "<span class=\"description\">Verwende Echo-Skill, um dich in einen Gold-Hofposten zu verwandeln. Stelle sofort <span class=\"param\">0.31%/0.37%/0.43%/0.49%/0.55%</span> LP plus einen zusätzlichen Wert von <span class=\"param\">24</span> LP wieder her, dann pralle in Gegner und verursache <span class=\"param\">85.50%/102.60%/119.70%/136.80%/153.90%</span> Aero-SCH.\nAbk.: <span class=\"param\">8</span>s</span>"
+  },
   "AutopuppetScout": {
     "details": "<span class=\"description\">Verwandle dich in Autopuppen-Späher, verursache <span class=\"param\">170.00%/195.50%/221.00%/246.50%/272.00%</span> Glacio-SCH in der Umgebung und erzeuge bis zu 3 Eiswände, um die Feinde abzuwehren.\nCD: <span class=\"param\">15</span>s</span>"
+  },
+  "BabyViridblazeSaurian": {
+    "details": "<span class=\"description\">Verwandle dich in Baby-Grüne Flammeneidechse, um dich auszuruhen, und stelle langsam LP wieder her.\nCD: <span class=\"param\">8</span>s</span>"
   },
   "BellBorneGeochelone": {
     "details": "<span class=\"description\">Aktiviere den Schutz der Klingelnden Schildkröte. Füge den nahen Feinden Glacio-SCH zu, der auf <span class=\"param\">91.20%/104.88%/118.56%/132.24%/145.92%</span> der aktuellen Charakter-VTD basiert, und erhalte einen Klingelnden Schild, der <span class=\"param\">15</span>s anhält.\nDer Klingelnde Schild bietet den aktuellen Teammitgliedern <span class=\"param\">50.00%</span> SCH-Reduktion und <span class=\"param\">10.00%</span> SCH-Boost und verschwindet, nachdem der aktuelle Charakter <span class=\"param\">3</span> Mal getroffen wurde.\nCD: <span class=\"param\">20</span>s</span>"
@@ -17,14 +32,38 @@
   "BloomburstPuppet": {
     "details": "<span class=\"description\">Beschwöre eine Blütenstoß-Puppe, um das Ziel aufzuschrecken und 1-mal <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> Glacio-SCH zu verursachen, gefolgt von 2-mal <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span> Glacio-SCH und 1-mal <span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span> Glacio-SCH.\nAbklingzeit: <span class=\"param\">8</span>s</span>"
   },
+  "CalamityEffigy": {
+    "details": "<span class=\"description\">Verwandle dich in eine Unheilspuppe, um <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Aero-SCH zu verursachen.\nDer Resonator mit diesem Echo im Hauptslot erhält <span class=\"param\">10.00%</span> Aero-SCH-Bonus und erhält zusätzlich <span class=\"param\">15</span> s lang <span class=\"param\">10.00%</span> Aero-SCH-Bonus, wenn dem Ziel Klanglast: Verschiebung zugefügt wird.\nAbklingzeit: <span class=\"param\">25</span> s</span>"
+  },
   "CalcifiedJunrock": {
     "details": "<span class=\"description\">Beschwöre einen Glasierten Jungstein, der die LP der nahegelegenen Teammitglieder um <span class=\"param\">1.40%/1.68%/1.96%/2.24%/2.52%</span> ihrer maximalen LP wiederherstellt, bis zu 5 Mal.\nAbklingzeit: <span class=\"param\">15</span> s</span>"
+  },
+  "Capitaneus": {
+    "details": "<span class=\"description\">Beschwört einen Capitaneus, der hochspringt und Gegner zerschmettert – dabei verursacht er <span class=\"param\">66.00%/79.20%/92.40%/105.60%/118.80%</span> Spectro-Schaden. Dieser Angriff löst 4 zusätzliche gnadenlose Urteile aus, die jeweils <span class=\"param\">33.00%/39.60%/46.20%/52.80%/59.40%</span> Spectro-Schaden verursachen.\nDer Resonator, der dieses Echo im Hauptslot ausgerüstet hat, erhält <span class=\"param\">12.00%</span> Spectro-Schaden-Bonus sowie <span class=\"param\">12.00%</span> Bonus für Schwerer Angriff-SCH.\nAbklingzeit: <span class=\"param\">20</span>s.</span>"
+  },
+  "Carapace": {
+    "details": "<span class=\"description\">Verwandle dich in Karapax, um einen wirbelnden Angriff auszuführen, der <span class=\"param\">70.00%/80.50%/91.00%/101.50%/112.00%</span> Aero-SCH verursacht, gefolgt von einem Hieb, der <span class=\"param\">105.00%/120.75%/136.50%/152.25%/168.00%</span> Aero-SCH verursacht.\nCD: <span class=\"param\">15</span>s</span>"
   },
   "ChasmGuardian": {
     "details": "<span class=\"description\">Verwandle dich in den Abgrundwächter, um einen Sprungangriff auszuführen, der bei Treffer <span class=\"param\">171.00%/196.65%/222.30%/247.95%/273.60%</span> Chaos-SCH verursacht. Der aktuelle Charakter verliert <span class=\"param\">10.00%</span> LP, nachdem der Treffer gelandet ist. Stelle nach <span class=\"param\">5</span>s periodisch die LP des aktuellen Charakters wieder her, bis zu <span class=\"param\">10.00%</span> ihrer max. LP.\nCD: <span class=\"param\">15</span>s</span>"
   },
+  "ChestMimic": {
+    "details": "<span class=\"description\">Beschwöre eine Truhe-Mimik, um Feinde anzugreifen und dabei 3-mal <span class=\"param\">35.66%/42.79%/49.92%/57.06%/64.19%</span> Chaos-Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
+  },
   "Chirpuff": {
     "details": "<span class=\"description\">Beschwöre ein Chirpuff, das sich selbst aufbläst und <span class=\"param\">3</span> Mal einen starken Windstoß nach vorne ausstößt. Jeder Stoß verursacht <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> Aero-SCH und drängt die Feinde nach hinten.\nCD: <span class=\"param\">8</span>s</span>"
+  },
+  "ChopChop": {
+    "details": "<span class=\"description\">Verwandle dich in Hau Hau und greife Feinde nacheinander an, wodurch 6-mal Fusion-Schaden in Höhe von <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span> und 1-mal Fusion-Schaden in Höhe von <span class=\"param\">42.80%/51.36%/59.92%/68.48%/77.04%</span> verursacht werden.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
+  },
+  "ChopChopHeadless": {
+    "details": "<span class=\"description\">Beschwöre einen Hau-Hau: Heider, um Feinde anzugreifen, wodurch <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Fusion-Schaden verursacht wird.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
+  },
+  "ChopChopLeftless": {
+    "details": "<span class=\"description\">Beschwöre einen Hau Hau: Weider, um Feinde anzugreifen, wodurch <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Spectro-Schaden verursacht wird.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
+  },
+  "ChopChopRightless": {
+    "details": "<span class=\"description\">Beschwöre einen Hau-Hau: Leither, um Feinde anzugreifen, wodurch <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Chaos-Schaden verursacht wird.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
   },
   "Corrosaurus": {
     "details": "<span class=\"description\">Beschwöre einen Korrosaurus, um Feinde anzugreifen und <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> Fusion-Schaden zu verursachen.\nDer Resonator mit diesem Echo im Hauptslot erhält einen <span class=\"param\">12.00%</span> Fusion-Schadensbonus und einen <span class=\"param\">20.00%</span> Echo-Skill-Schadensbonus.\nAbklingzeit: <span class=\"param\">20</span> Sek.</span>"
@@ -35,11 +74,23 @@
   "Cruisewing": {
     "details": "<span class=\"description\">Beschwöre ein Cruisewing, das die LP aller aktuellen Teamcharaktere um <span class=\"param\">1%/1.20%/1.40%/1.60%/1.80%</span> ihrer max. LP plus zusätzliche <span class=\"param\">80</span> LP-Punkte wiederherstellt, bis zu 4 Mal.\nCD: <span class=\"param\">8</span>s</span>"
   },
+  "CuddleWuddle": {
+    "details": "<span class=\"description\">Verwandle dich in Freddy Flauschi und greife Feinde nacheinander an, wodurch 4-mal physischer Schaden in Höhe von <span class=\"param\">26.10%/31.32%/36.54%/41.76%/46.98%</span> und 1-mal physischer Schaden in Höhe von <span class=\"param\">69.60%/83.52%/97.44%/111.36%/125.28%</span> verursacht werden.\nAbklingzeit: <span class=\"param\">20</span>s.</span>"
+  },
   "CyanFeatheredHeron": {
-    "details": "<span class=\"description\">Verwandle dich in den Zyanfederreiher und stürze dich auf die Feinde, dabei verursachst du <span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span> Aero-SCH; dieser Echo-Skill unterbricht <color=Highlight>Spezialen Skills</color> des Feindes, sobald Schaden verursacht wird.\nCD: <span class=\"param\">15</span>s</span>"
+    "details": "<span class=\"description\">Verwandle dich in den Zyanfederreiher und stürze dich auf die Feinde, dabei verursachst du <span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span> Aero-SCH; dieser Echo-Skill unterbricht Spezialen Skills des Feindes, sobald Schaden verursacht wird.\nCD: <span class=\"param\">15</span>s</span>"
   },
   "DevoteesFlesh": {
     "details": "<span class=\"description\">Beschwöre Leib des Verehrers, der 3-mal <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span> Aero-SCH verursacht.\nAbklingzeit: <span class=\"param\">8</span> s</span>"
+  },
+  "Diamondclaw": {
+    "details": "<span class=\"description\">Verwandle dich in den Kristallskorpion und gehe in den Zustand Parieren. Gegenangriff, wenn der Zustand Parieren vorbei ist, und verursache <span class=\"param\">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span> physischen SCH.\nCD: <span class=\"param\">8</span>s</span>"
+  },
+  "DiggyDuggy": {
+    "details": "<span class=\"description\">Verwandle dich in einen Diggy Duggy und führe einen Dreh-Sprung aus, um auf Feinde zu stürzen und <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> physischen Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
+  },
+  "DiurnusKnight": {
+    "details": "<span class=\"description\">Verwandle dich in einen Solstitus-Ritter und greife die Feinde an, indem du mit einem Schwert nach vorne stichst, wodurch <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> Spectro-Schaden verursacht wird. Füge Feinden, die von Spectro-Frazzle betroffen sind, <span class=\"param\">100.00%</span> zusätzlichen Schaden zu.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
   },
   "DragonofDirge": {
     "details": "<span class=\"description\">Verwandle dich in einen Klagedrachen und beschwöre Tragikfeld für 5 Sek., um Feinden in einem bestimmten Bereich <span class=\"param\">20.45%/24.54%/28.63%/32.72%/36.81%</span> Fusion-Schaden zuzufügen.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Fusion-Schaden-Bonus und einen <span class=\"param\">12.00%</span> Standardangriff-Schaden-Bonus.\nAbklingzeit: <span class=\"param\">25</span>s.</span>"
@@ -50,8 +101,14 @@
   "DwarfCassowary": {
     "details": "<span class=\"description\">Beschwöre einen Zwergkasuar, der den Feind verfolgt und angreift, verursacht <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> Physischen SCH <span class=\"param\">3</span> Mal.\nAbklingzeit: <span class=\"param\">8</span>s</span>"
   },
+  "ElectroDrake": {
+    "details": "<span class=\"description\">Beschwöre einen Drachling: Electro, um Gegner anzugreifen und 3-mal <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span> Electro-Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
+  },
   "ElectroPredator": {
     "details": "<span class=\"description\">Beschwöre einen Electro Predator, um den Feind 5 Mal zu schießen. Die ersten 4 Schüsse verursachen <span class=\"param\">10.80%/12.42%/14.04%/15.66%/17.28%</span> Electro-SCH, und der Letzte verursacht <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span> Electro-SCH.\nCD: <span class=\"param\">8</span>s</span>"
+  },
+  "FaeIgnis": {
+    "details": "<span class=\"description\">Beschwöre einen Fae Ignis, um Feinde anzugreifen, wodurch <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Fusion-Schaden verursacht wird.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
   },
   "FallacyOfNoReturn": {
     "details": "<span class=\"description\">Beschwört einen Teil der Kraft des Irrtums der Irreversibilität und entfesselt eine Explosion, die Spectro-SCH in Höhe von <span class=\"param\">9.91%/11.40%/12.88%/14.37%/15.86%</span> der maximalen LP im Umkreis verursacht. Der Anwender erhält einen 10 %-Bonus für die Energieregeneration, während alle Teammitglieder einen 10 %-Bonus für ANG erhalten. Bonusdauer: <span class=\"param\">20</span> Sekunden\nHalte den Echo-Skill gedrückt, um eine Serie schneller Angriffe auszuführen, die Ausdauer verbrauchen und jeweils Spectro-SCH in Höhe von <span class=\"param\">0.99%/1.14%/1.29%/1.44%/1.58%</span> der maximalen LP verursachen. Lasse los, um den finalen Schlag auszuführen, der Spectro-SCH in Höhe von <span class=\"param\">12.39%/14.25%/16.11%/17.97%/19.82%</span> der maximalen LP verursacht.\nAbklingzeit: 20 Sekunden.</span>"
@@ -62,17 +119,75 @@
   "FissionJunrock": {
     "details": "<span class=\"description\">Beschwöre einen Fission Junrock. Erzeuge einen Resonanz-Effekt, der jedes Mal <span class=\"param\">2%</span> LP für befreundete Einheiten wiederherstellt. Wenn du nicht im Kampf bist, kannst du in der Nähe liegende Mineralien oder Pflanzen aufheben.\nCD: <span class=\"param\">15</span>s</span>"
   },
+  "Flautist": {
+    "details": "<span class=\"description\">Verwandle dich in den Flautist, der kontinuierlich Electro-Laser abgibt und insgesamt 10 Mal <span class=\"param\">33.30%/38.30%/43.29%/48.29%/53.28%</span> Electro-SCH verursacht. Erhalte jedes Mal <span class=\"param\">1</span> Concerto-Energie, wenn ein Treffer landet.\nCD: <span class=\"param\">15</span>s</span>"
+  },
+  "FloraDrone": {
+    "details": "<span class=\"description\">Beschwöre eine Flora-Drohne, die Gegnern <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span> Aero-Schaden zufügt und Resonatoren im Wirkungsbereich LP in Höhe von <span class=\"param\">2.00%/2.40%/2.80%/3.20%/3.60%</span> ihrer max. LP plus <span class=\"param\">160</span> wiederherstellt.\nAbklingzeit: <span class=\"param\">8</span> s.</span>"
+  },
+  "FloraReindeer": {
+    "details": "<span class=\"description\">Beschwöre ein Flora-Rentier, um Gegner in einem großen Umkreis anzugreifen und <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> Aero-Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
+  },
+  "FogLionarch": {
+    "details": "<span class=\"description\">Setze das Echo-Skill ein, um den Nebel-Bestienfürsten zu beschwören, der Feuer auf Gegner speit und 7-mal <span class=\"param\">18.85%/22.62%/26.39%/30.16%/33.93%</span> Fusion-SCH verursacht.\nAbk.: <span class=\"param\">20</span>s</span>"
+  },
+  "FogLionarchBody": {
+    "details": "<span class=\"description\">Verwende Echo-Skill, um Nebel-Bestienfürst: Körper zu beschwören und in Gegner zu rammen. Verursacht <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> Fusion-SCH.\nAbk.: <span class=\"param\">15</span>s</span>"
+  },
+  "FogLionarchHead": {
+    "details": "<span class=\"description\">Verwende Echo-Skill, um Nebel-Bestienfürst: Kopf zu beschwören: Der Kopf stürmt auf Gegner zu und verursacht <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Fusion-SCH.\nAbklingzeit: <span class=\"param\">8</span>s</span>"
+  },
+  "ForbiddenBastion": {
+    "details": "<span class=\"description\">Nutze das Echo-Skill, um die Verbotene Bastion zu beschwören und Feinde niederzuschmettern, wodurch <span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span> Glacio-Schaden verursacht wird.\nResonators mit diesem ausgerüsteten Echo im Hauptslot erhalten <span class=\"param\">10.00%</span> Heilungsbonus.\nCD: <span class=\"param\">20</span>s</span>"
+  },
+  "Formrender": {
+    "details": "<span class=\"description\">Setze den Echo-Skill ein, um einen Formlöser zu beschwören, der <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> Fusion-SCH verursacht.\nDer Resonator mit diesem Echo im Hauptslot erhält eine Energieregeneration-Erhöhung von <span class=\"param\">10.00%</span>.\nAbklingzeit: <span class=\"param\">20</span> s</span>"
+  },
+  "FrostbiteColeoid": {
+    "details": "<span class=\"description\">Beschwöre eine Frostgeißel, die Gegner schlägt und <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> Glacio-Schaden verursacht.\nAbklingzeit: <span class=\"param\">15</span> s.</span>"
+  },
+  "FrostscourgeStalker": {
+    "details": "<span class=\"description\">Beschwöre einen Eismähnen-Schleicher, um Feinde anzugreifen, wobei <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Glacio-Schaden verursacht wird.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
+  },
   "FusionDrake": {
     "details": "<span class=\"description\">Beschwöre einen Drachling: Fusion, um Gegner anzugreifen und 5-mal <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> Fusion-Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">8</span> s.</span>"
+  },
+  "FusionDreadmane": {
+    "details": "<span class=\"description\">Beschwöre einen Fusion Dreadmane, der den Feind heftig angreift und <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> Fusion-SCH verursacht.\nCD: <span class=\"param\">8</span>s</span>"
+  },
+  "FusionPrism": {
+    "details": "<span class=\"description\">Beschwöre ein Fusion Prism, um einen Kristallsplitter abzufeuern, der <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> Fusion-SCH verursacht.\nCD: <span class=\"param\">8</span>s</span>"
   },
   "FusionWarrior": {
     "details": "<span class=\"description\">Verwandle dich in den Fusionskrieger, um einen Gegenangriff auszuführen. Wenn der Gegenangriff erfolgreich ist, wird die Abklingzeit dieses Skills um <span class=\"param\">70.00%</span> reduziert, und <span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span> Fusion-SCH wird verursacht.\nCD: <span class=\"param\">15</span>s</span>"
   },
+  "GalescourgeStalker": {
+    "details": "<span class=\"description\">Beschwöre einen Windmähnen-Schleicher, der jedes Mal <span class=\"param\">1.50%/1.80%/2.10%/2.40%/2.70%</span> der aktuellen LP der Teammmitglieder in der Nähe heilt, insgesamt bis zu 3 Mal.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
+  },
+  "GeospiderS4": {
+    "details": "<span class=\"description\">Beschwöre eine S4-Geospinne, die Gegner angreift und einmal <span class=\"param\">28.80%/34.56%/40.32%/46.08%/51.84%</span> sowie einmal <span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span> Spectro-Schaden verursacht.\nAbklingzeit: <span class=\"param\">8</span> s.</span>"
+  },
+  "GlacioDrake": {
+    "details": "<span class=\"description\">Beschwöre einen Drachling: Glacio, um Gegner anzugreifen und 5-mal <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> Glacio-Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
+  },
   "GlacioDreadmane": {
     "details": "<span class=\"description\">Verwandle dich in einen Glacio-Schleicher bis zu 2 Mal hintereinander und verursache jedes Mal <span class=\"param\">134.00%/154.10%/174.20%/194.30%/214.40%</span> Glacio-SCH. Beim Einsatz dieses Echo-Skills in der Luft wird der verursachte SCH um <span class=\"param\">20.00%</span> erhöht. Beim Landen auf dem Boden werden 6 Eiszapfen erzeugt und jeder verursacht <span class=\"param\">20.00%/23.00%/26.00%/29.00%/32.00%</span> Glacio-SCH.\nAbklingzeit: <span class=\"param\">20</span>s</span>"
   },
+  "GlacioPredator": {
+    "details": "<span class=\"description\">Beschwöre einen Glacio Predator, der einen Eisspeer wirft, der bei Treffer <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span> Glacio-SCH verursacht. Verursacht während der Ladezeit bis zu 10 Mal <span class=\"param\">2.88%/3.31%/3.74%/4.18%/4.61%</span> Glacio-SCH und <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> Glacio-SCH, wenn der Speer explodiert.\nCD: <span class=\"param\">8</span>s</span>"
+  },
+  "GlacioPrism": {
+    "details": "<span class=\"description\">Beschwöre ein Glacio Prisma, das kontinuierlich drei Kristallsplitter abfeuert, die jeweils <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> Glacio-SCH verursachen.\nCD: <span class=\"param\">8</span>s</span>"
+  },
+  "Glommoth": {
+    "details": "<span class=\"description\">Beschwöre einen Glommut, der Gegner niedertrampelt und <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> Glacio-SCH verursacht.\nWird innerhalb von <span class=\"param\">15</span> Sek. danach ein Outro-Skill eingesetzt, erhält der durch den Intro-Skill eingewechselte Resonator <span class=\"param\">12.00%</span> Glacio-SCH-Bonus für <span class=\"param\">15</span> Sek.\nAbklingzeit: <span class=\"param\">20</span> Sek.</span>",
+    "teamBuff": "Wird innerhalb von <span class=\"param\">15</span> Sek. danach ein Outro-Skill eingesetzt, erhält der durch den Intro-Skill eingewechselte Resonator <span class=\"param\">12.00%</span> Glacio-SCH-Bonus für <span class=\"param\">15</span> Sek. Abklingzeit: <span class=\"param\">20</span> Sek.</span>"
+  },
   "GoldenJunrock": {
     "details": "<span class=\"description\">Beschwöre einen Goldenen Jungstein, der nach vorne stürmt und Gegnern auf seinem Weg <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Spectro-Schaden zufügt.\nAbklingzeit: <span class=\"param\">8</span>s</span>"
+  },
+  "Gulpuff": {
+    "details": "<span class=\"description\">Beschwöre ein Gulpuff, das <span class=\"param\">5</span> Mal Blasen bläst, wobei jeder Blasenstoß <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> Glacio-SCH verursacht.\nCD: <span class=\"param\">8</span>s</span>"
   },
   "HavocDrake": {
     "details": "<span class=\"description\">Beschwöre einen Drachling: Chaos, um Gegner anzugreifen und <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Chaos-Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
@@ -89,11 +204,21 @@
   "Hecate": {
     "details": "<span class=\"description\">Beschwöre 3 wirbelnde Halbmond-Dienerinnen, die Feinde mit ihren rotierenden Klingen angreifen und <span class=\"param\">25.33%/30.40%/35.46%/40.53%/45.59%</span> Chaos-Schaden verursachen. Wird ein Gegenangriff bei diesem Angriff ausgelöst, wird die Existenzzeit der Halbmond-Dienerinnen zurückgesetzt.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">40.00%</span> Koordinierten Angriff-Schaden-Bonus.\nAbklingzeit: <span class=\"param\">20</span> s.</span>"
   },
+  "HocusPocus": {
+    "details": "<span class=\"description\">Beschwöre einen Hokuspokus, um Feinde mit 3 aufeinanderfolgenden Schlägen anzugreifen, wobei jeder <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span> Chaos-Schaden verursacht.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
+  },
   "Hoochief": {
     "details": "<span class=\"description\">Verwandle dich in den Hoochief-Zyklon und schlage die Feinde, dabei verursachst du <span class=\"param\">149%/178.80%/208.60%/238.40%/268.20%</span> Aero-SCH.\nCD: <span class=\"param\">15</span>s</span>"
   },
+  "Hooscamp": {
+    "details": "<span class=\"description\">Verwandle dich in den Hooscamp Flinger und stürze dich auf die Feinde, um <span class=\"param\">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span> Aero-SCH zu verursachen.\nCD: <span class=\"param\">8</span>s</span>"
+  },
   "Hurriclaw": {
     "details": "<span class=\"description\">Verwandle dich in Hurriklaue und stürze dich nach vorne, wobei du beim Treffer <span class=\"param\">87.00%/104.40%/121.80%/139.20%/156.60%</span> Aero-Schaden und beim letzten Rundumschlag <span class=\"param\">87.00%/104.40%/121.80%/139.20%/156.60%</span> Aero-Schaden verursachst. Halte den Echo-Skill gedrückt, um weiter nach vorne zu stürmen. Setze den Echo-Skill erneut während des Sturms ein, um einen Rundumschlag auszuführen.\nAbklingzeit: <span class=\"param\">20</span> s.</span>"
+  },
+  "Hyvatia": {
+    "details": "<span class=\"description\">Beschwöre Hyvatia in der Luft, um 10-mal Laser auf Gegner abzufeuern und insgesamt <span class=\"param\">15.20%/18.24%/21.28%/24.32%/27.36%</span> Spectro-Schaden zu verursachen.\nWirkt der Resonator innerhalb von <span class=\"param\">15</span> s nach der Beschwörung von Hyvatia seinen Outro-Skill, erhält der als Nächstes mit Intro-Skill eingewechselte Resonator einen <span class=\"param\">10.00%</span> All-Attribut-SCH-Bonus für <span class=\"param\">15</span> s.\nAbklingzeit: <span class=\"param\">20</span> s.</span>",
+    "teamBuff": "Wirkt der Resonator innerhalb von <span class=\"param\">15</span> s nach der Beschwörung von Hyvatia seinen Outro-Skill, erhält der als Nächstes mit Intro-Skill eingewechselte Resonator einen <span class=\"param\">10.00%</span> All-Attribut-SCH-Bonus für <span class=\"param\">15</span> s."
   },
   "IceglintDancer": {
     "details": "<span class=\"description\">Verwandle dich in eine Eisglanz-Tänzerin, um Gegner anzugreifen und <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> Glacio-SCH zu verursachen. Abklingzeit: <span class=\"param\">8</span> Sek.</span>"
@@ -102,8 +227,44 @@
     "details": "<span class=\"description\">Verwandle dich in den Vergänglichen Reiher, um aufzufliegen und herunterzuschlagen, was <span class=\"param\">194.10%/223.22%/252.33%/281.45%/310.56%</span> Chaos-SCH verursacht.\nHalte die Taste gedrückt, um dich dauerhaft in den Vergänglichen Reiher zu verwandeln und kontinuierlich Flammen zu speien, wobei jeder Angriff <span class=\"param\">34.83%/40.05%/45.28%/50.50%/55.73%</span> Chaos-SCH verursacht.\nSobald der erste Angriff auf einen Feind trifft, erhält der aktuelle Charakter 10 Resonanzenergien. Wenn der aktuelle Charakter innerhalb der nächsten 15s seinen Outro-Skill einsetzt, wird der Schaden, den der nächste Charakter verursacht, für 15s um 12 % erhöht.\nCD: <span class=\"param\">20</span>s</span>",
     "teamBuff": "Wenn der aktuelle Charakter innerhalb der nächsten 15s seinen Outro-Skill einsetzt, wird der Schaden, den der nächste Charakter verursacht, für 15s um 12 % erhöht."
   },
+  "InfernoRider": {
+    "details": "<span class=\"description\">Verwandle dich in den Höllischen Reiter, um bis zu 3 aufeinanderfolgende Angriffe in einer Reihe zu starten, wobei jeder Schlag jeweils <span class=\"param\">151.50%/174.23%/196.95%/219.68%/242.40%</span>, <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span> und <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span> Fusion-SCH verursacht.\nNach dem letzten Schlag erhöht sich Fusion-SCH des aktuellen Charakters um <span class=\"param\">12.00%</span> und SCH des Standardangriffs um <span class=\"param\">12.00%</span> für <span class=\"param\">15</span>s.\nHalte den Echo-Skill lange gedrückt, um dich in den Höllischen Reiter zu verwandeln und in den Reiter-Modus zu wechseln. Beim Verlassen des Reiter-Modus verursacht es 12.00% Fusion-SCH bei den Feinden vor dir.\nCD: <span class=\"param\">20</span>s</span>"
+  },
+  "Ironhoof": {
+    "details": "<span class=\"description\">Verwandle dich in einen Eisenhuf, stürme auf Gegner zu und verursache <span class=\"param\">29.80%/35.76%/41.72%/47.68%/53.64%</span> Fusion-Schaden. Am Ende des Sturms folgt ein mächtiger Stoßangriff, der dreimal <span class=\"param\">7.45%/8.94%/10.43%/11.92%/13.41%</span> Fusion-Schaden und einmal <span class=\"param\">96.85%/116.22%/135.59%/154.96%/174.33%</span> Fusion-Schaden verursacht.\nAbklingzeit: <span class=\"param\">15</span> s.</span>"
+  },
   "JadeNetherSerpent": {
     "details": "<span class=\"description\">Beschwöre eine Jade-Höllenschlange, die das Ziel mit Feuerbällen bombardiert und dabei 5-mal <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span> Fusion-SCH und anschließend 1-mal <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span> Fusion-SCH verursacht.\nAbklingzeit: <span class=\"param\">8</span> s</span>"
+  },
+  "Kerasaur": {
+    "details": "<span class=\"description\">Verwandle dich in einen Kerasaurier, springe in die Luft und schlage auf den Boden, um <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> Aero-SCH zu verursachen. {Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} kurz danach erneut die Echo-Skill-Taste, um auf das Ziel zuzustürmen und weiteren <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> Aero-SCH zu verursachen.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Aero- und <span class=\"param\">12.00%</span> Resonanzbefreiung-SCH-Bonus.\nAbklingzeit: <span class=\"param\">15</span> s.</span>"
+  },
+  "KernelPuppetAnger": {
+    "details": "<span class=\"description\">Verwende Echo-Skill, um Kernpuppe: Ärger zu beschwören und Feinde anzugreifen, wobei <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Fusion-SCH verursacht werden.\nAbk.: <span class=\"param\">8</span>s</span>"
+  },
+  "KernelPuppetFright": {
+    "details": "<span class=\"description\">Verwende das Echo-Skill, um die Kernpuppe: Angst zu beschwören, die Gegner angreift und einmal <span class=\"param\">28.80%/34.56%/40.32%/46.08%/51.84%</span> Chaos-Schaden sowie einmal <span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span> Chaos-Schaden verursacht.\nAbk.: <span class=\"param\">8</span>s</span>"
+  },
+  "KernelPuppetGrief": {
+    "details": "<span class=\"description\">Verwende Echo-Skill, um die Kernpuppe: Grief zu beschwören und Feinde anzugreifen, wodurch <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Spectro-Schaden verursacht wird.\nAbk.: <span class=\"param\">8</span> s</span>"
+  },
+  "KernelPuppetJoy": {
+    "details": "<span class=\"description\">Verwende Echo-Skill, um Kernpuppe: Freude herbeizurufen, die Feinde angreift und <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> physischen SCH verursacht.\nAbk.: <span class=\"param\">8</span>s</span>"
+  },
+  "KernelPuppetReflection": {
+    "details": "<span class=\"description\">Verwende Echo-Skill, um Kernpuppe: Gedanken zu beschwören, die Feinde angreift und 2-mal <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span> Electro-Schaden verursacht.\nAbklingzeit: <span class=\"param\">8</span>s</span>"
+  },
+  "KernelPuppetWorry": {
+    "details": "<span class=\"description\">Verwende Echo-Skill, um die Kernpuppe: Sorge zu beschwören, die Feinde angreift und 2-mal <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span> Glacio-Schaden verursacht.\nAbk.: <span class=\"param\">8</span>s</span>"
+  },
+  "Kronablight": {
+    "details": "<span class=\"description\">Verwandle dich in eine Kronafäule, erhebe dich in die Luft und stürze herab, um den Gegnern <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> Electro-SCH zuzufügen.\nAbklingzeit: <span class=\"param\">15</span> Sek.</span>"
+  },
+  "LaGuardia": {
+    "details": "<span class=\"description\">Verwandle dich in La Guardia und greife die Feinde in deiner Umgebung an, wodurch <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> physischen Schaden verursacht wird.\nHalte den Echo-Skill gedrückt, um die Verwandlung für eine bestimmte Zeit aufrechtzuerhalten. Danach führst du einen Vorwärtsschlag aus und löst einen Fernhieb aus. Der Vorwärtsschlag verursacht <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> physischen Schaden, während der Fernhieb pro Treffer <span class=\"param\">9.93%/11.92%/13.90%/15.89%/17.87%</span> physischen Schaden verursacht und bis zu <span class=\"param\">15</span> Mal ausgelöst werden kann.\nAbklingzeit: <span class=\"param\">15</span> s</span>"
+  },
+  "LadyoftheSea": {
+    "details": "<span class=\"description\">Beschwöre Wirbel des Sturms, um zehnmal <span class=\"param\">7.60%/9.12%/10.64%/12.16%/13.68%</span> Aero-SCH und einmal <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span> Aero-SCH an Gegnern zu verursachen.\nDer Resonator mit diesem Echo im Hauptslot erhält <span class=\"param\">12.00%</span> Aero-SCH-Bonus und <span class=\"param\">12.00%</span> Resonanzbefreiungsschadensbonus.\nAbklingzeit: <span class=\"param\">20</span> Sek.</span>"
   },
   "LampylumenMyriad": {
     "details": "<span class=\"description\">Verwandle dich in Lampylumen-Multitude. Führe bis zu 3 aufeinanderfolgende Angriffe aus.\nSetze einen eisigen Schock frei, indem du aufeinanderfolgende Vorwärtsschläge ausführst, wobei die ersten beiden Schläge jeweils <span class=\"param\">125.10%/143.87%/162.63%/181.40%/200.16%</span> und <span class=\"param\">125.10%/143.87%/162.63%/181.40%/200.16%</span> Glacio-SCH verursachen und der letzte Schlag <span class=\"param\">166.80%/191.82%/216.84%/241.86%/266.88%</span> Glacio-SCH verursacht. Feinde werden bei Treffern eingefroren.\nJeder Schock erhöht den Glacio-SCH des aktuellen Charakters um <span class=\"param\">4.00%</span> und den durch den Resonanzskill verursachten Schaden um <span class=\"param\">4.00%</span> für <span class=\"param\">15</span>s, stapelbar bis zu 3-mal.\nCD: <span class=\"param\">20</span>s.</span>"
@@ -114,17 +275,44 @@
   "Lightcrusher": {
     "details": "<span class=\"description\">Verwandle dich in einen Lichtbrecher, stürme nach vorne und verursache <span class=\"param\">84.60%/97.29%/109.98%/122.67%/135.36%</span> Spectro-SCH. Erzeuge <span class=\"param\">6</span> Abluzenz beim Treffen. Wenn die Abluzenz explodiert, wird <span class=\"param\">9.40%/10.81%/12.22%/13.63%/15.04%</span> Spectro-SCH verursacht.\nHalte den Echo-Skill gedrückt, um als Lichtbrecher zu bleiben. Stürme nach vorne und lauf dann in der Luft für eine gewisse Strecke.\nAbklingzeit: <span class=\"param\">15</span>s</span>"
   },
+  "LionessofGlory": {
+    "details": "<span class=\"description\">Beschwöre die Hellebarde des Ruhms, um Gegner anzugreifen und <span class=\"param\">45.60%/54.72%/63.84%/72.96%/82.08%</span> Fusion-Schaden zu verursachen, gefolgt von zusätzlichem <span class=\"param\">106.40%/127.68%/148.96%/170.24%/191.52%</span> Fusion-Schaden im bestimmten Zeitraum.\nDer Resonator, der dieses Echo in seinem Hauptslot ausgerüstet hat, erhält einen <span class=\"param\">12.00%</span> Fusion-Schaden-Bonus und einen <span class=\"param\">12.00%</span> Resonanzbefreiungsschaden-Bonus.\nAbklingzeit: <span class=\"param\">20</span> s.</span>"
+  },
   "Lorelei": {
     "details": "<span class=\"description\">Verwandle dich in Lorelei und greife umliegende Feinde an, wodurch <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Chaos-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Chaos-Schaden-Bonus und einen <span class=\"param\">12.00%</span> Standardangriff-Schaden-Bonus.\nAbklingzeit: <span class=\"param\">25</span>s.</span>"
+  },
+  "LottieLost": {
+    "details": "<span class=\"description\">Beschwöre das Fräulein Einsamkeit, um Feinde anzugreifen, wobei <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Spectro-Schaden verursacht wird.\nAbklingzeit: <span class=\"param\">8</span> s.</span>"
+  },
+  "LumiscaleConstruct": {
+    "details": "<span class=\"description\">Verwandle dich in ein Lumischuppen-Konstrukt und tritt in den Zustand Parieren-Haltung ein. Wenn die Parieren-Haltung endet, ohne angegriffen zu werden, wird ein Schlitzen ausgeführt, das <span class=\"param\">346.00%/397.90%/449.80%/501.70%/553.60%</span> Glacio-SCH verursacht. Andernfalls wird ein Gegenangriff sofort ausgeführt, der <span class=\"param\">346.00%+173.00%/397.90%+198.95%/449.80%+224.90%/501.70%+250.85%/553.60%+276.80%</span> Glacio-SCH verursacht. Wenn der erhaltene Angriff ein Angriff mit dem Spezialen Skill ist, unterbricht den Spezialen Skill des Feindes und führt einen Gegenangriff aus, der 553.60%+276.80% Glacio-SCH verursacht.\nAbklingzeit: <span class=\"param\">15</span>s</span>"
   },
   "MechAbomination": {
     "details": "<span class=\"description\">Schlage Gegner vor dir, verursache <span class=\"param\">30.40%/34.96%/39.52%/44.08%/48.64%</span> Electro-SCH und beschwöre Mech-Abfall zum Angriff. Mech-Abfall verursacht bei Treffer <span class=\"param\">200.00%/230.00%/260.00%/290.00%/320.00%</span> Electro-SCH und explodiert nach einer Weile, wobei <span class=\"param\">100.00%/115.00%/130.00%/145.00%/160.00%</span> Electro-SCH verursacht wird.\nErhöhe nach dem Wirken dieses Echo-Skills den ANG des aktuellen Charakters für <span class=\"param\">15</span>s um <span class=\"param\">12.00%</span>.\nDer von Mech-Abfall  verursachte Schaden entspricht dem Schaden des Outro-Skills des Resonators.\nAbklingzeit: <span class=\"param\">20</span>s</span>"
   },
+  "MiningDrone": {
+    "details": "<span class=\"description\">Verwandle dich in eine Bergbau-Drohne, um Gegner 2-mal anzugreifen und insgesamt <span class=\"param\">57.00%/68.40%/79.80%/91.20%/102.60%</span> Chaos-Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">8</span> s.</span>"
+  },
+  "MiningReindeer": {
+    "details": "<span class=\"description\">Beschwöre ein Bergbaurentier, um einen geladenen Angriff auf Gegner auszuführen und <span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span> Electro-Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">20</span>s.</span>"
+  },
   "MourningAix": {
     "details": "<span class=\"description\">Verwandle dich in die Trauernde Aix und führe 2 aufeinanderfolgende Klauenangriffe aus, die jeweils <span class=\"param\">98.40%/113.16%/127.92%/142.68%/157.44%</span> und <span class=\"param\">147.60%/169.74%/191.88%/214.02%/236.16%</span> Spectro-SCH verursachen.\nNach der Verwandlung erhöht sich der Spectro-SCH des aktuellen Charakters um <span class=\"param\">12.00%</span> und der SCH der Resonanzbefreiung um <span class=\"param\">12.00%</span> für <span class=\"param\">15</span>s.\nCD: <span class=\"param\">20</span>s.</span>"
   },
+  "MyriadSnareRustfireChassis": {
+    "details": "<span class=\"description\">Rufe Myriadenfalle: Zerbrochenes Gerüst herbei und füge beim ersten Treffer Fusion-SCH in Höhe von <span class=\"param\">5.67%/6.80%/7.93%/9.07%/10.20%</span> der Max. LP zu. Während der Dauer zermalmt es auf seinem Weg bis zu <span class=\"param\">19</span>-mal wiederholt Gegner und fügt jedes Mal Fusion-SCH in Höhe von <span class=\"param\">0.20%/0.24%/0.29%/0.33%/0.37%</span> der Max. LP zu.\nResonatoren, die dieses Echo im Hauptslot ausgerüstet haben, erhalten <span class=\"param\">12.00%</span> Fusion-SCH-Bonus und <span class=\"param\">12.00%</span> Bonus für Schwerer Angriff-SCH.\nAbklingzeit: <span class=\"param\">20</span>s</span>"
+  },
+  "NamelessExplorer": {
+    "details": "<span class=\"description\">Beschwöre den Namenlosen Erkunder, der Gegner entlang seines Angriffspfades durchdringt und dabei <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> Aero-SCH verursacht.\nIst dieses Echo im Hauptslot ausgerüstet, erhält der Träger <span class=\"param\">12.00%</span> Aero-SCH-Bonus sowie <span class=\"param\">20.00%</span> Echo-Skill-SCH-Bonus.\nAbklingzeit: <span class=\"param\">20</span> Sek.</span>"
+  },
   "NightmareAeroPredator": {
     "details": "<span class=\"description\">Beschwöre einen Aero Predator, der einen Dart nach vorne wirft. Der Dart wird bis zu dreimal zwischen den Feinden hin und her springen und jedes Mal, wenn er trifft, wird <span class=\"param\">18.00%/20.70%/23.40%/26.10%/28.80%</span> Aero-SCH verursacht.\nCD: <span class=\"param\">8</span>s</span>"
+  },
+  "NightmareBabyRoseshroom": {
+    "details": "<span class=\"description\">Beschwöre einen Babyrosenpilz, der einen Laser abfeuert und <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> Chaos-SCH verursacht.\nCD: <span class=\"param\">8</span>s</span>"
+  },
+  "NightmareBabyViridblazeSaurian": {
+    "details": "<span class=\"description\">Verwandle dich in Baby-Grüne Flammeneidechse, um dich auszuruhen, und stelle langsam LP wieder her.\nCD: <span class=\"param\">8</span>s</span>"
   },
   "NightmareChirpuff": {
     "details": "<span class=\"description\">Beschwöre ein Chirpuff, das sich selbst aufbläst und <span class=\"param\">3</span> Mal einen starken Windstoß nach vorne ausstößt. Jeder Stoß verursacht <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> Aero-SCH und drängt die Feinde nach hinten.\nCD: <span class=\"param\">8</span>s</span>"
@@ -133,7 +321,10 @@
     "details": "<span class=\"description\">Verwandle dich in den Albtraum: Ungekrönte und greife Feinde vor dir an, wodurch <span class=\"param\">147.00%/176.40%/205.80%/235.20%/264.60%</span> Chaos-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Chaos-Schaden-Bonus und einen <span class=\"param\">12.00%</span> Standardangriff-Schadensbonus.\nDieser Skill hat <span class=\"param\">3</span> Anfangsaufladungen, die alle <span class=\"param\">12</span> Sekunden aufgeladen werden, mit maximal <span class=\"param\">3</span> Aufladungen. Wenn Albtraum: Ungekrönte ein Ziel trifft, wird der durch diesen Skill verursachte Schaden um <span class=\"param\">20.00%</span> für <span class=\"param\">2</span> Sekunden erhöht. Nicht stapelbar.\nAbklingzeit: 12s.</span>"
   },
   "NightmareCyanFeatheredHeron": {
-    "details": "<span class=\"description\">Verwandle dich in den Zyanfederreiher und stürze dich auf die Feinde, dabei verursachst du <span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span> Aero-SCH; dieser Echo-Skill unterbricht <color=Highlight>Spezialen Skills</color> des Feindes, sobald Schaden verursacht wird.\nCD: <span class=\"param\">15</span>s</span>"
+    "details": "<span class=\"description\">Verwandle dich in den Zyanfederreiher und stürze dich auf die Feinde, dabei verursachst du <span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span> Aero-SCH; dieser Echo-Skill unterbricht Spezialen Skills des Feindes, sobald Schaden verursacht wird.\nCD: <span class=\"param\">15</span>s</span>"
+  },
+  "NightmareDwarfCassowary": {
+    "details": "<span class=\"description\">Beschwöre einen Zwergkasuar, der den Feind verfolgt und angreift, verursacht <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> Physischen SCH <span class=\"param\">3</span> Mal.\nAbklingzeit: <span class=\"param\">8</span>s</span>"
   },
   "NightmareElectroPredator": {
     "details": "<span class=\"description\">Beschwöre einen Electro Predator, um den Feind 5 Mal zu schießen. Die ersten 4 Schüsse verursachen <span class=\"param\">10.80%/12.42%/14.04%/15.66%/17.28%</span> Electro-SCH, und der Letzte verursacht <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span> Electro-SCH.\nCD: <span class=\"param\">8</span>s</span>"
@@ -141,11 +332,17 @@
   "NightmareFeilianBeringal": {
     "details": "<span class=\"description\">Beschwöre einen Albtraum: Fliegende Sense von Gori, um Feinde anzugreifen, wodurch <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span> Aero-Schaden verursacht wird. Die verbleibenden Wirbelstrahlen greifen kontinuierlich umliegende Feinde bis zu 5 Mal an und verursachen jeweils <span class=\"param\">12.16%/14.59%/17.02%/19.46%/21.89%</span> Aero-Schaden.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Aero-Schaden-Bonus und einen <span class=\"param\">12.00%</span> Schwerangriff-Schaden-Bonus.\nAbklingzeit: <span class=\"param\">20</span> s.</span>"
   },
+  "NightmareGlacioPredator": {
+    "details": "<span class=\"description\">Beschwöre einen Glacio Predator, der einen Eisspeer wirft, der bei Treffer <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span> Glacio-SCH verursacht. Verursacht während der Ladezeit bis zu 10 Mal <span class=\"param\">2.88%/3.31%/3.74%/4.18%/4.61%</span> Glacio-SCH und <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> Glacio-SCH, wenn der Speer explodiert.\nCD: <span class=\"param\">8</span>s</span>"
+  },
   "NightmareGulpuff": {
     "details": "<span class=\"description\">Beschwöre ein Gulpuff, das <span class=\"param\">5</span> Mal Blasen bläst, wobei jeder Blasenstoß <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> Glacio-SCH verursacht.\nCD: <span class=\"param\">8</span>s</span>"
   },
   "NightmareHavocWarrior": {
     "details": "<span class=\"description\">Verwandle dich in den Chaos-Krieger, um bis zu 3 Mal anzugreifen, wobei du jedes Mal <span class=\"param\">107.33%/123.43%/139.53%/155.63%/171.73%</span> Chaos-SCH verursachst.\nCD: <span class=\"param\">15</span>s</span>"
+  },
+  "NightmareHecate": {
+    "details": "<span class=\"description\">Verwandle dich mit dem Echo-Skill in Albtraum: Hekate. Springe in die Höhe und schlage dann auf den Boden, um dreimal Chaos-Schaden in Höhe von jeweils <span class=\"param\">84.66%/101.59%/118.52%/135.46%/152.39%</span> zu verursachen.\nWenn dieses Echo im Hauptslot ausgerüstet ist, erhöht sich der Chaos-Schadensbonus des Trägers um <span class=\"param\">12.00%</span> und der Echo-Skill-Schadensbonus um <span class=\"param\">20.00%</span>.\nAbklingzeit: <span class=\"param\">25</span> Sekunden</span>"
   },
   "NightmareImpermanenceHeron": {
     "details": "<span class=\"description\">Verwandle dich in einen Albtraum: Vergänglicher Reiher und greife umliegende Feinde mit bis zu 10 aufeinanderfolgenden Schlägen an, wobei jeder <span class=\"param\">22.50%/27.00%/31.50%/36.00%/40.50%</span> Chaos-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Chaos-Schaden-Bonus und einen <span class=\"param\">12.00%</span> Schaden-Bonus des Schweren Angriffs.\nAbklingzeit: <span class=\"param\">25</span>s.</span>"
@@ -153,11 +350,17 @@
   "NightmareInfernoRider": {
     "details": "<span class=\"description\">Verwandle dich in einen Albtraum: Höllischer Reiter und greife Feinde vor dir an, wodurch <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Fusion-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Fusion-Schaden-Bonus und einen <span class=\"param\">12.00%</span> Resonanzskill-Schaden-Bonus.\nHalte den Echo-Skill gedrückt, um dich in den Höllischen Reiter zu verwandeln und in den Reiten-Zustand einzutreten. Wenn der Zustand endet, fügst du dem Gegner vor dir <span class=\"param\">157.50%/189.00%/220.50%/252.00%/283.50%</span> Fusion-SCH zu.\nAbklingzeit: <span class=\"param\">25</span>s.</span>"
   },
+  "NightmareKelpie": {
+    "details": "<span class=\"description\">Verwandle dich in Albtraum: Kelpie und verursache <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio-SCH an die umliegenden Feinde.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Glacio- und <span class=\"param\">12.00%</span> Aero-SCH-Bonus. Beim Auswechseln mit einem Outro-Skill wird Albtraum: Kelpie beschworen, um <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Aero-SCH zu verursachen.\nAbklingzeit: <span class=\"param\">25</span> s.</span>"
+  },
   "NightmareLampylumenMyriad": {
     "details": "<span class=\"description\">Verwandle dich in einen Albtraum: Lampylumen-Multitude, und greife umliegende Feinde an, wodurch <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> Glacio-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Glacio-Schaden-Bonus. Der Schaden der koordinierten Angriffe wird um <span class=\"param\">30.00%</span> erhöht.\nAbklingzeit: <span class=\"param\">20</span> s.</span>"
   },
   "NightmareMourningAix": {
     "details": "<span class=\"description\">Verwandle dich in einen Albtraum: Trauernde Aix und greife umliegende Feinde an, wodurch <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> Spectro-Schaden verursacht wird. Füge Feinden, die von Spectro-Frazzle-Effekt betroffen sind, <span class=\"param\">100.00%</span> zusätzlichen Schaden zu.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen 100.00% Spectro-Schaden-Bonus und einen <span class=\"param\">12.00%</span>\nAbklingzeit: <span class=\"param\">20</span> s.</span>"
+  },
+  "NightmareRoseshroom": {
+    "details": "<span class=\"description\">Beschwöre einen Rosenpilz, der einen Laser abfeuert und dabei bis zu <span class=\"param\">3</span> Mal <span class=\"param\">35.67%/41.02%/46.37%/51.72%/57.07%</span> Chaos-SCH verursacht.\nCD: <span class=\"param\">15</span>s</span>"
   },
   "NightmareTambourinist": {
     "details": "<span class=\"description\">Beschwöre einen Tamburinisten, der Melodien der Vernichtung aussendet. Jeder Resonator des Teams erhält 10 Sekunden lang den folgenden Effekt, wenn er eine Melodie der Vernichtung aufnimmt:\nWenn der Resonator ein Ziel trifft, fügt der Tamburinist dem Ziel bis zu 10 Mal <span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span> Chaos-SCH zu.\nAbklingzeit: <span class=\"param\">15</span>s</span>"
@@ -168,17 +371,56 @@
   "NightmareThunderingMephis": {
     "details": "<span class=\"description\">Verwandle dich in einen Albtraum: Donnernden Mephis, und greife Feinde vor dir an, wodurch <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Electro-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Elektro-Schaden-Bonus und einen <span class=\"param\">12.00%</span> Resonanzbefreiungs-Schaden-Bonus.\nAbklingzeit: <span class=\"param\">25</span> s.</span>"
   },
+  "NightmareTickTack": {
+    "details": "<span class=\"description\">Beschwöre ein Tick Tack, das den Feind anstürmt und beißt. Der Ansturm von Tick Tack wird dem Feind <span class=\"param\">42.80%/49.22%/55.64%/62.06%/68.48%</span> Chaos-SCH verursachen, und der Biss wird <span class=\"param\">64.20%/73.83%/83.46%/93.09%/102.72%</span> Chaos-SCH verursachen. Reduziert die Vibrationsstärke des Feindes um bis zu <span class=\"param\">5.00%</span> für <span class=\"param\">5</span>s.\nCD: <span class=\"param\">15</span>s</span>"
+  },
   "NightmareVioletFeatheredHeron": {
     "details": "<span class=\"description\">Verwandle dich in den Violettfederreiher, um zu parieren und Gegenangriff auszuführen, wobei <span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span> Electro-SCH verursacht wird. Wenn der Resonator während der Parierhaltung angegriffen wirst, kann er vorzeitig Gegenangriff ausführen und zusätzlich <span class=\"param\">5</span> Concerto-Energie wiederherstellen.\nAbklingzeit: <span class=\"param\">15</span> Sek.</span>"
+  },
+  "NightmareViridblazeSaurian": {
+    "details": "<span class=\"description\">Beschwöre eine Grüne Flammeneidechse, die kontinuierlich Feuer spuckt und dabei 10 Mal <span class=\"param\">10.70%/12.31%/13.91%/15.52%/17.12%</span> Fusion-SCH verursacht.\nCD: <span class=\"param\">15</span>s</span>"
+  },
+  "NimbusWraith": {
+    "details": "<span class=\"description\">Beschwöre einen Nimbus-Geist, der <span class=\"param\">1.50%/1.80%/2.10%/2.40%/2.70%</span> % des maximalen LP des aktiven Charakters bis zu 4-mal heilt.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
+  },
+  "NocturnusKnight": {
+    "details": "<span class=\"description\">Verwandle dich in einen Noctis-Ritter, springe in die Höhe und steche die Feinde vor dir aus der Luft, wodurch <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> Chaos-Schaden verursacht wird.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
+  },
+  "PhantomCapitaneus": {
+    "details": "<span class=\"description\">Beschwört einen Capitaneus, der hochspringt und Gegner zerschmettert – dabei verursacht er <span class=\"param\">66.00%/79.20%/92.40%/105.60%/118.80%</span> Spectro-Schaden. Dieser Angriff löst 4 zusätzliche gnadenlose Urteile aus, die jeweils <span class=\"param\">33.00%/39.60%/46.20%/52.80%/59.40%</span> Spectro-Schaden verursachen.\nDer Resonator, der dieses Echo im Hauptslot ausgerüstet hat, erhält <span class=\"param\">12.00%</span> Spectro-Schaden-Bonus sowie <span class=\"param\">12.00%</span> Bonus für Schwerer Angriff-SCH.\nAbklingzeit: <span class=\"param\">20</span>s.</span>"
+  },
+  "PhantomChestMimic": {
+    "details": "<span class=\"description\">Beschwöre eine Truhe-Mimik, um Feinde anzugreifen und dabei 3-mal <span class=\"param\">35.66%/42.79%/49.92%/57.06%/64.19%</span> Chaos-Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
+  },
+  "PhantomChopChop": {
+    "details": "<span class=\"description\">Verwandle dich in Hau Hau und greife Feinde nacheinander an, wodurch 6-mal Fusion-Schaden in Höhe von <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span> und 1-mal Fusion-Schaden in Höhe von <span class=\"param\">42.80%/51.36%/59.92%/68.48%/77.04%</span> verursacht werden.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
   },
   "PhantomCrownless": {
     "details": "<span class=\"description\">Verwandle dich in den Ungekrönten und führe bis zu 4 aufeinanderfolgende Angriffe aus. Die ersten 2 Angriffe verursachen jeweils <span class=\"param\">83.80%/96.37%/108.94%/121.51%/134.08%</span> Chaos-SCH, der 3. Angriff verursacht <span class=\"param\">62.85%/72.28%/81.71%/91.13%/100.56%</span> Chaos-SCH 2 Mal und der 4. Angriff verursacht <span class=\"param\">41.90%/48.19%/54.47%/60.76%/67.04%</span> Chaos-SCH 3 Mal.\nNach der Verwandlung erhöht sich Chaos-SCH des aktuellen Charakters um <span class=\"param\">12.00%</span> und Resonanzskill-SCH um <span class=\"param\">12.00%</span> für <span class=\"param\">15</span>s.\nCD: <span class=\"param\">20</span>s.</span>"
   },
+  "PhantomCuddleWuddle": {
+    "details": "<span class=\"description\">Verwandle dich in Freddy Flauschi und greife Feinde nacheinander an, wodurch 4-mal physischer Schaden in Höhe von <span class=\"param\">26.10%/31.32%/36.54%/41.76%/46.98%</span> und 1-mal physischer Schaden in Höhe von <span class=\"param\">69.60%/83.52%/97.44%/111.36%/125.28%</span> verursacht werden.\nAbklingzeit: <span class=\"param\">20</span>s.</span>"
+  },
+  "PhantomDiggyDuggy": {
+    "details": "<span class=\"description\">Verwandle dich in einen Diggy Duggy und führe einen Dreh-Sprung aus, um auf Feinde zu stürzen und <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> physischen Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
+  },
   "PhantomDreamless": {
     "details": "<span class=\"description\">Verwandle dich in den Traumlosen und führe 6 aufeinanderfolgende Angriffe aus. Die ersten <span class=\"param\">5</span> Angriffe verursachen jeweils <span class=\"param\">33.80%/38.87%/43.94%/49.01%/54.08%</span> Chaos-SCH und der letzte Angriff verursacht <span class=\"param\">169.00%/194.35%/219.70%/245.05%/270.40%</span> Chaos-SCH.\nDer SCH dieses Echo-Skills wird in den ersten <span class=\"param\">50.00%</span>s um 5 erhöht, nachdem Rover-Chaos ihre Resonanzbefreiung gewirkt hat.\nCD: <span class=\"param\">20</span>s.</span>"
   },
+  "PhantomFaeIgnis": {
+    "details": "<span class=\"description\">Beschwöre einen Fae Ignis, um Feinde anzugreifen, wodurch <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Fusion-Schaden verursacht wird.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
+  },
   "PhantomFallacyOfNoReturn": {
     "details": "<span class=\"description\">Beschwört einen Teil der Kraft des Irrtums der Irreversibilität und entfesselt eine Explosion, die Spectro-SCH in Höhe von <span class=\"param\">9.91%/11.40%/12.88%/14.37%/15.86%</span> der maximalen LP im Umkreis verursacht. Der Anwender erhält einen 10 %-Bonus für die Energieregeneration, während alle Teammitglieder einen 10 %-Bonus für ANG erhalten. Bonusdauer: <span class=\"param\">20</span> Sekunden\nHalte den Echo-Skill gedrückt, um eine Serie schneller Angriffe auszuführen, die Ausdauer verbrauchen und jeweils Spectro-SCH in Höhe von <span class=\"param\">0.99%/1.14%/1.29%/1.44%/1.58%</span> der maximalen LP verursachen. Lasse los, um den finalen Schlag auszuführen, der Spectro-SCH in Höhe von <span class=\"param\">12.39%/14.25%/16.11%/17.97%/19.82%</span> der maximalen LP verursacht.\nAbklingzeit: 20 Sekunden.</span>"
+  },
+  "PhantomFeilianBeringal": {
+    "details": "<span class=\"description\">Verwandle dich in die Fliegende Sense von Gori, um einen mächtigen Tritt auszuführen. Wenn der Tritt einen Feind trifft, führe sofort einen Nachschlag aus. Der Tritt verursacht <span class=\"param\">144.90%/166.64%/188.37%/210.11%/231.84%</span> Aero-SCH, und der Nachschlag verursacht <span class=\"param\">177.10%/203.67%/230.23%/256.80%/283.36%</span> Aero-SCH.\nNachdem der Nachschlag trifft, erhöht sich der Aero-SCH des aktuellen Charakters um <span class=\"param\">12.00%</span> und der SCH vom Schweren Angriff erhöht sich um <span class=\"param\">12.00%</span> für <span class=\"param\">15</span>s.\nCD: <span class=\"param\">20</span>s.</span>"
+  },
+  "PhantomForbiddenBastion": {
+    "details": "<span class=\"description\">Nutze das Echo-Skill, um die Verbotene Bastion zu beschwören und Feinde niederzuschmettern, wodurch <span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span> Glacio-Schaden verursacht wird.\nResonators mit diesem ausgerüsteten Echo im Hauptslot erhalten <span class=\"param\">10.00%</span> Heilungsbonus.\nCD: <span class=\"param\">20</span>s</span>"
+  },
+  "PhantomGlommoth": {
+    "details": "<span class=\"description\">Beschwöre einen Glommut, der Gegner niedertrampelt und <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> Glacio-SCH verursacht.\nWird innerhalb von <span class=\"param\">15</span> Sek. danach ein Outro-Skill eingesetzt, erhält der durch den Intro-Skill eingewechselte Resonator <span class=\"param\">12.00%</span> Glacio-SCH-Bonus für <span class=\"param\">15</span> Sek.\nAbklingzeit: <span class=\"param\">20</span> Sek.</span>"
   },
   "PhantomGulpuff": {
     "details": "<span class=\"description\">Beschwöre ein Gulpuff, das <span class=\"param\">5</span> Mal Blasen bläst, wobei jeder Blasenstoß <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> Glacio-SCH verursacht.\nCD: <span class=\"param\">8</span>s</span>"
@@ -189,14 +431,29 @@
   "PhantomImpermanenceHeron": {
     "details": "<span class=\"description\">Verwandle dich in den Vergänglichen Reiher, um aufzufliegen und herunterzuschlagen, was <span class=\"param\">194.10%/223.22%/252.33%/281.45%/310.56%</span> Chaos-SCH verursacht.\nHalte die Taste gedrückt, um dich dauerhaft in den Vergänglichen Reiher zu verwandeln und kontinuierlich Flammen zu speien, wobei jeder Angriff <span class=\"param\">34.83%/40.05%/45.28%/50.50%/55.73%</span> Chaos-SCH verursacht.\nSobald der erste Angriff auf einen Feind trifft, erhält der aktuelle Charakter 10 Resonanzenergien. Wenn der aktuelle Charakter innerhalb der nächsten 15s seinen Outro-Skill einsetzt, wird der Schaden, den der nächste Charakter verursacht, für 15s um 12 % erhöht.\nCD: <span class=\"param\">20</span>s</span>"
   },
+  "PhantomInfernoRider": {
+    "details": "<span class=\"description\">Verwandle dich in den Höllischen Reiter, um bis zu 3 aufeinanderfolgende Angriffe in einer Reihe zu starten, wobei jeder Schlag jeweils <span class=\"param\">151.50%/174.23%/196.95%/219.68%/242.40%</span>, <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span> und <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span> Fusion-SCH verursacht.\nNach dem letzten Schlag erhöht sich Fusion-SCH des aktuellen Charakters um <span class=\"param\">12.00%</span> und SCH des Standardangriffs um <span class=\"param\">12.00%</span> für <span class=\"param\">15</span>s.\nHalte den Echo-Skill lange gedrückt, um dich in den Höllischen Reiter zu verwandeln und in den Reiter-Modus zu wechseln. Beim Verlassen des Reiter-Modus verursacht es 12.00% Fusion-SCH bei den Feinden vor dir.\nCD: <span class=\"param\">20</span>s</span>"
+  },
+  "PhantomKerasaur": {
+    "details": "<span class=\"description\">Verwandle dich in einen Kerasaurier, springe in die Luft und schlage auf den Boden, um <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> Aero-SCH zu verursachen. {Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} kurz danach erneut die Echo-Skill-Taste, um auf das Ziel zuzustürmen und weiteren <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> Aero-SCH zu verursachen.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Aero- und <span class=\"param\">12.00%</span> Resonanzbefreiung-SCH-Bonus.\nAbklingzeit: <span class=\"param\">15</span> s.</span>"
+  },
+  "PhantomKronaclaw": {
+    "details": "<span class=\"description\">Verwandle dich in eine Kronaklaue und erhebe dich in die Luft, um bis zu achtmal <span class=\"param\">4.47%/5.36%/6.25%/7.15%/8.04%</span> sowie zweimal <span class=\"param\">13.41%/16.09%/18.77%/21.45%/24.13%</span> Aero-SCH zuzufügen, bevor du hinabstürzt und <span class=\"param\">86.42%/103.70%/120.98%/138.27%/155.55%</span>-mal Aero-Schaden verursachst.\nAbklingzeit: <span class=\"param\">15</span> s</span>"
+  },
   "PhantomLightcrusher": {
     "details": "<span class=\"description\">Verwandle dich in einen Lichtbrecher, stürme nach vorne und verursache <span class=\"param\">84.60%/97.29%/109.98%/122.67%/135.36%</span> Spectro-SCH. Erzeuge <span class=\"param\">6</span> Abluzenz beim Treffen. Wenn die Abluzenz explodiert, wird <span class=\"param\">9.40%/10.81%/12.22%/13.63%/15.04%</span> Spectro-SCH verursacht.\nHalte den Echo-Skill gedrückt, um als Lichtbrecher zu bleiben. Stürme nach vorne und lauf dann in der Luft für eine gewisse Strecke.\nAbklingzeit: <span class=\"param\">15</span>s</span>"
   },
   "PhantomLorelei": {
     "details": "<span class=\"description\">Verwandle dich in Lorelei und greife umliegende Feinde an, wodurch <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Chaos-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Chaos-Schaden-Bonus und einen <span class=\"param\">12.00%</span> Standardangriff-Schaden-Bonus.\nAbklingzeit: <span class=\"param\">25</span>s.</span>"
   },
+  "PhantomLumiscaleConstruct": {
+    "details": "<span class=\"description\">Verwandle dich in ein Lumischuppen-Konstrukt und tritt in den Zustand Parieren-Haltung ein. Wenn die Parieren-Haltung endet, ohne angegriffen zu werden, wird ein Schlitzen ausgeführt, das <span class=\"param\">346.00%/397.90%/449.80%/501.70%/553.60%</span> Glacio-SCH verursacht. Andernfalls wird ein Gegenangriff sofort ausgeführt, der <span class=\"param\">346.00%+173.00%/397.90%+198.95%/449.80%+224.90%/501.70%+250.85%/553.60%+276.80%</span> Glacio-SCH verursacht. Wenn der erhaltene Angriff ein Angriff mit dem Spezialen Skill ist, unterbricht den Spezialen Skill des Feindes und führt einen Gegenangriff aus, der 553.60%+276.80% Glacio-SCH verursacht.\nAbklingzeit: <span class=\"param\">15</span>s</span>"
+  },
   "PhantomMourningAix": {
     "details": "<span class=\"description\">Verwandle dich in die Trauernde Aix und führe 2 aufeinanderfolgende Klauenangriffe aus, die jeweils <span class=\"param\">98.40%/113.16%/127.92%/142.68%/157.44%</span> und <span class=\"param\">147.60%/169.74%/191.88%/214.02%/236.16%</span> Spectro-SCH verursachen.\nNach der Verwandlung erhöht sich der Spectro-SCH des aktuellen Charakters um <span class=\"param\">12.00%</span> und der SCH der Resonanzbefreiung um <span class=\"param\">12.00%</span> für <span class=\"param\">15</span>s.\nCD: <span class=\"param\">20</span>s.</span>"
+  },
+  "PhantomMyriadSnareRustfireChassis": {
+    "details": "<span class=\"description\">Rufe Myriadenfalle: Zerbrochenes Gerüst herbei und füge beim ersten Treffer Fusion-SCH in Höhe von <span class=\"param\">5.67%/6.80%/7.93%/9.07%/10.20%</span> der Max. LP zu. Während der Dauer zermalmt es auf seinem Weg bis zu <span class=\"param\">19</span>-mal wiederholt Gegner und fügt jedes Mal Fusion-SCH in Höhe von <span class=\"param\">0.20%/0.24%/0.29%/0.33%/0.37%</span> der Max. LP zu.\nResonatoren, die dieses Echo im Hauptslot ausgerüstet haben, erhalten <span class=\"param\">12.00%</span> Fusion-SCH-Bonus und <span class=\"param\">12.00%</span> Bonus für Schwerer Angriff-SCH.\nAbklingzeit: <span class=\"param\">20</span>s</span>"
   },
   "PhantomNightmareCrownless": {
     "details": "<span class=\"description\">Verwandle dich in den Albtraum: Ungekrönte und greife Feinde vor dir an, wodurch <span class=\"param\">147.00%/176.40%/205.80%/235.20%/264.60%</span> Chaos-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Chaos-Schaden-Bonus und einen <span class=\"param\">12.00%</span> Standardangriff-Schadensbonus.\nDieser Skill hat <span class=\"param\">3</span> Anfangsaufladungen, die alle <span class=\"param\">12</span> Sekunden aufgeladen werden, mit maximal <span class=\"param\">3</span> Aufladungen. Wenn Albtraum: Ungekrönte ein Ziel trifft, wird der durch diesen Skill verursachte Schaden um <span class=\"param\">20.00%</span> für <span class=\"param\">2</span> Sekunden erhöht. Nicht stapelbar.\nAbklingzeit: 12s.</span>"
@@ -204,28 +461,114 @@
   "PhantomNightmareInfernoRider": {
     "details": "<span class=\"description\">Verwandle dich in einen Albtraum: Höllischer Reiter und greife Feinde vor dir an, wodurch <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Fusion-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">12.00%</span> Fusion-Schaden-Bonus und einen <span class=\"param\">12.00%</span> Resonanzskill-Schaden-Bonus.\nHalte den Echo-Skill gedrückt, um dich in den Höllischen Reiter zu verwandeln und in den Reiten-Zustand einzutreten. Wenn der Zustand endet, fügst du dem Gegner vor dir <span class=\"param\">157.50%/189.00%/220.50%/252.00%/283.50%</span> Fusion-SCH zu.\nAbklingzeit: <span class=\"param\">25</span>s.</span>"
   },
+  "PhantomNimbusWraith": {
+    "details": "<span class=\"description\">Beschwöre einen Nimbus-Geist, der <span class=\"param\">1.50%/1.80%/2.10%/2.40%/2.70%</span> % des maximalen LP des aktiven Charakters bis zu 4-mal heilt.\nAbklingzeit: <span class=\"param\">15</span>s.</span>"
+  },
+  "PhantomQuestlessKnight": {
+    "details": "<span class=\"description\">Verwandle dich in einen Vagari-Ritter und schlage auf den Boden, wodurch den umliegenden Feinden <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> Elektro-SCH zugefügt wird.\nAbklingzeit: <span class=\"param\">20</span> Sekunden.</span>"
+  },
+  "PhantomReactorHusk": {
+    "details": "<span class=\"description\">Verwandle dich in einen Reaktor-Mecha-Wächter, springe in die Luft und entfessle einen schweren Hieb, der Gegnern <span class=\"param\">195.00%/234.00%/273.00%/312.00%/351.00%</span> Fusion-Schaden zufügt.\nDer Resonator mit diesem Echo im Hauptslot erhält eine Energieregeneration-Erhöhung von <span class=\"param\">10.00%</span>.\nAbklingzeit: <span class=\"param\">20</span> s.</span>"
+  },
+  "PhantomRocksteadyGuardian": {
+    "details": "<span class=\"description\">Verwandle dich in den Rocksteady Guardian und betritt einen Parry-Zustand. Bei einem Angriff fügst du Spectro SCH zu, der <span class=\"param\">5.18%/5.96%/6.73%/7.51%/8.29%</span> der Max. LP des Resonators entspricht, und führst einen Nachfolgeangriff aus, der Spectro SCH in Höhe von 8.29% der Max. LP des Resonators verursacht.\nBenutze den Echo Skill erneut, um die Verwandlung zu beenden.\nWenn der erhaltene Angriff ein Spezial-Skill Angriff ist, unterbrich den Spezial-Skill des Feindes, erhalte einen Schild im Wert von 30% Max. LP und führe einen zweistufigen Nachfolgeangriff aus, bei dem jeder Spectro SCH in Höhe von <span class=\"param\">3.45%/3.97%/4.49%/5.00%/5.52%</span> der Max. LP des Resonators verursacht. Diese Nachfolgeangriffe starten gleichzeitig drei bodenbrechende Wellen, die jeweils Spectro SCH in Höhe von <span class=\"param\">2.87%/3.30%/3.73%/4.16%/4.59%</span> der Max. LP des Resonators verursachen.\nAbklingzeit: <span class=\"param\">15</span>s</span>"
+  },
   "PhantomSentryConstruct": {
     "details": "<span class=\"description\">Verwandle dich in ein Wächterkonstrukt und greife die Feinde vor dir an, wodurch <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio-Schaden verursacht wird. Jedes Mal, wenn der Resonator mit diesem Echo die Resonanzbefreiung einsetzt, wird der Stoßkondensator verstärkt.\nSobald der Stoßkondensator sein Maximum erreicht, wird die Abklingzeit des Echo-Skills zurückgesetzt. Du kannst dich in ein Wächterkonstrukt verwandeln und dich aus der Luft auf die Feinde stürzen, wodurch <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio-Schaden verursacht wird und das Ziel eingefroren wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten <span class=\"param\">12.00%</span> Glacio-Schaden-Bonus und <span class=\"param\">12.00%</span> Resonanzskill-Schaden-Bonus\nAbklingzeit: <span class=\"param\">25</span> s.</span>"
+  },
+  "PhantomSigillum": {
+    "details": "<span class=\"description\">Beschwöre Sigillum, um zwei Angriffe auszuführen, die jeweils <span class=\"param\">38.00%/45.60%/53.20%/60.80%/68.40%</span> bzw. <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> Fusion-SCH verursachen.\nIst dieses Echo von Aemeath im Hauptslot ausgerüstet, wird ihr Resonanzbefreiung-SCH-Bonus um <span class=\"param\">25.00%</span> erhöht.\nAbklingzeit: <span class=\"param\">20</span> Sek.</span>"
   },
   "PhantomSkywatchLancer": {
     "details": "<span class=\"description\">Beschwöre eine Himmelswacht-Lanzenwache, die das Ziel angreift und dabei 6-mal <span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span> Aero-SCH verursacht.\nAbklingzeit: <span class=\"param\">15</span> s</span>"
   },
+  "PhantomSmiter": {
+    "details": "<span class=\"description\">Verwende Echo-Skill, um einen Niederstrecker herbeizurufen, der auf Gegner einsticht und 7-mal <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span> Spectro-Schaden verursacht, und schließt mit einem Aufwärtshaken ab, der <span class=\"param\">32.10%/38.52%/44.94%/51.36%/57.78%</span> Spectro-Schaden verursacht.\nAbk.: <span class=\"param\">15</span> s</span>"
+  },
+  "PhantomSmolder": {
+    "details": "<span class=\"description\">Setzt den Echo-Skill ein, um den Glutträger zu beschwören, der einen Feuerball wirft und dem anvisierten Gegner <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> Fusion-SCH zufügt. Trifft der Feuerball den Boden, explodiert er und fügt Gegnern im Wirkungsbereich 192.60% Fusion-SCH zu.\nAbklingzeit: <span class=\"param\">15</span> Sek.</span>"
+  },
+  "PhantomTheFalseSovereign": {
+    "details": "<span class=\"description\">Verwandle dich in den Falschen Gebieter und stürme wirbelnd nach vorn, wobei du <span class=\"param\">30.75%/36.90%/43.05%/49.20%/55.35%</span> Electro-SCH 4-mal verursachst.\nDer Resonator mit diesem Echo im Hauptslot erhält <span class=\"param\">12.00%</span> Electro-SCH-Bonus und <span class=\"param\">12.00%</span> Schadensbonus für Schweren Angriff.\nBeim Einsatz des Intro-Skills wird der falschen Gebieter beschworen, der <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Electro-SCH verursacht.\nBeginnt mit <span class=\"param\">2</span> Ladungen. Erhält alle <span class=\"param\">8</span> Sek. 1 Ladung, bis zu <span class=\"param\">2</span> Ladungen.\nAbklingzeit: <span class=\"param\">8</span> Sek.</span>"
+  },
   "PhantomThunderingMephis": {
     "details": "<span class=\"description\">Verwandle dich in den Donnernden Mephis und führe einen schnellen Angriff mit bis zu 6 Schlägen aus. Die ersten 5 Schläge verursachen jeweils <span class=\"param\">82.88%/95.31%/107.74%/120.18%/132.61%</span> Electro-SCH, während der letzte Schlag <span class=\"param\">118.40%/136.16%/153.92%/171.68%/189.44%</span> Electro-SCH verursacht, mit zusätzlich <span class=\"param\">19.73%/22.69%/25.65%/28.61%/31.57%</span> Electro-SCH durch den Donner.\nNach dem letzten Schlag erhöht sich der Electro-SCH des aktuellen Charakters um <span class=\"param\">12.00%</span> und der SCH der Resonanzbefreiung um <span class=\"param\">12.00%</span> für <span class=\"param\">15</span>s.\nCD: <span class=\"param\">20</span>s.</span>"
+  },
+  "PhantomTwinNovaCollapsarBlade": {
+    "details": "<span class=\"description\">Verwandle dich in Zwillingsnova: Kollapsarklinge und feure 5 Sekunden lang schnell auf Gegner; jeder Treffer verursacht <span class=\"param\">1.12%/1.34%/1.56%/1.79%/2.01%</span> Electro-Schaden.\nDer Resonator mit diesem Echo im Hauptslot erhält <span class=\"param\">12.00%</span> Electro-SCH-Bonus und <span class=\"param\">12.00%</span> Schadensbonus für Standardangriffe.\nAbklingzeit: <span class=\"param\">8</span> s.\nWenn Zwillingsnova: Nebula-Kanone in einem anderen Slot des Resonators ausgerüstet ist:\n– Nach dem Wirken des Echoskills werden die Skills von Zwillingsnova: Kollapsarklinge und Zwillingsnova: Nebula-Kanone wechselnd ausgeführt; dies gilt dennoch als ein und derselbe Echoskill.\n– Der von Zwillingsnova: Kollapsklinge verursachte Schaden wird zu Spectro-Schaden. Der Electro-Schadensbonus, der durch das Ausrüsten im Hauptslot gewährt wird, wird entsprechend zum Spectro-Schadensbonus.\n– Das Ausführen des Standardangriffs gewährt <span class=\"param\">1</span> Stapel Dyadenursprung, und das des Resonanzskills <span class=\"param\">3</span> Stapel. Dyadenursprung ist bis zu <span class=\"param\">6</span>-fach stapelbar und hält <span class=\"param\">8</span> s lang an.  Jeder Stapel erhöht den durch diesen Echoskill verursachten Schaden um <span class=\"param\">10%</span>. Am Ende der Wirkungsdauer des Echoskills werden alle Stapel entfernt.\n– Kann bis zu <span class=\"param\">2</span>-mal eingesetzt werden. Zu Beginn kann der Echoskill <span class=\"param\">2</span>-mal eingesetzt werden; alle <span class=\"param\">8</span> s wird 1 weitere Nutzung hinzugefügt.</span>"
+  },
+  "PhantomTwinNovaNebulousCannon": {
+    "details": "<span class=\"description\">Verwandle dich in Zwillingsnova: Nebula-Kanone, um den Gegner <span class=\"param\">2</span>-mal anzugreifen; jeder Angriff verursacht <span class=\"param\">44.73%/53.67%/62.62%/71.56%/80.51%</span> Spectro-Schaden.\nDer Resonator mit diesem Echo im Hauptslot erhält <span class=\"param\">12.00%</span> Spectro-SCH-Bonus und <span class=\"param\">12.00%</span> Schadensbonus für Standardangriffe.\nAbklingzeit: <span class=\"param\">8</span>s.\nWenn Zwillingsnova: Kollapsarklinge in einem anderen Slot des Resonators ausgerüstet ist:\n– Nach dem Wirken des Echoskills werden die Skills von Zwillingsnova: Kollapsarklinge und Zwillingsnova: Nebula-Kanone wechselnd ausgeführt; dies gilt dennoch als ein und derselbe Echo-Skill, und der Schadensbonus für das Echo im Hauptslot bleibt unverändert.\n– Der von Zwillingsnova: Kollapsklinge verursachte Schaden wird zu Spectro-Schaden.\n– Das Ausführen des Standardangriffs gewährt dir <span class=\"param\">1</span> Stapel Dyadenursprung, und das des Resonanzskills <span class=\"param\">3</span> Stapel. Dyadenursprung ist bis zu <span class=\"param\">6</span>-fach stapelbar und hält <span class=\"param\">8</span> s lang an.  Jeder Stapel erhöht den durch diesen Echoskill verursachten Schaden um <span class=\"param\">10%</span>. Am Ende der Wirkungsdauer des Echoskills werden alle Stapel entfernt.\n– Kann bis zu <span class=\"param\">2</span>-mal eingesetzt werden. Zu Beginn kann der Echoskill 2-mal eingesetzt werden; alle <span class=\"param\">8</span> s wird 1 weitere Nutzung hinzugefügt.</span>"
   },
   "PhantomVitreumDancer": {
     "details": "<span class=\"description\">Verwandle dich in einer Vitreum Tänzerin und greife die umliegenden Feinde an, wodurch <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> Elektro-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten <span class=\"param\">12.00%</span> Elektro-Schaden-Bonus.\nAbklingzeit: <span class=\"param\">20</span>s.</span>"
   },
+  "PhantomZipZap": {
+    "details": "<span class=\"description\">Beschwöre einen Zipp-Zapp, der sich drehend auf Gegner stürzt und 5-mal <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> Electro-Schaden verursacht.\nAbklingzeit: <span class=\"param\">8</span> s.</span>"
+  },
+  "PilgrimsShell": {
+    "details": "<span class=\"description\">Verwandle dich in eine Pilgerhülle und füge den umliegenden Feinden <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> Aero-SCH zu.\nAbklingzeit: <span class=\"param\">15</span> s.</span>"
+  },
+  "PorcelainPicket": {
+    "details": "<span class=\"description\">Verwende das Echo-Skill, um einen Porzellan-Hofposten zu beschwören, der nach vorn schlägt und Gegnern entlang der Bahn 2-mal <span class=\"param\">10.80%/12.96%/15.12%/17.28%/19.44%</span> Aero-SCH und 7-mal <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span> Aero-SCH zufügt.\nAbk.: <span class=\"param\">8</span>s</span>"
+  },
+  "QuestlessKnight": {
+    "details": "<span class=\"description\">Verwandle dich in einen Vagari-Ritter und schlage auf den Boden, wodurch den umliegenden Feinden <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> Elektro-SCH zugefügt wird.\nAbklingzeit: <span class=\"param\">20</span> Sekunden.</span>"
+  },
   "RageAgainsttheStatue": {
     "details": "<span class=\"description\">Verwandle dich in Wut gegen die Statue, um Feinde anzugreifen und dabei <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> Spectro-Schaden zu verursachen. Halte den Echo-Skill gedrückt, um die Echo-Form beizubehalten und zu Gegnern zu stürmen, wobei du <span class=\"param\">261.00%/313.20%/365.40%/417.60%/469.80%</span> Spectro-Schaden verursachst.\nAbklingzeit: <span class=\"param\">20</span>s.</span>"
+  },
+  "ReactorHusk": {
+    "details": "<span class=\"description\">Verwandle dich in einen Reaktor-Mecha-Wächter, springe in die Luft und entfessle einen schweren Hieb, der Gegnern <span class=\"param\">195.00%/234.00%/273.00%/312.00%/351.00%</span> Fusion-Schaden zufügt.\nDer Resonator mit diesem Echo im Hauptslot erhält eine Energieregeneration-Erhöhung von <span class=\"param\">10.00%</span>.\nAbklingzeit: <span class=\"param\">20</span> s.</span>"
+  },
+  "ReminiscenceDenia": {
+    "details": "<span class=\"description\">Beschwöre den „Schlitzohr“, um <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> Fusion-SCH Schaden bei Gegnern zu verursachen. In den nächsten <span class=\"param\">15</span> Sek. gewährt das Auslösen des Outro-Skills dem als Nächstes eingewechselten Resonator einen Fusion-SCH Bonus von <span class=\"param\">12.00%</span> für <span class=\"param\">15</span> Sek.\nAbklingzeit: <span class=\"param\">20</span> Sek.</span>",
+    "teamBuff": "In den nächsten <span class=\"param\">15</span> Sek. gewährt das Auslösen des Outro-Skills dem als Nächstes eingewechselten Resonator einen Fusion-SCH Bonus von <span class=\"param\">12.00%</span> für <span class=\"param\">15</span> Sek. Abklingzeit: <span class=\"param\">20</span> Sek.</span>"
+  },
+  "ReminiscenceFenrico": {
+    "details": "<span class=\"description\">Beschwöre die Klauen des Drachens, um Gegner in der Nähe anzugreifen und <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> Aero-Schaden zu verursachen.\nDer Resonator mit diesem Echo im Hauptslot erhält einen <span class=\"param\">12.00%</span> Aero-Schaden-Bonus und einen <span class=\"param\">12.00%</span> Schweren Angriffsschaden-Bonus.\nAbklingzeit: <span class=\"param\">20</span> Sekunden.</span>"
+  },
+  "ReminiscenceFleurdelys": {
+    "details": "<span class=\"description\">Beschwöre den Windschneider, um das Ziel anzugreifen und <span class=\"param\">15.20%/18.24%/21.28%/24.32%/27.36%</span> Aero-Schaden 8 Mal und <span class=\"param\">76.00%/91.20%/106.40%/121.60%/136.80%</span> Aero-Schaden einmal zu verursachen.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen <span class=\"param\">10.00%</span> Aero-Schaden-Bonus. Ist dieser Resonator Rover: Aero oder Cartethyia, gewährt er einen zusätzlichen <span class=\"param\">10.00%</span> Aero-Schaden-Bonus.\nAbklingzeit: <span class=\"param\">20</span> s.</span>"
+  },
+  "ReminiscenceKronaclaw": {
+    "details": "<span class=\"description\">Verwandle dich in eine Kronaklaue und erhebe dich in die Luft, um bis zu achtmal <span class=\"param\">4.47%/5.36%/6.25%/7.15%/8.04%</span> sowie zweimal <span class=\"param\">13.41%/16.09%/18.77%/21.45%/24.13%</span> Aero-SCH zuzufügen, bevor du hinabstürzt und <span class=\"param\">86.42%/103.70%/120.98%/138.27%/155.55%</span>-mal Aero-Schaden verursachst.\nAbklingzeit: <span class=\"param\">15</span> s</span>"
+  },
+  "ReminiscenceNightmareAdamSmasher": {
+    "details": "<span class=\"description\">Setze den Echo-Skill ein, um Gegnern in Reichweite 16-mal physischen SCH in Höhe von <span class=\"param\">5.70%/6.84%/7.98%/9.12%/10.26%</span> des ANG zuzufügen.\nWenn Lucy oder Rebecca dieses Echo im Hauptslot ausgerüstet haben, wird ihre Krit. Rate um <span class=\"param\">15%</span> erhöht und sie schalten außerdem spezielle Echo-Skills frei.\nWenn von Lucy ausgerüstet:\n- {Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} die Echo-Skill-Taste, um Gegnern in der Nähe Spectro-SCH in Höhe von <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> des ANG zuzufügen.\n- Halte die Echo-Skill-Taste gedrückt, um Gegnern in der Nähe Spectro-SCH in Höhe von 273.60% des ANG zuzufügen und in einen speziellen Bewegungszustand zu wechseln, der Lucys Bewegungsgeschwindigkeit erhöht und Gegner in der Nähe verlangsamt.\nWenn von Rebecca ausgerüstet:\n- Setze den Echo-Skill ein, um Raketen abzufeuern, die Gegnern 16-mal Electro-SCH in Höhe von <span class=\"param\">9.50%/11.40%/13.30%/15.20%/17.10%</span> des ANG zufügen.\nAbklingzeit: <span class=\"param\">20</span> Sek.</span>"
   },
   "ReminiscenceSuhsintheInevitable": {
     "buffs": {
       "ReminiscenceSuhsintheInevitableElectro2": "Nachdem der Resonator einem Ziel Elektroflamme zugefügt hat, Unisono erhält oder Unisono-Reaktion auslöst, erhält er zusätzlich <span class=\"param\">10.00%</span> Electro-SCH-Bonus für <span class=\"param\">30</span> Sek."
-    }
+    },
+    "details": "<span class=\"description\">Setze den Echo-Skill ein, um 4-mal <span class=\"param\">15.20%/18.24%/21.28%/24.32%/27.36%</span> Electro-SCH und 1-mal <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span> Electro-SCH zu verursachen.\nWenn Hsin das Echo ausrüstet, verursacht der Echo-Skill stattdessen bis zu 5-mal <span class=\"param\">4.56%/5.47%/6.38%/7.29%/8.20%</span> Electro-SCH und 1-mal <span class=\"param\">129.20%/155.04%/180.88%/206.72%/232.56%</span> Electro-SCH an Zielen in einem größeren Bereich.\nDer Resonator, der dieses Echo im Hauptslot ausgerüstet hat, erhält <span class=\"param\">10.00%</span> Electro-SCH-Bonus. Nachdem der Resonator einem Ziel Elektroflamme zugefügt hat, Unisono erhält oder Unisono-Reaktion auslöst, erhält er zusätzlich <span class=\"param\">10.00%</span> Electro-SCH-Bonus für <span class=\"param\">30</span> Sek.\nAbklingzeit: <span class=\"param\">20</span> Sek.</span>"
+  },
+  "ReminiscenceThrenodianLeviathan": {
+    "details": "<span class=\"description\">Beschwört einen Kollabierenden Horizont und verursacht dabei zweimal <span class=\"param\">72.80%/87.36%/101.92%/116.48%/131.04%</span> Chaos-SCH an nahen Gegnern sowie den Kern des Kollapses für <span class=\"param\">15</span> Sek.\nSolange er aktiv ist, verursacht der Kern des Kollapses zusätzlich einmal <span class=\"param\">24.57%</span> Chaos-SCH, wenn der aktive Resonator im Team Schaden verursacht. Dieser Effekt kann höchstens alle <span class=\"param\">0.5</span> Sek. ausgelöst werden, bis zu <span class=\"param\">8</span> Mal. Gegner mit Chaosfluch-Effekt erleiden von diesem Effekt <span class=\"param\">100%</span> mehr SCH.\nDer Resonator, der dieses Echo im Hauptslot ausgerüstet hat, erhält <span class=\"param\">12.00%</span> Chaos-SCH-Bonus und <span class=\"param\">12.00%</span> Resonanzbefreiungs-SCH-Bonus.\nAbklingzeit: <span class=\"param\">25</span> Sek.</span>"
+  },
+  "ReminiscenceThrenodianVoidborneConstruct": {
+    "details": "<span class=\"description\">Beschwöre das Geschöpf von Aleph-1, um 5-mal <span class=\"param\">12.16%/14.59%/17.02%/19.45%/21.88%</span> und einmal <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span> Glacio-SCH zu verursachen.\nDer Resonator, der dieses Echo im Hauptslot ausgerüstet hat, erhält <span class=\"param\">12.00%</span> Glacio-SCH-Bonus und <span class=\"param\">12.00%</span> Resonanzbefreiungsschaden-Bonus.\nAbklingzeit: <span class=\"param\">20</span> s</span>"
+  },
+  "RocksteadyGuardian": {
+    "details": "<span class=\"description\">Verwandle dich in den Rocksteady Guardian und betritt einen Parry-Zustand. Bei einem Angriff fügst du Spectro SCH zu, der <span class=\"param\">5.18%/5.96%/6.73%/7.51%/8.29%</span> der Max. LP des Resonators entspricht, und führst einen Nachfolgeangriff aus, der Spectro SCH in Höhe von 8.29% der Max. LP des Resonators verursacht.\nBenutze den Echo Skill erneut, um die Verwandlung zu beenden.\nWenn der erhaltene Angriff ein Spezial-Skill Angriff ist, unterbrich den Spezial-Skill des Feindes, erhalte einen Schild im Wert von 30% Max. LP und führe einen zweistufigen Nachfolgeangriff aus, bei dem jeder Spectro SCH in Höhe von <span class=\"param\">3.45%/3.97%/4.49%/5.00%/5.52%</span> der Max. LP des Resonators verursacht. Diese Nachfolgeangriffe starten gleichzeitig drei bodenbrechende Wellen, die jeweils Spectro SCH in Höhe von <span class=\"param\">2.87%/3.30%/3.73%/4.16%/4.59%</span> der Max. LP des Resonators verursachen.\nAbklingzeit: <span class=\"param\">15</span>s</span>"
   },
   "Roseshroom": {
     "details": "<span class=\"description\">Beschwöre einen Rosenpilz, der einen Laser abfeuert und dabei bis zu <span class=\"param\">3</span> Mal <span class=\"param\">35.67%/41.02%/46.37%/51.72%/57.07%</span> Chaos-SCH verursacht.\nCD: <span class=\"param\">15</span>s</span>"
+  },
+  "SabercatProwler": {
+    "details": "<span class=\"description\">Beschwöre einen Säbelzahnpirscher, der Energiestrahlen auf Gegner abfeuert und <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> Chaos-Schaden verursacht.\nAbklingzeit: <span class=\"param\">15</span> s.</span>"
+  },
+  "SabercatReaver": {
+    "details": "<span class=\"description\">Beschwöre einen Säbelzahnpanther und greife Gegner an, um <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> Fusion-SCH zu verursachen.\nAbklingzeit: <span class=\"param\">15</span> s.</span>"
+  },
+  "SabyrBoar": {
+    "details": "<span class=\"description\">Beschwöre ein Sabyr Boar, um den Feind in die Luft zu stoßen, was <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> physischen SCH verursacht.\nCD: <span class=\"param\">8</span>s</span>"
+  },
+  "Sacerdos": {
+    "details": "<span class=\"description\">Beschwört einen Sacerdos, der 2-mal <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span> Aero-SCH verursacht.\nAbklingzeit: <span class=\"param\">8</span> s</span>"
+  },
+  "Sagittario": {
+    "details": "<span class=\"description\">Verwandle dich in Sagittario und beweg dich eine bestimmte Strecke. Danach führst du einen Fernangriff aus, der <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> Spectro-SCH verursacht. Wenn du während der Bewegung in der Sagittario-Form angegriffen wirst,  wird ein verstärkter Gegenangriff ausgelöst, der 1-mal <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> und 5-mal <span class=\"param\">29.80%/35.76%/41.72%/47.68%/53.64%</span> Spectro-SCH verursacht.\nAbklingzeit: <span class=\"param\">15</span> s.</span>"
   },
   "SentryConstruct": {
     "details": "<span class=\"description\">Verwandle dich in ein Wächterkonstrukt und greife die Feinde vor dir an, wodurch <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio-Schaden verursacht wird. Jedes Mal, wenn der Resonator mit diesem Echo die Resonanzbefreiung einsetzt, wird der Stoßkondensator verstärkt.\nSobald der Stoßkondensator sein Maximum erreicht, wird die Abklingzeit des Echo-Skills zurückgesetzt. Du kannst dich in ein Wächterkonstrukt verwandeln und dich aus der Luft auf die Feinde stürzen, wodurch <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Glacio-Schaden verursacht wird und das Ziel eingefroren wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten <span class=\"param\">12.00%</span> Glacio-Schaden-Bonus und <span class=\"param\">12.00%</span> Resonanzskill-Schaden-Bonus\nAbklingzeit: <span class=\"param\">25</span> s.</span>"
@@ -233,8 +576,20 @@
   "ShadowStepper": {
     "details": "<span class=\"description\">Beschwöre einen Schattenschreiter, um Gegner anzugreifen und <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Chaos-SCH zu verursachen. Abklingzeit: <span class=\"param\">8</span> Sek.</span>"
   },
+  "Sigillum": {
+    "details": "<span class=\"description\">Beschwöre Sigillum, um zwei Angriffe auszuführen, die jeweils <span class=\"param\">38.00%/45.60%/53.20%/60.80%/68.40%</span> bzw. <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> Fusion-SCH verursachen.\nIst dieses Echo von Aemeath im Hauptslot ausgerüstet, wird ihr Resonanzbefreiung-SCH-Bonus um <span class=\"param\">25.00%</span> erhöht.\nAbklingzeit: <span class=\"param\">20</span> Sek.</span>"
+  },
   "SkywatchLancer": {
     "details": "<span class=\"description\">Beschwöre eine Himmelswacht-Lanzenwache, die das Ziel angreift und dabei 6-mal <span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span> Aero-SCH verursacht.\nAbklingzeit: <span class=\"param\">15</span> s</span>"
+  },
+  "Smiter": {
+    "details": "<span class=\"description\">Verwende Echo-Skill, um einen Niederstrecker herbeizurufen, der auf Gegner einsticht und 7-mal <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span> Spectro-Schaden verursacht, und schließt mit einem Aufwärtshaken ab, der <span class=\"param\">32.10%/38.52%/44.94%/51.36%/57.78%</span> Spectro-Schaden verursacht.\nAbk.: <span class=\"param\">15</span> s</span>"
+  },
+  "Smolder": {
+    "details": "<span class=\"description\">Setzt den Echo-Skill ein, um den Glutträger zu beschwören, der einen Feuerball wirft und dem anvisierten Gegner <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> Fusion-SCH zufügt. Trifft der Feuerball den Boden, explodiert er und fügt Gegnern im Wirkungsbereich 192.60% Fusion-SCH zu.\nAbklingzeit: <span class=\"param\">15</span> Sek.</span>"
+  },
+  "SnipSnap": {
+    "details": "<span class=\"description\">Beschwöre einen Snip Snap, der Feuerbälle auf den Feind wirft und dabei <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> Fusion-SCH pro Treffer verursacht.\nCD: <span class=\"param\">8</span>s</span>"
   },
   "Soulfrayer": {
     "details": "<span class=\"description\">Setze den Echo-Skill ein, um einen Seelenschinder zu beschwören, der 3-mal <span class=\"param\">50.66%/60.79%/70.92%/81.05%/91.18%</span> Electro-SCH verursacht.\nSetzt der Resonator innerhalb der nächsten <span class=\"param\">15</span> s einen Outro-Skill ein, erhält der Resonator, der als Nächstes mit Intro-Skill eingewechselt wird, <span class=\"param\">15</span> s lang einen Electro-SCH-Bonus von <span class=\"param\">12.00%</span>.\nAbklingzeit: <span class=\"param\">20</span> s</span>",
@@ -252,19 +607,68 @@
   "SpectroPrism": {
     "details": "<span class=\"description\">Beschwöre ein Spectro Prisma, um einen Laser auszusenden, der den Feind bis zu <span class=\"param\">8</span> Mal trifft und dabei jedes Mal <span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span> Spectro-SCH verursacht.\nCD: <span class=\"param\">8</span>s</span>"
   },
+  "StonePicket": {
+    "details": "<span class=\"description\">Verwende das Echo-Skill, um einen Stein-Hofposten zu beschwören und <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Aero-SCH zu verursachen.\nAbk.: <span class=\"param\">8</span>s</span>"
+  },
+  "Tambourinist": {
+    "details": "<span class=\"description\">Beschwöre einen Tamburinisten, der Melodien der Vernichtung aussendet. Jeder Resonator des Teams erhält 10 Sekunden lang den folgenden Effekt, wenn er eine Melodie der Vernichtung aufnimmt:\nWenn der Resonator ein Ziel trifft, fügt der Tamburinist dem Ziel bis zu 10 Mal <span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span> Chaos-SCH zu.\nAbklingzeit: <span class=\"param\">15</span>s</span>"
+  },
   "TempestMephis": {
     "details": "<span class=\"description\">Verwandle dich in Sturm Mephis, um Schwanzschwung-Angriffe gefolgt von einem Klauenangriff auszuführen. Der durch den Schwanzschwung herbeigerufene Blitzschlag verursacht jedes Mal <span class=\"param\">64.05%/73.66%/83.27%/92.87%/102.48%</span> Electro-SCH, während der Klauenangriff <span class=\"param\">109.80%/126.27%/142.74%/159.21%/175.68%</span> Electro-SCH verursacht.\nNach dem Klauenangriff erhöht sich der Electro-SCH des aktuellen Charakters um <span class=\"param\">12.00%</span> und der SCH vom Schweren Angriff um <span class=\"param\">12.00%</span> für <span class=\"param\">15</span>s.\nCD: <span class=\"param\">20</span>s.</span>"
+  },
+  "TheFalseSovereign": {
+    "details": "<span class=\"description\">Verwandle dich in den Falschen Gebieter und stürme wirbelnd nach vorn, wobei du <span class=\"param\">30.75%/36.90%/43.05%/49.20%/55.35%</span> Electro-SCH 4-mal verursachst.\nDer Resonator mit diesem Echo im Hauptslot erhält <span class=\"param\">12.00%</span> Electro-SCH-Bonus und <span class=\"param\">12.00%</span> Schadensbonus für Schweren Angriff.\nBeim Einsatz des Intro-Skills wird der falschen Gebieter beschworen, der <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Electro-SCH verursacht.\nBeginnt mit <span class=\"param\">2</span> Ladungen. Erhält alle <span class=\"param\">8</span> Sek. 1 Ladung, bis zu <span class=\"param\">2</span> Ladungen.\nAbklingzeit: <span class=\"param\">8</span> Sek.</span>"
+  },
+  "ThousandPuppetPavilion": {
+    "details": "<span class=\"description\">Verwende den Echo-Skill, um Gegner in der Nähe anzugreifen und dabei <span class=\"param\">60.80%/72.96%/85.12%/97.28%/109.44%</span> Chaos-SCH zu verursachen. Beschwört außerdem 4 Klingen der Tausend Erinnerungen, die <span class=\"param\">15</span> s lang bestehen bleiben.\nWährend die Klingen der Tausend Erinnerungen aktiv sind, wird beim Verursachen von Chaos-Fluch <span class=\"param\">1</span> Klinge verbraucht, um dem Ziel einmal <span class=\"param\">22.80%/27.36%/31.92%/36.48%/41.04%</span> Chaos-SCH zuzufügen. Dieser Effekt kann einmal alle 1 s ausgelöst werden.\nWenn dieses Echo im Hauptslot ausgerüstet wird, werden der Chaos-SCH-Bonus um <span class=\"param\">12.00%</span> und der SCH-Bonus vom Schweren Angriff um <span class=\"param\">12.00%</span> erhöht.\nAbklingzeit: <span class=\"param\">20</span> s</span>"
   },
   "ThunderingMephis": {
     "details": "<span class=\"description\">Verwandle dich in den Donnernden Mephis und führe einen schnellen Angriff mit bis zu 6 Schlägen aus. Die ersten 5 Schläge verursachen jeweils <span class=\"param\">82.88%/95.31%/107.74%/120.18%/132.61%</span> Electro-SCH, während der letzte Schlag <span class=\"param\">118.40%/136.16%/153.92%/171.68%/189.44%</span> Electro-SCH verursacht, mit zusätzlich <span class=\"param\">19.73%/22.69%/25.65%/28.61%/31.57%</span> Electro-SCH durch den Donner.\nNach dem letzten Schlag erhöht sich der Electro-SCH des aktuellen Charakters um <span class=\"param\">12.00%</span> und der SCH der Resonanzbefreiung um <span class=\"param\">12.00%</span> für <span class=\"param\">15</span>s.\nCD: <span class=\"param\">20</span>s.</span>"
   },
+  "TickTack": {
+    "details": "<span class=\"description\">Beschwöre ein Tick Tack, das den Feind anstürmt und beißt. Der Ansturm von Tick Tack wird dem Feind <span class=\"param\">42.80%/49.22%/55.64%/62.06%/68.48%</span> Chaos-SCH verursachen, und der Biss wird <span class=\"param\">64.20%/73.83%/83.46%/93.09%/102.72%</span> Chaos-SCH verursachen. Reduziert die Vibrationsstärke des Feindes um bis zu <span class=\"param\">5.00%</span> für <span class=\"param\">5</span>s.\nCD: <span class=\"param\">15</span>s</span>"
+  },
   "TrafficIlluminator": {
     "details": "<span class=\"description\">Beschwöre ein Verkehrsbeleuchter, der Feinde für bis zu <span class=\"param\">1</span>s immobilisiert. Die Immobilisierung wird aufgehoben, sobald der Feind getroffen wird.\nCD: <span class=\"param\">15</span>s</span>"
+  },
+  "TremorWarrior": {
+    "details": "<span class=\"description\">Verwandle dich in einen Erdbeben-Krieger und greife die Gegner frontal mit voller Wucht an, um <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> Electro-Schaden zu verursachen.\nAbklingzeit: <span class=\"param\">8</span> s.</span>"
+  },
+  "TwinNovaCollapsarBlade": {
+    "details": "<span class=\"description\">Verwandle dich in Zwillingsnova: Kollapsarklinge und feure 5 Sekunden lang schnell auf Gegner; jeder Treffer verursacht <span class=\"param\">1.12%/1.34%/1.56%/1.79%/2.01%</span> Electro-Schaden.\nDer Resonator mit diesem Echo im Hauptslot erhält <span class=\"param\">12.00%</span> Electro-SCH-Bonus und <span class=\"param\">12.00%</span> Schadensbonus für Standardangriffe.\nAbklingzeit: <span class=\"param\">8</span> s.\nWenn Zwillingsnova: Nebula-Kanone in einem anderen Slot des Resonators ausgerüstet ist:\n– Nach dem Wirken des Echoskills werden die Skills von Zwillingsnova: Kollapsarklinge und Zwillingsnova: Nebula-Kanone wechselnd ausgeführt; dies gilt dennoch als ein und derselbe Echoskill.\n– Der von Zwillingsnova: Kollapsklinge verursachte Schaden wird zu Spectro-Schaden. Der Electro-Schadensbonus, der durch das Ausrüsten im Hauptslot gewährt wird, wird entsprechend zum Spectro-Schadensbonus.\n– Das Ausführen des Standardangriffs gewährt <span class=\"param\">1</span> Stapel Dyadenursprung, und das des Resonanzskills <span class=\"param\">3</span> Stapel. Dyadenursprung ist bis zu <span class=\"param\">6</span>-fach stapelbar und hält <span class=\"param\">8</span> s lang an.  Jeder Stapel erhöht den durch diesen Echoskill verursachten Schaden um <span class=\"param\">10%</span>. Am Ende der Wirkungsdauer des Echoskills werden alle Stapel entfernt.\n– Kann bis zu <span class=\"param\">2</span>-mal eingesetzt werden. Zu Beginn kann der Echoskill <span class=\"param\">2</span>-mal eingesetzt werden; alle <span class=\"param\">8</span> s wird 1 weitere Nutzung hinzugefügt.</span>"
+  },
+  "TwinNovaNebulousCannon": {
+    "details": "<span class=\"description\">Verwandle dich in Zwillingsnova: Nebula-Kanone, um den Gegner <span class=\"param\">2</span>-mal anzugreifen; jeder Angriff verursacht <span class=\"param\">44.73%/53.67%/62.62%/71.56%/80.51%</span> Spectro-Schaden.\nDer Resonator mit diesem Echo im Hauptslot erhält <span class=\"param\">12.00%</span> Spectro-SCH-Bonus und <span class=\"param\">12.00%</span> Schadensbonus für Standardangriffe.\nAbklingzeit: <span class=\"param\">8</span>s.\nWenn Zwillingsnova: Kollapsarklinge in einem anderen Slot des Resonators ausgerüstet ist:\n– Nach dem Wirken des Echoskills werden die Skills von Zwillingsnova: Kollapsarklinge und Zwillingsnova: Nebula-Kanone wechselnd ausgeführt; dies gilt dennoch als ein und derselbe Echo-Skill, und der Schadensbonus für das Echo im Hauptslot bleibt unverändert.\n– Der von Zwillingsnova: Kollapsklinge verursachte Schaden wird zu Spectro-Schaden.\n– Das Ausführen des Standardangriffs gewährt dir <span class=\"param\">1</span> Stapel Dyadenursprung, und das des Resonanzskills <span class=\"param\">3</span> Stapel. Dyadenursprung ist bis zu <span class=\"param\">6</span>-fach stapelbar und hält <span class=\"param\">8</span> s lang an.  Jeder Stapel erhöht den durch diesen Echoskill verursachten Schaden um <span class=\"param\">10%</span>. Am Ende der Wirkungsdauer des Echoskills werden alle Stapel entfernt.\n– Kann bis zu <span class=\"param\">2</span>-mal eingesetzt werden. Zu Beginn kann der Echoskill 2-mal eingesetzt werden; alle <span class=\"param\">8</span> s wird 1 weitere Nutzung hinzugefügt.</span>"
+  },
+  "VanguardJunrock": {
+    "details": "<span class=\"description\">Beschwöre einen Vorhut Junrock, der vorwärts stürmt und dabei <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> physischen SCH bei Feinden auf seinem Weg verursacht.\nCD: <span class=\"param\">8</span>s</span>"
   },
   "VioletFeatheredHeron": {
     "details": "<span class=\"description\">Verwandle dich in den Violettfederreiher, um zu parieren und Gegenangriff auszuführen, wobei <span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span> Electro-SCH verursacht wird. Wenn der Resonator während der Parierhaltung angegriffen wirst, kann er vorzeitig Gegenangriff ausführen und zusätzlich <span class=\"param\">5</span> Concerto-Energie wiederherstellen.\nAbklingzeit: <span class=\"param\">15</span> Sek.</span>"
   },
+  "ViridblazeSaurian": {
+    "details": "<span class=\"description\">Beschwöre eine Grüne Flammeneidechse, die kontinuierlich Feuer spuckt und dabei 10 Mal <span class=\"param\">10.70%/12.31%/13.91%/15.52%/17.12%</span> Fusion-SCH verursacht.\nCD: <span class=\"param\">15</span>s</span>"
+  },
   "VitreumDancer": {
     "details": "<span class=\"description\">Verwandle dich in einer Vitreum Tänzerin und greife die umliegenden Feinde an, wodurch <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> Elektro-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten <span class=\"param\">12.00%</span> Elektro-Schaden-Bonus.\nAbklingzeit: <span class=\"param\">20</span>s.</span>"
+  },
+  "VoidwingMoth": {
+    "details": "<span class=\"description\">{Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} die Echoskill-Taste, um sich in eine Leerenmotte zu verwandeln und <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> Spectro-Schaden an nahegelegene Feinde zu verursachen.\nHalte die Echoskill-Taste gedrückt, um kontinuierlich anzugreifen und bis zu 12 Treffer mit <span class=\"param\">27.41%/32.89%/38.37%/43.85%/49.33%</span> Spectro-Schaden zu verursachen.\nInnerhalb von <span class=\"param\">15</span> Sek. nach dem Einsatz dieses Echoskills erhält der eingewechselte Resonator nach Auslösen des Outro-Skills einen ANG-Bonus von <span class=\"param\">12.00%</span> für <span class=\"param\">15</span> Sek.\nAbklingzeit: <span class=\"param\">25</span> Sek.</span>",
+    "teamBuff": "Innerhalb von <span class=\"param\">15</span> Sek. nach dem Einsatz dieses Echoskills erhält der eingewechselte Resonator nach Auslösen des Outro-Skills einen ANG-Bonus von <span class=\"param\">12.00%</span> für <span class=\"param\">15</span> Sek. Abklingzeit: <span class=\"param\">25</span> Sek.</span>"
+  },
+  "VoltscourgeStalker": {
+    "details": "<span class=\"description\">Beschwöre einen Voltmähnen-Schleicher, um Feinde anzugreifen, wobei <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span> Elektro-Schaden dreimal verursacht wird.\nAbklingzeit: <span class=\"param\">8</span>s.</span>"
+  },
+  "WhiffWhaff": {
+    "details": "<span class=\"description\">Beschwöre ein Whiff Whaff, das eine Luftexplosion auslöst, die <span class=\"param\">32.10%/36.92%/41.73%/46.55%/51.36%</span> Aero-SCH verursacht und eine Niederdruckzone erzeugt. Die Niederdruckzone zieht kontinuierlich nahegelegene Feinde für <span class=\"param\">2</span>s in die Mitte und verursacht bis zu 6 Mal <span class=\"param\">12.48%/14.35%/16.22%/18.10%/19.97%</span> Aero-SCH.\nCD: <span class=\"param\">15</span>s</span>"
+  },
+  "WindlashColeoid": {
+    "details": "<span class=\"description\">Beschwöre eine Windgeißel, die Gegner tritt und <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> Aero-Schaden verursacht.\nAbklingzeit: <span class=\"param\">15</span> s.</span>"
+  },
+  "ZigZag": {
+    "details": "<span class=\"description\">Beschwöre ein Zig Zag, das Spectro-Energie freisetzt, wobei <span class=\"param\">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span> Spectro-SCH verursacht und eine Stagnationszone für 1,8s erzeugt.\nCD: <span class=\"param\">15</span>s</span>"
+  },
+  "ZipZap": {
+    "details": "<span class=\"description\">Beschwöre einen Zipp-Zapp, der sich drehend auf Gegner stürzt und 5-mal <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> Electro-Schaden verursacht.\nAbklingzeit: <span class=\"param\">8</span> s.</span>"
   }
 }

@@ -65,3 +65,17 @@ describe("the other language's wording (#783 PR 3d)", () => {
     expect(buildEchoText({ key: "X", details: APP, buffs: [] }, EN, missing).text.details).toBeUndefined();
   });
 });
+
+describe("echo skill text from the game (#801)", () => {
+  it("keeps a value's flat part in every rank (\"32.00%+64\")", () => {
+    const flat = { Skill: { DescriptionEx: "Dealing 32.00%+64 Glacio DMG.<br>CD: 8s", LevelDescStrArray: ["20.00%+40", "23.00%+46", "26.00%+52", "29.00%+58", "32.00%+64"].map((v) => ({ ArrayString: [v, "8"] })) } };
+    expect(echoSkillText(flat)).toContain('<span class="param">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> Glacio DMG');
+  });
+
+  it("drops the game's own rich text tags, keeping their text", () => {
+    const tagged = detail("Dealing 405.00% <color=#ffd12f>Glacio DMG</color> and <SapTag=3>Frazzle</SapTag>.<br>Gains 12.00% Glacio DMG Bonus.<br>CD: 25s.");
+    const built = echoSkillText(tagged)!;
+    expect(built).toContain("Glacio DMG and Frazzle.");
+    expect(built).not.toMatch(/color|SapTag/);
+  });
+});
