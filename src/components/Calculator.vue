@@ -63,10 +63,6 @@
       :class="{ 'calculations__body--legacy': !isLiveResultBarEnabled }">
     <div ref="screensRef" class="calculations__screens">
       <div class="screen--character" v-show="curScreen === 'character'">
-        <div v-if="false" class="alert alert-success mb-6">
-          Version 3.6 content is now available
-        </div>
-
         <!-- Labs flag "UI Overhaul 3.0" (liveResultBar) off: legacy layout, untouched. -->
         <div v-if="!isLiveResultBarEnabled">
           <CalculatorCharacterSelect

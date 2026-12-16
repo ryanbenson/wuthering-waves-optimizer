@@ -80,8 +80,8 @@ describe("Game text language (Labs)", () => {
       .should("have.length", 2);
     cy.get('[data-test-workspace-buff-card="InherentSkillFlawlessPurity"] [data-test-kit-untranslated]').should("not.exist");
 
-    // Sequence nodes keep the app's English prefix until the UI is translated.
-    cy.contains("h4", "Sequence Node 1: 散り際こそ美しく").should("exist");
+    // The "Sequence Node N:" prefix is app text, in the same language (#784).
+    cy.contains("h4", "共鳴チェーン 1： 散り際こそ美しく").should("exist");
 
     cy.get('[data-test-workspace-forte-details="skill"]').click();
     cy.get("dialog[open]").contains("h4", "共鳴スキル: バイオレンス・ロマン").should("be.visible");
@@ -280,6 +280,17 @@ describe("Game text language (Labs)", () => {
     cy.contains("クラシックUIを使う").should("be.visible");
     cy.get("[data-test-ui-translation-note]").should("contain.text", "機械翻訳").find("a").should("have.length", 2);
     cy.get("html").should("have.attr", "lang", "ja");
+  });
+
+  it("shows the Character and Weapon screens in the chosen language (#784)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("contain.text", "すべて有効");
+    cy.get("[data-test-workspace-forte-max-all]").should("contain.text", "すべて最大");
+    cy.get("[data-test-workspace-rc-disable-all]").should("contain.text", "すべて無効");
+    cy.get('[data-test-calculator-nav="weapon"]').click();
+    cy.get("[data-test-workspace-weapon-browse]").should("contain.text", "武器を探す").click();
+    cy.get("[data-test-workspace-weapon-browser-search]").should("have.attr", "placeholder", "武器を検索…");
   });
 
   it("keeps the menus and Settings English with the lab off, or with English chosen", () => {

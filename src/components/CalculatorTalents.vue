@@ -2,7 +2,7 @@
   <div class="data-input--talents mt-8">
     <div class="flex flex-col pb-7 relative">
       <label for="talentBasic" class="talent__label">
-        Basic
+        {{ t("character.talent.basic") }}
         <span class="text-primary">{{ basic }}</span>
       </label>
       <input
@@ -18,7 +18,7 @@
     </div>
     <div class="flex flex-col pb-7 relative">
       <label for="talentSkill" class="talent__label">
-        Skill
+        {{ t("character.talent.skill") }}
         <span class="text-primary">{{ skill }}</span>
       </label>
       <input
@@ -34,7 +34,7 @@
     </div>
     <div class="flex flex-col pb-7 relative">
       <label for="talentForte" class="talent__label">
-        Forte Circuit
+        {{ t("character.forte.forte") }}
         <span class="text-primary">{{ forte }}</span>
       </label>
       <input
@@ -50,7 +50,7 @@
     </div>
     <div class="flex flex-col pb-7 relative">
       <label for="talentLiberation" class="talent__label">
-        Liberation
+        {{ t("character.talent.liberation") }}
         <span class="text-primary">{{ liberation }}</span>
       </label>
       <input
@@ -66,7 +66,7 @@
     </div>
     <div class="flex flex-col pb-7 relative">
       <label for="talentIntro" class="talent__label">
-        Intro
+        {{ t("character.talent.intro") }}
         <span class="text-primary">{{ intro }}</span>
       </label>
       <input
@@ -83,10 +83,13 @@
   </div>
 </template>
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../stores/character";
 import { useSettingsStore } from "../stores/settings";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   character: string;

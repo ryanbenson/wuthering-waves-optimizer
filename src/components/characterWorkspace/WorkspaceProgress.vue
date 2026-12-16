@@ -17,12 +17,12 @@
           :stroke-dasharray="RING_CIRCUMFERENCE"
           :stroke-dashoffset="ringOffset" />
       </svg>
-      <span class="font-mono text-xs">{{ completedCount }} / {{ criteria.length }} set up</span>
+      <span class="font-mono text-xs">{{ t("character.progress.count", { done: completedCount, total: criteria.length }) }}</span>
     </summary>
     <div class="dropdown-content z-20 mt-2 w-72 rounded-box bg-base-100 p-3 shadow-lg border border-base-300">
-      <h4 class="text-sm font-semibold mb-1">Build Progress</h4>
+      <h4 class="text-sm font-semibold mb-1">{{ t("character.progress.title") }}</h4>
       <p class="text-xs opacity-60 mb-2">
-        Auto-detected per build. Override anything that doesn't apply.
+        {{ t("character.progress.description") }}
       </p>
       <label
         v-for="item in criteria"
@@ -44,9 +44,12 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../../stores/character";
+
+const { t } = useUiText();
 
 interface Props {
   character: string;
@@ -113,22 +116,20 @@ const autoDetected = computed(() => {
 const criteria = computed(() => [
   {
     key: "weapon",
-    label: "Weapon chosen",
-    hint: autoDetected.value.weapon ? "Weapon assigned" : "No weapon assigned yet",
+    label: t("character.progress.weapon"),
+    hint: autoDetected.value.weapon ? t("character.progress.weaponHint") : t("character.progress.weaponNone"),
     value: overrides.value.weapon ?? autoDetected.value.weapon,
   },
   {
     key: "echoes",
-    label: "Echoes equipped",
-    hint: `${echoSlotsFilled.value} / 5 slots filled`,
+    label: t("character.progress.echoes"),
+    hint: t("character.progress.echoesHint", { filled: echoSlotsFilled.value }),
     value: overrides.value.echoes ?? autoDetected.value.echoes,
   },
   {
     key: "party",
-    label: "Party set up",
-    hint: autoDetected.value.party
-      ? "Teammates added"
-      : "No teammates added — mark complete for solo",
+    label: t("character.progress.party"),
+    hint: autoDetected.value.party ? t("character.progress.partyHint") : t("character.progress.partyNone"),
     value: overrides.value.party ?? autoDetected.value.party,
   },
 ]);

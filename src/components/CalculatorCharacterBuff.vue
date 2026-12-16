@@ -17,7 +17,7 @@
               class="checkbox checkbox-sm"
               v-model="isEnabled"
               :disabled="alwaysEnabled" />
-            <span class="label-text ml-2">Enabled?</span>
+            <span class="label-text ml-2">{{ t("common.enabledQuestion") }}</span>
           </label>
         </div>
         <div v-if="hasStacks && effectiveBuffData.effectiveMaxStacks > 0" class="form-control" @click.stop>
@@ -31,9 +31,9 @@
               :min="minStacks"
               :max="effectiveBuffData.effectiveMaxStacks"
               @input="ensureMaxStacks" />
-            <span class="label-text ml-2">Stacks</span>
+            <span class="label-text ml-2">{{ t("common.stacks") }}</span>
             <span class="ml-1 text-sm italic">
-              (Max {{ effectiveBuffData.effectiveMaxStacks }})
+              {{ t("common.maxStacks", { max: effectiveBuffData.effectiveMaxStacks }) }}
             </span>
             <button
               type="button"
@@ -42,24 +42,12 @@
               :data-test-character-buff-stacks-max="uniqueKey"
               :title="
                 effectiveBuffData.effectiveRealisticMaxStacks < effectiveBuffData.effectiveMaxStacks
-                  ? `Set to a realistically achievable ${effectiveBuffData.effectiveRealisticMaxStacks} stacks instead of the raw ${effectiveBuffData.effectiveMaxStacks} cap`
+                  ? t('common.realisticMaxTitle', { realistic: effectiveBuffData.effectiveRealisticMaxStacks, max: effectiveBuffData.effectiveMaxStacks })
                   : undefined
               ">
-              Max
+              {{ t("common.max") }}
             </button>
           </label>
-        </div>
-      </div>
-      <div
-        v-if="false && hasStacks && isEnabled"
-        class="text-xs text-gray-500 mt-2">
-        <div>Base stacks: {{ stacks }}</div>
-        <div>Base max stacks: {{ maxStacks }}</div>
-        <div>
-          Effective max stacks: {{ effectiveBuffData.effectiveMaxStacks }}
-        </div>
-        <div>
-          Effective modifiers: {{ effectiveBuffData.effectiveModifiers.length }}
         </div>
       </div>
     </div>
@@ -67,6 +55,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import KitUntranslatedNote from "./KitUntranslatedNote.vue";
 import { kitBuff } from "../i18n/kitText";
 import { characterDisplayName } from "../i18n/displayNames";
@@ -75,6 +64,8 @@ import { storeToRefs } from "pinia";
 import { getEffectiveMaxStacks, getSelectedTeammateBuffs, getRealisticMaxStacks } from "../characters/effectiveBuffStacks";
 import { buildBuffToggleUpdate, type MutuallyExclusiveRef } from "../characters/mutuallyExclusiveBuffs";
 import { useCharacterStore } from "../stores/character";
+
+const { t } = useUiText();
 
 interface StoreCharBuffEntry {
   isEnabled?: boolean;

@@ -10,6 +10,7 @@
  */
 import { shallowRef } from "vue";
 import { contentLanguage, type ContentLanguage } from "./contentLanguage";
+import { uiText } from "./ui";
 
 /** Shape of `content/<lang>/characters/<Key>.json` (written by cli/lib/contentText.ts). */
 export interface CharacterKitText {
@@ -88,7 +89,7 @@ export function kitSkill(
 
 /**
  * A sequence node. The file holds only the node's own name; "Sequence Node N:"
- * is the app's text, so it stays English until the UI is translated (#784).
+ * is the app's text, shown in the same language (#784).
  */
 export function kitChain(
   characterKey: string | null | undefined,
@@ -96,7 +97,8 @@ export function kitChain(
 ): KitEntryText {
   const kit = kitText(characterKey);
   const text = kit?.chains?.[chain.key];
-  const prefix = /^(Sequence Node \d+:)\s/.exec(chain.name)?.[1];
+  const node = /^Sequence Node (\d+):\s/.exec(chain.name)?.[1];
+  const prefix = node ? uiText("character.sequenceNode", { n: node }) : null;
   const name = text?.name?.trim() ? (prefix ? `${prefix} ${text.name}` : text.name) : chain.name;
   const translated = !!text?.details?.trim();
   return { name, details: translated ? text!.details : chain.details, untranslated: !!kit && !translated };

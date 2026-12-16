@@ -1,7 +1,7 @@
 <template>
   <AppModal
     ref="modalRef"
-    title="Browse weapons"
+    :title="t('weapon.browse')"
     close-test-attr="data-test-workspace-weapon-browser-close"
     @close="reset">
     <template #toolbar>
@@ -14,24 +14,24 @@
           <input
             v-model="search"
             type="search"
-            placeholder="Search weapons…"
+            :placeholder="t('weapon.search')"
             class="input input-bordered input-sm flex-1 min-w-40"
-            aria-label="Search weapons"
+            :aria-label="t('weapon.searchAria')"
             data-test-workspace-weapon-browser-search />
           <select
             v-model="sortBy"
             class="select select-bordered select-sm"
-            aria-label="Sort weapons"
+            :aria-label="t('weapon.sort')"
             data-test-workspace-weapon-browser-sort>
-            <option value="impact">Sort: Damage impact</option>
-            <option value="rarity">Sort: Rarity</option>
-            <option value="name">Sort: Name</option>
+            <option value="impact">{{ t("weapon.sortImpact") }}</option>
+            <option value="rarity">{{ t("weapon.sortRarity") }}</option>
+            <option value="name">{{ t("weapon.sortName") }}</option>
           </select>
         </template>
 
         <div class="flex flex-wrap items-center gap-3">
           <div class="flex items-center gap-1.5">
-            <span class="text-xs font-medium opacity-60">Rarity</span>
+            <span class="text-xs font-medium opacity-60">{{ t("weapon.rarity") }}</span>
             <div class="flex gap-1">
               <button
                 v-for="r in [5, 4, 3, 2, 1]"
@@ -46,14 +46,14 @@
             </div>
           </div>
           <div class="flex items-center gap-1.5">
-            <span class="text-xs font-medium opacity-60">Main stat</span>
+            <span class="text-xs font-medium opacity-60">{{ t("weapon.mainStat") }}</span>
             <div class="min-w-[10rem]">
               <AppRichSelect
                 v-model="mainStatFilter"
                 :options="mainStatFilterOptions"
                 allow-empty
-                empty-label="Any main stat"
-                aria-label="Filter by weapon main stat"
+                :empty-label="t('weapon.anyMainStat')"
+                :aria-label="t('weapon.filterMainStat')"
                 data-test="workspace-weapon-browser-main-stat" />
             </div>
           </div>
@@ -62,11 +62,10 @@
 
       <div class="flex items-center justify-between gap-2 mt-2">
         <span class="text-xs opacity-60" data-test-workspace-weapon-browser-count>
-          {{ weaponsSorted.length }}
-          {{ weaponsSorted.length === 1 ? "weapon" : "weapons" }}
+          {{ t("weapon.count", { count: weaponsSorted.length }, weaponsSorted.length) }}
         </span>
         <span v-if="impactsLoading" class="text-xs opacity-60">
-          Estimating damage impact…
+          {{ t("weapon.estimatingImpact") }}
         </span>
       </div>
     </template>
@@ -75,7 +74,7 @@
       v-if="!weaponsSorted.length"
       class="py-12 text-center w-full opacity-60"
       data-test-workspace-weapon-browser-empty>
-      No weapons found
+      {{ t("weapon.noneFound") }}
     </div>
     <div
       v-else
@@ -108,7 +107,7 @@
                 <span
                   v-if="weaponRow.key === signatureWeapon"
                   class="badge badge-sm badge-primary">
-                  Signature
+                  {{ t("weapon.signature") }}
                 </span>
               </div>
               <div v-if="weaponRow.mainStat" class="text-xs opacity-60 mt-0.5">
@@ -121,7 +120,7 @@
             <span
               v-if="weaponRow.key === currentWeapon"
               class="badge badge-primary">
-              Equipped
+              {{ t("common.equipped") }}
             </span>
             <span
               v-else-if="impactByKey[weaponRow.key]"
@@ -135,7 +134,7 @@
               class="btn btn-primary btn-sm"
               :data-test-workspace-weapon-browser-equip="weaponRow.key"
               @click="chooseWeapon(weaponRow.key)">
-              Equip
+              {{ t("common.equip") }}
             </button>
           </div>
         </div>
@@ -145,6 +144,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { weaponDisplayName, weaponMatches } from "../../i18n/displayNames";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
@@ -163,6 +163,8 @@ import AppFilterPanel from "../AppFilterPanel.vue";
 import AppRichSelect, { type AppRichSelectOption } from "../AppRichSelect.vue";
 import { useWeaponBrowserFilters } from "../../composables/useWeaponBrowserFilters";
 import { deltaToneBadgeClass, signedImpact } from "../../utils/signedDelta";
+
+const { t } = useUiText();
 
 const WEAPON_IMAGE_BASE =
   "https://ryanbenson.github.io/wuthering-waves-assets/images/weapons";

@@ -1,9 +1,9 @@
 <template>
   <div class="bg-base-200 rounded-xl p-4 flex flex-col gap-4">
     <div class="flex items-center justify-between">
-      <h3 class="text-sm font-semibold">Forte</h3>
+      <h3 class="text-sm font-semibold">{{ t("character.forteTitle") }}</h3>
       <button type="button" class="btn btn-xs" data-test-workspace-forte-max-all @click="maxAll">
-        Max All
+        {{ t("common.maxAllTitle") }}
       </button>
     </div>
 
@@ -15,7 +15,7 @@
         <button
           type="button"
           class="size-5 rounded overflow-hidden shrink-0 flex items-center justify-center"
-          :title="track.description ? `View ${track.label} details` : undefined"
+          :title="track.description ? t('character.viewDetails', { name: track.label }) : undefined"
           :data-test-workspace-forte-details="track.key"
           @click="openDetails(track.key)">
           <img v-if="track.icon" :src="track.icon" alt="" class="w-full h-full object-contain" />
@@ -42,11 +42,15 @@
 </template>
 
 <script setup lang="ts">
+import { FORTE_BRANCHES, forteBranchText } from "../../i18n/ui/labels";
+import { useUiText } from "../../i18n/ui";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../../stores/character";
 import WorkspaceForteDetailsModal from "./WorkspaceForteDetailsModal.vue";
 import { kitSkill } from "../../i18n/kitText";
+
+const { t } = useUiText();
 
 interface AttackInfo {
   name?: string;
@@ -108,17 +112,12 @@ const talents = computed(
 const FALLBACK_ICON =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="opacity-50"><circle cx="12" cy="12" r="8"/></svg>';
 
-const TRACK_DEFS: { key: TrackKey; label: string }[] = [
-  { key: "basic", label: "Basic Attack" },
-  { key: "skill", label: "Resonance Skill" },
-  { key: "forte", label: "Forte Circuit" },
-  { key: "liberation", label: "Resonance Liberation" },
-  { key: "intro", label: "Intro Skill" },
-];
+const TRACK_DEFS: { key: TrackKey }[] = FORTE_BRANCHES.map((key) => ({ key }));
 
 const tracks = computed(() =>
   TRACK_DEFS.map((def) => ({
     ...def,
+    label: forteBranchText(def.key),
     icon: props.attackInfo[def.key]?.icon,
     description: shownAttackInfo.value[def.key]?.description,
     value: talents.value[def.key] ?? 10,

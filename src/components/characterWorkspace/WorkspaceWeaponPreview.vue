@@ -6,7 +6,7 @@
     close-test-attr="data-test-workspace-weapon-preview-close"
     data-test-workspace-weapon-preview>
     <template #header-actions>
-      <span class="badge badge-secondary">Preview</span>
+      <span class="badge badge-secondary">{{ t("weapon.preview") }}</span>
       <span class="text-sm" :class="rarityTextClasses(rarity)">{{ "★".repeat(rarity) }}</span>
     </template>
 
@@ -14,10 +14,10 @@
       <div class="flex items-center justify-between flex-wrap gap-3">
         <div class="flex items-center gap-2 flex-wrap">
           <span v-if="weaponType" class="badge badge-ghost">{{ weaponType }}</span>
-          <span v-if="isSignature" class="badge badge-primary">Signature</span>
+          <span v-if="isSignature" class="badge badge-primary">{{ t("weapon.signature") }}</span>
         </div>
         <button type="button" class="btn btn-primary" data-test-workspace-weapon-preview-equip @click="equip">
-          Equip this weapon
+          {{ t("weapon.equipThis") }}
         </button>
       </div>
 
@@ -33,13 +33,13 @@
         <div class="flex flex-col gap-3">
           <div>
             <div class="flex items-baseline justify-between">
-              <span class="text-sm font-medium">Level</span>
+              <span class="text-sm font-medium">{{ t("common.level") }}</span>
               <span class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">
-                Scales ATK{{ modifierLabel ? ` & ${modifierLabel}` : "" }} — shown at max level
+                {{ modifierLabel ? t("weapon.scalesAtkAnd", { stat: modifierLabel }) : t("weapon.scalesAtk") }}
               </span>
             </div>
             <div class="flex gap-2 mt-1">
-              <span class="badge badge-ghost">ATK {{ maxLevelStats?.attack ?? "—" }}</span>
+              <span class="badge badge-ghost">{{ t("weapon.atk", { value: maxLevelStats?.attack ?? "—" }) }}</span>
               <span v-if="modifierLabel && maxLevelStats?.modifierValue" class="badge badge-ghost">
                 {{ modifierLabel }} {{ displayPercentage((maxLevelStats.modifierValue ?? 0) * 100) }}
               </span>
@@ -47,18 +47,18 @@
           </div>
 
           <div>
-            <span class="text-sm font-medium">Refinement</span>
+            <span class="text-sm font-medium">{{ t("weapon.refinementTitle") }}</span>
           </div>
 
           <div v-if="passiveList.length" class="flex flex-col gap-2">
-            <span class="text-sm font-medium">Passive — {{ shownInfo.passiveName }}</span>
+            <span class="text-sm font-medium">{{ t("weapon.passive", { name: shownInfo.passiveName }) }}</span>
             <div
               v-for="passive in passiveList"
               :key="passive.key"
               class="card card-bordered card-compact bg-base-200">
               <div class="card-body gap-1 py-2">
                 <div class="flex items-center justify-between">
-                  <span class="text-xs font-semibold">{{ passive.alwaysEnabled ? "Always active" : "Conditional" }}</span>
+                  <span class="text-xs font-semibold">{{ passive.alwaysEnabled ? t("weapon.alwaysActive") : t("weapon.conditional") }}</span>
                 </div>
                 <p class="text-xs opacity-70" v-html="weaponPassiveText(weaponKey, passive.key, passive.details ?? '').details"></p>
               </div>
@@ -70,14 +70,14 @@
       <div class="card card-bordered card-compact bg-base-200" data-test-workspace-weapon-preview-impact>
         <div class="card-body gap-2">
           <div class="flex items-baseline justify-between flex-wrap gap-1">
-            <span class="text-sm font-medium">Damage impact vs. currently equipped</span>
+            <span class="text-sm font-medium">{{ t("weapon.impactVsEquipped") }}</span>
             <span class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">
-              Assumes echoes, team &amp; rotation unchanged
+              {{ t("weapon.assumesUnchanged") }}
             </span>
           </div>
-          <div v-if="impactsLoading" class="text-xs opacity-60">Estimating…</div>
+          <div v-if="impactsLoading" class="text-xs opacity-60">{{ t("weapon.estimating") }}</div>
           <div v-else-if="!impactR1" class="text-xs opacity-60">
-            Set up a rotation (or an attack) for this character to see an estimate.
+            {{ t("weapon.setUpRotation") }}
           </div>
           <template v-else>
             <div class="flex justify-between gap-4 text-xs">
@@ -85,7 +85,7 @@
                 <div class="font-mono font-semibold">
                   {{ signedImpact(impactR1.statOnlyDelta, impactR1.statOnlyPct).text }}
                 </div>
-                <div class="opacity-50 uppercase tracking-wider text-[.6rem] font-bold">Stat swap only (R1)</div>
+                <div class="opacity-50 uppercase tracking-wider text-[.6rem] font-bold">{{ t("weapon.statSwapOnly") }}</div>
               </div>
               <div>
                 <div
@@ -93,7 +93,7 @@
                   :class="impactTextClass(impactR1.fullyBuffedDelta, impactR1.fullyBuffedPct)">
                   {{ signedImpact(impactR1.fullyBuffedDelta, impactR1.fullyBuffedPct).text }}
                 </div>
-                <div class="opacity-50 uppercase tracking-wider text-[.6rem] font-bold">Fully buffed (R1)</div>
+                <div class="opacity-50 uppercase tracking-wider text-[.6rem] font-bold">{{ t("weapon.fullyBuffedR1") }}</div>
               </div>
               <div v-if="impactR5">
                 <div
@@ -101,7 +101,7 @@
                   :class="impactTextClass(impactR5.fullyBuffedDelta, impactR5.fullyBuffedPct)">
                   {{ signedImpact(impactR5.fullyBuffedDelta, impactR5.fullyBuffedPct).text }}
                 </div>
-                <div class="opacity-50 uppercase tracking-wider text-[.6rem] font-bold">Fully buffed ceiling (R5)</div>
+                <div class="opacity-50 uppercase tracking-wider text-[.6rem] font-bold">{{ t("weapon.fullyBuffedR5") }}</div>
               </div>
             </div>
           </template>
@@ -112,6 +112,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { weaponInfoText, weaponPassiveText } from "../../i18n/passiveText";
 import { weaponDisplayName } from "../../i18n/displayNames";
 import { computed, ref } from "vue";
@@ -124,6 +125,8 @@ import { subStatLabelMap } from "../../echoes/stats";
 import { displayPercentage } from "../../utils/numbers";
 import { deltaToneTextClass, signedImpact } from "../../utils/signedDelta";
 import AppModal from "../AppModal.vue";
+
+const { t } = useUiText();
 
 const WEAPON_IMAGE_BASE = "https://ryanbenson.github.io/wuthering-waves-assets/images/weapons";
 

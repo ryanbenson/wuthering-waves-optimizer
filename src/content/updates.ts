@@ -58,6 +58,14 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-16",
+    dateLabel: "December 16, 2026",
+    items: [
+      "Languages lab: the Character and Weapon screens now show in your language too",
+    ],
+    itemDetails: { 0: { tag: "labs" } },
+  },
+  {
     date: "2026-12-15",
     dateLabel: "December 15, 2026",
     items: [

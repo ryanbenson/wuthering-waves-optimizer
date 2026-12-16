@@ -1,5 +1,5 @@
 <template>
-  <AppModal ref="modalRef" title="Forte Details" box-class="max-w-3xl" :lazy="false">
+  <AppModal ref="modalRef" :title="t('character.forteDetails')" box-class="max-w-3xl" :lazy="false">
     <div role="tablist" class="tabs tabs-bordered">
       <template v-for="track in tracks" :key="track.key">
         <input
@@ -19,7 +19,7 @@
             v-if="track.description"
             class="text-sm opacity-80 leading-relaxed"
             v-html="track.description"></div>
-          <p v-else class="text-sm opacity-50">No details available.</p>
+          <p v-else class="text-sm opacity-50">{{ t("character.noDetails") }}</p>
         </div>
       </template>
     </div>
@@ -27,8 +27,12 @@
 </template>
 
 <script setup lang="ts">
+import { FORTE_BRANCHES, forteBranchText, type ForteBranch } from "../../i18n/ui/labels";
+import { useUiText } from "../../i18n/ui";
 import { ref } from "vue";
 import AppModal from "../AppModal.vue";
+
+const { t } = useUiText();
 
 interface AttackInfo {
   name?: string;
@@ -48,16 +52,13 @@ interface Props {
 
 const props = withDefaults(defineProps<Props>(), { attackInfo: () => ({}) });
 
-const TRACK_DEFS: { key: "basic" | "skill" | "forte" | "liberation" | "intro"; label: string }[] = [
-  { key: "basic", label: "Basic Attack" },
-  { key: "skill", label: "Resonance Skill" },
-  { key: "forte", label: "Forte Circuit" },
-  { key: "liberation", label: "Resonance Liberation" },
-  { key: "intro", label: "Intro Skill" },
-];
+const TRACK_DEFS: { key: ForteBranch }[] = FORTE_BRANCHES.map((key) => ({ key }));
 
 const tracks = TRACK_DEFS.map((def) => ({
   ...def,
+  get label() {
+    return forteBranchText(def.key);
+  },
   get icon() {
     return props.attackInfo[def.key]?.icon;
   },
