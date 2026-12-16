@@ -60,7 +60,7 @@ export async function runImportEchoes(options: {
   });
   // Echo skill text takes one request per echo and language, too many for every import.
   textNotices.push(
-    "If echoes were added or their text changed, run `npm run cli -- backfill text` so their skill text shows in other languages.",
+    "If echoes were added or their text changed, run `npm run cli -- refresh echo-text` (the game's skill text, every rank's values) and then `npm run cli -- backfill text` so it shows in other languages.",
   );
   // Hand-written attack values against the game's, per echo rank (#801).
   const valueNotices = await withSpinner(

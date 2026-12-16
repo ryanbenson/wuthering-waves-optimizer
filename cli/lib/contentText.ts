@@ -833,13 +833,24 @@ export function echoSkillText(detail: ApiEchoDetail): string | null {
   const top = ranks[ranks.length - 1]!;
   const used = new Set<number>();
   let failed = false;
-  const filled = text.replace(/\d+(?:[.,]\d+)?%?/g, (value) => {
+  const place = (value: string): string | null => {
     const index = top.findIndex((candidate, i) => !used.has(i) && candidate === value);
-    if (index < 0) return value;
+    if (index < 0) return null;
     used.add(index);
     const list = ranks.map((rank) => rank[index] ?? "");
     if (list.some((entry) => !entry)) failed = true;
     return `<span class="param">${list.every((entry) => entry === list[0]) ? list[0] : list.join("/")}</span>`;
+  };
+  // The game's rich text tags (<color=…>, <SapTag=…>) aren't HTML: keep their text only.
+  const plain = text.replace(/<\/?(?:color|SapTag)\b[^>]*>/gi, "");
+  // A value with a flat part ("32.00%+64") is one game value; tried whole first (#801).
+  const filled = plain.replace(/\d+(?:[.,]\d+)?%?(?:\+\d+(?:[.,]\d+)?%?)?/g, (value) => {
+    const whole = place(value);
+    if (whole) return whole;
+    return value
+      .split("+")
+      .map((part) => place(part) ?? part)
+      .join("+");
   });
   if (failed) return null;
   const parts = filled.split(/<br\s*\/?>|\n/i).map((part) => part.trim()).filter(Boolean);

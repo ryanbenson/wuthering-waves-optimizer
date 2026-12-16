@@ -10,6 +10,7 @@ import { runBackfillIcons } from "./commands/backfillIcons.js";
 import { runBackfillText } from "./commands/backfillText.js";
 import { runEditTeamData } from "./commands/editTeamData.js";
 import { runCheckEchoValues } from "./commands/checkEchoValues.js";
+import { runRefreshEchoText } from "./commands/refreshEchoText.js";
 
 function parseIdOption(value: string): number {
   const id = Number(value);
@@ -200,6 +201,22 @@ check
   .action(async (commandOptions: { fix?: boolean; beta?: boolean }) => {
     try {
       await runCheckEchoValues({ fix: commandOptions.fix, beta: commandOptions.beta });
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      console.error(`Error: ${message}`);
+      process.exit(1);
+    }
+  });
+
+const refresh = program.command("refresh").description("Replace app text with the game's current text");
+
+refresh
+  .command("echo-text")
+  .description("Replace each echo's skill text (src/echoes/index.ts details) with the game's English, every rank's values included")
+  .option("--echo <keys...>", "Only these echoes (e.g. --echo Carapace ChestMimic)")
+  .action(async (commandOptions: { echo?: string[] }) => {
+    try {
+      await runRefreshEchoText({ echoKeys: commandOptions.echo });
     } catch (error) {
       const message = error instanceof Error ? error.message : String(error);
       console.error(`Error: ${message}`);

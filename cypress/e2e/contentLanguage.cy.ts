@@ -259,4 +259,17 @@ describe("Game text language (Labs)", () => {
     cy.get('[data-test-team-buffs-buff-row="OutroSkillBinaryButterfly"]').should("contain.text", "Binary Butterfly");
     cy.get("[data-test-kit-untranslated]").should("not.exist");
   });
+
+  it("shows a refreshed echo's skill text in English and the chosen language (#801)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get('[data-test-echo-item="0"]').click();
+    cy.get("[data-test-echo-edit-find]").click();
+    cy.get("[data-test-echo-picker-search]").type("Hecate", { force: true });
+    cy.get('[data-test-echo-picker-option="Hecate"]').click();
+    // Hecate's English was older than the game's ("extends"), so it didn't translate before.
+    cy.get(".main-echo__details").first().should("contain.text", "冥月の侍女").and("contain.text", "25.33%/30.40%/35.46%/40.53%/45.59%");
+  });
 });
