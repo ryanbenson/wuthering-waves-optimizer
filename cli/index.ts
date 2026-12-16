@@ -9,6 +9,7 @@ import { runGenerateEnemies, type EnemyGeneratorMode } from "./commands/generate
 import { runBackfillIcons } from "./commands/backfillIcons.js";
 import { runBackfillText } from "./commands/backfillText.js";
 import { runEditTeamData } from "./commands/editTeamData.js";
+import { runCheckEchoValues } from "./commands/checkEchoValues.js";
 
 function parseIdOption(value: string): number {
   const id = Number(value);
@@ -182,6 +183,23 @@ backfill
   .action(async (commandOptions: { character?: string }) => {
     try {
       await runBackfillText({ character: commandOptions.character });
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      console.error(`Error: ${message}`);
+      process.exit(1);
+    }
+  });
+
+const check = program.command("check").description("Compare the app's data with the game's");
+
+check
+  .command("echo-values")
+  .description("Compare every echo attack's value per echo rank with the game's (src/echoes/index.ts)")
+  .option("--fix", "Write the game's rank 1-4 values where rank 5 already matches")
+  .option("--beta", "Use the Beta API")
+  .action(async (commandOptions: { fix?: boolean; beta?: boolean }) => {
+    try {
+      await runCheckEchoValues({ fix: commandOptions.fix, beta: commandOptions.beta });
     } catch (error) {
       const message = error instanceof Error ? error.message : String(error);
       console.error(`Error: ${message}`);

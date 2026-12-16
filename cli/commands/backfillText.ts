@@ -20,6 +20,7 @@ import {
   type ContentLanguage,
 } from "../lib/api.js";
 import { getCharacterFolderKeys, resolveCharacterIds, sleep } from "../lib/characterIds.js";
+import { echoIdsByKey } from "../lib/echoValues.js";
 import { toCharacterKey, toEchoKey } from "../lib/naming.js";
 import {
   buildCharacterKitText,
@@ -282,10 +283,11 @@ export async function refreshEchoText(options: { echoKeys?: string[] } = {}): Pr
   const wanted = options.echoKeys ? new Set(options.echoKeys) : null;
   const locals = (await loadLocalEchoTexts()).filter((e) => !wanted || wanted.has(e.key));
   const byKey = new Map(locals.map((e) => [e.key.toLowerCase(), e]));
+  // Skips the list's variant entries that reuse an echo's name (#801).
   const ids = new Map<string, number>();
-  for (const entry of await fetchEchoList()) {
-    const local = byKey.get(toEchoKey(entry.Name).toLowerCase());
-    if (local && !ids.has(local.key)) ids.set(local.key, entry.Id);
+  for (const [key, id] of echoIdsByKey(await fetchEchoList(), toEchoKey)) {
+    const local = byKey.get(key);
+    if (local) ids.set(local.key, id);
   }
   const enDetails = new Map<string, Awaited<ReturnType<typeof fetchEchoDetail>>>();
   for (const [key, id] of ids) {
