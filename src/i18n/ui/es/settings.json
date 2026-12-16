@@ -1,0 +1,91 @@
+{
+  "toast": {
+    "copied": "Los datos de personajes se han copiado al portapapeles",
+    "downloaded": "Los datos de personajes se han descargado",
+    "importedEchoes": "Se importó {count} eco. | Se importaron {count} ecos.",
+    "deleted": "¡Tus datos se han borrado!",
+    "noData": "No se han proporcionado datos de personajes",
+    "invalid": "Los datos de personajes proporcionados no son válidos",
+    "overwritten": "¡Tus datos se han sobrescrito!",
+    "parseError": "Error al leer el archivo JSON",
+    "invalidFile": "Sube un archivo JSON válido."
+  },
+  "export": "Exportar",
+  "import": "Importar",
+  "advanced": "Avanzado",
+  "delete": {
+    "confirm": "¿Seguro que quieres borrarlo todo?",
+    "title": "Borrar tus datos",
+    "description": "Tus datos volverán a quedar en blanco.",
+    "button": "Borrar"
+  },
+  "exportTitle": "Exportar tu base de datos",
+  "backupTitle": "Hacer una copia de tus datos",
+  "exportQuestion": "¿Exportar los datos de tus personajes?",
+  "copyToClipboard": "Copiar al portapapeles",
+  "download": "Descargar",
+  "overwriteTitle": "Sobrescribir tus datos actuales",
+  "importFromText": "Importar desde texto",
+  "importTextDescription": "¿Importar los datos de tus personajes? Pega tus datos aquí. Se sobrescribirán tus datos actuales.",
+  "confirmImport": "Confirmar importación",
+  "importFromFile": "Importar desde archivo",
+  "importFileDescription": "¿Subir los datos de tus personajes? Se sobrescribirán tus datos actuales.",
+  "confirmOverwriteFile": "Confirmar sobrescritura con el archivo",
+  "importEchoes": "Importar ecos",
+  "confirmImportEchoes": "Confirmar importación de ecos",
+  "importEchoesDescription": "Importa una lista de ecos y los añade a tu inventario, sin reemplazarlo. Debe estar en formato JSON: un array de objetos de eco.",
+  "backup": "Copia de seguridad",
+  "backupDescription": "Guarda una copia de tus personajes, tu inventario y tus rotaciones de equipo.",
+  "downloadJson": "Descargar .json",
+  "importEchoesAddDescription": "Añade a tu inventario una lista de ecos escaneada o compartida, sin tocar tus datos actuales. Debe estar en formato JSON: un array de objetos de eco.",
+  "importOverwrite": "Importar y sobrescribir",
+  "overwriteWarning": "Esto reemplaza todos tus datos actuales y no se puede deshacer.",
+  "pasteBackup": "Pega una copia de seguridad exportada antes.",
+  "overwriteFromText": "Sobrescribir desde texto",
+  "uploadBackup": "O sube un archivo de copia de seguridad.",
+  "overwriteFromFile": "Sobrescribir desde archivo",
+  "chartGroupBy": {
+    "damageType": "Por tipo de daño",
+    "forte": "Por habilidad"
+  },
+  "theme": "Tema",
+  "density": "Densidad",
+  "interface": "Interfaz",
+  "densityComfy": "Amplia",
+  "densityCompact": "Compacta",
+  "uiV3": "v3 (predeterminada)",
+  "uiClassic": "Clásica",
+  "changeTheme": "Cambiar tema",
+  "languageMenuTitle": "Idioma",
+  "labs": {
+    "intro": "Funciones que aún están en desarrollo. Actívalas para probarlas antes: puede que tengan detalles por pulir, así que cuéntanos lo que encuentres en el Discord.",
+    "legacyTitle": "Funciones en desarrollo",
+    "legacyNone": "No hay labs en marcha ahora mismo, ¡vuelve pronto!",
+    "more": "Aquí aparecerán más experimentos cuando estén listos.",
+    "none": "No hay experimentos en marcha ahora mismo. Los nuevos aparecerán aquí cuando estén listos.",
+    "legacyIntro": "Activa estas funciones si quieres probarlas. Están en desarrollo y pueden tener errores o problemas.",
+    "legacyDiscord": "Si encuentras algo, cuéntanoslo en el Discord.",
+    "recommendedTeams": {
+      "label": "Equipos recomendados",
+      "details": "Añade equipos sugeridos a la pestaña Mejoras de equipo. Elige uno para llenar los dos huecos de compañeros con un clic. Por ahora solo unos pocos personajes tienen equipos."
+    },
+    "languages": {
+      "label": "Idiomas",
+      "details": "Muestra la aplicación en chino, japonés, coreano, alemán, francés o español. Elige uno en Ajustes → Preferencias. El texto del juego viene del propio juego; por ahora están traducidos los menús y los ajustes, y el resto del texto de la aplicación llegará después."
+    }
+  },
+  "prefs": {
+    "classicTitle": "Usar la interfaz clásica",
+    "classicDescription": "Vuelve al diseño anterior. Tus builds, ecos y ajustes se comparten entre ambas, así que puedes cambiar cuando quieras. También puedes cambiar desde el menú de temas.",
+    "hideWontBuildTitle": "Ocultar personajes «No lo voy a hacer»",
+    "hideWontBuildDescription": "Excluye del selector de personajes a los marcados como «No lo voy a hacer».",
+    "chartMetricTitle": "Valor predeterminado de los gráficos de daño",
+    "chartMetricDescription": "Los gráficos de daño nuevos empiezan con este valor de daño. Puedes cambiarlo en cada gráfico.",
+    "chartGroupTitle": "Agrupación predeterminada de los gráficos de daño",
+    "chartGroupDescription": "Los gráficos de daño nuevos empiezan agrupados así. Puedes cambiarlo en cada gráfico.",
+    "workersTitle": "Número de workers del optimizador",
+    "workersDescription": "Número de hilos en segundo plano que buscan combinaciones de ecos. Más workers terminan antes, pero usan más CPU, batería y memoria; pasar del número de núcleos de tu dispositivo no suele ayudar. Predeterminado: 8.",
+    "languageDescription": "El texto del juego y los menús de la aplicación se muestran en este idioma. La búsqueda sigue encontrando los nombres en inglés y tus builds guardadas no cambian.",
+    "machineTranslated": "El texto propio de la aplicación está traducido automáticamente. ¿Ves un error? Cuéntanoslo:"
+  }
+}

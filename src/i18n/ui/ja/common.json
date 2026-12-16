@@ -1,0 +1,15 @@
+{
+  "home": "Wuthering Tools ホーム",
+  "appName": "Wuthering Tools",
+  "mainNav": "メイン",
+  "more": "その他",
+  "newHidden": "（新着）",
+  "new": "NEW",
+  "language": "言語",
+  "dismiss": "閉じる",
+  "damage": {
+    "normal": "通常",
+    "average": "期待値",
+    "crit": "クリティカル"
+  }
+}

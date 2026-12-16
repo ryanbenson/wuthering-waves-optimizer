@@ -1,0 +1,91 @@
+{
+  "toast": {
+    "copied": "캐릭터 데이터를 클립보드에 복사했습니다",
+    "downloaded": "캐릭터 데이터를 다운로드했습니다",
+    "importedEchoes": "에코 {count}개를 가져왔습니다. | 에코 {count}개를 가져왔습니다.",
+    "deleted": "데이터를 삭제했습니다!",
+    "noData": "캐릭터 데이터가 없습니다",
+    "invalid": "캐릭터 데이터가 올바르지 않습니다",
+    "overwritten": "데이터를 덮어썼습니다!",
+    "parseError": "JSON 파일을 읽는 중 오류가 발생했습니다",
+    "invalidFile": "올바른 JSON 파일을 업로드해 주세요."
+  },
+  "export": "내보내기",
+  "import": "가져오기",
+  "advanced": "고급",
+  "delete": {
+    "confirm": "정말 모든 데이터를 삭제할까요?",
+    "title": "데이터 삭제",
+    "description": "데이터를 빈 상태로 초기화합니다.",
+    "button": "삭제"
+  },
+  "exportTitle": "데이터베이스 내보내기",
+  "backupTitle": "데이터 백업",
+  "exportQuestion": "캐릭터 데이터를 내보낼까요?",
+  "copyToClipboard": "클립보드에 복사",
+  "download": "다운로드",
+  "overwriteTitle": "기존 데이터 덮어쓰기",
+  "importFromText": "텍스트에서 가져오기",
+  "importTextDescription": "캐릭터 데이터를 가져올까요? 여기에 데이터를 붙여 넣으세요. 기존 데이터를 덮어씁니다.",
+  "confirmImport": "가져오기 확인",
+  "importFromFile": "파일에서 가져오기",
+  "importFileDescription": "캐릭터 데이터를 업로드할까요? 기존 데이터를 덮어씁니다.",
+  "confirmOverwriteFile": "파일 데이터로 덮어쓰기 확인",
+  "importEchoes": "에코 가져오기",
+  "confirmImportEchoes": "에코 가져오기 확인",
+  "importEchoesDescription": "에코 목록을 가져와 인벤토리에 추가합니다. 인벤토리를 대체하지 않습니다. JSON 형식의 에코 객체 배열이어야 합니다.",
+  "backup": "백업",
+  "backupDescription": "캐릭터, 인벤토리, 팀 로테이션을 백업으로 저장합니다.",
+  "downloadJson": ".json 다운로드",
+  "importEchoesAddDescription": "스캔했거나 공유받은 에코 목록을 인벤토리에 추가합니다. 기존 데이터는 바뀌지 않습니다. JSON 형식의 에코 객체 배열이어야 합니다.",
+  "importOverwrite": "가져와서 덮어쓰기",
+  "overwriteWarning": "기존 데이터를 모두 대체합니다. 되돌릴 수 없습니다.",
+  "pasteBackup": "이전에 내보낸 백업을 붙여 넣으세요.",
+  "overwriteFromText": "텍스트로 덮어쓰기",
+  "uploadBackup": "또는 백업 파일을 업로드하세요.",
+  "overwriteFromFile": "파일로 덮어쓰기",
+  "chartGroupBy": {
+    "damageType": "피해 유형별",
+    "forte": "스킬별"
+  },
+  "theme": "테마",
+  "density": "밀도",
+  "interface": "인터페이스",
+  "densityComfy": "넉넉하게",
+  "densityCompact": "촘촘하게",
+  "uiV3": "v3 (기본)",
+  "uiClassic": "클래식",
+  "changeTheme": "테마 변경",
+  "languageMenuTitle": "언어",
+  "labs": {
+    "intro": "아직 개발 중인 기능입니다. 켜면 미리 써 볼 수 있어요. 다듬어지지 않은 부분이 있을 수 있으니, 발견한 점은 Discord에 알려 주세요.",
+    "legacyTitle": "개발 중인 기능",
+    "legacyNone": "지금 진행 중인 실험이 없습니다. 나중에 다시 확인해 주세요!",
+    "more": "준비되는 대로 더 많은 실험이 여기에 추가됩니다.",
+    "none": "지금 진행 중인 실험이 없습니다. 준비되는 대로 새 실험이 여기에 추가됩니다.",
+    "legacyIntro": "써 보고 싶은 기능을 켜 보세요. 개발 중이라 버그나 문제가 있을 수 있습니다.",
+    "legacyDiscord": "무언가 발견하면 Discord에 알려 주세요.",
+    "recommendedTeams": {
+      "label": "추천 팀",
+      "details": "팀 버프 탭에 추천 팀을 추가합니다. 하나를 고르면 한 번에 팀원 두 자리가 채워집니다. 아직 일부 캐릭터만 팀이 있습니다."
+    },
+    "languages": {
+      "label": "언어",
+      "details": "앱을 중국어, 일본어, 한국어, 독일어, 프랑스어, 스페인어로 표시합니다. 설정 → 환경설정에서 고를 수 있습니다. 게임 텍스트는 게임에서 가져오며, 지금은 메뉴와 설정이 번역되어 있고 나머지 앱 텍스트도 순차적으로 번역됩니다."
+    }
+  },
+  "prefs": {
+    "classicTitle": "클래식 UI 사용",
+    "classicDescription": "이전 레이아웃으로 돌아갑니다. 빌드, 에코, 설정은 둘 다 공유되므로 언제든지 전환할 수 있습니다. 테마 메뉴에서도 전환할 수 있습니다.",
+    "hideWontBuildTitle": "‘육성 안 함’ 캐릭터 숨기기",
+    "hideWontBuildDescription": "‘육성 안 함’으로 표시한 캐릭터를 캐릭터 목록에서 제외합니다.",
+    "chartMetricTitle": "피해 차트 기본값",
+    "chartMetricDescription": "새 피해 차트는 이 피해 값으로 시작합니다. 차트마다 바꿀 수도 있습니다.",
+    "chartGroupTitle": "피해 차트 기본 그룹",
+    "chartGroupDescription": "새 피해 차트는 이 방식으로 묶여서 시작합니다. 차트마다 바꿀 수도 있습니다.",
+    "workersTitle": "최적화 작업자 수",
+    "workersDescription": "에코 조합을 찾는 백그라운드 스레드 수입니다. 작업자가 많을수록 빨리 끝나지만 CPU, 배터리, 메모리를 더 사용합니다. 기기의 CPU 코어 수보다 많아도 보통은 도움이 되지 않습니다. 기본값: 8.",
+    "languageDescription": "게임 텍스트와 앱 메뉴가 이 언어로 표시됩니다. 검색은 영어 이름으로도 되고, 저장한 빌드는 바뀌지 않습니다.",
+    "machineTranslated": "앱 자체 텍스트는 기계 번역입니다. 잘못된 곳을 발견했나요? 알려 주세요:"
+  }
+}

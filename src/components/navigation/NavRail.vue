@@ -1,17 +1,17 @@
 <template>
   <nav
     ref="railRef"
-    aria-label="Main"
+    :aria-label="t('common.mainNav')"
     class="nav-rail fixed inset-y-0 left-0 w-16 flex flex-col items-stretch gap-1 px-1 py-3 bg-base-300 text-base-content border-r border-base-content/10">
     <RouterLink
       to="/"
       class="flex flex-col items-center gap-1 pt-1 pb-3 text-base-content"
-      aria-label="Wuthering Tools home"
-      title="Wuthering Tools"
+      :aria-label="t('common.home')"
+      :title="t('common.appName')"
       data-test-nav-logo
       @click="emit('home')">
       <span class="nav-logo" aria-hidden="true"></span>
-      <span class="nav-rail__wordmark" aria-hidden="true">Wuthering Tools</span>
+      <span class="nav-rail__wordmark" aria-hidden="true">{{ t("common.appName") }}</span>
     </RouterLink>
 
     <RouterLink
@@ -36,18 +36,18 @@
         class="nav-rail__item"
         :class="{ 'nav-rail__item--active': curPage === 'scanners' }"
         :aria-current="curPage === 'scanners' ? 'page' : undefined"
-        title="Wavescan, the desktop echo scanner"
+        :title="t('nav.scannersTitle')"
         data-test-nav-wavescan>
         <span class="nav-rail__pill"><NavIcon :icon="NAV_ICONS.scanner" class="size-5" /></span>
-        Scanners
-        <span v-if="isScannersNew" class="sr-only">(new)</span>
+        {{ t("nav.scanners") }}
+        <span v-if="isScannersNew" class="sr-only">{{ t("common.newHidden") }}</span>
       </RouterLink>
       <span
         v-if="isScannersNew"
         class="badge badge-primary badge-xs absolute -top-1.5 left-1/2 -translate-x-1/2 pointer-events-none text-[9px] font-semibold uppercase tracking-wide"
         aria-hidden="true"
         data-test-nav-scanners-new>
-        New
+        {{ t("common.new") }}
       </span>
     </div>
 
@@ -58,19 +58,19 @@
       class="nav-rail__item bg-transparent border-0 cursor-pointer"
       :class="{ 'nav-rail__item--active': agentPanel.isOpen.value }"
       :aria-pressed="agentPanel.isOpen.value"
-      title="Build assistant"
+      :title="t('nav.buildAssistant')"
       data-test-nav-agent
       @click="agentPanel.toggle()">
       <span class="nav-rail__pill"><NavIcon :icon="NAV_ICONS.assistant" class="size-5" /></span>
-      Ask
+      {{ t("nav.ask") }}
     </button>
 
     <!-- The game text language (#783), while the Languages lab is on. -->
     <LanguageChooser placement="right">
       <template #trigger>
-        <div tabindex="0" role="button" class="nav-rail__item" aria-label="Language" title="Language" data-test-nav-language>
+        <div tabindex="0" role="button" class="nav-rail__item" :aria-label="t('common.language')" :title="t('common.language')" data-test-nav-language>
           <span class="nav-rail__pill"><LanguageIcon class="size-5" /></span>
-          Language
+          {{ t("common.language") }}
         </div>
       </template>
     </LanguageChooser>
@@ -83,6 +83,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { ref } from "vue";
 import LanguageChooser from "../LanguageChooser.vue";
 import LanguageIcon from "../LanguageIcon.vue";
@@ -92,6 +93,8 @@ import NavUtilityMenu from "./NavUtilityMenu.vue";
 import { MAIN_SECTIONS, NAV_ICONS, SCANNERS_NEW_UNTIL, isNewUntil } from "./navSections";
 import { useSizeCssVar } from "../../composables/useSizeCssVar";
 import { useAgentPanel } from "../../composables/useAgentPanel";
+
+const { t } = useUiText();
 
 // The v3 desktop side rail (ADR 0045): logo, the main sections, Scanners,
 // theme and the utility menu.

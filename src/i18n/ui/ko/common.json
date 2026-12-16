@@ -1,0 +1,15 @@
+{
+  "home": "Wuthering Tools 홈",
+  "appName": "Wuthering Tools",
+  "mainNav": "메인",
+  "more": "더 보기",
+  "newHidden": "(신규)",
+  "new": "NEW",
+  "language": "언어",
+  "dismiss": "닫기",
+  "damage": {
+    "normal": "일반",
+    "average": "기댓값",
+    "crit": "크리티컬"
+  }
+}

@@ -272,4 +272,24 @@ describe("Game text language (Labs)", () => {
     // Hecate's English was older than the game's ("extends"), so it didn't translate before.
     cy.get(".main-echo__details").first().should("contain.text", "冥月の侍女").and("contain.text", "25.33%/30.40%/35.46%/40.53%/45.59%");
   });
+
+  it("shows the menus and Settings in the chosen language, with the machine translation note (#784)", () => {
+    visit("/settings", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.get("[data-test-nav-calculator]").should("contain.text", "計算機");
+    cy.get('[data-test-settings-nav="preferences"]').should("contain.text", "環境設定");
+    cy.contains("クラシックUIを使う").should("be.visible");
+    cy.get("[data-test-ui-translation-note]").should("contain.text", "機械翻訳").find("a").should("have.length", 2);
+    cy.get("html").should("have.attr", "lang", "ja");
+  });
+
+  it("keeps the menus and Settings English with the lab off, or with English chosen", () => {
+    visit("/settings", { config: { language: "ja" }, labs: {} });
+    cy.get("[data-test-nav-calculator]").should("contain.text", "Calculator");
+    cy.get('[data-test-settings-nav="preferences"]').should("contain.text", "Preferences");
+
+    visit("/settings", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.get('[data-test-settings-nav="preferences"]').should("contain.text", "Preferences");
+    cy.get("[data-test-content-language-pref]").should("be.visible");
+    cy.get("[data-test-ui-translation-note]").should("not.exist");
+  });
 });

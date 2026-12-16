@@ -9,7 +9,7 @@
         <img
           src="https://ryanbenson.github.io/wuthering-waves-assets/images/T_IconAchv_002.png"
           class="size-7"
-          alt="Your Character" />
+          :alt="t('nav.character')" />
       </a>
     </li>
     <li>
@@ -21,7 +21,7 @@
         <img
           src="https://ryanbenson.github.io/wuthering-waves-assets/images/T_IconAchv_014.png"
           class="size-7"
-          alt="Your Weapon" />
+          :alt="t('nav.weapon')" />
       </a>
     </li>
     <li>
@@ -33,7 +33,7 @@
         <img
           src="https://ryanbenson.github.io/wuthering-waves-assets/images/echoes.png"
           class="size-7"
-          alt="Your Echoes" />
+          :alt="t('nav.echoes')" />
       </a>
     </li>
     <li v-if="!hideResonanceChains">
@@ -45,7 +45,7 @@
         <img
           src="https://ryanbenson.github.io/wuthering-waves-assets/images/constellations.png"
           class="size-7"
-          alt="Your Resonance Chains" />
+          :alt="t('nav.resonanceChains')" />
       </a>
     </li>
     <li>
@@ -57,7 +57,7 @@
         <img
           src="https://ryanbenson.github.io/wuthering-waves-assets/images/team.png"
           class="size-7"
-          alt="Team Buffs" />
+          :alt="t('nav.teamBuffs')" />
       </a>
     </li>
     <li>
@@ -69,7 +69,7 @@
         <img
           src="https://ryanbenson.github.io/wuthering-waves-assets/images/sparkles.png"
           class="size-7"
-          alt="Optimizer" />
+          :alt="t('nav.optimizer')" />
       </a>
     </li>
     <li>
@@ -113,7 +113,7 @@
         <img
           src="https://ryanbenson.github.io/wuthering-waves-assets/images/enemy.png"
           class="size-8"
-          alt="Your Enemy" />
+          :alt="t('nav.enemy')" />
       </a>
     </li>
     <li>
@@ -125,14 +125,19 @@
         <img
           src="https://ryanbenson.github.io/wuthering-waves-assets/images/icons/camera.webp"
           class="size-9"
-          alt="Build Card" />
+          :alt="t('nav.buildCard')" />
       </a>
     </li>
   </ul>
 </template>
 
 <script>
+import { useUiText } from "../../i18n/ui";
+
 export default {
+  setup() {
+    return useUiText();
+  },
   name: "CalculatorSubNav",
   props: {
     screen: {

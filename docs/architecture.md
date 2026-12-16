@@ -60,6 +60,7 @@ Details: [context.md](./context.md), ADR [0002](./adr/0002-accuracy-before-perfo
 - **Use DaisyUI** for all UI (buttons, cards, modals, forms, etc.). Do not introduce a second component library for general UI.
 - **Use Tailwind** where needed for layout and one-off styling.
 - **Support all themes** (e.g. light, dark). Ensure new UI works in both; use semantic DaisyUI/Tailwind tokens (e.g. `bg-base-100`, `text-base-content`) rather than hard-coded light/dark colors.
+- **Text through `t()`** in areas converted for #784 (listed in `tests/i18n/uiTextCoverage.test.ts`): add the English message and its seven translations with the change, never hard-coded text. See [src-i18n.md](./src-i18n.md#app-text-784) and ADR [0069](./adr/0069-app-text-languages.md).
 
 ## Stores: user data only
 

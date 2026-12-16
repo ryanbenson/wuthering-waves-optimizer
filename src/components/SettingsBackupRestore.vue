@@ -2,34 +2,33 @@
   <div class="flex flex-col gap-4">
     <div class="bg-base-200 rounded-xl p-4 flex flex-col gap-3">
       <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">
-        Backup
+        {{ t("settings.backup") }}
       </div>
       <p class="text-sm opacity-70">
-        Save a backup of your characters, inventory, and team rotations.
+        {{ t("settings.backupDescription") }}
       </p>
       <div class="flex gap-2">
         <button
           @click="copyCharacterData"
           class="btn btn-sm btn-primary"
           data-test-settings-export-copy>
-          Copy to clipboard
+          {{ t("settings.copyToClipboard") }}
         </button>
         <button
           @click="downloadCharacterData"
           class="btn btn-sm btn-primary"
           data-test-settings-export-download>
-          Download .json
+          {{ t("settings.downloadJson") }}
         </button>
       </div>
     </div>
 
     <div class="bg-base-200 rounded-xl p-4 flex flex-col gap-3">
       <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">
-        Import echoes
+        {{ t("settings.importEchoes") }}
       </div>
       <p class="text-sm opacity-70">
-        Adds a scanned or shared list of echoes to your inventory — does not
-        touch your existing data. Should be JSON, an array of echo objects.
+        {{ t("settings.importEchoesAddDescription") }}
       </p>
       <textarea
         v-model="importEchoesAddRawText"
@@ -39,14 +38,14 @@
         @click="importEchoesAddRaw"
         class="btn btn-sm btn-primary self-start"
         data-test-import-raw-echoes-button>
-        Import echoes
+        {{ t("settings.importEchoes") }}
       </button>
     </div>
 
     <div class="bg-base-200 rounded-xl p-4 flex flex-col gap-3">
       <div class="flex items-center justify-between">
         <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">
-          Import &amp; overwrite
+          {{ t("settings.importOverwrite") }}
         </div>
       </div>
       <div role="alert" class="alert alert-warning py-2 text-sm">
@@ -61,12 +60,12 @@
             stroke-width="2"
             d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0zM12 9v4m0 4h.01" />
         </svg>
-        <span>This replaces all of your existing data — this can't be undone.</span>
+        <span>{{ t("settings.overwriteWarning") }}</span>
       </div>
 
       <div class="grid gap-4 sm:grid-cols-2">
         <div class="flex flex-col gap-2">
-          <p class="text-sm opacity-70">Paste a previously exported backup.</p>
+          <p class="text-sm opacity-70">{{ t("settings.pasteBackup") }}</p>
           <textarea
             v-model="importedRawCharacterData"
             class="textarea textarea-bordered"
@@ -75,12 +74,12 @@
             @click="importRawCharacterData"
             class="btn btn-sm btn-error self-start"
             data-test-import-raw-button>
-            Overwrite from text
+            {{ t("settings.overwriteFromText") }}
           </button>
         </div>
 
         <div class="flex flex-col gap-2">
-          <p class="text-sm opacity-70">Or upload a backup file.</p>
+          <p class="text-sm opacity-70">{{ t("settings.uploadBackup") }}</p>
           <input
             type="file"
             @change="handleFileUpload"
@@ -95,7 +94,7 @@
             @click="confirmUpload"
             class="btn btn-sm btn-error self-start"
             data-test-import-file-confirm>
-            Overwrite from file
+            {{ t("settings.overwriteFromFile") }}
           </button>
         </div>
       </div>
@@ -104,6 +103,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 /**
  * v3.0 "Backup & Restore" panel — merges legacy's separate Export and
  * Import tabs into one, and adds an explicit warning banner above the
@@ -123,6 +123,8 @@ import {
   isJsonString,
 } from "../utils/settingsBackup";
 
+const { t } = useUiText();
+
 const { showToast } = useToast();
 
 const importedRawCharacterData = ref("");
@@ -134,24 +136,24 @@ const inventoryStore = useInventoryStore();
 function copyCharacterData() {
   const data = getExportData();
   navigator.clipboard.writeText(JSON.stringify(data));
-  showToast("Character data has been copied to your clipboard", "success");
+  showToast(t("settings.toast.copied"), "success");
 }
 
 function downloadCharacterData() {
   const data = getExportData();
   downloadBlob(JSON.stringify(data), generateExportFilename());
-  showToast("Character data has been downloaded", "success");
+  showToast(t("settings.toast.downloaded"), "success");
 }
 
 function importRawCharacterData() {
   if (!importedRawCharacterData.value) {
-    return showToast("No character data given", "error");
+    return showToast(t("settings.toast.noData"), "error");
   }
   if (isJsonString(importedRawCharacterData.value) === false) {
-    return showToast("Character data given is invalid", "error");
+    return showToast(t("settings.toast.invalid"), "error");
   }
   applyImportedDatabase(importedRawCharacterData.value);
-  showToast("Your data has been overwritten!", "success");
+  showToast(t("settings.toast.overwritten"), "success");
   importedRawCharacterData.value = "";
   window.setTimeout(() => location.reload(), 1500);
 }
@@ -166,28 +168,28 @@ function handleFileUpload(event: Event) {
         const data = e.target?.result;
         fileData.value = typeof data === "string" ? data : null;
       } catch {
-        showToast("Error parsing JSON file", "error");
+        showToast(t("settings.toast.parseError"), "error");
         fileData.value = null;
       }
     };
     reader.readAsText(file);
   } else {
-    showToast("Please upload a valid JSON file.", "error");
+    showToast(t("settings.toast.invalidFile"), "error");
     fileData.value = null;
   }
 }
 
 function confirmUpload() {
   if (!fileData.value) {
-    showToast("No character data given", "error");
+    showToast(t("settings.toast.noData"), "error");
     return;
   }
   if (isJsonString(fileData.value) === false) {
-    showToast("Character data given is invalid", "error");
+    showToast(t("settings.toast.invalid"), "error");
     return;
   }
   applyImportedDatabase(fileData.value);
-  showToast("Your data has been overwritten!", "success");
+  showToast(t("settings.toast.overwritten"), "success");
   fileData.value = null;
   window.setTimeout(() => location.reload(), 1500);
 }
@@ -198,7 +200,7 @@ async function importEchoesAddRaw() {
       importEchoesAddRawText.value,
       inventoryStore,
     );
-    showToast(`Imported ${amount} echoes.`, "success");
+    showToast(t("settings.toast.importedEchoes", { count: amount }, amount), "success");
   } catch (e) {
     showToast(`Failed to import echoes: ${e}`, "error");
   }

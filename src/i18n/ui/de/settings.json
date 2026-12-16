@@ -1,0 +1,91 @@
+{
+  "toast": {
+    "copied": "Charakterdaten wurden in die Zwischenablage kopiert",
+    "downloaded": "Charakterdaten wurden heruntergeladen",
+    "importedEchoes": "{count} Echo importiert. | {count} Echos importiert.",
+    "deleted": "Deine Daten wurden gelöscht!",
+    "noData": "Keine Charakterdaten angegeben",
+    "invalid": "Die angegebenen Charakterdaten sind ungültig",
+    "overwritten": "Deine Daten wurden überschrieben!",
+    "parseError": "Fehler beim Lesen der JSON-Datei",
+    "invalidFile": "Bitte lade eine gültige JSON-Datei hoch."
+  },
+  "export": "Exportieren",
+  "import": "Importieren",
+  "advanced": "Erweitert",
+  "delete": {
+    "confirm": "Willst du wirklich alles löschen?",
+    "title": "Deine Daten löschen",
+    "description": "Damit werden deine Daten auf einen leeren Stand zurückgesetzt.",
+    "button": "Löschen"
+  },
+  "exportTitle": "Datenbank exportieren",
+  "backupTitle": "Daten sichern",
+  "exportQuestion": "Charakterdaten exportieren?",
+  "copyToClipboard": "In die Zwischenablage kopieren",
+  "download": "Herunterladen",
+  "overwriteTitle": "Vorhandene Daten überschreiben",
+  "importFromText": "Aus Text importieren",
+  "importTextDescription": "Charakterdaten importieren? Füge deine Daten hier ein. Deine vorhandenen Daten werden überschrieben.",
+  "confirmImport": "Import bestätigen",
+  "importFromFile": "Aus Datei importieren",
+  "importFileDescription": "Charakterdaten hochladen? Deine vorhandenen Daten werden überschrieben.",
+  "confirmOverwriteFile": "Überschreiben mit Dateidaten bestätigen",
+  "importEchoes": "Echos importieren",
+  "confirmImportEchoes": "Echo-Import bestätigen",
+  "importEchoesDescription": "Importiert eine Liste von Echos und fügt sie deinem Inventar hinzu. Dein Inventar wird nicht ersetzt. Erwartet wird JSON: ein Array von Echo-Objekten.",
+  "backup": "Sicherung",
+  "backupDescription": "Speichere eine Sicherung deiner Charaktere, deines Inventars und deiner Team-Rotationen.",
+  "downloadJson": ".json herunterladen",
+  "importEchoesAddDescription": "Fügt eine gescannte oder geteilte Liste von Echos deinem Inventar hinzu – deine vorhandenen Daten bleiben unberührt. Erwartet wird JSON: ein Array von Echo-Objekten.",
+  "importOverwrite": "Importieren & überschreiben",
+  "overwriteWarning": "Damit werden alle deine vorhandenen Daten ersetzt – das lässt sich nicht rückgängig machen.",
+  "pasteBackup": "Füge eine zuvor exportierte Sicherung ein.",
+  "overwriteFromText": "Mit Text überschreiben",
+  "uploadBackup": "Oder lade eine Sicherungsdatei hoch.",
+  "overwriteFromFile": "Mit Datei überschreiben",
+  "chartGroupBy": {
+    "damageType": "Nach Schadensart",
+    "forte": "Nach Fähigkeit"
+  },
+  "theme": "Design",
+  "density": "Dichte",
+  "interface": "Oberfläche",
+  "densityComfy": "Großzügig",
+  "densityCompact": "Kompakt",
+  "uiV3": "v3 (Standard)",
+  "uiClassic": "Klassisch",
+  "changeTheme": "Design ändern",
+  "languageMenuTitle": "Sprache",
+  "labs": {
+    "intro": "Funktionen, die noch in Arbeit sind. Schalte sie ein, um sie früh auszuprobieren – rechne mit Ecken und Kanten und melde, was dir auffällt, im Discord.",
+    "legacyTitle": "Funktionen in Arbeit",
+    "legacyNone": "Gerade laufen keine Labs, schau bald wieder vorbei!",
+    "more": "Weitere Experimente erscheinen hier, sobald sie bereit sind.",
+    "none": "Gerade laufen keine Experimente. Neue erscheinen hier, sobald sie bereit sind.",
+    "legacyIntro": "Aktiviere diese Funktionen, wenn du sie ausprobieren möchtest. Sie sind noch in Arbeit und können Fehler oder Probleme haben.",
+    "legacyDiscord": "Wenn dir etwas auffällt, melde es im Discord.",
+    "recommendedTeams": {
+      "label": "Empfohlene Teams",
+      "details": "Fügt dem Tab „Team-Buffs“ empfohlene Teams hinzu. Wähle eines, um beide Teamplätze mit einem Klick zu füllen. Bisher haben nur wenige Charaktere Teams."
+    },
+    "languages": {
+      "label": "Sprachen",
+      "details": "Zeigt die App auf Chinesisch, Japanisch, Koreanisch, Deutsch, Französisch oder Spanisch. Wähle eine Sprache unter Einstellungen → Präferenzen. Spieltexte stammen aus dem Spiel; bisher sind Menüs und Einstellungen übersetzt, der restliche Text der App folgt."
+    }
+  },
+  "prefs": {
+    "classicTitle": "Klassische Oberfläche verwenden",
+    "classicDescription": "Zurück zum vorherigen Layout. Builds, Echos und Einstellungen werden von beiden geteilt, du kannst also jederzeit wechseln. Du kannst auch über das Design-Menü wechseln.",
+    "hideWontBuildTitle": "„Wird nicht gebaut“-Charaktere ausblenden",
+    "hideWontBuildDescription": "Blendet Charaktere, die als „Wird nicht gebaut“ markiert sind, in der Charakterauswahl aus.",
+    "chartMetricTitle": "Standardwert für Schadensdiagramme",
+    "chartMetricDescription": "Neue Schadensdiagramme starten mit diesem Schadenswert. Du kannst ihn pro Diagramm ändern.",
+    "chartGroupTitle": "Standardgruppierung für Schadensdiagramme",
+    "chartGroupDescription": "Neue Schadensdiagramme starten mit dieser Gruppierung. Du kannst sie pro Diagramm ändern.",
+    "workersTitle": "Anzahl der Optimierer-Worker",
+    "workersDescription": "Anzahl der Hintergrund-Threads für die Suche nach Echo-Kombinationen. Mehr Worker sind schneller, brauchen aber mehr CPU, Akku und Speicher – mehr als die Anzahl der CPU-Kerne deines Geräts hilft meist nicht. Standard: 8.",
+    "languageDescription": "Spieltexte und die Menüs der App werden in dieser Sprache angezeigt. Die Suche findet weiterhin die englischen Namen, und deine gespeicherten Builds ändern sich nicht.",
+    "machineTranslated": "Der eigene Text der App ist maschinell übersetzt. Fehler entdeckt? Sag uns Bescheid:"
+  }
+}

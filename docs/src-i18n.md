@@ -1,6 +1,6 @@
 # Game text in other languages (`src/i18n/`)
 
-Players can see game names in Chinese (Simplified or Traditional), Japanese, Korean, German, French or Spanish (#783, ADR [0068](./adr/0068-game-text-languages.md)). It's behind the **Languages** lab while it's incomplete. The app's own text (buttons, headings, guides) is still English; that's #784.
+Players can see game names in Chinese (Simplified or Traditional), Japanese, Korean, German, French or Spanish (#783, ADR [0068](./adr/0068-game-text-languages.md)). It's behind the **Languages** lab while it's incomplete. The app's own text (buttons, headings, messages) is being translated area by area (#784, ADR [0069](./adr/0069-app-text-languages.md)); see [App text](#app-text-784) below. The guides come after, and the changelog stays English.
 
 ## What's translated
 
@@ -70,6 +70,22 @@ npm run cli -- backfill text --character Carlotta   # one character's kit and na
 - Team buffs (PR 3e, `src/buffs/index.ts`): by `matchToggleText`, too. A teammate's buff is tried against every one of that character's skill and sequence descriptions and needs one answer; it's stored in the character's kit file under `teamBuffs`. An echo's goes in `echoes.json` (`teamBuff`), a set's in `sets.json` (`teamBuffs`, tried against each of that set's effects; echo team buffs not keyed by an echo are set buffs), a weapon's in `weapons.json` (`teamBuffs`, by weapon key from the buff's picture, then buff key). The app looks them up in `src/i18n/teamBuffText.ts`.
 - Not matched (fallback English): reworded buff text, outro attacks built from the skill name, stat bonus nodes, echo presets and rotation presets.
 
+## App text (#784)
+
+The app's own text uses `vue-i18n` (Composition API), in `src/i18n/ui/`:
+
+- `en/<area>.json`: the English messages, one file per area (`common`, `nav`, `settings`, `banner` so far), keyed by area (`nav.calculator`). They're in the main bundle and are the fallback for every language, key by key, so a key never shows.
+- `<lang>/<area>.json`: the same messages in each language. They load lazily, all of one language's files when it's chosen.
+- `index.ts`: the `i18n` instance (installed in `main.ts`), `useUiText()` for components (`const { t } = useUiText()`) and `uiText(key, values?)` for plain TypeScript. Lists built at module load (`navSections.ts`, `chartPreferences.ts`, the banner's features, the labs list) use getters (`get label() { return uiText("nav.calculator"); }`) so they read the language when shown. It follows `contentLanguage()`, so the app text is English while the lab is off, switches once a language's messages are in, and sets `<html lang>`.
+- `glossary.json`: the game's words for elements, weapon types, skill types and stats in every language, written by `npm run cli -- backfill glossary` from released characters and 5-star weapons (`cli/lib/glossary.ts`: the same field in two languages makes a pair, and the most-seen translation wins). Translations use it; the app doesn't import it.
+- `src/i18n/formatNumber.ts`: `formatNumber(value, options?, lang?)` formats a number for the language showing ("1.234,5" in German). For the screen only; areas switch their `toLocaleString("en-US")` calls over as they're converted.
+
+Translations are machine-written (by Claude) in each area's PR, using the glossary for game terms. Settings → Preferences says so under the language select, with Discord and GitHub links for corrections. Messages are plain text: placeholders are `{name}` and plural forms are separated by ` | ` (`t(key, { count }, count)`); markup stays in the template and a message is never shown with `v-html`.
+
+Converted so far: navigation (rail, bottom bar, phone header, utility menu, classic icon bars, section lists), the update banner and its "What's new" modal, the theme and language menus, and Settings (Preferences, Backup & Restore, Danger Zone, Labs, and the classic Export, Import and Advanced tabs). Wavescan import comes with the scanners. Kept English: the build assistant, the changelog, page titles and meta descriptions, and product names.
+
+To convert an area: give each string a key in `en/<area>.json`, add all seven translations, replace the text with `t("…")`, and add the components to `CONVERTED` in `tests/i18n/uiTextCoverage.test.ts`.
+
 ## Tests
 
 - `tests/cli/contentText.test.ts`: matching by id, case, level 1 value, hand-renamed labels, Rover, sets, enemies, stable JSON.
@@ -83,4 +99,7 @@ npm run cli -- backfill text --character Carlotta   # one character's kit and na
 - `tests/cli/passiveText.test.ts`: number reading, sentence splitting, toggle matching and its refusals, weapon text, set templates.
 - `tests/i18n/passiveText.test.ts`: English while loading, then the language; the note for a missing toggle.
 - `tests/i18n/displayNames.test.ts`: weapon, set, enemy and echo names, set bonus labels, search in either language, fallbacks.
-- `cypress/e2e/contentLanguage.cy.ts`: the lab gates the chooser, the choice survives a reload, names and search in the picker, Carlotta's Forte details, sequences and inherent skills, and weapon, set, enemy and echo names found by English search, in Japanese (English with the lab off).
+- `tests/i18n/uiTextCoverage.test.ts`: converted components have no hard-coded text in their templates (text and `title`, `placeholder`, `aria-label`, `alt`, `label`), use only keys that exist in English, and never render a message as HTML; every language has exactly the English keys, with the same placeholders and plural forms.
+- `tests/i18n/uiText.test.ts`: English by default, then the chosen language once loaded (nav labels and `<html lang>` too), back to English, English for a missing message, placeholders and plurals, `formatNumber` per language.
+- `tests/cli/glossary.test.ts`: pairing, lists that don't line up, the most-seen translation.
+- `cypress/e2e/contentLanguage.cy.ts`: the lab gates the chooser, the choice survives a reload, names and search in the picker, Carlotta's Forte details, sequences and inherent skills, and weapon, set, enemy and echo names found by English search, in Japanese (English with the lab off); the menus and Settings in Japanese with the machine translation note, and English with the lab off or English chosen.

@@ -1,0 +1,61 @@
+{
+  "seeWhatsNew": "Voir les nouveautés",
+  "title": "Nouveautés de l'interface v3",
+  "fullChangelog": "Toutes les nouveautés",
+  "switchToClassic": "Passer à l'interface classique",
+  "switchToV3": "Passer à l'interface v3",
+  "intro": "L'interface v3 est désormais celle par défaut : une refonte de l'application axée sur des aperçus et des actions rapides. Voici les points forts :",
+  "classicNote": "Vous préférez l'ancienne présentation ? L'interface classique reste disponible pour le moment : changez ici, depuis le menu des thèmes ou dans les Paramètres. Vos builds et vos échos sont partagés entre les deux. Si vous trouvez des problèmes ou avez des suggestions, partagez-les sur le Discord.",
+  "viewFullSize": "Voir en grand : {name}",
+  "features": {
+    "characterPanel": {
+      "title": "Panneau de contrôle du personnage",
+      "description": "Gérez les infos essentielles d'un personnage depuis un seul panneau, accessible partout dans son build."
+    },
+    "detailPanel": {
+      "title": "Panneau de détails repliable",
+      "description": "Affichez ou masquez le détail complet des stats, attaques et rotations dans un seul panneau organisé, et épinglez-le s'il doit rester ouvert."
+    },
+    "damageMonitor": {
+      "title": "Moniteur de dégâts",
+      "description": "Voyez en direct comment les dégâts d'une attaque ou d'une rotation changent pendant que vous ajustez votre build, avec l'écart +/- et un aperçu continu de vos stats clés."
+    },
+    "buffsChains": {
+      "title": "Buffs et chaînes de résonance",
+      "description": "Les buffs et chaînes de résonance du personnage sont regroupés directement sur sa page, plus faciles à trouver et à gérer."
+    },
+    "weapons": {
+      "title": "Armes",
+      "description": "Voyez l'impact de chaque arme d'un coup d'œil, avec un classement des armes recommandées par personnage pour équiper rapidement la meilleure."
+    },
+    "echoes": {
+      "title": "Échos",
+      "description": "Les sous-stats qui comptent vraiment sont mises en avant, avec un récapitulatif de vos sous-stats et améliorations, un score d'écho et un explorateur d'échos qui montre l'impact de chaque écho sur les dégâts d'un coup d'œil."
+    },
+    "rotations": {
+      "title": "Rotations",
+      "description": "Voyez les dégâts de chaque rotation et le détail par action, avec une configuration plus rapide : collez une rotation en texte et associez-la directement aux actions."
+    },
+    "customTeamBuffs": {
+      "title": "Buffs personnalisés et d'équipe",
+      "description": "Les buffs personnalisés et d'équipe affichent maintenant un aperçu en direct et un résumé de leurs stats, pour voir l'effet avant de valider."
+    },
+    "inventory": {
+      "title": "Inventaire",
+      "description": "L'inventaire a été entièrement repensé."
+    }
+  },
+  "images": {
+    "characterControlPanel": "Panneau de contrôle du personnage",
+    "collapsibleDetailPanelBeingShownHiddenAndPinnedOpen": "Panneau de détails affiché, masqué et épinglé",
+    "damageMonitorShowingItsNormalAndDeltaStates": "Moniteur de dégâts en mode normal et en écart +/-",
+    "buffsAndResonanceChains": "Buffs et chaînes de résonance",
+    "weapons": "Armes",
+    "echoPanel": "Panneau des échos",
+    "echoBrowser": "Explorateur d'échos",
+    "rotations": "Rotations",
+    "customBuffs": "Buffs personnalisés",
+    "teamBuffs": "Buffs d'équipe",
+    "inventory": "Inventaire"
+  }
+}

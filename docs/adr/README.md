@@ -112,7 +112,8 @@ Architecture ADRs (0001–0012, 0029, 0031, 0032, 0034, 0035, 0036, 0037, 0038, 
 | [0065](./0065-private-build-assistant.md) | Private AI build assistant: an orchestrator over app-computed data | accepted | [0066](./0066-assistant-per-user-limits.md) (a per-user message count is kept server-side) | api, agent, privacy, security, components |
 | [0066](./0066-assistant-per-user-limits.md) | Per-user and per-message limits for the build assistant | accepted | [0067](./0067-shared-kit-summary-cache.md) (the store also holds shared kit summaries) | api, agent, privacy, security |
 | [0067](./0067-shared-kit-summary-cache.md) | A shared cache for the assistant's kit summaries | accepted | | api, agent, privacy, performance |
-| [0068](./0068-game-text-languages.md) | Game text in other languages: per-language files over the inline English | accepted | | i18n, cli, data, components, ui |
+| [0068](./0068-game-text-languages.md) | Game text in other languages: per-language files over the inline English | accepted | [0069](./0069-app-text-languages.md) (the lab stays until all app text is translated) | i18n, cli, data, components, ui |
+| [0069](./0069-app-text-languages.md) | The app's own text in other languages: vue-i18n, machine-translated with the game's glossary | accepted | | i18n, components, ui, cli |
 | [0061](./0061-team-optimizer-rotation-as-written.md) | Team optimizer: the rotation as written, and saving only touches the team | accepted (parked on `labs/team-optimizer`, #748; decision 1 still applies) | | calculator, components, labs, team-rotations |
 
 ## When to write a new ADR

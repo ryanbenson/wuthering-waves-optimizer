@@ -1,0 +1,91 @@
+{
+  "toast": {
+    "copied": "角色数据已复制到剪贴板",
+    "downloaded": "角色数据已下载",
+    "importedEchoes": "已导入 {count} 个声骸。 | 已导入 {count} 个声骸。",
+    "deleted": "你的数据已删除！",
+    "noData": "没有提供角色数据",
+    "invalid": "提供的角色数据无效",
+    "overwritten": "你的数据已被覆盖！",
+    "parseError": "解析 JSON 文件时出错",
+    "invalidFile": "请上传有效的 JSON 文件。"
+  },
+  "export": "导出",
+  "import": "导入",
+  "advanced": "高级",
+  "delete": {
+    "confirm": "确定要删除所有数据吗？",
+    "title": "删除你的数据",
+    "description": "这会将你的数据重置为空白状态。",
+    "button": "删除"
+  },
+  "exportTitle": "导出你的数据库",
+  "backupTitle": "备份你的数据",
+  "exportQuestion": "要导出角色数据吗？",
+  "copyToClipboard": "复制到剪贴板",
+  "download": "下载",
+  "overwriteTitle": "覆盖现有数据",
+  "importFromText": "从文本导入",
+  "importTextDescription": "要导入角色数据吗？请在此粘贴数据。这会覆盖你的现有数据。",
+  "confirmImport": "确认导入",
+  "importFromFile": "从文件导入",
+  "importFileDescription": "要上传角色数据吗？这会覆盖你的现有数据。",
+  "confirmOverwriteFile": "确认用文件数据覆盖",
+  "importEchoes": "导入声骸",
+  "confirmImportEchoes": "确认导入声骸",
+  "importEchoesDescription": "这会导入一份声骸列表并添加到你的背包，不会替换背包。内容须为 JSON 格式的声骸对象数组。",
+  "backup": "备份",
+  "backupDescription": "保存角色、背包和队伍循环的备份。",
+  "downloadJson": "下载 .json",
+  "importEchoesAddDescription": "将扫描或分享的声骸列表添加到背包，不会改动现有数据。内容须为 JSON 格式的声骸对象数组。",
+  "importOverwrite": "导入并覆盖",
+  "overwriteWarning": "这会替换你的所有现有数据，且无法撤销。",
+  "pasteBackup": "粘贴之前导出的备份。",
+  "overwriteFromText": "用文本覆盖",
+  "uploadBackup": "或上传备份文件。",
+  "overwriteFromFile": "用文件覆盖",
+  "chartGroupBy": {
+    "damageType": "按伤害类型",
+    "forte": "按技能"
+  },
+  "theme": "主题",
+  "density": "密度",
+  "interface": "界面",
+  "densityComfy": "宽松",
+  "densityCompact": "紧凑",
+  "uiV3": "v3（默认）",
+  "uiClassic": "经典",
+  "changeTheme": "更换主题",
+  "languageMenuTitle": "语言",
+  "labs": {
+    "intro": "仍在开发中的功能。开启后可以抢先体验，可能还不够完善，发现问题请在 Discord 告诉我们。",
+    "legacyTitle": "开发中的功能",
+    "legacyNone": "目前没有进行中的实验，请稍后再来看看！",
+    "more": "更多实验准备好后会出现在这里。",
+    "none": "目前没有进行中的实验。新的实验准备好后会出现在这里。",
+    "legacyIntro": "如果想试用这些功能，可以将其开启。它们仍在开发中，可能存在错误或问题。",
+    "legacyDiscord": "如有发现，请在 Discord 告诉我们。",
+    "recommendedTeams": {
+      "label": "推荐队伍",
+      "details": "在队伍增益页添加推荐队伍。选择一个即可一键填满两个队友位。目前只有少数角色有推荐队伍。"
+    },
+    "languages": {
+      "label": "语言",
+      "details": "以中文、日语、韩语、德语、法语或西班牙语显示应用。在 设置 → 偏好设置 中选择。游戏文本来自游戏本身；目前已翻译菜单和设置，应用的其他文本将陆续跟进。"
+    }
+  },
+  "prefs": {
+    "classicTitle": "使用经典界面",
+    "classicDescription": "切换回以前的布局。配装、声骸和设置在两者之间共享，可以随时切换。也可以在主题菜单中切换。",
+    "hideWontBuildTitle": "隐藏“不培养”的角色",
+    "hideWontBuildDescription": "在角色浏览器中排除标记为“不培养”的角色。",
+    "chartMetricTitle": "伤害图表默认数值",
+    "chartMetricDescription": "新的伤害图表默认显示此伤害数值，仍可在每个图表中更改。",
+    "chartGroupTitle": "伤害图表默认分组",
+    "chartGroupDescription": "新的伤害图表默认按此方式分组，仍可在每个图表中更改。",
+    "workersTitle": "优化器线程数",
+    "workersDescription": "用于搜索声骸搭配的后台线程数。线程越多完成越快，但会占用更多 CPU、电量和内存；超过设备的 CPU 核心数通常没有帮助。默认：8。",
+    "languageDescription": "游戏文本和应用菜单将以此语言显示。搜索仍能找到英文名称，已保存的配装不会改变。",
+    "machineTranslated": "应用自身的文本为机器翻译。发现错误？请告诉我们："
+  }
+}
