@@ -3,7 +3,7 @@
     v-if="stances.length > 1"
     class="character__stance my-4 relative"
     data-test-character-stance>
-    <div class="mode__label">Mode</div>
+    <div class="mode__label">{{ t("character.mode") }}</div>
     <div class="character__stance-toggle btn-group w-full">
       <button
         v-for="stance in stances"
@@ -28,11 +28,14 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../stores/character";
 import { resolveActiveStance } from "../calculator/stances";
 import { getStanceIconConfig } from "../calculator/stanceIcons";
+
+const { t } = useUiText();
 
 interface Props {
   character: string;

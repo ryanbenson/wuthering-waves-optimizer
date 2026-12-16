@@ -34,7 +34,7 @@
             v-if="substatScoreRollup"
             class="badge badge-xs text-nowrap"
             :class="substatScoreRollupBadgeClass"
-            v-tooltip="'Build Score — average Substat Score across this character\'s equipped echoes'">
+            v-tooltip="t('character.buildScoreTooltip')">
             {{ substatScoreRollup.grade }}
             {{ Math.round(substatScoreRollup.percent) }}%{{ substatScoreRollup.provisional ? "*" : "" }}
           </span>
@@ -51,7 +51,7 @@
           class="btn btn-sm btn-primary"
           :data-test-character-browse-select="nameKey"
           @click="emit('choose')">
-          Use
+          {{ t("common.use") }}
         </button>
       </div>
     </div>
@@ -59,6 +59,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { computed } from "vue";
 import {
   characterElementsSetImageMap,
@@ -70,6 +71,8 @@ import CharacterBuildStatus from "../CharacterBuildStatus.vue";
 import FavoriteHeartButton from "../FavoriteHeartButton.vue";
 import { getRatingBadgeClasses } from "../../composables/useEchoRating";
 import { useTeamSubstatScoreRollup } from "../../composables/useTeamSubstatScoreRollup";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   nameKey: string;

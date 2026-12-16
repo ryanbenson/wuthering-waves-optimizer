@@ -1,16 +1,16 @@
 <template>
   <div v-if="groups.length" class="bg-base-200 rounded-xl p-4 flex flex-col gap-3">
     <div class="flex items-center justify-between">
-      <h3 class="text-sm font-semibold">Resonance Chain</h3>
+      <h3 class="text-sm font-semibold">{{ t("character.resonanceChain") }}</h3>
       <div class="flex gap-2">
         <button type="button" class="btn btn-xs" data-test-workspace-rc-enable-all @click="enableAll">
-          Enable All
+          {{ t("common.enableAllTitle") }}
         </button>
         <button type="button" class="btn btn-xs" data-test-workspace-rc-max-all @click="maxAll">
-          Max All
+          {{ t("common.maxAllTitle") }}
         </button>
         <button type="button" class="btn btn-xs" data-test-workspace-rc-disable-all @click="disableAll">
-          Disable All
+          {{ t("common.disableAllTitle") }}
         </button>
       </div>
     </div>
@@ -23,7 +23,7 @@
         type="button"
         class="workspace-rc-node"
         :class="currentLevel >= group.level ? 'workspace-rc-node--on' : 'workspace-rc-node--off'"
-        :title="`Sequence ${group.level}`"
+        :title="t('character.sequence', { n: group.level })"
         :data-test-workspace-rc-node="group.level"
         @click="setLevel(group.level)">
         <img v-if="group.icon" :src="group.icon" alt="" class="workspace-rc-node__icon" />
@@ -64,7 +64,7 @@
           <div
             v-if="buff.hasStacks && Number(buff.maxStacks) > 0 && !buff.alwaysEnabled"
             class="flex items-center gap-2 mt-2.5 pt-2.5 border-t border-base-300">
-            <span class="text-[.65rem] font-bold uppercase tracking-wide opacity-60">Stacks</span>
+            <span class="text-[.65rem] font-bold uppercase tracking-wide opacity-60">{{ t("common.stacks") }}</span>
             <input
               type="range"
               :min="buff.minStacks ?? 0"
@@ -78,7 +78,7 @@
           </div>
           <div v-if="buff.buffAttackTargetSelection" class="mt-2.5 pt-2.5 border-t border-base-300">
             <label class="text-xs opacity-70 block mb-1">
-              {{ buff.buffAttackTargetSelection.label ?? "Buff applies to" }}
+              {{ buff.buffAttackTargetSelection.label ?? t("character.buffAppliesTo") }}
             </label>
             <select
               class="select select-xs select-bordered w-full max-w-xs"
@@ -101,6 +101,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import KitUntranslatedNote from "../KitUntranslatedNote.vue";
 import { kitChain } from "../../i18n/kitText";
 import { computed } from "vue";
@@ -116,6 +117,8 @@ import {
 } from "../../calculator/resonanceChainLevels";
 import type { CategoryToggleUpdates, MutuallyExclusiveRef } from "../../characters/mutuallyExclusiveBuffs";
 import { useCharacterStore } from "../../stores/character";
+
+const { t } = useUiText();
 
 interface AttackTargetOption {
   value: string;

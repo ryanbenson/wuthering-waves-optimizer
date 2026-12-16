@@ -20,7 +20,7 @@
               class="checkbox checkbox-sm"
               v-model="isEnabled"
               :disabled="alwaysEnabled" />
-            <span class="label-text ml-2">Enabled?</span>
+            <span class="label-text ml-2">{{ t("common.enabledQuestion") }}</span>
           </label>
         </div>
         <div v-if="hasStacks" class="form-control" @click.stop>
@@ -34,8 +34,8 @@
               :min="minStacks"
               :max="maxStacks"
               @input="ensureMaxStacks" />
-            <span class="label-text ml-2">Stacks</span>
-            <span class="ml-1 text-sm italic">(Max {{ maxStacks }})</span>
+            <span class="label-text ml-2">{{ t("common.stacks") }}</span>
+            <span class="ml-1 text-sm italic">{{ t("common.maxStacks", { max: maxStacks }) }}</span>
             <button
               type="button"
               class="btn btn-xs btn-ghost ml-1"
@@ -43,10 +43,10 @@
               :data-test-resonance-chain-stacks-max="uniqueKey"
               :title="
                 realisticMaxStacks !== undefined && realisticMaxStacks < maxStacks
-                  ? `Set to a realistically achievable ${realisticMaxStacks} stacks instead of the raw ${maxStacks} cap`
+                  ? t('common.realisticMaxTitle', { realistic: realisticMaxStacks, max: maxStacks })
                   : undefined
               ">
-              Max
+              {{ t("common.max") }}
             </button>
           </label>
         </div>
@@ -58,14 +58,14 @@
           @click.stop>
           <label class="label py-1">
             <span class="label-text">{{
-              buffAttackTargetSelection.label ?? "Buff applies to"
+              buffAttackTargetSelection.label ?? t("character.buffAppliesTo")
             }}</span>
           </label>
           <AppRichSelect
             v-model="buffAttackTarget"
             :options="buffAttackTargetOptions"
             size="xs"
-            aria-label="Buff applies to"
+            :aria-label="t('character.buffAppliesTo')"
             class="w-full" />
         </div>
       </div>
@@ -74,6 +74,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import KitUntranslatedNote from "./KitUntranslatedNote.vue";
 import { kitChain } from "../i18n/kitText";
 import { computed, onMounted, watch } from "vue";
@@ -84,6 +85,8 @@ import { useCharacterStore } from "../stores/character";
 import AppRichSelect, {
   type AppRichSelectOption,
 } from "./AppRichSelect.vue";
+
+const { t } = useUiText();
 
 type ResonanceChainBuffAttackTargetOption = {
   value: string;

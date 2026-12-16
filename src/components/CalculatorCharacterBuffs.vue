@@ -1,27 +1,27 @@
 <template>
   <div>
     <div class="buffs__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
-      <h3 class="text-sm font-semibold">Character Buffs</h3>
+      <h3 class="text-sm font-semibold">{{ t("character.buffsTitle") }}</h3>
       <div class="flex flex-wrap gap-2">
         <button
           type="button"
           class="btn btn-sm"
           data-test-character-buffs-enable-all
           @click="enableAllCharacterBuffs">
-          Enable all
+          {{ t("common.enableAll") }}
         </button>
         <button
           type="button"
           class="btn btn-sm"
           data-test-character-buffs-max-all
           @click="maxAllCharacterBuffs">
-          Max all
+          {{ t("common.maxAll") }}
         </button>
       </div>
     </div>
     <div v-if="buffs" class="character__buffs p-2">
       <div v-if="statBonusGrid" class="stat-bonus-grid mb-4 relative mt-4">
-        <div class="label-stylized">Stat Bonuses</div>
+        <div class="label-stylized">{{ t("character.statBonuses") }}</div>
         <div
           v-for="(row, rowIndex) in statBonusGrid"
           :key="rowIndex"
@@ -66,6 +66,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, onBeforeUnmount, onMounted, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { getEffectiveMaxStacks, getSelectedTeammateBuffs } from "../characters/effectiveBuffStacks";
@@ -78,6 +79,8 @@ import { isStatBonusBuff } from "../characters/statBonusBuffs";
 import { getSubStatIconByType } from "../echoes/stats";
 import { useCharacterStore } from "../stores/character";
 import CalculatorCharacterBuff from "./CalculatorCharacterBuff.vue";
+
+const { t } = useUiText();
 
 interface StatBonusModifier {
   modifier?: string;

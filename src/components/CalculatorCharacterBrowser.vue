@@ -1,7 +1,7 @@
 <template>
   <AppModal
     ref="modalElementRef"
-    title="Choose character"
+    :title="t('character.choose')"
     box-class="max-w-5xl"
     close-test-attr="data-test-character-browser-close">
     <AppFilterPanel
@@ -65,8 +65,8 @@
             v-model="filterBuildStatus"
             :options="buildStatusFilterOptions"
             allow-empty
-            empty-label="All statuses"
-            aria-label="Filter by character status"
+            :empty-label="t('character.allStatuses')"
+            :aria-label="t('character.filterByStatus')"
             data-test-build-status-filter>
             <template #selected="{ option }">
               <span class="flex items-center gap-1.5 min-w-0">
@@ -75,7 +75,7 @@
                   class="size-2 rounded-full shrink-0"
                   :class="String(option.dotClass)"></span>
                 <span class="truncate">{{
-                  option?.label ?? "All statuses"
+                  option?.label ?? t("character.allStatuses")
                 }}</span>
               </span>
             </template>
@@ -95,9 +95,9 @@
             v-model="hideWontBuildCharacters"
             type="checkbox"
             class="toggle toggle-primary toggle-sm"
-            aria-label="Hide characters marked Won't build"
+            :aria-label="t('character.hideWontBuildAria')"
             data-test-browser-hide-wont-build />
-          Hide “Won't build”
+          {{ t("character.hideWontBuild") }}
         </label>
       </div>
       <div class="characters__filters__favorites ml-2">
@@ -124,7 +124,7 @@
               stroke-linecap="round"
               stroke-linejoin="round" />
           </svg>
-          <span>Favorites</span>
+          <span>{{ t("character.favorites") }}</span>
         </button>
       </div>
     </div>
@@ -133,7 +133,7 @@
     <div class="characters__list">
       <template v-if="!charactersList.length">
         <div class="characters__list--empty py-12 text-center w-full">
-          No characters found
+          {{ t("character.noneFound") }}
         </div>
       </template>
       <template v-else>
@@ -153,7 +153,7 @@
               @click="chooseCharacter(character)"
               :data-test-character-browse-select="character.key"
               class="btn btn-sm btn-primary">
-              Use character
+              {{ t("character.use") }}
             </button>
           </CalculatorCharacterCard>
         </div>
@@ -163,6 +163,8 @@
 </template>
 
 <script setup lang="ts">
+import { buildStatusText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
@@ -174,7 +176,6 @@ import {
 import {
   getCharacterBuildStatus,
   getCharacterBuildStatusDotClass,
-  getCharacterBuildStatusLabel,
   CHARACTER_BUILD_STATUSES,
 } from "../characters/characterBuildStatus";
 import { useCharacterStore } from "../stores/character";
@@ -186,6 +187,8 @@ import AppRichSelect, {
 import AppFilterPanel from "./AppFilterPanel.vue";
 import CalculatorCharacterCard from "./CalculatorCharacterCard.vue";
 import AppModal from "./AppModal.vue";
+
+const { t } = useUiText();
 
 type ListedCharacter = (typeof allCharactersList)[number];
 
@@ -224,7 +227,7 @@ const {
 );
 
 const hideWontBuildTooltip =
-  "Hide characters marked “Won't build”. This preference is saved globally.";
+  computed(() => t("character.hideWontBuildTooltip"));
 
 const hideWontBuildCharacters = computed({
   get: () =>
@@ -243,7 +246,7 @@ const hideWontBuildCharacters = computed({
 const buildStatusFilterOptions = computed((): AppRichSelectOption[] =>
   CHARACTER_BUILD_STATUSES.map((status) => ({
     value: status,
-    label: getCharacterBuildStatusLabel(status),
+    label: buildStatusText(status),
     dotClass: getCharacterBuildStatusDotClass(status),
     disabled: hideWontBuildCharacters.value && status === "wont-build",
   })),

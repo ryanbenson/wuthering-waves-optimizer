@@ -16,7 +16,7 @@
     :options="statusOptions"
     variant="ghost"
     data-test-build-status-toggle
-    aria-label="Character build status"
+    :aria-label="t('character.buildStatusAria')"
     @update:model-value="selectStatus">
     <template #selected="{ option }">
       <span class="flex items-center gap-1 min-w-0">
@@ -36,11 +36,12 @@
 </template>
 
 <script setup lang="ts">
+import { buildStatusText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import {
   CHARACTER_BUILD_STATUSES,
   getCharacterBuildStatusDotClass,
-  getCharacterBuildStatusLabel,
   type CharacterBuildStatus,
 } from "../characters/characterBuildStatus";
 import { useCharacterStore } from "../stores/character";
@@ -48,6 +49,8 @@ import AppRichSelect, {
   type AppRichSelectOption,
   type AppRichSelectValue,
 } from "./AppRichSelect.vue";
+
+const { t } = useUiText();
 
 interface Props {
   status: CharacterBuildStatus;
@@ -62,14 +65,14 @@ const props = withDefaults(defineProps<Props>(), {
 
 const characterStore = useCharacterStore();
 
-const label = computed(() => getCharacterBuildStatusLabel(props.status));
+const label = computed(() => buildStatusText(props.status));
 
 const dotClass = computed(() => getCharacterBuildStatusDotClass(props.status));
 
 const statusOptions = computed((): AppRichSelectOption[] =>
   CHARACTER_BUILD_STATUSES.map((value) => ({
     value,
-    label: getCharacterBuildStatusLabel(value),
+    label: buildStatusText(value),
     dotClass: getCharacterBuildStatusDotClass(value),
   })),
 );

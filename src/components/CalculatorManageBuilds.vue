@@ -2,7 +2,7 @@
   <AppModal
     id="modal-manage-builds"
     ref="modalRef"
-    :title="mode === 'pick' ? 'Choose Build' : 'Manage Builds'"
+    :title="mode === 'pick' ? t('calculator.chooseBuild') : t('calculator.manageBuilds')"
     box-class="max-w-2xl"
     close-test-attr="data-test-manage-builds-close"
     :lazy="false"
@@ -25,10 +25,9 @@
         :class="{ 'border-primary': !selectedBuildId }"
         data-test-build-picker-active-option
         @click="handleSelect(null)">
-        <span class="font-semibold text-sm">Follow active build</span>
+        <span class="font-semibold text-sm">{{ t("calculator.followActive") }}</span>
         <span class="text-xs opacity-70">
-          Uses whichever build is active for this character ({{ activeBuild?.name ?? "none" }}) —
-          stays in sync if the active build changes later.
+          {{ t("calculator.followActiveDescription", { name: activeBuild?.name ?? t("calculator.none") }) }}
         </span>
       </button>
 
@@ -50,7 +49,7 @@
               :data-test-manage-builds-name="build.id"
               @input="handleRename(build.id, ($event.target as HTMLInputElement).value)" />
             <span v-if="build.id === activeBuildId" class="badge badge-primary badge-sm shrink-0">
-              Active
+              {{ t("calculator.active") }}
             </span>
             <button
               v-else
@@ -58,20 +57,20 @@
               class="btn btn-ghost btn-xs shrink-0"
               :data-test-manage-builds-equip="build.id"
               @click="handleEquip(build.id)">
-              Equip
+              {{ t("common.equip") }}
             </button>
             <AppOverflowMenu
               class="shrink-0"
               size="xs"
-              aria-label="Export build"
+              :aria-label="t('calculator.exportBuild')"
               :data-test-manage-builds-export="build.id">
-              <template #trigger>Export</template>
+              <template #trigger>{{ t("settings.export") }}</template>
               <li>
                 <button
                   type="button"
                   :data-test-manage-builds-export-clipboard="build.id"
                   @click="handleExportClipboard(build)">
-                  Copy to Clipboard
+                  {{ t("calculator.copyToClipboard") }}
                 </button>
               </li>
               <li>
@@ -79,7 +78,7 @@
                   type="button"
                   :data-test-manage-builds-export-file="build.id"
                   @click="handleExportFile(build)">
-                  Download JSON
+                  {{ t("calculator.downloadJson") }}
                 </button>
               </li>
             </AppOverflowMenu>
@@ -88,7 +87,7 @@
               class="btn btn-ghost btn-xs shrink-0"
               :class="{ 'text-error': builds.length > 1 }"
               :disabled="builds.length <= 1"
-              :title="builds.length <= 1 ? 'Can\'t delete your only build' : 'Delete build'"
+              :title="builds.length <= 1 ? t('calculator.cantDeleteOnly') : t('calculator.deleteBuild')"
               :data-test-manage-builds-delete="build.id"
               @click="handleDelete(build.id, build.name)">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="size-4">
@@ -103,14 +102,14 @@
               {{ build.name }}
             </span>
             <span v-if="build.id === activeBuildId" class="badge badge-ghost badge-sm shrink-0">
-              Active
+              {{ t("calculator.active") }}
             </span>
             <button
               type="button"
               class="btn btn-primary btn-xs shrink-0"
               :data-test-build-picker-select="build.id"
               @click="handleSelect(build.id)">
-              Use This Build
+              {{ t("calculator.useThisBuild") }}
             </button>
           </template>
         </div>
@@ -125,7 +124,7 @@
         <input
           v-model.trim="newBuildName"
           type="text"
-          placeholder="New build name"
+          :placeholder="t('calculator.newBuildName')"
           class="input input-bordered input-sm flex-1 min-w-0"
           data-test-manage-builds-new-name />
         <button
@@ -133,21 +132,21 @@
           class="btn btn-primary btn-sm"
           data-test-manage-builds-create-active
           @click="handleCreate('active')">
-          Duplicate Active
+          {{ t("calculator.duplicateActive") }}
         </button>
         <button
           type="button"
           class="btn btn-sm"
           data-test-manage-builds-create-blank
           @click="handleCreate('blank')">
-          Start Blank
+          {{ t("calculator.startBlank") }}
         </button>
         <button
           type="button"
           class="btn btn-neutral btn-sm"
           data-test-manage-builds-toggle-import
           @click="isImportOpen = !isImportOpen">
-          Import Build
+          {{ t("calculator.importBuild") }}
         </button>
       </div>
 
@@ -157,7 +156,7 @@
         data-test-manage-builds-import>
         <div class="card-body gap-3">
           <div>
-            <p class="text-xs opacity-70 mb-1">Paste a build exported from this modal.</p>
+            <p class="text-xs opacity-70 mb-1">{{ t("calculator.pasteBuild") }}</p>
             <textarea
               v-model="importText"
               class="textarea textarea-bordered textarea-sm w-full"
@@ -168,11 +167,11 @@
               class="btn btn-primary btn-sm mt-2"
               data-test-manage-builds-import-text-button
               @click="handleImportFromText">
-              Import
+              {{ t("settings.import") }}
             </button>
           </div>
           <div>
-            <p class="text-xs opacity-70 mb-1">Or upload a build .json file.</p>
+            <p class="text-xs opacity-70 mb-1">{{ t("calculator.uploadBuild") }}</p>
             <div class="flex items-center gap-2">
               <input
                 ref="importFileInputRef"
@@ -187,7 +186,7 @@
                 :disabled="!importFile"
                 data-test-manage-builds-import-file-button
                 @click="handleImportFile">
-                Import
+                {{ t("settings.import") }}
               </button>
             </div>
           </div>
@@ -198,6 +197,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, ref } from "vue";
 import { useCharacterStore } from "../stores/character";
 import { useConfirm } from "../composables/useConfirm";
@@ -211,6 +211,8 @@ import {
 import CalculatorBuildPreviewRow from "./CalculatorBuildPreviewRow.vue";
 import AppOverflowMenu from "./AppOverflowMenu.vue";
 import AppModal from "./AppModal.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorManageBuilds" });
 
@@ -272,9 +274,9 @@ async function handleDelete(buildId: string, buildName: string) {
   if (builds.value.length <= 1) {
     return;
   }
-  const confirmed = await confirm(`Do you really want to delete "${buildName}"?`, {
-    title: "Delete build",
-    confirmLabel: "Delete",
+  const confirmed = await confirm(t("calculator.deleteConfirm", { name: buildName }), {
+    title: t("calculator.deleteBuild"),
+    confirmLabel: t("settings.delete.button"),
     variant: "error",
   });
   if (!confirmed) {
@@ -293,10 +295,10 @@ function handleExportClipboard(build: { name: string }) {
   const payload = buildBuildExportPayload(build);
   void navigator.clipboard.writeText(JSON.stringify(payload)).then(
     () => {
-      showToast(`"${build.name}" has been copied to your clipboard.`, "success");
+      showToast(t("calculator.toast.copied", { name: build.name }), "success");
       trackEvent("build-exported", { via: "clipboard" });
     },
-    () => showToast("Couldn't copy to your clipboard.", "error"),
+    () => showToast(t("calculator.toast.copyFailed"), "error"),
   );
 }
 
@@ -311,13 +313,13 @@ function handleExportFile(build: { name: string }) {
   a.click();
   document.body.removeChild(a);
   URL.revokeObjectURL(url);
-  showToast(`"${build.name}" has been downloaded.`, "success");
+  showToast(t("calculator.toast.downloaded", { name: build.name }), "success");
   trackEvent("build-exported", { via: "file" });
 }
 
 function importBuildData(data: ReturnType<typeof parseBuildImportPayload>) {
   const build = characterStore.importBuild(props.character, data);
-  showToast(`"${build.name}" has been imported.`, "success");
+  showToast(t("calculator.toast.imported", { name: build.name }), "success");
   trackEvent("build-imported");
   isImportOpen.value = false;
   importText.value = "";
@@ -329,13 +331,13 @@ function importBuildData(data: ReturnType<typeof parseBuildImportPayload>) {
 
 function handleImportFromText() {
   if (!importText.value.trim()) {
-    showToast("Paste a build's exported JSON first.", "error");
+    showToast(t("calculator.toast.pasteFirst"), "error");
     return;
   }
   try {
     importBuildData(parseBuildImportPayload(importText.value));
   } catch (e) {
-    showToast(e instanceof Error ? e.message : "Failed to import that build.", "error");
+    showToast(e instanceof Error ? e.message : t("calculator.toast.importFailed"), "error");
   }
 }
 
@@ -351,13 +353,13 @@ function handleImportFile() {
   reader.onload = (e) => {
     const raw = e.target?.result;
     if (typeof raw !== "string") {
-      showToast("Couldn't read that file.", "error");
+      showToast(t("calculator.toast.readFailed"), "error");
       return;
     }
     try {
       importBuildData(parseBuildImportPayload(raw));
     } catch (err) {
-      showToast(err instanceof Error ? err.message : "Failed to import that build.", "error");
+      showToast(err instanceof Error ? err.message : t("calculator.toast.importFailed"), "error");
     }
   };
   reader.readAsText(file);

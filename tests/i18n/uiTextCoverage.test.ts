@@ -39,10 +39,45 @@ const CONVERTED = [
   "src/components/SettingsPreferences.vue",
   "src/components/SettingsWorkspace.vue",
   "src/pages/SettingsView.vue",
+  // PR 2a: calculator shell, Character and Weapon screens.
+  "src/components/Calculator.vue",
+  "src/components/CalculatorBuildSelect.vue",
+  "src/components/CalculatorCharacterBrowser.vue",
+  "src/components/CalculatorCharacterBuff.vue",
+  "src/components/CalculatorCharacterBuffs.vue",
+  "src/components/CalculatorCharacterCard.vue",
+  "src/components/CalculatorCharacterLevel.vue",
+  "src/components/CalculatorCharacterSelect.vue",
+  "src/components/CalculatorCharacterStance.vue",
+  "src/components/CalculatorCommandBar.vue",
+  "src/components/CalculatorManageBuilds.vue",
+  "src/components/CalculatorResonanceChains.vue",
+  "src/components/CalculatorResonanceChainsItem.vue",
+  "src/components/CalculatorTalents.vue",
+  "src/components/CalculatorWeaponBrowser.vue",
+  "src/components/CalculatorWeaponCard.vue",
+  "src/components/CalculatorWeapons.vue",
+  "src/components/CalculatorWeaponsPassive.vue",
+  "src/components/characterWorkspace/CalculatorCharacterWorkspace.vue",
+  "src/components/characterWorkspace/WorkspaceBuffCard.vue",
+  "src/components/characterWorkspace/WorkspaceBuffs.vue",
+  "src/components/characterWorkspace/WorkspaceBuildMeta.vue",
+  "src/components/characterWorkspace/WorkspaceCharacterBrowser.vue",
+  "src/components/characterWorkspace/WorkspaceCharacterRow.vue",
+  "src/components/characterWorkspace/WorkspaceForteDetailsModal.vue",
+  "src/components/characterWorkspace/WorkspaceForteRail.vue",
+  "src/components/characterWorkspace/WorkspaceLevelStepper.vue",
+  "src/components/characterWorkspace/WorkspaceProgress.vue",
+  "src/components/characterWorkspace/WorkspaceResonanceChain.vue",
+  "src/components/characterWorkspace/WorkspaceSplitLayout.vue",
+  "src/components/characterWorkspace/WorkspaceWeaponBrowser.vue",
+  "src/components/characterWorkspace/WorkspaceWeaponPanel.vue",
+  "src/components/characterWorkspace/WorkspaceWeaponPreview.vue",
+  "src/components/CharacterBuildStatus.vue",
 ];
 
 /** Text that is the same in every language: names of other products. */
-const SAME_IN_EVERY_LANGUAGE = new Set(["Discord", "GitHub", "·"]);
+const SAME_IN_EVERY_LANGUAGE = new Set(["Discord", "GitHub", "·", "&middot;", "…"]);
 
 type Messages = { [key: string]: string | Messages };
 
@@ -66,17 +101,25 @@ function flatten(messages: Messages, prefix = ""): Record<string, string> {
 const english = flatten(readArea("en"));
 const placeholders = (message: string) => [...message.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort();
 
-/** Text a template shows as written: text between tags and the common text attributes. */
+/**
+ * Text a template shows as written: text between tags, the common text
+ * attributes, and string literals given to v-tooltip.
+ */
 function hardCodedText(source: string): string[] {
   const template = source.match(/<template>([\s\S]*)\n<\/template>/)?.[1] ?? "";
   const withoutComments = template.replace(/<!--[\s\S]*?-->/g, "");
   const found: string[] = [];
-  for (const match of withoutComments.matchAll(/>([^<>]*)</g)) {
+  for (const match of withoutComments.matchAll(/\s(?:title|placeholder|aria-label|alt|label|empty-label)="([^"]*)"/g)) {
+    if (/\p{L}{2}/u.test(match[1]!)) found.push(match[1]!);
+  }
+  for (const match of withoutComments.matchAll(/\sv-tooltip="'([^']*)'"/g)) {
+    if (/\p{L}{2}/u.test(match[1]!)) found.push(match[1]!);
+  }
+  // Attribute values can hold ">" and "<" (`a > 1`), so they're dropped before reading text.
+  const textOnly = withoutComments.replace(/="[^"]*"/g, '=""');
+  for (const match of textOnly.matchAll(/>([^<>]*)</g)) {
     const text = match[1]!.replace(/\{\{[\s\S]*?\}\}/g, "").trim();
     if (/\p{L}{2}/u.test(text) && !SAME_IN_EVERY_LANGUAGE.has(text)) found.push(text);
-  }
-  for (const match of withoutComments.matchAll(/\s(?:title|placeholder|aria-label|alt|label)="([^"]*)"/g)) {
-    if (/\p{L}{2}/u.test(match[1]!)) found.push(match[1]!);
   }
   return found;
 }

@@ -10,7 +10,7 @@
         <span
           v-if="scalesWithLabel"
           class="inline-block mt-1 text-[.62rem] font-bold uppercase tracking-wide text-primary bg-primary/10 rounded px-1.5 py-0.5">
-          Scales with {{ scalesWithLabel }}
+          {{ t("character.scalesWith", { name: scalesWithLabel }) }}
         </span>
       </div>
       <input
@@ -27,7 +27,7 @@
       v-if="hasStacks && effectiveMaxStacks > 0 && !alwaysEnabled"
       class="flex items-center gap-2 mt-2.5 pt-2.5 border-t border-base-300"
       @click.stop>
-      <span class="text-[.65rem] font-bold uppercase tracking-wide opacity-60">Stacks</span>
+      <span class="text-[.65rem] font-bold uppercase tracking-wide opacity-60">{{ t("common.stacks") }}</span>
       <input
         v-model.number="stacks"
         type="range"
@@ -43,16 +43,18 @@
         :data-test-workspace-buff-stacks-max="uniqueKey"
         :title="
           effectiveRealisticMaxStacks < effectiveMaxStacks
-            ? `Set to a realistically achievable ${effectiveRealisticMaxStacks} stacks instead of the raw ${effectiveMaxStacks} cap`
+            ? t('common.realisticMaxTitle', { realistic: effectiveRealisticMaxStacks, max: effectiveMaxStacks })
             : undefined
         ">
-        Max
+        {{ t("common.max") }}
       </button>
     </div>
   </article>
 </template>
 
 <script setup lang="ts">
+import { FORTE_BRANCHES, forteBranchText, type ForteBranch } from "../../i18n/ui/labels";
+import { useUiText } from "../../i18n/ui";
 import KitUntranslatedNote from "../KitUntranslatedNote.vue";
 import { kitBuff } from "../../i18n/kitText";
 import { characterDisplayName } from "../../i18n/displayNames";
@@ -64,6 +66,8 @@ import {
   type MutuallyExclusiveRef,
 } from "../../characters/mutuallyExclusiveBuffs";
 import { useCharacterStore } from "../../stores/character";
+
+const { t } = useUiText();
 
 interface BuffModifier {
   modifierValueTalentRef?: string;
@@ -94,14 +98,6 @@ const props = withDefaults(defineProps<Props>(), {
 const characterStore = useCharacterStore();
 const { characters } = storeToRefs(characterStore);
 
-const TALENT_LABELS: Record<string, string> = {
-  basic: "Basic Attack",
-  skill: "Resonance Skill",
-  forte: "Forte Circuit",
-  liberation: "Resonance Liberation",
-  intro: "Intro Skill",
-};
-
 // Inherent skills in the chosen language (#783); other buffs are hand-written and stay English.
 const shownText = computed(() =>
   kitBuff(props.character, { key: props.uniqueKey, name: props.name ?? "", details: props.details ?? "" }),
@@ -112,7 +108,7 @@ const displayName = computed(() =>
 
 const scalesWithLabel = computed(() => {
   const ref = props.modifiers.find((m) => m.modifierValueTalentRef)?.modifierValueTalentRef;
-  return ref ? (TALENT_LABELS[ref] ?? null) : null;
+  return ref && (FORTE_BRANCHES as readonly string[]).includes(ref) ? forteBranchText(ref as ForteBranch) : null;
 });
 
 const currentCharacter = computed(

@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { setContentLanguage } from "../../src/i18n/contentLanguage";
+import { i18n, loadUiText } from "../../src/i18n/ui";
 import { kitAttack, kitBuff, kitChain, kitSkill, kitText, loadKitText } from "../../src/i18n/kitText";
 
 const chain = {
@@ -29,11 +30,13 @@ describe("kit text (#783 PR 2)", () => {
     });
   });
 
-  it("keeps the app's \"Sequence Node N:\" prefix and translates the node's own name", async () => {
+  it("shows the \"Sequence Node N:\" prefix in the same language as the node's own name (#784)", async () => {
     await setContentLanguage("ja");
     await loadKitText("ja", "Carlotta");
+    await loadUiText("ja");
+    await vi.waitFor(() => expect(i18n.global.locale.value).toBe("ja"));
     const shown = kitChain("Carlotta", chain);
-    expect(shown.name).toMatch(/^Sequence Node 1: \S/);
+    expect(shown.name).toMatch(/^共鳴チェーン 1： \S/);
     expect(shown.name).not.toContain("Beauty Blazes");
     expect(shown.details).not.toBe(chain.details);
   });
