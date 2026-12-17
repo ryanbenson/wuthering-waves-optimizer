@@ -38,7 +38,7 @@
   "totalShield": "Total Shield",
   "dps": "DPS ({seconds}s)",
   "dpsFromFrames": "DPS from frame data ({seconds}s)",
-  "framesMissing": "{count} action without frame data count as 0s · | {count} actions without frame data count as 0s ·",
+  "framesMissing": "{count} action without frame data counts as 0s · | {count} actions without frame data count as 0s ·",
   "frameData": "Frame data:",
   "noAttacks": "No attacks in this rotation",
   "noRotations": "No rotations saved for this character yet.",
