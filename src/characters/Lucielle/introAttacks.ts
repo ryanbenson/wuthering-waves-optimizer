@@ -55,6 +55,7 @@ export const introAttacks = {
         "10": "29.83%",
       },
       type: "TuneBreak",
+      subType: "TuneConcord", // ignores all DEF
       elementalTuneBreak: true,
       talentRef: "intro",
     }

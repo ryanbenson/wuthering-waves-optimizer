@@ -79,14 +79,24 @@ export function hasUsableResistData(properties: ApiMonsterDetail["Properties"]):
   );
 }
 
+/** Base DEF nearly every enemy has; the app assumes it when an entry lists none. */
+const DEFAULT_BASE_DEF = 800;
+
+/** The enemy's base DEF (#791), or undefined when it is the usual 800 or the API has none. */
+export function getNonDefaultBaseDef(properties: ApiMonsterDetail["Properties"]): number | undefined {
+  const value = properties?.Def?.Value;
+  return typeof value === "number" && value !== DEFAULT_BASE_DEF ? value : undefined;
+}
+
 function formatEnemyEntryBlock(options: {
   objectKey: string;
   imageUrl: string;
   name: string;
   type: string;
   resist: Record<string, number>;
+  baseDef?: number;
 }): string {
-  const { objectKey, imageUrl, name, type, resist } = options;
+  const { objectKey, imageUrl, name, type, resist, baseDef } = options;
   const resistLines = RESIST_OUTPUT_ORDER.map(
     (element) => `      ${element}: ${resist[element]},`,
   ).join("\n");
@@ -99,6 +109,7 @@ function formatEnemyEntryBlock(options: {
     `    resist: {`,
     resistLines,
     `    },`,
+    ...(baseDef === undefined ? [] : [`    baseDef: ${baseDef},`]),
     `  },`,
   ].join("\n");
 }
@@ -346,6 +357,7 @@ export function buildEnemyEntryBlock(monster: ApiMonsterListItem, key: string, d
     name: monster.Name,
     type: getEnemyTypeFromRarity(monster.Rarity),
     resist: buildResistFromProperties(detail.Properties),
+    baseDef: getNonDefaultBaseDef(detail.Properties),
   });
 }
 

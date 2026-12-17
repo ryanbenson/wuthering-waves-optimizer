@@ -51,7 +51,7 @@ export function snapshot(overrides: Partial<AgentSnapshot> = {}): AgentSnapshot 
           { label: "Art of Violence DMG", type: "Forte Circuit", damage: 121039.5, times: 2, sharePct: 14.9 },
         ],
       },
-      enemy: { level: 90, type: "Calamity", resistancePct: 10 },
+      enemy: { level: 90, baseDef: 800, type: "Calamity", resistancePct: 10 },
       prioritySubstats: ["Crit Rate", "Crit DMG", "ATK%"],
     },
     roster: [

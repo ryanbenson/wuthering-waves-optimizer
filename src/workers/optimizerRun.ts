@@ -146,6 +146,7 @@ export const createSerializableContext = (context: any): any => {
       customBuffs: JSON.parse(JSON.stringify(context.customBuffs)),
       echoStats: JSON.parse(JSON.stringify(context.echoStats)),
       enemyLevel: context.enemyLevel,
+      enemyBaseDef: context.enemyBaseDef,
       enemyResist: context.enemyResist,
       enemyType: context.enemyType,
       strainStacks: context.strainStacks,

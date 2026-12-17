@@ -7,6 +7,7 @@
 </template>
 
 <script setup lang="ts">
+import { resolveEnemyBaseDef } from "../enemies/defenseLevel";
 /**
  * The calculator's Enemy tab (v3 UI): the shared EnemySettingsPanel, saved on
  * the open character (#529). Emits the settings the calculator reads.
@@ -44,6 +45,7 @@ const characterStore = useCharacterStore();
 const FIELDS = [
   "enemyBrowserKey",
   "enemyLevel",
+  "enemyBaseDef",
   "enemyResist",
   "enemyType",
   "strainStacks",
@@ -86,6 +88,7 @@ watchEffect(() => {
   const value = enemySettings.value;
   emit("updated-enemy-data", {
     enemyLevel: value.enemyLevel ?? 90,
+    enemyBaseDef: resolveEnemyBaseDef(value.enemyBaseDef),
     enemyResist: value.enemyResist ?? 0.1,
     enemyType: value.enemyType ?? "Calamity",
     spectroFrazzleStacks: value.spectroFrazzleStacks ?? 0,

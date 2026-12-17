@@ -8,6 +8,7 @@
  * inventory never leaves the browser; only the user's equipped echoes, a few
  * ranked replacement candidates and tuning picks are included.
  */
+import { resolveEnemyBaseDef } from "../enemies/defenseLevel";
 import {
   buildCharacterCalculationContext,
   resolveCharacterEchoes,
@@ -409,6 +410,7 @@ export async function buildAgentSnapshot(inputs: SnapshotInputs): Promise<AgentS
     rotation,
     enemy: {
       level: Number(enemyConfig.enemyLevel) || 90,
+      baseDef: resolveEnemyBaseDef(enemyConfig.enemyBaseDef),
       type: String(enemyConfig.enemyType ?? ""),
       resistancePct: resolveEnemyResistForElement(enemyConfig, element) * 100,
     },

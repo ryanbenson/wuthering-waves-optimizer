@@ -266,6 +266,7 @@
 </template>
 
 <script setup lang="ts">
+import { resolveEnemyBaseDef } from "../../enemies/defenseLevel";
 import { weaponSuggestionText } from "../../i18n/ui/labels";
 import { useUiText } from "../../i18n/ui";
 import { weaponInfoText } from "../../i18n/passiveText";
@@ -734,6 +735,7 @@ const enemyConfig = computed(() => ({
     (currentCharacter.value as { enemyResist?: number }).enemyResist ?? 0.1,
   enemyType:
     (currentCharacter.value as { enemyType?: string }).enemyType ?? "Calamity",
+  enemyBaseDef: resolveEnemyBaseDef((currentCharacter.value as { enemyBaseDef?: number }).enemyBaseDef),
 }));
 
 function formatImpact(range: WeaponImpactRange | null | undefined): string {

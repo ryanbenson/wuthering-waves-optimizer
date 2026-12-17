@@ -123,12 +123,16 @@ damage = Scaling stat
 ### DEF multiplier
 
 ```
-enemy DEF      = 8 × enemyLevel + 792
+enemy DEF      = floor(enemyBaseDef × (10000 + 100 × (enemyLevel − 1)) / 10000)
 DEF multiplier = (800 + 8 × charLevel)
                / (800 + 8 × charLevel + enemy DEF × (1 − DEF ignore) × (1 − DEF reduction))
 ```
 
-At level 90 vs. level 90 with no DEF ignore that's `1520 / 3032 ≈ 0.5013`.
+`enemyBaseDef` is the enemy's DEF before level scaling. It defaults to 800 (`DEFAULT_ENEMY_BASE_DEF`), which nearly every enemy has and which makes enemy DEF exactly `8 × enemyLevel + 792`. Version 4.0 adds enemies with 1600 (Defense Level 3 in game). Every formula that uses DEF takes it as an optional last argument.
+
+At level 90 vs. level 90 with no DEF ignore that's `1520 / 3032 ≈ 0.5013`, or `1520 / 4544 ≈ 0.3345` against a base DEF of 1600.
+
+Tune Concord DMG ignores all DEF: pass `defIgnore = 1` to `calcTuneBreak`. Don't add other DEF ignore to it, since a total above 1 would push the multiplier above 1.
 
 ### RES multiplier
 
@@ -231,7 +235,7 @@ One hit with an already-numeric talent value (`1.0` for 100%). Same parameters a
 calcHitDamage(charLevel, enemyLevel, enemyResist, talent, attack,
   defIgnore?, bonusTotalSkillDmg?, bonusSpecificSkillDmg?, bonusElementDmg?,
   totalDeepenEffect?, resistanceReduction?, specialMultiplier?, defReduction?,
-  resistanceIgnore?, totalDamage?, totalDamageEndgame?): number
+  resistanceIgnore?, totalDamage?, totalDamageEndgame?, enemyBaseDef?): number
 ```
 
 Use this in hot loops when you don't need the breakdown strings.
@@ -242,8 +246,8 @@ Each factor of the damage formula is exported on its own, which is handy for "wh
 
 | Function | Returns |
 |---|---|
-| `getEnemyDefense(enemyLevel)` | `8 × level + 792` |
-| `getDefenseModifier(charLevel, enemyLevel, defIgnore, defReduction = 0)` | The DEF multiplier |
+| `getEnemyDefense(enemyLevel, enemyBaseDef = 800)` | The enemy's DEF at that level, rounded down (`8 × level + 792` for a base of 800) |
+| `getDefenseModifier(charLevel, enemyLevel, defIgnore, defReduction = 0, enemyBaseDef = 800)` | The DEF multiplier |
 | `getEnemyResistValue(baseResist, reduction, ignore = 0)` | The RES multiplier, with the below-zero halving |
 | `getBonusDamageValue(skillType = 0, specificSkill = 0, element = 0, deepen = 0)` | `(1 + bonuses) × (1 + deepen)` |
 | `getBaseDamage(talent, attack, bonusValue, defModifier, resistValue, special = 0, totalDamage = 0, totalDamageEndgame = 0)` | The product of everything above |

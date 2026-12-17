@@ -155,4 +155,24 @@ describe("Enemy Workspace (liveResultBar flag)", () => {
     cy.get("[data-test-enemy-workspace-type-badge]").should("contain.text", "Calamity");
     cy.get('[data-test-enemy-workspace-type-option="Calamity"]').should("have.class", "btn-active");
   });
+
+  it("changes the damage shown when the Defense Level changes, and keeps it after a reload (#791)", () => {
+    visitWithFlagEnabled();
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="enemy"]').click();
+    cy.get('[data-test-enemy-defense-level-option="2"]').should("have.attr", "aria-pressed", "true");
+    cy.get("[data-test-live-result-bar-toggle]").click();
+    cy.get("[data-test-live-result-detail-tab-attacks]").click();
+    cy.get("[data-test-live-result-attacks-expand-all]").click();
+    cy.get("[data-test-live-result-detail]")
+      .invoke("text")
+      .then((before) => {
+        cy.get('[data-test-enemy-defense-level-option="3"]').click({ force: true });
+        cy.get("[data-test-enemy-defense-value]").should("have.text", "3024");
+        cy.get("[data-test-live-result-detail]").invoke("text").should("not.equal", before);
+      });
+    cy.reload();
+    cy.get('[data-test-calculator-nav="enemy"]').click();
+    cy.get('[data-test-enemy-defense-level-option="3"]').should("have.attr", "aria-pressed", "true");
+  });
 });

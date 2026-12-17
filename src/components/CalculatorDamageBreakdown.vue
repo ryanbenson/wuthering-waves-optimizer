@@ -329,39 +329,7 @@
           <div class="font-bold mt-2 text-lg text-primary">
             Defense modifier
           </div>
-          <div class="formula bg-base-200 p-2 rounded-md font-mono">
-            <span class="text-secondary font-bold">
-              {{
-                displayPercentage(
-                  damage.totalDamageContext.defenseModifier * 100,
-                  10,
-                )
-              }}
-            </span>
-            = (800 + 8 ×
-            <span class="text-primary">
-              {{ damage.totalDamageContext.charLevel }}
-            </span>
-            ) / (800 + 8 ×
-            <span class="text-primary">
-              {{ damage.totalDamageContext.charLevel }}
-            </span>
-            + (8 ×
-            <span class="text-primary">
-              {{ damage.totalDamageContext.enemyLevel }}
-            </span>
-            + 792) (1 -
-            <span class="text-primary">
-              {{ displayPercentage(damage.totalDamageContext.defIgnore * 100) }}
-            </span>
-            ) × (1 -
-            <span class="text-primary">
-              {{
-                displayPercentage(damage.totalDamageContext.defReduction * 100)
-              }}
-            </span>
-            ))
-          </div>
+          <DefenseModifierBreakdown :context="damage.totalDamageContext" />
         </div>
         <div class="font-bold mt-2 text-lg text-primary">
           Resistance modifier
@@ -676,37 +644,7 @@
         </span>
       </div>
       <div class="font-bold mt-2 text-lg text-primary">Defense modifier</div>
-      <div class="formula bg-base-200 p-2 rounded-md font-mono">
-        <span class="text-secondary font-bold">
-          {{
-            displayPercentage(
-              damage.totalDamageContext.defenseModifier * 100,
-              10,
-            )
-          }}
-        </span>
-        = (800 + 8 ×
-        <span class="text-primary">
-          {{ damage.totalDamageContext.charLevel }}
-        </span>
-        ) / (800 + 8 ×
-        <span class="text-primary">
-          {{ damage.totalDamageContext.charLevel }}
-        </span>
-        + (8 ×
-        <span class="text-primary">
-          {{ damage.totalDamageContext.enemyLevel }}
-        </span>
-        + 792) × (1 -
-        <span class="text-primary">
-          {{ displayPercentage(damage.totalDamageContext.defIgnore * 100) }}
-        </span>
-        ) × (1 -
-        <span class="text-primary">
-          {{ displayPercentage(damage.totalDamageContext.defReduction * 100) }}
-        </span>
-        ))
-      </div>
+      <DefenseModifierBreakdown :context="damage.totalDamageContext" />
       <div class="font-bold mt-2 text-lg text-primary">Resistance modifier</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
@@ -978,33 +916,7 @@
         </span><template v-if="damage.totalDamageContext.motionValueRage"> = {{ damage.totalDamageContext.motionValue }} + {{ damage.totalDamageContext.motionValueRage }}</template>
       </div>
       <div class="font-bold mt-2 text-lg text-primary">Defense modifier</div>
-      <div class="formula bg-base-200 p-2 rounded-md font-mono">
-        <span class="text-secondary font-bold">
-          {{
-            displayPercentage(
-              damage.totalDamageContext.defenseModifier * 100,
-              10,
-            )
-          }}
-        </span>
-        = (800 + 8 ×
-        <span class="text-primary">
-          {{ damage.totalDamageContext.charLevel }}
-        </span>
-        ) / (800 + 8 ×
-        <span class="text-primary">
-          {{ damage.totalDamageContext.charLevel }}
-        </span>
-        + (8 ×
-        <span class="text-primary">
-          {{ damage.totalDamageContext.enemyLevel }}
-        </span>
-        + 792) × (1 -
-        <span class="text-primary">
-          {{ displayPercentage(damage.totalDamageContext.defReduction * 100) }}
-        </span>
-        ))
-      </div>
+      <DefenseModifierBreakdown :context="damage.totalDamageContext" />
       <div class="font-bold mt-2 text-lg text-primary">Resistance modifier</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
@@ -1215,6 +1127,7 @@
 
 <script setup lang="ts">
 import { displayDamage, displayInt, displayPercentage } from "../utils/numbers";
+import DefenseModifierBreakdown from "./DefenseModifierBreakdown.vue";
 
 defineProps<{
   character: string;

@@ -71,6 +71,15 @@
     </div>
   </div>
 
+  <div class="mb-12">
+    <h3 class="text-2xl font-bold mb-2 ml-2">Defense Level</h3>
+    <EnemyDefenseLevelControl
+      :key="enemyBrowserKey"
+      v-model="enemyBaseDef"
+      classic
+      :enemy-level="enemyLevel" />
+  </div>
+
   <div class="data-input--talents mt-8" data-test-enemy-resist>
     <div class="flex flex-col pb-7 relative">
       <label
@@ -345,6 +354,8 @@
 </template>
 
 <script setup lang="ts">
+import { resolveEnemyBaseDef } from "../enemies/defenseLevel";
+import EnemyDefenseLevelControl from "./EnemyDefenseLevelControl.vue";
 import { enemyDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch, watchEffect } from "vue";
 import { useCharacterStore } from "../stores/character";
@@ -440,6 +451,15 @@ const enemyLevel = computed({
   },
 });
 
+const enemyBaseDef = computed({
+  get() {
+    return resolveEnemyBaseDef((currentCharacter.value as { enemyBaseDef?: number }).enemyBaseDef);
+  },
+  set(value: number) {
+    void characterStore.setCharacterData(props.character, { enemyBaseDef: value });
+  },
+});
+
 const enemyResist = computed({
   get() {
     const ch = currentCharacter.value as { enemyResist?: number };
@@ -473,6 +493,7 @@ function onEnemyChosenFromBrowser(key: string) {
   if (!entry) return;
   enemyBrowserKey.value = key;
   enemyType.value = mapEnemyTypeToBrowserCategory(entry.type);
+  enemyBaseDef.value = resolveEnemyBaseDef(entry.baseDef);
   enemyResist.value = props.characterElement
     ? getEnemyResistFractionForElement(entry.resist, props.characterElement)
     : 0.1;
@@ -586,6 +607,7 @@ const strainStacks = computed({
 watchEffect(() => {
   emit("updated-enemy-data", {
     enemyLevel: enemyLevel.value,
+    enemyBaseDef: enemyBaseDef.value,
     enemyResist: enemyResist.value,
     enemyType: enemyType.value,
     spectroFrazzleStacks: spectroFrazzleStacks.value,

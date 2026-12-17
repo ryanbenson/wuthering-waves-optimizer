@@ -152,6 +152,8 @@ export type AgentStat = { key: string; label: string; value: string };
 
 export type AgentEnemy = {
   level: number;
+  /** Base DEF before level scaling: 800 for most enemies, 1600 at Defense Level 3 (#791). */
+  baseDef: number;
   /** "Calamity", "Overlord", ... as the enemy settings name it. */
   type: string;
   /** The resistance that applies to this character's element, in percent (10 for 10%). */

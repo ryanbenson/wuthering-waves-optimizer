@@ -21,6 +21,7 @@ import {
   type TeamBuffInstanceResult,
 } from "../buffs/teamBuffs";
 import { buffsByCharacter, allEchoBuffs, allWeaponTeamBuffs } from "../buffs/index";
+import { resolveEnemyBaseDef } from "../enemies/defenseLevel";
 import { resolveActiveStance } from "./stances";
 import { calculateAllStats } from "./stats";
 import { getCalculationContext } from "./attacks";
@@ -32,6 +33,8 @@ export interface TeamEnemyConfig {
   enemyLevel: number;
   enemyResist: number;
   enemyType: string;
+  /** Base DEF before level scaling (#791). Missing in older saves: 800. */
+  enemyBaseDef?: number;
   // Optional per-attribute resistance (fractions, keyed by element name, e.g.
   // `{ Fusion: 0.4, Spectro: 0.1 }`) for teams whose members don't share one
   // element (issue #530). When a character's element has an entry here, it
@@ -57,6 +60,7 @@ export function resolveTeamEnemyConfig(characterData: Record<string, any> | unde
     enemyLevel: data.enemyLevel ?? 90,
     enemyResist: data.enemyResist ?? 0.1,
     enemyType: data.enemyType ?? "Calamity",
+    enemyBaseDef: resolveEnemyBaseDef(data.enemyBaseDef),
     spectroFrazzleStacks: data.spectroFrazzleStacks ?? 0,
     aeroErosionStacks: data.aeroErosionStacks ?? 0,
     havocBaneStacks: data.havocBaneStacks ?? 0,
@@ -503,6 +507,7 @@ export async function buildCharacterCalculationContext(
     characterId,
     enemyConfig.enemyType,
     enemyConfig.strainStacks ?? 0,
+    resolveEnemyBaseDef(enemyConfig.enemyBaseDef),
   );
 
   return {
