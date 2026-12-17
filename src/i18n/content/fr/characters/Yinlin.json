@@ -1,0 +1,80 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "HeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "MidAirAttackDMG": "Dégâts (Attaque aérienne)"
+  },
+  "buffs": {
+    "InherentSkillDeadlyFocus": {
+      "details": "<div>Quand vous attaquez les ennemis marqués par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Signe sinistre</span> avec la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Exécution éclairée</span>, les dégâts augmentent de 10% et votre ATQ augmente 10% pendant 4 secondes.</div>",
+      "name": "Compétence essentielle: Concentration fatale"
+    },
+    "InherentSkillPainImmersion": {
+      "details": "<div>Après avoir utilisé la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\"> Hurle magnétique</span>, le taux critique augmente de 15% pendant 5 secondes.</div>",
+      "name": "Compétence essentielle: Immersion dans la douleur"
+    }
+  },
+  "chains": {
+    "SequenceNode1MoralitysCrossroads": {
+      "details": "<div>Augmenter les dégâts de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Hurle magnétique</span> et ceux de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Exécution éclairée</span> de 70%.</div>",
+      "name": "Choix contradictoires"
+    },
+    "SequenceNode3UnyieldingVerdict": {
+      "details": "<div>Le multiplicateur des dégâts de la Forte Circuit : <span style=\"color:#ffd12f;\" class=\"font-bold\">Verdict du foudre</span> augmente : 55%.</div>",
+      "name": "Verdict sans pitié"
+    },
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>Lorsque le Forte Circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Verdict du foudre</span> atteint l'adversaire, augmenter l'ATQ de tous les personnages dans l'équipe de 20% pendant 12 secondes.</div>",
+      "name": "Conviction Inébranlable"
+    },
+    "SequenceNode5ResoundingWill": {
+      "details": "<div>Quand les attaques de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Rage foudroyante</span> atteignent les adversaires marqués par le Forte Circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Signe sinistre</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\">Signe de punition</span>, ses dégâts augmentent de 100%.</div>",
+      "name": "Détermination resonnante"
+    },
+    "SequenceNode6PursuitofJustice": {
+      "details": "<div>Pendant les 30 secondes après l'utilisation de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Rage foudroyante</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> de Yinlin qui atteint l'ennemi déclenche <span style=\"color:#ffd12f;\" class=\"font-bold\">Rage orageux</span>, qui inflige 419.59% de l'ATQ de Yinlin. Ces dégâts sont des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>. Cet effet peut être déclenché une fois par chaque <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>, jusqu'à 4 fois. Ces dégâts sont ceux de la Compétence résonatrice.</div>",
+      "name": "Poursuite de la Justice"
+    }
+  },
+  "name": "Yinlin",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Contrôler la marionnette « Zapstring », attaquer l'ennemi 4 fois et infliger les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer les points d'Endurance pour attaquer l'ennemi avec la marionnette « Zapstring » et infliger les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer les points d'Endurance pour effectuer une Attaque plogeante avec la marionnette « Zapstring » qui inflige les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'Esquive </span></span><br>Utiliser l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive extrême</span> pour esquiver l'attaque de l'ennemi, puis appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire. Cette attaque inflige les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</div>",
+      "name": "Attaques normales: Danse de Zapstring"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Mille visages</span></span><br>Quand les points de « Jugement » de Yinlin atteignent son maximum, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> est remplacée par les <span style=\"color:#ffd12f;\" class=\"font-bold\">Mille visages</span>. Cette attaque consomme tous les points de « Jugements » et inflige les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>. Si l'ennemi est marqué par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Signe sinistre</span>, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Signe sinistre</span> est remplacé par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Signe de punition</span>. Cela dure 18 secondes. Les Dégâts de <span style=\"color:#ffd12f;\" class=\"font-bold\">Mille visages</span> sont ceux d'Attaque lourde.<br> </span><br><br><span class=\"Title\">Signe sinistre</span></span><br>Quand l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">La Danse de Zapstring</span>, la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Rage foudroyante</span> ou la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Orage argentée</span> atteint l'ennemi, ce dernier sera marqué par <span style=\"color:#ffd12f;\" class=\"font-bold\">Signe sinistre</span>. Quand Yinlin quitte le combat, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Signe sinistre</span> disparaît.<br> </span><br><br><span class=\"Title\">Signe de punition</span></span><br>Si les ennemis avec <span style=\"color:#ffd12f;\" class=\"font-bold\">Signe de la punition</span> sont attaqués, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Verdict du foudre</span> inflige les <span style=\"color:#ebb0ff;\">Dégâts Electro</span> à tous les ennemis marqués par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Signe de punition</span> avec une attaque coopérative. Cela peut être déclenché une fois par seconde. Les dégâts du <span style=\"color:#ffd12f;\" class=\"font-bold\">Verdict du foudre</span> sont ceux de Compétence résonatrice.<br> </span><br><br><span class=\"Title\">Les points de « Jugement »</span></span><br>Points de « Jugement » maximums : 100 points.<br>Vous pouvez récupérer les points de « Jugement » quand : <br>- Vous lancez la <span style=\"color:#ffd12f;\" class=\"font-bold\">compétence d'Intro</span>.<br>- L'Attaque normale <span style=\"color:#ffd12f;\" class=\"font-bold\">Danse de Zapstring</span> atteint l'adversaire.<br>- Vous lancez la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Hurle magnétique</span>.<br>- Vous lancez la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Explosion magnétique</span> atteint l'adversaire.<br>- Ou vous lancez la compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Exécution éclairée</span>.</div>",
+      "name": "Forte Circuit: Mille visages"
+    },
+    "introAttacks": {
+      "description": "<div>Utiliser la marionnette « Zapstring » pour attaquer et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>  dans un rayon.</div>",
+      "name": "Compétence d'Intro: Orage argentée"
+    },
+    "liberationAttacks": {
+      "description": "<div>Utiliser le «Zapstring » pour invoquer la foudre et attaquer l'ennemi. Cette attaque inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span> à grande échelle.</div>",
+      "name": "Libération résonatrice: Rage foudroyante"
+    },
+    "outroAttacks": {
+      "description": "<div>Intensifier les Dégâts Electro du prochain personnage qui entre dans le combat : 20%. Intensifier les dégâts de la Libération résonatrice : 25%. Cet effet dure 14 secondes. L'effet se termine si vous changez de personnage.</div>",
+      "name": "Compétence d'Outro: La tacticienne"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Hurle magnétique</span></span><br>Contrôler des <span style=\"color:#ebb0ff;\">Dégâts Electro</span> à l'ennemi et activer le buff de Yinlin : <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice : Exécuteur</span>.<br> </span><br><br><span class=\"Title\">Buff : Exécuteur</span></span><br>- Lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> et le <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque en Esquivant</span> atteignent l'ennemi, déclencher une <span style=\"color:#ffd12f;\" class=\"font-bold\">Explosion magnétique</span>.<br>- Chaque <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> et <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque en Esquivant</span> ne peut déclencher qu'une <span style=\"color:#ffd12f;\" class=\"font-bold\">Explosion magnétique</span>. Cet effet peut être déclenché 4 fois.<br> </span><br><br><span class=\"Title\">Explosion magnétique</span></span><br>Attaquer tous les ennemis marqués par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Signe sinistre</span> du Forte Circuit. Cette attaque inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br> </span><br><br><span class=\"Title\">Exécution éclairée</span></span><br>Après avoir utilisé la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice : Hurle magnétique</span>, tapez brièvement la touche de la Compétence résonatrice pour utiliser <span style=\"color:#ffd12f;\" class=\"font-bold\">Exécution éclairée</span>. Cette attaque inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br>Si la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice : Exécution éclairée</span> n'est pas utilisée dans un certain délai, ou si vous changez de personnage, la compétence entre dans l'état de recharge.</div>",
+      "name": "Compétence résonatrice: Hurle magnétique"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Amplificateur"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>Lorsque le Forte Circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Verdict du foudre</span> atteint l'adversaire, augmenter l'ATQ de tous les personnages dans l'équipe de 20% pendant 12 secondes.</div>",
+      "name": "Sequence Node 4: Conviction Inébranlable"
+    },
+    "Strategist": {
+      "details": "<div>Intensifier les Dégâts Electro du prochain personnage qui entre dans le combat : 20%. Intensifier les dégâts de la Libération résonatrice : 25%. Cet effet dure 14 secondes.",
+      "name": "Outro: La tacticienne"
+    }
+  }
+}

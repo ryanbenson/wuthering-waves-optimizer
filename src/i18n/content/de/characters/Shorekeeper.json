@@ -1,0 +1,108 @@
+{
+  "attacks": {
+    "DeductionDMG": "SCH von Illation",
+    "DimStarButterflyDMG": "SCH von Schatten-Stern: Schmetterling",
+    "DiscernmentDMG": "SCH von Einsicht",
+    "DiscernmentHealing": "Heilungsmenge der Einsicht",
+    "EnlightenmentDMG": "SCH von Inspiration",
+    "EnlightenmentHealing": "Heilungsmenge der Inspiration",
+    "FlareStarButterflyDMG": "SCH von Schimmer-Stern: Schmetterling",
+    "OriginCalculusHeavyAttackDMG": "Schwerer Angriffsschaden",
+    "OriginCalculusPlungingAttackDMG": "SCH von Sturzangriff",
+    "OriginCalculusStage1DMG": "SCH von Standardangriff I",
+    "OriginCalculusStage2DMG": "SCH von Standardangriff II",
+    "OriginCalculusStage3DMG": "SCH von Standardangriff III",
+    "OriginCalculusStage4DMG": "SCH von Standardangriff IV",
+    "TransmutationDMG": "SCH von Transmutation"
+  },
+  "buffs": {
+    "InherentSkillLifeEntwined": {
+      "details": "<div>Erleidet ein Gruppenmitglied (außer der Küstenwächterin selbst) tödlichen Schaden, wird es nicht niedergeschlagen, sondern erhält 50% der aktuellen LP der Küstenwächterin als Heilung. Die Küstenwächterin verliert dafür die gleiche Menge an LP. Die LP der Küstenwächterin sinken durch diesen Effekt nicht unter 1. Dieser Effekt kann einmal alle 10 Minuten ausgelöst werden.</div>",
+      "name": "Angeborener Skill: Verschlungenes Leben"
+    },
+    "InherentSkillSelfGravitation": {
+      "details": "<div>Wenn der aktive Resonator sich in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternen-Domäne</span> befindet, erhöht sich die Energiegeneration der Küstenwächterin um 10%. Wenn Rover auch im Team ist, erhöht sich Rovers Energiegeneration eben um 10%.</div>",
+      "name": "Angeborener Skill: Selbstgravitation"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "<div>Wenn ein Gruppenmitglied in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Innen-Sternen-Domäne</span> den <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> einsetzt, wird die <span style=\"color:#ffd12f;\" class=\"font-bold\">Tiefen-Sternen-Domäne</span> aktiviert. Alle Teammitglieder in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Tiefen-Sternen-Domäne</span> erhalten einen Krit.SCH-Bonus: Jede 0.1% Energiegeneration der Küstenwächterin erhöht den Krit.SCH-Bonus um 0.01%, bis zu einem Maximum von 25%.</div>",
+      "name": "Tiefen-Sternen-Domäne"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "<div>Wenn ein Gruppenmitglied in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Außen-Sternen-Domäne</span> den <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> einsetzt, wird die <span style=\"color:#ffd12f;\" class=\"font-bold\">Innen-Sternen-Domäne</span> aktiviert. Alle Teammitglieder in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Innen-Sternen-Domäne</span> erhalten einen Krit.Rate-Bonus. Jede 0.2% Energiegeneration der Küstenwächterin erhöht den Krit.Rate-Bonus um 0.01%, bis zu einem Maximum von 12.5%.</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1UnspokenConjecture": {
+      "details": "<div>Verstärkt die von der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">End Lop</span> geschaffte <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternen-Domäne</span>:<br>- Wirkungsreichweite für die Heilung und Buff +150%<br>- Die Dauer wird um 10s verlängert. <br>- Nach dem Einsetzen des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Einsicht</span> wird die <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternen-Domäne</span> nicht entfernt.</div>",
+      "name": "Unausgesprochene Vermutung"
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Außen-Sternen-Domäne</span> hat einen neuen Effekt: Erhöht den ANG der Teammitglieder um 40%.</div>",
+      "name": "Geschenk und Ablehnung der Nacht"
+    },
+    "SequenceNode3InfinityAwaitsMe": {
+      "details": "<div>Beim Einsetzen der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">End Loop</span> erhält die Küstenwächterin 20 Concerto-Energie. Dieser Effekt kann alle 25 Sekunden einmal ausgelöst werden.</div>",
+      "name": "Die Unendlichkeit erwartet mich"
+    },
+    "SequenceNode4OverflowingQuietude": {
+      "details": "<div>Beim Einsetzen des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Chaos-Theorie</span> erhält die Küstenwächterin einen 70%-Heilungsbonus.</div>",
+      "name": "Überfließende Stille"
+    },
+    "SequenceNode5EchoesinSilence": {
+      "details": "<div>Erweitert die Ziehungsreichweite der <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase III des Standardangriffs</span> um 50% und der <span style=\"color:#ffd12f;\" class=\"font-bold\">Illation</span> um 30%.</div>",
+      "name": "Echos in der Stille"
+    }
+  },
+  "name": "Küstenwächterin",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>  <br>Führt bis zu 4 aufeinanderfolgende Angriffe aus und verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>. Bei Treffer wird ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Kollaps-Kern</span> erzeugt.  <br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>  <br>Halte den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt, um in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Befreiungsstatus</span> einzutreten, der kontinuierlich Ausdauer verbraucht. Während dieses Zustands:  <br>· Wird pro Sekunde ein Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Spekulative Daten</span> gesammelt.  <br>· Pflanzen innerhalb eines bestimmten Radius werden automatisch gesammelt.  <br>· Tippst du auf den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> oder wenn die Ausdauer auf 0 sinkt, wird der <span style=\"color:#ffd12f;\" class=\"font-bold\">Befreiungsstatus</span> beendet. Dabei wird eine Datenwelle freigesetzt, die dem Ziel <span style=\"color:#f8e56cff;\">Spectro-SCH</span> zufügt. Jeder gesammelte Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Spekulative Daten</span> wird in 1 Stapel „Reale Daten“ umgewandelt und erzeugt einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Kollaps-Kern</span>.  <br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>  <br>Führt auf Kosten der Ausdauer einen Sturzangriff aus, der bei Treffer einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Kollaps-Kern</span> erzeugt. Tippst du innerhalb einer bestimmten Zeit danach auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, wird die <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase II des Standardangriffs</span> ausgeführt.  <br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>  <br>Tippst du nach einem erfolgreichen Ausweichen auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, wird ein Gegenangriff ausgeführt, der <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursacht.</div>",
+      "name": "Normaler Angriff: Origin-Kalkül"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Schimmer-Stern: Schmetterlinge</span></span><br>Der Normale Angriff erzeugt bei Treffer einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Kollaps-Kern</span> in der Luft, der 6 Sekunden später in einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Schimmer-Stern: Schmetterling</span> verwandelt wird. <span style=\"color:#ffd12f;\" class=\"font-bold\">Schimmer-Stern: Schmetterlinge</span> verfolgen automatisch ein Ziel und verursachen <span style=\"color:#f8e56cff;\">Spectro-SCH</span>. Wenn die Anzahl der <span style=\"color:#ffd12f;\" class=\"font-bold\">Kollaps-Kerne</span> 5 erreicht, verwandelt der nächste <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> der Küstenwächterin die <span style=\"color:#ffd12f;\" class=\"font-bold\">Kollaps-Kerne</span> sofort in <span style=\"color:#ffd12f;\" class=\"font-bold\">Schimmer-Stern: Schmetterlinge</span>.<br> </span><br><br><span class=\"Title\">Illation</span></span><br>Wenn die Küstenwächterin 5 Stapel „Reale Daten“ besitzt, verbraucht ihr <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> alle „Reale Daten“ und zieht die Ziele in der Nähe zusammen, verursacht dabei <span style=\"color:#f8e56cff;\">Spectro-SCH</span>. Alle <span style=\"color:#ffd12f;\" class=\"font-bold\">Kollaps-Kerne</span> werden sofort in die <span style=\"color:#ffd12f;\" class=\"font-bold\">Schimmer-Stern: Schmetterlinge</span> verwandelt.<br> </span><br><br><span class=\"Title\">Transmutation</span></span><br>Wenn die Küstenwächterin 5 Stapel „Reale Daten“ besitzt, verbraucht ihr <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff</span> alle „Reale Daten“ und verursacht dabei <span style=\"color:#f8e56cff;\">Spectro-SCH</span>. Alle <span style=\"color:#ffd12f;\" class=\"font-bold\">Kollaps-Kerne</span> werden sofort in die <span style=\"color:#ffd12f;\" class=\"font-bold\">Schimmer-Stern: Schmetterlinge</span> verwandelt. Tippst du innerhalb von einer bestimmten Zeit auf  den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, wird die <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase II des Standardangriffs</span> ausgeführt.<br> </span><br><br><span class=\"Title\">Reale Daten</span></span><br>Die Küstenwächterin kann bis zu 5 Stapel „Reale Daten“ besitzen.<br>Trifft der Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Origin-Kalkül“</span> ein Ziel, erhält die Küstenwächterin „Reale Daten“.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff I</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff II</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff IV</span> gewähren bei Treffer 1 Stapel „Reale Daten“.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff III</span> gewährt bei Treffer 2 Stapel „Reale Daten“.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff</span> gewährt bei Treffer 1 Stapel „Reale Daten“.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> gewährt bei Treffer 1 Stapel „Reale Daten“.</div>",
+      "name": "Kraftkreislauf: Astral-Harmonie"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">Inspiration</span></span><br>Die Küstenwächterin tritt in den Kampf ein, stellt LP für alle Teammitglieder wieder her und beschwört 5 <span style=\"color:#ffd12f;\" class=\"font-bold\">Schatten-Stern: Schmetterlinge</span>. <span style=\"color:#ffd12f;\" class=\"font-bold\">Schatten-Stern: Schmetterlinge</span> verfolgen automatisch ein Ziel und verursachen <span style=\"color:#f8e56cff;\">Spectro-SCH</span>. Dieser Schaden gilt als Resoanz-Skill-Schaden.<br> </span><br><br><span class=\"Title\">Einsicht</span></span><br>In der <span style=\"color:#ffd12f;\" class=\"font-bold\">Tiefen-Sternen-Domäne</span> wird der Intro-Skill der Küstenwächterin <span style=\"color:#ffd12f;\" class=\"font-bold\">Inspiration</span> durch den Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Einsicht</span> ersetzt. Beim Einsetzen vom Intro-Skill wird die entsprechende Sternen-Domäne entfernt. Die Küstenwächterin stellt danach LP für alle Teammitglieder in der Nähe wieder her und  setzt eine Kraftwelle frei, die allen Zielen <span style=\"color:#f8e56cff;\">Spectro-SCH</span> zufügt. Dieser Angriff verursacht Resonanzbefreigungs-SCH und löst garantiert einen Kritischen Treffer aus. Für die gleiche <span style=\"color:#ffd12f;\" class=\"font-bold\">Tiefen-Sternen-Domäne</span> kann der abgeleitete Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Einsicht</span> nur einmal ausgelöst werden.</div>",
+      "name": "Intro-Skill: Existenznachweis"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">Außen-Sternen-Domäne</span></span><br>Schafft eine <span style=\"color:#ffd12f;\" class=\"font-bold\">Außen-Sternen-Domäne</span>, die LP für alle sich in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternen-Domäne</span> befindenden Teammitglieder wieder herstellt. Alle 3 Sekunden einmal auslösbar.<br> </span><br><br><span class=\"Title\">Innen-Sternen-Domäne</span></span><br>Wenn ein Gruppenmitglied in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Außen-Sternen-Domäne</span> den <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> einsetzt, wird die <span style=\"color:#ffd12f;\" class=\"font-bold\">Innen-Sternen-Domäne</span> aktiviert. Alle Teammitglieder in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Innen-Sternen-Domäne</span> erhalten einen Krit.Rate-Bonus. Jede 0.2% Energiegeneration der Küstenwächterin erhöht den Krit.Rate-Bonus um 0.01%, bis zu einem Maximum von 12.5%.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Innen-Sternen-Domäne</span> erhält auch alle Effekte von <span style=\"color:#ffd12f;\" class=\"font-bold\">Außen-Sternen-Domäne</span>.<br> </span><br><br><span class=\"Title\">Tiefen-Sternen-Domäne</span></span><br>Wenn ein Gruppenmitglied in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Innen-Sternen-Domäne</span> den <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> einsetzt, wird die <span style=\"color:#ffd12f;\" class=\"font-bold\">Tiefen-Sternen-Domäne</span> aktiviert. Alle Teammitglieder in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Tiefen-Sternen-Domäne</span> erhalten einen Krit.SCH-Bonus: Jede 0.1% Energiegeneration der Küstenwächterin erhöht den Krit.SCH-Bonus um 0.01%, bis zu einem Maximum von 25%.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Tiefen-Sternen-Domäne</span> erhält alle Effekte von <span style=\"color:#ffd12f;\" class=\"font-bold\">Außen-Sternen-Domäne</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Innen-Sternen-Domäne</span></div>",
+      "name": "Resonanzbefreiung: End Loop"
+    },
+    "outroAttacks": {
+      "description": "<div>Die Küstenwächterin beschwört 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Schimmer-Stern: Schmetterling</span> und 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Schatten-Stern: Schmetterling</span>, die den aktiven Resonator bis zu 30 Sekunden umkreisen. <br>- Wird der aktive Resonator getroffen oder in die Luft geschleudert, kannst du auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span> tippen, um den Unterbrechungsstatus zu entfernen, was als erfolgreiches Ausweichen gilt. Befindet sich der Resonator in der Luft, wird er sicher auf dem Boden landen. Dieser Effekt kann bis zu 5-mal ausgelöst werden. <br>-Alle Resonatoren im Team erhalten eine Schadensverstärkung von 15%.</div>",
+      "name": "Outro-Skill: Binärer Schmetterling"
+    },
+    "skillAttacks": {
+      "description": "<div>Stellt LP für alle Teammitglieder in der Nahe wieder her und beschwört 5 <span style=\"color:#ffd12f;\" class=\"font-bold\">Schatten-Stern: Schmetterlinge</span>.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Schatten-Stern: Schmetterlinge</span> verfolgen automatisch ein Ziel und verursachen <span style=\"color:#f8e56cff;\">Sperctro-SCH</span>. Tippst du innerhalb von einer bestimmten Zeit auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-Taste</span>, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">die Phase II des Standardangriffs</span> ausgefuhrt.<br>Dieser Skill kann in der Luft eingesetzt werden.</div>",
+      "name": "Resonanzskill: Chaos-Theorie"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Gleichrichter"
+    }
+  },
+  "teamBuffs": {
+    "InherentSkillSelfGravitation": {
+      "details": "<div>Wenn der aktive Resonator sich in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternen-Domäne</span> befindet, erhöht sich die Energiegeneration der Küstenwächterin um 10%. Wenn Rover auch im Team ist, erhöht sich Rovers Energiegeneration eben um 10%.</div>",
+      "name": "Inherent Skill: Selbstgravitation"
+    },
+    "OutroSkillBinaryButterfly": {
+      "details": "-Alle Resonatoren im Team erhalten eine Schadensverstärkung von 15%.</div>",
+      "name": "Outro Skill: Binärer Schmetterling"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "Alle Teammitglieder in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Tiefen-Sternen-Domäne</span> erhalten einen Krit.SCH-Bonus: Jede 0.1% Energiegeneration der Küstenwächterin erhöht den Krit.SCH-Bonus um 0.01%, bis zu einem Maximum von 25%."
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Außen-Sternen-Domäne</span> hat einen neuen Effekt: Erhöht den ANG der Teammitglieder um 40%.</div>",
+      "name": "Sequence Node 2: Geschenk und Ablehnung der Nacht"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "Jede 0.2% Energiegeneration der Küstenwächterin erhöht den Krit.Rate-Bonus um 0.01%, bis zu einem Maximum von 12.5%."
+    }
+  }
+}

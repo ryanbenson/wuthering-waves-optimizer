@@ -1,0 +1,104 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "DodgeCounterHeavyAttackSteelclashDMG": "回避反撃・重撃・金鉄鳴らしダメージ",
+    "DodgeCounterThunderoarBackstepDMG": "回避反撃・閃く雷・バックステップダメージ",
+    "HeavyAttackSteelclashDMG": "重撃・金鉄鳴らしダメージ",
+    "HeavyAttackThunderoarBackstepDMG": "重撃・閃く雷・バックステップダメージ",
+    "HeavyAttackThunderoarSpinslashDMG": "重撃・閃く雷・回転斬りダメージ",
+    "HeavyAttackThunderoarUppercutDMG": "重撃・閃く雷・突き上げダメージ",
+    "MidairAttackDMG": "空中攻撃ダメージ",
+    "MidairDodgeCounterDMG": "空中回避反撃ダメージ",
+    "MidairDodgeCounterUndyingSunlightStrikeDMG": "空中回避反撃・無敗の炎陽・瞬撃ダメージ",
+    "ResonanceSkillUndyingSunlightLeapDMG": "共鳴スキル・無敗の炎陽・躍撃ダメージ",
+    "ResonanceSkillUndyingSunlightPlungeDMG": "共鳴スキル・無敗の炎陽・急降下ダメージ",
+    "ResonanceSkillUndyingSunlightStrikeDMG": "共鳴スキル・無敗の炎陽・瞬撃ダメージ",
+    "Stage1DMG": "1段目ダメージ",
+    "Stage2DMG": "2段目ダメージ",
+    "Stage3DMG": "3段目ダメージ",
+    "Stage4DMG": "4段目ダメージ",
+    "SublimeistheSunEverbrightProtectorDMG": "赫日の君臨・不滅の英魂を宿す一閃ダメージ",
+    "SublimeistheSunSunborneDMG": "赫日の君臨・炎天ダメージ"
+  },
+  "buffs": {
+    "CrownofWills": {
+      "details": "<div>1スタックにつき、電導ダメージが15%アップ、最大1スタック。<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・赫日の君臨・不滅の英魂を宿す一閃</span>が発動終了後、自身の【万民の願い、栄光の冠】はすべてリセットされる。</div>",
+      "name": "【万民の願い、栄光の冠】"
+    },
+    "InherentSkillBlazingValor": {
+      "details": "<div>戦闘離脱状態から4秒後、オーガスタが以下の効果を獲得、4秒ごとに1回獲得可能：<br>·【威圧】が1スタック未満の場合、1スタックまで獲得。<br>·【万民の願い、栄光の冠】を最大まで獲得。</div>",
+      "name": "固有スキル: 燃え盛る決意"
+    },
+    "InherentSkillGlorysFavor": {
+      "details": "<div>オーガスタがダメージを与えた時、HP上限の2.5%+350分のシールドを獲得、スタック不可、5秒間持続、0.5秒ごとに1回発動可能。このシールドは、他のキャラに切り替える時に引き継がれない。</div>",
+      "name": "固有スキル: 栄光の加護"
+    }
+  },
+  "chains": {
+    "SequenceNode1StainedinScorchedEarth": {
+      "details": "<div>·【万民の願い、栄光の冠】1スタックにつき、クリティカルダメージが追加で15%アップ。<br>·【万民の願い、栄光の冠】の最大スタック数が2になる。<br>· オーガスタが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・灼ける黄金の進軍</span>を発動時、【万民の願い、栄光の冠】を1スタック獲得。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・瞬撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・躍撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・急降下</span>は中断されない。</div>",
+      "name": "焼け野原に、その身は砂塵に塗れる"
+    },
+    "SequenceNode2CleansedinCrimsonWar": {
+      "details": "<div>·【万民の願い、栄光の冠】が追加効果を獲得：1スタックにつき、オーガスタのクリティカル率が20%アップ。<br>· オーガスタのクリティカル率が100%を上回る場合、超過分1%につき、オーガスタのクリティカルダメージが2%アップ、最大100%までアップ可能。</div>",
+      "name": "殺戮の血煙に、その魂は浄められる"
+    },
+    "SequenceNode3ForgedinRotandRuin": {
+      "details": "<div>以下のスキルのダメージ倍率が25%アップ：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・バックステップ</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・閃く雷・バックステップ</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・回転斬り</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・突き上げ</span>。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・急降下</span>。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・赫日の君臨・炎天</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・赫日の君臨・不滅の英魂を宿す一閃</span>。</div>",
+      "name": "朽ちゆく世界に、その芯は研ぎ上げられる"
+    },
+    "SequenceNode4AscentinSunandGlory": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・灼ける黄金の進軍</span>を発動時、チーム内全員の攻撃力が20%アップ、30秒間持続。</div>",
+      "name": "栄光の只中に、その道は孤独に定められる"
+    },
+    "SequenceNode5UnshakeninWrathfulTides": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">固有スキル・栄光の加護</span>で獲得するシールド値が50%アップ。</div>",
+      "name": "荒ぶる潮に、その姿は揺るがず"
+    },
+    "SequenceNode6EngravedinRadiantLight": {
+      "details": "<div>·【万民の願い、栄光の冠】の最大スタック数が4になる。<br>· オーガスタのクリティカル率が150%を上回る場合、超過分1%につき、オーガスタのクリティカルダメージが2%アップ、最大50%までアップ可能。<br>· オーガスタが<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・回転斬り</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・突き上げ</span>を発動時、【万民の願い、栄光の冠】を2スタック獲得。1秒ごとに<span style=\"color:#ffd12f;\" class=\"font-bold\">まばゆい光に、その名は永遠に刻まれる</span>の効果によって【万民の願い、栄光の冠】を2スタック獲得可能。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・回転斬り</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・突き上げ</span>を発動時、その場で追加で【雷霆の赫怒】を引き起こし、オーガスタの攻撃力100%分の<span style=\"color:#ebb0ff;\">電導ダメージ</span>を2回与える。このダメージは重撃ダメージと見なされる。</div>",
+      "name": "まばゆい光に、その名は永遠に刻まれる"
+    }
+  },
+  "name": "オーガスタ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">重撃・金鉄鳴らし</span></span><br>スタミナを消費して目標を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動する。</span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">回避反撃</span></span><br>回避成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、目標を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">空中回避反撃</span></span><br>空中で回避成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、スタミナを消費して落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">重撃・閃く雷・バックステップ</span></span><br>【王の戦意】が満タン時、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・金鉄鳴らし</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・バックステップ</span>に代わり、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。発動時、【王の戦意】をすべて消費する。<br>· このスキルを発動した後、一定時間後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を離す</span>、または再度<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・回転斬り</span>を発動する。<br>· このスキルが中断された後の一定時間内に、地面から離れなければ、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・回転斬り</span>を発動できる。</span><br><br><span class=\"Title\">重撃・閃く雷・回転斬り</span></span><br>オーガスタが剣を振るって、回転しながら敵を斬り、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">重撃・閃く雷・突き上げ</span></span><br>【王の戦意】が満タンの場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">ジャンプを一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・突き上げ</span>を発動し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。発動時、【王の戦意】をすべて消費する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・剣鋒</span>を発動中、【王の戦意】が満タンの場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">ジャンプを一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・突き上げ</span>を発動し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。発動時、【王の戦意】をすべて消費する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・金鉄鳴らし</span>、または<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・重撃・金鉄鳴らし</span>を発動中、【王の戦意】が満タンの場合、一定時間後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を離す</span>、または再度<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃/ジャンプを一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・突き上げ</span>を発動し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。発動時、【王の戦意】をすべて消費する。</span><br><br><span class=\"Title\">回避反撃・重撃・金鉄鳴らし</span></span><br>【王の戦意】が満タン時、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・重撃・金鉄鳴らし</span>に代わり、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。</span><br><br><span class=\"Title\">回避反撃・閃く雷・バックステップ</span></span><br>【王の威光】が満タン時、地面で回避成功した直後に、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・重撃・金鉄鳴らし</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・閃く雷・バックステップ</span>に代わり、発動時<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。<br>· このスキルを発動した後、一定時間後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を離す</span>、または再度<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・回転斬り</span>を発動する。<br>· このスキルが中断された後、一定時間内に地面から離れなければ、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・閃く雷・回転斬り</span>を発動できる。</span><br><br><span class=\"Title\">【王の戦意】獲得方法</span></span><br>【王の戦意】は最大100Pt。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・金鉄鳴らし</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中回避反撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・剣鋒</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・重撃・金鉄鳴らし</span>でダメージを与えた時、【王の戦意】を獲得。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・灼ける黄金の進軍</span>を発動時、【王の戦意】を満タンまで獲得。</div>",
+      "name": "基本攻撃: 狩人の剣技"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">共鳴スキル・無敗の炎陽・瞬撃</span></span><br>【王の威光】が満タン時、オーガスタの<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・剣鋒</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・瞬撃</span>に代わり、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>· このスキルを発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃または共鳴スキルを一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・躍撃</span>を発動できる。<br>· このスキルを発動中に中断されても、再度<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・瞬撃</span>を発動できる。<br>· このスキルは発動してから一定時間の間に中断されると、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・躍撃</span>が発動できる。<br>· 空中で発動可能。</span><br><br><span class=\"Title\">共鳴スキル・無敗の炎陽・躍撃</span></span><br><span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>· このスキルを発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃または共鳴スキルを一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・急降下</span>を発動できる。<br>· このスキルを発動中に中断されても、再度<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・躍撃</span>を発動できる。<br>· このスキルは発動してから一定時間の間に中断されると、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・急降下</span>が発動できる。<br>· 空中でしか発動できない。</span><br><br><span class=\"Title\">共鳴スキル・無敗の炎陽・急降下</span></span><br>発動時【王の威光】をすべて消費し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。<br>· このスキルを発動時、【威圧】を1スタック獲得。<br>· 空中でしか発動できない。</span><br><br><span class=\"Title\">回避反撃・無敗の炎陽・瞬撃</span></span><br>【王の威光】が満タン時、地面で回避成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキルを一回押し</span>し、または空中で回避成功した直後に、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃あるいは共鳴スキルを一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・無敗の炎陽・瞬撃</span>を発動できる。発動時、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。<br>· このスキルを発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃または共鳴スキルを一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・躍撃</span>を発動できる。<br>· このスキルは発動してから一定時間の間に中断されると、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・躍撃</span>を発動できる。</span><br><br><span class=\"Title\">【王の威光】の獲得方法</span></span><br>【王の威光】は最大100Pt。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">基本攻撃</span>でダメージを与えた時、【王の威光】を獲得。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・灼ける黄金の進軍</span>を発動時、【王の威光】を20%獲得。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・剣鋒</span>を発動時、【王の威光】を10%獲得。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・折れぬ鋼の誓い</span>を発動時、【王の威光】を40%獲得。</div>",
+      "name": "共鳴回路: 余こそ太陽なり"
+    },
+    "introAttacks": {
+      "description": "<div><span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 灼ける黄金の進軍"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">共鳴解放・折れぬ鋼の誓い</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放を一回押しして離す</span>と、このスキルを発動できる。オーガスタが横薙ぎを発動し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。</span><br><br><span class=\"Title\">共鳴解放・赫日の君臨</span></span><br>【威圧】を2スタック持つ場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放を長押しする</span>と、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・赫日の君臨</span>を発動する。<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・赫日の君臨</span>の発動は共鳴エネルギーを消費せず、2スタックの【威圧】を消費する。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・赫日の君臨</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">王のレルム</span>を展開し、7秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">王に跪く時</span>に入る。<span style=\"color:#ffd12f;\" class=\"font-bold\">王に跪く時</span>の持続時間中、時間が一時的に停止し、登場キャラの切り替えができず、<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日の君臨・炎天</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日の君臨・不滅の英魂を宿す一閃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>しか発動できない。空中にいる時、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>を発動できる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">王に跪く時</span>の持続時間中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>、または<span style=\"color:#ffd12f;\" class=\"font-bold\">長押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日の君臨・炎天</span>を発動できる。さらに、スタミナを消費せずに水上を歩行可能。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">フィールド、コンテンツ、または機能とインタラクトする</span>時、<span style=\"color:#ffd12f;\" class=\"font-bold\">王に跪く時</span>は強制終了され、かつ<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日の君臨・不滅の英魂を宿す一閃</span>は自動で発動されない。</span><br><br><span class=\"Title\">赫日の君臨・炎天</span></span><br><span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日の君臨・炎天</span>を9回発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃または共鳴解放を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日の君臨・不滅の英魂を宿す一閃</span>を発動する。</span><br><br><span class=\"Title\">赫日の君臨・不滅の英魂を宿す一閃</span></span><br><span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">赫日の君臨・不滅の英魂を宿す一閃</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">王に跪く時</span>が解除される。発動終了後、【万民の願い、栄光の冠】がすべて消費され、かつオーガスタ以外のチーム内キャラがすべて強制退場させられる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">王に跪く時</span>が終了時、<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日の君臨・不滅の英魂を宿す一閃</span>は自動で発動される。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">王に跪く時</span>発動中、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放を長押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日の君臨・不滅の英魂を宿す一閃</span>を即時に発動できる。</span><br><br><span class=\"Title\">王のレルム</span></span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">王のレルム</span>は30秒間持続する。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">王のレルム</span>発動中：チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動時、オーガスタのHP上限5%+650分のシールドを獲得、スタック不可、10秒間持続。このシールドは、他のキャラに切り替える時に引き継がれない。</span><br><br><span class=\"Title\">【威圧】の獲得方法</span></span><br>【威圧】は最大2スタック。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・無敗の炎陽・急降下</span>を発動時、オーガスタが【威圧】を1スタック獲得。<br>· オーガスタの<span style=\"color:#ffd12f;\" class=\"font-bold\">終奏スキル・不屈の戦歌</span>の効果が持続している間に、チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">終奏スキル</span>を発動すると、オーガスタが【威圧】を1スタック獲得。</div>",
+      "name": "共鳴解放: 煌めく征途"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラが以下の効果を獲得、14秒間持続。他のキャラに切り替えると効果は消える：<br>· 15%の全ダメージブーストを付与。<br>· 終奏スキルを発動時、チーム内のオーガスタが【威圧】を1スタック、【万民の願い、栄光の冠】を1スタック獲得。</span><br><br><span class=\"Title\">【万民の願い、栄光の冠】</span></span><br>1スタックにつき、電導ダメージが15%アップ、最大1スタック。<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・赫日の君臨・不滅の英魂を宿す一閃</span>が発動終了後、自身の【万民の願い、栄光の冠】はすべてリセットされる。</div>",
+      "name": "終奏スキル: 不屈の戦歌"
+    },
+    "skillAttacks": {
+      "description": "<div>オーガスタがジャンプして斬り下げ、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "共鳴スキル: 剣鋒"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・長刃"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillBattlesongoftheUnyielding": {
+      "details": "<div>次の登場キャラが以下の効果を獲得、14秒間持続。他のキャラに切り替えると効果は消える： · 15%の全ダメージブーストを付与。",
+      "name": "Outro Skill: 不屈の戦歌"
+    },
+    "SequenceNode4AscentinSunandGlory": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・灼ける黄金の進軍</span>を発動時、チーム内全員の攻撃力が20%アップ、30秒間持続。",
+      "name": "Sequence Node 4: 栄光の只中に、その道は孤独に定められる"
+    }
+  }
+}

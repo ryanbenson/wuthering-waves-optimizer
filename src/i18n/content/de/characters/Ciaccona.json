@@ -1,0 +1,96 @@
+{
+  "attacks": {
+    "AimedShotDMG": "SCH von gezielten Schüssen",
+    "DodgeCounterDMG": "Ausweichangriffsschaden",
+    "FullyChargedAimedShotDMG": "SCH von voll aufgeladenen gezielten Schüssen",
+    "HeavyAttackDMG": "Schwerer Angriffs-SCH",
+    "ImprovisedSymphonicPoemSkillDMG": "SCH der Improvisierten Symphonie",
+    "MidairAttackStage1DMG": "SCH der Phase 1 vom Luftangriff",
+    "MidairAttackStage2DMG": "SCH der Phase 2 vom Luftangriff",
+    "QuadrupleDownbeatDMG": "[Schaden] Vier-Takt-Downbeat",
+    "Stage1DMG": "SCH der Phase 1",
+    "Stage2DMG": "SCH der Phase 2",
+    "Stage3DMG": "SCH der Phase 3",
+    "Stage4DMG": "SCH der Phase 4",
+    "SymphonicPoemTonicDMG": "[Schaden] Symphonie: Hauptklang"
+  },
+  "buffs": {
+    "InherentSkillInterludeTune": {
+      "details": "<div>Die Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Trio der Kadenz einer Sängerin</span> gewährt einen Schild in Höhe von 100% der max. LP Ciacconas, hält 4 Sek. an. Beim Charakterwechsel wird dieser Schild nicht übertragen.</div>",
+      "name": "Angeborener Skill: Interlude-Melodie"
+    },
+    "InherentSkillWindsofRinascita": {
+      "details": "<div>Erhöht den Schaden vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Vier-Takt-Downbeat</span> um 30%.</div>",
+      "name": "Angeborener Skill: Wind in Rinascita"
+    },
+    "OutroSkillWindcallingTune": {
+      "details": "<div>Erhöht den Schaden durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Aero-Erosion</span> an Zielen in der Nähe vom aktiven Resonator um 100% für 30 s.</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhereWindSings": {
+      "details": "<div>Beim Ausführen des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Wildes Allegro</span> ist Ciaccona immun gegen Unterbrechungen, hält 3 Sek. an. Beim Ausführen des Standardangriffs wird der ANG um 35% für 10 Sek. erhöht.</div>",
+      "name": "Wo der Wind singt"
+    },
+    "SequenceNode2SongoftheFourSeasons": {
+      "details": "<div>Während der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Trio der Kadenz einer Sängerin</span> wird Aero-Schaden-Bonus aller Teammitglieder um 40% erhöht.</div>",
+      "name": "Lied der Jahreszeiten"
+    },
+    "SequenceNode3StarlitImprov": {
+      "details": "<div>Das Ausführen der <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-Phase 4</span> gewährt 1 zusätzliche Musikalische Essenz. Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Wildes Allegro</span> wird einmal extra aufgeladen.</div>",
+      "name": "Sternen-Impromptu"
+    },
+    "SequenceNode4ToccataandFugue": {
+      "details": "<div>Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Vier-Takt-Downbeat</span> ignoriert 45% der VTD des Ziels, wenn Schaden verursacht wird.<br>Ignoriert 45% der VTD des Ziels, wenn Resonanzbefreiungsschaden verursacht wird.</div>",
+      "name": "Toccata und Fuge"
+    },
+    "SequenceNode5EternalIdylltoLastingSummer": {
+      "details": "<div>Die Resonanzbefreiung verursacht 40% mehr Schaden. <br>Während der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Trio der Kadenz einer Sängerin</span> erleiden Resonatoren in der Nähe 30% weniger Schaden.</div>",
+      "name": "Ewige Verse zum langen Sommer"
+    },
+    "SequenceNode6UnendingCadence": {
+      "details": "<div>Im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Solo-Konzert</span> verursachen Ciaccona oder ihre <span style=\"color:#ffd12f;\" class=\"font-bold\">Ensemble-Schatten</span> 220%<span style=\"color:#c7ffed\";>Aero-Schaden</span>, der als Schaden der Resonanzbefreiung gilt.</div>",
+      "name": "Finale heißt nicht Ende"
+    }
+  },
+  "name": "Ciaccona",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br> <br>Ciaccona führt bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#c7ffed\";>Aero-Schaden</span> verursachen. Standardangriff-Phase 4 fügt dem getroffenen Ziel 1 Stapel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Aero-Erosion</span> zu.  <br>- Wenn die ersten drei Standardangriff-Phasen durch Ausweichen unterbrochen werden, {Cus:Ipt,Touch=tippe auf PC=drücke Gamepad=drücke} Standardangriff innerhalb eines bestimmten Zeitraums, um die entsprechende Standardangriff-Phase auszuführen.<br>- Nach Standardangriff-Phase 4 tritt Ciaccona in <span style=\"color:#ffd12f;\" class=\"font-bold\">Solo-Konzert</span> ein. Wenn Ciacconas Standardangriff-Phase 4 oder das <span style=\"color:#ffd12f;\" class=\"font-bold\">Solo-Konzert</span> vorzeitig endet (aktiv oder durch Unterbrechung), wird ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Ensemble-Schatten</span> erzeugt.  <br><br><span class=\"Title\">Solo-Konzert</span></span><br> <br>Nachdem der Solo-Konzert-Zustand aktiviert wurde, erhöht Ciaccona oder ihr Ensemble-Schatten den Aero-Schaden-Bonus um 24 % für alle nahegelegenen Teammitglieder. Dieser Effekt ist nicht stapelbar.<br><br><span class=\"Title\">Ensemble-Schatten</span></span><br> <br>- Es können bis zu 2 Ensemble-Schatten gleichzeitig auf dem Feld sein. <br>- Wenn Ciacconas <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-Phase 4</span> vorzeitig endet, werden die erzeugten Ensemble-Schatten den Angriff ausführen und in <span style=\"color:#ffd12f;\" class=\"font-bold\">Solo-Konzert</span> eintreten. <br>- Wenn Ciacconas <span style=\"color:#ffd12f;\" class=\"font-bold\">Solo-Konzert</span> unterbrochen wird, werden die erzeugten <span style=\"color:#ffd12f;\" class=\"font-bold\">Ensemble-Schatten</span> das <span style=\"color:#ffd12f;\" class=\"font-bold\">Solo-Konzert</span> für Ciaccona fortsetzen.  <br>- Neben den beiden oben genannten Situationen führen die Ensemble-Schatten, die durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> erzeugt werden, den aktuellen Angriff für Ciaccona aus, ohne in das <span style=\"color:#ffd12f;\" class=\"font-bold\">Solo-Konzert</span> einzutreten.<br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Ciaccona verbraucht Ausdauer und springt in die Luft, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-Schaden</span> zu verursachen.  <br><br><span class=\"Title\">Gezielte Schüsse</span></span><br>{Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} Zielen-Taste, um in den Zielmodus zu wechseln. <br>Nach dem Aufladen greift Ciaccona die Ziele an und verursacht <span style=\"color:#c7ffed\";>Aero-Schaden</span>. Der Schaden gilt als Schaden des Schweren Angriffs.  <br><br><span class=\"Title\">Luftangriff</span></span><br> <br>- Ciaccona verbraucht Ausdauer, um bis zu 2 aufeinanderfolgende Angriffe auszuführen, die <span style=\"color:#c7ffed\";>Aero-Schaden</span> verursachen. <br>- {Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} Standardangriff nach der Luftangriff-Phase 2, um Standardangriff-Phase 4 auszuführen.  <br><br><span class=\"Title\">Ausweichangriff</span></span><br> <br>{Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> innerhalb eines bestimmten Zeitraums nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-Schaden</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Vier-Takt-Tanz"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Schwerer Angriff: Vier-Takt-Downbeat</span></span><br>Verfügt Ciaccona über 3 Punkte Musikalische Essenz, wird der Schwere Angriff durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Vier-Takt-Downbeat</span> ersetzt.<br>Ciaccona schießt <span style=\"color:#ffd12f;\" class=\"font-bold\">Downbeat-Noten</span> nach vorne, verbraucht alle Musikalische Essenzen und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>, zieht die nahegelegenen Ziele an und fügt dem getroffenen Ziel einen Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Aero-Erosion</span> zu.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Vier-Takt-Downbeat</span> kann in der Luft nahe dem Boden ausgeführt werden.<br><span class=\"Title\">Musikalische Essenz</span></span><br>Ciaccona kann bis zu 3 Punkte Musikalische Essenz halten.<br>Das Ausführen von <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-Phase 4</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> stellt 1 Punkt Musikalische Essenz wieder her.</div>",
+      "name": "Kraftkreislauf: Symphonie der Brise und Verse"
+    },
+    "introAttacks": {
+      "description": "<div>Ciaccona greift das Ziel an, um <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen und einen Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Aero-Erosion</span> zuzufügen.<br>Drücke Standardangriff kurz danach, um Standardangriff-Phase 3 auszuführen.</div>",
+      "name": "Intro-Skill: Mit dem Wind"
+    },
+    "liberationAttacks": {
+      "description": "<div>Ciaccona und <span style=\"color:#ffd12f;\" class=\"font-bold\">Ensemble-Schatten</span> führen gemeinsam eine <span style=\"color:#ffd12f;\" class=\"font-bold\">Improvisierte Symphonie</span> aus, die einmal an nahegelegene Ziele <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht, und Ciaccona tritt in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Recital</span> ein.<br><br><span class=\"Title\">Recital</span></span><br>Im Zustand Recital strahlen regelmäßig Schallwellen um Ciaccona aus. Wenn die Schallwelle mit dem Kreisindikator übereinstimmt, {Cus:Ipt,Touch=tippe auf PC=drücke Gamepad=drücke} die grünen oder gelben Tasten, um einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Symphonie: Hauptklang</span> der entsprechenden Farbe zu erzeugen und eine bestimmte Menge an Concerto-Energie wiederherzustellen.<br>Während Recital werden die folgenden Effekte aktiviert:<br>- Der Charakterwechsel beendet Recital nicht und erzeugt automatisch eine <span style=\"color:#ffd12f;\" class=\"font-bold\">Symphonie: Hauptklang</span> der Farbe, die der Farbe des zuletzt erzeugten Hauptklangs entspricht. Standardmäßig wird ein grüner Hauptklang erzeugt, wenn keine Eingabeinteraktion vor dem Charakterwechsel erfolgt.<br>- Ciaccona ist immun gegen Unterbrechungen und erleidet 50% weniger Schaden.<br>- {Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} Resonanzbefreiung erneut oder wechsle Ciaccona erneut ein, um Recital zu beenden.<br>- Der <span style=\"color:#ffd12f;\" class=\"font-bold\">Ensemble-Schatten</span> kann den Verstärkungseffekt des Aero-SCH-Bonus vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Solo-Konzert</span> auslösen.<br><br><span class=\"Title\">Symphonie: Hauptklang</span></span><br>Grüner Hauptklang: Verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span> an den nahegelegenen Zielen und fügt dem getroffenen Ziel einen Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Aero-Erosion</span> zu.<br>Gelber Hauptklang: Verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span> an den nahegelegenen Zielen und fügt dem getroffenen Ziel einen Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle</span> zu.</div>",
+      "name": "Resonanzbefreiung: Trio der Kadenz einer Sängerin"
+    },
+    "outroAttacks": {
+      "description": "<div>Erhöht den Schaden durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Aero-Erosion</span> an Zielen in der Nähe vom aktiven Resonator um 100% für 30 s.</div>",
+      "name": "Outro-Skill: Windklang"
+    },
+    "skillAttacks": {
+      "description": "<div>Ciaccona bewegt sich und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>. Beim Treffer fügt sie dem Ziel einen Stapel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Aero-Erosion</span> zu. <br>{Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} Standardangriff-Taste danach, um Standardangriff-Phase 2 auszuführen.  <br>- Wenn Ciaccona den Standardangriff, Schweren Angriff, Luftangriff und das <span style=\"color:#ffd12f;\" class=\"font-bold\">Solo-Konzert</span> mit einem Resonanzskill unterbricht, wird ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Ensemble-Schatten</span> erzeugt.  <br>- Ciacconas Resonanzskill kann auch in der Luft ausgeführt werden.</div>",
+      "name": "Resonanzskill: Wildes Allegro"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Pistolen"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillWindcallingTune": {
+      "details": "<div>Erhöht den Schaden durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Aero-Erosion</span> an Zielen in der Nähe vom aktiven Resonator um 100% für 30 s.</div>",
+      "name": "Outro Skill: Windklang"
+    },
+    "SoloConcert": {
+      "details": "Nachdem der Solo-Konzert-Zustand aktiviert wurde, erhöht Ciaccona oder ihr Ensemble-Schatten den Aero-Schaden-Bonus um 24 % für alle nahegelegenen Teammitglieder."
+    }
+  }
+}

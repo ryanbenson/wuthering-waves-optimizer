@@ -1,0 +1,89 @@
+{
+  "attacks": {
+    "CosmosDodgeCounterDMG": "黑咩·闪避反击伤害",
+    "CosmosFrolickingStage1DMG": "黑咩·胡闹第一段伤害",
+    "CosmosFrolickingStage2DMG": "黑咩·胡闹第二段伤害",
+    "CosmosFrolickingStage3DMG": "黑咩·胡闹第三段伤害",
+    "CosmosHeavyAttackDMG": "黑咩·重击伤害",
+    "DodgeCounterDMG": "闪避反击伤害",
+    "HeavyAttackDMG": "重击伤害",
+    "MidAirAttack": "空中攻击",
+    "Stage1DMG": "第一段伤害",
+    "Stage2DMG": "第二段伤害",
+    "Stage3DMG": "第三段伤害",
+    "Stage4DMG": "第四段伤害"
+  },
+  "buffs": {
+    "InherentSkillAngryCosmos": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">黑咩大暴走</span>期间，安可的生命高于70%时，伤害提升10%。</div>",
+      "name": "固有技能: 生气的黑咩"
+    },
+    "InherentSkillWooliesCheerDance": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">热力羊咩</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黑咩·狂热</span>时，安可的热熔伤害加成提升10%，效果持续10秒。</div>",
+      "name": "固有技能: 咩咩加油歌"
+    }
+  },
+  "chains": {
+    "SequenceNode1WoolysFairyTale": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>命中目标时，热熔伤害加成额外提升3%，可叠加4层，持续6秒。</div>",
+      "name": "羊咩的童话书"
+    },
+    "SequenceNode2SheepcountingLullaby": {
+      "details": "<div>施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">咩咩</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">热情欢迎式</span>时，额外回复10点共鸣能量，每10秒可触发1次。</div>",
+      "name": "数羊安眠曲"
+    },
+    "SequenceNode3FogTheBlackShores": {
+      "details": "<div>重击<span style=\"color:#ffd12f;\" class=\"font-bold\">白咩·失控之炎</span>、重击<span style=\"color:#ffd12f;\" class=\"font-bold\">黑咩·暴走之炎</span>的伤害倍率提升40%。</div>",
+      "name": "迷雾？黑海岸！"
+    },
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">黑咩·暴走之炎</span>时，队伍中的角色热熔伤害加成提升20%，效果持续30秒。</div>",
+      "name": "冒险？好有趣！"
+    },
+    "SequenceNode5HeroTakestheStage": {
+      "details": "<div>共鸣技能伤害加成提升35%。</div>",
+      "name": "聚光灯，勇士登场！"
+    },
+    "SequenceNode6WooliesSavetheWorld": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">黑咩大暴走</span>期间，每次造成伤害为自身叠加1层【迷失羔羊】，每层使攻击提升5%，效果持续10秒，最多可以叠加5层。</div>",
+      "name": "羊咩，拯救世界！"
+    }
+  },
+  "name": "安可",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br> </span><br><br><span class=\"Title\">普攻·咩咩</span></span><br>在<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>攻击后一定时间内短按普攻，将会攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</div>",
+      "name": "常态攻击: 羊咩出击"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重击·白咩·失控之炎</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>时，若安可攒满【失序值】，安可会消耗所有的【失序值】进入失序状态，处于失序状态时安可受到伤害降低70%，切换角色不会中断失序状态。<br>失序状态结束后，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">失控之炎</span>，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害为共鸣解放伤害。<br> </span><br><br><span class=\"Title\">重击·黑咩·暴走之炎</span></span><br>黑咩大暴走期间，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>时，若安可攒满【失序值】，安可会消耗所有的【失序值】进入黑咩失序状态，处于黑咩失序状态时安可受到伤害降低70%，切换角色不会中断黑咩失序状态。<br>黑咩失序状态结束后，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">暴走之炎</span>，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害为共鸣解放伤害。<br> </span><br><br><span class=\"Title\">失序值获取规则</span></span><br>【失序值】上限100点。<br>常态攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">羊咩出击</span>命中目标时，回复【失序值】。<br>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">热力羊咩</span>命中目标时，回复【失序值】。<br>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">热情欢迎式</span>命中目标时，回复【失序值】。<br>变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">咩咩帮手</span>命中目标时，回复【失序值】。<br>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">黑咩大暴走</span>持续期间命中目标时，回复【失序值】。</div>",
+      "name": "共鸣回路: 黑白羊咩"
+    },
+    "introAttacks": {
+      "description": "<div>与黑咩一起从天而降，攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</div>",
+      "name": "变奏技能: 咩咩帮手"
+    },
+    "liberationAttacks": {
+      "description": "<div>安可无力压制黑咩，暴走黑咩出现并开始攻击目标。<br> </span><br><br><span class=\"Title\">普攻·黑咩·胡闹</span></span><br>黑咩大暴走期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">黑咩·胡闹</span>，进行最多4段的连续攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害为普攻伤害。<br> </span><br><br><span class=\"Title\">黑咩·重击</span></span><br>黑咩大暴走期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">黑咩·重击</span>，消耗耐力攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害为重击伤害。<br> </span><br><br><span class=\"Title\">共鸣技能·黑咩·狂热</span></span><br>黑咩大暴走期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">热力羊咩</span>转换为<span style=\"color:#ffd12f;\" class=\"font-bold\">黑咩·狂热</span>，以失控的火焰攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害为共鸣技能伤害。<br> </span><br><br><span class=\"Title\">黑咩·闪避反击</span></span><br>黑咩大暴走期间，成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害为普攻伤害。</div>",
+      "name": "共鸣解放: 黑咩大暴走"
+    },
+    "outroAttacks": {
+      "description": "<div>以技能目标为中心，生成半径3米的地炎。地炎将持续灼烧范围内的目标，每1.5秒后造成安可176.76%攻击的<span style=\"color:#fbcaad;\">热熔伤害</span>，持续6秒。</div>",
+      "name": "延奏技能: 热场"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">热力羊咩</span></span><br>召唤白咩与黑咩，以高温射线攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br> </span><br><br><span class=\"Title\">热情欢迎式</span></span><br>在施放<span style=\"color:#ffd12f;\" class=\"font-bold\">热力羊咩</span>后一定时间内，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">热情欢迎式</span>攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</div>",
+      "name": "共鸣技能: 热力羊咩"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·音感仪"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">黑咩·暴走之炎</span>时，队伍中的角色热熔伤害加成提升20%，效果持续30秒。",
+      "name": "Sequence Node 4: 冒险？好有趣！"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "attacks": {
+    "FrigidLightDodgeCounterDMG": "Ausweichangriff-SCH",
+    "FrigidLightHeavyAttackDMG": "Schwerer Angriffsschaden",
+    "FrigidLightMidAirAttackDMG": "Luftangriffsschaden",
+    "FrigidLightStage1DMG": "SCH der Phase 1",
+    "FrigidLightStage2DMG": "SCH der Phase 2",
+    "FrigidLightStage3DMG": "SCH Phase 3",
+    "FrigidLightStage4DMG": "SCH Phase 4",
+    "FrigidLightStage5DMG": "SCH Phase 5"
+  },
+  "buffs": {
+    "InherentSkillAvalanche": {
+      "details": "<div>Der Schaden, der durch Sanhuas Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Eisausbruch</span> verursacht wird, wird um 20% für 8s nach dem Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff V</span> erhöht.</div>",
+      "name": "Angeborener Skill: Lawine"
+    },
+    "InherentSkillCondensation": {
+      "details": "<div>Der SCH, der durch Sanhuas Resonanzskill verursacht wird, wird um 20% für 8s nach dem Einsatz ihres Intro-Skills erhöht.</div>",
+      "name": "Angeborener Skill: Kondensation"
+    }
+  },
+  "chains": {
+    "SequenceNode1SolitudesEmbrace": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff Phase 5</span> erhöht Sanhuas Krit. Rate um 15% für 10s.</div>",
+      "name": "Alleinige Einsamkeit"
+    },
+    "SequenceNode2SnowyClarity": {
+      "details": "<div>Der Ausdauerverbrauch vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Detonieren</span> wird um 10 reduziert. Wenn Sanhua Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Ewiger Frost</span> einsetzt, wird ihre Anti-Unterbrechung für 10s verstärkt.</div>",
+      "name": "Verschneite Klarheit"
+    },
+    "SequenceNode3AnomalousVision": {
+      "details": "<div>Sanhuas verursachter Schaden wird um 35% erhöht gegen Ziele mit LP unter 70%.</div>",
+      "name": "Blick aufs Ungewöhnliche"
+    },
+    "SequenceNode4BladeMastery": {
+      "details": "<div>Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Gletscherblick</span> stellt 10 Resonanzenergie wieder her.<br>SCH des nächsten Schweren Angriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Detonieren</span> innerhalb von 5s wird um 120% erhöht.</div>",
+      "name": "Schwertübung der fünf Elemente"
+    },
+    "SequenceNode5UnravelingFate": {
+      "details": "<div>Krit. SCH des Kraftkreislaufs <span style=\"color:#ffd12f;\" class=\"font-bold\">Eisausbruch</span> wird um 100% erhöht. Eisdorn, Eiskristall und Gletscher werden explodieren, selbst wenn sie nicht gezündet werden.</div>",
+      "name": "Umstürzende Unbeständigkeit"
+    },
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>Nachdem ein Eiskristall oder ein Gletscher gesprengt wurde, wird ANG aller Teammitglieder um 10% für 20s erhöht, stapelbar bis zu 2-mal.</div>",
+      "name": "Morgendämmerungshimmel"
+    }
+  },
+  "name": "Sanhua",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Sanhua führt bis zu 5 aufeinanderfolgende Angriffe aus, die <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Sanhua verbraucht Ausdauer, um Angriffe auszuführen und <span style=\"color:#a2fbfc;\">Glacio-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Sanhua verbraucht Ausdauer, um einen Sturzangriff aus der Luft auszuführen, der <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#a2fbfc;\">Glacio-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Kaltes Licht"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Schwerer Angriff: Detonieren</span></span><br>Wenn du den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> hältst, kann dein Cursor sich bewegen. Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> losgelassen wird, während der Cursor im „Frostbiss“-Bereich ist, wird Sanhua einen Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Detonieren</span> ausführen, um das Ziel anzugreifen, und <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursachen, der als Schwerer Angriffsschaden gilt.<br> </span><br><br><span class=\"Title\">Eisausbruch</span></span><br>Sanhuas Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Detonieren</span> detoniert alle „Eisdornen“, „Eiskristalle“ und „Gletscher“ innerhalb ihrer Angriffsreichweite und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>. Der Schaden, der durch den Eisausbruch verursacht wird, gilt als Resonanzskill-Schaden.<br> </span><br><br><span class=\"Title\">Frostbiss-Bereich</span></span><br>Der „Frostbiss“-Bereich erweitert sich mit jedem 1 Stapel von „Klarheit“. „Klarheit“ stapelt sich bis zu 2-mal.<br>Sanhua erhält 1 Stapel von „Klarheit“ beim Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff Phase 5</span>.<br>Sanhua erhält 1 Stapel von „Klarheit“ beim Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Frostende Dornen</span>.<br>Sanhua erhält 1 Stapel von „Klarheit“ beim Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Ewiger Frost</span>.<br>Sanhua erhält 2 Stapel von „Klarheit“ beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Gletscherblick</span>.<br>Beim Einsatz vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Detonieren</span> wird die gesamte „Klarheit“ entfernt.</div>",
+      "name": "Kraftkreislauf: Klarheit des Geistes"
+    },
+    "introAttacks": {
+      "description": "<div>Sanhua schwingt ihre Klinge nach unten und erzeugt 1 Eisdorn, und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>.</div>",
+      "name": "Intro-Skill: Frostende Dornen"
+    },
+    "liberationAttacks": {
+      "description": "<div>Sanhua verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span> und erzeugt 1 Gletscher.</div>",
+      "name": "Resonanzbefreiung: Gletscherblick"
+    },
+    "outroAttacks": {
+      "description": "<div>Erhöht den Standardangriffs-SCH des Resonators, der als nächstes einzuwechseln ist, um 38%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>",
+      "name": "Outro-Skill: Silberschnee"
+    },
+    "skillAttacks": {
+      "description": "<div>Sanhua sendet eine Luftklinge, um 1 Eiskristall auf dem Boden zu erzeugen, und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>.</div>",
+      "name": "Resonanzskill: Ewiger Frost"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Schwert"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>Nachdem ein Eiskristall oder ein Gletscher gesprengt wurde, wird ANG aller Teammitglieder um 10% für 20s erhöht, stapelbar bis zu 2-mal.</div>",
+      "name": "Sequence Node 6: Morgendämmerungshimmel"
+    },
+    "Silversnow": {
+      "details": "<div>Erhöht den Standardangriffs-SCH des Resonators, der als nächstes einzuwechseln ist, um 38%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>",
+      "name": "Outro: Silberschnee"
+    }
+  }
+}

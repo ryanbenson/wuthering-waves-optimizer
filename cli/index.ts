@@ -7,7 +7,11 @@ import { runImportFrames } from "./commands/importFrames.js";
 import { runGenerateEchoPreset } from "./commands/generateEchoPreset.js";
 import { runGenerateEnemies, type EnemyGeneratorMode } from "./commands/generateEnemies.js";
 import { runBackfillIcons } from "./commands/backfillIcons.js";
+import { runBackfillGlossary } from "./commands/backfillGlossary.js";
+import { runBackfillText } from "./commands/backfillText.js";
 import { runEditTeamData } from "./commands/editTeamData.js";
+import { runCheckEchoValues } from "./commands/checkEchoValues.js";
+import { runRefreshEchoText } from "./commands/refreshEchoText.js";
 
 function parseIdOption(value: string): number {
   const id = Number(value);
@@ -165,6 +169,68 @@ backfill
   .action(async (commandOptions: { character?: string }) => {
     try {
       await runBackfillIcons({ character: commandOptions.character });
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      console.error(`Error: ${message}`);
+      process.exit(1);
+    }
+  });
+
+backfill
+  .command("text")
+  .description(
+    "Fetch every supported language and write the game text files under src/i18n/content (names and character kits)",
+  )
+  .option("--character <key>", "Only this character folder's kit text and name (e.g. Carlotta)")
+  .action(async (commandOptions: { character?: string }) => {
+    try {
+      await runBackfillText({ character: commandOptions.character });
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      console.error(`Error: ${message}`);
+      process.exit(1);
+    }
+  });
+
+backfill
+  .command("glossary")
+  .description("Write src/i18n/ui/glossary.json: the game's words for elements, weapon types, skill types and stats in every language")
+  .action(async () => {
+    try {
+      await runBackfillGlossary();
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      console.error(`Error: ${message}`);
+      process.exit(1);
+    }
+  });
+
+const check = program.command("check").description("Compare the app's data with the game's");
+
+check
+  .command("echo-values")
+  .description("Compare every echo attack's value per echo rank with the game's (src/echoes/index.ts)")
+  .option("--fix", "Write the game's rank 1-4 values where rank 5 already matches")
+  .option("--beta", "Use the Beta API")
+  .action(async (commandOptions: { fix?: boolean; beta?: boolean }) => {
+    try {
+      await runCheckEchoValues({ fix: commandOptions.fix, beta: commandOptions.beta });
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      console.error(`Error: ${message}`);
+      process.exit(1);
+    }
+  });
+
+const refresh = program.command("refresh").description("Replace app text with the game's current text");
+
+refresh
+  .command("echo-text")
+  .description("Replace each echo's skill text (src/echoes/index.ts details) with the game's English, every rank's values included")
+  .option("--echo <keys...>", "Only these echoes (e.g. --echo Carapace ChestMimic)")
+  .action(async (commandOptions: { echo?: string[] }) => {
+    try {
+      await runRefreshEchoText({ echoKeys: commandOptions.echo });
     } catch (error) {
       const message = error instanceof Error ? error.message : String(error);
       console.error(`Error: ${message}`);

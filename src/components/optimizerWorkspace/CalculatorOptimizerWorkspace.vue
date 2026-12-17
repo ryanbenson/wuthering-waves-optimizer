@@ -31,6 +31,7 @@
 
     <template v-else-if="phase === 'running'">
       <OptimizerWorkspaceRunning
+        :character="character"
         :total-combos="totalCombos"
         :processed-combos="processedCombos"
         :optimizer-elapsed-ms="optimizerElapsedMs"

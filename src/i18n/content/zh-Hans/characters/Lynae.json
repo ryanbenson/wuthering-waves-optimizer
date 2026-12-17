@@ -1,0 +1,117 @@
+{
+  "attacks": {
+    "AdditiveColorDMG": "加色混合伤害",
+    "BasicAttackIridescentSplashDMG": "普攻·虹彩飞溅伤害",
+    "BasicAttackPolychromeLeap1": "普攻·幻光折跃·第1段",
+    "BasicAttackPolychromeLeap2": "普攻·幻光折跃·第2段",
+    "BasicAttackPolychromeLeap3": "普攻·幻光折跃·第3段",
+    "BasicAttackSparkCollisionLv1DMG": "普攻·灵感碰撞·1级伤害",
+    "BasicAttackSparkCollisionLv2DMG": "普攻·灵感碰撞·2级伤害",
+    "BasicAttackSparkCollisionLv3DMG": "普攻·灵感碰撞·3级伤害",
+    "BasicAttackStage1DMG": "普攻第一段伤害",
+    "BasicAttackStage2DMG": "普攻第二段伤害",
+    "BasicAttackStage3DMG": "普攻第三段伤害",
+    "BasicAttackToaVividTomorrowDMG": "普攻·向着多彩的明天！伤害",
+    "BasicAttackVisualImpactDMG": "普攻·视觉冲击伤害",
+    "DodgeCounterDMG": "闪避反击伤害",
+    "KaleidoscopicParadeBasicAttackStage1DMG": "绮彩巡游·普攻第一段伤害",
+    "KaleidoscopicParadeBasicAttackStage2DMG": "绮彩巡游·普攻第二段伤害",
+    "KaleidoscopicParadeBasicAttackStage3DMG": "绮彩巡游·普攻第三段伤害",
+    "KaleidoscopicParadeBasicAttackStage4DMG": "绮彩巡游·普攻第四段伤害",
+    "KaleidoscopicParadeBasicAttackStage5DMG": "绮彩巡游·普攻第五段伤害",
+    "KaleidoscopicParadeDodgeCounter": "绮彩巡游·闪避反击",
+    "KaleidoscopicParadeGraffitiBlastDMG": "绮彩巡游·跃动集束伤害",
+    "KaleidoscopicParadeGroundHeavyAttackDMG": "绮彩巡游·地面重击伤害",
+    "KaleidoscopicParadeMidAirAttackDMG": "绮彩巡游·空中攻击伤害",
+    "KaleidoscopicParadeMidairHeavyAttackDMG": "绮彩巡游·空中重击伤害",
+    "LynaeStylePalettesDMG": "琳奈式创想伤害",
+    "MidairAttackDMG": "空中攻击伤害",
+    "PrismaticOverblastDMG": "爆炸喷涂伤害",
+    "TimetoShowSomeColorsDMG": "来点儿颜色瞧瞧！伤害",
+    "TuneRuptureResponseSpectralAnalysisDMG": "震谐响应·光谱解析伤害"
+  },
+  "buffs": {
+    "InherentSkillAdaptiveOpticsEverydayApplications": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·来点儿颜色瞧瞧</span>时，9秒内自身的<span style=\"color:#f8e56cff;\">衍射伤害</span>加成提升25%。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态期间，若琳奈不处于战斗状态，施放地面后闪时会为自身附加<span style=\"color:#ffd12f;\" class=\"font-bold\">光学迷彩</span>，持续15秒，施放非闪避技能或切换至其他角色时移除。若进行场景、玩法、功能交互、或进入战斗时，将强制移除<span style=\"color:#ffd12f;\" class=\"font-bold\">光学迷彩</span>。拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">光学迷彩</span>时，琳奈进入目标的警戒范围将不会进入战斗状态。</div>",
+      "name": "固有技能: 《自适应光学在生活中的实际应用》"
+    },
+    "InherentSkillColorsNeverFade": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·视觉冲击</span>后，琳奈会在地面留下<span style=\"color:#ffd12f;\" class=\"font-bold\">颜料</span>。处于<span style=\"color:#ffd12f;\" class=\"font-bold\">颜料</span>内的目标会被持续附加<span style=\"color:#ffd12f;\" class=\"font-bold\">光致变染</span>，每2秒触发一次，持续5秒。<span style=\"color:#ffd12f;\" class=\"font-bold\">颜料</span>存在时，切换<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态</span>不会影响该<span style=\"color:#ffd12f;\" class=\"font-bold\">光致变染</span>的附加效果。</span><br><br>琳奈处于队伍中时，科考摩托的动能储备上限提升600点。驾驶科考摩托时，自动进入<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态，且每秒回复20%的<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>。</div>",
+      "name": "固有技能: 永不褪色！"
+    }
+  },
+  "chains": {
+    "SequenceNode1DaystobePaintedLikeaCanvas": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻光折跃</span>的伤害倍率提升120%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">颜料</span>的持续时间提升100%，每6秒将处于<span style=\"color:#ffd12f;\" class=\"font-bold\">颜料</span>范围内的敌人向<span style=\"color:#ffd12f;\" class=\"font-bold\">颜料</span>中心进行一次<span style=\"color:#ffd12f;\" class=\"font-bold\">牵引</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻光折跃</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·视觉冲击</span>期间免疫打断。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「光学取样」阶段</span>期间，处于非战斗状态大于2秒时，回复120点<span style=\"color:#ffd12f;\" class=\"font-bold\">【溢彩】</span>，每2秒触发一次。</div>",
+      "name": "应是肆意挥洒的年华"
+    },
+    "SequenceNode2IntoLightsVanishingPoint": {
+      "details": "<div>全伤害加深25%。<br>延奏技能额外获得以下效果：<br>施放延奏技能时，使下一个登场的角色全伤害加深25%，持续14秒，若切换至其他角色则该效果提前结束。</div>",
+      "name": "驶向光彩交绘的彼方"
+    },
+    "SequenceNode3ForOneBrilliantMoment": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·视觉冲击</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·虹彩飞溅</span>的伤害倍率提升90%。<br>战斗状态期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>大于等于120点时，每1秒获得一层<span style=\"color:#ffd12f;\" class=\"font-bold\">预调色</span>，上限25层。每层<span style=\"color:#ffd12f;\" class=\"font-bold\">预调色</span>使<span style=\"color:#ffd12f;\" class=\"font-bold\">加色混合</span>的衍射伤害加成提升55%。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">加色混合</span>期间不会获得<span style=\"color:#ffd12f;\" class=\"font-bold\">预调色</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">加色混合</span>结束时，移除所有<span style=\"color:#ffd12f;\" class=\"font-bold\">预调色</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>小于120点时，每0.5秒失去一层预调色。<br>非战斗状态期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>大于等于120点时，每0.5秒获取一层<span style=\"color:#ffd12f;\" class=\"font-bold\">预调色</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>小于120点时，每1秒失去一层<span style=\"color:#ffd12f;\" class=\"font-bold\">预调色</span>。</div>",
+      "name": "为一瞬的绚烂"
+    },
+    "SequenceNode4ShadowsofaWindRacer": {
+      "details": "<div>攻击提升20%。</div>",
+      "name": "灰影随风呼啸而去"
+    },
+    "SequenceNode5VisionsofaFutureUnbound": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·爆炸喷涂</span>的伤害倍率提升70%。</div>",
+      "name": "不羁未来的映想"
+    },
+    "SequenceNode6PaintedinMyTrueColor": {
+      "details": "<div>每次施放<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·跃动集束</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·空中重击</span>时，为自身叠加1层<span style=\"color:#ffd12f;\" class=\"font-bold\">心之彩</span>，最多叠加3层，每层<span style=\"color:#ffd12f;\" class=\"font-bold\">心之彩</span>使目标受到<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·虹彩飞溅</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·视觉冲击</span>的伤害提升30%。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·虹彩飞溅</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·视觉冲击</span>后，移除所有<span style=\"color:#ffd12f;\" class=\"font-bold\">心之彩</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻光折跃</span>时，刷新<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·空中重击</span>的可施放次数。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·空中重击</span>期间免疫打断且受到伤害降低30%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能·有空一起兜风！</span>时，琳奈不会退出<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>上限由120提升至360。且<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>达到上限时，轮滑速度进一步提升。<br>施放变奏技能时，若处于<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态，回复120点<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>。</div>",
+      "name": "以「我」为名的真彩"
+    }
+  },
+  "name": "琳奈",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>短按或长按施放普攻，进行最多3段的连续攻击，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。</span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。</span><br><br><span class=\"Title\">闪避反击</span></span><br>成功闪避后一定时间内短按普攻，将会攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。</span><br><br><span class=\"Title\">普攻·灵感碰撞</span></span><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">「光学取样」阶段</span>时，如果<span style=\"color:#ffd12f;\" class=\"font-bold\">【溢彩】</span>已满，按住普攻进入蓄力状态。<br>蓄力期间，每0.2秒将15点<span style=\"color:#ffd12f;\" class=\"font-bold\">【溢彩】</span>转换为12.5%的<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>，蓄力期间免疫打断且受到伤害降低50%。<br>松开普攻或<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>满时，琳奈将根据当前转换的<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>百分比造成<span style=\"color:#f8e56cff;\">衍射伤害</span>：<br>普攻·灵感碰撞·1级：当前<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span><50%<br>普攻·灵感碰撞·2级：50% ≤当前<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span><100%<br>普攻·灵感碰撞·3级：当前<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>=100%</span><br><br><span class=\"Title\">绮彩巡游·普攻</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·普攻</span>。<br>进行最多5段的连续攻击，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>达到120点时，<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·普攻第1段</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·普攻第4段</span>的追击能力提升。</span><br><br><span class=\"Title\">绮彩巡游·地面重击</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态期间，且处于地面时，按住普攻持续施放。琳奈持续消耗耐力攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，此次伤害为普攻伤害；松开普攻时，琳奈施放<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·跃动集束</span>，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，此次伤害为普攻伤害。</span><br><br><span class=\"Title\">绮彩巡游·空中重击</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态期间，且处于空中时，长按普攻施放。消耗耐力攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，此次伤害为普攻伤害。<br>处于空中时无法刷新该技能释放次数，琳奈为登场角色且处于地面时刷新可释放次数。</span><br><br><span class=\"Title\">绮彩巡游·空中攻击</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·空中攻击</span>。<br>消耗耐力进行空中下落攻击，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。</span><br><br><span class=\"Title\">绮彩巡游·闪避反击</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·闪避反击</span>。<br>成功闪避后一定时间内短按普攻，将会攻击目标，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br>施放该技能后，若琳奈处于<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>，一定时间内短按普攻将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·普攻第2段</span>。</div>",
+      "name": "常态攻击: 泛彩流光"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">「光学取样」阶段</span></span><br>琳奈初始处于<span style=\"color:#ffd12f;\" class=\"font-bold\">「光学取样」阶段</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">「光学取样」阶段</span>下，施放特定技能期间回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【溢彩】</span>。</span><br><br><span class=\"Title\">绮彩巡游</span></span><br>琳奈施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·灵感碰撞</span>时，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态。<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态下，若琳奈处于地面移动状态或施放特定技能的一定时间内，会持续回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态期间，琳奈无法进入行走状态，且跑步状态和冲刺状态替换为移速更快的<span style=\"color:#ffd12f;\" class=\"font-bold\">自由轮滑</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">速度轮滑</span>。</span><br><br><span class=\"Title\">普攻·幻光折跃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态期间，至少拥有1/3<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>上限时，跳跃替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻光折跃</span>。<br>消耗1/3最大<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，命中时为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">光致变染</span>，施放一定时间内可以触发成功闪避效果。处于空中时可衔接下一段<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻光折跃</span>，最多连续施放3段，若切换至其他角色则会重置连段。<br>战斗状态期间，每次施放时获得1点<span style=\"color:#ffd12f;\" class=\"font-bold\">【本色】</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻光折跃·第1段</span>一定时间内，若处于地面，短按普攻将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【绮彩巡游·普攻第2段】</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻光折跃·第2段</span>时，牵引周围目标。</span><br><br><span class=\"Title\">普攻·虹彩飞溅</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态期间，拥有3点<span style=\"color:#ffd12f;\" class=\"font-bold\">【本色】</span>且处于空中时，若<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·视觉冲击</span>处于冷却，短按普攻或共鸣技能，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，并为命中的目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">光致变染</span>。<br>施放时消耗3点<span style=\"color:#ffd12f;\" class=\"font-bold\">【本色】</span>。<br>施放该技能期间，一定时间内短按普攻将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·普攻第2段</span>。</span><br><br><span class=\"Title\">普攻·视觉冲击</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态期间，拥有3点<span style=\"color:#ffd12f;\" class=\"font-bold\">【本色】</span>且处于空中时，若该技能不处于冷却，短按普攻或共鸣技能，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，并为命中的目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">光致变染</span>。<br>施放时消耗3点<span style=\"color:#ffd12f;\" class=\"font-bold\">【本色】</span>，并使附近队伍中所有角色的谐度破坏增幅提升40点，持续30秒。<br>施放该技能期间，一定时间内短按普攻将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·普攻第2段</span>。</span><br><br><span class=\"Title\">共鸣模态</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻光折跃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·虹彩飞溅</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·视觉冲击</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·来点儿颜色瞧瞧</span>命中目标时，为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">光致变染</span>。<br>琳奈可以在<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·震谐</span>状态和<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·集谐</span>状态间切换：<br>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·震谐</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">光致变染</span>为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·偏移】</span>，持续25秒。<br>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·集谐</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">光致变染</span>为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>，持续25秒。</span><br><br><span class=\"Title\">震谐响应·光谱解析</span></span><br>琳奈对范围内处于<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>状态的目标造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，此次伤害为震谐伤害。</span><br><br><span class=\"Title\">【溢彩】</span></span><br>上限120点。<br>琳奈处于<span style=\"color:#ffd12f;\" class=\"font-bold\">「光学取样」阶段</span>时，施放普攻、琳奈式创想、空中攻击、闪避反击期间回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【溢彩】</span>，施放变奏技能时回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【溢彩】</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【溢彩】</span>满时，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·灵感碰撞</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·灵感碰撞</span>后清除所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【溢彩】</span>。</span><br><br><span class=\"Title\">【流光】</span></span><br>上限120点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态下：<br>·处于地面/攀爬移动状态，或地面成功闪避，或施放<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·地面重击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·空中重击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·闪避反击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">加色混合</span>、地面闪避技能、变奏技能、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·向着多彩的明天！</span>的一定时间内，每秒回复20%的<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>。<br>·处于地面/攀爬/游泳待机状态、不在场时、或施放上述技能的一定时间后，每秒失去20%的<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>。<br>·不处于上述状态时，<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>不会持续回复或失去。<br>退出<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>时清除所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>达到120时，轮滑速度进一步提升，<span style=\"color:#ffd12f;\" class=\"font-bold\">速度轮滑</span>期间会持续消耗体力。</span><br><br><span class=\"Title\">【本色】</span></span><br>上限3点。<br>处于战斗状态时，每次施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·幻光折跃</span>时，获得1点<span style=\"color:#ffd12f;\" class=\"font-bold\">【本色】</span>。拥有3点<span style=\"color:#ffd12f;\" class=\"font-bold\">【本色】</span>时，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·虹彩飞溅</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·视觉冲击</span>。<br>退出<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态时清除所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【本色】</span>。</div>",
+      "name": "共鸣回路: 色光混合律"
+    },
+    "introAttacks": {
+      "description": "<div>造成<span style=\"color:#f8e56cff;\">衍射伤害</span>，命中时为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">光致变染</span>。<br>施放时，如果处于<span style=\"color:#ffd12f;\" class=\"font-bold\">「光学取样」阶段</span>，回复100点<span style=\"color:#ffd12f;\" class=\"font-bold\">【溢彩】</span>。</div>",
+      "name": "变奏技能: 来点儿颜色瞧瞧！"
+    },
+    "liberationAttacks": {
+      "description": "<div>造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。施放时使附近队伍中所有角色造成的伤害提升24%，持续30秒。</span><br><br><span class=\"Title\">普攻·向着多彩的明天！</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·爆炸喷涂</span>一定时间内，短按普攻，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·向着多彩的明天！</span>，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态下，施放该技能期间，一定时间内短按普攻将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·普攻第2段</span>。</div>",
+      "name": "共鸣解放: 爆炸喷涂"
+    },
+    "outroAttacks": {
+      "description": "<div>造成100%的<span style=\"color:#f8e56cff;\">衍射伤害</span>。下一个登场的角色全伤害加深15%，共鸣解放伤害加深25%，持续14秒，若切换至其他角色则该效果提前结束。 <br>施放延奏技能时，退出<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态。</div>",
+      "name": "延奏技能: 有空一起兜风！"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">琳奈式创想</span></span><br>短按共鸣技能，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态时长按共鸣技能，造成衍射伤害，并退出<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态。<br>施放该技能后一定时间内短按普攻将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。<br>琳奈式创想与加色混合<span style=\"color:#ffd12f;\" class=\"font-bold\">共享冷却时间</span>。</span><br><br><span class=\"Title\">加色混合</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态期间，处于地面时，短按共鸣技能，造成<span style=\"color:#f8e56cff;\">衍射伤害</span>。<br>施放该技能期间，一定时间内短按普攻将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游·普攻第2段</span>。<br>琳奈式创想与加色混合<span style=\"color:#ffd12f;\" class=\"font-bold\">共享冷却时间</span>。</div>",
+      "name": "共鸣技能: 琳奈式创想"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>琳奈拥有为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·偏移】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>的能力。<br>琳奈拥有响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>的能力。<br>响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>：队伍中的角色对目标造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>伤害并使其进入<span style=\"color:#ffd12f;\" class=\"font-bold\">【震谐·干涉】</span>状态时，琳奈将施放<span style=\"color:#ffd12f;\" class=\"font-bold\">震谐响应·光谱解析</span>，同一目标每8秒仅可受到1次该伤害。<br>响应<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>：目标每有一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>效果，琳奈自身的每点谐度破坏增幅会使自身对该目标造成的最终伤害提升0.12%。琳奈在编队中时，目标的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>效果的层数上限增加1层。<br>此外，目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，琳奈可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏: 光谱解析"
+    }
+  },
+  "teamBuffs": {
+    "LetsHittheRoad": {
+      "details": "下一个登场的角色全伤害加深15%，共鸣解放伤害加深25%，持续14秒，若切换至其他角色则该效果提前结束。",
+      "name": "Outro Skill: 有空一起兜风！"
+    },
+    "PrismaticOverblast": {
+      "details": "施放时使附近队伍中所有角色造成的伤害提升24%，持续30秒。",
+      "name": "爆炸喷涂"
+    },
+    "SequenceNode2IntoLightsVanishingPoint": {
+      "details": "施放延奏技能时，使下一个登场的角色全伤害加深25%，持续14秒，若切换至其他角色则该效果提前结束。",
+      "name": "Sequence Node 2: 驶向光彩交绘的彼方"
+    },
+    "TuneBreakBoost": {
+      "details": "施放时消耗3点<span style=\"color:#ffd12f;\" class=\"font-bold\">【本色】</span>，并使附近队伍中所有角色的谐度破坏增幅提升40点，持续30秒。"
+    }
+  }
+}

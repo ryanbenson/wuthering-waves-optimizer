@@ -1,0 +1,89 @@
+{
+  "attacks": {
+    "FrigidLightDodgeCounterDMG": "回避反撃ダメージ",
+    "FrigidLightHeavyAttackDMG": "重撃ダメージ",
+    "FrigidLightMidAirAttackDMG": "空中攻撃ダメージ",
+    "FrigidLightStage1DMG": "1段目ダメージ",
+    "FrigidLightStage2DMG": "2段目ダメージ",
+    "FrigidLightStage3DMG": "3段目ダメージ",
+    "FrigidLightStage4DMG": "4段目ダメージ",
+    "FrigidLightStage5DMG": "5段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillAvalanche": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃5段目</span>を使った後、散華の共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">氷砕</span>によるダメージが20%アップ、8秒間持続。</div>",
+      "name": "固有スキル: 満天の雪"
+    },
+    "InherentSkillCondensation": {
+      "details": "<div>変奏スキル発動時、散華の共鳴スキルダメージが20%アップ、8秒間持続。</div>",
+      "name": "固有スキル: 氷気集結"
+    }
+  },
+  "chains": {
+    "SequenceNode1SolitudesEmbrace": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・5段目</span>の後、散華のクリティカル率が15%アップ、10秒間持続。</div>",
+      "name": "当たり前の孤独"
+    },
+    "SequenceNode2SnowyClarity": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">爆砕</span>の消費スタミナが10点減少し、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">永劫新雪</span>を発動すると中断耐性アップ、5秒間持続。</div>",
+      "name": "雪の積もれた心"
+    },
+    "SequenceNode3AnomalousVision": {
+      "details": "<div>散華がHP70%以下の敵にダメージを与える時、ダメージが35%アップ。</div>",
+      "name": "異と立ち向かう瞳"
+    },
+    "SequenceNode4BladeMastery": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">赤瞳凍土</span>発動時、共鳴エネルギーを10Pt獲得。<br>5秒以内に、次の重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">爆砕</span>ダメージが120%アップ。</div>",
+      "name": "五蘊を断つ剣"
+    },
+    "SequenceNode5UnravelingFate": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">氷砕</span>のクリティカルダメージが100%アップ。<br>手動で起爆しなくとも、【氷棘】、【氷稜】、【氷山】は消える時に自動的に炸裂するようになる。</div>",
+      "name": "無常を覆す識"
+    },
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>【氷稜】または【氷山】が炸裂すると、チーム内全員の攻撃力が10%アップ、20秒間持続、最大2スタック。</div>",
+      "name": "瑠璃色の天光"
+    }
+  },
+  "name": "散華",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大5段の連続攻撃で<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して攻撃し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>に成功後一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 冷徹な光"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重撃・爆砕</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押して指針が【氷の視野】の範囲内で離すと、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">爆砕</span>を発動し、敵に突き刺し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。このダメージは重撃と見なされる。<br> </span><br><br><span class=\"Title\">氷砕</span></span><br>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">爆砕</span>は攻撃範囲内の【氷棘】、【氷稜】と【氷山】を炸裂させ、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">氷砕</span>によるダメージは共鳴スキルダメージと見なされる。<br> </span><br><br><span class=\"Title\">【氷の視野】の判定範囲拡大方法</span></span><br>【看破】を1Pt獲得ごとに、【氷の視野】の判定範囲が拡大する。【看破】は最大2Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃5段目</span>を使うと、【看破】を1Pt獲得。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">凛然穿撃</span>を使うと、【看破】を1Pt獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">永劫新雪</span>を使うと、【看破】を1Pt獲得。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">赤瞳凍土</span>を使うと、【看破】を2Pt獲得。<br>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">爆砕</span>発動後、【看破】を解除する。</div>",
+      "name": "共鳴回路: 無明の心"
+    },
+    "introAttacks": {
+      "description": "<div>下に突き刺し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。【氷棘】を1つ生成。</div>",
+      "name": "変奏スキル: 凛然穿撃"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、【氷山】を1つ生成。</div>",
+      "name": "共鳴解放: 赤瞳凍土"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに38%の通常攻撃ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "終奏スキル: 凛然浄化"
+    },
+    "skillAttacks": {
+      "description": "<div><span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。放った剣気になぞって【氷稜】を1つ生成。</div>",
+      "name": "共鳴スキル: 永劫新雪"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・迅刀"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>【氷稜】または【氷山】が炸裂すると、チーム内全員の攻撃力が10%アップ、20秒間持続、最大2スタック。",
+      "name": "Sequence Node 6: 瑠璃色の天光"
+    },
+    "Silversnow": {
+      "details": "<div>次の登場キャラに38%の通常攻撃ダメージブーストを付与する。14秒間持続。",
+      "name": "Outro: 凛然浄化"
+    }
+  }
+}

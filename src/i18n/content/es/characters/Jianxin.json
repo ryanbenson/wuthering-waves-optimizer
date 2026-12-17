@@ -1,0 +1,82 @@
+{
+  "attacks": {
+    "FengyiquanHeavyAttackDMG": "Daño de ATQ cargado",
+    "FengyiquanMidAirAttackDMG": "Daño de ATQ aéreo",
+    "FengyiquanStage1DMG": "Daño de 1.ª etapa",
+    "FengyiquanStage3DMG": "Daño de 3.ª etapa",
+    "FengyiquanStage4DMG": "Daño de 4.ª etapa"
+  },
+  "buffs": {
+    "InherentSkillFormlessRelease": {
+      "details": "<div>El daño de Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Campo de purificación</span> aumenta en un 20%.</div>",
+      "name": "Habilidad inherente: Liberación sin forma"
+    },
+    "InherentSkillReflection": {
+      "details": "<div>El Escudo obtenido con el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Espiral de Chi Primordial</span> se incrementa en 20%.</div>",
+      "name": "Habilidad inherente: Reflexión"
+    }
+  },
+  "chains": {
+    "SequenceNode1VerdantBranchlet": {
+      "details": "<div>Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Esencia de Tao</span>, Jianxin obtiene un 100% de Chi adicional generado con el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> durante 10 s.</div>",
+      "name": "Ramilla verdeante"
+    },
+    "SequenceNode2TaoSeekersJourney": {
+      "details": "<div>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Aire calmante</span> puede ser utilizada una vez más.</div>",
+      "name": "Viaje del buscador de Tao"
+    },
+    "SequenceNode3PrinciplesofWuwei": {
+      "details": "<div>Después de permanecer en la <span style=\"color:#ffd12f;\" class=\"font-bold\">Postura de desvío</span> de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Aire calmante</span> durante 2.5 s, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque de Chi</span> se vuelve inmediatamente disponible.</div>",
+      "name": "Principios de Wuwei"
+    },
+    "SequenceNode4MultitideReflection": {
+      "details": "<div>Al realizar el Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Espiral de Chi primordial</span>, el daño del <span style=\"color:#ffd12f;\" class=\"font-bold\">Campo de purificación</span> de la Liberación de resonancia de Jianxin se incrementa en 80% durante 14 s.</div>",
+      "name": "Reflexión multimarea"
+    },
+    "SequenceNode5MirroringIntrospection": {
+      "details": "<div>El rango de Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Campo de purificación</span> se incrementa en 33%.</div>",
+      "name": "Introspección reflejada"
+    },
+    "SequenceNode6TruthfromWithin": {
+      "details": "<div>Durante el Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Espiral de Qi Primordial</span>, si Jianxin realiza <span style=\"color:#ffd12f;\" class=\"font-bold\">Empujar puñetazo</span>, la Habilidad de resonancia mejorada <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque de Chi especial</span> se puede usar 1 vez en 5 s. <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque de Chi especial</span>: Inflige <span style=\"color:#c7ffed\";>Daño Aero</span> igual al 556.67% del ATQ de Jianxin, considerado como Daño de ataque cargado. Obtiene un Escudo de Progreso Zhoutian 4 (Beneficia del efecto de bonificación de la Habilidad Inherente <span style=\"color:#ffd12f;\" class=\"font-bold\">Reflexión</span>).</div>",
+      "name": "La verdad desde dentro"
+    }
+  },
+  "name": "Jianxin",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Jianxin realiza hasta 4 ataques consecutivos, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Jianxin consume resistencia para atacar al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Jianxin consume resistencia para caer rápidamente desde el aire y desatar un ATQ de patada, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Ataque normal: Fengyiquan"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque cargado: Espiral de Chi primordial</span></span><br>Cuando el \"Chi\" está acumulado al máximo, mantén pulsado el <span style=\"color:#ffd12f;\" class=\"font-bold\">ataque cargado</span> para lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Espiral de Chi primordial</span> e iniciar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Progreso de Zhoutian</span>.<br> </span><br><br><span class=\"Title\">Progreso de Zhoutian</span></span><br>La resistencia a la interrupción de Jianxin aumenta, y el daño recibido se reduce en un 50%.<br>Jianxin consume continuamente \"Chi\" y lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">ataque de Chi</span> para atacar a los objetivos cercanos, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br>A medida que se acumula el <span style=\"color:#ffd12f;\" class=\"font-bold\">Progreso de Zhoutian</span>, Jianxin alcanza diferentes Zhoutian y obtiene efectos en consecuencia:<br>Antes de Zhoutian menor: Jianxin obtiene el escudo de Progreso de Zhoutian 1. Cuando el Progreso de Zhoutian se interrumpe, Jianxin lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">Empujar puñetazo</span> para atacar al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br>Zhoutian menor: Jianxin obtiene el escudo de Progreso de Zhoutian 2 y lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">Choque</span> para atacar al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>. Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Progreso de Zhoutian</span> se interrumpe, Jianxin lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">Empujar manos</span> para atacar al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br>Zhoutian mayor: Interno: Jianxin obtiene el escudo de Progreso de Zhoutian 3 y lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">Choque</span> para atacar al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>. Cuando el Progreso de Zhoutian se interrumpe, Jianxin lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">Empujar manos</span> para atacar al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br>Zhoutian mayor: Externo: Jianxin obtiene el escudo de Progreso de Zhoutian 4 y lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">Choque</span> para atacar al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br>Cuando sueltas el botón de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, el <span style=\"color:#ffd12f;\" class=\"font-bold\">Progreso de Zhoutian</span> se interrumpe y se pierde todo el \"Chi\".<br>Cuando todo el \"Chi\" se consume, el <span style=\"color:#ffd12f;\" class=\"font-bold\">Progreso de Zhoutian</span> termina.<br> </span><br><br>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Progreso de Zhoutian</span> termina, Jianxin recupera un escudo de acuerdo al Progreso de Zhoutian alcanzado.<br>Mientras el escudo proporcionado por el <span style=\"color:#ffd12f;\" class=\"font-bold\">ataque cargado: Espiral de Chi primordial</span> persista, se recupera PS al personaje activo del equipo una vez cada 6 s.<br> </span><br><br><span class=\"Title\">Chi</span></span><br>Jianxin puede acumular hasta 120 \"Chi\".<br>El \"Chi\" se obtiene cuando un ataque normal <span style=\"color:#ffd12f;\" class=\"font-bold\">Fengyiquan</span> golpea al objetivo.<br>El \"Chi\" se obtiene cuando se lanza la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Aire calmante</span>.<br>El \"Chi\" se obtiene cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque de Chi</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Desvío de Chi</span> golpea al objetivo.<br>El \"Chi\" se obtiene cuando la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Esencia de Tao</span> golpea al objetivo.</div>",
+      "name": "Circuito del Forte: Espiral de Chi primordial"
+    },
+    "introAttacks": {
+      "description": "<div>Atrae a los objetivos dentro del rango, causando <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Habilidad Intro: Esencia de Tao"
+    },
+    "liberationAttacks": {
+      "description": "<div>Crea un fuerte Campo de viento, arrastrando continuamente a los objetivos dentro del Campo de viento hacia el centro y causando <span style=\"color:#c7ffed\";>Daño Aero</span>. Cuando el Campo de viento desaparece, causará <span style=\"color:#c7ffed\";>Daño Aero</span> a todos los objetivos dentro del rango de nuevo.</div>",
+      "name": "Liberación de resonancia: Campo de purificación"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene su daño de Liberación de resonancia amplificado en un 38% durante 14 s o hasta que se cambie.</div>",
+      "name": "Habilidad Outro: Trascendencia"
+    },
+    "skillAttacks": {
+      "description": "<div>Mantén presionada la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para entrar en la <span style=\"color:#ffd12f;\" class=\"font-bold\">Postura de desvío</span>.<br> </span><br><br><span class=\"Title\">Contraataque de Chi</span></span><br>Cuando Jianxin es atacada en la <span style=\"color:#ffd12f;\" class=\"font-bold\">Postura de desvío</span>, no recibe daño e inmediatamente realiza el <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque de Chi</span>, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Desvío de Chi</span></span><br>Suelta el botón de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> durante la <span style=\"color:#ffd12f;\" class=\"font-bold\">Postura de desvío</span> para interrumpir la <span style=\"color:#ffd12f;\" class=\"font-bold\">Postura de desvío</span> y realizar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Desvío de Chi</span>, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Habilidad de resonancia: Aire calmante"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Brazales"
+    }
+  },
+  "teamBuffs": {
+    "Transcendence": {
+      "details": "<div>El personaje entrante tiene su daño de Liberación de resonancia amplificado en un 38% durante 14 s o hasta que se cambie.</div>",
+      "name": "Trascendencia"
+    }
+  }
+}

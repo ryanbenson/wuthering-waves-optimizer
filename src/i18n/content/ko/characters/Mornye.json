@@ -1,0 +1,117 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "일반 공격 1단 피해",
+    "BasicAttackStage2DMG": "일반 공격 2단 피해",
+    "BasicAttackStage3DMG": "일반 공격 3단 피해",
+    "BasicAttackStage4DMG": "일반 공격 4단 피해",
+    "BasicAttackWideFieldObservationModeStage1DMG": "일반 공격 · 광역 관측 모드 1단 피해",
+    "BasicAttackWideFieldObservationModeStage2DMG": "일반 공격 · 광역 관측 모드 2단 피해",
+    "BasicAttackWideFieldObservationModeStage3DMG": "일반 공격 · 광역 관측 모드 3단 피해",
+    "DistributedArrayDMG": "분산 배열 피해",
+    "DistributedArrayHealing": "분산 배열 치료량",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "DodgeCounterWideFieldObservationModeDMG": "회피 반격 · 광역 관측 모드 피해",
+    "ExpectationErrorHealing": "기대 오차 치료량",
+    "HeavyAttackDMG": "강공격 피해",
+    "HeavyAttackGeopotentialShiftDMG": "강공격 · 위치 전환 피해",
+    "HeavyAttackInversionDMG": "강공격 · 반전 피해",
+    "MidairAttackDMG": "공중 공격 피해",
+    "OptimalSolutionDMG": "최적해 피해",
+    "SyntonyFieldDMG": "공진 필드 피해",
+    "SyntonyFieldHealing": "공진 필드 치료량",
+    "TuneRuptureResponseParticleJetDMG": "조화 파동 대응 · 입자 분사 피해"
+  },
+  "buffs": {
+    "CriticalProtocol": {
+      "details": "<div>모니에 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당, 해당 스킬로 입히는 피해의 크리티컬을 0.5% 증가시키고, 최대 80%까지 증가시킬 수 있으며, 입히는 크리티컬 피해를 1% 증가시키고, 최대 160%까지 증가시킬 수 있다.</div>"
+    },
+    "InherentSkillBlueprint": {
+      "details": "<div>모니에의 공명 효율이 10% 증가된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 컨버전스</span> 발동 시, 자신의 협주 에너지를 20pt 회복하고, 20초마다 1회 발생할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 광역 관측 모드 3단</span> 발동 시, 자신의 협주 에너지를 20pt 회복하고, 20초마다 1회 발생할 수 있다</div>",
+      "name": "고유 스킬: 청사진"
+    },
+    "InherentSkillBoundedness": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 기대 오차</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 분산 배열</span> 발동 시, 파티 내 캐릭터는 <span style=\"color:#ffd12f;\" class=\"font-bold\">유계성 증명</span>을 획득한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">유계성 증명</span>은 60초간 지속되며, 5분마다 1회 획득할 수 있다.<br>· 파티 내 등장 캐릭터가 피해를 받을 시, 해당 피해가 등장 캐릭터의 HP 최대치의 30%를 초과할 경우, 해당 캐릭터는 HP 최대치의 30%에 해당하는 피해만 받는다. 해당 효과는 최대 3회 발생할 수 있으며, 누적 3회 발생 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">유계성 증명</span>이 제거된다.<br>· 파티 내 등장 캐릭터가 치명적인 피해를 입은 경우, 해당 피해로 인해 해당 캐릭터는 의식을 잃지 않는다. 해당 효과는 최대 1회 발생할 수 있으며, 누적 1회 발생 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">유계성 증명</span>이 제거된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">유계성 증명</span>이 제거될 시, 파티 내 등장 캐릭터는 모니에 방어력의 150%에 해당하는 HP를 회복한다</div>",
+      "name": "고유 스킬: 유계"
+    },
+    "InterferedMarker": {
+      "details": "<div>목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 상태에 있을 경우, 근처 파티 내 모든 캐릭터가 해당 목표에게 입히는 피해가 증가된다: 모니에 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당 피해를 0.25% 증가시키며, 최대 40%까지 증가시킬 수 있다.</span></div>",
+      "name": "간섭 표기"
+    },
+    "OutroSkillRecursion": {
+      "details": "<div>파티 내 캐릭터의 전체 피해가 25% 부스트되고, 30초간 지속된다</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1TheSilentObserver": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 광역 관측 모드</span>는 적의 공격에 의해 중단되지 않는다.<br>모니에가 목표에게 추가한 <span style=\"color:#ffd12f;\" class=\"font-bold\">간섭 표기</span>의 지속 시간이 150% 연장되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">간섭 표기</span>의 피해 증가 효과는 더 이상 목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 상태일 필요가 없다. 모니에가 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">관측 표기</span>를 추가하는 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">간섭 표기</span>도 추가한다</div>",
+      "name": "침묵의 관측자"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "<div>근처 파티 내 모든 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">간섭 표기</span>가 있는 목표에게 입히는 크리티컬 피해가 증가된다: 모니에 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당 크리티컬 피해를 0.2% 증가시키고, 최대 32%까지 증가시킬 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공진 필드</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강력 공진 필드</span>는 효과 범위 내에 있는 근처 파티 내 모든 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">부조화 수치 누적 효율</span>을 추가로 20% 증가시킨다</div>",
+      "name": "엔트로피의 샛별"
+    },
+    "SequenceNode3BlueprintofRecursion": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 분산 배열</span> 발동 시, 추가로 자신의 협주 에너지를 25pt 회복하고, 100pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「상대 운동 에너지」</span>를 회복하며, 25초마다 1회 발생할 수 있다</div>",
+      "name": "돌아온 청사진"
+    },
+    "SequenceNode4LatentVariablesoftheCosmos": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강력 공진 필드</span>의 치료량이 30% 증가된다</div>",
+      "name": "우주의 숨은 변수"
+    },
+    "SequenceNode5TimeDilationEffect": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 임계 프로토콜</span>의 피해 배율이 40% 상승된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">조화 파동 대응 · 입자 분사</span>의 피해 배율이 160% 상승된다</div>",
+      "name": "느리게 흐르는 시간"
+    },
+    "SequenceNode6TotheFarShoresoftheStars": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 임계 프로토콜</span>로 입히는 피해가 400% 증가된다.<br>모니에의 비전투 상태 지속 시간이 4초를 초과한 후, 0.2초마다 공명 에너지 최대치의 10%에 해당하는 공명 에너지를 회복한다</div>",
+      "name": "뭇별의 끝에 닿을 때까지"
+    }
+  },
+  "name": "모니에",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.</span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.</span><br><br><span class=\"Title\">일반 공격 · 광역 관측 모드</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span>에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 광역 관측 모드</span>로 대체된다.<br>최대 3단 연속 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.</span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>을 발동한다.</span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, 목표를 공격하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br>해당 스킬 발동 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동한다.</span><br><br><span class=\"Title\">회피 반격 · 광역 관측 모드</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span>에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 광역 관측 모드</span>로 대체된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br>해당 스킬 발동 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 광역 관측 모드 3단</span>을 발동한다</div>",
+      "name": "기본 공격: 기저 상태 조정"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">기준 모드</span></span><br>모니에는 기본적으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">기준 모드</span>에 처해있고, <span style=\"color:#ffd12f;\" class=\"font-bold\">「정지 질량 에너지」</span>를 획득할 수 있다.</span><br><br><span class=\"Title\">강공격 · 위치 전환</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「정지 질량 에너지」</span>가 100pt 도달 시, 강공격은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 위치 전환</span>으로 대체된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 위치 전환</span> 발동 시, 목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히고, 해당 피해는 강공격 피해로 적용된다. 이후 모니에가 공중으로 올라가며, <span style=\"color:#ffd12f;\" class=\"font-bold\">「정지 질량 에너지」</span>를 모두 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span>에 진입한다.</span><br><br><span class=\"Title\">광역 관측 모드</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span>는 30초간 지속된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span> 진입 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공진 필드</span>를 펼친다.<br>모니에가 <span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span>에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「상대 운동 에너지」</span>를 획득할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누를 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「상대 운동 에너지」</span>가 100pt 미만일 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 광역 관측 모드 1, 2, 3단</span>을 순서대로 순환하며 발동할 수 있다. 해당 기간 <span style=\"color:#ffd12f;\" class=\"font-bold\">「상대 운동 에너지」</span>가 100pt에 도달할 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 반전</span>을 발동할 수 있다.<br>이동 시, 모니에는 지속적으로 스태미나를 소모하며, <span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span>에 있을 시 스태미나를 회복할 수 없다.<br>앞으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 시, 모니에는 이동 속도가 더 빠른 돌진 비행 상태에 진입하며, 10초간 지속된다. 스태미나가 모두 소모되거나 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span> 종료 시, 돌진 비행 상태는 즉시 종료된다.<br>모니에가 공격을 받거나 피격 후 공중에 뜬 상태인 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span>를 짧게 누르면 해당 상태에서 벗어나고, 회피 성공으로 간주된다. 해당 효과는 최대 3회 발생할 수 있으며, <span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span> 종료 시, 발생 가능 횟수가 리셋된다.<br>점프를 짧게 누르면 모니에는 지면으로 천천히 내려오게 되고, 해당 기간 동안 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 광역 관측 모드</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 분산 배열</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 반전</span>을 발동할 수 없다. 스태미나가 모두 소모되었을 경우, 점프를 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span>가 종료된다. 지면으로 천천히 내려오는 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span>, 점프를 짧게 누르거나 공중 공격을 가할 경우에도, <span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span>가 종료된다.<br>이외, 특정 필드 상호 작용 발생, 탐색 도구 사용, 다른 캐릭터로 전환 혹은 모니에가 공중 상태에 있지 않을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span>가 종료된다.</span><br><br><span class=\"Title\">공진 필드</span></span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공진 필드</span>는 25초간 지속된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공진 필드</span>를 펼칠 시, <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, 해당 피해는 공명 해방 피해로 적용된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공진 필드</span> 효과 범위 내에 있는 근처 파티 내 등장 캐릭터의 HP를 지속적으로 회복시키고, 3초마다 1회 발생할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공진 필드</span> 효과 범위 내에 있는 근처 파티 내 모든 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">부조화 수치 누적 효율</span>이 50% 증가된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공진 필드</span> 효과 범위 내에 있는 근처 파티 내 등장 캐릭터의 경직 저항력이 증가된다.</span><br><br><span class=\"Title\">강공격 · 반전</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「상대 운동 에너지」</span>가 100pt에 도달 시, 강공격은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 반전</span>으로 대체된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 반전</span> 발동 시, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「상대 운동 에너지」</span>를 소모하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 반전</span>으로 목표 명중 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">관측 표기</span>를 추가하고, 30초간 지속된다.</span><br><br><span class=\"Title\">관측 표기</span></span><br>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">관측 표기</span>가 있는 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입힌 후, 모니에는 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">간섭 표기</span>를 추가하고, 8초간 지속된다.</span><br><br><span class=\"Title\">간섭 표기</span></span><br>목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 상태에 있을 경우, 근처 파티 내 모든 캐릭터가 해당 목표에게 입히는 피해가 증가된다: 모니에 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당 피해를 0.25% 증가시키며, 최대 40%까지 증가시킬 수 있다.</span><br><br><span class=\"Title\">시야 범위</span></span><br>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">관측 표기</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">간섭 표기</span>가 추가된 목표를 격파 후, 모니에는 <span style=\"color:#ffd12f;\" class=\"font-bold\">시야 범위</span>를 획득하고, 3초간 지속된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">시야 범위</span>에 있는 상태에서, 파티 내 캐릭터가 피해를 입힌 후, 모니에는 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">관측 표기</span>를 추가한다.</span><br><br><span class=\"Title\">조화 파동 대응 · 입자 분사</span></span><br>모니에가 범위 내의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 상태에 있는 목표에게 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히고, 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">조화 파동 피해</span>로 간주된다.</span><br><br><span class=\"Title\">「정지 질량 에너지」 획득 규칙</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「정지 질량 에너지」</span> 최대 누적 가능: 100pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">기준 모드</span>일 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>을 발동하거나 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 최적해</span>로 목표 명중 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「정지 질량 에너지」</span>를 획득한다.</span><br><br><span class=\"Title\">「상대 운동 에너지」 획득 규칙</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「상대 운동 에너지」</span> 최대 누적 가능: 100pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span>일 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 광역 관측 모드</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 광역 관측 모드</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 분산 배열</span>로 목표 명중 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「상대 운동 에너지」</span>를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 반전</span> 발동 기간에는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「상대 운동 에너지」</span>를 획득할 수 없다</div>",
+      "name": "공명 회로: 질량-에너지 등가"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 이후 모니에가 공중으로 올라가며 <span style=\"color:#ffd12f;\" class=\"font-bold\">「정지 질량 에너지」</span>를 모두 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span>에 진입한다</div>",
+      "name": "변주 스킬: 컨버전스"
+    },
+    "liberationAttacks": {
+      "description": "<div>범위 내의 목표를 공격하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br>모니에 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당, 해당 스킬로 입히는 피해의 크리티컬을 0.5% 증가시키고, 최대 80%까지 증가시킬 수 있으며, 입히는 크리티컬 피해를 1% 증가시키고, 최대 160%까지 증가시킬 수 있다.<br>해당 스킬 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공진 필드</span>가 존재할 경우, 파괴하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">강력 공진 필드</span>를 펼친다.<br>공중에서 발동 가능하다.</span><br><br><span class=\"Title\">강력 공진 필드</span></span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강력 공진 필드</span>는 25초간 지속된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강력 공진 필드</span> 효과 범위 내에 있는 근처 파티 내 모든 캐릭터의 방어력이 20% 증가된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공진 필드</span>의 경직 저항력 증가 효과와 <span style=\"color:#ffd12f;\" class=\"font-bold\">부조화 수치 누적 효율</span> 증가 효과를 이어받는다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공진 필드</span>의 치료 효과를 이어받고, 치료 배율이 40% 상승된다</div>",
+      "name": "공명 해방: 임계 프로토콜"
+    },
+    "outroAttacks": {
+      "description": "<div>파티 내 캐릭터의 전체 피해가 25% 부스트되고, 30초간 지속된다</div>",
+      "name": "반주 스킬: 리커젼"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">기대 오차</span></span><br>근처 파티 내 모든 캐릭터의 HP를 회복시키고, 가드 상태에 진입한다. 가드 상태에서 일정 시간 내에 받는 피해가 100% 감소되며, 다른 캐릭터로 전환하면 가드 상태는 즉시 종료된다.<br>가드 상태 기간 동안, 목표의 공격을 받을 경우, 가드 상태가 종료되고 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 최적해</span>를 발동한다.<br>가드 상태 기간 동안, 목표의 공격을 받지 않을 경우, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 가드 상태가 종료되고 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동한다.</span><br><br><span class=\"Title\">최적해</span></span><br>주변 목표를 정체시키고, <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 기대 오차</span>의 쿨타임을 2초 감소시킨다.<br>다른 캐릭터로 전환하면 정체 효과가 즉시 종료된다.</span><br><br><span class=\"Title\">분산 배열</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">광역 관측 모드</span>에 있을 시, 공명 스킬은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 분산 배열</span>로 대체된다.<br>근처 파티 내 모든 캐릭터의 HP를 회복시키며, 호버 캐논 유닛을 생성하여 목표를 공격하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다</div>",
+      "name": "공명 스킬: 계산"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>모니에는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>에 대응하는 능력을 지니고 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 대응: 파티 내 캐릭터가 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입히고, 목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 상태에 진입 시, 모니에는 <span style=\"color:#ffd12f;\" class=\"font-bold\">조화 파동 대응 · 입자 분사</span>를 발동한다. 해당 피해는 동일한 목표에게 8초마다 최대 1회만 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 대응: 목표가 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>을 보유할 때마다, 모니에가 해당 목표에게 입히는 최종 피해를 증가시키고, 모니에의 <span style=\"color:#ffd12f;\" class=\"font-bold\">조화도 파괴 증폭</span> 1pt당 최종 피해를 0.12% 증가시킨다. 모니에가 파티에 있을 시, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>의 스택 최대치가 1스택 증가된다.<br>이외에, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 모니에는 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴: 디커플링"
+    }
+  },
+  "teamBuffs": {
+    "HighSyntonyField": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">강력 공진 필드</span>는 25초간 지속된다. · <span style=\"color:#ffd12f;\" class=\"font-bold\">강력 공진 필드</span> 효과 범위 내에 있는 근처 파티 내 모든 캐릭터의 방어력이 20% 증가된다."
+    },
+    "InterferedMarker": {
+      "details": "목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 파동 · 간섭」</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 상태에 있을 경우, 근처 파티 내 모든 캐릭터가 해당 목표에게 입히는 피해가 증가된다: 모니에 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당 피해를 0.25% 증가시키며, 최대 40%까지 증가시킬 수 있다.</span>"
+    },
+    "Recursion": {
+      "details": "<div>파티 내 캐릭터의 전체 피해가 25% 부스트되고, 30초간 지속된다</div>",
+      "name": "Outro Skill: 리커젼"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "<div>근처 파티 내 모든 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">간섭 표기</span>가 있는 목표에게 입히는 크리티컬 피해가 증가된다: 모니에 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당 크리티컬 피해를 0.2% 증가시키고, 최대 32%까지 증가시킬 수 있다.",
+      "name": "Sequence Node 2: 엔트로피의 샛별"
+    }
+  }
+}

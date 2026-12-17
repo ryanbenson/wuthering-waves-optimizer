@@ -1,0 +1,103 @@
+{
+  "attacks": {
+    "AbsolutionLitanyDMG": "SCH von [Absolutionslitanei]",
+    "ChamuelsStarDodgeCounterDMG": "[Chamuels Stern] Ausweichangriffsschaden",
+    "ChamuelsStarStage1DMG": "SCH von [Chamuels Stern: Phase 1]",
+    "ChamuelsStarStage2DMG": "SCH von [Chamuels Stern: Phase 2]",
+    "ChamuelsStarStage3DMG": "SCH von [Chamuels Stern: Phase 3]",
+    "DodgeCounterDMG": "Ausweichangriff-SCH",
+    "HeavyAttackDMG": "Schwerer Angriffsschaden",
+    "HeavyAttackStarflashDMG": "SCH von [Schwerer Angriff: Sternglimmer]",
+    "RingofMirrorsRefractedHolyLightDMG": "SCH des [im Spiegelring abgelenkten Heiligen Lichts]",
+    "Stage1DMG": "SCH der Phase 1",
+    "Stage2DMG": "SCH der Phase 2",
+    "Stage3DMG": "SCH Phase 3",
+    "UtterConfessionDMG": "SCH von [Offensichtliche Beichte]"
+  },
+  "buffs": {
+    "Confession": {
+      "details": "<div>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beicht-Zustand</span>: Gewährt dem aktiven Charakter den <span style=\"color:#ffd12f;\" class=\"font-bold\">Stilles Gebet</span>-Effekt, der die Spectro-SCH-Resistenz der nahen Ziele um 10% verringert. Der <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> erhält eine Schadensverstärkung von 100%. Verursacht der <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> Schaden, wird dessen Dauer für den nächsten Schaden um 50% verlängert. Dieser Effekt hält 30 Sekunden an oder endet, sobald Phoebe in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> wechselt.</div>"
+    },
+    "InherentSkillPresence": {
+      "details": "<div>Schwerer Angriff in der Luft kann 1-mal mehr eingesetzt werden.</div>",
+      "name": "Angeborener Skill: Präsenz"
+    },
+    "InherentSkillRevelation": {
+      "details": "<div>Befindet sich Phoebe im <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Beicht-Zustand</span>, erhöht sich ihr Spectro-Schadensbonus um 12%.</div>",
+      "name": "Angeborener Skill: Offenbarung"
+    }
+  },
+  "chains": {
+    "SequenceNode1WarmLightandBedsideWishesAbsolution": {
+      "details": "<div>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> erhöht sich der Schadensmultiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtungseinbruch</span> von um 255% auf um 480%.</div>"
+    },
+    "SequenceNode1WarmLightandBedsideWishesConfession": {
+      "details": "<div>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beichte-Zustand</span> erhöht sich der Schadensmultiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Erleuchtungseinbruch</span> um 90% und fügt dem Ziel den <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> bis zu maximalen Stapeln hinzu.</div>"
+    },
+    "SequenceNode2ABoatAdriftinTearsAbsolution": {
+      "details": "<div>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> wird der Schaden, der durch Outro-Skill gegen Ziele mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> verursacht wird, um 120% verstärkt.</div>"
+    },
+    "SequenceNode2ABoatAdriftinTearsConfession": {
+      "details": "<div>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beichte-Zustand</span> gewährt <span style=\"color:#ffd12f;\" class=\"font-bold\">Stilles Gebet</span> 120% mehr Schadenverstärkung für <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span>.</div>"
+    },
+    "SequenceNode3DaisyWreathsandDreamsAbsolution": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Im Absolution-Zustand</span> wird der Schadensmultiplikator vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternglimmer</span> um 91% erhöht.</div>"
+    },
+    "SequenceNode3DaisyWreathsandDreamsConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Im Beichte-Zustand</span> wird der Schadensmultiplikator vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Sternglimmer</span> um 249% erhöht.</div>"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div>Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> oder der Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Chamuels Stern</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Chamuels Stern: Ausweichangriff</span> ein Ziel trifft, wird die Spectro-Ressistenz des Ziels für 30 s um 10% verringert.</div>",
+      "name": "Glockenspiel auf fliegenden Flügeln"
+    },
+    "SequenceNode5PrayertotheDistantLight": {
+      "details": "<div>Das Ausführen des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Goldene Gnade</span> erhöht Phoebes Spectro-Schadensbonus 12% für 15s.</div>",
+      "name": "Gebet an das ferne Licht"
+    },
+    "SequenceNode6WhisperingChirpsinSilence": {
+      "details": "<div>Der Effekt der Stagnierung des „Spiegelrings“ wird um 2 Sekunden verlängert. Während seiner Wirkdauer werden alle Gegner, die ihn betreten, einmalig stagniert. Jeder einzelne „Spiegelring“ kann diesen Effekt bis zu 12 Mal auslösen und pro Ziel nur einmal.  <br>Befindet sich Phoebe im <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution</span>- oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Beicht</span>-Zustand, erhöht sich ihr ANG um 10% für 20 Sekunden, wenn sie per <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> einen <span style=\"color:#ffd12f;\" class=\"font-bold\">„Spiegelring“</span> beschwört. Zusätzlich wird am Ort des „Spiegelrings“ ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Sternglimmer</span> ausgeführt. Dieser verbraucht keine „Göttliche Stimme“ und zählt nicht als <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span>.</div>",
+      "name": "Flüsternde Chirps in Stille"
+    }
+  },
+  "name": "Phoebe",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Phoebe setzt Heiliges Licht frei, das bis zu 3 aufeinanderfolgende Angriffe durchführt und <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Phoebe verbraucht Ausdauer, um das Ziel anzugreifen und <span style=\"color:#f8e56cff;\">Spectro-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Phoebe verbraucht Ausdauer, um auf dem Stab zu reiten und aus der Luft hinabzutauchen, um das Ziel anzugreifen und <span style=\"color:#f8e56cff;\">Spectro-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff aus der Luft</span></span><br>Phoebe verbraucht Ausdauer, um auf dem Stab eine Distanz zu reiten.<br>Kann nach einem Ausweichen in der Luft oder nach der Verwendung eines Ankers erneut eingesetzt werden.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und ihm <span style=\"color:#f8e56cff;\">Spectro-SCH</span> zuzufügen.<br>Befindet sich Phoebe im „Spiegelring“, wird der Ausweichangriff durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Chamuels Stern: Ausweichangriff</span> ersetzt.</div>",
+      "name": "Normaler Angriff: O komme, Göttliches Licht"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Wenn Phoebe voll mit „Gebeten“ ist, kann sie alle „Gebete“ verbrauchen und einen von zwei Skills einsetzen:  <br>Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolutionslitanei</span>:  <br>Halte den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt, um <span style=\"color:#f8e56cff;\">Spectro-Schaden</span> zu verursachen, dem Ziel 1 Stapel des <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekts</span> hinzuzufügen und in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> zu wechseln – optimal für maximalen Schaden.  <br>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Offensichtliche Beichte</span>:  <br>Halte den <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> gedrückt, um <span style=\"color:#f8e56cff;\">Spectro-Schaden</span> zu verursachen, dem Ziel 1 Stapel des <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekts</span> hinzuzufügen und in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Beicht-Zustand</span> zu wechseln – ideal, um den Spectro-Frazzle-Effekt effizient anzuwenden.  <br>- Der <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> und der <span style=\"color:#ffd12f;\" class=\"font-bold\">Beicht-Zustand</span> schließen sich gegenseitig aus. Ein neuer Zustand ersetzt automatisch den vorherigen.  <br>- Sind nicht alle „Göttlichen Stimmen“ verbraucht, können weder der schwere Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolutionslitanei</span> noch der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Offensichtliche Beichte</span> aktiviert werden.  <br>- Sind alle „Göttliche Stimmen“ verbraucht, verlässt Phoebe nicht den <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Beicht-Zustand</span>.  <br> </span><br>  <br><span class=\"Title\">Schwerer Angriff: Sternglimmer</span></span><br>  <br>Besitzt Phoebe „Göttliche Stimmen“, wird der nächste <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwere Angriff</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Sternglimmer</span> ersetzt, wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff der Phase 3</span> oder ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> ausgelöst wird.  <br>Schwerer Angriff: Sternglimmer verbraucht 30 Punkte der „Göttlichen Stimmen“ und verursacht <span style=\"color:#f8e56cff;\">Spectro-Schaden</span>.  <br>- Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span>: Der Verbrauch an „Göttlichen Stimmen“ sinkt um 15 Punkte. Trifft der Angriff ein Ziel mit dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span>, wird der Schaden um 256% erhöht.  <br>- Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beicht-Zustand</span>: Fügt dem Ziel 5 zusätzliche Stapel des <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekts</span> hinzu.  <br> </span><br>  <br><span class=\"Title\">„Gebeten“</span></span><br>  <br>Maximale „Gebete“: 120 Punkte  <br>Phoebe erhält „Gebete“ kontinuierlich im Laufe der Zeit: 5 Punkte pro Sekunde.  <br> </span><br>  <br><span class=\"Title\">„Göttlichen Stimmen“</span></span><br>  <br>Maximale „Göttliche Stimmen“: 60 Punkte  <br>Phoebe stellt 60 Punkte „Göttliche Stimmen“ wieder her, wenn sie den Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolutionslitanei</span> oder den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Offensichtliche Beichte</span> einsetzt.</div>",
+      "name": "Kraftkreislauf: Strahlende Erweckung"
+    },
+    "introAttacks": {
+      "description": "<div>Stößt die naheliegenden Ziele zurück und verursacht dabei <span style=\"color:#f8e56cff;\">Spectro-SCH</span>.</div>",
+      "name": "Intro-Skill: Goldene Gnade"
+    },
+    "liberationAttacks": {
+      "description": "<div>Phoebe bündelt das Licht in ihrer Hand und formt einen „Erleuchtungsspiegel“, den sie mit voller Wucht zerschmettert, wodurch <span style=\"color:#f8e56cff;\">Spectro-Schaden</span> verursacht wird.  <br>- Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span>: Erhöht den Schadensmultiplikator um 255%.  <br>- Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beicht-Zustand</span>: Fügt den getroffenen Zielen 8 Stapel des <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekts</span> zu.</div>",
+      "name": "Resonanzbefreiung: Erleuchtungseinbruch"
+    },
+    "outroAttacks": {
+      "description": "<div>Fügt nahen Zielen insgesamt <span style=\"color:#f8e56cff;\">Spectro-SCH</span> in Höhe von 528.41% basierend auf Phoebes ANG zu.  <br>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span>: Erhöht den Schadensmultiplikator um 255%.  <br>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beicht-Zustand</span>: Gewährt dem aktiven Charakter den <span style=\"color:#ffd12f;\" class=\"font-bold\">Stilles Gebet</span>-Effekt, der die Spectro-SCH-Resistenz der nahen Ziele um 10% verringert. Der <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> erhält eine Schadensverstärkung von 100%. Verursacht der <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> Schaden, wird dessen Dauer für den nächsten Schaden um 50% verlängert. Dieser Effekt hält 30 Sekunden an oder endet, sobald Phoebe in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> wechselt.</div>",
+      "name": "Outro-Skill: Aufmerksames Herz"
+    },
+    "skillAttacks": {
+      "description": "<div>Beschwört an der Zielposition einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Spiegelring</span>, der getroffene Gegner für 2 Sekunden in einen Stagnationszustand versetzt und <span style=\"color:#f8e56cff;\">Spectro-Schaden</span> verursacht. Ein einzelner Spiegelring kann bis zu 12 Ziele in den Stagnationszustand versetzen. Innerhalb eines bestimmten Zeitraums nach der Beschwörung kann Phoebe den <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> erneut aktivieren, um sich direkt ins Zentrum des <span style=\"color:#ffd12f;\" class=\"font-bold\">Spiegelrings</span> zu teleportieren und dabei <span style=\"color:#f8e56cff;\">Spectro-Schaden</span> zu verursachen.<br>Sobald Phoebe jedoch zu weit vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Spiegelring</span> entfernt ist, ist eine Teleportation nicht mehr möglich.<br> </span><br><br><span class=\"Title\">Spiegelring</span></span><br>- Der <span style=\"color:#ffd12f;\" class=\"font-bold\">Spiegelring</span> bleibt 30 Sekunden bestehen. Beschwörst du einen neuen <span style=\"color:#ffd12f;\" class=\"font-bold\">Spiegelring</span>, verschwindet der vorherige.<br>- Befindet sich Phoebe außerhalb des <span style=\"color:#ffd12f;\" class=\"font-bold\">Spiegelrings</span>, lenken ihr <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> beim Treffen des Rings Heiliges Licht ab, das Gegnern innerhalb des <span style=\"color:#ffd12f;\" class=\"font-bold\">Spiegelrings</span> <span style=\"color:#f8e56cff;\">Spectro-Schaden</span> zufügt und sie ins Zentrum zieht. Dieser Schaden gilt als Standardangriffsschaden. Kann einmal alle 0.5 Sekunden ausgelöst werden.<br>- Befindet sich Pheobe innerhalb des <span style=\"color:#ffd12f;\" class=\"font-bold\">Spiegelrings</span>, wird ihr <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Chamuels Stern</span> ersetzt, mit dem Pheobe bis zu drei aufeinanderfolgende Angriffe ausführen kann. Jeder dieser Angriffe verursacht <span style=\"color:#f8e56cff;\">Spectro-Schaden</span> und gilt als Standardangriffsschaden.</div>",
+      "name": "Resonanzskill: Wohin das Licht führt"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Gleichrichter"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Beicht-Zustand</span>: Gewährt dem aktiven Charakter den <span style=\"color:#ffd12f;\" class=\"font-bold\">Stilles Gebet</span>-Effekt, der die Spectro-SCH-Resistenz der nahen Ziele um 10% verringert. Der <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> erhält eine Schadensverstärkung von 100%. Verursacht der <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle-Effekt</span> Schaden, wird dessen Dauer für den nächsten Schaden um 50% verlängert. Dieser Effekt hält 30 Sekunden an oder endet, sobald Phoebe in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolution-Zustand</span> wechselt.</div>",
+      "name": "Outro Skill: Aufmerksames Herz"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div>Wenn der <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> oder der Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Chamuels Stern</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Chamuels Stern: Ausweichangriff</span> ein Ziel trifft, wird die Spectro-Ressistenz des Ziels für 30 s um 10% verringert.</div>",
+      "name": "Sequence Node 4: Glockenspiel auf fliegenden Flügeln"
+    }
+  }
+}

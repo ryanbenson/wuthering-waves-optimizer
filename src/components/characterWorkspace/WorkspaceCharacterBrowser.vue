@@ -1,7 +1,7 @@
 <template>
   <AppModal
     ref="modalRef"
-    title="Choose character"
+    :title="t('character.choose')"
     close-test-attr="data-test-character-browser-close"
     @close="resetSearch">
     <template #toolbar>
@@ -14,9 +14,9 @@
           <input
             v-model="search"
             type="search"
-            placeholder="Search characters…"
+            :placeholder="t('character.search')"
             class="input input-bordered input-sm flex-1 min-w-40"
-            aria-label="Search characters"
+            :aria-label="t('character.searchAria')"
             data-test-character-browser-search />
         </template>
 
@@ -65,8 +65,8 @@
               v-model="filterBuildStatus"
               :options="buildStatusFilterOptions"
               allow-empty
-              empty-label="All statuses"
-              aria-label="Filter by character status"
+              :empty-label="t('character.allStatuses')"
+              :aria-label="t('character.filterByStatus')"
               data-test-build-status-filter>
               <template #selected="{ option }">
                 <span class="flex items-center gap-1.5 min-w-0">
@@ -74,7 +74,7 @@
                     v-if="option?.dotClass"
                     class="size-2 rounded-full shrink-0"
                     :class="String(option.dotClass)"></span>
-                  <span class="truncate">{{ option?.label ?? "All statuses" }}</span>
+                  <span class="truncate">{{ option?.label ?? t("character.allStatuses") }}</span>
                 </span>
               </template>
               <template #option="{ option }">
@@ -93,9 +93,9 @@
               v-model="hideWontBuildCharacters"
               type="checkbox"
               class="toggle toggle-primary toggle-sm"
-              aria-label="Hide characters marked Won't build"
+              :aria-label="t('character.hideWontBuildAria')"
               data-test-browser-hide-wont-build />
-            Hide “Won't build”
+            {{ t("character.hideWontBuild") }}
           </label>
           <button
             type="button"
@@ -121,41 +121,40 @@
                 stroke-linecap="round"
                 stroke-linejoin="round" />
             </svg>
-            <span>Favorites</span>
+            <span>{{ t("character.favorites") }}</span>
           </button>
         </div>
       </AppFilterPanel>
 
       <div class="flex items-center justify-between gap-2 mt-2">
         <span class="text-xs opacity-60" data-test-character-browser-count>
-          {{ charactersList.length }}
-          {{ charactersList.length === 1 ? "character" : "characters" }}
+          {{ t("character.count", { count: charactersList.length }, charactersList.length) }}
         </span>
         <div class="join">
           <button
             type="button"
             class="btn btn-xs join-item"
             :class="viewMode === 'list' ? 'btn-active' : ''"
-            aria-label="List view"
+            :aria-label="t('common.listView')"
             data-test-character-browser-view="list"
             @click="viewMode = 'list'">
-            List
+            {{ t("common.list") }}
           </button>
           <button
             type="button"
             class="btn btn-xs join-item"
             :class="viewMode === 'grid' ? 'btn-active' : ''"
-            aria-label="Grid view"
+            :aria-label="t('common.gridView')"
             data-test-character-browser-view="grid"
             @click="viewMode = 'grid'">
-            Grid
+            {{ t("common.grid") }}
           </button>
         </div>
       </div>
     </template>
 
     <div v-if="!charactersList.length" class="py-12 text-center w-full opacity-60">
-      No characters found
+      {{ t("character.noneFound") }}
     </div>
     <div
       v-else-if="viewMode === 'grid'"
@@ -164,7 +163,7 @@
         v-for="character in charactersList"
         :key="character.key"
         :name-key="character.key"
-        :name="character.name"
+        :name="characterDisplayName(character.key, character.name)"
         :rarity="character.rarity"
         :element="character.element"
         :weapon="character.weapon"
@@ -175,7 +174,7 @@
           @click="chooseCharacter(character)"
           :data-test-character-browse-select="character.key"
           class="btn btn-sm btn-primary">
-          Use character
+          {{ t("character.use") }}
         </button>
       </CalculatorCharacterCard>
     </div>
@@ -184,7 +183,7 @@
         v-for="character in charactersList"
         :key="character.key"
         :name-key="character.key"
-        :name="character.name"
+        :name="characterDisplayName(character.key, character.name)"
         :rarity="character.rarity"
         :element="character.element"
         :weapon="character.weapon"
@@ -195,6 +194,9 @@
 </template>
 
 <script setup lang="ts">
+import { buildStatusText } from "../../i18n/ui/labels";
+import { useUiText } from "../../i18n/ui";
+import { characterDisplayName, characterMatches } from "../../i18n/displayNames";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
 import {
@@ -205,7 +207,6 @@ import {
 import {
   getCharacterBuildStatus,
   getCharacterBuildStatusDotClass,
-  getCharacterBuildStatusLabel,
   CHARACTER_BUILD_STATUSES,
 } from "../../characters/characterBuildStatus";
 import { useCharacterStore } from "../../stores/character";
@@ -219,6 +220,8 @@ import AppFilterPanel from "../AppFilterPanel.vue";
 import AppModal from "../AppModal.vue";
 import CalculatorCharacterCard from "../CalculatorCharacterCard.vue";
 import WorkspaceCharacterRow from "./WorkspaceCharacterRow.vue";
+
+const { t } = useUiText();
 
 type ListedCharacter = (typeof allCharactersList)[number];
 
@@ -262,7 +265,7 @@ const {
 const viewMode = useCharacterBrowserView();
 
 const hideWontBuildTooltip =
-  "Hide characters marked “Won't build”. This preference is saved globally.";
+  computed(() => t("character.hideWontBuildTooltip"));
 
 const hideWontBuildCharacters = computed({
   get: () =>
@@ -280,7 +283,7 @@ const hideWontBuildCharacters = computed({
 const buildStatusFilterOptions = computed((): AppRichSelectOption[] =>
   CHARACTER_BUILD_STATUSES.map((status) => ({
     value: status,
-    label: getCharacterBuildStatusLabel(status),
+    label: buildStatusText(status),
     dotClass: getCharacterBuildStatusDotClass(status),
     disabled: hideWontBuildCharacters.value && status === "wont-build",
   })),
@@ -306,9 +309,8 @@ const charactersList = computed((): ListedCharacter[] => {
   }
   const needle = search.value.trim().toLowerCase();
   if (needle) {
-    characterList = characterList.filter((c) =>
-      c.name.toLowerCase().includes(needle),
-    );
+    // The shown name or the English one (#783).
+    characterList = characterList.filter((c) => characterMatches(c, needle));
   }
   if (filterElement.value) {
     characterList = characterList.filter((c) => c.element === filterElement.value);
@@ -335,7 +337,8 @@ const charactersList = computed((): ListedCharacter[] => {
   }
   // Favorites first, then everyone else; A-Z within each.
   const rank = (c: ListedCharacter) => (favoriteCharacters.value.includes(c.key) ? 0 : 1);
-  return characterList.sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name));
+  const shown = (c: ListedCharacter) => characterDisplayName(c.key, c.name);
+  return characterList.sort((a, b) => rank(a) - rank(b) || shown(a).localeCompare(shown(b)));
 });
 
 function triggerOpenModal() {

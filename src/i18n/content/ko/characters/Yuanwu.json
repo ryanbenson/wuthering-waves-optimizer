@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "LeihuangquanDodgeCounterDMG": "회피 반격 피해",
+    "LeihuangquanHeavyAttackDMG": "강공격 피해",
+    "LeihuangquanMidairAttackDMG": "공중 공격 피해",
+    "LeihuangquanStage1DMG": "1단 피해",
+    "LightningInfusedBasicAttackStage1DMG": "뇌전의 집행 일반 공격 1단 피해",
+    "LightningInfusedBasicAttackStage2DMG": "뇌전의 집행 일반 공격 2단 피해",
+    "LightningInfusedBasicAttackStage3DMG": "뇌전의 집행 일반 공격 3단 피해",
+    "LightningInfusedBasicAttackStage4DMG": "뇌전의 집행 일반 공격 4단 피해",
+    "LightningInfusedDodgeCounterDMG": "뇌전의 집행 회피 반격 피해",
+    "LightningInfusedHeavyAttackDMG": "뇌전의 집행 강공격 피해",
+    "ThunderWedgeCoordinatedAttackDMG": "뇌전의 쐐기 협동 공격 피해"
+  },
+  "buffs": {
+    "InherentSkillThunderousDetermination": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">신뢰</span>의 피해 배율이 40% 상승하고 , 몬스터의 공진 수치를 감소시키는 능력이 향상된다</div>",
+      "name": "고유 스킬: 결전"
+    }
+  },
+  "chains": {
+    "SequenceNode1SteamingCupofJustice": {
+      "details": "<div>연무가 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 집행</span> 상태일 시, 자신의 일반 공격 공격 속도가 20%, 강공격 공격 속도가 20% 증가한다</div>",
+      "name": "차 한잔의 여유"
+    },
+    "SequenceNode2FierceHeartSereneMind": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥의 울림</span> 발동 시, 연무는 15pt의 공명 에너지를 추가로 회복한다</div>",
+      "name": "정직한 마음"
+    },
+    "SequenceNode3UpholderofIntegrity": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 쐐기</span>의 협동 공격이 목표에 명중 시, 연무 방어력 20%를 기반으로 피해가 추가로 증가한다</div>",
+      "name": "정의의 화신"
+    },
+    "SequenceNode4RetributiveKnuckles": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">적토중명</span> 발동 시, 파티 내 파티원은 자체 연무 방어력 200%의 실드를 획득하며, 10초간 지속된다</div>",
+      "name": "극기의 권법"
+    },
+    "SequenceNode5NeighborhoodProtector": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥의 쐐기</span>가 있을 시, 연무의 공명 해방 피해 보너스가 50% 증가한다</div>",
+      "name": "절대적인 보호"
+    },
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥의 쐐기</span>의 범위 내에 있는 전체 파티원의 방어력이 32% 증가하며 3초간 지속된다</div>",
+      "name": "평화를 위하여"
+    }
+  },
+  "name": "연무",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 5단 연속 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 향해 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다</div>",
+      "name": "기본 공격: 뇌황권"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">계곡의 뇌전</span></span><br> <br>「예리한 뇌전」이 가득찰 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 길게 누르면 모든 「예리한 뇌전」을 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">계곡의 뇌전</span>을 발동시켜 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고 연무로 하여금 <span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 집행</span> 상태로 진입하게 한다. <br> </span><br><br><span class=\"Title\">신뢰</span></span><br>「예리한 뇌전」이 가득찰 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\"> 뇌전의 쐐기</span>가 있으면 <span style=\"color:#ffd12f;\" class=\"font-bold\">신뢰</span>를 발동해 추가로 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">뇌전의 집행</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 집행</span> 상태에서 캐릭터의 경직 저항력이 증가한다.<br>연무가 해당 상태에 진입할 시: <br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>의 공격 범위가 확장되며 몬스터의 공진 수치를 감소시키는 능력이 증가한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>의 공격이 더욱 맹렬해지며 몬스터의 공진 수치를 감소시키는 능력이 증가한다. <br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>의 공격이 더욱 맹렬해지며 몬스터의 공진 수치를 감소시키는 능력이 증가한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>을 발동하거나 <span style=\"color:#ffd12f;\" class=\"font-bold\">패링</span> 발동이 성공 후, 3초 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥 쫓기</span>가 발동되어 목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다. 해당 피해는 일반 공격 피해로 적용된다. <br>· 「예리한 뇌전」은 회복되지 않는다.<br> </span><br> <br><span class=\"Title\">예리한 뇌전 획득 규칙</span></span><br> <br>「예리한 뇌전」 최대 누적 가능: 100pt<br>필드에 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 쐐기</span>가 있을 경우 초마다 「예리한 뇌전」 6pt를 회복시키며, 연무가 없을 때에도 해당 효과는 여전히 유효한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 쐐기</span>로 협동 공격을 가하여 목표 명중 시 「예리한 뇌전」 5pt를 회복한다</div>",
+      "name": "공명 회로: 숨은 뇌전"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여, <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 천둥의 울림"
+    },
+    "liberationAttacks": {
+      "description": "<div>뇌전의 힘을 일깨워 근처 파티의 모든 캐릭터에게 10초간 지속되는 <span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 집행</span> 상태를 제공하며 전력으로 목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다<br></span><br></div>",
+      "name": "공명 해방: 적토중명"
+    },
+    "outroAttacks": {
+      "description": "<div>스킬 목표를 중심으로 번개를 내리쳐, 명중하는 적에게 대량의 공진 수치 피해를 가한다</div>",
+      "name": "반주 스킬: 번개의 팬텀"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">뇌전의 쐐기</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 쐐기</span>를 소환해 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 쐐기</span>를 중심으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 늪</span>을 형성한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 쐐기</span>는 12초 동안 지속된다.<br>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">계곡의 뇌전</span>과 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">적토중명</span>을 발동할 시, 즉시 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 쐐기</span>가 발동되어 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다. 해당 피해는 공명 스킬 피해로 적용된다.<br> </span><br><br><span class=\"Title\">뇌전의 늪</span></span><br> <br>파티 중 출전한 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 늪</span>에 있으면 지속적 효과를 획득한다. 목표를 명중할 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">뇌전의 쐐기</span>가 협동 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다. 1.2초당 1회 발동되며 1.5초간 지속된다</div>",
+      "name": "공명 스킬: 진동의 일격"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권갑"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥의 쐐기</span>의 범위 내에 있는 전체 파티원의 방어력이 32% 증가하며 3초간 지속된다</div>",
+      "name": "Sequence Node 6: 평화를 위하여"
+    }
+  }
+}

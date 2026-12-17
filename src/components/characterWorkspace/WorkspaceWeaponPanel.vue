@@ -2,7 +2,7 @@
   <div class="flex flex-col gap-4">
     <div
       class="weapon__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
-      <h3 class="text-sm font-semibold">Weapon</h3>
+      <h3 class="text-sm font-semibold">{{ t("nav.weapon") }}</h3>
       <div class="flex flex-wrap gap-2">
         <button
           v-if="hasWeaponPassive"
@@ -10,7 +10,7 @@
           class="btn btn-sm"
           data-test-workspace-weapon-enable-all
           @click="enableAllWeapons">
-          Enable All
+          {{ t("common.enableAllTitle") }}
         </button>
         <button
           v-if="hasWeaponPassive"
@@ -18,14 +18,14 @@
           class="btn btn-sm"
           data-test-workspace-weapon-max-all
           @click="maxAllWeapons">
-          Max All
+          {{ t("common.maxAllTitle") }}
         </button>
         <button
           type="button"
           class="btn btn-sm"
           data-test-workspace-weapon-browse
           @click="openBrowser">
-          Browse Weapons
+          {{ t("weapon.browseTitle") }}
         </button>
       </div>
     </div>
@@ -40,13 +40,13 @@
               class="size-16 border-2"
               :class="rarityBorderClasses(weaponRarity)"
               :image="weaponImage"
-              title="Choose a different weapon"
+              :title="t('weapon.chooseDifferent')"
               data-test-workspace-weapon-open-browser
               @click="openBrowser" />
             <div class="min-w-0">
               <div class="flex items-baseline gap-1.5">
                 <h4 class="font-bold text-lg leading-tight truncate">
-                  {{ chosenWeapon.info?.name }}
+                  {{ weaponDisplayName(weapon, chosenWeapon.info?.name ?? "") }}
                 </h4>
                 <span
                   class="text-xs font-semibold"
@@ -56,7 +56,7 @@
               </div>
               <div class="flex gap-2 flex-wrap mt-1">
                 <span v-if="weaponAttack" class="badge badge-ghost badge-sm">
-                  ATK {{ weaponAttack }}
+                  {{ t("weapon.atk", { value: weaponAttack }) }}
                 </span>
                 <span
                   v-if="weaponModifierLabel && weaponModifierValue"
@@ -71,7 +71,7 @@
             <div>
               <div
                 class="text-[.65rem] font-bold uppercase tracking-wider opacity-50 mb-1">
-                Level
+                {{ t("common.level") }}
               </div>
               <div
                 class="flex items-center gap-0 bg-base-300 rounded-lg overflow-hidden">
@@ -101,7 +101,7 @@
             <div>
               <div
                 class="text-[.65rem] font-bold uppercase tracking-wider opacity-50 mb-1">
-                Refinement
+                {{ t("weapon.refinementTitle") }}
               </div>
               <div
                 class="flex items-center gap-0 bg-base-300 rounded-lg overflow-hidden">
@@ -136,7 +136,7 @@
         <p
           v-if="chosenWeapon.info?.description"
           class="text-xs italic opacity-60 px-1">
-          {{ chosenWeapon.info.description }}
+          {{ shownInfo.description }}
         </p>
 
         <div
@@ -145,12 +145,13 @@
           :key="weapon"
           data-test-workspace-weapon-passives>
           <span class="text-sm font-medium">
-            Passive — {{ chosenWeapon.info?.passiveName }}
+            {{ t("weapon.passive", { name: shownInfo.passiveName }) }}
           </span>
           <CalculatorWeaponsPassive
             v-for="weaponPassive in weaponPassives"
             :key="weaponPassive.key"
             :character="character"
+            :weapon-key="weapon"
             :passive-key="weaponPassive.key"
             :has-stacks="weaponPassive.hasStacks"
             :modifier="weaponPassive.modifier"
@@ -170,20 +171,20 @@
         data-test-workspace-weapon-empty>
         <AppHoverZoomAvatar
           class="size-16"
-          title="Choose a weapon"
+          :title="t('weapon.chooseAWeapon')"
           data-test-workspace-weapon-open-browser-empty
           @click="openBrowser" />
         <div class="min-w-0">
-          <p class="font-semibold">No weapon equipped</p>
+          <p class="font-semibold">{{ t("weapon.noneEquipped") }}</p>
           <p class="text-sm opacity-60">
-            Click the icon to browse and equip a weapon.
+            {{ t("weapon.clickToBrowse") }}
           </p>
         </div>
       </div>
 
       <div v-if="recommendedEntries.length" class="flex flex-col gap-3">
         <h4 class="text-sm font-medium">
-          Recommended{{ characterName ? ` for ${characterName}` : "" }}
+          {{ characterName ? t("weapon.recommendedFor", { name: characterName }) : t("weapon.suggestion.recommended") }}
         </h4>
         <div class="flex flex-col gap-2">
           <div
@@ -210,7 +211,7 @@
                         ? 'badge-primary'
                         : 'badge-ghost'
                     ">
-                    {{ entry.label }}
+                    {{ weaponSuggestionText(entry.label) }}
                   </span>
                 </div>
                 <span
@@ -228,7 +229,7 @@
               <span
                 v-if="entry.key === weapon"
                 class="badge badge-primary badge-sm shrink-0">
-                Equipped
+                {{ t("common.equipped") }}
               </span>
               <button
                 v-else
@@ -236,15 +237,13 @@
                 class="btn btn-primary btn-xs shrink-0"
                 :data-test-workspace-weapon-recommended-equip="entry.key"
                 @click="equipWeapon(entry.key)">
-                Equip
+                {{ t("common.equip") }}
               </button>
             </div>
           </div>
         </div>
         <p class="text-[.65rem] opacity-40">
-          Estimated dmg/% assumes every weapon buff is enabled at max stacks,
-          with your echoes, team and rotation unchanged. Treat it as "is this
-          worth switching?" — not a guarantee.
+          {{ t("weapon.impactNote") }}
         </p>
       </div>
     </div>
@@ -267,6 +266,10 @@
 </template>
 
 <script setup lang="ts">
+import { weaponSuggestionText } from "../../i18n/ui/labels";
+import { useUiText } from "../../i18n/ui";
+import { weaponInfoText } from "../../i18n/passiveText";
+import { weaponDisplayName } from "../../i18n/displayNames";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { getWeaponsByType, getWeaponByName } from "../../weapons/weapons";
@@ -286,6 +289,8 @@ import { subStatLabelMap } from "../../echoes/stats";
 import { displayPercentage } from "../../utils/numbers";
 import { aggregateWeaponPassiveStats } from "../../weapons/weaponPassives";
 import { deltaToneBadgeClass, signedImpact } from "../../utils/signedDelta";
+
+const { t } = useUiText();
 
 const WEAPON_IMAGE_BASE =
   "https://ryanbenson.github.io/wuthering-waves-assets/images/weapons";
@@ -388,6 +393,14 @@ const weapon = computed({
     void setCharacterData(props.character, { weapon: value });
   },
 });
+// Flavor text and passive name in the chosen language (#783).
+const shownInfo = computed(() =>
+  weaponInfoText(weapon.value, {
+    description: chosenWeapon.value?.info?.description,
+    passiveName: chosenWeapon.value?.info?.passiveName,
+  }),
+);
+
 
 const weaponLevelOptions = computed((): string[] => {
   const defaultOption = [
@@ -677,8 +690,9 @@ const recommendedEntries = computed(() => {
     ...weaponsList.value.two,
     ...weaponsList.value.one,
   ];
+  // In the chosen language (#783).
   const lookupName = (key: string) =>
-    allWeapons.find((w) => w.key === key)?.name ?? key;
+    weaponDisplayName(key, allWeapons.find((w) => w.key === key)?.name ?? key);
   const lookupRarity = (key: string): number => {
     if (weaponsList.value.five.some((w) => w.key === key)) return 5;
     if (weaponsList.value.four.some((w) => w.key === key)) return 4;

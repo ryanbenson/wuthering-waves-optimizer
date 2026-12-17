@@ -1,0 +1,116 @@
+{
+  "attacks": {
+    "BasicAttackStarfallDMG": "通常攻撃・星滅ダメージ",
+    "DanceWiththeWolfDMG": "狼舞の決意ダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "FeralFangDMG": "喰らい尽くすダメージ",
+    "FoebreakerDMG": "攻め破るダメージ",
+    "HeavyAttack": "重撃ダメージ",
+    "HeavyAttackWolfsClawDMG": "重撃・引き裂くダメージ",
+    "HeavyAttackWolfsGnawingDMG": "重撃・噛み付くダメージ",
+    "MidairAttackFirestrikeDMG": "空中攻撃・炎衝ダメージ",
+    "MidairAttackStage1DMG": "空中攻撃1段目ダメージ",
+    "MidairAttackStage2DMG": "空中攻撃2段目ダメージ",
+    "MidairAttackStage3DMG": "空中攻撃3段目ダメージ",
+    "NowheretoRunDMG": "逃がさねぇ！ ダメージ",
+    "PlungingAttackDMG": "落下攻撃ダメージ",
+    "SettheArenaAblazeDMG": "試合場を燃え上がらせようぜ ダメージ",
+    "Stage1DMG": "1段目ダメージ",
+    "Stage2DMG": "2段目ダメージ",
+    "Stage3DMG": "3段目ダメージ",
+    "Stage4DMG": "4段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillApplauseofVictory": {
+      "details": "<div>ルパが<span style=\"color:#ffd12f;\" class=\"font-bold\">マーク</span>のついた目標を倒した時、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">巻狩</span>のクールタイムがリセットされる。<br><br><span class=\"Title\">共鳴解放・栄光</span></span><br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">炎と歓ぶ栄光</span>を発動時、追加で35秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">栄光</span>効果を獲得する：<br>チーム内キャラによる攻撃が目標の焦熱耐性を3%無視。チーム内にいるルパ以外の焦熱属性キャラ1人につき、焦熱耐性無視効果+3%、最大9%増加可能。チーム内の焦熱属性キャラが3人に達すると、焦熱耐性無視効果が追加で+6%。</div>",
+      "name": "固有スキル: 勝利もあたしを讃えてるぜ"
+    },
+    "InherentSkillRememberMyName": {
+      "details": "<div>ルパが2.5秒間ダッシュを継続すると、加速ダッシュ状態に入る。次の<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・星滅</span>に代わる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・噛み付く</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・引き裂く</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・炎衝</span>の中断耐性がアップ。</div>",
+      "name": "固有スキル: あたしの名を覚えてろ"
+    }
+  },
+  "chains": {
+    "SequenceNode1BeholdtheNamelessOne": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">炎と歓ぶ栄光</span>を発動時、ルパが追加で協奏エネルギーを10Pt獲得、クリティカル率が20%アップ、10秒間持続。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意・極</span>は中断されない。</div>",
+      "name": "名もなき人が"
+    },
+    "SequenceNode2EveryGroundHerHuntingField": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">炎と歓ぶ栄光</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・噛み付く</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・引き裂く</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・炎衝</span>を発動時、チーム内全員の焦熱ダメージが20%アップ、30秒間持続、最大2スタック。</div>",
+      "name": "狩場を駆け巡り"
+    },
+    "SequenceNode3WolflameHowlsinHerWake": {
+      "details": "<div>· 変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">逃がさねぇ！</span>のダメージ倍率が100%アップ。<br>· チーム内の焦熱属性キャラが3人でなくても、共鳴解放による<span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果の追加効果を得られる。<br>· 共鳴解放による<span style=\"color:#ffd12f;\" class=\"font-bold\">栄光</span>効果は下記に代わる：<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">炎と歓ぶ栄光</span>を発動時、追加で35秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">栄光</span>効果を獲得：チーム内キャラによる攻撃が目標の焦熱耐性を15%無視。</div>",
+      "name": "狼は炎で咆哮し"
+    },
+    "SequenceNode4HighandAflameIsHerBanner": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意・極</span>のダメージ倍率が125%アップ。</div>",
+      "name": "旗は炎で翻る"
+    },
+    "SequenceNode5EmbracetheThunderousTriumph": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">どこ見てるんだ？</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">逃がさねぇ！</span>を発動時、共鳴解放ダメージが15%アップ、10秒間持続。</div>",
+      "name": "勝利が喝采拍手を贈り"
+    },
+    "SequenceNode6TotheBrightestFlamingStar": {
+      "details": "<div>· 共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意・極</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">炎と歓ぶ栄光</span>、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">逃がさねぇ！</span>でダメージを与える時、目標の30%の防御力を無視。<br>· 共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">喰らい尽くす</span>が目標に命中時、100Ptの【狼の炎】を獲得、20秒ごとに1回発動可能。<br>· 共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意・極</span>に代わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">マッチポイント</span>状態でない場合も、<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意・極</span>が発動可能になる。<br>· 変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">逃がさねぇ！</span>を発動しても、<span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果と<span style=\"color:#ffd12f;\" class=\"font-bold\">栄光</span>効果は解除されない。</div>",
+      "name": "一番輝かしいあの焔の星へ"
+    }
+  },
+  "name": "ルパ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br>· 通常攻撃3段目を発動後、適切なタイミングで通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃1段目</span>を発動できる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">星滅</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">巻狩</span>、または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">喰らい尽くす</span>を発動した直後に、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動できる。<br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br><br><span class=\"Title\">重撃・噛み付く</span></span><br>ルパの【狼の炎】が50Ptに達すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">噛み付く</span>に代わり、スタミナを消費して目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br>·【狼の炎】を獲得できない。発動時は【狼の炎】を50Pt消費し、【狼の魂】を1Pt獲得。<br><br><span class=\"Title\">重撃・引き裂く</span></span><br>ルパの【狼の炎】が50Ptに達し、かつ【狼の魂】を1Pt所持時、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">引き裂く</span>に代わり、スタミナを消費して目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・炎衝</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・噛み付く</span>を発動後、ルパの【狼の炎】が50Ptに達し、かつ【狼の魂】を1Pt所持している場合、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・引き裂く</span>を発動できる。<br>·【狼の炎】を獲得できない。発動時は【狼の炎】を50Pt消費し、【狼の魂】を1Pt獲得。<br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して最大3段の空中攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>の段数カウントはリセットされない。<br><br><span class=\"Title\">空中攻撃・炎衝</span></span><br>ルパの【狼の炎】が50Ptに達すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃3段目</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・炎衝</span>に代わり、スタミナを消費して目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。<br>·【狼の炎】を獲得できない。発動時は【狼の炎】を50Pt消費し、【狼の魂】を1Pt獲得。<br><br><span class=\"Title\">落下攻撃</span></span><br>空中で通常攻撃を長押しすると、スタミナを消費して落下攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">落下攻撃</span>を発動した直後に、通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">星滅</span>を発動できる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃3段目</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・炎衝</span>発動中、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、スタミナを消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">落下攻撃</span>を発動できる。<br><br><span class=\"Title\">通常攻撃・星滅</span></span><br>目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br><br><span class=\"Title\">回避反撃</span></span><br>回避成功直後に通常攻撃を一回押しすると、目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 燃え上がる星"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">燃ゆる旗</span></span><br>下記操作を行う時、ルパの攻撃力が12%アップ、8秒間持続。<br>· 共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">喰らい尽くす</span>発動中。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・噛み付く</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・引き裂く</span>、または<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・炎衝</span>発動中。<br>· 共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">炎と歓ぶ栄光</span>発動中。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意・極</span>発動中。<br><br><span class=\"Title\">共鳴スキル・狼舞の決意</span></span><br>【狼の魂】を2Pt所持時、共鳴スキルが<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意</span>に代わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意</span>を発動時、全ての【狼の魂】を消費し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは共鳴解放ダメージと見なされる。<br>低空で発動可能。<br><br><span class=\"Title\">共鳴スキル・狼舞の決意・極</span></span><br>【狼の魂】を2Pt所持かつ<span style=\"color:#ffd12f;\" class=\"font-bold\">マッチポイント</span>状態中、共鳴スキルが<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意・極</span>に代わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意・極</span>を発動時、【狼の魂】をすべて消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">マッチポイント</span>状態を解除し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは共鳴解放ダメージと見なされる。<br>低空で発動可能。<br><br><span class=\"Title\">共鳴スキル・試合場を燃え上がらせようぜ</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">狼舞の決意・極</span>の発動から8秒間、他のキャラに切り替えても、ルパは場に残る。チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>を発動すると、ルパはキャラと共に攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。最大1回発動可能。<br><br><span class=\"Title\">【狼の炎】獲得方法</span></span><br>【狼の炎】は最大100Pt<br>基本攻撃が目標に命中時、【狼の炎】を獲得。<br>共鳴スキルを発動中、【狼の炎】を獲得。<br>共鳴解放を発動時、【狼の炎】を獲得。<br><br><span class=\"Title\">【狼の魂】獲得方法</span></span><br>【狼の魂】は最大2Pt<br>【狼の魂】は10秒間持続。再獲得時、持続時間がリセットされる。最大持続時間になると、未消費の【狼の魂】1Ptにつき、50Ptの【狼の炎】が返還される。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・噛み付く</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・引き裂く</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・炎衝</span>を発動時、1Pt獲得。</div>",
+      "name": "共鳴回路: 炎狼の宣告"
+    },
+    "introAttacks": {
+      "description": "<div>目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">どこ見てるんだ？</span>を発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃3段目</span>を発動できる。<br><br><span class=\"Title\">逃がさねぇ！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">狙い定め状態</span>中、ルパの次の変奏スキルが<span style=\"color:#ffd12f;\" class=\"font-bold\">逃がさねぇ！</span>に代わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">逃がさねぇ！</span>を発動時、チーム内全員の<span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果と<span style=\"color:#ffd12f;\" class=\"font-bold\">栄光</span>効果を解除し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは共鳴解放ダメージと見なされる。</div>",
+      "name": "変奏スキル: どこ見てるんだ？"
+    },
+    "liberationAttacks": {
+      "description": "<div>目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。発動時は【狼の魂】をすべて消費し、100Ptの【狼の炎】を獲得。一定時間内に通常攻撃または共鳴スキルを一回押しすると、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">攻め破る</span>を発動できる。<br>低空で発動可能。<br>このスキルを発動時、チーム内全員が強化され、35秒以内に：<br>· チーム内全員が<span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果を獲得。<br>· チーム内登場キャラが被撃・ダウン状態の場合、直ちにその状態が解除される。その時地面にいれば、回避成功と見なされる。この効果は最大3回発動可能。<br><br><span class=\"Title\">ハンティング</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果を持つキャラの攻撃力が6%アップ、怒涛級または津波級の目標を攻撃時、焦熱ダメージが10%アップ、スタック不可。チーム内の焦熱属性キャラが3人に達した場合、怒涛級または津波級の目標を攻撃時、焦熱ダメージアップ効果が追加で+10%。チーム内登場キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動時、ハンティング効果が強化され、<span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果による攻撃力アップ効果が追加で+6%、最大18%増加可能。<br>ルパの<span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果が最大まで強化されると、<span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果持続時間内にルパは<span style=\"color:#ffd12f;\" class=\"font-bold\">狙い定め状態</span>に入り、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">逃がさねぇ！</span>が発動可能になる。<span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果の持続時間中、<span style=\"color:#ffd12f;\" class=\"font-bold\">狙い定め状態</span>に入れるのは1回のみ。<br><br><span class=\"Title\">共鳴スキル・攻め破る</span></span><br>【狼の炎】をすべて消費して<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">攻め破る</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">マッチポイント</span>状態に入る。<br><br><span class=\"Title\">マッチポイント</span></span><br>基本攻撃が命中時、【狼の炎】の獲得効率が500%アップ。共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">巻狩</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">喰らい尽くす</span>が発動不可となる。</div>",
+      "name": "共鳴解放: 炎と歓ぶ栄光"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに20%の焦熱ダメージブースト、25%の通常攻撃ダメージブーストを付与する、14秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "終奏スキル: 相棒、共に行こうぜ"
+    },
+    "skillAttacks": {
+      "description": "<div>ルパが目標に向かって炎の旗を投げつける。発動中は【狼の炎】を15Pt獲得し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える他、目標に8秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">マーク</span>をつける。共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">巻狩</span>発動後一定時間内に、<span style=\"color:#ffd12f;\" class=\"font-bold\">喰らい尽くす</span>が発動可能になる。<br>低空で発動可能。<br>· 共鳴スキルを長押しすると、ルパは空中に飛び上がり、その直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃1段目</span>を発動する。<br><br><span class=\"Title\">共鳴スキル・喰らい尽くす</span></span><br>ルパが目標に対して追撃を行い、発動中は【狼の炎】を15Pt獲得し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える他、<span style=\"color:#ffd12f;\" class=\"font-bold\">マーク</span>がついた目標への与ダメージ倍率が50%アップ。他のキャラに切り替える、または一定時間内に共鳴スキル・喰らい尽くすを発動しなかった場合、スキルはクールタイムに入る。<br>低空で発動可能。</div>",
+      "name": "共鳴スキル: 巻狩"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・長刃"
+    }
+  },
+  "teamBuffs": {
+    "InherentSkillApplauseofVictoryFullFusionTeam": {
+      "details": "チーム内の焦熱属性キャラが3人に達すると、焦熱耐性無視効果が追加で+6%。"
+    },
+    "OutroSkillStandbyMeWarrior": {
+      "details": "<div>次の登場キャラに20%の焦熱ダメージブースト、25%の通常攻撃ダメージブーストを付与する、14秒間持続。",
+      "name": "Outro Skill: 相棒、共に行こうぜ"
+    },
+    "PackHunt": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果を持つキャラの攻撃力が6%アップ、怒涛級または津波級の目標を攻撃時、焦熱ダメージが10%アップ、スタック不可。"
+    },
+    "PackHuntFusionEnhanced": {
+      "details": "チーム内登場キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動時、ハンティング効果が強化され、<span style=\"color:#ffd12f;\" class=\"font-bold\">ハンティング</span>効果による攻撃力アップ効果が追加で+6%、最大18%増加可能。"
+    },
+    "PackHuntFusionTeam": {
+      "details": "チーム内の焦熱属性キャラが3人に達した場合、怒涛級または津波級の目標を攻撃時、焦熱ダメージアップ効果が追加で+10%。"
+    },
+    "SequenceNode2EveryGroundHerHuntingField": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">炎と歓ぶ栄光</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・噛み付く</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・引き裂く</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・炎衝</span>を発動時、チーム内全員の焦熱ダメージが20%アップ、30秒間持続、最大2スタック。",
+      "name": "Sequence Node 2: 狩場を駆け巡り"
+    },
+    "SequenceNode3WolflameHowlsinHerWake": {
+      "details": "共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">炎と歓ぶ栄光</span>を発動時、追加で35秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">栄光</span>効果を獲得：チーム内キャラによる攻撃が目標の焦熱耐性を15%無視。",
+      "name": "Sequence Node 3: 狼は炎で咆哮し"
+    }
+  }
+}

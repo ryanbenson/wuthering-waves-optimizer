@@ -1,0 +1,99 @@
+{
+  "attacks": {
+    "BasicAttackElucidatedDMG": "通常攻撃・明悟ダメージ",
+    "BasicAttackStage1DMG": "通常攻撃1段目ダメージ",
+    "BasicAttackStage2DMG": "通常攻撃2段目ダメージ",
+    "BasicAttackStage3DMG": "通常攻撃3段目ダメージ",
+    "BasicAttackStage4DMG": "通常攻撃4段目ダメージ",
+    "BigBoomyBoomDMG": "ドドーン！ダメージ",
+    "BoomyBoomDMG": "ドーン！ダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "DodgeCounterDecipherDMG": "回避反撃・解読ダメージ",
+    "ForteCircuitLearnMyTrueNameDMG": "共鳴回路・わたしが意味そのものダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "HeavyAttackSchemataofRunesDMG": "重撃・ルーンの意味の根源ダメージ",
+    "MidairAttackDMG": "空中攻撃ダメージ",
+    "MidairDodgeCounterDMG": "空中回避反撃ダメージ",
+    "RunicChainWhipDMG": "ルーン：風の刃ダメージ",
+    "RunicOutburstDMG": "ルーン：爆破ダメージ",
+    "RunicSoliskinDMG": "ルーン：太陽の精霊ダメージ",
+    "SoliskintotheAidDMG": "太陽の精霊助けてダメージ"
+  },
+  "buffs": {
+    "BlessingOfRunesEnergy": {
+      "details": "<div>シグリカ自身の共鳴効率が125%を上回ると、超過分1%につき、自身の音骸スキルダメージが2%アップ、最大50%。</div>",
+      "name": "意味の祝福"
+    },
+    "InherentSkillTrueNamesAligned": {
+      "details": "<div>チーム内キャラが音骸スキルを発動時、シグリカは自身に<span style=\"color:#ffd12f;\" class=\"font-bold\">意味の祝福</span>を1スタック付与する、最大6スタック。同名音骸による効果の発動は1回のみ。<br>キャラをチームに編成時、この効果はリセットされる。</span><br><br><span class=\"Title\">意味の祝福</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">意味の祝福</span>1スタックごとに、チーム内登場キャラの気動ダメージが3%、音骸スキルダメージが3%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">意味の祝福</span>が6スタックに達すると、シグリカの気動ダメージと音骸スキルダメージが追加で30%アップ。</span><br><br>シグリカ自身の共鳴効率が125%を上回ると、超過分1%につき、自身の音骸スキルダメージが2%アップ、最大50%。</div>",
+      "name": "固有スキル: 意味の共鳴"
+    },
+    "InherentSkillTrueNamesInvoked": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・ソル・スウォーンの語源</span>を発動後、シグリカは<span style=\"color:#ffd12f;\" class=\"font-bold\">木霊</span>を獲得する（20秒間持続）。</span><br><br><span class=\"Title\">木霊</span></span><br>シグリカが次に<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>を獲得すると、同じ<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>を追加で1個獲得し、同時に<span style=\"color:#ffd12f;\" class=\"font-bold\">木霊</span>効果は解除される。<br>シグリカが<span style=\"color:#ffd12f;\" class=\"font-bold\">専念</span>及び<span style=\"color:#ffd12f;\" class=\"font-bold\">木霊</span>を同時に所持している場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">木霊</span>が優先して発動する。<br>シグリカが100Ptの<span style=\"color:#ffd12f;\" class=\"font-bold\">【ピリオド】</span>を所持している場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">木霊</span>は発動しない。</div>",
+      "name": "固有スキル: 意味の再現"
+    }
+  },
+  "chains": {
+    "SequenceNode1TheGleamMeantforRadiance": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・明悟</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・解読</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・ドドーン！</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・太陽の精霊助けて</span>のダメージ倍率が70%アップ。<br>シグリカは、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・明悟</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・ドドーン！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・太陽の精霊助けて</span>の発動中は、中断されない。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">意味の停滞</span>の最大スタック数が3になる。シグリカが終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">この瞬間に</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">意味の停滞</span>を1スタック追加で獲得できる。</div>",
+      "name": "本来輝くべきあの光"
+    },
+    "SequenceNode2TheBitternessSteepedinHope": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路・わたしが意味そのもの</span>のダメージ倍率が120%アップ。<br>シグリカが戦闘離脱状態に入ってから4秒以上経過すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">専念</span>を獲得する。4秒ごとに1回獲得可能。</div>",
+      "name": "期待を込めたあの苦み"
+    },
+    "SequenceNode3IFleeYetISeek": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">「才能？」</span>の最大スタック数が4になるほか、シグリカが<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路・わたしが意味そのもの</span>を発動、または他のキャラに切り替えても、この効果は消えない。<br>シグリカが戦闘離脱状態中は、30秒ごとに全ての<span style=\"color:#ffd12f;\" class=\"font-bold\">「才能？」</span>スタックがリセットされる。</div>",
+      "name": "逃げて、探して"
+    },
+    "SequenceNode4ILoseYetIGain": {
+      "details": "<div>チーム内キャラが音骸スキルを発動時、チーム内キャラの攻撃力が20%アップ、20秒間持続。</div>",
+      "name": "失って、手に入れて"
+    },
+    "SequenceNode5UntilSubmergedbytheDark": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">みんなの期待通りに！</span>のダメージ倍率が30%アップ。</div>",
+      "name": "影の下に埋もれるまで"
+    },
+    "SequenceNode6TrueNamesResurfacedRisinginLight": {
+      "details": "<div>目標がシグリカから受けるダメージが30%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「才能？」</span>が以下の追加効果を獲得：<br>· 1スタックごとにシグリカの<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：爆破</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：風の刃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：太陽の精霊</span>及び<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路・わたしが意味そのもの</span>に15%のダメージブーストを付与する、最大60%。<br>· 1スタックごとに、シグリカの<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：爆破</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：風の刃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：太陽の精霊</span>及び<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路・わたしが意味そのもの</span>によるダメージは、目標の防御力を7.5%無視する、最大30%。</div>",
+      "name": "意味は照らされ、光は輝く"
+    }
+  },
+  "name": "シグリカ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>を発動後、5秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">解読</span>状態に入る。他のキャラに切り替えると、この効果は消える。<br>シグリカが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ピリオド】</span>を50Pt以上所持している場合、通常攻撃は2段目から発動する。</span><br><br><span class=\"Title\">通常攻撃・明悟</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">解読</span>状態中、地面で通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・明悟</span>を発動し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。<br>発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">解読</span>状態を終了する。</span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して目標を攻撃し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動する。</span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br>落下攻撃を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動する。</span><br><br><span class=\"Title\">回避反撃</span></span><br>地面で回避に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、目標を攻撃し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>を発動する。</span><br><br><span class=\"Title\">回避反撃・解読</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">解読</span>状態中、地面で回避に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・解読</span>を発動し、目標に<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。<br>発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">解読</span>状態を終了する。</span><br><br><span class=\"Title\">空中回避反撃</span></span><br>空中で回避に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、目標を攻撃し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">空中回避反撃</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動する。</div>",
+      "name": "基本攻撃: 一、二、三……"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重撃・ルーンの意味の根源</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を長押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ルーンの意味の根源</span>を発動し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>を2個消費し、消費した<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>の種類に応じて、以下の効果を獲得する：<br>· 消費された<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン・期待】</span>1個＋<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン・問答】</span>1個の場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：爆破</span>効果が追加される。<br>· 消費された<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン・期待】</span>2個の場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：風の刃</span>効果が追加される。<br>· 消費された<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン・問答】</span>2個の場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：太陽の精霊</span>効果が追加される。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>を消費する際、<span style=\"color:#ffd12f;\" class=\"font-bold\">【精霊のエナジー】</span>が30Pt以上の場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">【精霊のエナジー】</span>を30Pt消費する。それにより、今回の<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：爆破</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：風の刃</span>及び<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：太陽の精霊</span>のダメージ倍率が50%アップし、さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">「才能？」</span>を自身に1スタック付与する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>を消費する際、<span style=\"color:#ffd12f;\" class=\"font-bold\">【精霊のエナジー】</span>が30Pt未満の場合、すべての<span style=\"color:#ffd12f;\" class=\"font-bold\">【精霊のエナジー】</span>を消費し、10Pt消費するごとに、今回の<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：爆破</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：風の刃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：太陽の精霊</span>に15%のダメージブーストを付与する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ルーンの意味の根源</span>によるダメージは、音骸スキルダメージと見なされる。</span><br><br><span class=\"Title\">ルーン：爆破</span></span><br><span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。</span><br><br><span class=\"Title\">ルーン：風の刃</span></span><br>近くの目標を停滞させ、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。</span><br><br><span class=\"Title\">ルーン：太陽の精霊</span></span><br>近くの目標を牽引し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。</span><br><br><span class=\"Title\">共鳴回路・わたしが意味そのもの</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ピリオド】</span>を100Pt所持時、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路・わたしが意味そのもの</span>がクールタイム中でない場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・ドーン！</span>及び<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・太陽の精霊助けて</span>は一回押しして離すことで発動する。<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキルを長押し</span>すると、すべての<span style=\"color:#ffd12f;\" class=\"font-bold\">【ピリオド】</span>を消費して、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路・わたしが意味そのもの</span>を発動し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。</span><br><br><span class=\"Title\">「才能？」</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「才能？」</span>は最大2スタック。1スタックごとに、シグリカが発動する<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：爆破</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：風の刃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">ルーン：太陽の精霊</span>及び<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路・わたしが意味そのもの</span>に30%のダメージブーストを付与する。<br>シグリカが<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路・わたしが意味そのもの</span>を発動後、または他のキャラに切り替えると、この効果は消える。</span><br><br><span class=\"Title\">【ルーン】獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>は最大4個まで獲得可能で、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ピリオド】</span>を所持していない場合は最大2個までとなる。上限に達している状態で、さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>を獲得した場合、すべての<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>が左に1スロット移動し、一番左の<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>は取り除かれる。50Ptの<span style=\"color:#ffd12f;\" class=\"font-bold\">【ピリオド】</span>を所持していると、さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>を2個獲得可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・明悟</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・解読</span>を発動中に、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・明悟</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・解読</span>が命中すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン・期待】</span>を1個獲得できる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・ドドーン！</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・太陽の精霊助けて</span>を発動中に、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・ドドーン！</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・太陽の精霊助けて</span>が命中すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン・問答】</span>を1個獲得できる。</span><br><br><span class=\"Title\">【ピリオド】獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ルーンの意味の根源</span>を発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ピリオド】</span>を50Pt獲得できる。最大100Pt。</span><br><br><span class=\"Title\">【精霊のエナジー】獲得方法</span></span><br>近くにいるチーム内キャラが音骸スキルを発動時、シグリカは<span style=\"color:#ffd12f;\" class=\"font-bold\">【精霊のエナジー】</span>を10Pt獲得できる、最大60Pt。同名の音骸による効果の発動は1回のみで、<span style=\"color:#ffd12f;\" class=\"font-bold\">終奏スキル・この瞬間に</span>を発動時、音骸スキルの発動記録はリセットされる。</div>",
+      "name": "共鳴回路: 広大の中で"
+    },
+    "introAttacks": {
+      "description": "<div><span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動する。</div>",
+      "name": "変奏スキル: ソル・スウォーンの語源"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされ、シグリカは<span style=\"color:#ffd12f;\" class=\"font-bold\">専念</span>を獲得する（20秒間持続）。</span><br><br><span class=\"Title\">専念</span></span><br>シグリカが次に<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>を獲得すると、異なる<span style=\"color:#ffd12f;\" class=\"font-bold\">【ルーン】</span>を追加で1個獲得し、同時に<span style=\"color:#ffd12f;\" class=\"font-bold\">専念</span>効果は解除される。<br>シグリカが<span style=\"color:#ffd12f;\" class=\"font-bold\">専念</span>及び<span style=\"color:#ffd12f;\" class=\"font-bold\">木霊</span>を同時に所持している場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">木霊</span>が優先して発動する。<br>シグリカが100Ptの<span style=\"color:#ffd12f;\" class=\"font-bold\">【ピリオド】</span>を所持している場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">専念</span>は発動しない。</div>",
+      "name": "共鳴解放: みんなの期待通りに！"
+    },
+    "outroAttacks": {
+      "description": "<div>目標を攻撃し、シグリカの攻撃力795%分の<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。また、シグリカは自身に<span style=\"color:#ffd12f;\" class=\"font-bold\">意味の停滞</span>を2スタック付与する（30秒間持続）。</span><br><br><span class=\"Title\">意味の停滞</span></span><br>近くにいるチーム内キャラが音骸スキルを発動時、目標を停滞させ、<span style=\"color:#ffd12f;\" class=\"font-bold\">意味の停滞</span>を1スタック消費する。<span style=\"color:#ffd12f;\" class=\"font-bold\">意味の停滞</span>は最大2スタックまでスタック可能。<br>シグリカが編成から外れた時、すべての<span style=\"color:#ffd12f;\" class=\"font-bold\">意味の停滞</span>はリセットされる。</div>",
+      "name": "終奏スキル: この瞬間に"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">ドーン！</span></span><br>目標を攻撃し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">ドーン！</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動する。</span><br><br><span class=\"Title\">ドドーン！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">解読</span>状態中、地面で<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキルを一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">ドドーン！</span>を発動でき、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。<br>発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">解読</span>状態を終了する。</span><br><br><span class=\"Title\">太陽の精霊助けて</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">解読</span>状態中、シグリカが50Pt以上の<span style=\"color:#ffd12f;\" class=\"font-bold\">【ピリオド】</span>を所持している場合、地面で<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキルを一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">太陽の精霊助けて</span>を発動でき、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは音骸スキルダメージと見なされる。<br>発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">解読</span>状態を終了する。</div>",
+      "name": "共鳴スキル: ロイ一族の近接格闘術"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・手甲"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4ILoseYetIGain": {
+      "details": "<div>チーム内キャラが音骸スキルを発動時、チーム内キャラの攻撃力が20%アップ、20秒間持続。",
+      "name": "Sequence Node 4: 失って、手に入れて"
+    }
+  }
+}

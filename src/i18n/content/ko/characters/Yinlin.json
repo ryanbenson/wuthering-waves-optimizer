@@ -1,0 +1,80 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "회피 반격 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "MidAirAttackDMG": "공중 공격 피해"
+  },
+  "buffs": {
+    "InherentSkillDeadlyFocus": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥의 폭발</span>이 <span style=\"color:#ffd12f;\" class=\"font-bold\">죄악의 표식</span>을 지닌 목표를 명중 시 피해가 10% 증가되며, 이 효과가 발생될 시 공격력이 10% 증가되고 4초간 지속된다</div>",
+      "name": "고유 스킬: 명확한 목표"
+    },
+    "InherentSkillPainImmersion": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">자기장의 포효</span> 사용 후, 크리티컬이 15% 증가하며, 5초간 지속된다</div>",
+      "name": "고유 스킬: 과도한 통증"
+    }
+  },
+  "chains": {
+    "SequenceNode1MoralitysCrossroads": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">자기장의 포효</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥의 폭발</span>의 피해가 70% 증가한다</div>",
+      "name": "양난의 선택"
+    },
+    "SequenceNode3UnyieldingVerdict": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">심판의 뇌전</span>의 피해 배율이 55% 상승한다</div>",
+      "name": "냉정한 판결"
+    },
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">심판의 뇌전</span> 명중 시, 파티 내 캐릭터의 공격력이 20% 증가하며, 12초간 지속된다</div>",
+      "name": "전진의 격려"
+    },
+    "SequenceNode5ResoundingWill": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">파천의 뇌격</span>이 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">죄악의 표식</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">징벌의 인장</span>을 가진 목표를 명중 시, 피해 100% 증가한다</div>",
+      "name": "결의의 울림"
+    },
+    "SequenceNode6PursuitofJustice": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">파천의 뇌격</span>을 발동 후 30초 이내, 음림의 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>이 목표를 명중 시, 추가로 <span style=\"color:#ffd12f;\" class=\"font-bold\">불길 같은 분노</span>가 발동되며 음림 공격력 419.59%에 해당하는 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다. 매단 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 1회 발동 가능, 최대 4회 발동되며 해당 피해는 공명 스킬 피해로 적용된다</div>",
+      "name": "정의의 이행"
+    }
+  },
+  "name": "음림",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br> 「현사」를 조종하여 최대 4단 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 「현사」를 조종하며 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 「현사」를 조종하고 공중 낙하 공격을 하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다</div>",
+      "name": "기본 공격: 현사의 칼춤"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">천면 매혹</span></span><br>음림의 「심판 게이지」가 가득찰 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">천면 매혹</span>으로 대체되며, 모든 「심판 게이지」를 소모하여 목표를 공격하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">죄악의 표식</span>을 가진 목표를 명중 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">죄악의 표식</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">징벌의 인장</span>으로 대체되며 18초간 지속된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">천면 매혹</span>이 입히는 피해는 강공격 피해로 적용된다.<br> </span><br><br><span class=\"Title\">죄악의 표식</span></span><br>기본 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현사의 칼춤</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">파천의 뇌격</span>, 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">광풍의 뇌정</span>이 목표를 명중 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">죄악의 표식</span>이 추가되고 음림이 퇴장하면 <span style=\"color:#ffd12f;\" class=\"font-bold\">죄악의 표식</span>이 사라진다.<br> </span><br><br><span class=\"Title\">징벌의 인장</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">징벌의 인장</span>을 가진 목표가 피해를 받을 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">심판의 뇌전</span>이 내리며, <span style=\"color:#ffd12f;\" class=\"font-bold\">징벌의 인장</span>을 가진 모든 목표에게 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, 초당 최대 1회 발생한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">심판의 뇌전</span>이 입히는 피해는 공명 스킬 피해로 적용된다.<br> </span><br><br><span class=\"Title\">「심판 게이지」</span></span><br>「심판 게이지」 최대 누적 가능: 100pt<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">광풍의 뇌정</span> 발동 시, 「심판 게이지」가 회복된다.<br>기본 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현사의 칼춤</span>이 목표에 명중 시, 「심판 게이지」가 회복된다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">자기장의 포효</span> 발동 시, 「심판 게이지」가 회복된다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">자기장의 폭발</span>이 목표에 명중 시, 「심판 게이지」가 회복된다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥의 폭발</span> 발동 시, 「심판 게이지」가 회복된다</div>",
+      "name": "공명 회로: 천면 매혹"
+    },
+    "introAttacks": {
+      "description": "<div>인형 「현사」를 이용해 공격하며, 광범위한 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 광풍의 뇌정"
+    },
+    "liberationAttacks": {
+      "description": "<div>「현사」를 지휘해 천둥을 치고 적을 공격하여  광범위한 <span style=\"color:#ebb0ff;\">전도 피해</span>를 가한다</div>",
+      "name": "공명 해방: 파천의 뇌격"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 전도 피해가 20% 부스트하고, 공명 해방 피해가 25% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다</div>",
+      "name": "반주 스킬: 전기의 편달"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">자기장의 포효</span></span><br>「현사」가 주변 목표에게 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 음림은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">「죽음의 자석」 상태</span>에 진입한다. <br> </span><br><br><span class=\"Title\">「죽음의 자석」 상태</span></span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>이 목표에 명중 시, 1회의 <span style=\"color:#ffd12f;\" class=\"font-bold\">자기장의 폭발</span>이 발생된다.<br>· 단계마다 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>은 1회의 <span style=\"color:#ffd12f;\" class=\"font-bold\">자기장의 폭발</span>이 발생되고, 최대 4회 발생한다.<br> </span><br><br><span class=\"Title\">자기장의 폭발</span></span><br>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">죄악의 표식</span>을 보유한 목표를 공격하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">천둥의 폭발</span></span><br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">자기장의 포효</span> 발동 후, 일정 시간 내에 공명 스킬을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥의 폭발</span>이 발동되며 목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>일정 시간 내에 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천둥의 폭발</span>을 발동하지 않거나 다른 캐릭터로 교체하면 쿨타임 상태에 진입한다</div>",
+      "name": "공명 스킬: 자기장의 포효"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 증폭기"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">심판의 뇌전</span> 명중 시, 파티 내 캐릭터의 공격력이 20% 증가하며, 12초간 지속된다</div>",
+      "name": "Sequence Node 4: 전진의 격려"
+    },
+    "Strategist": {
+      "details": "<div>다음 등장 캐릭터의 전도 피해가 20% 부스트하고, 공명 해방 피해가 25% 부스트하며, 14초간 지속된다.",
+      "name": "Outro: 전기의 편달"
+    }
+  }
+}

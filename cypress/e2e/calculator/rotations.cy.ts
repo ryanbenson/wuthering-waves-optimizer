@@ -39,11 +39,13 @@ describe("Calculator Rotations", () => {
     // CalculatorRotation.vue's addAction -> toggleEdit()), so there's no
     // need to click into it first; doing so would just toggle it shut again
     cy.get(`[data-test-rotation-action-add="Test001"]`).click();
-    cy.get(`[data-test-rotation-action-by-attack-key="none"]`).should(
+    cy.get(`[data-test-rotation-action-by-attack-key="none"]`).scrollIntoView().should(
       "be.visible",
     );
     // find and change the skill used
-    cy.get(`[data-test-rotation-action-skill-input="none"]`).should(
+    // The new action's editor can open below the screen's scroll area (CI's
+    // runner lays out taller), so scroll to it as a player would.
+    cy.get(`[data-test-rotation-action-skill-input="none"]`).scrollIntoView().should(
       "be.visible",
     );
     cy.richSelect(
@@ -52,11 +54,13 @@ describe("Calculator Rotations", () => {
     );
     // create second action
     cy.get(`[data-test-rotation-action-add="Test001"]`).click();
-    cy.get(`[data-test-rotation-action-by-attack-key="none"]`).should(
+    cy.get(`[data-test-rotation-action-by-attack-key="none"]`).scrollIntoView().should(
       "be.visible",
     );
     // find and change the skill used
-    cy.get(`[data-test-rotation-action-skill-input="none"]`).should(
+    // The new action's editor can open below the screen's scroll area (CI's
+    // runner lays out taller), so scroll to it as a player would.
+    cy.get(`[data-test-rotation-action-skill-input="none"]`).scrollIntoView().should(
       "be.visible",
     );
     cy.richSelect(
@@ -139,7 +143,9 @@ describe("Calculator Rotations", () => {
       .clear()
       .type("BuffPanelTest");
     cy.get(`[data-test-rotation-action-add="BuffPanelTest"]`).click();
-    cy.get(`[data-test-rotation-action-skill-input="none"]`).should(
+    // The new action's editor can open below the screen's scroll area (CI's
+    // runner lays out taller), so scroll to it as a player would.
+    cy.get(`[data-test-rotation-action-skill-input="none"]`).scrollIntoView().should(
       "be.visible",
     );
     cy.richSelect(

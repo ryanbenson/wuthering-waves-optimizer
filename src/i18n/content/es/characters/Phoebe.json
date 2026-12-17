@@ -1,0 +1,103 @@
+{
+  "attacks": {
+    "AbsolutionLitanyDMG": "Daño de Oración de absolución",
+    "ChamuelsStarDodgeCounterDMG": "Daño de Contraataque evasivo: Estrella de Chamuel",
+    "ChamuelsStarStage1DMG": "Daño de 1.ª Estrella de Chamuel",
+    "ChamuelsStarStage2DMG": "Daño de 2.ª Estrella de Chamuel",
+    "ChamuelsStarStage3DMG": "Daño de 3.ª Estrella de Chamuel",
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "HeavyAttackDMG": "Daño de ATQ cargado",
+    "HeavyAttackStarflashDMG": "Daño de ATQ cargado: Brillo estelar",
+    "RingofMirrorsRefractedHolyLightDMG": "Daño de Anillo de espejo: Brillo piadoso reflejado",
+    "Stage1DMG": "Daño de 1.ª etapa",
+    "Stage2DMG": "Daño de 2.ª etapa",
+    "Stage3DMG": "Daño de 3.ª etapa",
+    "UtterConfessionDMG": "Daño de Confesión reveladora"
+  },
+  "buffs": {
+    "Confession": {
+      "details": "<div>· Estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>: El personaje entrante obtiene el efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración silenciosa</span>: Reduce en un 10% la RES a Espectro de los objetivos en un área determinada y amplifica el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> en un 100%. Después de que el <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> de un objetivo inflija el daño, el ciclo del siguiente daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> se extiende en un 50%. Este efecto dura 30 s. Si Phoebe entra en el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el efecto termina.</div>"
+    },
+    "InherentSkillPresence": {
+      "details": "<div>El ataque cargado aéreo puede lanzarse 1 vez más.</div>",
+      "name": "Habilidad inherente: Presencia"
+    },
+    "InherentSkillRevelation": {
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, la Bonif. de Daño Espectro aumenta un 12%.</div>",
+      "name": "Habilidad inherente: Revelación"
+    }
+  },
+  "chains": {
+    "SequenceNode1WarmLightandBedsideWishesAbsolution": {
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el aumento del multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Alba de iluminación</span> pasa del 255% al 480%</div>"
+    },
+    "SequenceNode1WarmLightandBedsideWishesConfession": {
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, el multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Alba de iluminación</span> aumenta un 90% y aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> con la cantidad máxima de acumulaciones que el objetivo puede recibir.</div>"
+    },
+    "SequenceNode2ABoatAdriftinTearsAbsolution": {
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el daño de la Habilidad Outro a los objetivos afectados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> se amplifica en un 120%.</div>"
+    },
+    "SequenceNode2ABoatAdriftinTearsConfession": {
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, el efecto de amplificación del daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span>, activado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración silenciosa</span>, se incrementa en un 120%</div>"
+    },
+    "SequenceNode3DaisyWreathsandDreamsAbsolution": {
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el multiplicador de daño de Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillo estelar</span> aumenta un 91%.</div>"
+    },
+    "SequenceNode3DaisyWreathsandDreamsConfession": {
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, el multiplicador de daño de Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillo estelar</span> aumenta un 249%.</div>"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div>Al golpear al objetivo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Estrella de Chamuel</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo: Estrella de Chamuel</span>, la RES a Espectro del objetivo se reduce en un 10%, durante 30 s.</div>",
+      "name": "Campanas resonando en las alturas"
+    },
+    "SequenceNode5PrayertotheDistantLight": {
+      "details": "<div>Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Gracia dorada</span>, la Bonif de Daño Espectro de Phoebe aumenta un 12% durante 15 s.</div>",
+      "name": "Rezar hacia la luz lejana"
+    },
+    "SequenceNode6WhisperingChirpsinSilence": {
+      "details": "<div>El efecto de estancamiento del Anillo de espejo se incrementa en 2 s. Mientras dure el Anillo de espejo, se aplica el efecto de estancamiento a cada objetivo que entre en él, con un máximo de 12 objetivos, y solo una vez por objetivo.<br>En los estados de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, al usar la Habilidad de resonancia para invocar el Anillo de espejo, el ATQ aumenta un 10% durante 20 s, y se lanza un Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillo estelar</span> hacia la ubicación del Anillo de espejo. Este Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillo estelar</span> no consume <span style=\"color:#ffd12f;\" class=\"font-bold\">Voz divina</span> y no se considera un <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span>.</div>",
+      "name": "Gorjeando en el silencio"
+    }
+  },
+  "name": "Phoebe",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Lanza Brillo piadoso y realiza hasta 3 ataques consecutivos, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Consume resistencia para atacar al objetivo, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para montar el bastón y atacar en picado, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado aéreo</span></span><br>Consume resistencia para planear hacia adelante una distancia montando en el bastón.<br>· Se puede volver a usar tras la evasión aérea o utilizar el ancla.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Tras realizar una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión exitosa</span>, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para atacar al objetivo, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br>· Cuando Phoebe está dentro del Anillo de espejo, se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo: Estrella de Chamuel</span>.</div>",
+      "name": "Ataque normal: Ven, divina luz"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Cuando la <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración</span> de Phoebe esté llena, consume toda la <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración</span> para elegir una de las dos habilidades: <br>- Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración de absolución</span>: Mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para infligir <span style=\"color:#f8e56cff;\">Daño Espectro</span>, aplicando 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> a los objetivos golpeados, y entrando en el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span> que se enfoca más en infligir daño.<br>- Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión reveladora</span>: Mantén pulsada <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para infligir <span style=\"color:#f8e56cff;\">Daño Espectro</span>, aplicando 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> a los objetivos golpeados, y entrando en el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span> que se enfoca más en Espectro estridente.<br>· Los estados de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span> no pueden coexistir; al entrar en un nuevo estado, reemplazará al anterior.<br>· Sin consumir todas las Voces divinas, no se podrá lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración de absolución</span> ni la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión reveladora</span>.<br>· Al consumir todas las Voces divinas, no se sale del estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado: Brillo estelar</span></span><br>Si Phoebe tiene <span style=\"color:#ffd12f;\" class=\"font-bold\">Voz divina</span>, al lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo</span>, el siguiente <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> se reemplaza por el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillo estelar</span>.<br>Consume 30 Voces divinas, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br>· Estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>: El consumo de Voz divina se reduce en 15. Si el objetivo golpeado tiene <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span>, el daño se amplifica en un 256%.<br>· Estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>: Aplica 5 acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> al objetivo golpeado.<br> </span><br><br><span class=\"Title\">Oración</span></span><br>Phoebe puede tener hasta 120 Oraciones.<br>Se obtiene 5 Oraciones por segundo.<br> </span><br><br><span class=\"Title\">Voz divina</span></span><br>Phoebe puede tener hasta 60 Voces divinas.<br>Al lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración de absolución</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión reveladora</span>, se restauran 60 Voces divinas.</div>",
+      "name": "Circuito del Forte: Oración relumbrante"
+    },
+    "introAttacks": {
+      "description": "<div>Repele a los objetivos cercanos e inflige <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</div>",
+      "name": "Habilidad Intro: Gracia dorada"
+    },
+    "liberationAttacks": {
+      "description": "<div>Phoebe concentra la luz en sus manos para formar el Espejo de iluminación y lo rompe con fuerza, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br>· En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el multiplicador de daño aumenta un 255%.<br>· En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, se aplica 8 acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> al objetivo golpeado.</div>",
+      "name": "Liberación de resonancia: Alba de iluminación"
+    },
+    "outroAttacks": {
+      "description": "<div>Inflige <span style=\"color:#f8e56cff;\">Daño Espectro</span> equivalente al 528.41% del ATQ de Phoebe a los objetivos cercanos.<br>· Estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>: El multiplicador de daño aumenta un 255%.<br>· Estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>: El personaje entrante obtiene el efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración silenciosa</span>: Reduce en un 10% la RES a Espectro de los objetivos en un área determinada y amplifica el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> en un 100%. Después de que el <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> de un objetivo inflija el daño, el ciclo del siguiente daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> se extiende en un 50%. Este efecto dura 30 s. Si Phoebe entra en el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el efecto termina.</div>",
+      "name": "Habilidad Outro: Corazón atento"
+    },
+    "skillAttacks": {
+      "description": "<div>Invoca un Anillo de espejo en la ubicación del objetivo y estanca el objetivo golpeado por 2 s, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>. El mismo Anillo de espejo puede aplicar el efecto de estancamiento a hasta 12 objetivos. Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> después de lanzarla para teletransportarte a la ubicación del anillo, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br>· No se puede teletransportar si Phoebe está demasiado lejos del Anillo de espejo.<br> </span><br><br><span class=\"Title\">Anillo de espejo</span></span><br>· El <span style=\"color:#ffd12f;\" class=\"font-bold\">Anillo de espejo</span> dura 30 s. Cuando Phoebe invoca un nuevo <span style=\"color:#ffd12f;\" class=\"font-bold\">Anillo de espejo</span>, el anterior desaparece.<br>· Cuando Phoebe esté fuera del <span style=\"color:#ffd12f;\" class=\"font-bold\">Anillo de espejo</span>, si su <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo</span> golpea el <span style=\"color:#ffd12f;\" class=\"font-bold\">Anillo de espejo</span>, reflejará el Brillo piadoso, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span> al objetivo dentro del <span style=\"color:#ffd12f;\" class=\"font-bold\">Anillo de espejo</span> y atrayendo al objetivo golpeado hacia el centro del <span style=\"color:#ffd12f;\" class=\"font-bold\">Anillo de espejo</span>. Este daño se considera daño de Ataque básico. Puede activarse una vez cada 0.5 s.<br>· Cuando Phoebe esté dentro del <span style=\"color:#ffd12f;\" class=\"font-bold\">Anillo de espejo</span>, su <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> se reemplaza por el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Estrella de Chamuel</span>, realizando hasta 3 ataques consecutivos, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>. Este daño se considera daño de Ataque básico.</div>",
+      "name": "Habilidad de resonancia: En busca de la luz"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Rectificador"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "· Estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>: El personaje entrante obtiene el efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración silenciosa</span>: Reduce en un 10% la RES a Espectro de los objetivos en un área determinada y amplifica el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> en un 100%. Después de que el <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> de un objetivo inflija el daño, el ciclo del siguiente daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> se extiende en un 50%. Este efecto dura 30 s.",
+      "name": "Outro Skill: Corazón atento"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div>Al golpear al objetivo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Estrella de Chamuel</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo: Estrella de Chamuel</span>, la RES a Espectro del objetivo se reduce en un 10%, durante 30 s.</div>",
+      "name": "Sequence Node 4: Campanas resonando en las alturas"
+    }
+  }
+}

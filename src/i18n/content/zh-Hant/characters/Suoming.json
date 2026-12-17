@@ -1,0 +1,108 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "普攻第一段傷害",
+    "BasicAttackStage2DMG": "普攻第二段傷害",
+    "BasicAttackStage3DMG": "普攻第三段傷害",
+    "BasicAttackUmbralCanopyEngravedHeartDMG": "普攻·暝傘形·刻心念傷害",
+    "BasicAttackUmbralCanopyEngravedHeartDMGHold": "普攻·暝傘形·刻心念長按傷害",
+    "BasicAttackUnfurledCanopyStage1DMG": "普攻·解傘形第一段傷害",
+    "BasicAttackUnfurledCanopyStage2DMG": "普攻·解傘形第二段傷害",
+    "BasicAttackUnfurledCanopyStage3DMG": "普攻·解傘形第三段傷害",
+    "BasicAttackUnfurledCanopyStage4DMG": "普攻·解傘形第四段傷害",
+    "BasicAttackUnfurledCanopyWhirlingThunderStage1DMG": "普攻·解傘形·旋雷破第一段傷害",
+    "BasicAttackUnfurledCanopyWhirlingThunderStage2DMG": "普攻·解傘形·旋雷破第二段傷害",
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "DodgeCounterUnfurledCanopyDMG": "閃避反擊·解傘形傷害",
+    "IntroSkillFurledCanopyFlashRiftDMG": "變奏技能·攏傘形·閃裂傷害",
+    "IntroSkillFurledCanopySealedDelusionUnisonDMG": "變奏技能·攏傘形·鎖妄念·同奏傷害",
+    "IntroSkillUnfurledCanopyThunderRendingDMG": "變奏技能·解傘形·碎霆傷害",
+    "IntroSkillUnfurledCanopyWhirlingThunderUnisonDMG": "變奏技能·解傘形·旋雷破·同奏傷害",
+    "PlungingAttackDMG": "下落攻擊傷害",
+    "ResonanceLiberationBlightRainMiasmicThunderDMG": "共鳴解放·淒雨瘴雷傷害",
+    "ResonanceLiberationUmbralCanopyMiasmaLockDMG": "共鳴解放·暝傘形·重鎖獄瘴傷害",
+    "ResonanceSkillFurledCanopyRiftCleaverDMG": "共鳴技能·攏傘形·破隙傷害",
+    "ResonanceSkillFurledCanopySealedDelusionDMG": "共鳴技能·攏傘形·鎖妄念傷害",
+    "ResonanceSkillUnfurledCanopyCrimsonGleamDMG": "共鳴技能·解傘形·赤芒瞬閃傷害",
+    "ResonanceSkillUnfurledCanopyUnforsakenMindDMG": "共鳴技能·解傘形·無舍念傷害"
+  },
+  "buffs": {
+    "InherentSkillRainSoakedCovenant": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·攏傘形·閃裂</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·解傘形·碎霆</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·攏傘形·鎖妄念·同奏</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·解傘形·旋雷破·同奏</span>時，導電傷害加成提升50%，持續15秒。若切換至其他角色則該效果提前結束。<br>· 鎖暝施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·攏傘形·鎖妄念·同奏</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·解傘形·旋雷破·同奏</span>時，額外獲得10點協奏能量，每25秒只能獲得1次。</div>",
+      "name": "固有技能: 雨浸舊契"
+    },
+    "InherentSkillSunkenSealForgedLock": {
+      "details": "<div>鎖暝擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>並施放延奏技能時，鎖暝獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">協契</span>效果，持續30秒。<br>鎖暝施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·暝傘形·刻心念</span>後8秒內，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能</span>時，如果獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">協契</span>效果或處於<span style=\"color:#ffd12f;\" class=\"font-bold\">協契</span>效果期間，下一個登場的角色導電傷害加成提升30%，每擁有一層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，導電傷害加成額外提升20%，最多額外提升40%，持續8秒，若切換至其他角色則該效果提前結束。<br><br>鎖暝擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>時，若施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·攏傘形·破隙</span>則移除<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>及自身的<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，消耗20點協奏能量並清空<span style=\"color:#ffd12f;\" class=\"font-bold\">【妄執】</span>，獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">禁鎖契主</span>效果，使<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形·旋雷破</span>的倍率提升100%，且每段技能命中時額外回復5點協奏能量；並使自身暴擊傷害提升100%，持續12秒，若切換至其他角色則該效果提前結束。<br> · 自身獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>時，該效果提前結束。<br> · 獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">協契</span>效果時，該效果提前結束。<br> · <span style=\"color:#ffd12f;\" class=\"font-bold\">協契</span>效果存在期間，無法獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">禁鎖契主</span>效果。<br> · <span style=\"color:#ffd12f;\" class=\"font-bold\">禁鎖契主</span>效果期間，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形第4段</span>後，短按或按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可銜接<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形第2段</span>。</div>",
+      "name": "固有技能: 沉契凝鎖"
+    }
+  },
+  "chains": {
+    "SequenceNode1IntoTheBlightRain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·解傘形·無舍念</span>免疫打斷。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·攏傘形·閃裂</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·解傘形·碎霆</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·攏傘形·鎖妄念·同奏</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·解傘形·旋雷破·同奏</span>的傷害倍率提升60%。</div>",
+      "name": "身入淒雨"
+    },
+    "SequenceNode2BreakingThunderSlayingEvil": {
+      "details": "<div>暴擊傷害提升40%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能</span>時，下一位登場的角色暴擊傷害提升10%，每擁有一層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，暴擊傷害額外提升6%，最多額外提升24%，持續30秒。若切換至其他角色則該效果提前結束。</div>",
+      "name": "破雷斬惡"
+    },
+    "SequenceNode3LoneCanopySolitaryRoad": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·攏傘形·閃裂</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·解傘形·碎霆</span>時，獲得1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，持續30秒，該效果每25秒生效一次。<br>· 若鎖暝提供過<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，在<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>存在期間內則僅刷新持續時間。<br><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>時，鎖暝自身普攻傷害加深30%，持續25秒。</div>",
+      "name": "孤傘獨行"
+    },
+    "SequenceNode4CovenantBorneUponTheHeart": {
+      "details": "<div>鎖暝攻擊提升20%。</div>",
+      "name": "承印於心"
+    },
+    "SequenceNode5SealDeepNeverForgotten": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·暝傘形·重鎖獄瘴</span>的傷害倍率提升40%。</div>",
+      "name": "契深未忘"
+    },
+    "SequenceNode6NineShadowsAtHerSide": {
+      "details": "<div>隊伍中的角色每層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>的效果提升50%，最多對4層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>生效。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·暝傘形·刻心念</span>的傷害倍率提升50%。<br>擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">禁鎖契主</span>效果時，鎖暝暴擊傷害額外提升200%。</div>",
+      "name": "九影相隨"
+    }
+  },
+  "name": "鎖暝",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>連續短按或按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，進行最多3段的連續攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br><br><span class=\"Title\">普攻·解傘形</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>狀態下，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形</span>，進行最多4段的連續攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>；<br>長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，可連續施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形第1段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形第2段</span>；<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形第2段</span>後一定時間內，按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，可連續施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形·旋雷破第1段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形·旋雷破第2段</span>；<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形第3段</span>後一定時間內，按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形第4段</span>；<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形·旋雷破第1段</span>後一定時間內，短按或按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形·旋雷破第2段</span>。<br><br><span class=\"Title\">普攻·解傘形·旋雷破</span></span><br>造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br><br><span class=\"Title\">閃避反擊</span></span><br>成功閃避後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>狀態下，<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊·解傘形</span>。<br>· 施放該技能後一定時間內，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。<br><br><span class=\"Title\">閃避反擊·解傘形</span></span><br>成功閃避後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>· 施放該技能後一定時間內，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形第3段</span>。<br>· 施放該技能後一定時間內，長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形·旋雷破第1段</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "常態攻擊: 攏傘形"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">共鳴技能·攏傘形·鎖妄念</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">念起</span>狀態下，<span style=\"color:#ffd12f;\" class=\"font-bold\">【妄執】</span>達到800點時，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·攏傘形·鎖妄念</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，本次傷害視為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻傷害</span>。<br>· 施放該技能時，鎖暝進入<span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>並清空<span style=\"color:#ffd12f;\" class=\"font-bold\">【妄執】</span>。<br><br><span class=\"Title\">共鳴技能·解傘形·無舍念</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>狀態下，<span style=\"color:#ffd12f;\" class=\"font-bold\">【妄執】</span>達到800點時，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·解傘形·無舍念</span>，牽引附近目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，本次傷害視為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻傷害</span>。<br><br><span class=\"Title\">普攻·暝傘形·刻心念</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·解傘形·無舍念</span>後一定時間內，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·暝傘形·刻心念</span>。點按或長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>施放該技能。攻擊範圍內目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，本次傷害視為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻傷害</span>。<br>· 施放該技能時，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">念劫</span>並清空<span style=\"color:#ffd12f;\" class=\"font-bold\">【妄執】</span>，技能結束後進入<span style=\"color:#ffd12f;\" class=\"font-bold\">念起</span>。<br>· 施放該技能時，按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>，可持續攻擊目標一定時間。<br>· 施放該技能時，一定時間內鎖暝免疫傷害和受擊。<br>· 施放該技能期間，鎖暝無法移動、衝刺、跳躍、閃避或施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">下落攻擊</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>，且期間不能切換角色。<br><br><span class=\"Title\">同奏</span></span><br>鎖暝擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>時，若切換其他角色，登場角色將施放自身變奏技能，鎖暝則施放自身延奏技能，並移除其自身的<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>效果。鎖暝協奏能量達到最大值，並且擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>效果時，只消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>效果。<br><br><span class=\"Title\">響應同奏</span></span><br>鎖暝擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">響應同奏</span>的能力<br>隊伍中的登場角色擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>時，若切換至鎖暝，鎖暝施放變奏技能後響應同奏，隊伍中的角色獲得1層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，持續30秒。<br>鎖暝自身可提供的<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>上限1層，重複獲得時刷新持續時間。<br>多人遊戲狀態下，無法<span style=\"color:#ffd12f;\" class=\"font-bold\">響應同奏</span>。<br><br><span class=\"Title\">同奏增益</span></span><br>僅可響應同奏的角色可以獲得。每層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>使隊伍中可<span style=\"color:#ffd12f;\" class=\"font-bold\">響應同奏</span>的角色造成的最終傷害提升3%，可疊加2層。<br><br><span class=\"Title\">【妄執】獲取規則</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【妄執】</span>上限為800點。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形·旋雷破</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊·解傘形</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·解傘形·赤芒瞬閃</span>命中目標時，若鎖暝為登場角色則獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【妄執】</span>。<br>· 施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>時，獲得200點<span style=\"color:#ffd12f;\" class=\"font-bold\">【妄執】</span>。<br>· 施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·解傘形·碎霆</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·解傘形·旋雷破·同奏</span>時，獲得200點<span style=\"color:#ffd12f;\" class=\"font-bold\">【妄執】</span>。</div>",
+      "name": "共鳴回路: 囚執化念"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，本次傷害視為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻傷害</span>。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">念起</span>狀態下，施放該技能時，鎖暝進入<span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>狀態並清空<span style=\"color:#ffd12f;\" class=\"font-bold\">【妄執】</span>。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>狀態下，<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·解傘形·碎霆</span>。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">念起</span>狀態下，響應同奏時，<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·攏傘形·鎖妄念·同奏</span>。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>狀態下，響應同奏時，<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·解傘形·旋雷破·同奏</span>。<br><br><span class=\"Title\">變奏技能·解傘形·碎霆</span></span><br>造成<span style=\"color:#ebb0ff;\">導電傷害</span>，本次傷害視為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻傷害</span>。<br>· 施放該技能後一定時間內，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將銜接<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形·旋雷破第2段</span>。<br><br><span class=\"Title\">變奏技能·攏傘形·鎖妄念·同奏</span></span><br>攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，本次傷害視為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻傷害</span>。<br>· 施放該技能時，鎖暝進入<span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>狀態並清空<span style=\"color:#ffd12f;\" class=\"font-bold\">【妄執】</span>。<br><br><span class=\"Title\">變奏技能·解傘形·旋雷破·同奏</span></span><br>攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，本次傷害視為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻傷害</span>。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>狀態下，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·解傘形·旋雷破·同奏</span>後一定時間內，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將銜接<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形·旋雷破第2段</span>。</div>",
+      "name": "變奏技能: 攏傘形·閃裂"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>狀態下，解鎖<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>，施放後對範圍內目標造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>可在低空中施放。<br>· 施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>時，鎖暝獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>，持續5秒。<br><br><span class=\"Title\">淒雨瘴雷</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能</span>時，若鎖暝擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">同奏</span>，隊伍中在場角色造成傷害時，會召喚<span style=\"color:#ffd12f;\" class=\"font-bold\">雷痕</span>對目標進行協同攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>· 造成傷害的接下來的3秒內，每秒可召喚1道<span style=\"color:#ffd12f;\" class=\"font-bold\">雷痕</span>，該效果每秒可觸發1次。<span style=\"color:#ffd12f;\" class=\"font-bold\">雷痕</span>造成的傷害不會觸發該效果。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">雷痕</span>每秒最多召喚1道，共可召喚6道。<br>· 效果持續8秒，或持續至<span style=\"color:#ffd12f;\" class=\"font-bold\">雷痕</span>達到最大召喚數。</div>",
+      "name": "共鳴解放: 暝傘形·重鎖獄瘴"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色導電傷害加深20%，擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>時，共鳴技能傷害加深25%，效果持續8秒。若切換至其他角色則該效果提前結束。</div>",
+      "name": "延奏技能: 傘機鳴動"
+    },
+    "skillAttacks": {
+      "description": "<div>攻擊範圍內的目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br> · 開傘向前衝擊的一定時間內受到敵方目標攻擊，免疫此次傷害並停滯周圍的目標，隨後一定時間內免疫打斷且受到的傷害降低100%，並施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·解傘形·赤芒瞬閃</span>。<br> · 進入<span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>狀態時，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>刷新冷卻時間。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">念起</span>狀態下，施放該技能後一定時間內，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>狀態下，施放該技能後一定時間內，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>銜接<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形第3段</span>。<br><br><span class=\"Title\">共鳴技能·解傘形·赤芒瞬閃</span></span><br>攻擊範圍內的目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">念起</span>狀態下，施放該技能後一定時間內，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">念深</span>狀態下，施放該技能後一定時間內，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>銜接<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·解傘形第4段</span>。</div>",
+      "name": "共鳴技能: 攏傘形·破隙"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·迅刀"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillCanopyRumble": {
+      "details": "<div>鎖暝攻擊提升20%。",
+      "name": "Outro Skill: 傘機鳴動"
+    },
+    "S2BreakingThunderSlayingEvil": {
+      "details": "施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能</span>時，下一位登場的角色暴擊傷害提升10%，每擁有一層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>，暴擊傷害額外提升6%，最多額外提升24%，持續30秒。"
+    },
+    "SequenceNode6NineShadowsAtHerSide": {
+      "details": "<div>隊伍中的角色每層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>的效果提升50%，最多對4層<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏增益】</span>生效。",
+      "name": "Sequence Node 6: 九影相隨"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "attacks": {
+    "CosmosDodgeCounterDMG": "Cosmos: Ausweichangriffsschaden",
+    "CosmosFrolickingStage1DMG": "SCH der Phase 1 vom Cosmos: Herumtollen",
+    "CosmosFrolickingStage2DMG": "SCH der Phase 2 vom Cosmos: Herumtollen",
+    "CosmosFrolickingStage3DMG": "SCH 3 vom Cosmos: Herumtollen",
+    "CosmosHeavyAttackDMG": "Cosmos: Schwerer Angriffsschaden",
+    "DodgeCounterDMG": "Ausweichangriffsschaden",
+    "HeavyAttackDMG": "Schwerer Angriffsschaden",
+    "MidAirAttack": "Luftangriff",
+    "Stage1DMG": "SCH der Phase 1",
+    "Stage2DMG": "SCH der Phase 2",
+    "Stage3DMG": "SCH Phase 3",
+    "Stage4DMG": "SCH Phase 4"
+  },
+  "buffs": {
+    "InherentSkillAngryCosmos": {
+      "details": "<div>Während der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos-Rave</span>, wenn Encores LP über 70% sind, wird der verursachte SCH um 10% erhöht.</div>",
+      "name": "Angeborener Skill: Wütender Cosmos"
+    },
+    "InherentSkillWooliesCheerDance": {
+      "details": "<div>Wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Thermisches Wollknäuel</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos: Rampage</span> eingesetzt wird, wird Encores Fusion-SCH-Bonus um 10% für 10s erhöht.</div>",
+      "name": "Angeborener Skill: Wollknäueln-Jubeltanz!"
+    }
+  },
+  "chains": {
+    "SequenceNode1WoolysFairyTale": {
+      "details": "<div>Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> ein Ziel trifft, wird Fusion-SCH-Bonus um 3% erhöht, stapelbar bis zu 4-mal für 6s.</div>",
+      "name": "Märchenbuch von Wollknäueln"
+    },
+    "SequenceNode2SheepcountingLullaby": {
+      "details": "<div>Encore stellt zusätzlich 10 Resonanzenergie wieder her, wenn Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Wollknäueln-Angriff</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Energetisches Willkommen</span> eingesetzt wird. Dies kann einmal alle 10s ausgelöst werden.</div>",
+      "name": "Schlaflied der Schafe"
+    },
+    "SequenceNode3FogTheBlackShores": {
+      "details": "<div>Der SCH-Multiplikator vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Cloudy: Raserei</span> und Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos: Riss</span> wird um 40% erhöht.</div>",
+      "name": "Nebel? Die Schwarzen Küsten!"
+    },
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos: Riss</span> erhöht den Fusion-SCH-Bonus aller Teammitglieder um 20% für 30s.</div>",
+      "name": "Abenteuer? Auf geht's!"
+    },
+    "SequenceNode5HeroTakestheStage": {
+      "details": "<div>SCH-Bonus des Resonanzskills wird um 35% erhöht.</div>",
+      "name": "Spotlicht, Auftritt des Helden!"
+    },
+    "SequenceNode6WooliesSavetheWorld": {
+      "details": "<div>Während der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos-Rave</span> erhält Encore bei jedem Schaden, den sie verursacht, 1 Stapel von „Verlorenes Lamm“, wobei jeder Stapel ihren ANG um 5% für 10s erhöht, stapelbar bis zu 5-mal.</div>",
+      "name": "Wollknäuel, rettet die Welt!"
+    }
+  },
+  "name": "Encore",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Schwerer Angriff</span></span><br>Encore führt bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Standardangriff: Wollknäueln-Angriff</span></span><br>Nach <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff Phase 4</span>, drücke die Standardangriffstaste, um das Ziel anzugreifen und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Encore verbraucht Ausdauer, um das Ziel anzugreifen und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Encore verbraucht Ausdauer, um einen Luft-Sturzangriff auszuführen und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Wollknäuel-Angriff"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Schwerer Angriff: Cloudy: Raserei</span></span><br>Wenn Encores „Mayhem“ voll ist, verbraucht Encore nach dem Einsatz eines <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriffs</span> die gesamte „Mayhem“, um in den Zustand Mayhem zu gelangen, wodurch der erlittene Schaden um 70% verringert wird. Das Wechseln der Charaktere unterbricht „Mayhem“ nicht.<br>Nachdem der Zustand Mayhem endet, setzt Encore <span style=\"color:#ffd12f;\" class=\"font-bold\">Cloudy: Raserei</span> ein und verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span>, der als Resonanzbefreiungsschaden gilt.<br> </span><br><br><span class=\"Title\">Schwerer Angriff: Cosmos: Riss</span></span><br>Wenn während der Cosmos-Rave <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> eingesetzt wird und „Mayhem“ voll ist, verbraucht Encore die gesamte „Mayhem“, um in den Zustand Cosmos-Mayhem zu gelangen, wodurch der erlittene Schaden um 70% verringert wird. Das Wechseln der Charaktere unterbricht „Mayhem“ nicht.<br>Nachdem der Zustand Cosmos-Mayhem endet, setzt Encore <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos: Riss</span> ein und verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span>, der als Resonanzbefreiungsschaden gilt.<br> </span><br><br><span class=\"Title\">Mayhem</span></span><br>Encore kann bis zu 100 „Mayhem“ behalten.<br>Wenn normaler Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Wollknäuel-Angriff</span> das Ziel trifft, stellt Encore „Mayhem“ wieder her.<br>Wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Thermisches Wollknäuel</span> das Ziel trifft, stellt Encore „Dissonanz“ wieder her.<br>Wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Energetisches Willkommen</span> das Ziel trifft, stellt Encore „Mayhem“ wieder her.<br>Wenn Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Wollknäueln-Helfer</span> das Ziel trifft, stellt Encore „Mayhem“ wieder her.<br>Während der Dauer von Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos-Rampage</span> wird durch das Treffen von Zielen „Mayhem“ bei Encore wiederhergestellt.</div>",
+      "name": "Kraftkreislauf: Schwarze & Weiße Wollknäueln"
+    },
+    "introAttacks": {
+      "description": "<div>Encore stürzt sich mit Cosmos auf die Feinde und verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span>.</div>",
+      "name": "Intro-Skill: Wollknäueln-Helfer!"
+    },
+    "liberationAttacks": {
+      "description": "<div>Als Encore die Kontrolle verliert, bricht Cosmos frei und verursacht Chaos in seiner Umgebung.<br> </span><br><br><span class=\"Title\">Standardangriff: Cosmos: Herumtollen</span></span><br>Während der Cosmos-Rave wird der <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos: Herumtollen</span> ersetzt, der bis zu 4 aufeinanderfolgende Angriffe durchführt und <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursacht, der als Standardangriffsschaden gilt.<br> </span><br><br><span class=\"Title\">Cosmos: Schwerer Angriff</span></span><br>Während der Cosmos-Rave wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos: Schwerer Angriff</span> ersetzt, der Ausdauer verbraucht, um das Ziel anzugreifen und <span style=\"color:#fbcaad;\">Fusions-SCH</span> zu verursachen, der als Schwerer Angriffsschaden gilt.<br> </span><br><br><span class=\"Title\">Resonanzskill: Cosmos: Rampage</span></span><br>Während der Cosmos-Rave wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Thermisches Wollknäuel</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos: Rampage</span> ersetzt, der <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursacht, der als Resonanzskill-SCH gilt.<br> </span><br><br><span class=\"Title\">Cosmos: Ausweichangriff</span></span><br>Während der Cosmos-Rave benutze <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen, der <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursacht, der als Standardangriffsschaden gilt.</div>",
+      "name": "Resonanzbefreiung: Cosmos-Rave"
+    },
+    "outroAttacks": {
+      "description": "<div>Encore erzeugt eine Flammenzone um das Skill-Ziel herum, mit einem Radius von 3m. Ziele innerhalb der Flammenzone werden kontinuierlich verbrannt, wobei <span style=\"color:#fbcaad;\">Fusion-SCH</span> in Höhe von 176.76% des Encores ANG alle 1.5s für 6s verursacht wird.</div>",
+      "name": "Outro-Skill: Thermalfeld"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Thermisches Wollknäuel</span></span><br>Encore beschwört Cloudy und Cosmos, um mit brennenden Strahlen anzugreifen und dabei <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Energetisches Willkommen</span></span><br>Nach dem Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Thermischen Wollknäuel</span> benutze <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Energetisches Willkommen</span> einzusetzen und dabei <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen.</div>",
+      "name": "Resonanzskill: Thermisches Wollknäuel"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Gleichrichter"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos: Riss</span> erhöht den Fusion-SCH-Bonus aller Teammitglieder um 20% für 30s.</div>",
+      "name": "Sequence Node 4: Abenteuer? Auf geht's!"
+    }
+  }
+}

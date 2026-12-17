@@ -186,6 +186,17 @@ const gauntletsList = {
   one: [{ key: "TrainingGauntlets", name: "Training Gauntlets", mainStat: "ATK" }],
 };
 
+/** A weapon's English name by key, from the lists above (null for an unknown key). */
+export function getWeaponRegistryName(key: string): string | null {
+  for (const list of [swordsList, broadbladesList, rectifiersList, pistolsList, gauntletsList]) {
+    for (const rarity of Object.values(list)) {
+      const found = (rarity as Array<{ key: string; name: string }>).find((weapon) => weapon.key === key);
+      if (found) return found.name;
+    }
+  }
+  return null;
+}
+
 export function getWeaponsByType(type: string) {
   if (type === "Swords") {
     return swordsList;

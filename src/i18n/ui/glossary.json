@@ -1,0 +1,362 @@
+{
+  "Aero": {
+    "de": "Aero",
+    "es": "Aero",
+    "fr": "Aero",
+    "ja": "気動",
+    "ko": "기류",
+    "zh-Hans": "气动",
+    "zh-Hant": "氣動"
+  },
+  "Aero DMG Bonus+": {
+    "de": "Aero-SCH-Bonus +",
+    "es": "Bonif. de Daño Aero+",
+    "fr": "Bonus : Dégâts Aero",
+    "ja": "気動ダメージアップ",
+    "ko": "기류 피해 보너스 증가",
+    "zh-Hans": "气动伤害加成提升",
+    "zh-Hant": "氣動傷害加成提升"
+  },
+  "ATK": {
+    "de": "ANG",
+    "es": "ATQ",
+    "fr": "ATQ",
+    "ja": "攻撃力",
+    "ko": "공격력",
+    "zh-Hans": "攻击",
+    "zh-Hant": "攻擊"
+  },
+  "ATK+": {
+    "de": "ANG +",
+    "es": "ATQ+",
+    "fr": "Bonus : ATQ",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가",
+    "zh-Hans": "攻击提升",
+    "zh-Hant": "攻擊提升"
+  },
+  "Broadblade": {
+    "de": "Breitschwert",
+    "es": "Mandoble",
+    "fr": "Épée",
+    "ja": "長刃",
+    "ko": "대검",
+    "zh-Hans": "长刃",
+    "zh-Hant": "長刃"
+  },
+  "Crit. DMG": {
+    "de": "Krit. SCH",
+    "es": "Daño CRIT",
+    "fr": "Dégât critique",
+    "ja": "クリティカルダメージ",
+    "ko": "크리티컬 피해",
+    "zh-Hans": "暴击伤害",
+    "zh-Hant": "暴擊傷害"
+  },
+  "Crit. DMG+": {
+    "de": "Krit. SCH +",
+    "es": "Daño CRIT+",
+    "fr": "Bonus : Dégâts critiques",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가",
+    "zh-Hans": "暴击伤害提升",
+    "zh-Hant": "暴擊傷害提升"
+  },
+  "Crit. Rate": {
+    "de": "Krit. Rate",
+    "es": "Prob. CRIT",
+    "fr": "Taux critique",
+    "ja": "クリティカル",
+    "ko": "크리티컬",
+    "zh-Hans": "暴击",
+    "zh-Hant": "暴擊"
+  },
+  "Crit. Rate Up": {
+    "de": "Krit.Rate-Erhöhung",
+    "es": "Prob. CRIT+",
+    "fr": "Taux critique augmenté",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가",
+    "zh-Hans": "暴击提升",
+    "zh-Hant": "暴擊提升"
+  },
+  "Crit. Rate+": {
+    "de": "Krit. Rate +",
+    "es": "Prob. CRIT+",
+    "fr": "Bonus : Taux critique",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가",
+    "zh-Hans": "暴击提升",
+    "zh-Hant": "暴擊提升"
+  },
+  "DEF": {
+    "de": "VTD",
+    "es": "DEF",
+    "fr": "DEF",
+    "ja": "防御力",
+    "ko": "방어력",
+    "zh-Hans": "防御",
+    "zh-Hant": "防禦"
+  },
+  "DEF+": {
+    "de": "VTD +",
+    "es": "DEF+",
+    "fr": "Bonus : Défense",
+    "ja": "防御力アップ",
+    "ko": "방어 증가",
+    "zh-Hans": "防御提升",
+    "zh-Hant": "防禦提升"
+  },
+  "Electro": {
+    "de": "Electro",
+    "es": "Electro",
+    "fr": "Electro",
+    "ja": "電導",
+    "ko": "전도",
+    "zh-Hans": "导电",
+    "zh-Hant": "導電"
+  },
+  "Electro DMG Bonus+": {
+    "de": "Electro-SCH-Bonus +",
+    "es": "Bonif. de Daño Electro+",
+    "fr": "Bonus : Dégâts Electro",
+    "ja": "電導ダメージアップ",
+    "ko": "전도 피해 보너스 증가",
+    "zh-Hans": "导电伤害加成提升",
+    "zh-Hant": "導電傷害加成提升"
+  },
+  "Energy Regen": {
+    "de": "Energieregeneration",
+    "es": "Regen. de energía",
+    "fr": "Recharge résonante",
+    "ja": "共鳴効率",
+    "ko": "공명 효율",
+    "zh-Hans": "共鸣效率",
+    "zh-Hant": "共鳴效率"
+  },
+  "Forte Circuit": {
+    "de": "Kraftkreislauf",
+    "es": "Circuito del Forte",
+    "fr": "Forte Circuit",
+    "ja": "共鳴回路",
+    "ko": "공명 회로",
+    "zh-Hans": "共鸣回路",
+    "zh-Hant": "共鳴回路"
+  },
+  "Fusion": {
+    "de": "Fusion",
+    "es": "Fusión",
+    "fr": "Fusion",
+    "ja": "焦熱",
+    "ko": "용융",
+    "zh-Hans": "热熔",
+    "zh-Hant": "熱熔"
+  },
+  "Fusion DMG Bonus+": {
+    "de": "Fusion-SCH-Bonus +",
+    "es": "Bonif. de Daño Fusión+",
+    "fr": "Bonus : Dégâts Fusion",
+    "ja": "焦熱ダメージアップ",
+    "ko": "용융 피해 보너스 증가",
+    "zh-Hans": "热熔伤害加成提升",
+    "zh-Hant": "熱熔傷害加成提升"
+  },
+  "Gauntlets": {
+    "de": "Armpanzerung",
+    "es": "Brazales",
+    "fr": "Gantelets",
+    "ja": "手甲",
+    "ko": "권갑",
+    "zh-Hans": "臂铠",
+    "zh-Hant": "臂鎧"
+  },
+  "Glacio": {
+    "de": "Glacio",
+    "es": "Gelio",
+    "fr": "Glacio",
+    "ja": "凝縮",
+    "ko": "응결",
+    "zh-Hans": "冷凝",
+    "zh-Hant": "冷凝"
+  },
+  "Glacio DMG Bonus+": {
+    "de": "Glacio-SCH-Bonus +",
+    "es": "Bonif. de Daño Gelio+",
+    "fr": "Bonus : Dégâts Glacio",
+    "ja": "凝縮ダメージアップ",
+    "ko": "응결 피해 보너스 증가",
+    "zh-Hans": "冷凝伤害加成提升",
+    "zh-Hant": "冷凝傷害加成提升"
+  },
+  "Havoc": {
+    "de": "Chaos",
+    "es": "Destrucción",
+    "fr": "Havoc",
+    "ja": "消滅",
+    "ko": "인멸",
+    "zh-Hans": "湮灭",
+    "zh-Hant": "湮滅"
+  },
+  "Havoc DMG Bonus+": {
+    "de": "Chaos-SCH-Bonus +",
+    "es": "Bonif. de Daño Destrucción+",
+    "fr": "Bonus : Dégâts Havoc",
+    "ja": "消滅ダメージアップ",
+    "ko": "인멸 피해 보너스 증가",
+    "zh-Hans": "湮灭伤害加成提升",
+    "zh-Hant": "湮滅傷害加成提升"
+  },
+  "Healing Bonus+": {
+    "de": "Heilungsbonus +",
+    "es": "Bonif. de curación+",
+    "fr": "Bonus : Soin",
+    "ja": "HP回復効果アップ",
+    "ko": "치료 효과 보너스 증가",
+    "zh-Hans": "治疗效果加成提升",
+    "zh-Hant": "治療效果加成提升"
+  },
+  "HP": {
+    "de": "LP",
+    "es": "PS",
+    "fr": "PV",
+    "ja": "HP",
+    "ko": "HP",
+    "zh-Hans": "生命",
+    "zh-Hant": "生命"
+  },
+  "HP Up": {
+    "de": "LP-Erhöhung",
+    "es": "PS+",
+    "fr": "PV augmentés",
+    "ja": "HP上限アップ",
+    "ko": "HP 증가",
+    "zh-Hans": "生命提升",
+    "zh-Hant": "生命提升"
+  },
+  "HP+": {
+    "de": "LP +",
+    "es": "PS+",
+    "fr": "Bonus : PVs",
+    "ja": "HP上限アップ",
+    "ko": "HP 증가",
+    "zh-Hans": "生命提升",
+    "zh-Hant": "生命提升"
+  },
+  "Inherent Skill": {
+    "de": "Angeborener Skill",
+    "es": "Habilidad inherente",
+    "fr": "Compétence essentielle",
+    "ja": "固有スキル",
+    "ko": "고유 스킬",
+    "zh-Hans": "固有技能",
+    "zh-Hant": "固有技能"
+  },
+  "Intro Skill": {
+    "de": "Intro-Skill",
+    "es": "Habilidad Intro",
+    "fr": "Compétence d'Intro",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬",
+    "zh-Hans": "变奏技能",
+    "zh-Hant": "變奏技能"
+  },
+  "Normal Attack": {
+    "de": "Normaler Angriff",
+    "es": "Ataque normal",
+    "fr": "Attaques normales",
+    "ja": "基本攻撃",
+    "ko": "기본 공격",
+    "zh-Hans": "常态攻击",
+    "zh-Hant": "常態攻擊"
+  },
+  "Outro Skill": {
+    "de": "Outro-Skill",
+    "es": "Habilidad Outro",
+    "fr": "Compétence d'Outro",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬",
+    "zh-Hans": "延奏技能",
+    "zh-Hant": "延奏技能"
+  },
+  "Pistols": {
+    "de": "Pistole",
+    "es": "Pistolas",
+    "fr": "Pistolets",
+    "ja": "拳銃",
+    "ko": "권총",
+    "zh-Hans": "佩枪",
+    "zh-Hant": "佩槍"
+  },
+  "Rectifier": {
+    "de": "Gleichrichter",
+    "es": "Rectificador",
+    "fr": "Amplificateur",
+    "ja": "増幅器",
+    "ko": "증폭기",
+    "zh-Hans": "音感仪",
+    "zh-Hant": "音感儀"
+  },
+  "Resonance Liberation": {
+    "de": "Resonanzbefreiung",
+    "es": "Liberación de resonancia",
+    "fr": "Libération résonatrice",
+    "ja": "共鳴解放",
+    "ko": "공명 해방",
+    "zh-Hans": "共鸣解放",
+    "zh-Hant": "共鳴解放"
+  },
+  "Resonance Skill": {
+    "de": "Resonanzskill",
+    "es": "Habilidad de resonancia",
+    "fr": "Compétence résonatrice",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬",
+    "zh-Hans": "共鸣技能",
+    "zh-Hant": "共鳴技能"
+  },
+  "Spectro": {
+    "de": "Spectro",
+    "es": "Espectro",
+    "fr": "Spectro",
+    "ja": "回折",
+    "ko": "회절",
+    "zh-Hans": "衍射",
+    "zh-Hant": "衍射"
+  },
+  "Spectro DMG Bonus+": {
+    "de": "Spectro-SCH-Bonus +",
+    "es": "Bonif. de Daño Espectro+",
+    "fr": "Bonus : Dégâts Spectro",
+    "ja": "回折ダメージアップ",
+    "ko": "회절 피해 보너스 증가",
+    "zh-Hans": "衍射伤害加成提升",
+    "zh-Hant": "衍射傷害加成提升"
+  },
+  "Sword": {
+    "de": "Schwert",
+    "es": "Espada",
+    "fr": "Sabre",
+    "ja": "迅刀",
+    "ko": "직검",
+    "zh-Hans": "迅刀",
+    "zh-Hant": "迅刀"
+  },
+  "Tune Break": {
+    "de": "Harmoniebruch",
+    "es": "Ruptura de Tonalidad",
+    "fr": "Interruption de tonalité",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴",
+    "zh-Hans": "谐度破坏",
+    "zh-Hant": "諧度破壞"
+  },
+  "Tune Break Boost": {
+    "de": "Harmoniebruch-Verstärkung",
+    "es": "Impulso de Ruptura de Tonalidad",
+    "fr": "Bonus de rupture",
+    "ja": "協和破壊増強",
+    "ko": "조화도 파괴 증폭",
+    "zh-Hans": "谐度破坏增幅",
+    "zh-Hant": "諧度破壞增幅"
+  }
+}

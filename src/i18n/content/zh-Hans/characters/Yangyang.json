@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "FeatherasBladeDodgeCounterDMG": "闪避反击伤害",
+    "FeatherasBladeHeavyAttackDMG": "重击伤害",
+    "FeatherasBladeMidAirAttackDMG": "空中攻击伤害",
+    "FeatherasBladeStage1DMG": "第一段伤害",
+    "FeatherasBladeStage2DMG": "第二段伤害",
+    "FeatherasBladeStage3DMG": "第三段伤害"
+  },
+  "buffs": {
+    "InherentSkillLazulineMercy": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">湛蓝礼赞</span>后，秧秧的气动伤害加成提升8%，效果持续8秒。</div>",
+      "name": "固有技能: 怀悯"
+    }
+  },
+  "chains": {
+    "SequenceNode1SapphireSkiesSoaringSparrows": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">湛蓝礼赞</span>后，秧秧的气动伤害加成额外提升15%，效果持续8秒。</div>",
+      "name": "底色湛蓝如洗"
+    },
+    "SequenceNode2NestingTwigsinBeaksTheyHarrow": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>命中目标时，秧秧额外回复10点共鸣能量，每20秒可触发1次。</div>",
+      "name": "雀鸟衔枝而行"
+    },
+    "SequenceNode3NatureSingsinSymphony": {
+      "details": "<div>共鸣技能伤害加成提升40%，风场对周围目标的牵引效果增强，牵引范围增加33%。</div>",
+      "name": "流息声声不绝"
+    },
+    "SequenceNode4CloseYourEyesandListenin": {
+      "details": "<div>空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">释羽</span>的伤害提升95%。</div>",
+      "name": "若可侧耳倾听"
+    },
+    "SequenceNode5WindsWhisperinHarmony": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">朔风旋涌</span>的伤害提升85%。</div>",
+      "name": "绪风于此响彻"
+    },
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>施放空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">释羽</span>后，队伍中的角色的攻击提升20%，效果持续20秒。</div>",
+      "name": "致美好以颂歌"
+    }
+  },
+  "name": "秧秧",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">重击·风吟</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">风吟</span>攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "常态攻击: 风羽为刃"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重击·风袭</span></span><br>当秧秧持有3声【流响】时，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>后可触发<span style=\"color:#ffd12f;\" class=\"font-bold\">风袭</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击·释羽</span></span><br>当秧秧持有3声【流响】时，在空中使用<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将消耗所有【流响】，发动连续攻击，并自空中俯冲造成<span style=\"color:#c7ffed\";>气动伤害</span>。落地后，秧秧将收刀攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为普攻伤害。<br> </span><br><br><span class=\"Title\">流响获取规则</span></span><br>【流响】上限3声。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">第4段普攻</span>命中目标时，获取1声【流响】。<br>重击<span style=\"color:#ffd12f;\" class=\"font-bold\">风吟</span>命中目标时，获取1声【流响】。<br>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">流风载域</span>命中目标时，获取1声【流响】。<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">湛蓝礼赞</span>时，获取1声【流响】。</div>",
+      "name": "共鸣回路: 覆声裁羽"
+    },
+    "introAttacks": {
+      "description": "<div>使用迅刀击飞目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "变奏技能: 湛蓝礼赞"
+    },
+    "liberationAttacks": {
+      "description": "<div>挥刃制造旋风，将周围的目标牵引至旋风中心，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "共鸣解放: 朔风旋涌"
+    },
+    "outroAttacks": {
+      "description": "<div>持续为下一位登场角色回复共鸣能量，每秒回复4点共鸣能量，持续5秒。</div>",
+      "name": "延奏技能: 衍息"
+    },
+    "skillAttacks": {
+      "description": "<div>使用迅刀划分风场，并将周围的目标牵引至风场中心，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "共鸣技能: 流风载域"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·迅刀"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>施放空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">释羽</span>后，队伍中的角色的攻击提升20%，效果持续20秒。",
+      "name": "Sequence Node 6: 致美好以颂歌"
+    }
+  }
+}

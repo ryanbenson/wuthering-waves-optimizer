@@ -1,0 +1,121 @@
+{
+  "attacks": {
+    "BOOMFireworksDMG": "ド派手な花火だ！ダメージ",
+    "BangbangbangGutsDMG": "ドカン！ドカン！・ガッツダメージ",
+    "BasicAttackGutsStage1DMG": "通常攻撃・ガッツ1段目ダメージ",
+    "BasicAttackGutsStage2DMG": "通常攻撃・ガッツ2段目ダメージ",
+    "BasicAttackGutsStage3DMG": "通常攻撃・ガッツ3段目ダメージ",
+    "BasicAttackHuntressStage1DMG": "通常攻撃・ハントレス1段目ダメージ",
+    "BasicAttackHuntressStage2DMG": "通常攻撃・ハントレス2段目ダメージ",
+    "BasicAttackHuntressStage3DMG": "通常攻撃・ハントレス3段目ダメージ",
+    "ComenGetMeDMG": "共鳴スキル・捕まえてみな！ダメージ",
+    "DodgeCounterGutsDMG": "回避反撃・ガッツダメージ",
+    "DodgeCounterHuntressDMG": "回避反撃・ハントレスダメージ",
+    "HackResponseMeltdownDMG": "ハックレスポンス・メルトダウンダメージ",
+    "HeavyAttackGutsDMG": "重撃・ガッツダメージ",
+    "HeavyAttackHuntressDMG": "重撃・ハントレスダメージ",
+    "HeyLeadheadComenGetMeDMG": "バァーカ！捕まえてみな！ダメージ",
+    "ItsBigBoominTimeDMG": "共鳴スキル・ぶっ放すぜ！ダメージ",
+    "MidairAttackGutsDMG": "空中攻撃・ガッツダメージ",
+    "MidairAttackHuntressDMG": "空中攻撃・ハントレスダメージ",
+    "Mk31HMG1stEnhancementDMG": "【Mk.31 HMG】ダメージ（火力1回強化）",
+    "Mk31HMG2ndEnhancementDMG": "【Mk.31 HMG】ダメージ（火力2回強化）",
+    "Mk31HMGDMG": "【Mk.31 HMG】ダメージ",
+    "RattattatHuntressDMG": "ダダダダッ！・ハントレスダメージ",
+    "TacticalDodgeGutsDMG": "タクティカル回避・ガッツダメージ",
+    "TacticalDodgeGutsSuccessfulDodgeDMG": "タクティカル回避・ガッツ回避成功ダメージ",
+    "TacticalDodgeHuntressDMG": "タクティカル回避・ハントレスダメージ",
+    "TacticalDodgeHuntressSuccessfulDodgeDMG": "タクティカル回避・ハントレス回避成功ダメージ",
+    "YoItsBigBoominTimeDMG": "アハハハ！ぶっ放すぜ！ダメージ"
+  },
+  "buffs": {
+    "InherentSkillLeftanOpening": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ダダダダッ！・ハントレス</span>および<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ドカン！ドカン！・ガッツ</span>の中断耐性がアップ。<br>レベッカが<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・パーティーの時間だ！</span>を発動時、近くにいるチーム内全員の攻撃力が20%アップ、30秒間持続。</div>",
+      "name": "固有スキル: 隙だらけだぜ！"
+    },
+    "InherentSkillTagYoureIt": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">ちまちまやってられっかよ！！</span>効果を獲得するたび、または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ダダダダッ！・ハントレス</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ドカン！ドカン！・ガッツ</span>発動時、攻撃力が10%アップ、12秒間持続、最大2スタック。<br>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、協和破壊増強が30Ptアップ、30秒間持続。</div>",
+      "name": "固有スキル: 出番だ！"
+    },
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "<div>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、協和破壊増強が30Ptアップ、30秒間持続。</div>"
+    },
+    "PreemChoomLucy": {
+      "details": "<div>タレットはルーシーによって強化可能で、ダメージ倍率が250%アップする代わり、持続時間が4秒になる。</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1TryNottoGetintheWay": {
+      "details": "<div>レベッカの以下のスキルのダメージ倍率が50%アップ：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・ハントレス</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ハントレス</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">タクティカル回避・ハントレス</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・ハントレス</span>。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・ガッツ</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">タクティカル回避・ガッツ</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・ガッツ</span>。<br>レベッカが<span style=\"color:#ffd12f;\" class=\"font-bold\">ちまちまやってられっかよ！！</span>効果を獲得した際、ストリートの知識を追加で3スタック獲得、12秒間持続。<span style=\"color:#ffd12f;\" class=\"font-bold\">タクティカル回避・ハントレス</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">タクティカル回避・ガッツ</span>を発動時、ストリートの知識を所持している場合は、1スタック消費してスタミナを20Pt回復する。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">ド派手な花火だ！</span>は中断されない。</div>",
+      "name": "よろしくな！"
+    },
+    "SequenceNode2OhHeyChoom": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">アハハハ！ぶっ放すぜ！</span>、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">バァーカ！捕まえてみな！</span>または共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">パーティーの時間だ！</span>を発動時、チーム内キャラの全属性ダメージが20%アップ、30秒間持続。<br>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、15%の全ダメージブーストを獲得、30秒間持続。<br>戦闘離脱状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ノッてきた！】</span>の獲得速度が倍になる。</div>",
+      "name": "おお、偶然じゃん！"
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "<div>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、15%の全ダメージブーストを獲得、30秒間持続。<br>戦闘離脱状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ノッてきた！】</span>の獲得速度が倍になる。</div>"
+    },
+    "SequenceNode3DontSweatYourSix": {
+      "details": "<div>レベッカの共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">パーティーの時間だ！</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">ド派手な花火だ！</span>のダメージ倍率が60%アップ。<br>レベッカの共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">パーティーの時間だ！</span>の爆発範囲が30%拡大。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">アハハハ！ぶっ放すぜ！</span>、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">バァーカ！捕まえてみな！</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ノッてきた！】</span>を120Pt獲得。</div>",
+      "name": "背中は任せろ！"
+    },
+    "SequenceNode4GotYaCovered": {
+      "details": "<div>レベッカの<span style=\"color:#ffd12f;\" class=\"font-bold\">ちまちまやってられっかよ！！</span>のステータスアップ効果が追加で60%アップ。</div>",
+      "name": "指一本触れさせねぇよ！"
+    },
+    "SequenceNode5DreaminontheEdge": {
+      "details": "<div>レベッカは<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、通常攻撃ダメージが20%アップ、8秒間持続。</div>",
+      "name": "エッジの向こうを夢見て"
+    },
+    "SequenceNode6MaybeJustMaybe": {
+      "details": "<div>レベッカが獲得するすべての通常攻撃ダメージアップ効果の値が40%アップ。<br>レベッカは<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ダダダダッ！・ハントレス</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ドカン！ドカン！・ガッツ</span>を発動している間、追加で900%の<span style=\"color:#ebb0ff;\">電導ダメージ</span>を1回与える。このダメージは通常攻撃ダメージと見なされる。<br>レベッカは<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ダダダダッ！・ハントレス</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ドカン！ドカン！・ガッツ</span>を発動時、追加で<span style=\"color:#ffd12f;\" class=\"font-bold\">【ノッてきた！】</span>を20Pt獲得する。<br>戦闘不能に至るダメージを受けた時、そのダメージでレベッカは戦闘不能にならず、即座に2077Ptの固定HPを5回回復する。この効果は10分ごとに1回発動できる。<br>4秒以上戦闘離脱状態にある場合は、4秒ごとに<span style=\"color:#ffd12f;\" class=\"font-bold\">【絶好調】</span>を120Pt獲得する。</div>",
+      "name": "もしあの時……"
+    }
+  },
+  "name": "レベッカ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃・ハントレス</span></span><br>最大3段の攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">重撃・ハントレス</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を長押し</span>すると、スタミナを消費して敵に持続的に射撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br>· 長押ししている間に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を離し</span>、かつ<span style=\"color:#ffd12f;\" class=\"font-bold\">タクティカル回避・ハントレス</span>の発動期間中でない場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ハチの巣にしてやんよ！・ハントレス</span>を発動できる。</span><br><br><span class=\"Title\">重撃・ハチの巣にしてやんよ！・ハントレス</span></span><br><span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">鉛の雨だ！・ハントレス</span></span><br>空中から宙返りして着地する。<br>発動後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を長押しし続ける</span>と、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ハントレス</span>を発動できる。この際スタミナは消費されない。</span><br><br><span class=\"Title\">空中攻撃・ハントレス</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">回避反撃・ハントレス</span></span><br>回避に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、目標を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">タクティカル回避・ハントレス</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避を一回押し</span>すると、回避中に目標を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>以下の操作中に発動可能（地面にいる時のみ）：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・ハントレス</span>の発動中。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ハントレス</span>の発動中。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ハチの巣にしてやんよ！・ハントレス</span>の発動中。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">鉛の雨だ！・ハントレス</span>の発動中。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">タクティカル回避・ハントレス</span>の発動中。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>の発動中。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>の発動中。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">タクティカル回避・ハントレス</span>で回避に成功した際、追加で<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>発動後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を長押しし続ける</span>と、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ハントレス</span>を発動できる。この際スタミナは消費されない。</span><br><br><span class=\"Title\">通常攻撃・ガッツ</span></span><br>最大3段の攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">タクティカル回避・ガッツ</span>を発動した場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・ガッツ</span>の段数は一定時間の間リセットされない。</span><br><br><span class=\"Title\">重撃・ガッツ</span></span><br>スタミナを消費して目標を攻撃し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">空中攻撃・ガッツ</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">回避反撃・ガッツ</span></span><br>回避に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し</span>すると、目標を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">タクティカル回避・ガッツ</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避を一回押し</span>すると、回避中に目標を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>以下の操作中に発動可能（地面にいる時のみ）：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・ガッツ</span>の発動中。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">タクティカル回避・ガッツ</span>の発動中。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>の発動中。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>の発動中。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">タクティカル回避・ガッツ</span>で回避に成功した際、追加で<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: ミックス＆マッチ"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">気分を変えようぜ！</span></span><br>レベッカは、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動することで、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハントレス】</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">【ガッツ】</span>モードに切り替えられる：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">【ハントレス】</span>モード時、レベッカのクリティカルダメージが30%アップ。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">【ガッツ】</span>モード時、レベッカの与ダメージは目標の防御力を15%無視する。<br>· 初期状態では <span style=\"color:#ffd12f;\" class=\"font-bold\">【ハントレス】</span>モード。</span><br><br><span class=\"Title\">ハック・オフセット</span></span><br>レベッカは以下のスキルを発動してダメージを与えた時、目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与する。同一スキルによる付与は、同一対象に対して3秒間に1回まで。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・アハハハ！ぶっ放すぜ！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・バァーカ！捕まえてみな！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ダダダダッ！・ハントレス</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ドカン！ドカン！・ガッツ</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・ド派手な花火だ！</span>。</span><br><br><span class=\"Title\">ハックレスポンス・メルトダウン</span></span><br>レベッカは、範囲内にいる<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・インターフェア】</span>状態の敵に<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージはハックダメージと見なされる。</span><br><br><span class=\"Title\">重撃・ダダダダッ！・ハントレス</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【絶好調】</span>が120Ptに達した時、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ハントレス</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ダダダダッ！・ハントレス</span>に代わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を長押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ダダダダッ！・ハントレス</span>を発動し、全ての<span style=\"color:#ffd12f;\" class=\"font-bold\">【絶好調】</span>を消費して周囲の目標を牽引し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ハントレス</span>の発動中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【絶好調】</span>が120Ptに達しており、かつ<span style=\"color:#ffd12f;\" class=\"font-bold\">タクティカル回避・ハントレス</span>の発動中でない場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を離す</span>ことで<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ダダダダッ！・ハントレス</span>を発動できる。</span><br><br><span class=\"Title\">重撃・ドカン！ドカン！・ガッツ</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【絶好調】</span>が120Ptに達した時、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ガッツ</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ドカン！ドカン！・ガッツ</span>に代わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を長押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ドカン！ドカン！・ガッツ</span>を発動し、全ての<span style=\"color:#ffd12f;\" class=\"font-bold\">【絶好調】</span>を消費して周囲の目標を牽引し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。</span><br><br><span class=\"Title\">【絶好調】獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【絶好調】</span>は最大120Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">基本攻撃</span>でダメージを与えた時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【絶好調】</span>を獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>でダメージを与えた時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【絶好調】</span>を獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・アハハハ！ぶっ放すぜ！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・バァーカ！捕まえてみな！</span>を発動して<span style=\"color:#ffd12f;\" class=\"font-bold\">ちまちまやってられっかよ！！</span>を獲得した時、絶好調を50Pt獲得。</span><br><br><span class=\"Title\">【ノッてきた！】獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ノッてきた！】</span>は最大120Pt。<br>時間経過とともに獲得でき、1秒ごとに10Pt獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ダダダダッ！・ハントレス</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・ドカン！ドカン！・ガッツ</span>を発動時、40Pt獲得。</span><br><br><span class=\"Title\">ちまちまやってられっかよ！！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ノッてきた！】</span>が120Ptに達した時、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・アハハハ！ぶっ放すぜ！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・バァーカ！捕まえてみな！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・ぶっ放すぜ！</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・捕まえてみな！</span>を発動時、12秒間追加効果を獲得する：<br>どのモードでも、レベッカは<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハントレス】</span>および<span style=\"color:#ffd12f;\" class=\"font-bold\">【ガッツ】</span>の、両モードのステータスアップ効果を同時に獲得する。<br>この間、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ノッてきた！】</span>は獲得できないうえ、1秒ごとに10Pt消費する。</div>",
+      "name": "共鳴回路: ちょっと本気出すか！"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">アハハハ！ぶっ放すぜ！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ハントレス】</span>モード時、変奏スキルで登場すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハントレス】</span>で敵に接近して素早く射撃を行う。同時にモードを<span style=\"color:#ffd12f;\" class=\"font-bold\">【ガッツ】</span>に切り替え、目標を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">バァーカ！捕まえてみな！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ガッツ】</span>モード時、変奏スキルで登場すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ガッツ】</span>で地面へ射撃し、その反動で敵に接近する。同時にモードを<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハントレス】</span>に切り替え、素早く射撃を行い<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>このスキルを発動した直後、低空状態にある場合は、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃一回押し、または長押しする</span>ことで、<span style=\"color:#ffd12f;\" class=\"font-bold\">鉛の雨だ！・ハントレス</span>を発動できる。</div>",
+      "name": "変奏スキル: あーしの番だ！"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【Mk.31 HMG】</span>モードに切り替え、停滞フィールドを生成する。9.5秒間：<br>レベッカは<span style=\"color:#ffd12f;\" class=\"font-bold\">【Mk.31 HMG】</span>で自動射撃を行い、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされ、<span style=\"color:#ffd12f;\" class=\"font-bold\">【オーバーロード】</span>を持続的に獲得する。射撃中、一定時間ごとに<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃一回押し/長押し</span>、または<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放一回押し</span>を行うことで、<span style=\"color:#ffd12f;\" class=\"font-bold\">【Mk.31 HMG】</span>の火力を最大2回までアップでき、<span style=\"color:#ffd12f;\" class=\"font-bold\">【オーバーロード】</span>をより速く獲得できるようになる。<br>· マシンガンは画面中央の照準枠内にいる敵のうち、レティクルに最も近い敵を自動でロックオンする。照準枠外の敵は攻撃しない。<br>· レベッカは<span style=\"color:#ffd12f;\" class=\"font-bold\">【Mk.31 HMG】</span>使用中は移動できなくなるが、被ダメージが50%軽減され、行動は中断されない。</span><br><br><span class=\"Title\">【オーバーロード】獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【オーバーロード】</span>は最大90Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【Mk.31 HMG】</span>の火力未強化時：命中で2Pt獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【Mk.31 HMG】</span>の火力1回強化後：命中で4Pt獲得。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【Mk.31 HMG】</span>の火力2回強化後：命中で6Pt獲得。</span><br><br><span class=\"Title\">ド派手な花火だ！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【Mk.31 HMG】</span>モードの持続時間終了時、または<span style=\"color:#ffd12f;\" class=\"font-bold\">【オーバーロード】</span>が上限に達している時、自動で<span style=\"color:#ffd12f;\" class=\"font-bold\">ド派手な花火だ！</span>を発動し、<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">ド派手な花火だ！</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【Mk.31 HMG】</span>モードを終了する。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">【Mk.31 HMG】</span>モード中に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放を長押し</span>することで、<span style=\"color:#ffd12f;\" class=\"font-bold\">ド派手な花火だ！</span>を即座に発動できる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">【Mk.31 HMG】</span>モードが終了した際は、すべての<span style=\"color:#ffd12f;\" class=\"font-bold\">【オーバーロード】</span>をリセットする。</div>",
+      "name": "共鳴解放: パーティーの時間だ！"
+    },
+    "outroAttacks": {
+      "description": "<div>持続的に敵を攻撃するタレットを召喚する。タレットは14秒間場に残り、1回の攻撃ごとに2.5%の<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>次に登場するキャラは<span style=\"color:#ffd12f;\" class=\"font-bold\">エッジランナーの絆</span>を獲得し、15%の全ダメージブーストを獲得する。この効果は14秒間持続する。<span style=\"color:#ffd12f;\" class=\"font-bold\">エッジランナーの絆</span>を持つキャラは<span style=\"color:#ffd12f;\" class=\"font-bold\">オーバーリミット</span>を0.2秒ごとに1スタック獲得し、0.5%の重撃ダメージブーストを獲得する（ルーシーが<span style=\"color:#ffd12f;\" class=\"font-bold\">エッジランナーの絆</span>を持っている場合、即座に最大スタックを獲得する）、最大35%。他のキャラに切り替えた場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">エッジランナーの絆</span>および<span style=\"color:#ffd12f;\" class=\"font-bold\">オーバーリミット</span>は解除される。<br>タレットはルーシーによって強化可能で、ダメージ倍率が250%アップする代わり、持続時間が4秒になる。</div>",
+      "name": "終奏スキル: 最高のチューマ"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">共鳴スキル・ぶっ放すぜ！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ハントレス】</span>モード時、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキルを一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハントレス】</span>で敵に接近し、素早く射撃を行う。同時にモードを<span style=\"color:#ffd12f;\" class=\"font-bold\">【ガッツ】</span>に切り替え、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ガッツ】</span>で目標を攻撃して<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。</span><br><br><span class=\"Title\">共鳴スキル・捕まえてみな！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ガッツ】</span>モード時、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキルを一回押し</span>すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ガッツ】</span>で素早く敵を薙ぎ払い、その後地面への射撃の反動で敵に接近する。同時にモードを<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハントレス】</span>に切り替え、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハントレス】</span>で素早く射撃を行い<span style=\"color:#ebb0ff;\">電導ダメージ</span>を与える。<br>このスキルを発動した直後、低空状態にある場合は、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃を一回押し、または長押しする</span>ことで、<span style=\"color:#ffd12f;\" class=\"font-bold\">鉛の雨だ！・ハントレス</span>を発動できる。</div>",
+      "name": "共鳴スキル: タクティカル・チェンジ"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、レベッカはその目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。</span><br><br>レベッカは目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与する能力と、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・インターフェア】</span>にレスポンスする能力を持つ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・インターフェア】</span>へのレスポンス：チーム内キャラが目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・インターフェア】</span>状態を付与した場合、レベッカは<span style=\"color:#ffd12f;\" class=\"font-bold\">ハックレスポンス・メルトダウン</span>を発動する。この効果によるダメージは、同じ目標に対して8秒ごとに1回しか適用されない。</div>",
+      "name": "協和破壊: ハック・メルトダウン"
+    }
+  },
+  "teamBuffs": {
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、協和破壊増強が30Ptアップ、30秒間持続。"
+    },
+    "PreemChoomAmplify": {
+      "details": "次に登場するキャラは<span style=\"color:#ffd12f;\" class=\"font-bold\">エッジランナーの絆</span>を獲得し、15%の全ダメージブーストを獲得する。この効果は14秒間持続する。"
+    },
+    "PreemChoomHeavyAmplify": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">エッジランナーの絆</span>を持つキャラは<span style=\"color:#ffd12f;\" class=\"font-bold\">オーバーリミット</span>を0.2秒ごとに1スタック獲得し、0.5%の重撃ダメージブーストを獲得する（ルーシーが<span style=\"color:#ffd12f;\" class=\"font-bold\">エッジランナーの絆</span>を持っている場合、即座に最大スタックを獲得する）、最大35%。"
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">【ハック・オフセット】</span>を付与した時、15%の全ダメージブーストを獲得、30秒間持続。"
+    }
+  }
+}

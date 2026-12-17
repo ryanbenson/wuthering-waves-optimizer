@@ -1,0 +1,306 @@
+// Game text in other languages (#783, ADR 0068), behind the Languages lab.
+// Character names first; the language's names file loads only when chosen.
+
+function visit(path: string, settings: object) {
+  cy.visit(path, {
+    onBeforeLoad(win) {
+      win.localStorage.setItem("settings", JSON.stringify(settings));
+      win.localStorage.setItem("character", JSON.stringify({ characters: { Carlotta: { level: "90" } } }));
+    },
+  });
+}
+
+function openPicker() {
+  cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+  cy.get("[data-test-workspace-avatar]").first().click();
+  cy.get("[data-test-character-browser-view='list']").click();
+}
+
+describe("Game text language (Labs)", () => {
+  beforeEach(() => cy.viewport(1280, 800));
+
+  it("only offers a language once the lab is on, and the choice survives a reload", () => {
+    visit("/settings", { config: {}, labs: {} });
+    cy.get("[data-test-content-language-pref]").should("not.exist");
+
+    cy.get('[data-test-settings-nav="labs"]').click();
+    cy.get('[data-test-lab-toggle="contentLanguage"]').check({ force: true });
+    cy.get('[data-test-settings-nav="preferences"]').click();
+    // The browser asks for English here, so that's the first guess.
+    cy.get("[data-test-content-language]").should("have.value", "en").select("ja");
+
+    cy.reload();
+    cy.get("[data-test-content-language]").should("have.value", "ja");
+    cy.window().then((win) => {
+      expect(JSON.parse(win.localStorage.getItem("settings") ?? "{}").config.language).to.equal("ja");
+    });
+  });
+
+  it("has a language button beside the theme button while the lab is on (desktop and phones)", () => {
+    visit("/", { config: { language: "en" }, labs: {} });
+    cy.get("[data-test-language-chooser]").should("not.exist");
+
+    visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.get("[data-test-nav-language]").should("contain.text", "Language").click();
+    cy.get('[data-test-language-chooser] [data-set-language="ja"]').click();
+    cy.get('[data-test-language-chooser] [data-set-language="ja"]').should("have.attr", "aria-pressed", "true");
+    cy.window().then((win) => {
+      expect(JSON.parse(win.localStorage.getItem("settings") ?? "{}").config.language).to.equal("ja");
+    });
+
+    cy.viewport(390, 844);
+    cy.get("[data-test-nav-bottom-more]").click();
+    cy.get("[data-test-options-language]").should("contain.text", "日本語").click();
+    cy.get('[data-test-options-language-panel] [data-set-language="de"]').click();
+    cy.get("[data-test-options-language-back]").click();
+    cy.get("[data-test-options-language]").should("contain.text", "Deutsch");
+  });
+
+  it("shows character names in the chosen language, and search finds either name", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    openPicker();
+    cy.get("[data-test-character-browser-search]").type("カルロ", { force: true });
+    cy.get("[data-test-character-browse-select]").should("have.length", 1).and("have.attr", "data-test-character-browse-select", "Carlotta");
+    cy.contains("カルロッタ").should("exist");
+
+    cy.get("[data-test-character-browser-search]").clear({ force: true }).type("carlo", { force: true });
+    cy.get('[data-test-character-browse-select="Carlotta"]').should("exist");
+    cy.get("[data-test-character-browser-close]").click({ force: true });
+  });
+
+  it("shows Carlotta's skills, sequences and inherent skills in the chosen language (PR 2)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+
+    // Inherent skill from the game's data: translated. A hand-written buff: English.
+    cy.get('[data-test-workspace-buff-card="InherentSkillFlawlessPurity"]').should("contain.text", "固有スキル: フローレス・ピュリティ");
+    cy.get('[data-test-workspace-buff-card="Deconstruction"]')
+      .should("contain.text", "Deconstruction")
+      .find("[data-test-kit-untranslated] a")
+      .should("have.length", 2);
+    cy.get('[data-test-workspace-buff-card="InherentSkillFlawlessPurity"] [data-test-kit-untranslated]').should("not.exist");
+
+    // The "Sequence Node N:" prefix is app text, in the same language (#784).
+    cy.contains("h4", "共鳴チェーン 1： 散り際こそ美しく").should("exist");
+
+    cy.get('[data-test-workspace-forte-details="skill"]').click();
+    cy.get("dialog[open]").contains("h4", "共鳴スキル: バイオレンス・ロマン").should("be.visible");
+  });
+
+  it("stays English with the lab off, whatever language is saved", () => {
+    visit("/", { config: { language: "ja" }, labs: {} });
+    openPicker();
+    cy.get("[data-test-character-browser-search]").type("Carlotta", { force: true });
+    cy.get('[data-test-character-browse-select="Carlotta"]').should("exist");
+    cy.contains("カルロッタ").should("not.exist");
+    cy.get("[data-test-character-browser-close]").click({ force: true });
+  });
+
+  it("shows Carlotta's attack names in the chosen language, in the live result bar and its breakdown (PR 2b)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    // The target picker shows the Japanese name, and searching the English one still finds it.
+    cy.get("[data-test-live-result-bar-settings-trigger]").click();
+    cy.richSelect("[data-test-live-result-bar-settings] .app-rich-select__trigger", "Attack:skillAttacks|ChromaticSplendorDMG", {
+      search: "Chromatic Splendor",
+    });
+    cy.get("[data-test-live-result-bar-label]").should("contain.text", "燦然たる意志ダメージ");
+    cy.get("body").type("{esc}");
+
+    cy.get("[data-test-live-result-bar-toggle]").click();
+    cy.get("[data-test-live-result-detail-tab-attacks]").click();
+    cy.get('[data-test-live-result-attack-row="skillAttacks|ChromaticSplendorDMG"]')
+      .should("contain.text", "燦然たる意志ダメージ")
+      // The row class stays the English name's slug, whatever the language.
+      .and("have.class", "chromatic-splendor-dmg");
+  });
+
+  it("keeps attack names English with the lab off", () => {
+    visit("/", { config: { language: "ja" }, labs: {} });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get("[data-test-live-result-bar-settings-trigger]").click();
+    cy.richSelect("[data-test-live-result-bar-settings] .app-rich-select__trigger", "Attack:skillAttacks|ChromaticSplendorDMG", {
+      search: "Chromatic Splendor",
+    });
+    cy.get("[data-test-live-result-bar-label]").should("contain.text", "Chromatic Splendor DMG");
+  });
+
+  it("shows the kit in English with the lab off", () => {
+    visit("/", { config: { language: "ja" }, labs: {} });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-workspace-buff-card="InherentSkillFlawlessPurity"]').should("contain.text", "Inherent Skill: Flawless Purity");
+    cy.contains("h4", "Sequence Node 1: Beauty Blazes Brightest Before It Fades").should("exist");
+    cy.get("[data-test-kit-untranslated]").should("not.exist");
+  });
+
+  it("shows weapon, echo set and enemy names in the chosen language, and search finds the English (PR 3a)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+
+    // Weapon: the picker shows Japanese and an English search still finds it.
+    cy.get('[data-test-calculator-nav="weapon"]').click();
+    cy.get("[data-test-workspace-weapon-browse]").click();
+    cy.get("[data-test-workspace-weapon-browser-search]").type("Static Mist", { force: true });
+    cy.get("[data-test-workspace-weapon-browser-row='StaticMist']").should("contain.text", "不変の湖煙");
+    cy.get("[data-test-workspace-weapon-browser-equip='StaticMist']").click({ force: true });
+    cy.get("[data-test-workspace-weapon-equipped]").should("contain.text", "不変の湖煙");
+
+    // Echo set: picked by its English name, shown in Japanese; "5 Set" is the app's text.
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get("[data-test-set-override-toggle]").scrollIntoView().contains("Manual override").click();
+    cy.richSelect('[data-test-echo-set-bonus-slot="setBonusTwo"] [data-test-echo-set-bonus-picker]', "Freezing Frost 5 Set", {
+      search: "Freezing Frost",
+    });
+    cy.get('[data-test-echo-set-bonus-slot="setBonusTwo"]').should("contain.text", "夜にこびり付く白霜");
+
+    // Enemy: the browser and the chosen enemy.
+    cy.get('[data-test-calculator-nav="enemy"]').click();
+    cy.get("[data-test-enemy-workspace-browse-open]").click();
+    cy.get("[data-test-enemy-browser-search]").type("Bell-Borne", { force: true });
+    cy.get("[data-test-enemy-browser-list]").should("contain.text", "鳴鐘の亀");
+    cy.get("[data-test-enemy-browser-choose='bellBorneGeochelone']").click({ force: true });
+    cy.contains("鳴鐘の亀").should("exist");
+  });
+
+  it("keeps weapon names English with the lab off", () => {
+    visit("/", { config: { language: "ja" }, labs: {} });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="weapon"]').click();
+    cy.get("[data-test-workspace-weapon-browse]").click();
+    cy.get("[data-test-workspace-weapon-browser-search]").type("Static Mist", { force: true });
+    cy.get("[data-test-workspace-weapon-browser-row='StaticMist']").should("contain.text", "Static Mist");
+  });
+
+  it("shows echo names in the chosen language, and the picker search finds the English (PR 3b)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get('[data-test-echo-item="0"]').click();
+    cy.get("[data-test-echo-edit-find]").click();
+    cy.get("[data-test-echo-picker-search]").type("Sentry Construct", { force: true });
+    cy.get('[data-test-echo-picker-option="SentryConstruct"]').should("contain.text", "ゼノコロッサス").click();
+    cy.get('[data-test-echo-item="0"]').should("contain.text", "ゼノコロッサス");
+  });
+
+  it("keeps echo names English with the lab off", () => {
+    visit("/", { config: { language: "ja" }, labs: {} });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get('[data-test-echo-item="0"]').click();
+    cy.get("[data-test-echo-edit-find]").click();
+    cy.get("[data-test-echo-picker-search]").type("Sentry Construct", { force: true });
+    cy.get('[data-test-echo-picker-option="SentryConstruct"]').should("contain.text", "Sentry Construct");
+  });
+
+  it("shows weapon passive and echo set effect text in the chosen language (PR 3c)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+
+    cy.get('[data-test-calculator-nav="weapon"]').click();
+    cy.get("[data-test-workspace-weapon-browse]").click();
+    cy.get("[data-test-workspace-weapon-browser-search]").type("Static Mist", { force: true });
+    cy.get("[data-test-workspace-weapon-browser-equip='StaticMist']").click({ force: true });
+    cy.get('[data-test-weapon-passive="StaticMistEnergyRegen"]').should("contain.text", "共鳴効率").and("contain.text", "12.8%");
+    cy.get("[data-test-workspace-weapon-passives]").should("contain.text", "侵食");
+
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get("[data-test-set-override-toggle]").scrollIntoView().contains("Manual override").click();
+    cy.richSelect('[data-test-echo-set-bonus-slot="setBonusOne"] [data-test-echo-set-bonus-picker]', "Freezing Frost 2 Set", {
+      search: "Freezing Frost",
+    });
+    cy.get('[data-test-echo-set-passive="FreezingFrost2SetGlacio"]').should("contain.text", "凝縮ダメージ").and("contain.text", "10%");
+  });
+
+  it("keeps weapon passive text English with the lab off", () => {
+    visit("/", { config: { language: "ja" }, labs: {} });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="weapon"]').click();
+    cy.get("[data-test-workspace-weapon-browse]").click();
+    cy.get("[data-test-workspace-weapon-browser-search]").type("Static Mist", { force: true });
+    cy.get("[data-test-workspace-weapon-browser-equip='StaticMist']").click({ force: true });
+    cy.get('[data-test-weapon-passive="StaticMistEnergyRegen"]').should("contain.text", "Increases Energy Regen");
+    cy.get("[data-test-kit-untranslated]").should("not.exist");
+  });
+
+  it("shows the main echo's skill text in the chosen language (PR 3d)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get('[data-test-echo-item="0"]').click();
+    cy.get("[data-test-echo-edit-find]").click();
+    cy.get("[data-test-echo-picker-search]").type("Sentry Construct", { force: true });
+    cy.get('[data-test-echo-picker-option="SentryConstruct"]').click();
+    cy.get(".main-echo__details").first().should("contain.text", "凝縮ダメージ").and("contain.text", "225.00%/270.00%/315.00%/360.00%/405.00%");
+  });
+
+  it("shows team buff text in the chosen language, and English with the lab off (PR 3e)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="team"]').click();
+    cy.selectTeamBuffsSlotCharacter(1, "Shorekeeper");
+    cy.get("[data-test-team-buffs-hide-impossible]").uncheck();
+    cy.get('[data-test-team-buffs-buff-row="OutroSkillBinaryButterfly"]').should("contain.text", "Outro").and("not.contain.text", "Binary Butterfly");
+    cy.get('[data-test-team-buffs-buff-row="MoonlitClouds"]').should("not.contain.text", "Moonlit Clouds");
+
+    visit("/", { config: { language: "ja" }, labs: {} });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="team"]').click();
+    cy.selectTeamBuffsSlotCharacter(1, "Shorekeeper");
+    cy.get("[data-test-team-buffs-hide-impossible]").uncheck();
+    cy.get('[data-test-team-buffs-buff-row="OutroSkillBinaryButterfly"]').should("contain.text", "Binary Butterfly");
+    cy.get("[data-test-kit-untranslated]").should("not.exist");
+  });
+
+  it("shows a refreshed echo's skill text in English and the chosen language (#801)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get('[data-test-echo-item="0"]').click();
+    cy.get("[data-test-echo-edit-find]").click();
+    cy.get("[data-test-echo-picker-search]").type("Hecate", { force: true });
+    cy.get('[data-test-echo-picker-option="Hecate"]').click();
+    // Hecate's English was older than the game's ("extends"), so it didn't translate before.
+    cy.get(".main-echo__details").first().should("contain.text", "冥月の侍女").and("contain.text", "25.33%/30.40%/35.46%/40.53%/45.59%");
+  });
+
+  it("shows the menus and Settings in the chosen language, with the machine translation note (#784)", () => {
+    visit("/settings", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.get("[data-test-nav-calculator]").should("contain.text", "計算機");
+    cy.get('[data-test-settings-nav="preferences"]').should("contain.text", "環境設定");
+    cy.contains("クラシックUIを使う").should("be.visible");
+    cy.get("[data-test-ui-translation-note]").should("contain.text", "機械翻訳").find("a").should("have.length", 2);
+    cy.get("html").should("have.attr", "lang", "ja");
+  });
+
+  it("shows the Character and Weapon screens in the chosen language (#784)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("contain.text", "すべて有効");
+    cy.get("[data-test-workspace-forte-max-all]").should("contain.text", "すべて最大");
+    cy.get("[data-test-workspace-rc-disable-all]").should("contain.text", "すべて無効");
+    cy.get('[data-test-calculator-nav="weapon"]').click();
+    cy.get("[data-test-workspace-weapon-browse]").should("contain.text", "武器を探す").click();
+    cy.get("[data-test-workspace-weapon-browser-search]").should("have.attr", "placeholder", "武器を検索…");
+  });
+
+  it("keeps the menus and Settings English with the lab off, or with English chosen", () => {
+    visit("/settings", { config: { language: "ja" }, labs: {} });
+    cy.get("[data-test-nav-calculator]").should("contain.text", "Calculator");
+    cy.get('[data-test-settings-nav="preferences"]').should("contain.text", "Preferences");
+
+    visit("/settings", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.get('[data-test-settings-nav="preferences"]').should("contain.text", "Preferences");
+    cy.get("[data-test-content-language-pref]").should("be.visible");
+    cy.get("[data-test-ui-translation-note]").should("not.exist");
+  });
+});

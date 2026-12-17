@@ -1,0 +1,78 @@
+{
+  "attacks": {
+    "FeralGyrateStage1DMG": "狂态·摇光金狮舞第一段伤害",
+    "FeralGyrateStage2DMG": "狂态·摇光金狮舞第二段伤害",
+    "MajesticFistDodgeCounterDMG": "闪避反击伤害",
+    "MajesticFistHeavyAttackDMG": "重击伤害",
+    "MajesticFistMidAirAttackDMG": "空中攻击伤害",
+    "MajesticFistStage1DMG": "第一段伤害",
+    "MajesticFistStage2DMG": "第二段伤害",
+    "MajesticFistStage3DMG": "第三段伤害",
+    "MajesticFistStage5DMG": "第五段伤害"
+  },
+  "buffs": {
+    "InherentSkillDiligentPractice": {
+      "details": "<div>在共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">行狮</span>状态下，每次施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>后3秒内，下次共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">飞身式·翻山越涧</span>将额外造成1次<span style=\"color:#a2fbfc;\">冷凝伤害</span>，伤害为共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">飞身式·翻山越涧</span>的150%，此次伤害为共鸣技能伤害。</div>",
+      "name": "固有技能: 勤修苦练，锯牙磨砺"
+    },
+    "InherentSkillLionsPride": {
+      "details": "<div>变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">出洞·睡狮蛰醒</span>的伤害提升50%。</div>",
+      "name": "固有技能: 狮班免掠，逢场避让"
+    }
+  },
+  "chains": {
+    "SequenceNode3JawDroppingFeatsLoudandWide": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">狮子奋迅</span>持续期间，凌阳的普攻伤害加成提升20%，共鸣技能伤害加成提升10%。</div>",
+      "name": "瞠目顾盼，其声昂昂"
+    },
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>凌阳施放延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">留痕·踏雪点星</span>时，队伍中的角色冷凝伤害加成提升20%，持续30秒。</div>",
+      "name": "一跳三叫，众仙折腰"
+    },
+    "SequenceNode5SevenStarsShineSteppeduponHigh": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">奋进·狮子奋迅，俱足万行</span>时，将额外造成凌阳200%攻击的<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</div>",
+      "name": "蹑罡踏斗，七星悬朗"
+    },
+    "SequenceNode6DemonsTrembleDivinePowerNigh": {
+      "details": "<div>处于共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">行狮</span>状态时，凌阳每次施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">飞身式·翻山越涧</span>后3秒内，下1次普攻的普攻伤害加成提升100%。</div>",
+      "name": "神功盖世，百鬼震惶"
+    }
+  },
+  "name": "凌阳",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多5段攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">普攻·崩拳·当头咆哮</span></span><br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">惊跃·郁怒追逃</span>后，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第5段</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">崩拳·当头咆哮</span>，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</div>",
+      "name": "常态攻击: 常态·凛凛威风拳"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重击·起势·纵地金光</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>时，若满【狮魂】，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">起势·纵地金光</span>攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击·登楼·尾坠千斤</span></span><br>在自身【狮魂】未满时，<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>后短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">登楼·尾坠千斤</span>攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">行狮</span></span><br>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">起势·纵地金光</span>后，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">行狮</span>状态；<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">出洞·睡狮蛰醒</span>或共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">奋进·狮子奋迅，俱足万行</span>后，若满【狮魂】，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可进入<span style=\"color:#ffd12f;\" class=\"font-bold\">行狮</span>状态。<br>在行狮状态中：<br>·可在空中进行攻击，若回到地面，施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">起势·纵地金光</span>可再次回到空中；<br>·持续消耗【狮魂】，消耗完后将结束<span style=\"color:#ffd12f;\" class=\"font-bold\">行狮</span>状态，<span style=\"color:#ffd12f;\" class=\"font-bold\">行狮</span>状态可维持5秒；<br>·若同时处于共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">狮子奋迅</span>状态，【狮魂】消耗速率降低50%，<span style=\"color:#ffd12f;\" class=\"font-bold\">行狮</span>状态最多可延长至10秒；<br>·凌阳的<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替换为普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">狂态·摇光金狮舞</span>，进行最多2段的连续攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>；<br>·凌阳的<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>替换为共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">飞身式·翻山越涧</span>，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>；<br>·当【狮魂】消耗至10点以下时，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">凌云式·腿打连环</span>攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>；施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">凌云式·腿打连环</span>后，可施放空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">登楼·尾坠千斤</span>；<br>·消耗【狮魂】时回复协奏能量。<br> </span><br><br><span class=\"Title\">狮魂的获取规则</span></span><br>【狮魂】上限100点。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">惊跃·郁怒追逃</span>时，回复【狮魂】。<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">出洞·睡狮蛰醒</span>时，回复【狮魂】。<br>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">奋进·狮子奋迅，俱足万行</span>时，回复【狮魂】。</div>",
+      "name": "共鸣回路: 形神合一"
+    },
+    "introAttacks": {
+      "description": "<div>凌阳出场造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</div>",
+      "name": "变奏技能: 出洞·睡狮蛰醒"
+    },
+    "liberationAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，并受到<span style=\"color:#ffd12f;\" class=\"font-bold\">狮子奋迅</span>祝福。<br> </span><br><br><span class=\"Title\">狮子奋迅</span></span><br>凌阳的<span style=\"color:#a2fbfc;\">冷凝伤害加成</span>提升50%。</div>",
+      "name": "共鸣解放: 奋进·狮子奋迅，俱足万行"
+    },
+    "outroAttacks": {
+      "description": "<div>以技能目标为中心，释放冲击波，对范围内的目标造成凌阳587.94%攻击的<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</div>",
+      "name": "延奏技能: 留痕·踏雪点星"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">冲掌·势式相承</span></span><br>攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">惊跃·郁怒追逃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">第3、4、5段普攻</span>或普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">崩拳·当头咆哮</span>命中目标时，共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">冲掌·势式相承</span>替换为共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">惊跃·郁怒追逃</span>。<br>在普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">崩拳·当头咆哮</span>后施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">惊跃·郁怒追逃</span>，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第3段普攻</span>。<br> </span><br><br>凌阳的共鸣技能不会打断普攻循环段数。</div>",
+      "name": "共鸣技能: 冲掌·势式相承"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·臂铠"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>凌阳施放延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">留痕·踏雪点星</span>时，队伍中的角色冷凝伤害加成提升20%，持续30秒。",
+      "name": "Sequence Node 4: 一跳三叫，众仙折腰"
+    }
+  }
+}

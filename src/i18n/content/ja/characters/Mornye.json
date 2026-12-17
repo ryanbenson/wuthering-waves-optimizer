@@ -1,0 +1,117 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "通常攻撃1段目ダメージ",
+    "BasicAttackStage2DMG": "通常攻撃2段目ダメージ",
+    "BasicAttackStage3DMG": "通常攻撃3段目ダメージ",
+    "BasicAttackStage4DMG": "通常攻撃4段目ダメージ",
+    "BasicAttackWideFieldObservationModeStage1DMG": "通常攻撃・広域観測モード1段目ダメージ",
+    "BasicAttackWideFieldObservationModeStage2DMG": "通常攻撃・広域観測モード2段目ダメージ",
+    "BasicAttackWideFieldObservationModeStage3DMG": "通常攻撃・広域観測モード3段目ダメージ",
+    "DistributedArrayDMG": "分散型行列ダメージ",
+    "DistributedArrayHealing": "分散型行列HP回復量",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "DodgeCounterWideFieldObservationModeDMG": "回避反撃・広域観測モードダメージ",
+    "ExpectationErrorHealing": "期待誤差HP回復量",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "HeavyAttackGeopotentialShiftDMG": "重撃・位置変換ダメージ",
+    "HeavyAttackInversionDMG": "重撃・反転ダメージ",
+    "MidairAttackDMG": "空中攻撃ダメージ",
+    "OptimalSolutionDMG": "最適解ダメージ",
+    "SyntonyFieldDMG": "共振フィールドダメージ",
+    "SyntonyFieldHealing": "共振フィールドHP回復量",
+    "TuneRuptureResponseParticleJetDMG": "震撃協和レスポンス・粒子射流ダメージ"
+  },
+  "buffs": {
+    "CriticalProtocol": {
+      "details": "<div>モーニエの共鳴効率が100%を上回る場合、超過分1%につき、このスキルの与ダメージのクリティカル率が0.5%アップ（最大80%）、クリティカルダメージが1%アップ（最大160%）。</div>"
+    },
+    "InherentSkillBlueprint": {
+      "details": "<div>モーニエの共鳴効率が10%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・収束</span>を発動時、自身は20Ptの協奏エネルギーを獲得、20秒ごとに1回発動可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・広域観測モード3段目</span>を発動時、自身は20Ptの協奏エネルギーを獲得、20秒ごとに1回発動可能。</div>",
+      "name": "固有スキル: 青図"
+    },
+    "InherentSkillBoundedness": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・期待誤差</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・分散型行列</span>を発動時、チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性証明</span>を獲得：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">有界性証明</span>は60秒間持続、5分ごとに1回獲得可能。<br>· チーム内登場キャラは、自身のHP上限の30%を超えるダメージを受けた場合、このダメージはHP上限の30%分に置き換えられる。この効果は最大3回発動でき、累計3回発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性証明</span>は解除される。<br>· チーム内登場キャラが戦闘不能に至るダメージを受けた場合、このダメージで戦闘不能にならない。この効果は最大1回発動でき、累計1回発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性証明</span>は解除される。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">有界性証明</span>が解除されると、チーム内登場キャラはモーニエの防御力の150%分のHPを回復する。</div>",
+      "name": "固有スキル: 有界"
+    },
+    "InterferedMarker": {
+      "details": "<div>目標が<span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>状態時、近くにいるチーム内全員の目標への与ダメージが、次の値に応じてアップ：モーニエの共鳴効率が100%を上回る場合、超過分1%につき、ダメージが0.25%アップ、最大40%。</span></div>",
+      "name": "干渉マーク"
+    },
+    "OutroSkillRecursion": {
+      "details": "<div>チーム内キャラに25%の全ダメージブーストを付与。30秒間持続。</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1TheSilentObserver": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・広域観測モード</span>は中断されない。<br>モーニエが目標に付与した<span style=\"color:#ffd12f;\" class=\"font-bold\">干渉マーク</span>の持続時間が150%延長する他、<span style=\"color:#ffd12f;\" class=\"font-bold\">干渉マーク</span>のダメージアップ効果は、目標が<span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>状態でなくても付与できるようになる。モーニエが目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">観測マーク</span>を付与時、同時に<span style=\"color:#ffd12f;\" class=\"font-bold\">干渉マーク</span>も付与する。</div>",
+      "name": "沈黙する観測者"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "<div>近くにいるチーム内全員の、<span style=\"color:#ffd12f;\" class=\"font-bold\">干渉マーク</span>の付与されている目標へのクリティカルダメージが、次の値に応じてアップする：モーニエの共鳴効率が100%を上回る場合、超過分1%につき、クリティカルダメージが0.2%アップ、最大32%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共振フィールド</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">強化型共振フィールド</span>の効果範囲内では、近くにいるチーム内全員の<span style=\"color:#ffd12f;\" class=\"font-bold\">不協和値蓄積効率</span>が追加で20%アップ。</div>",
+      "name": "エントロピー増大の明星"
+    },
+    "SequenceNode3BlueprintofRecursion": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・分散型行列</span>を発動時、協奏エネルギーを追加で25Pt獲得し、<span style=\"color:#ffd12f;\" class=\"font-bold\">【相対運動エネルギー】</span>を100Pt獲得する。25秒ごとに1回発動可能。</div>",
+      "name": "再帰する青図"
+    },
+    "SequenceNode4LatentVariablesoftheCosmos": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">強化型共振フィールド</span>のHP回復量が30%アップ。</div>",
+      "name": "宇宙の隠れた変数"
+    },
+    "SequenceNode5TimeDilationEffect": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・限界プロトコル</span>のダメージ倍率が40%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">震撃協和レスポンス・粒子射流</span>のダメージ倍率が160%アップ。</div>",
+      "name": "時間の遅れ"
+    },
+    "SequenceNode6TotheFarShoresoftheStars": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・限界プロトコル</span>の与ダメージが400%アップ。<br>モーニエが戦闘離脱状態になってから4秒経過すると、0.2秒ごとに共鳴エネルギー上限の10%分の共鳴エネルギーを獲得。</div>",
+      "name": "星々の果てまで"
+    }
+  },
+  "name": "モーニエ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</span><br><br><span class=\"Title\">通常攻撃・広域観測モード</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・広域観測モード</span>に代わる。<br>最大3段の連続攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動する。</span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動する。</span><br><br><span class=\"Title\">回避反撃・広域観測モード</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>中、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・広域観測モード</span>に代わる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・広域観測モード3段目</span>を発動する。</div>",
+      "name": "基本攻撃: 基底状態校正"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">基準モード</span></span><br>モーニエは初期状態では<span style=\"color:#ffd12f;\" class=\"font-bold\">基準モード</span>にあり、このモードでは<span style=\"color:#ffd12f;\" class=\"font-bold\">【静止エネルギー】</span>を獲得可能。</span><br><br><span class=\"Title\">重撃・位置変換</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【静止エネルギー】</span>が100Ptに達すると、重撃が<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・位置変換</span>に代わる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・位置変換</span>を発動時、目標を攻撃して<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。その後モーニエは空中へ舞い上がり、<span style=\"color:#ffd12f;\" class=\"font-bold\">【静止エネルギー】</span>をすべて消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>に入る。</span><br><br><span class=\"Title\">広域観測モード</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>は30秒間持続。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>に入る時、<span style=\"color:#ffd12f;\" class=\"font-bold\">共振フィールド</span>が展開される。<br>モーニエが<span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【相対運動エネルギー】</span>を獲得可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しする時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【相対運動エネルギー】</span>が100Pt未満の場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・広域観測モード1段目、2段目、3段目</span>を順に繰り返し発動する。期間中に<span style=\"color:#ffd12f;\" class=\"font-bold\">【相対運動エネルギー】</span>が100Ptに達すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・反転</span>を発動する。<br>移動中、モーニエはスタミナを継続的に消費し、<span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>中はスタミナを回復できない。<br>前方へ<span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>時、モーニエは10秒間持続するダッシュ飛行状態に入り、移動速度が上昇する。スタミナが尽きる、または<span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>が終了時、ダッシュ飛行状態も終了する。<br>モーニエが被撃・ダウン状態の場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>を一回押しすると、被撃・ダウン状態を解除でき、回避成功と見なされる。この効果は最大3回発動可能で、<span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>終了時に発動可能回数がリセットされる。<br>ジャンプを一回押しすると、モーニエはゆっくりと降下する。降下中は、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・広域観測モード</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・分散型行列</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・反転</span>を発動できない。スタミナが尽きた際にジャンプを一回押しすると、モーニエは<span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>を終了する。また、降下中に<span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>またはジャンプを一回押しする、あるいは空中攻撃を行うと、モーニエは<span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>を終了する。<br>その他、特定のギミック、探索モジュール、他のキャラに切り替えるまたはモーニエが空中にいない場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>は終了する。</span><br><br><span class=\"Title\">共振フィールド</span></span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共振フィールド</span>は25秒間持続。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共振フィールド</span>を展開時、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは共鳴解放ダメージと見なされる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共振フィールド</span>の効果範囲内では、近くにいるチーム内登場キャラのHPが持続的に回復する。3秒ごとに1回発動可能。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共振フィールド</span>の効果範囲内では、近くにいるチーム内全員の<span style=\"color:#ffd12f;\" class=\"font-bold\">不協和値蓄積効率</span>が50%アップ。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共振フィールド</span>の効果範囲内では、近くにいるチーム内登場キャラの中断耐性がアップ。</span><br><br><span class=\"Title\">重撃・反転</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【相対運動エネルギー】</span>が100Ptに達すると、重撃が<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・反転</span>に代わる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・反転</span>を発動時、すべての<span style=\"color:#ffd12f;\" class=\"font-bold\">【相対運動エネルギー】</span>を消費し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・反転</span>が目標に命中すると、目標に30秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">観測マーク</span>を付与。</span><br><br><span class=\"Title\">観測マーク</span></span><br>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">観測マーク</span>の付いた目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与えた後、モーニエは目標に追加で8秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">干渉マーク</span>を付与。</span><br><br><span class=\"Title\">干渉マーク</span></span><br>目標が<span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>状態時、近くにいるチーム内全員の目標への与ダメージが、次の値に応じてアップ：モーニエの共鳴効率が100%を上回る場合、超過分1%につき、ダメージが0.25%アップ、最大40%。</span><br><br><span class=\"Title\">視界</span></span><br>チーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">観測マーク</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">干渉マーク</span>の付与されている目標を倒すと、モーニエは3秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">視界</span>を獲得。<span style=\"color:#ffd12f;\" class=\"font-bold\">視界</span>が持続している間、チーム内キャラがダメージを与えると、モーニエはその目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">観測マーク</span>を付与する。</span><br><br><span class=\"Title\">震撃協和レスポンス・粒子射流</span></span><br>モーニエは、範囲内にいる<span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>状態の目標に<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">震撃協和ダメージ</span>と見なされる。</span><br><br><span class=\"Title\">【静止エネルギー】獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【静止エネルギー】</span>は最大100Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">基準モード</span>中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>を発動時、または<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・最適解</span>が目標に命中時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【静止エネルギー】</span>を獲得可能。</span><br><br><span class=\"Title\">【相対運動エネルギー】獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【相対運動エネルギー】</span>は最大100Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・広域観測モード</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・広域観測モード</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・分散型行列</span>が目標に命中時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【相対運動エネルギー】</span>を獲得可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・反転</span>を発動中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【相対運動エネルギー】</span>を獲得できない。</div>",
+      "name": "共鳴回路: 質量とエネルギーの等価性"
+    },
+    "introAttacks": {
+      "description": "<div>目標を攻撃して<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与えた後、モーニエは空中へ舞い上がり、<span style=\"color:#ffd12f;\" class=\"font-bold\">【静止エネルギー】</span>をリセットして<span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>に入る。</div>",
+      "name": "変奏スキル: 収束"
+    },
+    "liberationAttacks": {
+      "description": "<div>範囲内にいる目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br>モーニエの共鳴効率が100%を上回る場合、超過分1%につき、このスキルの与ダメージのクリティカル率が0.5%アップ（最大80%）、クリティカルダメージが1%アップ（最大160%）。<br>このスキルを発動時、既に<span style=\"color:#ffd12f;\" class=\"font-bold\">共振フィールド</span>が存在している場合は、それを解除して<span style=\"color:#ffd12f;\" class=\"font-bold\">強化型共振フィールド</span>を展開する。<br>空中で発動可能。</span><br><br><span class=\"Title\">強化型共振フィールド</span></span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">強化型共振フィールド</span>は25秒間持続。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">強化型共振フィールド</span>の効果範囲内では、近くにいるチーム内全員の防御力が20%アップ。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共振フィールド</span>の中断耐性アップ効果と<span style=\"color:#ffd12f;\" class=\"font-bold\">不協和値蓄積効率</span>アップ効果を継承する。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共振フィールド</span>のHP回復効果を継承したうえで、HP回復倍率が40%アップ。</div>",
+      "name": "共鳴解放: 限界プロトコル"
+    },
+    "outroAttacks": {
+      "description": "<div>チーム内キャラに25%の全ダメージブーストを付与。30秒間持続。</div>",
+      "name": "終奏スキル: リカーシブ"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">期待誤差</span></span><br>近くにいるチーム内全員のHPを回復し、ガード状態に入る。ガード状態中は、一定時間内に受けるダメージを100%軽減する。他のキャラに切り替えると、この状態は終了する。<br>ガード状態中に目標から攻撃を受けた場合、ガード状態を解除し、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・最適解</span>を発動する。<br>ガード状態中に目標から攻撃を受けていない場合、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、ガード状態を解除し、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動する。</span><br><br><span class=\"Title\">最適解</span></span><br>周囲の目標を停滞させ、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・期待誤差</span>のクールタイムを2秒短縮する。<br>他のキャラに切り替えると、目標の停滞効果は解除される。</span><br><br><span class=\"Title\">分散型行列</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">広域観測モード</span>中、共鳴スキルは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・分散型行列</span>に代わる。<br>近くにいるチーム内全員のHPを回復し、ホバーカノンユニットを召喚して目標に<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "共鳴スキル: 計算"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>モーニエは<span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>にレスポンスする能力を持つ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>へのレスポンス：チーム内キャラが目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>ダメージを与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>状態を付与した場合、モーニエは<span style=\"color:#ffd12f;\" class=\"font-bold\">震撃協和レスポンス・粒子射流</span>を発動する。この効果によるダメージは、同じ目標に対して8秒ごとに1回しか適用されない。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>へのレスポンス：目標に付与されている<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果1スタックごとに、モーニエがその目標に与える最終ダメージが、自身の協和破壊増強×0.12%分アップする。モーニエをチームに編成している場合、目標に付与できる<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>効果の最大スタック数が1増加する。<br>また、目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、モーニエはその目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動できる。</div>",
+      "name": "協和破壊: デカップリング"
+    }
+  },
+  "teamBuffs": {
+    "HighSyntonyField": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">強化型共振フィールド</span>は25秒間持続。· <span style=\"color:#ffd12f;\" class=\"font-bold\">強化型共振フィールド</span>の効果範囲内では、近くにいるチーム内全員の防御力が20%アップ。"
+    },
+    "InterferedMarker": {
+      "details": "目標が<span style=\"color:#ffd12f;\" class=\"font-bold\">【震撃協和・インターフェア】</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">【密集協和・インターフェア】</span>状態時、近くにいるチーム内全員の目標への与ダメージが、次の値に応じてアップ：モーニエの共鳴効率が100%を上回る場合、超過分1%につき、ダメージが0.25%アップ、最大40%。"
+    },
+    "Recursion": {
+      "details": "<div>チーム内キャラに25%の全ダメージブーストを付与。30秒間持続。",
+      "name": "Outro Skill: リカーシブ"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "<div>近くにいるチーム内全員の、<span style=\"color:#ffd12f;\" class=\"font-bold\">干渉マーク</span>の付与されている目標へのクリティカルダメージが、次の値に応じてアップする：モーニエの共鳴効率が100%を上回る場合、超過分1%につき、クリティカルダメージが0.2%アップ、最大32%。",
+      "name": "Sequence Node 2: エントロピー増大の明星"
+    }
+  }
+}

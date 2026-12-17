@@ -90,7 +90,7 @@
           </span>
           <span v-if="rollValues" class="text-xs opacity-60">
             What each one adds to
-            <span class="font-semibold opacity-100">{{ rollValues.label }}</span> ({{ rollValues.damageType }}),
+            <span class="font-semibold opacity-100">{{ kitAttack(character, rollValues.attackKey, rollValues.label) }}</span> ({{ rollValues.damageType }}),
             <span class="font-mono">{{ Math.round(rollValues.baseline).toLocaleString("en-US") }}</span> now
           </span>
         </div>
@@ -139,6 +139,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../i18n/kitText";
 import { ref, computed } from "vue";
 import { useEchoInsights } from "../composables/useEchoInsights";
 import { useTeamSubstatScoreRollup } from "../composables/useTeamSubstatScoreRollup";

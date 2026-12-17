@@ -1,0 +1,86 @@
+{
+  "attacks": {
+    "AwakeningGaleDMG": "Erwachender Sturm: Schaden",
+    "CloudburstDanceHealing": "Wolkensturm-Tanz: Heilung",
+    "CloudburstDanceStage1DMG": "Wolkensturm-Tanz: Schaden der Phase 1",
+    "CloudburstDanceStage2DMG": "Wolkensturm-Tanz: Schaden der Phase 1",
+    "DodgeCounterDMG": "Ausweichangriff-SCH",
+    "HeavyAttackDMG": "Schwerer Angriffsschaden",
+    "MidAirAttackDMG": "Luftangriffsschaden",
+    "RazorWindDMG": "Rasierwind: Schaden",
+    "SkyfallSeveranceDMG": "Himmelssturz-Schnitt: Schaden",
+    "Stage1DMG": "SCH der Phase 1",
+    "Stage2DMG": "SCH der Phase 2",
+    "Stage3DMG": "SCH der Phase 3",
+    "Stage4DMG": "SCH der Phase 4",
+    "UnboundFlowStage1DMG": "Ungebundener Fluss: Schaden der Phase 1",
+    "UnboundFlowStage2DMG": "Ungebundener Fluss: Schaden der Phase 2"
+  },
+  "buffs": {
+    "InherentSkillBoundlessWinds": {
+      "details": "<div>SCH-Bonus der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Omega-Sturm</span> wird um 20% erhöht.</div>",
+      "name": "Angeborener Skill: Grenzenlose Winde"
+    },
+    "InherentSkillSandintheStorm": {
+      "details": "<div>Beim Einsetzen des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Unaufhaltsamer Sturm</span> wird ANG von Rover-Aero um 20% für 10 Sek. erhöht.</div>",
+      "name": "Angeborener Skill: Sand im Sturm"
+    }
+  },
+  "chains": {
+    "SequenceNode1StormSubsidesintheVoid": {
+      "details": "<div>Nach dem Einsatz des Luftangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Wolkensturm-Tanz</span> wird Rovers Anti-Unterbrechung für 3 s erhöht.</div>",
+      "name": "Die Stürme verstummen im Nichts"
+    },
+    "SequenceNode2GlimmersFadeintotheDark": {
+      "details": "<div>Das Ausführen des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Ungebundener Fluss</span> gewährt kontinuierliche Heilung für den aktiven Resonator und stellt alle 3 s LP in Höhe von 20% Rovers ANG wieder her, hält 30 s an. Wenn die LP des aktiven Resonators weniger als 35% betragen, wird 10% der verlorenen LP sofort wiederhergestellt. Dieser Effekt kann alle 10 s einmal ausgelöst werden und wird nicht vom Heil-Bonus beeinflusst.</div>",
+      "name": "Schimmer verschwinden in der Dunkelheit"
+    },
+    "SequenceNode3IllusionsCollapseinaGrip": {
+      "details": "<div>Aero-SCH-Bonus +15%</div>",
+      "name": "Illusionen zerfallen im Griff"
+    },
+    "SequenceNode4BoundariesShatterinanInstant": {
+      "details": "<div>Beim Ausführen des Luftangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Wolkensturm-Tanz</span> wird der Resonanzskill-Schaden-Bonus um 15% für 5 s erhöht.</div>",
+      "name": "Grenzen zerbrechen in einem Augenblick"
+    },
+    "SequenceNode5LifeandDeathIntertwine": {
+      "details": "<div>Der Schadensmultiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Omega-Sturm</span> wird um 20% erhöht.</div>",
+      "name": "Das Leben und der Tod verwoben"
+    },
+    "SequenceNode6AllCrumbleintheWind": {
+      "details": "<div>Der Schadensmultiplikator des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Ungebundener Fluss</span> wird um 30% erhöht.</div>",
+      "name": "Alles zerfällt im Wind"
+    }
+  },
+  "name": "Rover-Aero ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>  <br>Rover führt bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#c7ffed\";>Aero-Schaden</span> verursachen.  <br></span><br>   <br><span class=\"Title\">Schwerer Angriff</span></span><br>  <br>Rover verbraucht Ausdauer, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-Schaden</span> zu verursachen.  <br>- {Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> kurz nach dem Ausführen des Schweren Angriffs, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 3 des Standardangriffs</span> sofort auszuführen.  <br></span><br>  <br><span class=\"Title\">Schwerer Angriff - Rasierwind</span></span><br>  <br>Halte <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt nach dem Ausführen der <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 3 des Standardangriffs</span>, dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff</span>, um den schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Rasierwind</span> auszuführen. Rover verbraucht Ausdauer, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-Schaden</span> zu verursachen.  <br></span><br>  <br><span class=\"Title\">Luftangriff</span></span><br>  <br>Rover verbraucht Ausdauer, um einen Sturzangriff auszuführen und <span style=\"color:#c7ffed\";>Aero-Schaden</span> zu verursachen.  <br>- {Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> kurz nach der Landung, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 4 des Standardangriffs</span> auszuführen.  <br>- Bei maximalen Windfaden, {Cus:Ipt,Touch=tippe auf PC=drücke Gamepad=drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> kurz nach der Landung, um den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Ungebundener Fluss</span> auszuführen.  <br></span><br>  <br><span class=\"Title\">Ausweichangriff</span></span><br>  <br>- {Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> direkt nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-Schaden</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Windschneider"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Luftangriff: Wolkensturm-Tanz</span></span><br>  <br>Rover führt bis zu 2 aufeinanderfolgende Angriffe aus, die <span style=\"color:#c7ffed\";>Aero-Schaden</span> verursachen (gilt als Resonanzskill-Schaden) und heilt alle nahegelegenen Teammitglieder. Nach dem Ausführen einer der folgenden 3 Aktionen ist Luftangriff: Wolkensturm-Tanz einsetzbar:<br>- {Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> kurz nach dem Ausführen des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Erwachender Sturm</span>. <br>- {Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> kurz nach dem Ausführen des <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skills</span>. <br>- {Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> kurz nach dem Ausführen des Schweren Angriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Rasierwind</span>.  <br>Halte <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> während des Luftangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Wolkensturm-Tanz</span> gedrückt, um einen Normalen Angriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff</span> auszuführen.</span><br><br><span class=\"Title\">Resonanzskill: Ungebundener Fluss</span></span><br>Bei maximalen Windfaden wird der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Erwachender Sturm</span> durch Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Ungebundener Fluss</span> ersetzt. Ungebundener Fluss: Rover kann bis zu 2 aufeinanderfolgende Angriffe ausführen. Jeder Angriff verbraucht 60 Punkte Windfaden und verursacht <span style=\"color:#c7ffed\";>Aero-Schaden</span>, der als Resonanzskill-Schaden gilt. <br>Angriff-Phase 2 wird automatisch ausgeführt, wenn Rover: Aero innerhalb vom bestimmten Zeitraum nach dem Einsatz der Angriff-Phase 1 ausgewechselt wird.</span><br><br><span class=\"Title\">Windfaden</span></span><br>Rover kann bis zu 120 Punkte Windfaden halten. Jede Phase des Luftangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Wolkensturm-Tanz</span> stellt beim Treffer 25 Punkte Windfaden wieder her. <br>Das Ausführen des <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skills</span> stellt 20 Punkte Windfaden wieder her.<br>Ein Treffer auf ein Ziel mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 3 oder 4 des Standardangriffs</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> stellt 10 Punkte Windfaden wieder her.</div>",
+      "name": "Kraftkreislauf: Windkreis"
+    },
+    "introAttacks": {
+      "description": "<div>Verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>.</div>",
+      "name": "Intro-Skill: Unaufhaltsamer Sturm"
+    },
+    "liberationAttacks": {
+      "description": "<div>Rover setzt die Macht des Auge des Sturms frei, um <span style=\"color:#c7ffed\";>Aero-Schaden</span> zu verursachen und alle Teammitglieder zu heilen.<br>Kann in der Luft nahe am Boden eingesetzt werden.</div>",
+      "name": "Resonanzbefreiung: Omega-Sturm"
+    },
+    "outroAttacks": {
+      "description": "<div>Gewährt allen nahegelegenen Teammitgliedern <span style=\"color:#ffd12f;\" class=\"font-bold\">Äolisches Reich</span> für 30 Sekunden. <br>Effekt des <span style=\"color:#ffd12f;\" class=\"font-bold\">Äolischen Reichs</span>:  <br>- Bei Gegnern, die von Resonatoren mit Äolischem Reich getroffen werden, erhöht sich das maximale Stapellimit von Aero-Erosion um 3 für 10 Sekunden. Dieser Effekt ist nicht stapelbar.</div>",
+      "name": "Outro-Skill: Echo des Sturms"
+    },
+    "skillAttacks": {
+      "description": "<div></span><br> <span class=\"Title\">Erwachender Sturm</span></span><br>Rover springt in die Luft und greift das Ziel an, um <span style=\"color:#c7ffed\";>Aero-Schaden</span> zu verursachen.<br></span><br>  <br><span class=\"Title\">Himmelssturz-Schnitt</span></span><br>{Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> in der Luft, um <span style=\"color:#c7ffed\";>Aero-Schaden</span> zu verursachen. Beim Treffer werden <span style=\"color:#ffd12f;\" class=\"font-bold\">Spectro-Frazzle</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Chaosfluch</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Fusionsausbruch</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Glacio-Reibung</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektroflamme</span> vom Ziel entfernt. Für jeden entfernten Stapel eines dieser Effekte wird dem Ziel ein Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Aero-Erosion</span> zugefügt.</div>",
+      "name": "Resonanzskill: Brecher der Illusion"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Schwert"
+    }
+  }
+}

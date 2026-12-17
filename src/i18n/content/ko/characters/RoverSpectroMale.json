@@ -1,0 +1,88 @@
+{
+  "attacks": {
+    "ResonatingEchoesStage1DMG": "공명 참격 · 메아리 1단 피해",
+    "ResonatingEchoesStage2DMG": "공명 참격 · 메아리 2단 피해",
+    "ResonatingSpinDMG": "공명 참격 · 선음 피해",
+    "ResonatingWhirlDMG": "공명 참격 · 선음 비륜 피해",
+    "VibrationManifestationBasicAttack1DMG": "1단 피해",
+    "VibrationManifestationDodgeCounterDMG": "회피 반격 피해",
+    "VibrationManifestationHeavyAttackAftertuneDMG": "여음 피해",
+    "VibrationManifestationHeavyAttackDMG": "강공격 피해",
+    "VibrationManifestationMidAirAttackDMG": "공중 공격 피해",
+    "VibrationManifestationStage3DMG": "3단 피해",
+    "VibrationManifestationStage4DMG": "4단 피해"
+  },
+  "buffs": {
+    "InherentSkillReticence": {
+      "details": "<div>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격 · 메아리</span>의 피해가 60% 증가한다</div>",
+      "name": "고유 스킬: 과묵"
+    },
+    "InherentSkillSilentListener": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">소리의 연주</span>를 사용한 후, 방랑자의 공격력이 15% 증가되며, 5초 동안 지속된다</div>",
+      "name": "고유 스킬: 경청"
+    }
+  },
+  "chains": {
+    "SequenceNode1OdysseyofBeginnings": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격</span> 또는 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격·선음</span> 발동 시, 방랑자의 크리티컬이 15% 증가하며, 7초간 지속된다</div>",
+      "name": "시초의 기행"
+    },
+    "SequenceNode2MicrocosmicMurmurs": {
+      "details": "<div>방랑자의 회절 피해 보너스가 추가로 20% 증가한다</div>",
+      "name": "작은 속삭임"
+    },
+    "SequenceNode3VisagesofDust": {
+      "details": "<div>방랑자의 공명 효율이 20% 증가한다</div>",
+      "name": "만물의 소리"
+    },
+    "SequenceNode4ResonatingLamella": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">울림의 연주</span> 발동 시, 파티 내 모든 캐릭터에게 초당 자신의 공격력의 20%에 해당하는 HP 지속 회복 효과를 부여하며, 5초간 지속된다</div>",
+      "name": "현을 이어주는 음률"
+    },
+    "SequenceNode5TemporalVirtuoso": {
+      "details": "<div>공명 해방 피해 보너스가 40% 증가한다</div>",
+      "name": "울림의 흐름"
+    },
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격·선음</span>이 목표에 명중 시, 목표의 회절 피해 저항이 10% 감소하며, 20초간 지속된다</div>",
+      "name": "먼길의 결말"
+    }
+  },
+  "name": "방랑자 · 회절 ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br> <br>최대 4단 연속 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">강공격</span></span><br> <br>스태미나를 소모하여 목표에 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">강공격·소리의 연주</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">3단 일반 공격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 발동 후, 적당한 타이밍에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 누르면 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">소리의 연주</span>로 목표에 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">강공격·여음</span></span><br> <br>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">소리의 연주</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>이 목표에 명중 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">여음</span>이 발동되며 목표에게 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">공중 공격</span></span><br> <br>스태미나를 소모하여 공중 낙하 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">회피 반격</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 기간 내 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표에게 공격을 가하며 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다</div>",
+      "name": "기본 공격: 소리의 변화"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">공명 스킬·공명 참격·선음</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span> 발동 시, 「미세한 소리」가 50pt를 초과하면 「미세한 소리」 50pt를 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격·선음</span>을 발동하며, 전방을 향해 선회 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 해당 피해는 공명 스킬 피해로 적용된다.<br> </span><br><br><span class=\"Title\">일반 공격·공명 참격·메아리</span></span><br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격·선음</span> 종료 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을  짧게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격·메아리</span>를 발동할 수 있다. <br>전방을 향해 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 해당 피해는 공명 스킬 피해로 적용된다. <br> </span><br> <br><span class=\"Title\">「미세한 소리」 획득 규칙</span></span><br> <br>「미세한 소리」 최대 누적 가능: 100pt<br>기본 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">소리의 변화</span>로 목표 명중 시, 「미세한 소리」가 회복된다.<br>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">여음</span>으로 목표 명중 시, 「미세한 소리」가 회복된다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">진동 소리</span> 발동 시, 「미세한 소리」가 회복된다</div>",
+      "name": "공명 회로: 미세한 세계"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 진동 소리"
+    },
+    "liberationAttacks": {
+      "description": "<div>회절 에너지를 모아 목표 구역을 공격하면 잠시 지연 후 목표 구역에 폭발을 발생시켜 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다</div>",
+      "name": "공명 해방: 울림의 연주"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터를 중심으로 정체 구역을 생성하며, 3초간 지속된다</div>",
+      "name": "반주 스킬: 일순의 빛"
+    },
+    "skillAttacks": {
+      "description": "<div>전방으로 공격을 발동하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다</div>",
+      "name": "공명 스킬: 공명 참격"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 직검"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격·선음</span>이 목표에 명중 시, 목표의 회절 피해 저항이 10% 감소하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 6: 먼길의 결말"
+    }
+  }
+}

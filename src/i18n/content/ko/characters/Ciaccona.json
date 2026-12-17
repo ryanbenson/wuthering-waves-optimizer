@@ -1,0 +1,96 @@
+{
+  "attacks": {
+    "AimedShotDMG": "조준 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "FullyChargedAimedShotDMG": "조준 풀 차지 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "ImprovisedSymphonicPoemSkillDMG": "즉흥 교향시 피해",
+    "MidairAttackStage1DMG": "공중 공격 1단 피해",
+    "MidairAttackStage2DMG": "공중 공격 2단 피해",
+    "QuadrupleDownbeatDMG": "네박자 중주 피해",
+    "Stage1DMG": "1단 피해",
+    "Stage2DMG": "2단 피해",
+    "Stage3DMG": "3단 피해",
+    "Stage4DMG": "4단 피해",
+    "SymphonicPoemTonicDMG": "교향시 · 주음 피해"
+  },
+  "buffs": {
+    "InherentSkillInterludeTune": {
+      "details": "<div>샤콘이 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">트리오의 카덴차</span> 발동 시, 자신의 HP 최대치 100%에 해당하는 실드를 획득하고, 4초간 지속되며, 다른 캐릭터는 해당 실드를 이어받을 수 없다</div>",
+      "name": "고유 스킬: 막간의 반주"
+    },
+    "InherentSkillWindsofRinascita": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 네박자 중주</span>가 입히는 피해가 30% 증가된다</div>",
+      "name": "고유 스킬: 리나시타의 바람"
+    },
+    "OutroSkillWindcallingTune": {
+      "details": "<div>파티 내 등장 캐릭터의 주변 목표가 받는 <span style=\"color:#ffd12f;\" class=\"font-bold\">풍식 효과</span> 피해가 100% 부스트되고, 30초간 지속된다</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhereWindSings": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">하모니의 속주</span> 발동 시, 샤콘은 적의 공격에 의해 중단되지 않는 효과를 획득하며, 3초간 지속된다. 일반 공격 발동 시, 샤콘의 공격력이 35% 증가되고, 10초간 지속된다</div>",
+      "name": "옛 바람의 음유 전주곡"
+    },
+    "SequenceNode2SongoftheFourSeasons": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">트리오의 카덴차</span> 지속 기간 동안, 파티 내 캐릭터의 기류 피해 보너스가 40% 증가된다</div>",
+      "name": "사계절의 레가토"
+    },
+    "SequenceNode3StarlitImprov": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span> 발동 시, 1칸의 「음률」을 추가로 획득하며, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">하모니의 속주</span> 사용 횟수가 1회 증가된다</div>",
+      "name": "별빛이 쏟아지는 즉흥 연주"
+    },
+    "SequenceNode4ToccataandFugue": {
+      "details": "<div>샤콘이 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">네박자 중주</span>로 피해를 입힐 시, 적 방어력의 45%를 무시한다.<br>샤콘이 공명 해방 피해를 입힐 시, 적의 방어력의 45%를 무시한다</div>",
+      "name": "토카타와 푸가"
+    },
+    "SequenceNode5EternalIdylltoLastingSummer": {
+      "details": "<div>샤콘의 공명 해방 피해 보너스가 40% 증가한다.<br>샤콘의 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">트리오의 카덴차</span>의 근처 범위 내에 있는 캐릭터가 받는 피해가 30% 감소된다</div>",
+      "name": "한여름에 바치는 시"
+    },
+    "SequenceNode6UnendingCadence": {
+      "details": "<div>샤콘 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">합주의 그림자</span>가 <span style=\"color:#ffd12f;\" class=\"font-bold\">음률의 독주</span> 상태에 진입 시 주변 목표에게 220%의 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힐 수 있으며, 해당 피해는 공명 해방 피해로 간주된다</div>",
+      "name": "끝나지 않은 피날레"
+    }
+  },
+  "name": "샤콘",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 일반 공격 4단은 명중된 목표에게 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「풍식 효과」</span>를 추가한다.<br>· 회피를 사용하여 일반 공격 1~3단을 중단할 경우, 일정 시간 내에 일반 공격을 짧게 누르면 해당되는 단수의 일반 공격을 발동한다.<br>· 일반 공격 4단 종료 후, 샤콘은 <span style=\"color:#ffd12f;\" class=\"font-bold\">음률의 독주</span> 상태에 진입한다. 샤콘이 일반 공격 4단 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">음률의 독주</span> 상태를 자발적으로 중단하거나 적의 공격에 의해 중단될 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">합주의 그림자</span> 1개를 생성한다.<br><br><span class=\"Title\">음률의 독주</span></span><br>샤콘 혹은 합주의 그림자가 음률의 독주 상태에 진입 시, 자신을 중심으로 근처 파티 내 모든 캐릭터의 기류 피해 보너스를 24% 증가시키고 해당 효과는 중첩이 불가하다.<br><br><span class=\"Title\">합주의 그림자</span></span><br>필드에는 최대 2개의 합주의 그림자가 존재할 수 있다.<br>만약 샤콘의 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>이 중단될 경우, 합주의 그림자는 샤콘을 대신해 이번 공격을 완성하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">음률의 독주</span> 상태에 진입한다.<br>만약 샤콘의 <span style=\"color:#ffd12f;\" class=\"font-bold\">음률의 독주</span> 상태가 중단될 경우, 합주의 그림자는 샤콘을 대신해 <span style=\"color:#ffd12f;\" class=\"font-bold\">음률의 독주</span> 상태를 지속한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>로 합주의 그림자를 생성할 경우, 이상 두 가지 상황 외에, 합주의 그림자는 샤콘을 대신해 이번 공격을 완성하지만, <span style=\"color:#ffd12f;\" class=\"font-bold\">음률의 독주</span> 상태에 진입하지 않는다.<br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 공중으로 뛰어오른 후 목표를 공격하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br><br><span class=\"Title\">조준 공격</span></span><br>조준 버튼을 짧게 눌러 조준 상태에 진입 후 사격을 진행할 수 있다.<br>차지 완료 후 목표를 공격하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다.<br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 최대 2단 공격을 가하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br>공중 공격 2단 발동 후, 일정 시간 내에 일반 공격을 짧게 누르면 일반 공격 4단을 발동한다.<br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 시, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 네박자 무도곡"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강공격 · 네박자 중주</span></span><br>「음률」 3칸 보유 시, 샤콘의 강공격은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 네박자 중주</span>로 대체된다.<br>전방에 <span style=\"color:#ffd12f;\" class=\"font-bold\">중주 음표</span>를 발사하고, 모든 「음률」을 소모하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며, 주변 목표를 지속적으로 끌어당겨 명중한 목표에게 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「풍식 효과」</span>를 추가한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 네박자 중주</span>는 낮은 공중에서 발동할 수 있다.<br> <br><span class=\"Title\">「음률」 획득 규칙</span></span><br>「음률」 최대 누적 가능: 3칸<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 시, 「음률」 1칸을 획득할 수 있다</div>",
+      "name": "공명 회로: 바람과 시의 심포니"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, 목표에게 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「풍식 효과」</span>를 추가한다.<br>발동 후 일정 시간 내에 일반 공격을 짧게 누르면 일반 공격 3단을 발동할 수 있다</div>",
+      "name": "변주 스킬: 바람 속의 음유시인"
+    },
+    "liberationAttacks": {
+      "description": "<div>샤콘과 <span style=\"color:#ffd12f;\" class=\"font-bold\">합주의 그림자</span>는 함께 <span style=\"color:#ffd12f;\" class=\"font-bold\">즉흥 교향시</span>를 연출하여 주변 목표에게 <span style=\"color:#c7ffed\";>기류 피해</span>를 1회 입히고 <span style=\"color:#ffd12f;\" class=\"font-bold\">연출 상태</span>에 진입한다.<br><br><span class=\"Title\">연출 상태</span></span><br>연출 상태에서 음파가 판정 범위에 진입할 경우, 초록색 혹은 노란색 버튼을 짧게 누르면 해당하는 색깔의 <span style=\"color:#ffd12f;\" class=\"font-bold\">교향시 · 주음</span>을 생성하고, 일정량의 협주 에너지를 회복할 수 있다.<br>· 연출 상태가 지속되는 동안, 다른 캐릭터로 전환하여도 연출 상태는 종료되지 않으며 자동으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">교향시 · 주음</span>을 생성할 수 있고, 자동 생성된 주음의 색상은 캐릭터 전환 전 마지막으로 생성된 주음의 색상에 의해 결정된다. 버튼을 클릭하지 않고 <span style=\"color:#ffd12f;\" class=\"font-bold\">교향시 · 주음</span>을 생성 시, 즉시 다른 캐릭터로 전환하면 자동으로 초록색 주음이 생성된다.<br>· 연출 상태가 지속되는 동안, 샤콘은 적의 공격에 의해 중단되거나 제어를 받지 않으며 받는 피해가 50% 감소된다.<br>· 연출 상태가 지속되는 동안, 공명 해방을 다시 한 번 짧게 누르거나 다른 캐릭터로 전환 후 다시 샤콘으로 전환하면 연출 상태가 즉시 종료된다.<br>· 연출 상태에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">합주의 그림자</span>는 <span style=\"color:#ffd12f;\" class=\"font-bold\">음률의 독주</span>의 기류 피해 보너스 증가 효과를 발생시킬 수 있다.<br><br><span class=\"Title\">교향시 · 주음</span></span><br>초록색 주음: 주변의 목표에게 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고 명중한 목표에게 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「풍식 효과」</span>를 추가한다.<br>노란색 주음: 주변의 목표에게 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고 명중한 목표에게 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>를 추가한다</div>",
+      "name": "공명 해방: 트리오의 카덴차"
+    },
+    "outroAttacks": {
+      "description": "<div>파티 내 등장 캐릭터의 주변 목표가 받는 <span style=\"color:#ffd12f;\" class=\"font-bold\">풍식 효과</span> 피해가 100% 부스트되고, 30초간 지속된다</div>",
+      "name": "반주 스킬: 화음이 부르는 바람"
+    },
+    "skillAttacks": {
+      "description": "<div>일정 거리를 이동하여 목표에게 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, 목표 명중 시 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「풍식 효과」</span>를 추가한다.<br>발동 후 일정 시간 내에 일반 공격을 짧게 누르면 일반 공격 2단을 발동할 수 있다. <br>· 샤콘이 공명 스킬로 일반 공격, 강공격, 공중 공격과 <span style=\"color:#ffd12f;\" class=\"font-bold\">음률의 독주</span> 상태를 중단할 경우 <span style=\"color:#ffd12f;\" class=\"font-bold\">합주의 그림자</span> 1개를 생성할 수 있다.<br>· 샤콘의 공명 스킬은 공중에서 발동할 수 있다</div>",
+      "name": "공명 스킬: 하모니의 속주"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권총"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillWindcallingTune": {
+      "details": "<div>파티 내 등장 캐릭터의 주변 목표가 받는 <span style=\"color:#ffd12f;\" class=\"font-bold\">풍식 효과</span> 피해가 100% 부스트되고, 30초간 지속된다</div>",
+      "name": "Outro Skill: 화음이 부르는 바람"
+    },
+    "SoloConcert": {
+      "details": "샤콘 혹은 합주의 그림자가 음률의 독주 상태에 진입 시, 자신을 중심으로 근처 파티 내 모든 캐릭터의 기류 피해 보너스를 24% 증가시키고 해당 효과는 중첩이 불가하다."
+    }
+  }
+}

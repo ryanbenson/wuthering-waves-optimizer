@@ -1,0 +1,82 @@
+{
+  "attacks": {
+    "FengyiquanHeavyAttackDMG": "重击伤害",
+    "FengyiquanMidAirAttackDMG": "空中攻击伤害",
+    "FengyiquanStage1DMG": "第一段伤害",
+    "FengyiquanStage3DMG": "第三段伤害",
+    "FengyiquanStage4DMG": "第四段伤害"
+  },
+  "buffs": {
+    "InherentSkillFormlessRelease": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">涤净力场</span>伤害提升20%。</div>",
+      "name": "固有技能: 形释无极"
+    },
+    "InherentSkillReflection": {
+      "details": "<div>重击<span style=\"color:#ffd12f;\" class=\"font-bold\">混元气旋</span>获得的护盾量提升20%。</div>",
+      "name": "固有技能: 覆映吾身"
+    }
+  },
+  "chains": {
+    "SequenceNode1VerdantBranchlet": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">掌息之要</span>后，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>获得的【气】额外增加100%，持续10秒。</div>",
+      "name": "林间青枝"
+    },
+    "SequenceNode2TaoSeekersJourney": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">静气循行</span>的使用次数额外增加1次。</div>",
+      "name": "道者稚徒"
+    },
+    "SequenceNode3PrinciplesofWuwei": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">静气循行</span>进入<span style=\"color:#ffd12f;\" class=\"font-bold\">架势姿态</span>持续2.5秒后，可以直接打出共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">行气反击</span>。</div>",
+      "name": "无心无为"
+    },
+    "SequenceNode4MultitideReflection": {
+      "details": "<div>施放共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·混元气旋</span>时，鉴心共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">涤净力场</span>伤害提升80%，持续14秒。</div>",
+      "name": "十问之思"
+    },
+    "SequenceNode5MirroringIntrospection": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">涤净力场</span>范围增加33%。</div>",
+      "name": "经世自鉴"
+    },
+    "SequenceNode6TruthfromWithin": {
+      "details": "<div>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·混元气旋</span>期间施展<span style=\"color:#ffd12f;\" class=\"font-bold\">冲拳</span>，获得强化共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">特殊行气反击</span>，5秒内可施放1次。<span style=\"color:#ffd12f;\" class=\"font-bold\">特殊行气反击</span>：造成鉴心556.67%攻击的<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为重击伤害，同时获得达到大周天·外阶段的护盾（受固有技能<span style=\"color:#ffd12f;\" class=\"font-bold\">覆映吾身</span>的加成影响）。</div>",
+      "name": "向己而生"
+    }
+  },
+  "name": "鉴心",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力，从空中快速下落使出腿技，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "常态攻击: 风仪拳术"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重击·混元气旋</span></span><br>当【气】达到上限时，按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">混元气旋</span>，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">运气状态</span>。<br> </span><br><br> <span class=\"Title\">运气状态</span></span><br>鉴心的抗打断能力提升，受到伤害降低50%；<br>持续消耗【气】，并持续施放<span style=\"color:#ffd12f;\" class=\"font-bold\">运气</span>攻击附近的目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>；<br>随着<span style=\"color:#ffd12f;\" class=\"font-bold\">运气状态</span>时间推移，鉴心逐渐达到不同周天，达到不同周天时：<br>·未达到小周天：获得运气1层的护盾。中断<span style=\"color:#ffd12f;\" class=\"font-bold\">运气状态</span>时，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">冲拳</span>攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>；<br>·小周天：获得运气2层的护盾，并<span style=\"color:#ffd12f;\" class=\"font-bold\">震气</span>攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。中断<span style=\"color:#ffd12f;\" class=\"font-bold\">运气状态</span>时，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">推手</span>攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>；<br>·大周天·内：获得运气3层的护盾，并<span style=\"color:#ffd12f;\" class=\"font-bold\">震气</span>攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。中断<span style=\"color:#ffd12f;\" class=\"font-bold\">运气状态</span>时，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">推手</span>攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>；<br>·大周天·外：获得运气4层的护盾，并<span style=\"color:#ffd12f;\" class=\"font-bold\">震气</span>攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>；<br>·松开<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>时，中断<span style=\"color:#ffd12f;\" class=\"font-bold\">运气状态</span>，并消耗所有【气】；<br>·消耗完所有【气】时，结束<span style=\"color:#ffd12f;\" class=\"font-bold\">运气状态</span>；</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">运气状态</span>结束时，根据周天阶段再次获得对应周天的护盾；<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·混元气旋</span>所获得的护盾持续期间，每6秒回复一次队伍中登场角色的生命值；</span><br><br><span class=\"Title\">气获取规则</span></span><br>【气】上限120点。<br>常态攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">风仪拳术</span>命中目标时，获得【气】。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">静气循行</span>时，获得【气】。<br>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">行气反击</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">降气反击</span>命中目标时，获得【气】。<br>变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">掌息之要</span>命中目标时，获得【气】。</div>",
+      "name": "共鸣回路: 混元气旋"
+    },
+    "introAttacks": {
+      "description": "<div>牵引范围内的目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "变奏技能: 掌息之要"
+    },
+    "liberationAttacks": {
+      "description": "<div>制造强力风场，持续将风场范围内的目标牵引至风场中央并造成<span style=\"color:#c7ffed\";>气动伤害</span>，风场消失时会炸裂，并对风场范围内的所有目标再造成一次<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "共鸣解放: 涤净力场"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登场角色共鸣解放伤害加深38%，效果持续14秒，若切换至其他角色则该效果提前结束。</div>",
+      "name": "延奏技能: 化境"
+    },
+    "skillAttacks": {
+      "description": "<div>按住<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">架势姿态</span>。<br> </span><br><br><span class=\"Title\">行气反击</span></span><br>在<span style=\"color:#ffd12f;\" class=\"font-bold\">架势姿态</span>中受到攻击时，免疫此次伤害并施放<span style=\"color:#ffd12f;\" class=\"font-bold\">行气反击</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br> </span><br><br><span class=\"Title\">降气反击</span></span><br>在<span style=\"color:#ffd12f;\" class=\"font-bold\">架势姿态</span>中松开<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>，将会中断<span style=\"color:#ffd12f;\" class=\"font-bold\">架势姿态</span>并施放<span style=\"color:#ffd12f;\" class=\"font-bold\">降气反击</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "共鸣技能: 静气循行"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·臂铠"
+    }
+  },
+  "teamBuffs": {
+    "Transcendence": {
+      "details": "<div>下一位登场角色共鸣解放伤害加深38%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+      "name": "化境"
+    }
+  }
+}

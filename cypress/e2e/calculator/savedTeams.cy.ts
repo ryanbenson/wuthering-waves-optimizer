@@ -22,7 +22,7 @@ describe("Saved teams", () => {
     cy.get('[data-test-calculator-nav="team"]').click();
 
     cy.get("[data-test-my-teams-empty]").should("be.visible");
-    cy.get("[data-test-current-team-label]").should("have.text", "Unsaved team");
+    cy.get("[data-test-current-team-label]").should("not.exist");
 
     // First team: name it on save.
     cy.selectTeamBuffsSlotCharacter(1, "Shorekeeper");
@@ -40,6 +40,14 @@ describe("Saved teams", () => {
 
     // Changes sync into the current team.
     cy.get('[data-test-team-buffs-buff-enabled="RejuvenatingGlow"]').check();
+
+    // Swapping teammates (#760) moves Shorekeeper to slot 2 and back.
+    cy.get("[data-test-team-buffs-swap-teammates]").click();
+    cy.get('[data-test-team-buffs-slot-name="2"]').should("contain.text", "Shorekeeper");
+    cy.get('[data-test-team-buffs-slot-name="1"]').should("contain.text", "None");
+    cy.get("[data-test-team-buffs-swap-teammates]").click();
+    cy.get('[data-test-team-buffs-slot-name="1"]').should("contain.text", "Shorekeeper");
+    cy.get('[data-test-team-buffs-buff-enabled="RejuvenatingGlow"]').should("be.checked");
 
     // Second team, branched off with Save as new, then changed.
     cy.get("[data-test-current-team-save-as-new]").click();
@@ -62,7 +70,7 @@ describe("Saved teams", () => {
     // Reset all starts an unsaved team; applying from it asks first.
     cy.get("[data-test-team-buffs-workspace-reset]").click();
     confirmDialog("Reset all");
-    cy.get("[data-test-current-team-label]").should("have.text", "Unsaved team");
+    cy.get("[data-test-current-team-label]").should("not.exist");
     cy.selectTeamBuffsSlotCharacter(1, "Verina");
     cy.contains("[data-test-my-teams-row]", "Second").find("[data-test-my-teams-apply]").click();
     confirmDialog("Discard");
@@ -81,5 +89,13 @@ describe("Saved teams", () => {
     cy.get("[data-test-my-teams-row]").should("have.length", 1);
     cy.get("[data-test-current-team-label]").should("have.text", "Unsaved team");
     cy.get('[data-test-team-buffs-buff-enabled="MoonlitClouds"]').should("be.checked");
+
+    // New team (#758): asks to save the unsaved team first, then starts empty.
+    cy.get("[data-test-current-team-new]").click();
+    confirmDialog("Discard");
+    cy.get("[data-test-current-team-label]").should("not.exist");
+    cy.get("[data-test-current-team-unsaved]").should("not.exist");
+    cy.get("[data-test-current-team-new]").should("be.disabled");
+    cy.get("[data-test-my-teams-row]").should("have.length", 1);
   });
 });

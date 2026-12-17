@@ -1,0 +1,76 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "회피 반격 피해",
+    "HeavyAttackDMG2": "강공격 피해",
+    "MidAirAttackDMG2": "공중 공격 피해"
+  },
+  "buffs": {
+    "IncineratingWill": {
+      "details": "<div>단근이 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식의 각인</span>을 보유한 목표를 공격할 시, 입히는 피해가 20% 증가한다.</div>",
+      "name": "주식의 각인"
+    },
+    "InherentSkillCrimsonLight": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격·그림자 추격</span>을 통해 발생한 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식</span>의 피해가 20% 증가되며, 그에 따른 HP 소모량과 회복되는 「단화」가 두 배가 된다</div>",
+      "name": "고유 스킬: 칼날의 빛"
+    },
+    "InherentSkillOverflow": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">신멸</span> 발동 후, 단근의 강공격 피해가 30% 증가하며, 효과는 5초간 지속된다</div>",
+      "name": "고유 스킬: 영예"
+    }
+  },
+  "chains": {
+    "SequenceNode1": {
+      "details": "<div>단근이 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식의 각인</span>을 가지고 있는 목표를 공격할 경우 자신의 공격력이 5% 증가되며, 6초간 지속된다. 최대 6스택 중첩이 가능하며, 피해를 입을 때마다 1스택 감소한다</div>"
+    },
+    "SequenceNode2": {
+      "details": "<div>단근이 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식의 각인</span>을 가지고 있는 목표를 공격할 경우, 목표에게 가한 피해가 추가로 20% 증가된다</div>"
+    },
+    "SequenceNode3": {
+      "details": "<div>공명 해방 피해 보너스가 30% 증가한다</div>"
+    },
+    "SequenceNode6": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">혼란</span>을 발동 후 파티 내 캐릭터의 공격력이 20% 증가하며, 20초간 지속된다</div>"
+    }
+  },
+  "name": "단근",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br> <br>최대 3단 연속 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">강공격</span></span><br> <br>스태미나를 소모하고 연속 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">공중 공격</span></span><br> <br>스태미나를 소모하여 공중 낙하 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">회피 반격</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">회피 반격·그림자 추격</span></span><br> <br>회피 반격 성공 후 단근은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">주화잔장</span>을 사용하여 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식</span>을 발동한다</div>",
+      "name": "기본 공격: 검 휘두르기"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강공격 · 혼란</span></span><br>「단화」 60pt 이상 축적 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면 모든 「단화」가 소진되고 <span style=\"color:#ffd12f;\" class=\"font-bold\">혼란</span>을 발동하여 목표에게 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다. 동시에 자신의 HP를 회복시킨다.<br>「단화」 120pt까지 축적 시, 120pt가 소모되며, 이번 <span style=\"color:#ffd12f;\" class=\"font-bold\">혼란</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">분락</span>의 피해 배율이 상승한다.<br> </span><br><br><span class=\"Title\">강공격 · 분락</span></span><br>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">혼란</span> 발동 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">분락</span>이 발동하여 목표에게 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다.<br> </span><br><br><span class=\"Title\">「단화」 획득 규칙</span></span><br>「단화」 최대 누적 가능: 120pt<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">주화잔장</span> 발동 시, 「단화」가 회복된다</div>",
+      "name": "공명 회로: 단심소근"
+    },
+    "introAttacks": {
+      "description": "<div>칼날에 전투의 의지를 걸고 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 격수"
+    },
+    "liberationAttacks": {
+      "description": "<div>목표에 대한 적의가 급증하며, 무장한 쌍날로 목표에게 빠른 다단 연속 공격을 가하고, 1단의 혈빛 폭발 공격을 가하여, <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다</div>",
+      "name": "공명 해방: 피어나는 주홍"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 인멸 피해가 23% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다</div>",
+      "name": "반주 스킬: 소신의 해답"
+    },
+    "skillAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">주화잔장</span>을 발동할 시, 공격할 때마다 단근 HP 최대치의 3%에 해당하는 HP를 소모하게 된다. HP가 1% 미만일 경우 더 이상 HP를 소모하지 않는다. <br> </span><br> <br><span class=\"Title\">적화</span></span><br> <br>목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">주식</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">2단 일반 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span> 혹은 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">격수</span> 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르면 최대 2단 연속 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">2단 주식</span>으로 목표 명중 시, 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식의 각인</span>를 추가한다. <br> </span><br><br><span class=\"Title\">주식의 각인</span></span><br> <br>단근이 <span style=\"color:#ffd12f;\" class=\"font-bold\">주식의 각인</span>을 보유한 목표를 공격할 시, 입히는 피해가 20% 증가한다.<br> </span><br><br><span class=\"Title\">신멸</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">3단 일반 공격</span>을 발동한 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르면 최대 3단 연속 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다</div>",
+      "name": "공명 스킬: 주화잔장"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 직검"
+    }
+  },
+  "teamBuffs": {
+    "Duality": {
+      "details": "<div>다음 등장 캐릭터의 인멸 피해가 23% 부스트하며, 14초간 지속된다.",
+      "name": "소신의 해답"
+    },
+    "SequenceNode6BloodiedJade": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">혼란</span>을 발동 후 파티 내 캐릭터의 공격력이 20% 증가하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 6: 남겨진 붉은빛 옥패"
+    }
+  }
+}

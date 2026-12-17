@@ -1,0 +1,94 @@
+{
+  "attacks": {
+    "AbysmalVortexDMG": "暗湧漩渦傷害",
+    "DelusiveDiveDMG": "浮潛幻海傷害",
+    "DiffusionDMG": "瀰漫傷害",
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "FlickeringReverieDMG": "斑駁幻夢傷害",
+    "FlowingSuffocationDMG": "陷溺傷害",
+    "GracefulStepDMG": "翩躚傷害",
+    "HealingByConsumingTrance": "消耗【迷離】時治療量",
+    "HeavyAttackDMG": "重擊傷害",
+    "JoltDMG": "驚醒傷害",
+    "MidAirAttackDMG": "空中攻擊傷害",
+    "PerceptionDrainDMG": "感知汲取傷害",
+    "PerceptionDrainHealing": "感知汲取治療量",
+    "PhantomStingStage1DMG": "蟄幻第一段傷害",
+    "PhantomStingStage2DMG": "蟄幻第二段傷害",
+    "PhantomStingStage3DMG": "蟄幻第三段傷害",
+    "RippleDMG": "點水傷害",
+    "ShadowySweepDMG": "掠影傷害",
+    "Stage1DMG": "第一段傷害",
+    "Stage2DMG": "第二段傷害",
+    "Stage3DMG": "第三段傷害",
+    "TidalSurgeDMG": "逐浪傷害"
+  },
+  "buffs": {
+    "InherentSkillCure": {
+      "details": "<div>治療效果加成提升20%。</div>",
+      "name": "固有技能: 「藥」"
+    },
+    "InherentSkillPoison": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能</span>時，自身的湮滅傷害加成提升6%，持續10秒，可疊加2層。</div>",
+      "name": "固有技能: 「毒」"
+    }
+  },
+  "chains": {
+    "SequenceNode1EmbracetheEndlessWaves": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>時，回復1點【迷離】。共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">翩躚</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">斑駁幻夢</span>、共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">感知汲取</span>的傷害倍率提升50%。共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">感知汲取</span>免疫打斷。</div>",
+      "name": "在無盡展開的波濤裡"
+    },
+    "SequenceNode2SurrendertotheIllusiveReverie": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">陷溺</span>可以使目標進入<span style=\"color:#ffd12f;\" class=\"font-bold\">迷夢</span>，坎特蕾拉觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">驚醒</span>的傷害倍率提升245%。</div>",
+      "name": "墜入迷離幻夢"
+    },
+    "SequenceNode3GazeintotheAbyss": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">陷溺</span>的傷害倍率提升370%。施放共鳴解放陷溺後，直接進入<span style=\"color:#ffd12f;\" class=\"font-bold\">蜃境狀態</span>。若當前已處於<span style=\"color:#ffd12f;\" class=\"font-bold\">蜃境狀態</span>，施放共鳴解放陷溺不會重複進入。</div>",
+      "name": "凝視著深淵"
+    },
+    "SequenceNode4PoreonYourOwnSoul": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">蜃境狀態</span>期間，治療效果加成提升25%。</div>"
+    },
+    "SequenceNode5RestinYourReflection": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">瀰漫</span>的<span style=\"color:#ffd12f;\" class=\"font-bold\">織夢水母</span>的最大召喚數增加5。</div>",
+      "name": "投到倒影的懷裡"
+    }
+  },
+  "name": "坎特蕾拉",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多3段的連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">重擊·浮潛幻海</span></span><br>擁有【迷離】時，<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">浮潛幻海</span>，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，並進入<span style=\"color:#ffd12f;\" class=\"font-bold\">蜃境狀態</span>。若當前已處於<span style=\"color:#ffd12f;\" class=\"font-bold\">蜃境狀態</span>，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">浮潛幻海</span>不會重新進入<span style=\"color:#ffd12f;\" class=\"font-bold\">蜃境狀態</span>。<br>可在水中施放。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。</div>",
+      "name": "常態攻擊: 虛像陷落"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">蜃境狀態</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蟄幻</span>，進行最多3段連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，可在空中施放，在空中施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蟄幻</span>，將會消耗耐力。此外，普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蟄幻</span>連擊段數不會被重置。<br>·普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蟄幻</span>命中目標時，消耗1點【迷離】，獲得1點【顫慄】，並為附近隊伍中所有角色回復生命值。<br>·普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">第3段蟄幻</span>攻擊目標時會進行3次協同攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">暗湧漩渦</span>，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">跳躍</span>，消耗耐力進行空中下落攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>替換為閃避反擊<span style=\"color:#ffd12f;\" class=\"font-bold\">掠影</span>，攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。施放該技能後短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻蟄幻第2段</span>。<br>·空中攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">暗湧漩渦</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊·掠影</span>命中目標時，消耗1點【迷離】，獲得1點【顫慄】，並為附近隊伍中所有角色回復生命值。<br>·蜃境狀態持續8秒；<br>·消耗完所有【迷離】時結束<span style=\"color:#ffd12f;\" class=\"font-bold\">蜃境狀態</span>。<br> </span><br><br><span class=\"Title\">共鳴回路·感知汲取</span></span><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">蜃境狀態</span>時，若持有3點【顫慄】，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">感知汲取</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">感知汲取</span>時，消耗所有【顫慄】，攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為普攻傷害，使敵人進入<span style=\"color:#ffd12f;\" class=\"font-bold\">迷夢</span>，並為附近隊伍中所有角色回復生命值。<br>施放此技能時，同時視為施放<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能</span>。<br>可在空中施放。<br> </span><br><br><span class=\"Title\">溟海甦生</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>後，隊伍中的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能</span>時，坎特蕾拉回復6點協奏能量，同名聲骸只可觸發一次，最多可觸發6次，持續25秒。該效果25秒內最多生效1次。<br>自身在水中時，游泳速度增加，耐力消耗降低。<br> </span><br><br><span class=\"Title\">迷離獲取途徑</span></span><br>上限5點。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>時，回復1點【迷離】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第三段</span>命中目標時，回復1點【迷離】。<br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">翩躚</span>時，回復1點【迷離】。<br>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">陷溺</span>時，回復3點【迷離】。<br>自身在水中時，每5秒回復1點【迷離】。<br> </span><br><br><span class=\"Title\">顫慄獲取途徑</span></span><br>上限3點。<br>普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蟄幻</span>命中時，回復1點【顫慄】。<br>空中攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">暗湧漩渦</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊·掠影</span>命中目標時，回復1點【顫慄】。</div>",
+      "name": "共鳴回路: 虛實之間"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">點水</span></span><br>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br>施放該技能後在一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。<br> </span><br><br><span class=\"Title\">逐浪</span></span><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">蜃境狀態</span>時，<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">逐浪</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">逐浪</span>攻擊目標時會進行3次協同攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">逐浪</span>後重置普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蟄幻</span>連擊段數。</div>",
+      "name": "變奏技能: 游弋"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">陷溺</span></span><br>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，並為隊伍中所有角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">瀰漫</span>，此次傷害為普攻傷害。<br>施放此技能時，同時視為施放<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能</span>。<br>可在低空中施放。<br> </span><br><br><span class=\"Title\">瀰漫</span></span><br>隊伍中在場角色造成傷害時，會召喚<span style=\"color:#ffd12f;\" class=\"font-bold\">織夢水母</span>對目標進行協同攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為普攻傷害。<br>·造成傷害的接下來3秒內，每秒可召喚1隻<span style=\"color:#ffd12f;\" class=\"font-bold\">織夢水母</span>，該效果每秒可觸發1次。<span style=\"color:#ffd12f;\" class=\"font-bold\">織夢水母</span>造成的傷害不會觸發該效果。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">織夢水母</span>每秒最多召喚1隻，共可召喚21隻。<br>·效果持續30秒，或持續至<span style=\"color:#ffd12f;\" class=\"font-bold\">織夢水母</span>達到最大召喚數。</div>",
+      "name": "共鳴解放: 海面之下"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色湮滅傷害加深20%，共鳴技能傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。</div>",
+      "name": "延奏技能: 柔軟觸手"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">翩躚</span></span><br>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">斑駁幻夢</span></span><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">蜃境狀態</span>時，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">斑駁幻夢</span>，施放此技能時，同時視為施放<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能</span>。<br>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，使目標進入<span style=\"color:#ffd12f;\" class=\"font-bold\">迷夢</span>。<br>可在空中施放。<br> </span><br><br><span class=\"Title\">迷夢</span></span><br>降低目標的行動速度，持續6.5秒。目標受到傷害時，將觸發一次<span style=\"color:#ffd12f;\" class=\"font-bold\">驚醒</span>，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，並清除<span style=\"color:#ffd12f;\" class=\"font-bold\">迷夢</span>，此次傷害為普攻傷害。<br>隊伍中其他角色攻擊處於<span style=\"color:#ffd12f;\" class=\"font-bold\">迷夢</span>的目標時，無法觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">驚醒</span>，並清除<span style=\"color:#ffd12f;\" class=\"font-bold\">迷夢</span>。<br>探索工具傷害和協同攻擊不會觸發驚醒。</div>",
+      "name": "共鳴技能: 幽影共舞"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·音感儀"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillGentleTentacles": {
+      "details": "<div>下一位登場角色湮滅傷害加深20%，共鳴技能傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+      "name": "Outro Skill: 柔軟觸手"
+    }
+  }
+}

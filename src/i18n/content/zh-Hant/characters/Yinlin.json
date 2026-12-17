@@ -1,0 +1,80 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "HeavyAttackDMG": "重擊傷害",
+    "MidAirAttackDMG": "空中攻擊傷害"
+  },
+  "buffs": {
+    "InherentSkillDeadlyFocus": {
+      "details": "<div>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>命中帶有<span style=\"color:#ffd12f;\" class=\"font-bold\">縛罪標記</span>的目標傷害提升10%，並且觸發該效果時攻擊提升10%，持續4秒。</div>",
+      "name": "固有技能: 目標專注"
+    },
+    "InherentSkillPainImmersion": {
+      "details": "<div>使用共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛咆哮</span>後，暴擊提升15%，持續5秒。</div>",
+      "name": "固有技能: 浸漬痛楚"
+    }
+  },
+  "chains": {
+    "SequenceNode1MoralitysCrossroads": {
+      "details": "<div>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛咆哮</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>傷害提升70%。</div>",
+      "name": "矛盾的抉擇"
+    },
+    "SequenceNode3UnyieldingVerdict": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">審判之雷</span>傷害倍率提升55%。</div>",
+      "name": "無情的斷罪"
+    },
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">審判之雷</span>命中時，隊伍中的角色攻擊提升20%，持續12秒。</div>",
+      "name": "前行的鼓舞"
+    },
+    "SequenceNode5ResoundingWill": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">破天雷滅擊</span>命中帶有共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">縛罪標記</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">懲罰印記</span>的目標時，傷害提升100%。</div>",
+      "name": "決意的迴響"
+    },
+    "SequenceNode6PursuitofJustice": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">破天雷滅擊</span>後的30秒內，吟霖的<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>命中目標時額外觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">疾霆昭彰</span>，造成吟霖攻擊力419.59%的<span style=\"color:#ebb0ff;\">導電傷害</span>，每段<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可觸發1次，最多觸發4次，此次傷害為共鳴技能傷害。</div>",
+      "name": "正義的踐行"
+    }
+  },
+  "name": "吟霖",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>控制人偶「懸絲」，進行最多4段的連續攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力操縱人偶「懸絲」攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力，操控人偶「懸絲」進行空中下落攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "常態攻擊: 懸絲華刃舞"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">千面魅影</span></span><br>當吟霖【審判值】滿時，<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>將替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">千面魅影</span>，消耗所有【審判值】攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，命中攜帶<span style=\"color:#ffd12f;\" class=\"font-bold\">縛罪標記</span>的目標時，<span style=\"color:#ffd12f;\" class=\"font-bold\">縛罪標記</span>被替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">懲罰印記</span>，持續18秒。<span style=\"color:#ffd12f;\" class=\"font-bold\">千面魅影</span>造成的傷害為重擊傷害。<br> </span><br><br><span class=\"Title\">縛罪標記</span></span><br>常態攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">懸絲華刃舞</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">破天雷滅擊</span>或變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">狂雷颶風</span>命中目標時，附加<span style=\"color:#ffd12f;\" class=\"font-bold\">縛罪標記</span>。<br>吟霖離場時<span style=\"color:#ffd12f;\" class=\"font-bold\">縛罪標記</span>消失。<br> </span><br><br><span class=\"Title\">懲罰印記</span></span><br>攜帶<span style=\"color:#ffd12f;\" class=\"font-bold\">懲罰印記</span>的目標受到傷害時會降下<span style=\"color:#ffd12f;\" class=\"font-bold\">審判之雷</span>，對所有攜帶<span style=\"color:#ffd12f;\" class=\"font-bold\">懲罰印記</span>的目標造成<span style=\"color:#ebb0ff;\">導電傷害</span>，每秒最多可觸發1次。<span style=\"color:#ffd12f;\" class=\"font-bold\">審判之雷</span>造成的傷害為共鳴技能傷害。<br> </span><br><br><span class=\"Title\">審判值</span></span><br>【審判值】上限100點。<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">狂雷颶風</span>時，回復【審判值】。<br>常態攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">懸絲華刃舞</span>命中目標時，回復【審判值】。<br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛咆哮</span>時，回復【審判值】。<br>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛爆發</span>命中目標時，回復【審判值】。<br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>時，回復【審判值】。</div>",
+      "name": "共鳴回路: 千面魅影"
+    },
+    "introAttacks": {
+      "description": "<div>利用人偶「懸絲」進行攻擊，造成大範圍的<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "變奏技能: 狂雷颶風"
+    },
+    "liberationAttacks": {
+      "description": "<div>指揮「懸絲」引下天雷，轟擊敵人，造成大範圍<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "共鳴解放: 破天雷滅擊"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色導電傷害加深20%，共鳴解放傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。</div>",
+      "name": "延奏技能: 策電"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">磁殛咆哮</span></span><br>人偶「懸絲」對目標造成<span style=\"color:#ebb0ff;\">導電傷害</span>，並使吟霖進入共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛狀態</span>。<br> </span><br><br><span class=\"Title\">磁殛狀態</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>命中目標時，觸發1次<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛爆發</span>；<br>·每段<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>僅可觸發1次<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛爆發</span>，最多可觸發4次。<br> </span><br><br><span class=\"Title\">磁殛爆發</span></span><br>攻擊所有攜帶共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">縛罪標記</span>的目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br> </span><br><br><span class=\"Title\">召雷磁爆</span></span><br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛咆哮</span>後一定時間內，短按共鳴技能，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>若一定時間內沒有施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>或者切換至其他角色，則技能進入冷卻狀態。</div>",
+      "name": "共鳴技能: 磁殛咆哮"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·音感儀"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">審判之雷</span>命中時，隊伍中的角色攻擊提升20%，持續12秒。",
+      "name": "Sequence Node 4: 前行的鼓舞"
+    },
+    "Strategist": {
+      "details": "<div>下一位登場角色導電傷害加深20%，共鳴解放傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+      "name": "Outro: 策電"
+    }
+  }
+}

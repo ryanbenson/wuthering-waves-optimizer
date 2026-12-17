@@ -1,0 +1,88 @@
+{
+  "attacks": {
+    "ResonatingEchoesStage1DMG": "SCH 1 der Revolvierenden Schläge",
+    "ResonatingEchoesStage2DMG": "SCH 2 der Revolvierenden Schläge",
+    "ResonatingSpinDMG": "Resonanzschläge-SCH",
+    "ResonatingWhirlDMG": "Resonanzschlägenwirbel-SCH",
+    "VibrationManifestationBasicAttack1DMG": "SCH der Phase 1",
+    "VibrationManifestationDodgeCounterDMG": "Ausweichangriff-SCH",
+    "VibrationManifestationHeavyAttackAftertuneDMG": "Aftertune-Schaden",
+    "VibrationManifestationHeavyAttackDMG": "Schwerer Angriffsschaden",
+    "VibrationManifestationMidAirAttackDMG": "Luftangriffsschaden",
+    "VibrationManifestationStage3DMG": "SCH Phase 3",
+    "VibrationManifestationStage4DMG": "SCH Phase 4"
+  },
+  "buffs": {
+    "InherentSkillReticence": {
+      "details": "<div>Der durch Rovers Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Revolvierende Schläge</span> verursachte Schaden wird um 60% erhöht.</div>",
+      "name": "Angeborener Skill: Zurückhaltung"
+    },
+    "InherentSkillSilentListener": {
+      "details": "<div>Rovers Angriff wird um 15% für 5s erhöht, nachdem Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanz</span> eingesetzt wurde.</div>",
+      "name": "Angeborener Skill: Stiller Zuhörer"
+    }
+  },
+  "chains": {
+    "SequenceNode1OdysseyofBeginnings": {
+      "details": "<div>Die Krit. Rate wird um 15% für 7s erhöht, wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanz-Hiebe</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzdrehung</span> eingesetzt wird.</div>",
+      "name": "Urquellenreise"
+    },
+    "SequenceNode2MicrocosmicMurmurs": {
+      "details": "<div>Spectro-SCH-Bonus wird um 20% erhöht.</div>",
+      "name": "Flüstern der Winzigkeit"
+    },
+    "SequenceNode3VisagesofDust": {
+      "details": "<div>Energieregeneration wird um 20% erhöht.</div>",
+      "name": "Staubige Stimmen"
+    },
+    "SequenceNode4ResonatingLamella": {
+      "details": "<div>Beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Echoorchester</span> wird kontinuierlich LP für alle Teammitglieder wiederhergestellt. Die Wiederherstellung pro Sekunde entspricht 20% des eigenen ANG für 5s.</div>",
+      "name": "Resonanzlamelle"
+    },
+    "SequenceNode5TemporalVirtuoso": {
+      "details": "<div>SCH-Bonus der Resonanzbefreiung wird um 40% erhöht.</div>",
+      "name": "Widerhallende Ströme"
+    },
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanz-Hiebe</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzschläge</span> reduzieren die Spectro-SCH-RES des Ziels um 10% bei Treffer für 20s.</div>",
+      "name": "Echos der Wanderlust"
+    }
+  },
+  "name": "Rover-Spectro ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Rover führt bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Rover verbraucht Ausdauer, um <span style=\"color:#f8e56cff;\">Spectro-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff: Resonanz</span></span><br>Drücke nach dem Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff Phase 3</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff</span> zum richtigen Zeitpunkt die Taste <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanz</span> auszuführen, die <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Schwerer Angriff: Aftertune</span></span><br>Nachdem Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanz</span> eingesetzt wird oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> ein Ziel getroffen hat, drücke die Taste <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Aftertune</span> auszuführen, der <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Rover verbraucht Ausdauer, um einen Sturzangriff aus der Luft auszuführen, der <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#f8e56cff;\">Spectro-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Vibrationsmanifestation"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Resonanzskill: Resonanzschläge</span></span><br>Wenn „Winziger Klang“ nach dem Einsatz des <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskills</span> 50 überschreitet, verbraucht Rover 50 <br>„Winziger Klang“, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzschläge</span> einzusetzen, die <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursacht, der als Resonanzskill-Schaden gilt.<br> </span><br><br><span class=\"Title\">Standardangriff: Revolvierende Schläge</span></span><br>Rover kann den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Revolvierende Schläge</span> einzusetzen, indem er die Taste für den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> drückt, nachdem Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzschläge</span> endet.<br>Rover führt Angriffe nach vorne aus, die <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursachen, der als Resonanzskill-Schaden gilt.<br> </span><br><br><span class=\"Title\">Winziger Klang</span></span><br>Rover kann bis zu 100 Winzige Klänge halten.<br>Rover erhält „Winziger Klang“, wenn normaler Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Vibration Manifestation</span> das Ziel trifft.<br>Rover erhält „Winziger Klang“, wenn Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Aftertune</span> das Ziel trifft.<br>Rover erhält „Winziger Klang“ beim Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Wellenschock</span>.</div>",
+      "name": "Kraftkreislauf: Welt im Sandkorn"
+    },
+    "introAttacks": {
+      "description": "<div>Rover greift das Ziel an und verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>.</div>",
+      "name": "Intro-Skill: Wellenschock"
+    },
+    "liberationAttacks": {
+      "description": "<div>Rover konzentriert Spectro-Energie, um das Zielgebiet zu attackieren, und verursacht nach einer kurzen Verzögerung eine Explosion, die <span style=\"color:#f8e56cff;\">Spectro-SCH</span> verursacht.</div>",
+      "name": "Resonanzbefreiung: Echoorchester"
+    },
+    "outroAttacks": {
+      "description": "<div>Erschafft eine Stagnationszone um den als Nächstes eingewechselten Resonator, die 3s anhält.</div>",
+      "name": "Outro-Skill: Augenblick"
+    },
+    "skillAttacks": {
+      "description": "<div>Rover startet einen Angriff nach vorne und verursacht <span style=\"color:#f8e56cff;\">Spectro-SCH</span>.</div>",
+      "name": "Resonanzskill: Resonanz-Hiebe"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Schwert"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanz-Hiebe</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzschläge</span> reduzieren die Spectro-SCH-RES des Ziels um 10% bei Treffer für 20s.</div>",
+      "name": "Sequence Node 6: Echos der Wanderlust"
+    }
+  }
+}

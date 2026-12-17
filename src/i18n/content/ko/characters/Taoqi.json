@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "회피 반격 피해",
+    "HeavyAttackDMG": "강공격 공격 피해",
+    "MidAirAttackDMG": "공중 공격 피해"
+  },
+  "buffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">철벽의 실드</span>가 지속되는 동안 캐릭터의 방어력이 15% 증가한다</div>",
+      "name": "고유 스킬: 마음 보호"
+    }
+  },
+  "chains": {
+    "SequenceNode1EssenseofTranquility": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">공방전환</span>으로 획득한 실드량이 40% 증가된다</div>",
+      "name": "여유로운 마음"
+    },
+    "SequenceNode2SilentStrengthCR": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">불굴의 의지</span>의 크리티컬이 20%, 크리티컬 피해가 20% 증가한다</div>"
+    },
+    "SequenceNode3KeeneyedObserver": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">철벽의 실드</span>의 지속 시간을 30초까지 연장한다</div>",
+      "name": "만물의 통찰"
+    },
+    "SequenceNode4HeavyliftingDuty": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">후발제인</span>을 성공적으로 발동 시, 도기의 25% HP를 회복하는 동시에 방어력이 50% 증가한다. 5초간 지속되고 15초마다 1회 발동된다</div>",
+      "name": "막중한 책임"
+    },
+    "SequenceNode5BenevolentGuardian": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">공방전환</span>의 피해가 50% 증가하며, 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">공방전환</span>이 목표에 명중 시 공명 에너지 20pt를 회복한다</div>",
+      "name": "고민해결사"
+    },
+    "SequenceNode6DefenderofPeace": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">철벽의 실드</span>로 획득한 실드의 지속 기간 동안 도기의 일반 공격 및 강공격의 피해가 40% 증가한다</div>",
+      "name": "수호의 성벽"
+    }
+  },
+  "name": "도기",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br> <br>최대 4단 연속 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">강공격</span></span><br> <br>스태미나를 소모하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다. <br>일반 공격을 길게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">철옹성</span> 상태로 진입한다. <br> </span><br> <br><span class=\"Title\">철옹성</span></span><br>· 도기가 받는 피해가 35% 감소한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">철옹성</span> 상태에서 도기가 공격을 받으면 자동으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">후발제인</span>을 발동한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">철옹성</span> 상태가 3초 지속된 후, 자동으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">후발제인</span>을 발동한다. <br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">난공불락</span>를 발동할 시 공격을 받으면 자동으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">후발제인</span>을 발동한다.<br> </span><br> <br><span class=\"Title\">후발제인</span></span><br> <br>목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">공중 공격</span></span><br> <br>스태미나를 소모하여 공중 낙하 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">회피 반격</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표에게 공격을 가하며 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다</div>",
+      "name": "기본 공격: 숨기는 칼날"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">방어의 틈새</span></span><br> <br>「내유외강」 보유 시, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">후발제인</span> 혹은 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">협공 방어진</span> 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">방어의 틈새</span>를 발동할 수 있다.<br>최대 3단 연속 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다. 해당 피해는 일반 공격 피해로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">방어의 틈새</span>로 목표 명중 시 1pt의 「내유외강」을 소모하고, 동시에 실드를 획득한다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">협공 방어진</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 사용 시, 즉시 <span style=\"color:#ffd12f;\" class=\"font-bold\">방어의 틈새</span>가 발동된다. <br> </span><br> <br><span class=\"Title\">「내유외강」 획득 규칙</span></span><br> <br>「내유외강」 최대 누적 가능: 3pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">4단 일반 공격</span>은 도기는 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">철벽의 실드</span>를 소모하여 동일한 수량의 「내유외강」을 획득한다. <br><span style=\"color:#ffd12f;\" class=\"font-bold\">철벽의 실드</span> 지속 기간 동안 파티 중 출전한 캐릭터가 공격을 받으면 1개의 「철벽의 실드」를 소모하고 「내유외강」을 획득한다. <br><span style=\"color:#ffd12f;\" class=\"font-bold\">철벽의 실드</span>가 종료되면  남은 「철벽의 실드」를 소모하고 동일한 수량의 「내유외강」을 획득한다.</div>",
+      "name": "공명 회로: 공방전환"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 협공 방어진"
+    },
+    "liberationAttacks": {
+      "description": "<div>목표에게 도기의 방어력을 기반으로 한 공격을 진행하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가한다</div>",
+      "name": "공명 해방: 불굴의 의지"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 공명 스킬 피해가 38% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다</div>",
+      "name": "반주 스킬: 위기의 일순"
+    },
+    "skillAttacks": {
+      "description": "<div>주변 목표에게 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히고, 도기의 HP를 회복하며,  3개의 「철벽의 실드」를 생성한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">난공불락</span> 발동 기간 동안, 공격을 받으면 자동으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">후발제인</span>을 발동한다.<br> </span><br> <br><span class=\"Title\">철벽의 실드</span></span><br> <br>파티 중의 출전 캐릭터가 공격을 받을 시, 1개의 「철벽의 실드」를 소모하여 받은 피해를 감소시킨다</div>",
+      "name": "공명 스킬: 난공불락"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 대검"
+    }
+  },
+  "teamBuffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">철벽의 실드</span>가 지속되는 동안 캐릭터의 방어력이 15% 증가한다</div>",
+      "name": "Inherent Skill: 마음 보호"
+    },
+    "IronWill": {
+      "details": "<div>다음 등장 캐릭터의 공명 스킬 피해가 38% 부스트하며, 14초간 지속된다.",
+      "name": "위기의 일순"
+    }
+  }
+}

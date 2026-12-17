@@ -1,0 +1,82 @@
+{
+  "attacks": {
+    "FengyiquanHeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "FengyiquanMidAirAttackDMG": "Dégâts (Attaque aérienne)",
+    "FengyiquanStage1DMG": "Dégât (I)",
+    "FengyiquanStage3DMG": "Dégât (III)",
+    "FengyiquanStage4DMG": "Dégât (IV)"
+  },
+  "buffs": {
+    "InherentSkillFormlessRelease": {
+      "details": "<div>Bonus de dégâts : <span style=\"color:#ffd12f;\" class=\"font-bold\">Libération résonatrice</span> ( 20%. )</div>",
+      "name": "Compétence essentielle: Forme vide"
+    },
+    "InherentSkillReflection": {
+      "details": "<div>Augmenter les boucliers obtenus par l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\"> Tourbillon de Chi</span> de 20%.</div>",
+      "name": "Compétence essentielle: Reflet de soi"
+    }
+  },
+  "chains": {
+    "SequenceNode1VerdantBranchlet": {
+      "details": "<div>Après avoir lancé la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Essence de Tao</span>, Jianxin obtient 100% points de « Chi » supplémentaires quand elle effectue des <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaques normales</span> pendant 10 secondes.</div>",
+      "name": "La branche fraîche"
+    },
+    "SequenceNode2TaoSeekersJourney": {
+      "details": "<div>La Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">L'Air calmant</span> peut être utilisée une fois de plus.</div>",
+      "name": "Le chemin de Tao"
+    },
+    "SequenceNode3PrinciplesofWuwei": {
+      "details": "<div>Après avoir utilisé la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">L'air calmant</span>, Jianxin adopte <span style=\"color:#ffd12f;\" class=\"font-bold\">Posture de garde</span> pendant 2.5 secondes. Dans ce cas-ci, elle peut lancer immédiatement la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Répliquer avec Chi</span>.</div>",
+      "name": "Principes de Wuwei"
+    },
+    "SequenceNode4MultitideReflection": {
+      "details": "<div>Quand vous utilisez l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Tourbillon de Chi</span>, les dégâts de la Libération résonatrice de Jianxin <span style=\"color:#ffd12f;\" class=\"font-bold\">Champ de purification</span> augmentent de 80% pendant 14 secondes.</div>",
+      "name": "Pensées réflectives"
+    },
+    "SequenceNode5MirroringIntrospection": {
+      "details": "<div>Répandre la portée de la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Champ de purification</span> : 33%.</div>",
+      "name": "Introspection"
+    },
+    "SequenceNode6TruthfromWithin": {
+      "details": "<div>Si Jianxin effectue un <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup poussant</span> pendant la Forte circuite : l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde : Tourbillon de Chi</span>, sa Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Répliquer avec Chi</span> est renforcée. Cela peut être utilisé 1 fois pendant 5 secondes. <span style=\"color:#ffd12f;\" class=\"font-bold\">Répliquer avec Chi - Spécial </span> : celui-ci inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>. Ces dégâts sont égaux à 556.67% de l'ATQ de Jianxin et ils sont considérés comme ceux de l'Attaque Lourde. En même temps, vous obtenez 4 boucliers de Zhoutian. (Ces buffs sont affectés par la Compétence essentielle : <span style=\"color:#ffd12f;\" class=\"font-bold\">Reflet de soi</span>).</div>",
+      "name": "Le cœur et l'esprit"
+    }
+  },
+  "name": "Jianxin",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaquer l'ennemi successivement 4 fois et infliger les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer des points d'Endurance pour attaquer l'adversaire et infliger les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour effectuer une Attaque plongeante en infligeant les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Contre-attaque d'Esquive</span></span><br>Utiliser l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive extrême</span> pour esquiver l'attaque de l'ennemi, puis appuyer brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire. Cette attaque inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.</div>",
+      "name": "Attaques normales: Fung Yi Quan"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Attaque lourde : Tourbillon de Chi</span></span><br>Quand le buff « Chi » est accumulé jusqu'au maximum, appuyer longuement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour effectuer une Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Tourbillon de Chi</span> et entrer dans l'état de « Zhoutian ».<br> </span><br><br> <span class=\"Title\">Quand Jianxin est en état de Zhoutian:</span></span><br>- Jianxin résiste plus fermement à l'interruption. Cela réduit les dégâts subis : 50%.<br>- Elle consomme continuellement le « Chi » et attaque l'ennemi à proximité. Ces attaques infligent les <span style=\"color:#c7ffed\";>Dégâts AERO</span> ;<br>- Le buff « <span style=\"color:#ffd12f;\" class=\"font-bold\">Zhoutian</span> » s'accumule. Cela vous permet d'obtenir des buffs différents.<br>- Avant le Petit Zhoutian : obtenir un bouclier de « Chi ». Quand le <span style=\"color:#ffd12f;\" class=\"font-bold\">progrès</span> est interrompu, effectuer un <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup poussant</span> qui inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br>- Petit Zhoutian : obtenir 2 boucliers de « Chi ». Attaquer l'ennemi avec « <span style=\"color:#ffd12f;\" class=\"font-bold\">Chi vibrant</span> » qui inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>. Si le cycle Zhoutian est interompu, effectuer une attaque de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Chi vibrant</span> » qui inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> - Grand Zhoutian : Interne. Obtenir 3 boucliers de « Chi ». Attaquer l'ennemi avec « Chi vibrant » qui infligeant les <span style=\"color:#c7ffed\";>Dégâts AERO</span>. Si le cycle Zhoutian est interompu, effectuer une attaque d'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Air poussant</span> » qui inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br>- Grand Zhoutian : Externe. Obtenir 4 boucliers de « Chi ». Attaquer l'ennemi avec « Chi vibrant » qui inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>. Si vous relâchez la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> à ce moment-ci, vous consommez tous les points de « Chi » récupérés. Le cycle Zhoutian sera terminé.<br>Après que le cycle <span style=\"color:#ffd12f;\" class=\"font-bold\">Zhoutian</span> est terminé, vous obtenez les boucliers selon les buffs accumulés précédemment.<br>Quand les boucliers de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde : Tourbillon de Chi</span> sont activés, vous restaurez les PVs des personnages dans l'Équipe toutes les 6 secondes. <br> </span><br><br><span class=\"Title\">Récupération de « Chi » </span></span><br>Chi maximum : 120 points.<br>Vous pouvez obtenir les point de Chi quand : <br>Votre Attaque normale <span style=\"color:#ffd12f;\" class=\"font-bold\">Feng Yi Quan</span> atteint l'ennemi.<br>Vous utilisez la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">L'Air calmant</span>.<br>Votre Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Répliquer avec Chi</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\">Parer avec Chi</span>.<br>Votre Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Essence de Tao</span> atteint l'ennemi.</div>",
+      "name": "Forte Circuit: Tourbillon de Chi"
+    },
+    "introAttacks": {
+      "description": "<div>Tirer les adversaires pour infliger des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.</div>",
+      "name": "Compétence d'Intro: Essence de Tao"
+    },
+    "liberationAttacks": {
+      "description": "<div>Créer une Zone du vent puissante pour tirer les ennemis vers le centre et infliger les <span style=\"color:#c7ffed\";>Dégâts AERO</span>. Lorsque la Zone disparaît, elle explose et inflige de nouveau les <span style=\"color:#c7ffed\";>Dégâts AERO</span> à tous les ennemis à l'intérieur.</div>",
+      "name": "Libération résonatrice: Champ de purification"
+    },
+    "outroAttacks": {
+      "description": "<div>Intensifie les dégâts de la Libération résonatrice du prochain membre actif de 38%. Cet effet dure 14 secondes. L'effet se termine si le membre actif est changé.</div>",
+      "name": "Compétence d'Outro: Illumination"
+    },
+    "skillAttacks": {
+      "description": "<div>Appuyer longuement sur la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> pour entrer en <span style=\"color:#ffd12f;\" class=\"font-bold\">Posture de garde</span>.<br> </span><br><br><span class=\"Title\">Répliquer avec Chi</span></span><br>Si vous êtes attaqué quand le buff <span style=\"color:#ffd12f;\" class=\"font-bold\">Posture de garde</span> est activé, vous êtes immunisé contre les dégâts et vous répliquez avec <span style=\"color:#ffd12f;\" class=\"font-bold\">Chi</span>. Cette attaque inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Parer avec Chi</span></span><br>En <span style=\"color:#ffd12f;\" class=\"font-bold\">Posture de garde</span>, si vous relâchez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span>, vous quittez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Posture de garde</span> et utilisez <span style=\"color:#ffd12f;\" class=\"font-bold\">Parer avec Chi</span>. Cette attaque inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.</div>",
+      "name": "Compétence résonatrice: L'Air calmant"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Gantelets"
+    }
+  },
+  "teamBuffs": {
+    "Transcendence": {
+      "details": "<div>Intensifie les dégâts de la Libération résonatrice du prochain membre actif de 38%. Cet effet dure 14 secondes.",
+      "name": "Illumination"
+    }
+  }
+}

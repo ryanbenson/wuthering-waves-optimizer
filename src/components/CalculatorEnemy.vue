@@ -15,12 +15,12 @@
       <figure class="w-24 h-24 shrink-0 rounded-lg overflow-hidden bg-base-300">
         <img
           :src="selectedEnemyEntry?.imageUrl ?? 'https://ryanbenson.github.io/wuthering-waves-assets/images/enemy.png'"
-          :alt="selectedEnemyEntry?.name"
+          :alt="selectedEnemyName ?? undefined"
           class="w-full h-full object-cover" />
       </figure>
       <div class="min-w-0 flex items-left w-full min-h-[4rem] flex-col justify-center">
-        <h3 v-if="selectedEnemyEntry?.name" class="font-bold text-xl text-primary my-0 py-0">
-          {{ selectedEnemyEntry?.name }}
+        <h3 v-if="selectedEnemyName" class="font-bold text-xl text-primary my-0 py-0">
+          {{ selectedEnemyName }}
         </h3>
         <p v-if="selectedEnemyEntry?.type" class="text-sm opacity-80 mt-[-0.25rem] mb-2">
           Type: {{ mapEnemyTypeToBrowserCategory(selectedEnemyEntry?.type) }}
@@ -345,6 +345,7 @@
 </template>
 
 <script setup lang="ts">
+import { enemyDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch, watchEffect } from "vue";
 import { useCharacterStore } from "../stores/character";
 import { useSettingsStore } from "../stores/settings";
@@ -411,6 +412,11 @@ const selectedEnemyEntry = computed((): Enemy | null => {
   if (!k) return null;
   return enemiesCatalog[k] ?? null;
 });
+// The selected enemy's name in the chosen language (#783).
+const selectedEnemyName = computed(() =>
+  selectedEnemyEntry.value ? enemyDisplayName(enemyBrowserKey.value, selectedEnemyEntry.value.name) : null,
+);
+
 
 const settingsTheme = computed(
   () => settingsStore.config?.theme ?? null,

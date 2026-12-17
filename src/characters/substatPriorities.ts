@@ -1,4 +1,9 @@
-import type { SubstatWeights } from "../echoes/rating";
+import {
+  DEFAULT_SUBSTAT_WEIGHTS,
+  ZERO_SUBSTAT_WEIGHTS,
+  resolveSubstatWeights,
+  type SubstatWeights,
+} from "../echoes/rating";
 
 /**
  * Default substat priorities per character, sourced from Tacet Lab's
@@ -88,4 +93,19 @@ export function getCuratedSubstatWeights(
   characterId: string,
 ): SubstatWeights | undefined {
   return characterSubstatPriorities[characterId];
+}
+
+/**
+ * The weights a character's Substat Score uses: the curated profile (others
+ * at zero) or the generic default, with the user's own override on top. The
+ * character store's getCharacterSubstatWeights and the build assistant's
+ * snapshot (ADR 0065) both read this.
+ */
+export function resolveCharacterSubstatWeights(
+  characterId: string,
+  override: SubstatWeights | null | undefined,
+): Record<string, number> {
+  const curated = getCuratedSubstatWeights(characterId);
+  const baseline = curated ? ZERO_SUBSTAT_WEIGHTS : DEFAULT_SUBSTAT_WEIGHTS;
+  return resolveSubstatWeights(baseline, curated, override);
 }

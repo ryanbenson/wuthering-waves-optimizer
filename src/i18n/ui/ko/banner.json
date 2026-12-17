@@ -1,0 +1,61 @@
+{
+  "seeWhatsNew": "새로운 기능 보기",
+  "title": "v3 UI의 새로운 기능",
+  "fullChangelog": "전체 업데이트 내역",
+  "switchToClassic": "클래식 UI로 전환",
+  "switchToV3": "v3 UI로 전환",
+  "intro": "이제 v3 UI가 기본입니다. 빠르게 파악하고 바로 조작할 수 있도록 앱을 새로 디자인했습니다. 주요 내용은 다음과 같습니다:",
+  "classicNote": "이전 레이아웃이 더 좋으신가요? 클래식 UI는 당분간 계속 쓸 수 있습니다. 여기, 테마 메뉴 또는 설정에서 전환하세요. 빌드와 에코는 둘 다 공유됩니다. 문제나 제안이 있으면 Discord에 남겨 주세요.",
+  "viewFullSize": "크게 보기: {name}",
+  "features": {
+    "characterPanel": {
+      "title": "캐릭터 제어판",
+      "description": "캐릭터의 핵심 정보를 하나의 제어판에서 관리하세요. 빌드 어디에서나 열 수 있습니다."
+    },
+    "detailPanel": {
+      "title": "접을 수 있는 상세 패널",
+      "description": "스탯, 공격, 로테이션의 전체 내역을 하나로 정리된 패널에서 보이거나 숨길 수 있고, 열어 둔 채로 고정할 수도 있습니다."
+    },
+    "damageMonitor": {
+      "title": "피해 모니터",
+      "description": "빌드를 조정하면 공격이나 로테이션의 피해 변화를 실시간으로 확인할 수 있습니다. +/- 차이 표시와 주요 스탯 요약도 함께 보여 줍니다."
+    },
+    "buffsChains": {
+      "title": "버프 및 공명 체인",
+      "description": "캐릭터 버프와 공명 체인을 캐릭터 페이지에 바로 모아 두어 찾고 관리하기 쉬워졌습니다."
+    },
+    "weapons": {
+      "title": "무기",
+      "description": "모든 무기의 효과를 한눈에 보고, 캐릭터별 추천 무기 순위로 가장 좋은 무기를 빠르게 장착하세요."
+    },
+    "echoes": {
+      "title": "에코",
+      "description": "정말 중요한 부가 스탯을 강조하고, 부가 스탯과 강화 횟수 요약, 에코 점수, 에코마다 피해에 주는 영향을 한눈에 보여 주는 에코 브라우저를 제공합니다."
+    },
+    "rotations": {
+      "title": "로테이션",
+      "description": "로테이션별 피해와 행동별 피해 내역을 확인하세요. 텍스트 로테이션을 붙여 넣어 바로 행동에 연결할 수 있어 설정도 빨라졌습니다."
+    },
+    "customTeamBuffs": {
+      "title": "사용자 버프 및 팀 버프",
+      "description": "사용자 버프와 팀 버프의 스탯을 실시간 미리보기와 요약으로 보여 주므로, 적용하기 전에 효과를 확인할 수 있습니다."
+    },
+    "inventory": {
+      "title": "인벤토리",
+      "description": "인벤토리를 처음부터 끝까지 새로 디자인했습니다."
+    }
+  },
+  "images": {
+    "characterControlPanel": "캐릭터 제어판",
+    "collapsibleDetailPanelBeingShownHiddenAndPinnedOpen": "상세 패널을 보이기, 숨기기, 고정하는 모습",
+    "damageMonitorShowingItsNormalAndDeltaStates": "피해 모니터의 일반 상태와 +/- 차이 상태",
+    "buffsAndResonanceChains": "버프 및 공명 체인",
+    "weapons": "무기",
+    "echoPanel": "에코 패널",
+    "echoBrowser": "에코 브라우저",
+    "rotations": "로테이션",
+    "customBuffs": "사용자 버프",
+    "teamBuffs": "팀 버프",
+    "inventory": "인벤토리"
+  }
+}

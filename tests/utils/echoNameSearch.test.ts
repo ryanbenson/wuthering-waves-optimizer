@@ -1,4 +1,5 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it } from "vitest";
+import { setContentLanguage } from "../../src/i18n/contentLanguage";
 import { echoMatchesNameSearch } from "../../src/utils/echoNameSearch";
 
 describe("echoMatchesNameSearch", () => {
@@ -25,5 +26,18 @@ describe("echoMatchesNameSearch", () => {
 
   it("falls back to the key for an unknown echo", () => {
     expect(echoMatchesNameSearch("SomeRemovedEcho", "removed")).toBe(true);
+  });
+
+  describe("in another language (#783)", () => {
+    afterEach(async () => {
+      await setContentLanguage("en");
+    });
+
+    it("finds the shown name or the English one", async () => {
+      await setContentLanguage("ja");
+      expect(echoMatchesNameSearch("AeroDrake", "ドレイク")).toBe(true);
+      expect(echoMatchesNameSearch("AeroDrake", "aero drake")).toBe(true);
+      expect(echoMatchesNameSearch("AeroDrake", "ゼノ")).toBe(false);
+    });
   });
 });

@@ -1,16 +1,16 @@
 <template>
   <div v-if="groups.length" class="bg-base-200 rounded-xl p-4 flex flex-col gap-3">
     <div class="flex items-center justify-between">
-      <h3 class="text-sm font-semibold">Resonance Chain</h3>
+      <h3 class="text-sm font-semibold">{{ t("character.resonanceChain") }}</h3>
       <div class="flex gap-2">
         <button type="button" class="btn btn-xs" data-test-workspace-rc-enable-all @click="enableAll">
-          Enable All
+          {{ t("common.enableAllTitle") }}
         </button>
         <button type="button" class="btn btn-xs" data-test-workspace-rc-max-all @click="maxAll">
-          Max All
+          {{ t("common.maxAllTitle") }}
         </button>
         <button type="button" class="btn btn-xs" data-test-workspace-rc-disable-all @click="disableAll">
-          Disable All
+          {{ t("common.disableAllTitle") }}
         </button>
       </div>
     </div>
@@ -23,7 +23,7 @@
         type="button"
         class="workspace-rc-node"
         :class="currentLevel >= group.level ? 'workspace-rc-node--on' : 'workspace-rc-node--off'"
-        :title="`Sequence ${group.level}`"
+        :title="t('character.sequence', { n: group.level })"
         :data-test-workspace-rc-node="group.level"
         @click="setLevel(group.level)">
         <img v-if="group.icon" :src="group.icon" alt="" class="workspace-rc-node__icon" />
@@ -49,8 +49,9 @@
               <template v-else>S{{ group.level }}</template>
             </div>
             <div class="min-w-0 flex-1">
-              <h4 class="text-sm font-semibold leading-tight">{{ buff.name }}</h4>
-              <div class="text-xs opacity-70 mt-1 leading-relaxed" v-html="buff.details"></div>
+              <h4 class="text-sm font-semibold leading-tight">{{ chainText(buff).name }}</h4>
+              <div class="text-xs opacity-70 mt-1 leading-relaxed" v-html="chainText(buff).details"></div>
+              <KitUntranslatedNote v-if="chainText(buff).untranslated" />
             </div>
             <input
               type="checkbox"
@@ -63,7 +64,7 @@
           <div
             v-if="buff.hasStacks && Number(buff.maxStacks) > 0 && !buff.alwaysEnabled"
             class="flex items-center gap-2 mt-2.5 pt-2.5 border-t border-base-300">
-            <span class="text-[.65rem] font-bold uppercase tracking-wide opacity-60">Stacks</span>
+            <span class="text-[.65rem] font-bold uppercase tracking-wide opacity-60">{{ t("common.stacks") }}</span>
             <input
               type="range"
               :min="buff.minStacks ?? 0"
@@ -77,7 +78,7 @@
           </div>
           <div v-if="buff.buffAttackTargetSelection" class="mt-2.5 pt-2.5 border-t border-base-300">
             <label class="text-xs opacity-70 block mb-1">
-              {{ buff.buffAttackTargetSelection.label ?? "Buff applies to" }}
+              {{ buff.buffAttackTargetSelection.label ?? t("character.buffAppliesTo") }}
             </label>
             <select
               class="select select-xs select-bordered w-full max-w-xs"
@@ -100,15 +101,24 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
+import KitUntranslatedNote from "../KitUntranslatedNote.vue";
+import { kitChain } from "../../i18n/kitText";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
-import { getRealisticMaxStacks } from "../../characters/effectiveBuffStacks";
 import {
-  buildBuffToggleUpdate,
-  type CategoryToggleUpdates,
-  type MutuallyExclusiveRef,
-} from "../../characters/mutuallyExclusiveBuffs";
+  chainLevelUpdates,
+  currentChainLevel,
+  groupChainBuffs,
+  isChainGroupEnabled,
+  realisticChainStacks,
+  withMutualExclusionDisables as withChainMutualExclusionDisables,
+  type ResonanceChainGroup,
+} from "../../calculator/resonanceChainLevels";
+import type { CategoryToggleUpdates, MutuallyExclusiveRef } from "../../characters/mutuallyExclusiveBuffs";
 import { useCharacterStore } from "../../stores/character";
+
+const { t } = useUiText();
 
 interface AttackTargetOption {
   value: string;
@@ -160,97 +170,32 @@ function stacksFor(key: string): number {
   return chains.value[key]?.stacks ?? 0;
 }
 
-// Each buff's `name` reliably reads "Sequence Node {N}: ..." across the
-// entire roster — more reliable than the `key`, which sometimes packs extra
-// digits into the same slot (e.g. Danjin's "SequenceNode51"/"SequenceNode52"
-// are both Sequence 5) or drops the number entirely (Mortefi's
-// "SequenceNodeFuneraryQuartet" is Sequence 5 with no digit in the key at
-// all). A character can also have more than one buff at the same sequence
-// level — some are stance variants already filtered upstream by
-// filterBuffsForStance, others (like Danjin's two Sequence 5 effects) are
-// just two effects that both come with the same node — so this groups by
-// parsed level rather than assuming one buff per level.
-interface Group {
-  level: number;
-  buffs: ResonanceChainBuffRow[];
-  icon?: string;
-}
+// Grouping by "Sequence Node N" and the level rules live in
+// src/calculator/resonanceChainLevels.ts, shared with the build assistant's
+// next-sequence estimate (#781) so both switch on the same buffs.
+type Group = ResonanceChainGroup<ResonanceChainBuffRow>;
 
-const groups = computed((): Group[] => {
-  const byLevel = new Map<number, ResonanceChainBuffRow[]>();
-  let lastLevel = 0;
-  for (const buff of props.buffs) {
-    const match = buff.name?.match(/Sequence Node (\d+):/);
-    const level = match ? Number(match[1]) : lastLevel + 1;
-    lastLevel = level;
-    if (!byLevel.has(level)) {
-      byLevel.set(level, []);
-    }
-    byLevel.get(level)!.push(buff);
-  }
-  return Array.from(byLevel.entries())
-    .sort(([a], [b]) => a - b)
-    .map(([level, buffs]) => ({
-      level,
-      buffs,
-      icon: buffs.find((b) => b.icon)?.icon,
-    }));
-});
+const groups = computed((): Group[] => groupChainBuffs(props.buffs));
+
+/** A node's name and details in the chosen language (#783), English otherwise. */
+function chainText(buff: { key: string; name?: string; details?: string }) {
+  return kitChain(props.character, { key: buff.key, name: buff.name ?? "", details: buff.details ?? "" });
+}
 
 function isGroupEnabled(group: Group): boolean {
-  return group.buffs.some((b) => isEnabled(b.key) || b.alwaysEnabled);
+  return isChainGroupEnabled(group, chains.value);
 }
 
-// Highest level such that every group from 1 up to it is enabled, counting
-// from the start — the track is a convenience layer over the existing
-// per-buff toggles (no separate "level" field), so this stays correct even
-// with gaps from before this view existed.
-const currentLevel = computed(() => {
-  let level = 0;
-  for (const group of groups.value) {
-    if (!isGroupEnabled(group)) {
-      break;
-    }
-    level = group.level;
-  }
-  return level;
-});
+const currentLevel = computed(() => currentChainLevel(groups.value, chains.value));
 
 function findGroupLevel(key: string): number | null {
   return groups.value.find((group) => group.buffs.some((b) => b.key === key))?.level ?? null;
 }
 
-function findBuff(key: string): ResonanceChainBuffRow | undefined {
-  return props.buffs.find((b) => b.key === key);
-}
-
-// A resonance chain node can declare itself mutually exclusive with a key in
-// another category (e.g. Lupa's Sequence 3 node superseding her own inherent
-// skill self buffs) — merges those disables in alongside a batch of
-// `resonanceChains` updates so both land in one `setCharacterData` call. The
-// caller's own resonanceChains entries (which may carry `stacks`) are kept
-// as-is; only additional disable entries get merged in.
 function withMutualExclusionDisables(
   resonanceChainUpdates: Record<string, { isEnabled: boolean; stacks?: number }>,
 ): CategoryToggleUpdates {
-  const merged: CategoryToggleUpdates = { resonanceChains: { ...resonanceChainUpdates } };
-
-  for (const [key, update] of Object.entries(resonanceChainUpdates)) {
-    if (!update.isEnabled) {
-      continue;
-    }
-    const toggle = buildBuffToggleUpdate("resonanceChains", key, true, findBuff(key)?.mutuallyExclusiveWith);
-    for (const category of Object.keys(toggle) as (keyof CategoryToggleUpdates)[]) {
-      for (const [disabledKey, disabledUpdate] of Object.entries(toggle[category] ?? {})) {
-        if (category === "resonanceChains" && disabledKey === key) {
-          continue; // keep the caller's own (possibly stack-bearing) entry
-        }
-        merged[category] = { ...(merged[category] ?? {}), [disabledKey]: disabledUpdate };
-      }
-    }
-  }
-
-  return merged;
+  return withChainMutualExclusionDisables(resonanceChainUpdates, props.buffs);
 }
 
 // A buff's own toggle switch only ever affects other buffs when turning
@@ -332,17 +277,7 @@ function setAttackTarget(buff: ResonanceChainBuffRow, value: string) {
 }
 
 function setLevel(level: number) {
-  const updates: Record<string, { isEnabled: boolean }> = {};
-  for (const group of groups.value) {
-    const shouldEnable = group.level <= level;
-    for (const buff of group.buffs) {
-      if (buff.alwaysEnabled && !shouldEnable) {
-        continue;
-      }
-      updates[buff.key] = { isEnabled: shouldEnable };
-    }
-  }
-  characterStore.setCharacterData(props.character, withMutualExclusionDisables(updates));
+  characterStore.setCharacterData(props.character, withMutualExclusionDisables(chainLevelUpdates(groups.value, level)));
   emit("updated-character-resonance-chains");
 }
 
@@ -360,7 +295,7 @@ function maxAll() {
   for (const buff of props.buffs) {
     const update: { isEnabled: boolean; stacks?: number } = { isEnabled: true };
     if (buff.hasStacks) {
-      update.stacks = getRealisticMaxStacks(Number(buff.maxStacks) || 0, buff.realisticMaxStacks);
+      update.stacks = realisticChainStacks(buff);
     }
     updates[buff.key] = update;
   }

@@ -1,0 +1,95 @@
+{
+  "attacks": {
+    "BasicAttack1DMG": "일반 공격 1단 피해",
+    "BasicAttack2DMG": "일반 공격 2단 피해",
+    "BasicAttack3DMG": "일반 공격 3단 피해",
+    "BasicAttack4DMG": "일반 공격 4단 피해",
+    "DodgeCounterDMG": "회피 반격",
+    "MidAirAttack1DMG": "공중 공격 1단 피해",
+    "MidAirAttack2DMG": "공중 공격 2단 피해",
+    "MidAirAttack3DMG": "공중 공격 3단 피해",
+    "MidAirAttack4DMG": "공중 공격 4단 피해",
+    "MidAirHeavyAttackDMG": "공중 강공격"
+  },
+  "buffs": {
+    "FieryFeather": {
+      "details": "<div>10초 이내에 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 화신</span>을 발동하면 공격력이 25% 증가하며, 발동 후 해당 효과는 즉시 종료된다</div>",
+      "name": "빨간 깃털"
+    },
+    "InherentSkillSecretStrategist": {
+      "details": "<div>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안 · 정복</span> 또는 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안 · 돌진</span> 발동 시 , 「이화」 1스택씩 보유할 때마다 장리의 용융 피해 보너스가 5% 증가된다</div>",
+      "name": "고유 스킬: 은밀한 모략"
+    },
+    "InherentSkillSweepingForce": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 화신</span> 또는 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 충성심</span> 발동 시 장리의 용융 피해 보너스가 20% 증가하며, 공격으로 피해를 입힐 때 목표의 15% 방어력을 무시한다</div>",
+      "name": "고유 스킬: 태세 분쇄"
+    }
+  },
+  "chains": {
+    "SequenceNode1HiddenThoughts": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">불멸의 깃털</span> 또는 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 화신</span> 발동 시, 장리의 경직 저항력이 증가하며, 가하는 피해가 10% 증가한다</div>",
+      "name": "숨겨진 진심"
+    },
+    "SequenceNode2PursuitofDesires": {
+      "details": "<div>「이화」 획득 시, 장리의 크리티컬이 25% 증가하며, 8초간 지속된다</div>",
+      "name": "바라는 소원"
+    },
+    "SequenceNode3LearnedSecrets": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 충성심</span>으로 가하는 피해가 80% 증가한다</div>",
+      "name": "풍문의 축적"
+    },
+    "SequenceNode4PolishedWords": {
+      "details": "<div>변주 스킬 발동 후, 파티 내 캐릭터 공격력이 20% 증가하며, 30초간 지속된다</div>",
+      "name": "언어의 미학"
+    },
+    "SequenceNode5SacrificedGains": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 화신</span> 배율이 50% 상승하고, 입히는 피해가 50% 증가한다</div>",
+      "name": "해탈의 성취"
+    },
+    "SequenceNode6RealizedPlans": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">불멸의 깃털</span>, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 화신</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 충성심</span>으로 피해를 입힐 때 추가로 목표의 40% 방어력을 무시한다</div>",
+      "name": "치밀한 계획"
+    }
+  },
+  "name": "장리",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span> 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안</span> 상태에 진입하며, 12초간 지속된다.<br></span><br> <br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중에서 최대 4단 연속 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 4단</span> 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안</span> 상태에 진입하며, 12초간 지속된다.<br></span><br> <br><span class=\"Title\">강공격</span></span><br>지면에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면 스태미나를 소모하여 목표에게 올려베기를 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 3단</span>을 발동할 수 있다.<br></span><br> <br><span class=\"Title\">공중 강공격</span></span><br>공중에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르거나 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안 · 돌진</span>을 발동한 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 스태미나를 소모하여 공중 낙하 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>을 발동할 수 있다.<br></span><br> <br><span class=\"Title\">회피 반격</span></span><br>회피 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, 목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힐 수 있다</div>",
+      "name": "기본 공격: 불사조의 힘"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강공격 · 이화의 화신</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>을 발동 시, 장리가 「이화」 4스택을 보유 중일 경우 모든 「이화」를 소진하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 화신</span>을 발동하고, 목표에게 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히게 되며, 해당 피해는 공명 스킬 피해로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 화신</span>을 발동하는 기간 동안, 장리가 받는 피해가 40% 감소된다.</span><br><br><span class=\"Title\">「이화」 획득 규칙</span></span><br>「이화」 최대 누적 가능: 4스택<br>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안 · 정복</span>을 발동하여 목표에 명중 시 「이화」 1스택을 획득한다.<br>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안 · 돌진</span>을 발동하여 목표에 명중 시 「이화」 1스택을 획득한다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 충성심</span> 발동 시 「이화」 4스택을 획득한다</div>",
+      "name": "공명 회로: 이화의 화신"
+    },
+    "introAttacks": {
+      "description": "<div>장리가 공중에 나타나 목표를 공격하고 12초간 지속되는 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안</span> 상태에 진입한다</div>",
+      "name": "변주 스킬: 정의의 심판"
+    },
+    "liberationAttacks": {
+      "description": "<div>주변 적에게 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히고, 「이화」 4스택을 얻게 되며 <span style=\"color:#ffd12f;\" class=\"font-bold\">빨간 깃털</span> 상태에 진입한다.<br>공중에서 발동 가능하다.</span><br><br><span class=\"Title\">빨간 깃털</span></span><br>10초 이내에 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">이화의 화신</span>을 발동하면 공격력이 25% 증가하며, 발동 후 해당 효과는 즉시 종료된다</div>",
+      "name": "공명 해방: 이화의 충성심"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 용융 피해가 20% 부스트 되고, 공명 해방 피해가 25% 부스트 되며, 10초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다</div>",
+      "name": "반주 스킬: 끊이지 않는 전법"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">심안 · 액운</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르면, 장리가 공간 내에서 고속으로 적을 공격한 후 12초간 지속되는 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안</span> 상태에 진입하며, 마지막으로 아래로 돌진하여 공격 1회를 가하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br>시작할 때 2회 발동 가능 횟수를 보유하며, 12초마다 발동 가능 횟수가 1회씩 증가한다. 발동 가능 횟수의 누적 최대치는 2회이다.<br>공중에서 발동 가능하다.<br></span><br> <br><span class=\"Title\">일반 공격 · 심안 · 정복</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">심안</span> 상태일 경우, 장리가 지상에 있을 때 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안 · 정복</span>을 발동하며, 적에게 빠르게 접근하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안</span> 상태가 종료되며, 해당 피해는 공명 스킬 피해로 적용된다.<br></span><br> <br><span class=\"Title\">일반 공격 · 심안 · 돌진</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">심안</span> 상태일 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">점프</span>를 짧게 누르거나 공중에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안 · 돌진</span>을 발동하며, 적에게 빠르게 접근하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">심안</span> 상태가 종료되며, 해당 피해는 공명 스킬 피해로 적용된다</div>",
+      "name": "공명 스킬: 불멸의 깃털"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 직검"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillStrategyofDuality": {
+      "details": "<div>다음 등장 캐릭터의 용융 피해가 20% 부스트 되고, 공명 해방 피해가 25% 부스트 되며, 10초간 지속된다.",
+      "name": "Outro Skill: 끊이지 않는 전법"
+    },
+    "SequenceNode4PolishedWords": {
+      "details": "<div>변주 스킬 발동 후, 파티 내 캐릭터 공격력이 20% 증가하며, 30초간 지속된다</div>",
+      "name": "Sequence Node 4: 언어의 미학"
+    }
+  }
+}

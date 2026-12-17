@@ -26,7 +26,7 @@
           class="size-8 rounded-full shrink-0 bg-base-300 object-cover" />
         <div v-else class="size-8 rounded-full shrink-0 bg-base-300"></div>
         <span class="truncate" data-test-build-preview-weapon>
-          {{ preview.weaponName ?? "No weapon" }}
+          {{ preview.weaponName ? weaponDisplayName(preview.weaponKey, preview.weaponName) : "No weapon" }}
         </span>
       </div>
 
@@ -38,7 +38,7 @@
             class="flex items-center gap-1"
             data-test-build-preview-echo-set>
             <img :src="set.icon" alt="" class="size-5 shrink-0" />
-            <span class="whitespace-nowrap">{{ set.count }}pc {{ set.label }}</span>
+            <span class="whitespace-nowrap">{{ set.count }}pc {{ setDisplayName(set.key, set.label) }}</span>
           </div>
         </template>
         <span v-else class="opacity-60">No echo sets</span>
@@ -54,7 +54,7 @@
             <div
               class="size-6 rounded-full bg-cover bg-center border shrink-0"
               :style="{ backgroundImage: `url(${teammate.icon})` }"></div>
-            <span class="truncate">{{ teammate.name }}</span>
+            <span class="truncate">{{ characterDisplayName(teammate.key, teammate.name) }}</span>
           </div>
         </template>
         <span v-else class="opacity-60">No teammates</span>
@@ -91,6 +91,8 @@
 </template>
 
 <script setup lang="ts">
+import { setDisplayName, weaponDisplayName } from "../i18n/displayNames";
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../stores/character";

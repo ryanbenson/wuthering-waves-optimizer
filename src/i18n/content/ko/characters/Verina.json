@@ -1,0 +1,101 @@
+{
+  "attacks": {
+    "ArborealFlourishHealing": "자라난 초목 치료량",
+    "CultivationHeavyAttackDMG": "강공격 피해",
+    "CultivationMidAirAttackStage1DMG": "공중 공격 1단 피해",
+    "CultivationMidAirAttackStage2DMG": "공중 공격 2단 피해",
+    "CultivationMidAirAttackStage3DMG": "공중 공격 3단 피해",
+    "CultivationMidAirHeavyAttackDMG": "공중 강공격 피해",
+    "CultivationNormalAttackStage1DMG": "1단 피해",
+    "CultivationNormalAttackStage2DMG": "2단 피해",
+    "CultivationNormalAttackStage3DMG": "3단 피해",
+    "CultivationNormalAttackStage4DMG": "4단 피해",
+    "CultivationNormalAttackStage5DMG": "5단 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "MidAirAttackStarflowerBloomsStage1DMG": "공중 공격 · 별꽃의 개화 1단 피해",
+    "MidAirAttackStarflowerBloomsStage2DMG": "공중 공격 · 별꽃의 개화 2단 피해",
+    "MidAirAttackStarflowerBloomsStage3DMG": "공중 공격 · 별꽃의 개화 3단 피해",
+    "StarflowerBloomsHealing": "별꽃의 개화 치료량"
+  },
+  "buffs": {
+    "InherentSkillGiftofNature": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>, 공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">자라난 초목</span> 또는 반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">꽃의 만발</span>을 발동할 때, 파티 내의 캐릭터의 공격력이 20% 증가하며, 20초 동안 지속된다</div>",
+      "name": "고유 스킬: 자연의 선물"
+    },
+    "InherentSkillGraceofLife": {
+      "details": "<div>파티 내의 캐릭터가 치명적인 피해를 입을 때, 해당 피해는 캐릭터를 쓰러뜨리지 않고, 10초간 지속되는 실드를 획득하며, 실드의 양은 벨리나의 공격력의 120%에 해당하며, 해당 효과는 10분마다 1번 발생할 수 있다</div>",
+      "name": "고유 스킬: 생명의 은혜"
+    }
+  },
+  "chains": {
+    "SequenceNode1MomentofEmergence": {
+      "details": "<div>반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">꽃의 만발</span>이 발동 시, 파티 내 등장 캐릭터에게 추가로 HP 지속 회복의 효과를 부여하고 5초당 벨리나 공격력 20%의 HP를 회복하며 30초간 지속된다</div>",
+      "name": "싹이 트는 순간"
+    },
+    "SequenceNode2SproutingReflections": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">식물 실험</span> 발동 시, 추가로 「광합성 에너지」 1pt와 협주 에너지 10pt를 획득한다</div>",
+      "name": "꽃잎의 생각"
+    },
+    "SequenceNode3TheChoicetoFlourish": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">광합 표기</span>의 치료 효과 보너스가 12% 증가한다</div>",
+      "name": "성장의 선택"
+    },
+    "SequenceNode4BlossomingEmbrace": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>, 공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">자라난 초목</span> 또는 반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">꽃의 만발</span>을 발동할 경우, 파티 내 캐릭터의 회절 피해 보너스가 15% 증가하며, 24초간 지속된다</div>",
+      "name": "만발한 꽃의 포옹"
+    },
+    "SequenceNode5MiraculousBlooms": {
+      "details": "<div>HP가 50%보다 낮은 캐릭터 치료 시, 벨리나의 치료 효과 보너스가 20% 증가한다</div>",
+      "name": "결실의 기적"
+    },
+    "SequenceNode6JoyousHarvest": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span> 및 공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>의 피해가 20% 증가하며, 목표 명중 시 협동 공격 1회를 발동시키고 근처 파티 내 모든 캐릭터의 HP를 회복시킨다. 이번 협동 공격의 피해량과 HP 회복량은 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">광합성 표식</span>과 동일하다</div>",
+      "name": "수확의 희열"
+    }
+  },
+  "name": "벨리나",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>덩굴을 재배하여 최대 5단 공격을 진행하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다. <br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 앞으로 돌진하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중에서 최대 3단 연속 공격을 가해 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">공중 강공격</span></span><br> <br>공중에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면 스테미나를 소모하여 공중 낙하 공격을 진행하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다. <br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 동안 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다</div>",
+      "name": "기본 공격: 육묘"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강공격 · 별꽃의 개화</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 발동 시, 「광합성 에너지」를 보유할 경우 1스택의 「광합성 에너지」를 소모하고 협주 에너지를 회복하며, 근처 파티 내의 모든 캐릭터의 HP를 회복한다.<br>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>가 목표를 명중 시, <span style=\"color:#f8e56cff;\">회절 피해</span>를 가하고 해당 피해는 강공격 피해로 적용된다.<br> </span><br><br><span class=\"Title\">공중 공격 · 별꽃의 개화</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span> 발동 시, 「광합성 에너지」를 보유할 경우 1스택의 「광합성 에너지」를 소모하고 협주 에너지를 회복하며, 근처 파티 내의 모든 캐릭터의 HP를 회복한다.<br>공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>가 목표를 명중 시, <span style=\"color:#f8e56cff;\">회절 피해</span>를 가하고 해당 피해는  일반 공격 피해로 적용된다.<br>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>를 발동한 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>를 발동한다.<br> </span><br> <br><span class=\"Title\">「광합성 에너지」 획득 규칙</span></span><br>「광합성 에너지」 최대 누적 가능: 4스택<br><span style=\"color:#ffd12f;\" class=\"font-bold\">5단 일반 공격</span>을 사용하여 목표 명중 시, 1스택 「광합성 에너지」를 획득한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">식물 실험</span>을 발동하여 목표 명중 시, 1스택 「광합성 에너지」를 획득한다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">확산</span>을 발동하여 목표 명중 시, 1스택 「광합성 에너지」를 획득한다</div>",
+      "name": "공명 회로: 별꽃의 개화"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 확산"
+    },
+    "liberationAttacks": {
+      "description": "<div>주변 초목의 급속한 성장을 촉진하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고 인근 파티의 모든 캐릭터의 HP를 회복하고 목표를 명중시킬 때 목표에 <span style=\"color:#ffd12f;\" class=\"font-bold\">광합성 표식</span>을 추가한다. <br> </span><br> <br><span class=\"Title\">광합성 표식</span></span><br>근처 파티의 모든 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">광합성 표식</span>을 가진 목표를 명중할 경우, 벨리나는 협동 공격을 진행하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고 피해를 입힌 출전 중인 캐릭터는 HP를 회복한다. 초당 1회 발동할 수 있다</div>",
+      "name": "공명 해방: 자라난 초목"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 HP를 지속적으로 회복시키고, 초당 벨리나 공격력 19%의 HP를 회복시키며, 6초간 지속된다. 주변의 모든 파티 내 캐릭터의 전체 피해가 15% 부스트하며, 30초간 지속된다</div>",
+      "name": "반주 스킬: 꽃의 만발"
+    },
+    "skillAttacks": {
+      "description": "<div>앞쪽에 에너지를 집중하여 일부 식물을 빠르게 성장시키며, 범위 내에서 <span style=\"color:#f8e56cff;\">회절 피해</span>를 가한다</div>",
+      "name": "공명 스킬: 식물 실험"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 증폭기"
+    }
+  },
+  "teamBuffs": {
+    "InherentSkillGiftofNature": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>, 공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">자라난 초목</span> 또는 반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">꽃의 만발</span>을 발동할 때, 파티 내의 캐릭터의 공격력이 20% 증가하며, 20초 동안 지속된다</div>",
+      "name": "Inherent Skill: 자연의 선물"
+    },
+    "OutroSkillBlossom": {
+      "details": "<div>다음 등장 캐릭터의 HP를 지속적으로 회복시키고, 초당 벨리나 공격력 19%의 HP를 회복시키며, 6초간 지속된다. 주변의 모든 파티 내 캐릭터의 전체 피해가 15% 부스트하며, 30초간 지속된다</div>",
+      "name": "Outro Skill: 꽃의 만발"
+    },
+    "SequenceNode4BlossomingEmbrace": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>, 공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">별꽃의 개화</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">자라난 초목</span> 또는 반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">꽃의 만발</span>을 발동할 경우, 파티 내 캐릭터의 회절 피해 보너스가 15% 증가하며, 24초간 지속된다</div>",
+      "name": "Sequence Node 4: 만발한 꽃의 포옹"
+    }
+  }
+}

@@ -1,0 +1,691 @@
+{
+  "AbyssalGladius": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 글라디우스 귀족으로 변신한 후, 검을 휘둘러 전방의 적을 공격하고 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 응결 피해를 입힌다.\n에코 어빌리티를 길게 눌러 변신 상태를 유지하면, 일정 시간 후 검을 휘둘러 전방으로 원거리 참격 1회를 가하여 전방의 적에게 각각 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>, <span class=\"param\">372.50%/447.00%/521.50%/596.00%/670.50%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "AbyssalMercator": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 메르카토르 귀족으로 변신한 후, 얼음 가시 3개를 소환하여 적을 공격하고, 얼음 가시 1개당 각각 <span class=\"param\">49.66%/59.59%/69.52%/79.46%/89.39%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "AbyssalPatricius": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 파트리시우스 귀족으로 변신한 후, 전방으로 돌진하여 적을 공격하고 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 응결 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 응결 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "AeroDrake": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 드레이크 · 기류를 소환하고, <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 기류 피해를 입힌다.\n쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "AeroPredator": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 부메랑 사냥꾼을 소환해 전방에 부메랑 1개를 날려 적에게 명중 시 1회 발사가 진행되며 최대 3회까지 발사가 진행된다. 명중할 때마다 <span class=\"param\">18.00%/20.70%/23.40%/26.10%/28.80%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "AeroPrism": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 기류 프리즘을 소환한 후 지속적으로 공격을 가하고, <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "AureatePicket": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 금정후로 변신한 후, 제자리에서 HP 최대치의 <span class=\"param\">0.31%/0.37%/0.43%/0.49%/0.55%</span>에 해당하는 HP를 13회 회복하고 추가 <span class=\"param\">24</span>pt의 HP를 회복한다. 이어 적에게 강타를 가하여 <span class=\"param\">85.50%/102.60%/119.70%/136.80%/153.90%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "AutopuppetScout": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 경전차 로봇으로 변신한 후 주위에게 <span class=\"param\">170.00%/195.50%/221.00%/246.50%/272.00%</span>의 응결 피해를 입히며 최대 3개의 얼음 장벽을 생성해 적을 막는다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "BabyViridblazeSaurian": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 그린멜팅카멜레온(유체)으로 변신한 후 제자리에서 휴식을 취하며 HP를 천천히 회복한다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "BellBorneGeochelone": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 타종 거북이의 가호를 발동하며 근처의 적에게 자신의 방어력 <span class=\"param\">91.20%/104.88%/118.56%/132.24%/145.92%</span>에 해당하는 응결 피해를 입히고 타종의 실드를 획득한다. (지속 시간: <span class=\"param\">15</span>초)\n타종의 실드는 파티 내 등장 캐릭터에게 <span class=\"param\">50.00%</span>의 피해 감소와 <span class=\"param\">10.00%</span>의 피해 증가를 제공하며, <span class=\"param\">3</span>회 공격을 받은 후 사라진다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "BloomburstPuppet": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 기탄괴를 소환하여 적을 위협하고 1단 <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span>의 응결 피해를 입힌 이후 2단 <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span>와 1단 <span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "CalamityEffigy": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 하늘의 기관 인형 · 겁살로 변신한 후, 적에게 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 기류 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티 장착 시, 자신의 기류 피해 보너스가 <span class=\"param\">10.00%</span> 증가한다. 목표에게 「조화 밀집 · 이탈」 추가 시, 자신의 기류 피해 보너스가 추가로 <span class=\"param\">10.00%</span> 증가되고, <span class=\"param\">15</span>초간 지속된다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "CalcifiedJunrock": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 유약 암괴를 소환한 후 공명을 일으킨다. 근처 파티 내 캐릭터에게 HP 최대치의 <span class=\"param\">1.40%/1.68%/1.96%/2.24%/2.52%</span>에 해당하는 HP를 회복시키며, 최대 치료 가능 횟수는 5회이다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "Capitaneus": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 카피타네우스를 소환하고, 목표를 향해 점프 후 내려찍고, <span class=\"param\">66.00%/79.20%/92.40%/105.60%/118.80%</span>의 회절 피해를 입히며, 추가로 「매서운 판결」 4개를 생성하여 각각 <span class=\"param\">33.00%/39.60%/46.20%/52.80%/59.40%</span>의 회절 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 회절 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 강공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "Carapace": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 트랜스카로 변신한 후 회전 충격을 발동하여 <span class=\"param\">70.00%/80.50%/91.00%/101.50%/112.00%</span>의 기류 피해를 입히며, 회전 충격이 끝난 후 마구 베기를 발동하여 <span class=\"param\">105.00%/120.75%/136.50%/152.25%/168.00%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "ChasmGuardian": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 심연의 위병로 변신한 후 회오리 공격을 입힌다. 명중 시 <span class=\"param\">171.00%/196.65%/222.30%/247.95%/273.60%</span> 인멸 피해를 입히고 명중 후 자신의 HP가 <span class=\"param\">10.00%</span> 감소되며, <span class=\"param\">5</span>초 후 주기적으로 자신의 HP를 회복하며, 자신의 HP 최대치의 <span class=\"param\">10.00%</span>에 해당하는 HP를 회복한다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "ChestMimic": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 미믹을 소환해 공격을 가하고 3단 <span class=\"param\">35.66%/42.79%/49.92%/57.06%/64.19%</span>의 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "Chirpuff": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 쮸쮸복어를 소환해 바람을 불어넣고 전방으로 <span class=\"param\">3</span>회 내뿜어, 매회 <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span>의 기류 피해를 입히며 격퇴 효과를 제공한다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "ChopChop": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 유령 인형을 소환해 연속 공격을 가하고 6단 <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span>의 용융 피해와 1단 <span class=\"param\">42.80%/51.36%/59.92%/68.48%/77.04%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "ChopChopHeadless": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 유령 인형 · 헤드를 소환해 공격을 가하고 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "ChopChopLeftless": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 유령 인형 · 레프를 소환해 공격을 가하고 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "ChopChopRightless": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 유령 인형 · 라잇을 소환해 공격을 가하고 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "ClangBang": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 딩동동을 소환한 후 적을 추적해 자폭한다. 폭발 시 <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Corrosaurus": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 코로사우루스를 소환하고 적에게 <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>의 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 용융 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 에코 어빌리티 피해 보너스가 <span class=\"param\">20.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "Crownless": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 크라운리스로 변신한 후 최대 4회 연속 사용 가능하다. 처음 1~2회차에는 1단 <span class=\"param\">83.80%/96.37%/108.94%/121.51%/134.08%</span>의 인멸 피해를 입히며, 3회차는 2단 <span class=\"param\">62.85%/72.28%/81.71%/91.13%/100.56%</span>의 인멸 피해를 입히고, 4회차에는 3단 <span class=\"param\">41.90%/48.19%/54.47%/60.76%/67.04%</span>의 인멸 피해를 입힌다.\n변신 후 자신의 인멸 피해 보너스가 <span class=\"param\">12.00%</span> 증가하며, 공명 스킬 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다. (지속 시간: <span class=\"param\">15</span>초)\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "Cruisewing": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 순회나비를 소환해 현재 파티 내 캐릭터에게 <span class=\"param\">1%/1.20%/1.40%/1.60%/1.80%</span>의 HP 최대치와 추가로 <span class=\"param\">80</span>pt의 HP를 회복시킨다. (최대 치료 가능 횟수: 4회)\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "CuddleWuddle": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 거대 인형으로 변신한 후, 연속 공격을 가하여 4단 <span class=\"param\">26.10%/31.32%/36.54%/41.76%/46.98%</span>의 물리 피해와 1단 <span class=\"param\">69.60%/83.52%/97.44%/111.36%/125.28%</span>의 물리 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "CyanFeatheredHeron": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 초록색 왜가리로 변신한 후 회오리 바람으로 돌진하여 <span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span>의 기류 피해를 입힌다. 특수 스킬을 발동한 적에게 피해를 입힐 시 적의 특수 스킬을 격파할 수 있다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "DevoteesFlesh": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 고행자의 인형을 소환하고, <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span>의 기류 피해를 3회 입힌다.\n쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Diamondclaw": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 결정화 전갈로 변신한 후 방어 상태에 진입한다. 방어 해제 시 반격하여 <span class=\"param\">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span>의 물리 피해를 입힐 수 있다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "DiggyDuggy": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 근무 인형으로 변신한 후, 회전하며 뛰어오른 뒤 내려찍어 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 물리 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "DiurnusKnight": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 백야 기사로 변신한 후, 검을 휘두르며 전방으로 돌진하여 적을 공격하고 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 회절 피해를 입힌다. 「광학 효과」의 영향을 받은 적에게 입히는 피해가 <span class=\"param\">100.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "DragonofDirge": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 탄식의 고룡으로 변신한 후, 5초간 지속되는 「비통의 영역」을 소환하고 주기적으로 「비통의 영역」 내에 있는 적에게 <span class=\"param\">20.45%/24.54%/28.63%/32.72%/36.81%</span>의 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 용융 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 일반 공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "Dreamless": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 무망자로 변신한 후 전방의 목표를 6회 연속 공격한다. 처음 1~<span class=\"param\">5</span>회까지 매회 <span class=\"param\">33.80%/38.87%/43.94%/49.01%/54.08%</span>의 인멸 피해를 입히고 마지막 1회는 <span class=\"param\">169.00%/194.35%/219.70%/245.05%/270.40%</span>의 인멸 피해를 입힌다.\n방랑자 · 인멸은 공명 해방 · 임연사적을 발동한 후 5초 이내에, 해당 에코 어빌리티 발동으로 인한 피해가 <span class=\"param\">50.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "DwarfCassowary": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 피그미타조를 소환한 후, 적에게 추적 공격을 가하여 <span class=\"param\">3</span>회의 <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> 물리 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "ElectroDrake": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 드레이크 · 전도를 소환하고, <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span>의 전도 피해를 3회 입힌다.\n쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "ElectroPredator": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 경칩의 사냥꾼을 소환해 적에게 5회 사격을 한다. 앞의 4회는 <span class=\"param\">10.80%/12.42%/14.04%/15.66%/17.28%</span>의 전도 피해를 입히고 마지막 1회는 <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span>의 전도 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Excarat": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 두더지로 변신한 후 앞으로 이동한다. 이동 기간 동안 방향 조정이 가능하며 피해를 받지 않는다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "FaeIgnis": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 페이 이그니스를 소환해 공격을 가하고 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "FallacyOfNoReturn": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 돌아갈 곳이 없는 오류의 일부 권능을 소환한다. 주위의 적에게 자신의 HP 최대치의 <span class=\"param\">9.91%/11.40%/12.88%/14.37%/15.86%</span>에 해당하는 회절 피해를 1회 입히고 자신의 공명 효율이 10% 증가하며, 파티 내 모든 캐릭터의 공격력을 10% 증가시킨다. 해당 효과는 <span class=\"param\">20</span>초간 지속된다.\n에코 어빌리티를 길게 누르면, 쇼크 공격 종료 후 스태미나를 소모하여 지속적인 공격을 진행한다. 매번 공격이 HP 최대치의 <span class=\"param\">0.99%/1.14%/1.29%/1.44%/1.58%</span>에 해당하는 회절 피해를 입힌다. 길게 누르기 종료 후 최후의 일격이 발생하여 HP 최대치의 <span class=\"param\">12.39%/14.25%/16.11%/17.97%/19.82%</span>에 해당하는 회절 피해를 입힌다.\n스킬 쿨타임: 20초</span>"
+  },
+  "FeilianBeringal": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 폭주의 고릴라로 변신한 후 발차기 공격을 진행하며 명중 시 추격 1회가 추가된다. 발차기 공격은 <span class=\"param\">144.90%/166.64%/188.37%/210.11%/231.84%</span>의 기류 피해를 입히며, 추격은 <span class=\"param\">177.10%/203.67%/230.23%/256.80%/283.36%</span>의 기류 피해를 입힌다.\n추격으로 목표 명중 후, 자신의 기류 피해 보너스가 <span class=\"param\">12.00%</span> 증가하며, 강공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다. (지속 시간: <span class=\"param\">15</span>초)\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "FissionJunrock": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 분열 암괴를 소환한 후 공명을 일으킨다. 매회 아군 캐릭터 <span class=\"param\">2%</span>의 HP를 회복시킨다. 비전투 상황에서 근처의 광물과 식물을 줍는 것이 가능하다\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "Flautist": {
+    "details": "<span class=\"description\">에코 어빌리티를 길게 누르면 마접의 악사로 변신한 후 전도 레이저를 지속적으로 발사하여 <span class=\"param\">33.30%/38.30%/43.29%/48.29%/53.28%</span>의 전도 피해를 10회 입힌다. 매회 피해를 입힐 시 협주 에너지 <span class=\"param\">1</span>pt를 획득한다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "FloraDrone": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 파종 호박벌을 소환한 후, 적에게 <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span>의 기류 피해를 입히고 명중 범위 내의 캐릭터에게 HP 최대치의 <span class=\"param\">2.00%/2.40%/2.80%/3.20%/3.60%</span>에 해당하는 HP와 추가의 <span class=\"param\">160</span>pt의 HP를 회복시킨다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "FloraReindeer": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 플로라 메카 레인디어를 소환한 후, 넓은 범위 내의 적에게 <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "FogLionarch": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 안개 수존을 소환한 후, 뜨거운 화염을 뿜어 적에게 7단 <span class=\"param\">18.85%/22.62%/26.39%/30.16%/33.93%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "FogLionarchBody": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 안개 수존 · 몸을 소환한 후, 적에게 내려쳐 <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "FogLionarchHead": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 안개 수존 · 머리를 소환한 후, 적에게 날아가 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "ForbiddenBastion": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 봉정계유를 소환한 후, 적에게 강타를 가하여 <span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span>의 응결 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 치료 효과 보너스가 <span class=\"param\">10.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "Formrender": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 해형살을 소환해 적에게 <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>의 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 공명 효율이 <span class=\"param\">10.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "FrostbiteColeoid": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 서리의 기생갑을 소환한 후, 강력한 펀치를 날려 적에게 <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "FrostscourgeStalker": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 갈기늑대 · 서리를 소환해 공격을 가하고 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "FusionDrake": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 드레이크 · 용융을 소환하고, <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span>의 용융 피해를 5회 입힌다.\n쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "FusionDreadmane": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 갈기늑대 · 불꽃을 소환해 적을 물어뜯어 <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "FusionPrism": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 용융 프리즘을 소환해 얼음 덩어리 1개를 발사하여 <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "FusionWarrior": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 오열하는 전사로 변신한  후 패링 반격을 발동한다. 패링 성공 시 해당 스킬의 <span class=\"param\">70.00%</span> 쿨타임이 감소되며 <span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "GalescourgeStalker": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 갈기늑대 · 바람을 소환해 근처 파티 내 캐릭터의 HP 최대치의 <span class=\"param\">1.50%/1.80%/2.10%/2.40%/2.70%</span>에 해당하는 HP를 회복시키며, 최대 치료 가능 횟수는 3회이다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "GeospiderS4": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 바위거미 S4형을 소환한 후, 적에게 1단 <span class=\"param\">28.80%/34.56%/40.32%/46.08%/51.84%</span>와 1단 <span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span>의 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "GlacioDrake": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 드레이크 · 응결을 소환하고, <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span>의 응결 피해를 5회 입힌다.\n쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "GlacioDreadmane": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 갈기늑대 · 눈꽃으로 변신하며, 최대 2회 연속 사용 가능하며, 매번 <span class=\"param\">134.00%/154.10%/174.20%/194.30%/214.40%</span> 응결 피해를 입힌다. 공중에서 해당 에코 어빌리티를 발동할 때, 가한 피해가 <span class=\"param\">20.00%</span> 증가하며, 착지 시 추가로 「고드름」 6개가 생성되어 각각 <span class=\"param\">20.00%/23.00%/26.00%/29.00%/32.00%</span> 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "GlacioPredator": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 상강의 사냥꾼을 소환하고 적에게 얼음창을 투척한다. 명중 시 <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span>의 응결 피해를 입히고 에너지 축적 과정에서 <span class=\"param\">2.88%/3.31%/3.74%/4.18%/4.61%</span>의 응결 피해를 10회 입히며 폭발 시 <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "GlacioPrism": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 응결 프리즘을 소환해 얼음 덩어리 3개를 연속 발사한다. 각 칩당 <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Glommoth": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 글로모스를 소환한 후, 적을 짓밟아 <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>의 응결 피해를 입힌다.\n이후 <span class=\"param\">15</span>초 이내 자신이 반주 스킬을 발동 시, 다음 변주 스킬로 등장하는 캐릭터의 응결 피해 보너스를 <span class=\"param\">12.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>",
+    "teamBuff": "이후 <span class=\"param\">15</span>초 이내 자신이 반주 스킬을 발동 시, 다음 변주 스킬로 등장하는 캐릭터의 응결 피해 보너스를 <span class=\"param\">12.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다. 스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "GoldenJunrock": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 금석 암괴를 소환한 후 전방으로 돌진한다. 경로 위의 적에게 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Gulpuff": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 꾹꾹복어를 소환해 전방으로 거품을 <span class=\"param\">5</span>회 내뿜어, 매회 <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "HavocDrake": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 드레이크 · 인멸을 소환하고, <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 인멸 피해를 입힌다.\n쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "HavocDreadmane": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 갈기늑대 · 암흑으로 변신한 후 꼬리 타격을 준다. (최대 연속 사용 가능 횟수: 2회) 매회 공격은 <span class=\"param\">72.90%/83.84%/94.77%/105.71%/116.64%</span>의 인멸 피해를 입히며 적에게 명중 시 추가로 1회 인멸 타격이 생성되고 <span class=\"param\">48.60%/55.89%/63.18%/70.47%/77.76%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "HavocPrism": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 인멸 프리즘을 소환해 인멸 얼음 덩어리 5개를 발사한다. 각 단마다 <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "HavocWarrior": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 심판하는 전사로 변신한 후 공격을 가한다. 최대 3회 연속 사용이 가능하며, 1회마다 <span class=\"param\">107.33%/123.43%/139.53%/155.63%/171.73%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "Hecate": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 주변에 3개의 지속적으로 회전하며 춤추는 「명월의 시녀」를 소환한다. 「명월의 시녀」의 회전칼은 적에게 <span class=\"param\">25.33%/30.40%/35.46%/40.53%/45.59%</span>의 인멸 피해를 입힌다. 회전칼이 패링을 성공할 시 「명월의 시녀」의 존재 시간이 리셋된다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시 자신의 협동 공격이 입히는 피해가 <span class=\"param\">40.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "Hoartoise": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 서릿땅거북으로 변신한 후 HP를 천천히 회복한다. 변신 과정 중 에코 어빌리티를 다시 사용하여 변신 모드를 종료할 수 있다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "HocusPocus": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 미스터 매직을 소환해 공격을 가하고 3단 <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Hoochief": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 까부는 원숭이로 변신한 후 손벽 공격으로 <span class=\"param\">149%/178.80%/208.60%/238.40%/268.20%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "Hooscamp": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 어린 원숭이로 변신한 후 전방으로 돌진하여 <span class=\"param\">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Hurriclaw": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 소용돌이 곰으로 변신한 후, 변신 상태를 유지하며 전방으로 돌진한다. 적 명중 시 <span class=\"param\">87.00%/104.40%/121.80%/139.20%/156.60%</span>의 기류 피해를 입히고, 종료 시 주먹을 휘둘러 <span class=\"param\">87.00%/104.40%/121.80%/139.20%/156.60%</span>의 기류 피해를 입힌다. 길게 누르면 지속적으로 돌진하고, 돌진 과정에서 에코 어빌리티를 다시 사용하면 주먹을 휘두른다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "Hyvatia": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 하이와티아를 소환한 후, 공중에서 레이저를 발사하여 적에게 10단 <span class=\"param\">15.20%/18.24%/21.28%/24.32%/27.36%</span>의 회절 피해를 입힌다.\n이후 <span class=\"param\">15</span>초 내에 자신이 반주 스킬 발동 시, 다음번 변주 스킬로 등장하는 캐릭터의 전체 속성 피해 보너스를 <span class=\"param\">10.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>",
+    "teamBuff": "이후 <span class=\"param\">15</span>초 내에 자신이 반주 스킬 발동 시, 다음번 변주 스킬로 등장하는 캐릭터의 전체 속성 피해 보너스를 <span class=\"param\">10.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다."
+  },
+  "IceglintDancer": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 아이스글린트 댄서로 변신한 후, 적에게 <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "ImpermanenceHeron": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 음험한 백로로 변신한 후 날아올라 내리찍기 공격으로 <span class=\"param\">194.10%/223.22%/252.33%/281.45%/310.56%</span>의 인멸 피해를 입힌다.\n에코 어빌리티를 길게 눌러 변신한 모습으로 날아오른 후 아래로 인멸 화염을 퍼붓는다. 각 단의 공격마다 <span class=\"param\">34.83%/40.05%/45.28%/50.50%/55.73%</span>의 인멸 피해를 입힌다.\n변신 후 적에게 첫 명중 시, 자신의 공명 에너지를 10pt 회복하고, 이후의 15초 내에 자신이 반주 스킬 발동 시, 다음 교체 캐릭터의 피해를 12% 증가시킨다. (지속 시간: 15초)\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "InfernoRider": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 지옥불 기사로 변신한 후 참격을 발동한다. (최대 연속 사용 가능 횟수: 3회) 각각 <span class=\"param\">151.50%/174.23%/196.95%/219.68%/242.40%</span>, <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span>, <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span>의 용융 피해를 입힌다.\n마지막 공격이 적에게 명중하면 자신의 용융 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 일반 공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가하며, <span class=\"param\">15</span>초간 지속된다.\n에코 어빌리티를 길게 누르면 변신 상태를 유지하면서 라이딩 상태에 진입하며, 종료 시 전방 목표에게 282.80%의 용융 피해를 1회 입힌다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "Ironhoof": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 아이언후프로 변신한 후, 적에게 돌진하여 <span class=\"param\">29.80%/35.76%/41.72%/47.68%/53.64%</span>의 용융 피해를 입히고, 마지막 지점에서 강력한 날려치기 공격을 1회 가하여 3단 <span class=\"param\">7.45%/8.94%/10.43%/11.92%/13.41%</span>와 1단 <span class=\"param\">96.85%/116.22%/135.59%/154.96%/174.33%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "JadeNetherSerpent": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 옥명사(玉冥蛇)를 소환한 후,  연속으로 불덩이를 발사하여 적에게 5단 <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span>의 용융 피해를 입힌다. 이어 적에게 <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Kerasaur": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 케라사우르스로 변신한 후, 뛰어올라 내리쳐 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 기류 피해를 입힌다. 일정 시간 내에 다시 에코 어빌리티를 짧게 누르면 적을 향해 돌진하여 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 기류 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 기류 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 공명 해방 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "KernelPuppetAnger": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 심월 인형 · 노(怒)를 소환한 후, 적에게 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "KernelPuppetFright": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 심월 인형 · 공(恐)을 소환한 후, 적에게 1단 <span class=\"param\">28.80%/34.56%/40.32%/46.08%/51.84%</span>의 인멸 피해와 1단 <span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "KernelPuppetGrief": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 심월 인형 · 비(悲)를 소환한 후, 적에게 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "KernelPuppetJoy": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 심월 인형 · 희(喜)를 소환한 후, 적에게 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 물리 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "KernelPuppetReflection": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 심월 인형 · 사(思)를 소환해 적에게 2단 <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span>의 전도 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "KernelPuppetWorry": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 심월 인형 · 우(憂)를 소환한 후, 적에게 2단 <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Kronablight": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 크로나블라이트로 변신한 후, 공중으로 날아올라 뛰어내리면서 적에게 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 전도 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "LaGuardia": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 라 과디어로 변신하고, 주변 목표에게 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 물리 피해를 1회 입힌다.\n에코 어빌리티를 길게 누르면 변신이 지속되고, 일정 시간 후 검을 휘두르며 전방에 대해 원거리 참격을 가한다. 검으로는 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 물리 피해를 입히며, 참격으로는 지속적으로 최대 <span class=\"param\">9.93%/11.92%/13.90%/15.89%/17.87%</span>의 물리 피해를 <span class=\"param\">15</span>회 입힌다.\n쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "LadyoftheSea": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 「파도의 소용돌이」를 소환한 후, 적에게 최대 10단 <span class=\"param\">7.60%/9.12%/10.64%/12.16%/13.68%</span> 및 1단 <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span>의 기류 피해 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 기류 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 공명 해방 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "LampylumenMyriad": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 반디의 군세로 변신한 후 공격을 하고 최대 3회 연속 사용할 수 있다.\n앞으로 내리찍어 대범위의 얼음 충격을 일으킨다. 처음 1~2단 내리찍기는 <span class=\"param\">125.10%/143.87%/162.63%/181.40%/200.16%</span>과 <span class=\"param\">125.10%/143.87%/162.63%/181.40%/200.16%</span>의 응결 피해를 입히며, 마지막 1단은 <span class=\"param\">166.80%/191.82%/216.84%/241.86%/266.88%</span>의 응결 피해를 입혀 충격에 명중된 적들은 얼어붙는다.\n매번 충격은 자신의 응결 피해 보너스가 <span class=\"param\">4.00%</span> 증가시키며, 공명 스킬 피해 보너스가 <span class=\"param\">4.00%</span> 증가시킨다. (지속 시간: <span class=\"param\">15</span>초）\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "LavaLarva": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 용암 벌레를 소환해 지속 공격을 가하여 매번 <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> 용융 피해를 입힌다. 용암 벌레는 소환자가 퇴장하거나 소환자가 용암 벌레로부터 일정 거리가 멀어지면 사라진다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Lightcrusher": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 흑월의 야수로 변신한 후, 전방으로 덮쳐 <span class=\"param\">84.60%/97.29%/109.98%/122.67%/135.36%</span>의 회절 피해를 입힌다. 목표 명중 시 「유광」 <span class=\"param\">6</span>개가 생성되며, 「유광」이 폭발할 경우 <span class=\"param\">9.40%/10.81%/12.22%/13.63%/15.04%</span>의 회절 피해를 입힌다.\n에코 어빌리티를 길게 눌러 변신 상태를 유지하면 전방으로 도약한 후 공중에서 일정 거리를 이동할 수 있다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "LionessofGlory": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 「영광의 폴암」을 소환한 후, 주변 적에게 <span class=\"param\">45.60%/54.72%/63.84%/72.96%/82.08%</span>의 용융 피해를 입히고, 일정 시간 후 다시 <span class=\"param\">106.40%/127.68%/148.96%/170.24%/191.52%</span>의 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 용융 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 공명 해방 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "Lorelei": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 로렐라이로 변신한 후, 주변 적에게 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 인멸 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 인멸 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 일반 공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "LottieLost": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 쓸쓸한 아가씨를 소환해 공격을 가하고 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "LumiscaleConstruct": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 용비늘의 기축으로 변신되어 가드 상태에 진입하며, 가드 상태가 정상적으로 종료될 때 참격을 가하여 <span class=\"param\">346.00%/397.90%/449.80%/501.70%/553.60%</span> 응결 피해를 입힌다. 가드 상태에서 공격을 받으면 즉시 반격하여 553.60% 응결 피해를 입힌다. 특수 스킬 공격을 받으면 적의 특수 스킬을 격파하고 반격을 가하여 <span class=\"param\">346.00%+173.00%/397.90%+198.95%/449.80%+224.90%/501.70%+250.85%/553.60%+276.80%</span> 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "MechAbomination": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 주변 적에게 <span class=\"param\">30.40%/34.96%/39.52%/44.08%/48.64%</span>의 전도 피해를 1회 입히고, 무기 폐기물을 모아 적을 공격한다. 폐기물이 목표에 명중 시 <span class=\"param\">200.00%/230.00%/260.00%/290.00%/320.00%</span>의 전도 피해를 입히고, 일정 시간 후 폭발하여 <span class=\"param\">100.00%/115.00%/130.00%/145.00%/160.00%</span>의 전도 피해를 입힌다.\n에코 어빌리티 발동 후, 자신의 공격력이 <span class=\"param\">12.00%</span> 증가하며, <span class=\"param\">15</span>초간 지속된다. 폐기물로 인한 피해는 캐릭터의 반주 스킬 피해로 간주된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "MiningDrone": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 바위 호박벌로 변신한 후, 적에게 2단 <span class=\"param\">57.00%/68.40%/79.80%/91.20%/102.60%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "MiningReindeer": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 마이닝 메카 레인디어를 소환 후, 차지 일격으로 적에게 <span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span>의 전도 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "MourningAix": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 애곡하는 아익스로 변신한 후 두번 연속의 발톱 공격을 발동하여 각각 <span class=\"param\">98.40%/113.16%/127.92%/142.68%/157.44%</span>, <span class=\"param\">147.60%/169.74%/191.88%/214.02%/236.16%</span> 회절 피해를 입힌다.\n에코 모습으로 변신한 후 캐릭터 회절 피해 보너스가 <span class=\"param\">12.00%</span> 증가하며, 공명 해방 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다. (지속 시간: <span class=\"param\">15</span>초)\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "MyriadSnareRustfireChassis": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 만와뢰 · 잔해를 소환한 후, 우선 적에게 HP 최대치의 <span class=\"param\">5.67%/6.80%/7.93%/9.07%/10.20%</span>에 해당하는 용융 피해를 입히고, 해당 기간 동안 경로상의 적을 최대 <span class=\"param\">19</span>회까지 연속으로 짓밟으며, 1회마다 HP 최대치의 <span class=\"param\">0.20%/0.24%/0.29%/0.33%/0.37%</span>에 해당하는 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 용융 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 강공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "NamelessExplorer": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 이름없는 탐색자를 소환한 후, 경로에 있는 적을 관통하여 <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>의 기류 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 기류 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 에코 어빌리티 피해 보너스가 <span class=\"param\">20.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "NightmareAeroPredator": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 부메랑 사냥꾼을 소환해 전방에 부메랑 1개를 날려 적에게 명중 시 1회 발사가 진행되며 최대 3회까지 발사가 진행된다. 명중할 때마다 <span class=\"param\">18.00%/20.70%/23.40%/26.10%/28.80%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "NightmareBabyRoseshroom": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 가시장미버섯(유체)을 소환해 레이저 한줄기를 발사하여 <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "NightmareBabyViridblazeSaurian": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 그린멜팅카멜레온(유체)으로 변신한 후 제자리에서 휴식을 취하며 HP를 천천히 회복한다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "NightmareChirpuff": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 쮸쮸복어를 소환해 바람을 불어넣고 전방으로 <span class=\"param\">3</span>회 내뿜어, 매회 <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span>의 기류 피해를 입히며 격퇴 효과를 제공한다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "NightmareCrownless": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 악몽 · 크라운리스로 변신한 후, 전방의 적에게 <span class=\"param\">147.00%/176.40%/205.80%/235.20%/264.60%</span>의 인멸 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 인멸 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 일반 공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n초기 <span class=\"param\">3</span>회 발동 가능 횟수를 보유하며, <span class=\"param\">12</span>초마다 발동 가능 횟수가 1회씩 증가한다. 발동 가능 횟수의 누적 최대치는 <span class=\"param\">3</span>회이다. 악몽 · 크라운리스가 목표 명중 후, 해당 에코 어빌리티가 입히는 피해가 <span class=\"param\">20.00%</span> 증가하고, <span class=\"param\">2</span>초간 지속되며, 중첩이 불가하다.\n스킬 쿨타임: 12초</span>"
+  },
+  "NightmareCyanFeatheredHeron": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 초록색 왜가리로 변신한 후 회오리 바람으로 돌진하여 <span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span>의 기류 피해를 입힌다. 특수 스킬을 발동한 적에게 피해를 입힐 시 적의 특수 스킬을 격파할 수 있다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "NightmareDwarfCassowary": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 피그미타조를 소환한 후, 적에게 추적 공격을 가하여 <span class=\"param\">3</span>회의 <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> 물리 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "NightmareElectroPredator": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 경칩의 사냥꾼을 소환해 적에게 5회 사격을 한다. 앞의 4회는 <span class=\"param\">10.80%/12.42%/14.04%/15.66%/17.28%</span>의 전도 피해를 입히고 마지막 1회는 <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span>의 전도 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "NightmareFeilianBeringal": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 악몽 · 폭주의 고릴라를 소환해 적을 공격하고 <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span>의 기류 피해를 입힌다. 남겨진 「바람의 기둥」은 지속적으로 주변의 적을 공격하고, 적에게 최대 5단, 매 단마다 <span class=\"param\">12.16%/14.59%/17.02%/19.46%/21.89%</span>의 기류 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시 자신의 기류 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고 강공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "NightmareGlacioPredator": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 상강의 사냥꾼을 소환하고 적에게 얼음창을 투척한다. 명중 시 <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span>의 응결 피해를 입히고 에너지 축적 과정에서 <span class=\"param\">2.88%/3.31%/3.74%/4.18%/4.61%</span>의 응결 피해를 10회 입히며 폭발 시 <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "NightmareGulpuff": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 꾹꾹복어를 소환해 전방으로 거품을 <span class=\"param\">5</span>회 내뿜어, 매회 <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "NightmareHavocWarrior": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 심판하는 전사로 변신한 후 공격을 가한다. 최대 3회 연속 사용이 가능하며, 1회마다 <span class=\"param\">107.33%/123.43%/139.53%/155.63%/171.73%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "NightmareHecate": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 악몽 · 헤카테로 변신한 후, 위로 뛰어오른 뒤 내리쳐 각각 <span class=\"param\">84.66%/101.59%/118.52%/135.46%/152.39%</span>의 인멸 피해를 3단 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 인멸 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 에코 어빌리티 피해 보너스가 <span class=\"param\">20.00%</span> 증가된다\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "NightmareImpermanenceHeron": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 악몽 · 음험한 백로로 변신한 후, 주변 적에게 최대 10단, 매 단마다 <span class=\"param\">22.50%/27.00%/31.50%/36.00%/40.50%</span>의 인멸 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 인멸 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 강공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "NightmareInfernoRider": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 악몽 · 지옥불 기사로 변신한 후, 도약하여 전방의 적에게 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 용융 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 공명 스킬 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n에코 어빌리티를 길게 누르면 변신 상태를 유지하면서 라이딩 상태에 진입하며, 종료 시 전방 목표에게 <span class=\"param\">157.50%/189.00%/220.50%/252.00%/283.50%</span>의 용융 피해를 1회 입힌다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "NightmareKelpie": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 악몽 · 켈피로 변신한 후, 주변 적에게 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 응결 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 응결 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 기류 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다. 반주 스킬을 발동하고 퇴장 시 악몽 · 켈피를 소환하여 적에게 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 기류 피해를 입힌다.\n쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "NightmareLampylumenMyriad": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 악몽 · 반디의 군세를 소환하고, 주변 적에게 <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>의 응결 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 응결 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 협동 공격이 입히는 피해가 <span class=\"param\">30.00%</span> 증가된다.\n쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "NightmareMourningAix": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 악몽 · 애곡하는 아익스를 소환해 주변 적에게 <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>의 회절 피해를 입힌다. 적이 「광학 효과」 영향을 받고 있는 상태일 시 애곡하는 아익스가 입히는 피해가 <span class=\"param\">100.00%</span> 증가한다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 회절 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "NightmareRoseshroom": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 가시장미버섯을 소환해 레이저 한줄기를 발사하여 최대 <span class=\"param\">3</span>회 <span class=\"param\">35.67%/41.02%/46.37%/51.72%/57.07%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "NightmareTambourinist": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 초혼의 악사를 소환한다. 파티 내 캐릭터가 인멸 울림을 주울 시, 10초간 지속되는 강화 효과를 획득하며, 공격으로 목표에 명중할 시 초혼의 악사는 <span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span>의 인멸 피해를 입히고, 최대 10회  발생할 수 있다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "NightmareTempestMephis": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 악몽 · 천둥의 비늘로 변신한 후, 주변 적에게 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 전도 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 전도 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 공명 스킬 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "NightmareThunderingMephis": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 악몽 · 뇌운의 비늘로 변신한 후, 전방의 적에게 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 전도 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 전도 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 공명 해방 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "NightmareTickTack": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 우글글을 소환해 적에게 부딪히게 하여 적을 물어뜯는다. 부딪힌 적은 <span class=\"param\">42.80%/49.22%/55.64%/62.06%/68.48%</span>의 인멸 피해를 받고 물어뜯긴 적은 <span class=\"param\">64.20%/73.83%/83.46%/93.09%/102.72%</span>의 인멸 피해를 받으며 공진 수치가 지속적으로 감소한다. (지속 시간: <span class=\"param\">5</span>초, 총 감소량: <span class=\"param\">5.00%</span> 감소됨)\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "NightmareVioletFeatheredHeron": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 보라색 왜가리로 변신한 후 제자리에서 패링을 하여 일정 시간 동안 지속 후 반격하며 <span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span>의 전도 피해를 입힌다. 패링 과정 중 공격을 받을 시 미리 반격이 가능하며 협주 에너지가 추가로 <span class=\"param\">5</span>pt를 회복된다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "NightmareViridblazeSaurian": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 그린멜팅카멜레온을 소환해 지속적으로 불을 뿜어 10회 <span class=\"param\">10.70%/12.31%/13.91%/15.52%/17.12%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "NimbusWraith": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 구름 바다 요정을 소환해 파티 내 등장 캐릭터 HP 최대치의 <span class=\"param\">1.50%/1.80%/2.10%/2.40%/2.70%</span>에 해당하는 HP를 회복시키며, 최대 치료 가능 횟수는 4회이다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "NocturnusKnight": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 흑야 기사로 변신한 후, 도약하여 전방의 적을 찌르고 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomCapitaneus": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 카피타네우스를 소환하고, 목표를 향해 점프 후 내려찍고, <span class=\"param\">66.00%/79.20%/92.40%/105.60%/118.80%</span>의 회절 피해를 입히며, 추가로 「매서운 판결」 4개를 생성하여 각각 <span class=\"param\">33.00%/39.60%/46.20%/52.80%/59.40%</span>의 회절 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 회절 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 강공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomChestMimic": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 미믹을 소환해 공격을 가하고 3단 <span class=\"param\">35.66%/42.79%/49.92%/57.06%/64.19%</span>의 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomChopChop": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 유령 인형을 소환해 연속 공격을 가하고 6단 <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span>의 용융 피해와 1단 <span class=\"param\">42.80%/51.36%/59.92%/68.48%/77.04%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomClangBang": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 딩동동을 소환한 후 적을 추적해 자폭한다. 폭발 시 <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "PhantomCrownless": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 크라운리스로 변신한 후 최대 4회 연속 사용 가능하다. 처음 1~2회차에는 1단 <span class=\"param\">83.80%/96.37%/108.94%/121.51%/134.08%</span>의 인멸 피해를 입히며, 3회차는 2단 <span class=\"param\">62.85%/72.28%/81.71%/91.13%/100.56%</span>의 인멸 피해를 입히고, 4회차에는 3단 <span class=\"param\">41.90%/48.19%/54.47%/60.76%/67.04%</span>의 인멸 피해를 입힌다.\n변신 후 자신의 인멸 피해 보너스가 <span class=\"param\">12.00%</span> 증가하며, 공명 스킬 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다. (지속 시간: <span class=\"param\">15</span>초)\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomCuddleWuddle": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 거대 인형으로 변신한 후, 연속 공격을 가하여 4단 <span class=\"param\">26.10%/31.32%/36.54%/41.76%/46.98%</span>의 물리 피해와 1단 <span class=\"param\">69.60%/83.52%/97.44%/111.36%/125.28%</span>의 물리 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomDiggyDuggy": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 근무 인형으로 변신한 후, 회전하며 뛰어오른 뒤 내려찍어 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 물리 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomDreamless": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 무망자로 변신한 후 전방의 목표를 6회 연속 공격한다. 처음 1~<span class=\"param\">5</span>회까지 매회 <span class=\"param\">33.80%/38.87%/43.94%/49.01%/54.08%</span>의 인멸 피해를 입히고 마지막 1회는 <span class=\"param\">169.00%/194.35%/219.70%/245.05%/270.40%</span>의 인멸 피해를 입힌다.\n방랑자 · 인멸은 공명 해방 · 임연사적을 발동한 후 5초 이내에, 해당 에코 어빌리티 발동으로 인한 피해가 <span class=\"param\">50.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomFaeIgnis": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 페이 이그니스를 소환해 공격을 가하고 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "PhantomFallacyOfNoReturn": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 돌아갈 곳이 없는 오류의 일부 권능을 소환한다. 주위의 적에게 자신의 HP 최대치의 <span class=\"param\">9.91%/11.40%/12.88%/14.37%/15.86%</span>에 해당하는 회절 피해를 1회 입히고 자신의 공명 효율이 10% 증가하며, 파티 내 모든 캐릭터의 공격력을 10% 증가시킨다. 해당 효과는 <span class=\"param\">20</span>초간 지속된다.\n에코 어빌리티를 길게 누르면, 쇼크 공격 종료 후 스태미나를 소모하여 지속적인 공격을 진행한다. 매번 공격이 HP 최대치의 <span class=\"param\">0.99%/1.14%/1.29%/1.44%/1.58%</span>에 해당하는 회절 피해를 입힌다. 길게 누르기 종료 후 최후의 일격이 발생하여 HP 최대치의 <span class=\"param\">12.39%/14.25%/16.11%/17.97%/19.82%</span>에 해당하는 회절 피해를 입힌다.\n스킬 쿨타임: 20초</span>"
+  },
+  "PhantomFeilianBeringal": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 폭주의 고릴라로 변신한 후 발차기 공격을 진행하며 명중 시 추격 1회가 추가된다. 발차기 공격은 <span class=\"param\">144.90%/166.64%/188.37%/210.11%/231.84%</span>의 기류 피해를 입히며, 추격은 <span class=\"param\">177.10%/203.67%/230.23%/256.80%/283.36%</span>의 기류 피해를 입힌다.\n추격으로 목표 명중 후, 자신의 기류 피해 보너스가 <span class=\"param\">12.00%</span> 증가하며, 강공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다. (지속 시간: <span class=\"param\">15</span>초)\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomForbiddenBastion": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 봉정계유를 소환한 후, 적에게 강타를 가하여 <span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span>의 응결 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 치료 효과 보너스가 <span class=\"param\">10.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomGlommoth": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 글로모스를 소환한 후, 적을 짓밟아 <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>의 응결 피해를 입힌다.\n이후 <span class=\"param\">15</span>초 이내 자신이 반주 스킬을 발동 시, 다음 변주 스킬로 등장하는 캐릭터의 응결 피해 보너스를 <span class=\"param\">12.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomGulpuff": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 꾹꾹복어를 소환해 전방으로 거품을 <span class=\"param\">5</span>회 내뿜어, 매회 <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "PhantomHoartoise": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 서릿땅거북으로 변신한 후 HP를 천천히 회복한다. 변신 과정 중 에코 어빌리티를 다시 사용하여 변신 모드를 종료할 수 있다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "PhantomIceglintDancer": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 아이스글린트 댄서로 변신한 후, 적에게 <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span>의 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "PhantomImpermanenceHeron": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 음험한 백로로 변신한 후 날아올라 내리찍기 공격으로 <span class=\"param\">194.10%/223.22%/252.33%/281.45%/310.56%</span>의 인멸 피해를 입힌다.\n에코 어빌리티를 길게 눌러 변신한 모습으로 날아오른 후 아래로 인멸 화염을 퍼붓는다. 각 단의 공격마다 <span class=\"param\">34.83%/40.05%/45.28%/50.50%/55.73%</span>의 인멸 피해를 입힌다.\n변신 후 적에게 첫 명중 시, 자신의 공명 에너지를 10pt 회복하고, 이후의 15초 내에 자신이 반주 스킬 발동 시, 다음 교체 캐릭터의 피해를 12% 증가시킨다. (지속 시간: 15초)\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomInfernoRider": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 지옥불 기사로 변신한 후 참격을 발동한다. (최대 연속 사용 가능 횟수: 3회) 각각 <span class=\"param\">151.50%/174.23%/196.95%/219.68%/242.40%</span>, <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span>, <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span>의 용융 피해를 입힌다.\n마지막 공격이 적에게 명중하면 자신의 용융 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 일반 공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가하며, <span class=\"param\">15</span>초간 지속된다.\n에코 어빌리티를 길게 누르면 변신 상태를 유지하면서 라이딩 상태에 진입하며, 종료 시 전방 목표에게 282.80%의 용융 피해를 1회 입힌다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomKerasaur": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 케라사우르스로 변신한 후, 뛰어올라 내리쳐 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 기류 피해를 입힌다. 일정 시간 내에 다시 에코 어빌리티를 짧게 누르면 적을 향해 돌진하여 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 기류 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 기류 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 공명 해방 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomKronaclaw": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 크로나클라우로 변신한 후, 공중으로 날아올라 적에게 최대 8단 <span class=\"param\">4.47%/5.36%/6.25%/7.15%/8.04%</span>과 2단 <span class=\"param\">13.41%/16.09%/18.77%/21.45%/24.13%</span>의 기류 피해를 입히고, 이후 뛰어내려 1단 <span class=\"param\">86.42%/103.70%/120.98%/138.27%/155.55%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomLightcrusher": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 흑월의 야수로 변신한 후, 전방으로 덮쳐 <span class=\"param\">84.60%/97.29%/109.98%/122.67%/135.36%</span>의 회절 피해를 입힌다. 목표 명중 시 「유광」 <span class=\"param\">6</span>개가 생성되며, 「유광」이 폭발할 경우 <span class=\"param\">9.40%/10.81%/12.22%/13.63%/15.04%</span>의 회절 피해를 입힌다.\n에코 어빌리티를 길게 눌러 변신 상태를 유지하면 전방으로 도약한 후 공중에서 일정 거리를 이동할 수 있다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomLorelei": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 로렐라이로 변신한 후, 주변 적에게 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 인멸 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 인멸 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 일반 공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "PhantomLumiscaleConstruct": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 용비늘의 기축으로 변신되어 가드 상태에 진입하며, 가드 상태가 정상적으로 종료될 때 참격을 가하여 <span class=\"param\">346.00%/397.90%/449.80%/501.70%/553.60%</span> 응결 피해를 입힌다. 가드 상태에서 공격을 받으면 즉시 반격하여 553.60% 응결 피해를 입힌다. 특수 스킬 공격을 받으면 적의 특수 스킬을 격파하고 반격을 가하여 <span class=\"param\">346.00%+173.00%/397.90%+198.95%/449.80%+224.90%/501.70%+250.85%/553.60%+276.80%</span> 응결 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomMourningAix": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 애곡하는 아익스로 변신한 후 두번 연속의 발톱 공격을 발동하여 각각 <span class=\"param\">98.40%/113.16%/127.92%/142.68%/157.44%</span>, <span class=\"param\">147.60%/169.74%/191.88%/214.02%/236.16%</span> 회절 피해를 입힌다.\n에코 모습으로 변신한 후 캐릭터 회절 피해 보너스가 <span class=\"param\">12.00%</span> 증가하며, 공명 해방 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다. (지속 시간: <span class=\"param\">15</span>초)\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomMyriadSnareRustfireChassis": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 만와뢰 · 잔해를 소환한 후, 우선 적에게 HP 최대치의 <span class=\"param\">5.67%/6.80%/7.93%/9.07%/10.20%</span>에 해당하는 용융 피해를 입히고, 해당 기간 동안 경로상의 적을 최대 <span class=\"param\">19</span>회까지 연속으로 짓밟으며, 1회마다 HP 최대치의 <span class=\"param\">0.20%/0.24%/0.29%/0.33%/0.37%</span>에 해당하는 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 용융 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 강공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomNightmareCrownless": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 악몽 · 크라운리스로 변신한 후, 전방의 적에게 <span class=\"param\">147.00%/176.40%/205.80%/235.20%/264.60%</span>의 인멸 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 인멸 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 일반 공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n초기 <span class=\"param\">3</span>회 발동 가능 횟수를 보유하며, <span class=\"param\">12</span>초마다 발동 가능 횟수가 1회씩 증가한다. 발동 가능 횟수의 누적 최대치는 <span class=\"param\">3</span>회이다. 악몽 · 크라운리스가 목표 명중 후, 해당 에코 어빌리티가 입히는 피해가 <span class=\"param\">20.00%</span> 증가하고, <span class=\"param\">2</span>초간 지속되며, 중첩이 불가하다.\n스킬 쿨타임: 12초</span>"
+  },
+  "PhantomNightmareInfernoRider": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 악몽 · 지옥불 기사로 변신한 후, 도약하여 전방의 적에게 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 용융 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 공명 스킬 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n에코 어빌리티를 길게 누르면 변신 상태를 유지하면서 라이딩 상태에 진입하며, 종료 시 전방 목표에게 <span class=\"param\">157.50%/189.00%/220.50%/252.00%/283.50%</span>의 용융 피해를 1회 입힌다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "PhantomNimbusWraith": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 구름 바다 요정을 소환해 파티 내 등장 캐릭터 HP 최대치의 <span class=\"param\">1.50%/1.80%/2.10%/2.40%/2.70%</span>에 해당하는 HP를 회복시키며, 최대 치료 가능 횟수는 4회이다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomQuestlessKnight": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 방랑 기사로 변신한 후, 내려치기로 주변의 적을 공격하여 <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span>의 전도 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomReactorHusk": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 리액터 허스크로 변신한 후, 공중으로 뛰어올라 중참을 가하여 적에게 <span class=\"param\">195.00%/234.00%/273.00%/312.00%/351.00%</span>의 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 공명 효율이 <span class=\"param\">10.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomRocksteadyGuardian": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 불굴의 호위로 변신한다. 일정 시간 동안 방어할 수 있으며, 공격을 받은 후 현재 캐릭터 HP 최대치의 <span class=\"param\">5.18%/5.96%/6.73%/7.51%/8.29%</span>에 해당하는 회절 피해를 입히고, 1회의 추격을 가하여 HP 최대치의 8.29%에 해당하는 회절 피해를 입힌다.\n변신 기간 동안 에코 어빌리티를 다시 사용하여 변신 상태를 종료할 수 있다.\n특수 스킬 공격을 받을 시 적의 특수 스킬을 격파하여 자신의 HP 최대치의 30%에 해당하는 실드를 획득하고 2단 추격을 가한다. 단계당 자신의 HP 최대치의 <span class=\"param\">3.45%/3.97%/4.49%/5.00%/5.52%</span>에 해당하는 회절 피해를 입히는 동시에 지열파를 3회 발사하여 횟수당 HP 최대치의 <span class=\"param\">2.87%/3.30%/3.73%/4.16%/4.59%</span>에 해당하는 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomSentryConstruct": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 이성(異性) 무장으로 변신한 후, 전방의 목표를 공격하여 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 응결 피해를 입힌다. 해당 에코를 장착한 캐릭터가 공명 해방 발동 시, 「강습 출력」을 지속적으로 증가시킬 수 있다.\n「강습 출력」이 가득 찰 시, 에코 어빌리티 쿨타임이 리셋되고, 에코 어빌리티를 사용하여 이성(異性) 무장으로 변신하면 도약한 후 목표를 향해 급강하하여 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 응결 피해를 입히고 목표를 동결시킨다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 응결 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 공명 스킬 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "PhantomSigillum": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 시길룸을 소환한 후, 적에게 1단 <span class=\"param\">38.00%/45.60%/53.20%/60.80%/68.40%</span>와 1단 <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span>의 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 장착 캐릭터가 에이메스일 경우, 자신의 공명 해방 피해 보너스가 <span class=\"param\">25.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomSkywatchLancer": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 순소창위를 소환한 후, 적을 공격하고 6단 <span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomSmiter": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 분해된 전사를 소환한 후, 적에게 빠르게 연속 펀치를 날려 7단 <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span>의 회절 피해를 입힌다. 이어 어퍼컷을 날려 <span class=\"param\">32.10%/38.52%/44.94%/51.36%/57.78%</span>의 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomSmolder": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 불씨의 사냥꾼을 소환한 후, 불덩이를 던져 목표 적에게 <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span>의 용융 피해를 입힌다. 불덩이가 지면에 명중하면 폭발하여 범위 내의 적에게 192.60%의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PhantomTheFalseSovereign": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 거짓의 신왕으로 변신한 후 회전하면서 돌진하여 적에게 <span class=\"param\">30.75%/36.90%/43.05%/49.20%/55.35%</span>의 전도 피해를 4단 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 전도 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 강공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다. 변주 스킬을 사용하여 등장 시 거짓의 신왕을 소환하여 적에게 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 전도 피해를 입힌다.\n초기 <span class=\"param\">2</span>회 사용 가능 횟수를 보유하며, <span class=\"param\">8</span>초마다 사용 횟수가 1회씩 증가하고, 사용 가능 횟수의 누적 최대치는 <span class=\"param\">2</span>회이다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "PhantomThunderingMephis": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 뇌운의 비늘로 변신한 후 최대 6회 연속 공격이 가능하다. 처음 5회는 각각 <span class=\"param\">82.88%/95.31%/107.74%/120.18%/132.61%</span>의 전도 피해를 입히고, 마무리 한방으로 <span class=\"param\">118.40%/136.16%/153.92%/171.68%/189.44%</span>의 전도 피해를 입히며, 낙뢰는 <span class=\"param\">19.73%/22.69%/25.65%/28.61%/31.57%</span>의 전도 피해를 입힌다.\n마무리 한방으로 목표 명중 시, 캐릭터의 전도 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 공명 해방 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다. (지속 시간: <span class=\"param\">15</span>초)\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomTwinNovaCollapsarBlade": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 트윈 노바 · 콜라사르 블레이드로 변신한 후, 빠른 속도로 적을 사격하며, 5초간 지속된다. 각 단의 공격마다 <span class=\"param\">1.12%/1.34%/1.56%/1.79%/2.01%</span>의 전도 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 전도 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 일반 공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">8</span>초\n트윈 노바 · 네뷸러스 캐논과 함께 장착할 경우:\n· 에코 어빌리티를 사용 후, 에코 어빌리티는 트윈 노바 · 네뷸러스 캐논과 트윈 노바 · 콜라사르 블레이드 사이에서 변경되지만, 동일 이름의 에코 어빌리티로 적용된다.\n· 트윈 노바 · 콜라사르 블레이드의 피해 유형이 회절 피해로 변경되고, 메인 슬롯에 해당 에코 장착 시, 획득하는 전도 피해 보너스는 회절 피해 보너스로 변경된다.\n· 일반 공격 발동 시, <span class=\"param\">1</span>스택의 「트윈 노바 · 율동」을 획득하고, 공명 스킬 발동 시, <span class=\"param\">3</span>스택의 「트윈 노바 · 율동」을 획득하며, 최대 <span class=\"param\">6</span>스택까지 중첩이 가능하며 <span class=\"param\">8</span>초간 지속된다. 1스택마다 해당 에코 어빌리티가 입히는 피해를 <span class=\"param\">10%</span> 증가시키고, 해당 에코 어빌리티 효과가 종료 후 모든 스택이 제거된다.\n· 사용 가능 횟수 최대치가 <span class=\"param\">2</span>회로 변경되고, 초기 사용 가능 횟수는 <span class=\"param\">2</span>회이며, <span class=\"param\">8</span>초마다 1회 증가된다</span>"
+  },
+  "PhantomTwinNovaNebulousCannon": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 트윈 노바 · 네뷸러스 캐논으로 변신한 후, <span class=\"param\">2</span>단의 참격을 발동하고, 각 단의 공격마다 <span class=\"param\">44.73%/53.67%/62.62%/71.56%/80.51%</span>의 회절 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 회절 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 일반 공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">8</span>초\n트윈 노바 · 콜라사르 블레이드와 함께 장착할 경우:\n· 에코 어빌리티를 사용 후, 에코 어빌리티는 트윈 노바 · 네뷸러스 캐논과 트윈 노바 · 콜라사르 블레이드 사이에서 변경되지만, 동일 이름의 에코 어빌리티로 적용되며, 메인 슬롯에 장착된 에코가 획득하는 피해 보너스는 변하지 않는다.\n· 트윈 노바 · 콜라사르 블레이드의 피해 유형이 회절 피해로 변경된다.\n· 일반 공격 발동 시, <span class=\"param\">1</span>스택의 「트윈 노바 · 율동」을 획득하고, 공명 스킬 발동 시, <span class=\"param\">3</span>스택의 「트윈 노바 · 율동」을 획득하며, 최대 <span class=\"param\">6</span>스택까지 중첩이 가능하며, <span class=\"param\">8</span>초간 지속된다. 1스택마다 해당 에코 어빌리티가 입히는 피해를 <span class=\"param\">10%</span> 증가시키고, 해당 에코 어빌리티 효과가 종료 후 모든 스택이 제거된다.\n· 사용 가능 횟수 최대치가 <span class=\"param\">2</span>회로 변경되고, 초기 사용 가능 횟수는 2회이며, <span class=\"param\">8</span>초마다 1회 증가된다</span>"
+  },
+  "PhantomVitreumDancer": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 블레이드 댄서로 변신한 후, 주변의 적을 공격하여 <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span>의 전도 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 전도 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "PhantomZipZap": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 삐리릭을 소환한 후, 회전으로 적을 공격하여 5단 <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span>의 전도 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "PilgrimsShell": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 전도사의 경지로 변신하고, <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 기류 피해를 3회 입힌다.\n쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "PorcelainPicket": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 자정후를 소환한 후, 전방의 적에게 참격을 가하여 2단 <span class=\"param\">10.80%/12.96%/15.12%/17.28%/19.44%</span>의 기류 피해를 입힌다. 이어 회전하며 돌진하여 경로 위의 적에게 7단 <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "QuestlessKnight": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 방랑 기사로 변신한 후, 내려치기로 주변의 적을 공격하여 <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span>의 전도 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "RageAgainsttheStatue": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 조각상을 재구성하는 돌멩이로 변신한 후, 목표를 공격하여 <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span>의 회절 피해를 입힌다. 에코 어빌리티를 길게 누르면 변신 상태를 유지하며 전방으로 돌진하고, 목표를 공격하여 <span class=\"param\">261.00%/313.20%/365.40%/417.60%/469.80%</span>의 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "ReactorHusk": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 리액터 허스크로 변신한 후, 공중으로 뛰어올라 중참을 가하여 적에게 <span class=\"param\">195.00%/234.00%/273.00%/312.00%/351.00%</span>의 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 공명 효율이 <span class=\"param\">10.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "ReminiscenceDenia": {
+    "details": "<span class=\"description\">에코 어빌리티 사용하여 「속임수의 대가」를 소환한 후, 적에게 <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>의 용융 피해를 입힌다.\n이후 <span class=\"param\">15</span>초 내에 자신의 반주 스킬을 발동 시, 다음번 변주 스킬로 등장하는 캐릭터의 용융 피해 보너스를 <span class=\"param\">12.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>",
+    "teamBuff": "이후 <span class=\"param\">15</span>초 내에 자신의 반주 스킬을 발동 시, 다음번 변주 스킬로 등장하는 캐릭터의 용융 피해 보너스를 <span class=\"param\">12.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다. 스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "ReminiscenceFenrico": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 「계율의 발톱」을 소환한 후, 주변 목표에게 <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>의 기류 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 기류 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 강공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "ReminiscenceFleurdelys": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 「윈드 클리버」를 소환한 후, 목표를 공격하여 8단 <span class=\"param\">15.20%/18.24%/21.28%/24.32%/27.36%</span> 및 1단 <span class=\"param\">76.00%/91.20%/106.40%/121.60%/136.80%</span>의 기류 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 기류 피해 보너스가 <span class=\"param\">10.00%</span> 증가된다. 장착 캐릭터가 방랑자 · 기류 혹은 카르티시아일 경우, 자신의 기류 피해 보너스가 추가로 <span class=\"param\">10.00%</span> 증가된다.\n쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "ReminiscenceKronaclaw": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 크로나클라우로 변신한 후, 공중으로 날아올라 적에게 최대 8단 <span class=\"param\">4.47%/5.36%/6.25%/7.15%/8.04%</span>과 2단 <span class=\"param\">13.41%/16.09%/18.77%/21.45%/24.13%</span>의 기류 피해를 입히고, 이후 뛰어내려 1단 <span class=\"param\">86.42%/103.70%/120.98%/138.27%/155.55%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "ReminiscenceNightmareAdamSmasher": {
+    "details": "<span class=\"description\">에코 어빌리티 사용 시, 범위 내의 목표에게 총 16단 <span class=\"param\">5.70%/6.84%/7.98%/9.12%/10.26%</span>의 물리 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티 장착 시, 장착 캐릭터가 루시 혹은 레베카일 경우 자신의 크리티컬이 <span class=\"param\">15%</span> 증가되고, 에코 어빌리티 또한 장착된 캐릭터에 따라 해당하는 특수 효과로 대체된다.\n루시에게 장착 시, 에코 어빌리티가 다음과 같이 대체된다.\n· 에코 어빌리티를 짧게 누르면 주변 목표에게 <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>의 회절 피해를 입힌다.\n· 에코 어빌리티를 길게 누르면 주변 목표에게 273.60%의 회절 피해를 입히고, 특수 이동 상태에 진입하며 지속 기간 동안 루시의 이동 속도를 증가시키고 주변 목표의 시간 흐름을 늦춘다.\n레베카에게 장착 시, 에코 어빌리티가 다음과 같이 대체된다.\n· 에코 어빌리티 사용 시, 미사일을 발사하여 목표에게 16단 <span class=\"param\">9.50%/11.40%/13.30%/15.20%/17.10%</span>의 전도 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "ReminiscenceSuhsintheInevitable": {
+    "buffs": {
+      "ReminiscenceSuhsintheInevitableElectro2": "자신이 목표에게 「전자 효과」 추가 후, 혹은 자신이 합일을 획득하거나 합일에 대응할 시, 자신의 전도 피해 보너스가 추가로 <span class=\"param\">10.00%</span> 증가되고, <span class=\"param\">30</span>초간 지속된다."
+    },
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 적에게 4단 <span class=\"param\">15.20%/18.24%/21.28%/24.32%/27.36%</span>와 1단 <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span>의 전도 피해를 입힌다.\n장착 캐릭터가 여우의 별자리일 경우, 에코 어빌리티가 변경되어 더 넓은 범위의 적에게 최대 5단 <span class=\"param\">4.56%/5.47%/6.38%/7.29%/8.20%</span>와 1단 <span class=\"param\">129.20%/155.04%/180.88%/206.72%/232.56%</span>의 전도 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 전도 피해 보너스가 <span class=\"param\">10.00%</span> 증가된다. 자신이 목표에게 「전자 효과」 추가 후, 혹은 자신이 합일을 획득하거나 합일에 대응할 시, 자신의 전도 피해 보너스가 추가로 <span class=\"param\">10.00%</span> 증가되고, <span class=\"param\">30</span>초간 지속된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "ReminiscenceThrenodianLeviathan": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 「시야 붕괴」를 소환하고 주변 적에게 2단 <span class=\"param\">72.80%/87.36%/101.92%/116.48%/131.04%</span>의 인멸 피해를 입히고, 핵심 붕괴를 획득하며 <span class=\"param\">15</span>초간 지속된다.\n핵심 붕괴가 존재하는 기간 동안, 파티 내 등장 캐릭터가 피해를 입힐 시 추가로 1단 <span class=\"param\">24.57%</span> 인멸 피해를 추가하고 해당 효과는 <span class=\"param\">8</span>회 발생할 수 있으며 <span class=\"param\">0.5</span>초마다 최대 1회 발생한다. 적이 「암흑 효과」의 영향을 받은 상태인 경우, 해당 효과로 입히는 피해가 <span class=\"param\">100%</span> 증가된다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 인멸 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 공명 해방 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "ReminiscenceThrenodianVoidborneConstruct": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 알레프-원의 창조물을 소환한 후, 적에게 5단 <span class=\"param\">12.16%/14.59%/17.02%/19.45%/21.88%</span>과 1단 <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span>의 응결 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 응결 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 공명 해방 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "RocksteadyGuardian": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 불굴의 호위로 변신한다. 일정 시간 동안 방어할 수 있으며, 공격을 받은 후 현재 캐릭터 HP 최대치의 <span class=\"param\">5.18%/5.96%/6.73%/7.51%/8.29%</span>에 해당하는 회절 피해를 입히고, 1회의 추격을 가하여 HP 최대치의 8.29%에 해당하는 회절 피해를 입힌다.\n변신 기간 동안 에코 어빌리티를 다시 사용하여 변신 상태를 종료할 수 있다.\n특수 스킬 공격을 받을 시 적의 특수 스킬을 격파하여 자신의 HP 최대치의 30%에 해당하는 실드를 획득하고 2단 추격을 가한다. 단계당 자신의 HP 최대치의 <span class=\"param\">3.45%/3.97%/4.49%/5.00%/5.52%</span>에 해당하는 회절 피해를 입히는 동시에 지열파를 3회 발사하여 횟수당 HP 최대치의 <span class=\"param\">2.87%/3.30%/3.73%/4.16%/4.59%</span>에 해당하는 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "Roseshroom": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 가시장미버섯을 소환해 레이저 한줄기를 발사하여 최대 <span class=\"param\">3</span>회 <span class=\"param\">35.67%/41.02%/46.37%/51.72%/57.07%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "SabercatProwler": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 세이버캣 프라울러를 소환한 후, 빛줄기를 발사하여 적에게 <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "SabercatReaver": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 세이버캣 리버를 소환한 후, 공격을 발동하여 적에게 <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "SabyrBoar": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 쇄아멧돼지를 소환해 1단 날려치기 공격을 진행하여 <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span>의 물리 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Sacerdos": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 사체르도스를 소환하고, <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span>의 기류 피해를 2회 입힌다.\n쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Sagittario": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 사지타리오로 변신하고, 일정 거리를 이동한 후 원거리 공격 1회를 가하여, <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 회절 피해를 입힌다.\n이동 중 공격을 받으면, 피해를 받지 않고 강화된 반격을 발생시켜, <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 회절 피해를 1회 입히고 <span class=\"param\">29.80%/35.76%/41.72%/47.68%/53.64%</span>의 회절 피해를 5회 입힌다.\n쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "SentryConstruct": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 이성(異性) 무장으로 변신한 후, 전방의 목표를 공격하여 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 응결 피해를 입힌다. 해당 에코를 장착한 캐릭터가 공명 해방 발동 시, 「강습 출력」을 지속적으로 증가시킬 수 있다.\n「강습 출력」이 가득 찰 시, 에코 어빌리티 쿨타임이 리셋되고, 에코 어빌리티를 사용하여 이성(異性) 무장으로 변신하면 도약한 후 목표를 향해 급강하하여 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 응결 피해를 입히고 목표를 동결시킨다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 응결 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 공명 스킬 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "ShadowStepper": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 쉐도우 스태퍼를 소환한 후, 적에게 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 인멸 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Sigillum": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 시길룸을 소환한 후, 적에게 1단 <span class=\"param\">38.00%/45.60%/53.20%/60.80%/68.40%</span>와 1단 <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span>의 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 장착 캐릭터가 에이메스일 경우, 자신의 공명 해방 피해 보너스가 <span class=\"param\">25.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "SkywatchLancer": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 순소창위를 소환한 후, 적을 공격하고 6단 <span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "Smiter": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 분해된 전사를 소환한 후, 적에게 빠르게 연속 펀치를 날려 7단 <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span>의 회절 피해를 입힌다. 이어 어퍼컷을 날려 <span class=\"param\">32.10%/38.52%/44.94%/51.36%/57.78%</span>의 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "Smolder": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 불씨의 사냥꾼을 소환한 후, 불덩이를 던져 목표 적에게 <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span>의 용융 피해를 입힌다. 불덩이가 지면에 명중하면 폭발하여 범위 내의 적에게 192.60%의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "SnipSnap": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 칵찰찰을 소환해 적에게 화염볼을 투척한다. 명중 시 <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "Soulfrayer": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 절식백을 소환해 적에게 3단 <span class=\"param\">50.66%/60.79%/70.92%/81.05%/91.18%</span>의 전도 피해를 입힌다.\n이후 <span class=\"param\">15</span>초 내에 자신이 반주 스킬을 발동하면, 다음 변주 스킬로 등장하는 캐릭터의 전도 피해 보너스를 <span class=\"param\">12.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>",
+    "teamBuff": "이후 <span class=\"param\">15</span>초 내에 자신이 반주 스킬을 발동하면, 다음 변주 스킬로 등장하는 캐릭터의 전도 피해 보너스를 <span class=\"param\">12.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다."
+  },
+  "SpacetrekExplorer": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 스페이스트렉 탐색기를 소환한 후, 근처 파티 내 등장 캐릭터는 소환자의 HP 최대치의 <span class=\"param\">10%</span>에 해당하는 실드를 획득하며 <span class=\"param\">4</span>초간 지속된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "Spearback": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 화살곰을 소환한 후 연속 5단의 발톱 공격을 사용하여 1~4단은 각각 <span class=\"param\">18.73%/21.53%/24.34%/27.15%/29.96%</span>의 물리 피해를, 마지막 1단은 <span class=\"param\">32.10%/36.92%/41.73%/46.55%/51.36%</span>의 물리 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "SpectroDrake": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 드레이크 · 회절을 소환하고, <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span>의 회절 피해를 3회 입힌다.\n쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "SpectroPrism": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 회절 프리즘을 소환해 레이저 1줄기를 발사한다. 최대 <span class=\"param\">8</span>회 피해를 입히며 매회마다 <span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span>의 회절 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "StonePicket": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 석정후를 소환한 후, 적에게 <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "StonewallBracer": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 거암 투사로 변신한 후 전방으로 돌진한다. 명중 시 <span class=\"param\">70.40%/80.96%/91.52%/102.08%/112.64%</span>의 물리 피해를 입히고 내려치기로 <span class=\"param\">105.60%/121.44%/137.28%/153.12%/168.96%</span>의 물리 피해를 입히며, HP 한도 <span class=\"param\">10.00%</span>의 실드를 획득한다. (지속 시간: <span class=\"param\">7</span>초) 변신 중에 다시 에코 어빌리티 사용 시 변신 상태를 종료한다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "Tambourinist": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 초혼의 악사를 소환한다. 파티 내 캐릭터가 인멸 울림을 주울 시, 10초간 지속되는 강화 효과를 획득하며, 공격으로 목표에 명중할 시 초혼의 악사는 <span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span>의 인멸 피해를 입히고, 최대 10회  발생할 수 있다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "TempestMephis": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 천둥의 비늘로 변신한다. (최대 연속 사용 가능 횟수: 2회) 꼬리 흔들기로 소환한 번개 공격은 각 단마다 <span class=\"param\">64.05%/73.66%/83.27%/92.87%/102.48%</span>의 전도 피해를, 발톱 공격은 <span class=\"param\">109.80%/126.27%/142.74%/159.21%/175.68%</span>의 전도 피해를 입힌다.\n발톱 공격 명중 후 캐릭터의 전도 피해 보너스는 <span class=\"param\">12.00%</span>, 강공격 피해 보너스는 <span class=\"param\">12.00%</span> 증가한다. (지속 시간: <span class=\"param\">15</span>초)\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "TheFalseSovereign": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 거짓의 신왕으로 변신한 후 회전하면서 돌진하여 적에게 <span class=\"param\">30.75%/36.90%/43.05%/49.20%/55.35%</span>의 전도 피해를 4단 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 전도 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 강공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다. 변주 스킬을 사용하여 등장 시 거짓의 신왕을 소환하여 적에게 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 전도 피해를 입힌다.\n초기 <span class=\"param\">2</span>회 사용 가능 횟수를 보유하며, <span class=\"param\">8</span>초마다 사용 횟수가 1회씩 증가하고, 사용 가능 횟수의 누적 최대치는 <span class=\"param\">2</span>회이다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "ThousandPuppetPavilion": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 주변 적에게 <span class=\"param\">60.80%/72.96%/85.12%/97.28%/109.44%</span>의 인멸 피해를 입히고, 4자루의 「수많은 기억 속 검의 소리」를 소환하며 <span class=\"param\">15</span>초간 지속된다.\n「수많은 기억 속 검의 소리」가 존재하는 기간 동안, 자신이 목표에게 「암흑 효과」 추가 시, 「수많은 기억 속 검의 소리」 <span class=\"param\">1</span>자루를 소모하여 목표에게 <span class=\"param\">22.80%/27.36%/31.92%/36.48%/41.04%</span>의 인멸 피해를 1회 입히며, 1초마다 1회 발생할 수 있다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 인멸 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 강공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "ThunderingMephis": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 뇌운의 비늘로 변신한 후 최대 6회 연속 공격이 가능하다. 처음 5회는 각각 <span class=\"param\">82.88%/95.31%/107.74%/120.18%/132.61%</span>의 전도 피해를 입히고, 마무리 한방으로 <span class=\"param\">118.40%/136.16%/153.92%/171.68%/189.44%</span>의 전도 피해를 입히며, 낙뢰는 <span class=\"param\">19.73%/22.69%/25.65%/28.61%/31.57%</span>의 전도 피해를 입힌다.\n마무리 한방으로 목표 명중 시, 캐릭터의 전도 피해 보너스가 <span class=\"param\">12.00%</span> 증가하고, 공명 해방 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다. (지속 시간: <span class=\"param\">15</span>초)\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "TickTack": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 우글글을 소환해 적에게 부딪히게 하여 적을 물어뜯는다. 부딪힌 적은 <span class=\"param\">42.80%/49.22%/55.64%/62.06%/68.48%</span>의 인멸 피해를 받고 물어뜯긴 적은 <span class=\"param\">64.20%/73.83%/83.46%/93.09%/102.72%</span>의 인멸 피해를 받으며 공진 수치가 지속적으로 감소한다. (지속 시간: <span class=\"param\">5</span>초, 총 감소량: <span class=\"param\">5.00%</span> 감소됨)\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "TrafficIlluminator": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 신호등 로봇을 소환한 후 적을 <span class=\"param\">1</span>초 멈추게 한다. 적이 공격을 받은 후 멈춘 상태가 해제된다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "TremorWarrior": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 전율하는 전사로 변신한 후, 강타를 가하여 적에게 <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span>의 전도 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "TwinNovaCollapsarBlade": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 트윈 노바 · 콜라사르 블레이드로 변신한 후, 빠른 속도로 적을 사격하며, 5초간 지속된다. 각 단의 공격마다 <span class=\"param\">1.12%/1.34%/1.56%/1.79%/2.01%</span>의 전도 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 전도 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 일반 공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">8</span>초\n트윈 노바 · 네뷸러스 캐논과 함께 장착할 경우:\n· 에코 어빌리티를 사용 후, 에코 어빌리티는 트윈 노바 · 네뷸러스 캐논과 트윈 노바 · 콜라사르 블레이드 사이에서 변경되지만, 동일 이름의 에코 어빌리티로 적용된다.\n· 트윈 노바 · 콜라사르 블레이드의 피해 유형이 회절 피해로 변경되고, 메인 슬롯에 해당 에코 장착 시, 획득하는 전도 피해 보너스는 회절 피해 보너스로 변경된다.\n· 일반 공격 발동 시, <span class=\"param\">1</span>스택의 「트윈 노바 · 율동」을 획득하고, 공명 스킬 발동 시, <span class=\"param\">3</span>스택의 「트윈 노바 · 율동」을 획득하며, 최대 <span class=\"param\">6</span>스택까지 중첩이 가능하며 <span class=\"param\">8</span>초간 지속된다. 1스택마다 해당 에코 어빌리티가 입히는 피해를 <span class=\"param\">10%</span> 증가시키고, 해당 에코 어빌리티 효과가 종료 후 모든 스택이 제거된다.\n· 사용 가능 횟수 최대치가 <span class=\"param\">2</span>회로 변경되고, 초기 사용 가능 횟수는 <span class=\"param\">2</span>회이며, <span class=\"param\">8</span>초마다 1회 증가된다</span>"
+  },
+  "TwinNovaNebulousCannon": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 트윈 노바 · 네뷸러스 캐논으로 변신한 후, <span class=\"param\">2</span>단의 참격을 발동하고, 각 단의 공격마다 <span class=\"param\">44.73%/53.67%/62.62%/71.56%/80.51%</span>의 회절 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 회절 피해 보너스가 <span class=\"param\">12.00%</span> 증가되고, 일반 공격 피해 보너스가 <span class=\"param\">12.00%</span> 증가된다.\n스킬 쿨타임: <span class=\"param\">8</span>초\n트윈 노바 · 콜라사르 블레이드와 함께 장착할 경우:\n· 에코 어빌리티를 사용 후, 에코 어빌리티는 트윈 노바 · 네뷸러스 캐논과 트윈 노바 · 콜라사르 블레이드 사이에서 변경되지만, 동일 이름의 에코 어빌리티로 적용되며, 메인 슬롯에 장착된 에코가 획득하는 피해 보너스는 변하지 않는다.\n· 트윈 노바 · 콜라사르 블레이드의 피해 유형이 회절 피해로 변경된다.\n· 일반 공격 발동 시, <span class=\"param\">1</span>스택의 「트윈 노바 · 율동」을 획득하고, 공명 스킬 발동 시, <span class=\"param\">3</span>스택의 「트윈 노바 · 율동」을 획득하며, 최대 <span class=\"param\">6</span>스택까지 중첩이 가능하며, <span class=\"param\">8</span>초간 지속된다. 1스택마다 해당 에코 어빌리티가 입히는 피해를 <span class=\"param\">10%</span> 증가시키고, 해당 에코 어빌리티 효과가 종료 후 모든 스택이 제거된다.\n· 사용 가능 횟수 최대치가 <span class=\"param\">2</span>회로 변경되고, 초기 사용 가능 횟수는 2회이며, <span class=\"param\">8</span>초마다 1회 증가된다</span>"
+  },
+  "VanguardJunrock": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 선봉 암괴를 소환한 후 전방으로 돌진한다. 경로 위의 적에게 <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span>의 물리 피해를 입힌다\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "VioletFeatheredHeron": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 보라색 왜가리로 변신한 후 제자리에서 패링을 하여 일정 시간 동안 지속 후 반격하며 <span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span>의 전도 피해를 입힌다. 패링 과정 중 공격을 받을 시 미리 반격이 가능하며 협주 에너지가 추가로 <span class=\"param\">5</span>pt를 회복된다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "ViridblazeSaurian": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 그린멜팅카멜레온을 소환해 지속적으로 불을 뿜어 10회 <span class=\"param\">10.70%/12.31%/13.91%/15.52%/17.12%</span>의 용융 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "VitreumDancer": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 블레이드 댄서로 변신한 후, 주변의 적을 공격하여 <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span>의 전도 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 전도 피해 보너스가 <span class=\"param\">12.00%</span> 증가한다.\n스킬 쿨타임: <span class=\"param\">20</span>초</span>"
+  },
+  "VoidwingMoth": {
+    "details": "<span class=\"description\">에코 어빌리티를 짧게 눌러 보이드 모스로 변신한 후 주변 목표에게 <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>의 회절 피해를 입힌다.\n에코 어빌리티를 길게 누르면 목표를 지속적으로 공격하고 최대 12단 <span class=\"param\">27.41%/32.89%/38.37%/43.85%/49.33%</span>의 회절 피해를 입힌다.\n해당 에코 어빌리티 사용 후 <span class=\"param\">15</span>초 내에 자신이 반주 스킬을 발동하면 다음 변주 스킬로 등장하는 캐릭터의 공격력을 <span class=\"param\">12.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다.\n스킬 쿨타임: <span class=\"param\">25</span>초</span>",
+    "teamBuff": "해당 에코 어빌리티 사용 후 <span class=\"param\">15</span>초 내에 자신이 반주 스킬을 발동하면 다음 변주 스킬로 등장하는 캐릭터의 공격력을 <span class=\"param\">12.00%</span> 증가시키고, <span class=\"param\">15</span>초간 지속된다. 스킬 쿨타임: <span class=\"param\">25</span>초</span>"
+  },
+  "VoltscourgeStalker": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 갈기늑대 · 천둥을 소환해 3단 공격을 가하고 <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span>의 전도 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  },
+  "WhiffWhaff": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 후슈슈를 소환해 압력을 폭발시켜 <span class=\"param\">32.10%/36.92%/41.73%/46.55%/51.36%</span>의 기류 피해를 입히고 저기압 구역을 형성한다. 저압 구역은 계속해서 적을 중심으로 모은다. (<span class=\"param\">2</span>초 지속) 기간 동안 6회 <span class=\"param\">12.48%/14.35%/16.22%/18.10%/19.97%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "WindlashColeoid": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 바람의 기생갑으로 변신한 후, 강력한 발차기를 가하여 적에게 <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>의 기류 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "ZigZag": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 아즈즈를 소환해 광능을 폭발시켜 <span class=\"param\">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span>의 회절 피해를 입히고 1.8초 동안 지속되는 정체 구역을 생성한다.\n스킬 쿨타임: <span class=\"param\">15</span>초</span>"
+  },
+  "ZipZap": {
+    "details": "<span class=\"description\">에코 어빌리티를 사용하여 삐리릭을 소환한 후, 회전으로 적을 공격하여 5단 <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span>의 전도 피해를 입힌다.\n스킬 쿨타임: <span class=\"param\">8</span>초</span>"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "attacks": {
+    "AbsoluteFullnessDMG": "Daño de Plenitud absoluta",
+    "AbsoluteFullnessHealing": "Curación de Plenitud absoluta",
+    "ArcBeyondtheEdgeDMG": "Daño de Arco al más allá",
+    "ArcBeyondtheEdgeHealing": "Curación de Arco al más allá",
+    "ClosingRefrainDMG": "Daño de Estribillo de cierre",
+    "EnhancedArcBeyondtheEdgeDMG": "Daño de Arco al más allá mejorado",
+    "EnhancedMoonbowBasicAttack1DMG": "Daño del 1.º Arco lunar: ATQ básico mejorado",
+    "EnhancedMoonbowBasicAttack2DMG": "Daño del 2.º Arco lunar: ATQ básico mejorado",
+    "EnhancedMoonbowBasicAttack3DMG": "Daño del 3.º Arco lunar: ATQ básico mejorado",
+    "EnhancedMoonbowDodgeCounterDMG": "Daño de Arco lunar: Contraataque evasivo mejorado",
+    "FluxMoonbowDMG": "Daño de Flujo: Arco lunar",
+    "FluxMoonringDMG": "Daño de Flujo: Aro lunar",
+    "FullMoonDomainHealing": "Curación del dominio de Luna llena",
+    "MidairAttack": "ATQ aéreo",
+    "MoonbowBasicAttack1DMG": "Daño del 1.º Arco lunar: ATQ básico",
+    "MoonbowBasicAttack1Healing": "Curación del 1.º Arco lunar: ATQ básico",
+    "MoonbowBasicAttack2DMG": "Daño del 2.º Arco lunar: ATQ básico",
+    "MoonbowBasicAttack2Healing": "Curación del 2.º Arco lunar: ATQ básico",
+    "MoonbowBasicAttack3DMG": "Daño del 3.º Arco lunar: ATQ básico",
+    "MoonbowBasicAttack3Healing": "Curación del 3.º Arco lunar: ATQ básico",
+    "MoonbowDodgeCounterDMG": "Daño de Arco lunar: Contraataque evasivo",
+    "MoonbowDodgeCounterHealing": "Curación de Arco lunar: Contraataque evasivo",
+    "MoonringBasicAttack1DMG": "Daño del 1.º Aro lunar: ATQ básico",
+    "MoonringBasicAttack2DMG": "Daño del 2.º Aro lunar: ATQ básico",
+    "MoonringBasicAttack3DMG": "Daño del 3.º Aro lunar: ATQ básico",
+    "MoonringDodgeCounter": "Aro lunar: Contraataque evasivo",
+    "PulseofOriginsDMG": "Daño de Pulso de los orígenes",
+    "UnfinishedRefrainDMG": "Daño de Estribillo inacabado"
+  },
+  "buffs": {
+    "InherentSkillDerivation": {
+      "details": "<div>Habilidad Intro o Liberación de resonancia otorga a Iuno 5 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de la luz tenue</span>.</div>",
+      "name": "Habilidad inherente: Derivación"
+    },
+    "InherentSkillWaxingAscent": {
+      "details": "<div>Cada Ataque básico, Ataque cargado, Contraataque evasivo, Habilidad de resonancia, Liberación de resonancia o Habilidad Intro de Iuno otorga 1 escudo equivalente al 32% de su ATQ durante 15 s. El escudo no puede transferirse al personaje entrante.</div>",
+      "name": "Habilidad inherente: Ascenso creciente"
+    }
+  },
+  "chains": {
+    "SequenceNode1WaxorWaneAllGildtheBough": {
+      "details": "<div>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar</span>, el ATQ aumenta un 40%.<br>Dentro del <span style=\"color:#ffd12f;\" class=\"font-bold\">dominio de Luna llena</span>, Iuno restaura 1 de Energía de resonancia adicional por segundo.<br>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco al más allá</span> y el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Plenitud absoluta</span> son ininterrumpibles.</div>",
+      "name": "Crece o mengua, doran la rama"
+    },
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>Si un personaje del equipo tiene 10 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de la luz tenue</span>, todo su daño se amplifica un 40% adicional.</div>",
+      "name": "Día y noche, eterno se llama"
+    },
+    "SequenceNode3IDrinkDeepofTheirForgetting": {
+      "details": "<div>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar</span>, el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco lunar: Ataque básico</span>, Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco al más allá</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco lunar: Contraataque evasivo</span> se amplifica un 65%.<br>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco lunar: Ataque básico</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco lunar: Contraataque evasivo</span> dentro de un tiempo determinado, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco al más allá</span> ya no reinicia el combo de <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco lunar: Ataque básico</span>.</div>",
+      "name": "Bebo el olvido, hondo y profundo"
+    },
+    "SequenceNode4RainySeasonDwellinMyEyes": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Plenitud absoluta</span> otorga a los personajes del equipo un escudo equivalente al 160% del ATQ de Iuno. Dura 30 s y no puede transferirse al personaje entrante.</div>",
+      "name": "La lluvia mora en mis ojos, mundo"
+    },
+    "SequenceNode5AThousandFutileGlimpses": {
+      "details": "<div>La Bonif. de daño de Liberación de resonancia aumenta un 20%.</div>",
+      "name": "Mil miradas vanas, fugaces"
+    },
+    "SequenceNode6IAmtheConstantintheChaos": {
+      "details": "<div>El multiplicador de daño del Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Plenitud absoluta</span> aumenta un 1600%.<br>Al lanzarlo, se reinicia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar: Luna nueva</span>, se restauran 100 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sensibilidad</span> y se reinicia la REU de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco al más allá</span>.</div>",
+      "name": "Soy constante en tiempos cambiantes"
+    }
+  },
+  "name": "Iuno",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Aro lunar: Ataque básico</span></span><br>Realiza hasta 3 ataques consecutivos con el <span style=\"color:#ffd12f;\" class=\"font-bold\">Aro lunar</span> que infligen <span style=\"color:#c7ffed\";>Daño Aero</span>.</span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar un Ataque descendente, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.</span><br><br><span class=\"Title\">Aro lunar: Contraataque evasivo</span></span><br>Tras una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión</span> exitosa, pulsa rápidamente Ataque básico para atacar al objetivo e infligir <span style=\"color:#c7ffed\";>Daño Aero</span> con el <span style=\"color:#ffd12f;\" class=\"font-bold\">Aro lunar</span>. Pulsa Ataque básico poco después de lanzar esta habilidad para ejecutar el 3.º Aro lunar: Ataque básico.<br><br><span class=\"Title\">Arco lunar: Ataque básico</span></span><br>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Flujo: Aro lunar</span>, Iuno activa el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar: Luna nueva</span>. En este estado, Iuno atacará con el <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco lunar</span>.<br>Realiza hasta 3 ataques consecutivos con el <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco lunar</span> que infligen <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado daño de Liberación de resonancia.<br>Se puede lanzar en el aire.<br><br><span class=\"Title\">Arco lunar: Contraataque evasivo</span></span><br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar: Luna nueva</span>, tras una evasión exitosa, pulsa rápidamente Ataque básico para atacar al objetivo e infligir <span style=\"color:#c7ffed\";>Daño Aero</span> con el <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco lunar</span>, considerado daño de Liberación de resonancia.<br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar: Luna nueva</span>, pulsa Ataque básico poco después de lanzar esta habilidad para ejecutar el 3.º Arco lunar: Ataque básico.<br>Se puede lanzar en el aire.</div>",
+      "name": "Ataque normal: Pasos de la luna"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ciclo lunar</span></span><br>Iuno puede activar el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar</span> mediante lanzar Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Estribillo de cierre</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Liberación de resonancia</span>.<br>Ciclo lunar tiene dos estados: <span style=\"color:#ffd12f;\" class=\"font-bold\">Media luna</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Luna nueva</span>. Por defecto, Iuno entra en <span style=\"color:#ffd12f;\" class=\"font-bold\">Media luna</span> al activar Ciclo lunar, y puede alternar entre ambos usando <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Flujo</span>.<br>En Ciclo lunar, el Salto se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Flujo</span> y no se puede restaurar resistencia en el aire.<br>El movimiento se convierte en <span style=\"color:#ffd12f;\" class=\"font-bold\">Navegar</span>, que consume resistencia de forma continua para desplazarse en el aire.<br>El estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar</span> termina al interactuar con el entorno, usar Utilidades o mantener pulsado Saltar.<br><br><span class=\"Title\">Ciclo lunar: Media luna</span></span><br>Iuno ataca con el Aro lunar, restaurando <span style=\"color:#ffd12f;\" class=\"font-bold\">Sensibilidad</span> al golpear.<br>Puede lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Flujo: Arco lunar</span>, que inflige <span style=\"color:#c7ffed\";>Daño Aero</span> y activa el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar: Luna nueva</span>. Este daño se considera daño de Liberación de resonancia.<br>Se puede lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Flujo: Arco lunar</span> en el aire.<br><br><span class=\"Title\">Ciclo lunar: Luna nueva</span></span><br>Iuno ataca con el Arco lunar. En este estado, usar <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco lunar: Ataque básico</span>, Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco al más allá</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco lunar: Contraataque evasivo</span> consume <span style=\"color:#ffd12f;\" class=\"font-bold\">Sensibilidad</span> para aumentar el multiplicador de daño, restaurar Energía de Concierto adicional y curar a los aliados cercanos.<br>Puede lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Flujo: Aro lunar</span>, que inflige <span style=\"color:#c7ffed\";>Daño Aero</span> y activa el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar: Media luna</span>. Este daño se considera daño de Liberación de resonancia.<br>Se puede lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Flujo: Aro lunar</span> en el aire.<br><br><span class=\"Title\">Ataque cargado: Plenitud absoluta</span></span><br>Cuando la Energía de Concierto está llena, el Ataque cargado se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Plenitud absoluta</span>.<br>Al lanzarla, finaliza el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar</span>, cura a los aliados cercanos, inflige <span style=\"color:#c7ffed\";>Daño Aero</span> a los objetivos próximos (considerado daño de Liberación de resonancia), y crea un dominio de <span style=\"color:#ffd12f;\" class=\"font-bold\">Luna llena</span> en la ubicación de Iuno. Este efecto solo puede activarse una vez cada 25 s.<br>Se puede lanzar en el aire.<br><br><span class=\"Title\">Dominio de Luna llena</span></span><br>Dentro del dominio, los personajes recuperan PS y resistencia periódicamente.<br>Cuando el personaje entrante obtiene un escudo, recibe 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de la luz tenue</span>. Este efecto puede activarse una vez cada 0.5 s.<br><br><span class=\"Title\">Bendición de la luz tenue</span></span><br>El personaje afectado tiene todo el daño amplificado en un 4% durante 10 s, acumulándose hasta 10 veces. Obtener nuevas acumulaciones reinicia la duración. El efecto termina al cambiar de personaje.<br><br><span class=\"Title\">Sensibilidad</span></span><br>Máximo 100 de Sensibilidad.<br>Se restauran 40 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sensibilidad</span> al lanzar la Habilidad Intro.<br>Se restauran 60 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sensibilidad</span> al lanzar la Liberación de resonancia.<br>Se restauran 25 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sensibilidad</span> al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Estribillo de cierre</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Estribillo inacabado</span>.<br>Se restaura <span style=\"color:#ffd12f;\" class=\"font-bold\">Sensibilidad</span> al golpear con Aro lunar: Ataque básico, Aro lunar: Contraataque evasivo o Ataque aéreo en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar</span>.</div>",
+      "name": "Circuito del Forte: Flujo y reflujo"
+    },
+    "introAttacks": {
+      "description": "<div>Inflige <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Habilidad Intro: Manifestación iluminada"
+    },
+    "liberationAttacks": {
+      "description": "<div>Inflige <span style=\"color:#c7ffed\";>Daño Aero</span> y activa el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar</span>.<br>Se puede lanzar en el aire.</div>",
+      "name": "Liberación de resonancia: Bajo las mareas lunares"
+    },
+    "outroAttacks": {
+      "description": "<div>Ataca al objetivo para infligir un 100% de <span style=\"color:#c7ffed\";>Daño Aero</span>. El personaje entrante tiene su daño de Ataque cargado amplificado en un 50% durante 14 s o hasta cambiar de personaje.<br>La Habilidad Outro no interrumpe el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Plenitud absoluta</span>, y su efecto sigue activo.</div>",
+      "name": "Habilidad Outro: Del oscuro al claro"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Pulso de los orígenes</span></span><br>Iuno se lanza hacia adelante, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br><br><span class=\"Title\">Estribillo de cierre</span></span><br>Cuando Iuno no está en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar</span>, lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Aro lunar: Ataque básico</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Pulso de los orígenes</span> reemplaza la Habilidad de resonancia por <span style=\"color:#ffd12f;\" class=\"font-bold\">Estribillo de cierre</span> durante 5 s.<br>Estribillo de cierre desata una ráfaga de golpes que inflige <span style=\"color:#c7ffed\";>Daño Aero</span> y activa el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar</span>.<br><br><span class=\"Title\">Estribillo inacabado</span></span><br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar: Media luna</span>, la Habilidad de resonancia se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Estribillo inacabado</span>.<br>Estribillo inacabado desata una ráfaga de golpes que inflige <span style=\"color:#c7ffed\";>Daño Aero</span>.<br>Estribillo inacabado comparte la REU con Estribillo de cierre.<br><br><span class=\"Title\">Arco al más allá</span></span><br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciclo lunar: Luna nueva</span>, la Habilidad de resonancia se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco al más allá</span>, con 2 cargas iniciales.<br>Al lanzar Arco al más allá, Iuno se desplaza infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado daño de Liberación de resonancia.<br>La entrada direccional aumenta la distancia. Si es golpeada o lanzada, lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Arco al más allá</span> la recupera de inmediato.<br>Se puede lanzar en el aire.</div>",
+      "name": "Habilidad de resonancia: Fuga de previsión"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Brazales"
+    }
+  },
+  "teamBuffs": {
+    "BlessingoftheWanLight": {
+      "details": "Cuando el personaje entrante obtiene un escudo, recibe 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de la luz tenue</span>. Este efecto puede activarse una vez cada 0.5 s. <span class=\"Title\">Bendición de la luz tenue</span></span> El personaje afectado tiene todo el daño amplificado en un 4% durante 10 s, acumulándose hasta 10 veces."
+    },
+    "OutroSkillFromGloomtoGleam": {
+      "details": "El personaje entrante tiene su daño de Ataque cargado amplificado en un 50% durante 14 s o hasta cambiar de personaje.",
+      "name": "Outro Skill: Del oscuro al claro"
+    },
+    "SequenceNode2DayorNightLetThisBeEternal": {
+      "details": "<div>Si un personaje del equipo tiene 10 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Bendición de la luz tenue</span>, todo su daño se amplifica un 40% adicional.</div>",
+      "name": "Sequence Node 2: Día y noche, eterno se llama"
+    }
+  }
+}

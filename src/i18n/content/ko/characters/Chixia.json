@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "PowPowDodgeCounterDMG": "회피 반격 피해",
+    "PowPowFullChargeHeavyAttackDMG": "풀 차지 강공격 피해",
+    "PowPowHeavyAttackDMG": "강공격 피해",
+    "PowPowMidAirAttackDMG": "공중 공격 피해",
+    "PowPowStage1DMG": "1단 피해",
+    "PowPowStage2DMG": "2단 피해",
+    "PowPowStage3DMG": "3단 피해",
+    "PowPowStage4DMG": "4단 피해"
+  },
+  "buffs": {
+    "InherentSkillNumbinglySpicy": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">억압</span> 지속 기간 동안, 「열압탄」을 발사해 명중할 때마다 공격력이 1% 증가되고, 10초간 지속되며, 최대 30스택 중첩이 가능하다</div>",
+      "name": "고유 스킬: 극도로 매운맛"
+    },
+    "InherentSkillScorchingMagazine": {
+      "details": "<div>「열압탄」의 최대 용량이 10발 증가하고, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭격의 천둥소리</span>의 피해가 50% 증가된다</div>",
+      "name": "고유 스킬: 뜨거운 탄창"
+    }
+  },
+  "chains": {
+    "SequenceNode1No1HeroPlayFan": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭격의 천둥소리</span> 발동 시, 반드시 크리티컬이 발동한다</div>",
+      "name": "극장의 영웅극"
+    },
+    "SequenceNode2LeapingSparkles": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 불길</span> 기간에 목표 1개 격파할 때마다 5pt 공명 에너지 회복, 매번 최대 20pt 회복 가능하다</div>",
+      "name": "도약의 불꽃"
+    },
+    "SequenceNode3EternalFlames": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 불길</span>은 HP가 50%보다 낮은 목표에 대한 피해가 40%증가한다</div>",
+      "name": "불멸의 횃불"
+    },
+    "SequenceNode4HerosUltimateMove": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 불길</span> 발동 시, 치샤는 60발 「열압탄」을 획득하고 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">투쟁의 마음</span>의 쿨타임을 1회 즉시 리셋한다</div>",
+      "name": "영웅의 필살기"
+    },
+    "SequenceNode5TriumphantExplosions": {
+      "details": "<div>고유 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">극도로 매운맛</span>이 스택 최대치까지 중첩 시 공격력이 추가로 30% 증가한다</div>",
+      "name": "승리의 불꽃 총알"
+    },
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭격의 천둥소리</span> 발동 후, 파티 내의 캐릭터의 일반 공격 피해 보너스가 25% 증가하며, 15초간 지속된다</div>",
+      "name": "종영의 컴백 쿠키영상"
+    }
+  },
+  "name": "치샤",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br> <br>최대 4단 연속 사격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">강공격</span></span><br> <br>조준 상태 진입 시, 강화된 사격을 할 수 있다. <br>차지 완료 후 목표를 공격하면 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">공중 공격</span></span><br> <br>스태미나를 소모하여 공중에서 목표에게 연속 사격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">회피 반격</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 기간 내 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다</div>",
+      "name": "기본 공격: 펑펑"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">공명 스킬·억압</span></span><br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">투쟁의 마음</span>을 길게 눌러 <span style=\"color:#ffd12f;\" class=\"font-bold\">억압</span> 상태로 진입한다.<br>해당 상태 진입 시:<br> · 지속적으로 「열압탄」을 소모한 후 목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 공명 스킬 피해로 적용된다.<br> · <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">4단 일반 공격</span>이 발동되어 <span style=\"color:#fbcaad;\">용융 피해</span>를 가하며 억압 상태가 종료된다. 해당 피해는 일반 공격 피해로 적용된다.<br> · <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누를 시 이미「열압탄」 30발이 소모된 경우, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭격의 천둥소리</span>가 발동되며, 억압 상태가 종료된다.<br> · 「열압탄」이 전부 소모되면 억압 상태가 종료된다.<br> </span><br><br><span class=\"Title\">공명 스킬·폭격의 천둥소리</span></span><br><span style=\"color:#fbcaad;\">용융 피해</span>를 입히며 해당 피해는 공명 스킬 피해로 적용된다.<br> </span><br><br><span class=\"Title\">「열압탄」 획득 규칙</span></span><br>「열압탄」 최대 누적 가능: 60발<br>고유 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 탄창</span>이  「열압탄」 용량 최대치를 10발까지 확장할 수 있다.<br>기본 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">펑펑</span>이 목표에 명중될 시, 「열압탄」을 적립할 수 있다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">당당히 등장</span> 발동 시, 「열압탄」을 적립할 수 있다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">투쟁의 마음</span> 발동 시, 「열압탄」을 적립할 수 있다</div>",
+      "name": "공명 회로: 영웅의 불길"
+    },
+    "introAttacks": {
+      "description": "<div>씩씩하게 등장하여 목표를 빠르게 사격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 당당히 등장"
+    },
+    "liberationAttacks": {
+      "description": "<div>체내 열 흐름이 나타나고 주변 목표를 빠르게 사격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다</div>",
+      "name": "공명 해방: 뜨거운 불길"
+    },
+    "outroAttacks": {
+      "description": "<div>스킬 목표를 중심으로 충격파를 방출하여 범위 내의 목표에 치샤 공격력의 530.00%에 해당하는 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다</div>",
+      "name": "반주 스킬: 도약의 불빛"
+    },
+    "skillAttacks": {
+      "description": "<div>투지를 불태워 목표를 향해 고속으로 연사하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다.<br> </span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">투쟁의 마음</span>은 초기 2회 사용 가능 횟수를 보유한다</div>",
+      "name": "공명 스킬: 투쟁의 마음"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권총"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭격의 천둥소리</span> 발동 후, 파티 내의 캐릭터의 일반 공격 피해 보너스가 25% 증가하며, 15초간 지속된다</div>",
+      "name": "Sequence Node 6: 종영의 컴백 쿠키영상"
+    }
+  }
+}

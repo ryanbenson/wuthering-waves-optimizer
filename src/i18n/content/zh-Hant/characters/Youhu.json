@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "DoublePunBonusHealing": "雙關額外治療量",
+    "FrostyPunchesDodgeCounterDMG": "閃避反擊傷害",
+    "FrostyPunchesMidAirAttackDMG": "空中攻擊傷害",
+    "FrostyPunchesStage1DMG": "第一段傷害",
+    "FrostyPunchesStage4DMG": "第四段傷害",
+    "PoeticEssenceHealing": "詩中物治療量",
+    "PoeticEssenceSkillDMG": "詩中物技能傷害",
+    "ScrollDivinationHealing": "匣中問禎治療量"
+  },
+  "buffs": {
+    "InherentSkillRareFind": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">遂心匣</span>時，釉瑚的冷凝傷害加成提升15%，持續14秒。</div>",
+      "name": "固有技能: 珠璣"
+    },
+    "InherentSkillTreasuredPiece": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">奇珍賞</span>時，回復附近隊伍中所有角色的生命值，回復量為共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">匣中問禎</span>治療量的30%。</div>",
+      "name": "固有技能: 片玉"
+    }
+  },
+  "chains": {
+    "SequenceNode1WatersideRespite": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">問禎</span>時，釉瑚有10%機率免疫傷害和受擊，持續5秒，若切換至其他角色則該效果提前結束。</div>",
+      "name": "港邊小憩"
+    },
+    "SequenceNode2SunroomSiesta": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">對偶</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">聯珠</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">合說</span>對共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">詩中物</span>的傷害提升效果額外生效一次。</div>",
+      "name": "堂側酣睡"
+    },
+    "SequenceNode3RestlessSleep": {
+      "details": "<div>釉瑚的攻擊提升20%。</div>",
+      "name": "火中噩魘"
+    },
+    "SequenceNode4FrostedLullaby": {
+      "details": "<div>每次施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">匣中問禎</span>時，有20%機率不進入冷卻狀態。</div>",
+      "name": "雪夜迷寐"
+    },
+    "SequenceNode5DreamlandMeander": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">遂心匣</span>時，釉瑚的暴擊提升15%，持續14秒。</div>",
+      "name": "萬里淺眠"
+    },
+    "SequenceNode6SlumberEvermore": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">奇珍賞</span>時，獲得1層<span style=\"color:#ffd12f;\" class=\"font-bold\">霽青</span>效果，最多可疊加4層，持續7秒，每層<span style=\"color:#ffd12f;\" class=\"font-bold\">霽青</span>使釉瑚的暴擊傷害提升15%。</div>",
+      "name": "千秋一枕"
+    }
+  },
+  "name": "釉瑚",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多4段的連續攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>·當【霜色】達到上限時，長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將施放<span style=\"color:#ffd12f;\" class=\"font-bold\">落霜墜</span>。<br>·處於<span style=\"color:#ffd12f;\" class=\"font-bold\">搖匣</span>狀態並攢滿【霜色】時，鬆開<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將直接施放<span style=\"color:#ffd12f;\" class=\"font-bold\">落霜墜</span>。若釉瑚此時無法施放<span style=\"color:#ffd12f;\" class=\"font-bold\">落霜墜</span>，則直接進行一次<span style=\"color:#ffd12f;\" class=\"font-bold\">問禎</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【霜色】的獲取規則：</span><br>·當【霜色】未達到上限時，按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">搖匣</span>狀態，持續積攢【霜色】。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>命中敵人時，獲得【霜色】。<br> </span><br><br><span class=\"Title\">重擊·落霜墜</span></span><br>釉瑚將向前衝擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，並進行一次<span style=\"color:#ffd12f;\" class=\"font-bold\">問禎</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後，釉瑚未擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>的情況下，一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會向前衝擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，並進行一次<span style=\"color:#ffd12f;\" class=\"font-bold\">問禎</span>。</div>",
+      "name": "常態攻擊: 霜墜"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>釉瑚擁有四個【吉兆】時，長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將施放<span style=\"color:#ffd12f;\" class=\"font-bold\">詩中物</span>，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，此次傷害為共鳴技能傷害，並且回復附近隊伍中所有角色的生命值。<br>釉瑚最多同時擁有四個【吉兆】。</span><br><br><span class=\"Title\">詩中物</span></span><br>對範圍敵人造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，並且根據【吉兆】組合的不同獲得以下的一種額外效果：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">飛白</span>：每種【吉兆】都擁有時。對命中的敵人造成額外共振值傷害。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">對偶</span>：擁有一對相同的【吉兆】時。<span style=\"color:#ffd12f;\" class=\"font-bold\">詩中物</span>造成的傷害提升70%。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">雙關</span>：擁有兩對相同的【吉兆】時。額外回復附近隊伍中所有角色的生命值。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">聯珠</span>：擁有三個相同的【吉兆】時。<span style=\"color:#ffd12f;\" class=\"font-bold\">詩中物</span>造成的傷害提升175%。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">合說</span>：擁有四個相同的【吉兆】時。同時觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">飛白</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">雙關</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">聯珠</span>的效果。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">詩中物</span>後，清除所有【吉兆】。</span><br><br><span class=\"Title\">【吉兆】的獲取規則</span></span><br>·施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">匣中問禎</span>、變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">遂心匣</span>、重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">落霜墜</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">如意卜</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>時，獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>。<br>·釉瑚擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>的狀態下，點擊<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>時，根據<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>進行對應的<span style=\"color:#ffd12f;\" class=\"font-bold\">奇珍賞</span>，並獲得對應的【吉兆】。</div>",
+      "name": "共鳴回路: 詩中物"
+    },
+    "introAttacks": {
+      "description": "<div>釉瑚擲出匣子，並進行一次<span style=\"color:#ffd12f;\" class=\"font-bold\">問禎</span>。</div>",
+      "name": "變奏技能: 遂心匣"
+    },
+    "liberationAttacks": {
+      "description": "<div>釉瑚把匣子用力丟出去，對範圍內的敵人造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br>爆炸期間會出現按鈕， 限時內點擊按鈕可獲得對應<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>，若限時內未點擊按鈕，則會隨機獲得一個<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>。</div>",
+      "name": "共鳴解放: 如意卜"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色的協同攻擊傷害加深100%，效果持續28秒。</div>",
+      "name": "延奏技能: 鑑珍"
+    },
+    "skillAttacks": {
+      "description": "<div>釉瑚擲出匣子，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，回復附近隊伍中所有角色的生命值，並進行一次<span style=\"color:#ffd12f;\" class=\"font-bold\">問禎</span>。</span><br><br><span class=\"Title\">問禎</span></span><br>進行<span style=\"color:#ffd12f;\" class=\"font-bold\">問禎</span>後，有機率獲得不同的<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>。<br>擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>的狀態下，點擊<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>時，根據<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>進行對應的<span style=\"color:#ffd12f;\" class=\"font-bold\">奇珍賞</span>。<br>擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>的狀態下獲得新的<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>，則會用新的<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>替換掉舊的<span style=\"color:#ffd12f;\" class=\"font-bold\">禎祥</span>。</span><br><br><span class=\"Title\">奇珍賞</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">編鐘</span>：使用編鐘進行攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。編鐘削減怪物共振度的能力較強。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">如意</span>：使用如意對前方進行揮打，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。如意的傷害倍率較高。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">鼎</span>：跳上鼎往前位移撞擊敵人，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。鼎的打斷能力較強。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">面具</span>：丟出面具對前方敵人進行攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。面具可牽引飛行路徑上的目標。</div>",
+      "name": "共鳴技能: 匣中問禎"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·臂鎧"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillTimelessClassics": {
+      "details": "<div>下一位登場角色的協同攻擊傷害加深100%，效果持續28秒。",
+      "name": "Outro Skill: 鑑珍"
+    }
+  }
+}

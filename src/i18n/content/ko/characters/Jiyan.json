@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "회피 반격 피해",
+    "HeavyAttackDMG2": "강공격 피해",
+    "MidAirAttackDMG2": "공중 공격 피해",
+    "MidAirAttackFollowUpDMG": "공중 공격 추가 공격 피해"
+  },
+  "buffs": {
+    "ForteCircuitQingloongatWar2": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">파진 상태</span>일 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진의 창</span> 피해가 20% 증가되며, 「파진치」는 더 이상 소모되지 않는다.</div>"
+    },
+    "InherentSkillHeavenlyBalance": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">청룡의 습격</span> 발동 후, 기염의 공격력이 10% 증가하며, 15초간 지속된다</div>",
+      "name": "고유 스킬: 수천평란"
+    },
+    "InherentSkillTempestTaming": {
+      "details": "<div>공격으로 목표 명중 시, 기염의 크리티컬 피해가 12% 증가하며, 8초간 지속된다</div>",
+      "name": "고유 스킬: 온풍집류"
+    }
+  },
+  "chains": {
+    "SequenceNode1Benevolence": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진의 창</span>의 사용 횟수가 1회 증가한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진의 창</span> 발동 시 소모하는 「파진치」가 15pt 감소한다</div>",
+      "name": "구원"
+    },
+    "SequenceNode2Versatility": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">청룡의 습격</span> 발동 후, 기염은 30pt 「파진치」를 획득하는 동시에 공격력이 28% 증가되고, 15초간 지속되며, 15초마다 1회 발생할 수 있다</div>",
+      "name": "변통"
+    },
+    "SequenceNode3Spectation": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진의 창</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡·결정</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡·처형</span> 또는 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">청룡의 습격</span> 발동 시, 기염의 크리티컬이 16% 증가하고, 크리티컬 피해가 32% 증가하며, 8초간 지속된다</div>",
+      "name": "통찰"
+    },
+    "SequenceNode4Prudence": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡 · 결정</span> 혹은 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡 · 처형</span> 발동 시, 파티 내 캐릭터의 강공격 피해 보너스가 25% 증가하며, 30초간 지속된다</div>",
+      "name": "절묘"
+    },
+    "SequenceNode5ResolutionATK": {
+      "details": "<div>공격으로 목표 명중 시, 기염의 공격력이 3% 증가하고, 8초간 지속되며, 최대 15스택 중첩이 가능하다. 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">청룡의 습격</span> 발동 후, 스택 최대치까지 중첩된다</div>"
+    },
+    "SequenceNode6Fortitude": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>, 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">청룡의 습격</span> 또는 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진의 창</span> 사용할 때마다, 1스택의 「예리한 기세」를 획득하며 최대 2스택까지 중첩이 가능하다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡·처형</span> 발동 시, 모든 「예리한 기세」가 소모되며, 매 스택의 「예리한 기세」가 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡·처형</span>의 피해 배율을 120% 상승시킨다</div>",
+      "name": "무적"
+    }
+  },
+  "name": "기염",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br> <br>최대 5단 연속 공격을 가하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">강공격</span></span><br> <br>스태미나를 소모하여 돌진 공격을 가하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">강공격·용의 승천</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 기간 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 누를 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 종료 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">용의 승천</span>이 발동되며 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">강공격·은신참</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 기간 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 뗄 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 종료 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">은신참</span>을 발동하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">공중 공격</span></span><br> <br>스태미나을 소모하여 공중 낙하 공격을 하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br><span style=\"color:#ffd12f;\" class=\"font-bold\">낙하 공격</span> 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표에게 추가 공격을 가하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br> </span><br> <br><span class=\"Title\">공중 공격·청룡의 낙하</span></span><br> <br>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">용의 승천</span> 또는 공중에서 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진의 창</span> 발동 후의 일정 시간 내에 공중 공격을 가하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힐 수 있다. <br> </span><br> <br><span class=\"Title\">회피 반격</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 기간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표에 공격을 가하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 고독한 창"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진의 창</span> 발동 시, 누적된 「파진치」가 30pt 이상일 시, 30pt의 「파진치」를 소모하여 이번 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진의 창</span>의 피해를 20% 증가시킨다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">파진 상태</span>일 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">돌진의 창</span> 피해가 20% 증가되며, 「파진치」는 더 이상 소모되지 않는다.<br> </span><br><br><span class=\"Title\">공명 해방 · 승천하는 청룡 · 처형</span></span><br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡 · 결정</span> 발동 시, 누적된 「파진치」가 30pt 이상일 시, 30pt의 「파진치」를 소모하여 승천하는 청룡 · 처형을 발동하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 해당 피해는 강공격 피해로 적용된다.<br>낮은 공중에서 승천하는 청룡 · 처형을 발동할 수 있다.<br> </span><br><br><span class=\"Title\">「파진치」 획득 규칙</span></span><br>「파진치」 최대 누적 가능: 60pt<br>기본 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">고독한 창</span>이 목표에 명중 시 「파진치」를 누적한다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">청룡의 습격</span>이 목표에 명중 시 「파진치」를 누적한다.<br>15초 이내에 기염이 목표를 명중시키지 못할 시 「파진치」는 점차 감소된다</div>",
+      "name": "공명 회로: 청룡파진"
+    },
+    "introAttacks": {
+      "description": "<div>기염이 창을 들고, 공중에서 목표를 찌르고, <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 청룡의 습격"
+    },
+    "liberationAttacks": {
+      "description": "<div>승천하는 청룡·결정 발동 후, 기염은 <span style=\"color:#ffd12f;\" class=\"font-bold\">파진 상태</span>에 들어간다. <br> </span><br><br><span class=\"Title\">파진 상태</span></span><br>·기염의 경직 저항력이 향상된다.<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 및 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>이 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">파진의 창</span>으로 전환된다.<br> </span><br><br><span class=\"Title\">강공격 · 파진의 창</span></span><br>최대 3단 연속 공격으로 <span style=\"color:#c7ffed\";>기류 피해</span>를 가하며, 해당 피해는 강공격 피해로 적용된다</div>",
+      "name": "공명 해방: 승천하는 청룡·결정"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터가 강공격으로 목표 명중 시, 기염은 장창을 소환하여 협동 공격을 하며, 기염 공격력의 313.40%에 해당하는 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 해당 협동 공격 효과는 8초간 지속되고, 1초마다 1번 발생할 수 있으며, 최대 2번 발생할 수 있다</div>",
+      "name": "반주 스킬: 극기의 각오"
+    },
+    "skillAttacks": {
+      "description": "<div>일정 거리를 앞으로 돌진하며 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. <br> </span><br>  <br>공중에서 시전이 가능하다</div>",
+      "name": "공명 스킬: 돌진의 창"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 대검"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4Prudence": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡 · 결정</span> 혹은 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">승천하는 청룡 · 처형</span> 발동 시, 파티 내 캐릭터의 강공격 피해 보너스가 25% 증가하며, 30초간 지속된다</div>",
+      "name": "Sequence Node 4: 절묘"
+    }
+  }
+}

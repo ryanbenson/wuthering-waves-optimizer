@@ -1,0 +1,97 @@
+{
+  "attacks": {
+    "EnergizedPounceDMG": "强化前扑伤害",
+    "EnergizedReboundDMG": "强化后撤伤害",
+    "FlyingStars": "飞星",
+    "GlareDMG": "强光伤害",
+    "PounceDMG": "前扑伤害",
+    "ReboundDMG": "后撤伤害",
+    "RedLightDodgeCounterDMG": "红灯·闪避反击伤害",
+    "RedLightHeavyAttack": "红灯·重击伤害",
+    "RedLightStage1DMG": "红灯·普攻一段伤害",
+    "RedSpotlightBasicAttack1DMG": "红灯聚光·普攻一段伤害",
+    "RedSpotlightBasicAttack2DMG": "红灯聚光·普攻二段伤害",
+    "RedSpotlightBasicAttack3DMG": "红灯聚光·普攻三段伤害",
+    "RedSpotlightHeavyAttackDMG": "红灯聚光·重击伤害",
+    "SingleLaserBeamDMG": "强光穿射每段伤害",
+    "YellowLightBasicAttack": "黄灯·普攻",
+    "YellowLightPlungingAttack": "黄灯·下落攻击"
+  },
+  "buffs": {
+    "InherentSkillExpediting": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">强化·前扑</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">强化·后撤</span>时，5秒内灯灯攻击力提升10%。</div>",
+      "name": "固有技能: 奔赴"
+    },
+    "InherentSkillPathfinding": {
+      "details": "<div>红灯模式期间，灯灯导电伤害加成提升10%。</div>",
+      "name": "固有技能: 寻路"
+    }
+  },
+  "chains": {
+    "SequenceNode1ParcelToBeDelivered": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">强化·后撤</span>后3秒内，逐渐回复60点耐力。</div>",
+      "name": "包裹正等待揽收"
+    },
+    "SequenceNode2LolloLogisticsReadytoHelp": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">强化·前扑</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">强化·后撤</span>攻击敌人时，无视对方20%的防御。</div>",
+      "name": "呜呜物流已收件"
+    },
+    "SequenceNode3PriorityParcelInTransit": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">啾啾专送</span>造成的伤害提升30%。</div>",
+      "name": "特快专递运输中"
+    },
+    "SequenceNode4CaptainLumiAtYourService": {
+      "details": "<div>灯灯普攻伤害加成提升30%。</div>",
+      "name": "灯灯正为您派送"
+    },
+    "SequenceNode5ParcelCollectedOnTime": {
+      "details": "<div>【光能】充满时，<span style=\"color:#ffd12f;\" class=\"font-bold\">强光穿射</span>造成的伤害倍率提升100%。</div>",
+      "name": "快件已顺利签收"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">啾啾专送</span>时，队伍中的角色的攻击提升20%，持续20秒。</div>",
+      "name": "给个五星好评哦"
+    }
+  },
+  "name": "灯灯",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">黄灯·普攻</span></span><br>召唤啾啾进行三连射击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br><br><span class=\"Title\">黄灯·加速</span></span><br>短按闪避，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">加速</span>，并进入<span style=\"color:#ffd12f;\" class=\"font-bold\">疾奔</span>状态，<span style=\"color:#ffd12f;\" class=\"font-bold\">加速</span>无法成功闪避敌人的攻击。<br><br><span class=\"Title\">黄灯·疾奔</span></span><br>该状态下，自动释放<span style=\"color:#ffd12f;\" class=\"font-bold\">飞星</span>攻击被锁定的敌人，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为普攻伤害。<br><br><span class=\"Title\">黄灯·下落攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br><br><span class=\"Title\">红灯·普攻</span></span><br>进行最多3段的连续攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br><br><span class=\"Title\">红灯·重击</span></span><br>消耗耐力，啾啾和灯灯一同下砸，攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为普攻伤害。<br><br><span class=\"Title\">红灯·下落攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br><br><span class=\"Title\">红灯·闪避反击</span></span><br>成功闪避后一定时间内短按普攻，攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "常态攻击: 前路领航"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">强化·前扑</span></span><br>当【黄灯光能】满时，共鸣技能替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">强化·前扑</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，并进入<span style=\"color:#ffd12f;\" class=\"font-bold\">红灯聚光</span>模式，此次伤害为普攻伤害。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">红灯聚光</span>模式期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">红灯·普攻</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">红灯·重击</span>造成伤害的倍率提升，回复的【光能】增加。<br>施放4次普攻或重击后，退出<span style=\"color:#ffd12f;\" class=\"font-bold\">红灯聚光</span>模式。<br><br><span class=\"Title\">强化·后撤</span></span><br>当【红灯光能】满时，共鸣技能替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">强化·后撤</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，并进入<span style=\"color:#ffd12f;\" class=\"font-bold\">黄灯聚光</span>模式，此次伤害为普攻伤害。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">黄灯聚光</span>模式期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">飞星</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">强光</span>，造成伤害的倍率提升，回复的【光能】增加。<br>施放6次<span style=\"color:#ffd12f;\" class=\"font-bold\">强光</span>后，退出<span style=\"color:#ffd12f;\" class=\"font-bold\">黄灯聚光</span>模式。<br><br><span class=\"Title\">强光穿射</span></span><br>灯灯施放延奏技能时，消耗当前模式的全部【光能】。<br>消耗的【光能】大于等于25点时，可施放强光穿射，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为普攻伤害。<br>每25点【光能】可使强光穿射的伤害段数加1，最多4段。<br><br><span class=\"Title\">黄灯光能获取规则</span></span><br>上限100点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">黄灯·普攻</span>命中目标，可获得【黄灯光能】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">飞星</span>命中目标，可获得【黄灯光能】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">强光</span>命中目标，可获得【黄灯光能】。<br>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">强化·后撤</span>命中目标，可获得【黄灯光能】。<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">专项派送</span>时，可获得【黄灯光能】。<br><br><span class=\"Title\">红灯光能获取规则</span></span><br>上限100点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">红灯</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">红灯聚光</span>模式期间，常态攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">前路领航</span>命中目标，可获得【红灯光能】。</div>",
+      "name": "共鸣回路: 信号闪耀"
+    },
+    "introAttacks": {
+      "description": "<div>进入<span style=\"color:#ffd12f;\" class=\"font-bold\">黄灯模式</span>，攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "变奏技能: 专项派送"
+    },
+    "liberationAttacks": {
+      "description": "<div>灯灯将啾啾巨大化之后投掷出去，攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "共鸣解放: 啾啾专送"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登场角色共鸣技能伤害加深38%，效果持续10秒，若切换至其他角色则该效果提前结束。</div>",
+      "name": "延奏技能: 护航"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">前扑</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">黄灯</span>模式期间，共鸣技能转换为前扑，消耗耐力，灯灯朝技能目标位置进行前冲爪击，并切换为<span style=\"color:#ffd12f;\" class=\"font-bold\">红灯</span>模式。<br>灯灯登场时会施放一次不消耗耐力的<span style=\"color:#ffd12f;\" class=\"font-bold\">前扑</span>。<br><br><span class=\"Title\">后撤</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">红灯</span>模式期间，共鸣技能转换为后撤，消耗耐力，灯灯朝后方撤退，攻击目标，并切换为<span style=\"color:#ffd12f;\" class=\"font-bold\">黄灯</span>模式。<br><br><span class=\"Title\">黄灯模式</span></span><br>黄灯模式期间，进行远程攻击。<br><br><span class=\"Title\">红灯模式</span></span><br>红灯模式期间，进行近战攻击。</div>",
+      "name": "共鸣技能: 灯光探照"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·长刃"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillEscorting": {
+      "details": "<div>下一位登场角色共鸣技能伤害加深38%，效果持续10秒，若切换至其他角色则该效果提前结束。",
+      "name": "Outro Skill: 护航"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">啾啾专送</span>时，队伍中的角色的攻击提升20%，持续20秒。",
+      "name": "Sequence Node 6: 给个五星好评哦"
+    }
+  }
+}

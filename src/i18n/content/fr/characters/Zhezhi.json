@@ -1,0 +1,75 @@
+{
+  "attacks": {
+    "CreationsZenithDMG": "Dégâts Coup de maestro",
+    "InklitSpiritDMG": "Dégâts de l'Esprit encré",
+    "NormalAttackDodgeCounterDMG": "Dégâts Contre-attaque d'Esquive",
+    "NormalAttackStage1DMG": "Dégât (I)",
+    "NormalAttackStage2DMG": "Dégât (II)",
+    "NormalAttackStage3DMG": "Dégât (III)",
+    "StrokeOfGeniusDMG": "Dégâts Coup de génie"
+  },
+  "buffs": {
+    "InherentSkillCalligraphersTouch": {
+      "details": "<div>Lors du lancement de la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de génie</span> » ou de la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de maestro</span> », l'ATQ augmente de 6% pendant 27 secondes. Cet effet peut être cumulé jusqu'à 3 fois.</div>",
+      "name": "Compétence essentielle: Toucher de calligraphe"
+    }
+  },
+  "chains": {
+    "SequenceNode3ReflectionsGrace": {
+      "details": "<div>Quand Zhezhi lance la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestation</span> », la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de génie</span> » ou la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de maestro</span> », l'ATQ augmente de 15%. Cet effet peut être cumulé jusqu'à 3 fois, il dure 27 secondes.</div>",
+      "name": "Grâce du Reflet"
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>Quand vous lancez la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Toile vivante</span>, l'ATQ des personnages dans l'équipe augmente de 20% pendant 30 secondes.</div>",
+      "name": "Spectre de la Teinte"
+    },
+    "SequenceNode5CompositionsClue": {
+      "details": "<div>Pendant la durée de la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Toile vivante</span> », chaque fois que vous avez invoqué 3 <span style=\"color:#ffd12f;\" class=\"font-bold\">Esprit encré</span>, un <span style=\"color:#ffd12f;\" class=\"font-bold\">Esprit encré</span> supplémentaire sera invoqué pour effectuer une attaque coopérative. Cette attaque inflige 140% de dégâts équivalents à ceux de l'Esprit encré et ils sont considérés comme ceux d'attaque normale. Celle-ci ne déclenche pas l'effet d'invoquer l'Esprit encré.</div>",
+      "name": "Indice de Composition"
+    },
+    "SequenceNode6InfiniteLegacy": {
+      "details": "<div>Quand vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de génie</span> » ou de la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de maestro</span> », un <span style=\"color:#ffd12f;\" class=\"font-bold\">Esprit blanc</span> supplémentaire sera invoqué pour infliger 120% de dégâts équivalents à celui du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de génie</span> ». Ces dégâts sont considérés comme ceux de l'Attaque normale.</div>",
+      "name": "Héritage infini"
+    }
+  },
+  "name": "Zhezhi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Effectuer jusqu'à 3 attaques consécutives et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.</span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer des points d'Endurance pour effectuer une attaque et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br>L'Attaque lourde n'interrompe pas le combo de l'Attaque normale.</span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour effectuer jusqu'à 2 attaques consécutives en l'air et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.</span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Utilisez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie pour attaquer la cible et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.</div>",
+      "name": "Attaques normales: Pinceau Atténuant"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Empreintes Phantasmiques</span></span><br>Quand Zhezhi lance sa Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestation</span> » ou son Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Évocation</span> », elle peut invoquer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte Phantasmique</span>. <br>Vous pouvez avoir jusqu'à 1 « <span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte Phantasmique</span> » de chaque type. L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte Phantasmique : Gauche</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte Phantasmique : Centre</span> et l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte Phantasmique : Droite</span> peuvent exister simultanément. Chacune dure 15 secondes.</span><br><br><span class=\"Title\">Attaque lourde : Évocation</span></span><br>Les 5 mouvements ci-dessous consomment des points d'Endurance pour infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>. <br>- Appuyer longuement sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> peu après le lancement de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span>. <br>- Appuyer brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale </span> après avoir lancé la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestation</span> ».<br>- Appuyer sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après avoir lancé la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de génie</span> » ou la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de maestro</span> ».<br>- Appuyer longuement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> en l'air. <br>- Appuyer longuement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une <span style=\"color:#ffd12f;\" class=\"font-bold\">esquive</span> réussie.<br>Si Zhezhi a au moins 30 points d'« Afflatus » quand vous effectuez l'un de ces mouvements, elle consomme 30 points d'« Afflatus » pour invoquer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte Phantasmique : Centre</span>.</span><br><br><span class=\"Title\">Compétence résonatrice : Coup de génie</span></span><br>Lorsqu'une <span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte Phantasmique</span> est à proximité de Zhezhi, la Compétence résonatrice est remplacée par le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de Génie</span> ». Lorsqu'elle est lancée, Zhezhi va :<br>- Se rendre à l'emplacement de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte Phantasmique</span> et la retirer, puis invoquer un Esprit blanc pour attaquer la cible et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>, qui sont considérés comme des dégâts d'Attaque normale. Le compteur d'esquive en l'air est actualisé si l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte Phantasmique</span> est en l'air.<br>- Obtenir 1 « Délice du Peintre » qui dure 8 secondes. Cumulable jusqu'à 2 fois.<br>Peut être lancé en l'air.</span><br><br><span class=\"Title\">Compétence résonatrice : Coup de maestro</span></span><br>Lorsqu'une <span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte Phantasmique</span> est à proximité et qu'il y a 2 « Délices du Peintre », le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de Génie</span> » est remplacé par le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de maestro</span> ». Lorsqu'elle est lancée, Zhezhi va :<br>- Consommer les « Délices du Peintre ».<br>- Se rendre à l'emplacement de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte Phantasmique</span> et la retirer, puis invoquer un Esprit blanc pour attaquer la cible et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> plus considérables. Ces dégâts sont ceux de l'Attaque normale. Ceci augmente le bonus de Dégâts d'Attaque normale de 18% pendant 27 secondes. Cela actualise le compteur d'Esquive en l'air si vous vous déplacez à une <span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte Phantasmique</span> en l'air.<br>Peut être lancé en air.</span><br><br><span class=\"Title\">« Afflatus »</span></span><br>Zhezhi peut cumuler jusqu'à 90 « Afflatus ».<br>Les Attaques normales permettent d'obtenir des « Afflatus » lorsqu'elles infligent des dégâts.<br>Lancer la Compétence d'Intro permet d'obtenir des « Afflatus ».</div>",
+      "name": "Forte Circuit: Encre et Lavis"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer la cible et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.</div>",
+      "name": "Compétence d'Intro: Ruines radieuses"
+    },
+    "liberationAttacks": {
+      "description": "<div>Invoquer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esprit encré</span> dans le combat.<br>Peut être lancé en l'air.</span><br><br><span class=\"Title\">Esprit encré</span></span><br>Lorsque le personnage actif dans l'équipe inflige des dégâts, un <span style=\"color:#ffd12f;\" class=\"font-bold\">Esprit encré</span> sera invoqué pour effectuer une attaque coopérative et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>, qui sont considérés comme des dégâts de l'attaque normale.<br>- Invoquer 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Esprit encré</span> chaque seconde dans les 3 secondes après avoir infligé les dégâts. Cet effet peut être déclenché une fois chaque seconde, mais il ne peut pas être déclenché par les dégâts infligés par l'Esprit encré.<br>- Vous pouvez invoquer jusqu'à 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Esprit(s) encré(s)</span> chaque seconde, jusqu'à 21 au total.<br>- L'effet dure 30 secondes ou jusqu'à le nombre maximum d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esprit encré</span> soit atteint.</div>",
+      "name": "Libération résonatrice: Toile vivante"
+    },
+    "outroAttacks": {
+      "description": "<div>Intensifier 20% de Dégâts Glacio du personnage entrant et 25% de ceux de la Compétence résonatrice pendant 14 secondes. L'effet sera terminé si vous changez le personnage.</div>",
+      "name": "Compétence d'Outro: Sculpture et Dessin"
+    },
+    "skillAttacks": {
+      "description": "<div>Infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>. Si vous avez plus de 60 points d'« Afflatus】 », vous consommez 60 points d' « Afflatus » pour invoquer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte fantasmique : Gauche</span> et l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Empreinte fantasmique : Droite</span>.<br>- L'appui bref sur le sol invoque les Empreintes fantasmiques sur le sol.<br>- L'appui long sur le sol et l'appui bref en l'air invoquent les Empreintes fantasmiques en l'air.</div>",
+      "name": "Compétence résonatrice: Manifestation"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Amplificateur"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillWhitening": {
+      "details": "<div>Intensifier 20% de Dégâts Glacio du personnage entrant et 25% de ceux de la Compétence résonatrice pendant 14 secondes."
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>Quand vous lancez la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Toile vivante</span>, l'ATQ des personnages dans l'équipe augmente de 20% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: Spectre de la Teinte"
+    }
+  }
+}

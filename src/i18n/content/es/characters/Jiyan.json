@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "Daño de Contraataque evasivo",
+    "HeavyAttackDMG2": "Daño de ATQ cargado",
+    "MidAirAttackDMG2": "Daño de ATQ aéreo",
+    "MidAirAttackFollowUpDMG": "Daño de Seguimiento de ATQ aéreo"
+  },
+  "buffs": {
+    "ForteCircuitQingloongatWar2": {
+      "details": "<div>Cuando Jiyan está en <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo de Qingloong</span>, el daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Controlador de viento</span> aumenta en un 20% y ya no consume Obstinación.</div>"
+    },
+    "InherentSkillHeavenlyBalance": {
+      "details": "<div>Después de lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe táctico</span>, el ATQ de Jiyan se incrementa en un 10% durante 15 s.</div>",
+      "name": "Habilidad inherente: Tenacidad celestial"
+    },
+    "InherentSkillTempestTaming": {
+      "details": "<div>Cuando los ataques de Jiyan golpean a un objetivo, el Daño CRIT de Jiyan se incrementa en 12% durante 8 s.</div>",
+      "name": "Habilidad inherente: Tempestad domesticada"
+    }
+  },
+  "chains": {
+    "SequenceNode1Benevolence": {
+      "details": "<div>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Controlador de viento</span> puede ser utilizada 1 vez más.<br><br>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Controlador de viento</span>, el coste de Obstinación se reduce en 15.</div>",
+      "name": "Benevolencia"
+    },
+    "SequenceNode2Versatility": {
+      "details": "<div>Después de lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe táctico</span>, Jiyan gana 30 de Obstinación y su ATQ aumenta un 28% durante 15 s. Esto puede ser activado una vez cada 15 s.</div>",
+      "name": "Versatilidad"
+    },
+    "SequenceNode3Spectation": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Controlador de viento</span>, la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Preludio</span>, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Final</span> o la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe táctico</span>, la Prob. CRIT de Jiyan aumenta en un 16% y el Daño CRIT aumenta en un 32% durante 8 s.</div>",
+      "name": "Expectación"
+    },
+    "SequenceNode4Prudence": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Preludio</span> o la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Final</span>, la Bonif. de daño de Ataque cargado de todos los personajes del equipo aumenta en un 25% durante 30 s.</div>",
+      "name": "Prudencia"
+    },
+    "SequenceNode5ResolutionATK": {
+      "details": "<div>Cuando los ataques de Jiyan dan en el blanco, su ATQ se incrementa en un 3% durante 8 s, acumulándose hasta 15 veces; este efecto se maximiza de inmediato después de que él lanza la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe táctico</span>.</div>"
+    },
+    "SequenceNode6Fortitude": {
+      "details": "<div>Cada vez que se usa el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span>, la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe táctico</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Controlador de viento</span>, Jiyan gana 1 acumulación de \"Ímpetu\", y se acumula hasta 2 veces.<br><br>La Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Final</span> consumirá todo el \"Ímpetu\", y cada acumulación consumida aumenta el multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Final</span> en 120%.</div>",
+      "name": "Fortaleza"
+    }
+  },
+  "name": "Jiyan",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Jiyan realiza hasta 5 ataques consecutivos, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Jiyan consume resistencia para avanzar, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado: Golpe aéreo</span></span><br>Mantén el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> durante el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> para lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe aéreo</span> después de que el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> termine, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado: Corte abisal</span></span><br>Suelta el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> durante el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> para lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Corte abisal</span> después de que el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> termine, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Jiyan consume resistencia para realizar un Ataque descendente en el aire, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br>Después del <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque descendente</span>, usa el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para realizar un ataque de seguimiento, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo: Estandarte del triunfo</span></span><br>Después de lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe aéreo</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Controlador de viento</span> en el aire, Jiyan puede realizar un Ataque aéreo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br><span class=\"Title\">Contraataque de esquiva</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Ataque normal: Lanza solitaria"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Controlador de viento</span>, si Jiyan tiene 30 o más Obstinación, consume 30 Obstinación para aumentar el daño de esta Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Controlador de viento</span> en un 20%.<br>Cuando Jiyan está en <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo de Qingloong</span>, el daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Controlador de viento</span> aumenta en un 20% y ya no consume Obstinación.<br> </span><br><br><span class=\"Title\">Liberación de resonancia: Tormenta esmeralda: Final</span></span><br>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Preludio</span>, si Jiyan tiene 30 Obstinación o más, consumirá 30 Obstinación para lanzar Tormenta esmeralda: Final, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado daño de Ataque cargado.<br>Tormenta esmeralda: Final puede lanzarse a baja altura.<br> </span><br><br><span class=\"Title\">Obstinación</span></span><br>Jiyan puede acumular hasta 60 de Obstinación.<br>Jiyan gana Obstinación cuando su ataque normal <span style=\"color:#ffd12f;\" class=\"font-bold\">Lanza solitaria</span> golpea el objetivo.<br>Jiyan gana Obstinación cuando la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe táctico</span> golpea el objetivo.<br>Si Jiyan no golpea un objetivo dentro de 15 s, su Obstinación disminuirá gradualmente.</div>",
+      "name": "Circuito del Forte: Qingloong en guerra"
+    },
+    "introAttacks": {
+      "description": "<div>Jiyan atraviesa el objetivo en el aire, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Habilidad Intro: Golpe táctico"
+    },
+    "liberationAttacks": {
+      "description": "<div>Después de liberar Tormenta esmeralda: Preludio, Jiyan entra en <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo de Qingloong</span>.<br> </span><br><br><span class=\"Title\">Modo de Qingloong</span></span><br>Jiyan tiene mayor Anti-interrupción;<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span> son reemplazados por Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Lanza de Qingloong</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado: Lanza de Qingloong</span></span><br>Realiza hasta 3 ataques continuos, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado como daño de Ataque cargado.</div>",
+      "name": "Liberación de resonancia: Tormenta esmeralda: Preludio"
+    },
+    "outroAttacks": {
+      "description": "<div>Cuando el próximo personaje realiza un ataque cargado que golpea a un objetivo, Jiyan convocará a Qingloong para lanzar un Ataque coordinado, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span> equivalente al 313.40% del ATQ de Jiyan. Este ataque dura 8 s, y puede activarse una vez cada 1 s, hasta 2 veces.</div>",
+      "name": "Habilidad Outro: Autocontrol"
+    },
+    "skillAttacks": {
+      "description": "<div>Avanza rápidamente una cierta distancia, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br> </span><br><br>Se puede lanzar en el aire.</div>",
+      "name": "Habilidad de resonancia: Controlador de viento"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Mandoble"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4Prudence": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Preludio</span> o la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta esmeralda: Final</span>, la Bonif. de daño de Ataque cargado de todos los personajes del equipo aumenta en un 25% durante 30 s.</div>",
+      "name": "Sequence Node 4: Prudencia"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "attacks": {
+    "ConcentrationHealing": "Heilung von Konzentration",
+    "DestinedPromiseDodgeCounterDMG": "Ausweichangriffsschaden",
+    "DestinedPromiseHeavyAttackDMG": "Schwerer Angriffsschaden",
+    "DestinedPromiseMidAirAttackDMG": "Luftangriffsschaden",
+    "DestinedPromiseStage1DMG": "SCH der Phase 1",
+    "DestinedPromiseStage3DMG": "SCH Phase 3",
+    "MomentaryUnionHealing": "Heilung von Momentaner Vereinigung",
+    "OverflowingFrostHealing": "Frostflutheilung",
+    "RemnantEntitiesHealing": "Heilung von Relikt-Entitäten"
+  },
+  "buffs": {
+    "InherentSkillHarmonicRange": {
+      "details": "<div>Wenn Baizhi den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Notfallplan</span> einsetzt, erzeugt You'tan ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Euphonie</span>-Feld, das für 15s anhält.<br> </span><br><br><span class=\"Title\">Euphonie</span></span><br>ANG der Resonatoren, die die Euphonie aufnehmen, wird für 20s um 15% erhöht.</div>",
+      "name": "Angeborener Skill: Harmonischer Bereich"
+    },
+    "InherentSkillStimulusFeedback": {
+      "details": "<div>Für jeden <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff</span> bei Treffer stellt Baizhi LP für das Teammitglied in der Nähe mit den wenigsten LP in Höhe von 0.25% der Baizhis max. LP wieder her.</div>",
+      "name": "Angeborener Skill: Reizrückmeldung"
+    }
+  },
+  "chains": {
+    "SequenceNode1ComplexSimplicity": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Notfallplan</span> stellt zusätzlich 2.5 Resonanzenergie für jede 1 Konzentration wieder her.</div>",
+      "name": "Einfachheit und Komplexität"
+    },
+    "SequenceNode2SilentTundra": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Notfallplan</span> erhöht Baizhis Glacio-SCH-Bonus um 15% und ihre Heilung um 15%, wenn sie 4 Konzentration hat. Diese Effekte dauern 12s.</div>",
+      "name": "Stilles Eisfeld"
+    },
+    "SequenceNode3VeritasLuxMea": {
+      "details": "<div>Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Frostflut</span> erhöht Baizhis max. LP um 12% für 10s.</div>",
+      "name": "Verehrung der Wahrheit"
+    },
+    "SequenceNode4EternalVerity": {
+      "details": "<div>Beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Momentane Vereinigung</span> erhält Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Relikt-Entitäten</span> die folgenden Verbesserungen:<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Relikt-Entitäten</span> kann 2 weitere Male ausgeführt werden;<br>Der Heilungsmultiplikator von <span style=\"color:#ffd12f;\" class=\"font-bold\">Relikt-Entitäten</span> erhöht sich um 20%;<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Relikt-Entitäten</span> verursacht zusätzlichen <span style=\"color:#a2fbfc;\">Glacio-SCH</span>, der 1.20% von Baizhis max. LP entspricht.</div>",
+      "name": "Ursprung der Nachverfolgung"
+    },
+    "SequenceNode5AWishAnswered": {
+      "details": "<div>Wenn ein Teammitglied ohnmächtig wird, während Baizhi im Team überlebt, wird es sofort wiederbelebt und seine LP auf 100% ihrer max. LP wiederhergestellt. Dieser Effekt kann einmal alle 10 Minute(n) ausgelöst werden.</div>",
+      "name": "Erfülltes Gebet"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Euphonie</span> aufgehoben wird, erhöht sich der Glacio-SCH-Bonus aller nahegelegenen Charaktere um 12% für 20s.</div>",
+      "name": "Erwachte Erkenntnis"
+    }
+  },
+  "name": "Baizhi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Baizhi weist You'tan an, bis zu 4 aufeinanderfolgende Angriffe auszuführen, die <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Baizhi verbraucht kontinuierlich Ausdauer, um You'tan zu befehlen, die Feinde anzugreifen, und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>. Während vom Schweren Angriff kann Baizhi You'tan befehlen, sich zu bewegen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Baizhi verbraucht Ausdauer und beschwört You'tan in der Luft, um einen Sturzangriff auszuführen, der <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>; um das Ziel anzugreifen und <span style=\"color:#a2fbfc;\">Glacio-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Schicksalhaftes Versprechen"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">You'tan</span></span><br>Eine Relikt-Kreatur, die auf die Gedanken und Wünsche von Baizhi reagiert und alle ihre Attribute teilt. You'tan kehrt zu Baizhi zurück, wenn Baizhi ausweicht.<br> </span><br><br><span class=\"Title\">Konzentration</span></span><br>Baizhi verbraucht alle „Konzentrationen“, wenn sie <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> einsetzt oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Notfallplan</span> einsetzt, um kontinuierlich die LP der nahegelegenen Charaktere wiederherzustellen. Jede 1 verbrauchte „Konzentration“ stellt LP 1 Mal alle 2s wieder her.<br>Wenn Baizhi „Konzentration“ verbraucht, um den <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff</span> einzusetzen, stellt Baizhi zusätzlich Concerto-Energie und Resonanzenergie wieder her;<br>Wenn Baizhi „Konzentration“ verbraucht, um den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Notfallplan</span> einzusetzen, stellt Baizhi zusätzlich Concerto-Energie wieder her.<br> </span><br><br><span class=\"Title\">Konzentration</span></span><br>Baizhi kann bis zu 4 „Konzentrationen“ halten.<br>Baizhi erhält 1 „Konzentration“ für jeden <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> bei Treffer.</div>",
+      "name": "Kraftkreislauf: Kreislauf des Lebens"
+    },
+    "introAttacks": {
+      "description": "<div>Baizhi beschwört You'tan, um 1 Sturzangriff auszuführen, der <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht, während er LP für alle Teammitglieder in der Nähe wiederherstellt.</div>",
+      "name": "Intro-Skill: Frostflut"
+    },
+    "liberationAttacks": {
+      "description": "<div>Baizhi beschwört You'tan, um alle Charaktere in nahegelegenen Teams zu heilen, wodurch 4 Stapel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Relikt-Entitäten</span> erzeugt werden.<br> </span><br><br><span class=\"Title\">Relikt-Entitäten</span></span><br>Relikt-Entitäten folgen den aktiven Teammitgliedern. 1 Stapel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Relikt-Entitäten</span> werden automatisch verbraucht, um alle 2.5s koordinierte Angriffe auszuführen, die bei Treffer <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursachen und gleichzeitig alle Charaktere des Teams heilen, wenn sich der aktive Charakter in Reichweite befindet.</div>",
+      "name": "Resonanzbefreiung: Momentane Vereinigung"
+    },
+    "outroAttacks": {
+      "description": "<div>Heile den als Nächstes eingewechselten Resonator um 1.54% der maximalen LP von Baizhi alle 3 s für 30 s. Der geheilte Resonator erhält eine 15%-Schadensverstärkung für alle Typ-Attribute für 6 s.</div>",
+      "name": "Outro-Skill: Belebender Strom"
+    },
+    "skillAttacks": {
+      "description": "<div>Baizhi ruft You'tan auf, das Ziel anzugreifen, und verursacht dabei <span style=\"color:#a2fbfc;\">Glacio-SCH</span> und stellt gleichzeitig die LP des gesamten Teams wieder her.</div>",
+      "name": "Resonanzskill: Notfallplan"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Gleichrichter"
+    }
+  },
+  "teamBuffs": {
+    "Euphonia": {
+      "details": "<div>Wenn Baizhi den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Notfallplan</span> einsetzt, erzeugt You'tan ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Euphonie</span>-Feld, das für 15s anhält. <span class=\"Title\">Euphonie</span></span> ANG der Resonatoren, die die Euphonie aufnehmen, wird für 20s um 15% erhöht.</div>"
+    },
+    "RejuvinatingFlow": {
+      "details": "<div>Heile den als Nächstes eingewechselten Resonator um 1.54% der maximalen LP von Baizhi alle 3 s für 30 s. Der geheilte Resonator erhält eine 15%-Schadensverstärkung für alle Typ-Attribute für 6 s.</div>",
+      "name": "Belebender Strom"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Euphonie</span> aufgehoben wird, erhöht sich der Glacio-SCH-Bonus aller nahegelegenen Charaktere um 12% für 20s.</div>",
+      "name": "Sequence Node 6: Erwachte Erkenntnis"
+    }
+  }
+}

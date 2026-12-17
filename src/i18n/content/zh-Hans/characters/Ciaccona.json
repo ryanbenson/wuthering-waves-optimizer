@@ -1,0 +1,96 @@
+{
+  "attacks": {
+    "AimedShotDMG": "瞄准伤害",
+    "DodgeCounterDMG": "闪避反击伤害",
+    "FullyChargedAimedShotDMG": "瞄准完全蓄力伤害",
+    "HeavyAttackDMG": "重击伤害",
+    "ImprovisedSymphonicPoemSkillDMG": "即兴的交响诗伤害",
+    "MidairAttackStage1DMG": "空中攻击第一段伤害",
+    "MidairAttackStage2DMG": "空中攻击第二段伤害",
+    "QuadrupleDownbeatDMG": "四拍重奏伤害",
+    "Stage1DMG": "第一段伤害",
+    "Stage2DMG": "第二段伤害",
+    "Stage3DMG": "第三段伤害",
+    "Stage4DMG": "第四段伤害",
+    "SymphonicPoemTonicDMG": "交响诗·主音伤害"
+  },
+  "buffs": {
+    "InherentSkillInterludeTune": {
+      "details": "<div>夏空施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">歌者的三重华彩</span>时，获得一个自身生命上限100%的护盾，持续4秒，该护盾在切换至其他角色时不会继承。</div>",
+      "name": "固有技能: 幕间伴奏"
+    },
+    "InherentSkillWindsofRinascita": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·四拍重奏</span>造成的伤害提升30%。</div>",
+      "name": "固有技能: 黎那汐塔之风"
+    },
+    "OutroSkillWindcallingTune": {
+      "details": "<div>队伍中登场角色周围的目标受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>的伤害加深100%，持续30秒。</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhereWindSings": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">谐律速奏</span>时，夏空获得免疫打断的效果，持续3秒；施放普攻时，夏空的攻击提升35%，持续10秒。</div>",
+      "name": "故风的吟游序曲"
+    },
+    "SequenceNode2SongoftheFourSeasons": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">歌者的三重华彩</span>持续期间队伍中的角色气动伤害加成提升40%。</div>",
+      "name": "四季的连奏之音"
+    },
+    "SequenceNode3StarlitImprov": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>时可额外获得1格【音律】；共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">谐律速奏</span>可使用次数增加1次。</div>",
+      "name": "星烁此时的即兴演奏"
+    },
+    "SequenceNode4ToccataandFugue": {
+      "details": "<div>夏空重击<span style=\"color:#ffd12f;\" class=\"font-bold\">四拍重奏</span>造成伤害时无视敌人45%的防御；<br>夏空造成共鸣解放伤害时无视敌人45%的防御。</div>",
+      "name": "托卡塔与赋格"
+    },
+    "SequenceNode5EternalIdylltoLastingSummer": {
+      "details": "<div>夏空共鸣解放伤害加成提升40%；<br>夏空共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">歌者的三重华彩</span>附近范围内的角色受到的伤害降低30%。</div>",
+      "name": "献予长夏的永恒叙诗"
+    },
+    "SequenceNode6UnendingCadence": {
+      "details": "<div>夏空或<span style=\"color:#ffd12f;\" class=\"font-bold\">合奏音影</span>在进入<span style=\"color:#ffd12f;\" class=\"font-bold\">音律独奏</span>状态时可以对周围目标造成220%的<span style=\"color:#c7ffed\";>气动伤害</span>，该伤害视为共鸣解放伤害。</div>",
+      "name": "终曲未终"
+    }
+  },
+  "name": "夏空",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\"> 普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。普攻第4段可为命中的目标添加一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>。<br>·使用闪避打断普攻前三段时，一定时间内短按普攻，将会施放对应段数的普攻。<br>·普攻第4段结束后，夏空会进入<span style=\"color:#ffd12f;\" class=\"font-bold\">音律独奏</span>状态。夏空在主动或被动打断普攻第4段或<span style=\"color:#ffd12f;\" class=\"font-bold\">音律独奏</span>状态时，会生成一个<span style=\"color:#ffd12f;\" class=\"font-bold\">合奏音影</span>。<br><br><span class=\"Title\">音律独奏</span></span><br>夏空或合奏音影在进入音律独奏状态时能够以自身为中心，使附近队伍中所有角色的气动伤害加成提升24%，该效果不可叠加。<br><br><span class=\"Title\">合奏音影</span></span><br>场上最多存在2个合奏音影。<br>若夏空的<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>被打断，合奏音影将代替夏空完成这次攻击，并进入<span style=\"color:#ffd12f;\" class=\"font-bold\">音律独奏</span>状态。<br>若夏空的<span style=\"color:#ffd12f;\" class=\"font-bold\">音律独奏</span>状态被打断，合奏音影将代替夏空继续<span style=\"color:#ffd12f;\" class=\"font-bold\">音律独奏</span>状态。<br>通过<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>生成合奏音影时，除上述两种情况外，合奏音影将代替夏空完成这次攻击，但不进入<span style=\"color:#ffd12f;\" class=\"font-bold\">音律独奏</span>状态。<br><br><span class=\"Title\">重击</span></span><br>消耗耐力并跃向空中，攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br><br><span class=\"Title\">瞄准攻击</span></span><br>短按瞄准键，进入瞄准状态，可以进行射击。<br>蓄力完成后攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为重击伤害。<br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行最多2段的攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br>施放第2段空中攻击后一定时间内短按普攻，将会施放第4段普攻。<br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>时，一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "常态攻击: 四拍的舞曲"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\"> 重击·四拍重奏</span></span><br>持有3格【音律】时，夏空的重击替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·四拍重奏</span>。<br>向前射出<span style=\"color:#ffd12f;\" class=\"font-bold\">重奏音符</span>，消耗所有【音律】，造成<span style=\"color:#c7ffed\";>气动伤害</span>，持续牵引周围的目标，并为命中的目标添加一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·四拍重奏</span>可在低空施放。<br><br><span class=\"Title\"> 【音律】的获取规则</span></span><br>【音律】上限3格。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>时，可获得1格【音律】。</div>",
+      "name": "共鸣回路: 风与诗乐的交响"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>，为目标附加一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>。<br>施放后一定时间内短按普攻，将会施放第3段普攻。</div>",
+      "name": "变奏技能: 携风吟游"
+    },
+    "liberationAttacks": {
+      "description": "<div>夏空与<span style=\"color:#ffd12f;\" class=\"font-bold\">合奏音影</span>共同演绎<span style=\"color:#ffd12f;\" class=\"font-bold\">即兴的交响诗</span>，对周围目标造成一次<span style=\"color:#c7ffed\";>气动伤害</span>并进入<span style=\"color:#ffd12f;\" class=\"font-bold\">演绎状态</span>。<br><br><span class=\"Title\"> 演绎状态</span></span><br>演绎状态下，当音波进入判定圈范围时，短按绿色或黄色按钮可生成对应颜色的<span style=\"color:#ffd12f;\" class=\"font-bold\">交响诗·主音</span>，并回复一定协奏能量。<br>·演绎状态持续期间，切换至其他角色不会结束演绎状态并可自动生成<span style=\"color:#ffd12f;\" class=\"font-bold\">交响诗·主音</span>，自动生成的主音的颜色由切换角色前最后一个生成的主音的颜色决定。在未通过按钮交互生成<span style=\"color:#ffd12f;\" class=\"font-bold\">交响诗·主音</span>时直接切换至其他角色，默认自动生成绿色的主音。<br>·演绎状态持续期间，夏空免疫受击，受到的伤害降低50%。<br>·演绎状态持续期间，再次短按共鸣解放，或在切换至其他角色后再切换至夏空，可提前结束演绎状态。<br>·演绎状态下的<span style=\"color:#ffd12f;\" class=\"font-bold\">合奏音影</span>可触发<span style=\"color:#ffd12f;\" class=\"font-bold\">音律独奏</span>的气动伤害加成提升效果。<br><br><span class=\"Title\"> 交响诗·主音</span></span><br>主音为绿色时：对周围的目标造成<span style=\"color:#c7ffed\";>气动伤害</span>，并为命中的目标添加一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>。<br>主音为黄色时：对周围的目标造成<span style=\"color:#c7ffed\";>气动伤害</span>，并为命中的目标添加一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效应】</span>。</div>",
+      "name": "共鸣解放: 歌者的三重华彩"
+    },
+    "outroAttacks": {
+      "description": "<div>队伍中登场角色周围的目标受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>的伤害加深100%，持续30秒。</div>",
+      "name": "延奏技能: 和声引风"
+    },
+    "skillAttacks": {
+      "description": "<div>进行一段位移，对目标造成<span style=\"color:#c7ffed\";>气动伤害</span>，为命中的目标添加一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>。<br>施放后一定时间内短按普攻，将会施放第2段普攻。<br>·夏空使用共鸣技能打断普攻、重击、空中攻击和<span style=\"color:#ffd12f;\" class=\"font-bold\">音律独奏</span>状态时，可生成一个<span style=\"color:#ffd12f;\" class=\"font-bold\">合奏音影</span>。<br>·夏空的共鸣技能可以在空中施放。</div>",
+      "name": "共鸣技能: 谐律速奏"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·佩枪"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillWindcallingTune": {
+      "details": "<div>队伍中登场角色周围的目标受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>的伤害加深100%，持续30秒。",
+      "name": "Outro Skill: 和声引风"
+    },
+    "SoloConcert": {
+      "details": "夏空或合奏音影在进入音律独奏状态时能够以自身为中心，使附近队伍中所有角色的气动伤害加成提升24%，该效果不可叠加。"
+    }
+  }
+}

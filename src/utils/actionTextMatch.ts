@@ -11,6 +11,8 @@
 export interface MatchableAction {
   key: string;
   label: string;
+  /** Also matched, e.g. the English name when `label` is translated (#783). */
+  altLabel?: string;
   /**
    * Attack type, e.g. "intro", "skill", "forteCircuit" (case-insensitive).
    * Used for bucketing *and* matching: typing a type alias ("int", "lib",
@@ -126,11 +128,16 @@ export function parseActionLine(rawLine: string): { text: string; count: number 
   return { text, count };
 }
 
-/** Lowercases, collapses all non-alphanumeric runs to single spaces, and trims. */
+/**
+ * Lowercases, collapses every run that isn't a letter or digit (in any
+ * script, so translated attack names match too, #783) to a single space, and
+ * trims. NFKC first, so full-width input ("２", "：") matches half-width text.
+ */
 export function normalize(input: string): string {
   return input
+    .normalize("NFKC")
     .toLowerCase()
-    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
 }
 
@@ -264,9 +271,10 @@ export function rankActionMatches(query: string, actions: MatchableAction[]): Ma
 
   return actions
     .map((action, index) => {
-      let labelScore = scoreMatch(query, action.label);
+      const labels = action.altLabel ? [action.label, action.altLabel] : [action.label];
+      let labelScore = Math.max(...labels.map((label) => scoreMatch(query, label)));
       if (typePrefix && typePrefix.group === groupId(action.group)) {
-        const scopedScore = scoreMatch(typePrefix.rest, action.label);
+        const scopedScore = Math.max(...labels.map((label) => scoreMatch(typePrefix.rest, label)));
         if (scopedScore > 0) {
           labelScore = Math.max(labelScore, Math.min(1, scopedScore * 0.95 + 0.05));
         }

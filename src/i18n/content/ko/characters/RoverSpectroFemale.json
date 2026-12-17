@@ -1,0 +1,35 @@
+{
+  "chains": {
+    "SequenceNode1OdysseyofBeginnings": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격</span> 또는 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격·선음</span> 발동 시, 방랑자의 크리티컬이 15% 증가하며, 7초간 지속된다</div>",
+      "name": "시초의 기행"
+    },
+    "SequenceNode2MicrocosmicMurmurs": {
+      "details": "<div>방랑자의 회절 피해 보너스가 추가로 20% 증가한다</div>",
+      "name": "작은 속삭임"
+    },
+    "SequenceNode3VisagesofDust": {
+      "details": "<div>방랑자의 공명 효율이 20% 증가한다</div>",
+      "name": "만물의 소리"
+    },
+    "SequenceNode4ResonatingLamella": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">울림의 연주</span> 발동 시, 파티 내 모든 캐릭터에게 초당 자신의 공격력의 20%에 해당하는 HP 지속 회복 효과를 부여하며, 5초간 지속된다</div>",
+      "name": "현을 이어주는 음률"
+    },
+    "SequenceNode5TemporalVirtuoso": {
+      "details": "<div>공명 해방 피해 보너스가 40% 증가한다</div>",
+      "name": "울림의 흐름"
+    },
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격·선음</span>이 목표에 명중 시, 목표의 회절 피해 저항이 10% 감소하며, 20초간 지속된다</div>",
+      "name": "먼길의 결말"
+    }
+  },
+  "name": "방랑자 ♀",
+  "teamBuffs": {
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 참격·선음</span>이 목표에 명중 시, 목표의 회절 피해 저항이 10% 감소하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 6: 먼길의 결말"
+    }
+  }
+}

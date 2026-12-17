@@ -1,0 +1,130 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "通常攻撃1段目ダメージ",
+    "BasicAttackStage2DMG": "通常攻撃2段目ダメージ",
+    "BasicAttackStage3CommendableDMG": "通常攻撃3段目・会心の一枚ダメージ",
+    "BasicAttackStage3UnremarkableDMG": "通常攻撃3段目・凡作の一枚ダメージ",
+    "BasicAttackTracingFormsStage1DMG": "通常攻撃・フラッシュバック1段目ダメージ",
+    "BasicAttackTracingFormsStage2DMG": "通常攻撃・フラッシュバック2段目ダメージ",
+    "BasicAttackTracingFormsStage3DMG": "通常攻撃・フラッシュバック3段目ダメージ",
+    "ClearAsDayDMG": "鮮やかな追憶ダメージ",
+    "ClipItDMG": "エディットダメージ",
+    "ClipItHardCutDMG": "エディット・ハードカットダメージ",
+    "CompensateDMG": "フィルライトダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "DodgeCounterReminiscenceDMG": "回避反撃・追憶ダメージ",
+    "LettingItGoDMG": "断捨離ダメージ",
+    "MidairAttackDMG": "空中攻撃ダメージ",
+    "MidairAttackReminiscenceDMG": "空中攻撃・追憶ダメージ",
+    "OblivionDMG": "忘却ダメージ",
+    "PhantomFrameDMG": "ファントム・フリーズフレームダメージ",
+    "SpotlightDMG": "フォロースポットダメージ"
+  },
+  "buffs": {
+    "InherentSkillRemembrance": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">フィルム</span>のスタック上限が10になり、<span style=\"color:#ffd12f;\" class=\"font-bold\">ズーム</span>のスタック上限が4になる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">【写真】</span>を消費するたびに、<span style=\"color:#ffd12f;\" class=\"font-bold\">フィルム</span>を2スタック/<span style=\"color:#ffd12f;\" class=\"font-bold\">ズーム</span>を1スタック獲得する。</div>",
+      "name": "固有スキル: 銘記"
+    },
+    "InherentSkillSlowMotionEcho": {
+      "details": "<div>ルシラーが<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>を展開中、撮影範囲内にいる目標の時間の流れが遅くなる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・フォロースポット</span>発動時、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>に応じて異なる強化効果を付与する：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、チーム内キャラの音骸スキルダメージが25%アップ、30秒間持続。<br>ルシラーの共鳴モダリティを切り替えた時、上記効果は消える。</div>"
+    },
+    "InherentSkillSlowMotionGlacioChafe": {
+      "details": "<div>ルシラーが<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>を展開中、撮影範囲内にいる目標の時間の流れが遅くなる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・フォロースポット</span>発動時、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>に応じて異なる強化効果を付与する：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、チーム内登場キャラの一定範囲内にいる目標の凝縮耐性が8%ダウン、30秒間持続。期間中、敵が<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>ダメージによって倒された場合、その敵から最も近い登場キャラが倒したものと見なされる。<br>ルシラーの共鳴モダリティを切り替えた時、上記効果は消える。</div>"
+    },
+    "LettingItGoEcho": {
+      "details": "<div>範囲内にいる目標に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。ルシラーが<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃ダメージ</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<br>ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動中、受けた攻撃を無効化し、キャラを切り替えられない。<br>ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動中、追加で20Ptの協奏エネルギーを獲得する。</div>",
+      "name": "断捨離"
+    },
+    "LettingItGoGlacioChafe": {
+      "details": "<div>範囲内にいる目標に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。ルシラーが<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃ダメージ</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<br>ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動中、受けた攻撃を無効化し、キャラを切り替えられない。<br>ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動中、追加で20Ptの協奏エネルギーを獲得する。</div>",
+      "name": "断捨離"
+    },
+    "OblivionEcho": {
+      "details": "<div><span class=\"Title\">忘却</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック3段目</span>を発動中、ルシラーは一定時間ごとに<span style=\"color:#ffd12f;\" class=\"font-bold\">【写真】</span>を1枚消費し、<span style=\"color:#ffd12f;\" class=\"font-bold\">忘却</span>を発動して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を1回与える：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<span style=\"color:#ffd12f;\" class=\"font-bold\">忘却</span>を発動するたびに、異なる名称の音骸スキルを発動したものと見なされる。</div>",
+      "name": "忘却"
+    },
+    "Zoom": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">ズーム</span>1スタックごとに、チーム内登場キャラが与える音骸スキルダメージのクリティカルダメージが10%アップ。</div>",
+      "name": "ズーム"
+    }
+  },
+  "chains": {
+    "SequenceNode1DistantNoon": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・ファントム・フリーズフレーム</span>で<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>を展開中、指針が初めて<span style=\"color:#ffd12f;\" class=\"font-bold\">パーフェクトフォーカス</span>となった時、即座に<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>が埋め尽くされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・フォロースポット</span>を発動時、ルシラーのクリティカル率が20%アップ、10秒間持続。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・ファントム・フリーズフレーム</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック3段目</span>は中断されない。</div>",
+      "name": "遥か過ぎし真昼"
+    },
+    "SequenceNode2SlumberingMoonlightEcho": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・鮮やかな追憶</span>を発動時、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>に応じて追加の強化効果を付与する：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、チーム内キャラの音骸スキルダメージが40%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>が持続している間、上記効果は継続的に発動する。<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>終了後も、上記効果は30秒間持続する。<br>ルシラーの共鳴モダリティを切り替えた時、上記効果は消える。</div>"
+    },
+    "SequenceNode2SlumberingMoonlightGlacioChafe": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・鮮やかな追憶</span>を発動時、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>に応じて追加の強化効果を付与する：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、チーム内登場キャラの一定範囲内にいる目標が受ける<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>ダメージに80%のダメージブーストを付与する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>が持続している間、上記効果は継続的に発動する。<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>終了後も、上記効果は30秒間持続する。<br>ルシラーの共鳴モダリティを切り替えた時、上記効果は消える。</div>"
+    },
+    "SequenceNode3DaysFadeUnheard": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>のダメージ倍率が100%アップ。</div>",
+      "name": "時は静けさに消えゆき"
+    },
+    "SequenceNode4ThePastFadesIntoSilence": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">忘却</span>が命中すると、周囲の目標を牽引する。<span style=\"color:#ffd12f;\" class=\"font-bold\">忘却</span>を発動時、ルシラーの攻撃力が10%アップ、最大3スタック、6秒間持続。持続時間が終了すると全スタック数がリセットされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック3段目</span>を発動時、ルシラーの被ダメージが30%軽減される。</div>",
+      "name": "音もなく過去は沈み"
+    },
+    "SequenceNode5TimeisLikeaStream": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">忘却</span>のダメージ倍率が50%アップ。</div>",
+      "name": "歳月はせせらぎのごとく"
+    },
+    "SequenceNode6GazingInTheMistOfTime": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>が持続している間、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">【写真】</span>を消費するたびに1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">銘記</span>を獲得、最大3スタック。<span style=\"color:#ffd12f;\" class=\"font-bold\">銘記</span>1スタックごとに、<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>によるダメージが200%アップ、最大600%。<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">銘記</span>の全スタック数がリセットされる。<br>ルシラーが<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>中に任意の目標を倒した場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">ノスタルジア</span>を獲得する：<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>終了時、戦闘離脱状態である場合、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">ノスタルジア</span>を消費し、150Ptの<span style=\"color:#ffd12f;\" class=\"font-bold\">【印象】</span>を獲得する。</div>",
+      "name": "霞ゆく刻の中で見つめて"
+    }
+  },
+  "name": "ルシラー",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大3段の連続攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>を展開し、指針が<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>上を移動する。<br>· 指針が<span style=\"color:#ffd12f;\" class=\"font-bold\">パーフェクトフォーカス</span>でない時に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を離すと、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目・凡作の一枚</span>を発動して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">【印象】</span>を獲得する。<br>· 指針が<span style=\"color:#ffd12f;\" class=\"font-bold\">パーフェクトフォーカス</span>となった時に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を離すと、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目・会心の一枚</span>を発動し、より高い<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、より多くの<span style=\"color:#ffd12f;\" class=\"font-bold\">【印象】</span>を獲得する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>を展開せず、そのまま<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目・凡作の一枚</span>を発動する。<br>展開中の<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>は、<span style=\"color:#ffd12f;\" class=\"font-bold\">パーフェクトフォーカス</span>によって徐々に埋め尽くされ、<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>が完全に埋め尽くされると自動的に収束し、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目・会心の一枚</span>を発動する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃1、2、3段目</span>を順に発動し、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動時に<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>を展開する。<br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動する。<br><br><span class=\"Title\">回避反撃</span></span><br>回避に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、目標を攻撃して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動する。</div>",
+      "name": "基本攻撃: スナップショット"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">デジャヴ</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・鮮やかな追憶</span>を発動時、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ</span>に応じて異なる強化効果を獲得する：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、4スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">フィルム</span>を獲得、30秒間持続、最大4スタック。持続時間が終了すると全スタック数がリセットされる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">ズーム</span>を獲得、30秒間持続、最大1スタック。持続時間が終了すると全スタック数がリセットされる。<br>ルシラーの共鳴モダリティを切り替えた時、上記効果は消える。<br><br><span class=\"Title\">フィルム</span></span><br>ルシラー以外のチーム内登場キャラが目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>を付与した時、ルシラーは1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">フィルム</span>を消費し、周囲の目標に<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>を2回付与する。0.5秒ごとに1回発動可能。<br><br><span class=\"Title\">ズーム</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">ズーム</span>1スタックごとに、チーム内登場キャラが与える音骸スキルダメージのクリティカルダメージが10%アップ。<br><br><span class=\"Title\">忘却</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック3段目</span>を発動中、ルシラーは一定時間ごとに<span style=\"color:#ffd12f;\" class=\"font-bold\">【写真】</span>を1枚消費し、<span style=\"color:#ffd12f;\" class=\"font-bold\">忘却</span>を発動して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を1回与える：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃ダメージ</span>と見なされ、命中した目標に1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>を付与する。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<span style=\"color:#ffd12f;\" class=\"font-bold\">忘却</span>を発動するたびに、異なる名称の音骸スキルを発動したものと見なされる。<br><br><span class=\"Title\">ファインダー散策</span></span><br>照準キーを一回押しすると、ルシラーは撮影モードに入る。撮影モード中、ルシラーはレンズ内の残響、フィールド採取物および一部の収集品をマーキングする。シャッターを押すと、ルシラーは記念すべき瞬間としてその場面を撮影し、マーキングした対象を収集する。<br><br><span class=\"Title\">【印象】獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【印象】</span>は最大150Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・エディット</span>を発動中、100Ptの<span style=\"color:#ffd12f;\" class=\"font-bold\">【印象】</span>を獲得する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・フォロースポット</span>を発動中、50Ptの<span style=\"color:#ffd12f;\" class=\"font-bold\">【印象】</span>を獲得する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目・会心の一枚</span>を発動中、50Ptの<span style=\"color:#ffd12f;\" class=\"font-bold\">【印象】</span>を獲得する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・フィルライト</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目・凡作の一枚</span>を発動中、25Ptの<span style=\"color:#ffd12f;\" class=\"font-bold\">【印象】</span>を獲得する。<br><br><span class=\"Title\">【写真】獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【写真】</span>は最大3枚。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【印象】</span>を50Pt獲得するたびに、自動的に1枚の<span style=\"color:#ffd12f;\" class=\"font-bold\">【写真】</span>に現像される。</div>",
+      "name": "共鳴回路: メモリーパレス"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">エディット</span></span><br>目標を攻撃して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、目標に1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>を付与する。<br><br><span class=\"Title\">エディット・ハードカット</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>が持続している間、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">エディット・ハードカット</span>に代わる。<br>目標を攻撃して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、目標に1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>を付与する。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック3段目</span>を発動する。</div>",
+      "name": "変奏スキル: エディット"
+    },
+    "liberationAttacks": {
+      "description": "<div>ルシラーの共鳴エネルギー上限は0であり、<span style=\"color:#ffd12f;\" class=\"font-bold\">鮮やかな追憶</span>は共鳴エネルギーを消費しない。<br>3枚すべての<span style=\"color:#ffd12f;\" class=\"font-bold\">【写真】</span>を所持している時、<span style=\"color:#ffd12f;\" class=\"font-bold\">鮮やかな追憶</span>が発動可能になる。<br><br><span class=\"Title\">鮮やかな追憶</span></span><br><span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>に入る：<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃ダメージ</span>と見なされる。このスキルを発動時、ルシラーの通常攻撃ダメージが30%アップ、10秒間持続。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。このスキルを発動時、ルシラーの音骸スキルダメージが30%アップ、10秒間持続。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>が持続している間、ルシラーは中断耐性がアップし、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>および<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>を発動できなくなる。また、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・エディット</span>はそれぞれ<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・追憶</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・追憶</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・エディット・ハードカット</span>に代わる。<br>低空でも発動可能。<br><br><span class=\"Title\">通常攻撃・フラッシュバック</span></span><br>最大3段の連続攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃ダメージ</span>と見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、順に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック1、2、3段目</span>を発動する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック3段目</span>を発動時に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を連続で一回押し、または長押しすると、目標を持続的に攻撃できる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック3段目</span>を発動時に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を離す、または<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック3段目</span>が終了すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動する。<br><br><span class=\"Title\">断捨離</span></span><br>範囲内にいる目標に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。ルシラーが<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃ダメージ</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<br>ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動中、受けた攻撃を無効化し、キャラを切り替えられない。<br>ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動中、追加で20Ptの協奏エネルギーを獲得する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">断捨離</span>を発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>を終了する。<br><br><span class=\"Title\">空中攻撃・追憶</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃ダメージ</span>と見なされる。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック2段目</span>を発動する。<br><br><span class=\"Title\">回避反撃・追憶</span></span><br>回避に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、目標を攻撃して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃ダメージ</span>と見なされる。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・フラッシュバック3段目</span>を発動する。</div>",
+      "name": "共鳴解放: 鮮やかな追憶"
+    },
+    "outroAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、チーム内登場キャラの一定範囲内にいる目標が受ける<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>ダメージに60%のダメージブーストを付与し、30秒間持続。<br>ルシラーの共鳴モダリティを切り替えた時、この効果は消える。<br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、次の登場キャラの音骸スキルダメージに50%のダメージブーストを付与し、14秒間持続。<br>ルシラーの共鳴モダリティを切り替える、または他のキャラに切り替えた時、この効果は消える。</div>",
+      "name": "終奏スキル: モンタージュ"
+    },
+    "skillAttacks": {
+      "description": "<div>周囲の目標を牽引し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br>発動時に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>を展開し、指針が<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>上を移動する。<br>· 指針が<span style=\"color:#ffd12f;\" class=\"font-bold\">パーフェクトフォーカス</span>でない時に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を離すと、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">フィルライト</span>を発動して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">【印象】</span>を獲得する。<br>· 指針が<span style=\"color:#ffd12f;\" class=\"font-bold\">パーフェクトフォーカス</span>となった時に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を離すと、ルシラーは<span style=\"color:#ffd12f;\" class=\"font-bold\">フォロースポット</span>を発動し、より高い<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、より多くの<span style=\"color:#ffd12f;\" class=\"font-bold\">【印象】</span>を獲得する。<br>発動時に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を長押しせず、かつルシラーが登場キャラである場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">フォーカスリング</span>は展開されず、そのまま<span style=\"color:#ffd12f;\" class=\"font-bold\">フィルライト</span>を発動する。<br><br><span class=\"Title\">フィルライト</span></span><br>目標を攻撃して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>のクールタイムを8秒短縮する。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動する。<br><br><span class=\"Title\">フォロースポット</span></span><br>目標を攻撃して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">フォロースポット</span>の発動中、ルシラーは追加で協奏エネルギーを20Pt獲得し、さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態である場合は、命中した目標に1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>を付与する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">フォロースポット</span>は中断されず、他のキャラに切り替えると終了する。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動する。</div>",
+      "name": "共鳴スキル: ファントム・フリーズフレーム"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・増幅器"
+    }
+  },
+  "teamBuffs": {
+    "InherentSkillSlowMotionEcho": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、チーム内キャラの音骸スキルダメージが25%アップ、30秒間持続。"
+    },
+    "InherentSkillSlowMotionGlacioChafe": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、チーム内登場キャラの一定範囲内にいる目標の凝縮耐性が8%ダウン、30秒間持続。"
+    },
+    "MontageEcho": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、次の登場キャラの音骸スキルダメージに50%のダメージブーストを付与し、14秒間持続。",
+      "name": "Outro Skill: モンタージュ"
+    },
+    "MontageGlacioChafe": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・結霜</span>状態中、チーム内登場キャラの一定範囲内にいる目標が受ける<span style=\"color:#ffd12f;\" class=\"font-bold\">【結霜効果】</span>ダメージに60%のダメージブーストを付与し、30秒間持続。",
+      "name": "Outro Skill: モンタージュ"
+    },
+    "SequenceNode2SlumberingMoonlightEcho": {
+      "details": "· <span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴モダリティ・音骸</span>状態中、チーム内キャラの音骸スキルダメージが40%アップ。<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>が持続している間、上記効果は継続的に発動する。<span style=\"color:#ffd12f;\" class=\"font-bold\">追憶状態</span>終了後も、上記効果は30秒間持続する。",
+      "name": "Sequence Node 2: 深き眠りの月光"
+    }
+  }
+}

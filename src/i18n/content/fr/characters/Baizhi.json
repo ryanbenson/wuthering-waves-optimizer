@@ -1,0 +1,93 @@
+{
+  "attacks": {
+    "ConcentrationHealing": "Bonus de soin : Pensées",
+    "DestinedPromiseDodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "DestinedPromiseHeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "DestinedPromiseMidAirAttackDMG": "Dégâts (Attaque aérienne)",
+    "DestinedPromiseStage1DMG": "Dégât (I)",
+    "DestinedPromiseStage3DMG": "Dégât (III)",
+    "MomentaryUnionHealing": "Soin : l'Union temporaire",
+    "OverflowingFrostHealing": "Soin : Neige circulante",
+    "RemnantEntitiesHealing": "Soin : Entités vestigiales"
+  },
+  "buffs": {
+    "InherentSkillHarmonicRange": {
+      "details": "<div>Quand Baizhi utilise la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan d'urgence</span>, Youtan laissera une <span style=\"color:#ffd12f;\" class=\"font-bold\">Note céleste</span>, cette dernière existe pendant 15 secondes.<br> </span><br><br><span class=\"Title\">Note célèste</span></span><br>Dès qu'un personnage récupère une Note céleste, son ATQ est augmentée de 15%. Cet effet dure 20 secondes.</div>",
+      "name": "Compétence essentielle: Gamme harmonique"
+    },
+    "InherentSkillStimulusFeedback": {
+      "details": "<div>Chaque fois que l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> atteint l'ennemi, Baizhi restaure les PV du personnage de l'équipe qui a le moins de PVs. Les PVs restaurés : 0.25% des PVs maximums de Baizhi.</div>",
+      "name": "Compétence essentielle: Le retour stimulant"
+    }
+  },
+  "chains": {
+    "SequenceNode1ComplexSimplicity": {
+      "details": "<div>Lors de l'utilisation de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan d'urgence</span>, chaque fois que Baizhi consomme 1 point(s) de « Pensée », elle récupère 2.5 points d'Énergie résonatrice supplémentaires.</div>",
+      "name": "Minimalisme complexe"
+    },
+    "SequenceNode2SilentTundra": {
+      "details": "<div>Lors de l'utilisation de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan d'urgence</span>, si Baizhi a 4 points de « Pensée », augmenter ses dégâts de Glacio de 15% et l'effet de soin de 15% pendant 12 secondes.</div>",
+      "name": "Glace silencieux"
+    },
+    "SequenceNode3VeritasLuxMea": {
+      "details": "<div>Quand utiliser la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Neige circulante</span>, les PVs maximums de Baizhi augmente de 12% pendant 10 secondes.</div>",
+      "name": "Veritas Lux Mea"
+    },
+    "SequenceNode4EternalVerity": {
+      "details": "<div>Quand utiliser la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Union temporaire</span>, la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Entités vestigiales</span> est renforcée :<br>- Il est possible d'utiliser à nouveau 2 fois d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Entités vestigiales</span>.<br>- L'efficacité de Soin d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Entités vestigiales</span> augmente de 20%.<br>- Les <span style=\"color:#ffd12f;\" class=\"font-bold\">Entités vestigiales</span> infligent des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> supplémentaires équivalents à 1.20% des PVs maximums de Baizhi.</div>",
+      "name": "Remonter aux origines"
+    },
+    "SequenceNode5AWishAnswered": {
+      "details": "<div>Si Baizhi est dans le groupe et n'a pas perd connaissance, lorsqu'un personnage du groupe perd connaissance, elle ressuscite immédiatement ce personnage avec 100% des PVs. Cet effet peut être déclenché 1 fois toutes les 10 minute(s).</div>",
+      "name": "Prières répondues"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>Lorsque les personnages de l'équipe récupère les <span style=\"color:#ffd12f;\" class=\"font-bold\">Notes célestes</span>, ses dégâts de Glacio augmentent de 12% pendant 20 secondes.</div>",
+      "name": "Dévotion aspirante"
+    }
+  },
+  "name": "Baizhi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Commander Youtan pour attaquer l'ennemi 4 fois en infligeant les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer les points d'Endurance continuellement pour attaquer l'ennemi avec Youtan en infligeant les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>. Youtan peut se déplacer pendant l'Attaque lourde.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer les points d'Endurance pour attaquer l'ennemi avec Youtan en infligeant les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'esquive </span></span><br>Après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie, effectuer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'ennemi en infligeant les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.</div>",
+      "name": "Attaques normales: Promettre"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Youtan</span></span><br>Youtan est une créature vestigiale qui est connecté psychiquement avec Baizhi, elle peut répondre à ses intentions. Youtan partage tous les statistiques de Baizhi. Quand Baizhi esquive, Youtan revient à ses côtés.<br><br> </span><br><br><span class=\"Title\">Pensées</span></span><br>En utilisant l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> ou la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan d'urgence</span>, Baizhi consomme tous les points de « Pensées » et soigne continuellement les membres de l'équipe à proximité. Chaque 1 points d' « Pensées » consommé soigne une fois toutes les 2 secondes.<br><br>Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> consomme les « Pensées », Baizhi obtient l'Énergie concertante et l'Énergie résonatrice. Quand la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan d'urgence</span> consomme ses « Pensées », Baizhi obtient l'énergie concertante supplémentaire.<br><br> </span><br><br><span class=\"Title\">Règles de récupération des « Pensées »</span></span><br>« Pensées » maximales : 4 points.<br><br>Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> atteint l'ennemi, Baizhi récupère 1 points de « Pensées ».</div>",
+      "name": "Forte Circuit: Cycle de la vie"
+    },
+    "introAttacks": {
+      "description": "<div>Baizhi invoque Youtan pour effectuer une Attaque plongeante. Cette attaque inflige des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> et soignant tous les membres de l'équipe à proximité.</div>",
+      "name": "Compétence d'Intro: Neige circulante"
+    },
+    "liberationAttacks": {
+      "description": "<div>Youtan restaure instantanément les PV de tous les personnages de l'équipe et génère 4 <span style=\"color:#ffd12f;\" class=\"font-bold\">Entités vestigiales</span>.<br> </span><br><br><span class=\"Title\">Entités vestigiales</span></span><br>Entités vestigiales suivent le personnage dans le combat de l'équipe. Elles consomment 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Entités vestigiales</span> toutes les 2.5 secondes pour effectuer les attaques coopératives. Lorsqu'ils atteignent l'adversaire, ils infligent <span style=\"color:#a2fbfc;\">des Dégâts Glacio</span> et restaurent les PVs des personnages de l'équipe à proximité.</div>",
+      "name": "Libération résonatrice: Union temporaire"
+    },
+    "outroAttacks": {
+      "description": "<div>Restaure continuellement les PV du prochain membre actif équivalents à 1.54% de PV max de Baizhi toutes les 3 secondes. L'effet dure 30 secondes.<br>Pendant ce temps, tous ses dégâts sont intensifiés de 15% pendant 6 secondes.</div>",
+      "name": "Compétence d'Outro: Flux de rajeunissement"
+    },
+    "skillAttacks": {
+      "description": "<div>Invoquer Youtan pour attaquer l'ennemi et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>. Restaurer immédiatement le PV de tous les personnages de l'équipe à proximité.</div>",
+      "name": "Compétence résonatrice: Plan d'urgence"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Amplificateur"
+    }
+  },
+  "teamBuffs": {
+    "Euphonia": {
+      "details": "<div>Quand Baizhi utilise la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan d'urgence</span>, Youtan laissera une <span style=\"color:#ffd12f;\" class=\"font-bold\">Note céleste</span>, cette dernière existe pendant 15 secondes. <span class=\"Title\">Note célèste</span></span> Dès qu'un personnage récupère une Note céleste, son ATQ est augmentée de 15%. Cet effet dure 20 secondes.</div>"
+    },
+    "RejuvinatingFlow": {
+      "details": "<div>Restaure continuellement les PV du prochain membre actif équivalents à 1.54% de PV max de Baizhi toutes les 3 secondes. L'effet dure 30 secondes. Pendant ce temps, tous ses dégâts sont intensifiés de 15% pendant 6 secondes.</div>",
+      "name": "Flux de rajeunissement"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>Lorsque les personnages de l'équipe récupère les <span style=\"color:#ffd12f;\" class=\"font-bold\">Notes célestes</span>, ses dégâts de Glacio augmentent de 12% pendant 20 secondes.</div>",
+      "name": "Sequence Node 6: Dévotion aspirante"
+    }
+  }
+}

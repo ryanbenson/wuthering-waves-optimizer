@@ -1,0 +1,81 @@
+{
+  "attacks": {
+    "HeavyAttackDamage": "重擊傷害",
+    "MidAirAttackDamage": "空中攻擊傷害",
+    "Part1Damage": "第一段傷害",
+    "Part2Damage": "第二段傷害"
+  },
+  "buffs": {
+    "InherentSkillBloodshedAwaken": {
+      "details": "<div>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">「仁慈」</span>時，卡卡羅的共鳴解放傷害加成提升10%，持續15秒。</div>",
+      "name": "固有技能: 喋血覺悟"
+    },
+    "InherentSkillRevenantRush": {
+      "details": "<div>重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">「死告」</span>命中目標時，卡卡羅受到傷害降低15%，持續5秒。</div>",
+      "name": "固有技能: 無暇赴死"
+    }
+  },
+  "chains": {
+    "SequenceNode1CovertNegotiation": {
+      "details": "<div>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">滅殺指令</span>命中目標時，額外回復10點共鳴能量，每20秒可觸發1次。</div>",
+      "name": "隱秘談判"
+    },
+    "SequenceNode2ZeroSumGame": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">全境通緝</span>或變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">「必要的手段」</span>後，共鳴技能傷害加成提升30%，持續15秒。</div>",
+      "name": "零和博弈"
+    },
+    "SequenceNode3IronFistDiplomacy": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">殺戮武裝</span>狀態持續期間，卡卡羅的導電傷害加成提升25%。</div>",
+      "name": "鐵腕外交"
+    },
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>施放延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">掠影奇襲</span>時，隊伍中的角色導電傷害加成提升20%，持續30秒。</div>",
+      "name": "集群威脅"
+    },
+    "SequenceNode5UnconventionalCompact": {
+      "details": "<div>變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">全境通緝</span>及變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">「必要的手段」</span>的傷害提升50%。</div>",
+      "name": "替代協議"
+    },
+    "SequenceNode6TheUltimatum": {
+      "details": "<div>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">「死告」</span>時，卡卡羅將會召喚2個<span style=\"color:#ffd12f;\" class=\"font-bold\">獵殺影</span>進行協同攻擊，每個<span style=\"color:#ffd12f;\" class=\"font-bold\">獵殺影</span>可造成卡卡羅100.00%攻擊的<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為共鳴解放傷害。</div>",
+      "name": "最後通牒"
+    }
+  },
+  "name": "卡卡羅",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>最多進行4段攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "常態攻擊: 獵犬劍技·獠牙撕扯"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重擊·「仁慈」</span></span><br>持有3點【殘忍】時，<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>替換為重擊<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「仁慈」</span>。<br>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">「仁慈」</span>時，消耗3點【殘忍】，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為重擊傷害，並額外回復共鳴能量和協奏能量。<br> </span><br><br><span class=\"Title\">殘忍的獲取規則</span></span><br>【殘忍】上限3點。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">殺戮武裝</span>狀態下，無法獲得【殘忍】。<br>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">滅殺指令</span>命中目標時，獲得1點【殘忍】。<br> </span><br><br><color=Title>重擊·「死告」</span><br>持有5點【殺意】時，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">「死告」</span>。<br>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">「死告」</span>時，消耗5點【殺意】，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為共鳴解放傷害，並額外回復共鳴能量和協奏能量。<br> </span><br><br><span class=\"Title\">【殺意】的獲取規則</span></span><br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">殺戮武裝</span>狀態下，特殊能量替換為【殺意】。【殺意】上限5點。<br>普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">獵犬劍技·狂噬影獄</span>命中目標時，回復1點【殺意】。</div>",
+      "name": "共鳴回路: 獵殺使命"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "變奏技能: 全境通緝"
+    },
+    "liberationAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，並進入<span style=\"color:#ffd12f;\" class=\"font-bold\">殺戮武裝</span>狀態。 狀態結束後，卡卡羅下次<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>替換為變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">「必要的手段」</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為變奏技能傷害。<br> </span><br><br><span class=\"Title\">殺戮武裝</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將變為普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">獵犬劍技·狂噬影獄</span>；<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>的傷害提升，此次傷害為共鳴解放傷害；·<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>的傷害提升，此次傷害為共鳴解放傷害。<br> </span><br><br><span class=\"Title\">普攻·獵犬劍技·狂噬影獄</span></span><br>進行最多5段的連續攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為普攻傷害。</div>",
+      "name": "共鳴解放: 幻影蝕刻"
+    },
+    "outroAttacks": {
+      "description": "<div>卡卡羅召喚<span style=\"color:#ffd12f;\" class=\"font-bold\">獵殺影</span>支援共鳴者，揮刀肅清前方的目標。<span style=\"color:#ffd12f;\" class=\"font-bold\">獵殺影</span>的攻擊將造成卡卡羅195.98%+391.96%攻擊的<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "延奏技能: 掠影奇襲"
+    },
+    "skillAttacks": {
+      "description": "<div>進行最多3段攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>若切換至其他角色或者一定時間內沒有施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">滅殺指令</span>，則技能進入冷卻狀態。<br>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">滅殺指令</span>不會打斷普攻段數。</div>",
+      "name": "共鳴技能: 滅殺指令"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·長刃"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>施放延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">掠影奇襲</span>時，隊伍中的角色導電傷害加成提升20%，持續30秒。",
+      "name": "Sequence Node 4: 集群威脅"
+    }
+  }
+}

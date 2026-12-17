@@ -1,0 +1,89 @@
+{
+  "attacks": {
+    "FrigidLightDodgeCounterDMG": "회피 반격 피해",
+    "FrigidLightHeavyAttackDMG": "강공격 피해",
+    "FrigidLightMidAirAttackDMG": "공중 공격 피해",
+    "FrigidLightStage1DMG": "1단 피해",
+    "FrigidLightStage2DMG": "2단 피해",
+    "FrigidLightStage3DMG": "3단 피해",
+    "FrigidLightStage4DMG": "4단 피해",
+    "FrigidLightStage5DMG": "5단 피해"
+  },
+  "buffs": {
+    "InherentSkillAvalanche": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">5단 일반 공격</span> 발동 후，산화의 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">얼음 파편</span>으로 인한 피해가 20% 증가하며, 8초간 지속된다</div>",
+      "name": "고유 스킬: 폭설"
+    },
+    "InherentSkillCondensation": {
+      "details": "<div>변주 스킬 발동 시, 산화의 공명 스킬 피해가 20% 증가하며, 8초간 지속된다</div>",
+      "name": "고유 스킬: 빙결"
+    }
+  },
+  "chains": {
+    "SequenceNode1SolitudesEmbrace": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 제5단계</span> 발동 후, 산화 자신의 크리티컬이 15% 증가하며, 10초간 지속된다</div>",
+      "name": "고독한 자"
+    },
+    "SequenceNode2SnowyClarity": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭발</span>로 소모되는 스태미나가 10pt 감소한다. 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만년적설</span> 발동 시, 산화의 경직 저항력이 증가하며, 5초간 지속된다</div>",
+      "name": "순결한 눈 결정"
+    },
+    "SequenceNode3AnomalousVision": {
+      "details": "<div>산화는 HP가 70%보다 낮은 목표 공격 시, 가하는 피해가 35% 증가한다</div>",
+      "name": "통찰의 눈동자"
+    },
+    "SequenceNode4BladeMastery": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 눈보라</span> 발동 시, 공명 에너지 10pt를 회복한다.<br>5초내의 다음 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭발</span>의 피해가 120% 증가한다</div>",
+      "name": "오온의 수행"
+    },
+    "SequenceNode5UnravelingFate": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">얼음 파편</span>의 크리티컬 피해가 100% 증가된다.<br>폭발에 성공하지 못했더라도 「얼음 가시」, 「얼음 기둥」, 「얼음산」은 사라질 때 바로 폭발한다</div>",
+      "name": "끊이지 않는 변화"
+    },
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>「얼음 기둥」 또는 「얼음산」을 폭발시킨 후, 파티 내 캐릭터의 공격력이 10% 증가되고, 최대 2스택 중첩이 가능하며, 20초간 지속된다</div>",
+      "name": "새벽의 햇빛"
+    }
+  },
+  "name": "산화",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 5단 연속 공격을 하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다. <br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 공격을 진행하며 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다. <br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다. <br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 동안 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다</div>",
+      "name": "기본 공격: 차가운 빛"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강공격·폭발</span></span><br> <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면 지침이 이동하게 되고 지침이 「얼음 흔적」 구역에 있을 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 떼면 산화는 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭발</span>을 발동하여 목표를 공격하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 가한다. 해당 피해는 강공격 피해로 적용된다.<br>  </span><br><br> <span class=\"Title\">얼음 파편</span></span><br> 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭발</span>은 공격 경로 내의 「얼음 가시」, 「얼음 기둥」 및 「얼음산」을 폭발시켜 <span style=\"color:#a2fbfc;\">응결 피해</span>를 유발하며, <span style=\"color:#ffd12f;\" class=\"font-bold\">얼음 파편</span>으로 인한 피해는 공명 스킬 피해로 적용된다.<br>  </span><br><br> <span class=\"Title\">「얼음 흔적」 구역 확대 규칙</span></span><br> 1스택 「투시」를 보유할 때마다 「얼음 흔적」 구역이 확대되며, 최대 2스택의 「투시」를 보유할 수 있다.<br> <span style=\"color:#ffd12f;\" class=\"font-bold\">5단 일반 공격</span>을 발동 시, 1스택 「투시」를 획득한다.<br> 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">매서운 가시</span>를 발동하면 1스택 「투시」를 획득한다.<br> 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만년적설</span>을 발동하면 1스택 「투시」를 획득한다.<br> 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 눈보라</span>를 발동하면 2스택 「투시」를 획득한다.<br> 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭발</span>을 발동하면 모든 「투시」가 소모된다</div>",
+      "name": "공명 회로: 무명심음"
+    },
+    "introAttacks": {
+      "description": "<div>칼을 휘둘러 아래로 찌르며, <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히고, 1개의 「얼음 가시」를 남긴다</div>",
+      "name": "변주 스킬: 매서운 가시"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#a2fbfc;\">응결 피해</span>를 입히며, 1개의 「얼음산」을 형성한다</div>",
+      "name": "공명 해방: 죽음의 눈보라"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 일반 공격 피해가 38% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다</div>",
+      "name": "반주 스킬: 차가운 눈꽃"
+    },
+    "skillAttacks": {
+      "description": "<div><span style=\"color:#a2fbfc;\">응결 피해</span>를 입히며, 검기는 1개의 「얼음 기둥」을 남긴다</div>",
+      "name": "공명 스킬: 만년적설"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 직검"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6DaybreakRadiance": {
+      "details": "<div>「얼음 기둥」 또는 「얼음산」을 폭발시킨 후, 파티 내 캐릭터의 공격력이 10% 증가되고, 최대 2스택 중첩이 가능하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 6: 새벽의 햇빛"
+    },
+    "Silversnow": {
+      "details": "<div>다음 등장 캐릭터의 일반 공격 피해가 38% 부스트하며, 14초간 지속된다.",
+      "name": "Outro: 차가운 눈꽃"
+    }
+  }
+}

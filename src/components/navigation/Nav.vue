@@ -35,8 +35,8 @@
           <RouterLink
             to="/"
             class="btn btn-ghost p-0 hidden sm:flex justify-center basis-[48px] min-w-[48px] mr-2"
-            aria-label="Wuthering Tools home"
-            title="Wuthering Tools"
+            :aria-label="t('common.home')"
+            :title="t('common.appName')"
             data-test-nav-logo
             @click="handleLogoClick">
             <span class="nav-logo" aria-hidden="true"></span>
@@ -62,7 +62,7 @@
             to="/"
             class="btn btn-ghost size-5 p-0 flex justify-center basis-[48px] mr-2"
             :class="{ 'btn-active text-white': curPage === 'home' }"
-            title="Calculator"
+            :title="t('nav.calculator')"
             data-test-nav-calculator
             @click="handleCalculatorNavClick">
             <div
@@ -88,7 +88,7 @@
             to="/convene"
             class="btn btn-ghost size-5 p-2 flex justify-center basis-[48px] mr-2 relative"
             :class="{ 'btn-active': curPage === 'convene' }"
-            title="Convene odds"
+            :title="t('nav.conveneOdds')"
             data-test-nav-convene>
             <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/Icon_Convene.webp" class="size-8" />
           </RouterLink>
@@ -96,7 +96,7 @@
             to="/teams"
             class="btn btn-ghost size-5 p-0 flex justify-center basis-[48px] mr-2 relative"
             :class="{ 'btn-active': curPage === 'team-rotations' }"
-            title="Team Rotations"
+            :title="t('nav.teamRotations')"
             data-test-nav-team-rotations>
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/icons/teams.webp"
@@ -109,6 +109,7 @@
         <div class="navbar-end">
           <!-- relative z-[100]: keeps both dropdowns above the page content. -->
           <div class="flex gap-2 relative z-[100]">
+            <LanguageChooser></LanguageChooser>
             <ThemeChooser></ThemeChooser>
             <NavUtilityMenu :cur-page="curPage" :is-v3="false" />
           </div>
@@ -124,8 +125,10 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { computed, ref, type PropType } from "vue";
 import { storeToRefs } from "pinia";
+import LanguageChooser from "../LanguageChooser.vue";
 import ThemeChooser from "../ThemeChooser.vue";
 import CalculatorCharacterBrowser from "../CalculatorCharacterBrowser.vue";
 import NavUtilityMenu from "./NavUtilityMenu.vue";
@@ -140,6 +143,8 @@ import { useSettingsStore } from "../../stores/settings";
 import { isV3UiEnabled } from "../../utils/uiVersion";
 import { useSizeCssVar } from "../../composables/useSizeCssVar";
 import { useMediaQuery } from "../../composables/useMediaQuery";
+
+const { t } = useUiText();
 
 defineOptions({
   name: "Nav",

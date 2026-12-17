@@ -1,0 +1,839 @@
+{
+  "passives": {
+    "AbyssSurges": {
+      "AbyssSurgesEnergyRegen": "Aumenta la Regen. de energía en un <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>."
+    },
+    "AgesOfHarvest": {
+      "AgesofHarvestAllElementAttributeBonus": "Aumenta la Bonif. de daño de todos los atributos en un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "AgesofHarvestResonanceSkillDMGBonus": "Lanzar la Habilidad Intro otorga al portador la \"Marca eterna\", que concede un <span class=\"param\">24%/30%/36%/42%/48%</span> la Bonif. de daño adicional de Habilidad de resonancia durante <span class=\"param\">12</span> s. Lanzar la Habilidad de resonancia otorga al portador la \"Dotación etérea\", que concede un <span class=\"param\">24%/30%/36%/42%/48%</span> la Bonif. de daño adicional de Habilidad de resonancia durante <span class=\"param\">12</span> s."
+    },
+    "AmityAccord": {
+      "AmityAccordResonanceLiberationDMGBonus": "Cuando se libera la Habilidad Intro, aumenta la Bonif. de daño de Liberación de resonancia en un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">15</span> s."
+    },
+    "Augment": {
+      "AugmentATK": "Al lanzar la Liberación de resonancia, aumenta el ATQ del lanzador en un <span class=\"param\">15%/23.25%/31.5%/39.75%/48%</span> durante <span class=\"param\">15</span> s."
+    },
+    "Autumntrace": {
+      "AutumntraceATK": "Aumenta el ATQ un <span class=\"param\">4%/6.2%/8.4%/10.6%/12.8%</span> al infligir Daño de Ataque básico o Daño de ataque cargado, acumulándose hasta <span class=\"param\">5</span> veces."
+    },
+    "AzureOath": {
+      "AzureOathAllElementAttributeBonus": "La Bonif. de daño de todos los atributos aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "BlazingBrilliance": {
+      "BlazingBrillianceATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "BlazingJustice": {
+      "BlazingJusticeATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "BloodpactsPledge": {
+      "BloodpactsPledgeAeroDeepen": "Cuando Errante: Aero lanza la Habilidad de resonancia: Flujo desatado, el Daño Aero infligido por los aliados cercanos en el campo se amplifica en un <span class=\"param\">10%/14%/18%/22%/26%</span> durante <span class=\"param\">30</span> s.",
+      "BloodpactsPledgeSkillDMG": "Al provocar curación, aumenta el daño de la Habilidad de resonancia un <span class=\"param\">10%/14%/18%/22%/26%</span> durante <span class=\"param\">6</span> s."
+    },
+    "BloomingJadehaven": {
+      "BloomingsJadehavenAllElementAttributeBonus": "La Bonif. de daño de todos los atributos aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "BosonAstrolabe": {
+      "BosonAstrolabeATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "BroadbladeOfNight": {
+      "BroadbladeofNightATK": "Cuando se libera la Habilidad Intro, aumenta el ATQ un <span class=\"param\">8%/10%/12%/14%/16%</span> durante <span class=\"param\">10</span> s."
+    },
+    "Cadenza": {
+      "CadenzaConcertoEnergy": "Cuando se libera la Habilidad de resonancia, restaura la energía de concierto en <span class=\"param\">8/10/12/14/16</span>. Este efecto se puede activar <span class=\"param\">1</span> vez cada <span class=\"param\">20</span> s."
+    },
+    "CalloftheAbyss": {
+      "PoleoftheCelestialDomeHealingBonus": "Lanzar la Liberación de resonancia aumenta la Bonif. de curación del personaje un <span class=\"param\">16%/20%/24%/28%/32%</span> durante <span class=\"param\">15</span> s."
+    },
+    "CelestialSpiral": {
+      "CelestialSpiralATK": "Al lanzar la Habilidad de resonancia, se obtienen <span class=\"param\">6/7/8/9/10</span> de energía de resonancia y se aumenta el ATQ en un <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, durante <span class=\"param\">16</span> s. Este efecto se puede activar cada <span class=\"param\">20</span> s."
+    },
+    "CommandoOfConviction": {
+      "CommandoofConvictionATK": "Cuando se libera la Habilidad Intro, aumenta el ATQ un <span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span> durante <span class=\"param\">15</span> s."
+    },
+    "CosmicRipples": {
+      "CosmicRipplesBasicAttackDMGBonus": "Al infligir daño de Ataque básico, aumenta la Bonif. de daño de Ataque básico en un <span class=\"param\">3.2%/4%/4.8%/5.6%/6.4%</span>, acumulándose hasta <span class=\"param\">5</span> veces. Este efecto dura <span class=\"param\">8</span> s y puede ser activado <span class=\"param\">1</span> vez cada <span class=\"param\">0.5</span> s.",
+      "CosmicRipplesEnergyRegen": "Aumenta la Regen. de energía en un <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>."
+    },
+    "DauntlessEvernight": {
+      "DauntlessPassiveATK": "Cuando se libera la Habilidad Intro, aumenta el ATQ un <span class=\"param\">8%/10%/12%/14%/16%</span> y la DEF en un <span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span> durante <span class=\"param\">15</span> s.",
+      "DauntlessPassiveDEF": "Cuando se libera la Habilidad Intro, aumenta el ATQ un <span class=\"param\">8%/10%/12%/14%/16%</span> y la DEF en un <span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span> durante <span class=\"param\">15</span> s."
+    },
+    "DaybreakersSpine": {
+      "DaybreakersSpineATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "DaybreakersSpineSpectro": "Tras infligir daño de Ataque básico, la Bonif. de Daño Espectro aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">4</span> s."
+    },
+    "DefiersThorn": {
+      "DefiersThornAmplify": "Si el objetivo tiene al menos 1 acumulación de Erosión eólica, el daño infligido se amplifica en un <span class=\"param\">20%/25%/30%/35%/40%</span>.",
+      "DefiersThornDEFIgnore": "Durante <span class=\"param\">15</span> s tras lanzar la Habilidad Intro o un Ataque básico, el daño infligido ignora un <span class=\"param\">8%/10%/12%/14%/16%</span> de la DEF del objetivo.",
+      "DefiersThornHP": "Los PS máximos aumentan un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "Discord": {
+      "DiscordConcertoEnergy": "Cuando se libera la Habilidad de resonancia, restaura la energía de concierto en <span class=\"param\">8/10/12/14/16</span>. Este efecto se puede activar <span class=\"param\">1</span> vez cada <span class=\"param\">20</span> s."
+    },
+    "EmeraldOfGenesis": {
+      "EmeraldofGenesisATK": "Cuando se libera la Habilidad de resonancia, aumenta el ATQ un <span class=\"param\">6%/7.5%/9%/10.5%/12%</span>, acumulándose hasta <span class=\"param\">2</span> veces. Este efecto dura <span class=\"param\">10</span> s.",
+      "EmeraldofGenesisEnergyRegen": "Incrementa la Regen. de energía en <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>."
+    },
+    "EmeraldSentence": {
+      "WhenAHeartSettlesATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "WhenAHeartSettlesEcho": "Al lanzar la Habilidad Intro, la Bonif. de daño de Habilidad de Eco de todo el equipo aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">30</span> s."
+    },
+    "EndlessCollapse": {
+      "EndlessCollapseATK": "Al lanzar la Habilidad de resonancia, se obtienen <span class=\"param\">6/7/8/9/10</span> de energía de resonancia y se aumenta el ATQ en un <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, durante <span class=\"param\">16</span> s. Este efecto se puede activar cada <span class=\"param\">20</span> s."
+    },
+    "EverbrightPolestar": {
+      "EverbrightPolestarAllElementAttributeBonus": "Aumenta la Bonif. de daño de todos los atributos en un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "FirstlightsHerald": {
+      "FirstlightsHeraldIntroSkillResonatorATKBonus": "Al aplicar Rozadura gélida, obtiene el efecto Mácula de nieve durante 6 s. Al provocar curación, obtiene el efecto Ondas durante 6 s. Si el portador, como personaje activo del equipo, ha aplicado Rozadura gélida y ha provocado curación, la siguiente Habilidad Outro otorga los efectos Mácula de nieve y Ondas durante 6 s. Mientras ambos efectos estén activos, el ATQ de los aliados cercanos aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span>.",
+      "FirstlightsHeraldMaxHP": "Los PS máximos aumentan un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "ForgedDwarfStar": {
+      "ForgedDwarfStarATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "ForgedDwarfStarATKBonus": "Durante este efecto, cuando un personaje del equipo aplica Estallido de fusión o Tensión de Tonalidad: Transición, aumenta su propio ATQ un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">15</span> s.",
+      "ForgedDwarfStarResonanceLiberationDMGBonus": "Tras aplicar Estallido de fusión o Tensión de Tonalidad: Transición, la Bonif. de daño de Liberación de resonancia aumenta un <span class=\"param\">36%/45%/54%/63%/72%</span> durante <span class=\"param\">5</span> s."
+    },
+    "FreezeFrame": {
+      "FreezeFrameATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "Frostburn": {
+      "FrostburnATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "FusionAccretion": {
+      "FusionAccretionATK": "Al lanzar la Habilidad de resonancia, se obtienen <span class=\"param\">6/7/8/9/10</span> de energía de resonancia y se aumenta el ATQ en un <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, durante <span class=\"param\">16</span> s. Este efecto se puede activar cada <span class=\"param\">20</span> s."
+    },
+    "Gauntlets21D": {
+      "Gauntlets21DATK": "Cuando el personaje esprinta o esquiva, aumenta el ATQ un <span class=\"param\">8%/10%/12%/14%/16%</span>.",
+      "Gauntlets21DCounterAttackDmg": "Aumenta el daño del contraataque evasivo un <span class=\"param\">50%/62.5%/75%/87.5%/100%</span> durante <span class=\"param\">8</span> s.",
+      "Gauntlets21DHP": "Cuando se realiza el contraataque evasivo, restaura los PS del personaje en un <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>."
+    },
+    "GauntletsOfNight": {
+      "GauntletsofNightATK": "Cuando se libera la Habilidad Intro, aumenta el ATQ un <span class=\"param\">8%/10%/12%/14%/16%</span> durante <span class=\"param\">10</span> s."
+    },
+    "GlintOfClouds": {
+      "CloudJasperATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "CloudJasperAeroDMGBonus": "Tras aplicar Tensión de Tonalidad: Transición, la Bonif. de Daño Aero aumenta un <span class=\"param\">11.2%/14%/16.8%/19.6%/22.4%</span> durante <span class=\"param\">2</span> s, acumulable hasta <span class=\"param\">5</span> veces. Este efecto solo puede activarse una vez cada <span class=\"param\">0.5</span> s."
+    },
+    "GuardianBroadblade": {
+      "GuardianBroadbladeBasicAttackDMGBonus": "Aumenta el Daño de Ataque básico y ataque cargado en <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "GuardianBroadbladeHeavyAttackDMGBonus": "Aumenta el Daño de Ataque básico y ataque cargado en <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "GuardianGauntlets": {
+      "GuardianGauntletsResonanceLiberationDMGBonus": "Aumenta la Bonif. de daño de Liberación de resonancia en un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "GuardianPistols": {
+      "GuardianPistolsResonanceSkillDMGBonus": "Aumenta la Bonif. de daño de la Habilidad de resonancia en <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "GuardianRectifier": {
+      "GuardianRectifierBasicAttackDMGBonus": "Aumenta la Bonif. de daño de Ataque básico y ataque cargado en <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "GuardianRectifierHeavyAttackDMGBonus": "Aumenta la Bonif. de daño de Ataque básico y ataque cargado en <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "GuardianSword": {
+      "GuardianSwordResonanceSkillDMGBonus": "Aumenta el Daño de la Habilidad de resonancia en <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "HeliosCleaver": {
+      "HeliosCleaverATK": "Dentro de <span class=\"param\">12</span> s después de que se libera la Habilidad de resonancia, aumenta el ATQ un <span class=\"param\">3%/3.75%/4.5%/5.25%/6%</span> cada <span class=\"param\">2</span> s, acumulándose hasta <span class=\"param\">4</span> veces. Puede activarse <span class=\"param\">1</span> veces cada <span class=\"param\">12</span> s."
+    },
+    "HollowMirage": {
+      "HollowMirageATK": "Cuando se libera la Liberación de resonancia, otorga <span class=\"param\">3</span> acumulaciones de Armadura de Hierro. Cada acumulación aumenta el ATQ y la DEF en un <span class=\"param\">3%/3.5%/4%/4.5%/5%</span>, acumulándose hasta <span class=\"param\">3</span> veces.",
+      "HollowMirageDEF": "Cuando se libera la Liberación de resonancia, otorga <span class=\"param\">3</span> acumulaciones de Armadura de Hierro. Cada acumulación aumenta el ATQ y la DEF en un <span class=\"param\">3%/3.5%/4%/4.5%/5%</span>, acumulándose hasta <span class=\"param\">3</span> veces."
+    },
+    "Kumokiri": {
+      "ThreadofFateATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "ThreadofFateAllAttribute": "Al alcanzar el número máximo de acumulaciones, aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> la Bonif. de daño de todos los atributos del personaje del equipo que aplica Efectos Negativos durante <span class=\"param\">15</span> s.",
+      "ThreadofFateLiberation": "Al lanzar una Habilidad Intro o aplicar Efectos Negativos, aumenta un <span class=\"param\">8%/10%/12%/14%/16%</span> la Bonif. de daño de Liberación de resonancia del portador durante <span class=\"param\">15</span> s, acumulable hasta <span class=\"param\">3</span> veces."
+    },
+    "LaserShearer": {
+      "LaserShearerATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "LaserShearerSkill": "Al infligir daño a los objetivos afectados por Tensión de Tonalidad: Interferencia, la Bonif. de daño de Habilidad de resonancia aumenta un <span class=\"param\">24%/27%/30%/33%/36%</span> durante <span class=\"param\">3</span> s."
+    },
+    "LetheanElegy": {
+      "LetheanElegyATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "Lullaby": {
+      "LullabyATK": "Cuando un Ataque cargado provoca curación, los personajes del equipo obtienen Alma aliviada durante <span class=\"param\">30</span> s. Mientras Alma aliviada esté activa, si un personaje del equipo obtiene Unísono o activa Respuesta a Unísono, el ATQ de este personaje aumenta un <span class=\"param\">16%/20%/24%/28%/32%</span> durante <span class=\"param\">30</span> s.",
+      "LullabyEchoDMG": "Cuando un Ataque cargado provoca curación, el personaje activo del equipo obtiene un <span class=\"param\">24%/30%/36%/42%/48%</span> de Bonif. de daño de Habilidad de Eco durante <span class=\"param\">30</span> s.",
+      "LullabyHP": "Los PS máximos aumentan un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "Lumingloss": {
+      "LuminglossBasicAttackDMGBonus": "Cuando se libera la Habilidad de resonancia, aumenta la Bonif. de daño de Ataque básico y ataque cargado un <span class=\"param\">20%/31%/42%/53%/64%</span>, acumulando hasta <span class=\"param\">1</span> vez. Este efecto dura <span class=\"param\">10</span> s y se puede activar <span class=\"param\">1</span> vez cada <span class=\"param\">1</span> s.",
+      "LuminglossHeavyAttackDMGBonus": "Cuando se libera la Habilidad de resonancia, aumenta la Bonif. de daño de Ataque básico y ataque cargado un <span class=\"param\">20%/31%/42%/53%/64%</span>, acumulando hasta <span class=\"param\">1</span> vez. Este efecto dura <span class=\"param\">10</span> s y se puede activar <span class=\"param\">1</span> vez cada <span class=\"param\">1</span> s."
+    },
+    "LuminousHymn": {
+      "LuminousHymnATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "LuminousHymnSpectroFrazzle": "Al lanzar la Habilidad Outro, el daño de Espectro estridente a los objetivos cercanos al personaje entrante se amplifica en un <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> durante <span class=\"param\">30</span> s."
+    },
+    "LunarCutter": {
+      "LunarCutterATK": "El personaje equipado gana <span class=\"param\">6</span> acumulaciones de Juramento al entrar al campo de batalla. Cada acumulación aumenta el ATQ un <span class=\"param\">2%/2.5%/3%/3.5%/4%</span>, hasta <span class=\"param\">6</span> acumulaciones. Este efecto puede ser activado <span class=\"param\">1</span> vez cada <span class=\"param\">12</span> s. Juramento se reduce en <span class=\"param\">1</span> acumulación cada <span class=\"param\">2</span> s. El personaje equipado gana <span class=\"param\">6</span> acumulaciones adicionales de Juramento al derrotar a un enemigo."
+    },
+    "LustrousRazor": {
+      "LustrousRazorEnergyRegen": "Aumenta la Regen. de energía en un <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>.",
+      "LustrousRazorResonanceLiberationDMGBonus": "Cuando se libera la Habilidad de resonancia, aumenta el daño de la Liberación de resonancia en un <span class=\"param\">7%/8.75%/10.5%/12.25%/14%</span>, acumulándose hasta <span class=\"param\">3</span> veces. Este efecto dura <span class=\"param\">12</span> s."
+    },
+    "LuxUmbra": {
+      "ToFireSheReturnsATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "ToFireSheReturnsDefIgnore": "Si ambos efectos están activos al mismo tiempo, el daño infligido ignora un <span class=\"param\">8%/10%/12%/14%/16%</span> de la DEF del objetivo.",
+      "ToFireSheReturnsDmgDeepenEcho": "Al infligir daño de Ataque cargado, el daño de Habilidad de Eco se amplifica en un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">6</span> s. (La Amplificación de daño por cada ataque está limitada al <span class=\"param\">24%/30%/36%/42%/48%</span>).",
+      "ToFireSheReturnsDmgDeepenHeavy": "Al infligir daño de Ataque cargado, el daño de Habilidad de Eco se amplifica en un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">6</span> s. (La Amplificación de daño por cada ataque está limitada al <span class=\"param\">24%/30%/36%/42%/48%</span>)."
+    },
+    "Marcato": {
+      "MarcatoConcertoEnergy": "Cuando se libera la Habilidad de resonancia, restaura la energía de concierto en <span class=\"param\">8/10/12/14/16</span>. Este efecto se puede activar <span class=\"param\">1</span> vez cada <span class=\"param\">20</span> s."
+    },
+    "MoongazersSigil": {
+      "PleniluneRadianceATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "PleniluneRadianceResLibBonus": "Al lanzar la Habilidad Intro o la Liberación de resonancia, el daño de Liberación de resonancia aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">15</span> s."
+    },
+    "Novaburst": {
+      "NovaburstATK": "Cuando el personaje esprinta o esquiva, aumenta el ATQ un <span class=\"param\">4%/5%/6%/7%/8%</span>, acumulándose hasta <span class=\"param\">3</span> veces. Este efecto dura <span class=\"param\">8</span> s."
+    },
+    "Overture": {
+      "OvertureConcertoEnergy": "Cuando se libera la Habilidad de resonancia, restaura la energía de concierto en <span class=\"param\">8/10/12/14/16</span>. Este efecto se puede activar <span class=\"param\">1</span> vez cada <span class=\"param\">20</span> s."
+    },
+    "PhasicHomogenizer": {
+      "PhasicHomogenizerATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "PhasicHomogenizerAllAttribute": "Cuando un personaje del equipo lanza una Habilidad de Ruptura de Tonalidad, la Bonif. de daño de todos los atributos del portador aumenta un <span class=\"param\">20%/22.5%/25%/27.5%/30%</span> durante <span class=\"param\">14</span> s."
+    },
+    "Pistols26": {
+      "Pistols26ATK": "Cuando el Resonador no recibe daño, aumenta el ATQ un <span class=\"param\">6%/7.5%/9%/10.5%/12%</span> cada <span class=\"param\">5</span> s, acumulando hasta <span class=\"param\">2</span> veces."
+    },
+    "PistolsOfNight": {
+      "PistolsofNightATK": "Cuando se libera la Habilidad Intro, aumenta el ATQ un <span class=\"param\">8%/10%/12%/14%/16%</span> durante <span class=\"param\">10</span> s."
+    },
+    "PulsationBracer": {
+      "PulsationBracerATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "RadianceCleaver": {
+      "RadianceCleaverATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "RadianceCleaverLiberation": "Al infligir daño a los objetivos afectados por Tensión de Tonalidad: Interferencia, la Bonif. de daño de Liberación de resonancia aumenta un <span class=\"param\">24%/27%/30%/33%/36%</span> durante <span class=\"param\">3</span> s."
+    },
+    "RectifierOfNight": {
+      "RectifierofNightATK": "Cuando se libera la Habilidad Intro, aumenta el ATQ un <span class=\"param\">8%/10%/12%/14%/16%</span> durante <span class=\"param\">10</span> s."
+    },
+    "RedSpring": {
+      "BeyondtheCycleBasicBonus": "Al infligir daño de Ataque básico, la Bonif. de daño de Ataque básico aumenta en un <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, durante <span class=\"param\">14</span> s. Puede activarse una vez por segundo y acumularse hasta <span class=\"param\">3</span> veces.",
+      "BeyondtheCycleBasicBonusOutro": "Cuando el portador consume energía de concierto, su Bonif. de daño de Ataque básico aumenta en un <span class=\"param\">40%/50%/60%/70%/80%</span>, durante <span class=\"param\">10</span> s."
+    },
+    "RelativisticJet": {
+      "RelativisticJetATK": "Al lanzar la Habilidad de resonancia, se obtienen <span class=\"param\">6/7/8/9/10</span> de energía de resonancia y se aumenta el ATQ en un <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, durante <span class=\"param\">16</span> s. Este efecto se puede activar cada <span class=\"param\">20</span> s."
+    },
+    "RimeDrapedSprouts": {
+      "RimeDrapedSproutsATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "RimeDrapedSproutsBasicAtkBonus1": "Mientras el personaje está en el campo de batalla, al usar la Habilidad de resonancia, la Bonif. de daño de Ataque básico aumenta en un <span class=\"param\">12%/15%/18%/21%/24%</span>, se puede tener hasta <span class=\"param\">3</span> acumulaciones durante <span class=\"param\">6</span> s.",
+      "RimeDrapedSproutsBasicAtkBonus2": "Con <span class=\"param\">3</span> acumulaciones o más, lanzar la Habilidad Outro consume todas las acumulaciones de este efecto y otorga al personaje un <span class=\"param\">52%/65%/78%/91%/104%</span> de Bonif. de daño de Ataque básico durante <span class=\"param\">27</span> s, efectivo cuando el personaje está fuera del campo de batalla."
+    },
+    "SkullThrasher": {
+      "SkullThrasherATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "SkullThrasherIntroSkillBonus": "Al lanzar Habilidad Intro, la Bonif. de daño de Ataque básico del portador aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">14</span> s."
+    },
+    "SolswornCiphers": {
+      "SolswornCiphersATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "SolswornCiphersDefIgnore": "Al infligir daño de Habilidad de Eco, el Daño Aero ignora un <span class=\"param\">10%/12.5%/15%/17.5%/20%</span> de la DEF del objetivo durante <span class=\"param\">6</span> s.",
+      "SolswornCiphersDmgDeepen": "Al lanzar la Habilidad Intro o la Habilidad de Eco, el daño de Habilidad de Eco se amplifica un <span class=\"param\">32%/40%/48%/56%/64%</span> durante <span class=\"param\">15</span> s."
+    },
+    "SomnoireAnchor": {
+      "MeowATK": "Al infligir daño en el campo, se obtiene <span class=\"param\">1</span> Bufido, acumulándose <span class=\"param\">1</span> vez cada <span class=\"param\">1</span> s. Bufido: Cada acumulación aumenta el ATQ del portador en un <span class=\"param\">2%/2.5%/3%/3.5%/4%</span> durante <span class=\"param\">3</span> s, acumulándose hasta <span class=\"param\">10</span> veces.",
+      "MeowCR": "Cuando se alcanzan <span class=\"param\">10</span> Bufidos, la Prob. CRIT del portador aumenta en un <span class=\"param\">6%/7.5%/9%/10.5%/12%</span>."
+    },
+    "SpectralTrigger": {
+      "SpectralTriggerATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "SpectralTriggerSpectroDMGBonus": "Al lanzar Habilidad de resonancia, la Bonif. de Daño Espectro del portador aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">14</span> s, acumulable hasta <span class=\"param\">2</span> veces."
+    },
+    "SpectrumBlaster": {
+      "SpectrumBlasterATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "SpectrumBlasterAllDMG": "Cada vez que el portador aplica Impacto de Tonalidad: Transición o Tensión de Tonalidad: Transición durante sus Ataques básicos, el daño infligido por los personajes del equipo aumenta un <span class=\"param\">8%/10%/12%/14%/16%</span> durante <span class=\"param\">30</span> s, acumulable hasta <span class=\"param\">3</span> veces.",
+      "SpectrumBlasterBasic": "Al lanzar Habilidad Intro o infligir daño de Ataque básico, la Bonif. de daño de Ataque básico del portador aumenta un <span class=\"param\">36%/45%/54%/63%/72%</span> durante <span class=\"param\">4</span> s."
+    },
+    "StarfieldCalibrator": {
+      "DefiniteSolutionCritDMG": "Al provocar curación, el Daño CRIT de todos los aliados cercanos aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">4</span> s.",
+      "DefiniteSolutionDEF": "La DEF aumenta un <span class=\"param\">16%/20%/24%/28%/32%</span>."
+    },
+    "StaticMist": {
+      "StaticMistEnergyRegen": "Aumenta la Regen. de energía un <span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>."
+    },
+    "StellarSymphony": {
+      "StellarSymphonyATK": "Al lanzar la Liberación de resonancia, restaura <span class=\"param\">8/10/12/14/16</span> de Energía de Concierto. Este efecto puede activarse <span class=\"param\">1</span> vez cada <span class=\"param\">20</span> s. Cuando la Habilidad de resonancia provoca curación, el ATQ de todos los aliados cercanos aumenta un <span class=\"param\">14%/17.5%/21%/24.5%/28%</span> durante <span class=\"param\">30</span> s.",
+      "StellarSymphonyHP": "Los PS máximos aumentan un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "Stonard": {
+      "StonardResonanceLiberationDMGBonus": "Cuando se libera la Habilidad de resonancia, aumenta la Bonif. de daño de Liberación de resonancia en un <span class=\"param\">18%/27%/36%/45%/54%</span> durante <span class=\"param\">15</span> s."
+    },
+    "SwordOfNight": {
+      "SwordofNightATK": "Cuando se libera la Habilidad Intro, aumenta el ATQ un <span class=\"param\">8%/10%/12%/14%/16%</span> durante <span class=\"param\">10</span> s."
+    },
+    "TheLastDance": {
+      "TheLastDanceATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "TheLastDanceSKillBonus": "Al lanzar la Habilidad Intro o la Liberación de resonancia, la Bonif. de Habilidad de resonancia del personaje aumenta un <span class=\"param\">48%/60%/72%/84%/96%</span> durante <span class=\"param\">5</span> s."
+    },
+    "ThousandfoldDeliverance": {
+      "CallUponStarsAndGhostsNaturesOrder": "Orden de la naturaleza: el Daño CRIT aumenta un <span class=\"param\">4%/5%/6%/7%/8%</span>, hasta un máximo del <span class=\"param\">24%/30%/36%/42%/48%</span>.",
+      "CallUponStarsAndGhostsNaturesOrderCritRate": "Al alcanzar <span class=\"param\">6</span> acumulaciones de Orden de la naturaleza, la Prob. CRIT del daño de Ataque cargado aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "Thunderbolt": {
+      "ThunderboltResonanceSkillDMGBonus": "Aumenta la Bonif. de daño de la Habilidad de resonancia en un <span class=\"param\">7%/11%/15%/19%/23%</span> al infligir Daño de Ataque básico o Daño de ataque cargado, acumulándose hasta <span class=\"param\">3</span> veces."
+    },
+    "ThunderflareDominion": {
+      "ThunderblazeEminenceATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "ThunderblazeEminenceHeavy": "Al lanzar la Habilidad Intro o la Habilidad de resonancia, el daño de Ataque cargado aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">15</span> s."
+    },
+    "Tragicomedy": {
+      "TragicomedyATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "TragicomedyHeavyDMGBonus": "Al lanzar ataques básicos o la Habilidad Intro, la Bonif. de daño de Ataque cargado del personaje aumenta un <span class=\"param\">48%/60%/72%/84%/96%</span> durante <span class=\"param\">3</span> s."
+    },
+    "TrainingBroadblade": {
+      "TrainingBroadbladeATK": "Aumenta el ATQ un <span class=\"param\">4%/5%/6%/7%/8%</span>."
+    },
+    "TrainingGauntlets": {
+      "TrainingGauntletsATK": "Aumenta el ATQ un <span class=\"param\">4%/5%/6%/7%/8%</span>."
+    },
+    "TrainingPistols": {
+      "TrainingPistolsATK": "Aumenta el ATQ un <span class=\"param\">4%/5%/6%/7%/8%</span>."
+    },
+    "TrainingRectifier": {
+      "TrainingRectifierATK": "Aumenta el ATQ un <span class=\"param\">4%/5%/6%/7%/8%</span>."
+    },
+    "TrainingSword": {
+      "TrainingSwordATK": "Aumenta el ATQ un <span class=\"param\">4%/5%/6%/7%/8%</span>."
+    },
+    "TyroGauntlets": {
+      "TyroGauntletsATK": "Aumenta el ATQ un <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>."
+    },
+    "TyroPistols": {
+      "TyroPistolsATK": "Aumenta el ATQ un <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>."
+    },
+    "TyroRectifier": {
+      "TyroRectifierATK": "Aumenta el ATQ un <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>."
+    },
+    "TyroSword": {
+      "TyroSwordATK": "Aumenta el ATQ un <span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>."
+    },
+    "UndyingFlame": {
+      "UndyingFlameResonanceSkillDMGBonus": "Cuando se libera la Habilidad Intro, aumenta la Bonif. de daño de Habilidad de resonancia en un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">15</span> s."
+    },
+    "UnflickeringValor": {
+      "UnflickeringValorBasicAttackDMGBonus": "Al lanzar la Liberación de resonancia, la Bonif. de daño de Ataque básico aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">10</span> s.",
+      "UnflickeringValorBasicAttackDMGBonus2": "Al infligir daño de Ataque básico, la Bonif. de daño de Ataque básico aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">4</span> s.",
+      "UnflickeringValorCritRate": "CRIT aumenta un <span class=\"param\">8%/10%/12%/14%/16%</span>."
+    },
+    "UnspokenRue": {
+      "UnspokenRueAtk": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "UnspokenRueElectro": "Al obtener Unísono cuando no lo posee, el Daño Electro aumenta un <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> durante <span class=\"param\">30</span> s.",
+      "UnspokenRueElectro2": "La Bonif. de Daño Electro de los personajes del equipo aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">30</span> s."
+    },
+    "Variation": {
+      "VariationConcertoEnergy": "Cuando se libera la Habilidad de resonancia, restaura la energía de concierto en <span class=\"param\">8/10/12/14/16</span>. Este efecto se puede activar <span class=\"param\">1</span> vez cada <span class=\"param\">20</span> s."
+    },
+    "VerdantSummit": {
+      "VerdantSummitAllElementAttributeBonus": "Aumenta la Bonif. de daño de todos los atributos en un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "VerdantSummitHeavyAttackDMGBonus": "Cada vez que se lanza la Habilidad Intro o la Liberación de resonancia, aumenta la Bonif. de daño de Ataque cargado en un <span class=\"param\">24%/30%/36%/42%/48%</span>, y se acumula hasta <span class=\"param\">2</span> veces. Este efecto dura <span class=\"param\">14</span> s."
+    },
+    "VeritysHandle": {
+      "VeritysHandleAllAttributeDMGBonus": "Aumenta la Bonif. de daño de todos los atributos en un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "VeritysHandleResonanceLiberationDMGBonus": "Al usar la Liberación de resonancia, el personaje gana un <span class=\"param\">48%/60%/72%/84%/96%</span> de Bonif. de daño de Liberación de resonancia durante <span class=\"param\">8</span> s. La duración de este efecto se puede extender por <span class=\"param\">5</span> s lanzando habilidades de resonancia cada vez, hasta <span class=\"param\">3</span> veces."
+    },
+    "WaningRedshift": {
+      "WaningRedshiftATK": "Al lanzar la Habilidad de resonancia, se obtienen <span class=\"param\">6/7/8/9/10</span> de energía de resonancia y se aumenta el ATQ en un <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, durante <span class=\"param\">16</span> s. Este efecto se puede activar cada <span class=\"param\">20</span> s."
+    },
+    "WhispersofSirens": {
+      "WhispersofSirensATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
+    "WildfireMark": {
+      "WildfireMarkATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "WildfireMarkDMGBonus": "Si se extiende con éxito, la Bonif. de Daño Fusión de los personajes del equipo aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">30</span> s.",
+      "WildfireMarkResonanceLiberationDMG": "Al lanzar la Habilidad Intro o la Liberación de resonancia, el daño de Liberación de resonancia aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">6</span> s. Al infligir daño de Ataque cargado, el efecto se extiende <span class=\"param\">4</span> s (máx. <span class=\"param\">1</span> vez)."
+    },
+    "WoodlandAria": {
+      "WoodlandAriaATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "WoodlandAriaAero": "Al aplicar Erosión eólica a un objetivo, la Bonif. de Daño Aero del portador aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">10</span> s.",
+      "WoodlandAriaAeroShred": "Al golpear enemigos afectados por Erosión eólica, su RES a Aero se reduce en un <span class=\"param\">10%/11.5%/13%/14.5%/16%</span> durante <span class=\"param\">20</span> s."
+    }
+  },
+  "teamBuffs": {
+    "BloodpactsPledge": {
+      "BloodpactsPledgeAeroDeepen": "Cuando Errante: Aero lanza la Habilidad de resonancia: Flujo desatado, el Daño Aero infligido por los aliados cercanos en el campo se amplifica en un <span class=\"param\">10%/14%/18%/22%/26%</span> durante <span class=\"param\">30</span> s."
+    },
+    "EmeraldSentence": {
+      "EmeraldSentenceEchoDMGBonus": "Al lanzar la Habilidad Intro, la Bonif. de daño de Habilidad de Eco de todo el equipo aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">30</span> s."
+    },
+    "FirstlightsHerald": {
+      "DewImbiberATKBonus": "Al aplicar Rozadura gélida, obtiene el efecto Mácula de nieve durante 6 s. Al provocar curación, obtiene el efecto Ondas durante 6 s. Si el portador, como personaje activo del equipo, ha aplicado Rozadura gélida y ha provocado curación, la siguiente Habilidad Outro otorga los efectos Mácula de nieve y Ondas durante 6 s. Mientras ambos efectos estén activos, el ATQ de los aliados cercanos aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span>."
+    },
+    "ForgedDwarfStar": {
+      "ForgedDwarfStarATKBonus": "Tras aplicar Estallido de fusión o Tensión de Tonalidad: Transición, la Bonif. de daño de Liberación de resonancia aumenta un <span class=\"param\">36%/45%/54%/63%/72%</span> durante <span class=\"param\">5</span> s. Durante este efecto, cuando un personaje del equipo aplica Estallido de fusión o Tensión de Tonalidad: Transición, aumenta su propio ATQ un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">15</span> s."
+    },
+    "Kumokiri": {
+      "ThreadofFateAllAttribute": "Al alcanzar el número máximo de acumulaciones, aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> la Bonif. de daño de todos los atributos del personaje del equipo que aplica Efectos Negativos durante <span class=\"param\">15</span> s."
+    },
+    "Lullaby": {
+      "LullabyATK": "Cuando un Ataque cargado provoca curación, los personajes del equipo obtienen Alma aliviada durante <span class=\"param\">30</span> s. Mientras Alma aliviada esté activa, si un personaje del equipo obtiene Unísono o activa Respuesta a Unísono, el ATQ de este personaje aumenta un <span class=\"param\">16%/20%/24%/28%/32%</span> durante <span class=\"param\">30</span> s.",
+      "LullabyEchoDMG": "Cuando un Ataque cargado provoca curación, el personaje activo del equipo obtiene un <span class=\"param\">24%/30%/36%/42%/48%</span> de Bonif. de daño de Habilidad de Eco durante <span class=\"param\">30</span> s."
+    },
+    "LuminousHymn": {
+      "LuminousHymnSpectroFrazzle": "Al lanzar la Habilidad Outro, el daño de Espectro estridente a los objetivos cercanos al personaje entrante se amplifica en un <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> durante <span class=\"param\">30</span> s."
+    },
+    "SpectrumBlaster": {
+      "SpectrumBlasterAllDMG": "Cada vez que el portador aplica Impacto de Tonalidad: Transición o Tensión de Tonalidad: Transición durante sus Ataques básicos, el daño infligido por los personajes del equipo aumenta un <span class=\"param\">8%/10%/12%/14%/16%</span> durante <span class=\"param\">30</span> s, acumulable hasta <span class=\"param\">3</span> veces."
+    },
+    "StarfieldCalibrator": {
+      "StarfieldCalibratorCritDMG": "Al provocar curación, el Daño CRIT de todos los aliados cercanos aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">4</span> s."
+    },
+    "StaticMist": {
+      "StaticMistATK": "Cuando se libera la Habilidad Outro, aumenta el ATQ del Resonador entrante un <span class=\"param\">10%/12.5%/15%/17.5%/20%</span>, acumulándose hasta <span class=\"param\">1</span> veces. Este efecto dura <span class=\"param\">14</span> s."
+    },
+    "StellarSymphony": {
+      "StellarSymphonyATK": "Al lanzar la Liberación de resonancia, restaura <span class=\"param\">8/10/12/14/16</span> de Energía de Concierto. Este efecto puede activarse <span class=\"param\">1</span> vez cada <span class=\"param\">20</span> s. Cuando la Habilidad de resonancia provoca curación, el ATQ de todos los aliados cercanos aumenta un <span class=\"param\">14%/17.5%/21%/24.5%/28%</span> durante <span class=\"param\">30</span> s."
+    },
+    "UnspokenRue": {
+      "UnspokenRue": "La Bonif. de Daño Electro de los personajes del equipo aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">30</span> s."
+    },
+    "WildfireMark": {
+      "WildfireMarkDMGBonus": "Si se extiende con éxito, la Bonif. de Daño Fusión de los personajes del equipo aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> durante <span class=\"param\">30</span> s."
+    },
+    "WoodlandAria": {
+      "WoodlandAriaAeroShred": "Al golpear enemigos afectados por Erosión eólica, su RES a Aero se reduce en un <span class=\"param\">10%/11.5%/13%/14.5%/16%</span> durante <span class=\"param\">20</span> s."
+    }
+  },
+  "weapons": {
+    "AbyssSurges": {
+      "description": "Los Brazales pulsan con una fuerza incontrolable, emanando una ira inenarrable desde las profundidades del lago desconocido. Al ponértelos, desata tu furia sobre los enemigos indefensos. Siente su poder fluir a través de ti.",
+      "passiveName": "Resolución tormentosa"
+    },
+    "AetherStrike": {
+      "description": "Un par de brazales otorgados a gladiadores de mérito excepcional. Sus grabados se inspiran en los Griffrexes, cazadores natos y primeros aliados de los septimontinos. Su vínculo es inequívoco: radiante y firme, como el sol abrasador que todo lo ilumina.",
+      "passiveName": "Juramento de los cazadores"
+    },
+    "AmityAccord": {
+      "description": "Un arma diseñada para conmemorar la camaradería de los Rangers de Medianoche. \"Los ropajes delgados ceden a las lunas heladas, mientras que la armadura resiste el frío de las estrellas.\"",
+      "passiveName": "Camaradería"
+    },
+    "Augment": {
+      "passiveName": "Resiliencia perdonadora"
+    },
+    "AureateZenith": {
+      "description": "Un mandoble otorgado a gladiadores de mérito excepcional. Sus grabados se inspiran en los Griffrexes, cazadores natos y primeros aliados de los septimontinos. Su vínculo es inequívoco: radiante y firme, como el sol abrasador que todo lo ilumina.",
+      "passiveName": "Juramento de los cazadores"
+    },
+    "Autumntrace": {
+      "passiveName": "Dirección de borde"
+    },
+    "AzureOath": {
+      "description": "Forjada entre flujos eólicos, con el cielo azul por vaina. Una vez desenvainada, todo sonido cesa. Ese azul añil inamovible refleja su determinación, su juramento e ideales.",
+      "passiveName": "Indomable"
+    },
+    "BeguilingMelody": {
+      "description": "Forjada a partir de la escama de Jué, esta arma se asemeja más a un instrumento musical que a una herramienta de destrucción."
+    },
+    "BlazingBrilliance": {
+      "description": "Forjada a partir de la misma esencia y plumas de un ave legendaria, esta arma arde con una intensidad que baña el mundo en su resplandor luminoso. Con cada oleada de fuego, consume todo a su paso, dejando nada más que cenizas a su estela.",
+      "passiveName": "Fénix carmesí"
+    },
+    "BlazingJustice": {
+      "description": "Anuncia su veredicto, preciso e inexorable como el repique de un reloj. Los pecados se disuelven en destellos, como la noche ante la mirada del alba.",
+      "passiveName": "Rompeoscuridad"
+    },
+    "BloodpactsPledge": {
+      "description": "Esta arma es testigo del pacto de sangre: sin traición, sin rendición, hasta la última gota.",
+      "passiveName": "Resonancia armónica"
+    },
+    "BloomingJadehaven": {
+      "description": "Pilares de jade, nexo de oro. Intricado mecanismo formado por cientos de piezas. Infinidad de formas se ramifican entre adornos florales, todas ellas en la palma de su mano. Las murallas y los mecanismos son insensibles. Lo que hace que una vida de trabajo valga la pena no es el producto en sí, sino el cariño que en él se deposita.",
+      "passiveName": "Ingenio centuplicado"
+    },
+    "BosonAstrolabe": {
+      "passiveName": "Observante"
+    },
+    "Broadblade41": {
+      "passiveName": "Veterano"
+    },
+    "BroadbladeOfNight": {
+      "description": "Que la victoria prevalezca la noche eterna. Además del juramento jurado de protección, este mandoble también lleva la resolución de esas almas luchadoras."
+    },
+    "BroadbladeOfVoyager": {
+      "description": "El mandoble proporcionada por la Asociación de Pioneros para los exploradores es de colores brillantes, no es fácil de perder, es dura en textura, y puede hacer frente a varios entornos extremos durante mucho tiempo, y es muy popular entre los exploradores.",
+      "passiveName": "Largo viaje"
+    },
+    "Cadenza": {
+      "description": "Un crescendo ascendente. Estas pistolas desatan balas con la fuerza del trueno, desgarrando los cielos como una sinfonía de destrucción.",
+      "passiveName": "Aria incesante"
+    },
+    "CalloftheAbyss": {
+      "description": "Sostenido por los guardianes de esta tierra, este cetro fue en su día un símbolo de dominio sobre su pueblo y de las maravillas arquitectónicas que crearon. Sin embargo, su esplendor se desvaneció hace tiempo, y su grandeza ahora se mezcla con las ondas de las melodías del órgano de tubos de Rinascita.",
+      "passiveName": "Polo de la cúpula celeste"
+    },
+    "CelestialSpiral": {
+      "description": "Un arma prototipo diseñada por la Costa Negra para combatientes de élite. Estos Brazales se inspiran en el trágico fallecimiento del blázar—un núcleo galáctico cuya radiación cegadora atraviesa el cosmos, brillando inconfundiblemente a través de miles de millones de años luz.",
+      "passiveName": "Mirada intergaláctica"
+    },
+    "CometFlare": {
+      "passiveName": "Protección luminosa"
+    },
+    "CommandoOfConviction": {
+      "description": "Un arma diseñada para conmemorar el valor de los Rangers de Medianoche. \"Un millar de ecos llevan la historia de la guerra, mientras los espíritus se unen en resonantes gargantas de valor.\"",
+      "passiveName": "Implacabilidad"
+    },
+    "CosmicRipples": {
+      "description": "Toma el Rectificador congelado, una herramienta poderosa imbuida con la energía del lago celestial. Deja que te guíe hacia el conocimiento supremo y que venza todos los obstáculos en tu camino.",
+      "passiveName": "Resolución tormentosa"
+    },
+    "DauntlessEvernight": {
+      "description": "Un arma diseñada para conmemorar la preparación de los Rangers de Medianoche. \"El otoño se desvanece en noches interminables, las hojas preparadas brillan con un poder silencioso.\"",
+      "passiveName": "Ligado a la batalla"
+    },
+    "DaybreakersSpine": {
+      "description": "Esas no son simples crestas montañosas, sino más bien la espina dorsal de la tierra, esa misma que carga la noche a cuestas. Rasgado el vientre de la oscuridad, de la herida emana luz de nueva vida. Tu sombra, ensartada a la noche moribunda. Al amanecer, el envoltorio carnal se alza. Solo tienes que permitir que despeje todo atisbo de duda por ti.",
+      "passiveName": "Sutura diurna"
+    },
+    "DefiersThorn": {
+      "description": "Las mareas crecientes imponen la corona de espinas sobre la caballera, quien forja esta espada a partir de ella. Liberada del peso de la corona, la caballera avanza imperturbable a través de las olas rugientes.",
+      "passiveName": "Tarantela de una caballera libre"
+    },
+    "Discord": {
+      "description": "Un adagio descendente. Esta espada ancha domina el campo de batalla con el poder de la disonancia. El telón nunca cae sobre una obra maestra.",
+      "passiveName": "Aria incesante"
+    },
+    "EmeraldOfGenesis": {
+      "passiveName": "Resolución tormentosa"
+    },
+    "EmeraldSentence": {
+      "description": "El bambú, hueco pero pleno de esencia; los humanos, quizá al contrario. El bambú habla sin falsedad, obra sin vanidad y no busca fama vacía. En cambio, los humanos suelen quedarse cortos.",
+      "passiveName": "Cuando un corazón se aquieta"
+    },
+    "EndlessCollapse": {
+      "description": "Un arma prototipo diseñada por la Costa Negra para combatientes de élite. Este Espada se inspira en el corazón del blázar—un núcleo galáctico cuya radiación cegadora atraviesa el cosmos, brillando inconfundiblemente a través de miles de millones de años luz.",
+      "passiveName": "Mirada intergaláctica"
+    },
+    "EverbrightPolestar": {
+      "description": "Mientras levitas por el tranquilo mar estelar, rodeado de polvo de estrellas, el propio tejido del tiempo se resquebraja a tu paso. La única constante es una inquebrantable soledad. De esa misma soledad, distorsionada, diluida y reconfigurada, nace el plumaje que recubre tus alas. El universo te pone a prueba con su silencio. Prosigues tu viaje, resplandeciendo imperturbable.",
+      "passiveName": "Cazadora de estrellas"
+    },
+    "FablesofWisdom": {
+      "passiveName": "Retórica"
+    },
+    "FeatherEdge": {
+      "description": "Una espada otorgada a gladiadores de mérito excepcional. Sus grabados se inspiran en los Griffrexes, cazadores natos y primeros aliados de los septimontinos. Su vínculo es inequívoco: radiante y firme, como el sol abrasador que todo lo ilumina.",
+      "passiveName": "Juramento de los cazadores"
+    },
+    "FirstlightsHerald": {
+      "description": "Las luces del alba por papel, el rocío matutino por tinta. Pincel en mano, llena un pergamino de paisajes. Cuenta la leyenda que cuando el ave divina baja la mirada, las montañas guardan silencio y los ríos se detienen. Cuando se alza nuevamente, profiriendo un sonoro grito, el sol se eleva en silencio desde más allá del mar de nubes.",
+      "passiveName": "Corona primaveral"
+    },
+    "ForgedDwarfStar": {
+      "description": "El sueño se deshace como la espuma, dejando tras de sí una estrella enana silenciosa. La luz que una vez viajó por el cosmos ahora permanece en silencio, a la espera de retornar a la estrella principal cuyo brillo tomó prestado."
+    },
+    "FreezeFrame": {
+      "description": "Recuerdo el ocaso tiñendo el atardecer, el canto de los pájaros, el zumbido de los insectos en el invernadero. Recuerdo noches tranquilas, caminando en soledad bajo la luna creciente. Soy mi propio fotograma congelado, y también mi imagen residual.",
+      "passiveName": "Dispersor lumínico"
+    },
+    "Frostburn": {
+      "description": "¿Cómo de afilada debe ser una hoja capaz de rasgar una noche sin alba? Ella avanza inexorable, al tiempo que inquietos deseos quedan reducidos a polvo. Este fluye por sus venas, abrasándolas.",
+      "passiveName": "No-Yo"
+    },
+    "FusionAccretion": {
+      "description": "Un arma prototipo diseñada por la Costa Negra para combatientes de élite. Este Rectificador se inspira en el poder devastador del blázar—un núcleo galáctico cuya radiación cegadora atraviesa el cosmos, brillando inconfundiblemente a través de miles de millones de años luz.",
+      "passiveName": "Mirada intergaláctica"
+    },
+    "Gauntlets21D": {
+      "description": "La Academia Huaxu ha mejorado y desarrollado de forma independiente el primer conjunto de Brazales de alto rendimiento y prácticos basados en las armas de energía de origen anterior, representando el cuidado y el calor de la Academia, estable y duradero.",
+      "passiveName": "Genio"
+    },
+    "GauntletsOfVoyager": {
+      "description": "Guanteletes proporcionados por la Asociación de Pioneros para aquellos que se aventuran en largas caminatas. Sus colores brillantes hacen que sea difícil perderlos. Gracias a su textura resistente y duradera, pueden ser de ayuda en entornos extremos de lo más diversos. Son especialmente populares entre los exploradores.",
+      "passiveName": "Cruzada"
+    },
+    "GlintOfClouds": {
+      "description": "Niebla entre nubes, aguas en calma azul céfiro como el cielo; delgadas sombras se inclinan, provocando una lluvia de pétalos por doquier. Ofrezco esta hoja de jade, purificadora de toda mácula, al mundo. Para erradicar todo atisbo de malicia.",
+      "passiveName": "Azote del mal"
+    },
+    "GuardianBroadblade": {
+      "description": "El primer Magistrado de Jinzhou, en memoria de la misteriosa persona que ayudó a defender la frontera y a construir la ciudad, creó la serie de Guardián bajo su guía. Hoy, se ha convertido en una piedra angular indispensable en el desarrollo de nuevas armas.",
+      "passiveName": "Consenso"
+    },
+    "GuardianGauntlets": {
+      "passiveName": "Fuerza colectiva"
+    },
+    "GuardianPistols": {
+      "description": "El primer Magistrado de Jinzhou, en memoria de la misteriosa persona que ayudó a defender la frontera y a construir la ciudad, creó la serie de Guardián bajo su guía. Ahora, se ha convertido en la piedra angular del desarrollo de nuevas armas.",
+      "passiveName": "Unidad"
+    },
+    "GuardianRectifier": {
+      "passiveName": "Compañerismo"
+    },
+    "GuardianSword": {
+      "description": "El primer Magistrado de Jinzhou, en memoria de la misteriosa persona que ayudó a defender la frontera y a construir la ciudad, creó la serie de Guardián bajo su guía. Hoy, se ha convertido en un pilar indispensable para el desarrollo de nuevas armas.",
+      "passiveName": "Unificado"
+    },
+    "HeliosCleaver": {
+      "description": "Un mandoble nacido del fenómeno aéreo. El herrero incorpora los sentimientos de presenciar la estrella alienígena en el arma, haciéndola parecer hueca y ligera, pero puede ejercer la gravedad invencible de la caída de la estrella.",
+      "passiveName": "Recoil de plasma"
+    },
+    "HollowMirage": {
+      "description": "Los Brazales nacidos del extraño fenómeno en el cielo. El herrero infundió los sentimientos de presenciar la extraña estrella en el arma, haciéndola parecer hueca y ligera, pero puede ejercer un tremendo impulso mientras protege al usuario.",
+      "passiveName": "Bendición celestial"
+    },
+    "JinzhouKeeper": {
+      "passiveName": "Guardián"
+    },
+    "Kumokiri": {
+      "description": "Un filamento rojo que emerge de la nada, como uniendo la estructura de todas las cosas en una única malla inextricable. Al contacto con sus manos, pareciera como si el tejido del tiempo se extendiese y replegase a su merced, entrelazando retazos del pasado que convergen en el presente.",
+      "passiveName": "Hilo del destino"
+    },
+    "LaserShearer": {
+      "passiveName": "Recepción de señal"
+    },
+    "LegendofDrunkenHero": {
+      "description": "Esta arma se inspira en la obra «Crónica del héroe ebrio». De la copa fluye un elixir que infunde valor y fuerza, empoderando al héroe para desafiar el destino y alterar el rumbo con sus brazales. Sin embargo, en ese deleite embriagador yace un peligro: los sentidos embotados se vuelven su perdición mientras los enemigos acechan. En esas páginas manchadas de vino, los triunfos siempre van seguidos de amargas derrotas.",
+      "passiveName": "Retórica"
+    },
+    "LetheanElegy": {
+      "description": "No estoy allí. No muero. Seré la compañera de la muerte: con placeres eufóricos ahogo mi miedo, y cambio el futuro por el pasado.",
+      "passiveName": "Réquiem del inframundo"
+    },
+    "Lullaby": {
+      "description": "Frágil, la flor se entregó a la suavidad del sueño. Allí, su pensamiento se congeló, sus esperanzas se condensaron, se marchitó en hermosa cuna onírica. Sin perder la paciencia, espera una plegaria, un imprevisto, una oportunidad de florecer de nuevo y encontrar la paz.",
+      "passiveName": "Arrullo onírico"
+    },
+    "Lumingloss": {
+      "passiveName": "Gale Pálido"
+    },
+    "LuminousHymn": {
+      "description": "«La gracia del Centinela, cuán dulce es. Nuestro hogar, perdido por un tiempo, finalmente ha sido hallado. Con ramas en mi pico, piso las olas. Unidos por amor, nos coronamos con la luz sagrada».",
+      "passiveName": "Himno del portador de ramas"
+    },
+    "LunarCutter": {
+      "description": "La Espada nacida del fenómeno aéreo. El forjador integra los sentimientos de presenciar la estrella alienígena en el arma, haciéndola parecer ligera y afilada, pero puede ejercer la energía de romper el cielo y cortar el hierro como el Lodo.",
+      "passiveName": "Predestinado"
+    },
+    "LuxUmbra": {
+      "passiveName": "Renacer de las cenizas"
+    },
+    "Marcato": {
+      "description": "Un adagio descendente. Estos brazales pulsan con el poder de las olas en aumento, destrozando cualquier cosa en su camino como un himno mortal.",
+      "passiveName": "Aria incesante"
+    },
+    "MeditationsonMercy": {
+      "description": "Esta arma se inspira en la obra «Meditaciones de la piedad». Entre cada golpe, un guerrero enfrenta un dilema interno: ¿imponer un castigo justo o tender una mano redentora? Tras cada choque de acero, se libra una batalla entre la ira y la compasión.",
+      "passiveName": "Retórica"
+    },
+    "MoongazersSigil": {
+      "description": "¿Por qué perduran todas las cosas? Por la luz y el calor; por la materia y la palabra; por la mecánica de la convergencia de las casualidades; por la suave disolución en el silencio; por un instante que imita lo eterno... Todas las cosas surgen y caen en un ritmo infinito, cada una con su propio significado. Y en cuanto a ella, yace aquí, al alcance de su mano.",
+      "passiveName": "Resplandor de luna llena"
+    },
+    "Novaburst": {
+      "description": "Pistolas nacidas de los extraños fenómenos en el cielo. El forjador infundió el arma con los sentimientos de presenciar la extraña estrella, haciéndola parecer hueca y ligera, pero extremadamente estable, con el poder del trueno cuando dispara.",
+      "passiveName": "Siempre cambiante"
+    },
+    "OceansGift": {
+      "description": "Para los pescadores, el mar es su campo de trabajo, y la cosecha, su esperanza.",
+      "passiveName": "Captura de pesca"
+    },
+    "OriginiteTypeI": {
+      "passiveName": "Templanza"
+    },
+    "OriginiteTypeII": {
+      "passiveName": "Renacer"
+    },
+    "OriginiteTypeIII": {
+      "passiveName": "Renacimiento"
+    },
+    "OriginiteTypeIV": {
+      "passiveName": "Rejuvenecer"
+    },
+    "OriginiteTypeV": {
+      "passiveName": "Consonante sorda"
+    },
+    "Overture": {
+      "description": "Un crescendo ascendente. Esta espada encantadora corta sin esfuerzo cualquier cosa en su camino, como un glorioso preludio.",
+      "passiveName": "Aria incesante"
+    },
+    "PhasicHomogenizer": {
+      "passiveName": "Visionario"
+    },
+    "Pistols26": {
+      "passiveName": "Omnisciente"
+    },
+    "PistolsOfNight": {
+      "description": "Que la victoria prevalezca en la noche duradera. Este tipo de pistolas no solo lleva el juramento de protección, sino que también contiene la esperanza de rejuvenecimiento."
+    },
+    "PistolsOfVoyager": {
+      "description": "Las Pistolas proporcionadas por la Asociación de Pioneros para los caminantes lejanos, con colores brillantes, no fáciles de perder, de textura dura, pueden hacer frente a varios entornos extremos durante mucho tiempo, y es muy popular entre el grupo de exploradores.",
+      "passiveName": "Largo Viaje"
+    },
+    "PulsationBracer": {
+      "passiveName": "Rompebarreras"
+    },
+    "RadianceCleaver": {
+      "description": "Unión Intergaláctica, serie [Armamento simbiótico], Modelo: SCSA-LHRi-BB325042 Forjada con tecnología mixta que mezcla componentes biomórficos del Exotitán con Tacetita, esta arma ofrece dos características principales: adaptación de frecuencia automatizada y vinculación al usuario. Las capacidades del [Armamento simbiótico] dependen del Forte de su portador. Se pueden refinar entrenándolo. Los patrones luminosos de la hoja cambian con las fluctuaciones en la frecuencia del portador. Hace de la razón de quien la blande un afilado utensilio que permite tanto deshacerse de obstáculos como medir lo inconmensurable. Ideal para quienes están decididos a expandir los límites de lo conocido.",
+      "passiveName": "Extralimitación"
+    },
+    "RadiantDawn": {
+      "description": "Un Rectificador otorgado a gladiadores de mérito excepcional. Sus grabados se inspiran en los Griffrexes, cazadores natos y primeros aliados de los septimontinos. Su vínculo es inequívoco: radiante y firme, como el sol abrasador que todo lo ilumina.",
+      "passiveName": "Juramento de los cazadores"
+    },
+    "Rectifier25": {
+      "passiveName": "Portador del alba"
+    },
+    "RectifierOfNight": {
+      "description": "Que la victoria prevalezca en la noche eterna. Además del juramento jurado de protección, este Rectificador simboliza la confianza de esas almas luchadoras.",
+      "passiveName": "Valentía"
+    },
+    "RectifierOfVoyager": {
+      "description": "El Rectificador proporcionado por la Asociación de Pioneros para los caminantes lejanos, con colores brillantes, no fácil de perder, de textura dura, puede hacer frente a varios entornos extremos durante mucho tiempo, y es muy popular entre el grupo de exploradores.",
+      "passiveName": "Cruzada"
+    },
+    "RedSpring": {
+      "description": "La semilla de camelia que se despliega en silencio. Ella sostiene en su palma el mundo infinito que florece como prometió, dejando que delicadas enredaderas carmesí se entrelacen con sus dedos. El dolor sordo, como si la arena raspase el corazón, es la prueba de nuestro encuentro.",
+      "passiveName": "Más allá del inicio y el fin"
+    },
+    "RelativisticJet": {
+      "description": "Un arma prototipo diseñada por la Costa Negra para combatientes de élite. Estas Pistolas se inspiran en la trayectoria incesante del blázar—un núcleo galáctico cuya radiación cegadora atraviesa el cosmos, brillando inconfundiblemente a través de miles de millones de años luz.",
+      "passiveName": "Mirada intergaláctica"
+    },
+    "RimeDrapedSprouts": {
+      "description": "Un sello artístico adornado con brotes escarchados. Se estampa en pinturas que representan montañas y barrancos con trazos expresivos y fascinantes. Los tiernos brotes simbolizan el florecimiento eterno de las maravillas artísticas."
+    },
+    "RomanceinFarewell": {
+      "description": "Esta arma se inspira en la obra «Romance de la despedida». En su tiempo, esta pistola simbolizó la búsqueda de la fama, el peso del amor no correspondido y los temblores de palabras silenciadas. Al apretar el gatillo y caer el telón, se transforma en una despedida prolongada, dejando una tristeza persistente en el corazón del afligido.",
+      "passiveName": "Retórica"
+    },
+    "SkullThrasher": {
+      "description": "Dado que la muerte es irreversible, dudar es fútil. Ella aprieta el gatillo y destruye este sueño que la atormentaba.",
+      "passiveName": "Solitaria en vela"
+    },
+    "SolarFlame": {
+      "description": "Un par de pistolas otorgadas a gladiadores de mérito excepcional. Sus grabados se inspiran en los Griffrexes, cazadores natos y primeros aliados de los septimontinos. Su vínculo es inequívoco: radiante y firme, como el sol abrasador que todo lo ilumina.",
+      "passiveName": "Juramento de los cazadores"
+    },
+    "SolswornCiphers": {
+      "description": "La luz solar se concentra. La respuesta, se puede apreciar con claridad. Hay cosas que deben hacerse, cosas que solo tú puedes hacer. Avanza, un final soleado te aguarda.",
+      "passiveName": "Rumbo al sol"
+    },
+    "SomnoireAnchor": {
+      "passiveName": "¡Miau!"
+    },
+    "SpectralTrigger": {
+      "description": "Un resplandor de neón que recubre una prisión de recuerdos, como siempre. Deambulo por calles añejas, derramando palabras no dichas sobre sombras de las que nada ya queda. Prefiero quedarme aquí, perdida. Pero el sueño se deshace, debo despertar.",
+      "passiveName": "Sueño hundido"
+    },
+    "SpectrumBlaster": {
+      "description": "Una luz prismática danza entre sus dedos, arcos coloridos trazando senderos radiantes. Cada pigmento converge veloz en dirección a su objetivo, alcanzando un cielo despejado donde nada escapa a su vista.",
+      "passiveName": "Protocolo de exención de asistencia"
+    },
+    "StarfieldCalibrator": {
+      "description": "Cada patrón puede registrarse, cada fenómeno comprenderse. Puede que el ideal esté a años luz, pero el camino que a él conduce está al alcance de la mano.",
+      "passiveName": "Solución definitiva"
+    },
+    "StaticMist": {
+      "description": "Agarra el elegante marco y siente su superficie fresca mientras apuntas a través de la mira. Con un apretón del gatillo, desata una densa barrera de humo en el campo de batalla con estas poderosas Pistolas en tus manos.",
+      "passiveName": "Resolución tormentosa"
+    },
+    "Stonard": {
+      "passiveName": "Rompe muros"
+    },
+    "Stringmaster": {
+      "passiveName": "Amplificación eléctrica"
+    },
+    "Sword18": {
+      "passiveName": "Amanecer"
+    },
+    "SwordOfNight": {
+      "description": "Que la victoria prevalezca la noche eterna. Además del juramento jurado de protección, esta espada también representa la ambición de esas almas valientes."
+    },
+    "SwordOfVoyager": {
+      "description": "La espada proporcionada por la Asociación de Pioneros para los viajeros es de color brillante, no es fácil de perder, es dura en textura, y puede hacer frente a varios entornos extremos durante mucho tiempo, y es muy popular entre el grupo de exploradores.",
+      "passiveName": "Cruzada"
+    },
+    "TheLastDance": {
+      "passiveName": "Elogio silencioso"
+    },
+    "Thunderbolt": {
+      "passiveName": "Imparable"
+    },
+    "ThunderflareDominion": {
+      "description": "El trueno purgará su dolor y su debilidad. Del crisol de sangre y arena surge el sol, no oscurecido por el polvo, sino resplandeciente en todo su esplendor.",
+      "passiveName": "Eminencia del trueno"
+    },
+    "Tragicomedy": {
+      "description": "Las alegrías y penas de la vida giran en un círculo sin fin; el dolor y las lágrimas se convierten, en un suspiro, en un carnaval.",
+      "passiveName": "Festín de los Torpes"
+    },
+    "TrainingBroadblade": {
+      "description": "Este mandoble está diseñado específicamente para entrenamiento y enseñanza, ofreciendo solo las características básicas.",
+      "passiveName": "Perseverar"
+    },
+    "TrainingGauntlets": {
+      "description": "Estos Brazales están diseñados específicamente para el entrenamiento y la enseñanza, ofreciendo solo las características básicas.",
+      "passiveName": "Perseverar"
+    },
+    "TrainingPistols": {
+      "description": "Estas pistolas están diseñadas específicamente para el entrenamiento y la enseñanza, ofreciendo solo las características básicas.",
+      "passiveName": "Perseverar"
+    },
+    "TrainingRectifier": {
+      "description": "Esta Rectificador está diseñada específicamente para entrenamiento y enseñanza, ofreciendo solo las características básicas.",
+      "passiveName": "Perseverar"
+    },
+    "TrainingSword": {
+      "description": "Esta espada está diseñada específicamente para entrenamiento y enseñanza, ofreciendo solo las características básicas.",
+      "passiveName": "Perseverar"
+    },
+    "TyroBroadblade": {
+      "description": "El inicio de la búsqueda del pináculo. Un mandoble diseñado para los Resonadores novatos. Contiene un poder que no debe subestimarse bajo su apariencia simple.",
+      "passiveName": "Prólogo"
+    },
+    "TyroGauntlets": {
+      "description": "El inicio de una valiente aventura. Un par de brazales diseñados para Resonadores novatos. Contiene un poder no para ser subestimado bajo su simple apariencia.",
+      "passiveName": "Prólogo"
+    },
+    "TyroPistols": {
+      "description": "El inicio de una valiente aventura. Un par de pistolas diseñadas para Resonadores novatos. Contiene un poder no para ser subestimado bajo su simple apariencia.",
+      "passiveName": "Prólogo"
+    },
+    "TyroRectifier": {
+      "description": "El nacimiento de las mareas revolucionarias. Un Rectificador diseñado para los Resonadores principiantes. Contiene un poder que no debe subestimarse bajo su apariencia simple.",
+      "passiveName": "Prólogo"
+    },
+    "TyroSword": {
+      "description": "El nacimiento de las mareas revolucionarias. Una espada diseñada para los Resonadores principiantes. Contiene un poder que no debe subestimarse bajo su apariencia simple.",
+      "passiveName": "Prólogo"
+    },
+    "UndyingFlame": {
+      "description": "Un arma diseñada para conmemorar la dedicación de los Rangers de Medianoche. \"Que mi cuerpo arda, las llamas bailan para desterrar la bruma de todo mal.\"",
+      "passiveName": "Lealtad"
+    },
+    "UnflickeringValor": {
+      "description": "Vientos ardientes y olas que rompen: el mar devora todo a su paso. ¡Solo una solitaria lámpara de barco sigue encendida! ¡Adelante! ¡Hacia el borde del mundo navegarás!",
+      "passiveName": "La risa prevalece"
+    },
+    "UnspokenRue": {
+      "description": "Sombrilla forjada para sellar al Miasma Maligno, para proteger toda vida. La Lluvia de Plaga se detuvo, el Trueno Miasmático cesó. Así, una profunda oscuridad quedó atrapada en su superficie. Debajo, las sombras remanentes permanecen, siempre junto a ella.",
+      "passiveName": "Trueno encadenado, lluvia cautiva"
+    },
+    "Variation": {
+      "description": "Un adagio descendente. Este Rectificador abre una ventana perspicaz en la situación, cambiando la melodía del intenso concierto de batalla.",
+      "passiveName": "Aria incesante"
+    },
+    "VerdantSummit": {
+      "description": "La antigua montaña se alza alta y su pico se eleva hacia el cielo. Un río fluye durante miles de años, formando la hoja de un arma poderosa. Al desenvainarlo, el poderoso rugido de un dragón resuena por los cielos y la tierra, provocando que el mar se agite. Esta arma impresionante infunde miedo en todos los que presencian su poder.",
+      "passiveName": "Juramentado de la espada"
+    },
+    "WaltzinMasquerade": {
+      "description": "Esta arma se inspira en la obra «Vals enmascarado». El vals, un baile de espectáculo y misterio, donde la sinfonía apaga los secretos susurrados y los giros de los vestidos ocultan cartas y promesas furtivas. Los bailarines comunican un lenguaje silencioso, tan preciso y elegante como la resonancia perfecta de un Rectificador.",
+      "passiveName": "Retórica"
+    },
+    "WaningRedshift": {
+      "description": "Un arma prototipo diseñada por la Costa Negra para combatientes de élite. Este mandoble se inspira en el destino del blázar—un núcleo galáctico cuya radiación cegadora atraviesa el cosmos, brillando inconfundiblemente a través de miles de millones de años luz.",
+      "passiveName": "Mirada intergaláctica"
+    },
+    "WhispersofSirens": {
+      "description": "En el mar, algunos observan las estrellas, otros pescan la luna, y hay quienes escuchan susurros infinitos. Esos murmullos se infiltraron en su veneno, deslizándose por cada río serpenteante. Al final, la rodearon, como una sombrilla de medusa, como el propio mar.",
+      "passiveName": "Desde las profundidades"
+    },
+    "WildfireMark": {
+      "description": "La loba joven corre libre por la naturaleza salvaje, dejando atrás cada sombra que alguna vez la ató. La loba solitaria entra en la arena, derribando cada obstáculo con fiereza. Se apodera de la victoria. Reclama la gloria. Entrega cuerpo y alma, y se alza por encima de todo. Pertenece a la arena, sí... pero, sobre todo, se pertenece a sí misma.",
+      "passiveName": "Fuego estelar"
+    },
+    "WoodlandAria": {
+      "description": "Todo vive en los versos de la poesía; cada sonido, una rima. Las melodías del bosque ascienden hacia la luna, en coro con los ruiseñores. Cuando la última nota se apaga en la tierra silente, un acorde perfecto perdura en lo profundo del reino.",
+      "passiveName": "Melodía de un verano eterno"
+    }
+  }
+}

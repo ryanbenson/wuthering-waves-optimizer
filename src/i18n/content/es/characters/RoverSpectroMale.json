@@ -1,0 +1,88 @@
+{
+  "attacks": {
+    "ResonatingEchoesStage1DMG": "Daño de 1.º Ecos resonantes",
+    "ResonatingEchoesStage2DMG": "Daño de 2.º Ecos resonantes",
+    "ResonatingSpinDMG": "Daño de Giro resonante",
+    "ResonatingWhirlDMG": "Daño de Vuelta resonante",
+    "VibrationManifestationBasicAttack1DMG": "Daño de 1.ª etapa",
+    "VibrationManifestationDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "VibrationManifestationHeavyAttackAftertuneDMG": "Daño de Postmelodía",
+    "VibrationManifestationHeavyAttackDMG": "Daño de ATQ cargado",
+    "VibrationManifestationMidAirAttackDMG": "Daño de ATQ aéreo",
+    "VibrationManifestationStage3DMG": "Daño de 3.ª etapa",
+    "VibrationManifestationStage4DMG": "Daño de 4.ª etapa"
+  },
+  "buffs": {
+    "InherentSkillReticence": {
+      "details": "<div>El daño infligido por el Ataque básico, <span style=\"color:#ffd12f;\" class=\"font-bold\">Ecos resonantes</span>, aumenta en un 60%.</div>",
+      "name": "Habilidad inherente: Reticencia"
+    },
+    "InherentSkillSilentListener": {
+      "details": "<div>El ATQ de Errante se incrementa por 15% durante 5 s después de lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonancia</span>.</div>",
+      "name": "Habilidad inherente: Oyente silencioso"
+    }
+  },
+  "chains": {
+    "SequenceNode1OdysseyofBeginnings": {
+      "details": "<div>La prob. CRIT de Errante aumenta en 15% durante 7 s cuando se lanza la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cortes resonantes</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Giro resonante</span>.</div>",
+      "name": "Odisea de los comienzos"
+    },
+    "SequenceNode2MicrocosmicMurmurs": {
+      "details": "<div>La Bonif. de Daño Espectro de Errante se incrementa en 20%.</div>",
+      "name": "Murmullos microcósmicos"
+    },
+    "SequenceNode3VisagesofDust": {
+      "details": "<div>La Regen. de energía de Errante aumenta un 20%.</div>",
+      "name": "Rostros de polvo"
+    },
+    "SequenceNode4ResonatingLamella": {
+      "details": "<div>Al lanzar Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonancia de Eco</span>, Errante restaura continuamente los PS de todos los personajes del equipo: se restaurarán PS equivalentes al 20% del ATQ de Errante cada segundo durante 5 s.</div>",
+      "name": "Laminilla resonante"
+    },
+    "SequenceNode5TemporalVirtuoso": {
+      "details": "<div>La Bonif. de daño de Liberación de resonancia aumenta un 40%.</div>",
+      "name": "Virtuoso temporal"
+    },
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cortes resonantes</span> y la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Giro resonante</span> reducen la RES al Daño Espectro del objetivo en 10% al acertar durante 20 s.</div>",
+      "name": "Eco del viaje largo"
+    }
+  },
+  "name": "Errante: Espectro ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Errante realiza hasta 4 ataques consecutivos, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Errante consume resistencia, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado: Resonancia</span></span><br>Después de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico III</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span>, Errante realiza el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonancia</span> al presionar el botón de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado: Postmelodía</span></span><br>Errante realiza el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Postmelodía</span> al presionar el botón de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de que el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonancia</span> o el <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span> golpea a un objetivo, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Errante consume resistencia para realizar un Ataque descendente en el aire, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</div>",
+      "name": "Ataque normal: Manifestación de Vibración"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Habilidad de resonancia: Giro resonante</span></span><br>Al lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span>, si Sonido diminuto es mayor que 50, consume 50 de Sonido diminuto para activar <span style=\"color:#ffd12f;\" class=\"font-bold\">Giro resonante</span> y realizar los ataques giratorios, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>, considerado daño de la Habilidad de resonancia.<br> </span><br><br><span class=\"Title\">Ataque básico: Ecos resonantes</span></span><br>Después de que la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Giro resonante</span> termina, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Ecos resonantes</span>.<br>Realiza ataques hacia adelante, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>, considerado daño de la Habilidad de resonancia.<br> </span><br><br><span class=\"Title\">Sonido diminuto</span></span><br>Máximo 100 de Sonido diminuto.<br>Cuando el Ataque normal <span style=\"color:#ffd12f;\" class=\"font-bold\">Manifestación de vibración</span> golpea a un objetivo, restaura Sonido diminuto.<br>Cuando el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Postmelodía</span> golpea a un objetivo, restaura Sonido diminuto.<br>Cuando lanza la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Choque de ondas</span>, restaura Sonido diminuto.</div>",
+      "name": "Circuito del Forte: Mundo polvoriento"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</div>",
+      "name": "Habilidad Intro: Choque de ondas"
+    },
+    "liberationAttacks": {
+      "description": "<div>Errante converge la energía de Espectro para atacar el área objetivo, detonándola después de un corto intervalo e infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</div>",
+      "name": "Liberación de resonancia: Orquesta de Ecos"
+    },
+    "outroAttacks": {
+      "description": "<div>Genera un área de estasis centrada en el personaje entrante durante 3 s.</div>",
+      "name": "Habilidad Outro: Instantáneo"
+    },
+    "skillAttacks": {
+      "description": "<div>Errante lanza un ATQ hacia adelante, infligiendo <span style=\"color:#f8e56cff;\">Daño Espectro</span>.</div>",
+      "name": "Habilidad de resonancia: Cortes resonantes"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Espada"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cortes resonantes</span> y la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Giro resonante</span> reducen la RES al Daño Espectro del objetivo en 10% al acertar durante 20 s.</div>",
+      "name": "Sequence Node 6: Eco del viaje largo"
+    }
+  }
+}

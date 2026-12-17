@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "Ausweichangriffsschaden",
+    "HeavyAttackDMG2": "Schwerer Angriffsschaden",
+    "MidAirAttackDMG2": "Luftangriffsschaden",
+    "MidAirAttackFollowUpDMG": "Luftangriff-Folgeschaden"
+  },
+  "buffs": {
+    "ForteCircuitQingloongatWar2": {
+      "details": "<div>Wenn Jiyan im <span style=\"color:#ffd12f;\" class=\"font-bold\">Qingloong-Modus</span> ist, wird SCH des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Windqueller</span> um 20% erhöht und verbraucht kein „Lösen“ mehr.</div>"
+    },
+    "InherentSkillHeavenlyBalance": {
+      "details": "<div>Nach dem Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Taktischer Schlag</span> wird Jiyans ANG um 10% für 15s erhöht.</div>",
+      "name": "Angeborener Skill: Himmlisches Gleichgewicht"
+    },
+    "InherentSkillTempestTaming": {
+      "details": "<div>Wenn Jiyans Angriffe ein Ziel treffen, wird Jiyans Krit. SCH um 12% für 8s erhöht.</div>",
+      "name": "Angeborener Skill: Sturmbändigung"
+    }
+  },
+  "chains": {
+    "SequenceNode1Benevolence": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Windqueller</span> kann einmal mehr verwendet werden.  <br>Beim Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Windqueller</span> werden die „Lösen“-Kosten um 15 reduziert.</div>",
+      "name": "Heilende Berührung"
+    },
+    "SequenceNode2Versatility": {
+      "details": "<div>Nach dem Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Taktischer Schlag</span> erhält Jiyan 30 „Lösen“ und sein ANG erhöht sich um 28% für 15s. Dies kann einmal alle 15s ausgelöst werden.</div>",
+      "name": "Veränderungskraft"
+    },
+    "SequenceNode3Spectation": {
+      "details": "<div>Beim Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Windqueller</span>, der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Vorspiel</span>, der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Finale</span> oder des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Taktischer Schlag</span> werden Krit. Rate und Krit. SCH von Jiyan jeweils um 16% und 32% für 8s erhöht.</div>",
+      "name": "Beobachtung des Umfelds"
+    },
+    "SequenceNode4Prudence": {
+      "details": "<div>Beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Vorspiel</span> oder Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Finale</span> wird SCH-Bonus des Schweren Angriffs aller Teammitglieder um 25% für 30s erhöht.</div>",
+      "name": "Unübliche Korrektur"
+    },
+    "SequenceNode5ResolutionATK": {
+      "details": "<div>Wenn Jiyans Angriffe ein Ziel treffen, wird sein ANG um 3% für 8s erhöht, stapelbar bis zu 15-mal; dieser Effekt wird sofort auf das Maximum erhöht, nachdem er den Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Taktischer Schlag</span> einsetzt.</div>"
+    },
+    "SequenceNode6Fortitude": {
+      "details": "<div>Jedes Mal, wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span>, Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Taktischer Schlag</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Windqueller</span> verwendet werden, erhält Jiyan 1 Stapel von „Momentum“, stapelbar bis zu 2-mal.<br>Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Finale</span> wird alle „Momentum“ verbrauchen, und jeder verbrauchte Stapel erhöht den SCH-Multiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Finale</span> um 120%.</div>",
+      "name": "Bergversetzung"
+    }
+  },
+  "name": "Jiyan",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Jiyan führt bis zu 5 aufeinanderfolgende Angriffe aus, die <span style=\"color:#c7ffed\";>Aero-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Jiyan verbraucht Ausdauer, um nach vorne zu stoßen, und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>.<br> </span><br><br><span class=\"Title\">Schwerer Angriff: Windstoß</span></span><br>Halte den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> während des <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriffs</span> gedrückt, um nach Ende des <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriffs</span> den <span style=\"color:#ffd12f;\" class=\"font-bold\">Windstoß</span> einzusetzen, der <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Schwerer Angriff: Abgründiger Hieb</span></span><br>Lasse den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> während des <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriffs</span> los, um nach Ende des <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriffsriffs</span> den <span style=\"color:#ffd12f;\" class=\"font-bold\">Abgründigen Hieb</span> einzusetzen, der <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Jiyan verbraucht Ausdauer, um einen Sturzangriff aus der Luft auszuführen, der <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.<br>Nach dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Sturzangriff</span> verwende einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um einen Folgeangriff auszuführen, der <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Luftangriff: Banner des Triumphs</span></span><br>Nach dem Einsatz des Schweren Angriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Windstoß</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Windqueller</span> in der Luft, kann Jiyan einen Luftangriff ausführen, der <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Einzelne Lanze"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Wenn Jiyan beim Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Windqueller</span> über 30 „Lösen“ oder mehr verfügt, verbraucht er 30 „Lösen“, um den SCH dieses Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Windqueller</span> um 20% zu erhöhen.  <br>Wenn Jiyan im <span style=\"color:#ffd12f;\" class=\"font-bold\">Qingloong-Modus</span> ist, wird SCH des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Windqueller</span> um 20% erhöht und verbraucht kein „Lösen“ mehr.  <br> </span><br><br><span class=\"Title\">Resonanzbefreiung: Smaragdsturm – Finale</span></span><br>  <br>Wenn Jiyan beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Vorspiel</span> über 30 „Lösen“ oder mehr verfügt, wird er 30 „Lösen“ verbrauchen, um Smaragdsturm: Finale einzusetzen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen, der als Schwerer Angriffsschaden gilt.  <br>Smaragdsturm: Finale kann in der Luft auf niedriger Höhe eingesetzt werden.  <br> </span><br><br><span class=\"Title\">Lösen</span></span><br>  <br>Jiyan kann bis zu 60 Lösen halten.  <br>Jiyan erhält „Lösen“, wenn sein normaler Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Einzelne Lanze</span> das Ziel trifft.  <br>Jiyan erhält „Lösen“, wenn der Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Taktischer Schlag</span> das Ziel trifft.  <br>Wenn Jiyan innerhalb von 15s kein Ziel trifft, wird sein „Lösen“ allmählich abnehmen.</div>",
+      "name": "Kraftkreislauf: Qingloong im Krieg"
+    },
+    "introAttacks": {
+      "description": "<div>Jiyan durchbohrt das Ziel in der Luft, verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>.</div>",
+      "name": "Intro-Skill: Taktischer Schlag"
+    },
+    "liberationAttacks": {
+      "description": "<div>Nach dem Freisetzen von Smaragdsturm: Vorspiel tritt Jiyan in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Qingloong-Modus</span> ein.<br> </span><br><br><span class=\"Title\">Qingloong-Modus</span></span><br>Jiyan hat erhöhte Anti-Unterbrechung;<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> werden durch Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Lanze von Qingloong</span> ersetzt.<br> </span><br><br><span class=\"Title\">Schwerer Angriff: Lanze von Qingloong</span></span><br>Führe bis zu 3 kontinuierliche Angriffe durch, die <span style=\"color:#c7ffed\";>Aero-SCH</span> verursachen, der als Schwerer Angriffsschaden gilt.</div>",
+      "name": "Resonanzbefreiung: Smaragdsturm: Vorspiel"
+    },
+    "outroAttacks": {
+      "description": "<div>Wenn der als Nächstes eingewechselte Resonator mit seinem Schweren Angriff ein Ziel trifft, beschwört Jiyan Qingloong einen Koordinierten Angriff, der <span style=\"color:#c7ffed\";>Aero-SCH</span> in Höhe von 313.40% von Jiyans ANG verursacht. Dieser Angriff dauert 8 s und kann alle 1 s einmal ausgelöst werden – bis zu insgesamt 2 Mal.</div>",
+      "name": "Outro-Skill: Disziplin"
+    },
+    "skillAttacks": {
+      "description": "<div>Sprinte eine bestimmte Strecke vorwärts, die <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.<br> </span><br><br>Kann in der Luft eingesetzt werden.</div>",
+      "name": "Resonanzskill: Windqueller"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Breitschwert"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4Prudence": {
+      "details": "<div>Beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Vorspiel</span> oder Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Smaragdsturm: Finale</span> wird SCH-Bonus des Schweren Angriffs aller Teammitglieder um 25% für 30s erhöht.</div>",
+      "name": "Sequence Node 4: Unübliche Korrektur"
+    }
+  }
+}

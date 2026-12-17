@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "LeihuangquanDodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "LeihuangquanHeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "LeihuangquanMidairAttackDMG": "Dégâts (Attaque aérienne)",
+    "LeihuangquanStage1DMG": "Dégât (I)",
+    "LightningInfusedBasicAttackStage1DMG": "Dégât Attaque normale I : Foudre rapide",
+    "LightningInfusedBasicAttackStage2DMG": "Dégât Attaque normale II : Foudre rapide",
+    "LightningInfusedBasicAttackStage3DMG": "Dégât Attaque normale III : Foudre rapide",
+    "LightningInfusedBasicAttackStage4DMG": "Dégât Attaque normale IV : Foudre rapide",
+    "LightningInfusedDodgeCounterDMG": "Dégâts de Contreattaque d'Esquive : Foudre rapide",
+    "LightningInfusedHeavyAttackDMG": "Dégât Attaque lourde : Foudre rapide",
+    "ThunderWedgeCoordinatedAttackDMG": "Dégâts Attaque coopérative : Coin de foudre"
+  },
+  "buffs": {
+    "InherentSkillThunderousDetermination": {
+      "details": "<div>Le multiplicateur des dégâts de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice : Flèches élétriques</span> augmente de 40%. Sa capacité de réduire le Taux de vibration de l'ennemi est augmentée.</div>",
+      "name": "Compétence essentielle: Flèches élétriques"
+    }
+  },
+  "chains": {
+    "SequenceNode1SteamingCupofJustice": {
+      "details": "<div>Si le buff de Yuanwu le Forte circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Foudre rapide</span> est activé, sa vitesse de l'Attaque normale augmente de 20%, celle de l'Attaque lourde augmente de 20%.</div>",
+      "name": "Faire une tasse de thé"
+    },
+    "SequenceNode2FierceHeartSereneMind": {
+      "details": "<div>Quand Yuanwu utilise la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Bombe tonnerre</span>, il récupère 15 points d'Énergie résonatrice supplémentaires.</div>",
+      "name": "L'hostilité dominée"
+    },
+    "SequenceNode3UpholderofIntegrity": {
+      "details": "<div>Quand l'attaque coopérative de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span> atteint l'ennemi, ses dégâts augmentent selon la DEF de Yuanwu de 20%.</div>",
+      "name": "L'Énergie concentrée"
+    },
+    "SequenceNode4RetributiveKnuckles": {
+      "details": "<div>Lorsque vous utilisez la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Silence éclatant</span>, les personnages présents dans l'équipe gagnent un bouclier de 200% de DEF Yuanwu pendant 10 secondes.</div>",
+      "name": "Coups fermes et rapides"
+    },
+    "SequenceNode5NeighborhoodProtector": {
+      "details": "<div>Quand la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span> est dans le terrain, les dégâts de la Libération résonatrice de Yuanwu augmentent de 50%.</div>",
+      "name": "Protecteur de la communauté"
+    },
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>Les membres de l'équipe à proximité qui sont dans la portée de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span> obtiennent un buff, qui augmente la DEF de 32% pendant 3 secondes.</div>",
+      "name": "Le défenseur noble"
+    }
+  },
+  "name": "Yuanwu",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaquer l'ennemi succèssivement 5 fois et infliger les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer des points d'Endurance pour attaquer l'adversaire et infliger les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour effectuer une Attaque plongeante, qui inflige les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque en Esquivant </span></span><br>Utiliser l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive extrême</span> pour esquiver l'attaque de l'ennemi, puis tapez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire. Cette attaque inflige les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</div>",
+      "name": "Attaques normales: Leihuang Quan"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Tonnes de tonnerre</span></span><br>Quand les points de la « Netteté » atteint le maximum, maintenez la touche de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> pour consommer toutes les « Nettetés » pour utiliser <span style=\"color:#ffd12f;\" class=\"font-bold\">Tonnes de tonnerre</span>, qui inflige les <span style=\"color:#ebb0ff;\">Dégâts d'Electro</span> et mettre Yuanwu en état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Foudre rapide</span>.<br> </span><br><br><span class=\"Title\">Flèches élétriques</span></span><br>Quand la « Netteté » atteint son maximum, la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span>  effectuer les attaques avec les <span style=\"color:#ffd12f;\" class=\"font-bold\">Flèches élétriques</span> qui infligent les <span style=\"color:#ebb0ff;\">Dégâts d'Electro</span>.<br> </span><br><br><span class=\"Title\">Foudre rapide</span></span><br>Quand le buff : <span style=\"color:#ffd12f;\" class=\"font-bold\">Foudre rapide</span> est activé, Yuanwu résiste plus fortement à l'interruption.<br>Quand Yuanwu est en cet état :<br>- La portée de son <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> et sa capacité de réduire le Taux de vibration est augmentée.<br>- L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> est plus féroce, la capacité de réduire le Taux de Vibration de l'ennemi est donc augmentée.<br>- La capacité de réduire le Taux de vibration du <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque en Esquivant</span> est augmentée. <br>- Après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> ou un <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque en Esquivant</span>, tapez brièvement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour utiliser <span style=\"color:#ffd12f;\" class=\"font-bold\">Chasseur de la foudre</span>, qui inflige les <span style=\"color:#ebb0ff;\">Dégâts d'Electro</span>. Ces dégâts sont ceux de l'Attaque normale.<br>- Il n'obtient pas la « Netteté ».<br> </span><br><br><span class=\"Title\">Règles de récupération de la « Netteté »</span></span><br>« Netteté » maximale : 100.<br>Quand la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span> est sur le terrain, vous récupérez 6 point de « Netteté » par seconde même si Yuanwu n'est pas sur le terrain.<br>Quand l'attaque coopérative de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span> atteint l'ennemi, vous récupérez 5 points de « Netteté ».</div>",
+      "name": "Forte Circuit: L'éclat brillant"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer l'adversaire et infliger les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</div>",
+      "name": "Compétence d'Intro: Bombe tonnerre"
+    },
+    "liberationAttacks": {
+      "description": "<div>Éveiller le pouvoir de la foudre, fournir le buff : <span style=\"color:#ffd12f;\" class=\"font-bold\">Foudre rapide</span> à tous les personnages de l'équipe à proximité pour qu'ils résistent à l'interruption pendant 10 secondes. Attaquer l'ennemi de toutes les forces et infliger <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br><br> </span><br></div>",
+      "name": "Libération résonatrice: Silence éclatant"
+    },
+    "outroAttacks": {
+      "description": "<div>Yuanwu invoque des éclairs sur un champ centré sur la cible pour infliger une attaque qui diminue considérablement le Taux de vibration des ennemis.</div>",
+      "name": "Compétence d'Outro: Chasseur des foudres"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Coin de foudre</span></span><br>Invoquer le <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span> pour infliger <span style=\"color:#ebb0ff;\">des Dégâts Electro</span> et créer un <span style=\"color:#ffd12f;\" class=\"font-bold\">Bassin de foudre</span> autour du <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span>. Le <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span> existe pendant 12 secondes.<br><br>Quand vous utilisez la Compétence résonatrice :  <span style=\"color:#ffd12f;\" class=\"font-bold\">Tonnes de tonnerre</span> et la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Silence éclatant</span>, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span> sur le terrain explose immédiatement pour infliger <span style=\"color:#ebb0ff;\">des Dégâts Electro</span>. Ces dégâts sont ceux de la Compétence résonatrice.<br><br> </span><br><br><span class=\"Title\">Bassin de foudre</span></span><br>Les membres de l'équipe dans le <span style=\"color:#ffd12f;\" class=\"font-bold\">Bassin de foudre</span> peuvent obtenir ce buff : quand ses attaques atteignent l'adversaire, la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span> effectue une attaque de soutien pour infliger <span style=\"color:#ebb0ff;\">des Dégâts Electro</span>. Cet effet peut être déclenché une fois toutes les 1.2 secondes, il dure 1.5 secondes.</div>",
+      "name": "Compétence résonatrice: Maître de Leihuang"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Gantelets"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>Les membres de l'équipe à proximité qui sont dans la portée de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Coin de foudre</span> obtiennent un buff, qui augmente la DEF de 32% pendant 3 secondes.</div>",
+      "name": "Sequence Node 6: Le défenseur noble"
+    }
+  }
+}

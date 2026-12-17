@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "ImpromptuShowDodgeCounterDMG": "回避反撃ダメージ",
+    "ImpromptuShowStage1DMG": "1段目ダメージ",
+    "ImpromptuShowStage2DMG": "2段目ダメージ",
+    "ImpromptuShowStage3DMG": "3段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillHarmonicControl": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">激昂の変奏曲</span>発動後8秒間、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">火の遁走曲</span>のダメージが25%アップ。</div>",
+      "name": "固有スキル: 連続の和音"
+    },
+    "InherentSkillRhythmicVibrato": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">竜翼の狂想曲</span>発動中、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">マルカート</span>が命中するたびに、次回の<span style=\"color:#ffd12f;\" class=\"font-bold\">マルカート</span>のダメージが1.5%アップ。この効果は0.35秒ごとに1回発動可能で、最大50スタック。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">竜翼の狂想曲</span>終了後、カウントはリセットされる。</div>",
+      "name": "固有スキル: 自由リズム"
+    }
+  },
+  "chains": {
+    "SequenceNode1SolitaryEtude": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">竜翼の狂想曲</span>発動中、登場キャラが共鳴スキルを発動すると、モルトフィーによる協同攻撃・共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">マルカート</span>が2回発動され、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "孤独の練習曲（エチュード）"
+    },
+    "SequenceNode2HypocriticalHymn": {
+      "details": "<div>音骸スキルを発動すると、共鳴エネルギーを追加で10Pt獲得し、20秒ごとに1回発動可能。</div>",
+      "name": "虚偽の賛美歌（アンセム）"
+    },
+    "SequenceNode3FlamingRecitativo": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">竜翼の狂想曲</span>発動中、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">マルカート</span>のクリティカルダメージが30%アップ。</div>",
+      "name": "開場の叙唱（レチタティーボ ）"
+    },
+    "SequenceNode4CatharticWaltz": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">竜翼の狂想曲</span>の持続時間が7秒増加。</div>",
+      "name": "乱心の円舞曲（ワルツ）"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">猛烈な終曲（フィナーレ）</span>発動中、チーム内全員の攻撃力が20%アップ、20秒間持続。</div>",
+      "name": "無言の最高潮（クライマックス）"
+    },
+    "SequenceNodeFuneraryQuartet": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">激昂の変奏曲</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">火の遁走曲</span>が敵に命中すると、協同攻撃を行い、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">マルカート</span>を4発撃ち、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。この方式で発動する<span style=\"color:#ffd12f;\" class=\"font-bold\">マルカート</span>のダメージは50%低下する。</div>"
+    }
+  },
+  "name": "モルトフィー",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>双銃と炎を駆使した最大4段の連続攻撃で、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>照準モードになり、そのままボタンを長押していくと溜め開始。<br>溜め終了後に1発強力な弾丸を撃ち出し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>継続的にスタミナを消費し、空中から連続射撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、攻撃を発動可能、敵に<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 即興曲"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">共鳴スキル・火の遁走曲</span></span><br>【焦燥値】が100Pt溜まった場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">火の遁走曲</span>に代わる。<br>火の遁走曲を使うと、すべての【焦燥値】を消費し、炎と電光を撃ち出し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。<br> </span><br><br><span class=\"Title\">焦燥値獲得方法</span></span><br>【焦燥値】は最大100Pt。<br>基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">即興曲</span>で敵に命中すると、【焦燥値】を回復。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">不協和音</span>で敵に命中すると、【焦燥値】を回復。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">激昂の変奏曲</span>で敵に命中すると、【焦燥値】を回復。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">激昂の変奏曲</span>発動後5秒間、基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">即興曲</span>敵に命中すると、【焦燥値】を追加で回復。</div>",
+      "name": "共鳴回路: 火の遁走曲"
+    },
+    "introAttacks": {
+      "description": "<div>攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 不協和音"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与え、チーム内全員に<span style=\"color:#ffd12f;\" class=\"font-bold\">竜翼の狂想曲</span>を付与する。<br> </span><br><br><span class=\"Title\">竜翼の狂想曲</span></span><br>·登場キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>で敵に命中した時、協同攻撃を行い、<span style=\"color:#ffd12f;\" class=\"font-bold\">マルカート</span>を1発撃ち出す。<br>·登場キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>で敵に命中した時、協同攻撃を行い、<span style=\"color:#ffd12f;\" class=\"font-bold\">マルカート</span>を2発撃ち出す。<br>·0.35秒ごとに協同攻撃を1回発動可能<br> </span><br><br><span class=\"Title\">マルカート</span></span><br><span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "共鳴解放: 猛烈な終曲"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに38%の重撃ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "終奏スキル: 憤怒の移調"
+    },
+    "skillAttacks": {
+      "description": "<div>前方に高速の焔と雷電を撃ち出し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える</div>",
+      "name": "共鳴スキル: 激昂の変奏曲"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・拳銃"
+    }
+  },
+  "teamBuffs": {
+    "RageTransposition": {
+      "details": "<div>次の登場キャラに38%の重撃ダメージブーストを付与する。14秒間持続。",
+      "name": "Outro: 憤怒の移調"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">猛烈な終曲（フィナーレ）</span>発動中、チーム内全員の攻撃力が20%アップ、20秒間持続。",
+      "name": "Sequence Node 6: 無言の最高潮（クライマックス）"
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "attacks": {
+    "BasicAttackRepelDMG": "普攻·克敵傷害",
+    "BasicAttackStage1DMG": "普攻第一段傷害",
+    "BasicAttackStage2DMG": "普攻第二段傷害",
+    "BasicAttackStage3DMG": "普攻第三段傷害",
+    "BasicAttackStage4DMG": "普攻第四段傷害",
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "MidAirAttackHavocStage1DMG": "空中攻擊·湮滅第一段傷害",
+    "MidAirAttackHavocStage2DMG": "空中攻擊·湮滅第二段傷害",
+    "MidAirAttackHavocStage3DMG": "空中攻擊·湮滅第三段傷害",
+    "OvershockDMG": "超負荷傷害",
+    "ThrumOfAllSoundsAeroDMG": "千聲翻湧·氣動傷害",
+    "ThrumOfAllSoundsAeroMidAirAttackHealing": "千聲翻湧·氣動空中攻擊治療量",
+    "ThrumOfAllSoundsAeroMidAirAttackStage1DMG": "千聲翻湧·氣動空中攻擊第一段傷害",
+    "ThrumOfAllSoundsAeroMidAirAttackStage2DMG": "千聲翻湧·氣動空中攻擊第二段傷害",
+    "ThrumOfAllSoundsAeroPlungingAttackDMG": "千聲翻湧·氣動下落攻擊傷害",
+    "ThrumOfAllSoundsHavocMidAirAttackStage1DMG": "千聲翻湧·湮滅空中攻擊第一段傷害",
+    "ThrumOfAllSoundsHavocMidAirAttackStage2DMG": "千聲翻湧·湮滅空中攻擊第二段傷害",
+    "ThrumOfAllSoundsHavocMidAirAttackStage3DMG": "千聲翻湧·湮滅空中攻擊第三段傷害",
+    "ThrumOfAllSoundsHavocStage1DMG": "千聲翻湧·湮滅第一段傷害",
+    "ThrumOfAllSoundsHavocStage2DMG": "千聲翻湧·湮滅第二段傷害",
+    "ThrumOfAllSoundsHavocStage3DMG": "千聲翻湧·湮滅第三段傷害",
+    "ThrumOfAllSoundsSilencingBladeDMG": "千聲翻湧·劍止萬律傷害",
+    "ThrumOfAllSoundsSpectroStage1DMG": "千聲翻湧·衍射第一段傷害",
+    "ThrumOfAllSoundsSpectroStage2DMG": "千聲翻湧·衍射第二段傷害",
+    "ThrumOfAllSoundsSpectroStage3DMG": "千聲翻湧·衍射第三段傷害",
+    "ThunderBaneDMG": "雷隕傷害"
+  },
+  "buffs": {
+    "InherentSkillDecipher": {
+      "details": "<div>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">超負荷</span>對目標造成傷害後附加10層<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>。</div>",
+      "name": "固有技能: 解明"
+    },
+    "InherentSkillRegression": {
+      "details": "<div>長按施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">超負荷</span>後，自身共鳴技能傷害加成提升20%，持續20秒，若切換至其他角色則該效果提前結束。</div>",
+      "name": "固有技能: 歸樞"
+    }
+  },
+  "chains": {
+    "SequenceNode1CelestialIngenuity": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">常態攻擊</span>和共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧</span>時，獲得抗打斷提升效果，持續0.5秒。</div>",
+      "name": "鬼工玲瓏"
+    },
+    "SequenceNode2ThousandfoldArtifice": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">最終戰略</span>造成傷害後給目標附加5層<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>。</div>",
+      "name": "千巧百巧"
+    },
+    "SequenceNode3AlchemyOfWonders": {
+      "details": "<div>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">超負荷</span>傷害倍率提升20%。</div>",
+      "name": "化朽為奇"
+    },
+    "SequenceNode4EarthquakingRumble": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">最終戰略</span>傷害倍率提升20%。</div>",
+      "name": "聲動霄壤"
+    },
+    "SequenceNode5PrincipleOfChange": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">臨界共鳴</span>狀態期間暴擊傷害提升20%。</div>",
+      "name": "變轉之理"
+    },
+    "SequenceNode6MindSDepthsInACasket": {
+      "details": "<div>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">雷隕</span>傷害倍率提升20%。</div>",
+      "name": "匣中心淵"
+    }
+  },
+  "name": "漂泊者·導電 ♀",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多4段的連續攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">格擋架勢</span></span><br>長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，消耗耐力進入<span style=\"color:#ffd12f;\" class=\"font-bold\">格擋架勢</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">格擋架勢</span>下免疫打斷，受到的傷害降低60%，持續消耗耐力；鬆開<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>鍵時，結束<span style=\"color:#ffd12f;\" class=\"font-bold\">格擋架勢</span>，並施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·逆轉一擊</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>若施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·逆轉一擊</span>的一定時間內受到敵方目標攻擊,免疫此次傷害並短暫停滯目標,隨後會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·逆轉一擊·崩解</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·逆轉一擊</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>第2段。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·逆轉一擊·崩解</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·湮滅</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">格擋架勢</span>下可消耗耐力向對應方向進行<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避·瞬身</span>，施放該技能一定時間內可以觸發成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>。</span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">空中攻擊·湮滅</span></span><br>進行最多3段的連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，施放該技能第3段後，在一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·克敵</span>。</span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>施放該技能後在一段時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>第3段。</span><br><br><span class=\"Title\">空中閃避反擊</span></span><br>空中成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，消耗耐力進行空中下落攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "常態攻擊: 止戈"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">超負荷</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【電湧】</span>達到上限時，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>替換為共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">超負荷</span>。<br>施放該技能後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>第4段。<br>可在空中施放。<br>短按施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">超負荷</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，隨後清空<span style=\"color:#ffd12f;\" class=\"font-bold\">【電湧】</span>並使隊伍中的角色獲得10%攻擊加成，持續20秒。<br>長按施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">超負荷</span>，消耗60點協奏能量，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，隨後清空<span style=\"color:#ffd12f;\" class=\"font-bold\">【電湧】</span>並進入<span style=\"color:#ffd12f;\" class=\"font-bold\">臨界共鳴</span>狀態。</span><br><br><span class=\"Title\">臨界共鳴</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">臨界共鳴</span>狀態下，解鎖共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧</span>，處於戰鬥狀態時每秒消耗10%上限的<span style=\"color:#ffd12f;\" class=\"font-bold\">【霆怒】</span>：<br>地面短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>進行至多7段的連續攻擊，前3段為<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧·衍射</span>，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>；後3段為<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧·湮滅</span>，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，最後1段為<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧·劍止萬律</span>，造成<span style=\"color:#c7ffed\";>氣動傷害</span>；<br>地面長按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧·氣動</span>，造成<span style=\"color:#c7ffed\";>氣動傷害</span>並升空；<br>空中短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>進行至多6段的空中攻擊，前3段為<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧·湮滅空中攻擊</span>，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，後2段為<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧·氣動空中攻擊</span>，造成<span style=\"color:#c7ffed\";>氣動傷害</span>並回復附近隊伍中所有角色的生命值，最後1段為<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧·氣動下落攻擊</span>，造成<span style=\"color:#c7ffed\";>氣動傷害</span>，落地後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧·劍止萬律</span>；<br>空中長按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>也可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧·氣動下落攻擊</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧</span>命中時可以觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">雷隕</span>，對範圍內的目標造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能傷害</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">臨界共鳴</span>狀態下，施放普攻後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>，將會依據普攻段數施放不同形態的<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧</span>。 </span><br><br><span class=\"Title\">【電湧】獲取規則</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【電湧】</span>上限120點<br><span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·不啻驚雷</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">常態攻擊·止戈</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·雷引</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·克敵</span>造成傷害時，回復<span style=\"color:#ffd12f;\" class=\"font-bold\">【電湧】</span>。 </span><br><br><span class=\"Title\">【霆怒】獲取規則</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【霆怒】</span>上限100點。<br>進入<span style=\"color:#ffd12f;\" class=\"font-bold\">臨界共鳴</span>狀態時，獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【霆怒】</span>至上限，<span style=\"color:#ffd12f;\" class=\"font-bold\">千聲翻湧</span>造成傷害時，回復<span style=\"color:#ffd12f;\" class=\"font-bold\">【霆怒】</span>。</div>",
+      "name": "共鳴回路: 天機萬象"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "變奏技能: 不啻驚雷"
+    },
+    "liberationAttacks": {
+      "description": "<div>發射<span style=\"color:#ffd12f;\" class=\"font-bold\">雷殛</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</div>",
+      "name": "共鳴解放: 最終戰略"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">電髓</span>，持續20秒，切換至其他角色時，移除<span style=\"color:#ffd12f;\" class=\"font-bold\">電髓</span>；持有<span style=\"color:#ffd12f;\" class=\"font-bold\">電髓</span>的角色附加異常效應後，消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">電髓</span>並獲得全傷害加深25%，持續14秒，切換至其他角色時，該效果提前結束。<br>施放延奏技能時，退出<span style=\"color:#ffd12f;\" class=\"font-bold\">臨界共鳴</span>狀態，清除全部<span style=\"color:#ffd12f;\" class=\"font-bold\">【霆怒】</span>。</div>",
+      "name": "延奏技能: 殷殷其雷"
+    },
+    "skillAttacks": {
+      "description": "<div>施放雲隙索將自己拉向目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>；一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·克敵</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，此次傷害為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻傷害</span>。</div>",
+      "name": "共鳴技能: 雷引"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">偏諧值</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·迅刀"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillRumblingThunders": {
+      "details": "<div>下一位登場角色獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">電髓</span>，持續20秒，切換至其他角色時，移除<span style=\"color:#ffd12f;\" class=\"font-bold\">電髓</span>；持有<span style=\"color:#ffd12f;\" class=\"font-bold\">電髓</span>的角色附加異常效應後，消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">電髓</span>並獲得全傷害加深25%，持續14秒，切換至其他角色時，該效果提前結束。",
+      "name": "Outro Skill: 殷殷其雷"
+    },
+    "Overshock": {
+      "details": "短按施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">超負荷</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，隨後清空<span style=\"color:#ffd12f;\" class=\"font-bold\">【電湧】</span>並使隊伍中的角色獲得10%攻擊加成，持續20秒。"
+    }
+  }
+}

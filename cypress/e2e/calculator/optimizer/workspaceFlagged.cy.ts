@@ -60,7 +60,17 @@ describe("Optimizer Workspace (liveResultBar flag): Augusta golden path", () => 
       .invoke("text")
       .should("contain", optimizerResults.totalCrit);
 
+    // Issue #744: Equip counts down with a Cancel button; cancelling leaves the build alone.
     cy.get("[data-test-optimizer-workspace-equip-btn]").click();
+    cy.get("[data-test-loadout-equip-pending]").should("contain.text", "Equipping");
+    cy.get("[data-test-loadout-equip-cancel]").click();
+    cy.get("[data-test-loadout-equip-pending]").should("not.exist");
+    cy.wait(3500);
+    cy.get("[data-test-optimizer-workspace-equip-btn]")
+      .should("not.be.disabled")
+      .and("contain.text", "Equip loadout");
+
+    cy.equipOptimizerLoadout("[data-test-optimizer-workspace-equip-btn]");
 
     // Issue #705: once equipped, the same loadout can't be re-equipped (it would only shuffle slots).
     cy.get("[data-test-optimizer-workspace-equip-btn]")

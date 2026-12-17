@@ -1,23 +1,23 @@
 <template>
-  <h3 class="text-2xl font-bold mb-4">Export your database</h3>
+  <h3 class="text-2xl font-bold mb-4">{{ t("settings.exportTitle") }}</h3>
 
   <div class="card card-bordered card-compact bg-base-100 shadow mb-2">
     <div class="card-body">
-      <h3 class="card-title">Backup your data</h3>
+      <h3 class="card-title">{{ t("settings.backupTitle") }}</h3>
       <div class="actions actions--fetch">
         <div class="settings__import-export__copy panel">
-          <p class="mb-2">Export your character data?</p>
+          <p class="mb-2">{{ t("settings.exportQuestion") }}</p>
           <button
             @click="copyCharacterData"
             class="btn btn-primary mr-2"
             data-test-settings-export-copy>
-            Copy to clipboard
+            {{ t("settings.copyToClipboard") }}
           </button>
           <button
             @click="downloadCharacterData"
             class="btn btn-primary"
             data-test-settings-export-download>
-            Download
+            {{ t("settings.download") }}
           </button>
         </div>
       </div>
@@ -26,9 +26,12 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { useToast } from "../composables/useToast";
 import { downloadBlob } from "../utils/downloadFile";
 import { getExportData, generateExportFilename } from "../utils/settingsBackup";
+
+const { t } = useUiText();
 
 const { showToast } = useToast();
 
@@ -38,7 +41,7 @@ const { showToast } = useToast();
 function copyCharacterData() {
   const data = getExportData();
   navigator.clipboard.writeText(JSON.stringify(data));
-  showToast("Character data has been copied to your clipboard", "success");
+  showToast(t("settings.toast.copied"), "success");
 }
 
 /**
@@ -47,7 +50,7 @@ function copyCharacterData() {
 function downloadCharacterData() {
   const data = getExportData();
   downloadBlob(JSON.stringify(data), generateExportFilename());
-  showToast("Character data has been downloaded", "success");
+  showToast(t("settings.toast.downloaded"), "success");
 }
 </script>
 

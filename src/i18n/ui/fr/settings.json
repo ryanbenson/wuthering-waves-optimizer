@@ -1,0 +1,91 @@
+{
+  "toast": {
+    "copied": "Les données des personnages ont été copiées dans le presse-papiers",
+    "downloaded": "Les données des personnages ont été téléchargées",
+    "importedEchoes": "{count} écho importé. | {count} échos importés.",
+    "deleted": "Vos données ont été supprimées !",
+    "noData": "Aucune donnée de personnage fournie",
+    "invalid": "Les données de personnage fournies ne sont pas valides",
+    "overwritten": "Vos données ont été remplacées !",
+    "parseError": "Erreur de lecture du fichier JSON",
+    "invalidFile": "Veuillez importer un fichier JSON valide."
+  },
+  "export": "Exporter",
+  "import": "Importer",
+  "advanced": "Avancé",
+  "delete": {
+    "confirm": "Voulez-vous vraiment tout supprimer ?",
+    "title": "Supprimer vos données",
+    "description": "Vos données seront remises à zéro.",
+    "button": "Supprimer"
+  },
+  "exportTitle": "Exporter votre base de données",
+  "backupTitle": "Sauvegarder vos données",
+  "exportQuestion": "Exporter les données de vos personnages ?",
+  "copyToClipboard": "Copier dans le presse-papiers",
+  "download": "Télécharger",
+  "overwriteTitle": "Remplacer vos données existantes",
+  "importFromText": "Importer depuis un texte",
+  "importTextDescription": "Importer les données de vos personnages ? Collez vos données ici. Vos données existantes seront remplacées.",
+  "confirmImport": "Confirmer l'import",
+  "importFromFile": "Importer depuis un fichier",
+  "importFileDescription": "Envoyer les données de vos personnages ? Vos données existantes seront remplacées.",
+  "confirmOverwriteFile": "Confirmer le remplacement par le fichier",
+  "importEchoes": "Importer des échos",
+  "confirmImportEchoes": "Confirmer l'import des échos",
+  "importEchoesDescription": "Importe une liste d'échos et les ajoute à votre inventaire, sans le remplacer. Le format attendu est JSON : un tableau d'objets écho.",
+  "backup": "Sauvegarde",
+  "backupDescription": "Enregistrez une sauvegarde de vos personnages, de votre inventaire et de vos rotations d'équipe.",
+  "downloadJson": "Télécharger le .json",
+  "importEchoesAddDescription": "Ajoute une liste d'échos scannée ou partagée à votre inventaire, sans toucher à vos données existantes. Le format attendu est JSON : un tableau d'objets écho.",
+  "importOverwrite": "Importer et remplacer",
+  "overwriteWarning": "Toutes vos données existantes seront remplacées, sans retour possible.",
+  "pasteBackup": "Collez une sauvegarde exportée précédemment.",
+  "overwriteFromText": "Remplacer depuis le texte",
+  "uploadBackup": "Ou envoyez un fichier de sauvegarde.",
+  "overwriteFromFile": "Remplacer depuis le fichier",
+  "chartGroupBy": {
+    "damageType": "Par type de dégâts",
+    "forte": "Par compétence"
+  },
+  "theme": "Thème",
+  "density": "Densité",
+  "interface": "Interface",
+  "densityComfy": "Aérée",
+  "densityCompact": "Compacte",
+  "uiV3": "v3 (par défaut)",
+  "uiClassic": "Classique",
+  "changeTheme": "Changer de thème",
+  "languageMenuTitle": "Langue",
+  "labs": {
+    "intro": "Des fonctionnalités encore en cours de développement. Activez-les pour les essayer en avant-première : attendez-vous à quelques imperfections, et signalez ce que vous trouvez sur le Discord.",
+    "legacyTitle": "Fonctionnalités en cours",
+    "legacyNone": "Aucun lab en cours pour le moment, revenez bientôt !",
+    "more": "D'autres expériences arriveront ici dès qu'elles seront prêtes.",
+    "none": "Aucune expérience en cours pour le moment. Les nouvelles arriveront ici dès qu'elles seront prêtes.",
+    "legacyIntro": "Activez ces fonctionnalités si vous voulez les tester. Elles sont en cours de développement et peuvent comporter des bugs ou des problèmes.",
+    "legacyDiscord": "Si vous trouvez quelque chose, signalez-le sur le Discord.",
+    "recommendedTeams": {
+      "label": "Équipes recommandées",
+      "details": "Ajoute des équipes suggérées à l'onglet Buffs d'équipe. Choisissez-en une pour remplir les deux places de coéquipiers en un clic. Seuls quelques personnages ont des équipes pour l'instant."
+    },
+    "languages": {
+      "label": "Langues",
+      "details": "Affiche l'application en chinois, japonais, coréen, allemand, français ou espagnol. Choisissez une langue dans Paramètres → Préférences. Les textes du jeu viennent du jeu ; pour l'instant, les menus et les paramètres sont traduits, et le reste du texte de l'application suivra."
+    }
+  },
+  "prefs": {
+    "classicTitle": "Utiliser l'interface classique",
+    "classicDescription": "Revenir à l'ancienne présentation. Vos builds, échos et paramètres sont partagés entre les deux, vous pouvez donc changer à tout moment. Vous pouvez aussi changer depuis le menu des thèmes.",
+    "hideWontBuildTitle": "Masquer les personnages « Pas prévu »",
+    "hideWontBuildDescription": "Exclut du sélecteur de personnages ceux marqués « Pas prévu ».",
+    "chartMetricTitle": "Valeur par défaut des graphiques de dégâts",
+    "chartMetricDescription": "Les nouveaux graphiques de dégâts commencent sur cette valeur. Vous pouvez toujours la changer par graphique.",
+    "chartGroupTitle": "Regroupement par défaut des graphiques de dégâts",
+    "chartGroupDescription": "Les nouveaux graphiques de dégâts commencent regroupés ainsi. Vous pouvez toujours le changer par graphique.",
+    "workersTitle": "Nombre de workers de l'optimiseur",
+    "workersDescription": "Nombre de threads en arrière-plan utilisés pour chercher les combinaisons d'échos. Plus de workers terminent plus vite mais utilisent plus de processeur, de batterie et de mémoire ; dépasser le nombre de cœurs de votre appareil n'aide généralement pas. Par défaut : 8.",
+    "languageDescription": "Les textes du jeu et les menus de l'application s'affichent dans cette langue. La recherche trouve toujours les noms anglais, et vos builds enregistrés ne changent pas.",
+    "machineTranslated": "Le texte propre à l'application est traduit automatiquement. Une erreur ? Dites-le-nous :"
+  }
+}

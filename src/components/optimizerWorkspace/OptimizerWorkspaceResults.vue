@@ -132,7 +132,7 @@ const selectedResult = computed(() => resultList.value[selectedIndex.value]);
 const formattedElapsed = computed(() => formatOptimizerElapsed(props.optimizerElapsedMs));
 
 const targetLabel = computed(() =>
-  getTargetLabel(props.targetType, props.targetValue, resultList.value[0]?.context),
+  getTargetLabel(props.targetType, props.targetValue, resultList.value[0]?.context, props.character),
 );
 
 function formatValue(value: number): string {

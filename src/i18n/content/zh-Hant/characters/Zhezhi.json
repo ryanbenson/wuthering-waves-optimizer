@@ -1,0 +1,75 @@
+{
+  "attacks": {
+    "CreationsZenithDMG": "極意·神來之筆傷害",
+    "InklitSpiritDMG": "墨鶴傷害",
+    "NormalAttackDodgeCounterDMG": "閃避反擊傷害",
+    "NormalAttackStage1DMG": "第一段傷害",
+    "NormalAttackStage2DMG": "第二段傷害",
+    "NormalAttackStage3DMG": "第三段傷害",
+    "StrokeOfGeniusDMG": "神來之筆傷害"
+  },
+  "buffs": {
+    "InherentSkillCalligraphersTouch": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神來之筆</span>或共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">極意·神來之筆</span>時，攻擊提升6%，可疊加3層，持續27秒。</div>",
+      "name": "固有技能: 揮毫"
+    }
+  },
+  "chains": {
+    "SequenceNode3ReflectionsGrace": {
+      "details": "<div>折枝施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">以形寫神</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神來之筆</span>或共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">極意·神來之筆</span>時，攻擊提升15%，可疊加3層，持續27秒。</div>",
+      "name": "應物象形"
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>折枝施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">虛實境趣</span>時，隊伍中角色攻擊提升20%，持續30秒。</div>",
+      "name": "隨類賦彩"
+    },
+    "SequenceNode5CompositionsClue": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">虛實境趣</span>持續期間，每召喚3隻<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>，會額外召喚1隻<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>進行協同攻擊，能造成等同於墨鶴140%的傷害，此次傷害為普攻傷害，該傷害不會觸發召喚墨鶴的效果。</div>",
+      "name": "經營位置"
+    },
+    "SequenceNode6InfiniteLegacy": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神來之筆</span>或共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">極意·神來之筆</span>時，會額外召喚一隻<span style=\"color:#ffd12f;\" class=\"font-bold\">白鶴</span>，能造成等同於共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神來之筆</span>120%的傷害，此次傷害為普攻傷害。</div>",
+      "name": "傳移摹寫"
+    }
+  },
+  "name": "折枝",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多3段的連續攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br>重擊不會打斷普攻段數。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力在空中進行最多2段的連續攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。</div>",
+      "name": "常態攻擊: 輕雲淡墨"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">鶴影</span></span><br>折枝施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">以形寫神</span>或重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">構形</span>時，消耗【靈韻】可召喚<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>分為<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影·左</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影·中</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影·右</span>三種，每種最多存在1幅，持續15秒。<br> </span><br><br><span class=\"Title\">重擊·構形</span></span><br>進行下述5種操作時，可消耗耐力施放該技能攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>後一定時間內長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span><br>·施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">以形寫神</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span><br>·施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神來之筆</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">極意·神來之筆</span>後一定時間內長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span><br>·處於空中狀態時長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span><br>·成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span><br>若施放時折枝至少擁有30點【靈韻】，則消耗30點【靈韻】在場上召喚<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影·中</span>。<br> </span><br><br><span class=\"Title\">共鳴技能·神來之筆</span></span><br>折枝附近存在<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>時，共鳴技能替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">神來之筆</span>。 施放時：<br>·移動到<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>的位置並將它清除，然後召喚白鶴攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，此次傷害為普攻傷害。若移動到處於空中的<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>，可重置空中閃避次數。<br>·獲得1層【極意】，持續8秒，可疊加2層。<br>·可在空中施放。<br> </span><br><br><span class=\"Title\">共鳴技能·極意·神來之筆</span></span><br>折枝附近存在<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>，且【極意】層數為2時，<span style=\"color:#ffd12f;\" class=\"font-bold\">神來之筆</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">極意·神來之筆</span>。 施放時：<br>·移除全部【極意】。<br>·移動到<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>的位置並將它清除，然後召喚白鶴攻擊目標，造成更高的<span style=\"color:#a2fbfc;\">冷凝傷害</span>，此次傷害為普攻傷害，並且讓折枝的普攻傷害加成提升18%，持續27秒。若移動到處於空中的<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影</span>，可重置空中閃避次數。<br>·可在空中施放。<br> </span><br><br><span class=\"Title\">【靈韻】獲取規則</span></span><br>【靈韻】上限為90點。<br>常態攻擊造成傷害可回復【靈韻】。<br>施放變奏技能可回復【靈韻】。</div>",
+      "name": "共鳴回路: 妙筆丹青"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。</div>",
+      "name": "變奏技能: 柔翰生輝"
+    },
+    "liberationAttacks": {
+      "description": "<div>折枝召喚<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>協助戰鬥。<br>可以在空中施放。<br> </span><br><br><span class=\"Title\">墨鶴</span></span><br>隊伍中在場角色造成傷害時，會召喚<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>對目標進行協同攻擊，造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>，此次傷害為普攻傷害。<br>·造成傷害的接下來3秒內，每秒可召喚1隻<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>，該效果每秒可觸發1次。墨鶴造成的傷害不會觸發該效果。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>每秒最多召喚1隻，共可召喚21隻。<br>·效果持續30秒，或持續至<span style=\"color:#ffd12f;\" class=\"font-bold\">墨鶴</span>達到最大召喚數。</div>",
+      "name": "共鳴解放: 虛實境趣"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色冷凝傷害加深20%，共鳴技能傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。</div>",
+      "name": "延奏技能: 提白"
+    },
+    "skillAttacks": {
+      "description": "<div>造成<span style=\"color:#a2fbfc;\">冷凝傷害</span>。若折枝至少擁有60點【靈韻】，則會消耗60點【靈韻】，召喚<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影·左</span>以及<span style=\"color:#ffd12f;\" class=\"font-bold\">鶴影·右</span>。<br>·在地面短按時，鶴影會召喚在地面。<br>·在地面長按或空中短按時，鶴影會召喚在空中。</div>",
+      "name": "共鳴技能: 以形寫神"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·音感儀"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillWhitening": {
+      "details": "<div>下一位登場角色冷凝傷害加深20%，共鳴技能傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。"
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>折枝施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">虛實境趣</span>時，隊伍中角色攻擊提升20%，持續30秒。",
+      "name": "Sequence Node 4: 隨類賦彩"
+    }
+  }
+}

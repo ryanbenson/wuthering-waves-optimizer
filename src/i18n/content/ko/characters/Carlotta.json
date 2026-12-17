@@ -1,0 +1,93 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "일반 공격 1단 피해",
+    "ChromaticSplendorDMG": "눈부시는 현란함 피해",
+    "ContainmentTacticsDMG": "제한 전략 피해",
+    "CustomaryGreetingsDMG": "공경한 인사 피해",
+    "DeathKnellDMG": "죽음의 징조 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "FatalFinaleDMG": "피할 수 없는 죽음 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "ImminentOblivionDMG": "마지막 길 피해",
+    "MidairAttackDMG": "공중 공격 피해",
+    "NecessaryMeasuresStage1DMG": "필수의 수단 1단 피해",
+    "NecessaryMeasuresStage2DMG": "필수의 수단 2단 피해",
+    "NecessaryMeasuresStage3DMG": "필수의 수단 3단 피해"
+  },
+  "buffs": {
+    "FinalBow": {
+      "details": "<div><span class=\"Title\">제막자</span></span><br>「영민」이 상한에 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">제막자</span> 효과를 획득한다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">새로운 트렌드</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 징조</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">피할 수 없는 죽음</span>의 피해 배율이 80% 상승되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태에서 다른 캐릭터로 전환하거나 <span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태가 종료되면 해당 효과도 종료된다.</div>",
+      "name": "제막자"
+    },
+    "InherentSkillArsGratiaArtis": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">겨울의 음률</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">눈부시는 현란함</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 징조</span>, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">마지막 길</span>은 명중된 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">해리</span> 효과를 추가할 수 있다</div>",
+      "name": "고유 스킬: 예술지상주의"
+    },
+    "InherentSkillFlawlessPurity": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">눈부시는 현란함</span> 발동 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>을 발동하면, 해당 공중 공격으로 피해를 입히기 전에 피해와 공격에 면역된다.<br>카를로타가 파티에 있을 시, 파티 내 등장 캐릭터의 활공 스태미나 소모를 20% 감소시킨다</div>",
+      "name": "고유 스킬: 맑은 순수함"
+    }
+  },
+  "chains": {
+    "SequenceNode1BeautyBlazesBrightestBeforeItFades": {
+      "details": "<div>카를로타가 <span style=\"color:#ffd12f;\" class=\"font-bold\">해리</span> 효과를 보유한 목표에게 피해를 입힐 시, 해당 피해의 크리티컬이 12.5% 증가된다. 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">눈부시는 현란함</span>을 발동하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">넘쳐나는 불빛</span> 상태의 목표에 명중 시, 추가로 「영민」 30pt를 회복한다</div>",
+      "name": "아름다움 또는 죽음, 반짝임 뒤의 시듦"
+    },
+    "SequenceNode2FallenPetalsGiveLifetoNewBlooms": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">피할 수 없는 죽음</span>의 피해 배율이 126% 상승된다</div>",
+      "name": "고독과 죽음, 몰락은 곧 새로운 탄생"
+    },
+    "SequenceNode3AdelanteCortadoSpinninginGrace": {
+      "details": "<div>반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">만화경의 불꽃</span>: 반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">연설</span> 발동 후, 추가로 공격 1회를 가하여, 카를로타 공격력의 1032.18%에 해당하는 응결 피해를 입힌다. <br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭력 미학</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">눈부시는 현란함</span>의 피해 배율이 93% 상승된다</div>",
+      "name": "스텝 업, 앞으로, 우아한 진행 방식"
+    },
+    "SequenceNode4YesterdaysRaindropsMakeFinestWine": {
+      "details": "<div>카를로타가 강공격, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">제한 전략</span>, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">마지막 길</span> 발동 시, 파티 내 캐릭터의 공명 스킬 피해 보너스가 25% 증가되고, 30초간 지속된다</div>",
+      "name": "과거의 비로, 찬송의 술을 위하여"
+    },
+    "SequenceNode5ToasttoPastTodayandEveryDaytoCome": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">마지막 길</span>의 피해 배율이 47% 상승된다</div>",
+      "name": "어젯 밤, 오늘 그리고 지난 과거를 위하여"
+    },
+    "SequenceNode6AstheCurtainFallsIRemainWhatIAm": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 징조</span>의 사격은 더 큰 피해를 입힐 수 있고, 생성되는 결정체 수량이 두 배로 늘어나며, 두 효과는 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 징조</span>의 피해 배율을 186.6% 상승시킨다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 징조</span>의 사격으로 목표 명중 시, 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">넘쳐나는 반짝임</span> 효과를 추가한다. 해당 효과가 지속되는 동안 어떤 행동도 취할 수 없고, 피해를 받거나 1.5초의 지속 시간이 지나면 해당 효과가 사라진다</div>",
+      "name": "종막 앞에 선 예전 그대로의 나"
+    }
+  },
+  "name": "카를로타",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 2단 연속 공격을 가하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">일반 공격 · 필수의 수단</span></span><br>카를로타가 「가소성 결정체」 보유 시, 발동한 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">필수의 수단</span>으로 대체된다.<br>최대 3단 연속 공격을 가하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히고, 매 단계의 <span style=\"color:#ffd12f;\" class=\"font-bold\">필수의 수단</span>은 「가소성 결정체」 1개를 소모한다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">강공격 · 제한 전략</span></span><br>카를로타의 「영민」이 가득 찰 시, 발동한 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">제한 전략</span>으로 대체되고, 모든 「영민」을 소모하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히며, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭력 미학</span>의 쿨타임을 6초 감소시킨다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다. 공중 공격을 발동하고 착지 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">공경한 인사</span>를 발동한다.<br> </span><br><br><span class=\"Title\">공중 공격 · 공경한 인사</span></span><br>뒤로 공중제비를 돌면서 공격을 가하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 시, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, 목표를 공격하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히고, 1개의 「가소성 결정체」를 소모한다</div>",
+      "name": "기본 공격: 침묵 집행"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강공격 · 마지막 길</span></span><br>카를로타는 22초마다 <span style=\"color:#ffd12f;\" class=\"font-bold\">「도색 결정체」</span>를 활성화할 수 있다.<br>「영민」이 가득 차고 <span style=\"color:#ffd12f;\" class=\"font-bold\">「도색 결정체」</span>도 활성화 상태일 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면 모든 「영민」을 소모하여 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">마지막 길</span>을 발동할 수 있다. 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">「도색 결정체」</span>는 쿨타임 상태에 진입하며, 해당 피해는 공명 스킬 피해로 적용된다.<br><span style=\"color:#a2fbfc;\">응결 피해</span>를 입혀, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭력 미학</span>의 쿨타임을 6초 감소시킨다.<br> </span><br><br><span class=\"Title\">제막자</span></span><br>「영민」이 상한에 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">제막자</span> 효과를 획득한다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">새로운 트렌드</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 징조</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">피할 수 없는 죽음</span>의 피해 배율이 80% 상승되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태에서 다른 캐릭터로 전환하거나 <span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태가 종료되면 해당 효과도 종료된다.<br> </span><br><br><span class=\"Title\">「영민」 획득 규칙</span></span><br>「영민」 최대 누적 가능: 120pt<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태에서는 「영민」을 획득할 수 없다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">겨울의 음률</span> 발동 시, 「영민」 30pt를 회복한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">눈부시는 현란함</span> 발동 시, 「가소성 결정체」를 1개 소모할 때마다 「영민」 10pt를 회복한다.<br>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">필수의 수단</span> 발동 시, 「가소성 결정체」를 1개 소모할 때마다 「영민」 10pt를 회복한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span> 발동 시, 「가소성 결정체」를 1개 소모하여 「영민」 10pt 를 회복한다.<br> </span><br><br><span class=\"Title\">「가소성 결정체」 획득 규칙</span></span><br>「가소성 결정체」 최대 누적 가능: 6개<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태에서는 「가소성 결정체」를 획득할 수 없다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span> 발동 시, 「가소성 결정체」 3개를 회복한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 발동 시, 「가소성 결정체」 3개를 회복한다. <br>공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">공경한 인사</span> 발동 시, 「가소성 결정체」 3개를 회복한다. <br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">겨울의 음률</span> 발동 시, 「가소성 결정체」 3개를 회복한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">폭력 미학</span> 발동 시, 「가소성 결정체」 3개를 회복한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 시, 「가소성 결정체」 3개를 회복한다</div>",
+      "name": "공명 회로: 예술의 순례"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 겨울의 음률"
+    },
+    "liberationAttacks": {
+      "description": "<div>범위 내의 목표에게 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히고, 명중된 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">해리</span> 효과를 추가하며, <span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태에 진입한다. 해당 피해는 공명 스킬 피해로 적용된다.<br>낮은 공중에서 발동 가능하다.<br> </span><br><br><span class=\"Title\">해리</span></span><br>카를로타가 <span style=\"color:#ffd12f;\" class=\"font-bold\">해리</span> 효과를 보유한 목표를 공격하여 피해를 입힐 경우, 목표의 18% 방어력을 무시한다.<br> </span><br><br><span class=\"Title\">화려한 총의 춤</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방</span>을 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 징조</span>를 발동한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 징조</span>를 발동할 때마다, 1pt의 「거울 조각」을 획득한다.<br>「거울 조각」이 4pt일 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방</span>을 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">피할 수 없는 죽음</span>을 발동한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태에 진입 혹은 해당 상태가 종료 시, 모든 영민이 소모된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태에서는 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">필수의 수단</span>, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">제한 전략</span>, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">마지막 길</span>을 발동할 수 없다.<br> </span><br><br><span class=\"Title\">죽음의 징조</span></span><br>카를로타가 총으로 사격하여 결정체 4개를 소환해 목표를 공격하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다. 해당 피해는 공명 스킬 피해로 적용된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음의 징조</span>를 발동할 때마다, 입력한 방향키의 방향대로 일정 거리를 이동할 수 있다.<br> </span><br><br><span class=\"Title\">피할 수 없는 죽음</span></span><br>범위 내의 목표에게 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히고, 해당 피해는 공명 스킬 피해로 적용된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">피할 수 없는 죽음</span> 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">화려한 총의 춤</span> 상태가 종료된다</div>",
+      "name": "공명 해방: 새로운 트렌드"
+    },
+    "outroAttacks": {
+      "description": "<div>목표를 공격하여 카를로타 공격력의 794.2%에 해당하는 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다</div>",
+      "name": "반주 스킬: 연설"
+    },
+    "skillAttacks": {
+      "description": "<div><span style=\"color:#a2fbfc;\">응결 피해</span>를 입히고, 명중한 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">넘쳐나는 불빛</span> 효과를 추가한다. 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">눈부시는 현란함</span>을 발동할 수 있다.<br> </span><br><br><span class=\"Title\">넘쳐나는 불빛</span></span><br>효과가 지속되는 동안 어떤 행동도 취할 수 없으며, 해당 효과는 1.5초간 지속된다.<br> </span><br><br><span class=\"Title\">눈부시는 현란함</span></span><br>카를로타가 보유하고 있는 모든 「가소성 결정체」를 소모하여 목표에게 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다. <br>일정 시간 내에 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">눈부시는 현란함</span>을 발동하지 않거나, 다른 캐릭터로 전환하면 스킬은 쿨타임 상태에 진입한다</div>",
+      "name": "공명 스킬: 폭력 미학"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권총"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4WithOldRainaHymnofBitterWine": {
+      "details": "<div>카를로타가 강공격, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">제한 전략</span>, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">마지막 길</span> 발동 시, 파티 내 캐릭터의 공명 스킬 피해 보너스가 25% 증가되고, 30초간 지속된다</div>"
+    }
+  }
+}

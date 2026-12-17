@@ -1,0 +1,94 @@
+{
+  "attacks": {
+    "AbysmalVortexDMG": "Daño de Vórtice abisal",
+    "DelusiveDiveDMG": "Daño de Inmersión ilusoria",
+    "DiffusionDMG": "Daño de Difusión",
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "FlickeringReverieDMG": "Daño de Ensoñación parpadeante",
+    "FlowingSuffocationDMG": "Daño de Asfixia fluida",
+    "GracefulStepDMG": "Daño de Paso elegante",
+    "HealingByConsumingTrance": "Curación de Trance",
+    "HeavyAttackDMG": "Daño de ATQ cargado",
+    "JoltDMG": "Daño de Despertar de golpe",
+    "MidAirAttackDMG": "Daño de ATQ aéreo",
+    "PerceptionDrainDMG": "Daño de Absorción de la percepción",
+    "PerceptionDrainHealing": "Curación de Absorción de la percepción",
+    "PhantomStingStage1DMG": "Daño de 1.ª Picadura fantasma",
+    "PhantomStingStage2DMG": "Daño de 2.ª Picadura fantasma",
+    "PhantomStingStage3DMG": "Daño de 3.ª Picadura fantasma",
+    "RippleDMG": "Daño de Acariciar el agua",
+    "ShadowySweepDMG": "Daño de Despojasombras",
+    "Stage1DMG": "Daño de 1.ª etapa",
+    "Stage2DMG": "Daño de 2.ª etapa",
+    "Stage3DMG": "Daño de 3.ª etapa",
+    "TidalSurgeDMG": "Daño de Perseguir las olas"
+  },
+  "buffs": {
+    "InherentSkillCure": {
+      "details": "<div>La Bonif. de curación aumenta un 20%.</div>",
+      "name": "Habilidad inherente: Perdición de los malvados"
+    },
+    "InherentSkillPoison": {
+      "details": "<div>Al lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de Eco</span>, la Bonif. de daño de Destrucción del lanzador aumenta un 6% durante 10 s, acumulándose hasta 2 veces.</div>",
+      "name": "Habilidad inherente: Perdición de los justos"
+    }
+  },
+  "chains": {
+    "SequenceNode1EmbracetheEndlessWaves": {
+      "details": "<div>Al lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span>, recupera 1 de Trance. El multiplicador de daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Paso elegante</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Ensoñación parpadeante</span> y el Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Absorción de la percepción</span> aumenta un 50%. El Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Absorción de la percepción</span> es inmune a interrupciones.</div>",
+      "name": "En las olas infinitas"
+    },
+    "SequenceNode2SurrendertotheIllusiveReverie": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Asfixia fluida</span>, el objetivo entra en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Sueño brumoso</span>. El multiplicador de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Despertar de golpe</span>, activado por Cantarella, aumenta un 245%.</div>",
+      "name": "Sumergirse en un sueño ilusorio"
+    },
+    "SequenceNode3GazeintotheAbyss": {
+      "details": "<div>El multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Asfixia fluida</span> aumenta un 370%. Al usarla, Cantarella entra en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Espejismo</span>. Si ya está en ese estado, la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Asfixia fluida</span> no lo activará nuevamente.</div>",
+      "name": "Al mirar al abismo"
+    },
+    "SequenceNode4PoreonYourOwnSoul": {
+      "details": "<div>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Espejismo</span>, la Bonif. de curación aumenta un 25%.</div>"
+    },
+    "SequenceNode5RestinYourReflection": {
+      "details": "<div>El número máximo de <span style=\"color:#ffd12f;\" class=\"font-bold\">Medusas del tejesueños</span> invocadas por la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Difusión</span> aumenta en 5.</div>",
+      "name": "Descansar en el reflejo"
+    }
+  },
+  "name": "Cantarella",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 3 ataques consecutivos que infligen <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Consume resistencia para atacar al objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado: Inmersión ilusoria</span></span><br>Cuando tienes Trance, el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> se convierte en <span style=\"color:#ffd12f;\" class=\"font-bold\">Inmersión ilusoria</span>, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span> y luego entrando en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Espejismo</span>. Mientras estés en <span style=\"color:#ffd12f;\" class=\"font-bold\">Espejismo</span>, lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Inmersión ilusoria</span> no reinicia el estado.<br>Se puede lanzar en el agua.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar un Ataque descendente, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Tras una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión exitosa</span>, pulsa rápidamente <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para atacar al objetivo e infligir <span style=\"color:#fcc4db;\">Daño Destrucción</span>.</div>",
+      "name": "Ataque normal: Colapso de la ilusión"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Espejismo</span></span><br>· El <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> se convierte en Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Picadura fantasma</span>, realizando hasta 3 ataques consecutivos e infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>. Consume resistencia cuando se realiza el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Picadura fantasma</span> en el aire. Además, <span style=\"color:#ffd12f;\" class=\"font-bold\">el combo</span> no se reinicia.<br>· Al golpear al objetivo con el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Picadura fantasma</span>, consume 1 de Trance para obtener 1 de Escalofrío y restaurar los PS de todos los aliados cercanos.<br>· Cuando la <span style=\"color:#ffd12f;\" class=\"font-bold\">3.ª Picadura fantasma</span> ataca al objetivo, activa 3 Ataques coordinados, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br>· El <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span> se convierte en <span style=\"color:#ffd12f;\" class=\"font-bold\">Vórtice abisal</span>. Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Saltar</span> para realizar un Ataque descendente, consumiendo resistencia e infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br>· El <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo</span> se convierte en Contraataque evasivo <span style=\"color:#ffd12f;\" class=\"font-bold\">Despojasombras</span>. Ataca al objetivo e inflige <span style=\"color:#fcc4db;\">Daño Destrucción</span>. Al lanzarlo, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para realizar la <span style=\"color:#ffd12f;\" class=\"font-bold\">2.ª Picadura fantasma</span>.<br>· Al golpear al objetivo con el Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Vórtice abisal</span> o el Contraataque evasivo <span style=\"color:#ffd12f;\" class=\"font-bold\">Despojasombras</span>, consume 1 de Trance para obtener 1 de Escalofrío y restaurar los PS de todos los aliados cercanos.<br>· El Espejismo dura 8 s.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">Espejismo</span> termina cuando se agota todo el Trance.<br> </span><br><br><span class=\"Title\">Circuito del Forte: Absorción de la percepción</span></span><br>Si tiene 3 de Escalofrío en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Espejismo</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> se convierte en <span style=\"color:#ffd12f;\" class=\"font-bold\">Absorción de la percepción</span>.<br>Al lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Absorción de la percepción</span>, consume todo el Escalofrío para atacar al objetivo, infligir <span style=\"color:#fcc4db;\">Daño Destrucción</span> (considerado daño de Ataque básico), dejarlo en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Sueño brumoso</span> y restaurar los PS de todos los aliados cercanos.<br>Lanzar esta habilidad también cuenta como usar una <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de Eco</span>.<br>Se puede lanzar en el aire.<br> </span><br><br><span class=\"Title\">Renacimiento abisal</span></span><br>Al lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>, cuando los miembros del equipo usan una <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de Eco</span>, Cantarella restaura 6 de Energía de Concierto. Este efecto puede activarse una vez cada 25 s y permite restaurar la Energía de Concierto hasta 6 veces en 25 s. Los Ecos con el mismo nombre solo pueden activarlo una vez.<br>Cuando está en el agua, aumenta la velocidad de natación y reduce el consumo de resistencia.<br> </span><br><br><span class=\"Title\">Trance</span></span><br>Máximo 5 de Trance.<br>Recupera 1 de Trance al lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>.<br>Recupera 1 de Trance cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span> golpea a un objetivo.<br>Recupera 1 de Trance al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Paso elegante</span>.<br>Recupera 3 de Trance al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Asfixia fluida</span>.<br>Cuando está en el agua, recupera 1 de Trance cada 5 s.<br> </span><br><br><span class=\"Title\">Escalofrío</span></span><br>Máximo 3 de Escalofrío.<br>Recupera 1 de Escalofrío cuando el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Picadura fantasma</span> golpea a un objetivo.<br>Recupera 1 de Escalofrío cuando el Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Vórtice abisal</span> o el Contraataque evasivo <span style=\"color:#ffd12f;\" class=\"font-bold\">Despojasombras</span> golpea a un objetivo.</div>",
+      "name": "Circuito del Forte: Entre ilusión y realidad"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">Acariciar el agua</span></span><br>Ataca al objetivo e inflige <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> inmediatamente después para desatar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span>.<br> </span><br><br><span class=\"Title\">Perseguir las olas</span></span><br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Espejismo</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span> se convierte en <span style=\"color:#ffd12f;\" class=\"font-bold\">Perseguir las olas</span>, realizando 3 Ataques coordinados que infligen <span style=\"color:#fcc4db;\">Daño Destrucción</span>. Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Perseguir las olas</span>, se reinicia el combo del Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Picadura fantasma</span>.</div>",
+      "name": "Habilidad Intro: Crucero"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">Asfixia fluida</span></span><br>Ataca al objetivo, inflige <span style=\"color:#fcc4db;\">Daño Destrucción</span> y aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Difusión</span> a todos los personajes del equipo, considerado daño de Ataque básico.<br>Lanzar esta habilidad también cuenta como usar una <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de Eco</span>.<br>Se puede lanzar a baja altura.<br> </span><br><br><span class=\"Title\">Difusión</span></span><br>Cuando un personaje del equipo que está en el campo inflige daño, invoca las <span style=\"color:#ffd12f;\" class=\"font-bold\">Medusas del tejesueños</span> para realizar un Ataque coordinado, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>, considerado daño de Ataque básico.<br>· Dentro de los 3 s posteriores al daño infligido, invoca 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Medusa del tejesueños</span> por segundo. Este efecto se activa una vez por segundo. El daño de las <span style=\"color:#ffd12f;\" class=\"font-bold\">Medusas del tejesueños</span> no puede activar este efecto.<br>· Se pueden invocar hasta 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Medusa del tejesueños</span> por segundo, con un máximo de 21 en total.<br>· Este efecto dura 30 s o hasta que se alcance el número máximo de <span style=\"color:#ffd12f;\" class=\"font-bold\">Medusas del tejesueños</span>.</div>",
+      "name": "Liberación de resonancia: Debajo del mar"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene su Daño Destrucción amplificado en un 20% y el daño de Habilidad de resonancia amplificado en un 25%, durante 14 s o hasta cambiar de personaje.</div>",
+      "name": "Habilidad Outro: Tentáculos suaves"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Paso elegante</span></span><br>Ataca al objetivo e inflige <span style=\"color:#fcc4db;\">Daño Destrucción</span>. <br> </span><br><br><span class=\"Title\">Ensoñación parpadeante</span></span><br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Espejismo</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> se convierte en <span style=\"color:#ffd12f;\" class=\"font-bold\">Ensoñación parpadeante</span>, lo que también cuenta como usar una <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de Eco</span>.<br>Ataca al objetivo, inflige <span style=\"color:#fcc4db;\">Daño Destrucción</span> y lo deja en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Sueño brumoso</span>.<br>Se puede lanzar en el aire.<br> </span><br><br><span class=\"Title\">Sueño brumoso</span></span><br>Reduce la velocidad de acción del objetivo durante 6.5 s. Si el objetivo recibe daño, se activa <span style=\"color:#ffd12f;\" class=\"font-bold\">Despertar de golpe</span> una vez, infligiéndole <span style=\"color:#fcc4db;\">Daño Destrucción</span> y eliminando <span style=\"color:#ffd12f;\" class=\"font-bold\">Sueño brumoso</span>. Este daño se considera de Ataque básico.<br>Los ataques de los miembros no activan <span style=\"color:#ffd12f;\" class=\"font-bold\">Despertar de golpe</span> en el objetivo afectado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Sueño brumoso</span>, sino que eliminan dicho estado.<br>Los Ataques coordinados y el daño de Utilidad no activan <span style=\"color:#ffd12f;\" class=\"font-bold\">Despertar de golpe</span>.</div>",
+      "name": "Habilidad de resonancia: Bailar con las sombras"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Rectificador"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillGentleTentacles": {
+      "details": "<div>El personaje entrante tiene su Daño Destrucción amplificado en un 20% y el daño de Habilidad de resonancia amplificado en un 25%, durante 14 s o hasta cambiar de personaje.</div>",
+      "name": "Outro Skill: Tentáculos suaves"
+    }
+  }
+}

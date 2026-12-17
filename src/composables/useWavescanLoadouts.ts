@@ -1,3 +1,4 @@
+import { characterDisplayName, echoDisplayName } from "../i18n/displayNames";
 /**
  * Review state and apply step for the loadouts in a Wavescan export
  * (`equippedBy`). The grouping and helpers are pure (src/wavescan/loadouts.ts);
@@ -11,10 +12,10 @@ import { useInventoryStore } from "../stores/inventory";
 import {
   allCharactersList,
   characterPortraitUrl,
-  getCharacterRosterDisplayName,
 } from "../characters/characters";
 import { getEchoData, mainEchoesData } from "../echoes";
 import { echoSetImageMap, echoSetLabelMap, subStatLabelMap } from "../echoes/stats";
+import { setDisplayName } from "../i18n/displayNames";
 import type { WavescanMeta } from "../wavescan/format";
 import {
   planWavescanEchoImport,
@@ -85,7 +86,8 @@ export function pluralEchoes(count: number) {
 }
 
 function echoLabel(echoKey: string | undefined | null) {
-  return (echoKey && mainEchoesData[echoKey]?.name) || echoKey || "Unknown echo";
+  // In the chosen language (#783).
+  return (echoKey && mainEchoesData[echoKey]?.name && echoDisplayName(echoKey, mainEchoesData[echoKey]!.name)) || echoKey || "Unknown echo";
 }
 
 function echoImage(echoKey: string | undefined | null) {
@@ -223,7 +225,7 @@ export function useWavescanLoadouts(options: {
       for (const move of moves) {
         const echo = inventoryStore.getEchoById(move.echoId) as { echo?: string } | undefined;
         notes.push({
-          text: `${echoLabel(echo?.echo)} is equipped on ${getCharacterRosterDisplayName(move.characterKey)} now. It moves to ${name}, matching the game.`,
+          text: `${echoLabel(echo?.echo)} is equipped on ${characterDisplayName(move.characterKey)} now. It moves to ${name}, matching the game.`,
           tone: "info",
         });
       }
@@ -261,7 +263,8 @@ export function useWavescanLoadouts(options: {
           name: echoLabel(echo?.echo),
           image: echoImage(echo?.echo),
           cost: Number(echo?.type ?? 0),
-          setName: (echo && echoSetLabelMap[echo.echoSet]) || echo?.echoSet || "",
+          // In the chosen language (#783).
+          setName: echo ? setDisplayName(echo.echoSet, echoSetLabelMap[echo.echoSet] || echo.echoSet || "") : "",
           setIcon: (echo && echoSetImageMap[echo.echoSet]) || null,
           stat: (echo && subStatLabelMap[echo.stat]) || echo?.stat || "",
           chip: append ? (owned ? "Already in inventory" : "New echo") : null,
@@ -269,7 +272,7 @@ export function useWavescanLoadouts(options: {
         };
       });
 
-      const name = characterKey ? getCharacterRosterDisplayName(characterKey) : "Rover";
+      const name = characterKey ? characterDisplayName(characterKey) : "Rover";
       const notes = buildNotes(
         group,
         state,
@@ -303,7 +306,7 @@ export function useWavescanLoadouts(options: {
           roverOptions: group.isPlayer
             ? roverKeys.map((key) => ({
                 value: key,
-                label: `${getCharacterRosterDisplayName(key)}${ownedKeys.includes(key) ? "" : " · new"}`,
+                label: `${characterDisplayName(key)}${ownedKeys.includes(key) ? "" : " · new"}`,
               }))
             : null,
           roverValue: state.rover,
@@ -343,7 +346,7 @@ export function useWavescanLoadouts(options: {
     }
     if (!counts.size) return null;
     const total = [...counts.values()].reduce((sum, count) => sum + count, 0);
-    const names = [...counts.keys()].map(getCharacterRosterDisplayName);
+    const names = [...counts.keys()].map((key) => characterDisplayName(key));
     return `${joinNames(names)} will lose ${pluralEchoes(total)}, and those slots will be empty.`;
   });
 

@@ -1,0 +1,97 @@
+{
+  "attacks": {
+    "EnergizedPounceDMG": "SCH vom Verstärkten Ansprung",
+    "EnergizedReboundDMG": "SCH vom Verstärkten Rückprall",
+    "FlyingStars": "Glitzer",
+    "GlareDMG": "SCH von Blendung",
+    "PounceDMG": "Ansprung-SCH",
+    "ReboundDMG": "Rückprall-SCH",
+    "RedLightDodgeCounterDMG": "SCH von Rotlicht: Ausweichangriff",
+    "RedLightHeavyAttack": "SCH von Rotlicht: Schwerer Angriff",
+    "RedLightStage1DMG": "SCH von Rotlicht: Standardangriff I",
+    "RedSpotlightBasicAttack1DMG": "SCH von Rotscheinwerfer: Standardangriff I",
+    "RedSpotlightBasicAttack2DMG": "SCH von Rotscheinwerfer: Standardangriff II",
+    "RedSpotlightBasicAttack3DMG": "SCH von Rotscheinwerfer: Standardangriff III",
+    "RedSpotlightHeavyAttackDMG": "SCH von Rotscheinwerfer: Schwerer Angriff",
+    "SingleLaserBeamDMG": "Einzelner Laserstrahl-SCH",
+    "YellowLightBasicAttack": "Gelblicht: Standardangriff",
+    "YellowLightPlungingAttack": "Gelblicht: Sturzangriff"
+  },
+  "buffs": {
+    "InherentSkillExpediting": {
+      "details": "<div>Wenn Lumi <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstärkten Ansprung</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstärkten Rückprall</span> ausführt, wird ihr ANG innerhalb von 5 s um 10% erhöht.</div>",
+      "name": "Angeborener Skill: Zack"
+    },
+    "InherentSkillPathfinding": {
+      "details": "<div>Lumi erhält 10% Elektro-SCH-Bonus im Rotlichtmodus.</div>",
+      "name": "Angeborener Skill: Wegfinder"
+    }
+  },
+  "chains": {
+    "SequenceNode1ParcelToBeDelivered": {
+      "details": "<div>Lumi stellt innerhalb von 3 s nach dem Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstärktem Rückprall</span> 60 Ausdauer wieder her.</div>",
+      "name": "Paket zur Lieferung"
+    },
+    "SequenceNode2LolloLogisticsReadytoHelp": {
+      "details": "<div>Lumi ignoriert 20% der VTD des Ziels beim Angriff durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstärkten Ansprung</span>  oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstärkten Rückprall</span>.</div>",
+      "name": "Lollo-Logistik, immer zur Stelle"
+    },
+    "SequenceNode3PriorityParcelInTransit": {
+      "details": "<div>Der SCH von Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Squeakie-Express</span> wird um 30% erhöht.</div>",
+      "name": "Schnellversand bereit"
+    },
+    "SequenceNode4CaptainLumiAtYourService": {
+      "details": "<div>Lumi erhält 30% Standardangriffsschaden-Bonus.</div>",
+      "name": "Kapitänin Lumi, zu Ihren Diensten"
+    },
+    "SequenceNode5ParcelCollectedOnTime": {
+      "details": "<div>Bei vollen Funken wird der Schadensmultiplikator von <span style=\"color:#ffd12f;\" class=\"font-bold\">Laserstrahl</span> um 100% erhöht.</div>",
+      "name": "Paket rechtzeitig abgeholt"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>Beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Squeakie-Express</span> wird der ANG aller Teammitglieder um 20% für 20 s erhöht.</div>",
+      "name": "Gib mir eine Fünf-Sterne-Bewertung"
+    }
+  },
+  "name": "Lumi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><color=Title>Gelblicht: Standardangriff</span> </span><br><br>Lumi beschwört Squeakie für dreifache Schüsse, die <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursachen.<br><br> <color=Title>Gelblicht: Sprinten</span> </span><br><br>{Cus:Ipt,Touch=Tippe auf PC=Drücke Gamepad=Drücke} Ausweichen, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Sprinten</span> zu wirken und in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Zoom</span> zu gelangen. Beim <span style=\"color:#ffd12f;\" class=\"font-bold\">Sprinten</span> kann Ausweichen nicht erfolgt sein.<br><br> <color=Title>Gelblicht: Zoom</span> </span><br><br>In diesem Zustand werden <span style=\"color:#ffd12f;\" class=\"font-bold\">Glitzer</span> automatisch ausgelöst, die anvisierte Gegner angreifen und <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursachen. Dieser Schaden gilt als Standardangriffsschaden.<br><br> <color=Title>Gelblicht: Sturzangriff</span> </span><br><br>Lumi führt den Sturzangriff auf Kosten von Ausdauer aus und verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>.<br><br> <color=Title>Rotlicht: Standardangriff</span> </span><br><br>Lumi führt bis zu 3 aufeinanderfolgende Angriffe aus und verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>.<br><br> <color=Title>Rotlicht: Schwerer Angriff</span> </span><br><br>Lumi und Squeakie verbrauchen Ausdauer und schlagen gemeinsam auf den Boden, um dem Ziel <span style=\"color:#ebb0ff;\">Electro-SCH</span> zuzufügen. Dieser Schaden gilt als Standardangriffsschaden.<br><br> <color=Title>Rotlicht: Sturzangriff</span> </span><br><br>Lumi führt den Sturzangriff auf Kosten von Ausdauer aus und verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>.<br><br> <color=Title>Rotlicht: Ausweichangriff</span> </span><br><br>Drücke den Standardangriff nach einem erfolgreichen Ausweichen, um dem Ziel <span style=\"color:#ebb0ff;\">Electro-SCH</span> zuzufügen.</div>",
+      "name": "Normaler Angriff: Navigation"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Verstärkter Ansprung</span></span><br>Ist „Gelber Lichtfunke“ voll, wird der Resonanzskill durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstärkten Ansprung</span> ersetzt, der <span style=\"color:#ebb0ff;\">Elektro-SCH</span> verursacht, und Lumi tritt in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Rotscheinwerfer-Modus</span> ein. Der verursachte SCH gilt als Standardangriffsschaden.<br>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Rotscheinwerfer-Modus</span> wird der SCH-Multiplikator von <span style=\"color:#ffd12f;\" class=\"font-bold\">Rotlicht: Standardangriff</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Rotlicht: Schwerer Angriff</span> erhöht, wobei eine zusätzliche Menge an „Funken“ wiederhergestellt wird.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Rotscheinwerfer-Modus</span> endet nach der Ausführung von 4 Standardangriffen oder schweren Angriffen.<br><br><span class=\"Title\">Verstärkter Rückprall</span></span><br>Ist „Roter Lichtfunke“ voll, wird der Resonanzskill durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstärkten Rückprall</span> ersetzt, der <span style=\"color:#ebb0ff;\">Elektro-SCH</span> verursacht, und Lumi tritt in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Gelbscheinwerfer-Modus</span> ein. Der verursachte SCH gilt als Standardangriffsschaden.<br>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Gelbscheinwerfer-Modus</span> wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Glitzer</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Blendung</span> ersetzt, der SCH-Multiplikator erhöht und eine zusätzliche Menge an „Funken“ wiederhergestellt wird.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Gelbscheinwerfer-Modus</span> endet nach der Ausführung von 6 <span style=\"color:#ffd12f;\" class=\"font-bold\">Blendungen</span>.<br><br><span class=\"Title\">Laserstrahl</span></span><br>Der Einsatz des Outro-Skills verbraucht alle „Funken“, die im aktuellen Modus erhalten wurden.<br>Hat Lumi 25 Funken oder mehr verbraucht, wird der Laserstrahl ausgelöst, und verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>. Der verursachte SCH gilt als Standardangriffsschaden. <br>Alle 25 verbrauchten „Funken“ erzeugen 1 Stapel Laserstrahl-Schaden, bis zu 4.<br><br><span class=\"Title\">Gelber Lichtfunke</span></span><br>Lumi kann bis zu 100 Funken erhalten<br>Lumi erhält die Gelben Lichtfunken, wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Gelblicht:Standardangriff</span> das Ziel trifft.<br>Lumi erhält die Gelben Lichtfunken, wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Glitzer</span> das Ziel trifft.<br>Lumi erhält die Gelben Lichtfunken, wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Blendung</span> das Ziel trifft.<br>Lumi erhält die Gelben Lichtfunken, wenn der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstärkter Rückprall</span> das Ziel trifft.<br>Lumi erhält die Gelben Lichtfunken, wenn der Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Sonderlieferung</span> eingesetzt wird.<br><br><span class=\"Title\">Roter Lichtfunke</span></span><br>Lumi kann bis zu 100 Funken erhalten<br>Lumi erhält die Roten Lichtfunken im <span style=\"color:#ffd12f;\" class=\"font-bold\">Rotlichtmodus</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Rotscheinwerfer-Modus</span>, wenn Normaler Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Navigation</span> das Ziel trifft.</div>",
+      "name": "Kraftkreislauf: Signallicht"
+    },
+    "introAttacks": {
+      "description": "<div>Lumi tritt in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Gelblichtmodus</span> ein und greift das Ziel an, um <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu verursachen.</div>",
+      "name": "Intro-Skill: Sonderlieferung"
+    },
+    "liberationAttacks": {
+      "description": "<div>Lumi wirft den vergrößerten Squeakie auf das Ziel und verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>.</div>",
+      "name": "Resonanzbefreiung: Squeakie-Express"
+    },
+    "outroAttacks": {
+      "description": "<div>Erhöht den Resonanzskill-SCH des als Nächstes eingewechselten Resonators um 38%. Dauer: 10 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro-Skill: Begleitung"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Ansprung</span></span><br>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Gelblichtmodus</span> setzt Lumi ihren Resonanzskill ein, um einen Ansprung auszuführen, der die Ausdauer verbraucht, um sich auf das Ziel zu stürzen. Danach wird er in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Rotlichtmodus</span> gewechselt.<br>Im Kampf führt Lumi beim Einwechsel automatisch einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ansprung</span> aus, ohne Ausdauer zu verbrauchen.<br><br><span class=\"Title\">Rückprall</span></span><br>Im <span style=\"color:#ffd12f;\" class=\"font-bold\">Rotlichtmodus</span> setzt Lumi ihren Resonanzskill ein, um einen Rückprall auszuführen, der die Ausdauer verbraucht, um zurückzuspringen und das Ziel anzugreifen. Danach wird es in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Gelblichtmodus</span> gewechselt.<br><br><span class=\"Title\">Gelblichtmodus</span></span><br>Lumi führt Fernkampfangriffe im Gelblichtmodus aus.<br><br><span class=\"Title\">Rotlichtmodus</span></span><br>Lumi führt Nahkampfangriffe im Rotlichtmodus aus.</div>",
+      "name": "Resonanzskill: Suchscheinwerfer"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Breitschwert"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillEscorting": {
+      "details": "<div>Erhöht den Resonanzskill-SCH des als Nächstes eingewechselten Resonators um 38%. Dauer: 10 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro Skill: Begleitung"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>Beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Squeakie-Express</span> wird der ANG aller Teammitglieder um 20% für 20 s erhöht.</div>",
+      "name": "Sequence Node 6: Gib mir eine Fünf-Sterne-Bewertung"
+    }
+  }
+}

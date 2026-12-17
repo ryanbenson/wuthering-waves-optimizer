@@ -184,6 +184,7 @@
             :key="buff.key"
             :character="character"
             :unique-key="buff.key"
+            :text-source="{ kind: 'character', characterKey: selectedCharacter1 }"
             :name="buff.name"
             :details="buff.details"
             :always-enabled="buff.alwaysEnabled"
@@ -226,6 +227,7 @@
             :key="buff.key"
             :character="character"
             :unique-key="buff.key"
+            :text-source="{ kind: 'character', characterKey: selectedCharacter2 }"
             :name="buff.name"
             :details="buff.details"
             :always-enabled="buff.alwaysEnabled"
@@ -261,6 +263,7 @@
           :key="buff.key"
           :character="character"
           :unique-key="buff.key"
+          :text-source="{ kind: 'echo' }"
           :name="buff.name"
           :details="buff.details"
           :always-enabled="buff.alwaysEnabled"
@@ -296,6 +299,7 @@
           :key="buff.key"
           :character="character"
           :unique-key="buff.key"
+          :text-source="{ kind: 'weapon', weaponKey: teamBuffWeaponKey(buff.imageUrl) }"
           :name="buff.name"
           :details="buff.details"
           :always-enabled="buff.alwaysEnabled"
@@ -318,6 +322,8 @@
 </template>
 
 <script setup lang="ts">
+import { teamBuffWeaponKey } from "../i18n/teamBuffText";
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import {
@@ -328,7 +334,6 @@ import {
 import {
   allCharactersList,
   characterPickerRoster,
-  getCharacterRosterDisplayName,
   getCharactersAvailable,
 } from "../characters/characters.ts";
 import AppRichSelect, {
@@ -492,7 +497,7 @@ const partyMember1NotOnRoster = computed(() => {
   if (!k || rosterKeySet.value.has(k)) {
     return null;
   }
-  return { key: k, name: getCharacterRosterDisplayName(k) };
+  return { key: k, name: characterDisplayName(k) };
 });
 
 const partyMember2NotOnRoster = computed(() => {
@@ -500,7 +505,7 @@ const partyMember2NotOnRoster = computed(() => {
   if (!k || rosterKeySet.value.has(k)) {
     return null;
   }
-  return { key: k, name: getCharacterRosterDisplayName(k) };
+  return { key: k, name: characterDisplayName(k) };
 });
 
 function buildPartyMemberOptions(
@@ -512,7 +517,7 @@ function buildPartyMemberOptions(
   ): AppRichSelectOption[] =>
     chars.map((char) => ({
       value: char.key,
-      label: char.name,
+      label: characterDisplayName(char.key, char.name),
       group,
       image: getCharacterImage(char.key),
     }));
@@ -544,13 +549,13 @@ const partyMember2Options = computed(() =>
 
 const partyMember1DisplayName = computed(() =>
   selectedCharacter1.value
-    ? getCharacterRosterDisplayName(selectedCharacter1.value)
+    ? characterDisplayName(selectedCharacter1.value)
     : "",
 );
 
 const partyMember2DisplayName = computed(() =>
   selectedCharacter2.value
-    ? getCharacterRosterDisplayName(selectedCharacter2.value)
+    ? characterDisplayName(selectedCharacter2.value)
     : "",
 );
 
@@ -732,7 +737,7 @@ function clearLocalBuffData(keys: Set<string>) {
 const { confirm } = useConfirm();
 
 async function clearAllPartyBuffs() {
-  const confirmed = await confirm(`Clear all team buffs for ${getCharacterRosterDisplayName(props.character)}?`, {
+  const confirmed = await confirm(`Clear all team buffs for ${characterDisplayName(props.character)}?`, {
     title: "Clear team buffs",
     confirmLabel: "Clear all",
     variant: "warning",

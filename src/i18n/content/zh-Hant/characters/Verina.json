@@ -1,0 +1,93 @@
+{
+  "attacks": {
+    "ArborealFlourishHealing": "草木生長治療量",
+    "CultivationHeavyAttackDMG": "重擊傷害",
+    "CultivationMidAirAttackStage1DMG": "空中攻擊第一段傷害",
+    "CultivationMidAirAttackStage2DMG": "空中攻擊第二段傷害",
+    "CultivationMidAirAttackStage3DMG": "空中攻擊第三段傷害",
+    "CultivationMidAirHeavyAttackDMG": "空中重擊傷害",
+    "CultivationNormalAttackStage1DMG": "第一段傷害",
+    "CultivationNormalAttackStage2DMG": "第二段傷害",
+    "CultivationNormalAttackStage3DMG": "第三段傷害",
+    "CultivationNormalAttackStage4DMG": "第四段傷害",
+    "CultivationNormalAttackStage5DMG": "第五段傷害",
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "MidAirAttackStarflowerBloomsStage1DMG": "空中攻擊·星星花綻放第一段傷害",
+    "MidAirAttackStarflowerBloomsStage2DMG": "空中攻擊·星星花綻放第二段傷害",
+    "MidAirAttackStarflowerBloomsStage3DMG": "空中攻擊·星星花綻放第三段傷害",
+    "StarflowerBloomsHealing": "星星花綻放治療量"
+  },
+  "buffs": {
+    "InherentSkillGiftofNature": {
+      "details": "<div>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花綻放</span>、空中攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花綻放</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">草木生長</span>或延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">盛放</span>時，隊伍中的角色攻擊提升20%，持續{1 }秒。</div>",
+      "name": "固有技能: 自然的獻禮"
+    },
+    "InherentSkillGraceofLife": {
+      "details": "<div>隊伍中有角色受到致死傷害時，此次傷害不會使該角色倒下，並獲得基於維里奈120%攻擊的護盾，護盾持續10秒，該效果每10分鐘可觸發1次。</div>",
+      "name": "固有技能: 生命的恩惠"
+    }
+  },
+  "chains": {
+    "SequenceNode1MomentofEmergence": {
+      "details": "<div>施放延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">盛放</span>時，隊伍中登場角色額外獲得持續回復生命效果，每5秒回復維里奈20%攻擊的生命值，持續30秒。</div>",
+      "name": "萌芽的一瞬"
+    },
+    "SequenceNode2SproutingReflections": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">擴繁試驗</span>時，額外獲得1點【光合能量】和10點協奏能量。</div>",
+      "name": "抽葉的思考"
+    },
+    "SequenceNode3TheChoicetoFlourish": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">光合標記</span>的治療效果加成提升12%。</div>",
+      "name": "生長的選擇"
+    },
+    "SequenceNode4BlossomingEmbrace": {
+      "details": "<div>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花綻放</span>、空中攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花綻放</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">草木生長</span>或延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">盛放</span>時，隊伍中的角色衍射傷害加成提升{0 }，持續24秒。</div>",
+      "name": "盛放的擁抱"
+    },
+    "SequenceNode5MiraculousBlooms": {
+      "details": "<div>治療生命值低於50%的角色時，維里奈的治療效果加成提升20%。</div>",
+      "name": "結果的奇跡"
+    },
+    "SequenceNode6JoyousHarvest": {
+      "details": "<div>重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花綻放</span>及空中攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花綻放</span>的傷害提升20%，命中目標時觸發1次協同攻擊，並為附近隊伍中所有角色回復生命值，此次協同攻擊傷害和回復生命值等同於共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">光合標記</span>。</div>",
+      "name": "豐收的喜悅"
+    }
+  },
+  "name": "維里奈",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>培育藤蔓進行最多5段攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力往前衝刺，並造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力，在空中進行最多3段的連續攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br> </span><br><br><span class=\"Title\">空中重擊</span></span><br>在空中長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，消耗耐力進行空中下落攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。</div>",
+      "name": "常態攻擊: 育苗"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重擊·星星花綻放</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>時，若擁有【光合能量】，則消耗1層【光合能量】，回復協奏能量，並回復附近隊伍中所有角色的生命值；<br>重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花綻放</span>命中目標時，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此次傷害為重擊傷害。<br> </span><br><br><span class=\"Title\">空中攻擊·星星花綻放</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>時，若擁有【光合能量】，則消耗1層【光合能量】，回復協奏能量，並回復附近隊伍中所有角色的生命值；<br>空中攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花綻放</span>命中目標時，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此次傷害為普攻傷害。<br>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花綻放</span>後短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，可以施放空中攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">星星花綻放</span>。<br> </span><br><br><span class=\"Title\">光合能量獲取規則</span></span><br>【光合能量】上限4層。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">第5段普攻</span>命中目標時，獲得1層【光合能量】。<br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">擴繁試驗</span>時，獲得1層【光合能量】。<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓延</span>時，獲得1層【光合能量】。</div>",
+      "name": "共鳴回路: 星星花綻放"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。</div>",
+      "name": "變奏技能: 蔓延"
+    },
+    "liberationAttacks": {
+      "description": "<div>促使周圍的草木急速生長，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，回復附近隊伍中所有角色的生命值，命中目標時給目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">光合標記</span>。<br> </span><br><br><span class=\"Title\">光合標記</span></span><br>附近隊伍中所有角色攻擊命中攜帶<span style=\"color:#ffd12f;\" class=\"font-bold\">光合標記</span>的目標時，維里奈都會進行協同攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，並為造成傷害的附近隊伍登場角色回復生命值，每秒可觸發1次。</div>",
+      "name": "共鳴解放: 草木生長"
+    },
+    "outroAttacks": {
+      "description": "<div>持續為下一位登場角色回復生命值，每秒回復維里奈19%攻擊的生命值，持續6秒。 附近隊伍中所有角色全傷害加深15%，持續30秒。</div>",
+      "name": "延奏技能: 盛放"
+    },
+    "skillAttacks": {
+      "description": "<div>向前方集聚能量，讓部分植物急速生長，在範圍內造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。</div>",
+      "name": "共鳴技能: 擴繁試驗"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·音感儀"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillBlossom": {
+      "details": "<div>持續為下一位登場角色回復生命值，每秒回復維里奈19%攻擊的生命值，持續6秒。附近隊伍中所有角色全傷害加深15%，持續30秒。",
+      "name": "Outro Skill: 盛放"
+    }
+  }
+}

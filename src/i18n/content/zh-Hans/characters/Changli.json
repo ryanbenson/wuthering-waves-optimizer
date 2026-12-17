@@ -1,0 +1,95 @@
+{
+  "attacks": {
+    "BasicAttack1DMG": "普攻第一段伤害",
+    "BasicAttack2DMG": "普攻第二段伤害",
+    "BasicAttack3DMG": "普攻第三段伤害",
+    "BasicAttack4DMG": "普攻第四段伤害",
+    "DodgeCounterDMG": "闪避反击",
+    "MidAirAttack1DMG": "空中攻击第一段伤害",
+    "MidAirAttack2DMG": "空中攻击第二段伤害",
+    "MidAirAttack3DMG": "空中攻击第三段伤害",
+    "MidAirAttack4DMG": "空中攻击第四段伤害",
+    "MidAirHeavyAttackDMG": "空中重击"
+  },
+  "buffs": {
+    "FieryFeather": {
+      "details": "<div>10秒内施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">焚身以火</span>时攻击提升25%，施放后效果提前结束。</div>",
+      "name": "焰羽"
+    },
+    "InherentSkillSecretStrategist": {
+      "details": "<div>施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼·征</span>或普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼·冲</span>时，每拥有1层【离火】，长离的热熔伤害加成提升5%。</div>",
+      "name": "固有技能: 潜谋"
+    },
+    "InherentSkillSweepingForce": {
+      "details": "<div>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">焚身以火</span>或共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">离火照丹心</span>时，长离的热熔伤害加成提升20%，攻击造成伤害时忽视目标15%防御。</div>",
+      "name": "固有技能: 散势"
+    }
+  },
+  "chains": {
+    "SequenceNode1HiddenThoughts": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">赫羽三相</span>或重击<span style=\"color:#ffd12f;\" class=\"font-bold\">焚身以火</span>时，长离的抗打断能力提升，且造成的伤害提升10%。</div>",
+      "name": "隐我所思"
+    },
+    "SequenceNode2PursuitofDesires": {
+      "details": "<div>获得【离火】时，长离的暴击提升25%，持续8秒。</div>",
+      "name": "循我所望"
+    },
+    "SequenceNode3LearnedSecrets": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">离火照丹心</span>造成的伤害提升80%。</div>",
+      "name": "据我所闻"
+    },
+    "SequenceNode4PolishedWords": {
+      "details": "<div>施放变奏技能后，队伍中的角色攻击提升20%，持续30秒。</div>",
+      "name": "饰我所言"
+    },
+    "SequenceNode5SacrificedGains": {
+      "details": "<div>重击<span style=\"color:#ffd12f;\" class=\"font-bold\">焚身以火</span>倍率提升50%，造成的伤害提升50%。</div>",
+      "name": "舍我所得"
+    },
+    "SequenceNode6RealizedPlans": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">赫羽三相</span>、重击<span style=\"color:#ffd12f;\" class=\"font-bold\">焚身以火</span>和共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">离火照丹心</span>攻击造成伤害时额外忽视目标40%防御。</div>",
+      "name": "成我所谋"
+    }
+  },
+  "name": "长离",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">地面普攻第4段</span>后进入<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼</span>状态，持续12秒。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力，在空中进行最多4段的连续攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击第4段</span>后进入<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼</span>状态，持续12秒。<br> </span><br><br><span class=\"Title\">重击</span></span><br>在地面长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，消耗耐力上挑攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击第3段</span>。<br> </span><br><br><span class=\"Title\">空中重击</span></span><br>在空中长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>或施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼·冲</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，消耗耐力进行空中下落攻击，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功闪避后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#fbcaad;\">热熔伤害</span>。</div>",
+      "name": "常态攻击: 衔火洞明"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重击·焚身以火</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>时，若长离拥有4层【离火】，将会消耗所有【离火】施放<span style=\"color:#ffd12f;\" class=\"font-bold\">焚身以火</span>攻击目标造成<span style=\"color:#fbcaad;\">热熔伤害</span>，此次伤害为共鸣技能伤害。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">焚身以火</span>期间，长离受到伤害降低40%。<br> </span><br><br><span class=\"Title\">离火获取规则</span></span><br>【离火】上限4层。<br>施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼·征</span>命中目标时，获得1层【离火】。<br>施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼·冲</span>命中目标时，获得1层【离火】。<br>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">离火照丹心</span>时，获得4层【离火】。</div>",
+      "name": "共鸣回路: 焚身以火"
+    },
+    "introAttacks": {
+      "description": "<div>长离出现在空中，攻击目标并进入<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼</span>状态，持续12秒。</div>",
+      "name": "变奏技能: 天道持枢"
+    },
+    "liberationAttacks": {
+      "description": "<div>对周围目标造成<span style=\"color:#fbcaad;\">热熔伤害</span>，获得4层【离火】，并进入<span style=\"color:#ffd12f;\" class=\"font-bold\">焰羽</span>状态。<br>可以在空中施放。<br> </span><br><br><span class=\"Title\">焰羽</span></span><br>10秒内施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">焚身以火</span>时攻击提升25%，施放后效果提前结束。</div>",
+      "name": "共鸣解放: 离火照丹心"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登场角色热熔伤害加深20%，共鸣解放伤害加深25%，效果持续10秒，若切换至其他角色则该效果提前结束。</div>",
+      "name": "延奏技能: 奇正相生"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">心眼·劫</span></span><br>短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>，长离在空间内高速攻击敌人后进入<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼</span>状态，持续12秒，并最终施放一次向下冲刺攻击造成<span style=\"color:#fbcaad;\">热熔伤害</span>。<br>初始拥有2次可使用次数，每12秒可使用次数增加1次，可使用次数上限2次。<br>可以在空中施放。<br> </span><br><br><span class=\"Title\">普攻·心眼·征</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">心眼</span>状态下，长离在地面短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼·征</span>，快速接近敌人并造成<span style=\"color:#fbcaad;\">热熔伤害</span>，施放后退出<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼</span>状态，此次伤害为共鸣技能伤害。<br> </span><br><br><span class=\"Title\">普攻·心眼·冲</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">心眼</span>状态下，长离短按<span style=\"color:#ffd12f;\" class=\"font-bold\">跳跃</span>或在空中短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼·冲</span>，快速接近敌人并造成<span style=\"color:#fbcaad;\">热熔伤害</span>，施放后退出<span style=\"color:#ffd12f;\" class=\"font-bold\">心眼</span>状态，此次伤害为共鸣技能伤害。</div>",
+      "name": "共鸣技能: 赫羽三相"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·迅刀"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillStrategyofDuality": {
+      "details": "<div>下一位登场角色热熔伤害加深20%，共鸣解放伤害加深25%，效果持续10秒，若切换至其他角色则该效果提前结束。",
+      "name": "Outro Skill: 奇正相生"
+    },
+    "SequenceNode4PolishedWords": {
+      "details": "<div>施放变奏技能后，队伍中的角色攻击提升20%，持续30秒。",
+      "name": "Sequence Node 4: 饰我所言"
+    }
+  }
+}

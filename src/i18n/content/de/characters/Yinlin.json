@@ -1,0 +1,80 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "Ausweichangriffsschaden",
+    "HeavyAttackDMG": "Schwerer Angriffsschaden",
+    "MidAirAttackDMG": "Luftangriffsschaden"
+  },
+  "buffs": {
+    "InherentSkillDeadlyFocus": {
+      "details": "<div>Der Schaden des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Blitzausführung</span> wird um 10% erhöht, wenn Ziele getroffen werden, die mit dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Zeichen des Sünders</span> markiert sind. Zudem wird Yinlins ANG um 10% für 4 Sekunden erhöht, wenn dies ausgelöst wird.</div>",
+      "name": "Angeborener Skill: Tödlicher Fokus"
+    },
+    "InherentSkillPainImmersion": {
+      "details": "<div>Nach der Verwendung des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Magnetischer Brüller</span> wird Yinlins Krit. Rate um 15% für 5s erhöht.</div>",
+      "name": "Angeborener Skill: Schmerzverankerung"
+    }
+  },
+  "chains": {
+    "SequenceNode1MoralitysCrossroads": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Magnetischer Brüller</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Blitzausführung</span> verursachen 70% mehr Schaden.</div>",
+      "name": "Dilemma der Entscheidung"
+    },
+    "SequenceNode3UnyieldingVerdict": {
+      "details": "<div>SCH-Multiplikator des Kraftkreislaufs <span style=\"color:#ffd12f;\" class=\"font-bold\">Urteilsstreik</span> wird um 55 % erhöht.</div>",
+      "name": "Unnachgiebiges Urteil"
+    },
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>Wenn der Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Urteilsstreik</span> ein Ziel trifft, wird der ANG aller Teammitglieder um 20% für 12s erhöht.</div>",
+      "name": "Standfeste Überzeugung"
+    },
+    "SequenceNode5ResoundingWill": {
+      "details": "<div>Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnernde Wut</span> verursacht 100% zusätzlichen Schaden bei Zielen mit Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Zeichen des Sünders</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Strafzeichen</span>.</div>",
+      "name": "Echo des Entschlusses"
+    },
+    "SequenceNode6PursuitofJustice": {
+      "details": "<div>In den ersten 30s nach dem Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnernde Wut</span>, wenn Yinlins <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> ein Ziel trifft, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Wütender Donner</span> ausgelöst, der <span style=\"color:#ebb0ff;\">Electro-SCH</span> in Höhe von 419,59 % des Yinlins ANG verursacht. Jeder <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> kann <span style=\"color:#ffd12f;\" class=\"font-bold\">Wütender Donner</span> einmal auslösen, bis zu 4-mal. Dies gilt als Resonanzskill-SCH.</div>",
+      "name": "Ausübung der Gerechtigkeit"
+    }
+  },
+  "name": "Yinlin",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Yinlin steuert die Puppe „Zapstring“, um bis zu 4 Angriffe auszuführen, die <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Yinlin verbraucht Ausdauer, um „Zapstring“ zu steuern und <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Yinlin verbraucht Ausdauer, um „Zapstring“ zu steuern und einen Sturzangriff aus der Luft auszuführen, der <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Tanz von Zapstring"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Chamäleon-Chiffre</span></span><br>Wenn Yinlins „Urteilspunkte“ voll sind, wird ihr <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Chamäleon-Chiffre</span> ersetzt, der alle „Urteilspunkte“ verbraucht, um das Ziel anzugreifen und <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu verursachen. Wenn es ein Ziel trifft, das mit dem <span style=\"color:#ffd12f;\" class=\"font-bold\">Zeichen des Sünders</span> markiert ist, wird das <span style=\"color:#ffd12f;\" class=\"font-bold\">Zeichen des Sünders</span> durch das <span style=\"color:#ffd12f;\" class=\"font-bold\">Strafzeichen</span> für 18 s ersetzt. Der durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Chamäleon-Chiffre</span> verursachte Schaden gilt als Schaden des Schweren Angriffs.<br> </span><br><br><span class=\"Title\">Zeichen des Sünders</span></span><br>Normaler Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Tanz von Zapstring</span>, Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnernde Wut</span> und Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Wütender Sturm</span> wenden bei Treffer <span style=\"color:#ffd12f;\" class=\"font-bold\">Zeichen des Sünders</span> an.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Das Zeichen des Sünders</span> wird entfernt, wenn Yinlin das Schlachtfeld verlässt.<br> </span><br><br><span class=\"Title\">„Strafzeichen“</span></span><br>Wenn ein mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Strafzeichen</span> markiertes Ziel Schaden nimmt, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Urteilsstreik</span> niedergeschlagen, was koordinierte Angriffe auf alle mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Strafzeichen</span> markierten Ziele auslöst und <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursacht. Dies kann bis zu 1 Mal pro Sekunde ausgelöst werden. Der durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Urteilsstreik</span> verursachte Schaden gilt als Schaden des Resonanzskills.<br> </span><br><br><span class=\"Title\">Urteilspunkte</span></span><br>Yinlin kann bis zu 100 Urteilspunkte halten.<br>Wenn Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Wütender Sturm</span> gewirkt wird, werden „Urteilspunkte“ wiederhergestellt.<br>Wenn normaler Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Tanz von Zapstring</span> ein Ziel trifft, werden „Urteilspunkte“ wiederhergestellt.<br>Wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Magnestischer Brüller</span> gewirkt wird, werden „Urteilspunkte“ wiederhergestellt.<br>Wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektromagnetische Explosion</span> ein Ziel trifft, werden „Urteilspunkte“ wiederhergestellt.<br>Wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Blitzausführung</span> gewirkt wird, werden „Urteilspunkte“ wiederhergestellt.</div>",
+      "name": "Kraftkreislauf: Chamäleon-Chiffre"
+    },
+    "introAttacks": {
+      "description": "<div>Befehle die Puppe „Zapstring“ zum Angriff, der <span style=\"color:#ebb0ff;\">Electro-SCH</span> in einem großen Bereich verursacht.</div>",
+      "name": "Intro-Skill: Wütender Sturm"
+    },
+    "liberationAttacks": {
+      "description": "<div>Befehle „Zapstring“, um einen Donner auf einen großen Bereich fallen zu lassen, der <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursacht.</div>",
+      "name": "Resonanzbefreiung: Donnernde Wut"
+    },
+    "outroAttacks": {
+      "description": "<div>Der als Nächstes eingewechselte Resonator erhält eine 20% Electro-Schadensverstärkung und eine 25% Resonanzbefreiungs-Schadensverstärkung. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro-Skill: Stratege"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Magnetischer Brüller</span></span><br>  <br>Die Puppe „Zapstring“ verursacht dem Ziel <span style=\"color:#ebb0ff;\">Electro-SCH</span> und versetzt Yinlin in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausführungsmodus</span>.  <br> </span><br>  <br><span class=\"Title\">Ausführungsmodus</span></span><br>  <br><span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> lösen bei Treffern auf ein Ziel 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektromagnetische Explosion</span> aus.  <br>Jede Phase des <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriffs</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriffs</span> kann nur 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Elektromagnetische Explosion</span> auslösen, bis zu 4-mal.  <br> </span><br>  <br><span class=\"Title\">Elektromagnetische Explosion</span></span><br>  <br>Greife alle Ziele an, die mit dem Resonanzkreis <span style=\"color:#ffd12f;\" class=\"font-bold\">Zeichen des Sünders</span> markiert sind, was <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursacht.  <br> </span><br>  <br><span class=\"Title\">Blitzausführung</span></span><br>  <br>Verwende Resonanzskill nach dem Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Magnetischer Brüller</span>, um die <span style=\"color:#ffd12f;\" class=\"font-bold\">Blitzausführung</span> einzusetzen und das Ziel anzugreifen, was <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursacht.  <br>Wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Blitzausführung</span> eine Weile nicht aktiviert wird oder dieser Charakter gewechselt wird, wird dieser Skill auf Abklingzeit gesetzt.</div>",
+      "name": "Resonanzskill: Magnetischer Brüller"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Gleichrichter"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>Wenn der Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Urteilsstreik</span> ein Ziel trifft, wird der ANG aller Teammitglieder um 20% für 12s erhöht.</div>",
+      "name": "Sequence Node 4: Standfeste Überzeugung"
+    },
+    "Strategist": {
+      "details": "<div>Der als Nächstes eingewechselte Resonator erhält eine 20% Electro-Schadensverstärkung und eine 25% Resonanzbefreiungs-Schadensverstärkung. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro: Stratege"
+    }
+  }
+}

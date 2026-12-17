@@ -57,7 +57,7 @@
                   'text-blue-500': rank === '3' || rank === 3,
                   'text-green-500': rank === '2' || rank === 2,
                 }">
-                {{ echoName }}
+                {{ echoShownName }}
               </span>
               <span
                 v-if="echoId && !hideInventory"
@@ -306,7 +306,7 @@
                   'text-blue-500': rank === '3' || rank === 3,
                   'text-green-500': rank === '2' || rank === 2,
                 }">
-                {{ echoName }}
+                {{ echoShownName }}
               </span>
               <span
                 v-if="echoId && !hideInventory"
@@ -403,7 +403,7 @@
                 'text-blue-500': rank === '3' || rank === 3,
                 'text-green-500': rank === '2' || rank === 2,
               }">
-              {{ echoName }}<br />
+              {{ echoShownName }}<br />
               <div
                 v-if="hasSubStats"
                 class="echo__item__meta flex gap-2 items-center">
@@ -583,7 +583,7 @@ const {
   echoFreeSubStatType,
   echoFreeSubStatIcon,
   echoFreeSubStatValue,
-  echoName,
+  echoShownName,
   echoImage,
   hasSubStats,
   isEchoIncomplete,

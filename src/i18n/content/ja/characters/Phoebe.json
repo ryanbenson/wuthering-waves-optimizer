@@ -1,0 +1,100 @@
+{
+  "attacks": {
+    "AbsolutionLitanyDMG": "神聖なるアブソリューションダメージ",
+    "ChamuelsStarDodgeCounterDMG": "チャミュエルの星・回避反撃ダメージ",
+    "ChamuelsStarStage1DMG": "チャミュエルの星1段目ダメージ",
+    "ChamuelsStarStage2DMG": "チャミュエルの星2段目ダメージ",
+    "ChamuelsStarStage3DMG": "チャミュエルの星3段目ダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "HeavyAttackStarflashDMG": "重撃・スターライトダメージ",
+    "RingofMirrorsRefractedHolyLightDMG": "【鏡の環】で屈折する清浄なる輝きダメージ",
+    "Stage1DMG": "1段目ダメージ",
+    "Stage2DMG": "2段目ダメージ",
+    "Stage3DMG": "3段目ダメージ",
+    "UtterConfessionDMG": "清浄なるコンフェッションダメージ"
+  },
+  "buffs": {
+    "InherentSkillPresence": {
+      "details": "<div>空中重撃の発動可能回数+1。</div>",
+      "name": "固有スキル: インカーネイション"
+    },
+    "InherentSkillRevelation": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態、または<span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態中、回折ダメージが12%アップ。</div>",
+      "name": "固有スキル: リベレーション"
+    }
+  },
+  "chains": {
+    "SequenceNode1WarmLightandBedsideWishesAbsolution": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態中、共鳴解放 <span style=\"color:#ffd12f;\" class=\"font-bold\">光を導く誓い</span>のダメージ倍率アップ効果が255%から480%に変わる。</div>"
+    },
+    "SequenceNode1WarmLightandBedsideWishesConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態中、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">光を導く誓い</span>のダメージ倍率が90%アップし、付与する<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>のスタック数が目標に付与できる上限まで増加する。</div>"
+    },
+    "SequenceNode2ABoatAdriftinTearsAbsolution": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>が付与された目標に対して、終奏スキルに120%のダメージブーストが付く。</div>"
+    },
+    "SequenceNode2ABoatAdriftinTearsConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">黙祷</span>による<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>のダメージブースト効果が追加で120%アップする。</div>"
+    },
+    "SequenceNode3DaisyWreathsandDreamsAbsolution": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態中、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">スターライト</span>のダメージ倍率が91%アップ。</div>"
+    },
+    "SequenceNode3DaisyWreathsandDreamsConfession": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態中、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">スターライト</span>のダメージ倍率が249%アップ。</div>"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">チャミュエルの星</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">チャミュエルの星・回避反撃</span>が目標に命中時、目標の回折ダメージ耐性が10%ダウン、30秒間持続。</div>",
+      "name": "羽ばたきの鐘を鳴らす時"
+    },
+    "SequenceNode5PrayertotheDistantLight": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">ゴールデングレース</span>発動時、フィービーの回折ダメージが 12%アップ、15秒間持続。</div>",
+      "name": "遙かなる輝きへの祈り"
+    },
+    "SequenceNode6WhisperingChirpsinSilence": {
+      "details": "<div>【鏡の環】の停滞効果が2秒延長する。【鏡の環】の持続時間内、その範囲に入る目標を停滞させる。【鏡の環】1つにつき、最大12体の目標を停滞させることが可能、各目標ごとに1回のみ有効。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態または<span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を発動して【鏡の環】を召喚時、攻撃力が10%アップ、20秒間持続。その同時に追加で【鏡の環】の生成位置に、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">スターライト</span>を【福音】消費なしで1回発動する。この重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">スターライト</span>の発動は、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>の発動と見なされない。</div>",
+      "name": "無音の窓辺に響く小鳥の調べ"
+    }
+  },
+  "name": "フィービー",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>清浄なる輝きを放ち、最大3段の連続攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して目標を攻撃し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して杖に乗って下へ急降下し、滑空しながら攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中重撃</span></span><br>スタミナを消費して杖に乗って前方へ一定距離滑空する。<br>·空中で回避・鉤縄を使用すると、空中重撃を再発動できる。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、目標を攻撃して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>·フィービーが【鏡の環】の内側にいる時、回避反撃が<span style=\"color:#ffd12f;\" class=\"font-bold\">チャミュエルの星・回避反撃</span>に代わる。</div>",
+      "name": "基本攻撃: 輝きよ、降り注ぎたまえ"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>フィービーの【祈願】が満タン時、【祈願】を全て消費して、以下2つのスキルの中から1つ選択して発動できる：<br>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">神聖なるアブソリューション</span>：<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、命中した目標に1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>を付与する他、より高いダメージを出せる<span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態に入る。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">清浄なるコンフェッション</span>：<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を長押しすると、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、命中した目標に1スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>を付与する他、<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>をより生かせる<span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態に入る。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態と<span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態は同時に存在できない。新しい状態に入ると元の状態は上書きされる。<br>·重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">神聖なるアブソリューション</span>と共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">清浄なるコンフェッション</span>を発動するには、先に【福音】を全て消費する必要がある。<br>·【福音】を全て消費しても、<span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態と<span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態は解除しない。<br> </span><br><br><span class=\"Title\">重撃・スターライト</span></span><br>フィービーが【福音】を所持時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>を発動すると、次の<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>が重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">スターライト</span>に代わる。<br>それを発動すると、【福音】を30Pt消費して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態：重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">スターライト</span>発動時の【福音】の消費量が15Pt減少する。<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>が付与された目標に命中した場合、そのダメージに256%のダメージブーストが付与される。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態：命中した目標に5スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>を付与する。<br> </span><br><br><span class=\"Title\">【祈願】の獲得方法</span></span><br>【祈願】は最大120Pt。<br>時間経過で持続的に獲得し、1秒ごとに5Pt獲得する。<br> </span><br><br><span class=\"Title\">【福音】の獲得方法</span></span><br>【福音】は最大60Pt。<br>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">神聖なるアブソリューション</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">清浄なるコンフェッション</span>を発動時、60Ptを獲得。</div>",
+      "name": "共鳴回路: 交差する星屑の祝福"
+    },
+    "introAttacks": {
+      "description": "<div>近くの目標を撃退して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: ゴールデングレース"
+    },
+    "liberationAttacks": {
+      "description": "<div>フィービーが手の中の輝きを光を導く鏡に凝縮し、そして力強く打ち砕き、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態：ダメージ倍率が255%アップ。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態：命中した目標に8スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>を付与する。</div>",
+      "name": "共鳴解放: 光を導く誓い"
+    },
+    "outroAttacks": {
+      "description": "<div>周りの目標に合計フィービーの攻撃力の528.41%の<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態：ダメージ倍率が255%アップ。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">コンフェッション</span>状態：チーム内登場キャラに<span style=\"color:#ffd12f;\" class=\"font-bold\">黙祷</span>効果を付与する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">黙祷</span>効果：一定範囲内にいる目標に回折ダメージ耐性を10%ダウンさせる他、100%の<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>のダメージブーストが付与される。目標に付与されている<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>がダメージ発生後、次のダメージ発生周期が50%延長する。この効果は30秒間持続し、フィービーが<span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態に入ると消える。</div>",
+      "name": "終奏スキル: 傾聴の心"
+    },
+    "skillAttacks": {
+      "description": "<div>目標の位置に【鏡の環】を召喚し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える他、命中した目標を2秒間停滞させる。【鏡の環】1つにつき、最大12体の目標を停滞させることが可能。召喚後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を一回押しすると、【鏡の環】の位置にワープし、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>·【鏡の環】から遠く離れる場合、ワープはできなくなる。<br> </span><br><br><span class=\"Title\">【鏡の環】</span></span><br>·【鏡の環】は30秒間持続。フィービーが新しい【鏡の環】を召喚する時、元の【鏡の環】は消える。<br>·フィービーが【鏡の環】の外側にいる時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>が【鏡の環】に命中すると清浄なる輝きが屈折し、【鏡の環】の内側にいる目標に<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、命中した目標を<span style=\"color:#ffd12f;\" class=\"font-bold\">【鏡の環】</span>の中央に牽引する。このダメージは通常攻撃ダメージと見なされる。この効果は0.5秒ごとに1回発動可能。<br>·フィービーが【鏡の環】の内側にいる時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>が通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">チャミュエルの星</span>に代わり、最大3段の連続攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。</div>",
+      "name": "共鳴スキル: 光の在処を求めて"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・増幅器"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">黙祷</span>効果：一定範囲内にいる目標に回折ダメージ耐性を10%ダウンさせる他、100%の<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>のダメージブーストが付与される。目標に付与されている<span style=\"color:#ffd12f;\" class=\"font-bold\">【騒光効果】</span>がダメージ発生後、次のダメージ発生周期が50%延長する。この効果は30秒間持続し、フィービーが<span style=\"color:#ffd12f;\" class=\"font-bold\">アブソリューション</span>状態に入ると消える。",
+      "name": "Outro Skill: 傾聴の心"
+    },
+    "SequenceNode4RingingBellsonWingsAloft": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">チャミュエルの星</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">チャミュエルの星・回避反撃</span>が目標に命中時、目標の回折ダメージ耐性が10%ダウン、30秒間持続。",
+      "name": "Sequence Node 4: 羽ばたきの鐘を鳴らす時"
+    }
+  }
+}

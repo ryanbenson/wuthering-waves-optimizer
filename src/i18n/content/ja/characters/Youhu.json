@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "DoublePunBonusHealing": "双関追加HP回復量",
+    "FrostyPunchesDodgeCounterDMG": "回避反撃ダメージ",
+    "FrostyPunchesMidAirAttackDMG": "空中攻撃ダメージ",
+    "FrostyPunchesStage1DMG": "1段目ダメージ",
+    "FrostyPunchesStage4DMG": "4段目ダメージ",
+    "PoeticEssenceHealing": "詩ノ物HP回復量",
+    "PoeticEssenceSkillDMG": "詩ノ物スキルダメージ",
+    "ScrollDivinationHealing": "匣の縁HP回復量"
+  },
+  "buffs": {
+    "InherentSkillRareFind": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">想い匣</span>発動時、釉瑚の凝縮ダメージが15%アップ、14秒間持続。</div>",
+      "name": "固有スキル: 珠玉"
+    },
+    "InherentSkillTreasuredPiece": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">秘宝展</span>発動時、近くにいるチーム内全員のHPを回復させる。回復量は共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">匣の縁</span>の回復量の30%。</div>",
+      "name": "固有スキル: 宝玉"
+    }
+  },
+  "chains": {
+    "SequenceNode1WatersideRespite": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">縁担ぎ</span>発動時、釉瑚は10%の確率で攻撃を無効化できる。この効果は5秒間持続で、他のキャラに切り替えると消える。</div>",
+      "name": "港町の一休み"
+    },
+    "SequenceNode2SunroomSiesta": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">対偶</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">連珠</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">一式</span>による共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">詩ノ物</span>のダメージアップ効果が更に1回発動する。</div>",
+      "name": "広間の快眠"
+    },
+    "SequenceNode3RestlessSleep": {
+      "details": "<div>釉瑚の攻撃力が20%アップ。</div>",
+      "name": "火の夢魘"
+    },
+    "SequenceNode4FrostedLullaby": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">匣の縁</span>を発動するたびに、20%の確率でクールタイムに入らない。</div>",
+      "name": "雪夜の幻"
+    },
+    "SequenceNode5DreamlandMeander": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">想い匣</span>発動時、釉瑚のクリティカル率が15%アップ、14秒間持続。</div>",
+      "name": "万里の微睡み"
+    },
+    "SequenceNode6SlumberEvermore": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">秘宝展</span>発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">青晴れ</span>效果を1スタック獲得する。<span style=\"color:#ffd12f;\" class=\"font-bold\">青晴れ</span>の1スタックにつき、釉瑚のクリティカルダメージが15%アップ。この効果は最大4スタック、7秒間持続。</div>",
+      "name": "千秋の一夢"
+    }
+  },
+  "name": "釉瑚",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>·【霜色】満タン時に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">霜堕ち</span>を発動する。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">匣揺れ</span>状態で【霜色】が満タンになってから、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>ボタンを離すと、<span style=\"color:#ffd12f;\" class=\"font-bold\">霜堕ち</span>を発動する。釉瑚が<span style=\"color:#ffd12f;\" class=\"font-bold\">霜堕ち</span>を発動できない場合、代わりに<span style=\"color:#ffd12f;\" class=\"font-bold\">縁担ぎ</span>を1回行う。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【霜色】獲得方法：</span><br>·【霜色】が満タンでない時に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると<span style=\"color:#ffd12f;\" class=\"font-bold\">匣揺れ</span>状態に入り、【霜色】を持続的に獲得する。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>が敵に命中すると、【霜色】を獲得できる。<br> </span><br><br><span class=\"Title\">重撃・霜堕ち</span></span><br>釉瑚が前方に突撃し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える他、<span style=\"color:#ffd12f;\" class=\"font-bold\">縁担ぎ</span>を1回行う。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br>釉瑚が<span style=\"color:#ffd12f;\" class=\"font-bold\">古物</span>を持っていない場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、前方に突撃して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える他、<span style=\"color:#ffd12f;\" class=\"font-bold\">縁担ぎ</span>を1回行う。</div>",
+      "name": "基本攻撃: 霜落とし"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>釉瑚が【吉兆】を4つ所持している状態で<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">詩ノ物</span>を発動して<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、近くにいるチーム内全員のHPを回復させる。このダメージは共鳴スキルダメージと見なされる。<br>釉瑚は最大4つまで【吉兆】を同時に所持できる。<br> </span><br><br><span class=\"Title\">詩ノ物</span></span><br>範囲内にいる敵に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与え、所持している【吉兆】の組み合わせにより、以下の追加効果を1つ獲得する。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">飛白</span>：【吉兆】を全種類所持している場合、追加で攻撃に命中された敵の共振度を削る。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">対偶</span>：【吉兆】のペアを1つ所持している場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">詩ノ物</span>のダメージが70%アップ。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">双関</span>：【吉兆】のペアを2つ所持している場合、追加で近くにいるチーム内全員のHPを回復させる。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">連珠</span>：同じ【吉兆】を3つ所持している場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">詩ノ物</span>のダメージが175%アップ。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">一式</span>：同じ【吉兆】を4つ所持している場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">飛白</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">双関</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">連珠</span>の効果を同時に発動する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">詩ノ物</span>を発動すると、【吉兆】はすべて消費される。<br> </span><br><br><span class=\"Title\">【吉兆】獲得方法</span></span><br>·共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">匣の縁</span>、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">想い匣</span>、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">霜堕ち</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">如意占い</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>を発動すると<span style=\"color:#ffd12f;\" class=\"font-bold\">古物</span>を獲得できる。<br>·釉瑚が<span style=\"color:#ffd12f;\" class=\"font-bold\">古物</span>を所持している状態で<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を発動すると、所持している<span style=\"color:#ffd12f;\" class=\"font-bold\">古物</span>に応じて<span style=\"color:#ffd12f;\" class=\"font-bold\">秘宝展</span>を発動し、該当する【吉兆】を獲得できる。</div>",
+      "name": "共鳴回路: 詩ノ物"
+    },
+    "introAttacks": {
+      "description": "<div>釉瑚が匣を投げ、<span style=\"color:#ffd12f;\" class=\"font-bold\">縁担ぎ</span>を1回行う。</div>",
+      "name": "変奏スキル: 想い匣"
+    },
+    "liberationAttacks": {
+      "description": "<div>釉瑚は力強く匣を投げ、範囲内にいる敵に<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。<br>爆発中に出現するボタンを時間内に押すと、該当する<span style=\"color:#ffd12f;\" class=\"font-bold\">古物</span>を獲得できる。時間内にボタンを押さなかった場合、ランダムで<span style=\"color:#ffd12f;\" class=\"font-bold\">古物</span>を1つ獲得できる。</div>",
+      "name": "共鳴解放: 如意占い"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに100%の協同攻撃ダメージブーストを付与する、28秒間持続。</div>",
+      "name": "終奏スキル: 鑑定"
+    },
+    "skillAttacks": {
+      "description": "<div>釉瑚が匣を投げ、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える他、近くにいるチーム内全員のHPを回復させ、<span style=\"color:#ffd12f;\" class=\"font-bold\">縁担ぎ</span>を1回行う。<br> </span><br><br><span class=\"Title\">縁担ぎ</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">縁担ぎ</span>を行うと、一定の確率で異なる<span style=\"color:#ffd12f;\" class=\"font-bold\">古物</span>を獲得できる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">古物</span>を所持している状態で<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、付与された<span style=\"color:#ffd12f;\" class=\"font-bold\">古物</span>に応じて<span style=\"color:#ffd12f;\" class=\"font-bold\">秘宝展</span>を発動する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">古物</span>を所持している状態で新たな<span style=\"color:#ffd12f;\" class=\"font-bold\">古物</span>を獲得すると、元の<span style=\"color:#ffd12f;\" class=\"font-bold\">古物</span>は置き換えられる。<br> </span><br><br><span class=\"Title\">秘宝展</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">編鐘</span>：編鐘を使って<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。編鐘は高い共振度削り効果を持つ。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">如意</span>：如意を前方に向けて振るい、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。如意は高いダメージ倍率を持つ。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">鼎</span>：鼎に飛び乗って前方にいる敵に衝突し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。鼎は高い中断能力を持つ。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">お面</span>：お面を投げて前方にいる敵を攻撃し、<span style=\"color:#a2fbfc;\">凝縮ダメージ</span>を与える。お面は経路上の敵を牽引できる。</div>",
+      "name": "共鳴スキル: 匣の縁"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・手甲"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillTimelessClassics": {
+      "details": "<div>次の登場キャラに100%の協同攻撃ダメージブーストを付与する、28秒間持続。",
+      "name": "Outro Skill: 鑑定"
+    }
+  }
+}

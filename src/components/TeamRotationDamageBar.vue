@@ -24,8 +24,8 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed } from "vue";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import { displayDamage } from "../utils/numbers";
 import { palette } from "../utils/chartColors";
 import type { TeamRotationCharacterResult } from "../calculator/teamRotation";
@@ -43,7 +43,7 @@ const segments = computed(() => {
   const entries = Object.entries(props.perCharacter)
     .map(([characterId, data]) => ({
       characterId,
-      label: getCharacterRosterDisplayName(characterId),
+      label: characterDisplayName(characterId),
       value: data.damageAggregation.normalDamage ?? 0,
     }))
     .filter((entry) => entry.value > 0);

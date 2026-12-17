@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "LeihuangquanDodgeCounterDMG": "Ausweichangriffsschaden",
+    "LeihuangquanHeavyAttackDMG": "Schwerer Angriffsschaden",
+    "LeihuangquanMidairAttackDMG": "Luftangriffsschaden",
+    "LeihuangquanStage1DMG": "SCH der Phase 1",
+    "LightningInfusedBasicAttackStage1DMG": "SCH der Phase 1 vom Standardangriff: Blitzdurchdringen",
+    "LightningInfusedBasicAttackStage2DMG": "SCH 2 vom Standardangriff: Blitzdurchdringen",
+    "LightningInfusedBasicAttackStage3DMG": "SCH 3 vom Standardangriff: Blitzdurchdringen",
+    "LightningInfusedBasicAttackStage4DMG": "SCH 4 vom Standardangriff: Blitzdurchdringen",
+    "LightningInfusedDodgeCounterDMG": "Blitzdurchdringen-<br>Ausweichangriffs-SCH",
+    "LightningInfusedHeavyAttackDMG": "Schwerer Angriffsschadensschaden vom Blitzdurchdringen",
+    "ThunderWedgeCoordinatedAttackDMG": "Koordinierter ANGs-SCH<br>des Donnerkeils"
+  },
+  "buffs": {
+    "InherentSkillThunderousDetermination": {
+      "details": "<div>Der Schadensmultiplikator des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Donneraufstand</span> wird um 40% erhöht und der Abbau der Vibrationsstärke des Feindes wird verstärkt.</div>",
+      "name": "Angeborener Skill: Donnerweber"
+    }
+  },
+  "chains": {
+    "SequenceNode1SteamingCupofJustice": {
+      "details": "<div>Wenn Yuanwu sich im Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Blitzdurchdringen</span> befindet, wird seine Standardangriffsgeschwindigkeit um 20% und seine Schwere Angriffsgeschwindigkeit um 20% erhöht.</div>",
+      "name": "Dämpfung des aufgeregten Geistes"
+    },
+    "SequenceNode2FierceHeartSereneMind": {
+      "details": "<div>Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Donner Bombardement</span> stellt zusätzlich 15 Resonanzenergie für Yuanwu wieder her.</div>",
+      "name": "Beherrschung des Wilden Herzens"
+    },
+    "SequenceNode3UpholderofIntegrity": {
+      "details": "<div>Wenn die koordinierten Angriffe des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span> ein Ziel treffen, wird der Schaden zusätzlich um 20% von Yuanwus VTD erhöht.</div>",
+      "name": "Regulierung der Körpermitte"
+    },
+    "SequenceNode4RetributiveKnuckles": {
+      "details": "<div>Beim Einsatz der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Stilles Wiederaufleben</span> erhält der auf dem Feld befindliche Charakter einen Schild, der 200% von Yuanwus VTD für 10s entspricht.</div>",
+      "name": "Kraftvoller Schlag"
+    },
+    "SequenceNode5NeighborhoodProtector": {
+      "details": "<div>Wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span> auf dem Feld ist, wird Yuanwus SCH-Bonus der Resonanzbefreiung um 50% erhöht.</div>",
+      "name": "Beobachtung der Umgebung"
+    },
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>Alle Teammitglieder in der Nähe innerhalb des Bereichs des Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span> erhalten eine 32% VTD-Erhöhung für 3s.</div>",
+      "name": "Bewahrung des Friedens in allen Richtungen"
+    }
+  },
+  "name": "Yuanwu",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Yuanwu führt bis zu 5 aufeinanderfolgende Angriffe aus, die <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Yuanwu verbraucht Ausdauer, um das Ziel anzugreifen und <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Yuanwu verbraucht Ausdauer, um einen Sturzangriff aus der Luft auszuführen und <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Leihuang-Faust"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Grollender Funke</span></span><br>Wenn die „Schärfe“ voll ist, drücke lange auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span>, um die gesamte „Schärfe“ zu verbrauchen und <span style=\"color:#ffd12f;\" class=\"font-bold\">Grollender Funke</span> einzusetzen, die <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursacht und in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Blitzdurchdringen</span> geraten.<br> </span><br><br><span class=\"Title\">Donneraufstand</span></span><br>Wenn die „Schärfe“ voll ist, wirkt Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">Donneraufstand</span> und verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>.<br> </span><br><br><span class=\"Title\">Blitzdurchdringen</span></span><br>Der Charakter im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Blitzdurchdringen</span> verfügt über eine deutlich erhöhte Anti-Unterbrechung.<br>Wenn Yuanwu sich in diesem Zustand befindet:<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriffe</span>: Trifft Ziele in größerer Reichweite, verringert die Vibrationsstärke des Feindes schneller;<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Schwere Angriffe</span>: Die Angriffsgeschwindigkeit wird erhöht, wodurch die Vibrationsstärke des Gegners schneller verringert wird.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriffe</span>: Die Angriffsgeschwindigkeit wird erhöht, wodurch die Vibrationsstärke des Gegners schneller verringert wird.<br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> innerhalb von 3s nach dem Einsatz eines <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriffs</span> oder eines erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Gegenangriffs</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerweber</span> einzusetzen, was <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursacht, der als Standardangriffsschaden gilt.<br>Yuanwu stellt in diesem Zustand die „Schärfe“ nicht wieder her.<br> </span><br><br><span class=\"Title\">Schärfe</span></span><br>Yuanwu kann bis zu 100 „Schärfe“ halten.<br>Wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span> auf dem Spielfeld ist, erhält Yuanwu pro Sekunde 6 „Schärfe“, auch wenn er nicht der Charakter auf dem Spielfeld ist;<br>Wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span> ein Ziel mit einem koordinierten Angriff trifft, erhält Yuanwu 5 „Schärfe“.</div>",
+      "name": "Kraftkreislauf: Unauffälliger Donner"
+    },
+    "introAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>.</div>",
+      "name": "Intro-Skill: Donnerbombardement"
+    },
+    "liberationAttacks": {
+      "description": "<div>Erwecke die Kraft des Donners und gewähre dem Kraftkreislauf den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Blitzdurchdringen</span> für alle Charaktere des nahen Teams für 10s, gewähre ihnen erhöhte Anti-Unterbrechung und greife das Ziel mit all deiner Kraft an, und füge <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu.<br> </span><br></div>",
+      "name": "Resonanzbefreiung: Stilles Wiederaufleben"
+    },
+    "outroAttacks": {
+      "description": "<div>Yuanwu beschwört Blitze auf einem Feld, das sich auf das Skill-Ziel konzentriert, und verursacht bei den getroffenen Feinden erheblichen Verlust der Vibrationsstärke.</div>",
+      "name": "Outro-Skill: Blitzmanipulation"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Donnerkeil</span></span><br>Yuanwu beschwört <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span>, was <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursacht, und bildet ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerfeld</span>, das auf den <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span> zentriert ist. <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span> hält für 12s an.<br>Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Grollender Funke</span> und Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Stilles Wiederaufleben</span> detonieren sofort Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span> auf dem Feld, was <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursacht, der als Resonanzskill-Schaden gilt.<br> </span><br><br><span class=\"Title\">Donnerfeld</span></span><br>Der auf dem Feld befindliche Charakter erhält die folgenden Effekte, wenn er sich im <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerfeld</span> befindet: Ein koordinierter Angriff des Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span> wird ausgelöst, wenn Angriffe ein Ziel treffen und <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursachen. Dies kann einmal alle 1.2s ausgelöst werden. Der Effekt hält für 1.5s an.</div>",
+      "name": "Resonanzskill: Leihuang-Meister"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Armpanzerung"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>Alle Teammitglieder in der Nähe innerhalb des Bereichs des Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Donnerkeil</span> erhalten eine 32% VTD-Erhöhung für 3s.</div>",
+      "name": "Sequence Node 6: Bewahrung des Friedens in allen Richtungen"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "attacks": {
+    "AerialAttackDMG": "공중 공격 피해",
+    "BasicAttackStage1DMG": "1단 피해",
+    "BasicAttackStage2DMG": "2단 피해",
+    "BasicAttackStage4DMG": "4단 피해",
+    "DodgeCounterattackDMG": "회피 반격 피해",
+    "HeavyAttackDMG": "강공격 피해"
+  },
+  "buffs": {
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "<div>반주 스킬 발동 후, 다음 등장 캐릭터의 탐색 도구는 「진기한 상자」로 대체된다.<br> </span><br><br><span class=\"Title\">「진기한 상자」</span></span><br>· 사용 후 「진기한 상자」를 중심으로 주변 목표를 끌어당기고, 총 100pt의 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히며, 해당 피해는 탐색 도구 피해로 적용된다. 해당 스킬 발동 시, 에코 어빌리티를 발동한 것으로 간주된다.<br>· 「진기한 상자」는 14초간 지속된다. 다른 캐릭터로 전환하면 「진기한 상자」는 즉시 사라진다</div>",
+      "name": "고유 스킬: 끌리는 진기한 상자"
+    },
+    "InheritSkillImmersivePerformance": {
+      "details": "<div>공명 스킬 혹은 강공격 발동 시, 로코코의 공격력이 20% 증가되며, 12초간 지속된다</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhenShadowsEngulftheHull": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">고난이도 설정</span> 발동 시, 추가로 100pt의 「상상력」과 10pt의 협주 에너지를 회복한다.<br>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현실에 비추는 환상</span> 상태는 적의 공격에 의해 중단되지 않는다</div>",
+      "name": "선실로 몰려오는 캄캄한 어둠"
+    },
+    "SequenceNode3WhentheHeartSeesandHandsFeel": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">펠로, 도와줘</span> 발동 시, 로코코의 크리티컬이 10% 증가되고, 크리티컬 피해가 30% 증가되며, 15초간 지속된다</div>",
+      "name": "마음으로 보고, 손으로 측정하기"
+    },
+    "SequenceNode4WhenWondersGatherintheBox": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">고난이도 설정</span> 발동 시, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현실에 비추는 환상</span>의 피해 배율이 60% 상승되며, 12초간 지속된다</div>",
+      "name": "수많은 「보물」로 가득 찬 상자"
+    },
+    "SequenceNode5WhenDreamsAreRebornonStage": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">즉흥 공연, 시작</span>의 피해 배율이 20% 상승되며, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>의 피해 배율이 80% 상승된다</div>",
+      "name": "무대 위의 낙원 재건"
+    },
+    "SequenceNode6WhentheGoldenWingsFly": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">즉흥 공연, 시작</span> 발동 시, 12초 내에 다음과 같은 효과를 획득한다.<br>· 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현실에 비추는 환상</span>으로 목표 공격 시, 목표의 60% 방어력을 무시한다.<br>· 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현실에 비추는 환상</span> 3단 착지 후, 로코코를 공중으로 띄워 <span style=\"color:#ffd12f;\" class=\"font-bold\">비약의 환상</span> 상태에 진입하고, 이때 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현실 구축</span>을 발동하여, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현실 구축</span> 상태는 적의 공격에 의해 중단되지 않는다. 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현실에 비추는 환상</span> 3단 피해량의 100%에 해당하는 피해를 입힐 수 있으며, 해당 피해는 강공격 피해로 적용된다.<br>· 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현실 구축</span> 착지 후, 로코코를 공중으로 띄워 <span style=\"color:#ffd12f;\" class=\"font-bold\">비약의 환상</span> 상태에 진입한다. 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현실 구축</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">비약의 환상</span> 상태일 때만 발동할 수 있다</div>",
+      "name": "금빛 날개 타고 비상"
+    }
+  },
+  "name": "로코코",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단의 연속 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하고 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다. 목표 명중 시 「상상력」이 100pt 이상일 경우, 로코코를 공중으로 띄워 <span style=\"color:#ffd12f;\" class=\"font-bold\">비약의 환상</span> 상태에 진입한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면 차지를 진행할 수 있으며, 차지 시간이 길수록 더 많은 「상상력」을 획득할 수 있고, 차지 기간 동안 모든 스태미나가 소진되어도 계속 차지할 수 있다. 차지 도중 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>에서 손을 떼거나 최대 차지 시간에 도달할 때 자동으로 강공격을 발동한다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후, 일정 기간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 펠로, 천천히"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">비약의 환상</span></span><br>· 로코코가 <span style=\"color:#ffd12f;\" class=\"font-bold\">비약의 환상</span> 상태에서, 100pt 이상의 「상상력」을 보유할 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 100pt의 「상상력」을 소모하여 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현실에 비추는 환상</span>을 발동할 수 있다.<br>· 해당 상태는 로코코가 공중 상태에 있지 않거나 미출전 상태에 있을 시 해제된다.<br> </span><br><br><span class=\"Title\">일반 공격 · 현실에 비추는 환상</span></span><br>· 최대 3단의 연속 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다. 공격 1단, 2단을 가하고 착지 후, 「상상력」이 100pt 이상일 경우, 로코코를 공중으로 띄워 <span style=\"color:#ffd12f;\" class=\"font-bold\">비약의 환상</span> 상태에 진입한다.<br> </span><br><br><span class=\"Title\">「상상력」 획득 규칙</span></span><br>· 「상상력」 최대 누적 가능: 300pt<br>· 기본 공격으로 피해를 입힐 시 「상상력」을 회복할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 눌러 차지하면 「상상력」을 회복할 수 있다.<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">고난이도 설정</span> 발동 시, 「상상력」 100pt를 회복한다.<br>· 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">펠로, 도와줘</span> 발동 시, 「상상력」 100pt를 회복한다</div>",
+      "name": "공명 회로: 소품 담당자의 자체 수양"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다. 해당 스킬 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>을 발동한다</div>",
+      "name": "변주 스킬: 펠로, 도와줘"
+    },
+    "liberationAttacks": {
+      "description": "<div>로코코의 즉흥 공연, 시작! 목표에게 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다. 해당 스킬 발동 시, 로코코의 크리티컬이 50%를 초과할 경우, 초과한 크리티컬 0.1% 당, 파티 내 캐릭터의 공격력을 1pt 증가시키고, 30초간 지속되며, 최대 200pt까지 증가시킬 수 있다</div>",
+      "name": "공명 해방: 즉흥 공연, 시작"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 인멸 피해가 20% 부스트되고, 일반 공격 피해가 25% 부스트되며, 해당 효과는 14초간 지속된다. 다른 캐릭터로 전환하면 효과는 즉시 종료된다</div>",
+      "name": "반주 스킬: 뜨거운 박수"
+    },
+    "skillAttacks": {
+      "description": "<div>로코코는 자신의 머릿속 폭풍의 사고력을 투영하고, 주변 목표를 끌어당겨 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다. 동시에 로코코를 공중으로 띄워 <span style=\"color:#ffd12f;\" class=\"font-bold\">비약의 환상</span> 상태에 진입한다</div>",
+      "name": "공명 스킬: 고난이도 설정"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권갑"
+    }
+  },
+  "teamBuffs": {
+    "CommediaImprovvisoATK": {
+      "details": "해당 스킬 발동 시, 로코코의 크리티컬이 50%를 초과할 경우, 초과한 크리티컬 0.1% 당, 파티 내 캐릭터의 공격력을 1pt 증가시키고, 30초간 지속되며, 최대 200pt까지 증가시킬 수 있다</div>",
+      "name": "즉흥 공연, 시작"
+    },
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "· 사용 후 「진기한 상자」를 중심으로 주변 목표를 끌어당기고, 총 100pt의 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히며, 해당 피해는 탐색 도구 피해로 적용된다. 해당 스킬 발동 시, 에코 어빌리티를 발동한 것으로 간주된다. · 「진기한 상자」는 14초간 지속된다.",
+      "name": "Inherent Skill: 끌리는 진기한 상자"
+    },
+    "OutroSkillApplausePlease": {
+      "details": "<div>다음 등장 캐릭터의 인멸 피해가 20% 부스트되고, 일반 공격 피해가 25% 부스트되며, 해당 효과는 14초간 지속된다."
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">현실에 비추는 환상</span> 발동 시, 파티 내 캐릭터의 인멸 피해 보너스가 10% 증가되고, 최대 3스택 중첩이 가능하며, 30초간 지속된다.",
+      "name": "Sequence Node 2: 미약하게 반짝이는 바다반디석"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavocMaxed": {
+      "details": "스택 최대치까지 중첩 시, 파티 내 캐릭터의 인멸 피해 보너스가 추가로 10% 증가되며, 30초간 지속된다</div>",
+      "name": "Sequence Node 2: 미약하게 반짝이는 바다반디석"
+    }
+  }
+}

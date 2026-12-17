@@ -1,0 +1,92 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "FiveThundersSpellArrayContinuousDMG": "五雷蕩煞陣持續傷害",
+    "FlashingThunderSpellDMG": "飛雷訣傷害",
+    "FlashingThunderSpellHarmonyDMG": "飛雷訣·歸一傷害",
+    "HeavyAttackMountainOverThunderDMG": "重擊·山雷頤傷害",
+    "HeavyAttackThunderOverMountainDMG": "重擊·雷山小過傷害",
+    "HeavyAttackTwinMountainsHealing": "重擊·艮為山治療量",
+    "HeavyAttackTwinThundersHealing": "重擊·震為雷治療量",
+    "MidairAttackDMG": "空中攻擊傷害",
+    "PullinEffectContinuousDMG": "牽引持續傷害",
+    "Stage1DMG": "第一段傷害",
+    "Stage2DMG": "第二段傷害",
+    "Stage3DMG": "第三段傷害",
+    "Stage4DMG": "第四段傷害",
+    "ThunderTalismanDMG": "引雷符傷害"
+  },
+  "chains": {
+    "SequenceNode1ExorcistGadgetsLendMeYourPower": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·飛雷訣·歸一</span>造成傷害時，此次傷害的暴擊提升20%。</div>",
+      "name": "百般法寶，借物打力"
+    },
+    "SequenceNode2TalismanBurnsSpiritsTurn": {
+      "details": "<div>卜靈進入<span style=\"color:#ffd12f;\" class=\"font-bold\">【陰陽相生】</span>狀態時，回復25點共鳴能量，該效果每24秒可生效1次。</div>",
+      "name": "符法通玄，神鬼咸聽"
+    },
+    "SequenceNode3SummonerofSpiritsSeekerofFate": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【五雷蕩煞陣】</span>持續期間，隊伍中的角色生命值低於50%時，立即回復350+150%卜靈攻擊的生命值，該效果每24秒可生效1次。</div>",
+      "name": "召靈遣將，窺探天機"
+    },
+    "SequenceNode4WandererofSolarisBlessedbyFortune": {
+      "details": "<div>卜靈的治療效果加成提升20%。</div>",
+      "name": "索拉雲遊，氣運加身"
+    },
+    "SequenceNode5ForumBanNewAccount": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【五雷蕩煞陣】</span>生成時，立即對範圍內所有目標附加6層<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>。</div>",
+      "name": "論壇禁言，速換馬甲"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·三才合一】</span>狀態持續期間，隊伍中登場的角色獲得的<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>傷害加成效果提升至50%。</div>",
+      "name": "「天地混元雷符水帖天尊」"
+    }
+  },
+  "name": "卜靈",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多4段的連續攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">重擊·山雷頤</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">長按普攻</span>，按從左到右順序消耗高亮狀態下的【卦象·艮】和【卦象·震】可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·山雷頤</span>，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">重擊·雷山小過</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">長按普攻</span>，按從左到右順序消耗高亮狀態下的【卦象·震】和【卦象·艮】可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·雷山小過</span>，造成較少<span style=\"color:#ebb0ff;\">導電傷害</span>，額外削減共振度。</span><br><br><span class=\"Title\">重擊·艮為山</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">長按普攻</span>，按從左到右順序消耗高亮狀態下的【卦象·艮】和【卦象·艮】可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·艮為山</span>，回復附近隊伍中所有角色的生命值。</span><br><br><span class=\"Title\">重擊·震為雷</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">長按普攻</span>，按從左到右順序消耗高亮狀態下的【卦象·震】和【卦象·震】可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·震為雷</span>，持續回復附近隊伍中所有角色的生命值，每秒回復1次，持續8秒。</span><br><br><span class=\"Title\">重擊·鬼門占卦</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">長按普攻</span>時，若不足2枚【卦象】，則卜靈進入卜卦失敗狀態，消耗全部【卦象】並損失20%的當前生命值；當卜靈生命低於1%時，不消耗生命值。</span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。</span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功閃避後一定時間內<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>後一定時間內<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>。</span><br><br><span class=\"Title\">【卦象】獲取規則</span></span><br>【卦象】上限4枚，達上限時，再次獲取【卦象】，所有【卦象】將左移1格，最左側【卦象】將被移除。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>造成傷害時獲得【卦象·艮】。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>造成傷害時獲得【卦象·震】。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·遁影牽雷</span>時獲得【卦象·震】。</div>",
+      "name": "常態攻擊: 卦起雷動"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">陰陽相生</span></span><br>擁有【少陰】和【少陽】時，卜靈進入<span style=\"color:#ffd12f;\" class=\"font-bold\">【陰陽相生】</span>狀態，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·飛雷訣</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·飛雷訣·歸一</span>。</span><br><br><span class=\"Title\">飛雷訣·歸一</span></span><br>攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，並在目標位置生成<span style=\"color:#ffd12f;\" class=\"font-bold\">【五雷蕩煞陣】</span>，每2秒對範圍內所有目標造成<span style=\"color:#ebb0ff;\">導電傷害</span>，並添加2層<span style=\"color:#ffd12f;\" class=\"font-bold\">【電磁效應】</span>，持續24秒。<span style=\"color:#ffd12f;\" class=\"font-bold\">【五雷蕩煞陣】</span>持續期間，隊伍中的角色獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·一氣初動】</span>狀態。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·一氣初動】</span>狀態持續期間，隊伍中的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>後，<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·一氣初動】</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·兩儀交泰】</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·兩儀交泰】</span>狀態持續期間，使隊伍中登場的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>傷害加成提升10%。隊伍中的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>後，<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·兩儀交泰】</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·三才合一】</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·三才合一】</span>狀態持續期間，使隊伍中登場的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>傷害加成提升25%。</span><br><br><span class=\"Title\">【少陽】和【少陰】獲取規則</span></span><br>·釋放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·山雷頤</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·雷山小過</span>後獲得【少陽】。<br>·釋放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·艮為山</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·震為雷</span>後獲得【少陰】。</div>",
+      "name": "共鳴回路: 雷炁化生"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，並回復附近隊伍中所有角色的生命值。</div>",
+      "name": "變奏技能: 召劾鬼神"
+    },
+    "liberationAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>。<br></span><br></div>",
+      "name": "共鳴解放: 飛雷訣"
+    },
+    "outroAttacks": {
+      "description": "<div>持續為隊伍中登場角色回復生命值，每秒回復卜靈18%攻擊的生命值，持續16秒。附近隊伍中所有角色全傷害加深15%，持續30秒。</div>",
+      "name": "延奏技能: 役將驅邪"
+    },
+    "skillAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#ebb0ff;\">導電傷害</span>，並持續牽引周圍的目標。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>後，一定時間內<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，將會釋放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第四段</span>。</div>",
+      "name": "共鳴技能: 遁影牽雷"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·音感儀"
+    }
+  },
+  "teamBuffs": {
+    "ExorcismSpell": {
+      "details": "附近隊伍中所有角色全傷害加深15%，持續30秒。",
+      "name": "役將驅邪"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·三才合一】</span>狀態持續期間，隊伍中登場的角色獲得的<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>傷害加成效果提升至50%。",
+      "name": "Sequence Node 6: 「天地混元雷符水帖天尊」"
+    },
+    "ThunderSpellHeavenEarthMind": {
+      "details": "·<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·三才合一】</span>狀態持續期間，使隊伍中登場的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>傷害加成提升25%。"
+    },
+    "ThunderSpellYinandYang": {
+      "details": "·<span style=\"color:#ffd12f;\" class=\"font-bold\">【雷法·兩儀交泰】</span>狀態持續期間，使隊伍中登場的角色<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>傷害加成提升10%。"
+    }
+  }
+}

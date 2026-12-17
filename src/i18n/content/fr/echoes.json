@@ -1,0 +1,683 @@
+{
+  "AbyssalGladius": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour se transformer en Glaive abyssal et attaquer l'ennemi devant vous. Cela inflige <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Glacio.\nAppuyez longuement la touche de Compétence d'Écho pour continuer la transformation puis lancer une autre attaque et infliger respectivement <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> et <span class=\"param\">372.50%/447.00%/521.50%/596.00%/670.50%</span> de Dégâts Glacio à l'ennemi devant vous.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "AbyssalMercator": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Mercator abyssal et invoquer 3 Pointes de glace pour attaquer l'ennemi. Chacun inflige <span class=\"param\">49.66%/59.59%/69.52%/79.46%/89.39%</span> de dégâts Glacio.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "AbyssalPatricius": {
+    "details": "<span class=\"description\">Se transformer en Patricius abyssal pour attaquer l'ennemi et infliger <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de dégâts Glacio. Le Bonus de Dégât Glacio du personnage est augmenté de <span class=\"param\">12.00%</span> si ceci est équipé en tant que l'Écho principal.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "AeroDrake": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer un Petit dragon Aero et infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "AeroPredator": {
+    "details": "<span class=\"description\">Invoquer un Prédateur Aero qui lance une fléchette en avant. La fléchette rebondit entre les ennemis jusqu'à trois fois, infligeant <span class=\"param\">18.00%/20.70%/23.40%/26.10%/28.80%</span> Dégâts Aero à chaque fois.\nTemps de recharge : <span class=\"param\">8</span>s.</span>"
+  },
+  "AeroPrism": {
+    "details": "<span class=\"description\">Invoquer un Prisme Aero pour attaquer continuellement, infligeant <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "AureatePicket": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour se transformer en Piquet d'or qui restaure 13 fois <span class=\"param\">0.31%/0.37%/0.43%/0.49%/0.55%</span> PV max et <span class=\"param\">24</span> PV, puis, attaque l'ennemi pour inflige <span class=\"param\">85.50%/102.60%/119.70%/136.80%/153.90%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "AutopuppetScout": {
+    "details": "<span class=\"description\">Se transformer en Imitateur : Véhicule de combat, infliger <span class=\"param\">170.00%/195.50%/221.00%/246.50%/272.00%</span> Dégâts Glacio aux alentours, et générer jusqu'à 3 murs de glace pour bloquer les ennemis.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
+  },
+  "BabyViridblazeSaurian": {
+    "details": "<span class=\"description\">Se transformer en Lézard lavique vert (Petit) pour se reposer sur place et restaurer lentement les PV.\nTemps de recharge : <span class=\"param\">8</span>s</span>"
+  },
+  "BellBorneGeochelone": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour invoquer la protection de la Tortue clochante, infligeant aux ennemis proches des Dégâts Glacio basés sur la défense de <span class=\"param\">91.20%/104.88%/118.56%/132.24%/145.92%</span> et obtient le Bouclier de la Tortue clochante, qui dure <span class=\"param\">15</span> secondes.\nLe Bouclier de la Tortue clochante offre aux personnages de l'Équipe sur le terrain une réduction de <span class=\"param\">50.00%</span> des dégâts et une augmentation de <span class=\"param\">10.00%</span> des dégâts, et disparaît après <span class=\"param\">3</span> attaques.\nTemps de recharge de la compétence : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "BloomburstPuppet": {
+    "details": "<span class=\"description\">Lance la compétence d’Écho pour invoquer l'Automate à floraison explosive, infligeant <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> de Dégâts Glacio. Inflige ensuite à deux reprises des Dégâts Glacio équivalents à <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span>, puis une fois des Dégâts Glacio équivalents à <span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span>.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "CalamityEffigy": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour se transformer en Effigie de la Calamité et infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Aero.\nSi l'Écho est équipé en tant qu'Écho principal, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">10.00%</span>. Le Bonus de Dégâts Aero augmente de <span class=\"param\">10.00%</span> de manière additionnelle pendant <span class=\"param\">15</span> secondes lorsque la Tension d'accord - Basculement a été appliquée à la cible.\nTemps de recharge : <span class=\"param\">25</span> secondes</span>"
+  },
+  "CalcifiedJunrock": {
+    "details": "<span class=\"description\">Invoquer une Jeunpierre vernie qui restaure les PV de tous les personnages de l'équipe à proximité de <span class=\"param\">1.40%/1.68%/1.96%/2.24%/2.52%</span> de leurs points de PV, jusqu'à 5 fois.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "Capitaneus": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer un Capitaneus, qui saute et frappe la cible. Il inflige <span class=\"param\">66.00%/79.20%/92.40%/105.60%/118.80%</span> de Dégâts Spectro. De plus, 4 « Jugements impitoyables » seront générés pour attaquer et ses attaques infligent <span class=\"param\">33.00%/39.60%/46.20%/52.80%/59.40%</span> de Dégâts Spectro.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Spectro est augmenté de <span class=\"param\">12.00%</span>, celui de l'Attaque lourde est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "Carapace": {
+    "details": "<span class=\"description\">Se transformer en Rasoir chasseur pour effectuer une attaque en rotation qui inflige <span class=\"param\">70.00%/80.50%/91.00%/101.50%/112.00%</span> Dégâts AERO, suivie d'un coup qui inflige <span class=\"param\">105.00%/120.75%/136.50%/152.25%/168.00%</span> Dégâts AERO.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
+  },
+  "ChasmGuardian": {
+    "details": "<span class=\"description\">Se transformer en Gardien de l'abîme pour effectuer une Attaque sautée qui inflige <span class=\"param\">171.00%/196.65%/222.30%/247.95%/273.60%</span> Dégâts Havoc. Le personnage actuel perd <span class=\"param\">10.00%</span> PV après l'attaque. Restaurer périodiquement les PV du personnage actuel après <span class=\"param\">5</span>s jusqu'à <span class=\"param\">10.00%</span> de leurs PV max.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
+  },
+  "ChestMimic": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer le Coffre trompeur et attaquer continuellement. Infliger <span class=\"param\">35.66%/42.79%/49.92%/57.06%/64.19%</span> de Dégâts Spectro 3 fois.\nTemps de recharge <span class=\"param\">15</span> seconde(s).</span>"
+  },
+  "Chirpuff": {
+    "details": "<span class=\"description\">Invoquer un Chulboule qui s'auto-gonfle et souffle un puissant courant d'air <span class=\"param\">3</span> fois. Chaque souffle inflige <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> Dégâts AERO et repousse les ennemis.\nTemps de recharge : <span class=\"param\">8</span>s.</span>"
+  },
+  "ChopChop": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho et invoquer Hache Hache pour attaquer continuellement. Infliger 6 fois <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span> de dégâts Fusion et 1 fois <span class=\"param\">42.80%/51.36%/59.92%/68.48%/77.04%</span> de dégâts Fusion.\nTemps de recharge : <span class=\"param\">15</span> seconde(s)</span>"
+  },
+  "ChopChopHeadless": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho et invoquer Hache Hache pour attaquer et infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> dégâts Fusion.\nTemps de recharge : <span class=\"param\">8</span> seconde(s)</span>"
+  },
+  "ChopChopLeftless": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho et invoquer Hache Hache : Gauche pour attaquer. Infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de dégâts Spectro.\nTemps de recharge : <span class=\"param\">8</span> seconde(s)</span>"
+  },
+  "ChopChopRightless": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho et invoquer Hache Hache : Droite pour attaquer. Infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de dégâts Havoc.\nTemps de recharge : <span class=\"param\">8</span> seconde(s)</span>"
+  },
+  "ClangBang": {
+    "details": "<span class=\"description\">Invoquer un Ding-dong qui suit l'ennemi et finit par s'auto-détruire, infligeant <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span>de dégâts Glacio.\nTemps de recharge : <span class=\"param\">8</span>s</span>"
+  },
+  "Corrosaurus": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer le Corrosaurus et infliger <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Dégâts Fusion aux ennemis autour.\nS'il est équipé en tant que l'Écho principal, le Bonus de Dégâts Fusion est augmenté de <span class=\"param\">12.00%</span>, celui de dégâts de Compétence d'Écho est augmenté de <span class=\"param\">20.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "Crownless": {
+    "details": "<span class=\"description\">Se transformer en Sans couronne pour effectuer jusqu'à 4 attaques consécutives. Les deux premières infligent <span class=\"param\">83.80%/96.37%/108.94%/121.51%/134.08%</span> des Dégâts Havoc. La 3ème attaque inflige <span class=\"param\">62.85%/72.28%/81.71%/91.13%/100.56%</span> de Dégâts Havoc pour 2 fois. La 4ème inflige <span class=\"param\">41.90%/48.19%/54.47%/60.76%/67.04%</span> de Dégâts Havoc pour 3 fois.\nAprès la transformation, les Dégâts Havoc du personnage augmentent de <span class=\"param\">12.00%</span>. Ceux des Dégâts de la Compétence résonatrice augmentent de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span>s.</span>"
+  },
+  "Cruisewing": {
+    "details": "<span class=\"description\">Invoquer un Fiçaile qui restaure les PV de tous les personnages de l'équipe actuelle de <span class=\"param\">1%/1.20%/1.40%/1.60%/1.80%</span> de leurs PV max plus <span class=\"param\">80</span> points de PV supplémentaires, jusqu'à 4 fois.\nTemps de recharge : <span class=\"param\">8</span>s</span>"
+  },
+  "CuddleWuddle": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Nounours géant pour attaquer continuellement et infliger 4 fois de Dégâts physiques égaux à <span class=\"param\">26.10%/31.32%/36.54%/41.76%/46.98%</span> et une fois égal à <span class=\"param\">69.60%/83.52%/97.44%/111.36%/125.28%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "CyanFeatheredHeron": {
+    "details": "<span class=\"description\">Se transformer en Héron cyan et charger les ennemis en infligeant <span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span> Dégâts AERO. Cette Compétence d'Écho interrompt les Compétences spéciales ennemies lorsqu'elle inflige des dégâts.\nTemps de recharge : <span class=\"param\">15</span>s</span>"
+  },
+  "DevoteesFlesh": {
+    "details": "<span class=\"description\">Invoquer un Chair du dévot pour infliger 3 fois <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "Diamondclaw": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour se transformer en Scorpion cristallin. Après la transformation, vous entrerez en état de défense. Dès que vous quittez cet état, vous pouvez effectuer une contre-attaque qui inflige <span class=\"param\">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span> des dégâts physiques.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "DiggyDuggy": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Doudou Creuse-Tout. Il sautera et attaquer l'ennemi. Cela inflige <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts physiques.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "DiurnusKnight": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour se transformer en Chevalier diurne et attaquer l'ennemi et infliger <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Spectro. Les Dégâts infligés à l'ennemi affecté par l'Effet de la lumière spectro sont augmentés de <span class=\"param\">100.00%</span>.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "DragonofDirge": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho et se transformer en Dragon de chagrin. Cela vous permet de créer une « Zone de tristesse » qui dure 5 secondes pour attaquer les ennemis et infliger <span class=\"param\">20.45%/24.54%/28.63%/32.72%/36.81%</span> de Dégât Fusion continuellement.\nSi ceci est équipé en tant que l'Écho principal, le Bonus de dégât Fusion du personnage est augmenté de <span class=\"param\">12.00%</span>, celui d'Attaque normale du personnage est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">25</span> secondes.</span>"
+  },
+  "Dreamless": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour se transformer en le Sans délire et attaquer l'ennemi. Les cinq premières attaques infligent <span class=\"param\">33.80%/38.87%/43.94%/49.01%/54.08%</span> de Dégâts Havoc. La sixième inflige <span class=\"param\">169.00%/194.35%/219.70%/245.05%/270.40%</span> Dégâts Havoc.\nSi Nomade : Havoc utilise cette compétence d'Écho dans <span class=\"param\">5</span> secondes après avoir utilisé la Libération résonatrice : Le Silence d'abîme, les dégâts infligés par cette Compétence d'Écho augmentent : <span class=\"param\">50.00%</span>.\nTemps de recharge de la compétence : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "DwarfCassowary": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour invoquer un Casoar nain qui attaque l'ennemi. Il inflige <span class=\"param\">3</span> fois <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> de Dégâts physiques.\nTemps de recharge de la compétence : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "ElectroDrake": {
+    "details": "<span class=\"description\">Invoquer un Petit dragon Electro pour infliger <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span> de Dégâts Electro 3 fois.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "ElectroPredator": {
+    "details": "<span class=\"description\">Invoquer un Prédateur Electro pour tirer sur l'ennemi 5 fois. Les 4 premiers tirs infligent <span class=\"param\">10.80%/12.42%/14.04%/15.66%/17.28%</span> Dégâts Electro, et le dernier inflige <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span> de Dégâts Electro.\nTemps de recharge : <span class=\"param\">8</span>s.</span>"
+  },
+  "Excarat": {
+    "details": "<span class=\"description\">Se transformer en Creutaupe et creuser sous terre pour avancer. Dans cet état, vous avez la capacité de changer de direction et vous êtes immunisé contre les dégâts.\nTemps de recharge : <span class=\"param\">8</span>s.</span>"
+  },
+  "FaeIgnis": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer le Fae igné pour attaquer l'ennemi et infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégât Havoc.\nTemps de recharge : <span class=\"param\">8</span> seconde(s).</span>"
+  },
+  "FallacyOfNoReturn": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer une fraction de la puissance de l'Erreur intarissable et attaquer la zone environnante. Cette attaque cause des dégâts Spectro équivalents à <span class=\"param\">9.91%/11.40%/12.88%/14.37%/15.86%</span> de votre PV maximum. La recharge résonante augmente de 10%. L'ATQ de tous les membres de l'équipe augmente de 10% pendant <span class=\"param\">20</span> secondes.\nAppuyez longuement sur la touche de la Compétence d'Écho pour consommer des points d'Endurance et lancer une série d'attaques rapides. Chaque coup cause des dégâts Spectro équivalents à <span class=\"param\">0.99%/1.14%/1.29%/1.44%/1.58%</span> de PV maximum. Relâchez pour lancer un dernier coup puissant qui cause des dégâts Spectro équivalents à <span class=\"param\">12.39%/14.25%/16.11%/17.97%/19.82%</span> de PV maximum.\nTemps de recharge : 20 secondes.</span>"
+  },
+  "FeilianBeringal": {
+    "details": "<span class=\"description\">Se transformer en Feilian Beringal pour effectuer un puissant coup de pied. Si le coup de pied atteint un ennemi, effectuer immédiatement une attaque de suivi. Le coup de pied inflige <span class=\"param\">144.90%/166.64%/188.37%/210.11%/231.84%</span> de Dégâts AERO. L'attaque de suivi inflige <span class=\"param\">177.10%/203.67%/230.23%/256.80%/283.36%</span> de Dégâts AERO.\nAprès que l'attaque de suivi atteint l'adversaire, les Dégâts AERO du personnage actuel augmentent de <span class=\"param\">12.00%</span>. Les Dégâts de l'Attaque lourde augmentent de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span>s.\nTemps de recharge : <span class=\"param\">20</span>s.</span>"
+  },
+  "FissionJunrock": {
+    "details": "<span class=\"description\">Invoquer une Jeunpierre fissurée. Générer un effet de carillonner qui restaure <span class=\"param\">2%</span> PV pour les unités amies à chaque fois. Si vous n'êtes pas en combat, vous pouvez ramasser les minéraux ou les plantes à proximité.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
+  },
+  "Flautist": {
+    "details": "<span class=\"description\">Se transformer en Flûtiste, émettant continuellement des lasers Electro, infligeant <span class=\"param\">33.30%/38.30%/43.29%/48.29%/53.28%</span> Dégâts Electro pour un total de 10 fois. Gagner <span class=\"param\">1</span> Énergie concertante à chaque fois qu'un coup atterrit.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
+  },
+  "FloraDrone": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer un Drone floral, qui inflige <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span> de Dégâts Aero et restaure <span class=\"param\">160</span> + <span class=\"param\">2.00%/2.40%/2.80%/3.20%/3.60%</span> des PV maximum des personnages dans la portée de la compétence.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "FloraReindeer": {
+    "details": "<span class=\"description\">Lancez la compétence d'Écho pour invoquer un renne floral et infliger <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> de dégâts Aero aux ennemis dans une zone étendue.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "FogLionarch": {
+    "details": "<span class=\"description\">Lance la compétence d'Écho pour invoquer Lionarque des Brumes, qui crache le feu et inflige 7 fois <span class=\"param\">18.85%/22.62%/26.39%/30.16%/33.93%</span> de Dégâts Fusion.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "FogLionarchBody": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Lionarque des Brumes : Corps et infliger <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> de Dégâts Fusion à l'ennemi.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "FogLionarchHead": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Lionarque des Brumes : Tête qui se lance vers l'ennemi et inflige <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégâts Fusion.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "ForbiddenBastion": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer Bastion interdit qui attaque l'ennemi pour infliger <span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span> de Dégâts Glacio.\nS'il est équipé en tant que l'Écho principal, le Bonus de Soin du personnage est augmenté de <span class=\"param\">10.00%</span>\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "Formrender": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer un Déchireforme pour infliger <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Dégâts Fusion. S'il est équipé en tant que l'Écho principal, la Recharge résonante est augmentée de <span class=\"param\">10.00%</span>. Temps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "FrostbiteColeoid": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer un Coléoïde du givre. Un coup puissant sera lancé pour infliger <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> de Dégâts Glacio. Temps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "FrostscourgeStalker": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer le Loup de Givre pour attaquer l'ennemi et infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégât Glacio.\nTemps de recharge : <span class=\"param\">8</span> seconde(s).</span>"
+  },
+  "FusionDrake": {
+    "details": "<span class=\"description\">Invoquer un Petit dragon Fusion pour infliger 5 fois <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> de Dégâts Fusion.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "FusionDreadmane": {
+    "details": "<span class=\"description\">Invoquer un Loup fusionier qui frappe violemment l'ennemi et infliger <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> de Dégâts Fusion.\nTemps de recharge : <span class=\"param\">8</span>s.</span>"
+  },
+  "FusionPrism": {
+    "details": "<span class=\"description\">Invoquer un Prisme Fusion pour lancer un éclat de cristal qui inflige <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> de Dégâts Fusion.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "FusionWarrior": {
+    "details": "<span class=\"description\">Se transformer en Combattant Fusion pour effectuer une Riposte. Si la Riposte réussit, le temps de recharge de cette compétence sera réduit de <span class=\"param\">70.00%</span>. Cela inflige <span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span> de Dégâts Fusion.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
+  },
+  "GalescourgeStalker": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho et invoquer un Loup d'Ouragan pour restaurer <span class=\"param\">1.50%/1.80%/2.10%/2.40%/2.70%</span> de PV des membres de l'équipe à proximité 3 fois.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "GeospiderS4": {
+    "details": "<span class=\"description\">Lancez la compétence d'Écho pour invoquer une Araignée de la Terre S4 et infliger <span class=\"param\">28.80%/34.56%/40.32%/46.08%/51.84%</span> de Dégâts Spectro, suivis de <span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "GlacioDrake": {
+    "details": "<span class=\"description\">Invoquer un Petit dragon Glacio pour infliger <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> de Dégâts Glacio 5 fois.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "GlacioDreadmane": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour se transformer en Loup glacier. Vous pouvez l'utiliser deux fois de manière consécutive. Chaque fois que vous utilisez cette compétence, vous infligez <span class=\"param\">134.00%/154.10%/174.20%/194.30%/214.40%</span> de Dégâts Glacio . Si vous utilisez cette compétence en l'air, les dégâts infligés augmentent :  <span class=\"param\">20.00%</span>. Lors de l'atterrissage, 6 « Cônes de glace » supplémentaires sont générés, chacun inflige <span class=\"param\">20.00%/23.00%/26.00%/29.00%/32.00%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "GlacioPredator": {
+    "details": "<span class=\"description\">Invoquer un Prédateur Glacio qui lance un javelot de glace, infligeant <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span> Dégâts Glacio à l'impact. Inflige <span class=\"param\">2.88%/3.31%/3.74%/4.18%/4.61%</span> de Dégâts Glacio jusqu'à 10 fois pendant le temps de chargement. L'explosion inflige <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "GlacioPrism": {
+    "details": "<span class=\"description\">Invoquer un Prisme Glacio qui lance trois éclats de cristal qui inflige <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "Glommoth": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer Glommouth et piétiner l'ennemi pour infliger <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Dégâts Glacio.\nSi le personnage lance la Compétence d'Outro dans <span class=\"param\">15</span> secondes, après le lancement de cette compétence, le bonus de degâts de Dégâts Glacio du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>",
+    "teamBuff": "Si le personnage lance la Compétence d'Outro dans <span class=\"param\">15</span> secondes, après le lancement de cette compétence, le bonus de degâts de Dégâts Glacio du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes. Temps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "GoldenJunrock": {
+    "details": "<span class=\"description\">Invoquer une Jeunpierre d'or qui charge en avant, infligeant <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> Dégâts Spectro aux ennemis sur son chemin.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "Gulpuff": {
+    "details": "<span class=\"description\">Invoquer un Gulboule qui souffle <span class=\"param\">5</span> bulles, chaque fois inflige <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">8</span>s</span>"
+  },
+  "HavocDrake": {
+    "details": "<span class=\"description\">Invoquer un Petit dragon Havoc pour infliger 3 fois <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégâts Havoc.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "HavocDreadmane": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour se transformer en Loup de Havoc et effectuer une attaque avec la queue, pouvant être utilisée jusqu'à deux fois consécutivement. Chaque attaque inflige <span class=\"param\">72.90%/83.84%/94.77%/105.71%/116.64%</span> Dégâts Havoc, et une attaque Havoc supplémentaire est générée lorsqu'elle atteint l'ennemi, infligeant <span class=\"param\">48.60%/55.89%/63.18%/70.47%/77.76%</span> Dégâts Havoc.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "HavocPrism": {
+    "details": "<span class=\"description\">Invoquer un Prisme Havoc pour tirer cinq éclats de cristal, chacun infligeant <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> de Dégâts Havoc.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "HavocWarrior": {
+    "details": "<span class=\"description\">Se transformer en Combattant Havoc pour attaquer jusqu'à trois fois, infligeant <span class=\"param\">107.33%/123.43%/139.53%/155.63%/171.73%</span> de Dégâts Havoc à chaque fois.\nTemps de recharge : <span class=\"param\">15</span>s</span>"
+  },
+  "Hecate": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer 3 « Servantes de la Lune Croissante » autour de vous, qui attaque les ennemis et infliger <span class=\"param\">25.33%/30.40%/35.46%/40.53%/45.59%</span> de Dégâts Havoc. Si vous Ripostez une attaque avec l'Attaque de l'Écho, la durée d'existence des Servantes de la Lune Croissante est réinitialisée.\nSi l'Écho est équipé en tant que l'Écho principal, les dégâts de l'attaque coopérative sont augmentés de <span class=\"param\">40.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "HocusPocus": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho et invoquer Hocus Pocus pour attaquer l'ennemi. Cela inflige 3 fois de Dégâts Havoc équivalent à <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span>.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "Hoochief": {
+    "details": "<span class=\"description\">Se transformer en Houlice et frapper les ennemis, infligeant <span class=\"param\">149%/178.80%/208.60%/238.40%/268.20%</span> Dégâts AERO.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
+  },
+  "Hooscamp": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour se transformer en Petit Hoolice et attaquer en avant, infligeant <span class=\"param\">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span> Dégâts AERO.\nTemps de recharge de la compétence : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "Hurriclaw": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour se transformer en Tempours et s'avancer, infligeant <span class=\"param\">87.00%/104.40%/121.80%/139.20%/156.60%</span> de Dégâts Aero. Dès cette attaque est terminée, un dernier coup va infliger <span class=\"param\">87.00%/104.40%/121.80%/139.20%/156.60%</span> de Dégâts Aero. Appuyez longuement sur la touche de Compétence d'Écho pour s'avancer, puis, lancez encore une fois la Compétence d'Écho pour attaquer l'ennemi.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "Hyvatia": {
+    "details": "<span class=\"description\">Invoquez une Hyvatia pour lancer des rayons en infligeant <span class=\"param\">15.20%/18.24%/21.28%/24.32%/27.36%</span> de Dégâts Spectro à 10 reprises.\nSi le personnage lance la Compétence d'Outro dans <span class=\"param\">15</span> secondes après le lancement de cette compétence, le bonus de degâts de tous les attributs du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">10.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>",
+    "teamBuff": "Si le personnage lance la Compétence d'Outro dans <span class=\"param\">15</span> secondes après le lancement de cette compétence, le bonus de degâts de tous les attributs du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">10.00%</span> pendant <span class=\"param\">15</span> secondes."
+  },
+  "IceglintDancer": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour se transformer en Danseuse des glaces et infliger <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "ImpermanenceHeron": {
+    "details": "<span class=\"description\">Se transformer en Héron impermanent pour s'envoler et frapper. Cela inflige <span class=\"param\">194.10%/223.22%/252.33%/281.45%/310.56%</span> de Dégâts Havoc.\nAppuyez longuement la touche de compétence d'Écho pour lancer continuellement des flammes. Chaque attaque inflige <span class=\"param\">34.83%/40.05%/45.28%/50.50%/55.73%</span> de Dégâts Havoc.\nUne fois que l'attaque initiale atteint un ennemi, le personnage actuel récupère 10 points d'Énergie résonatrice. S'il utilise sa Compétence d'Outro dans les 15 secondes suivantes, les dégâts infligés par le personnage qui entrera dans le combat augmentent de 12% pendant 15 secondes.\nTemps de recharge : <span class=\"param\">20</span>s</span>",
+    "teamBuff": "S'il utilise sa Compétence d'Outro dans les 15 secondes suivantes, les dégâts infligés par le personnage qui entrera dans le combat augmentent de 12% pendant 15 secondes."
+  },
+  "InfernoRider": {
+    "details": "<span class=\"description\">Se transformer en Chevalier d'Inferno pour lancer jusqu'à 3 attaques consécutives. Ces attaques infligent respectivement <span class=\"param\">151.50%/174.23%/196.95%/219.68%/242.40%</span>, <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span>, et <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span> de Dégâts Fusion.\nAprès le dernier coup, les Dégâts Fusion du personnage augmentent : <span class=\"param\">12.00%</span>. Ceux des Dégâts d'Attaque normale augmentent : <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nAppuyez longuement la touche de la Compétence d'Écho pour se transformer en Chevalier d'Inferno et entrer en Mode Chevalier. En sortant du Mode Chevalier, vous infligez 282.80% de Dégâts Fusion aux ennemis devant vous.\nTemps de recharge : <span class=\"param\">20</span>s.</span>"
+  },
+  "Ironhoof": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour vous transformer en Sabot-de-fer. Il foncera vers l'avant pour infliger <span class=\"param\">29.80%/35.76%/41.72%/47.68%/53.64%</span> de Dégâts Fusion, puis exécutera un coup d'ascendant qui inflige <span class=\"param\">7.45%/8.94%/10.43%/11.92%/13.41%</span> de Dégâts Fusion 3 fois, suivis de <span class=\"param\">96.85%/116.22%/135.59%/154.96%/174.33%</span> de Dégâts Fusion 1 fois.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "JadeNetherSerpent": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Serpent Infernal de Jade et lance des boules de feu et infliger <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span> fois de Dégâts Fusion, puis, infliger <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span> Dégâts Fusion. Temps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "Kerasaur": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Kérasaure. Il saut et lance une attaque plongeante pour infliger <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Aero. Appuyez brièvement la Compétence d'Écho pendant une certaine durée pour avancer et lancer une attaque qui inflige <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Aero.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">12.00%</span>, celui de Libération résonatrice est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "KernelPuppetAnger": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer un Automate à noyau - Colère pour infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégâts Fusion.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "KernelPuppetFright": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer un Automate à noyau - Crainte, il attaque l'ennemi 2 fois, le premier coup inflige <span class=\"param\">28.80%/34.56%/40.32%/46.08%/51.84%</span> de Dégâts Havoc et le seconde <span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span> de Dégâts Havoc.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "KernelPuppetGrief": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer un Automate à noyau - Chagrin pour infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "KernelPuppetJoy": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer un Automate à noyau - Joie pour infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégâts physiques.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "KernelPuppetReflection": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer un Automate à noyau - Réflexion pour infliger 2 fois <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span> de Dégâts Electro.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "KernelPuppetWorry": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer un Automate à noyau - Souci qui attaque l'ennemi pour infliger 2 fois <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "Kronablight": {
+    "details": "<span class=\"description\">Lance la compétence d'Écho pour se transformer en Fléauronne. Il s'élance dans les airs, puis frappe en descendant pour infliger <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de dégâts Électro.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "LaGuardia": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en la Guardia, cela inflige <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts physiques aux cibles autour de vous. Appuyez longuement la Compétence d'Écho pour prolonger la transformation. Un coup d'épée à distance sera lancé pour infliger <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts physiques, il inflige <span class=\"param\">9.93%/11.92%/13.90%/15.89%/17.87%</span> de dégâts physiques pour <span class=\"param\">15</span> fois au maximum. Temps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "LadyoftheSea": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer une « Vague orageuse » qui inflige <span class=\"param\">7.60%/9.12%/10.64%/12.16%/13.68%</span> de Dégâts Aero jusqu'à 10 fois et <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span> de Dégâts Aero pour 1 fois.\nS'il est équipé en tant que l'Écho principal, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">12.00%</span>, celui de Libération résonatrice est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "LampylumenMyriad": {
+    "details": "<span class=\"description\">Se transformer en Myriade de Lampylumen. Effectuer jusqu'à 3 attaques consécutives.\nDéclencher un choc de gel en effectuant des attaques consécutives vers l'avant. Les deux premières attaques infligent respectivement <span class=\"param\">125.10%/143.87%/162.63%/181.40%/200.16%</span> et <span class=\"param\">125.10%/143.87%/162.63%/181.40%/200.16%</span> des Dégâts Glacio. La dernière attaque inflige <span class=\"param\">166.80%/191.82%/216.84%/241.86%/266.88%</span> de Dégâts Glacio. Les ennemis seront gelés sur le coup.\nChaque choc augmente les Dégâts Glacio du personnage de <span class=\"param\">4.00%</span>. Les Dégâts de la Compétence résonatrice augmentent de <span class=\"param\">4.00%</span> pendant <span class=\"param\">15</span> secondes. Cet effet peut être cumulé jusqu'à 3 fois.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "LavaLarva": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour invoquer l'Insecte-feu pour attaquer continuellement et infliger <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> de dégâts Fusion par coup. L'Insecte-feu disparaîtra lorsque l'invocateur quitte le champ de bataille ou s'éloigne de l'Insecte-feu.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "Lightcrusher": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour se transformer en Casseur de lumière, attaquer l'ennemi en infligeant <span class=\"param\">84.60%/97.29%/109.98%/122.67%/135.36%</span> de dégâts Spectro. À chaque coup, on génère <span class=\"param\">6</span> « Lumière résiduelle », qui inflige <span class=\"param\">9.40%/10.81%/12.22%/13.63%/15.04%</span> de dégâts Spectro lorsqu'elle explose.\nMaintenez la Compétence d'Écho pour continuer à se transformer, sauter et avancer une certaine distance en l'air.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "LionessofGlory": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer la Lance glorieuse et infliger <span class=\"param\">45.60%/54.72%/63.84%/72.96%/82.08%</span> de Dégâts Fusion aux ennemis autour. Puis, infliger <span class=\"param\">106.40%/127.68%/148.96%/170.24%/191.52%</span> de Dégâts Fusion après une certaine durée.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Fusion est augmenté de <span class=\"param\">12.00%</span>, le dégât de Libération résonatrice est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "Lorelei": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho et se transformer en Lorelei. Infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Havoc aux ennemis autour de vous.\nSi ceci est équipé en tant que l'Écho principal, le Bonus de dégâts Havoc est augmenté de <span class=\"param\">12.00%</span>, celui d'Attaque normale est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">25</span> seconde(s).</span>"
+  },
+  "LottieLost": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Lottie la muette pour attaquer l'ennemi. Cela inflige <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "LumiscaleConstruct": {
+    "details": "<span class=\"description\">Utiliser la compétence de l'Écho, se transformer en Golem des écailles et se mettre en état de défense. À la fin de l'état de défense, effectuer un coup pour infliger <span class=\"param\">346.00%/397.90%/449.80%/501.70%/553.60%</span> de Dégâts Glacio. Si vous êtes attaqué pendant l'état de défense, vous lancez une contre-attaque qui inflige 553.60% Dégâts Glacio. Si vous recevez une attaque spéciale, cette attaque spéciale de l'ennemi sera brisée et vous lancez une contre-attaque, qui inflige <span class=\"param\">346.00%+173.00%/397.90%+198.95%/449.80%+224.90%/501.70%+250.85%/553.60%+276.80%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "MechAbomination": {
+    "details": "<span class=\"description\">Frapper les ennemis devant vous pour infliger <span class=\"param\">30.40%/34.96%/39.52%/44.08%/48.64%</span> des Dégâts Electro. Invoquer le Déchet mécanique pour attaquer les adversaires. Le Déchet mécanique inflige <span class=\"param\">200.00%/230.00%/260.00%/290.00%/320.00%</span> de Dégâts Electro. Il l'impact et explose après un moment pour infliger <span class=\"param\">100.00%/115.00%/130.00%/145.00%/160.00%</span> de Dégâts Electro.\nAprès avoir utilisé cette Compétence d'Écho, l'ATQ du personnage augmente : <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nLes dégâts infligés par le Déchet mécanique sont considérés comme ceux de Compétence d'Outro du personnage.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "MiningDrone": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Drone mineur et infliger 2 fois <span class=\"param\">57.00%/68.40%/79.80%/91.20%/102.60%</span> de Dégâts Havoc.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "MiningReindeer": {
+    "details": "<span class=\"description\">Lancez la compétence d'Écho pour invoquer un Renne minier. Il lance un coup fort pour infliger <span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span> de dégâts Electro aux cibles.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "MourningAix": {
+    "details": "<span class=\"description\">Se transformer en Vautour plaignant et effectuer deux attaques consécutives. Chaque attaque inflige respectivement <span class=\"param\">98.40%/113.16%/127.92%/142.68%/157.44%</span> et <span class=\"param\">147.60%/169.74%/191.88%/214.02%/236.16%</span>  Dégâts Spectro.\nAprès la transformation, augmenter les  Dégâts Spectro du personnage actuel de <span class=\"param\">12.00%</span> et les  Dégâts de la Libération résonatrice de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "MyriadSnareRustfireChassis": {
+    "details": "<span class=\"description\">Lance la compétence d'Écho pour invoquer une Myriade des pièges - Corps brisé. D'abord, il lance un coup qui inflige des Dégâts Fusion équivalents à <span class=\"param\">5.67%/6.80%/7.93%/9.07%/10.20%</span> de ses PV maximum, puis briser les ennemis jusqu'à <span class=\"param\">19</span> fois, chaque attaque inflige des Dégâts Fusion équivalents à <span class=\"param\">0.20%/0.24%/0.29%/0.33%/0.37%</span> de ses PV maximum.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Fusion est augmenté de <span class=\"param\">12.00%</span>, celui de l'Attaque lourde est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "NamelessExplorer": {
+    "details": "<span class=\"description\">Invoque un Explorateur sans nom pour lancer une attaque qui traverse les ennemis et infliger <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Dégâts Aero.\nS'il est équipé en tant que l'Écho principal, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">12.00%</span>, celui de la Compétence d'Écho est augmenté de <span class=\"param\">20.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "NightmareAeroPredator": {
+    "details": "<span class=\"description\">Invoquer un Prédateur Aero qui lance une fléchette en avant. La fléchette rebondit entre les ennemis jusqu'à trois fois, infligeant <span class=\"param\">18.00%/20.70%/23.40%/26.10%/28.80%</span> Dégâts Aero à chaque fois.\nTemps de recharge : <span class=\"param\">8</span>s.</span>"
+  },
+  "NightmareBabyRoseshroom": {
+    "details": "<span class=\"description\">Invoquer un Champirose (Petit) qui tire un laser, infligeant <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> de Dégâts Havoc.\nTemps de recharge : <span class=\"param\">8</span>s</span>"
+  },
+  "NightmareBabyViridblazeSaurian": {
+    "details": "<span class=\"description\">Se transformer en Lézard lavique vert (Petit) pour se reposer sur place et restaurer lentement les PV.\nTemps de recharge : <span class=\"param\">8</span>s</span>"
+  },
+  "NightmareChirpuff": {
+    "details": "<span class=\"description\">Invoquer un Chulboule qui s'auto-gonfle et souffle un puissant courant d'air <span class=\"param\">3</span> fois. Chaque souffle inflige <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> Dégâts AERO et repousse les ennemis.\nTemps de recharge : <span class=\"param\">8</span>s.</span>"
+  },
+  "NightmareCrownless": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Cauchemar : Sans couronne pour attaquer l'ennemi et infliger <span class=\"param\">147.00%/176.40%/205.80%/235.20%/264.60%</span> de Dégâts Havoc.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Havoc est augmenté de <span class=\"param\">12.00%</span>, celui de l'Attaque normale est augmenté de <span class=\"param\">12.00%</span>.\nInitialement, vous pouvez lancer cette compétence <span class=\"param\">3</span> fois, vous obtenez 1 fois supplémentaire toutes les <span class=\"param\">12</span> secondes, cumulable jusqu'à <span class=\"param\">3</span> fois. Quand l'attaque du Cauchemar : Sans couronne atteint la cible, les Dégâts infligés par la Compétence d'Écho sont augmentés de <span class=\"param\">20.00%</span> pendant <span class=\"param\">2</span> secondes. L'effet n'est pas cumulable.\nTemps de recharge : 12 secondes.</span>"
+  },
+  "NightmareCyanFeatheredHeron": {
+    "details": "<span class=\"description\">Se transformer en Héron cyan et charger les ennemis en infligeant <span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span> Dégâts AERO. Cette Compétence d'Écho interrompt les Compétences spéciales ennemies lorsqu'elle inflige des dégâts.\nTemps de recharge : <span class=\"param\">15</span>s</span>"
+  },
+  "NightmareDwarfCassowary": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour invoquer un Casoar nain qui attaque l'ennemi. Il inflige <span class=\"param\">3</span> fois <span class=\"param\">24.00%/27.60%/31.20%/34.80%/38.40%</span> de Dégâts physiques.\nTemps de recharge de la compétence : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "NightmareElectroPredator": {
+    "details": "<span class=\"description\">Invoquer un Prédateur Electro pour tirer sur l'ennemi 5 fois. Les 4 premiers tirs infligent <span class=\"param\">10.80%/12.42%/14.04%/15.66%/17.28%</span> Dégâts Electro, et le dernier inflige <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span> de Dégâts Electro.\nTemps de recharge : <span class=\"param\">8</span>s.</span>"
+  },
+  "NightmareFeilianBeringal": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Cauchemar : Feilian Beringal pour attaquer l'ennemi et infliger <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span> de Dégâts Aero. La « Colonne du vent » laissée par l'Écho va attaquer continuellement les ennemis et infliger 5 fois de Dégâts Aero équivalents à <span class=\"param\">12.16%/14.59%/17.02%/19.46%/21.89%</span>.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">12.00%</span>, celui de l'Attaque lourde du personnage est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "NightmareGlacioPredator": {
+    "details": "<span class=\"description\">Invoquer un Prédateur Glacio qui lance un javelot de glace, infligeant <span class=\"param\">28.80%/33.12%/37.44%/41.76%/46.08%</span> Dégâts Glacio à l'impact. Inflige <span class=\"param\">2.88%/3.31%/3.74%/4.18%/4.61%</span> de Dégâts Glacio jusqu'à 10 fois pendant le temps de chargement. L'explosion inflige <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "NightmareGulpuff": {
+    "details": "<span class=\"description\">Invoquer un Gulboule qui souffle <span class=\"param\">5</span> bulles, chaque fois inflige <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">8</span>s</span>"
+  },
+  "NightmareHavocWarrior": {
+    "details": "<span class=\"description\">Se transformer en Combattant Havoc pour attaquer jusqu'à trois fois, infligeant <span class=\"param\">107.33%/123.43%/139.53%/155.63%/171.73%</span> de Dégâts Havoc à chaque fois.\nTemps de recharge : <span class=\"param\">15</span>s</span>"
+  },
+  "NightmareHecate": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour se transformer en Hecate qui sautera et effectue une attaque plongeante de 3 coups. Chaque coup inflige <span class=\"param\">84.66%/101.59%/118.52%/135.46%/152.39%</span> de Dégâts Havoc.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Havoc est augmenté de <span class=\"param\">12.00%</span>, celui de la Compétence d'Écho est augmenté de <span class=\"param\">20.00%</span>.\nTemps de recharge : <span class=\"param\">25</span> secondes</span>"
+  },
+  "NightmareImpermanenceHeron": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Cauchemar : Héron impermanent pour attaquer l'ennemi 10 fois et infliger <span class=\"param\">22.50%/27.00%/31.50%/36.00%/40.50%</span> de Dégâts Havoc chaque fois.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Havoc est augmenté de <span class=\"param\">12.00%</span>, celui de l'Attaque lourde est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">25</span> secondes.</span>"
+  },
+  "NightmareInfernoRider": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Cauchemar : Chevalier d'Inferno pour attaquer l'ennemi et infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Fusion à l'ennemi. Si l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Fusion est augmenté de <span class=\"param\">12.00%</span> et celui de Compétence résonatrice du personnage est augmenté de <span class=\"param\">12.00%</span>.\nAppuyez longuement la touche de la Compétence d'Écho pour se transformer en Chevalier d'Inferno continuellement et entrer en Mode Chevalier. En sortant du Mode Chevalier, vous infligez <span class=\"param\">157.50%/189.00%/220.50%/252.00%/283.50%</span> de Dégâts Fusion aux ennemis devant vous.\nTemps de recharge : <span class=\"param\">25</span> secondes.</span>"
+  },
+  "NightmareKelpie": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Cauchemar : Kelpie et infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Glacio aux ennemis autour.\nSi l'Echo est équipé en tant que l'Echo principal, le Bonus de Dégâts Glacio du personnage est augmenté de <span class=\"param\">12.00%</span>, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">12.00%</span>. Si le personnage quitte le combat en lançant la Compétence d'Outro, il invoque le Cauchemar : Kelpie pour attaquer et infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Aero aux ennemis autour.\nTemps de recharge : <span class=\"param\">25</span> secondes.</span>"
+  },
+  "NightmareLampylumenMyriad": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Cauchemar : Myriade de Lampylumen pour attaquer et infliger <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Dégâts Glacio.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Glacio est augmenté de <span class=\"param\">12.00%</span>, le dégât de l'attaque coopérative est augmenté de <span class=\"param\">30.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "NightmareMourningAix": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Cauchemar : Vautour plaignant pour attaquer les ennemis et infliger <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> Dégâts Spectro.\nSi l'ennemi est affecté par l'Effet de la lumière spectro, les Dégâts infligés par le Vautour plaignant sont augmentés de <span class=\"param\">100.00%</span>.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Spectro du personnage est augmenté de <span class=\"param\">12.00%</span>\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "NightmareRoseshroom": {
+    "details": "<span class=\"description\">Invoquer un Champirose (Grand) qui tire un laser, infligeant <span class=\"param\">35.67%/41.02%/46.37%/51.72%/57.07%</span> Dégâts Havoc jusqu'à <span class=\"param\">3</span> fois.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
+  },
+  "NightmareTambourinist": {
+    "details": "<span class=\"description\">Invoquer un Tambourineur. Les membres de l'équipe touchés par les Mélodies d'Annihilation obtiennent un effet de renforcement qui dure 10 secondes.\nL'effet du renforcement : quand l'attaque atteint l'adversaire, le Tambourineur inflige <span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span> de dégâts Havoc, jusqu'à 10 fois.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "NightmareTempestMephis": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Cauchemar : Mephis tonnerre pour attaquer l'ennemi et infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de dégâts Electro.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Havoc est augmenté de <span class=\"param\">12.00%</span>, celui de Compétence résonatrice est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">25</span> secondes.</span>"
+  },
+  "NightmareThunderingMephis": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Cauchemar : Mephis éclatant pour attaquer l'ennemi et infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de dégâts Electro.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Havoc du personnage est augmenté de <span class=\"param\">12.00%</span>, celui de Libération résonatrice est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">25</span> secondes.</span>"
+  },
+  "NightmareTickTack": {
+    "details": "<span class=\"description\">Invoquer un Tic Tac qui charge et mord l'ennemi. La charge de Tic Tac inflige <span class=\"param\">42.80%/49.22%/55.64%/62.06%/68.48%</span> Dégâts Havoc à l'ennemi et la morsure inflige <span class=\"param\">64.20%/73.83%/83.46%/93.09%/102.72%</span> Dégâts Havoc à l'ennemi. Réduire le Taux de vibration de l'ennemi de <span class=\"param\">5.00%</span> pendant <span class=\"param\">5</span> secondes.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "NightmareVioletFeatheredHeron": {
+    "details": "<span class=\"description\">Se transformer en Héron violet et entrer en Posture de Parer. Vous ripostez quand la Posture de Parer est terminée, infligeant <span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span> Dégâts Electro. Si attaqué pendant la Posture de Parer, vous pouvez Riposte en avance et récupérer <span class=\"param\">5</span> Énergie concertante en plus.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "NightmareViridblazeSaurian": {
+    "details": "<span class=\"description\">Invoquer un Lézard lavique vert pour cracher continuellement du feu, infligeant <span class=\"param\">10.70%/12.31%/13.91%/15.52%/17.12%</span> Dégâts Fusion 10 fois.\nTemps de recharge : <span class=\"param\">15</span>s</span>"
+  },
+  "NimbusWraith": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho et invoquer le Spectre de Nimbus pour restaurer <span class=\"param\">1.50%/1.80%/2.10%/2.40%/2.70%</span> de PV maximum du membre actif de l'équipe, jusqu'à 4 fois.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "NocturnusKnight": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Chevalier nocturne. S'avancer pour attaquer l'ennemi et infliger <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Havoc.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "PhantomCapitaneus": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer un Capitaneus, qui saute et frappe la cible. Il inflige <span class=\"param\">66.00%/79.20%/92.40%/105.60%/118.80%</span> de Dégâts Spectro. De plus, 4 « Jugements impitoyables » seront générés pour attaquer et ses attaques infligent <span class=\"param\">33.00%/39.60%/46.20%/52.80%/59.40%</span> de Dégâts Spectro.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Spectro est augmenté de <span class=\"param\">12.00%</span>, celui de l'Attaque lourde est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "PhantomChestMimic": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer le Coffre trompeur et attaquer continuellement. Infliger <span class=\"param\">35.66%/42.79%/49.92%/57.06%/64.19%</span> de Dégâts Spectro 3 fois.\nTemps de recharge <span class=\"param\">15</span> seconde(s).</span>"
+  },
+  "PhantomChopChop": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho et invoquer Hache Hache pour attaquer continuellement. Infliger 6 fois <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span> de dégâts Fusion et 1 fois <span class=\"param\">42.80%/51.36%/59.92%/68.48%/77.04%</span> de dégâts Fusion.\nTemps de recharge : <span class=\"param\">15</span> seconde(s)</span>"
+  },
+  "PhantomClangBang": {
+    "details": "<span class=\"description\">Invoquer un Ding-dong qui suit l'ennemi et finit par s'auto-détruire, infligeant <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span>de dégâts Glacio.\nTemps de recharge : <span class=\"param\">8</span>s</span>"
+  },
+  "PhantomCrownless": {
+    "details": "<span class=\"description\">Se transformer en Sans couronne pour effectuer jusqu'à 4 attaques consécutives. Les deux premières infligent <span class=\"param\">83.80%/96.37%/108.94%/121.51%/134.08%</span> des Dégâts Havoc. La 3ème attaque inflige <span class=\"param\">62.85%/72.28%/81.71%/91.13%/100.56%</span> de Dégâts Havoc pour 2 fois. La 4ème inflige <span class=\"param\">41.90%/48.19%/54.47%/60.76%/67.04%</span> de Dégâts Havoc pour 3 fois.\nAprès la transformation, les Dégâts Havoc du personnage augmentent de <span class=\"param\">12.00%</span>. Ceux des Dégâts de la Compétence résonatrice augmentent de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span>s.</span>"
+  },
+  "PhantomCuddleWuddle": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Nounours géant pour attaquer continuellement et infliger 4 fois de Dégâts physiques égaux à <span class=\"param\">26.10%/31.32%/36.54%/41.76%/46.98%</span> et une fois égal à <span class=\"param\">69.60%/83.52%/97.44%/111.36%/125.28%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "PhantomDiggyDuggy": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Doudou Creuse-Tout. Il sautera et attaquer l'ennemi. Cela inflige <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts physiques.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "PhantomDreamless": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour se transformer en le Sans délire et attaquer l'ennemi. Les cinq premières attaques infligent <span class=\"param\">33.80%/38.87%/43.94%/49.01%/54.08%</span> de Dégâts Havoc. La sixième inflige <span class=\"param\">169.00%/194.35%/219.70%/245.05%/270.40%</span> Dégâts Havoc.\nSi Nomade : Havoc utilise cette compétence d'Écho dans <span class=\"param\">5</span> secondes après avoir utilisé la Libération résonatrice : Le Silence d'abîme, les dégâts infligés par cette Compétence d'Écho augmentent : <span class=\"param\">50.00%</span>.\nTemps de recharge de la compétence : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "PhantomFaeIgnis": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer le Fae igné pour attaquer l'ennemi et infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégât Havoc.\nTemps de recharge : <span class=\"param\">8</span> seconde(s).</span>"
+  },
+  "PhantomFallacyOfNoReturn": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer une fraction de la puissance de l'Erreur intarissable et attaquer la zone environnante. Cette attaque cause des dégâts Spectro équivalents à <span class=\"param\">9.91%/11.40%/12.88%/14.37%/15.86%</span> de votre PV maximum. La recharge résonante augmente de 10%. L'ATQ de tous les membres de l'équipe augmente de 10% pendant <span class=\"param\">20</span> secondes.\nAppuyez longuement sur la touche de la Compétence d'Écho pour consommer des points d'Endurance et lancer une série d'attaques rapides. Chaque coup cause des dégâts Spectro équivalents à <span class=\"param\">0.99%/1.14%/1.29%/1.44%/1.58%</span> de PV maximum. Relâchez pour lancer un dernier coup puissant qui cause des dégâts Spectro équivalents à <span class=\"param\">12.39%/14.25%/16.11%/17.97%/19.82%</span> de PV maximum.\nTemps de recharge : 20 secondes.</span>"
+  },
+  "PhantomFeilianBeringal": {
+    "details": "<span class=\"description\">Se transformer en Feilian Beringal pour effectuer un puissant coup de pied. Si le coup de pied atteint un ennemi, effectuer immédiatement une attaque de suivi. Le coup de pied inflige <span class=\"param\">144.90%/166.64%/188.37%/210.11%/231.84%</span> de Dégâts AERO. L'attaque de suivi inflige <span class=\"param\">177.10%/203.67%/230.23%/256.80%/283.36%</span> de Dégâts AERO.\nAprès que l'attaque de suivi atteint l'adversaire, les Dégâts AERO du personnage actuel augmentent de <span class=\"param\">12.00%</span>. Les Dégâts de l'Attaque lourde augmentent de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span>s.\nTemps de recharge : <span class=\"param\">20</span>s.</span>"
+  },
+  "PhantomForbiddenBastion": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer Bastion interdit qui attaque l'ennemi pour infliger <span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span> de Dégâts Glacio.\nS'il est équipé en tant que l'Écho principal, le Bonus de Soin du personnage est augmenté de <span class=\"param\">10.00%</span>\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "PhantomGlommoth": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer Glommouth et piétiner l'ennemi pour infliger <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Dégâts Glacio.\nSi le personnage lance la Compétence d'Outro dans <span class=\"param\">15</span> secondes, après le lancement de cette compétence, le bonus de degâts de Dégâts Glacio du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "PhantomGulpuff": {
+    "details": "<span class=\"description\">Invoquer un Gulboule qui souffle <span class=\"param\">5</span> bulles, chaque fois inflige <span class=\"param\">14.40%/16.56%/18.72%/20.88%/23.04%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">8</span>s</span>"
+  },
+  "PhantomIceglintDancer": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour se transformer en Danseuse des glaces et infliger <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "PhantomImpermanenceHeron": {
+    "details": "<span class=\"description\">Se transformer en Héron impermanent pour s'envoler et frapper. Cela inflige <span class=\"param\">194.10%/223.22%/252.33%/281.45%/310.56%</span> de Dégâts Havoc.\nAppuyez longuement la touche de compétence d'Écho pour lancer continuellement des flammes. Chaque attaque inflige <span class=\"param\">34.83%/40.05%/45.28%/50.50%/55.73%</span> de Dégâts Havoc.\nUne fois que l'attaque initiale atteint un ennemi, le personnage actuel récupère 10 points d'Énergie résonatrice. S'il utilise sa Compétence d'Outro dans les 15 secondes suivantes, les dégâts infligés par le personnage qui entrera dans le combat augmentent de 12% pendant 15 secondes.\nTemps de recharge : <span class=\"param\">20</span>s</span>"
+  },
+  "PhantomInfernoRider": {
+    "details": "<span class=\"description\">Se transformer en Chevalier d'Inferno pour lancer jusqu'à 3 attaques consécutives. Ces attaques infligent respectivement <span class=\"param\">151.50%/174.23%/196.95%/219.68%/242.40%</span>, <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span>, et <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span> de Dégâts Fusion.\nAprès le dernier coup, les Dégâts Fusion du personnage augmentent : <span class=\"param\">12.00%</span>. Ceux des Dégâts d'Attaque normale augmentent : <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nAppuyez longuement la touche de la Compétence d'Écho pour se transformer en Chevalier d'Inferno et entrer en Mode Chevalier. En sortant du Mode Chevalier, vous infligez 282.80% de Dégâts Fusion aux ennemis devant vous.\nTemps de recharge : <span class=\"param\">20</span>s.</span>"
+  },
+  "PhantomKerasaur": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Kérasaure. Il saut et lance une attaque plongeante pour infliger <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Aero. Appuyez brièvement la Compétence d'Écho pendant une certaine durée pour avancer et lancer une attaque qui inflige <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Aero.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">12.00%</span>, celui de Libération résonatrice est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "PhantomKronaclaw": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour se transformer en Griffouronne. Il se lance en l'air et effectue jusqu'à 8 coups qui inflige <span class=\"param\">4.47%/5.36%/6.25%/7.15%/8.04%</span> de Dégâts Aero et deux coups qui infligent <span class=\"param\">13.41%/16.09%/18.77%/21.45%/24.13%</span> de Dégâts Aero. Puis, il descend et lance un coup qui inflige <span class=\"param\">86.42%/103.70%/120.98%/138.27%/155.55%</span> de Dégâts Aero\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "PhantomLightcrusher": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour se transformer en Casseur de lumière, attaquer l'ennemi en infligeant <span class=\"param\">84.60%/97.29%/109.98%/122.67%/135.36%</span> de dégâts Spectro. À chaque coup, on génère <span class=\"param\">6</span> « Lumière résiduelle », qui inflige <span class=\"param\">9.40%/10.81%/12.22%/13.63%/15.04%</span> de dégâts Spectro lorsqu'elle explose.\nMaintenez la Compétence d'Écho pour continuer à se transformer, sauter et avancer une certaine distance en l'air.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "PhantomLorelei": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho et se transformer en Lorelei. Infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Havoc aux ennemis autour de vous.\nSi ceci est équipé en tant que l'Écho principal, le Bonus de dégâts Havoc est augmenté de <span class=\"param\">12.00%</span>, celui d'Attaque normale est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">25</span> seconde(s).</span>"
+  },
+  "PhantomLumiscaleConstruct": {
+    "details": "<span class=\"description\">Utiliser la compétence de l'Écho, se transformer en Golem des écailles et se mettre en état de défense. À la fin de l'état de défense, effectuer un coup pour infliger <span class=\"param\">346.00%/397.90%/449.80%/501.70%/553.60%</span> de Dégâts Glacio. Si vous êtes attaqué pendant l'état de défense, vous lancez une contre-attaque qui inflige 553.60% Dégâts Glacio. Si vous recevez une attaque spéciale, cette attaque spéciale de l'ennemi sera brisée et vous lancez une contre-attaque, qui inflige <span class=\"param\">346.00%+173.00%/397.90%+198.95%/449.80%+224.90%/501.70%+250.85%/553.60%+276.80%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "PhantomMourningAix": {
+    "details": "<span class=\"description\">Se transformer en Vautour plaignant et effectuer deux attaques consécutives. Chaque attaque inflige respectivement <span class=\"param\">98.40%/113.16%/127.92%/142.68%/157.44%</span> et <span class=\"param\">147.60%/169.74%/191.88%/214.02%/236.16%</span>  Dégâts Spectro.\nAprès la transformation, augmenter les  Dégâts Spectro du personnage actuel de <span class=\"param\">12.00%</span> et les  Dégâts de la Libération résonatrice de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "PhantomMyriadSnareRustfireChassis": {
+    "details": "<span class=\"description\">Lance la compétence d'Écho pour invoquer une Myriade des pièges - Corps brisé. D'abord, il lance un coup qui inflige des Dégâts Fusion équivalents à <span class=\"param\">5.67%/6.80%/7.93%/9.07%/10.20%</span> de ses PV maximum, puis briser les ennemis jusqu'à <span class=\"param\">19</span> fois, chaque attaque inflige des Dégâts Fusion équivalents à <span class=\"param\">0.20%/0.24%/0.29%/0.33%/0.37%</span> de ses PV maximum.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Fusion est augmenté de <span class=\"param\">12.00%</span>, celui de l'Attaque lourde est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "PhantomNightmareCrownless": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Cauchemar : Sans couronne pour attaquer l'ennemi et infliger <span class=\"param\">147.00%/176.40%/205.80%/235.20%/264.60%</span> de Dégâts Havoc.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Havoc est augmenté de <span class=\"param\">12.00%</span>, celui de l'Attaque normale est augmenté de <span class=\"param\">12.00%</span>.\nInitialement, vous pouvez lancer cette compétence <span class=\"param\">3</span> fois, vous obtenez 1 fois supplémentaire toutes les <span class=\"param\">12</span> secondes, cumulable jusqu'à <span class=\"param\">3</span> fois. Quand l'attaque du Cauchemar : Sans couronne atteint la cible, les Dégâts infligés par la Compétence d'Écho sont augmentés de <span class=\"param\">20.00%</span> pendant <span class=\"param\">2</span> secondes. L'effet n'est pas cumulable.\nTemps de recharge : 12 secondes.</span>"
+  },
+  "PhantomNightmareInfernoRider": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Cauchemar : Chevalier d'Inferno pour attaquer l'ennemi et infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Fusion à l'ennemi. Si l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Fusion est augmenté de <span class=\"param\">12.00%</span> et celui de Compétence résonatrice du personnage est augmenté de <span class=\"param\">12.00%</span>.\nAppuyez longuement la touche de la Compétence d'Écho pour se transformer en Chevalier d'Inferno continuellement et entrer en Mode Chevalier. En sortant du Mode Chevalier, vous infligez <span class=\"param\">157.50%/189.00%/220.50%/252.00%/283.50%</span> de Dégâts Fusion aux ennemis devant vous.\nTemps de recharge : <span class=\"param\">25</span> secondes.</span>"
+  },
+  "PhantomNimbusWraith": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho et invoquer le Spectre de Nimbus pour restaurer <span class=\"param\">1.50%/1.80%/2.10%/2.40%/2.70%</span> de PV maximum du membre actif de l'équipe, jusqu'à 4 fois.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "PhantomQuestlessKnight": {
+    "details": "<span class=\"description\">Lancer la compétence d'Écho pour se transformer en Chevalier vagabond et attaquer les ennemis autour de vous. Cela inflige <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> de Dégâts Electro.\nTemps de recharge : <span class=\"param\">20</span> seconde(s).</span>"
+  },
+  "PhantomReactorHusk": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour se transformer en Coque du réacteur. Il sautera en l'air et un coup puissant sera lancé pour infliger <span class=\"param\">195.00%/234.00%/273.00%/312.00%/351.00%</span> de Dégâts Fusion.\nS'il est équipé en tant que l'Écho principal, la Recharge résonante est augmentée de <span class=\"param\">10.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "PhantomRocksteadyGuardian": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour se transformer en Gardien rocheux. Pendant un certain temps, vous pouvez vous défendre. Si vous êtes attaqué, vous infligez directement aux ennemis des Dégâts Spectro basés sur <span class=\"param\">5.18%/5.96%/6.73%/7.51%/8.29%</span> de votre vie maximale et vous effectuez une contre-attaque infligeant des Dégâts Spectro basés sur 8.29% de votre vie maximale.\nPendant la transformation, vous pouvez utiliser à nouveau la Compétence d'Écho pour annuler la transformation.\nSi vous êtes attaqué par une Compétence spéciale, vous détruirez la Compétence spéciale de l'ennemi, obtiendrez un bouclier équivalent à 30% de votre vie maximale et effectuerez deux contre-attaques, chacune infligeant des Dégâts Spectro basés sur <span class=\"param\">3.45%/3.97%/4.49%/5.00%/5.52%</span> de votre vie maximale. En même temps, vous lancez trois vagues de terre qui infligent chacune des Dégâts Spectro basés sur <span class=\"param\">2.87%/3.30%/3.73%/4.16%/4.59%</span> de votre vie maximale.\nTemps de recharge de la compétence : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "PhantomSentryConstruct": {
+    "details": "<span class=\"description\">Se transformer en l'Arsenal hybride et attaquer l'ennemi devant vous pour infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Glacio.\nLe personnage qui a équipé cet Écho peut augmenter continuellement sa « Puissance d'attaque ». Si celle-ci atteint son maximum, le Temps de recharge de la Compétence d'Écho est réinitialisé. Vous pouvez lancer la Compétence d'Écho et vous transformer en l'Arsenal hybride pour s'enfoncer et attaquer l'ennemi, lançant une attaque qui inflige <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Glacio. L'ennemi sera gelé.\nSi cet Écho est équipé en tant que l'Écho principal, le Bonus de Dégât Glacio est augmenté de <span class=\"param\">12.00%</span> et celui de Compétence résonatrice est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">25</span> secondes.</span>"
+  },
+  "PhantomSigillum": {
+    "details": "<span class=\"description\">Lancez la compétence d'Écho pour invoquer Sigilium et infliger <span class=\"param\">38.00%/45.60%/53.20%/60.80%/68.40%</span> de Dégâts Fusion, suivis de <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> de Dégâts Fusion.\nS'il est équipé en tant que l'Écho principal d'Aemeath, le Bonus de Dégâts de Libération résonatrice est augmenté de <span class=\"param\">25.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "PhantomSkywatchLancer": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer Lancier des cieux qui attaque la cible pour infliger 6 fois <span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "PhantomSmiter": {
+    "details": "<span class=\"description\">Lance la compétence d'Écho, invoque un Pourfendeur qui attaque rapidement l'ennemi pour infliger 7 fois <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span> de Dégâts Spectro, suivis d'un coup ascendant qui inflige <span class=\"param\">32.10%/38.52%/44.94%/51.36%/57.78%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "PhantomSmolder": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Embrasé, qui lance une boule de feu et inflige <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> de Dégâts Fusion à l'ennemi. Si la boule de feu touche le sol, elle s'explose et inflige 192.60% de Dégâts Fusion de zone.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "PhantomTheFalseSovereign": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Souverain apocryphe et infliger 4 fois <span class=\"param\">30.75%/36.90%/43.05%/49.20%/55.35%</span> de Dégâts Electro avec des attaques tourbillonnantes.\nS'il est équipé en tant que l'Écho principal, le Bonus de Dégâts Electro est augmenté de <span class=\"param\">12.00%</span>, celui d'Attaque lourde est augmenté de <span class=\"param\">12.00%</span>. Le Souverain apocryphe est invoqué lorsque le personnage entre en combat en lançant sa Compétence d'Intro, il inflige <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Electro.\nInitialement, vous pouvez lancer cette compétence <span class=\"param\">2</span> fois. Les tentatives d'utilisation sont augmentées de 1 toutes les <span class=\"param\">8</span> secondes, jusqu''à <span class=\"param\">2</span> fois.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "PhantomThunderingMephis": {
+    "details": "<span class=\"description\">Se transformer en Mephis éclatant pour effectuer une attaque à 6 coups. Les 5 premiers coups infligent <span class=\"param\">82.88%/95.31%/107.74%/120.18%/132.61%</span> de Dégâts Electro. Tandis que le dernier inflige <span class=\"param\">118.40%/136.16%/153.92%/171.68%/189.44%</span> de Dégâts Electro, avec <span class=\"param\">19.73%/22.69%/25.65%/28.61%/31.57%</span> de Dégâts Electro supplémentaires de la foudre.\nAprès le dernier coup, les Dégâts Electro du personnage actuel augmentent de <span class=\"param\">12.00%</span>. Les Dégâts de la Libération résonatrice augmentent de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span>s.</span>"
+  },
+  "PhantomTwinNovaCollapsarBlade": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour vous transformer en Nova jumelle : Lame de collapsar. Des balles seront lancées rapidement pendant 5 secondes, chaque attaque inflige <span class=\"param\">1.12%/1.34%/1.56%/1.79%/2.01%</span> de Dégâts Électro.\nS'il est équipé en tant que l'Écho principal, le Bonus de dégâts Electro est augmenté de <span class=\"param\">12.00%</span>, celui d'Attaque normale est augmenté de <span class=\"param\">12.00%</span>. Temps de recharge : <span class=\"param\">8</span> secondes.\nSi Nova jumelle : Canon nébuleux a été équipée simultanément :\n- Les Dégâts de Nova jumelle : Lame de collapsar devient des Dégâts Spectro.\n- Après le lancement de la Compétence d'Écho, elle alterne entre Nova Jumelle : Canon nébuleux et Nova Jumelle : Lame de collapsar, mais ces compétences d'Écho sont considérés comme ceux du même nom.\n- Obtient <span class=\"param\">1</span> points de « Dualité originale » lorsqu'une Attaque normale est lancée; obtient <span class=\"param\">3</span> points de « Dualité originale » lorsqu'une Compétence résonatrice est lancée. L'effet peut être cumulé <span class=\"param\">6</span> fois et il dure <span class=\"param\">8</span> secondes. Chaque point augmente les dégâts infligés par la Compétence de cet Écho de <span class=\"param\">10%</span>. Tous les points seront supprimés lorsque l'effet de cette Compétence d'Écho est terminé.\n- Cette compétence peut être lancée <span class=\"param\">2</span> fois. Initialement, vous pouvez lancer cette compétence <span class=\"param\">2</span> fois. Les tentatives d'utilisation ont augmenté de 1 toutes les <span class=\"param\">8</span> secondes.</span>"
+  },
+  "PhantomTwinNovaNebulousCannon": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour vous transformer en Nova jumelle : Canon nébuleux. Deux coups seront lancées, chacun inflige <span class=\"param\">44.73%/53.67%/62.62%/71.56%/80.51%</span> de Dégâts Spectro.\nS'il est équipé en tant que l'Écho principal, le Bonus de dégâts Spectro est augmenté de <span class=\"param\">12.00%</span>, celui d'Attaque normale est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">8</span> secondes.\nSi la Nova jumelle : Lame de collapsar a été équipée simultanément :\n- Les Dégâts de Nova jumelle : Lame de collapsar devient des Dégâts Spectro.\n- Après le lancement de la Compétence d'Écho, elle alterne entre Nova Jumelle : Canon nébuleux et Nova Jumelle : Lame de collapsar. Cependant, le bonus de dégâts fourni par l'Écho principal reste inchangé et ces compétences d'Écho sont considérés comme ceux du même nom.\n- Obtient <span class=\"param\">1</span> points de « Dualité originale » lorsqu'une Attaque normale est lancée; obtient <span class=\"param\">3</span> points de « Dualité originale » lorsqu'une Compétence résonatrice est lancée. L'effet peut être cumulé <span class=\"param\">6</span> fois et il dure <span class=\"param\">8</span> secondes. Chaque point augmente les dégâts infligés par la Compétence de cet Écho de <span class=\"param\">10%</span>. Tous les points seront supprimés lorsque l'effet de cette Compétence d'Écho est terminé.\n- Cette compétence peut être lancée <span class=\"param\">2</span> fois. Initialement, vous pouvez lancer cette compétence <span class=\"param\">2</span> fois. Les tentatives d'utilisation augmentent de 1 toutes les <span class=\"param\">8</span> secondes.</span>"
+  },
+  "PhantomVitreumDancer": {
+    "details": "<span class=\"description\">Lancer la compétence d'Écho pour se transformer en Danseuse du Vitreum et attaquer les ennemis autour de vous. Infliger <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> de dégâts Electro. Si ceci est équipé en tant que l'Écho principal, le Bonus de dégâts Electro du personnage est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge <span class=\"param\">20</span> secondes.</span>"
+  },
+  "PhantomZipZap": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer un Zip Zap et infliger <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> de Dégâts Electro 5 fois.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "PilgrimsShell": {
+    "details": "<span class=\"description\">Se transformer en Carapace du pèlerin pour attaquer les ennemis et infliger <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "PorcelainPicket": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer un Piquet de porcelaine qui lance 2 coups pour infliger 2 fois <span class=\"param\">10.80%/12.96%/15.12%/17.28%/19.44%</span> de Dégâts Aero, puis, il avance en tournant pour attaquer, infligeant 7 fois <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "QuestlessKnight": {
+    "details": "<span class=\"description\">Lancer la compétence d'Écho pour se transformer en Chevalier vagabond et attaquer les ennemis autour de vous. Cela inflige <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> de Dégâts Electro.\nTemps de recharge : <span class=\"param\">20</span> seconde(s).</span>"
+  },
+  "RageAgainsttheStatue": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour se transformer en Rage contre la Statue. Les attaques infligent <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> de Dégâts Spectro. Appuyez longuement sur la Compétence d'Écho pour maintenir l'état de transformation et s'avancer pour attaquer et infliger <span class=\"param\">261.00%/313.20%/365.40%/417.60%/469.80%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "ReactorHusk": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour se transformer en Coque du réacteur. Il sautera en l'air et un coup puissant sera lancé pour infliger <span class=\"param\">195.00%/234.00%/273.00%/312.00%/351.00%</span> de Dégâts Fusion.\nS'il est équipé en tant que l'Écho principal, la Recharge résonante est augmentée de <span class=\"param\">10.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "ReminiscenceDenia": {
+    "details": "<span class=\"description\">Lancez la compétende d'Écho pour invoquer le « Farceur » qui inflige <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de dégâts Fusion.\nPuis, pendant <span class=\"param\">15</span> secondes, si le personnage lance sa compétende d'Outro, le Bonus des dégâts Fusion du prochain membre actif qui a lancé la compétence d'Intro augmente de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>",
+    "teamBuff": "Puis, pendant <span class=\"param\">15</span> secondes, si le personnage lance sa compétende d'Outro, le Bonus des dégâts Fusion du prochain membre actif qui a lancé la compétence d'Intro augmente de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes. Temps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "ReminiscenceFenrico": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer les Griffes du Décret et infliger <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Dégâts Dégâts Aero aux ennemis autour.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">12.00%</span>, celui de l'Attaque lourde est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "ReminiscenceFleurdelys": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer un Trancheur de vent pour attaquer la cible, cela inflige <span class=\"param\">15.20%/18.24%/21.28%/24.32%/27.36%</span> de Dégâts Aero 8 fois et <span class=\"param\">76.00%/91.20%/106.40%/121.60%/136.80%</span> de Dégâts Aero 1 fois.\nS'il est équipé en tant que l'Écho principal, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">10.00%</span>. S'il est équipé par Nomade-Aero ou Cartethyia, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">10.00%</span> de manière additionnelle.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "ReminiscenceKronaclaw": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour se transformer en Griffouronne. Il se lance en l'air et effectue jusqu'à 8 coups qui inflige <span class=\"param\">4.47%/5.36%/6.25%/7.15%/8.04%</span> de Dégâts Aero et deux coups qui infligent <span class=\"param\">13.41%/16.09%/18.77%/21.45%/24.13%</span> de Dégâts Aero. Puis, il descend et lance un coup qui inflige <span class=\"param\">86.42%/103.70%/120.98%/138.27%/155.55%</span> de Dégâts Aero\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "ReminiscenceNightmareAdamSmasher": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour infliger 16 fois <span class=\"param\">5.70%/6.84%/7.98%/9.12%/10.26%</span> de Dégâts physiques.\nS'il est équipé en tant que l'Écho principal de Rebecca ou de Lucy, son Taux critique augmente de <span class=\"param\">15%</span> et la Compétence d'Écho sera changée selon le personnage qui l'équipe.\nLa Compétence d'Écho de Lucy devient :\n- Appuyez brièvement sur la Compétence d'Écho pour infliger <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Dégâts Spectro aux ennemis proches.\n- Maintenez la Compétence d'Écho pour infliger 273.60% de Dégâts Spectro aux ennemis à proximité, Lucy entre dans un état de déplacement spécial, ce qui augmente sa vitesse de déplacement tout en ralentissant les ennemis proches.\nLa Compétence d'Écho de Rebecca devient :\n- Lance la Compétence d'Écho pour lancer des projectiles et infliger 16 fois <span class=\"param\">9.50%/11.40%/13.30%/15.20%/17.10%</span> de Dégâts Electro.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "ReminiscenceSuhsintheInevitable": {
+    "buffs": {
+      "ReminiscenceSuhsintheInevitableElectro2": "Lorsque le personnage applique l'Effet électromagnétique à la cible, qu'il obtient le Bonus d'Unisson ou qu'il répond à l'Unisson, son Bonus de Dégâts Electro est augmenté de <span class=\"param\">10.00%</span> pendant <span class=\"param\">30</span> secondes."
+    },
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour infliger quatre coups de dégâts Electro équivalents à <span class=\"param\">15.20%/18.24%/21.28%/24.32%/27.36%</span> et un autre coup de dégâts Electro équivalents à <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span>.\nSi Hsin équipe cet Écho, la portée de la compétence d’Écho est améliorée. Elle inflige jusqu’à cinq coups de Dégâts Électro équivalents à <span class=\"param\">4.56%/5.47%/6.38%/7.29%/8.20%</span> et un coup supplémentaire équivalent à <span class=\"param\">129.20%/155.04%/180.88%/206.72%/232.56%</span>.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Electro est augmenté de <span class=\"param\">10.00%</span>. Lorsque le personnage applique l'Effet électromagnétique à la cible, qu'il obtient le Bonus d'Unisson ou qu'il répond à l'Unisson, son Bonus de Dégâts Electro est augmenté de <span class=\"param\">10.00%</span> pendant <span class=\"param\">30</span> secondes.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "ReminiscenceThrenodianLeviathan": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer un Horizon effondré pour infliger <span class=\"param\">72.80%/87.36%/101.92%/116.48%/131.04%</span> de Dégâts Havoc 2 fois et obtenir un Noyau de l'Effondrement qui existe pendant <span class=\"param\">15</span> secondes.\nSi ce noyau existe, <span class=\"param\">24.57%</span> de Dégâts Havoc seront infligés lorsque le membre actif de l'équipe inflige des Dégâts. L'effet peut être déclenché <span class=\"param\">8</span> fois et il peut être déclenché une fois toutes les <span class=\"param\">0.5</span> secondes. Si la cible a été affectée par l'effet de ravage havoc, les dégâts infligés par cet effet sont augmentés de <span class=\"param\">100%</span>.\nS'il est équipé en tant que l'Écho principal, le Bonus de Dégâts Havoc est augmenté de <span class=\"param\">12.00%</span>, celui de Libération résonatrice est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">25</span> secondes</span>"
+  },
+  "ReminiscenceThrenodianVoidborneConstruct": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer la création d'Aleph-1 pour infliger 5 fois de dégâts Glacio équivalents à <span class=\"param\">12.16%/14.59%/17.02%/19.45%/21.88%</span> et 1 fois équivalents à <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span>.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Glacio est augmenté de <span class=\"param\">12.00%</span>, le dégât de Libération résonatrice est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> sec</span>"
+  },
+  "RocksteadyGuardian": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour se transformer en Gardien rocheux. Pendant un certain temps, vous pouvez vous défendre. Si vous êtes attaqué, vous infligez directement aux ennemis des Dégâts Spectro basés sur <span class=\"param\">5.18%/5.96%/6.73%/7.51%/8.29%</span> de votre vie maximale et vous effectuez une contre-attaque infligeant des Dégâts Spectro basés sur 8.29% de votre vie maximale.\nPendant la transformation, vous pouvez utiliser à nouveau la Compétence d'Écho pour annuler la transformation.\nSi vous êtes attaqué par une Compétence spéciale, vous détruirez la Compétence spéciale de l'ennemi, obtiendrez un bouclier équivalent à 30% de votre vie maximale et effectuerez deux contre-attaques, chacune infligeant des Dégâts Spectro basés sur <span class=\"param\">3.45%/3.97%/4.49%/5.00%/5.52%</span> de votre vie maximale. En même temps, vous lancez trois vagues de terre qui infligent chacune des Dégâts Spectro basés sur <span class=\"param\">2.87%/3.30%/3.73%/4.16%/4.59%</span> de votre vie maximale.\nTemps de recharge de la compétence : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "Roseshroom": {
+    "details": "<span class=\"description\">Invoquer un Champirose (Grand) qui tire un laser, infligeant <span class=\"param\">35.67%/41.02%/46.37%/51.72%/57.07%</span> Dégâts Havoc jusqu'à <span class=\"param\">3</span> fois.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
+  },
+  "SabercatProwler": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer un Rôdeur à dents de sabre. Un rayon sera lancé pour infliger <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> de Dégâts Havoc.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "SabercatReaver": {
+    "details": "<span class=\"description\">Lancez la compétence d'Écho pour invoquer un Saccageur à dents de sabre. Il lance un coup fort pour infliger <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> de Dégâts Fusion aux cibles.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "SabyrBoar": {
+    "details": "<span class=\"description\">Invoquer un Sangbre pour donner un coup de tête à l'ennemi et le projeter dans les airs, infligeant <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> de Dégâts Physiques.\nTemps de recharge : <span class=\"param\">8</span>s</span>"
+  },
+  "Sacerdos": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer un Sacerdos, qui attaque l'ennemi et inflige <span class=\"param\">36.00%/43.20%/50.40%/57.60%/64.80%</span> de Dégâts Aero 2 fois.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "Sagittario": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Sagittaire qui se déplace pour lancer une Attaque à distance, cela inflige <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Spectro.\nSi vous avez esquivé une attaque de l'ennemi quand vous vous déplacez, vous esquivez le dégât et une Contre-attaque renforcée sera déclenchée pour infliger 1 fois de <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> et 5 fois de <span class=\"param\">29.80%/35.76%/41.72%/47.68%/53.64%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "SentryConstruct": {
+    "details": "<span class=\"description\">Se transformer en l'Arsenal hybride et attaquer l'ennemi devant vous pour infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Glacio.\nLe personnage qui a équipé cet Écho peut augmenter continuellement sa « Puissance d'attaque ». Si celle-ci atteint son maximum, le Temps de recharge de la Compétence d'Écho est réinitialisé. Vous pouvez lancer la Compétence d'Écho et vous transformer en l'Arsenal hybride pour s'enfoncer et attaquer l'ennemi, lançant une attaque qui inflige <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Glacio. L'ennemi sera gelé.\nSi cet Écho est équipé en tant que l'Écho principal, le Bonus de Dégât Glacio est augmenté de <span class=\"param\">12.00%</span> et celui de Compétence résonatrice est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">25</span> secondes.</span>"
+  },
+  "ShadowStepper": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer une Fausse ombre pour infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégâts Havoc.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "Sigillum": {
+    "details": "<span class=\"description\">Lancez la compétence d'Écho pour invoquer Sigilium et infliger <span class=\"param\">38.00%/45.60%/53.20%/60.80%/68.40%</span> de Dégâts Fusion, suivis de <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> de Dégâts Fusion.\nS'il est équipé en tant que l'Écho principal d'Aemeath, le Bonus de Dégâts de Libération résonatrice est augmenté de <span class=\"param\">25.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "SkywatchLancer": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer Lancier des cieux qui attaque la cible pour infliger 6 fois <span class=\"param\">17.83%/21.39%/24.96%/28.52%/32.09%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "Smiter": {
+    "details": "<span class=\"description\">Lance la compétence d'Écho, invoque un Pourfendeur qui attaque rapidement l'ennemi pour infliger 7 fois <span class=\"param\">10.70%/12.84%/14.98%/17.12%/19.26%</span> de Dégâts Spectro, suivis d'un coup ascendant qui inflige <span class=\"param\">32.10%/38.52%/44.94%/51.36%/57.78%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "Smolder": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Embrasé, qui lance une boule de feu et inflige <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> de Dégâts Fusion à l'ennemi. Si la boule de feu touche le sol, elle s'explose et inflige 192.60% de Dégâts Fusion de zone.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "SnipSnap": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour invoquer Schlak  Schlak qui lance des boules de feu sur l'ennemi, infligeant <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> de Dégâts Fusion lorsqu'elles touchent l'ennemi.\nTemps de recharge de la compétence : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "Soulfrayer": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer un Écorchâme pour infliger 3 coups <span class=\"param\">50.66%/60.79%/70.92%/81.05%/91.18%</span> de Dégâts Electro.\nSi le personnage lance la Compétence d'Outro dans <span class=\"param\">15</span> secondes après le lancement de cette compétence, le bonus de dégâts de Dégâts Electro du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>",
+    "teamBuff": "Si le personnage lance la Compétence d'Outro dans <span class=\"param\">15</span> secondes après le lancement de cette compétence, le bonus de dégâts de Dégâts Electro du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes."
+  },
+  "SpacetrekExplorer": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer un Explorateur du Trek spatial. Un bouclier équivalant à <span class=\"param\">10%</span> des PV maximum du personnage ayant lancé cette compétence sera accordé au membre actif de l'équipe à proximité. L'effet dure <span class=\"param\">4</span> secondes.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "Spearback": {
+    "details": "<span class=\"description\">Invoquer un Lançours pour effectuer 5 attaques consécutives. Les 4 premières attaques infligent <span class=\"param\">18.73%/21.53%/24.34%/27.15%/29.96%</span> Dégâts Physiques, et la dernière inflige <span class=\"param\">32.10%/36.92%/41.73%/46.55%/51.36%</span> de Dégâts Physiques.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
+  },
+  "SpectroDrake": {
+    "details": "<span class=\"description\">Invoquer un Petit dragon Spectro pour infliger 3 fois <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "SpectroPrism": {
+    "details": "<span class=\"description\">Invoquer un Prisme Spectro qui émet un laser qui frappe l'ennemi jusqu'à <span class=\"param\">8</span> fois, infligeant <span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span> Dégâts Spectro à chaque fois.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "StonePicket": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer un Piquet de pierre pour infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégât Aero.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "Tambourinist": {
+    "details": "<span class=\"description\">Invoquer un Tambourineur. Les membres de l'équipe touchés par les Mélodies d'Annihilation obtiennent un effet de renforcement qui dure 10 secondes.\nL'effet du renforcement : quand l'attaque atteint l'adversaire, le Tambourineur inflige <span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span> de dégâts Havoc, jusqu'à 10 fois.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "TempestMephis": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour se transformer en Mephis tonnerre. Il peut être utilisé deux fois de suite. Chaque coup de queue inflige <span class=\"param\">64.05%/73.66%/83.27%/92.87%/102.48%</span> de dégâts d'Electro. Chaque coup de griffe inflige <span class=\"param\">109.80%/126.27%/142.74%/159.21%/175.68%</span> de dégâts d'Electro.\nAprès avoir touché l'ennemi avec un coup de griffe, les dégâts d'Electro du personnage actuel augmentent de <span class=\"param\">12.00%</span> et les dégâts de l'Attaque lourde augmentent de <span class=\"param\">12.00%</span> pour <span class=\"param\">15</span> secondes.\nTemps de recharge de la compétence : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "TheFalseSovereign": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Souverain apocryphe et infliger 4 fois <span class=\"param\">30.75%/36.90%/43.05%/49.20%/55.35%</span> de Dégâts Electro avec des attaques tourbillonnantes.\nS'il est équipé en tant que l'Écho principal, le Bonus de Dégâts Electro est augmenté de <span class=\"param\">12.00%</span>, celui d'Attaque lourde est augmenté de <span class=\"param\">12.00%</span>. Le Souverain apocryphe est invoqué lorsque le personnage entre en combat en lançant sa Compétence d'Intro, il inflige <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Electro.\nInitialement, vous pouvez lancer cette compétence <span class=\"param\">2</span> fois. Les tentatives d'utilisation sont augmentées de 1 toutes les <span class=\"param\">8</span> secondes, jusqu''à <span class=\"param\">2</span> fois.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "ThousandPuppetPavilion": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer 4 Lames des mille souvenirs et infliger <span class=\"param\">60.80%/72.96%/85.12%/97.28%/109.44%</span> de Dégâts Havoc aux ennemis autour pendant <span class=\"param\">15</span> secondes.\nQuand les Lames des mille souvenirs existent, lorsque le personnage applique l'Effet de ravage havoc à l'ennemi, <span class=\"param\">1</span> Lame des mille souvenirs sera consommée pour infliger une fois <span class=\"param\">22.80%/27.36%/31.92%/36.48%/41.04%</span> de Dégâts Havoc. Peut être déclenché une fois toutes les 1 secondes.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus Dégâts Havoc est augmenté de <span class=\"param\">12.00%</span>, celui de l'Attaque lourde est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "ThunderingMephis": {
+    "details": "<span class=\"description\">Se transformer en Mephis éclatant pour effectuer une attaque à 6 coups. Les 5 premiers coups infligent <span class=\"param\">82.88%/95.31%/107.74%/120.18%/132.61%</span> de Dégâts Electro. Tandis que le dernier inflige <span class=\"param\">118.40%/136.16%/153.92%/171.68%/189.44%</span> de Dégâts Electro, avec <span class=\"param\">19.73%/22.69%/25.65%/28.61%/31.57%</span> de Dégâts Electro supplémentaires de la foudre.\nAprès le dernier coup, les Dégâts Electro du personnage actuel augmentent de <span class=\"param\">12.00%</span>. Les Dégâts de la Libération résonatrice augmentent de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span>s.</span>"
+  },
+  "TickTack": {
+    "details": "<span class=\"description\">Invoquer un Tic Tac qui charge et mord l'ennemi. La charge de Tic Tac inflige <span class=\"param\">42.80%/49.22%/55.64%/62.06%/68.48%</span> Dégâts Havoc à l'ennemi et la morsure inflige <span class=\"param\">64.20%/73.83%/83.46%/93.09%/102.72%</span> Dégâts Havoc à l'ennemi. Réduire le Taux de vibration de l'ennemi de <span class=\"param\">5.00%</span> pendant <span class=\"param\">5</span> secondes.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "TrafficIlluminator": {
+    "details": "<span class=\"description\">Invoquer un Imitateur : feu de circulation, immobilisant les ennemis jusqu'à <span class=\"param\">1</span>s. L'immobilisation sera levée une fois l'ennemi est attaqué.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
+  },
+  "TremorWarrior": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour vous transformer en Combattant du tremblement. Un coup puissant est alors lancé pour attaquer la cible en face et inflige <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> de Dégâts Électro.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
+  },
+  "TwinNovaCollapsarBlade": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour vous transformer en Nova jumelle : Lame de collapsar. Des balles seront lancées rapidement pendant 5 secondes, chaque attaque inflige <span class=\"param\">1.12%/1.34%/1.56%/1.79%/2.01%</span> de Dégâts Électro.\nS'il est équipé en tant que l'Écho principal, le Bonus de dégâts Electro est augmenté de <span class=\"param\">12.00%</span>, celui d'Attaque normale est augmenté de <span class=\"param\">12.00%</span>. Temps de recharge : <span class=\"param\">8</span> secondes.\nSi Nova jumelle : Canon nébuleux a été équipée simultanément :\n- Les Dégâts de Nova jumelle : Lame de collapsar devient des Dégâts Spectro.\n- Après le lancement de la Compétence d'Écho, elle alterne entre Nova Jumelle : Canon nébuleux et Nova Jumelle : Lame de collapsar, mais ces compétences d'Écho sont considérés comme ceux du même nom.\n- Obtient <span class=\"param\">1</span> points de « Dualité originale » lorsqu'une Attaque normale est lancée; obtient <span class=\"param\">3</span> points de « Dualité originale » lorsqu'une Compétence résonatrice est lancée. L'effet peut être cumulé <span class=\"param\">6</span> fois et il dure <span class=\"param\">8</span> secondes. Chaque point augmente les dégâts infligés par la Compétence de cet Écho de <span class=\"param\">10%</span>. Tous les points seront supprimés lorsque l'effet de cette Compétence d'Écho est terminé.\n- Cette compétence peut être lancée <span class=\"param\">2</span> fois. Initialement, vous pouvez lancer cette compétence <span class=\"param\">2</span> fois. Les tentatives d'utilisation ont augmenté de 1 toutes les <span class=\"param\">8</span> secondes.</span>"
+  },
+  "TwinNovaNebulousCannon": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour vous transformer en Nova jumelle : Canon nébuleux. Deux coups seront lancées, chacun inflige <span class=\"param\">44.73%/53.67%/62.62%/71.56%/80.51%</span> de Dégâts Spectro.\nS'il est équipé en tant que l'Écho principal, le Bonus de dégâts Spectro est augmenté de <span class=\"param\">12.00%</span>, celui d'Attaque normale est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">8</span> secondes.\nSi la Nova jumelle : Lame de collapsar a été équipée simultanément :\n- Les Dégâts de Nova jumelle : Lame de collapsar devient des Dégâts Spectro.\n- Après le lancement de la Compétence d'Écho, elle alterne entre Nova Jumelle : Canon nébuleux et Nova Jumelle : Lame de collapsar. Cependant, le bonus de dégâts fourni par l'Écho principal reste inchangé et ces compétences d'Écho sont considérés comme ceux du même nom.\n- Obtient <span class=\"param\">1</span> points de « Dualité originale » lorsqu'une Attaque normale est lancée; obtient <span class=\"param\">3</span> points de « Dualité originale » lorsqu'une Compétence résonatrice est lancée. L'effet peut être cumulé <span class=\"param\">6</span> fois et il dure <span class=\"param\">8</span> secondes. Chaque point augmente les dégâts infligés par la Compétence de cet Écho de <span class=\"param\">10%</span>. Tous les points seront supprimés lorsque l'effet de cette Compétence d'Écho est terminé.\n- Cette compétence peut être lancée <span class=\"param\">2</span> fois. Initialement, vous pouvez lancer cette compétence <span class=\"param\">2</span> fois. Les tentatives d'utilisation augmentent de 1 toutes les <span class=\"param\">8</span> secondes.</span>"
+  },
+  "VanguardJunrock": {
+    "details": "<span class=\"description\">Invoquer une Jeunpierre avant-guard qui charge en avant, infligeant <span class=\"param\">20.00%+40/23.00%+46/26.00%+52/29.00%+58/32.00%+64</span> Dégâts Physiques aux ennemis sur son chemin.\nTemps de recharge : <span class=\"param\">8</span>s</span>"
+  },
+  "VioletFeatheredHeron": {
+    "details": "<span class=\"description\">Se transformer en Héron violet et entrer en Posture de Parer. Vous ripostez quand la Posture de Parer est terminée, infligeant <span class=\"param\">180.00%/207.00%/234.00%/261.00%/288.00%</span> Dégâts Electro. Si attaqué pendant la Posture de Parer, vous pouvez Riposte en avance et récupérer <span class=\"param\">5</span> Énergie concertante en plus.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "ViridblazeSaurian": {
+    "details": "<span class=\"description\">Invoquer un Lézard lavique vert pour cracher continuellement du feu, infligeant <span class=\"param\">10.70%/12.31%/13.91%/15.52%/17.12%</span> Dégâts Fusion 10 fois.\nTemps de recharge : <span class=\"param\">15</span>s</span>"
+  },
+  "VitreumDancer": {
+    "details": "<span class=\"description\">Lancer la compétence d'Écho pour se transformer en Danseuse du Vitreum et attaquer les ennemis autour de vous. Infliger <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> de dégâts Electro. Si ceci est équipé en tant que l'Écho principal, le Bonus de dégâts Electro du personnage est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge <span class=\"param\">20</span> secondes.</span>"
+  },
+  "VoidwingMoth": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour vous transformer en Phalène du néant et infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Spectro.\nAppuyez longuement sur la Compétence d'Écho pour attaquer continuellement jusqu'à 12 fois, chaque coup inflige <span class=\"param\">27.41%/32.89%/38.37%/43.85%/49.33%</span> de Dégâts Spectro.\nSi le personnage lance la Compétence d'Intro dans <span class=\"param\">15</span> secondes après le lancement de cette compétence, l'ATQ du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">25</span> secondes</span>",
+    "teamBuff": "Si le personnage lance la Compétence d'Intro dans <span class=\"param\">15</span> secondes après le lancement de cette compétence, l'ATQ du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes. Temps de recharge : <span class=\"param\">25</span> secondes</span>"
+  },
+  "VoltscourgeStalker": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer un Loup de tonnerre pour attaquer l'ennemi et infliger 3 fois <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span> de Dégât Electro.\nTemps de recharge : <span class=\"param\">8</span> seconde(s).</span>"
+  },
+  "WhiffWhaff": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour invoquer Houhouu qui déclenche une explosion d'air, infligeant <span class=\"param\">32.10%/36.92%/41.73%/46.55%/51.36%</span> Dégâts AERO et créant une zone de basse pression. Cette zone attire constamment les ennemis vers son centre pendant <span class=\"param\">2</span> secondes, infligeant 6 fois <span class=\"param\">12.48%/14.35%/16.22%/18.10%/19.97%</span> Dégâts AERO.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "WindlashColeoid": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour se transformer en Coleoïde des rafales. Un coup descendant sera lancé pour infliger <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "ZigZag": {
+    "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour invoquer un Zig Zag pour déclencher une explosion d'énergie lumineuse, infligeant <span class=\"param\">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span> Dégâts Spectro et créant une zone stagnante qui dure 1,8 secondes.\nTemps de recharge de la compétence : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "ZipZap": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer un Zip Zap et infliger <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> de Dégâts Electro 5 fois.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  }
+}

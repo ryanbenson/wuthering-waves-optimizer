@@ -1,0 +1,104 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "闪避反击伤害",
+    "DodgeCounterHeavyAttackSteelclashDMG": "闪避反击·重击·鸣铁伤害",
+    "DodgeCounterThunderoarBackstepDMG": "闪避反击·烁雷·后撤伤害",
+    "HeavyAttackSteelclashDMG": "重击·鸣铁伤害",
+    "HeavyAttackThunderoarBackstepDMG": "重击·烁雷·后撤伤害",
+    "HeavyAttackThunderoarSpinslashDMG": "重击·烁雷·旋切伤害",
+    "HeavyAttackThunderoarUppercutDMG": "重击·烁雷·升拳伤害",
+    "MidairAttackDMG": "空中攻击伤害",
+    "MidairDodgeCounterDMG": "空中闪避反击伤害",
+    "MidairDodgeCounterUndyingSunlightStrikeDMG": "空中闪避反击·不败恒阳·迅击伤害",
+    "ResonanceSkillUndyingSunlightLeapDMG": "共鸣技能·不败恒阳·跃空伤害",
+    "ResonanceSkillUndyingSunlightPlungeDMG": "共鸣技能·不败恒阳·落袭伤害",
+    "ResonanceSkillUndyingSunlightStrikeDMG": "共鸣技能·不败恒阳·迅击伤害",
+    "Stage1DMG": "第一段伤害",
+    "Stage2DMG": "第二段伤害",
+    "Stage3DMG": "第三段伤害",
+    "Stage4DMG": "第四段伤害",
+    "SublimeistheSunEverbrightProtectorDMG": "赫日威临·不朽者之肃伤害",
+    "SublimeistheSunSunborneDMG": "赫日威临·烈阳伤害"
+  },
+  "buffs": {
+    "CrownofWills": {
+      "details": "<div>每层使导电伤害加成提升15%，上限为1层。<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·赫日威临·不朽者之肃</span>结束时，清除自身全部的【以众愿为冕】。</div>",
+      "name": "【以众愿为冕】"
+    },
+    "InherentSkillBlazingValor": {
+      "details": "<div>奥古斯塔处于非战斗状态大于4秒时，获得如下效果，每4秒可生效1次：<br>·若【威慑】少于1层，则补至1层。<br>·【以众愿为冕】补充至上限。</div>",
+      "name": "固有技能: 炽盛决意"
+    },
+    "InherentSkillGlorysFavor": {
+      "details": "<div>奥古斯塔造成伤害时，获得最大生命2.5%+350的护盾，不可叠加，持续5秒，每0.5秒可生效1次。该护盾在切换至其他角色时不会继承。</div>",
+      "name": "固有技能: 荣誉的加护"
+    }
+  },
+  "chains": {
+    "SequenceNode1StainedinScorchedEarth": {
+      "details": "<div>·【以众愿为冕】每层使暴击伤害额外提升15%。<br>·【以众愿为冕】上限提高至2层。<br>·奥古斯塔施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·灼金的巡行</span>时，也可以获得1层【以众愿为冕】。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·迅击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·跃空</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·落袭</span>免疫打断。</div>",
+      "name": "于焦壤中蒙垢"
+    },
+    "SequenceNode2CleansedinCrimsonWar": {
+      "details": "<div>·【以众愿为冕】获得额外效果：每层使暴击提升20%。 <br>·奥古斯塔暴击高于100%时，每多出1%暴击，奥古斯塔暴击伤害提升2%，最高可提升100%暴击伤害。</div>",
+      "name": "于血戮中涤尘"
+    },
+    "SequenceNode3ForgedinRotandRuin": {
+      "details": "<div>以下技能的伤害倍率提升25%：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·后撤</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·烁雷·后撤</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·旋切</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·升拳</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·落袭</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·赫日威临·烈阳</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·赫日威临·不朽者之肃</span>。</div>",
+      "name": "于朽腐中砺骨"
+    },
+    "SequenceNode4AscentinSunandGlory": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·灼金的巡行</span>时，队伍中的角色的攻击提升20%，持续30秒。</div>",
+      "name": "于荣辉中孤行"
+    },
+    "SequenceNode5UnshakeninWrathfulTides": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">固有技能·荣誉的加护</span>获得护盾量提升50%。</div>",
+      "name": "于怒潮中卓立"
+    },
+    "SequenceNode6EngravedinRadiantLight": {
+      "details": "<div>·【以众愿为冕】的上限提升至4层。<br>·奥古斯塔暴击高于150%时，每多出1%暴击，奥古斯塔暴击伤害提升2%，最高可提升50%暴击伤害。<br>·奥古斯塔施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·旋切</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·升拳</span>时，可以获得2层【以众愿为冕】，每1秒仅可通过<span style=\"color:#ffd12f;\" class=\"font-bold\">于耀光中刻名</span>的效果获得2层【以众愿为冕】。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·旋切</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·升拳</span>过程中，会在原地额外引发【怒霆】，造成两次奥古斯塔攻击100%的<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为重击伤害。</div>",
+      "name": "于耀光中刻名"
+    }
+  },
+  "name": "奥古斯塔",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">重击·鸣铁</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。施放后短时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。</span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">闪避反击</span></span><br>成功闪避后一定时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，将会攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">空中闪避反击</span></span><br>空中成功闪避后一定时间内<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，消耗耐力进行空中下落攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">重击·烁雷·后撤</span></span><br>【战势】满时，<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·鸣铁</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·后撤</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，施放时消耗全部的【战势】。<br>·技能施放时，一定时间后<span style=\"color:#ffd12f;\" class=\"font-bold\">松开普攻</span>，或者再次<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·旋切</span>。<br>·技能被打断后一定时间内若没有离开地面，亦可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·旋切</span>。</span><br><br><span class=\"Title\">重击·烁雷·旋切</span></span><br>奥古斯塔舞剑旋转，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</span><br><br><span class=\"Title\">重击·烁雷·升拳</span></span><br>【战势】满时，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按跳跃</span>可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·升拳</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，施放时消耗全部的【战势】。<br>当施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·斩锋</span>时，若【战势】满，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按共鸣技能</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">跳跃</span>可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·升拳</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，施放时消耗全部的【战势】。<br>当施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·鸣铁</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·重击·鸣铁</span>时，若【战势】满，一定时间后<span style=\"color:#ffd12f;\" class=\"font-bold\">松开普攻</span>，或者再次<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">跳跃</span>可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·升拳</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，施放时消耗全部的【战势】。</span><br><br><span class=\"Title\">闪避反击·重击·鸣铁</span></span><br>【战势】满时，<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·重击·鸣铁</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为重击伤害。</span><br><br><span class=\"Title\">闪避反击·烁雷·后撤</span></span><br>【权炳】满时，地面闪避成功后<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>与<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·重击·鸣铁</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·烁雷·后撤</span>，施放时造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为重击伤害。<br>·技能施放时，一定时间后<span style=\"color:#ffd12f;\" class=\"font-bold\">松开普攻</span>，或者再次<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·旋切</span>。<br>·技能被打断后一定时间内若没有离开地面，亦可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·烁雷·旋切</span>。</span><br><br><span class=\"Title\">【战势】获取规则</span></span><br>【战势】上限为100点。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·鸣铁</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中闪避反击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·斩锋</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·重击·鸣铁</span>造成伤害时可以获得【战势】。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·灼金的巡行</span>时，回满【战势】。</div>",
+      "name": "常态攻击: 逐狩"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">共鸣技能·不败恒阳·迅击</span></span><br>【权炳】满时，奥古斯塔的<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·斩锋</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·迅击</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br>·技能施放时，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻或共鸣技能</span>，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·跃空</span>。<br>·短时间内被打断则可重新施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·迅击</span>。<br>·一定时间后被打断则可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·跃空</span>。<br>·可在空中施放。</span><br><br><span class=\"Title\">共鸣技能·不败恒阳·跃空</span></span><br>造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br>·技能施放时，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻或共鸣技能</span>，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·落袭</span>。<br>·短时间内被打断则可重新施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·跃空</span>。<br>·一定时间后被打断则可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·落袭</span>。<br>·仅可在空中施放。</span><br><br><span class=\"Title\">共鸣技能·不败恒阳·落袭</span></span><br>施放时消耗全部的【权炳】，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为重击伤害。<br>·施放时，获得1层【威慑】。<br>·仅可在空中施放。</span><br><br><span class=\"Title\">闪避反击·不败恒阳·迅击</span></span><br>【权炳】满时，地面闪避成功后<span style=\"color:#ffd12f;\" class=\"font-bold\">短按共鸣技能</span>，或者空中闪避成功后<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻或共鸣技能</span>，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·不败恒阳·迅击</span>，施放时造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为共鸣技能伤害。<br>·技能施放时，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻或共鸣技能</span>，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·跃空</span>。<br>·一定时间后被打断则可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·跃空</span>。</span><br><br><span class=\"Title\">【权炳】获取规则</span></span><br>【权炳】上限为100点。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">常态攻击</span>造成伤害时，可以获得【权炳】。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·灼金的巡行</span>时回复20%【权炳】。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·斩锋</span>时回复10%【权炳】。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·誓锋不殒</span>时回复40%【权炳】。</div>",
+      "name": "共鸣回路: 曜阳如我"
+    },
+    "introAttacks": {
+      "description": "<div>造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "变奏技能: 灼金的巡行"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">共鸣解放·誓锋不殒</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">短按共鸣解放松开时</span>可施放该技能，奥古斯塔发动横扫斩击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为重击伤害。</span><br><br><span class=\"Title\">共鸣解放·赫日威临</span></span><br>当存在2层【威慑】时，<span style=\"color:#ffd12f;\" class=\"font-bold\">长按共鸣解放</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·赫日威临</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·赫日威临</span>施放时不消耗共鸣能量，而是消耗2层【威慑】。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·赫日威临</span>时，展开<span style=\"color:#ffd12f;\" class=\"font-bold\">王之界域</span>，并且进入7秒的<span style=\"color:#ffd12f;\" class=\"font-bold\">俯首之刻</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">俯首之刻</span>持续期间时间暂时停止，<span style=\"color:#ffd12f;\" class=\"font-bold\">不能切换角色</span>，仅能施放<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日威临·烈阳</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日威临·不朽者之肃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>，处于空中状态时可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">俯首之刻</span>期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">长按普攻</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日威临·烈阳</span>。可在水面行走且不消耗耐力。<br>·若进行<span style=\"color:#ffd12f;\" class=\"font-bold\">场景、玩法、或功能交互</span>时，将强制结束<span style=\"color:#ffd12f;\" class=\"font-bold\">俯首之刻</span>，且不会自动施放<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日威临·不朽者之肃</span>。</span><br><br><span class=\"Title\">赫日威临·烈阳</span></span><br>造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此伤害为重击伤害。施放9次<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日威临·烈阳</span>后，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻或共鸣解放</span>可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日威临·不朽者之肃</span>。</span><br><br><span class=\"Title\">赫日威临·不朽者之肃</span></span><br>造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为重击伤害。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日威临·不朽者之肃</span>时解除<span style=\"color:#ffd12f;\" class=\"font-bold\">俯首之刻</span>，技能结束时消耗全部的【以众愿为冕】，且队伍中除奥古斯塔外的其他角色离场。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">俯首之刻</span>结束时自动施放<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日威临·不朽者之肃</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">俯首之刻</span>持续期间可<span style=\"color:#ffd12f;\" class=\"font-bold\">长按共鸣解放</span>，提前施放<span style=\"color:#ffd12f;\" class=\"font-bold\">赫日威临·不朽者之肃</span>。</span><br><br><span class=\"Title\">王之界域</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">王之界域</span>持续30秒。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">王之界域</span>存在时：队伍中角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>时，获得基于奥古斯塔最大生命5%+650的护盾，不可叠加，持续10秒。该护盾在切换至其他角色时不会继承。</span><br><br><span class=\"Title\">【威慑】获取方式</span></span><br>【威慑】上限为2层。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·不败恒阳·落袭</span>时，奥古斯塔获得1层【威慑】。<br>·队友处于奥古斯塔<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能·不屈的战歌</span>的效果期间，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能</span>时，奥古斯塔获得1层【威慑】。</div>",
+      "name": "共鸣解放: 至日的征伐"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登场角色获得如下效果，持续14秒，若切换至其他角色则如下效果提前结束：<br>·全伤害加深15%。<br>·施放延奏技能时，让队伍中的奥古斯塔获得1层【威慑】与1层【以众愿为冕】。</span><br><br><span class=\"Title\">【以众愿为冕】</span></span><br>每层使导电伤害加成提升15%，上限为1层。<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·赫日威临·不朽者之肃</span>结束时，清除自身全部的【以众愿为冕】。</div>",
+      "name": "延奏技能: 不屈的战歌"
+    },
+    "skillAttacks": {
+      "description": "<div>奥古斯塔挥刀跳劈，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "共鸣技能: 斩锋"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·长刃"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillBattlesongoftheUnyielding": {
+      "details": "<div>下一位登场角色获得如下效果，持续14秒，若切换至其他角色则如下效果提前结束： ·全伤害加深15%。",
+      "name": "Outro Skill: 不屈的战歌"
+    },
+    "SequenceNode4AscentinSunandGlory": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·灼金的巡行</span>时，队伍中的角色的攻击提升20%，持续30秒。",
+      "name": "Sequence Node 4: 于荣辉中孤行"
+    }
+  }
+}

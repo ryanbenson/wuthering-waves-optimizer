@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "ImpromptuShowDodgeCounterDMG": "Ausweichangriffsschaden",
+    "ImpromptuShowStage1DMG": "SCH der Phase 1",
+    "ImpromptuShowStage2DMG": "SCH der Phase 2",
+    "ImpromptuShowStage3DMG": "SCH Phase 3"
+  },
+  "buffs": {
+    "InherentSkillHarmonicControl": {
+      "details": "<div>8 Sekunden nach dem Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Leidenschaftliche Variation</span> wird der Schaden des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmonische Kontrolle</span> um 25% erhöht.</div>",
+      "name": "Angeborener Skill: Harmonische Kontrolle"
+    },
+    "InherentSkillRhythmicVibrato": {
+      "details": "<div>Während der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Brennende Rhapsodie</span> erhöht jeder Treffer der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> den Schaden der nächsten Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> um 1.5%, kann jedoch nur einmal alle 0.35 Sekunden ausgelöst werden und ist bis zu 50 Mal stapelbar. Der Effekt wird nach dem Ende der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Brennende Rhapsodie</span> zurückgesetzt.</div>",
+      "name": "Angeborener Skill: Rhythmische Vibration"
+    }
+  },
+  "chains": {
+    "SequenceNode1SolitaryEtude": {
+      "details": "<div>Während der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Brennende Rhapsodie</span> startet Mortefi koordinierte Angriffe, wenn der auf dem Feld befindliche Charakter ihre Resonanzskills einsetzt, und feuert 2 Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> Treffer, die <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursachen.</div>",
+      "name": "Einsame Übungsstunde"
+    },
+    "SequenceNode2HypocriticalHymn": {
+      "details": "<div>Nach der Verwendung des Echo-Skills stellt Mortefi zusätzliche 10 Resonanzenergie wieder her. Dies kann einmal alle 20s ausgelöst werden.</div>",
+      "name": "Heuchlerisches Loblied"
+    },
+    "SequenceNode3FlamingRecitativo": {
+      "details": "<div>Während der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Brennende Rhapsodie</span> wird der Krit. SCH der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> um 30% erhöht.</div>",
+      "name": "Vorgeheiztes Vorspiel"
+    },
+    "SequenceNode4CatharticWaltz": {
+      "details": "<div>Die Dauer der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Brennende Rhapsodie</span> wird um 7s verlängert.</div>",
+      "name": "Entladener Walzer"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>Wenn Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Gewaltvolles Finale</span> eingestzt wird, erhöht sich der ANG aller Teammitglieder um 20% für 20s.</div>",
+      "name": "Schweigendes Wutlied"
+    },
+    "SequenceNodeFuneraryQuartet": {
+      "details": "<div>Wenn der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Leidenschaftliche Variation</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Wutfuge</span> ein Ziel trifft, werden koordinierte Angriffe ausgelöst, um 4 <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span>-Treffer der Resonanzbefreiung abzufeuern und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen. Der Schaden des auf diese Weise abgefeuerten <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> der Resonanzbefreiung wird um 50% reduziert.</div>"
+    }
+  },
+  "name": "Mortefi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Mortefi benutzt seine Doppelpistolen und Feuer, um bis zu 4 kontinuierliche Angriffe auszuführen, die <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Mortefi geht in den Zielzustand für einen stärkeren Schuss.<br>Der abgefeuerte Schuss verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span>.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Mortefi verbraucht kontinuierlich Ausdauer und führt mehrere kontinuierliche Schüsse auf das Ziel in der Luft aus, die <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach erfolgreichem <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#fbcaad;\">Fusion-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Spontane Show"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Resonanzskill: Wutfuge</span></span><br>Wenn Mortefis „Wutwert“ 100 erreicht, wird sein <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Wutfuge</span> ersetzt.<br>Beim Einsatz der Wutfuge verbraucht Mortefi den gesamten „Wutwert“, um Hochgeschwindigkeits-Flammenblitze freizusetzen, die <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursachen, der als Resonanzskill-SCH gilt.<br> </span><br><br><span class=\"Title\">Wutwert</span></span><br>Mortefi kann bis zu 100 Wutwerte halten.<br>Wenn der normale Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Spontane Show</span> das Ziel trifft, wird „Wutwert“ wiederhergestellt.<br>Wenn der Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Dissonanz</span> das Ziel trifft, wird „Wutwert“ wiederhergestellt.<br>Wenn der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Leidenschaftliche Variation</span> das Ziel trifft, wird „Wutwert“ wiederhergestellt.<br>Innerhalb von 5 s nach dem Einsatz der <span style=\"color:#ffd12f;\" class=\"font-bold\">Leidenschaftlichen Variation</span> stellt der Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Spontane Show</span>, der das Ziel trifft, zusätzlich „Wutwert“ wieder her.</div>",
+      "name": "Kraftkreislauf: Wutfuge"
+    },
+    "introAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span>.</div>",
+      "name": "Intro-Skill: Dissonanz"
+    },
+    "liberationAttacks": {
+      "description": "<div>Verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span> und wendet <span style=\"color:#ffd12f;\" class=\"font-bold\">Brennende Rhapsodie</span> auf alle Charaktere im Team an.<br> </span><br><br><span class=\"Title\">Brennende Rhapsodie</span></span><br>Wenn der Charakter auf dem Feld mit seinem <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> das Ziel trifft, startet Mortefi einen Koordinierten Angriff und feuert 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> ab.<br>Wenn der Charakter auf dem Feld mit seinem <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff</span> das Ziel trifft, startet Mortefi einen Koordinierten Angriff und feuert 2 <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> ab.<br>Mortefi kann alle 0.35s einen Koordinierten Angriff starten.<br> </span><br><br><span class=\"Title\">Marcato</span></span><br>Verursacht <span style=\"color:#fbcaad;\">Fusion-SCH</span>.</div>",
+      "name": "Resonanzbefreiung: Gewaltvolles Finale"
+    },
+    "outroAttacks": {
+      "description": "<div>Der als Nächstes eingewechselte Resonator erhält 38% Schadensverstärkung für schwere Angriffe. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro-Skill: Wutübertragung"
+    },
+    "skillAttacks": {
+      "description": "<div>Schicke einen blitzenden Blitz aus Flammen nach vorne, der <span style=\"color:#fbcaad;\">Fusion-SCH</span> verursacht.</div>",
+      "name": "Resonanzskill: Leidenschaftliche Variation"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Pistolen"
+    }
+  },
+  "teamBuffs": {
+    "RageTransposition": {
+      "details": "<div>Der als Nächstes eingewechselte Resonator erhält 38% Schadensverstärkung für schwere Angriffe. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro: Wutübertragung"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>Wenn Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Gewaltvolles Finale</span> eingestzt wird, erhöht sich der ANG aller Teammitglieder um 20% für 20s.</div>",
+      "name": "Sequence Node 6: Schweigendes Wutlied"
+    }
+  }
+}

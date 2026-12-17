@@ -72,7 +72,7 @@ export const forteCircuitAttacks = {
       type: "Skill",
     },
     {
-      key: "HeavyAttackDMG",
+      key: "IncarnationHeavyAttackDMG",
       label: "Incarnation - Heavy Attack DMG",
       talents: {
         "1": "24.00% + 56.00%",

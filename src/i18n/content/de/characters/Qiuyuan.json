@@ -1,0 +1,108 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "SCH von Ausweichangriff",
+    "HeavyAttackDMG": "Schwerer Angriff-SCH",
+    "MidairAttackDMG": "Luftangriffsschaden",
+    "Stage1DMG": "SCH der Phase 1",
+    "Stage2DMG": "SCH der Phase 2",
+    "Stage3DMG": "SCH der Phase 3",
+    "ThusSpoketheBladeInkwashStage1DMG": "SCH von Also sprach die Klinge: Tuscheschwung I",
+    "ThusSpoketheBladeInkwashStage2DMG": "SCH von Also sprach die Klinge: Tuscheschwung II",
+    "ThusSpoketheBladeInkwashStage3DMG": "SCH von Also sprach die Klinge: Tuscheschwung III",
+    "ThusSpoketheBladeInkwashStage4DMG": "SCH von Also sprach die Klinge: Tuscheschwung IV",
+    "ThusSpoketheBladeToSacrificeDMG": "SCH von Also sprach die Klinge: Das Opfer",
+    "ThusSpoketheBladeToSaveDMG": "SCH von Also sprach die Klinge: Die Rettung",
+    "ThusSpoketheBladeToTeachDMG": "SCH von Also sprach die Klinge: Die Lehre",
+    "UndauntedWayfarerDMG": "SCH von Furchtloser Wanderer"
+  },
+  "buffs": {
+    "InherentSkillDrinkAwayWoesAgeOld": {
+      "details": "<div>Beim Wirken des Echo-Skills absorbiert Qiuyuans Bambuskrug die überschüssige Energie und braut daraus <span style=\"color:#ffd12f;\" class=\"font-bold\">Fließendes Allheilmittel</span>.<br>Beim nächsten Erhalt von Schwertmonolog verbraucht Qiuyuan <span style=\"color:#ffd12f;\" class=\"font-bold\">Fließendes Allheilmittel</span>, um seinen ANG für 20 Sek. um 10% zu erhöhen.</div>",
+      "name": "Angeborener Skill: Ich will mit dir den Gram von tausend Äonen ertränken"
+    },
+    "InherentSkillQuietudeWithin": {
+      "details": "<div>Qiuyuan erhält beim Eintritt in den Zustand Tintenvers der Seele den Effekt <span style=\"color:#ffd12f;\" class=\"font-bold\">Innere Ruhe</span>, der 10 Sek. anhält. Dieser Effekt kann einmal alle 22 Sek. ausgelöst werden.<br>Ziele erleiden 50% mehr SCH durch die Schweren Angriffe <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Lehre</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Rettung</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Das Opfer</span>. <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Das Opfer</span> stellt beim Treffer zusätzlich 30 Pkt. Concerto-Energie wieder her.<br>– Dieser Effekt endet vorzeitig, wenn Qiuyuan ausgewechselt wird.</div>",
+      "name": "Angeborener Skill: Innere Ruhe"
+    },
+    "SunderingStrike": {
+      "details": "<div>Für je 1% von Qiuyuans Krit. Rate über 50% erhöht das Wirken der Resonanzbefreiung den Krit. SCH aller aktiven Teammitglieder in der Nähe für 30 Sek. um 2%, bis zu 30%.</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1SwordSheathedMindUnclouded": {
+      "details": "<div>Qiuyuan ist während des Wirkens von <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Lehre</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Rettung</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Das Opfer</span> immun gegen Unterbrechungen.<br>Krit. Rate + 20%.</div>",
+      "name": "Schwert in der Scheide, Geist im Klaren"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>Bambusschatten gewährt beim Erhalt einen zusätzlichen Effekt: Erhöht den Echo-Skill-SCH aller Teammitglieder in der Nähe um 30%.</div>",
+      "name": "O Klinge, ich lehre nicht mehr"
+    },
+    "SequenceNode3OBladeIWhoSaveNoMore": {
+      "details": "<div>Erhöht den SCH-Multiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Spaltender Hieb</span> um 500%.<br>Wenn Qiuyuans Concerto-Energie voll ist und er sich nicht im Tintenvers des Geistes-Zustand befindet, wird sein <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> durch den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Strohmantel im Nieselregen</span> ersetzt. <span style=\"color:#ffd12f;\" class=\"font-bold\">Strohmantel im Nieselregen</span> kann alle 20 Sek. eingesetzt werden.<br>Beim Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Strohmantel im Nieselregen</span> wird die <span style=\"color:#ffd12f;\" class=\"font-bold\">Innere Ruhe</span> vorzeitig beendet; Qiuyuan verbraucht 60 Pkt. Concerto-Energie, stellt 400 Pkt. Schwertmonolog wieder her und fügt dem Ziel <span style=\"color:#c7ffed\";>Aero-SCH</span> in Höhe von 500% seines ANG zu (gilt als Echo-Skill-SCH). Der nächste Normale Angriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> wird durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Tuscheschwung</span> – Phase 3 ersetzt.<br>Nach Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Strohmantel im Nieselregen</span> erhält Qiuyuan beim nächsten Eintritt in den Zustand Tintenvers der Seele nicht den Effekt <span style=\"color:#ffd12f;\" class=\"font-bold\">Innere Ruhe</span>, stattdessen wird der SCH-Multiplikator von <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Lehre</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Rettung</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Das Opfer</span> um 600% erhöht. <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Das Opfer</span> stellt beim Treffer zusätzlich 30 Pkt. Concerto-Energie wieder her.<br>Nach dem Wirken von <span style=\"color:#ffd12f;\" class=\"font-bold\">Strohmantel im Nieselregen</span> wird im Einzelspielermodus der nächste <span style=\"color:#ffd12f;\" class=\"font-bold\">Outro-Skill</span> durch den Outro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Scheide fällt, neue Triebe sprießen</span> ersetzt und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span> in Höhe von 500% von Qiuyuans ANG (gilt als Echo-Skill-SCH).</div>",
+      "name": "O Klinge, ich rette nicht mehr"
+    },
+    "SequenceNode4OBladeIWhoSacrificeNoMore": {
+      "details": "<div>Erhöht Qiuyuans ANG um 20%.</div>",
+      "name": "O Klinge, ich opfere nicht mehr"
+    },
+    "SequenceNode5OBladeIWhoAwaittobeWielded": {
+      "details": "<div>Qiuyuan ignoriert 15% der VTD des Ziels.</div>",
+      "name": "O Klinge, ich warte auf meinen Erkenner"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpoke": {
+      "details": "<div>Wenn Qiuyuan den Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Das Opfer</span> wirkt, versetzt er umliegende Gegner für 5 Sek. in Stagnation. Dieser Effekt wirkt nicht im Koop-Modus. Beim Wechsel des Resonators oder wenn die Ziele Schaden erleiden, wird der Stagnationseffekt aufgehoben.<br>Wenn Qiuyuan den Zustand Tintenvers der Seele beendet und der aktive Resonator im Team ist, verursacht er an Gegnern im Umkreis <span style=\"color:#c7ffed\";>Aero-SCH</span> in Höhe von 600% seines ANG (gilt als Echo-Skill-SCH).<br>Beim Wirken des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Strohmantel im Nieselregen</span> erhöht sich Qiuyuans Krit. SCH für 6 Sek. um 100%. Dieser Effekt endet vorzeitig, wenn Qiuyuan ausgewechselt wird.</div>",
+      "name": "So habe ich vernommen, gesehen und gesprochen"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpokeStrawCapeinDrizzlyRain": {
+      "details": "<div>Beim Wirken des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Strohmantel im Nieselregen</span> erhöht sich Qiuyuans Krit. SCH für 6 Sek. um 100%. Dieser Effekt endet vorzeitig, wenn Qiuyuan ausgewechselt wird.</div>"
+    }
+  },
+  "name": "Qiuyuan",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Führt bis zu 3 aufeinanderfolgende Angriffe aus und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>.</span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Verbraucht Ausdauer, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen. {Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} innerhalb einer bestimmten Zeit nach dem Wirken des Schweren Angriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um den Standardangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Tuscheschwung</span> – Phase 4 auszuführen.</span><br><br><span class=\"Title\">Luftangriff</span></span><br>Verbraucht Ausdauer, um einen Sturzangriff auszuführen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.</span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen (gilt als Schwerer Angriff-SCH).<br>Sollte Qiuyuan innerhalb einer bestimmten Zeit nach dem Wirken eines <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriffs</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriffs</span> von einem Gegner angegriffen werden, wird er immun gegen den Schaden sein und einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> ausführen, der das Ziel trifft und <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.</div>",
+      "name": "Normaler Angriff: Tuscheschwung"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff: Also sprach die Klinge: Tuscheschwung</span></span><br>Hält Qiuyuan 200 Pkt. Schwertmonolog, wird sein <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> durch Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Tuscheschwung</span> ersetzt, der bis zu vier aufeinanderfolgende Angriffe ausführt und <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht (gilt als Schwerer Angriff-SCH).</span><br><br></span><br><span class=\"Title\">Bambusschatten</span></span><br>Hält Qiuyuan 400 Pkt. Schwertmonolog, erhält er den Effekt <span style=\"color:#ffd12f;\" class=\"font-bold\">Bambusschatten</span>, der den Echo-Skill-Schadensbonus aller aktiven Teammitglieder in der Nähe 30 s lang um 30% erhöht.</span><br><br><span class=\"Title\">Tintenvers des Geistes</span></span><br>Ist Schwertmonolog voll, tritt Qiuyuan in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Tintenvers des Geistes</span> ein und sein <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> wird durch den Schweren Angriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Rettung</span> ersetzt. Hält 8 Sek. an.<br>Halte im Zustand „Tintenvers des Geistes“ den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt, um Schwertmonolog zu verbrauchen und die Schweren Angriffe <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Lehre</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Rettung</span> und <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Das Opfer</span> hintereinander auszuführen. Dabei verursacht Qiuyuan <span style=\"color:#c7ffed\";>Aero-SCH</span> (gilt als Schwerer Angriff-SCH).  <br>- Das Ausführen von <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Lehre</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Die Rettung</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Das Opfer</span> gilt als Einsatz eines <span style=\"color:#ffd12f;\" class=\"font-bold\">Echo-Skills</span>.<br>- Der „Tintenvers des Geistes“-Zustand endet, sobald der Schwertmonolog aufgebraucht ist.</span><br><br><span class=\"Title\">Schwertmonolog</span></span><br>Qiuyuan kann bis zu 600 Pkt. Schwertmonolog halten.<br>– Beim Ausführen vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>: Phase 3 erhält Qiuyuan 100 Pkt. Schwertmonolog.<br>– Beim Ausführen von <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Tuscheschwung</span> erhält Qiuyuan für jede Phase 100 Pkt. Schwertmonolog.<br>– Beim Ausführen vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> erhält Qiuyuan 100 Pkt. Schwertmonolog.<br>– Beim Ausführen vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> erhält Qiuyuan 400 Pkt. Schwertmonolog.<br>– Während des Zustands Tintenvers des Geistes kann kein Schwertmonolog erhalten werden.<br>– Schwertmonolog wird entfernt, sobald der Tintenvers des Geistes-Zustand endet.</div>",
+      "name": "Kraftkreislauf: Smaragdschneide"
+    },
+    "introAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span> (gilt als Schwerer Angriff-SCH).<br>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} innerhalb einer bestimmten Zeit nach Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, um Standardangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Also sprach die Klinge: Tuscheschwung</span> – Phase 3 auszuführen.</div>",
+      "name": "Intro-Skill: Angriff ins Unvermeidliche"
+    },
+    "liberationAttacks": {
+      "description": "<div>Verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span> an allen Zielen im Wirkungsbereich (gilt als Echo-Skill-SCH).<br>Für je 1% von Qiuyuans Krit. Rate über 50% erhöht das Wirken der Resonanzbefreiung den Krit. SCH aller aktiven Teammitglieder in der Nähe für 30 Sek. um 2%, bis zu 30%.</div>",
+      "name": "Resonanzbefreiung: Spaltender Hieb"
+    },
+    "outroAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span> in Höhe von 100% von Qiuyuans ANG (gilt als Echo-Skill-SCH).<br>Der als Nächstes eingewechselte Resonator verursacht 14 Sek. lang 50% mehr Echo-Skill-SCH. Dieser Effekt endet vorzeitig, wenn er ausgewechselt wird.</div>",
+      "name": "Outro-Skill: Schlage, ehe du bereit bist"
+    },
+    "skillAttacks": {
+      "description": "<div>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span>, damit Qiuyuan nach vorn stürmt und <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht (gilt als Echo-Skill-SCH). Wirkt Qiuyuan unmittelbar vor einem gegnerischen Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span>, ist er immun gegen diesen Schaden und versetzt nahe Gegner in Stagnation; dieser <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> ist zudem immun gegen Unterbrechungen.<br>Beim Wechsel zu einem anderen Resonator wird der Stagnationseffekt aufgehoben.</span><br><br><span class=\"Title\">Furchtloser Wanderer</span></span><br>Halte <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> gedrückt, damit Qiuyuan in die Luft springt und nach vorn stürmt; dabei fügt er dem Ziel <span style=\"color:#c7ffed\";>Aero-SCH</span> zu (gilt als Echo-Skill-SCH).<br>Befindet sich kein Ziel in der Nähe, wenn du <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> gedrückt hältst, verbraucht Qiuyuan Ausdauer, um in die Höhe zu springen und nach vorn zu stürmen. Der Luftvorstoß kann eine gewisse Zeit lang dauern. Ist Qiuyuans Ausdauer erschöpft oder lässt du <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> los, landet er vorzeitig. Sollte es bei der Landung Ziele in der Nähe geben, fügt Qiuyuan ihnen <span style=\"color:#c7ffed\";>Aero-SCH</span> zu (gilt als Echo-Skill-SCH). Dieser Skill kann in der Luft eingesetzt werden.</div>",
+      "name": "Resonanzskill: Durch den Hain"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Schwert"
+    }
+  },
+  "teamBuffs": {
+    "BamboosShade": {
+      "details": "Hält Qiuyuan 400 Pkt. Schwertmonolog, erhält er den Effekt <span style=\"color:#ffd12f;\" class=\"font-bold\">Bambusschatten</span>, der den Echo-Skill-Schadensbonus aller aktiven Teammitglieder in der Nähe 30 s lang um 30% erhöht.</span>"
+    },
+    "OutroSkillStrikeBeforeReady": {
+      "details": "Der als Nächstes eingewechselte Resonator verursacht 14 Sek. lang 50% mehr Echo-Skill-SCH.",
+      "name": "Outro Skill: Schlage, ehe du bereit bist"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>Bambusschatten gewährt beim Erhalt einen zusätzlichen Effekt: Erhöht den Echo-Skill-SCH aller Teammitglieder in der Nähe um 30%.</div>",
+      "name": "Sequence Node 2: O Klinge, ich lehre nicht mehr"
+    },
+    "SunderingStrike": {
+      "details": "Für je 1% von Qiuyuans Krit. Rate über 50% erhöht das Wirken der Resonanzbefreiung den Krit. SCH aller aktiven Teammitglieder in der Nähe für 30 Sek. um 2%, bis zu 30%.</div>",
+      "name": "Spaltender Hieb"
+    }
+  }
+}

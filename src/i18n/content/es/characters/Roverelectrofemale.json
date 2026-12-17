@@ -1,0 +1,106 @@
+{
+  "attacks": {
+    "BasicAttackRepelDMG": "Daño de ATQ básico: Repeler",
+    "BasicAttackStage1DMG": "Daño del 1.º ATQ básico",
+    "BasicAttackStage2DMG": "Daño del 2.º ATQ básico",
+    "BasicAttackStage3DMG": "Daño del 3.º ATQ básico",
+    "BasicAttackStage4DMG": "Daño del 4.º ATQ básico",
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "MidAirAttackHavocStage1DMG": "Daño del 1.º ATQ aéreo: Destrucción",
+    "MidAirAttackHavocStage2DMG": "Daño del 2.º ATQ aéreo: Destrucción",
+    "MidAirAttackHavocStage3DMG": "Daño del 3.º ATQ aéreo: Destrucción",
+    "OvershockDMG": "Daño de Sobrechoque",
+    "ThrumOfAllSoundsAeroDMG": "Daño de Oleaje de sonidos: Aero",
+    "ThrumOfAllSoundsAeroMidAirAttackHealing": "Curación de Oleaje de sonidos: Ataque aéreo de Aero",
+    "ThrumOfAllSoundsAeroMidAirAttackStage1DMG": "Daño del 1.º Oleaje de sonidos: ATQ aéreo de Aero",
+    "ThrumOfAllSoundsAeroMidAirAttackStage2DMG": "Daño del 2.º Oleaje de sonidos: ATQ aéreo de Aero",
+    "ThrumOfAllSoundsAeroPlungingAttackDMG": "Daño de Oleaje de sonidos: ATQ descendente de Aero",
+    "ThrumOfAllSoundsHavocMidAirAttackStage1DMG": "Daño del 1.º Oleaje de sonidos: ATQ aéreo de Destrucción",
+    "ThrumOfAllSoundsHavocMidAirAttackStage2DMG": "Daño del 2.º Oleaje de sonidos: ATQ aéreo de Destrucción",
+    "ThrumOfAllSoundsHavocMidAirAttackStage3DMG": "Daño del 3.º Oleaje de sonidos: ATQ aéreo de Destrucción",
+    "ThrumOfAllSoundsHavocStage1DMG": "Daño del 1.º Oleaje de sonidos: Destrucción",
+    "ThrumOfAllSoundsHavocStage2DMG": "Daño del 2.º Oleaje de sonidos: Destrucción",
+    "ThrumOfAllSoundsHavocStage3DMG": "Daño del 3.º Oleaje de sonidos: Destrucción",
+    "ThrumOfAllSoundsSilencingBladeDMG": "Daño de Oleaje de sonidos: Hoja silenciadora",
+    "ThrumOfAllSoundsSpectroStage1DMG": "Daño del 1.º Oleaje de sonidos: Espectro",
+    "ThrumOfAllSoundsSpectroStage2DMG": "Daño del 2.º Oleaje de sonidos: Espectro",
+    "ThrumOfAllSoundsSpectroStage3DMG": "Daño del 3.º Oleaje de sonidos: Espectro",
+    "ThunderBaneDMG": "Daño de Perdición del trueno"
+  },
+  "buffs": {
+    "InherentSkillDecipher": {
+      "details": "<div>Tras infligir daño con la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrechoque</span>, Errante: Electro aplica 10 acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamarada eléctrica</span> al objetivo.</div>",
+      "name": "Habilidad inherente: Desciframiento"
+    },
+    "InherentSkillRegression": {
+      "details": "<div>Tras lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrechoque</span> manteniendo pulsada <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span>, la Bonif. de daño de Habilidad de resonancia de Errante: Electro aumenta un 20% durante 20 s o hasta cambiar de personaje.</div>",
+      "name": "Habilidad inherente: Regresión"
+    }
+  },
+  "chains": {
+    "SequenceNode1CelestialIngenuity": {
+      "details": "<div>Al lanzar un <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque normal</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos</span>, aumenta la Anti-interrupción durante 0.5 s.</div>",
+      "name": "Ingenuidad celestial"
+    },
+    "SequenceNode2ThousandfoldArtifice": {
+      "details": "<div>Tras infligir daño con la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tácticas definitivas</span>, Errante: Electro aplica 5 acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamarada eléctrica</span> al objetivo.</div>",
+      "name": "Milésimo artificio"
+    },
+    "SequenceNode3AlchemyOfWonders": {
+      "details": "<div>El multiplicador de daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrechoque</span> aumenta un 20%.</div>",
+      "name": "Alquimia milagrosa"
+    },
+    "SequenceNode4EarthquakingRumble": {
+      "details": "<div>El multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tácticas definitivas</span> aumenta un 20%.</div>",
+      "name": "Estruendo sísmico"
+    },
+    "SequenceNode5PrincipleOfChange": {
+      "details": "<div>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonancia suprema</span>, el Daño CRIT aumenta un 20%.</div>",
+      "name": "Principio del cambio"
+    },
+    "SequenceNode6MindSDepthsInACasket": {
+      "details": "<div>Los multiplicadores de daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos</span> y de <span style=\"color:#ffd12f;\" class=\"font-bold\">Perdición del trueno</span> aumentan un 20%.</div>",
+      "name": "Cofre de lo insondable de la mente"
+    }
+  },
+  "name": "Errante: Electro ♀",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Ejecuta hasta 4 ataques consecutivos que infligen <span style=\"color:#ebb0ff;\">Daño Electro</span>.</span><br><br><span class=\"Title\">Postura de desvío</span></span><br>Mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para consumir resistencia y entrar en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Postura de desvío</span>.<br>En la <span style=\"color:#ffd12f;\" class=\"font-bold\">Postura de desvío</span>, Errante: Electro es inmune a interrupciones, recibe un 60% menos de daño y consume resistencia de forma continua. Suelta <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para finalizar este estado y ejecutar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe de contraataque</span>, que inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br>Si recibe un ataque del objetivo durante el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe de contraataque</span> dentro de un tiempo determinado, es inmune a ese daño, estanca al objetivo brevemente y, a continuación, ejecuta el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe de contraataque: Desmenuzar</span>, que inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de ejecutar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe de contraataque</span> para realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º Ataque básico</span>.<br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de ejecutar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe de contraataque: Desmenuzar</span> para realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo: Destrucción</span>.<br>En la <span style=\"color:#ffd12f;\" class=\"font-bold\">Postura de desvío</span>, mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para consumir resistencia de forma continua y pulsa una dirección para realizar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Evasión: Parpadeo</span>. Puede activarse una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión exitosa</span> poco después de lanzar esta habilidad.</span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para ejecutar un Ataque descendente que inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>.</span><br><br><span class=\"Title\">Ataque aéreo: Destrucción</span></span><br>Ejecuta hasta 3 ataques consecutivos que infligen <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de ejecutar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque aéreo: Destrucción</span> para realizar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Repeler</span>.</span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Tras una evasión exitosa, pulsa rápidamente <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para atacar al objetivo e infligir <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de lanzar esta habilidad para ejecutar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span>.</span><br><br><span class=\"Title\">Contraataque evasivo aéreo</span></span><br>Tras una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión aérea</span> exitosa, pulsa rápidamente <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para realizar un Ataque descendente que consume resistencia e inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Ataque normal: Disuasión"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Habilidad de resonancia: Sobrechoque</span></span><br>Al alcanzar el límite máximo de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrecarga eléctrica</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> se reemplaza por la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrechoque</span>.<br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de lanzar esta habilidad para ejecutar el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span>.<br>Se puede lanzar en el aire.<br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrechoque</span>, que inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>. A continuación, agota la <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrecarga eléctrica</span> y otorga un 10% de Bonif. de ATQ a todos los personajes del equipo durante 20 s.<br>Mantén pulsada <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrechoque</span>, que consume 60 puntos de Energía de Concierto e inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>. A continuación, Errante: Electro agota la <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrecarga eléctrica</span> y entra en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonancia suprema</span>.</span><br><br><span class=\"Title\">Resonancia suprema</span></span><br>En la <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonancia suprema</span>, Errante: Electro desbloquea la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos</span>. En combate, consume cada segundo un 10% del límite máximo de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ira del trueno</span>.<br>En el suelo, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para ejecutar hasta 7 ataques consecutivos. Los 3 primeros son <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos: Espectro</span>, que infligen <span style=\"color:#f8e56cff;\">Daño Espectro</span>. Los siguientes 3 son <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos: Destrucción</span>, que infligen <span style=\"color:#fcc4db;\">Daño Destrucción</span>. El último es <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos: Hoja silenciadora</span>, que inflige <span style=\"color:#c7ffed\";>Daño Aero</span>.<br>En el suelo, mantén pulsada <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos: Aero</span>, que inflige <span style=\"color:#c7ffed\";>Daño Aero</span> y eleva a Errante: Electro al aire.<br>En el aire, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para ejecutar hasta 6 ataques aéreos consecutivos. Los 3 primeros son <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos: Ataque aéreo de Destrucción</span>, que infligen <span style=\"color:#fcc4db;\">Daño Destrucción</span>. Los siguientes 2 son <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos: Ataque aéreo de Aero</span>, que infligen <span style=\"color:#c7ffed\";>Daño Aero</span> y restauran PS a todos los aliados cercanos. El último es <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos: Ataque descendente de Aero</span>, que inflige <span style=\"color:#c7ffed\";>Daño Aero</span>. Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> poco después de aterrizar para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos: Hoja silenciadora</span>.<br>En el aire, mantén pulsada <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos: Ataque descendente de Aero</span>.<br>Al golpear con <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos</span>, se activa <span style=\"color:#ffd12f;\" class=\"font-bold\">Perdición del trueno</span>, que inflige <span style=\"color:#ebb0ff;\">Daño Electro</span> a los objetivos en el área y se considera <span style=\"color:#ffd12f;\" class=\"font-bold\">daño de Habilidad de resonancia</span>.<br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonancia suprema</span>, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> poco después de ejecutar un Ataque básico para lanzar distintos tipos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos</span> según el Ataque básico ejecutado.</span><br><br><span class=\"Title\">Sobrecarga eléctrica</span></span><br>Máximo de 120 puntos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrecarga eléctrica</span>.<br>Se restaura la <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrecarga eléctrica</span> al infligir daño con la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Furia atronadora</span>, el Ataque normal <span style=\"color:#ffd12f;\" class=\"font-bold\">Disuasión</span>, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Trueno estrepitoso</span> o el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Repeler</span>.</span><br><br><span class=\"Title\">Ira del trueno</span></span><br>Máximo de 100 puntos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ira del trueno</span>.<br>Al entrar en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonancia suprema</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Ira del trueno</span> se restaura al máximo.<br>Se restaura la <span style=\"color:#ffd12f;\" class=\"font-bold\">Ira del trueno</span> al infligir daño con <span style=\"color:#ffd12f;\" class=\"font-bold\">Oleaje de sonidos</span>.</div>",
+      "name": "Circuito del Forte: Mandato de los innumerables presagios"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo e inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Habilidad Intro: Furia atronadora"
+    },
+    "liberationAttacks": {
+      "description": "<div>Lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">Réquiem del trueno</span> e inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Liberación de resonancia: Tácticas definitivas"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante obtiene el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo eléctrico</span>, que finaliza tras 20 s o al cambiar de personaje.<br>Tras aplicar Efectos Negativos, el personaje con <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo eléctrico</span> agota el <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo eléctrico</span> y todo el daño que inflige se amplifica un 25% durante 14 s o hasta cambiar de personaje.<br>Al lanzar la Habilidad Outro, Errante: Electro finaliza el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonancia suprema</span> y agota la <span style=\"color:#ffd12f;\" class=\"font-bold\">Ira del trueno</span>.</div>",
+      "name": "Habilidad Outro: Truenos retumbantes"
+    },
+    "skillAttacks": {
+      "description": "<div>Lanza el Gancho fallanubes para desplazarte hasta el objetivo e infligir <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de lanzar esta habilidad para ejecutar el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Repeler</span>, que inflige <span style=\"color:#ebb0ff;\">Daño Electro</span> y se considera <span style=\"color:#ffd12f;\" class=\"font-bold\">daño de Ataque básico</span>.</div>",
+      "name": "Habilidad de resonancia: Trueno estrepitoso"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Espada"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillRumblingThunders": {
+      "details": "<div>El personaje entrante obtiene el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo eléctrico</span>, que finaliza tras 20 s o al cambiar de personaje. Tras aplicar Efectos Negativos, el personaje con <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo eléctrico</span> agota el <span style=\"color:#ffd12f;\" class=\"font-bold\">Núcleo eléctrico</span> y todo el daño que inflige se amplifica un 25% durante 14 s o hasta cambiar de personaje.",
+      "name": "Outro Skill: Truenos retumbantes"
+    },
+    "Overshock": {
+      "details": "A continuación, agota la <span style=\"color:#ffd12f;\" class=\"font-bold\">Sobrecarga eléctrica</span> y otorga un 10% de Bonif. de ATQ a todos los personajes del equipo durante 20 s."
+    }
+  }
+}

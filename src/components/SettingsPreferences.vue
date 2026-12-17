@@ -1,5 +1,5 @@
 <template>
-  <h3 v-if="variant !== 'v3'" class="text-2xl font-bold mb-4">Preferences</h3>
+  <h3 v-if="variant !== 'v3'" class="text-2xl font-bold mb-4">{{ t("nav.preferences") }}</h3>
 
   <div class="flex flex-col gap-4">
     <div :class="variant === 'v3' ? 'bg-base-200 rounded-xl p-4' : 'card card-bordered card-compact bg-base-100 shadow'">
@@ -12,11 +12,10 @@
             data-test-use-classic-ui />
           <span>
             <span :class="variant === 'v3' ? 'font-bold text-base block' : 'label-text font-bold block'">
-              Use the classic UI
+              {{ t("settings.prefs.classicTitle") }}
             </span>
             <span :class="variant === 'v3' ? 'text-sm opacity-70' : 'text-sm text-neutral-content'">
-              Switch back to the previous layout. Your builds, echoes and settings are shared
-              between both, so you can switch any time. You can also switch from the theme menu.
+              {{ t("settings.prefs.classicDescription") }}
             </span>
           </span>
         </label>
@@ -33,10 +32,10 @@
             data-test-hide-wont-build-characters />
           <span>
             <span :class="variant === 'v3' ? 'font-bold text-base block' : 'label-text font-bold block'">
-              Hide “Won't build” characters
+              {{ t("settings.prefs.hideWontBuildTitle") }}
             </span>
             <span :class="variant === 'v3' ? 'text-sm opacity-70' : 'text-sm text-neutral-content'">
-              Exclude characters marked “Won't build” from the character browser.
+              {{ t("settings.prefs.hideWontBuildDescription") }}
             </span>
           </span>
         </label>
@@ -45,13 +44,41 @@
 
     <div :class="variant === 'v3' ? 'bg-base-200 rounded-xl p-4' : 'card card-bordered card-compact bg-base-100 shadow'">
       <div :class="variant === 'v3' ? 'flex flex-col gap-4' : 'card-body gap-4'">
+        <div v-if="languageEnabled" data-test-content-language-pref>
+          <label
+            for="content-language"
+            :class="variant === 'v3' ? 'font-bold text-base block mb-1' : 'label-text font-bold block mb-1'">
+            {{ t("common.language") }}
+          </label>
+          <span :class="variant === 'v3' ? 'text-sm opacity-70 block mb-3' : 'text-sm text-neutral-content block mb-3'">
+            {{ t("settings.prefs.languageDescription") }}
+          </span>
+          <select
+            id="content-language"
+            v-model="language"
+            class="select select-bordered select-sm w-full max-w-xs"
+            data-test-content-language>
+            <option v-for="option in CONTENT_LANGUAGES" :key="option.code" :value="option.code" :lang="option.code">
+              {{ option.label }}
+            </option>
+          </select>
+          <p
+            v-if="language !== 'en'"
+            :class="variant === 'v3' ? 'text-xs opacity-60 mt-2' : 'text-xs text-neutral-content mt-2'"
+            data-test-ui-translation-note>
+            {{ t("settings.prefs.machineTranslated") }}
+            <a :href="DISCORD_URL" target="_blank" rel="noopener noreferrer" class="link">Discord</a>
+            ·
+            <a :href="GITHUB_ISSUES_URL" target="_blank" rel="noopener noreferrer" class="link">GitHub</a>
+          </p>
+        </div>
+
         <div>
           <span :class="variant === 'v3' ? 'font-bold text-base block mb-1' : 'label-text font-bold block mb-1'">
-            Damage chart default value
+            {{ t("settings.prefs.chartMetricTitle") }}
           </span>
           <span :class="variant === 'v3' ? 'text-sm opacity-70 block mb-3' : 'text-sm text-neutral-content block mb-3'">
-            New damage charts start on this damage value. You can still change it
-            per chart.
+            {{ t("settings.prefs.chartMetricDescription") }}
           </span>
           <div class="join">
             <button
@@ -69,11 +96,10 @@
 
         <div>
           <span :class="variant === 'v3' ? 'font-bold text-base block mb-1' : 'label-text font-bold block mb-1'">
-            Damage chart default grouping
+            {{ t("settings.prefs.chartGroupTitle") }}
           </span>
           <span :class="variant === 'v3' ? 'text-sm opacity-70 block mb-3' : 'text-sm text-neutral-content block mb-3'">
-            New damage charts start grouped this way. You can still change it per
-            chart.
+            {{ t("settings.prefs.chartGroupDescription") }}
           </span>
           <div class="join">
             <button
@@ -91,13 +117,10 @@
 
         <div>
           <span :class="variant === 'v3' ? 'font-bold text-base block mb-1' : 'label-text font-bold block mb-1'">
-            Optimizer worker count
+            {{ t("settings.prefs.workersTitle") }}
           </span>
           <span :class="variant === 'v3' ? 'text-sm opacity-70 block mb-3' : 'text-sm text-neutral-content block mb-3'">
-            Number of background threads used to search echo loadouts. More
-            workers finish faster but use more CPU, battery, and memory —
-            going above your device's CPU core count usually won't help.
-            Default: 8.
+            {{ t("settings.prefs.workersDescription") }}
           </span>
           <div class="join">
             <button
@@ -118,10 +141,13 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
 import { useSettingsStore } from "../stores/settings";
 import { useClassicUi } from "../composables/useClassicUi";
+import { useContentLanguage } from "../composables/useContentLanguage";
+import { CONTENT_LANGUAGES } from "../i18n/contentLanguage";
 import {
   CHART_DAMAGE_METRIC_OPTIONS,
   CHART_GROUP_BY_OPTIONS,
@@ -136,9 +162,14 @@ import {
   type OptimizerWorkerCount,
 } from "../utils/optimizerPreferences";
 
+const { t } = useUiText();
+
 withDefaults(defineProps<{ variant?: "legacy" | "v3" }>(), {
   variant: "legacy",
 });
+
+const DISCORD_URL = "https://discord.gg/pDKjxNjJWW";
+const GITHUB_ISSUES_URL = "https://github.com/ryanbenson/wuthering-waves-optimizer/issues";
 
 const settingsStore = useSettingsStore();
 const { config } = storeToRefs(settingsStore);
@@ -149,6 +180,8 @@ type ChartPrefsConfig = {
   chartGroupBy?: ChartGroupBy;
   optimizerWorkerCount?: OptimizerWorkerCount;
 };
+
+const { enabled: languageEnabled, language } = useContentLanguage();
 
 const { isClassicUi, setClassicUi } = useClassicUi();
 const useClassicUiPref = computed({

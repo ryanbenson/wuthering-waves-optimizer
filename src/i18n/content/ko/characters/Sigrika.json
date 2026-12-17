@@ -1,0 +1,99 @@
+{
+  "attacks": {
+    "BasicAttackElucidatedDMG": "일반 공격 · 깨달음 피해",
+    "BasicAttackStage1DMG": "일반 공격 1단 피해",
+    "BasicAttackStage2DMG": "일반 공격 2단 피해",
+    "BasicAttackStage3DMG": "일반 공격 3단 피해",
+    "BasicAttackStage4DMG": "일반 공격 4단 피해",
+    "BigBoomyBoomDMG": "쿠쿵팡! 피해",
+    "BoomyBoomDMG": "펑펑! 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "DodgeCounterDecipherDMG": "회피 반격 · 해독 피해",
+    "ForteCircuitLearnMyTrueNameDMG": "공명 회로 · 나 곧 함의이니 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "HeavyAttackSchemataofRunesDMG": "강공격 · 룬 · 근원 피해",
+    "MidairAttackDMG": "공중 공격 피해",
+    "MidairDodgeCounterDMG": "공중 회피 반격 피해",
+    "RunicChainWhipDMG": "룬 · 뒤얽힌 사슬 피해",
+    "RunicOutburstDMG": "룬 · 폭발 피해",
+    "RunicSoliskinDMG": "룬 · 태양의 정령 피해",
+    "SoliskintotheAidDMG": "태양의 정령 도와줘 피해"
+  },
+  "buffs": {
+    "BlessingOfRunesEnergy": {
+      "details": "<div>시그리카 자신의 공명 효율이 125%를 초과할 경우, 초과한 공명 효율 1% 당, 자신의 에코 어빌리티 피해 보너스를 2% 증가시키고, 최대 50%까지 증가시킬 수 있다</div>",
+      "name": "함의의 축복"
+    },
+    "InherentSkillTrueNamesAligned": {
+      "details": "<div>파티 내 캐릭터가 에코 어빌리티 발동 시, 시그리카는 자신에게 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">함의의 축복</span>을 중첩하고, 최대 6스택까지 중첩이 가능하다. 같은 이름의 에코일 시 해당 효과는 1회만 발생할 수 있다.<br>캐릭터가 파티에 편성될 시, 해당 효과는 리셋된다.</span><br><br><span class=\"Title\">함의의 축복</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">함의의 축복</span> 1스택마다 파티 내 등장 캐릭터의 기류 피해 보너스를 3% 증가시키고, 에코 어빌리티 피해 보너스를 3% 증가시킨다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">함의의 축복</span>이 6스택에 도달 시, 시그리카의 기류 피해 보너스와 에코 어빌리티 피해 보너스가 추가로 30% 증가된다.</span><br><br>시그리카 자신의 공명 효율이 125%를 초과할 경우, 초과한 공명 효율 1% 당, 자신의 에코 어빌리티 피해 보너스를 2% 증가시키고, 최대 50%까지 증가시킬 수 있다</div>",
+      "name": "고유 스킬: 함의의 공명"
+    },
+    "InherentSkillTrueNamesInvoked": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 밝은 날의 어원</span> 발동 후, 시그리카는 <span style=\"color:#ffd12f;\" class=\"font-bold\">메아리</span>를 획득하고, 20초간 지속된다.</span><br><br><span class=\"Title\">메아리</span></span><br>시그리카가 다음번 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span>을 획득 시, 동일한 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span> 1개를 추가로 획득할 수 있으며, <span style=\"color:#ffd12f;\" class=\"font-bold\">메아리</span>가 제거된다.<br>시그리카가 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">집중</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">메아리</span>를 보유 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">메아리</span> 효과가 우선적으로 적용된다.<br>시그리카의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「마침표」</span>가 100pt일 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">메아리</span> 효과는 적용되지 않는다</div>",
+      "name": "고유 스킬: 함의의 재현"
+    }
+  },
+  "chains": {
+    "SequenceNode1TheGleamMeantforRadiance": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 깨달음</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 해독</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 쿠쿵팡!</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 태양의 정령 도와줘</span>의 피해 배율이 70% 상승된다.<br>시그리카가 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 깨달음</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 쿠쿵팡!</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 태양의 정령 도와줘</span>를 발동하는 기간 동안, 적의 공격에 의해 중단되지 않는다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">함의 응축</span> 스택 최대치가 3스택으로 변경되고, 시그리카가 반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">지금 이 순간</span>을 발동할 경우, 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">함의 응축</span>을 추가로 획득할 수 있다</div>",
+      "name": "밝게 빛나야 할 광휘에게"
+    },
+    "SequenceNode2TheBitternessSteepedinHope": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 회로 · 나 곧 함의이니</span>의 피해 배율이 120% 상승된다.<br>시그리카의 비전투 상태 지속 시간이 4초를 초과할 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">집중</span>을 획득하고, 4초마다 1회만 적용된다</div>",
+      "name": "깊게 간직해 온 고뇌에게"
+    },
+    "SequenceNode3IFleeYetISeek": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">「타고난 재능?」</span> 스택 최대치가 4스택으로 변경되고, 시그리카가 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 회로 · 나 곧 함의이니</span> 발동 후 혹은 다른 캐릭터로 전환 시에도 해당 효과는 종료되지 않는다.<br>시그리카가 비전투 상태일 시, 30초마다 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「타고난 재능?」</span> 스택이 제거된다</div>",
+      "name": "도망치며, 찾아내며"
+    },
+    "SequenceNode4ILoseYetIGain": {
+      "details": "<div>파티 내 캐릭터가 에코 어빌리티 발동 시, 파티 내 캐릭터의 공격력을 20% 증가시키고, 20초간 지속된다</div>",
+      "name": "잃어가며, 얻어가며"
+    },
+    "SequenceNode5UntilSubmergedbytheDark": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">바라던 대로!</span>의 피해 배율이 30% 상승된다</div>",
+      "name": "그림자 속에 잠길 때까지"
+    },
+    "SequenceNode6TrueNamesResurfacedRisinginLight": {
+      "details": "<div>목표가 시그리카로부터 받는 피해가 30% 증가된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「타고난 재능?」</span>은 다음과 같은 추가 효과를 획득한다.<br>· 스택마다 시그리카가 <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 폭발</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 뒤얽힌 사슬</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 태양의 정령</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 회로 · 나 곧 함의이니</span>로 입히는 피해를 15% 부스트시키고, 최대 60%까지 부스트시킬 수 있다.<br>· 스택마다 시그리카가 <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 폭발</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 뒤얽힌 사슬</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 태양의 정령</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 회로 · 나 곧 함의이니</span>로 입히는 피해는 목표의 7.5% 방어력을 무시시키고, 최대 30%까지 무시시킬 수 있다</div>",
+      "name": "함의가 빛나면, 광휘가 떠오르니"
+    }
+  },
+  "name": "시그리카",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">해독</span> 상태에 진입하고 5초간 지속된다. 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다.<br>시그리카가 50pt 이상의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「마침표」</span>를 보유할 경우, 일반 공격은 2단부터 시작된다.</span><br><br><span class=\"Title\">일반 공격 · 깨달음</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">해독</span> 상태일 시, 지면에서 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 깨달음</span>을 발동하고, <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 해당 피해는 에코 어빌리티 피해로 적용된다.<br>발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">해독</span> 상태가 종료된다.</span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동한다.</span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br>공중 낙하 공격 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동한다.</span><br><br><span class=\"Title\">회피 반격</span></span><br>지면에서 회피 성공 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> 목표를 공격하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span> 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>을 발동한다.</span><br><br><span class=\"Title\">회피 반격 · 해독</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">해독</span> 상태일 시, 지면에서 회피 성공 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 해독</span>을 발동하여 목표를 공격하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 해당 피해는 에코 어빌리티 피해로 적용된다.<br>발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">해독</span> 상태가 종료된다.</span><br><br><span class=\"Title\">공중 회피 반격</span></span><br>공중에서 회피 성공 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> 목표를 공격하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공중 회피 반격</span> 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동한다</div>",
+      "name": "기본 공격: 하나, 둘, 셋..."
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강공격 · 룬 · 근원</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 길게 누르면</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 룬 · 근원</span>을 발동하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span> 2개가 소모된다. 소모된 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span>의 유형에 따라 다음과 같은 효과를 획득한다.<br>· 소모된 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span>이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬 · 기대」</span> 1개와 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬 · 문답」</span> 1개일 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 폭발</span> 효과를 추가한다.<br>· 소모된 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span>이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬 · 기대」</span> 2개일 경우 <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 뒤얽힌 사슬</span> 효과를 추가한다.<br>· 소모된 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span>이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬 · 문답」</span> 2개일 경우 <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 태양의 정령</span> 효과를 추가한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span> 소모 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「태양의 정령 에너지」</span>가 30pt 이상일 경우, 30pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「태양의 정령 에너지」</span>를 소모하여, 이번 <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 폭발</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 뒤얽힌 사슬</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 태양의 정령</span>의 피해 배율을 50% 상승시키고, 자신에게 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「타고난 재능?」</span>을 중첩시킨다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span> 소모 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「태양의 정령 에너지」</span>가 30pt 미만일 경우, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「태양의 정령 에너지」</span>가 소모되고, 10pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「태양의 정령 에너지」</span>가 소모될 때마다 이번 <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 폭발</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 뒤얽힌 사슬</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 태양의 정령</span>으로 입히는 피해를 15% 부스트시킨다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 룬 · 근원</span>으로 입히는 피해는 에코 어빌리티 피해로 적용된다.</span><br><br><span class=\"Title\">룬 · 폭발</span></span><br><span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, 해당 피해는 에코 어빌리티 피해로 적용된다.</span><br><br><span class=\"Title\">룬 · 뒤얽힌 사슬</span></span><br>주변 목표를 정체시키고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며, 해당 피해는 에코 어빌리티 피해로 적용된다.</span><br><br><span class=\"Title\">룬 · 태양의 정령</span></span><br>주변 목표를 끌어당기고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며, 해당 피해는 에코 어빌리티 피해로 적용된다.</span><br><br><span class=\"Title\">공명 회로 · 나 곧 함의이니</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「마침표」</span>가 100pt일 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 회로 · 나 곧 함의이니</span>가 쿨타임 상태가 아닐 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 펑펑!</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 태양의 정령 도와줘</span>는 짧게 누르고 떼는 방식으로 발동되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬을 길게 누르면</span> 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「마침표」</span>를 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 회로 · 나 곧 함의이니</span>를 발동하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힐 수 있으며, 해당 피해는 에코 어빌리티 피해로 적용된다.</span><br><br><span class=\"Title\">「타고난 재능?」</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「타고난 재능?」</span>이 중첩 가능한 스택 최대치는 2스택이고, 각 스택마다 시그리카의 <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 폭발</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 뒤얽힌 사슬</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">룬 · 태양의 정령</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 회로 · 나 곧 함의이니</span>의 피해를 30% 부스트시킨다.<br>시그리카가 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 회로 · 나 곧 함의이니</span> 발동 후 혹은 다른 캐릭터로 전환하면 해당 효과가 종료된다.</span><br><br><span class=\"Title\">「룬」 획득 규칙</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span>의 최대 누적 수량은 4개이고, <span style=\"color:#ffd12f;\" class=\"font-bold\">「마침표」</span> 미보유 시 2개만 누적 가능하다. 최대 누적 수량에 도달 시, 다시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span>을 획득한 경우 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span>이 왼쪽으로 1칸 이동하고, 맨 왼쪽에 있는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span>이 제거된다. 보유한 <span style=\"color:#ffd12f;\" class=\"font-bold\">「마침표」</span>가 50pt에 도달 후, 계속해서 2개의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span>을 누적 가능하다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 깨달음</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 해독</span> 발동 기간 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 깨달음</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 해독</span>으로 목표 명중 시, 1개의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬 · 기대」</span>를 획득할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 쿠쿵팡!</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 태양의 정령 도와줘</span> 발동 기간 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 쿠쿵팡!</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 태양의 정령 도와줘</span>로 목표 명중 시, 1개의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬 · 문답」</span>을 획득할 수 있다.</span><br><br><span class=\"Title\">「마침표」 획득 규칙</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 룬 · 근원</span> 발동 후, 50pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「마침표」</span>를 획득할 수 있으며, 최대 100pt까지 획득할 수 있다.</span><br><br><span class=\"Title\">「태양의 정령 에너지」 획득 규칙</span></span><br>근처 파티 내 모든 캐릭터가 에코 어빌리티 발동 시, 시그리카는 10pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「태양의 정령 에너지」</span>를 획득할 수 있으며, 최대 60pt까지 획득할 수 있다. 같은 이름의 에코일 시 해당 효과는 1회만 발생할 수 있다. <span style=\"color:#ffd12f;\" class=\"font-bold\">반주 스킬 · 지금 이 순간</span> 발동 시, 같은 이름의 에코의 기록은 리셋된다</div>",
+      "name": "공명 회로: 드넓고 깊은 아득함 속에"
+    },
+    "introAttacks": {
+      "description": "<div><span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동한다</div>",
+      "name": "변주 스킬: 밝은 날의 어원"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, 해당 피해는 에코 어빌리티 피해로 적용된다. 시그리카가 <span style=\"color:#ffd12f;\" class=\"font-bold\">집중</span>을 획득하고, 20초간 지속된다.</span><br><br><span class=\"Title\">집중</span></span><br>시그리카가 다음번 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span>을 획득 시, 서로 다른 <span style=\"color:#ffd12f;\" class=\"font-bold\">「룬」</span> 1개를 추가로 획득할 수 있으며, <span style=\"color:#ffd12f;\" class=\"font-bold\">집중</span>이 제거된다.<br>시그리카가 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">집중</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">메아리</span>를 보유 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">메아리</span> 효과가 우선적으로 적용된다.<br>시그리카의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「마침표」</span>가 100pt일 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">집중</span> 효과는 적용되지 않는다</div>",
+      "name": "공명 해방: 바라던 대로!"
+    },
+    "outroAttacks": {
+      "description": "<div>목표를 공격하여 시그리카 공격력의 795%에 해당하는 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 시그리카 자신에게 2스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">함의 응축</span>을 중첩하고, 30초간 지속된다.</span><br><br><span class=\"Title\">함의 응축</span></span><br>근처 파티 내 모든 캐릭터가 에코 어빌리티 발동 시, 목표를 정체시키고 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">함의 응축</span>이 감소되며, <span style=\"color:#ffd12f;\" class=\"font-bold\">함의 응축</span>이 중첩 가능한 스택 최대치는 2스택이다.<br>시그리카가 파티 편성에서 제외될 시, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">함의 응축</span> 스택이 제거된다</div>",
+      "name": "반주 스킬: 지금 이 순간"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">펑펑!</span></span><br>목표를 공격하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">펑펑!</span> 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>을 발동한다.</span><br><br><span class=\"Title\">쿠쿵팡!</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">해독</span> 상태일 시, 지면에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬을 짧게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">쿠쿵팡!</span>을 발동하고, <span style=\"color:#c7ffed\";>기류 피해</span>를 입힐 수 있다. 해당 피해는 에코 어빌리티 피해로 적용된다.<br>발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">해독</span> 상태가 종료된다.</span><br><br><span class=\"Title\">태양의 정령 도와줘</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">해독</span> 상태일 시, 시그리카가 50pt 이상의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「마침표」</span>를 보유할 경우, 지면에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬을 짧게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">태양의 정령 도와줘</span>를 발동하고, <span style=\"color:#c7ffed\";>기류 피해</span>를 입힐 수 있다. 해당 피해는 에코 어빌리티 피해로 적용된다<br>발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">해독</span> 상태가 종료된다</div>",
+      "name": "공명 스킬: 로야 근접 격투기"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권갑"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4ILoseYetIGain": {
+      "details": "<div>파티 내 캐릭터가 에코 어빌리티 발동 시, 파티 내 캐릭터의 공격력을 20% 증가시키고, 20초간 지속된다</div>",
+      "name": "Sequence Node 4: 잃어가며, 얻어가며"
+    }
+  }
+}

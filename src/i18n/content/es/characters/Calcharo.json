@@ -1,0 +1,81 @@
+{
+  "attacks": {
+    "HeavyAttackDamage": "Daño de ATQ cargado",
+    "MidAirAttackDamage": "Daño de ATQ aéreo",
+    "Part1Damage": "Daño de 1.ª etapa",
+    "Part2Damage": "Daño de 2.ª etapa"
+  },
+  "buffs": {
+    "InherentSkillBloodshedAwaken": {
+      "details": "<div>Al lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Merced</span>, la Bonif. de daño de la Liberación de resonancia de Calcharo se incrementa en 10% durante 15 s.</div>",
+      "name": "Habilidad inherente: Despertar de la sangre"
+    },
+    "InherentSkillRevenantRush": {
+      "details": "<div>Cuando el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Mensajero de la muerte</span> golpea el objetivo, el daño recibido por Calcharo se reduce en un 15% durante 5 s.</div>",
+      "name": "Habilidad inherente: Sin Tiempo para Morir"
+    }
+  },
+  "chains": {
+    "SequenceNode1CovertNegotiation": {
+      "details": "<div>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Orden de exterminio</span> golpea al objetivo, se recupera una energía de resonancia adicional de 10, que se puede desencadenar una vez cada 20 s.</div>",
+      "name": "Negociación encubierta"
+    },
+    "SequenceNode2ZeroSumGame": {
+      "details": "<div>Después de lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Criminal buscado</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Medios necesarios</span>, la Bonif. de daño de Habilidad de resonancia aumenta en un 30% y dura 15 s.</div>",
+      "name": "Juego de suma cero"
+    },
+    "SequenceNode3IronFistDiplomacy": {
+      "details": "<div>Durante el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Equipo mortal</span> de Liberación de resonancia, la Bonif. de Daño Electro de Calcharo aumenta en 25%.</div>",
+      "name": "Diplomacia de puño de hierro"
+    },
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>Después de lanzar la Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Incursión sombría</span>, la Bonif. de Daño Electro de todos los personajes del equipo se incrementa en un 20% durante 30 s.</div>",
+      "name": "Alianza Oscura"
+    },
+    "SequenceNode5UnconventionalCompact": {
+      "details": "<div>La Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Criminal buscado</span> y la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Medios necesarios</span> infligen 50% más de daño.</div>",
+      "name": "Compacto no convencional"
+    },
+    "SequenceNode6TheUltimatum": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Mensajero de la muerte</span>, Calcharo convocará a 2 <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasmas</span> para realizar Ataques coordinados. Cada <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasma</span> inflige <span style=\"color:#ebb0ff;\">Daño Electro</span> igual a 100.00% del ATQ de Calcharo, que se considera daño de Liberación de resonancia.</div>",
+      "name": "El ultimátum"
+    }
+  },
+  "name": "Calcharo",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Calcharo realiza hasta 4 ataques consecutivos, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Consume resistencia para atacar al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar un Ataque descendente en el aire, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Ataque normal: Colmillos roedores"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque cargado: Merced</span></span><br>Cuando Calcharo tiene 3 Crueldad, su <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> se reemplaza por el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Merced</span>.<br>Al lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Merced</span>, Calcharo consume 3 Crueldad para infligir <span style=\"color:#ebb0ff;\">Daño Electro</span>, considerado como daño de Ataque cargado, y recupera energía de resonancia y de concierto.<br> </span><br><br><span class=\"Title\">Crueldad</span></span><br>Calcharo puede contener hasta 3 Crueldad.<br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Equipo mortal</span> de Liberación de resonancia, no se puede adquirir Crueldad.<br>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Orden de exterminio</span> golpea al objetivo, obtiene 1 Crueldad.<br> </span><br><br><color=Title>Ataque cargado: Mensajero de la muerte</span><br>Cuando Calcharo tiene 5 Intención asesina, su <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> se reemplaza por el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Mensajero de la muerte</span>.<br>Al lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Mensajero de la muerte</span>, Calcharo consume 5 Intención asesina para infligir <span style=\"color:#ebb0ff;\">Daño Electro</span>, considerado como daño de liberación de resonancia, y recupera energía de resonancia y de concierto.<br> </span><br><br><span class=\"Title\">Intención asesina</span></span><br>En el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Equipo mortal</span> de Liberación de resonancia, el Indicador del Forte de Calcharo se reemplaza por Intención asesina, acumulándose hasta 5.<br>Cuando el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Rugido de sabuesos</span> golpea al objetivo, Calcharo gana 1 Intención asesina.</div>",
+      "name": "Circuito del Forte: Misión de caza"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Habilidad Intro: Forajido buscado"
+    },
+    "liberationAttacks": {
+      "description": "<div>Calcharo ataca al objetivo, le inflige <span style=\"color:#ebb0ff;\">Daño Electro</span> y entra en estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Equipo mortal</span>. Después de que finaliza el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Equipo mortal</span> de Liberación de resonancia, la siguiente Habilidad Intro de Calcharo se reemplaza con la de <span style=\"color:#ffd12f;\" class=\"font-bold\">Medios necesarios</span>, que causa <span style=\"color:#ebb0ff;\">daño Electro</span>, considerado como daño de la Habilidad Intro.<br> </span><br><br><span class=\"Title\">Equipo mortal</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> se reemplaza por el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Rugido de sabuesos</span>.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span> inflige daño aumentado, considerado como daño de Liberación de resonancia.<br> </span><br><br><span class=\"Title\">Rugido de sabuesos</span></span><br>Calcharo realiza hasta 5 ataques consecutivos, causando <span style=\"color:#ebb0ff;\">Daño Electro</span>, considerado como daño de Ataque básico.</div>",
+      "name": "Liberación de resonancia: Grabado fantasma"
+    },
+    "outroAttacks": {
+      "description": "<div>Calcharo invoca a un <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasma</span> para apoyar al Resonador, eliminando a los objetivos al frente con un tajo. El ATQ del <span style=\"color:#ffd12f;\" class=\"font-bold\">Fantasma</span> inflige <span style=\"color:#ebb0ff;\">Daño Electro</span> igual al 195.98%+391.96% del ATQ de Calcharo.</div>",
+      "name": "Habilidad Outro: Incursión sombría."
+    },
+    "skillAttacks": {
+      "description": "<div>Realiza hasta 3 ataques. Inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br>Si este Personaje es cambiado o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Orden de Exterminio</span> no se repite en un tiempo, se pondrá en un tiempo de enfriamiento.<br>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Orden de Exterminio</span> no reinicia el ciclo de Ataque básico.</div>",
+      "name": "Habilidad de resonancia: Orden de exterminio"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Mandoble"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>Después de lanzar la Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Incursión sombría</span>, la Bonif. de Daño Electro de todos los personajes del equipo se incrementa en un 20% durante 30 s.</div>",
+      "name": "Sequence Node 4: Alianza Oscura"
+    }
+  }
+}

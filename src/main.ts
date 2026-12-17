@@ -9,6 +9,7 @@ import { createPinia } from "pinia";
 import { createPersistedState } from "pinia-plugin-persistedstate";
 import { runMigrations } from "./migrations";
 import { injectAnalytics } from "./utils/analytics";
+import { i18n } from "./i18n/ui";
 
 import HomeView from "./pages/HomeView.vue";
 import UpdatesView from "./pages/UpdatesView.vue";
@@ -27,6 +28,8 @@ import InventoryView from "./pages/InventoryView.vue";
 import ConveneView from "./pages/ConveneView.vue";
 import TeamRotationsView from "./pages/TeamRotationsView.vue";
 import ScannersView from "./pages/ScannersView.vue";
+import LoginView from "./pages/LoginView.vue";
+import { useAuth } from "./composables/useAuth";
 
 const routes = [
   { path: "/", component: HomeView, name: "HomeView" },
@@ -59,6 +62,8 @@ const routes = [
   { path: "/convene", component: ConveneView, name: "ConveneView" },
   { path: "/teams", component: TeamRotationsView, name: "TeamRotationsView" },
   { path: "/scanners", component: ScannersView, name: "ScannersView" },
+  // Private sign-in (ADR 0064): unlisted, nothing in the app links here.
+  { path: "/login", component: LoginView, name: "LoginView" },
 ];
 
 const router = createRouter({
@@ -77,6 +82,9 @@ const router = createRouter({
 
 injectAnalytics();
 
+// Who's logged in (ADR 0064); one request, doesn't block the first render.
+useAuth().load();
+
 console.time("runMigrations");
 // Upgrade persisted localStorage before Pinia hydrates stores from it
 runMigrations();
@@ -89,7 +97,7 @@ pinia.use(
   }),
 );
 
-const app = createApp(App).use(pinia).use(router).use(FloatingVue);
+const app = createApp(App).use(pinia).use(router).use(FloatingVue).use(i18n);
 
 import { useCharacterStore } from "./stores/character";
 const characterStore = useCharacterStore();

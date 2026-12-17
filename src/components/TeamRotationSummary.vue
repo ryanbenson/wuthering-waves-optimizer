@@ -50,7 +50,7 @@
         <div class="text-sm">Crit: {{ displayDamage(strongestHit.crit).toLocaleString() }}</div>
         <div v-if="strongestHit.strongestAction" class="text-xs opacity-60 mt-1 truncate">
           {{ displayName(strongestHit.strongestAction.characterId) }} —
-          {{ strongestHit.strongestAction.attack.label }}
+          {{ kitAttack(strongestHit.strongestAction.characterId, strongestHit.strongestAction.attack.key, strongestHit.strongestAction.attack.label) }}
         </div>
       </div>
       <div v-if="result.total.healing" class="card bg-base-200 p-3">
@@ -123,7 +123,7 @@
           <CalculatorWeaponCard
             v-if="weaponInfoForSlot[slot]"
             class="mb-3"
-            :name="weaponInfoForSlot[slot]!.name"
+            :name="weaponDisplayName(weaponInfoForSlot[slot]!.nameKey, weaponInfoForSlot[slot]!.name)"
             :name-key="weaponInfoForSlot[slot]!.nameKey"
             :rarity="weaponInfoForSlot[slot]!.rarity">
             <div class="text-sm opacity-70">
@@ -192,6 +192,9 @@
 </template>
 
 <script setup lang="ts">
+import { weaponDisplayName } from "../i18n/displayNames";
+import { kitAttack } from "../i18n/kitText";
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useTeamRotationsStore } from "../stores/teamRotations";
@@ -200,7 +203,6 @@ import { useInventoryStore } from "../stores/inventory";
 import { useSettingsStore } from "../stores/settings";
 import { rotationLength, type RotationTiming } from "../calculator/rotationTiming";
 import FrameDataNote from "./FrameDataNote.vue";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import { getWeaponByName } from "../weapons/weapons";
 import enemiesCatalog, { type Enemy } from "../enemies/index";
 import { displayDamage, displayInt, displayPercentage } from "../utils/numbers";
@@ -251,7 +253,7 @@ const damageMetric = ref<ChartDamageMetric>(
 const team = computed(() => teamRotationsStore.getTeamById(props.teamId));
 
 function displayName(characterId: string) {
-  return getCharacterRosterDisplayName(characterId);
+  return characterDisplayName(characterId);
 }
 
 function characterImage(characterId: string) {

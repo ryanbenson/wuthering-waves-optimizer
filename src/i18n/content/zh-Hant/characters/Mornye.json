@@ -1,0 +1,117 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "普攻第一段傷害",
+    "BasicAttackStage2DMG": "普攻第二段傷害",
+    "BasicAttackStage3DMG": "普攻第三段傷害",
+    "BasicAttackStage4DMG": "普攻第四段傷害",
+    "BasicAttackWideFieldObservationModeStage1DMG": "普攻·廣域觀測模式第一段傷害",
+    "BasicAttackWideFieldObservationModeStage2DMG": "普攻·廣域觀測模式第二段傷害",
+    "BasicAttackWideFieldObservationModeStage3DMG": "普攻·廣域觀測模式第三段傷害",
+    "DistributedArrayDMG": "分布式陣列傷害",
+    "DistributedArrayHealing": "分布式陣列治療量",
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "DodgeCounterWideFieldObservationModeDMG": "閃避反擊·廣域觀測模式傷害",
+    "ExpectationErrorHealing": "期望誤差治療量",
+    "HeavyAttackDMG": "重擊傷害",
+    "HeavyAttackGeopotentialShiftDMG": "重擊·位勢轉換傷害",
+    "HeavyAttackInversionDMG": "重擊·反演傷害",
+    "MidairAttackDMG": "空中攻擊傷害",
+    "OptimalSolutionDMG": "最優求解傷害",
+    "SyntonyFieldDMG": "諧振場傷害",
+    "SyntonyFieldHealing": "諧振場治療量",
+    "TuneRuptureResponseParticleJetDMG": "震諧響應·粒子射流傷害"
+  },
+  "buffs": {
+    "CriticalProtocol": {
+      "details": "<div>莫寧自身共鳴效率大於100%時，每超過1%的共鳴效率使該技能造成傷害的暴擊提升0.5%，上限80%，並使造成的暴擊傷害提升1%，上限160%。</div>"
+    },
+    "InherentSkillBlueprint": {
+      "details": "<div>莫寧的共鳴效率提升10%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能·歸斂</span>時，回復自身20點協奏能量，每20秒可觸發1次。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·廣域觀測模式第3段</span>時，回復自身20點協奏能量，每20秒可觸發1次。</div>",
+      "name": "固有技能: 藍圖"
+    },
+    "InherentSkillBoundedness": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·期望誤差</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·分布式陣列</span>時，隊伍中的角色獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性證明</span>：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性證明</span>持續60秒，每5分鐘可獲得1次。<br>·隊伍中登場角色受到傷害時，若此次傷害高於該角色最大生命值的30%，則僅使該角色受到等同於最大生命值30%的傷害，該效果最多可觸發3次，累計觸發3次後移除<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性證明</span>。<br>·隊伍中登場角色受到致死傷害時，此次傷害不會使該角色倒下，該效果最多可觸發1次，累計觸發1次後移除<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性證明</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">有界性證明</span>被移除時，隊伍中登場角色回復莫寧150%防禦的生命值。</div>",
+      "name": "固有技能: 有界"
+    },
+    "InterferedMarker": {
+      "details": "<div>若目標處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>狀態，則附近隊伍中所有角色對其造成的傷害提升：莫寧自身共鳴效率大於100%時，每超過1%的共鳴效率計算為0.25%的傷害提升，上限40%。</span></div>",
+      "name": "干涉標記"
+    },
+    "OutroSkillRecursion": {
+      "details": "<div>隊伍中的角色全傷害加深25%，持續30秒。</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1TheSilentObserver": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·廣域觀測模式</span>免疫打斷。<br>莫寧為目標附加的<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉標記</span>的持續時間延長150%，且<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉標記</span>的傷害提升效果不再需要目標處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>狀態。莫寧為目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">觀測標記</span>時，將同時附加<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉標記</span>。</div>",
+      "name": "緘默的觀測者"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "<div>附近隊伍中所有角色對擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉標記</span>的目標造成的暴擊傷害提升：莫寧自身共鳴效率大於100%時，每超過1%的共鳴效率計算為0.2%的暴擊傷害提升，上限32%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">諧振場</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">強諧振場</span>還會使生效範圍內附近隊伍中所有角色<span style=\"color:#ffd12f;\" class=\"font-bold\">偏諧值累積效率</span>額外提升20%。</div>",
+      "name": "熵增的啟明星"
+    },
+    "SequenceNode3BlueprintofRecursion": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·分布式陣列</span>時，額外回復自身25點協奏能量，並回復100點<span style=\"color:#ffd12f;\" class=\"font-bold\">【相對動能】</span>，每25秒可觸發1次。</div>",
+      "name": "遞迴的藍圖"
+    },
+    "SequenceNode4LatentVariablesoftheCosmos": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">強諧振場</span>的治療量提升30%。</div>",
+      "name": "宇宙的隱變數"
+    },
+    "SequenceNode5TimeDilationEffect": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·臨界協議</span>傷害倍率提升40%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">震諧響應·粒子射流</span>傷害倍率提升160%。</div>",
+      "name": "鍾慢效應"
+    },
+    "SequenceNode6TotheFarShoresoftheStars": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放·臨界協議</span>造成的傷害提升400%。<br>莫寧處於非戰鬥狀態大於4秒後，每0.2秒回復共鳴能量上限10%的共鳴能量。</div>",
+      "name": "直到群星的盡頭"
+    }
+  },
+  "name": "莫寧",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多4段的連續攻擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。</span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。</span><br><br><span class=\"Title\">普攻·廣域觀測模式</span></span><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>時，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·廣域觀測模式</span>。<br>進行最多3段的連續攻擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。</span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。</span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br>施放該技能後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。</span><br><br><span class=\"Title\">閃避反擊·廣域觀測模式</span></span><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>時，<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊·廣域觀測模式</span>。<br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br>施放該技能後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·廣域觀測模式第3段</span>。</div>",
+      "name": "常態攻擊: 基態校準"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">基準模式</span></span><br>莫寧初始處於<span style=\"color:#ffd12f;\" class=\"font-bold\">基準模式</span>，可獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【靜質量能】</span>。</span><br><br><span class=\"Title\">重擊·位勢轉換</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【靜質量能】</span>達到100點時，重擊替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·位勢轉換</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·位勢轉換</span>時，攻擊目標造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為重擊傷害。隨後莫寧轉入空中，消耗全部<span style=\"color:#ffd12f;\" class=\"font-bold\">【靜質量能】</span>，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>。</span><br><br><span class=\"Title\">廣域觀測模式</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>持續30秒。<br>進入<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>時，展開<span style=\"color:#ffd12f;\" class=\"font-bold\">諧振場</span>。<br>莫寧處於<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>時，可獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【相對動能】</span>。<br>長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>時，若<span style=\"color:#ffd12f;\" class=\"font-bold\">【相對動能】</span>未達到100點，可依次循環施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·廣域觀測模式第1、2、3段</span>，期間若<span style=\"color:#ffd12f;\" class=\"font-bold\">【相對動能】</span>達到100點，可施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·反演</span>。<br>移動時，莫寧會持續消耗耐力，且處於<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>時無法進行耐力回復。<br>向前<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>時，莫寧將進入移速更快的衝刺飛行狀態，持續10秒，耐力耗盡或退出<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>時將提前結束衝刺飛行狀態。<br>若莫寧處於受擊或被擊飛狀態中，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>則可以脫離受擊或被擊飛狀態，並視為閃避成功。該效果最多可觸發3次，退出<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>時重置可觸發次數。<br>短按跳躍時，莫寧將緩慢降落，期間無法施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·廣域觀測模式</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·分布式陣列</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·反演</span>。若耐力耗盡時短按跳躍，莫寧將退出<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>。緩慢降落期間，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>、跳躍或進行空中攻擊時，莫寧也將退出<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>。<br>此外，當觸發特定場景互動、探索工具、切換至其他角色或莫寧不在空中狀態時，將退出<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>。</span><br><br><span class=\"Title\">諧振場</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">諧振場</span>持續25秒。<br>·展開<span style=\"color:#ffd12f;\" class=\"font-bold\">諧振場</span>時，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為共鳴解放傷害。<br>·持續回復<span style=\"color:#ffd12f;\" class=\"font-bold\">諧振場</span>生效範圍內的附近隊伍中登場角色的生命值，每3秒可觸發1次。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">諧振場</span>生效範圍內附近隊伍中所有角色<span style=\"color:#ffd12f;\" class=\"font-bold\">偏諧值累積效率</span>提升50%。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">諧振場</span>生效範圍內附近隊伍中登場角色抗打斷提升。</span><br><br><span class=\"Title\">重擊·反演</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【相對動能】</span>達到100點時，重擊替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·反演</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·反演</span>時，消耗全部<span style=\"color:#ffd12f;\" class=\"font-bold\">【相對動能】</span>，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為重擊傷害。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·反演</span>命中目標將為其附加<span style=\"color:#ffd12f;\" class=\"font-bold\">觀測標記</span>，持續30秒。</span><br><br><span class=\"Title\">觀測標記</span></span><br>隊伍中的角色對擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">觀測標記</span>的目標造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害後，莫寧為目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉標記</span>，持續8秒。</span><br><br><span class=\"Title\">干涉標記</span></span><br>若目標處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>狀態，則附近隊伍中所有角色對其造成的傷害提升：莫寧自身共鳴效率大於100%時，每超過1%的共鳴效率計算為0.25%的傷害提升，上限40%。</span><br><br><span class=\"Title\">視域</span></span><br>隊伍中的角色擊敗被附加<span style=\"color:#ffd12f;\" class=\"font-bold\">觀測標記</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉標記</span>狀態的目標後，莫寧獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">視域</span>，持續3秒。處於<span style=\"color:#ffd12f;\" class=\"font-bold\">視域</span>下，隊伍中的角色造成傷害後，莫寧對目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">觀測標記</span>。</span><br><br><span class=\"Title\">震諧響應·粒子射流</span></span><br>莫寧對範圍內處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>狀態的目標造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害視為<span style=\"color:#ffd12f;\" class=\"font-bold\">震諧傷害</span>。</span><br><br><span class=\"Title\">靜質量能獲取規則</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【靜質量能】</span>上限100點。<br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">基準模式</span>時，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>時，或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·最優求解</span>命中目標時，獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【靜質量能】</span>。</span><br><br><span class=\"Title\">相對動能獲取規則</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【相對動能】</span>上限100點。<br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>時，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·廣域觀測模式</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊·廣域觀測模式</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·分布式陣列</span>命中目標時，獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【相對動能】</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊·反演</span>期間，無法獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【相對動能】</span>。</div>",
+      "name": "共鳴回路: 質能等價"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，隨後莫寧轉入空中，清除<span style=\"color:#ffd12f;\" class=\"font-bold\">【靜質量能】</span>並進入<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>。</div>",
+      "name": "變奏技能: 歸斂"
+    },
+    "liberationAttacks": {
+      "description": "<div>攻擊範圍內的目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br>莫寧自身共鳴效率大於100%時，每超過1%的共鳴效率使該技能造成傷害的暴擊提升0.5%，上限80%，並使造成的暴擊傷害提升1%，上限160%。<br>施放該技能時，若已存在<span style=\"color:#ffd12f;\" class=\"font-bold\">諧振場</span>，隨後將其摧毀並展開<span style=\"color:#ffd12f;\" class=\"font-bold\">強諧振場</span>。<br>可在空中施放。</span><br><br><span class=\"Title\">強諧振場</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">強諧振場</span>持續25秒。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">強諧振場</span>生效範圍內附近隊伍中所有角色防禦提升20%。<br>·繼承<span style=\"color:#ffd12f;\" class=\"font-bold\">諧振場</span>的抗打斷提升效果和<span style=\"color:#ffd12f;\" class=\"font-bold\">偏諧值累積效率</span>提升效果。<br>·繼承<span style=\"color:#ffd12f;\" class=\"font-bold\">諧振場</span>的治療效果，且治療倍率提升40%。</div>",
+      "name": "共鳴解放: 臨界協議"
+    },
+    "outroAttacks": {
+      "description": "<div>隊伍中的角色全傷害加深25%，持續30秒。</div>",
+      "name": "延奏技能: 遞迴"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">期望誤差</span></span><br>回復附近隊伍中所有角色的生命值，並進入格擋狀態。格擋狀態下一定時間內受到的傷害降低100%，若切換至其他角色則提前退出格擋狀態。<br>若格擋期間受到敵方目標攻擊，將退出格擋狀態並施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·最優求解</span>。<br>若格擋期間未受到敵方目標攻擊，則一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將退出格擋狀態並施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。</span><br><br><span class=\"Title\">最優求解</span></span><br>停滯周圍的目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，並使<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·期望誤差</span>的冷卻時間減少2秒。<br>若切換至其他角色則提前清除停滯效果。</span><br><br><span class=\"Title\">分布式陣列</span></span><br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">廣域觀測模式</span>時，共鳴技能替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能·分布式陣列</span>。<br>回復附近隊伍中所有角色的生命值，生成浮游炮單元攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。</div>",
+      "name": "共鳴技能: 解算"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>莫寧擁有響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>的能力。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>：隊伍中的角色對目標造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害並使其進入<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>狀態時，莫寧將施放<span style=\"color:#ffd12f;\" class=\"font-bold\">震諧響應·粒子射流</span>，同一目標每8秒僅可受到1次該傷害。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>：目標每有一層<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>可使莫寧對其造成的最終傷害提升，莫寧的每點<span style=\"color:#ffd12f;\" class=\"font-bold\">諧度破壞增幅</span>計入0.12%的最終傷害提升。莫寧處於編隊中時，目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>層數上限增加1層。<br>此外，目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，莫寧可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞: 解耦"
+    }
+  },
+  "teamBuffs": {
+    "HighSyntonyField": {
+      "details": "·<span style=\"color:#ffd12f;\" class=\"font-bold\">強諧振場</span>持續25秒。·<span style=\"color:#ffd12f;\" class=\"font-bold\">強諧振場</span>生效範圍內附近隊伍中所有角色防禦提升20%。"
+    },
+    "InterferedMarker": {
+      "details": "若目標處於<span style=\"color:#ffd12f;\" class=\"font-bold\">【震諧·干涉】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>狀態，則附近隊伍中所有角色對其造成的傷害提升：莫寧自身共鳴效率大於100%時，每超過1%的共鳴效率計算為0.25%的傷害提升，上限40%。"
+    },
+    "Recursion": {
+      "details": "<div>隊伍中的角色全傷害加深25%，持續30秒。",
+      "name": "Outro Skill: 遞迴"
+    },
+    "SequenceNode2MorningStarofEntropy": {
+      "details": "<div>附近隊伍中所有角色對擁有<span style=\"color:#ffd12f;\" class=\"font-bold\">干涉標記</span>的目標造成的暴擊傷害提升：莫寧自身共鳴效率大於100%時，每超過1%的共鳴效率計算為0.2%的暴擊傷害提升，上限32%。",
+      "name": "Sequence Node 2: 熵增的啟明星"
+    }
+  }
+}

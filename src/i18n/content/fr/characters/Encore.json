@@ -1,0 +1,89 @@
+{
+  "attacks": {
+    "CosmosDodgeCounterDMG": "Dégâts : Contre-attaque d'Esquive (Cosmos)",
+    "CosmosFrolickingStage1DMG": "Dégât (I) : Cosmos-incontrôlable",
+    "CosmosFrolickingStage2DMG": "Dégât (II) : Cosmos-incontrôlable",
+    "CosmosFrolickingStage3DMG": "Dégât (III) : Cosmos-incontrôlable",
+    "CosmosHeavyAttackDMG": "Dégât : Attaque lourde (Cosmos)",
+    "DodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "HeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "MidAirAttack": "Attaque aérienne",
+    "Stage1DMG": "Dégât (I)",
+    "Stage2DMG": "Dégât (II)",
+    "Stage3DMG": "Dégât (III)",
+    "Stage4DMG": "Dégât (IV)"
+  },
+  "buffs": {
+    "InherentSkillAngryCosmos": {
+      "details": "<div>Pendant la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos : Carnage</span>, quand le PV d'Encore est supérieure à 70%, les dégâts sont augmentés de 10%.</div>",
+      "name": "Compétence essentielle: Cosmos : Colère"
+    },
+    "InherentSkillWooliesCheerDance": {
+      "details": "<div>Lors du lancement de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Moutons en feu</span> ou celui de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos-Folie</span>, le Bonus de dégâts Fusion d'Encore est augmenté de 10% pendant 10 secondes.</div>",
+      "name": "Compétence essentielle: Moumou Tchao!"
+    }
+  },
+  "chains": {
+    "SequenceNode1WoolysFairyTale": {
+      "details": "<div>Quand l' <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> atteint l'adversaire, le dégât Fusion est augmenté de 3% supplémentaires. L'effet peut être cumulé 4 fois pendant 6 secondes.</div>",
+      "name": "Conte de fées des moutons"
+    },
+    "SequenceNode2SheepcountingLullaby": {
+      "details": "<div>Quand vous effectuez une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale : Coup des moutons</span> ou utilisez la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Accueil chaleureux</span> vous récupérez 10 points supplémentaires d'Énergie résonatrice. L'effet peut être déclenché une fois toutes les 10 secondes.</div>",
+      "name": "Berceuse des moutons"
+    },
+    "SequenceNode3FogTheBlackShores": {
+      "details": "<div>Le multiplicateur des dégâts de l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Nebula : Feu de désordre</span> et celui de l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos-Enervé</span> augmentent de 40%.</div>",
+      "name": "Brume ? Littoral Noir !"
+    },
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>Quand vous utilisez l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos-Enervé</span>, les dégâts Fusion de tous les membres de l'équipe augmentent de 20% pendant 30 secondes.</div>",
+      "name": "Aventure amusante !"
+    },
+    "SequenceNode5HeroTakestheStage": {
+      "details": "<div>Augmenter les dégâts des Compétences résonatrices de 35%.</div>",
+      "name": "La protagoniste arrive !"
+    },
+    "SequenceNode6WooliesSavetheWorld": {
+      "details": "<div>Pendant la Libération résonance <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos-Carnage</span>, chaque fois Encore inflige des dégâts, elle gagne 1 piles de « Moutons perdus ». Chaque pile augmentant son ATQ de 5% pendant 10 secondes. Cet effet peut être accumulé jusqu'à 5 fois.</div>",
+      "name": "Moutons, sauver le monde !"
+    }
+  },
+  "name": "Encore",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaquer l'ennemi successivement 4 fois et infliger les <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br> </span><br><br><span class=\"Title\">Attaque normale : Coup des moutons</span></span><br>Après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span>, appuyez brièvement sur la touche d'Attaque normale pour effectuer une attaque qui inflige les <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer les points d'Endurance pour attaquer l'adversaire et infliger les <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer les points d'Endurance pour effectuer une Attaque plongeante qui inflige les <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'esquive </span></span><br>Lancez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> pour esquiver l'attaque de l'ennemi, puis appuyez brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire. Cette attaque inflige les <span style=\"color:#fbcaad;\">Dégâts de Fusion</span>.</div>",
+      "name": "Attaques normales: Marche des Moutons"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Attaque lourde : Nebula : Feu de désordre</span></span><br>Quand vous lancez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span>, si le « Désordre » d'Encore est plein, elle consomme tout le « Désordre » pour entrer en état de Désordre. Dans ce cas-ci, les dégâts subis par Encore réduisent : 70%. Changer de personnage n'interrompt pas l'état de Désordre. <br>Après la fin de l'état de Désordre, vous pouvez lancer le <span style=\"color:#ffd12f;\" class=\"font-bold\">Feu de désordre</span> qui inflige les <span style=\"color:#fbcaad;\">des Dégâts Fusion</span>. Ces dégâts sont ceux de la Libération résonatrice. <br> </span><br><br><span class=\"Title\">L'Attaque lourde : Cosmos-Enervé</span></span><br>Pendant Cosmos-Carnage, quand Encore effectue une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> quand son « Désordre » est plein , Encore consomme tout le « Désordre » pour entrer en état « Dissonance de Cosmos ». Dans ce cas-ci, les dégâts subis par Encore réduisent de 70%. Changer de personnage n'interrompt pas la Dissonance de Cosmos. <br>Quand la Dissonance de Cosmos est terminée, Encore peut lancer « <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos-Enervé</span> » qui inflige des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>. Ces dégâts sont ceux de la Libération résonatrice. <br> </span><br><br><span class=\"Title\">Règles de la récupération du « Désordre »</span></span><br>Le « Désordre » maximal : 100 points. <br>Quand l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Marche des Moutons</span> atteint l'ennemi, vous obtenez des points « Désordre ».<br>Quand la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Moutons en feu</span> atteint l'ennemi, vous récupérez des points « Désordre ».<br>Quand la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Accueil chaleureux</span> atteint l'ennemi, vous récupérez les points « Désordre ».<br>Quand la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Mains des moumous</span> atteint l'ennemi, vous récuperez les points « Désordre ».<br>Lorsque la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos-Enervé</span> atteint l'ennemi, vous récupérez les points « Désordre ».</div>",
+      "name": "Forte Circuit: Cosmos et Nebula"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer l'ennemi avec Cosmos et infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.</div>",
+      "name": "Compétence d'Intro: Les mains des moumous"
+    },
+    "liberationAttacks": {
+      "description": "<div>Encore ne peut pas contrôler Cosmos, qui commence à attaquer violemment l'adversaire.<br> </span><br><br><span class=\"Title\">Attaque normale : Cosmos-Incontrôlable</span></span><br>Quand le buff Cosmos-Incontrôlable est activé, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> est remplacée par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale : Cosmos-Incontrôlable</span> qui attaque l'ennemi jusqu'à quatre fois et inflige des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>. Ces dégâts sont ceux d'Attaque normale.<br> </span><br><br><span class=\"Title\">Attaque lourde : Cosmos</span></span><br>Quand le buff Cosmos-Incontrôlable est activé, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> est remplacée par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde : Cosmos</span> qui attaque l'ennemi en consommant des points d'Endurance et infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>. Ces dégâts sont ceux de l'Attaque lourde.<br> </span><br><br><span class=\"Title\">Compétence résonatrice : Cosmos-Folie</span></span><br>Pendant « Cosmos-Incontrôlable »,  l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale : Moutons en feu</span> est remplacée par <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos-Folie</span>, qui attaque l'ennemi avec des flammes et inflige des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>. Ces dégâts sont ceux de la Compétence résonatrice.<br> </span><br><br><span class=\"Title\">Contre-attaque d'Esquive : Cosmos</span></span><br>Pendant « Cosmos-Incontrôlable », après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie, appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer et infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>. Ces dégâts sont ceux de l'Attaque normale.</div>",
+      "name": "Libération résonatrice: Cosmos : Carnage"
+    },
+    "outroAttacks": {
+      "description": "<div>Encore va créer une zone de feu dans un rayon de 3 mètres autour de la cible de la compétence. Le feu brûle continuellement les cibles à sa portée et inflige des <span style=\"color:#fbcaad;\">Dégâts Fusion</span> évquivalant à 176.76% de l'ATQ d'Encore toutes les 1.5 secondes. Cet effet dure pendant 6 secondes.</div>",
+      "name": "Compétence d'Outro: Zone thermale"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Moutons en feu</span></span><br>Invoquer Cosmos et Nebula pour attaquer l'ennemi avec un rayon à haute température et infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br> </span><br><br><span class=\"Title\">Accueil chaleureux</span></span><br>Après avoir lancé une attaque : <span style=\"color:#ffd12f;\" class=\"font-bold\">Moutons en feu</span>, appuyez brièvement sur la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> pour lancer l' <span style=\"color:#ffd12f;\" class=\"font-bold\">Accueil chaleureux</span>. Cette attaque inflige des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.</div>",
+      "name": "Compétence résonatrice: Moutons en feu"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Amplificateur"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>Quand vous utilisez l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Cosmos-Enervé</span>, les dégâts Fusion de tous les membres de l'équipe augmentent de 20% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: Aventure amusante !"
+    }
+  }
+}

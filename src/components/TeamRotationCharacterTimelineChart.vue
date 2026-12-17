@@ -11,9 +11,9 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import Chart from "chart.js/auto";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import { displayDamage } from "../utils/numbers";
 import { palette } from "../utils/chartColors";
 import type { TimelinePoint } from "../calculator/teamRotation";
@@ -47,7 +47,7 @@ const byCharacter = computed(() => {
   const characterIds = Array.from(new Set(props.points.map((p) => p.characterId)));
   return characterIds.map((characterId) => ({
     characterId,
-    label: getCharacterRosterDisplayName(characterId),
+    label: characterDisplayName(characterId),
     points: props.points.filter((p) => p.characterId === characterId),
   }));
 });

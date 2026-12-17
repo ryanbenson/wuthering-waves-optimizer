@@ -1,0 +1,97 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "通常攻撃1段目ダメージ",
+    "BasicAttackStage2DMG": "通常攻撃2段目ダメージ",
+    "BasicAttackStage3DMG": "通常攻撃3段目ダメージ",
+    "BasicAttackStage4DMG": "通常攻撃4段目ダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "DreambindContinuousDMG": "夢の束縛継続ダメージ",
+    "HeavyAttackFairytaleSFinaleDMG": "重撃・夢の童話の幕引きダメージ",
+    "HeavyAttackPhantasmSEndDMG": "重撃・夢の影の終結ダメージ",
+    "HeavyAttackWovenFairytaleDMG": "重撃・編み出された夢の童話ダメージ",
+    "HeavyAttackWovenFairytaleHealing": "重撃・編み出された夢の童話HP回復量",
+    "HeavyAttackWovenPhantasmDMG": "重撃・編み出された夢の影ダメージ",
+    "HeavyAttackWovenPhantasmHealing": "重撃・編み出された夢の影HP回復量",
+    "IntroSkillEternalBloomDMG": "変奏スキル・永咲きダメージ",
+    "IntroSkillFirstBloomDMG": "変奏スキル・初咲きダメージ",
+    "PlungingAttackDMG": "落下攻撃ダメージ",
+    "ResonanceSkillNightmareBlendDMG": "共鳴スキル・調和・ナイトメアダメージ",
+    "ResonanceSkillReverieBlendDMG": "共鳴スキル・調和・良い夢ダメージ",
+    "SlumberlandHealing": "夢状態HP回復量"
+  },
+  "buffs": {
+    "InherentSkillFlowersForYou": {
+      "details": "<div>近くにいるチーム内登場キャラのHPが50%以上の場合、リリーはそのキャラに10%の被ダメージ軽減効果を付与する。<br>チーム内キャラが戦闘不能に至るダメージを受けた場合、そのダメージで戦闘不能にならず、リリーのHP上限10%分のシールドを獲得する（10秒間持続）。この効果は5分ごとに1回発動可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の童話の幕引き</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の影の終結</span>を発動時、リリーは<span style=\"color:#ffd12f;\" class=\"font-bold\">花束の祝福</span>を獲得する。</span><br><br><span class=\"Title\">花束の祝福</span></span><br>60秒間持続。生存中のチーム内キャラの現在HPがHP上限の50%未満の場合、そのキャラのHPをHP上限の50%分回復し、<span style=\"color:#ffd12f;\" class=\"font-bold\">花束の祝福</span>を解除する。この効果は120秒ごとに1回発動可能。</div>",
+      "name": "固有スキル: 花をあなたへ"
+    },
+    "InherentSkillWovenScent": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・永咲き</span>を発動時、追加で協奏エネルギーを10Pt獲得する。20秒ごとに1回獲得可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の童話の幕引き</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の影の終結</span>を発動時、追加で協奏エネルギーを15Pt獲得する。20秒ごとに1回獲得可能。</div>",
+      "name": "固有スキル: 夢織りの香り"
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>チーム内キャラは25％の全ダメージブーストを獲得、30秒間持続。</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1LookWhiteFlowersFromTheRuinsOfDreams": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の童話の幕引き</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の影の終結</span>を発動中、リリーは中断されない。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【揺り籠のレクイエム】</span>の持続時間中、リリー以外のチーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動時、獲得する<span style=\"color:#ffd12f;\" class=\"font-bold\">【夢の花】</span>のスタック数が2になる。</div>",
+      "name": "見てください、夢の廃墟より生まれ出づる白い花を"
+    },
+    "SequenceNode2ListenARequiemFromTheDreamCradle": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">【揺り籠のレクイエム】</span>の持続時間中、リリー以外のチーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【夢の花】</span>1スタックごとの効果で、さらにクリティカル率が2%、クリティカルダメージが6%アップする。</div>",
+      "name": "聞いてください、夢の揺り籠が唄うレクイエムを"
+    },
+    "SequenceNode3MayYourSoulWanderNoMore": {
+      "details": "<div>リリーが戦闘状態に入る時、追加で170Ptの<span style=\"color:#ffd12f;\" class=\"font-bold\">【綺夢の香り】</span>を獲得する。この効果は12秒ごとに1回発動可能。リリーが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・永咲き</span>を発動後、追加で170Ptの<span style=\"color:#ffd12f;\" class=\"font-bold\">【綺夢の香り】</span>を獲得する。<br>リリーが<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・幻夢の揺り籠へ墜ちる</span>を発動時、追加で10Ptの協奏エネルギーを獲得する。<br>リリーが<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の童話の幕引き</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の影の終結</span>を発動してダメージを与えた時、追加で10Ptの共鳴エネルギーを獲得する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>の持続時間中、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢鈴の祈り声</span>の獲得効率がアップ。</div>",
+      "name": "その魂が、二度と迷うことのないように"
+    },
+    "SequenceNode4MayYourPastSinkIntoSilence": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">夢</span>状態によるHP回復量が30%アップ。</div>",
+      "name": "その過去が、静寂の港へと還りますように"
+    },
+    "SequenceNode5MayYouFindPeaceInEndlessLight": {
+      "details": "<div>リリーが<span style=\"color:#ffd12f;\" class=\"font-bold\">夢</span>状態中、リリー以外のチーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動時、目標を牽引する範囲が50%拡大する。</div>",
+      "name": "果てしなき輝きから、安らぎを得られますように"
+    },
+    "SequenceNode6MayMyReverieNeverEnd": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の童話の幕引き</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の影の終結</span>による<span style=\"color:#f8e56cff;\">回折ダメージ</span>が100%アップ、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・永咲き</span>による<span style=\"color:#f8e56cff;\">回折ダメージ</span>が700%アップ。</div>",
+      "name": "この素敵な夢が、いつまでも終わりませんように"
+    }
+  },
+  "name": "リリー",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を連続で一回押しする、または押したままにすると、最大4段の連続攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。</span><br><br><span class=\"Title\">回避反撃</span></span><br>回避に成功した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、目標を攻撃して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、通常攻撃4段目を発動する。</div>",
+      "name": "基本攻撃: 傷を癒す夢"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">綺夢の香り</span></span><br>最大300Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>でダメージを与えると、<span style=\"color:#ffd12f;\" class=\"font-bold\">綺夢の香り</span>を獲得する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・調和・良い夢</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・調和・ナイトメア</span>を発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">綺夢の香り</span>を130Pt獲得する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・永咲き</span>を発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">綺夢の香り</span>を130Pt獲得する。</span><br><br><span class=\"Title\">夢鈴の祈り声</span></span><br>最大300Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>の発動中、継続的に獲得可能。未消費の<span style=\"color:#ffd12f;\" class=\"font-bold\">夢鈴の祈り声</span>は、同量の<span style=\"color:#ffd12f;\" class=\"font-bold\">綺夢の香り</span>に変換される。</span><br><br><span class=\"Title\">重撃・編み出された夢の童話</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">綺夢の香り</span>が満タン時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>を発動し、<span style=\"color:#ffd12f;\" class=\"font-bold\">綺夢の香り</span>をすべて消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">夢の加護</span>を1スタック獲得する。スキル発動中、リリーは周囲の目標を牽引し、継続的に<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、さらに1秒ごとにチーム内全員のHPを回復する（2秒間持続）。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>を発動時、リリーは<span style=\"color:#ffd12f;\" class=\"font-bold\">祈りの夢</span>を獲得する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>は、発動中に他のキャラに切り替えると終了する。<br>スキル発動中、リリーは<span style=\"color:#ffd12f;\" class=\"font-bold\">夢鈴の祈り声</span>と協奏エネルギーを継続的に獲得する（協奏エネルギーは最大30Ptまで獲得可能）。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">夢鈴の祈り声</span>が300Ptに達した時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しするか、押したままにすることで、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>を中断し、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の童話の幕引き</span>を発動できる。<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>の終了後にも、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の童話の幕引き</span>が自動で発動する。<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の童話の幕引き</span>を発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢鈴の祈り声</span>をすべて消費する。</span><br><br><span class=\"Title\">重撃・夢の童話の幕引き</span></span><br>範囲内の目標を攻撃し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>リリー自身の共鳴効率が100%を上回る場合、超過分1%につき、このスキルの与ダメージのクリティカル率が0.5%アップ（最大80%）、クリティカルダメージが1%アップ（最大160%）。<br>このスキルを発動中、自身は6秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">花埃</span>を獲得する。終奏スキルを発動した際は、<span style=\"color:#ffd12f;\" class=\"font-bold\">花埃</span>を消費してチーム内キャラに<span style=\"color:#ffd12f;\" class=\"font-bold\">【色褪せた夢】</span>を付与する（この効果は20秒ごとに1回発動可能）。<br>このスキルを発動中、キャラを切り替えられない。</span><br><br><span class=\"Title\">重撃・編み出された夢の影</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">綺夢の香り</span>が満タン時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>を発動し、<span style=\"color:#ffd12f;\" class=\"font-bold\">綺夢の香り</span>をすべて消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">夢の加護</span>を1スタック獲得する。スキル発動中、リリーは周囲の目標を継続的に牽引し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与え、さらに1秒ごとにチーム内全員のHPを回復する（2秒間持続）。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>を発動時、リリーは<span style=\"color:#ffd12f;\" class=\"font-bold\">祈りの夢</span>を獲得する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>は、発動中に他のキャラに切り替えると終了する。<br>スキル発動中、リリーは<span style=\"color:#ffd12f;\" class=\"font-bold\">夢鈴の祈り声</span>と協奏エネルギーを継続的に獲得する（協奏エネルギーは最大30Ptまで獲得可能）。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">夢鈴の祈り声</span>が300Ptに達した時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しするか、押したままにすることで、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>を中断し、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の影の終結</span>を発動できる。<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>の終了後にも、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の影の終結</span>が自動で発動する。<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の影の終結</span>を発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢鈴の祈り声</span>をすべて消費する。</span><br><br><span class=\"Title\">重撃・夢の影の終結</span></span><br>範囲内の目標を攻撃し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>リリー自身の共鳴効率が100%を上回る場合、超過分1%につき、このスキルの与ダメージのクリティカル率が0.5%アップ（最大80%）、クリティカルダメージが1%アップ（最大160%）。<br>このスキルを発動中、自身は6秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">花埃</span>を獲得する。終奏スキルを発動した際は、<span style=\"color:#ffd12f;\" class=\"font-bold\">花埃</span>を消費してチーム内キャラに<span style=\"color:#ffd12f;\" class=\"font-bold\">【色褪せた夢】</span>を付与する（この効果は20秒ごとに1回発動可能）。<br>このスキルを発動中、キャラを切り替えられない。</span><br><br><span class=\"Title\">色褪せた夢</span></span><br>30秒間持続。<br>このキャラがチーム内登場キャラで、かつ同奏にレスポンス可能な場合、チームが所持する<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏増幅】</span>1スタックにつき、このキャラは次の値に応じて攻撃力がアップ：リリー自身の共鳴効率が190%を上回る場合、超過分1%につき、攻撃力が0.1%アップ（最大7%）。この効果は最大4スタックの<span style=\"color:#ffd12f;\" class=\"font-bold\">【同奏増幅】</span>まで適用される。<br>チーム内登場キャラは次の値に応じて、与える音骸スキルダメージのクリティカル率とクリティカルダメージがアップ：リリー自身の共鳴効率が190%を上回る場合、超過分0.7%につき、音骸スキルダメージのクリティカル率が0.1%アップ（最大10%）。超過分0.7%につき、音骸スキルダメージのクリティカルダメージが0.2%アップ（最大20%）。<br>チーム内全員の中断耐性がアップ。</span><br><br><span class=\"Title\">夢の加護</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢の加護</span>を1スタック獲得する。<span style=\"color:#ffd12f;\" class=\"font-bold\">夢の加護</span>は最大1スタック。<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の童話の幕引き</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・夢の影の終結</span>終了時、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢の加護</span>を解除する。<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>が中断された場合も、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢の加護</span>を解除する。敵の攻撃によるダメージを受けた時、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢の加護</span>を1スタック消費して、1秒間自身の被ダメージを60%軽減し、中断されなくなる。この効果は1秒ごとに1回発動可能。</span><br><br><span class=\"Title\">祈りの夢</span></span><br>25秒ごとに1回獲得可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">祈りの夢</span>を所持している時、<span style=\"color:#ffd12f;\" class=\"font-bold\">祈りの夢</span>を消費することで、今回の<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>によるHP回復量が400%アップ。</div>",
+      "name": "共鳴回路: 花で満ちる夢"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">初咲き</span></span><br>目標を攻撃し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、通常攻撃3段目を発動する。</span><br><br><span class=\"Title\">永咲き</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放・幻夢の揺り籠へ墜ちる</span>を発動後、リリーの次の変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">初咲き</span>は変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">永咲き</span>に代わる。発動時、目標を攻撃し、<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<br>リリー自身の共鳴効率が100%を上回る場合、超過分1%につき、このスキルの与ダメージのクリティカル率が0.5%アップ（最大80%）、クリティカルダメージが1%アップ（最大160%）。<br>スキルを発動後、8秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">夢の芳香</span>を獲得する。<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢の芳香</span>を消費し、追加で<span style=\"color:#ffd12f;\" class=\"font-bold\">夢鈴の祈り声</span>を100Pt獲得する。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、通常攻撃3段目を発動する。</div>",
+      "name": "変奏スキル: 香り綻ぶ綺夢"
+    },
+    "liberationAttacks": {
+      "description": "<div>発動時、リリーは<span style=\"color:#ffd12f;\" class=\"font-bold\">夢</span>状態に入り、<span style=\"color:#ffd12f;\" class=\"font-bold\">【揺り籠のレクイエム】</span>を獲得する。<br>発動時、自身のHP上限100%分のシールドを獲得する（4秒間持続）。このシールドは、他のキャラに切り替えても引き継がれない。<br>低空で発動可能。</span><br><br><span class=\"Title\">夢</span></span><br>50秒間持続。<span style=\"color:#ffd12f;\" class=\"font-bold\">夢</span>状態中、リリーは3秒ごとに近くにいるチーム内登場キャラのHPを回復する。<span style=\"color:#ffd12f;\" class=\"font-bold\">夢</span>状態中に移動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢の束縛</span>を操り、周囲の目標を攻撃して<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">夢の束縛</span>は攻撃中に5秒ごとに一定範囲内の目標を牽引し、10秒間移動しなかった場合、攻撃を停止する。<span style=\"color:#ffd12f;\" class=\"font-bold\">夢</span>状態中、再度共鳴解放を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢</span>状態は終了する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">夢</span>状態中、リリー以外のチーム内キャラが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動すると、一定範囲内の目標を牽引する（10秒ごとに1回発動可能）。<span style=\"color:#ffd12f;\" class=\"font-bold\">夢</span>状態中、リリーへの行動妨害を無効化し、リリーの被ダメージが50%軽減される。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">夢</span>状態中に他のキャラに切り替えて登場させた後、リリーはフィールド上に留まり、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢の束縛</span>の攻撃を停止する。<span style=\"color:#ffd12f;\" class=\"font-bold\">夢</span>状態終了後、リリーは退場する。チーム内登場キャラから離れすぎた場合も、リリーは退場する。リリーが<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル・永咲き</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">夢</span>状態は中断される。</span><br><br><span class=\"Title\">揺り籠のレクイエム</span></span><br>25秒間持続。持続時間中、リリー以外のチーム内キャラは<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【夢の花】</span>を1スタック獲得する。リリーが登場すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">揺り籠のレクイエム</span>は消える。</span><br><br><span class=\"Title\">夢の花</span></span><br>最大4スタック。1スタックにつき、チーム内全員は次の値に応じて攻撃力がアップ：リリー自身の共鳴効率が190%を上回る場合、超過分1%につき、攻撃力が0.1%アップ、最大7%。リリーが登場時、または<span style=\"color:#ffd12f;\" class=\"font-bold\">揺り籠のレクイエム</span>の持続時間が終了時、この効果は消える。</div>",
+      "name": "共鳴解放: 幻夢の揺り籠へ墜ちる"
+    },
+    "outroAttacks": {
+      "description": "<div>チーム内キャラは25％の全ダメージブーストを獲得、30秒間持続。</div>",
+      "name": "終奏スキル: 立ち込める芳香"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">共鳴スキル・調和・ナイトメア</span></span><br>リリーの重撃は、初期状態では<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>となる。重撃が<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>の場合、共鳴スキルを一回押しすると、周囲の目標に<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。スキル発動後、重撃が<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>に切り替わる。<br>このスキルは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・調和・良い夢</span>と同じクールタイムを共有する。</span><br><br><span class=\"Title\">共鳴スキル・調和・良い夢</span></span><br>重撃が<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の影</span>の場合、共鳴スキルを一回押しすると、周囲の目標に<span style=\"color:#f8e56cff;\">回折ダメージ</span>を与える。スキル発動後、重撃が<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・編み出された夢の童話</span>に切り替わる。<br>このスキルは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・調和・ナイトメア</span>と同じクールタイムを共有する。</div>",
+      "name": "共鳴スキル: 幻夢調和"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・拳銃"
+    }
+  },
+  "teamBuffs": {
+    "DreamAroma": {
+      "details": "最大4スタック。1スタックにつき、チーム内全員は次の値に応じて攻撃力がアップ：リリー自身の共鳴効率が190%を上回る場合、超過分1%につき、攻撃力が0.1%アップ、最大7%。"
+    }
+  }
+}

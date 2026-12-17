@@ -28,7 +28,7 @@ PRs are squash-merged, so the PR title becomes the commit title — pick it with
 ## PRs
 
 - Keep them small and focused — `CLAUDE.md`'s hard rules already say this; prefer several small PRs over one large one.
-- Tests green before opening/merging (CI type-checks with `vue-tsc` and runs `npm test` on push/PR to `master`, plus a separate E2E workflow that shards the Cypress suite across parallel jobs — see `.github/workflows/`).
+- Tests green before opening/merging (CI type-checks with `vue-tsc` and runs `npm test` on push/PR to `master`, plus a separate E2E workflow that shards the Cypress suite across parallel jobs, one per `cypress:run:<shard>` script. The shards are listed in `scripts/e2eShards.ts`, balanced by CI time; the last one, `rest`, runs every spec no other shard lists, so a new spec always runs. See `.github/workflows/`).
 - `master` deploys via Vercel on every push, so a merged PR ships immediately — see [context.md](./context.md#product--content-constraints).
 
 ## Related

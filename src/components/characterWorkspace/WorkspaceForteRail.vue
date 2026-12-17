@@ -1,9 +1,9 @@
 <template>
   <div class="bg-base-200 rounded-xl p-4 flex flex-col gap-4">
     <div class="flex items-center justify-between">
-      <h3 class="text-sm font-semibold">Forte</h3>
+      <h3 class="text-sm font-semibold">{{ t("character.forteTitle") }}</h3>
       <button type="button" class="btn btn-xs" data-test-workspace-forte-max-all @click="maxAll">
-        Max All
+        {{ t("common.maxAllTitle") }}
       </button>
     </div>
 
@@ -15,7 +15,7 @@
         <button
           type="button"
           class="size-5 rounded overflow-hidden shrink-0 flex items-center justify-center"
-          :title="track.description ? `View ${track.label} details` : undefined"
+          :title="track.description ? t('character.viewDetails', { name: track.label }) : undefined"
           :data-test-workspace-forte-details="track.key"
           @click="openDetails(track.key)">
           <img v-if="track.icon" :src="track.icon" alt="" class="w-full h-full object-contain" />
@@ -37,17 +37,23 @@
         @input="update(track.key, ($event.target as HTMLInputElement).value)" />
     </div>
 
-    <WorkspaceForteDetailsModal ref="detailsModalRef" :attack-info="attackInfo" />
+    <WorkspaceForteDetailsModal ref="detailsModalRef" :attack-info="shownAttackInfo" />
   </div>
 </template>
 
 <script setup lang="ts">
+import { FORTE_BRANCHES, forteBranchText } from "../../i18n/ui/labels";
+import { useUiText } from "../../i18n/ui";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../../stores/character";
 import WorkspaceForteDetailsModal from "./WorkspaceForteDetailsModal.vue";
+import { kitSkill } from "../../i18n/kitText";
+
+const { t } = useUiText();
 
 interface AttackInfo {
+  name?: string;
   icon?: string;
   description?: string;
 }
@@ -68,6 +74,27 @@ const emit = defineEmits<{
   "character-talent-updated": [payload: { type: string; value: string }];
 }>();
 
+type TrackKey = "basic" | "skill" | "forte" | "liberation" | "intro";
+
+/** Attack file export for each track, as the kit text files are keyed. */
+const TRACK_EXPORTS: Record<TrackKey, string> = {
+  basic: "basicAttacks",
+  skill: "skillAttacks",
+  forte: "forteCircuitAttacks",
+  liberation: "liberationAttacks",
+  intro: "introAttacks",
+};
+
+// Skill headings and descriptions in the chosen language (#783), English otherwise.
+const shownAttackInfo = computed(() => {
+  const shown: Partial<Record<TrackKey, AttackInfo>> = {};
+  for (const key of Object.keys(TRACK_EXPORTS) as TrackKey[]) {
+    const info = props.attackInfo[key];
+    if (info) shown[key] = { ...info, ...kitSkill(props.character, TRACK_EXPORTS[key], info) };
+  }
+  return shown;
+});
+
 const characterStore = useCharacterStore();
 const { characters } = storeToRefs(characterStore);
 const { setCharacterData } = characterStore;
@@ -85,19 +112,14 @@ const talents = computed(
 const FALLBACK_ICON =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="opacity-50"><circle cx="12" cy="12" r="8"/></svg>';
 
-const TRACK_DEFS: { key: "basic" | "skill" | "forte" | "liberation" | "intro"; label: string }[] = [
-  { key: "basic", label: "Basic Attack" },
-  { key: "skill", label: "Resonance Skill" },
-  { key: "forte", label: "Forte Circuit" },
-  { key: "liberation", label: "Resonance Liberation" },
-  { key: "intro", label: "Intro Skill" },
-];
+const TRACK_DEFS: { key: TrackKey }[] = FORTE_BRANCHES.map((key) => ({ key }));
 
 const tracks = computed(() =>
   TRACK_DEFS.map((def) => ({
     ...def,
+    label: forteBranchText(def.key),
     icon: props.attackInfo[def.key]?.icon,
-    description: props.attackInfo[def.key]?.description,
+    description: shownAttackInfo.value[def.key]?.description,
     value: talents.value[def.key] ?? 10,
   })),
 );

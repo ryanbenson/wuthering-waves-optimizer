@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "HeavyAttackDMG": "Daño de ATQ cargado",
+    "MidAirAttackDMG": "Daño de ATQ aéreo"
+  },
+  "buffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>Durante la duración de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudo Rocafirme</span>, la DEF del Personaje aumenta en un 15%.</div>",
+      "name": "Habilidad inherente: Protección firme"
+    }
+  },
+  "chains": {
+    "SequenceNode1EssenseofTranquility": {
+      "details": "<div>El escudo del Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Cambio de poder</span> se incrementa por 40%.</div>",
+      "name": "Esencia de tranquilidad"
+    },
+    "SequenceNode2SilentStrengthCR": {
+      "details": "<div>La Prob. CRIT y el Daño CRIT de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Inamovible</span> se incrementa por 20% y 20%, respectivamente.</div>"
+    },
+    "SequenceNode3KeeneyedObserver": {
+      "details": "<div>La duración de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudo Rocafirme</span> aumenta a 30 s.</div>",
+      "name": "Observador atento"
+    },
+    "SequenceNode4HeavyliftingDuty": {
+      "details": "<div>Cuando Taoqi activa con éxito el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Desvío estratégico</span>, ella restaura 25% PS e incrementa su DEF en un 50% durante 5 s. Esto puede ser activado una vez cada 15 s.</div>",
+      "name": "Trabajo de levantamiento pesado"
+    },
+    "SequenceNode5BenevolentGuardian": {
+      "details": "<div>El daño de Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Cambio de poder</span> es incrementado en 50%. Cuando Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Cambio de poder</span> golpea a un objetivo, restaura 20 de Energía de resonancia.</div>",
+      "name": "Guardián benévolo"
+    },
+    "SequenceNode6DefenderofPeace": {
+      "details": "<div>El daño del Ataque básico y ataque cargado de Taoqi es incrementado en 40% mientras el Escudo otorgado por la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudo Rocafirme</span> se mantiene.</div>",
+      "name": "Defensor de la paz"
+    }
+  },
+  "name": "Taoqi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Taoqi realiza hasta 4 ATQs continuos, infligiendo <span style=\"color:#fcc4db;\">daño de Destrucción</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Taoqi consume resistencia y entra en el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Defensa Rocafirme</span>.<br> </span><br><br><span class=\"Title\">Defensa Rocafirme</span></span><br>El daño recibido por Taoqi se reduce en un 35%;<br>-Cuando Taoqi es atacada durante la <span style=\"color:#ffd12f;\" class=\"font-bold\">Defensa Rocafirme</span>, ella realiza un <span style=\"color:#ffd12f;\" class=\"font-bold\">Desvío estratégico</span>;<br>-El <span style=\"color:#ffd12f;\" class=\"font-bold\">Desvío estratégico</span> se realiza automáticamente después de que la <span style=\"color:#ffd12f;\" class=\"font-bold\">Defensa Rocafirme</span> dura 3 s;<br>-Si Taoqi es atacada cuando realiza la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudo Rocafirme</span>, se realiza automáticamente el <span style=\"color:#ffd12f;\" class=\"font-bold\">Desvío estratégico</span>.<br> </span><br><br><span class=\"Title\">Desvío estratégico</span></span><br>Taoqi ataca al objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br> </span><br><br><span class=\"Title\">ATQ aéreo</span></span><br>Taoqi consume resistencia para realizar un ATQ descendente en el aire, infligiendo <span style=\"color:#fcc4db;\">daño de Destrucción</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Usa el <span style=\"color:#ffd12f;\" class=\"font-bold\">ATQ básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Evasión</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#fcc4db;\">daño de Destrucción</span>.</div>",
+      "name": "Ataque normal: Filo oculto"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Contraataque de tiempo</span></span><br>Cuando lleve \"Resolución de calibre\", pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Desvío estratégico</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro: Formación defensiva</span> para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque de tiempo</span>, realizando hasta 3 ataques consecutivos, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>, considerado como daño de Ataque básico.<br>El <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque de tiempo</span> consumen 1 \"Resolución de calibre\" al acertar a un enemigo para otorgar un escudo.<br>Después de lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Formación defensiva</span>, usar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> puede lanzar directamente <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque de tiempo</span>.<br> </span><br><br><span class=\"Title\">Resolución de calibre</span></span><br>Taoqi puede contener hasta 3 Resolución de calibre.<br>El <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span> consumirá todos los <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudos estables</span> de Taoqi para obtener esa misma cantidad de \"Resolución de calibre\".<br>Mientras exista <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudo Rocafirme</span>, cuando el personaje en el campo sea atacado, 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudo Rocafirme</span> se consumirá y se recuperará la \"Resolución de calibre\".<br>Después de que termine <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudo Rocafirme</span>, todo el <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudo Rocafirme</span> restante se consumirá para otorgar esa cantidad de \"Resolución de calibre\".</div>",
+      "name": "Circuito del Forte: Cambio de poder"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.</div>",
+      "name": "Habilidad Intro: Formación defensiva"
+    },
+    "liberationAttacks": {
+      "description": "<div>Lanza un ATQ basado en la DEF de Taoqi en el objetivo, causando <span style=\"color:#fcc4db;\">Destrucción de Daño</span>.</div>",
+      "name": "Liberación de resonancia: Inamovible"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene el daño de su Habilidad de resonancia amplificado en un 38% durante 14 s o hasta que se cambie.</div>",
+      "name": "Habilidad Outro: Mil de peso"
+    },
+    "skillAttacks": {
+      "description": "<div>Inflige <span style=\"color:#fcc4db;\">Daño Destrucción</span> a los objetivos circundantes, generando 3 <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudo Rocafirme</span> y restaurando los PS a Taoqi.<br>Si es atacado cuando se lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">Defensa fortificada</span>, se lanzará automáticamente <span style=\"color:#ffd12f;\" class=\"font-bold\">Desvío estratégico</span>.<br> </span><br><br><span class=\"Title\">Escudo Rocafirme</span></span><br>Cuando el personaje en el campo es atacado, se consume 1 Escudo Rocafirme para reducir el daño recibido.</div>",
+      "name": "Habilidad de resonancia: Defensa fortificada"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Mandoble"
+    }
+  },
+  "teamBuffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>Durante la duración de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Escudo Rocafirme</span>, la DEF del Personaje aumenta en un 15%.</div>",
+      "name": "Inherent Skill: Protección firme"
+    },
+    "IronWill": {
+      "details": "<div>El personaje entrante tiene el daño de su Habilidad de resonancia amplificado en un 38% durante 14 s o hasta que se cambie.</div>",
+      "name": "Mil de peso"
+    }
+  }
+}

@@ -60,10 +60,29 @@
           <div
             v-for="slot in [0, 1, 2]"
             :key="slot"
-            class="card bg-base-100 shadow p-4"
-            :data-test-team-rotation-slot="slot">
+            class="card bg-base-100 shadow p-4 transition"
+            :class="[
+              slotDropIndex === slot && slotDragIndex !== null && slotDragIndex !== slot ? 'ring-2 ring-primary' : '',
+              slotDragIndex === slot ? 'opacity-40' : '',
+            ]"
+            :data-test-team-rotation-slot="slot"
+            @dragover.prevent="onSlotDragOver(slot, $event)"
+            @dragenter.prevent="onSlotDragEnter(slot)"
+            @drop.prevent="onSlotDrop(slot)">
             <template v-if="team.characterIds[slot]">
               <div class="flex items-center gap-3 mb-2">
+                <span
+                  class="inline-flex items-center justify-center w-5 h-10 -ml-1 shrink-0 rounded cursor-grab active:cursor-grabbing text-base-content/50 hover:text-base-content select-none"
+                  draggable="true"
+                  :aria-label="`Drag ${displayName(team.characterIds[slot])} to another slot`"
+                  title="Drag to reorder"
+                  :data-test-team-rotation-slot-handle="slot"
+                  @dragstart="onSlotHandleDragStart(slot, $event)"
+                  @dragend="onSlotDragEnd">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4 pointer-events-none" aria-hidden="true">
+                    <path d="M7 4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM7 10a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM7 16a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 10a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 16a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" />
+                  </svg>
+                </span>
                 <AppHoverZoomAvatar
                   class="size-12 border"
                   :image="characterImage(team.characterIds[slot])"
@@ -72,6 +91,26 @@
                   @click="openCharacterPicker(slot)" />
                 <div class="flex-1 min-w-0">
                   <div class="font-semibold truncate">{{ displayName(team.characterIds[slot]) }}</div>
+                </div>
+                <div class="flex shrink-0">
+                  <button
+                    type="button"
+                    class="btn btn-ghost btn-xs btn-square"
+                    :disabled="slot === 0"
+                    :aria-label="`Move ${displayName(team.characterIds[slot])} left`"
+                    :data-test-team-rotation-slot-move-left="slot"
+                    @click="moveSlot(slot, slot - 1)">
+                    <svg aria-hidden="true" class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6" /></svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn-ghost btn-xs btn-square"
+                    :disabled="slot === 2"
+                    :aria-label="`Move ${displayName(team.characterIds[slot])} right`"
+                    :data-test-team-rotation-slot-move-right="slot"
+                    @click="moveSlot(slot, slot + 1)">
+                    <svg aria-hidden="true" class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6" /></svg>
+                  </button>
                 </div>
               </div>
               <div v-if="slotStats[slot]" class="grid grid-cols-3 gap-x-2 gap-y-1 mb-2 text-sm">
@@ -143,6 +182,7 @@
           :model-value="team.enemyConfig"
           :character-element="primaryCharacterElement"
           :team-elements="teamElements"
+          :status-relevance="teamStatusRelevance"
           @update:model-value="updateEnemyConfig" />
 
         <div>
@@ -382,6 +422,8 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../i18n/kitText";
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { useRouter } from "vue-router";
 import { storeToRefs } from "pinia";
@@ -415,9 +457,9 @@ import { useTeamRotationsStore } from "../stores/teamRotations";
 import { useCharacterStore } from "../stores/character";
 import { useInventoryStore } from "../stores/inventory";
 import { useToast } from "../composables/useToast";
-import { useDragReorder } from "../composables/useDragReorder";
+import { setDragPreview, useDragReorder } from "../composables/useDragReorder";
+import { slotMoveMap } from "../teamRotations/moveSlot";
 import { buildTeamExportPayload, generateTeamExportFilename } from "../teamRotations/exportImport";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import {
   buildCharacterCalculationContext,
   type CharacterCalculationContext,
@@ -529,7 +571,7 @@ watch(team, (t) => {
 const hasAnyCharacter = computed(() => (team.value?.characterIds ?? []).some(Boolean));
 
 function displayName(characterId: string) {
-  return getCharacterRosterDisplayName(characterId);
+  return characterDisplayName(characterId);
 }
 
 function characterImage(characterId: string) {
@@ -799,6 +841,40 @@ function renumberActionsByArrayOrder(list: TeamRotationAction[]): TeamRotationAc
   return list.map((action, index) => ({ ...action, order: index + 1 }));
 }
 
+// Issue #760: move a character to another slot by dragging its card's handle
+// or with the left/right buttons. The store carries the slot's pinned build
+// and actions along, so damage doesn't change; slot-based UI state follows.
+function moveSlot(from: number, to: number) {
+  if (!teamRotationsStore.moveTeamCharacter(props.teamId, from, to)) return;
+  const map = slotMoveMap(from, to);
+  quickAddSlot.value = map[quickAddSlot.value] ?? quickAddSlot.value;
+  if (lastUsedSlot.value !== null) lastUsedSlot.value = map[lastUsedSlot.value] ?? lastUsedSlot.value;
+}
+
+const {
+  dragIndex: slotDragIndex,
+  dropIndex: slotDropIndex,
+  onDragStart: onSlotDragStart,
+  onDragEnter: onSlotDragEnter,
+  onDragOver: onSlotDragOver,
+  onDrop: onSlotDrop,
+  onDragEnd: onSlotDragEnd,
+} = useDragReorder(moveSlot);
+
+function onSlotHandleDragStart(slot: number, event: DragEvent) {
+  // Must set dataTransfer during dragstart on the draggable node (esp. Safari/Firefox)
+  if (event.dataTransfer) {
+    event.dataTransfer.effectAllowed = "move";
+    event.dataTransfer.setData("text/plain", String(slot));
+  }
+  setDragPreview(
+    event,
+    (event.currentTarget as HTMLElement | null)?.closest<HTMLElement>("[data-test-team-rotation-slot]"),
+    { maxHeight: 80 },
+  );
+  onSlotDragStart(slot);
+}
+
 const {
   dragIndex: actionDragIndex,
   dropIndex: actionDropIndex,
@@ -913,6 +989,7 @@ watch(
 );
 const quickAddActionList = useCharacterActionList(
   computed(() => (chosenChars.value[quickAddSlot.value] as Record<string, unknown>) ?? {}),
+  () => team.value?.characterIds?.[quickAddSlot.value] ?? null,
 );
 
 function handleQuickAddActions(entries: Array<{ key: string; type: string; count: number }>) {
@@ -1043,7 +1120,7 @@ const timelineStrip = computed<TimelineStrip | null>(() => {
       return {
         id,
         value: actionDamageById.value[id] ?? 0,
-        label: entry.attack?.label,
+        label: entry.attack?.label ? kitAttack(entry.characterId, entry.attack.key, entry.attack.label) : entry.attack?.label,
         // The ability the action comes from, not the damage type.
         type: (action as { type?: string } | undefined)?.type,
         isDamage: entry.attack?.type !== "Healing" && entry.attack?.type !== "Shield",
@@ -1070,6 +1147,21 @@ const teamElements = computed(() => {
     .map((slot) => (slotContexts.value[slot]?.chosenChar as { basic?: { element?: string } } | undefined)?.basic?.element)
     .filter((element): element is string => !!element);
   return [...new Set(elements)];
+});
+
+// A negative status is relevant to the team when any teammate's kit uses it (#529).
+const teamStatusRelevance = computed(() => {
+  const kits = [0, 1, 2].map(
+    (slot) => ((slotContexts.value[slot]?.chosenChar as { basic?: Record<string, unknown> } | undefined)?.basic ?? {}),
+  );
+  const any = (flag: string) => kits.some((basic) => !!basic[flag]);
+  return {
+    spectroFrazzle: any("spectroFrazzle"),
+    aeroErosion: any("aeroErosion"),
+    fusionBurst: any("fusionBurst"),
+    electroFlare: any("electroFlare"),
+    glacioChafe: any("glacioChafe"),
+  };
 });
 
 const definitionsForSlot = computed(() => {

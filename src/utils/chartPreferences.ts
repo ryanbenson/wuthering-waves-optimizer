@@ -1,3 +1,5 @@
+import { uiText } from "../i18n/ui";
+
 export type ChartDamageMetric = "normal" | "average" | "crit";
 export type ChartGroupBy = "damageType" | "forte";
 
@@ -5,17 +7,17 @@ export const CHART_DAMAGE_METRIC_OPTIONS: Array<{
   value: ChartDamageMetric;
   label: string;
 }> = [
-  { value: "normal", label: "Normal" },
-  { value: "average", label: "Average" },
-  { value: "crit", label: "Crit" },
+  { value: "normal", get label() { return uiText("common.damage.normal"); } },
+  { value: "average", get label() { return uiText("common.damage.average"); } },
+  { value: "crit", get label() { return uiText("common.damage.crit"); } },
 ];
 
 export const CHART_GROUP_BY_OPTIONS: Array<{
   value: ChartGroupBy;
   label: string;
 }> = [
-  { value: "damageType", label: "By damage type" },
-  { value: "forte", label: "By forte" },
+  { value: "damageType", get label() { return uiText("settings.chartGroupBy.damageType"); } },
+  { value: "forte", get label() { return uiText("settings.chartGroupBy.forte"); } },
 ];
 
 export function resolveChartDamageMetric(

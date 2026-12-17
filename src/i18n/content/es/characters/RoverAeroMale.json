@@ -1,0 +1,86 @@
+{
+  "attacks": {
+    "AwakeningGaleDMG": "Daño de Huracán del despertar",
+    "CloudburstDanceHealing": "Curación de Bailar bajo la lluvia",
+    "CloudburstDanceStage1DMG": "Daño del 1.º Bailar bajo la lluvia",
+    "CloudburstDanceStage2DMG": "Daño del 2.º Bailar bajo la lluvia",
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "HeavyAttackDMG": "Daño de ATQ cargado",
+    "MidAirAttackDMG": "Daño de ATQ aéreo",
+    "RazorWindDMG": "Daño de Viento cuchilla",
+    "SkyfallSeveranceDMG": "Daño de Corte celestial",
+    "Stage1DMG": "Daño de 1.ª etapa",
+    "Stage2DMG": "Daño de 2.ª etapa",
+    "Stage3DMG": "Daño de 3.ª etapa",
+    "Stage4DMG": "Daño de 4.ª etapa",
+    "UnboundFlowStage1DMG": "Daño del 1.º Flujo desatado",
+    "UnboundFlowStage2DMG": "Daño del 2.º Flujo desatado"
+  },
+  "buffs": {
+    "InherentSkillBoundlessWinds": {
+      "details": "<div>Aumenta un 20% la curación de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta omega</span>.</div>",
+      "name": "Habilidad inherente: Vientos sin límites"
+    },
+    "InherentSkillSandintheStorm": {
+      "details": "<div>Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Borrasca implacable</span>, el ATQ aumenta un 20% durante 10 s.</div>",
+      "name": "Habilidad inherente: Arena en la tormenta"
+    }
+  },
+  "chains": {
+    "SequenceNode1StormSubsidesintheVoid": {
+      "details": "<div>Al lanzar el Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Bailar bajo la lluvia</span>, aumenta la Anti-interrupción durante 3 s.</div>",
+      "name": "Tormenta se disipa en el vacío"
+    },
+    "SequenceNode2GlimmersFadeintotheDark": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Flujo desatado</span>, otorga curación continua al personaje en el campo, restaurando PS equivalentes al 20% del ATQ de Errante cada 3 s durante 30 s. Cuando el personaje en el campo tenga menos del 35% de PS, restaura inmediatamente un 10% de los PS perdidos. Este efecto puede activarse una vez cada 10 s y no se ve afectado por ninguna Bonif. de curación.</div>",
+      "name": "Destellos se extinguen en la oscuridad"
+    },
+    "SequenceNode3IllusionsCollapseinaGrip": {
+      "details": "<div>Bonif. de Daño Aero +15%</div>",
+      "name": "Ilusiones colapsan en la palma"
+    },
+    "SequenceNode4BoundariesShatterinanInstant": {
+      "details": "<div>Al lanzar el Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Bailar bajo la lluvia</span>, aumenta la Bonif. de daño de Habilidad de resonancia un 15% durante 5 s.</div>",
+      "name": "Fronteras se quiebran en un instante"
+    },
+    "SequenceNode5LifeandDeathIntertwine": {
+      "details": "<div>El multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tormenta omega</span> aumenta un 20%.</div>",
+      "name": "Vida y muerte se entrelazan"
+    },
+    "SequenceNode6AllCrumbleintheWind": {
+      "details": "<div>El multiplicador de daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Flujo desatado</span> aumenta un 30%.</div>",
+      "name": "Todo se desvanece en el viento"
+    }
+  },
+  "name": "Errante: Aero ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 4 ataques consecutivos que infligen <span style=\"color:#c7ffed\";>Daño Aero</span>.</span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Consume resistencia para atacar al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.<br>· Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> justo después de realizarlo para ejecutar inmediatamente el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span>.</span><br><br><span class=\"Title\">Ataque cargado: Viento cuchilla</span></span><br>Mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span>, el <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo</span> o el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> para ejecutar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Viento cuchilla</span>. Consume resistencia para atacar al objetivo e infligir <span style=\"color:#c7ffed\";>Daño Aero</span>.</span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar un Ataque descendente que inflige <span style=\"color:#c7ffed\";>Daño Aero</span>.<br>· Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de aterrizar para realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span>.<br>· Con Cuerdas de viento al máximo, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de aterrizar para lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Flujo desatado</span>.</span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Tras una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión exitosa</span>, pulsa rápidamente <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para atacar al objetivo e infligir <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Ataque normal: Corte de viento"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque aéreo: Bailar bajo la lluvia</span></span><br>Realiza hasta 2 ataques consecutivos, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span> (considerado como daño de Habilidad de resonancia) y restaurando los PS de todos los aliados cercanos. Se puede lanzar de 3 maneras:<br>· Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> justo después de lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Huracán del despertar</span>.<br>· Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> justo después de lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>.<br>· Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> justo después de lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Viento cuchilla</span>.<br>Al lanzar el Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Bailar bajo la lluvia</span>, mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para realizar un ataque normal <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span>.</span><br><br><span class=\"Title\">Habilidad de resonancia: Flujo desatado</span></span><br>Con el máximo de Cuerdas de viento, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Huracán del despertar</span> se convierte en Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Flujo desatado</span>: Realiza hasta 2 ataques consecutivos. Cada ataque consume 60 de Indicador del Forte, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado daño de Habilidad de resonancia.<br>Al cambiar de personaje poco después del 1.º ataque, se activa automáticamente el 2.º.</span><br><br><span class=\"Title\">Cuerda de viento</span></span><br>Máximo 120 Cuerdas de viento.<br>Recupera 25 Cuerdas de viento cuando cada etapa del Ataque aéreo <span style=\"color:#ffd12f;\" class=\"font-bold\">Bailar bajo la lluvia</span> golpea a un objetivo.<br>Recupera 20 Cuerdas de viento al lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>.<br>Recupera 10 Cuerdas de viento cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span>, o el <span style=\"color:#ffd12f;\" class=\"font-bold\">contraataque evasivo</span>, golpea a un objetivo.</div>",
+      "name": "Circuito del Forte: Ciclo del viento"
+    },
+    "introAttacks": {
+      "description": "<div>Inflige <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Habilidad Intro: Borrasca implacable"
+    },
+    "liberationAttacks": {
+      "description": "<div>Desata el poder del Ojo de la tempestad para infligir <span style=\"color:#c7ffed\";>Daño Aero</span> y restaurar los PS de todos los aliados cercanos.<br>Se puede lanzar a baja altura.</div>",
+      "name": "Liberación de resonancia: Tormenta omega"
+    },
+    "outroAttacks": {
+      "description": "<div>Concede <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino eólico</span> a todos los aliados cercanos durante 30 s.<br>Efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino eólico</span>:<br>· Al golpear a un objetivo, aumenta en 3 la acumulación máxima de Erosión eólica del objetivo durante 10 s. Este efecto no es acumulable.</div>",
+      "name": "Habilidad Outro: Eco de la tormenta"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Huracán del despertar</span></span><br>Salta al aire y ataca al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.</span><br><br><span class=\"Title\">Corte celestial</span></span><br>En el aire, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para infligir <span style=\"color:#c7ffed\";>Daño Aero</span> y eliminar todas las acumulaciones de Espectro estridente, Ruina de destrucción, Estallido de fusión, Rozadura gélida y Llamarada eléctrica aplicadas al objetivo afectado. Por cada acumulación eliminada, se aplica 1 acumulación de Erosión eólica al objetivo.</div>",
+      "name": "Habilidad de resonancia: Rompedor de ilusiones"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Espada"
+    }
+  }
+}

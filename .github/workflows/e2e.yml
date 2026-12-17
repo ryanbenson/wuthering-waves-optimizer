@@ -16,11 +16,16 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        # One job per shard in scripts/e2eShards.ts; tests/scripts/e2eShards.test.ts
+        # checks this list matches it.
         shard:
           - data-validation
           - optimizer
           - team-rotations
-          - calculator-core
+          - app
+          - calculator-1
+          - calculator-2
+          - rest
 
     steps:
       - name: Checkout repository

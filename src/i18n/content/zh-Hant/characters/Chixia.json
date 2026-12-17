@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "PowPowDodgeCounterDMG": "閃避反擊傷害",
+    "PowPowFullChargeHeavyAttackDMG": "滿蓄力重擊傷害",
+    "PowPowHeavyAttackDMG": "重擊傷害",
+    "PowPowMidAirAttackDMG": "空中攻擊傷害",
+    "PowPowStage1DMG": "第一段傷害",
+    "PowPowStage2DMG": "第二段傷害",
+    "PowPowStage3DMG": "第三段傷害",
+    "PowPowStage4DMG": "第四段傷害"
+  },
+  "buffs": {
+    "InherentSkillNumbinglySpicy": {
+      "details": "<div>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">咔咔壓制</span>持續期間，每發【熱壓彈】命中可使攻擊提升1%，持續10秒，可疊加30層。</div>",
+      "name": "固有技能: 加麻加辣"
+    },
+    "InherentSkillScorchingMagazine": {
+      "details": "<div>【熱壓彈】容量上限擴充10發，共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轟轟</span>傷害提升50%。</div>",
+      "name": "固有技能: 灼熱彈匣"
+    }
+  },
+  "chains": {
+    "SequenceNode1No1HeroPlayFan": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轟轟</span>時，必定暴擊。</div>",
+      "name": "劇院的英雄戲"
+    },
+    "SequenceNode2LeapingSparkles": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">熾烈焰火</span>期間，每擊敗1個目標，回復5點共鳴能量，每次最多可回復20點。</div>",
+      "name": "躍動的火星"
+    },
+    "SequenceNode3EternalFlames": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">熾烈焰火</span>對生命值低於50%的目標，傷害提升40%。</div>",
+      "name": "不滅的火把"
+    },
+    "SequenceNode4HerosUltimateMove": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">熾烈焰火</span>時，熾霞獲得60發【熱壓彈】，並立即重置一次共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">咻咻鬥意</span>的冷卻時間。</div>",
+      "name": "英雄的絕招"
+    },
+    "SequenceNode5TriumphantExplosions": {
+      "details": "<div>固有技能<span style=\"color:#ffd12f;\" class=\"font-bold\">加麻加辣</span>疊加至滿層時，攻擊額外提升30%。</div>",
+      "name": "勝利的槍彈焰火"
+    },
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div>觸發共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轟轟</span>後，隊伍中的角色普攻傷害加成提升25%，持續15秒。</div>",
+      "name": "劇終的回歸彩蛋"
+    }
+  },
+  "name": "熾霞",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多4段連續射擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>進入瞄準狀態，可以進行更强力的射擊。<br>蓄力完成後攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力，在空中進行連續攻擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。</div>",
+      "name": "常態攻擊: 砰砰"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">共鳴技能·咔咔壓制</span></span><br>長按共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">咻咻鬥意</span>，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">咔咔壓制</span>狀態，在該狀態下：<br>·持續消耗【熱壓彈】攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為共鳴技能傷害；<br>·短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第4段普攻</span>攻擊目標，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為普攻傷害，並退出咔咔壓制；<br>·若短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>時已消耗30發【熱壓彈】，將會施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轟轟</span>，並退出咔咔壓制；<br>·當【熱壓彈】消耗完畢後，退出咔咔壓制。<br> </span><br><br><span class=\"Title\">共鳴技能·轟轟</span></span><br>造成<span style=\"color:#fbcaad;\">熱熔傷害</span>，此次傷害為共鳴技能傷害。<br> </span><br><br><span class=\"Title\">熱壓彈獲取規則</span></span><br>【熱壓彈】容量上限60發。<br>固有技能<span style=\"color:#ffd12f;\" class=\"font-bold\">灼熱彈匣</span>可將【熱壓彈】容量上限擴充10發。<br>常態攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">砰砰</span>命中目標時，可積攢【熱壓彈】。<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">堂堂登場</span>時，可積攢【熱壓彈】。<br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">咻咻鬥意</span>時，可積攢【熱壓彈】。</div>",
+      "name": "共鳴回路: 英魂熾火流"
+    },
+    "introAttacks": {
+      "description": "<div>颯爽登場，對目標進行快速射擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。</div>",
+      "name": "變奏技能: 堂堂登場"
+    },
+    "liberationAttacks": {
+      "description": "<div>體內熱流湧現，對附近目標進行快速射擊，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。</div>",
+      "name": "共鳴解放: 熾烈焰火"
+    },
+    "outroAttacks": {
+      "description": "<div>以技能目標為中心，釋放衝擊波，對範圍內的目標造成熾霞530.00%攻擊的<span style=\"color:#fbcaad;\">熱熔傷害</span>。</div>",
+      "name": "延奏技能: 躍焰"
+    },
+    "skillAttacks": {
+      "description": "<div>燃起鬥志對目標進行高速連射，造成<span style=\"color:#fbcaad;\">熱熔傷害</span>。<br> </span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">咻咻鬥意</span>初始擁有2次可使用次數。</div>",
+      "name": "共鳴技能: 咻咻鬥意"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·佩槍"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div>觸發共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轟轟</span>後，隊伍中的角色普攻傷害加成提升25%，持續15秒。",
+      "name": "Sequence Node 6: 劇終的回歸彩蛋"
+    }
+  }
+}

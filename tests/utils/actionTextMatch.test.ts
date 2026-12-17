@@ -5,6 +5,7 @@ import {
   matchActionLine,
   matchActionLines,
   groupCandidates,
+  normalize,
   formatActionGroup,
   type MatchableAction,
   type MatchCandidate,
@@ -47,6 +48,23 @@ describe("parseActionLine", () => {
 });
 
 describe("rankActionMatches", () => {
+  it("matches a translated name or its English one, and shows the translated one (#783)", () => {
+    // The translated attack is listed last, so a match can't come from list order.
+    const actions: MatchableAction[] = [
+      { key: "ArtofViolenceDMG", label: "Art of Violence DMG", group: "skill" },
+      { key: "BasicAttackStage1DMG", label: "普攻第一段伤害", altLabel: "Basic Attack Stage 1 DMG", group: "basic" },
+      { key: "BasicAttackStage2DMG", label: "普攻第二段伤害", altLabel: "Basic Attack Stage 2 DMG", group: "basic" },
+      { key: "ChromaticSplendorDMG", label: "燦然たる意志ダメージ", altLabel: "Chromatic Splendor DMG", group: "skill" },
+    ];
+    const top = (query: string) => rankActionMatches(query, actions)[0];
+    expect(top("普攻第二段伤害")).toMatchObject({ key: "BasicAttackStage2DMG", score: 1 });
+    expect(top("第二段")).toMatchObject({ key: "BasicAttackStage2DMG" });
+    expect(top("燦然")).toMatchObject({ key: "ChromaticSplendorDMG", label: "燦然たる意志ダメージ" });
+    expect(top("chromatic splendor")).toMatchObject({ key: "ChromaticSplendorDMG", label: "燦然たる意志ダメージ" });
+    expect(top("basic attack stage 2")).toMatchObject({ key: "BasicAttackStage2DMG" });
+    expect(rankActionMatches("燦然", actions)[0].score).toBeGreaterThan(0);
+  });
+
   it("returns an entry for every input action, never dropping any", () => {
     const ranked = rankActionMatches("zzzzz", ACTIONS);
     expect(ranked).toHaveLength(ACTIONS.length);
@@ -306,5 +324,14 @@ describe("formatActionGroup", () => {
     expect(formatActionGroup("tuneBreak")).toBe("Tune Break");
     expect(formatActionGroup("echo")).toBe("echo");
     expect(formatActionGroup(undefined)).toBe("");
+  });
+});
+
+describe("normalize (#783)", () => {
+  it("keeps letters in any script and folds full-width characters", () => {
+    expect(normalize("Mid-Air Attack: Stage 2!")).toBe("mid air attack stage 2");
+    expect(normalize("普攻第二段伤害")).toBe("普攻第二段伤害");
+    expect(normalize("通常攻撃２段目：ダメージ")).toBe("通常攻撃2段目 ダメージ");
+    expect(normalize("Dégâts de l'attaque")).toBe("dégâts de l attaque");
   });
 });

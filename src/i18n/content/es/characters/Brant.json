@@ -1,0 +1,99 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "HeavyAttackDMG": "Daño de ATQ cargado",
+    "HeavyAttackRhapsodicRiffDMG": "Daño de ATQ cargado: Rapsodia improvisada",
+    "MidAirAttackStage1ChargedAttackDMG": "Daño del 1.º ATQ aéreo (Mantén)",
+    "MidAirAttackStage1FlipDMG": "Daño del volteo del 1.º ATQ aéreo",
+    "MidAirAttackStage1SlashDMG": "Daño del 1.º ATQ aéreo",
+    "MidAirAttackStage2DMG": "Daño del 2.º ATQ aéreo",
+    "MidairAttackStage1DMG": "Daño del 1.º ATQ aéreo",
+    "MidairAttackStage2ChargedAttackDMG": "Daño del 2.º ATQ aéreo (Mantén)",
+    "MidairAttackStage2FlipDMG": "Daño del volteo del 2.º ATQ aéreo",
+    "MidairAttackStage3DMG": "Daño del 3.º ATQ aéreo",
+    "MidairAttackStage3FlipDMG": "Daño del volteo del 3.º ATQ aéreo",
+    "MidairAttackStage4DMG": "Daño del 4.º ATQ aéreo",
+    "PlungingAttackDMG": "Daño de ATQ descendente",
+    "ReturnedfromAshesDMG": "Daño de Resurgido de las cenizas",
+    "Stage1DMG": "Daño de 1.ª etapa",
+    "Stage2DMG": "Daño de 2.ª etapa",
+    "Stage3DMG": "Daño de 3.ª etapa",
+    "Stage4DMG": "Daño de 4.ª etapa",
+    "WavesofAcclaimsHealing": "Curación de Vítores de las olas"
+  },
+  "buffs": {
+    "InherentSkillTrialbyFireandTide": {
+      "details": "<div>La Anti-interrupción de los <span style=\"color:#ffd12f;\" class=\"font-bold\">ataques aéreos</span> de Brant aumenta, y la <span style=\"color:#fbcaad;\">Bonif. de Daño Fusión</span> se incrementa en un 15%.</div>",
+      "name": "Habilidad inherente: Coraje ardiente"
+    },
+    "InherentSkillVoyagersBlaze": {
+      "details": "<div>La curación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Vítores de las olas</span> aumenta un 20%.</div>",
+      "name": "Habilidad inherente: Llama navegante"
+    },
+    "MyMoment": {
+      "details": "<div>El ATQ de Brant aumenta basado en su Regen. de energía: Cuando la Regen. de energía de Brant supera 150%, cada 1% de eficiencia adicional otorga un aumento de 20 ATQ, hasta un máximo de 2600.</div>",
+      "name": "Mi momento"
+    }
+  },
+  "chains": {
+    "Sequence1ByCurrentsandWinds": {
+      "details": "<div>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Resurgido de las cenizas</span>, estanca a los objetivos cercanos. Si se cambia a otro personaje durante este tiempo, el efecto de estancamiento se terminará.<br>Después de lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Apláudanme!</span> o tras cada <span style=\"color:#ffd12f;\" class=\"font-bold\">volteo del Ataque aéreo</span>, el daño de Brant aumenta un 20%, durante 5 s. Este efecto puede acumularse hasta un máximo de 3 veces.</div>"
+    },
+    "SequenceNode2ForSmilesandCheers": {
+      "details": "<div>La Prob. CRIT de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Resurgido de las cenizas</span> aumenta un 30%.<br>La Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Rumbo marcado</span> de Brant otorga efectos adicionales durante 20 s:<br>· Cuando el personaje entrante o el personaje que active la Habilidad Outro de Brant golpea al objetivo con la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span>, Brant atacará al objetivo, provocando una explosión que inflige Daño Fusión equivalente al 440% del ATQ de Brant. Este daño se considera daño de Ataque básico. La explosión puede ocurrir 1 vez por segundo, con un máximo de 2 explosiones.<br>· Al cambiar a otro personaje, este efecto adicional se mantiene.</div>",
+      "name": "Por sonrisas y vítores"
+    },
+    "SequenceNode3ThroughStormsISail": {
+      "details": "<div>El multiplicador de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Resurgido de las cenizas</span> aumenta un 42%.</div>",
+      "name": "A través de tormentas navego"
+    },
+    "SequenceNode4ToFreedomISing": {
+      "details": "<div>El escudo obtenido de <span style=\"color:#ffd12f;\" class=\"font-bold\">Resurgido de las cenizas</span> aumenta un 20%. Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Resurgido Llameante</span>, recupera los PS de todos los personajes cercanos del equipo (por cada 1% de Regen. de resonancia, se recuperan 6.60 PS).</div>",
+      "name": "A la libertad canto"
+    },
+    "SequenceNode5AlltheWorldsanActorsStage": {
+      "details": "<div>Al infligir daño de Ataque básico, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Bonif. de daño de Ataque básico</span> aumenta un 15%, durante 10 s.</div>",
+      "name": "Todo el mundo es un escenario, dice el actor"
+    },
+    "SequenceNode6AlltheWorldsaCaptainsCarnevale": {
+      "details": "<div>El multiplicador de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span> aumenta un 30%. Tras lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Resurgido de las cenizas</span>, se produce una explosión secundaria, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span> equivalente a un 30% de <span style=\"color:#ffd12f;\" class=\"font-bold\">Resurgido de las cenizas</span>, y este daño se considera daño de Ataque básico.</div>",
+      "name": "Todo el mundo es un Carnevale, dice Brant"
+    }
+  },
+  "name": "Brant",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 4 ataques consecutivos, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Consume resistencia para realizar un ataque, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado: Rapsodia improvisada</span></span><br>Consume resistencia para realizar un ataque, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br>· Tras realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º</span> o el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º</span> Ataque básico, mantén pulsado Ataque básico para lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Rapsodia improvisada</span>.<br>· Tras realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque aéreo</span>, pulsa el Ataque básico para lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado: Rapsodia improvisada</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Realiza hasta 4 ataques consecutivos que infligen <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br>Durante el <span style=\"color:#ffd12f;\" class=\"font-bold\">1.º</span> o el <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º Ataque aéreo</span>, al pulsar el Ataque básico, Brant realiza un balanceo de gancho hacia el objetivo, y después de alcanzarlo, realizará un ataque hacia el objetivo. Si sueltas el botón de Ataque básico mientras la acción está en curso, Brant <span style=\"color:#ffd12f;\" class=\"font-bold\">volteará</span> hacia atrás tras golpear al objetivo. Si mantienes el botón pulsado, continuará atacando al objetivo y, al finalizar la duración, realizará un <span style=\"color:#ffd12f;\" class=\"font-bold\">volteo</span>. Después de realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque aéreo</span>, Brant <span style=\"color:#ffd12f;\" class=\"font-bold\">volteará</span> hacia atrás. Tras cada <span style=\"color:#ffd12f;\" class=\"font-bold\">volteo</span> en un <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span>, pulsa el Ataque básico para lanzar el siguiente <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo</span>. El <span style=\"color:#ffd12f;\" class=\"font-bold\">volteo</span> hacia atrás restablece los intentos de evasión aérea.<br>· Si el balanceo de gancho del <span style=\"color:#ffd12f;\" class=\"font-bold\">1.º Ataque aéreo</span> no alcanza al objetivo, se realizará un corte hacia adelante, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br>· Si el balanceo de gancho del <span style=\"color:#ffd12f;\" class=\"font-bold\">1.º</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º Ataque aéreo</span> alcanza al objetivo, pero el ataque no lo acierta, Brant permanecerá suspendido en el aire brevemente antes de caer.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Tras realizar una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión exitosa</span>, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para atacar al objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Ataque normal: Rapsodia del capitán"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Momento escénico</span></span><br>El ATQ de Brant aumenta basado en su Regen. de energía: Cuando la Regen. de energía de Brant supera 150%, cada 1% de eficiencia adicional otorga un aumento de 12 ATQ, hasta un máximo de 1560.<br> </span><br><br><span class=\"Title\">Vítores de las olas</span></span><br>Cuando el Bravo alcance 25, 50, 75 o 100, restaura los PS de todos los personajes cercanos del equipo.<br> </span><br><br><span class=\"Title\">Resurgido de las cenizas</span></span><br>Cuando el Bravo esté lleno, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Anclas arriba!</span> se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Resurgido de las cenizas</span>.<br>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Resurgido de las cenizas</span>, consume todo el Bravo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span> y otorgando un escudo a todos los personajes cercanos del equipo. Este daño se considera como <span style=\"color:#ffd12f;\" class=\"font-bold\">daño de Ataque básico</span>. Si se lanza en el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ardor</span>, al finalizar <span style=\"color:#ffd12f;\" class=\"font-bold\">Resurgido de las cenizas</span>, el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ardor</span> termina.<br>· Al cambiar a otro personaje, el escudo no se comparte.<br> </span><br><br><span class=\"Title\">Bravo</span></span><br>Brant puede tener hasta 100 puntos de Bravo.<br>Al golpear al objetivo con el ataque normal, la Habilidad Intro y la Habilidad de resonancia, se obtiene Bravo.</div>",
+      "name": "Circuito del Forte: Saga marina"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, inflige <span style=\"color:#fbcaad;\">Daño Fusión</span> y obtiene el efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Aplausos de interludio</span>.<br> </span><br><br><span class=\"Title\">Aplausos de interludio</span></span><br>El siguiente ataque aéreo comenzará desde el <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º ataque</span>. Este efecto termina si aterriza antes de tiempo o cambia a otro personaje.</div>",
+      "name": "Habilidad Intro: ¡Apláudanme!"
+    },
+    "liberationAttacks": {
+      "description": "<div>Inflige <span style=\"color:#fbcaad;\">Daño Fusión</span> a los objetivos en el área y restaura los PS de todos los personajes cercanos del equipo. Al finalizar, entra en el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ardor</span>.<br>Se puede lanzar en el aire.<br> </span><br><br><span class=\"Title\">Ardor</span></span><br>La Regen. de Bravo aumenta un 100% al golpear con el <span style=\"color:#ffd12f;\" class=\"font-bold\">ataque normal</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Anclas arriba!</span>. El Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Momento escénico</span> se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Mi momento</span>.<br> </span><br><br><span class=\"Title\">Mi momento</span></span><br>El ATQ de Brant aumenta basado en su Regen. de energía: Cuando la Regen. de energía de Brant supera 150%, cada 1% de eficiencia adicional otorga un aumento de 20 ATQ, hasta un máximo de 2600.<br> </span><br></div>",
+      "name": "Liberación de resonancia: Al último horizonte"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene su Daño Fusión amplificado en un 20% y el daño de Habilidad de resonancia amplificado en un 25% durante 14 s. El efecto termina al cambiar de personaje.</div>",
+      "name": "Habilidad Outro: Rumbo marcado"
+    },
+    "skillAttacks": {
+      "description": "<div>Brant se lanza al aire e inflige <span style=\"color:#fbcaad;\">Daño Fusión</span> a los objetivos en el área. Al estar en el aire, si el Bravo no está lleno, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">¡Anclas arriba!</span> se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo descendente</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo descendente</span></span><br>Consume resistencia para realizar un Ataque aéreo descendente, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>. Este daño se considera daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>.<br>· Si el balanceo de gancho del <span style=\"color:#ffd12f;\" class=\"font-bold\">1.º Ataque aéreo</span> no alcanza al objetivo, después de realizar un corte hacia adelante, se puede pulsar el Ataque básico para ejecutar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo descendente</span>.<br>· Si el balanceo de gancho del <span style=\"color:#ffd12f;\" class=\"font-bold\">1.º</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">2.º Ataque aéreo</span> alcanza al objetivo, pero el ataque no acierta, pulsa el Ataque básico al permanecer suspendido en el aire para ejecutar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque aéreo descendente</span>.<br> </span><br></div>",
+      "name": "Habilidad de resonancia: ¡Anclas arriba!"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Espada"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillAttentiveHeart": {
+      "details": "<div>El personaje entrante tiene su Daño Fusión amplificado en un 20% y el daño de Habilidad de resonancia amplificado en un 25% durante 14 s."
+    }
+  }
+}

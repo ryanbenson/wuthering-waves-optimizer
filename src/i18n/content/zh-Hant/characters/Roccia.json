@@ -1,0 +1,93 @@
+{
+  "attacks": {
+    "AerialAttackDMG": "空中攻擊傷害",
+    "BasicAttackStage1DMG": "第一段傷害",
+    "BasicAttackStage2DMG": "第二段傷害",
+    "BasicAttackStage4DMG": "第四段傷害",
+    "DodgeCounterattackDMG": "閃避反擊傷害",
+    "HeavyAttackDMG": "重擊傷害"
+  },
+  "buffs": {
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "<div>施放延奏技能後，下一個登場角色的探索工具，替換為【珍奇箱】。<br> </span><br><br><span class=\"Title\">【珍奇箱】</span></span><br>·使用後以【珍奇箱】為中心牽引周圍目標，造成共計100點的<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為探索工具傷害。該技能施放時，視為施放聲骸技能。<br>·【珍奇箱】持續14秒，若切換至其他角色則【珍奇箱】提前消失。</div>",
+      "name": "固有技能: 無盡引力珍奇箱"
+    },
+    "InheritSkillImmersivePerformance": {
+      "details": "<div>施放共鳴技能或重擊時，洛可可攻擊提升20%，持續12秒。</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhenShadowsEngulftheHull": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">高難度設計</span>時，額外回復100點【想像力】與10點協奏能量。<br>普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照進現實</span>免疫打斷。</div>",
+      "name": "沉悶的灰暗湧進船艙"
+    },
+    "SequenceNode3WhentheHeartSeesandHandsFeel": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">佩洛，來幫忙</span>時，洛可可暴擊提升10%，暴擊傷害提升30%，持續15秒。</div>",
+      "name": "用心觀察，以手丈量"
+    },
+    "SequenceNode4WhenWondersGatherintheBox": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">高難度設計</span>時，普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照進現實</span>傷害倍率提升60%，持續12秒。</div>",
+      "name": "千萬「奇藏」於箱中匯聚"
+    },
+    "SequenceNode5WhenDreamsAreRebornonStage": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">即興喜劇，開場</span>傷害倍率提升20%，<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>傷害倍率提升80%。</div>",
+      "name": "重建樂土，在舞台上"
+    },
+    "SequenceNode6WhentheGoldenWingsFly": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">即興喜劇，開場</span>時，獲得如下效果，12秒內：<br>·普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照進現實</span>攻擊目標時，無視對方60%的防禦。<br>·普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照進現實</span>第3段落地後，會將洛可可送上空中，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">飛躍幻想</span>狀態，此時短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">構築現實</span>，普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">構築現實</span>免疫打斷，造成普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照進現實</span>第3段100%的傷害，此次傷害為重擊傷害。<br>·普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">構築現實</span>落地後，會將洛可可送上空中，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">飛躍幻想</span>狀態。普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">構築現實</span>需要在處於<span style=\"color:#ffd12f;\" class=\"font-bold\">飛躍幻想</span>狀態時才可施放。</div>",
+      "name": "飛吧，乘著金色的翅膀"
+    }
+  },
+  "name": "洛可可",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多4段的連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力，攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，命中目標時若【想像力】至少有100點，則將洛可可送上空中，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">飛躍幻想</span>狀態。可通過持續按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>進行蓄力，蓄力越久能獲得越多的【想像力】，蓄力期間若耐力耗盡亦可繼續蓄力。蓄力中途鬆開<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，或者達到蓄力的最大時間時，會自動施放重擊。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。</div>",
+      "name": "常態攻擊: 佩洛，悠著點"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">飛躍幻想</span></span><br>·洛可可處於<span style=\"color:#ffd12f;\" class=\"font-bold\">飛躍幻想</span>狀態時，若至少擁有100點【想像力】，可短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，消耗100點【想像力】施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照進現實</span>。<br>·該狀態會在洛可可不處於空中狀態、或處於後台時解除。<br> </span><br><br><span class=\"Title\">普攻·幻想照進現實</span></span><br>·進行最多3段的連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為重擊傷害。第1段、第2段攻擊落地後，若【想像力】大於100點，會將洛可可送上空中，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">飛躍幻想</span>狀態。<br> </span><br><br><span class=\"Title\">【想像力】獲取規則</span></span><br>·【想像力】上限300點<br>·常態攻擊造成傷害可回復【想像力】。<br>·持續按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>進行蓄力可獲得【想像力】。<br>·施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">高難度設計</span>時，回復100點【想像力】<br>·施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">佩洛，來幫忙</span>時，回復100點【想像力】。</div>",
+      "name": "共鳴回路: 道具師的自我修養"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。施放該技能後在一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>。</div>",
+      "name": "變奏技能: 佩洛，來幫忙"
+    },
+    "liberationAttacks": {
+      "description": "<div>洛可可的即興喜劇開場！對目標造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為重擊傷害。洛可可暴擊高於50%時，每多出0.1%暴擊，施放該技能時，隊伍中的角色攻擊提升1點，持續30秒。最高可提升200點。</div>",
+      "name": "共鳴解放: 即興喜劇，開場"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登場角色湮滅傷害加深20%，普攻傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。</div>",
+      "name": "延奏技能: 掌聲鼓勵"
+    },
+    "skillAttacks": {
+      "description": "<div>洛可可投影出自己腦中的思維風暴，牽引附近目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，並且把洛可可送上空中，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">飛躍幻想</span>狀態。</div>",
+      "name": "共鳴技能: 高難度設計"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·臂鎧"
+    }
+  },
+  "teamBuffs": {
+    "CommediaImprovvisoATK": {
+      "details": "洛可可暴擊高於50%時，每多出0.1%暴擊，施放該技能時，隊伍中的角色攻擊提升1點，持續30秒。最高可提升200點。",
+      "name": "即興喜劇，開場"
+    },
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "·使用後以【珍奇箱】為中心牽引周圍目標，造成共計100點的<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為探索工具傷害。該技能施放時，視為施放聲骸技能。·【珍奇箱】持續14秒，若切換至其他角色則【珍奇箱】提前消失。",
+      "name": "Inherent Skill: 無盡引力珍奇箱"
+    },
+    "OutroSkillApplausePlease": {
+      "details": "<div>下一位登場角色湮滅傷害加深20%，普攻傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照進現實</span>時，隊伍中的角色湮滅傷害加成提升10%，可疊加3層，持續30秒。",
+      "name": "Sequence Node 2: 海螢石閃爍著微弱光芒"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavocMaxed": {
+      "details": "滿層時，隊伍中的角色湮滅傷害加成額外提升10%，持續30秒。",
+      "name": "Sequence Node 2: 海螢石閃爍著微弱光芒"
+    }
+  }
+}

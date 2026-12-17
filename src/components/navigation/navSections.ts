@@ -1,6 +1,9 @@
 // Section lists for the v3 navigation (ADR 0045): the app's main sections (the
 // side rail on desktop, the bottom bar on phones), and each page's own sections
-// (the tab row on desktop, the section switcher on phones).
+// (the tab row on desktop, the section switcher on phones). Labels are getters
+// that read the chosen language (#784), so templates update when it changes.
+
+import { uiText } from "../../i18n/ui";
 
 const ASSETS = "https://ryanbenson.github.io/wuthering-waves-assets/images";
 
@@ -108,6 +111,11 @@ export const NAV_ICONS = {
   scanner: outline("M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3M4 12h16"),
   more: outline("M5 12h.01M12 12h.01M19 12h.01"),
   menu: outline("M4 6h16M4 12h16M4 18h16"),
+  // The private build assistant (ADR 0065): a sparkle.
+  assistant: outline(
+    "M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z",
+    "M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z",
+  ),
   // Info and Settings sections.
   overview: outline("M2 12a10 10 0 1020 0 10 10 0 10-20 0z", "M12 16v-4M12 8h.01"),
   echoRating: outline("M6 8a6 6 0 1012 0 6 6 0 10-12 0z", "M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"),
@@ -134,27 +142,28 @@ export interface NavMainSection {
 }
 
 export const MAIN_SECTIONS: NavMainSection[] = [
-  { page: "home", to: "/", label: "Calculator", icon: NAV_ICONS.calculator, testAttr: "data-test-nav-calculator" },
-  { page: "inventory", to: "/inventory", label: "Inventory", icon: NAV_ICONS.inventory, testAttr: "data-test-nav-inventory" },
-  { page: "team-rotations", to: "/teams", label: "Teams", icon: NAV_ICONS.teams, testAttr: "data-test-nav-team-rotations" },
-  { page: "convene", to: "/convene", label: "Convene", icon: NAV_ICONS.convene, testAttr: "data-test-nav-convene" },
+  { page: "home", to: "/", get label() { return uiText("nav.calculator"); }, icon: NAV_ICONS.calculator, testAttr: "data-test-nav-calculator" },
+  { page: "inventory", to: "/inventory", get label() { return uiText("nav.inventory"); }, icon: NAV_ICONS.inventory, testAttr: "data-test-nav-inventory" },
+  { page: "team-rotations", to: "/teams", get label() { return uiText("nav.teams"); }, icon: NAV_ICONS.teams, testAttr: "data-test-nav-team-rotations" },
+  { page: "convene", to: "/convene", get label() { return uiText("nav.convene"); }, icon: NAV_ICONS.convene, testAttr: "data-test-nav-convene" },
 ];
 
 const PAGE_LABELS: Record<string, string> = {
-  home: "Calculator",
-  inventory: "Inventory",
-  "team-rotations": "Teams",
-  convene: "Convene",
-  scanners: "Scanners",
-  info: "Info",
-  updates: "Updates",
-  settings: "Settings",
-  privacy: "Privacy",
-  legal: "Legal",
+  home: "nav.calculator",
+  inventory: "nav.inventory",
+  "team-rotations": "nav.teams",
+  convene: "nav.convene",
+  scanners: "nav.scanners",
+  info: "nav.info",
+  updates: "nav.updates",
+  settings: "nav.settings",
+  privacy: "nav.privacy",
+  legal: "nav.legal",
 };
 
 export function pageLabel(curPage: string): string {
-  return PAGE_LABELS[curPage] ?? "Wuthering Tools";
+  const key = PAGE_LABELS[curPage];
+  return uiText(key ?? "common.appName");
 }
 
 /** Whether a page lives under the phone bottom bar's More (not a main section). */
@@ -167,27 +176,27 @@ export const CALCULATOR_SECTIONS: NavSections = {
   testName: "calculator",
   groups: [
     {
-      label: "Build",
+      get label() { return uiText("nav.groupBuild"); },
       items: [
-        { key: "character", label: "Character", icon: NAV_ICONS.character, testId: "character" },
-        { key: "weapon", label: "Weapon", icon: NAV_ICONS.weapon, testId: "weapon" },
-        { key: "echoes", label: "Echoes", icon: NAV_ICONS.echoes, testId: "echoes" },
-        { key: "party", label: "Team Buffs", icon: NAV_ICONS.teamBuffs, testId: "team" },
-        { key: "enemy", label: "Enemy", icon: NAV_ICONS.enemy, testId: "enemy" },
+        { key: "character", get label() { return uiText("nav.character"); }, icon: NAV_ICONS.character, testId: "character" },
+        { key: "weapon", get label() { return uiText("nav.weapon"); }, icon: NAV_ICONS.weapon, testId: "weapon" },
+        { key: "echoes", get label() { return uiText("nav.echoes"); }, icon: NAV_ICONS.echoes, testId: "echoes" },
+        { key: "party", get label() { return uiText("nav.teamBuffs"); }, icon: NAV_ICONS.teamBuffs, testId: "team" },
+        { key: "enemy", get label() { return uiText("nav.enemy"); }, icon: NAV_ICONS.enemy, testId: "enemy" },
       ],
     },
     {
-      label: "Analyze",
+      get label() { return uiText("nav.groupAnalyze"); },
       items: [
-        { key: "optimizer", label: "Optimizer", icon: NAV_ICONS.optimizer, testId: "optimizer" },
-        { key: "rotations", label: "Rotations", icon: NAV_ICONS.rotations, testId: "rotations" },
-        { key: "custom-buffs", label: "Custom Buffs", icon: NAV_ICONS.customBuffs, testId: "customBuffs" },
-        { key: "results", label: "Stats & Damages", icon: NAV_ICONS.stats, testId: "stats", phoneOnly: true },
+        { key: "optimizer", get label() { return uiText("nav.optimizer"); }, icon: NAV_ICONS.optimizer, testId: "optimizer" },
+        { key: "rotations", get label() { return uiText("nav.rotations"); }, icon: NAV_ICONS.rotations, testId: "rotations" },
+        { key: "custom-buffs", get label() { return uiText("nav.customBuffs"); }, icon: NAV_ICONS.customBuffs, testId: "customBuffs" },
+        { key: "results", get label() { return uiText("nav.statsDamages"); }, icon: NAV_ICONS.stats, testId: "stats", phoneOnly: true },
       ],
     },
     {
-      label: "Share",
-      items: [{ key: "build-card", label: "Build Card", icon: NAV_ICONS.buildCard, testId: "buildCard" }],
+      get label() { return uiText("nav.groupShare"); },
+      items: [{ key: "build-card", get label() { return uiText("nav.buildCard"); }, icon: NAV_ICONS.buildCard, testId: "buildCard" }],
     },
   ],
 };
@@ -196,10 +205,10 @@ export const INVENTORY_SECTIONS: NavSections = {
   testName: "inventory",
   groups: [
     {
-      label: "Inventory",
+      get label() { return uiText("nav.inventory"); },
       items: [
-        { key: "echoes", label: "Echoes", icon: NAV_ICONS.echoes, testId: "echoes" },
-        { key: "presets", label: "Presets", icon: NAV_ICONS.presets, testId: "presets" },
+        { key: "echoes", get label() { return uiText("nav.echoes"); }, icon: NAV_ICONS.echoes, testId: "echoes" },
+        { key: "presets", get label() { return uiText("nav.presets"); }, icon: NAV_ICONS.presets, testId: "presets" },
       ],
     },
   ],
@@ -221,14 +230,14 @@ export const INFO_SECTIONS: NavSections = {
   testName: "info",
   groups: [
     {
-      label: "Info",
+      get label() { return uiText("nav.info"); },
       items: [
-        { key: "/info", label: "Overview", icon: NAV_ICONS.overview, testId: "overview" },
-        { key: "/info/guides", label: "Guides", icon: NAV_ICONS.guides, testId: "guides" },
-        { key: "/info/cv-echo-rating", label: "CV & Echo Rating", icon: NAV_ICONS.echoRating, testId: "cv-echo-rating" },
-        { key: "/info/tuning-odds", label: "Tuning Planner", icon: NAV_ICONS.tuningOdds, testId: "tuning-odds" },
-        { key: "/info/formulas", label: "Formulas", icon: NAV_ICONS.formulas, testId: "formulas" },
-        { key: "/info/credits", label: "Credits & Community", icon: NAV_ICONS.credits, testId: "credits" },
+        { key: "/info", get label() { return uiText("nav.overview"); }, icon: NAV_ICONS.overview, testId: "overview" },
+        { key: "/info/guides", get label() { return uiText("nav.guides"); }, icon: NAV_ICONS.guides, testId: "guides" },
+        { key: "/info/cv-echo-rating", get label() { return uiText("nav.cvEchoRating"); }, icon: NAV_ICONS.echoRating, testId: "cv-echo-rating" },
+        { key: "/info/tuning-odds", get label() { return uiText("nav.tuningPlanner"); }, icon: NAV_ICONS.tuningOdds, testId: "tuning-odds" },
+        { key: "/info/formulas", get label() { return uiText("nav.formulas"); }, icon: NAV_ICONS.formulas, testId: "formulas" },
+        { key: "/info/credits", get label() { return uiText("nav.credits"); }, icon: NAV_ICONS.credits, testId: "credits" },
       ],
     },
   ],
@@ -239,20 +248,20 @@ export const SETTINGS_SECTIONS: NavSections = {
   testName: "settings",
   groups: [
     {
-      label: "General",
-      items: [{ key: "preferences", label: "Preferences", icon: NAV_ICONS.preferences, testId: "preferences" }],
+      get label() { return uiText("nav.groupGeneral"); },
+      items: [{ key: "preferences", get label() { return uiText("nav.preferences"); }, icon: NAV_ICONS.preferences, testId: "preferences" }],
     },
     {
-      label: "Your Data",
+      get label() { return uiText("nav.groupYourData"); },
       items: [
-        { key: "backup-restore", label: "Backup & Restore", icon: NAV_ICONS.backupRestore, testId: "backup-restore" },
-        { key: "wavescan", label: "Wavescan", icon: NAV_ICONS.scanner, testId: "wavescan" },
-        { key: "danger-zone", label: "Danger Zone", icon: NAV_ICONS.dangerZone, testId: "danger-zone" },
+        { key: "backup-restore", get label() { return uiText("nav.backupRestore"); }, icon: NAV_ICONS.backupRestore, testId: "backup-restore" },
+        { key: "wavescan", get label() { return uiText("nav.wavescan"); }, icon: NAV_ICONS.scanner, testId: "wavescan" },
+        { key: "danger-zone", get label() { return uiText("nav.dangerZone"); }, icon: NAV_ICONS.dangerZone, testId: "danger-zone" },
       ],
     },
     {
-      label: "Labs",
-      items: [{ key: "labs", label: "Labs", icon: NAV_ICONS.labs, testId: "labs" }],
+      get label() { return uiText("nav.labs"); },
+      items: [{ key: "labs", get label() { return uiText("nav.labs"); }, icon: NAV_ICONS.labs, testId: "labs" }],
     },
   ],
 };

@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "FeatherasBladeDodgeCounterDMG": "회피 반격 피해",
+    "FeatherasBladeHeavyAttackDMG": "강공격 피해",
+    "FeatherasBladeMidAirAttackDMG": "공중 공격 피해",
+    "FeatherasBladeStage1DMG": "1단 피해",
+    "FeatherasBladeStage2DMG": "2단 피해",
+    "FeatherasBladeStage3DMG": "3단 피해"
+  },
+  "buffs": {
+    "InherentSkillLazulineMercy": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">다크 블루의 찬송</span> 발동 후, 양양의 기류 피해 보너스가 8% 증가하고 8초간 효과가 지속된다</div>",
+      "name": "고유 스킬: 근심"
+    }
+  },
+  "chains": {
+    "SequenceNode1SapphireSkiesSoaringSparrows": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">다크 블루의 찬송</span> 발동 후, 양양의 기류 피해보너스를 추가로 15%만큼 증가하며, 8초간 지속된다</div>",
+      "name": "다크 블루의 세례"
+    },
+    "SequenceNode2NestingTwigsinBeaksTheyHarrow": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>이 목표에 명중 시, 양양은 추가로 10pt의 공명 에너지를 회복하며, 20초마다 1회 발동된다</div>",
+      "name": "종달새의 여행"
+    },
+    "SequenceNode3NatureSingsinSymphony": {
+      "details": "<div>공명 스킬 피해 보너스가 40% 증가하고, 바람 필드의 주변 목표에 대한 견인효과 증대하며, 견인 범위가 33% 증가한다</div>",
+      "name": "끊이지 않는 바람의 숨결"
+    },
+    "SequenceNode4CloseYourEyesandListenin": {
+      "details": "<div>공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">날개의 뜻</span> 피해가 95% 증가한다</div>",
+      "name": "귀를 기울이면"
+    },
+    "SequenceNode5WindsWhisperinHarmony": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">북풍의 소용돌이</span>로 인한 피해가 85% 증가한다</div>",
+      "name": "울려 퍼지는 바람"
+    },
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">날개의 뜻</span> 발동 후, 파티 내의 모든 캐릭터의 공격력이 20% 증가하며, 20초간 지속된다</div>",
+      "name": "아름다움에게 바치는 찬가"
+    }
+  },
+  "name": "양양",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br> <br>최대 4단 연속 공격을 가하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">강공격</span></span><br> <br>스태미나를 소모하여, 목표에 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">강공격 · 바람의 찬송</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span> 후, 일정 시간 내 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">「바람의 찬송」</span>이 발동하여 목표에게 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br> <br>스태미나를 소모하여 공중 낙하 공격을 가하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">회피 반격</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표에 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다</div>",
+      "name": "기본 공격: 날카로운 바람"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강공격 · 풍랑</span></span><br>양양이 「흐르는 소리」 3개를 가지고 있을 때 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">풍랑</span>을 발동하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다.<br> </span><br><br><span class=\"Title\">공중 공격·날개의 뜻</span></span><br>양양이 「흐르는 소리」 3개를 가지고 있을 때, 공중에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 사용하면 「흐르는 소리」를 전부 소모하여 연속 공격을 수행하고, 공중에서 급강하하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다. 착지 후 양양은 칼을 거두고 공격하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 가하며 해당 피해는 일반 공격 피해로 적용된다.<br> </span><br><br><span class=\"Title\">「흐르는 소리」 획득 규칙</span></span><br>「흐르는 소리」 최대 누적 가능: 3개<br><span style=\"color:#ffd12f;\" class=\"font-bold\">4단 일반 공격</span>을 사용하여 목표에 명중 시 「흐르는 소리」 1개를 획득한다.<br>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">바람의 찬송</span>을 발동하여 목표에 명중 시 「흐르는 소리」 1개를 획득한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">바람의 영역</span>을 발동하여 목표에 명중 시 「흐르는 소리」 1개를 획득한다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">다크 블루의 찬송</span>을 발동하여 목표에 명중 시 「흐르는 소리」 1개를 획득한다</div>",
+      "name": "공명 회로: 복성재우"
+    },
+    "introAttacks": {
+      "description": "<div>직검으로 목표를 공중에 날려, <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 다크 블루의 찬송"
+    },
+    "liberationAttacks": {
+      "description": "<div>칼날을 휘둘러 회오리바람을 만들고 주변 목표를 회오리 바람의 중심으로 끌어당겨 <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다</div>",
+      "name": "공명 해방: 북풍의 소용돌이"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 공명 에너지를 지속적으로 회복시킨다. 초당 공명 에너지 4pt를 회복시키며, 5초간 지속된다</div>",
+      "name": "반주 스킬: 숨결"
+    },
+    "skillAttacks": {
+      "description": "<div>직검으로 바람 필드를 나누고, 주변의 목표를 바람 필드 중심으로 끌어당겨, <span style=\"color:#c7ffed\";>기류 피해</span>를 가한다</div>",
+      "name": "공명 스킬: 바람의 영역"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 직검"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>공중 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">날개의 뜻</span> 발동 후, 파티 내의 모든 캐릭터의 공격력이 20% 증가하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 6: 아름다움에게 바치는 찬가"
+    }
+  }
+}

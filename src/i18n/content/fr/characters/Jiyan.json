@@ -1,0 +1,80 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "Dégâts (Contreattaque d'Esquive)",
+    "HeavyAttackDMG2": "Dégâts (Attaque lourde)",
+    "MidAirAttackDMG2": "Dégâts (Attaque aérienne)",
+    "MidAirAttackFollowUpDMG": "Attaque aérienne Poursuite Dommages"
+  },
+  "buffs": {
+    "InherentSkillHeavenlyBalance": {
+      "details": "<div>Après avoir utilisé la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro : Coup imprévisible</span>, l'ATQ de Jiyan augmente de 10% pendant 15 secondes.</div>",
+      "name": "Compétence essentielle: L'équilibre céleste"
+    },
+    "InherentSkillTempestTaming": {
+      "details": "<div>Lorsqu'une attaque touche une cible, les dégâts critiques de Jiyan augmentent de 12% pendant 8 secondes.</div>",
+      "name": "Compétence essentielle: Flux orageux"
+    }
+  },
+  "chains": {
+    "SequenceNode1Benevolence": {
+      "details": "<div>La Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Lance du vent</span> peut être utilisée une fois de plus.<br>Quand vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Lance du vent</span> », la consommation des points d' « Extermination » est diminuée de 15.</div>",
+      "name": "Générosité"
+    },
+    "SequenceNode2Versatility": {
+      "details": "<div>Après avoir utilisé la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro : Coup imprévisible</span>, Jiyan accumule 30 points d' « Extermination ». L'ATQ de Jiyan est augmentée de 28% pendant 15 secondes. Cet effet peut être déclenché une fois toutes les 15 secondes.</div>",
+      "name": "Polyvalence"
+    },
+    "SequenceNode3Spectation": {
+      "details": "<div>Quand Jiyan utilise la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Lance du vent</span>, la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude I </span>, la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude II </span> ou la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup imprévisible</span>, son Taux critique augmente de 16%. Ses dégâts critiques augmentent de 32%. Ces effets durent 8 secondes.</div>",
+      "name": "Adapbilité"
+    },
+    "SequenceNode4Prudence": {
+      "details": "<div>Quand vous utilisez la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude I</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude II</span>, les dégâts de l'Attaque lourde des personnages dans l'équipe augmentent de 25% pendant 30 secondes.</div>",
+      "name": "Prudence"
+    },
+    "SequenceNode5ResolutionATK": {
+      "details": "<div>Dès que ces attaques de Jiyan atteignent l'ennemi, son ATQ est augmentée de 3% pendant 8 secondes. Cette effet peut être cumulé pour 15 fois. Après l'utilisation de la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque surprise</span>, il est cumulé automatiquement au maximum.</div>"
+    },
+    "SequenceNode6Fortitude": {
+      "details": "<div>Chaque fois vous effectuez une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span>, utiliser la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup imprévisible</span> ou la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Lance du vent</span>, vous récupétez 1 point de « fermeté ». Elle peut être cumulée jusqu'à 2 fois.<br><br>La Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude II </span> consomme toutes les « Fermetés ». Chaque point de « Fermeté » augmente le taux de dégâts de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude II</span> de 120%.</div>",
+      "name": "Fortitude"
+    }
+  },
+  "name": "Jiyan",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Effectuer les Attaques consécutives pour cinq fois qui infligent les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer des points d'Endurance pour pousser la lance vers l'adversaire. Cette attaque inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde : Coup aérien</span></span><br>Si vous maintenez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pendant l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span>, vous effectuez un <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup aérien</span> après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span>. Cette attaque inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde : Coup abyssal</span></span><br>Si vous relâchez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pendant l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span>, vous effectuez un <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup abyssal</span> après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> qui inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour effectuer une Attaque plongeante qui inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br>Après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque plongeant</span>, appuyer brièvement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour effectuer une attaque supplémentaire qui inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne : Ciel victorieux</span></span><br>Après avoir effectué une Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup aérien</span> ou utilisé la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Lance du vent</span> en l'air, appuyez brièvement sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour infliger les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'esquive</span></span><br>Après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive extrême</span> réussie, appuyer brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire. Cette attaque inflige les <span style=\"color:#c7ffed\";>Dégâts AERO</span>.</div>",
+      "name": "Attaques normales: Lance solitaire"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Quand vous utilisez la Compétence résonatrice : « <span style=\"color:#ffd12f;\" class=\"font-bold\">Lance du vent</span> », si vous avez plus de 30 points d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Extermination</span>, 30 points d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Extermination</span> seront consommés pour augmenter 20% des dégâts de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Lance du vent</span>.<br>Quand le bonus <span style=\"color:#ffd12f;\" class=\"font-bold\">Extermination</span> est activé, les dégâts de la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Lance du vent</span> » augmentent de 20%. Dans ce cas-ci, les points d'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Extermination</span> » ne sont plus consommés.<br> </span><br><br><span class=\"Title\">Libération résonatrice : Tempête d'émeraude II</span></span><br>Quand vous lancez la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude I</span>, si vous avez plus de 30 points d'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Extermination</span> », vous consommez 30 points d'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Extermination</span> » pour lancer Tempête d'émeraude II. Cette attaque inflige <span style=\"color:#c7ffed\";>des Dégâts AERO</span> et ces dégâts sont considérés comme ceux de l'Attaque lourde. <br>La « Tempête d'émeraude II » peut être lancée en l'air.<br> </span><br><br><span class=\"Title\">Règles de récupération de l'Extermination</span></span><br>Points d'Extermination maximums : 60 points.<br>Quand l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Lance solitaire</span> et la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup imprévisible</span> atteignent l'adversaire, elles vous permettent d'accumuler les points d'Extermination.<br>Si les attaques de Jiyan ne frappent pas l'ennemi dans les 15 secondes, les points d'Extermination diminueront progressivement.</div>",
+      "name": "Forte Circuit: Le Rage du Dragon azur"
+    },
+    "introAttacks": {
+      "description": "<div>Jiyan, armé de sa lance, attaque l'ennemi depuis en l'air. Cette attaque inflige des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.</div>",
+      "name": "Compétence d'Intro: Coup imprévisible"
+    },
+    "liberationAttacks": {
+      "description": "<div>Après le lancement de la « Tempête d'émeraude I », le buff : <span style=\"color:#ffd12f;\" class=\"font-bold\">Exterminer</span> est activé. <br> </span><br><br>Les effets du buff : <span class=\"Title\">Exterminer</span></span><br>- La résistance aux interruptions de Jiyan est augmentée.<br>- L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> et le <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque en esquivant</span> sont remplacées par l'Attaque lourde : Lance du Dragon azur<span style=\"color:#ffd12f;\" class=\"font-bold\"></span>.<br> </span><br><br><span class=\"Title\">Attaque lourde : Lance du Dragon azur</span></span><br>Effectuer une Attaque consécutive jusqu'à trois fois qui infligent les <span style=\"color:#c7ffed\";>Dégâts AERO</span>. Ces dégâts sont considérés comme ceux de l'Attaque lourde.</div>",
+      "name": "Libération résonatrice: Tempête d'émeraude I"
+    },
+    "outroAttacks": {
+      "description": "<div>Quand l'attaque du personnage qui entre dans le combat atteint la cible avec une Attaque lourde, Jiyan invoquera une lance pour lancer une attaque coopérative et infliger des <span style=\"color:#c7ffed\";>Dégâts AERO</span> égaux à 313.40%% de l'ATQ de Jiyan. Cet effet dure 8 secondes. Cela peut être déclenché au maximum 2 fois, une fois toutes les 1 secondes.</div>",
+      "name": "Compétence d'Outro: Discipline"
+    },
+    "skillAttacks": {
+      "description": "<div>Avancer rapidement et infliger des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br>Cette compétence peut être utilisée en l'air.</div>",
+      "name": "Compétence résonatrice: Lance du vent"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Epée"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4Prudence": {
+      "details": "<div>Quand vous utilisez la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude I</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\">Tempête d'émeraude II</span>, les dégâts de l'Attaque lourde des personnages dans l'équipe augmentent de 25% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: Prudence"
+    }
+  }
+}

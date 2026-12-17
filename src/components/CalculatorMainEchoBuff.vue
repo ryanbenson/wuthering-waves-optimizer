@@ -12,7 +12,8 @@
         :resolved="resolved"
         :has-stacks="hasStacks"
         @use-calculator-setting="useCalculatorSetting"></OptimizerWorkspaceBuffStatus>
-      <div class="main-echo__details" v-html="details"></div>
+      <div class="main-echo__details" v-html="shownText.details"></div>
+      <KitUntranslatedNote v-if="shownText.untranslated" />
 
       <div class="flex gap-2 items-center">
         <div class="form-control" @click.stop>
@@ -57,6 +58,9 @@
 </template>
 
 <script setup lang="ts">
+import { mainEchoBuffText } from "../i18n/passiveText";
+import { getEchoData } from "../echoes/index";
+import KitUntranslatedNote from "./KitUntranslatedNote.vue";
 import { computed, onBeforeUnmount, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../stores/character";
@@ -91,6 +95,8 @@ const props = withDefaults(
     storageMode?: "calculator" | "optimizer";
     /** Required when storageMode is optimizer */
     echoKey?: string;
+    /** The echo's key for its text in another language only (#783); never used for saved settings. */
+    textEchoKey?: string | null;
     /** v3 optimizer (storageMode optimizer only): fall back to the calculator's
      *  setting for this buff and show its status
      *  (src/calculator/optimizerBuffStatus.ts). */
@@ -105,6 +111,12 @@ const props = withDefaults(
     storageMode: "calculator",
   },
 );
+
+// The buff's text in the chosen language (#783), English as the fallback.
+const shownText = computed(() => {
+  const key = props.textEchoKey ?? props.echoKey ?? null;
+  return mainEchoBuffText(key, props.buffKey, props.details, key ? getEchoData(key)?.details : null);
+});
 
 const emit = defineEmits<{
   "updated-buff-stats": [

@@ -1,0 +1,108 @@
+{
+  "attacks": {
+    "DeductionDMG": "演繹傷害",
+    "DimStarButterflyDMG": "黯星·蝶傷害",
+    "DiscernmentDMG": "洞悉傷害",
+    "DiscernmentHealing": "洞悉治療量",
+    "EnlightenmentDMG": "啟迪傷害",
+    "EnlightenmentHealing": "啟迪治療量",
+    "FlareStarButterflyDMG": "耀星·蝶傷害",
+    "OriginCalculusHeavyAttackDMG": "重擊傷害",
+    "OriginCalculusPlungingAttackDMG": "下落攻擊傷害",
+    "OriginCalculusStage1DMG": "普攻第一段傷害",
+    "OriginCalculusStage2DMG": "普攻第二段傷害",
+    "OriginCalculusStage3DMG": "普攻第三段傷害",
+    "OriginCalculusStage4DMG": "普攻第四段傷害",
+    "TransmutationDMG": "衍變傷害"
+  },
+  "buffs": {
+    "InherentSkillLifeEntwined": {
+      "details": "<div>隊伍中有守岸人自身以外的角色受到致死傷害時，此次傷害不會使該角色倒下並獲得守岸人當前50%生命值，守岸人扣除等量生命值。守岸人最少保留1點生命值，該效果每10分鐘可觸發1次。</div>",
+      "name": "固有技能: 死生流溢"
+    },
+    "InherentSkillSelfGravitation": {
+      "details": "<div>隊伍中登場角色處於<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>生效範圍內時，守岸人共鳴效率提升10%，若漂泊者處於同一編隊中，漂泊者共鳴效率提升10%。</div>",
+      "name": "固有技能: 自我引力"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>持續期間，當附近隊伍中的角色使用<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>時，將進入<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>生效范圍內附近隊伍中所有角色暴擊傷害提升：守岸人自身每0.1%共鳴效率計算為0.01%暴擊傷害提升，上限25%。</div>",
+      "name": "解限星域"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">淺析星域</span>持續期間，當附近隊伍中的角色使用<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>時，將進入<span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>生效范圍內附近隊伍中所有角色暴擊提升：守岸人自身每0.2%共鳴效率計算為0.01%暴擊提升，上限12.5%。</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1UnspokenConjecture": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">終末回環</span>展開的<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>獲得加強：<br>·治療和增益效果生效範圍增加150%。<br>·持續時間增加10秒。<br>·施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">洞悉</span>後不再結束<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>。</div>",
+      "name": "不語者假想"
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">淺析星域</span>新增額外效果：附近隊伍中的角色攻擊提升40%。</div>",
+      "name": "夜幕的贈予與拒絕"
+    },
+    "SequenceNode3InfinityAwaitsMe": {
+      "details": "<div>施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">終末回環</span>時，守岸人額外回復20點協奏能量，每25秒可觸發1次。</div>",
+      "name": "無限正將我等待"
+    },
+    "SequenceNode4OverflowingQuietude": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">混沌理論</span>時，治療效果加成提升70%。</div>",
+      "name": "萬物寂靜滿溢"
+    },
+    "SequenceNode5EchoesinSilence": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第三段</span>牽引範圍增加50%，共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">演繹</span>牽引範圍增加30%。</div>",
+      "name": "來自緘默的回聲"
+    }
+  },
+  "name": "守岸人",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多4段的連續攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。攻擊命中目標時生成<span style=\"color:#ffd12f;\" class=\"font-bold\">坍縮核</span>。<br> </span><br><br><span class=\"Title\">重擊</span></span><br>長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>持續消耗耐力，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">解限狀態</span>，在該狀態下：<br>·每1秒積蓄1段<span style=\"color:#ffd12f;\" class=\"font-bold\">演算數據</span>。<br>·可以自動採集一定範圍內的植物類採集物。<br>·耐力不足或通過點按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>等方式結束<span style=\"color:#ffd12f;\" class=\"font-bold\">解限狀態</span>時，對目標造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，同時已積累的每1段<span style=\"color:#ffd12f;\" class=\"font-bold\">演算數據</span>轉化為1段【實論數據】並生成1枚<span style=\"color:#ffd12f;\" class=\"font-bold\">坍縮核</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊。攻擊命中目標時生成1枚<span style=\"color:#ffd12f;\" class=\"font-bold\">坍縮核</span>。一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功閃避後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。</div>",
+      "name": "常態攻擊: 真源構演"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">耀星·蝶</span></span><br>常態攻擊命中目標時，生成<span style=\"color:#ffd12f;\" class=\"font-bold\">坍縮核</span>懸浮在空中，並在6秒後演化為<span style=\"color:#ffd12f;\" class=\"font-bold\">耀星·蝶</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">耀星·蝶</span>將自動追蹤目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。若場上<span style=\"color:#ffd12f;\" class=\"font-bold\">坍縮核</span>的數量已達到5枚，守岸人下一次<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>會催生<span style=\"color:#ffd12f;\" class=\"font-bold\">坍縮核</span>，使之提前演化為<span style=\"color:#ffd12f;\" class=\"font-bold\">耀星·蝶</span>。</span><br><br><span class=\"Title\">演繹</span></span><br>持有5段【實論數據】時，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>將消耗所有【實論數據】，牽引周圍的目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，並使所有<span style=\"color:#ffd12f;\" class=\"font-bold\">坍縮核</span>立即演化為<span style=\"color:#ffd12f;\" class=\"font-bold\">耀星·蝶</span>。</span><br><br><span class=\"Title\">衍變</span></span><br>持有5段【實論數據】時，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>將消耗所有【實論數據】，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，並使所有<span style=\"color:#ffd12f;\" class=\"font-bold\">坍縮核</span>立即演化為<span style=\"color:#ffd12f;\" class=\"font-bold\">耀星·蝶</span>。一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。</span><br><br><span class=\"Title\">實論數據獲取規則</span></span><br>【實論數據】上限5段。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第1段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>命中目標時，獲得1段【實論數據】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>命中目標時，獲得2段【實論數據】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>命中目標時，獲得1段【實論數據】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>命中目標時，獲得1段【實論數據】。</div>",
+      "name": "共鳴回路: 群星漫響"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">啟迪</span></span><br>守岸人出現，回復附近隊伍中所有角色的生命值，並召喚5隻<span style=\"color:#ffd12f;\" class=\"font-bold\">黯星·蝶</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">黯星·蝶</span>將自動追蹤目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此次傷害為共鳴技能傷害。</span><br><br><span class=\"Title\">洞悉</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>持續期間，守岸人的變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">啟迪</span>替換為變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">洞悉</span>。施放時對應星域狀態結束，回復附近隊伍中所有角色的生命值，並攻擊目標造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。此次傷害為共鳴解放傷害，並且必定暴擊。同一個<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>中僅可觸發1次變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">洞悉</span>。</div>",
+      "name": "變奏技能: 故此證明"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">淺析星域</span></span><br>展開<span style=\"color:#ffd12f;\" class=\"font-bold\">淺析星域</span>，持續為處於<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>生效范圍內的附近隊伍中登場角色回復生命值，每3秒可觸發1次。</span><br><br><span class=\"Title\">深潛星域</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">淺析星域</span>持續期間，當附近隊伍中的角色使用<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>時，將進入<span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>生效范圍內附近隊伍中所有角色暴擊提升：守岸人自身每0.2%共鳴效率計算為0.01%暴擊提升，上限12.5%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>繼承<span style=\"color:#ffd12f;\" class=\"font-bold\">淺析星域</span>的所有效果。</span><br><br><span class=\"Title\">解限星域</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>持續期間，當附近隊伍中的角色使用<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>時，將進入<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>生效范圍內附近隊伍中所有角色暴擊傷害提升：守岸人自身每0.1%共鳴效率計算為0.01%暴擊傷害提升，上限25%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>繼承<span style=\"color:#ffd12f;\" class=\"font-bold\">淺析星域</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>的所有效果。</div>",
+      "name": "共鳴解放: 終末回環"
+    },
+    "outroAttacks": {
+      "description": "<div>守岸人召喚一隻<span style=\"color:#ffd12f;\" class=\"font-bold\">耀星·蝶</span>和一隻<span style=\"color:#ffd12f;\" class=\"font-bold\">黯星·蝶</span>環繞隊伍中登場角色，最多存在30秒，並獲得以下效果：<br>·若隊伍中登場角色處於受擊或被擊飛狀態中，點按<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>將脫離受擊狀態或被擊飛狀態，並視為閃避成功，若處於低空，則會回到地面。該效果最多可觸發5次。<br>·隊伍中的角色全傷害加深15%。</div>",
+      "name": "延奏技能: 雙聯合相"
+    },
+    "skillAttacks": {
+      "description": "<div>回復附近隊伍中所有角色的生命值，並召喚5隻<span style=\"color:#ffd12f;\" class=\"font-bold\">黯星·蝶</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">黯星·蝶</span>將自動追蹤目標，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將會施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第2段</span>。<br>可在空中施放。</div>",
+      "name": "共鳴技能: 混沌理論"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·音感儀"
+    }
+  },
+  "teamBuffs": {
+    "InherentSkillSelfGravitation": {
+      "details": "<div>隊伍中登場角色處於<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>生效範圍內時，守岸人共鳴效率提升10%，若漂泊者處於同一編隊中，漂泊者共鳴效率提升10%。",
+      "name": "Inherent Skill: 自我引力"
+    },
+    "OutroSkillBinaryButterfly": {
+      "details": "·隊伍中的角色全傷害加深15%。",
+      "name": "Outro Skill: 雙聯合相"
+    },
+    "ReleasedStellarealmCritDMG": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>生效范圍內附近隊伍中所有角色暴擊傷害提升：守岸人自身每0.1%共鳴效率計算為0.01%暴擊傷害提升，上限25%。"
+    },
+    "SequenceNode2NightsGiftandRefusal": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">淺析星域</span>新增額外效果：附近隊伍中的角色攻擊提升40%。",
+      "name": "Sequence Node 2: 夜幕的贈予與拒絕"
+    },
+    "SophisticatedStellarealmCritRate": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">深潛星域</span>生效范圍內附近隊伍中所有角色暴擊提升：守岸人自身每0.2%共鳴效率計算為0.01%暴擊提升，上限12.5%。"
+    }
+  }
+}

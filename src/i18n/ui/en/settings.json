@@ -1,0 +1,91 @@
+{
+  "toast": {
+    "copied": "Character data has been copied to your clipboard",
+    "downloaded": "Character data has been downloaded",
+    "importedEchoes": "Imported {count} echo. | Imported {count} echoes.",
+    "deleted": "Your data has been deleted!",
+    "noData": "No character data given",
+    "invalid": "Character data given is invalid",
+    "overwritten": "Your data has been overwritten!",
+    "parseError": "Error parsing JSON file",
+    "invalidFile": "Please upload a valid JSON file."
+  },
+  "export": "Export",
+  "import": "Import",
+  "advanced": "Advanced",
+  "delete": {
+    "confirm": "Do you really want to delete everything?",
+    "title": "Delete your data",
+    "description": "This will reset your data to a blank state.",
+    "button": "Delete"
+  },
+  "exportTitle": "Export your database",
+  "backupTitle": "Backup your data",
+  "exportQuestion": "Export your character data?",
+  "copyToClipboard": "Copy to clipboard",
+  "download": "Download",
+  "overwriteTitle": "Overwrite your existing data",
+  "importFromText": "Import from text",
+  "importTextDescription": "Import your character data? Paste your data here. This will overwrite your existing data.",
+  "confirmImport": "Confirm Import",
+  "importFromFile": "Import from file",
+  "importFileDescription": "Upload your character data? This will overwrite your existing data.",
+  "confirmOverwriteFile": "Confirm Overwrite with File Data",
+  "importEchoes": "Import echoes",
+  "confirmImportEchoes": "Confirm Import Echoes",
+  "importEchoesDescription": "This will import a list of echoes and add them to your inventory. It will not replace your inventory. It should be in JSON format, and an array of echo objects.",
+  "backup": "Backup",
+  "backupDescription": "Save a backup of your characters, inventory, and team rotations.",
+  "downloadJson": "Download .json",
+  "importEchoesAddDescription": "Adds a scanned or shared list of echoes to your inventory — does not touch your existing data. Should be JSON, an array of echo objects.",
+  "importOverwrite": "Import & overwrite",
+  "overwriteWarning": "This replaces all of your existing data — this can't be undone.",
+  "pasteBackup": "Paste a previously exported backup.",
+  "overwriteFromText": "Overwrite from text",
+  "uploadBackup": "Or upload a backup file.",
+  "overwriteFromFile": "Overwrite from file",
+  "chartGroupBy": {
+    "damageType": "By damage type",
+    "forte": "By forte"
+  },
+  "theme": "Theme",
+  "density": "Density",
+  "interface": "Interface",
+  "densityComfy": "Comfy",
+  "densityCompact": "Compact",
+  "uiV3": "v3 (default)",
+  "uiClassic": "Classic",
+  "changeTheme": "Change Theme",
+  "languageMenuTitle": "Language",
+  "labs": {
+    "intro": "Features that are still in progress. Turn any of these on to try them early — expect rough edges, and drop what you find in the Discord.",
+    "legacyTitle": "Features that are in progress",
+    "legacyNone": "No labs are currently running, check back soon!",
+    "more": "More experiments will land here as they're ready.",
+    "none": "No experiments running right now. New ones will land here as they're ready.",
+    "legacyIntro": "Enable any of these features if you want to test them out. Know that they are a in progress and may have bugs or issues.",
+    "legacyDiscord": "If you find anything, communicate them in the Discord.",
+    "recommendedTeams": {
+      "label": "Recommended teams",
+      "details": "Adds suggested teams to the Team Buffs tab. Pick one to fill both teammate slots in one click. Only a few characters have teams so far."
+    },
+    "languages": {
+      "label": "Languages",
+      "details": "Shows the app in Chinese, Japanese, Korean, German, French or Spanish. Pick one in Settings → Preferences. Game text comes from the game; menus and Settings are translated so far, and the rest of the app's text will follow."
+    }
+  },
+  "prefs": {
+    "classicTitle": "Use the classic UI",
+    "classicDescription": "Switch back to the previous layout. Your builds, echoes and settings are shared between both, so you can switch any time. You can also switch from the theme menu.",
+    "hideWontBuildTitle": "Hide “Won't build” characters",
+    "hideWontBuildDescription": "Exclude characters marked “Won't build” from the character browser.",
+    "chartMetricTitle": "Damage chart default value",
+    "chartMetricDescription": "New damage charts start on this damage value. You can still change it per chart.",
+    "chartGroupTitle": "Damage chart default grouping",
+    "chartGroupDescription": "New damage charts start grouped this way. You can still change it per chart.",
+    "workersTitle": "Optimizer worker count",
+    "workersDescription": "Number of background threads used to search echo loadouts. More workers finish faster but use more CPU, battery, and memory — going above your device's CPU core count usually won't help. Default: 8.",
+    "languageDescription": "Game text and the app's menus show in this language. Search still finds the English names, and your saved builds don't change.",
+    "machineTranslated": "The app's own text is machine-translated. Spot a mistake? Tell us:"
+  }
+}

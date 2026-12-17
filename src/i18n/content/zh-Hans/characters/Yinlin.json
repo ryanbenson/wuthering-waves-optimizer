@@ -1,0 +1,80 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "闪避反击伤害",
+    "HeavyAttackDMG": "重击伤害",
+    "MidAirAttackDMG": "空中攻击伤害"
+  },
+  "buffs": {
+    "InherentSkillDeadlyFocus": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>命中带有<span style=\"color:#ffd12f;\" class=\"font-bold\">缚罪标记</span>的目标伤害提升10%，并且触发该效果时攻击提升10%，持续4秒。</div>",
+      "name": "固有技能: 目标专注"
+    },
+    "InherentSkillPainImmersion": {
+      "details": "<div>使用共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛咆哮</span>后，暴击提升15%，持续5秒。</div>",
+      "name": "固有技能: 浸渍痛楚"
+    }
+  },
+  "chains": {
+    "SequenceNode1MoralitysCrossroads": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛咆哮</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>伤害提升70%。</div>",
+      "name": "矛盾的抉择"
+    },
+    "SequenceNode3UnyieldingVerdict": {
+      "details": "<div>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">审判之雷</span>伤害倍率提升55%。</div>",
+      "name": "无情的断罪"
+    },
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">审判之雷</span>命中时，队伍中的角色攻击提升20%，持续12秒。</div>",
+      "name": "前行的鼓舞"
+    },
+    "SequenceNode5ResoundingWill": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">破天雷灭击</span>命中带有共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">缚罪标记</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">惩罚印记</span>的目标时，伤害提升100%。</div>",
+      "name": "决意的回响"
+    },
+    "SequenceNode6PursuitofJustice": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">破天雷灭击</span>后的30秒内，吟霖的<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>命中目标时额外触发<span style=\"color:#ffd12f;\" class=\"font-bold\">疾霆昭彰</span>，造成吟霖攻击力419.59%的<span style=\"color:#ebb0ff;\">导电伤害</span>，每段<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可触发1次，最多触发4次，此次伤害为共鸣技能伤害。</div>",
+      "name": "正义的践行"
+    }
+  },
+  "name": "吟霖",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>控制人偶“悬丝”，进行最多4段的连续攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力操纵人偶“悬丝”攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力，操控人偶“悬丝”进行空中下落攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "常态攻击: 悬丝华刃舞"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">千面魅影</span></span><br>当吟霖【审判值】满时，<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>将替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">千面魅影</span>，消耗所有【审判值】攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，命中携带<span style=\"color:#ffd12f;\" class=\"font-bold\">缚罪标记</span>的目标时，<span style=\"color:#ffd12f;\" class=\"font-bold\">缚罪标记</span>被替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">惩罚印记</span>，持续18秒。<span style=\"color:#ffd12f;\" class=\"font-bold\">千面魅影</span>造成的伤害为重击伤害。<br> </span><br><br><span class=\"Title\">缚罪标记</span></span><br>常态攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">悬丝华刃舞</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">破天雷灭击</span>或变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">狂雷飓风</span>命中目标时，附加<span style=\"color:#ffd12f;\" class=\"font-bold\">缚罪标记</span>。<br>吟霖离场时<span style=\"color:#ffd12f;\" class=\"font-bold\">缚罪标记</span>消失。<br> </span><br><br><span class=\"Title\">惩罚印记</span></span><br>携带<span style=\"color:#ffd12f;\" class=\"font-bold\">惩罚印记</span>的目标受到伤害时会降下<span style=\"color:#ffd12f;\" class=\"font-bold\">审判之雷</span>，对所有携带<span style=\"color:#ffd12f;\" class=\"font-bold\">惩罚印记</span>的目标造成<span style=\"color:#ebb0ff;\">导电伤害</span>，每秒最多可触发1次。<span style=\"color:#ffd12f;\" class=\"font-bold\">审判之雷</span>造成的伤害为共鸣技能伤害。<br> </span><br><br><span class=\"Title\">审判值</span></span><br>【审判值】上限100点。<br>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">狂雷飓风</span>时，回复【审判值】。<br>常态攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">悬丝华刃舞</span>命中目标时，回复【审判值】。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛咆哮</span>时，回复【审判值】。<br>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛爆发</span>命中目标时，回复【审判值】。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>时，回复【审判值】。</div>",
+      "name": "共鸣回路: 千面魅影"
+    },
+    "introAttacks": {
+      "description": "<div>利用人偶“悬丝”进行攻击，造成大范围的<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "变奏技能: 狂雷飓风"
+    },
+    "liberationAttacks": {
+      "description": "<div>指挥“悬丝”引下天雷，轰击敌人，造成大范围<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "共鸣解放: 破天雷灭击"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登场角色导电伤害加深20%，共鸣解放伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。</div>",
+      "name": "延奏技能: 策电"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">磁殛咆哮</span></span><br>人偶“悬丝”对目标造成<span style=\"color:#ebb0ff;\">导电伤害</span>，并使吟霖进入共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛状态</span>。<br> </span><br><br><span class=\"Title\">磁殛状态</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>命中目标时，触发1次<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛爆发</span>；<br>·每段<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>仅可触发1次<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛爆发</span>，最多可触发4次。<br> </span><br><br><span class=\"Title\">磁殛爆发</span></span><br>攻击所有携带共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">缚罪标记</span>的目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br> </span><br><br><span class=\"Title\">召雷磁爆</span></span><br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">磁殛咆哮</span>后一定时间内，短按共鸣技能，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br>若一定时间内没有施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">召雷磁爆</span>或者切换至其他角色，则技能进入冷却状态。</div>",
+      "name": "共鸣技能: 磁殛咆哮"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·音感仪"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4SteadfastConviction": {
+      "details": "<div>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">审判之雷</span>命中时，队伍中的角色攻击提升20%，持续12秒。",
+      "name": "Sequence Node 4: 前行的鼓舞"
+    },
+    "Strategist": {
+      "details": "<div>下一位登场角色导电伤害加深20%，共鸣解放伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+      "name": "Outro: 策电"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "HalfTruthsAimedShotDMG": "SCH von gezielten Schüssen",
+    "HalfTruthsChargedAimedShotDMG": "SCH von voll aufgeladenen gezielten Schüssen",
+    "HalfTruthsDodgeCounterDMG": "Ausweichangriffsschaden",
+    "HalfTruthsMidAirAttackDMG": "Luftangriff",
+    "HalfTruthsStage1DMG": "SCH der Phase 1",
+    "HalfTruthsStage2DMG": "SCH der Phase 2",
+    "HalfTruthsStage3DMG": "SCH Phase 3",
+    "HalfTruthsStage4DMG": "SCH Phase 4",
+    "HalfTruthsStage5DMG": "SCH Phase 5",
+    "MistBulletDMG": "Nebelkugel-SCH"
+  },
+  "buffs": {
+    "InherentSkillPerfectPerformance": {
+      "details": "<div>Aaltos <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span>  garantiert einen Kritischen Treffer, alle 30 s einmal auslösbar.</div>",
+      "name": "Angeborener Skill: Perfekte Leistung"
+    }
+  },
+  "chains": {
+    "SequenceNode1TrickstersOpeningShow": {
+      "details": "<div>Die Abklingzeit des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Schalttrick</span> wird um 4s reduziert.</div>",
+      "name": "Scherzhafter Beginn"
+    },
+    "SequenceNode2MistweaversDebut": {
+      "details": "<div>„Nebel-Avatar“ erbt 100% mehr LP von Aalto. Wenn Aalto Ziele angreift, die vom „Nebel-Avatar“ verspottet werden, wird sein ANG um 15% erhöht.</div>",
+      "name": "Erster Auftritt im Nebel"
+    },
+    "SequenceNode3HazeyTransition": {
+      "details": "<div>Wenn Aaltos <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff</span> den Nebel durchdringt, werden 2 weitere Geschosse erzeugt, die 50% des SCH von <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff</span> verursachen.</div>",
+      "name": "Nebelhafter Übergang"
+    },
+    "SequenceNode4BlakeBloomforFinale": {
+      "details": "<div>Der Schaden des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Nebelkugel</span> wird um 30% erhöht; Aalto erhält in seinem Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Nebelumhangsprint</span> 30% weniger Schaden.</div>",
+      "name": "Schwarze Blume für das Finale"
+    },
+    "SequenceNode5ApplauseoftheLost": {
+      "details": "<div>Im Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Nebelumhangsprint</span> wird Aaltos Aero-SCH-Bonus für 6s um 25% erhöht.</div>",
+      "name": "Beifall der Wanderer"
+    },
+    "SequenceNode6BrokersSecrets": {
+      "details": "<div>Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Blume im Nebel</span> erhöht nun zusätzlich die Krit. Rate um 8%. Wenn Aaltos Schwerer Angriff das Tor der Zwiespältigkeit durchquert, wird der verursachte Schaden zusätzlich um 50% erhöht.</div>",
+      "name": "Maklergeheimnisse"
+    }
+  },
+  "name": "Aalto",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Aalto feuert bis zu 5 aufeinanderfolgende Schüsse ab, die <span style=\"color:#c7ffed\";>Aero-SCH</span> verursachen. Standardangriff Phase 4 breitet den Nebel nach vorne für 1.5s aus.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Aalto wechselt in den Zielzustand für einen kraftvolleren Schuss.<br>Der gezielte Schuss, der nach Abschluss des Ladevorgangs abgefeuert wird, verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Aalto verbraucht Ausdauer, um aufeinanderfolgende Schüsse auf das Ziel in der Luft auszuführen, die <span style=\"color:#c7ffed\";>Aero-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Halbwahrheiten"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Wenn Aalto durch „Mist“ oder „Tor der Zwiespältigkeit“ quert, tritt er in den Status „Nebelumhangsprint“ ein.<br> </span><br><br><span class=\"Title\">Nebelumhangsprint</span></span><br>· Erhöht Bewegungsgeschwindigkeit.<br>· Während dieser Zeit werden kontinuierlich „Nebeltropfen“ verbraucht und für je 1 verbrauchten „Nebeltropfen“ wird 1 Resonanzskill: <span style=\"color:#ffd12f;\" class=\"font-bold\">Nebelraketen</span> erzeugt.<br> </span><br><br><span class=\"Title\">Nebeltropfen</span></span><br>Aalto kann bis zu 6 Nebeltropfen behalten.<br>Wenn ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> oder ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff</span> durch den „Nebel“ quert und das Ziel trifft, wird 1 „Nebeltropfen“ wiederhergestellt.</div>",
+      "name": "Kraftkreislauf: Nebelverhüllung"
+    },
+    "introAttacks": {
+      "description": "<div>Aalto taucht aus dem Nichts auf, um schnelles kontinuierliches Schießen auszuführen, das <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.</div>",
+      "name": "Intro-Skill: Täuschungsschuss"
+    },
+    "liberationAttacks": {
+      "description": "<div>Erzeugt ein Tor der Zwiespältigkeit vor dir, das <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht. Wenn Kugeln das Tor der Zwiespältigkeit passieren, wird ANG erhöht. Tor der Zwiespältigkeit hält für 10s an.</div>",
+      "name": "Resonanzbefreiung: Blume im Nebel"
+    },
+    "outroAttacks": {
+      "description": "<div>Erhöht den Aero-SCH des als Nächstes eingewechselten Resonators um 23%. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro-Skill: Auflösender Nebel"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Nebel-Avatar</span></span><br>Erzeugt Nebel und 1 „Nebel-Avatar(e)“, um die umliegenden Ziele zu verspotten. Die Avatare übertragen einen Teil von Aaltos LP und erzeugen 6 Nebelkugeln um sie herum, die <span style=\"color:#c7ffed\";>Aero-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Nebelraketen</span></span><br>Verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>, der als Resonanzskill-SCH gilt.</div>",
+      "name": "Resonanzskill: Schalttrick"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Pistolen"
+    }
+  },
+  "teamBuffs": {
+    "DissolvingMist": {
+      "details": "<div>Erhöht den Aero-SCH des als Nächstes eingewechselten Resonators um 23%. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Auflösender Nebel"
+    }
+  }
+}

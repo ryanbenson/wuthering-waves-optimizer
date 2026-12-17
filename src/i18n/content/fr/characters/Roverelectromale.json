@@ -1,0 +1,106 @@
+{
+  "attacks": {
+    "BasicAttackRepelDMG": "DGT Attaque normale Répulsion",
+    "BasicAttackStage1DMG": "DGT Attaque normale I",
+    "BasicAttackStage2DMG": "DGT Attaque normale II",
+    "BasicAttackStage3DMG": "DGT Attaque normale III",
+    "BasicAttackStage4DMG": "DGT Attaque normale IV",
+    "DodgeCounterDMG": "DGT Contreattaque d'Esquive",
+    "MidAirAttackHavocStage1DMG": "DGT Attaque aérienne : Havoc I",
+    "MidAirAttackHavocStage2DMG": "DGT Attaque aérienne : Havoc II",
+    "MidAirAttackHavocStage3DMG": "DGT Attaque aérienne : Havoc III",
+    "OvershockDMG": "DGT Surtension",
+    "ThrumOfAllSoundsAeroDMG": "DGT Vibration des mille sons : Aero",
+    "ThrumOfAllSoundsAeroMidAirAttackHealing": "Soin Attaque aérienne Vibration des mille sons : Aero",
+    "ThrumOfAllSoundsAeroMidAirAttackStage1DMG": "DGT Attaque aérienne Vibration des mille sons : Aero I",
+    "ThrumOfAllSoundsAeroMidAirAttackStage2DMG": "DGT Attaque aérienne Vibration des mille sons : Aero II",
+    "ThrumOfAllSoundsAeroPlungingAttackDMG": "DGT Attaque plongeante Vibration des mille sons : Aero",
+    "ThrumOfAllSoundsHavocMidAirAttackStage1DMG": "DGT Attaque aérienne Vibration des mille sons : Havoc I",
+    "ThrumOfAllSoundsHavocMidAirAttackStage2DMG": "DGT Attaque aérienne Vibration des mille sons : Havoc II",
+    "ThrumOfAllSoundsHavocMidAirAttackStage3DMG": "DGT Attaque aérienne Vibration des mille sons : Havoc III",
+    "ThrumOfAllSoundsHavocStage1DMG": "DGT Vibration des mille sons : Havoc I",
+    "ThrumOfAllSoundsHavocStage2DMG": "DGT Vibration des mille sons : Havoc II",
+    "ThrumOfAllSoundsHavocStage3DMG": "DGT Vibration des mille sons : Havoc III",
+    "ThrumOfAllSoundsSilencingBladeDMG": "DGT Vibration des mille sons : Lame silencieuse",
+    "ThrumOfAllSoundsSpectroStage1DMG": "DGT Vibration des mille sons : Spectro I",
+    "ThrumOfAllSoundsSpectroStage2DMG": "DGT Vibration des mille sons : Spectro II",
+    "ThrumOfAllSoundsSpectroStage3DMG": "DGT Vibration des mille sons : Spectro III",
+    "ThunderBaneDMG": "DGT Fléau du tonnerre"
+  },
+  "buffs": {
+    "InherentSkillDecipher": {
+      "details": "<div>La Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Surtension</span> inflige des dégâts à la cible, puis lui applique 10 cumuls d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet électromagnétique</span>.</div>",
+      "name": "Compétence essentielle: Déchiffrer"
+    },
+    "InherentSkillRegression": {
+      "details": "<div>Appuyez longuement sur la Compétence résonatrice pour lancer <span style=\"color:#ffd12f;\" class=\"font-bold\">Surtension</span>, ce qui augmente le Bonus de Dégâts de Compétence résonatrice de 20% pendant 20 secondes. L'effet se termine lorsque le membre actif est changé.</div>",
+      "name": "Compétence essentielle: Régression"
+    }
+  },
+  "chains": {
+    "SequenceNode1CelestialIngenuity": {
+      "details": "<div>La résistance à l'interruption est améliorée pendant 0.5 secondes lors du lancement des <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaques normales</span> et de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Vibration des mille sons</span>.</div>",
+      "name": "Ingéniosité céleste"
+    },
+    "SequenceNode2ThousandfoldArtifice": {
+      "details": "<div>Applique 5 cumuls de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet électromagnétique</span> à la cible lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">Libération résonatrice - Tactique ultime</span> inflige des dégâts.</div>",
+      "name": "Mille artifices"
+    },
+    "SequenceNode3AlchemyOfWonders": {
+      "details": "<div>Le multiplicateur de dégâts de Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Surtension</span> est augmenté de 20%.</div>",
+      "name": "Alchimie des merveilles"
+    },
+    "SequenceNode4EarthquakingRumble": {
+      "details": "<div>Le multiplicateur de dégâts de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Tactique ultime</span> est augmenté de 20%.</div>",
+      "name": "Grondement tellurique"
+    },
+    "SequenceNode5PrincipleOfChange": {
+      "details": "<div>Les Dégâts Critiques augmentent de 20% pendant la <span style=\"color:#ffd12f;\" class=\"font-bold\">Résonance suprême</span>.</div>",
+      "name": "Tour inversée"
+    },
+    "SequenceNode6MindSDepthsInACasket": {
+      "details": "<div>Les multiplicateurs de dégâts de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Vibration des mille sons</span> et du <span style=\"color:#ffd12f;\" class=\"font-bold\">Fléau du tonnerre</span> augmentent de 20%.</div>",
+      "name": "Rouleau de la chance"
+    }
+  },
+  "name": "Nomade-Electro ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Lance jusqu'à 4 attaques consécutives et inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</span><br><br><span class=\"Title\">Posture de parade</span></span><br>Appuyez longuement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> en consommant des points d'Endurance pour activer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Posture de parade</span>.<br>Pendant la <span style=\"color:#ffd12f;\" class=\"font-bold\">Posture de parade</span>, Nomade est {Male=immunisé;Female=immunisée} contre l'interruption, des points d'endurance sont consommés continuellement, ses dégâts subis sont réduits de 60 %. Relâchez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour mettre fin à la <span style=\"color:#ffd12f;\" class=\"font-bold\">Posture de parade</span> et lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Frappe de riposte</span>, infligeant des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br>Si l'attaque d'un ennemi touche Nomade dans un certain délai lorsqu'{Male=il;Female=elle} lance son <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Frappe de riposte</span>, {Male=il est immunisé;Female=elle est immunisée} contre les dégâts de cette attaque et immobilise brièvement la cible, puis lance l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Frappe de riposte : Écroulement</span> qui inflige des <span style=\"color:#ebb0ff;\">dégâts Electro</span>.<br>Appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> dans un certain délai après le lancement de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Frappe de riposte</span> pour lancer le 2e coup de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>.<br>Appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> dans un certain délai après le lancement de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Frappe de riposte : Écroulement</span> pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne : Havoc</span>.<br>Pendant la <span style=\"color:#ffd12f;\" class=\"font-bold\">Posture de parade</span>, Nomade peut effectuer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive - Éclair</span> dans la direction indiquée. Pendant un certain délai après son lancement, cette compétence peut déclencher une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie.</span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consomme des points d'endurance pour effectuer une Attaque plongeante, qui inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</span><br><br><span class=\"Title\">Attaque aérienne : Havoc</span></span><br>Lance jusqu'à 3 attaques consécutives qui infligent des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Après avoir lancé le 3e coup de cette attaque, appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> dans un certain délai pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Répulsion</span>.</span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie pour attaquer la cible et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br>Appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après le lancement de cette attaque pour lancer le 3e coup de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>.</span><br><br><span class=\"Title\">Contre-attaque d'esquive en l'air</span></span><br>Appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> au bon moment après une <span style=\"color:#ffd12f;\" class=\"font-bold\">esquive réussie en l'air</span> pour lancer une Attaque plongeante et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span> en consommant de l'endurance.</div>",
+      "name": "Attaques normales: Dissuasion"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Surtension</span></span><br>Quand la limite de <span style=\"color:#ffd12f;\" class=\"font-bold\">Surcharge électrique</span> est atteinte, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> est remplacée par la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Surtension</span>.<br>Appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> dans un certain délai après le lancement de cette attaque pour lancer le 4e coup de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>.<br>Peut être lancée en l'air.<br>Appuyez brièvement sur la Compétence résonatrice pour lancer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Surtension</span> et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>, puis, tous les cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Surcharge électrique</span> obtenus seront consommés, ce qui augmente le bonus d'ATQ de tous les membres de l'équipe de 10 % pendant 20 secondes.<br>Appuyez longuement sur la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Surtension</span> pour infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span> en consommant 60 points d'énergie concertante. Puis, tous les cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Surcharge électrique</span> sont consommés et la <span style=\"color:#ffd12f;\" class=\"font-bold\">Résonance suprême</span> s'active.</span><br><br><span class=\"Title\">Résonance suprême</span></span><br>Pendant la <span style=\"color:#ffd12f;\" class=\"font-bold\">Résonance suprême</span>, la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Vibration des mille sons</span> est disponible. En combat, 10 % de la limite maximale de <span style=\"color:#ffd12f;\" class=\"font-bold\">Courroux du tonnerre</span> est consommé chaque seconde.<br>Appuyez brièvement sur la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> au sol pour lancer jusqu'à 7 attaques consécutives. Les premiers 3 coups déclenchent la <span style=\"color:#ffd12f;\" class=\"font-bold\">Vibration des mille sons : Spectro</span> qui infligent des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>. Les 3 coups suivants déclenchent la <span style=\"color:#ffd12f;\" class=\"font-bold\">Vibration des mille sons : Havoc</span> qui infligent des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Les 1 derniers coups déclenchent la <span style=\"color:#ffd12f;\" class=\"font-bold\">Vibration des mille sons : Lame silencieuse</span> qui infligent des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.<br>Appuyez longuement sur la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> au sol pour lancer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Vibration des mille sons : Aero</span> qui inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span> et vous lancer en l'air.<br>Appuyez brièvement sur la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> en l'air pour lancer jusqu'à 6 attaques consécutives. Les 3 premiers coups sont des <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaques aériennes de Vibration des mille sons : Havoc</span> qui infligent des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Les 2 coups suivants sont des <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaques aériennes de Vibration des mille sons : Aero</span> qui infligent des <span style=\"color:#c7ffed\";>Dégâts Aero</span> et restaurent les PV de tous les membres de l'équipe à proximité. Les 1 derniers coups sont des <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaques plongeantes de Vibration des mille sons : Aero</span> qui infligent des <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Après l'atterrissage, appuyez brièvement sur la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> dans un certain délai pour lancer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Vibration des mille sons : Lame silencieuse</span>.<br>Appuyez longuement sur la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> en l'air pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque plongeante de Vibration des mille sons : Aero</span>.<br>Chaque fois que la <span style=\"color:#ffd12f;\" class=\"font-bold\">Vibration des mille sons</span> touche une cible, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Fléau du tonnerre</span> se déclenche, infligeant des <span style=\"color:#ebb0ff;\">Dégâts Electro</span> aux cibles à proximité. Ces dégâts sont considérés comme des <span style=\"color:#ffd12f;\" class=\"font-bold\">Dégâts de Compétence résonatrice</span>.<br>Pendant la <span style=\"color:#ffd12f;\" class=\"font-bold\">Résonance suprême</span>, appuyez brièvement sur la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> dans un certain délai après le lancement d'une Attaque normale pour lancer différentes variantes de <span style=\"color:#ffd12f;\" class=\"font-bold\">Vibration des mille sons</span> selon le coup d'Attaque normale en cours. </span><br><br><span class=\"Title\">« Surcharge électrique »</span></span><br>La limite maximale de <span style=\"color:#ffd12f;\" class=\"font-bold\">Surcharge électrique</span> est de 120 points.<br>Restaure des points de <span style=\"color:#ffd12f;\" class=\"font-bold\">Surcharge électrique</span> lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro - Fureur tonitruante</span>, les <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaques normales - Dissuasion</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice - Coup de tonnerre</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Répulsion</span> infligent des dégâts. </span><br><br><span class=\"Title\">« Courroux du tonnerre »</span></span><br>La limite maximale de <span style=\"color:#ffd12f;\" class=\"font-bold\">Courroux du tonnerre</span> est de 100 points.<br>Lorsque Nomade entre en état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Résonance suprême</span>, {Male=il;Female=elle} obtient des points de <span style=\"color:#ffd12f;\" class=\"font-bold\">Courroux du tonnerre</span> jusqu'à la limite maximale. Lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">Vibration des mille sons</span> inflige des dégâts, {Male=il;Female=elle} restaure des points de <span style=\"color:#ffd12f;\" class=\"font-bold\">Courroux du tonnerre</span>.</div>",
+      "name": "Forte Circuit: Décret des mille présages"
+    },
+    "introAttacks": {
+      "description": "<div>Lance une attaque qui inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</div>",
+      "name": "Compétence d'Intro: Fureur tonitruante"
+    },
+    "liberationAttacks": {
+      "description": "<div>Lance un <span style=\"color:#ffd12f;\" class=\"font-bold\">Trépas du tonnerre</span> qui inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.</div>",
+      "name": "Libération résonatrice: Tactique ultime"
+    },
+    "outroAttacks": {
+      "description": "<div>Le prochain membre actif obtient le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau Electro</span> qui dure 20 secondes, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau Electro</span> sera annulé lorsque le membre actif est changé. Après qu'un membre actif qui a le <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau Electro</span> a appliqué l'effet négatif, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau Electro</span> sera consommé pour intensifier les dégâts de tous les attributs de 25 % pendant 14 secondes. L'effet se termine lorsque le membre actif est changé.<br>Lorsque la Compétence d'Outro est lancée, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Résonance suprême</span> se termine et tous les cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Courroux du tonnerre</span> sont supprimés.</div>",
+      "name": "Compétence d'Outro: Tonnerres grondants"
+    },
+    "skillAttacks": {
+      "description": "<div>Lance l'Éclair perce-nuage pour se projeter vers la cible et infliger des <span style=\"color:#ebb0ff;\">dégâts Electro</span>. Dans un certain délai, appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale - Répulsion</span> qui inflige des <span style=\"color:#ebb0ff;\">Dégâts Electro</span> considérés comme des dégâts d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>.</div>",
+      "name": "Compétence résonatrice: Coup de tonnerre"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible sont au maximum, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée pour l'attaquer.</div>",
+      "name": "Interruption de tonalité - Sabre"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillRumblingThunders": {
+      "details": "<div>Le prochain membre actif obtient le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau Electro</span> qui dure 20 secondes, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau Electro</span> sera annulé lorsque le membre actif est changé. Après qu'un membre actif qui a le <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau Electro</span> a appliqué l'effet négatif, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Noyau Electro</span> sera consommé pour intensifier les dégâts de tous les attributs de 25 % pendant 14 secondes.",
+      "name": "Outro Skill: Tonnerres grondants"
+    },
+    "Overshock": {
+      "details": "Appuyez brièvement sur la Compétence résonatrice pour lancer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Surtension</span> et infliger des <span style=\"color:#ebb0ff;\">Dégâts Electro</span>, puis, tous les cumuls de <span style=\"color:#ffd12f;\" class=\"font-bold\">Surcharge électrique</span> obtenus seront consommés, ce qui augmente le bonus d'ATQ de tous les membres de l'équipe de 10 % pendant 20 secondes."
+    }
+  }
+}

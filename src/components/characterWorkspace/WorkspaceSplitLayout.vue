@@ -22,7 +22,7 @@
         @click="open = !open">
         <span class="flex-1 text-left">{{ label }}</span>
         <span v-if="count" class="badge badge-sm badge-primary font-mono">{{ count }}</span>
-        <span class="text-xs font-normal opacity-60">{{ open ? "Hide" : "Show" }}</span>
+        <span class="text-xs font-normal opacity-60">{{ open ? t("common.hide") : t("common.show") }}</span>
         <svg
           xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 2048 2048"
@@ -40,7 +40,10 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { ref } from "vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "WorkspaceSplitLayout" });
 

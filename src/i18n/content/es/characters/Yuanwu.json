@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "LeihuangquanDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "LeihuangquanHeavyAttackDMG": "Daño de ATQ cargado",
+    "LeihuangquanMidairAttackDMG": "Daño de ATQ aéreo",
+    "LeihuangquanStage1DMG": "Daño de 1.ª etapa",
+    "LightningInfusedBasicAttackStage1DMG": "Rayo infundido: Daño del 1.º ATQ básico",
+    "LightningInfusedBasicAttackStage2DMG": "Rayo infundido: Daño del 2.º ATQ básico",
+    "LightningInfusedBasicAttackStage3DMG": "Rayo infundido: Daño del 3.º ATQ básico",
+    "LightningInfusedBasicAttackStage4DMG": "Rayo infundido: Daño del 4.º ATQ básico",
+    "LightningInfusedDodgeCounterDMG": "Daño del Contraataque evasivo (Rayo infundido)",
+    "LightningInfusedHeavyAttackDMG": "Daño de ATQ cargado Rayo infundido",
+    "ThunderWedgeCoordinatedAttackDMG": "Daño de ATQ coordinado de Cuña de trueno"
+  },
+  "buffs": {
+    "InherentSkillThunderousDetermination": {
+      "details": "<div>El multiplicador de daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Levantamiento de truenos</span> se incrementa por 40%, y su agotamiento de la Fuerza de vibración del enemigo se potencia.</div>",
+      "name": "Habilidad inherente: Tejedor de truenos"
+    }
+  },
+  "chains": {
+    "SequenceNode1SteamingCupofJustice": {
+      "details": "<div>Cuando Yuanwu está en el Circuito del Forte en estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rayo infundido</span>, su velocidad de Ataque básico aumenta en 20%, y su velocidad de ataque cargado aumenta en 20%.</div>",
+      "name": "Tomar una taza de té"
+    },
+    "SequenceNode2FierceHeartSereneMind": {
+      "details": "<div>La Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Bombardeo de trueno</span> recupera adicionalmente 15 de de Energía de resonancia para Yuanwu.</div>",
+      "name": "Corazón feroz, mente serena"
+    },
+    "SequenceNode3UpholderofIntegrity": {
+      "details": "<div>Cuando los Ataques coordinados de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de trueno</span> golpea a un objetivo, el daño aumenta adicionalmente en 20% de la DEF de Yuanwu.</div>",
+      "name": "Defensor de la integridad"
+    },
+    "SequenceNode4RetributiveKnuckles": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Poder ardiente</span>, el personaje en el campo ganará un Escudo igual a 200% de la DEF de Yuanwu durante 10 s.</div>",
+      "name": "Nudillos retributivos"
+    },
+    "SequenceNode5NeighborhoodProtector": {
+      "details": "<div>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de trueno</span> está en el campo, la Bonif. de daño de Liberación de resonancia de Yuanwu se incrementa en un 50%.</div>",
+      "name": "Protector de barrio"
+    },
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>Todos los aliados cercanos dentro del rango de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de trueno</span> obtendrán un incremento de DEF de 32% durante 3 s.</div>",
+      "name": "Defensor de todos los reinos"
+    }
+  },
+  "name": "Yuanwu",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Yuanwu realiza hasta 5 ataques consecutivos, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Yuanwu consume resistencia para atacar al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Yuanwu consume resistencia para lanzar un Ataque descendente, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Ataque normal: Leihuangquan"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Chispa retumbante</span></span><br>Cuando la \"preparación\" esté completa, mantén pulsada Habilidad de resonancia para consumir toda la \"preparación\" y lanza Chispa retumbante, causando <span style=\"color:#ebb0ff;\">Daño Electro</span> y entrando en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Rayo infundido</span>.<br> </span><br><br><span class=\"Title\">Levantamiento del Trueno</span></span><br>Cuando tengas la \"preparación\" completa, la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de trueno</span> lanzará <span style=\"color:#ffd12f;\" class=\"font-bold\">Levantamiento del Trueno</span>, causando <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br><br><span class=\"Title\">Rayo infundido</span></span><br>El personaje en estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Rayo infundido</span> tiene un anti-interrupción mucho mayor.<br>Cuando Yuanwu está en este estado:<br>-<span style=\"color:#ffd12f;\" class=\"font-bold\">Ataques básicos</span>: golpea objetivos en un rango mayor, agota la fuerza de vibración del enemigo más rápido;<br>-<span style=\"color:#ffd12f;\" class=\"font-bold\">Ataques cargados</span>: la velocidad de ATQ aumenta, agota la fuerza de vibración del enemigo más rápido;<br>-<span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span>: la velocidad de ATQ aumenta y agota la fuerza de vibración del enemigo más rápido.<br>-Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> dentro de los 3 s después de lanzar un <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> o un <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque</span> exitoso para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Tejedor de truenos</span>, que inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>, considerado como daño de Ataque básico;<br>Yuanwu no recupera la \"preparación\" en este estado.<br> </span><br><br><span class=\"Title\">Preparación</span></span><br>Yuanwu puede contener hasta 100 \"Preparación\".<br>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de trueno</span> está en el campo, Yuanwu gana 6 \"Preparación\" cada segundo, incluso cuando no es el personaje en el campo;<br>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de trueno</span> golpea a un objetivo con un Ataque coordinado, Yuanwu gana 5 \"Preparación\".</div>",
+      "name": "Circuito del Forte: Hoja sin pretensiones"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Habilidad Intro: Bombardeo de rayo"
+    },
+    "liberationAttacks": {
+      "description": "<div>Despierta el poder del trueno y proporciona el estado de Circuito del Forte: <span style=\"color:#ffd12f;\" class=\"font-bold\">Rayo infundido</span> a todos los personajes del equipo cercano durante 10 s, otorgándoles mayor Anti-interrupción, y ataca al objetivo con todas tus fuerzas, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br> </span><br></div>",
+      "name": "Liberación de resonancia: Poder ardiente"
+    },
+    "outroAttacks": {
+      "description": "<div>Los rayos caen en un campo centrado en el objetivo de la habilidad, causando una significativa disminución de la Fuerza de vibración en los enemigos golpeados.</div>",
+      "name": "Habilidad Outro: Conducir trueno"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Cuña de trueno</span></span><br>Yuanwu invoca una <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de trueno</span>, inflige <span style=\"color:#ebb0ff;\">Daño Electro</span>, y forma un <span style=\"color:#ffd12f;\" class=\"font-bold\">Campo de Truenos</span> centrado en la <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de trueno</span>. <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de trueno</span> dura 12 s.<br>El Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Chispa Retumbante</span> y la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Poder Ardiente</span> detonarán inmediatamente la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de Truenos</span> en el campo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>, considerado como Daño de Habilidad de resonancia.<br> </span><br><br><span class=\"Title\">Campo de Truenos</span></span><br>El personaje en el campo obtiene los siguientes efectos cuando está en el <span style=\"color:#ffd12f;\" class=\"font-bold\">Campo de Truenos</span>: un ATQ Coordinado de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de trueno</span> se activa cuando los ataques golpean un objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>. Esto se puede activar una vez cada 1.2 s. El efecto dura 1.5 s.</div>",
+      "name": "Habilidad de resonancia: Maestro Leihuang"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Brazales"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>Todos los aliados cercanos dentro del rango de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Cuña de trueno</span> obtendrán un incremento de DEF de 32% durante 3 s.</div>",
+      "name": "Sequence Node 6: Defensor de todos los reinos"
+    }
+  }
+}

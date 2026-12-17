@@ -183,3 +183,56 @@ describe("CalculatorRotationAction chain-locked attacks (#622)", () => {
     expect(option?.disabled).toBe(false);
   });
 });
+
+describe("CalculatorRotationAction disable toggle (#524)", () => {
+  const label = "[data-test-rotation-action-disabled]";
+  const input = "[data-test-rotation-action-disabled-input]";
+
+  beforeEach(() => {
+    setActivePinia(createPinia());
+  });
+
+  it.each([
+    [true, "configure-stats"],
+    [false, "manage-buffs"],
+  ] as const)("keeps Disabled on the control bar with %s classic UI", async (useClassicUi, button) => {
+    useSettingsStore().config = { useClassicUi };
+    const { container } = renderAction();
+    expect(container.querySelector(`.rotation__action__end > ${label}`)).not.toBeNull();
+    expect(container.querySelector(".rotation__action__stats")).toBeNull();
+    await fireEvent.click(container.querySelector(`[data-test-rotation-action-${button}]`)!);
+    const panel = container.querySelector(".rotation__action__stats")!;
+    expect(panel.querySelector(label)).toBeNull();
+  });
+
+  it("toggles from the checkbox and label without opening the editor", async () => {
+    const { container, emitted } = renderAction();
+    const card = container.querySelector(".rotation__action")!;
+    for (const [selector, checked] of [[input, true], [`${label} span`, false]] as const) {
+      await fireEvent.click(container.querySelector(selector)!);
+      expect(card.classList.contains("opacity-50")).toBe(checked);
+      expect(card.querySelector(".rotation__action__edit")).toBeNull();
+    }
+    expect(emitted("action-update")).toEqual([
+      [expect.objectContaining({ isDisabled: true })],
+      [expect.objectContaining({ isDisabled: false })],
+    ]);
+  });
+
+  it("omits the checkbox when hidden", () => {
+    const { container } = renderAction(false, { showDisabledOption: false });
+    expect(container.querySelector(label)).toBeNull();
+  });
+
+  it("syncs initial and updated props without emitting an update", async () => {
+    const { container, rerender, emitted } = renderAction(false, { isDisabled: true });
+    const checkbox = container.querySelector<HTMLInputElement>(input)!;
+    const card = container.querySelector(".rotation__action")!;
+    expect(checkbox.checked).toBe(true);
+    expect(card.classList.contains("opacity-50")).toBe(true);
+    await rerender({ isDisabled: false });
+    expect(checkbox.checked).toBe(false);
+    expect(card.classList.contains("opacity-50")).toBe(false);
+    expect(emitted("action-update")).toBeUndefined();
+  });
+});

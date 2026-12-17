@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "TuneslayerBasicAttack1DMG": "1단 피해",
+    "TuneslayerBasicAttack2DMG": "2단 피해",
+    "TuneslayerBasicAttack3DMG": "3단 피해",
+    "TuneslayerBasicAttack4DMG": "4단 피해",
+    "TuneslayerBasicAttack5DMG": "5단 피해",
+    "TuneslayerDodgeCounterDMG": "회피 반격 피해",
+    "TuneslayerHeavyAttackDMG": "강공격 피해",
+    "TuneslayerMidAirAttackDMG": "공중 공격 피해",
+    "UmbraBasicAttack1DMG": "어둠의 흐름 · 일반 공격 1단 피해",
+    "UmbraBasicAttack2DMG": "어둠의 흐름 · 일반 공격 2단 피해",
+    "UmbraBasicAttack3DMG": "어둠의 흐름 · 일반 공격 3단 피해",
+    "UmbraDodgeCounterDMG": "어둠의 흐름 · 회피 반격 피해",
+    "UmbraHeavyAttackDMG": "어둠의 흐름 · 강공격 피해",
+    "UmbraPlungingAttackDMG": "어둠의 흐름 · 낙하 공격 피해"
+  },
+  "buffs": {
+    "InherentSkillMetamorph": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">다크 서지</span> 상태일 경우, 인멸 피해 보너스가 20% 증가된다</div>",
+      "name": "고유 스킬: 변격"
+    }
+  },
+  "chains": {
+    "SequenceNode1CrypticInsight": {
+      "details": "<div>공명 스킬 피해 보너스 30% 증가</div>",
+      "name": "현의 여운"
+    },
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">멸음</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">임연사적</span>을 사용하여 목표에 명중 시, 목표의 인멸 저항이 10% 감소하며, 20초간 지속된다</div>",
+      "name": "인멸의 먼지 소리"
+    },
+    "SequenceNode5AeonSymphony": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">다크 서지</span> 상태일 경우 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 5단</span>은 추가로 1회의 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히며, 피해량은 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 5단</span> 피해의 50%에 해당한다</div>",
+      "name": "만물의 경청"
+    },
+    "SequenceNode6EbbingUndercurrent": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">다크 서지</span> 상태일 경우, 방랑자의 크리티컬이 25% 증가된다</div>",
+      "name": "다크 서지 상승"
+    }
+  },
+  "name": "방랑자 · 인멸 ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 5단까지의 연속 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br>스테미나를 소모하여 목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다.<br>강공격 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>이 발동된다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스테미나를 소모하여 목표에게 공중 낙하 공격을 가하고 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br>회피 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 깃털의 소리"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">멸음</span></span><br>「어둠의 흐름」이 가득 찰 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">멸음</span>을 발동하여 목표에게 <span style=\"color:#fcc4db;\">인멸 피해</span>를 가하며, 해당 피해는 강공격 피해로 적용된다.<br> </span><br><br><span class=\"Title\">다크 서지 상태</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">멸음</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">다크 서지</span> 상태가 되며, 해당 상태에서는 다음과 같은 효과를 얻을 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>이 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화된 일반 공격</span>으로 전환되며, 최대 5단까지 연속 공격이 가능하고, <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다. <br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>이 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화된 강공격</span>으로 전환된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강화된 강공격</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">우짖는 칼날</span>을 발동하여 목표에게 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다.<br>· 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">우짖는 칼날</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화된 일반 공격 3단</span>을 발동하여 목표에게 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다.<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">평정의 칼날</span>이 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">격살</span>로 전환되며, 음률을 칼날로 변화시켜 목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">어둠의 흐름 획득 규칙</span></span><br>「어둠의 흐름」 최대 누적 가능: 100pt<br>기본 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">깃털의 소리</span>로 목표 명중 시, 「어둠의 흐름」 축적 가능<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">평정의 칼날</span> 발동 시, 「어둠의 흐름」 축적 가능<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">격살</span> 발동 시, 「어둠의 흐름」 축적 가능<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">화찰</span> 발동 시, 「어둠의 흐름」 축적 가능</div>",
+      "name": "공명 회로: 영야개명"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#fcc4db;\"> 인멸 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 화찰"
+    },
+    "liberationAttacks": {
+      "description": "<div>울림이 손에 모이며 전방 목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다</div>",
+      "name": "공명 해방: 임연사적"
+    },
+    "outroAttacks": {
+      "description": "<div>인멸 필드를 소환하여 목표를 공격하고, 2초마다 인멸 필드 범위 내의 목표에게 공격력의 143.3%에 해당하는 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히며, 6초간 지속된다</div>",
+      "name": "반주 스킬: 소리의 부름"
+    },
+    "skillAttacks": {
+      "description": "<div>음률의 날개로 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다</div>",
+      "name": "공명 스킬: 평정의 칼날"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 직검"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">멸음</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">임연사적</span>을 사용하여 목표에 명중 시, 목표의 인멸 저항이 10% 감소하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 4: 인멸의 먼지 소리"
+    }
+  }
+}

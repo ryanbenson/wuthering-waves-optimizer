@@ -1,0 +1,97 @@
+{
+  "attacks": {
+    "EnergizedPounceDMG": "Dégâts Bond Énergisé",
+    "EnergizedReboundDMG": "Dégâts Rebond Énergisé",
+    "FlyingStars": "Scintillances",
+    "GlareDMG": "Dégâts d'Éblouissement",
+    "PounceDMG": "Dégâts Bondir",
+    "ReboundDMG": "Dégâts Rebondir",
+    "RedLightDodgeCounterDMG": "Dégâts Feu Rouge : Contre-attaque d'esquive",
+    "RedLightHeavyAttack": "Dégâts Attaque lourde : Feu rouge",
+    "RedLightStage1DMG": "Dégâts I Attaque normale : Feu rouge",
+    "RedSpotlightBasicAttack1DMG": "DGT I Attaque normale Mode Projecteur Rouge",
+    "RedSpotlightBasicAttack2DMG": "DGT I Attaque normale Mode Projecteur Rouge",
+    "RedSpotlightBasicAttack3DMG": "DGT I Attaque normale Mode Projecteur Rouge",
+    "RedSpotlightHeavyAttackDMG": "Dégâts Attaque lourde : Mode Projecteur Rouge",
+    "SingleLaserBeamDMG": "Dégâts Rayon laser unique",
+    "YellowLightBasicAttack": "Attaque normale : Feu jaune",
+    "YellowLightPlungingAttack": "Attaque plongeante : Feu jaune"
+  },
+  "buffs": {
+    "InherentSkillExpediting": {
+      "details": "<div>Quand vous lancez « <span style=\"color:#ffd12f;\" class=\"font-bold\">Bond Énergisé</span> » ou « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rebond Énergisé</span> », l'ATQ est augmenté de 10% pendant 5 secondes.</div>",
+      "name": "Compétence essentielle: Accélération"
+    },
+    "InherentSkillPathfinding": {
+      "details": "<div>Pendant le Mode Feu rouge, le Bonus de dégâts Electro est augmenté de 10%.</div>",
+      "name": "Compétence essentielle: Guidage"
+    }
+  },
+  "chains": {
+    "SequenceNode1ParcelToBeDelivered": {
+      "details": "<div>3 secondes après le lancement du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rebond Énergisé</span>, vous obtenez progressivement 60 points d'Endurance.</div>",
+      "name": "Colis À Livrer"
+    },
+    "SequenceNode2LolloLogisticsReadytoHelp": {
+      "details": "<div>Quand vous attaquez avec le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Bond énergisé</span> » et le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rebond énergisé</span> », ils ignorent 20% de la DEF de la cible.</div>",
+      "name": "Loulou Logistique, Prêt à Aider"
+    },
+    "SequenceNode3PriorityParcelInTransit": {
+      "details": "<div>Les Dégâts infligés de la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Squeakie Express</span> » sont augmentés de 30%.</div>",
+      "name": "Colis Prioritaire En Transit"
+    },
+    "SequenceNode4CaptainLumiAtYourService": {
+      "details": "<div>Le Bonus de dégats de l'Attaque normale est augmenté de 30%.</div>",
+      "name": "Capitaine Lumi, À Votre Service"
+    },
+    "SequenceNode5ParcelCollectedOnTime": {
+      "details": "<div>Quand les « Eclats » sont pleins, le multiplicateur de dégâts de <span style=\"color:#ffd12f;\" class=\"font-bold\">Rayon laser unique</span> est augmenté de 100%.</div>",
+      "name": "Colis Collecté À Temps"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>Quand vous lancez la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Squeakie Express</span>, l'ATQ de tous les membres de l'équipe est augmenté de 20% pendant 20 secondes.</div>",
+      "name": "Donne-moi une Évaluation Cinq Étoiles"
+    }
+  },
+  "name": "Lumi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Feu jaune : Attaque normale</span></span><br>Vous invoquez Squeakie pour lancer trois attaques consécutives, qui infligent les <span style=\"color:#ebb0ff;\">Dégâts Electro</span>.<br><br><span class=\"Title\">Feu jaune : Accélération</span></span><br>Appuyez brièvement sur la touche d'Esquive pour lancer <span style=\"color:#ffd12f;\" class=\"font-bold\">Accélération</span> et entrez en <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Vroum</span>. L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Accélération</span> vous empêche d'esquiver l'attaque de l'ennemi.<br><br><span class=\"Title\">Feu jaune : Vroum</span></span><br>En <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Vroum</span>, vous lancez automatiquement des <span style=\"color:#ffd12f;\" class=\"font-bold\">Scintillances</span> pour attaquer la cible verrouillée et infliger les <span style=\"color:#ebb0ff;\">dégâts Electro</span>, qui sont considérés comme ceux d'Attaque normale.<br><br><span class=\"Title\">Feu jaune : Attaque plongeante</span></span><br>Consommer des points d'Endurance pour effectuer une attaque plongeante, qui inflige les <span style=\"color:#ebb0ff;\">dégâts Electro</span>.<br><br><span class=\"Title\">Feu rouge : Attaque normale</span></span><br>Lancez jusqu'à 3 attaques consécutives, qui infligent les <span style=\"color:#ebb0ff;\">dégâts Electro</span>.<br><br><span class=\"Title\">Feu rouge : Attaque lourde</span></span><br>Frapper le sol avec Squeakie en consommant des points d'Endurance. Cela cause un impact qui endommage la cible, il inflige les <span style=\"color:#ebb0ff;\">dégâts Electro</span>. Les dégâts infligés sont considérés comme ceux d'Attaque normale.<br><br><span class=\"Title\">Feu rouge : Attaque plongeante</span></span><br>Consommer des points d'Endurance pour effectuer une attaque plongeante, qui inflige les <span style=\"color:#ebb0ff;\">dégâts Electro</span>.<br><br><span class=\"Title\">Feu rouge : Contre-attaque d'esquive</span></span><br>Lancez une Attaque normale après une esquive réussie pour attaquer la cible. Cela inflige les <span style=\"color:#ebb0ff;\">dégâts Electro</span>.</div>",
+      "name": "Attaques normales: Dispositifs de navigation"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Bond énergisé</span></span><br>Quand l' « Éclat de Feu jaune » est plein, la Compétence résonatrice devient par « <span style=\"color:#ffd12f;\" class=\"font-bold\">Bond énergisé</span> », qui inflige des <span style=\"color:#ebb0ff;\">dégâts Electro</span>. Le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Projecteur Rouge</span> est activé. Les dégâts infligés sont considérés comme ceux d'Attaque normale.<br>Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Projecteur Rouge</span>, le Multiplicateur de Dégâts de <span style=\"color:#ffd12f;\" class=\"font-bold\">Feu rouge : Attaque normale</span> et <span style=\"color:#ffd12f;\" class=\"font-bold\">Feu rouge : Attaque lourde</span> est augmenté et vous récupérez plus d' « Eclats ».<br>Le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Projecteur Rouge</span> se termine après que l'Attaque normale et l'Attaque lourde ont été lancées 4 fois.<br><br><span class=\"Title\">Rebond énergisé</span></span><br>Quand l'Eclat de Feu rouge est plein, la Compétence résonatrice est remplacée par la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rebond énergisé</span> », qui inflige des <span style=\"color:#ebb0ff;\">Dégâts Électro</span>. Puis, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Projecteur Jaune</span> est activé. Les dégâts infligés sont considérés comme ceux d'Attaque normale.<br>Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Projecteur Jaune</span>,la <span style=\"color:#ffd12f;\" class=\"font-bold\">Scintillance</span> est remplacée par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Éblouissement</span>, qui a un Multiplicateur de Dégâts plus considérable et récupère des Eclats de manière plus efficace.<br>Après avoir lancé 6 fois l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Éblouissement</span>, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Projecteur Jaune</span> est terminé.<br><br><span class=\"Title\">Rayon laser unique</span></span><br>Tous les « Eclats » seront consommés dès que vous lancez la Compétence d'Outro.<br>Quand vous consommez 25 points d'Eclats ou plus, le « Rayon laser unique » lancé inflige les <span style=\"color:#ebb0ff;\">dégâts Electro</span>, qui sont considérés comme ceux de l'Attaque normale.<br>25 points d'Eclat consommé génère 1 Laser supplémentaire, jusqu'à 4.<br><br>Quand <span class=\"Title\">Éclat de Feu jaune</span></span><br>Lumi peut obtenir jusqu'à 100 points d'Éclats de Feu jaune.<br>Vous obtenez de l' « Éclat de Feu jaune » quand le <span style=\"color:#ffd12f;\" class=\"font-bold\">Feu jaune : Attaque normale</span> atteint la cible.<br>Vous obtenez de l' « Éclat de Feu jaune » quand les <span style=\"color:#ffd12f;\" class=\"font-bold\">Scintillances</span> atteignent la cible.<br>Vous obtenez de l' « Éclat de Feu jaune » quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Éblouissement</span> atteint la cible.<br>Vous obtenez de l' « Éclat de Feu jaune » quand la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rebond Énergisé</span> » est lancée.<br>Vous obtenez de l' « Éclat de Feu jaune » quand la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Livraison Spéciale</span> » est lancée.<br><br><span class=\"Title\">Eclats de Feu rouge</span></span><br>Lumi peut obtenir jusqu'à 100 points d'Eclats de Feu rouge.<br>Pendant le mode <span style=\"color:#ffd12f;\" class=\"font-bold\">Feu rouge</span> ou le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Projecteur Rouge</span>, vous obtenez l' « Eclat de Feu rouge » quand l'Attaque normale <span style=\"color:#ffd12f;\" class=\"font-bold\">Dispositifs de navigation</span> touche la cible.</div>",
+      "name": "Forte Circuit: Feu de signalisation"
+    },
+    "introAttacks": {
+      "description": "<div>Lumi entre en <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Feu jaune</span> et attaque la cible pour infliger les <span style=\"color:#ebb0ff;\">dégâts Electro</span>.</div>",
+      "name": "Compétence d'Intro: Livraison Spéciale"
+    },
+    "liberationAttacks": {
+      "description": "<div>Lumi lance le géant Squeakie sur la cible pour infliger les <span style=\"color:#ebb0ff;\">dégâts Electro</span>.</div>",
+      "name": "Libération résonatrice: Squeakie Express"
+    },
+    "outroAttacks": {
+      "description": "<div>Intensifie les Dégâts de la Compétence résonatrice de 38% du prochain membre actif pendant 10 secondes. Cet effet se termine lorsque le membre actif est changé.</div>",
+      "name": "Compétence d'Outro: Escorte"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Bondir</span></span><br>Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Feu jaune</span>, lancez la Compétence résonatrice pour lancer « Bondir ». Cela consomme des points d'Endurance pour attaquer puis passer en <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Feu rouge</span>.<br>Lumi effectue une fois <span style=\"color:#ffd12f;\" class=\"font-bold\">Bondir</span> sans consommer des points d'Endurance quand elle entre dans le combat.<br><br><span class=\"Title\">Rebondir</span></span><br>Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Feu rouge</span>, la Compétence résonatrice devient « Rebondir ». Vous pouvez consommer des points d'Endurance pour faire un salto arrière et attaquer la cible, puis, passer en <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Feu jaune</span>.<br><br><span class=\"Title\">Mode Feu jaune</span></span><br>Pendant le Mode Feu jaune, vous pouvez effectuer des attaques à distance.<br><br><span class=\"Title\">Mode Feu rouge</span></span><br>Pendant le Mode Feu rouge, vous pouvez lancer des attaques de mêlée.</div>",
+      "name": "Compétence résonatrice: Lampes de projecteur"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Epée"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillEscorting": {
+      "details": "<div>Intensifie les Dégâts de la Compétence résonatrice de 38% du prochain membre actif pendant 10 secondes.",
+      "name": "Outro Skill: Escorte"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>Quand vous lancez la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Squeakie Express</span>, l'ATQ de tous les membres de l'équipe est augmenté de 20% pendant 20 secondes.</div>",
+      "name": "Sequence Node 6: Donne-moi une Évaluation Cinq Étoiles"
+    }
+  }
+}

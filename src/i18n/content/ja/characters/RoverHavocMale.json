@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "TuneslayerBasicAttack1DMG": "1段目ダメージ",
+    "TuneslayerBasicAttack2DMG": "2段目ダメージ",
+    "TuneslayerBasicAttack3DMG": "3段目ダメージ",
+    "TuneslayerBasicAttack4DMG": "4段目ダメージ",
+    "TuneslayerBasicAttack5DMG": "5段目ダメージ",
+    "TuneslayerDodgeCounterDMG": "回避反撃ダメージ",
+    "TuneslayerHeavyAttackDMG": "重撃ダメージ",
+    "TuneslayerMidAirAttackDMG": "空中攻撃ダメージ",
+    "UmbraBasicAttack1DMG": "暗流・通常攻撃1段目ダメージ",
+    "UmbraBasicAttack2DMG": "暗流・通常攻撃2段目ダメージ",
+    "UmbraBasicAttack3DMG": "暗流・通常攻撃3段目ダメージ",
+    "UmbraDodgeCounterDMG": "暗流・回避反撃ダメージ",
+    "UmbraHeavyAttackDMG": "暗流・重撃ダメージ",
+    "UmbraPlungingAttackDMG": "暗流・落下攻撃ダメージ"
+  },
+  "buffs": {
+    "InherentSkillMetamorph": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">暗湧</span>状態中、消滅ダメージが20%アップ。</div>",
+      "name": "固有スキル: 変格"
+    }
+  },
+  "chains": {
+    "SequenceNode1CrypticInsight": {
+      "details": "<div>共鳴スキルダメージ30%アップ。</div>",
+      "name": "弦外の秘音"
+    },
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">滅びの音</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">淵の静寂</span>が敵に命中した時、敵の消滅耐性が10%ダウン。20秒間持続する。</div>",
+      "name": "滅ぶ塵の鳴き"
+    },
+    "SequenceNode5AeonSymphony": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">暗湧</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃5段目</span>は、追加で1回<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃5段目</span>のダメージの50%。</div>",
+      "name": "静まる万象"
+    },
+    "SequenceNode6EbbingUndercurrent": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">暗湧</span>状態中、漂泊者のクリティカル率が25%アップ。</div>",
+      "name": "昇る闇潮"
+    }
+  },
+  "name": "漂泊者・消滅 ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大5段で<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して敵を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>重撃使用直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>が発動される。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br>回避直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、敵を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 音の末路"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">滅びの音</span></span><br>【暗流】満タン時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">滅びの音</span>を使って敵を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。<br> </span><br><br><span class=\"Title\">暗湧</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">滅びの音</span>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">暗湧</span>状態になる。暗湧状態では：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">強化通常攻撃</span>に代わる。最大5段の連続攻撃で、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。 <br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">強化重撃</span>に代わる。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">強化重撃</span>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">刃鳴らし</span>を使って敵を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与えるこのダメージは重撃ダメージと見なされる。<br>·重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">刃鳴らし</span>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">強化通常攻撃3段目</span>を使って敵を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>·共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">音の翼</span>が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">命刈り</span>に代わり、音を刃にして敵を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">暗流の獲得方法</span></span><br>【暗流】は最大100Pt。<br>基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">音の末路</span>で敵に命中すると、【暗流】を獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">音の翼</span>発動で【暗流】を獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">命刈り</span>発動で【暗流】を獲得。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">抑止</span>発動で【暗流】を獲得。</div>",
+      "name": "共鳴回路: 明るき永夜"
+    },
+    "introAttacks": {
+      "description": "<div>敵を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 抑止"
+    },
+    "liberationAttacks": {
+      "description": "<div>反響を手のひらに集めて前方の敵に放出し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "共鳴解放: 淵の静寂"
+    },
+    "outroAttacks": {
+      "description": "<div>消滅フィールドを召喚して敵を攻撃する。2秒对ごとに消滅フィールド範囲内の敵に143.3%の<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。6秒間持続。</div>",
+      "name": "終奏スキル: 慟哭"
+    },
+    "skillAttacks": {
+      "description": "<div>音の黒羽は<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "共鳴スキル: 音の翼"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・迅刀"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4AnnihilatedSilence": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">滅びの音</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">淵の静寂</span>が敵に命中した時、敵の消滅耐性が10%ダウン。20秒間持続する。",
+      "name": "Sequence Node 4: 滅ぶ塵の鳴き"
+    }
+  }
+}

@@ -8,7 +8,7 @@
           :class="{
             'character__selection__favorite--active': isFavorite,
           }"
-          :aria-label="isFavorite ? 'Remove from favorites' : 'Add to favorites'"
+          :aria-label="isFavorite ? t('character.removeFavorite') : t('character.addFavorite')"
           :data-test-char-favorite="character"
           @click.stop="toggleFavorite">
           <svg
@@ -68,7 +68,7 @@
           :options="characterSelectOptions"
           searchable
           search-placeholder="Type to find a character…"
-          aria-label="Choose character"
+          :aria-label="t('character.choose')"
           data-test-character-select
           @update:model-value="handleChosenCharacterFromSelect" />
       </div>
@@ -84,7 +84,7 @@
           class="btn btn-neutral btn-sm"
           data-test-manage-builds-open
           @click="openManageBuilds">
-          Manage Builds
+          {{ t("calculator.manageBuilds") }}
         </button>
       </div>
     </div>
@@ -97,6 +97,8 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onMounted, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import CalculatorCharacterBrowser from "./CalculatorCharacterBrowser.vue";
@@ -115,6 +117,8 @@ import {
 import { getCharacterBuildStatus } from "../characters/characterBuildStatus";
 import { useCharacterStore } from "../stores/character";
 import { useUiDensity } from "../composables/useUiDensity";
+
+const { t } = useUiText();
 
 const CHARACTER_IMAGE_BASE =
   "https://ryanbenson.github.io/wuthering-waves-assets/images";
@@ -160,7 +164,7 @@ const characterSelectOptions = computed((): AppRichSelectOption[] => {
   ): AppRichSelectOption[] =>
     chars.map((char) => ({
       value: char.key,
-      label: char.name,
+      label: characterDisplayName(char.key, char.name),
       group,
       image: `${CHARACTER_IMAGE_BASE}/${char.key}.png`,
     }));

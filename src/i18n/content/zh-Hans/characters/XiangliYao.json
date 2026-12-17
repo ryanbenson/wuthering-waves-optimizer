@@ -1,0 +1,86 @@
+{
+  "attacks": {
+    "CogitationModelDMG": "思维矩阵伤害",
+    "DecipherDMG": "应刃伤害",
+    "DivergenceDMG": "一相万殊伤害",
+    "LawofReignsDMG": "万方法则伤害",
+    "PivotImpaleStage1DMG": "枢机·勘破第一段伤害",
+    "PivotImpaleStage2DMG": "枢机·勘破第二段伤害",
+    "PivotImpaleStage3DMG": "枢机·勘破第三段伤害",
+    "ProbeDodgeCounterDMG": "闪避反击伤害",
+    "ProbeMidAirAttackDMG": "空中攻击伤害",
+    "ProbeStage1DMG": "第一段伤害",
+    "ProbeStage2DMG": "第二段伤害",
+    "ProbeStage3DMG": "第三段伤害",
+    "ProbeStage5DMG": "第五段伤害",
+    "RevampDMG": "解裂重构伤害"
+  },
+  "buffs": {
+    "InherentSkillKnowing": {
+      "details": "<div>施放共鸣技能时，导电伤害加成提升5%，持续8秒，可叠加4层。</div>",
+      "name": "固有技能: 睿知"
+    }
+  },
+  "chains": {
+    "SequenceNode1ProdigyofProteges": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">万方法则</span>时，额外生成6个衍构模体攻击目标，伤害倍率为共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">万方法则</span>的8%，此次伤害为共鸣解放伤害。</div>"
+    },
+    "SequenceNode2TracesofPredecessors": {
+      "details": "<div>施放共鸣技能或共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思维矩阵</span>时，自身暴击伤害提升30%，持续8秒。</div>",
+      "name": "前人的行迹"
+    },
+    "SequenceNode3RuinsofAncient": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思维矩阵</span>后，获得效果：共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">应刃</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">基本推衍</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">一相万殊</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">万方法则</span>伤害提升63%，持续24秒，该效果最多可触发5次。</div>",
+      "name": "邃古的遗墟"
+    },
+    "SequenceNode4VesselofRebirth": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思维矩阵</span>时，队伍中的角色共鸣解放伤害加成提升25%，持续30秒。</div>",
+      "name": "再塑的躯骸"
+    },
+    "SequenceNode5EndofStars": {
+      "details": "<div>延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">链式</span>伤害倍率增加222%，共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思维矩阵</span>伤害倍率提升100%。</div>",
+      "name": "群星的止境"
+    },
+    "SequenceNode6SolaceoftheOrdinary": {
+      "details": "<div>强化施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思维矩阵</span>时获得的幻方，使共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">万方法则</span>伤害倍率提升76%。</div>",
+      "name": "坊市的烟火"
+    }
+  },
+  "name": "相里要",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多5段连续攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "常态攻击: 问难"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">共鸣技能·应刃</span></span><br>当【演算效能】达到100点时，共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">基本推衍</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">应刃</span>；<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">应刃</span>时，消耗100点【演算效能】，攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为共鸣解放伤害。<br> </span><br><br><span class=\"Title\">共鸣技能·万方法则</span></span><br>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">洞见</span>状态期间，当【超算效能】达到5点时，共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">一相万殊</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">万方法则</span>；<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">万方法则</span>时，消耗5点【超算效能】，攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为共鸣解放伤害。<br> </span><br><br><span class=\"Title\">空中攻击·解裂重构</span></span><br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">应刃</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">一相万殊</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将消耗耐力施放空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">解裂重构</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为共鸣解放伤害。<br> </span><br><br><span class=\"Title\">演算效能获取规则</span></span><br>上限100点。<br>常态攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">问难</span>命中目标时，回复【演算效能】。<br>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">基本推衍</span>命中目标时，回复【演算效能】。<br> </span><br><br><span class=\"Title\">超算效能获取规则</span></span><br>上限5点。<br>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">洞见</span>状态期间：<br>普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">枢机·勘破第1段</span>命中目标时，回复1点【超算效能】。<br>普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">枢机·勘破第2、3段</span>命中目标时，回复2点【超算效能】。<br>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">一相万殊</span>时，回复2点【超算效能】。<br>空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">解裂重构</span>命中目标时，回复3点【超算效能】。<br>闪避反击<span style=\"color:#ffd12f;\" class=\"font-bold\">知无定形</span>命中目标时，回复2点【超算效能】。</div>",
+      "name": "共鸣回路: 察类明故"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "变奏技能: 正理"
+    },
+    "liberationAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，并进入<span style=\"color:#ffd12f;\" class=\"font-bold\">洞见</span>状态。<br>在<span style=\"color:#ffd12f;\" class=\"font-bold\">洞见</span>状态下：<br>·获得3个幻方，施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">万方法则</span>时消耗1个幻方，消耗完所有幻方时结束<span style=\"color:#ffd12f;\" class=\"font-bold\">洞见</span>状态；<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>替换为普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">枢机·勘破</span>，进行最多3段连续攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>；<br>·共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">基本推衍</span>替换为共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">一相万殊</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>；<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>替换为闪避反击<span style=\"color:#ffd12f;\" class=\"font-bold\">知无定形</span>，此次伤害为共鸣解放伤害。</div>",
+      "name": "共鸣解放: 思维矩阵"
+    },
+    "outroAttacks": {
+      "description": "<div>下一位登场角色<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>命中目标时，相里要将攻击目标，造成相里要237.63%攻击的<span style=\"color:#ebb0ff;\">导电伤害</span>，持续8秒，每2秒可触发1次，最多可触发3次。</div>",
+      "name": "延奏技能: 链式"
+    },
+    "skillAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "共鸣技能: 基本推衍"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·臂铠"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4VesselofRebirth": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">思维矩阵</span>时，队伍中的角色共鸣解放伤害加成提升25%，持续30秒。",
+      "name": "Sequence Node 4: 再塑的躯骸"
+    }
+  }
+}

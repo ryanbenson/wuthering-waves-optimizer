@@ -1,0 +1,92 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "DGT Contre-attaque d'esquive",
+    "FiveThundersSpellArrayContinuousDMG": "DGT continuel du Réseau des cinq tonnerres",
+    "FlashingThunderSpellDMG": "DGT Talisman foudroyant",
+    "FlashingThunderSpellHarmonyDMG": "DGT Sort fulgurant : Harmonie",
+    "HeavyAttackMountainOverThunderDMG": "DGT Attaque lourde Montagne sur tonnerre",
+    "HeavyAttackThunderOverMountainDMG": "DGT Tonnerre sur montagne",
+    "HeavyAttackTwinMountainsHealing": "Soin Montagnes jumelles",
+    "HeavyAttackTwinThundersHealing": "Soin Tonnerres jumeaux",
+    "MidairAttackDMG": "DGT Attaque aérienne",
+    "PullinEffectContinuousDMG": "DGT Attraction continuelle",
+    "Stage1DMG": "DGT I",
+    "Stage2DMG": "DGT II",
+    "Stage3DMG": "DGT III",
+    "Stage4DMG": "DGT IV",
+    "ThunderTalismanDMG": "DGT Talisman foudroyant"
+  },
+  "chains": {
+    "SequenceNode1ExorcistGadgetsLendMeYourPower": {
+      "details": "<div>Lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">Libération résonatrice Sort fulgurant : Harmonie</span> inflige des dégâts, le Taux critique de ces dégâts est augmenté de 20%.</div>",
+      "name": "Gadgets d'exorciste, prêtez-moi votre force"
+    },
+    "SequenceNode2TalismanBurnsSpiritsTurn": {
+      "details": "<div>Lorsque Buling entre en état d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Équilibre yin-yang</span>, elle obtient 25 points d'énergie résonatrice. L'effet peut être déclenché une fois toutes les 24 secondes.</div>",
+      "name": "Le talisman brûle, les esprits reculent"
+    },
+    "SequenceNode3SummonerofSpiritsSeekerofFate": {
+      "details": "<div>Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Réseau des cinq tonnerres</span>, si les PV des membres de l'équipe sont inférieurs à 50%, les PV équivalents à 350 + 150% de l'ATQ de Buling seront restaurés, l'effet peut être déclenché une fois toutes les 24 secondes.</div>",
+      "name": "Invocatrice d'esprits, quêteuse de destin"
+    },
+    "SequenceNode4WandererofSolarisBlessedbyFortune": {
+      "details": "<div>Le bonus de soin de Buling est augmenté de 20 %.</div>",
+      "name": "Vagabonde de Solaris, bénie par la fortune"
+    },
+    "SequenceNode5ForumBanNewAccount": {
+      "details": "<div>6 cumuls de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet électromagnétique</span> sont appliqués aux cibles dans la portée d'un <span style=\"color:#ffd12f;\" class=\"font-bold\">Réseau des cinq tonnerres</span> lorsqu'il est généré.</div>",
+      "name": "Bannie du forum ? Nouveau compte !"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div>Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Ciel, terre, esprit</span>, l'effet d'amélioration des Bonus de Dégâts de <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> du membre actif de l'équipe est augmenté jusqu'à 50%.</div>",
+      "name": "« Tout-puissant maître du forum et des sorts foudroyants »"
+    }
+  },
+  "name": "Buling",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Lance jusqu'à 4 attaques consécutives qui infligent des <span style=\"color:#ebb0ff;\">dégâts Electro</span>.</span><br><br><span class=\"Title\">Attaque lourde - Montagne sur tonnerre</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Appuyez longuement sur l'Attaque normale</span>, consommez le Trigramme - Montagne et le Trigramme - Tonnerre soulignés du gauche à droit pour lancer l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Montagne sur tonnerre</span> qui inflige des <span style=\"color:#ebb0ff;\">dégâts Electro</span>.</span><br><br><span class=\"Title\">Attaque lourde - Tonnerre sur montagne</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Appuyez longuement sur l'Attaque normale</span>, consommez le Trigramme - Tonnerre et le Trigramme - Montagne soulignés de gauche à droit pour lancer l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Tonnerre sur montagne</span> qui inflige un peu de <span style=\"color:#ebb0ff;\">dégâts Electro</span>, le Taux de vibration de la cible est réduit de manière supplémentaire.</span><br><br><span class=\"Title\">Attaque lourde - Montagnes jumelles</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Appuyez longuement sur l'Attaque normale</span>, consommez les Trigrammes - Montagnes soulignés du gauche à droit pour lancer l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Montagnes jumelles</span> et restaurer les PV pour tous les membres de l'équipe à proximité.</span><br><br><span class=\"Title\">Attaque lourde - Tonnerres jumeaux</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Appuyez longuement sur l'Attaque normale</span>, consommez les Trigrammes - Tonnerres soulignés du gauche à droit pour lancer l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Tonnerres jumeaux</span> et restaurer continuellement les PV pour tous les membres de l'équipe à proximité. Cet effet peut être déclenché une fois par seconde et dure 8 secondes.</span><br><br><span class=\"Title\">Attaque lourde - Présage de la porte fantôme</span></span><br>Si le nombre de Trigrammes possédés est inférieur à 2 lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale a été appuyée longuement</span>, la divination de Buling échoue. Tous les Trigrammes seront supprimés et 20% des PV maximum de Buling seront consommés. Aucun PV ne sera réduit si les PV de Buling ne dépassent pas 1%.</span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consomme des points d'endurance pour effectuer une Attaque plongeante, qui inflige des <span style=\"color:#ebb0ff;\">dégâts Electro</span>.</span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Appuyez brièvement sur l'Attaque normale</span> dans un certain délai après une Esquive réussie pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span> qui inflige des <span style=\"color:#ebb0ff;\">dégâts Electro</span>.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Appuyez brièvement sur l'Attaque normale</span> pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span> après le lancement d'une <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span>.</span><br><br><span class=\"Title\">Trigrammes</span></span><br>Buling peut avoir 4 Trigrammes. Si la limite est atteinte, un nouveau Trigramme décale toutes les autres de 1 emplacement vers la gauche et le Trigramme le plus à gauche sera supprimé.<br>- Obtient le Trigramme - Montagne lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale II</span> inflige des dégâts.<br>- Obtient le Trigramme - Tonnerre lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span> inflige des dégâts.<br>- Obtient le Trigramme - Tonnerre lorsque la Compétence résonatrice - <span style=\"color:#ffd12f;\" class=\"font-bold\">Le tonnerre gronde dans l'ombre</span> est lancée.</div>",
+      "name": "Attaques normales: Hexagramme invoqué, foudre déchaînée"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Équilibre yin-yang</span></span><br>Si Buling a « Yin mineur » et « Yang mineur », elle entre en état d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Équilibre yin-yang</span>, sa Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort fulgurant</span> devient le <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort fulgurant : Harmonie</span>.</span><br><br><span class=\"Title\">Sort fulgurant : Harmonie</span></span><br>Lance une attaque qui inflige des <span style=\"color:#ebb0ff;\">dégâts Electro</span>. Un <span style=\"color:#ffd12f;\" class=\"font-bold\">Réseau des cinq tonnerres</span> sera généré, il inflige des <span style=\"color:#ebb0ff;\">dégâts Electro</span> aux cibles dans la zone et applique 2 cumuls de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet électromagnétique</span> dans la zone toutes les 2 secondes. L'effet dure 24 secondes. Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Réseau des cinq tonnerres</span>, les membres de l'équipe obtiennent les bonus du <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Qi primordial</span>.<br>- Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Qi primordial</span>, ce <span style=\"color:#ffd12f;\" class=\"font-bold\">dernier</span> devient le <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Yin et yang</span> après qu'un membre de l'équipe a lancé une <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span>.<br>- Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Yin et yang</span>, le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">dégâts de Compétence résonatrice</span> du membre actif est augmenté de 10%. Après qu'un membre de l'équipe a lancé une <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span>, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Yin et yang</span> devient le <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Ciel, terre, esprit</span>.<br>- Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Ciel, terre, esprit</span>, le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">dégâts de Compétence résonatrice</span> du membre actif est augmenté de 25%.</span><br><br><span class=\"Title\">« Yang mineur » et « Yin mineur »</span></span><br>- Le « Yang mineur » est accordé lorsque l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Montagne sur tonnerre</span> ou l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Tonnerre sur montagne</span> est lancée.<br>- Le « Yin mineur » est accordé lorsque l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Montagnes jumelles</span> ou l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Tonnerres jumeaux</span> est lancée.</div>",
+      "name": "Forte Circuit: Le tonnerre engendre la vie"
+    },
+    "introAttacks": {
+      "description": "<div>Inflige des <span style=\"color:#ebb0ff;\">dégâts Electro</span> et restaure les PV de tous les membres de l'équipe à proximité.</div>",
+      "name": "Compétence d'Intro: Invocation et châtiment"
+    },
+    "liberationAttacks": {
+      "description": "<div>Lance une attaque et inflige des <span style=\"color:#ebb0ff;\">dégâts Electro</span>.<br></span><br></div>",
+      "name": "Libération résonatrice: Sort fulgurant"
+    },
+    "outroAttacks": {
+      "description": "<div>Restaure continuellement des PV équivalents à 18% de l'ATQ de Buling pour le membre actif de l'équipe chaque seconde pendant 16 secondes. Les dégâts de tous les membres de l'équipe à proximité sont intensifiés de 15% pendant 30 secondes.</div>",
+      "name": "Compétence d'Outro: Sort d'exorcisme"
+    },
+    "skillAttacks": {
+      "description": "<div>Inflige des <span style=\"color:#ebb0ff;\">dégâts Electro</span> et attire continuellement les cibles.<br>- Appuyez brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> dans un certain délai après le lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> pour lancer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span>.</div>",
+      "name": "Compétence résonatrice: Le tonnerre gronde dans l'ombre"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Amplificateur"
+    }
+  },
+  "teamBuffs": {
+    "ExorcismSpell": {
+      "details": "Les dégâts de tous les membres de l'équipe à proximité sont intensifiés de 15% pendant 30 secondes.</div>",
+      "name": "Sort d'exorcisme"
+    },
+    "SequenceNode6AlmightyForumLordofThunderSpell": {
+      "details": "<div>Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Ciel, terre, esprit</span>, l'effet d'amélioration des Bonus de Dégâts de <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> du membre actif de l'équipe est augmenté jusqu'à 50%.</div>",
+      "name": "Sequence Node 6: « Tout-puissant maître du forum et des sorts foudroyants »"
+    },
+    "ThunderSpellHeavenEarthMind": {
+      "details": "- Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Ciel, terre, esprit</span>, le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">dégâts de Compétence résonatrice</span> du membre actif est augmenté de 25%.</span>"
+    },
+    "ThunderSpellYinandYang": {
+      "details": "- Pendant la durée du <span style=\"color:#ffd12f;\" class=\"font-bold\">Sort de foudre - Yin et yang</span>, le bonus de <span style=\"color:#ffd12f;\" class=\"font-bold\">dégâts de Compétence résonatrice</span> du membre actif est augmenté de 10%."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "attacks": {
+    "ConcentrationHealing": "Curación de Concentración",
+    "DestinedPromiseDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "DestinedPromiseHeavyAttackDMG": "Daño de ATQ cargado",
+    "DestinedPromiseMidAirAttackDMG": "Daño de ATQ aéreo",
+    "DestinedPromiseStage1DMG": "Daño de 1.ª etapa",
+    "DestinedPromiseStage3DMG": "Daño de 3.ª etapa",
+    "MomentaryUnionHealing": "Curación de Unión momentánea",
+    "OverflowingFrostHealing": "Curación de Escarcha desbordante",
+    "RemnantEntitiesHealing": "Curación de Entidades remanentes"
+  },
+  "buffs": {
+    "InherentSkillHarmonicRange": {
+      "details": "<div>Cuando Baizhi lanza la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan de emergencia</span>, You'tan genera un campo de <span style=\"color:#ffd12f;\" class=\"font-bold\">Eufonía</span> durante 15 s.<br> </span><br><br><span class=\"Title\">Eufonía</span></span><br>El ATQ de los Resonadores que recogen la Eufonía se incrementa en un 15% durante 20 s.</div>",
+      "name": "Habilidad inherente: Rango Armónico"
+    },
+    "InherentSkillStimulusFeedback": {
+      "details": "<div>Por cada <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> al acertar, Baizhi restaura PS al miembro del equipo cercano con menos PS igual a 0.25% de los PS máx. de Baizhi.</div>",
+      "name": "Habilidad inherente: Feedback de estímulo"
+    }
+  },
+  "chains": {
+    "SequenceNode1ComplexSimplicity": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan de emergencia</span>, restaura 2.5 de Energía de resonancia adicional por cada 1 de Concentración consumida.</div>",
+      "name": "Simplicidad compleja"
+    },
+    "SequenceNode2SilentTundra": {
+      "details": "<div>La Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan de emergencia</span> aumenta la Bonif. de Daño Gelio de Baizhi en un 15% y su Bonif. de curación en un 15% si tiene 4 de Concentración. Estos efectos duran 12 s.</div>",
+      "name": "Tundra silenciosa"
+    },
+    "SequenceNode3VeritasLuxMea": {
+      "details": "<div>La Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Escarcha desbordante</span> aumenta los PS máx. de Baizhi en un 12% durante 10 s.</div>",
+      "name": "Luz de la verdad"
+    },
+    "SequenceNode4EternalVerity": {
+      "details": "<div>Al lanzar Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Unión Momentánea</span>, Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Entidades Remanentes</span> obtiene las siguientes mejoras:<br>-<span style=\"color:#ffd12f;\" class=\"font-bold\">Entidades Remanentes</span> puede ser realizada 2 veces más;<br>-El multiplicador de curación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Entidades Remanentes</span> se incrementa en 20%;<br>-<span style=\"color:#ffd12f;\" class=\"font-bold\">Entidades Remanentes</span> inflige <span style=\"color:#a2fbfc;\">Daño Gelio</span> adicional equivalente al 1.20% de los PS máx. de Baizhi.</div>",
+      "name": "Verdad eterna"
+    },
+    "SequenceNode5AWishAnswered": {
+      "details": "<div>Si un miembro del equipo es derribado cuando Baizhi está vivo en el equipo, inmediatamente revívelo y restaura sus PS a 100% de sus PS máximos. Este efecto puede activarse una vez cada 10 min.</div>",
+      "name": "Un deseo respondido"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>Cuando se recoge <span style=\"color:#ffd12f;\" class=\"font-bold\">Eufonía</span>, aumenta la Bonif. de Daño Gelio de todos los aliados cercanos un 12% durante 20 s.</div>",
+      "name": "La devoción del buscador"
+    }
+  },
+  "name": "Baizhi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Baizhi instruye a You'tan a realizar hasta 4 ataques consecutivos, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Baizhi consume continuamente resistencia para ordenar a You'tan atacar a los enemigos, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>. Durante el Ataque cargado, Baizhi puede ordenar a You'tan moverse.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Baizhi consume resistencia y convoca a You'tan en el aire para realizar un Ataque descendente, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.</div>",
+      "name": "Ataque normal: Promesa destinada"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">You'tan</span></span><br>Una Criatura Remanente que responde a la mente y deseos de Baizhi mientras comparte todos sus atributos. You'tan regresa a Baizhi cuando Baizhi esquiva.<br> </span><br><br><span class=\"Title\">Concentración</span></span><br>Baizhi consume todas las \"Concentraciones\" cuando lanza un <span style=\"color:#ffd12f;\" class=\"font-bold\">ataque cargado</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan de emergencia</span> para restaurar continuamente los PS de los Personajes cercanos. Cada 1 \"Concentración\" consumida restaura los PS 1 vez cada 2 s.<br>Cuando Baizhi consume \"Concentración\" para lanzar un <span style=\"color:#ffd12f;\" class=\"font-bold\">ataque cargado</span>, Baizhi restaura adicionalmente la Energía de Concierto y la Energía de resonancia;<br>Cuando Baizhi consume \"Concentración\" para lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan de emergencia</span>, Baizhi restaura adicionalmente la Energía de Concierto.<br> </span><br><br><span class=\"Title\">Concentración</span></span><br>Baizhi puede acumular hasta 4 \"Concentraciones\".<br>Baizhi obtiene 1 \"Concentración\" por cada <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> que golpea.</div>",
+      "name": "Circuito del Forte: Ciclo de la vida"
+    },
+    "introAttacks": {
+      "description": "<div>Baizhi llama a You'tan para realizar 1 Ataque descendente, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span> mientras restaura PS a todos los aliados cercanos.</div>",
+      "name": "Habilidad Intro: Escarcha desbordante"
+    },
+    "liberationAttacks": {
+      "description": "<div>Baizhi invoca a You'tan para restaurar los PS del equipo completo, generando 4 acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Entidades remanentes</span>.<br> </span><br><br><span class=\"Title\">Entidades remanentes</span></span><br>Las Entidades remanentes siguen a los miembros activos del equipo y automáticamente consumen 1 acumulaciones de <span style=\"color:#ffd12f;\" class=\"font-bold\">Entidades remanentes</span> para hacer Ataques coordinados cada 2.5 s, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span> al acertar, mientras restauran los PS a todos los aliados cercanos.</div>",
+      "name": "Liberación de resonancia: Unión momentánea"
+    },
+    "outroAttacks": {
+      "description": "<div>Restaura al personaje entrante del equipo un 1.54% de los PS máx. de Baizhi cada 3 s durante 30 s. Todo el daño del personaje curado se amplifica un 15% durante 6 s.</div>",
+      "name": "Habilidad Outro: Flujo rejuvenecedor"
+    },
+    "skillAttacks": {
+      "description": "<div>Baizhi llama a You'tan para atacar al objetivo, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span> mientras restaura los PS para todo el equipo.</div>",
+      "name": "Habilidad de resonancia: Plan de emergencia"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Rectificador"
+    }
+  },
+  "teamBuffs": {
+    "Euphonia": {
+      "details": "<div>Cuando Baizhi lanza la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Plan de emergencia</span>, You'tan genera un campo de <span style=\"color:#ffd12f;\" class=\"font-bold\">Eufonía</span> durante 15 s. <span class=\"Title\">Eufonía</span></span> El ATQ de los Resonadores que recogen la Eufonía se incrementa en un 15% durante 20 s.</div>"
+    },
+    "RejuvinatingFlow": {
+      "details": "<div>Restaura al personaje entrante del equipo un 1.54% de los PS máx. de Baizhi cada 3 s durante 30 s. Todo el daño del personaje curado se amplifica un 15% durante 6 s.</div>",
+      "name": "Flujo rejuvenecedor"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>Cuando se recoge <span style=\"color:#ffd12f;\" class=\"font-bold\">Eufonía</span>, aumenta la Bonif. de Daño Gelio de todos los aliados cercanos un 12% durante 20 s.</div>",
+      "name": "Sequence Node 6: La devoción del buscador"
+    }
+  }
+}

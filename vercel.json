@@ -1,8 +1,23 @@
 {
+  "functions": {
+    "api/agent/chat.ts": {
+      "maxDuration": 60,
+      "includeFiles": "api/_lib/agent/generated/**"
+    }
+  },
   "rewrites": [
-    { "source": "/assets/init.js", "destination": "https://cloud.umami.is/script.js" },
-    { "source": "/e/api/send", "destination": "https://cloud.umami.is/api/send" },
-    { "source": "/(.*)", "destination": "/" }
+    {
+      "source": "/assets/init.js",
+      "destination": "https://cloud.umami.is/script.js"
+    },
+    {
+      "source": "/e/api/send",
+      "destination": "https://cloud.umami.is/api/send"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
   ],
   "headers": [
     {

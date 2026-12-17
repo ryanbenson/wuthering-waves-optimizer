@@ -1,6 +1,6 @@
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import { useCharacterStore } from "../stores/character";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import { SUBSTAT_SCORE_GRADES, getGradeForSubstatScorePercent, type RatingColor } from "../echoes/rating";
 import { echoResources, resourcesPerSuccess, type EchoResources } from "../echoes/levelingCost";
 import { ECHO_SUBSTAT_SLOTS, normalizeTuned, type GoalOdds, type TunedSubstats } from "../echoes/tuningOdds";
@@ -51,7 +51,7 @@ export function useEchoScoreOdds(
 ) {
   const characterStore = useCharacterStore();
   const weights = computed(() => characterStore.getCharacterSubstatWeights(getCharacter()));
-  const characterName = computed(() => getCharacterRosterDisplayName(getCharacter()));
+  const characterName = computed(() => characterDisplayName(getCharacter()));
   const tuned = computed(() => normalizeTuned(getTuned()));
   const isFinished = computed(() => tuned.value.length >= ECHO_SUBSTAT_SLOTS);
 

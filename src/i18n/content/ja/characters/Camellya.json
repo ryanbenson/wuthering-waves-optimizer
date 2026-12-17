@@ -1,0 +1,86 @@
+{
+  "attacks": {
+    "AtonementDMG": "償いダメージ",
+    "BasicAttack1DMG": "1段目ダメージ",
+    "BasicAttack2DMG": "2段目ダメージ",
+    "BasicAttack3DMG": "3段目ダメージ",
+    "BasicAttack4DMG": "4段目ダメージ",
+    "BasicAttack5DMG": "5段目ダメージ",
+    "BlazingWaltzDMG": "燃えさし・蔓の舞ダメージ",
+    "CrimsonBlossomDMG": "咲き誇る赤い椿ダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "EphemeralDMG": "一日花ダメージ",
+    "FloralRavageDMG": "心狩る闇蕊ダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "MidAirAttackDMG": "空中攻撃ダメージ",
+    "ViningRondeDMG": "輪舞ダメージ",
+    "ViningWaltz1DMG": "蔓の舞1段目ダメージ",
+    "ViningWaltz2DMG": "蔓の舞2段目ダメージ",
+    "ViningWaltz3DMG": "蔓の舞3段目ダメージ",
+    "ViningWaltz4DMG": "蔓の舞4段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillEpiphyte": {
+      "details": "<div>通常攻撃ダメージが15%アップ。<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>と通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓の舞</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">燃えさし・蔓の舞</span>の中断耐性がアップ。</div>",
+      "name": "固有スキル: 強奪"
+    },
+    "InherentSkillSeedbed": {
+      "details": "<div>消滅ダメージが15%アップ。重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">枝の剪定</span>のダメージは通常攻撃ダメージと見なされる。</div>",
+      "name": "固有スキル: 温床"
+    }
+  },
+  "chains": {
+    "S1SomewhereNoOneTravelled": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>発動時、クリティカルダメージが28%アップ、18秒間持続、25秒ごとに1回発動可能。<br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>は中断されない。</div>"
+    },
+    "S2CallingUpontheSilentRose": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>のダメージ倍率が120%アップ。</div>"
+    },
+    "S4RootsSetDeepInEternity": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>発動後、チーム内全員の通常攻撃ダメージが25%アップ、30秒間持続。</div>"
+    },
+    "S6BBloomForYouThousandTimesOverDeepSlumberBuff": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">安眠</span>のダメージ倍率アップ効果が追加で150%アップ。<br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる花</span>：共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>発動後の15秒以内に、協奏エネルギーが満タンになると、共鳴スキルが<span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる花</span>に代わる（<span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる花</span>がクールタイムに入っていない場合のみ）。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる花</span>を発動すると、協奏エネルギーを50Pt消費して、共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>の100%に相当する<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える他、【赤い椿・蕊】を50Pt獲得する。このダメージは通常攻撃ダメージと見なされ、25秒ごとに1回発動可能。<br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる花</span>は中断されない。</div>"
+    },
+    "S6BloomingforYouThousandsofTimesDeepSlumberEternalFlowerBuff": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる花</span>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">開花待ち状態</span>に入り、すべての【赤い椿・蕾】を消費し、共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">安眠</span>のダメージ倍率アップ効果を250%にアップ。</div>"
+    }
+  },
+  "name": "ツバキ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大5段の連続攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・枝の剪定</span>を行った後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、敵を持続的に攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>が終了すると自動的に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃5段目</span>を行う。<br> </span><br><br><span class=\"Title\">重撃・枝の剪定</span></span><br>スタミナを消費して敵を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して空中から落下攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、敵を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 品種改良"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">基本攻撃</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓の舞</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">燃えさし・蔓の舞</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">輪舞</span>、回避反撃<span style=\"color:#ffd12f;\" class=\"font-bold\">償い</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">咲き誇る赤い椿</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">心狩る闇蕊</span>が敵に命中すると、【赤い椿・蕊】を消費し、その攻撃の基礎共鳴エネルギー獲得効率を150%アップ。<br>消費される【赤い椿・蕊】の10Ptにつき、協奏エネルギーを4Pt獲得する他、赤い椿・蕾を1スタック獲得、15秒間持続、最大10スタック。<br> </span><br><br><span class=\"Title\">共鳴回路・一日花</span></span><br>協奏エネルギー満タン時、共鳴スキルが<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>に代わる（<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>がクールタイムに入っていない場合のみ）。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>を発動すると、協奏エネルギーを70Pt消費し、敵を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは通常攻撃と見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">開花待ち状態</span>に入る。<br>空中で発動可能。<br> </span><br><br><span class=\"Title\">開花待ち状態</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">安眠</span>：<span style=\"color:#ffd12f;\" class=\"font-bold\">基本攻撃</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓の舞</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">燃えさし・蔓の舞</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">輪舞</span>、回避反撃<span style=\"color:#ffd12f;\" class=\"font-bold\">償い</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">咲き誇る赤い椿</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">心狩る闇蕊</span>のダメージ倍率が50%アップ。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>を発動すると、赤い椿・蕾を全消費する。消費される赤い椿・蕾の1スタックにつき、<span style=\"color:#ffd12f;\" class=\"font-bold\">安眠</span>のダメージ倍率アップ効果が追加で5%アップ、最大で50%アップできる。 <br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">開花待ち状態</span>中、赤い椿・蕾は獲得できない。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">開花待ち状態</span>中、<span style=\"color:#ffd12f;\" class=\"font-bold\">基本攻撃</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓の舞</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">燃えさし・蔓の舞</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">輪舞</span>、回避反撃<span style=\"color:#ffd12f;\" class=\"font-bold\">償い</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">咲き誇る赤い椿</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">心狩る闇蕊</span>の基礎共鳴エネルギー獲得効率が0%にダウン。<br>·他のキャラに切り替えると、<span style=\"color:#ffd12f;\" class=\"font-bold\">開花待ち状態</span>は直ちに終了する。<br>·【赤い椿・蕊】が全て消費されると、<span style=\"color:#ffd12f;\" class=\"font-bold\">開花待ち状態</span>は直ちに終了する。<br> </span><br><br><span class=\"Title\">赤い椿・蕊の獲得方法</span></span><br>最大100Pt。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>発動時、【赤い椿・蕊】を100Pt獲得。<br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>発動時、【赤い椿・蕊】を100Pt獲得。</div>",
+      "name": "共鳴回路: 植物性宇宙"
+    },
+    "introAttacks": {
+      "description": "<div>敵を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 八千春秋"
+    },
+    "liberationAttacks": {
+      "description": "<div>敵を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>低空で発動可能。</div>",
+      "name": "共鳴解放: 花の<ano=よじん>余燼</ano>"
+    },
+    "outroAttacks": {
+      "description": "<div>敵を攻撃してツバキの攻撃力の329.24%に相当する<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>発動後の初の終奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">纏わり</span>に、ツバキの攻撃力の459.02%に相当する<span style=\"color:#fcc4db;\">消滅ダメージ</span>を追加する。</div>",
+      "name": "終奏スキル: 纏わり"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">咲き誇る赤い椿</span></span><br>敵を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える他、<span style=\"color:#ffd12f;\" class=\"font-bold\">咲き誇る状態</span>に入る。このダメージは通常攻撃ダメージと見なされる。<br>空中で発動可能。<br> </span><br><br><span class=\"Title\">咲き誇る状態</span></span><br>·吊るし状態中は移動できない。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>と重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">枝の剪定</span>は通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓の舞</span>に代わる。発動すると最大4段の連続攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br>·通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓の舞3段目</span>発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">燃えさし・蔓の舞</span>を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える他、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓の舞4段目</span>が自動的に行われる。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>は回避反撃<span style=\"color:#ffd12f;\" class=\"font-bold\">償い</span>に代わる。<span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を行うと、敵を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br>·共鳴スキルは共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">心狩る闇蕊</span>に代わる。発動すると敵を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br>·共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">心狩る闇蕊</span>は空中で発動可能。<br>·共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">心狩る闇蕊</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">咲き誇る状態</span>は解除される。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">オブジェクト操作</span>を行うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">咲き誇る状態</span>は解除される。<br>·ジャンプは通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">輪舞</span>に代わる。ジャンプを一回押しすると、スタミナを消費して敵に<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える他、<span style=\"color:#ffd12f;\" class=\"font-bold\">咲き誇る状態</span>も解除される。このダメージは通常攻撃ダメージと見なされる。<br>·空中で通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓の舞</span>、通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">燃えさし・蔓の舞</span>を行うと、スタミナが消費される。<br>·共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">心狩る闇蕊</span>発動時、スタミナは回復できない。<br>·吊るし状態を空中で維持している場合は、スタミナを持続的に消費する。</div>",
+      "name": "共鳴スキル: 狂い咲きと枯れる<ano=りんぶ>輪舞</ano>"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・迅刀"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4RootsSetDeepInEternity": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>発動後、チーム内全員の通常攻撃ダメージが25%アップ、30秒間持続。",
+      "name": "Sequence Node 4: 未来永劫まで届く根系"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 <template>
   <div class="weapons__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
-    <h3 class="text-sm font-semibold">Weapons</h3>
+    <h3 class="text-sm font-semibold">{{ t("weapon.title") }}</h3>
     <div class="flex flex-wrap gap-2">
       <button
         v-if="signatureWeapon"
@@ -9,21 +9,21 @@
         class="btn btn-sm"
         data-test-weapons-equip-signature
         @click="equipSignatureWeapon">
-        Equip signature
+        {{ t("weapon.equipSignature") }}
       </button>
       <button
         type="button"
         class="btn btn-sm"
         data-test-weapons-enable-all
         @click="enableAllWeapons">
-        Enable all
+        {{ t("common.enableAll") }}
       </button>
       <button
         type="button"
         class="btn btn-sm"
         data-test-weapons-max-all
         @click="maxAllWeapons">
-        Max all
+        {{ t("common.maxAll") }}
       </button>
     </div>
   </div>
@@ -66,9 +66,9 @@
             :options="weaponSelectOptions"
             searchable
             allow-empty
-            empty-label="Choose a weapon"
+            :empty-label="t('weapon.chooseAWeapon')"
             search-placeholder="Type to find a weapon…"
-            aria-label="Choose weapon"
+            :aria-label="t('weapon.choose')"
             data-test-weapon-select />
         </div>
         <div class="weapon__meta-selects">
@@ -77,13 +77,13 @@
             class="weapon__level-select"
             :options="weaponLevelSelectOptions"
             :disabled="!weapon"
-            aria-label="Weapon level" />
+            :aria-label="t('weapon.level')" />
           <AppRichSelect
             v-model="refinement"
             class="weapon__refinement-select"
             :options="weaponRefinementSelectOptions"
             :disabled="!weapon"
-            aria-label="Weapon refinement" />
+            :aria-label="t('weapon.refinement')" />
         </div>
       </div>
     </div>
@@ -98,7 +98,7 @@
                 <img
                   src="https://ryanbenson.github.io/wuthering-waves-assets/images/atk.png" />
               </span>
-              <span class="font-bold">ATK:</span>
+              <span class="font-bold">{{ t("weapon.atkLabel") }}</span>
               <span>{{ weaponAttack }}</span>
             </div>
             <div
@@ -127,6 +127,7 @@
           class="weapon__passive"
           :key="weaponPassive.key"
           :character="character"
+          :weapon-key="weapon"
           :passive-key="weaponPassive.key"
           :has-stacks="weaponPassive.hasStacks"
           :modifier="weaponPassive.modifier"
@@ -153,6 +154,9 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+import { weaponInfoText } from "../i18n/passiveText";
+import { weaponDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { getWeaponsByType, getWeaponByName } from "../weapons/weapons";
@@ -170,6 +174,8 @@ import {
 } from "../weapons/weaponPassives";
 import { useUiDensity } from "../composables/useUiDensity";
 import { buildSimpleSelectOptions } from "../utils/richSelectOptions";
+
+const { t } = useUiText();
 
 const WEAPON_IMAGE_BASE =
   "https://ryanbenson.github.io/wuthering-waves-assets/images/weapons";
@@ -247,7 +253,9 @@ const weaponSelectOptions = computed((): AppRichSelectOption[] => {
   ): AppRichSelectOption[] =>
     weapons.map((weap) => ({
       value: weap.key,
-      label: weap.name,
+      // In the chosen language (#783); the search still finds the English name.
+      label: weaponDisplayName(weap.key, weap.name),
+      searchText: weap.name,
       group,
       image: `${WEAPON_IMAGE_BASE}/${weap.key}.png`,
     }));
@@ -388,8 +396,9 @@ const hasWeaponPassive = computed(
   () => weaponPassives.value && weaponPassives.value.length > 0,
 );
 
+// In the chosen language (#783).
 const weaponDescription = computed(
-  () => chosenWeapon.value?.info?.description ?? null,
+  () => weaponInfoText(weapon.value, { description: chosenWeapon.value?.info?.description }).description ?? null,
 );
 
 const weaponRarity = computed(

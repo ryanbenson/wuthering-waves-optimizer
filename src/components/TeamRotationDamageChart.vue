@@ -24,10 +24,10 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import Chart from "chart.js/auto";
 import ChartDataLabels from "chartjs-plugin-datalabels";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import { displayDamage } from "../utils/numbers";
 import { palette } from "../utils/chartColors";
 import type { DamageAggregation, TeamRotationCharacterResult } from "../calculator/teamRotation";
@@ -56,7 +56,7 @@ const chartData = computed(() => {
   const entries = Object.entries(props.perCharacter)
     .map(([characterId, data]) => ({
       characterId,
-      label: getCharacterRosterDisplayName(characterId),
+      label: characterDisplayName(characterId),
       value: metricValue(data.damageAggregation),
     }))
     .filter((entry) => entry.value > 0);

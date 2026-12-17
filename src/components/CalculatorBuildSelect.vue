@@ -5,18 +5,21 @@
     :options="buildOptions"
     :variant="variant"
     :size="size"
-    aria-label="Choose active build"
+    :aria-label="t('calculator.chooseActiveBuild')"
     data-test-build-select
     @update:model-value="handleSelect" />
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { useCharacterStore } from "../stores/character";
 import AppRichSelect, {
   type AppRichSelectOption,
   type AppRichSelectValue,
 } from "./AppRichSelect.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorBuildSelect" });
 

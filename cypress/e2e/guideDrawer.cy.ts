@@ -78,8 +78,12 @@ describe("Guide drawer", () => {
     cy.viewport(390, 844);
     visitV3("/convene");
     cy.get("[data-test-convene-method]").click();
+    // Full width of the drawer's side panel. Measured against its own width rather
+    // than 390: in headless Electron, scrollbars take room that phones don't have.
     cy.get("[data-test-guide-drawer]").should(($el) => {
-      expect($el[0].getBoundingClientRect().width).to.be.closeTo(390, 2);
+      const side = $el[0].closest(".drawer-side") as HTMLElement;
+      expect(side.getBoundingClientRect().width).to.be.closeTo(390, 16);
+      expect($el[0].getBoundingClientRect().width).to.be.closeTo(side.clientWidth, 2);
     });
   });
 });

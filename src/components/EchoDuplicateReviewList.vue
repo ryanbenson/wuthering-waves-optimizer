@@ -34,7 +34,7 @@
             v-if="item.echo.echoSet"
             :src="getEchoSetIconByType(item.echo.echoSet)"
             class="size-5 rounded-full"
-            :alt="getEchoSetLabelByType(item.echo.echoSet)" />
+            :alt="setDisplayName(item.echo.echoSet, getEchoSetLabelByType(item.echo.echoSet))" />
           <span
             v-if="item.isDuplicate"
             class="badge badge-sm badge-warning">
@@ -55,7 +55,7 @@
             {{ getReadableSubStatLabel(item.echo.stat) }}
           </span>
           <span v-if="item.echo.echoSet" class="opacity-70">
-            · {{ getEchoSetLabelByType(item.echo.echoSet) }}
+            · {{ setDisplayName(item.echo.echoSet, getEchoSetLabelByType(item.echo.echoSet)) }}
           </span>
         </div>
         <div
@@ -102,6 +102,7 @@
 </template>
 
 <script setup lang="ts">
+import { echoDisplayName, setDisplayName } from "../i18n/displayNames";
 import { computed } from "vue";
 import {
   getEchoSetIconByType,
@@ -134,7 +135,8 @@ function getEchoDisplayName(echo: MappedEcho) {
   if (!echo.echo) {
     return "Unknown echo";
   }
-  return getEchoData(echo.echo)?.name ?? echo.echo;
+  // In the chosen language (#783).
+  return echoDisplayName(echo.echo, getEchoData(echo.echo)?.name ?? echo.echo);
 }
 
 function getEchoImage(echo: MappedEcho) {

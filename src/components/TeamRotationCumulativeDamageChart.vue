@@ -11,9 +11,9 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import Chart from "chart.js/auto";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import { displayDamage } from "../utils/numbers";
 import { palette } from "../utils/chartColors";
 import type { TimelinePoint } from "../calculator/teamRotation";
@@ -79,7 +79,7 @@ function initChart() {
       datasets: characterIds.value.map((characterId, index) => {
         const color = palette[index % palette.length];
         return {
-          label: getCharacterRosterDisplayName(characterId),
+          label: characterDisplayName(characterId),
           data: rows.map((row) => ({ x: row.time, y: row.totals[characterId] ?? 0 })),
           borderColor: color,
           backgroundColor: toFillColor(color),

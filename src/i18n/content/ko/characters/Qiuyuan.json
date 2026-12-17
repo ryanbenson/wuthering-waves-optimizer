@@ -1,0 +1,108 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "회피 반격 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "MidairAttackDMG": "공중 공격 피해",
+    "Stage1DMG": "1단 피해",
+    "Stage2DMG": "2단 피해",
+    "Stage3DMG": "3단 피해",
+    "ThusSpoketheBladeInkwashStage1DMG": "검의 회답 · 어둠 속 푸른 빛 1단 피해",
+    "ThusSpoketheBladeInkwashStage2DMG": "검의 회답 · 어둠 속 푸른 빛 2단 피해",
+    "ThusSpoketheBladeInkwashStage3DMG": "검의 회답 · 어둠 속 푸른 빛 3단 피해",
+    "ThusSpoketheBladeInkwashStage4DMG": "검의 회답 · 어둠 속 푸른 빛 4단 피해",
+    "ThusSpoketheBladeToSacrificeDMG": "검의 회답 · 변치않는 충절 피해",
+    "ThusSpoketheBladeToSaveDMG": "검의 회답 · 헌신의 서약 피해",
+    "ThusSpoketheBladeToTeachDMG": "검의 회답 · 끝없는 음률 피해",
+    "UndauntedWayfarerDMG": "멀다 하지 않는 마음 피해"
+  },
+  "buffs": {
+    "InherentSkillDrinkAwayWoesAgeOld": {
+      "details": "<div>구원이 에코 어빌리티 발동 시, 구원의 죽통은 넘쳐난 에너지를 흡수하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">「금빛 단약 · 옥빛 진미」</span>로 전환시킨다.<br>다음 「검의 독백」 획득 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「금빛 단약 · 옥빛 진미」</span>가 소모되고, 구원의 공격력이 10% 증가되며 20초간 지속된다</div>",
+      "name": "고유 스킬: 그대와 함께 달래는 만고의 고뇌"
+    },
+    "InherentSkillQuietudeWithin": {
+      "details": "<div>「묵향에 물들어」 상태 진입 시, 구원은 <span style=\"color:#ffd12f;\" class=\"font-bold\">고요한 걸음으로</span> 효과를 획득하고 10초간 지속되며, 해당 효과는 22초마다 1회 발생할 수 있다.<br>목표가 받는 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 끝없는 음률</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 헌신의 서약</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 변치않는 충절</span> 피해가 50% 증가된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 변치않는 충절</span>로 목표 명중 시, 추가로 30pt의 협주 에너지를 회복한다.<br>· 다른 캐릭터로 전환 시, 해당 효과는 즉시 종료된다</div>",
+      "name": "고유 스킬: 고요한 걸음으로"
+    },
+    "SunderingStrike": {
+      "details": "<div>해당 스킬 발동 시, 구원의 크리티컬이 50%를 초과할 경우, 초과한 크리티컬 1% 당 근처 파티 내 등장 캐릭터의 크리티컬 피해를 2% 증가시키고, 30초간 지속되며, 최대 30%까지 증가시킬 수 있다</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1SwordSheathedMindUnclouded": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 끝없는 음률</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 헌신의 서약</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 변치않는 충절</span>은 목표의 공격에 의해 중단되지 않는다.<br>구원의 크리티컬이 20% 증가된다</div>",
+      "name": "고요한 검은 진심을 드러낼지니"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>「대나무 빛」 획득 시 다음 효과 추가: 근처 파티 내 캐릭터의 에코 어빌리티 피해가 30% 부스트된다</div>",
+      "name": "검아, 이젠 끝없는 음률을 부르지 않는구나"
+    },
+    "SequenceNode3OBladeIWhoSaveNoMore": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">진중한 한 수</span>의 피해 배율이 500% 증가된다.<br>협주 에너지가 가득 차고 「묵향에 물들어」 상태가 아닐 시, 구원의 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">대나무숲의 은둔자</span>로 대체되고, 20초마다 1회 발동할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">대나무숲의 은둔자</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">고요한 걸음으로</span> 효과가 즉시 종료되고, 60pt의 협주 에너지를 소모하여 「검의 독백」 400pt를 회복하며 목표에게 구원 공격력의 500%에 해당하는 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 해당 피해는 에코 어빌리티 피해로 적용되며, 다음 기본 공격 · <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 어둠 속 푸른 빛</span> 3단으로 대체된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">대나무숲의 은둔자</span> 발동 후, 구원이 다음 「묵향에 물들어」 상태에 진입 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">고요한 걸음으로</span> 효과를 획득할 수 없으며 <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 끝없는 음률</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 헌신의 서약</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 변치않는 충절</span>의 피해 배율이 600% 증가되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 변치않는 충절</span>로 목표 명중 시 추가로 30pt의 협주 에너지를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">대나무숲의 은둔자</span> 발동 후, 멀티플레이 모드가 아닐 경우 다음 <span style=\"color:#ffd12f;\" class=\"font-bold\">반주 스킬</span>은 반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">새로이 드러난 푸르름</span>으로 대체되고, 구원 공격력의 500%에 해당하는 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며, 해당 피해는 에코 어빌리티 피해로 적용된다</div>",
+      "name": "검아, 이젠 헌신의 서약을 지키지 않는구나"
+    },
+    "SequenceNode4OBladeIWhoSacrificeNoMore": {
+      "details": "<div>구원의 공격력이 20% 증가된다</div>",
+      "name": "검아, 이젠 변치않는 충절을 기리지 않는구나"
+    },
+    "SequenceNode5OBladeIWhoAwaittobeWielded": {
+      "details": "<div>구원은 목표의 15% 방어력을 무시한다</div>",
+      "name": "검아, 이제 내가 노래하노라"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpoke": {
+      "details": "<div>강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 변치않는 충절</span> 발동 시, 주변 목표를 정체시키고 5초간 지속되며, 해당 효과는 멀티플레이 모드에서 적용되지 않는다. 다른 캐릭터로 전환하거나 목표가 피해를 입을 시 정체 효과가 즉시 제거된다.<br>「묵향에 물들어」 상태가 종료되고 동시에 파티 내 등장 캐릭터일 경우, 범위 내의 목표에게 자신 공격력의 600%에 해당하는 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, 해당 피해는 에코 어빌리티 피해로 적용된다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">대나무숲의 은둔자</span> 발동 시, 구원의 크리티컬 피해가 100% 증가되고 6초간 지속된다. 다른 캐릭터로 전환 시, 해당 효과가 즉시 종료된다</div>",
+      "name": "들은 대로, 본 대로, 말한 대로"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpokeStrawCapeinDrizzlyRain": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">대나무숲의 은둔자</span> 발동 시, 구원의 크리티컬 피해가 100% 증가되고 6초간 지속된다. 다른 캐릭터로 전환 시, 해당 효과가 즉시 종료된다</div>"
+    }
+  },
+  "name": "구원",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 3단 연속 공격을 가하여, <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.</span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다. 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 어둠 속 푸른 빛</span> 4단을 발동한다.</span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다.</span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 및 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span> 발동 후 일정 시간 내에 목표의 공격을 받으면 해당 공격으로 인한 피해를 면역하고, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>을 발동하여 목표를 공격하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 어둠 속 푸른 빛"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격 · 검의 회답 · 어둠 속 푸른 빛</span></span><br>「검의 독백」이 200pt 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 어둠 속 푸른 빛</span>으로 대체되고, 최대 4단 연속 공격을 가하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다.</span><br><br></span><br><span class=\"Title\">대나무 빛</span></span><br>「검의 독백」이 400pt 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「대나무 빛」</span> 효과를 획득하고 근처 파티 내 등장 캐릭터의 에코 어빌리티 피해 보너스가 30% 증가되며 30초간 지속된다.</span><br><br><span class=\"Title\">묵향에 물들어</span></span><br>「검의 독백」이 가득 찰 시, 구원은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「묵향에 물들어」</span> 상태에 진입하고, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>은 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 헌신의 서약</span>으로 대체되며 8초간 지속된다.<br>「묵향에 물들어」 상태에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면 「검의 독백」을 소모하여 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 끝없는 음률</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 헌신의 서약</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 변치않는 충절</span>을 차례대로 발동하고 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 끝없는 음률</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 헌신의 서약</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 변치않는 충절</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">에코 어빌리티</span>를 발동한 것으로 간주된다.<br>· 「검의 독백」이 모두 소모될 시, 구원의 「묵향에 물들어」 상태는 즉시 종료된다.</span><br><br><span class=\"Title\">「검의 독백」 획득 규칙</span></span><br>「검의 독백」 최대 누적 가능: 600pt.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 3단 발동 시, 「검의 독백」 100pt를 획득한다.<br>· 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 어둠 속 푸른 빛</span> 각 단을 발동할 시 「검의 독백」 100pt를 획득한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span> 발동 시 「검의 독백」 100pt를 획득한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 시 「검의 독백」 400pt를 회복한다.<br>· 「묵향에 물들어」 상태 기간에는 「검의 독백」을 획득할 수 없다.<br>· 「묵향에 물들어」 상태 종료 시, 「검의 독백」은 모두 제거된다</div>",
+      "name": "공명 회로: 예리하게 다듬어진 푸른 의지"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며 해당 피해는 강공격 피해로 적용된다.<br>해당 스킬 발동 후 일정 기간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">검의 회답 · 어둠 속 푸른 빛</span> 3단을 발동할 수 있다</div>",
+      "name": "변주 스킬: 치명적인 한 획"
+    },
+    "liberationAttacks": {
+      "description": "<div>범위 내의 목표에게 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고 해당 피해는 에코 어빌리티 피해로 적용된다.<br>해당 스킬 발동 시, 구원의 크리티컬이 50%를 초과할 경우, 초과한 크리티컬 1% 당 근처 파티 내 등장 캐릭터의 크리티컬 피해를 2% 증가시키고, 30초간 지속되며, 최대 30%까지 증가시킬 수 있다</div>",
+      "name": "공명 해방: 진중한 한 수"
+    },
+    "outroAttacks": {
+      "description": "<div>목표를 공격하여 구원 공격력의 100%에 해당하는 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고 해당 피해는 에코 어빌리티 피해로 적용된다.<br>다음 등장 캐릭터의 에코 어빌리티 피해가 50% 부스트되고 14초간 지속되며, 다른 캐릭터로 전환 시 해당 효과는 즉시 종료된다</div>",
+      "name": "반주 스킬: 달아나지 않는 마음"
+    },
+    "skillAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르면 구원은 앞으로 일정 거리를 돌진하여 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, 해당 피해는 에코 어빌리티 피해로 적용된다. 목표의 공격을 받기 직전, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 발동하면 해당 공격으로 인한 피해를 면역하고 주변의 목표를 정체시키며, 해당 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>은 목표의 공격에 의해 중단되지 않는다.<br>다른 캐릭터로 전환 시 정체 효과가 제거된다.</span><br><br><span class=\"Title\">멀다 하지 않는 마음</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 길게 누르면 구원은 앞으로 일정 거리를 돌진하여 목표에게 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히고, 해당 피해는 에코 어빌리티 피해로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 누르고 있을 시, 주변에 목표가 없으면 구원은 공중으로 뛰어올라 일정 기간 동안 지속적으로 스태미나를 소모하면서 앞으로 돌진한다. 공중에 있을 시, 스태미나가 모두 소모되거나 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>에서 손을 떼면 돌진을 즉시 종료하고, 종료 시 주변에 목표가 있을 경우 주변 목표에게 <span style=\"color:#c7ffed\";>기류 피해</span>를 입히며, 해당 피해는 에코 어빌리티 피해로 적용된다. 해당 스킬은 공중에서 발동 가능하다</div>",
+      "name": "공명 스킬: 숲을 가르는 바람"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 직검"
+    }
+  },
+  "teamBuffs": {
+    "BamboosShade": {
+      "details": "「검의 독백」이 400pt 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「대나무 빛」</span> 효과를 획득하고 근처 파티 내 등장 캐릭터의 에코 어빌리티 피해 보너스가 30% 증가되며 30초간 지속된다.</span>"
+    },
+    "OutroSkillStrikeBeforeReady": {
+      "details": "다음 등장 캐릭터의 에코 어빌리티 피해가 50% 부스트되고 14초간 지속되며, 다른 캐릭터로 전환 시 해당 효과는 즉시 종료된다</div>",
+      "name": "Outro Skill: 달아나지 않는 마음"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>「대나무 빛」 획득 시 다음 효과 추가: 근처 파티 내 캐릭터의 에코 어빌리티 피해가 30% 부스트된다</div>",
+      "name": "Sequence Node 2: 검아, 이젠 끝없는 음률을 부르지 않는구나"
+    },
+    "SunderingStrike": {
+      "details": "해당 스킬 발동 시, 구원의 크리티컬이 50%를 초과할 경우, 초과한 크리티컬 1% 당 근처 파티 내 등장 캐릭터의 크리티컬 피해를 2% 증가시키고, 30초간 지속되며, 최대 30%까지 증가시킬 수 있다</div>",
+      "name": "진중한 한 수"
+    }
+  }
+}

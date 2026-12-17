@@ -1,0 +1,80 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "回避反撃ダメージ",
+    "HeavyAttackDMG2": "重撃ダメージ",
+    "MidAirAttackDMG2": "空中攻撃ダメージ",
+    "MidAirAttackFollowUpDMG": "空中攻撃追加攻撃ダメージ"
+  },
+  "buffs": {
+    "InherentSkillHeavenlyBalance": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">不意打</span>発動後、忌炎の攻撃力が10%アップ。15秒間持続。</div>",
+      "name": "固有スキル: 波乱平定"
+    },
+    "InherentSkillTempestTaming": {
+      "details": "<div>敵に命中した時、忌炎のクリティカルダメージが12%アップ、8秒間持続。</div>",
+      "name": "固有スキル: 疾風招来"
+    }
+  },
+  "chains": {
+    "SequenceNode1Benevolence": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">定風</span>の使用可能回数+1回。  共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">定風</span>の消費【破陣値】が15減少。</div>",
+      "name": "済世"
+    },
+    "SequenceNode2Versatility": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">不意打</span>を発動すると、【破陣値】を30獲得。さらに、忌炎の攻撃力が28%アップ、15秒間持続。15秒ごとに1回発動可能。</div>",
+      "name": "常変"
+    },
+    "SequenceNode3Spectation": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">定風</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・謀定</span>、共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・後手</span>、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">不意打</span>を発動すると、忌炎のクリティカル率が16%、クリティカルダメージが32%アップ、8秒間持続。</div>",
+      "name": "通観"
+    },
+    "SequenceNode4Prudence": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・謀定</span>または共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・後手</span>を発動すると、チーム内全員の重撃ダメージが25%アップ、30秒間持続。</div>",
+      "name": "奇正"
+    },
+    "SequenceNode5ResolutionATK": {
+      "details": "<div>攻撃が敵に命中した時、忌炎の攻撃力が3%アップ、持続時間8秒、最大15スタック。変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">不意打</span>を発動すると、最大スタックになる。</div>"
+    },
+    "SequenceNode6Fortitude": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">不意打</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">定風</span>を発動すると、【鋭気】を1スタック獲得、最大2スタック。共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・後手</span>は全ての【鋭気】を消費し、1スタックごとに<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・後手</span>のダメージ倍率が120%アップ。</div>",
+      "name": "移山"
+    }
+  },
+  "name": "忌炎",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大5段で<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費し突進攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃・凌空撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>中に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>ボタンを押したままにすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>終了後に<span style=\"color:#ffd12f;\" class=\"font-bold\">凌空撃</span>が発動され、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃・潜淵斬</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>中に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>ボタンを離すと、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>終了後に<span style=\"color:#ffd12f;\" class=\"font-bold\">潜淵斬</span>が発動され、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費し、空中から地面の敵に槍で刺して<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">落下攻撃</span>直後に、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと1段の追加攻撃を発動可能。追加攻撃は<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃・不墜</span></span><br>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">凌空撃</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">定風</span>発動後は、空中で攻撃を行え、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、攻撃を発動し、敵に<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 戈にて穿つ槍"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">定風</span>を使う時に【破陣値】が30Pt以上溜まった場合、【破陣値】を30Pt消費し、今回の共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">定風</span>のダメージが20%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">破陣状態</span>中は、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">定風</span>のダメージが20%アップ、さらに【破陣値】を消費せずに使用可能になる。<br> </span><br><br><span class=\"Title\">共鳴解放・蒼渡八荒・後手</span></span><br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・謀定</span>を使う時に【破陣値】が30Pt以上溜まった場合、【破陣値】を30Pt消費し、蒼渡八荒・後手を発動し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。  蒼渡八荒・後手は低空中でも発動可能。<br> </span><br><br><span class=\"Title\">破陣値獲得方法</span></span><br>破陣値は最大60Pt。<br>基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">戈にて穿つ槍</span>で敵に命中すると【破陣値】を獲得する。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">不意打</span>で敵に命中すると【破陣値】を獲得する。<br>忌炎が15秒間敵に命中していない場合、【破陣値】は徐々に減少していく。</div>",
+      "name": "共鳴回路: 蒼龍破陣"
+    },
+    "introAttacks": {
+      "description": "<div>忌炎が槍を手に取り、空から敵に攻撃を仕掛け、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 不意打"
+    },
+    "liberationAttacks": {
+      "description": "<div>蒼渡八荒・謀定発動後、忌炎は<span style=\"color:#ffd12f;\" class=\"font-bold\">破陣状態</span>に入る。<br> </span><br><br><span class=\"Title\">破陣状態</span></span><br>・忌炎の中断耐性アップ<br>・<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>および<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">破陣の槍</span>に代わる。<br> </span><br><br><span class=\"Title\">重撃・破陣の槍</span></span><br>最大3段の連続攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。</div>",
+      "name": "共鳴解放: 蒼渡八荒・謀定"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラが重撃で敵に命中する時、忌炎による投槍の協同攻撃が発動し、忌炎攻撃力313.40%分の<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。協同攻撃は8秒間持続、1秒ごとに1回発動し、最大2回まで発動可能。</div>",
+      "name": "終奏スキル: 克己"
+    },
+    "skillAttacks": {
+      "description": "<div>前方へ突進し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br>空中で発動可能。</div>",
+      "name": "共鳴スキル: 定風"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・長刃"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4Prudence": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・謀定</span>または共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">蒼渡八荒・後手</span>を発動すると、チーム内全員の重撃ダメージが25%アップ、30秒間持続。",
+      "name": "Sequence Node 4: 奇正"
+    }
+  }
+}

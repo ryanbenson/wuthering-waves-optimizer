@@ -1,0 +1,121 @@
+{
+  "attacks": {
+    "BOOMFireworksDMG": "화끈한 불꽃놀이! 피해",
+    "BangbangbangGutsDMG": "콰과광! · 거츠 피해",
+    "BasicAttackGutsStage1DMG": "일반 공격 · 거츠 1단 피해",
+    "BasicAttackGutsStage2DMG": "일반 공격 · 거츠 2단 피해",
+    "BasicAttackGutsStage3DMG": "일반 공격 · 거츠 3단 피해",
+    "BasicAttackHuntressStage1DMG": "일반 공격 · 헌트리스 1단 피해",
+    "BasicAttackHuntressStage2DMG": "일반 공격 · 헌트리스 2단 피해",
+    "BasicAttackHuntressStage3DMG": "일반 공격 · 헌트리스 3단 피해",
+    "ComenGetMeDMG": "공명 스킬 · 잡을 테면 잡아봐! 피해",
+    "DodgeCounterGutsDMG": "회피 반격 · 거츠 피해",
+    "DodgeCounterHuntressDMG": "회피 반격 · 헌트리스 피해",
+    "HackResponseMeltdownDMG": "해킹 대응 · 멜트다운 피해",
+    "HeavyAttackGutsDMG": "강공격 · 거츠 피해",
+    "HeavyAttackHuntressDMG": "강공격 · 헌트리스 피해",
+    "HeyLeadheadComenGetMeDMG": "멍청아! 잡을 테면 잡아봐! 피해",
+    "ItsBigBoominTimeDMG": "공명 스킬 · 이건 꽤 아플걸! 피해",
+    "MidairAttackGutsDMG": "공중 공격 · 거츠 피해",
+    "MidairAttackHuntressDMG": "공중 공격 · 헌트리스 피해",
+    "Mk31HMG1stEnhancementDMG": "「Mk. 31 HMG」 피해 (위력 1회 증가)",
+    "Mk31HMG2ndEnhancementDMG": "「Mk. 31 HMG」 피해 (위력 2회 증가)",
+    "Mk31HMGDMG": "「Mk. 31 HMG」 피해",
+    "RattattatHuntressDMG": "탕탕탕! · 헌트리스 피해",
+    "TacticalDodgeGutsDMG": "전술 회피 · 거츠 피해",
+    "TacticalDodgeGutsSuccessfulDodgeDMG": "전술 회피 · 거츠 회피 성공 피해",
+    "TacticalDodgeHuntressDMG": "전술 회피 · 헌트리스 피해",
+    "TacticalDodgeHuntressSuccessfulDodgeDMG": "전술 회피 · 헌트리스 회피 성공 피해",
+    "YoItsBigBoominTimeDMG": "훗, 이건 꽤 아플걸! 피해"
+  },
+  "buffs": {
+    "InherentSkillLeftanOpening": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 탕탕탕! · 헌트리스</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 콰과광! · 거츠</span>의 경직 저항력이 증가된다.<br>레베카가 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 파티 타임!</span> 발동 시, 근처 파티 내 모든 캐릭터의 공격력이 20% 증가되고, 30초간 지속된다</div>",
+      "name": "고유 스킬: 빈틈 발견!"
+    },
+    "InherentSkillTagYoureIt": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">둘 다 내 거야!</span> 효과를 획득할 때마다 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 탕탕탕! · 헌트리스</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 콰과광! · 거츠</span> 발동 시, 공격력이 10% 증가되고 12초간 지속되며, 2스택 중첩이 가능하다. <br>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 조화도 파괴 증폭이 30pt 증가되고 30초간 지속된다</div>",
+      "name": "고유 스킬: 네 차례야!"
+    },
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "<div>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 조화도 파괴 증폭이 30pt 증가되고 30초간 지속된다</div>"
+    },
+    "PreemChoomLucy": {
+      "details": "<div>터렛은 루시에 의해 강화가 가능하며, 피해 배율이 250% 상승되지만, 지속 시간이 4초로 변경된다</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1TryNottoGetintheWay": {
+      "details": "<div>레베카의 다음 스킬의 피해 배율이 50% 상승된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 헌트리스</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 헌트리스</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">전술 회피 · 헌트리스</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 헌트리스</span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 거츠</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">전술 회피 · 거츠</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 거츠</span><br>레베카가 <span style=\"color:#ffd12f;\" class=\"font-bold\">둘 다 내 거야!</span> 효과 획득 시, 추가로 3스택의 부랑아의 직감을 획득하고 12초간 지속된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">전술 회피 · 헌트리스</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">전술 회피 · 거츠</span> 발동 시, 부랑아의 직감을 보유할 경우 1스택의 부랑아의 직감을 소모하여 20pt의 스태미나를 회복한다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">화끈한 불꽃놀이!</span>는 적의 공격에 의해 중단되지 않는다</div>",
+      "name": "잘 부탁해!"
+    },
+    "SequenceNode2OhHeyChoom": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">훗, 이건 꽤 아플걸!</span>, 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">멍청아! 잡을 테면 잡아봐!</span> 혹은 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">파티 타임!</span> 발동 시, 파티 내 캐릭터의 전체 속성 피해 보너스가 20% 증가되고 30초간 지속된다.<br>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 전체 피해가 15% 부스트되고, 30초간 지속된다.<br>비전투 상태에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「나한테 딱이야」</span>의 회복 속도가 2배가 된다</div>",
+      "name": "뭐야, 너구나!"
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "<div>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 전체 피해가 15% 부스트되고, 30초간 지속된다.<br>비전투 상태에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「나한테 딱이야」</span>의 회복 속도가 2배가 된다</div>"
+    },
+    "SequenceNode3DontSweatYourSix": {
+      "details": "<div>레베카의 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">파티 타임!</span>, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">화끈한 불꽃놀이!</span>의 피해 배율이 60% 상승된다.<br>레베카의 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">파티 타임!</span>의 폭발 범위가 30% 증가된다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">훗, 이건 꽤 아플걸!</span>, 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">멍청아! 잡을 테면 잡아봐!</span> 발동 시, 120pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「나한테 딱이야」</span>를 획득한다</div>",
+      "name": "뒤는 내게 맡겨!"
+    },
+    "SequenceNode4GotYaCovered": {
+      "details": "<div>레베카의 <span style=\"color:#ffd12f;\" class=\"font-bold\">둘 다 내 거야!</span>의 속성 보너스 효과가 추가로 60% 상승된다</div>",
+      "name": "내가 지켜줄게!"
+    },
+    "SequenceNode5DreaminontheEdge": {
+      "details": "<div>레베카가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 자신의 일반 공격 피해 보너스가 20% 증가되고, 8초간 지속된다</div>",
+      "name": "엣지러너의 꿈"
+    },
+    "SequenceNode6MaybeJustMaybe": {
+      "details": "<div>레베카가 모든 출처에서 획득하는 일반 공격 피해 보너스 수치가 40% 상승된다.<br>레베카가 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 탕탕탕! · 헌트리스</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 콰과광! · 거츠</span> 발동 기간 동안, 추가로 900%의 <span style=\"color:#ebb0ff;\">전도 피해</span>를 1회 입히며, 해당 피해는 일반 공격 피해로 적용된다.<br>레베카가 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 탕탕탕! · 헌트리스</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 콰과광! · 거츠</span> 발동 시, 추가로 20pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「나한테 딱이야」</span>를 회복한다.<br>치명적인 피해를 받을 시, 레베카는 해당 피해로 의식을 잃지 않고 즉시 2077pt의 고정 HP를 5회 회복한다. 해당 효과는 10분마다 1회 발생할 수 있다.<br>비전투 상태 지속 시간이 4초를 초과 시, 레베카는 120pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광란」</span>을 회복하고, 4초마다 1회만 적용된다</div>",
+      "name": "어쩌면..."
+    }
+  },
+  "name": "레베카",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격 · 헌트리스</span></span><br>최대 3단 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">강공격 · 헌트리스</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 길게 누르면</span>, 스태미나를 소모하여 지속적으로 목표에게 사격을 가하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다. 해당 피해는 일반 공격 피해로 적용된다.<br>· 길게 누르는 과정에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격에서 손을 떼고</span> 이때 <span style=\"color:#ffd12f;\" class=\"font-bold\">전술 회피 · 헌트리스</span> 발동 기간이 아닐 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 총알이나 먹어라! · 헌트리스</span>를 발동할 수 있다.</span><br><br><span class=\"Title\">강공격 · 총알이나 먹어라! · 헌트리스</span></span><br><span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">공중 습격! · 헌트리스</span></span><br>공중에서 공중 돌기로 착지한다.<br>해당 스킬 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 길게 누르면</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 헌트리스</span>를 발동할 수 있으며, 스태미나를 소모하지 않는다.</span><br><br><span class=\"Title\">공중 공격 · 헌트리스</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">회피 반격 · 헌트리스</span></span><br>회피 성공 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> 목표를 공격하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">전술 회피 · 헌트리스</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피를 짧게 누르면</span>, 회피 기간 동안 목표를 공격하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>지면에 있을 시, 다음과 같은 조작을 진행하면 발동할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 헌트리스</span>를 발동하는 기간 동안<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 헌트리스</span>를 발동하는 기간 동안<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 총알이나 먹어라! · 헌트리스</span>를 발동하는 기간 동안<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 습격! · 헌트리스</span>를 발동하는 기간 동안<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">전술 회피 · 헌트리스</span>를 발동하는 기간 동안<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 발동하는 기간 동안<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span>을 발동하는 기간 동안<br><span style=\"color:#ffd12f;\" class=\"font-bold\">전술 회피 · 헌트리스</span>를 사용하여 회피 성공 시, 추가로 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>해당 스킬 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 길게 누르면</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 헌트리스</span>를 발동할 수 있으며, 스태미나를 소모하지 않는다.</span><br><br><span class=\"Title\">일반 공격 · 거츠</span></span><br>최대 3단 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">전술 회피 · 거츠</span>를 발동한 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 거츠</span>의 연속 공격 단수는 리셋되지 않는다.</span><br><br><span class=\"Title\">강공격 · 거츠</span></span><br>스태미나를 소모하여 목표를 공격하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">공중 공격 · 거츠</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">회피 반격 · 거츠</span></span><br>회피 성공 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> 목표를 공격하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">전술 회피 · 거츠</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피를 짧게 누르면</span>, 회피 기간 동안 목표를 공격하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>지면에 있을 시, 다음과 같은 조작을 진행하면 발동할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 거츠</span>를 발동하는 기간 동안<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">전술 회피 · 거츠</span>를 발동하는 기간 동안<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 발동하는 기간 동안<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span>을 발동하는 기간 동안<br><span style=\"color:#ffd12f;\" class=\"font-bold\">전술 회피 · 거츠</span>를 사용하여 회피 성공 시, 추가로 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 믹스 앤 매치"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">분위기 좀 바꿔볼까!</span></span><br>레베카는 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span>을 발동하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">「헌트리스」</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">「거츠」</span> 모드를 전환할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">「헌트리스」</span> 모드에 있을 시, 레베카의 크리티컬 피해가 30% 증가된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">「거츠」</span> 모드에 있을 시, 레베카가 입히는 피해는 목표의 15% 방어력을 무시한다.<br>· 레베카는 기본적으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">「헌트리스」</span> 모드에 처해있다.</span><br><br><span class=\"Title\">해킹 · 이탈</span></span><br>레베카가 다음 스킬을 발동하여 피해를 입힐 시, 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span>을 추가한다. 동일한 스킬은 동일한 목표에게 3초 내에 1회만 발생할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 훗, 이건 꽤 아플걸!</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 멍청아! 잡을 테면 잡아봐!</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 탕탕탕! · 헌트리스</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 콰과광! · 거츠</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 화끈한 불꽃놀이!</span></span><br><br><span class=\"Title\">해킹 대응 · 멜트다운</span></span><br>레베카가 범위 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 간섭」</span> 상태에 있는 목표에게 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, 해당 피해는 해킹 피해로 적용된다.</span><br><br><span class=\"Title\">강공격 · 탕탕탕! · 헌트리스</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「광란」</span>이 120pt에 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 헌트리스</span>는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 탕탕탕! · 헌트리스</span>로 대체된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 길게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 탕탕탕! · 헌트리스</span>를 발동하고, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광란」</span>을 소모하여 주변 목표를 끌어당기고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다. 해당 피해는 일반 공격 피해로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 헌트리스</span> 발동 기간 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">「광란」</span>이 120pt에 도달하고 이때 <span style=\"color:#ffd12f;\" class=\"font-bold\">전술 회피 · 헌트리스</span> 발동 기간에 있지 않을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격에서 손을 떼면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 탕탕탕! · 헌트리스</span>를 발동할 수 있다.</span><br><br><span class=\"Title\">강공격 · 콰과광! · 거츠</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「광란」</span>이 120pt에 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 거츠</span>는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 콰과광! · 거츠</span>로 대체된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 길게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 콰과광! · 거츠</span>를 발동하고, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광란」</span>을 소모하여 주변 목표를 끌어당기고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다. 해당 피해는 일반 공격 피해로 적용된다.</span><br><br><span class=\"Title\">「광란」 획득 규칙</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「광란」</span> 최대 누적 가능: 120pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">기본 공격</span>으로 피해를 입힐 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「광란」</span>을 회복한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>로 피해를 입힐 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「광란」</span>을 회복한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 훗, 이건 꽤 아플걸!</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 멍청아! 잡을 테면 잡아봐!</span>를 발동하고 <span style=\"color:#ffd12f;\" class=\"font-bold\">둘 다 내 거야!</span>를 획득 시, 50pt를 회복한다.</span><br><br><span class=\"Title\">「나한테 딱이야」 획득 규칙</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「나한테 딱이야」</span> 최대 누적 가능: 120pt<br>시간이 지남에 따라 지속적으로 획득하고, 1초마다 10pt를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 탕탕탕! · 헌트리스</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 콰과광! · 거츠</span> 발동 시, 40pt를 회복한다.</span><br><br><span class=\"Title\">둘 다 내 거야!</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「나한테 딱이야」</span>가 120pt에 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 훗, 이건 꽤 아플걸!</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 멍청아! 잡을 테면 잡아봐!</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 이건 꽤 아플걸!</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 잡을 테면 잡아봐!</span>를 발동할 경우, 추가 효과를 획득하고 12초간 지속된다.<br>모드에 관계없이 레베카는 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">「헌트리스」</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">「거츠」</span> 모드의 속성 보너스 효과를 획득한다.<br>해당 기간 동안 <span style=\"color:#ffd12f;\" class=\"font-bold\">「나한테 딱이야」</span>를 회복할 수 없으며, 1초마다 10pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「나한테 딱이야」</span>가 소모된다</div>",
+      "name": "공명 회로: 이제부터가 진짜야!"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">훗, 이건 꽤 아플걸!</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「헌트리스」</span> 모드에 있을 시, 변주 스킬로 등장하여 목표에게 접근하며 <span style=\"color:#ffd12f;\" class=\"font-bold\">「헌트리스」</span>로 빠르게 사격하는 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">「거츠」</span> 모드로 전환하고 목표를 포격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">멍청아! 잡을 테면 잡아봐!</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「거츠」</span> 모드에 있을 시, 변주 스킬로 등장하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">「거츠」</span>로 지면에 가한 사격의 반동력을 이용하여 목표에게 접근하는 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">「헌트리스」</span> 모드로 전환하고 빠르게 사격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>해당 스킬 발동 후 낮은 공중에 있을 경우, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르거나 혹은 길게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 습격! · 헌트리스</span>를 발동한다</div>",
+      "name": "변주 스킬: 내 차례다!"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">「Mk. 31 HMG」</span> 모드로 전환하고, 정체 영역을 생성하며, 9.5초 동안 다음과 같은 효과를 획득한다.<br>레베카가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「Mk. 31 HMG」</span>로 자동 사격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다. 해당 피해는 일반 공격 피해로 적용되고 지속적으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">「오버로드」</span>를 획득한다. 사격 기간 동안, 일정 시간마다 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르거나 길게 누를 경우</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방을 짧게 누를 경우</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">「Mk. 31 HMG」</span>의 위력을 증가시킬 수 있으며, 더 빠르게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「오버로드」</span>를 획득하고, 최대 2회 발생할 수 있다.<br>· 머신 건은 자동으로 스크린 중앙의 조준 프레임 내에서 가늠쇠 거리와 가장 가까운 목표를 고정하고, 조준 프레임 밖의 목표는 공격하지 않는다.<br>· 레베카는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「Mk. 31 HMG」</span>를 사용하는 기간 동안, 이동이 불가하지만 받는 피해가 50% 감소하고 적의 공격에 의해 중단되지 않는다.</span><br><br><span class=\"Title\">「오버로드」 획득 규칙</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「오버로드」</span> 최대 누적 가능: 90pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「Mk. 31 HMG」</span>의 위력이 증가되지 않았을 시, 목표를 명중하면 2pt를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「Mk. 31 HMG」</span>의 위력이 1회 증가 후, 목표를 명중하면 4pt를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「Mk. 31 HMG」</span>의 위력이 2회 증가 후, 목표를 명중하면 6pt를 획득한다.</span><br><br><span class=\"Title\">화끈한 불꽃놀이!</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「Mk. 31 HMG」</span> 모드의 지속 시간이 종료되거나 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「오버로드」</span>가 최대치에 도달 시, 자동으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">화끈한 불꽃놀이!</span>를 발동하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다. <span style=\"color:#ffd12f;\" class=\"font-bold\">화끈한 불꽃놀이!</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「Mk. 31 HMG」</span> 모드가 종료된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">「Mk. 31 HMG」</span> 모드에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방을 길게 누르면</span>, 즉시 <span style=\"color:#ffd12f;\" class=\"font-bold\">화끈한 불꽃놀이!</span>를 발동할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">「Mk. 31 HMG」</span> 모드 종료 시, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「오버로드」</span>가 제거된다</div>",
+      "name": "공명 해방: 파티 타임!"
+    },
+    "outroAttacks": {
+      "description": "<div>터렛을 소환하여 지속적으로 목표를 공격하고 14초간 지속되며, 공격을 가할 때마다 2.5%의 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>다음 등장 캐릭터는 <span style=\"color:#ffd12f;\" class=\"font-bold\">엣지러너의 유대</span>를 획득하고 전체 피해가 15% 부스트되며, 14초간 지속된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">엣지러너의 유대</span>를 보유한 캐릭터는 0.2초마다 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">오버리미트</span>를 획득하고, 입히는 강공격 피해가 0.5% 부스트되며 최대치는 35%이다 (루시가 <span style=\"color:#ffd12f;\" class=\"font-bold\">엣지러너의 유대</span>를 보유할 경우, 즉시 최대 스택을 획득한다). 다른 캐릭터로 전환하면 <span style=\"color:#ffd12f;\" class=\"font-bold\">엣지러너의 유대</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">오버리미트</span>가 즉시 종료된다.<br>터렛은 루시에 의해 강화가 가능하며, 피해 배율이 250% 상승되지만, 지속 시간이 4초로 변경된다</div>",
+      "name": "반주 스킬: 최고의 동료"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">공명 스킬 · 이건 꽤 아플걸!</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「헌트리스」</span> 모드에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬을 짧게 누르면</span> 목표에게 접근한 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">「헌트리스」</span>로 빠르게 사격하는 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">「거츠」</span> 모드로 전환하고, <span style=\"color:#ffd12f;\" class=\"font-bold\">「거츠」</span>로 목표를 포격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">공명 스킬 · 잡을 테면 잡아봐!</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「거츠」</span> 모드에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬을 짧게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">「거츠」</span>로 빠르게 목표를 사격하고, 이후 지면에 가한 사격의 반동력을 이용하여 목표에게 접근한다. 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">「헌트리스」</span> 모드로 전환하고, <span style=\"color:#ffd12f;\" class=\"font-bold\">「헌트리스」</span>로 빠르게 사격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>해당 스킬 발동 후 낮은 공중에 있을 경우, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르거나 혹은 길게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 습격! · 헌트리스</span>를 발동한다</div>",
+      "name": "공명 스킬: 전술 조정"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 레베카는 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다.</span><br><br>레베카는 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span>을 추가하는 능력 및 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 간섭」</span>에 대응하는 능력을 지니고 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 간섭」</span> 대응: 파티 내 캐릭터가 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입히고, 해당 목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 간섭」</span> 상태에 진입 시, 레베카는 <span style=\"color:#ffd12f;\" class=\"font-bold\">해킹 대응 · 멜트다운</span> 효과를 발생시킨다. 해당 피해는 동일한 목표에게 8초마다 최대 1회만 적용된다</div>",
+      "name": "조화도 파괴: 해킹 · 멜트다운"
+    }
+  },
+  "teamBuffs": {
+    "InherentSkillTagYoureItTuneBreakBoost": {
+      "details": "파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 조화도 파괴 증폭이 30pt 증가되고 30초간 지속된다</div>"
+    },
+    "PreemChoomAmplify": {
+      "details": "다음 등장 캐릭터는 <span style=\"color:#ffd12f;\" class=\"font-bold\">엣지러너의 유대</span>를 획득하고 전체 피해가 15% 부스트되며, 14초간 지속된다."
+    },
+    "PreemChoomHeavyAmplify": {
+      "details": "<span style=\"color:#ffd12f;\" class=\"font-bold\">엣지러너의 유대</span>를 보유한 캐릭터는 0.2초마다 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">오버리미트</span>를 획득하고, 입히는 강공격 피해가 0.5% 부스트되며 최대치는 35%이다 (루시가 <span style=\"color:#ffd12f;\" class=\"font-bold\">엣지러너의 유대</span>를 보유할 경우, 즉시 최대 스택을 획득한다)."
+    },
+    "SequenceNode2OhHeyChoomDMGDeepen": {
+      "details": "파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「해킹 · 이탈」</span> 추가 시, 전체 피해가 15% 부스트되고, 30초간 지속된다."
+    }
+  }
+}

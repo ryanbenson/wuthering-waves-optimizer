@@ -1,0 +1,86 @@
+{
+  "attacks": {
+    "AwakeningGaleDMG": "苍息破象伤害",
+    "CloudburstDanceHealing": "抃风儛润治疗量",
+    "CloudburstDanceStage1DMG": "抃风儛润第一段伤害",
+    "CloudburstDanceStage2DMG": "抃风儛润第二段伤害",
+    "DodgeCounterDMG": "闪避反击伤害",
+    "HeavyAttackDMG": "重击伤害",
+    "MidAirAttackDMG": "空中攻击伤害",
+    "RazorWindDMG": "绞息伤害",
+    "SkyfallSeveranceDMG": "碧霄断行伤害",
+    "Stage1DMG": "第一段伤害",
+    "Stage2DMG": "第二段伤害",
+    "Stage3DMG": "第三段伤害",
+    "Stage4DMG": "第四段伤害",
+    "UnboundFlowStage1DMG": "缥缈无相第一段伤害",
+    "UnboundFlowStage2DMG": "缥缈无相第二段伤害"
+  },
+  "buffs": {
+    "InherentSkillBoundlessWinds": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">万象归墟</span>治疗量提升20%。</div>",
+      "name": "固有技能: 无垠之风"
+    },
+    "InherentSkillSandintheStorm": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">狂岚未尽</span>时，攻击提升20%，持续10秒。</div>",
+      "name": "固有技能: 空渡浮尘"
+    }
+  },
+  "chains": {
+    "SequenceNode1StormSubsidesintheVoid": {
+      "details": "<div>施放空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">抃风儛润</span>时，获得抗打断提升效果，持续3秒。</div>",
+      "name": "风止息于无明界"
+    },
+    "SequenceNode2GlimmersFadeintotheDark": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">缥缈无相</span>时，队伍中登场角色获得持续回复生命效果，每3秒回复漂泊者20%攻击的生命值，持续30秒。期间登场角色生命值低于35%时，立即回复登场角色已损失生命值10%的生命值，该效果每10秒可触发1次，且不受治疗效果加成影响。</div>",
+      "name": "流光乍隐于长夜"
+    },
+    "SequenceNode3IllusionsCollapseinaGrip": {
+      "details": "<div>气动伤害加成提升15%。</div>",
+      "name": "虚相陷落于掌中"
+    },
+    "SequenceNode4BoundariesShatterinanInstant": {
+      "details": "<div>施放空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">抃风儛润</span>时，共鸣技能伤害加成提升15%，持续5秒。</div>",
+      "name": "界限崩折于刹那"
+    },
+    "SequenceNode5LifeandDeathIntertwine": {
+      "details": "<div>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">万象归墟</span>伤害倍率提升20%。</div>",
+      "name": "生灭交错于来路"
+    },
+    "SequenceNode6AllCrumbleintheWind": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">缥缈无相</span>伤害倍率提升30%。</div>",
+      "name": "万象崩落于风间"
+    }
+  },
+  "name": "漂泊者·气动 ♀",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多4段的连续攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br>·施放后短时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，可直接施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。</span><br><br><span class=\"Title\">重击·绞息</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>后一定时间内长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">绞息</span>攻击目标，消耗耐力，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。<br>·落地后一段时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>。<br>·【弦风息】达到上限时，落地后一段时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，会施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">缥缈无相</span>。</span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "常态攻击: 刻雾裁风"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">空中攻击·抃风儛润</span></span><br>进行下述3种操作时，可施放该技能攻击目标，最多进行2段的连续攻击，造成<span style=\"color:#c7ffed\";>气动伤害</span>，回复附近队伍中所有角色的生命值。此次伤害为共鸣技能伤害。<br>·施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">苍息破象</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>。<br>·施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">绞息</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>。<br>施放空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">抃风儛润</span>期间，可长按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>施放常态攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击</span>。</span><br><br><span class=\"Title\">共鸣技能·缥缈无相</span></span><br>【弦风息】达到上限时，共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">苍息破象</span>替换为共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">缥缈无相</span>，最多进行2段的连续攻击，每段消耗60点特殊能量，造成<span style=\"color:#c7ffed\";>气动伤害</span>，此次伤害为共鸣技能伤害。<br>施放第1段攻击后一定时间内，若切换至其他角色，将自动施放第2段攻击。</span><br><br><span class=\"Title\">【弦风息】获取规则</span></span><br>【弦风息】上限120点。<br>空中攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">抃风儛润</span>每段命中时，获得25点【弦风息】。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>时，获得20点【弦风息】。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>命中时，获得10点【弦风息】。</div>",
+      "name": "共鸣回路: 风息流转"
+    },
+    "introAttacks": {
+      "description": "<div>造成<span style=\"color:#c7ffed\";>气动伤害</span>。</div>",
+      "name": "变奏技能: 狂岚未尽"
+    },
+    "liberationAttacks": {
+      "description": "<div>解放风瞳，造成<span style=\"color:#c7ffed\";>气动伤害</span>，并回复附近队伍中所有角色的生命值。<br>可以在低空中施放。</div>",
+      "name": "共鸣解放: 万象归墟"
+    },
+    "outroAttacks": {
+      "description": "<div>附近队伍中所有角色获得<span style=\"color:#ffd12f;\" class=\"font-bold\">蚀境象</span>，持续30秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">蚀境象</span>状态下：<br>·攻击命中后，使目标【风蚀效应】层数上限增加3层，持续10秒。该效果无法叠加。</div>",
+      "name": "延奏技能: 流风回响"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">苍息破象</span></span><br>腾空进行斩击，造成<span style=\"color:#c7ffed\";>气动伤害</span>。</span><br><br><span class=\"Title\">碧霄断行</span></span><br>处于空中时，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>，造成<span style=\"color:#c7ffed\";>气动伤害</span>。命中目标后，移除目标全部【光噪效应】、【虚湮效应】、【聚爆效应】、【霜渐效应】、【电磁效应】，每移除1层对应状态，便为目标附加1层【风蚀效应】。</div>",
+      "name": "共鸣技能: 裂象"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·迅刀"
+    }
+  }
+}

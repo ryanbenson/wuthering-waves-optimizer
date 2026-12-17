@@ -24,6 +24,7 @@
         :key="buff.key"
         :character="character"
         :buff-key="buff.key"
+        :text-echo-key="mainEchoKey"
         :details="buff.details"
         :effects="buff.effects"
         :has-stacks="buff.hasStacks"
@@ -44,6 +45,7 @@
 </template>
 
 <script setup lang="ts">
+import { echoDisplayName } from "../i18n/displayNames";
 // v3-only redesign of the "Main Echo Buff" block in CalculatorEchoes.vue
 // (see docs/adr/0028) — the legacy block (a bare header + unwrapped
 // CalculatorMainEchoBuff list) is untouched and still renders when the
@@ -70,7 +72,10 @@ const currentCharacter = computed(
 const mainEchoKey = computed<string | null>(() => currentCharacter.value.mainEcho?.echo ?? null);
 const mainEchoRank = computed(() => currentCharacter.value.mainEcho?.rank ?? 5);
 const chosenMainEchoData = computed(() => (mainEchoKey.value ? getEchoData(mainEchoKey.value) : null));
-const echoName = computed(() => chosenMainEchoData.value?.name ?? null);
+// In the chosen language (#783).
+const echoName = computed(() =>
+  chosenMainEchoData.value?.name ? echoDisplayName(mainEchoKey.value, chosenMainEchoData.value.name) : null,
+);
 const echoImage = computed(() => chosenMainEchoData.value?.image ?? null);
 const mainEchoBuffList = computed(() => getMainEchoBuffs(chosenMainEchoData.value));
 

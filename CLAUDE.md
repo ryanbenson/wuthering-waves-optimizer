@@ -26,9 +26,14 @@ npm run cli -- generate echo-preset
 npm run cli -- edit team-data       # fill in Recommended teams + teammates' typical buffs (#732)
 npm run cli -- generate enemies         # --mode fill|overwrite to skip the prompt
 npm run cli -- import echoes
+npm run cli -- check echo-values     # echo attack values per rank vs the game's; --fix writes ranks 1-4 (#801)
+npm run cli -- refresh echo-text     # echo skill text (details) from the game, every rank's values (#801)
 npm run cli -- import frames          # per-attack frame data from wuwalab (ADR 0047); --character <Name>
 npm run fixtures:wuwalab             # fetch the gitignored reference rotations the timing tests check against
+npm run agent:eval                   # build assistant evals against the real model (spends tokens; needs OPENAI_API_KEY)
 npm run cli -- backfill icons        # or: backfill icons --character <Key> for one character
+npm run cli -- backfill text         # game text in other languages into src/i18n/content (#783); --character <Key> for one
+npm run cli -- backfill glossary     # the game's words for elements, stats and skills per language, for translating the app's text (#784)
 npm run guides:screenshots           # recapture the guide images into guide-images/ (needs `npm run dev`); upload to the assets repo's wt-info/
 ```
 
@@ -38,6 +43,9 @@ npm run guides:screenshots           # recapture the guide images into guide-ima
 |------|------|
 | `src/calculator/` | Pure TS engine: stats, damage, attacks, optimizer context — **no Vue** |
 | `src/workers/` | Optimizer + echo OCR; serializable messages only |
+| `api/` | Vercel functions: private Discord sign-in and signed sessions (ADR 0064). `npm run dev` serves them via `scripts/devApiPlugin.ts`; secrets in `.env.local`. Private features must check `requireGrant` server-side |
+| `src/i18n/` | Game text (ADR 0068) and the app's own text (`ui/`, vue-i18n, ADR 0069) in other languages: display only, English fallback, never imported by the calculator or workers. See `docs/src-i18n.md` |
+| `src/agent/`, `api/_lib/agent/` | Private AI build assistant (ADR 0065): browser snapshot, event protocol and cards in `src/agent/`; agents, tools and the `/api/agent/chat` handler in `api/_lib/agent/`. Numbers come from the calculator, never the model. See `docs/src-agent.md` |
 | `src/scanner/scannerData.ts` | Builds the public `/scanner-data.json` (game data for Wavescan, ADR 0035); emitted by a Vite plugin at build, signed with `SCANNER_DATA_SIGNING_KEY` (ADR 0041) |
 | `src/scanner/scannerAssets.ts` | Builds `/scanner-assets.json` (set-icon references + echo pictures for Wavescan, ADR 0041) from `scanner-icons.json`. After adding an echo or set, CI runs `npm run scanner:icons` on the PR and commits the result (ADR 0042) |
 | `packages/formulas/` | Damage/heal/shield/Tune Break/negative-status formulas (`@wutheringtools/formulas`, ADR 0036); `src/calculator/calculator.ts` is a re-export shim. Bump its version to publish |

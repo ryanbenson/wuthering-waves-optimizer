@@ -1,0 +1,82 @@
+{
+  "attacks": {
+    "FengyiquanHeavyAttackDMG": "重撃ダメージ",
+    "FengyiquanMidAirAttackDMG": "空中攻撃ダメージ",
+    "FengyiquanStage1DMG": "1段目ダメージ",
+    "FengyiquanStage3DMG": "3段目ダメージ",
+    "FengyiquanStage4DMG": "4段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillFormlessRelease": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">浄の領域</span>のダメージが20%アップ。</div>",
+      "name": "固有スキル: 無極の真義"
+    },
+    "InherentSkillReflection": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">混元一気</span>で獲得するシールド値が20%アップ。</div>",
+      "name": "固有スキル: 我が身に"
+    }
+  },
+  "chains": {
+    "SequenceNode1VerdantBranchlet": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">掌撃の要</span>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>で獲得する【気】が100%増加。10秒間持続。</div>",
+      "name": "林間の日々"
+    },
+    "SequenceNode2TaoSeekersJourney": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">気の巡り</span>の使用可能回数+1回。</div>",
+      "name": "小さな求道者"
+    },
+    "SequenceNode3PrinciplesofWuwei": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">気の巡り</span>で<span style=\"color:#ffd12f;\" class=\"font-bold\">ガード状態</span>に入り、2.5秒後、そのまま共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">気の巡り・運び反撃</span>を発動できる。</div>",
+      "name": "欲を無くす修行"
+    },
+    "SequenceNode4MultitideReflection": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・混元一気</span>発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">浄の領域</span>のダメージが80%アップ、14秒間持続。</div>",
+      "name": "十問への返答"
+    },
+    "SequenceNode5MirroringIntrospection": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">浄の領域</span>の範囲が33%拡大する。</div>",
+      "name": "俗世との交わり"
+    },
+    "SequenceNode6TruthfromWithin": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・混元一気</span>発動中、<span style=\"color:#ffd12f;\" class=\"font-bold\">衝拳</span>を使うと、強化共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">特殊気の巡り・運び反撃</span>獲得し、5秒内に1回発動可能。<span style=\"color:#ffd12f;\" class=\"font-bold\">特殊気の巡り・運び反撃</span>：重撃ダメージと見なされる鑑心攻撃力556.67%の<span style=\"color:#c7ffed\";>気動ダメージ</span>を与え、同時に大周天・外のシールドを獲得する（固有スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">我が身に</span>に影響される）。</div>",
+      "name": "己がための命"
+    }
+  },
+  "name": "鑑心",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>拳術を使い、最大4段攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費し、強力な一撃を放ち、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費し、空中から素早く落下し蹴り攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、攻撃を発動し、敵に<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 風儀拳"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重撃・混元一気</span></span><br>【気】が満タン時に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">混元一気</span>を発動し、<span style=\"color:#ffd12f;\" class=\"font-bold\">気の運び</span>状態になる。<br> </span><br><br><span class=\"Title\">気の運び</span></span><br>中断耐性が大幅にアップ、被ダメージが50%軽減される。<br>継続的に【気】を消費して周囲の敵に<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">気の運び</span>の捗りに応じて異なる段階に達成すると：<br>·小周天未達：レベル1のシールドを獲得する。<span style=\"color:#ffd12f;\" class=\"font-bold\">気の運び</span>終了後、前方に<span style=\"color:#ffd12f;\" class=\"font-bold\">衝拳</span>を打ち、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br>·小周天：レベル2のシールドを獲得し、<span style=\"color:#ffd12f;\" class=\"font-bold\">発勁</span>を起こして敵を攻撃して<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">気の運び</span>終了後、前方に<span style=\"color:#ffd12f;\" class=\"font-bold\">【推手】</span>を使い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br>·大周天・内：レベル3のシールドを獲得し、<span style=\"color:#ffd12f;\" class=\"font-bold\">発勁</span>を起こして敵を攻撃して<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">気の運び</span>終了後、前方に<span style=\"color:#ffd12f;\" class=\"font-bold\">【推手】</span>を使い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br>·大周天・外：レベル4のシールドを獲得し、<span style=\"color:#ffd12f;\" class=\"font-bold\">発勁</span>を起こして敵を攻撃して<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>ボタンを離すと、<span style=\"color:#ffd12f;\" class=\"font-bold\">気の運び</span>が中止し、【気】を使い切る。<br>·【気】を使い切ると、<span style=\"color:#ffd12f;\" class=\"font-bold\">気の運び</span>は自動的に終了する。<br> </span><br><br> <span style=\"color:#ffd12f;\" class=\"font-bold\">気の運び</span>終了後、段階に応じてシールドを獲得する。<br> <span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・混元一気</span>で獲得したシールド発動中、6秒ごとに登場キャラのHPを1回回復する。</span><br><br><span class=\"Title\">【気】の獲得方法</span></span><br>【気】は最大120Pt。<br>基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">風儀拳</span>で敵に命中すると、【気】を獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">気の巡り</span>を使うと、【気】を獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">気の巡り・運び反撃</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">気の巡り・鎮め反撃</span>で敵に命中すると、【気】を獲得。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">掌撃の要</span>で敵に命中すると、【気】を獲得。</div>",
+      "name": "共鳴回路: 混元一気"
+    },
+    "introAttacks": {
+      "description": "<div>範囲内の敵を牽引し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 掌撃の要"
+    },
+    "liberationAttacks": {
+      "description": "<div>風の場を発生させ、継続的に範囲内の敵を中心へ向かって引き付け、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。気の場が消える時に再度範囲内の敵に<span style=\"color:#c7ffed\";>気動ダメージ</span>を1回与える。</div>",
+      "name": "共鳴解放: 浄の領域"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに38%の共鳴解放ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "終奏スキル: 化境"
+    },
+    "skillAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を長押しすると、鑑心は<span style=\"color:#ffd12f;\" class=\"font-bold\">ガード</span>の姿勢を構え始める。<br> </span><br><br><span class=\"Title\">気の巡り・運び反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">ガード</span>中に攻撃を受けると、今回のダメージを無効化し、<span style=\"color:#ffd12f;\" class=\"font-bold\">気の巡り・運び反撃</span>を発動して<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">気の巡り・鎮め反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">ガード</span>中に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>ボタンを離すと、<span style=\"color:#ffd12f;\" class=\"font-bold\">ガード</span>を終了して<span style=\"color:#ffd12f;\" class=\"font-bold\">気の巡り・鎮め反撃</span>を発動して<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "共鳴スキル: 気の巡り"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・手甲"
+    }
+  },
+  "teamBuffs": {
+    "Transcendence": {
+      "details": "<div>次の登場キャラに38%の共鳴解放ダメージブーストを付与する。14秒間持続。",
+      "name": "化境"
+    }
+  }
+}

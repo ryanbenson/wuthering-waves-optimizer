@@ -1,0 +1,86 @@
+{
+  "attacks": {
+    "AtonementDMG": "Dégâts Expiation",
+    "BasicAttack1DMG": "Dégâts I",
+    "BasicAttack2DMG": "Dégâts II",
+    "BasicAttack3DMG": "Dégâts III",
+    "BasicAttack4DMG": "Dégâts IV",
+    "BasicAttack5DMG": "Dégâts V",
+    "BlazingWaltzDMG": "Dégâts Valse ardente",
+    "CrimsonBlossomDMG": "Dégâts Fleur Écarlate",
+    "DodgeCounterDMG": "Dégâts Contre-attaque d'esquive",
+    "EphemeralDMG": "Dégâts Eclat éphémère",
+    "FloralRavageDMG": "Dégâts Ravage floral",
+    "HeavyAttackDMG": "Dégâts Attaque lourde",
+    "MidAirAttackDMG": "Dégâts Attaque aérienne",
+    "ViningRondeDMG": "Dégâts Ronde de vigne",
+    "ViningWaltz1DMG": "Dégâts I : Valse Grimpante",
+    "ViningWaltz2DMG": "Dégâts II : Valse Grimpante",
+    "ViningWaltz3DMG": "Dégâts III : Valse Grimpante",
+    "ViningWaltz4DMG": "Dégâts IV : Valse Grimpante"
+  },
+  "buffs": {
+    "InherentSkillEpiphyte": {
+      "details": "<div>Le Bonus de Dégâts d'Attaque normale est augmenté de 15%. Quand vous lancez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>, l'Attaque normale : « <span style=\"color:#ffd12f;\" class=\"font-bold\">Valse grimpante</span> » et l'Attaque normale : « <span style=\"color:#ffd12f;\" class=\"font-bold\">Valse ardente</span> » vous résistez plus fortement à l'interruption.</div>",
+      "name": "Compétence essentielle: Épiphyte"
+    },
+    "InherentSkillSeedbed": {
+      "details": "<div>Augmenter le Bonus de dégâts Havoc de 15%. Le Dégât d'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Élagage</span> est considéré comme celui d'Attaque normale.</div>",
+      "name": "Compétence essentielle: Lit de semence"
+    }
+  },
+  "chains": {
+    "S1SomewhereNoOneTravelled": {
+      "details": "<div>Quand vous lancez la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur éternelle</span> », le Dégât critique est augmenté de 28% pendant 18 secondes. L'effet peut être déclenché 1 fois toutes les 25 secondes.<br>Le Forte circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span> est immunisé contre l'interruption.</div>"
+    },
+    "S2CallingUpontheSilentRose": {
+      "details": "<div>Le multiplicateur de dégâts du Forte circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span> » est augmenté de 120%.</div>"
+    },
+    "S4RootsSetDeepInEternity": {
+      "details": "<div>Après le lancement de la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur Éternelle</span> », le Bonus de Dégâts d'Attaque normale de tous les membres de l'équipe augmente de 25% pendant 30 secondes.</div>"
+    },
+    "S6BBloomForYouThousandTimesOverDeepSlumberBuff": {
+      "details": "<div>Le multiplicateur de dégâts du Forte circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Douce Rêverie</span> » est augmenté de 150% de manière additionnelle.<br>Le Forte circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur vivace</span> » : pendant 15 secondes après le lancement du Forte circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span> », si l'Énergie concertante est pleine et la <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur vivace</span> n'est pas en recharge, la Compétence résonatrice devient la <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur vivace</span>.<br>Quand vous lancez la <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur vivace</span>, vous consommez 50 points d'Énergie concertante pour obtenir 50 Pistils cramoisis. Cette attaque inflige les <span style=\"color:#fcc4db;\">Dégâts Havoc</span> équivalent à 100% du Forte circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span>. Cette attaque peut être lancée 1 fois toutes les 25 secondes et ses dégâts sont considérés comme ceux de l'Attaque normale.<br>Le Forte circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur vivace</span> est immunisé contre l'interruption.</div>"
+    },
+    "S6BloomingforYouThousandsofTimesDeepSlumberEternalFlowerBuff": {
+      "details": "<div>Après le lancement de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur vivace</span>, le <span style=\"color:#ffd12f;\" class=\"font-bold\"> Mode Bourgeonnement</span> est activé et vous allez consommer tous les Bourgeons cramoisis pour augmenter le multiplicateur de dégâts du Forte circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Douce rêverie</span> jusqu'à 250%.</div>"
+    }
+  },
+  "name": "Camellya",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Effectuer jusqu'à 5 attaques consécutives qui infligent des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br>Après avoir lancé l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span> ou l'Attaque lourde<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Élagage</span>, maintenez la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer continuellement et infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br>Vous lancez automatiquement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale V</span> après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde : Élagage</span></span><br>Consommer des points d'Endurance pour attaquer la cible et infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance et effectuer une attaque plongeante qui inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Lancez <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> juste après une <span style=\"color:#ffd12f;\" class=\"font-bold\">esquive</span> réussie pour attaquer la cible. Cette attaque inflige les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Attaques normales: Bourgeonnement"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Quand les <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaques normales</span>, l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Valse Grimpante</span>, l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Valse ardente</span>, l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Ronde de vigne</span>, la Contre-attaque d'esquive <span style=\"color:#ffd12f;\" class=\"font-bold\">Expiation</span>, la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur Écarlate</span> et la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Ravage floral</span> atteignent la cible, vous consommez des Pistils cramoisis pour augmenter le multiplicateur résonant de cette attaque de 150%.<br>Consommez 10 « Pistils cramoisis » pour obtenir 4 points d'Énergie concertante et 1 Bourgeon(s) cramoisi(s) qui existe(nt) pendant 15 secondes. Cet effet peut être accumulé jusqu'à 10 fois.<br> </span><br>  <br><span class=\"Title\">Forte circuit : Eclat éphémère</span></span><br>Quand l'Énergie concertante est pleine et l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span> » n'est pas en recharge, la Compétence résonatrice est remplacée par l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span> ».<br>Le lancement de l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span> » consomme 70 points d'Énergie concertante. Cette attaque inflige les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>, qui sont considérés comme ceux d'Attaque normale. <br>Quand vous lancez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span>, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Bourgeonnement</span> sera activé. Peut être lancé en l'air.<br> </span><br>  <br><span class=\"Title\">Mode Bourgeonnement</span></span><br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Douce rêverie</span> : Le multiplicateur de dégâts des <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaques normales</span>, l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Valse Grimpante</span> », l'Attaque normale «  <span style=\"color:#ffd12f;\" class=\"font-bold\">Ronde de vigne</span> », l'Attaque normale : « <span style=\"color:#ffd12f;\" class=\"font-bold\">Valse ardente</span> », la Contre-attaque d'esquive « <span style=\"color:#ffd12f;\" class=\"font-bold\">Expiation</span> », la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur Écarlate</span> » et celui de la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Ravage floral</span> » sont augmentés de 50%.<br>- Quand vous lancez l' «  <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span> », tous les Bourgeons cramoisis seront consommés. Chaque Bourgeon cramoisi consommé augmente le multiplicateur de dégâts de <span style=\"color:#ffd12f;\" class=\"font-bold\">Douce Rêverie</span> de 5% de manière additionnelle, jusqu'à 50%.<br>- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Bourgeonnement</span>, vous ne pouvez pas accumuler le Bourgeon cramoisi. <br>- Pendant le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Bourgeonnement</span>, le multiplicateur résonant des <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaques normales</span>, de l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Valse Grimpante</span> », l'Attaque normale : « <span style=\"color:#ffd12f;\" class=\"font-bold\">Valse ardente</span> », l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Ronde de vigne</span> », la Contre-attaque d'esquive « <span style=\"color:#ffd12f;\" class=\"font-bold\">Expiation</span>, la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur Écarlate</span> » et de la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Ravage floral</span> » sont réduits à 0%.<br>- Le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Bourgeonnement</span> se termine quand vous changez le personnage.<br>Ce <span style=\"color:#ffd12f;\" class=\"font-bold\">mode</span> est désactivé si vous avez consommé tous les Pistils cramoisis.<br> </span><br><br><span class=\"Title\">Pistils cramoisis</span></span><br>Camellya peut obtenir jusqu'à 100 Pistils cramoisis.<br>Quand vous lancez la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur éternelle</span>, vous obtenez 100 Pistils cramoisis.<br>Quand vous lancez le Forte circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span> », vous obtenez 100 Pistils cramoisis.</div>",
+      "name": "Forte Circuit: Univers végétatif"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer la cible et infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Compétence d'Intro: Fleur éternelle"
+    },
+    "liberationAttacks": {
+      "description": "<div>Attaquer la cible et infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br>Cette attaque peut être effectuée en plein air.</div>",
+      "name": "Libération résonatrice: Cendre de pétales"
+    },
+    "outroAttacks": {
+      "description": "<div>Attaque l'ennemi et inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span> égaux à 329.24% de l'ATQ de Camellya.<br>Après le lancement du Forte circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Eclat éphémère</span> », la prochaine Compétence d'Outro de Camellya « <span style=\"color:#ffd12f;\" class=\"font-bold\">Enlacement</span> » inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span> supplémentaires égaux à 459.02% de son ATQ.</div>",
+      "name": "Compétence d'Outro: Enlacement"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Fleur Écarlate</span></span><br>Attaquer la cible, infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span> et entrer en <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Fleur</span>. Les Dégâts infligés sont considérés comme ceux de l'Attaque normale.<br>Cette attaque peut être effectuée en plein air.<br> </span><br><br><span class=\"Title\">Mode Fleur</span></span><br>- Camellya ne peut pas bouger quand elle est entourée par la vigne.<br>- L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> et l'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Élagage</span> » sont remplacées par l'Attaque normale « <span style=\"color:#ffd12f;\" class=\"font-bold\">Valse Grimpante</span> », qui effectue jusqu'à 4 attaques consécutives et inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Ces dégâts sont considérés comme ceux de l'Attaque normale.<br>- Quand vous lancez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III de la Valse Grimpante</span>, maintenez la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Valse ardente</span> qui inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Puis, vous lancez automatiquement <span style=\"color:#ffd12f;\" class=\"font-bold\">l'Attaque normale IV de la Valse Grimpante</span>.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span> est remplacé par Contre-attaque d'esquive <span style=\"color:#ffd12f;\" class=\"font-bold\">Expiation</span>. Appuyez sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> juste après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie pour attaquer et infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>, qui sont considérés comme ceux de l'Attaque normale.<br>- La Compétence résonatrice est remplacée par la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Ravage floral</span> ». Le <span style=\"color:#ffd12f;\" class=\"font-bold\">Ravage floral</span> inflige des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>, qui sont considérés comme ceux de l'Attaque normale.<br>- Vous pouvez lancer la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Ravage floral</span> » en l'air.<br>- Le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Fleur</span> se termine après avoir lancé la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Ravage Floral</span>.<br>- Si vous utilisez le <span style=\"color:#ffd12f;\" class=\"font-bold\">levitateur</span>, vous quittez le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Fleur</span> ».<br>- Vous pouvez sauter pour lancer l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Ronde de vigne</span>. Cela consomme des points d'Endurance pour attaquer la cible et infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Le <span style=\"color:#ffd12f;\" class=\"font-bold\">Mode Fleur</span> se termine après avoir lancé cette attaque et les Dégâts de celle-ci sont considérés comme ceux de l'Attaque normale.<br>- Vous consommez des points d'Endurance si vous lancez l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Valse Grimpante</span> et l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Valse ardente</span> en l'air.<br>- Si vous lancez la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Ravage floral</span>, vous n'obtenez pas des points d'Endurance.<br>Quand Camellya est en l'air et elle est entourée par la vigne, elle consomme continuellement des points d'Endurance.</div>",
+      "name": "Compétence résonatrice: Spirale florissante"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Sabre"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4RootsSetDeepInEternity": {
+      "details": "<div>Après le lancement de la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Fleur Éternelle</span> », le Bonus de Dégâts d'Attaque normale de tous les membres de l'équipe augmente de 25% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: Racines Enracinées Dans l'Éternité"
+    }
+  }
+}

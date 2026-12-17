@@ -1,0 +1,95 @@
+{
+  "attacks": {
+    "BasicAttack1DMG": "Daño del 1.º ATQ básico",
+    "BasicAttack2DMG": "Daño del 2.º ATQ básico",
+    "BasicAttack3DMG": "Daño del 3.º ATQ básico",
+    "BasicAttack4DMG": "Daño del 4.º ATQ básico",
+    "DodgeCounterDMG": "Contraataque evasivo",
+    "MidAirAttack1DMG": "Daño del 1.º ATQ aéreo",
+    "MidAirAttack2DMG": "Daño del 2.º ATQ aéreo",
+    "MidAirAttack3DMG": "Daño del 3.º ATQ aéreo",
+    "MidAirAttack4DMG": "Daño del 4.º ATQ aéreo",
+    "MidAirHeavyAttackDMG": "Ataque cargado aéreo"
+  },
+  "buffs": {
+    "FieryFeather": {
+      "details": "<div>Al lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Sacrificio llameante</span> en 10 s, el ATQ de Changli aumenta en un 25%, y tras lanzarlo, el efecto termina.</div>",
+      "name": "Pluma ígnea"
+    },
+    "InherentSkillSecretStrategist": {
+      "details": "<div>Cuando Changli lanza Ataque básico: <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera: Conquista</span> o Ataque básico: <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera: Carga</span>, por cada acumulación de \"Manipulación de llamas\", la Bonif. de Daño Fusión de Changli aumenta en un 5%.</div>",
+      "name": "Habilidad inherente: Estrategia secreta"
+    },
+    "InherentSkillSweepingForce": {
+      "details": "<div>Cuando Changli lanza el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Sacrificio llameante</span> o la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Resplandor de lealtad</span>, la Bonif. de Daño Fusión de Changli aumenta en un 20%, y Changli ignora el 15% de la DEF del objetivo al infligir daño.</div>",
+      "name": "Habilidad inherente: Fuerza de barrido"
+    }
+  },
+  "chains": {
+    "SequenceNode1HiddenThoughts": {
+      "details": "<div>Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamas tripartitas</span> y Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Sacrificio llameante</span> aumentan el daño infligido por Changli en un 10% y su resistencia a la interrupción.</div>",
+      "name": "Pensamientos ocultos"
+    },
+    "SequenceNode2PursuitofDesires": {
+      "details": "<div>\"Manipulación de llamas\" aumenta la Prob. CRIT de Changli en un 25% durante 8 s.</div>",
+      "name": "Persecución de deseos"
+    },
+    "SequenceNode3LearnedSecrets": {
+      "details": "<div>El daño de Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Resplandor de lealtad</span> aumenta en un 80%.</div>",
+      "name": "Secretos aprendidos"
+    },
+    "SequenceNode4PolishedWords": {
+      "details": "<div>Después de lanzar la Habilidad Intro, el ATQ de todos los personajes del equipo se incrementa en un 20% durante 30 s.</div>",
+      "name": "Palabras pulidas"
+    },
+    "SequenceNode5SacrificedGains": {
+      "details": "<div>El multiplicador del Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Sacrificio llameante</span> se incrementa en un 50% y su daño infligido aumenta en un 50%.</div>",
+      "name": "Ganancias sacrificadas"
+    },
+    "SequenceNode6RealizedPlans": {
+      "details": "<div>Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Llamas tripartitas</span>, Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Sacrificio llameante</span> y Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Resplandor de lealtad</span> ignoran un 40% adicional de la DEF del objetivo al infligir daño.</div>",
+      "name": "Planes realizados"
+    }
+  },
+  "name": "Changli",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 4 ataques consecutivos, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br>Después de lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque básico</span>, entra en <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera</span> durante 12 s.</span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar hasta 4 ataques consecutivos en el aire, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br>Después de lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">4.º Ataque aéreo</span>, entra en <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera</span> durante 12 s.</span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> en el suelo para consumir resistencia y realizar un golpe ascendente, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>. Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> dentro de un tiempo determinado para lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque aéreo</span>.</span><br><br><span class=\"Title\">Ataque cargado aéreo</span></span><br>Poco después de mantener pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> en el aire o usar <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera: Carga</span>, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para consumir resistencia y realizar un Ataque descendente, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>. Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> dentro de un tiempo determinado para lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">3.º Ataque básico</span>.</span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Evasión</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Ataque normal: Iluminación ardiente"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque cargado: Sacrificio llameante</span></span><br>Cuando lanza el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span>, si Changli tiene 4 acumulaciones de \"Manipulación de llamas\", consume todas las acumulaciones de \"Manipulación de llamas\" para lanzar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Sacrificio llameante</span>, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado como daño de Habilidad de resonancia.<br>Durante el efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Sacrificio llameante</span>, el daño recibido por Changli se reduce en un 40%.</span><br><br><span class=\"Title\">Manipulación de llamas</span></span><br>Máximo de 4 de Manipulación de llamas.<br>Changli obtiene 1 de Manipulación de llamas por cada Ataque básico: <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera: Conquista</span> al golpear.<br>Changli obtiene 1 de Manipulación de llamas por cada Ataque básico: <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera: Carga</span> al golpear.<br>Changli obtiene 4 de Manipulación de llamas por cada Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Resplandor de lealtad</span>.</div>",
+      "name": "Circuito del Forte: Sacrificio llameante"
+    },
+    "introAttacks": {
+      "description": "<div>Changli aparece en el aire, ataca al objetivo y entra en el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera</span> durante 12 s.</div>",
+      "name": "Habilidad Intro: Obediencia de reglas"
+    },
+    "liberationAttacks": {
+      "description": "<div>Inflige <span style=\"color:#fbcaad;\">Daño Fusión</span> a los objetivos cercanos, acumula 4 Manipulaciones de llamas y entra en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Pluma ígnea</span>.<br>Se puede lanzar en el aire.</span><br><br><span class=\"Title\">Pluma ígnea</span></span><br>Al lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Sacrificio llameante</span> en 10 s, el ATQ de Changli aumenta en un 25%, y tras lanzarlo, el efecto termina.</div>",
+      "name": "Liberación de resonancia: Resplandor de lealtad"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene su Daño Fusión amplificado en un 20% y el daño de Liberación de resonancia amplificado en un 25% durante 10 s o hasta cambiar de personaje.</div>",
+      "name": "Habilidad Outro: Estrategia de dualidad"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Vista verdadera: Captura</span></span><br>Después de lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span>, Changli se lanza hacia el enemigo e ingresa en <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera</span> durante 12 s. Al final, realiza un Ataque descendente, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera: Captura</span> tiene 2 intentos iniciales y se puede usar hasta 2 veces. El número de intentos se incrementa en 1 cada 12 s.<br>Se puede lanzar en el aire.</span><br><br><span class=\"Title\">Ataque básico: Vista verdadera: Conquista</span></span><br>Cuando está en <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera</span>, si Changli pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> en el suelo, lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera: Conquista</span>, lanzándose hacia el enemigo e infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado daño de Habilidad de resonancia. Después de lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera: Conquista</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera</span> termina.</span><br><br><span class=\"Title\">Ataque básico: Vista verdadera: Carga</span></span><br>Cuando está en <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera</span>, si Changli <span style=\"color:#ffd12f;\" class=\"font-bold\">salta</span> o pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> en el aire, lanza <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera: Carga</span>, lanzándose hacia el enemigo e infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado daño de Habilidad de resonancia. Después de lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera: Carga</span>, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Vista verdadera</span> termina.</div>",
+      "name": "Habilidad de resonancia: Llamas tripartitas"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Espada"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillStrategyofDuality": {
+      "details": "<div>El personaje entrante tiene su Daño Fusión amplificado en un 20% y el daño de Liberación de resonancia amplificado en un 25% durante 10 s o hasta cambiar de personaje.</div>",
+      "name": "Outro Skill: Estrategia de dualidad"
+    },
+    "SequenceNode4PolishedWords": {
+      "details": "<div>Después de lanzar la Habilidad Intro, el ATQ de todos los personajes del equipo se incrementa en un 20% durante 30 s.</div>",
+      "name": "Sequence Node 4: Palabras pulidas"
+    }
+  }
+}

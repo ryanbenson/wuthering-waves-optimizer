@@ -29,7 +29,7 @@
         <div class="flex-1 min-w-0">
           <div class="flex items-center gap-2 flex-wrap">
             <span class="font-bold text-sm truncate" :class="rankTextClass">
-              {{ echoName || "Select echo" }}
+              {{ echoShownName || "Select echo" }}
             </span>
           </div>
           <div class="flex items-center gap-1.5 flex-wrap mt-0.5">
@@ -141,6 +141,7 @@
 </template>
 
 <script setup lang="ts">
+import { setDisplayName } from "../i18n/displayNames";
 // v3 (liveResultBar) inventory tile: same layout as CalculatorEchoTile.vue's
 // collapsed state — name/set/CV header, status row, main stat line, action
 // column beside the substat list — minus everything character-specific
@@ -206,7 +207,7 @@ const {
   mainStatValue,
   echoFreeSubStatType,
   echoFreeSubStatValue,
-  echoName,
+  echoShownName,
   echoImage,
   hasSubStats,
   isEchoIncomplete,
@@ -229,7 +230,10 @@ const {
 
 const { echoRating, echoRatingBadgeClass } = useEchoRating(props);
 
-const echoSetLabel = computed(() => (props.echoSet ? getEchoSetLabelByType(props.echoSet) : ""));
+// In the chosen language (#783).
+const echoSetLabel = computed(() =>
+  props.echoSet ? setDisplayName(props.echoSet, getEchoSetLabelByType(props.echoSet)) : "",
+);
 const echoSetIcon = computed(() => (props.echoSet ? getEchoSetIconByType(props.echoSet) : ""));
 
 const rankBorderClass = computed(() => ({

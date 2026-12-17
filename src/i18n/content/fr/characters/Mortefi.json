@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "ImpromptuShowDodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "ImpromptuShowStage1DMG": "Dégât (I)",
+    "ImpromptuShowStage2DMG": "Dégât (II)",
+    "ImpromptuShowStage3DMG": "Dégât (III)"
+  },
+  "buffs": {
+    "InherentSkillHarmonicControl": {
+      "details": "<div>Après avoir lancé la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Variation passionnée</span>, pendant 8 secondes, les dégâts de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Fugue Furieuse</span> sont augmentés de 25%.</div>",
+      "name": "Compétence essentielle: Harmonie maîtrisée"
+    },
+    "InherentSkillRhythmicVibrato": {
+      "details": "<div>Quand la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Rhapsodie ailée</span> est en vigueur, chaque fois que la <span style=\"color:#ffd12f;\" class=\"font-bold\">Note renforcée</span> atteint l'ennemi, les dégâts de la prochaine <span style=\"color:#ffd12f;\" class=\"font-bold\">Note renforcée</span> augmentent de 1.5%. Cet effet peut être déclenché une fois toutes les 0.35 secondes, il peut être accumulé jusqu'à 50 fois.<br>L'effet est réinitialisé lorsque la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Rhapsodie ailée</span> est terminée.</div>",
+      "name": "Compétence essentielle: Rythme libre"
+    }
+  },
+  "chains": {
+    "SequenceNode1SolitaryEtude": {
+      "details": "<div>Quand le buff de la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Rhapsodie ailée</span> est activé, lorsque les personnages de l'Équipe utilisent la Compétence résonatrice, Mortefi effectue une attaque coopérative avec sa Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\"> Note renforcée</span> ». Il lance 2 Notes renforcées et inflige des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.</div>",
+      "name": "Etudes solidaires"
+    },
+    "SequenceNode2HypocriticalHymn": {
+      "details": "<div>Après avoir utilisé la compétence d'Écho, récupérer 10 points d'énergie résonatrices supplémentaires. Cet effet peut être déclenché une fois toutes les 20 secondes.</div>",
+      "name": "Hymnes hypocrites"
+    },
+    "SequenceNode3FlamingRecitativo": {
+      "details": "<div>Lorsque le buff de Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Rhapsodie ailée</span> est activé, les dégâts critiques de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\"> Note renforcée</span> augmentent de 30%.</div>",
+      "name": "Récitatif en feu"
+    },
+    "SequenceNode4CatharticWaltz": {
+      "details": "<div>La durée de la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Rhapsodie ailée</span> est prolongée de 7 secondes.</div>",
+      "name": "Valse de la Catharsis"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>Après avoir utilisé la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Finale violente</span>, l'ATQ des membres de l'Équipe augmente de 20% pendant 20 seconde.</div>",
+      "name": "Rage sans parole"
+    },
+    "SequenceNodeFuneraryQuartet": {
+      "details": "<div>Lorsque la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\"> Variante passionnée</span> et la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Fugue Furieuse</span> atteignent l'adversaire, elles effectuent des attaques coopératives et déclenchent 4 coups de la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Note renforcée</span>. Cette attaque inflige des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>. Les dégâts de cette Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Note renforcée</span> réduisent : 50%.</div>"
+    }
+  },
+  "name": "Mortefi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaquer l'ennemi avec des pistolets et des flammes 4 fois et infliger des <span style=\"color:#fbcaad;\">Dégâts de Fusion</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Viser pour effectuer une attaque plus puissante. Charger et attaquer pour infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour attaquer l'ennemi en l'air et infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'esquive </span></span><br>Après avoir réussi à <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiver</span> une attaque, appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.</div>",
+      "name": "Attaques normales: Spectacle impromptu"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Compétence résonatrice : Fugue Furieuse</span></span><br>Quand la « Furie » de Mortefi atteint 100, sa <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> est remplacée par la <span style=\"color:#ffd12f;\" class=\"font-bold\">Fugue Furieuse</span>.<br><br>Quand vous utilisez la Fugue Furieuse, consommez toutes les « Furies » pour lancer un éclair de feu à grande vitesse et infliger <span style=\"color:#fbcaad;\">des Dégâts Fusion</span>. Ces dégâts sont ceux de la Compétence résonatrice.<br><br> </span><br><br><span class=\"Title\">Règles de récupération de la « Furie »</span></span><br>La « Furie » maximale : 100 points.<br><br>Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale : Spectacle impromptu</span> atteint l'ennemi, elle récupère la « Furie ».<br><br>Quand la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro : Cacophonie</span> atteint l'ennemi, elle récupère la « Furie ».<br><br>Quand la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice : Variation passionnée</span> atteint l'ennemi, elle récupère la « Furie ».<br><br>5 secondes après l'utilisation de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro : Variation passionnée</span>, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale : Spectacle impromptu</span> récupère la « Furie » supplémentaire.</div>",
+      "name": "Forte Circuit: Fugue Furieuse"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer en infligeant <span style=\"color:#fbcaad;\">Dégâts de fusion</span>.</div>",
+      "name": "Compétence d'Intro: Cacophonie"
+    },
+    "liberationAttacks": {
+      "description": "<div>Infliger les <span style=\"color:#fbcaad;\">Dégâts de Fusion</span> et accorder le bonus  <span style=\"color:#ffd12f;\" class=\"font-bold\">Rhapsodie ailée</span> à tous les personnages de l'équipe. <br> </span><br><br><span class=\"Title\">Rhapsodie ailée</span></span><br>- Lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> du membre actif de l'équipe atteint l'ennemi, effectuer une attaque coopérative et lancer 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Note(s) renforcée(s)</span>.<br>- Lorsque l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> du membre actif de l'équipe atteint l'ennemi, effectuer une attaque coopérative, lancer 2 <span style=\"color:#ffd12f;\" class=\"font-bold\">Note(s) renforcée(s)</span>. <br>- Vous pouvez effectuer une attaque coopérative toutes les 0.35 secondes. <br> </span><br> <br><span class=\"Title\">Notes renforcées</span></span><br> <br>Infliger les <span style=\"color:#fbcaad;\">Dégâts de Fusion</span>.</div>",
+      "name": "Libération résonatrice: Finale violente"
+    },
+    "outroAttacks": {
+      "description": "<div>Les dégâts de l'Attaque lourde du prochain personnage qui entre dans le combat sont intensifiés de 38%. Cet effet dure 14 secondes. L'effet se termine si vous changez de personnage.</div>",
+      "name": "Compétence d'Outro: Transposition rageuse"
+    },
+    "skillAttacks": {
+      "description": "<div>Lancer un éclair de feu rapide vers l'avant pour infliger des <span style=\"color:#fbcaad;\">Dégâts Fusion</span>.</div>",
+      "name": "Compétence résonatrice: Variation passionnée"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Pistolets"
+    }
+  },
+  "teamBuffs": {
+    "RageTransposition": {
+      "details": "<div>Les dégâts de l'Attaque lourde du prochain personnage qui entre dans le combat sont intensifiés de 38%. Cet effet dure 14 secondes.",
+      "name": "Outro: Transposition rageuse"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>Après avoir utilisé la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Finale violente</span>, l'ATQ des membres de l'Équipe augmente de 20% pendant 20 seconde.</div>",
+      "name": "Sequence Node 6: Rage sans parole"
+    }
+  }
+}

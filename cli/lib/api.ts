@@ -1,9 +1,17 @@
-const CHARACTER_API_BASE = "https://api-v2.encore.moe/api/en/character";
-const CHARACTER_LIST_URL = `${CHARACTER_API_BASE}`;
-const WEAPON_API_BASE = "https://api-v2.encore.moe/api/en/weapon";
-const WEAPON_LIST_URL = `${WEAPON_API_BASE}?v=Beta`;
-const ECHO_API_BASE = "https://api-v2.encore.moe/api/en/echo";
-const ECHO_LIST_URL = `${ECHO_API_BASE}`;
+/**
+ * Languages the game text is fetched in besides English (#783, ADR 0068).
+ * English is the source: it's written into the content files, and every other
+ * language goes to src/i18n/content/<lang>/. The codes are the API's.
+ */
+export const CONTENT_LANGUAGES = ["zh-Hans", "zh-Hant", "ja", "ko", "de", "fr", "es"] as const;
+export type ContentLanguage = (typeof CONTENT_LANGUAGES)[number];
+export type ApiLanguage = "en" | ContentLanguage;
+
+const API_ROOT = "https://api-v2.encore.moe/api";
+const apiBase = (area: "character" | "weapon" | "echo" | "monster", lang: ApiLanguage = "en") =>
+  `${API_ROOT}/${lang}/${area}`;
+
+const WEAPON_API_BASE = apiBase("weapon");
 
 /** Appends Encore's `v=Beta` query param, which switches responses to the beta-server dataset (may include unreleased content). */
 export function withBetaParam(url: string, beta: boolean): string {
@@ -121,10 +129,10 @@ async function fetchJson<T>(url: string): Promise<T> {
 }
 
 export async function fetchCharacterList(
-  options: { beta?: boolean } = {},
+  options: { beta?: boolean; lang?: ApiLanguage } = {},
 ): Promise<ApiCharacterListItem[]> {
   const data = await fetchJson<CharacterListResponse>(
-    withBetaParam(CHARACTER_LIST_URL, options.beta ?? false),
+    withBetaParam(apiBase("character", options.lang), options.beta ?? false),
   );
   // API returns oldest-first; reverse so newest characters appear first.
   return [...data.roleList].reverse();
@@ -200,10 +208,10 @@ export function getCharacterName(detail: ApiCharacterDetail): string {
 
 export async function fetchCharacterDetail(
   id: number,
-  options: { beta?: boolean } = {},
+  options: { beta?: boolean; lang?: ApiLanguage } = {},
 ): Promise<ApiCharacterDetail> {
   const data = await fetchJson<ApiCharacterDetail & { roleList?: unknown }>(
-    withBetaParam(`${CHARACTER_API_BASE}/${id}`, options.beta ?? false),
+    withBetaParam(`${apiBase("character", options.lang)}/${id}`, options.beta ?? false),
   );
 
   if (data.roleList !== undefined) {
@@ -229,6 +237,7 @@ export interface ApiWeaponDetail {
   WeaponTypeName: string;
   ResonName: string;
   Desc: string;
+  DescParams?: Array<{ ArrayString: string[] }>;
   ObtainedShowDescription?: string;
   BgDescription?: string;
   AttributesDescription?: string;
@@ -245,8 +254,10 @@ interface WeaponListResponse {
   weapons: ApiWeaponListItem[];
 }
 
-export async function fetchWeaponList(): Promise<ApiWeaponListItem[]> {
-  const data = await fetchJson<WeaponListResponse>(WEAPON_LIST_URL);
+export async function fetchWeaponList(
+  options: { lang?: ApiLanguage } = {},
+): Promise<ApiWeaponListItem[]> {
+  const data = await fetchJson<WeaponListResponse>(`${apiBase("weapon", options.lang)}?v=Beta`);
   return [...data.weapons].reverse();
 }
 
@@ -296,9 +307,12 @@ export function getWeaponName(detail: ApiWeaponDetail): string {
   return name;
 }
 
-export async function fetchWeaponDetail(id: number): Promise<ApiWeaponDetail> {
+export async function fetchWeaponDetail(
+  id: number,
+  options: { lang?: ApiLanguage } = {},
+): Promise<ApiWeaponDetail> {
   const data = await fetchJson<ApiWeaponDetail & { weapons?: unknown }>(
-    `${WEAPON_API_BASE}/${id}?v=Beta`,
+    `${options.lang ? apiBase("weapon", options.lang) : WEAPON_API_BASE}/${id}?v=Beta`,
   );
 
   if (data.weapons !== undefined) {
@@ -308,9 +322,19 @@ export async function fetchWeaponDetail(id: number): Promise<ApiWeaponDetail> {
   return data;
 }
 
+export interface ApiEchoFetter {
+  Id: number;
+  /** Pieces needed: 2, 3, 5 (1 for one-piece sets). */
+  Key: number;
+  Name: string;
+  /** A template: values are `{0}`, `{1}`... (older sets have them inline). */
+  EffectDescription?: string;
+}
+
 export interface ApiEchoFetterGroup {
   Id: number;
   Name: string;
+  Fetters?: ApiEchoFetter[];
 }
 
 export interface ApiEchoListItem {
@@ -327,16 +351,33 @@ interface EchoListResponse {
 }
 
 export async function fetchEchoList(
-  options: { beta?: boolean } = {},
+  options: { beta?: boolean; lang?: ApiLanguage } = {},
 ): Promise<ApiEchoListItem[]> {
   const data = await fetchJson<EchoListResponse>(
-    withBetaParam(ECHO_LIST_URL, options.beta ?? false),
+    withBetaParam(apiBase("echo", options.lang), options.beta ?? false),
   );
   return data.Echo;
 }
 
-const MONSTER_API_BASE = "https://api-v2.encore.moe/api/en/monster";
-const MONSTER_LIST_URL = `${MONSTER_API_BASE}`;
+/** The parts of an echo's detail used for its text in other languages (#783 PR 3d). */
+export interface ApiEchoDetail {
+  MonsterId?: number;
+  Skill?: {
+    /** The skill text with rank 5 values filled in; paragraphs split by `<br>`. */
+    DescriptionEx?: string;
+    /** Each rank's values, in the order the text uses them. */
+    LevelDescStrArray?: Array<{ ArrayString: string[] }>;
+  };
+}
+
+export async function fetchEchoDetail(
+  id: number,
+  options: { lang?: ApiLanguage; beta?: boolean } = {},
+): Promise<ApiEchoDetail> {
+  return fetchJson<ApiEchoDetail>(withBetaParam(`${apiBase("echo", options.lang)}/${id}`, options.beta ?? false));
+}
+
+const MONSTER_API_BASE = apiBase("monster");
 
 export interface ApiMonsterListItem {
   Id: number;
@@ -354,8 +395,10 @@ interface MonsterListResponse {
   monsterList: ApiMonsterListItem[];
 }
 
-export async function fetchMonsterList(): Promise<ApiMonsterListItem[]> {
-  const data = await fetchJson<MonsterListResponse>(MONSTER_LIST_URL);
+export async function fetchMonsterList(
+  options: { lang?: ApiLanguage } = {},
+): Promise<ApiMonsterListItem[]> {
+  const data = await fetchJson<MonsterListResponse>(apiBase("monster", options.lang));
   return data.monsterList;
 }
 

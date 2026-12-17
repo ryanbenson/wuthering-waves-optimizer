@@ -5,7 +5,7 @@
     class="app-update-banner flex flex-col items-center gap-2 md:flex-row md:flex-wrap md:gap-4 bg-base-200 border-b border-base-300 px-4 py-2.5"
     data-test-update-banner>
     <div class="flex items-center gap-2 min-w-0">
-      <span class="badge badge-sm badge-primary badge-outline shrink-0">New</span>
+      <span class="badge badge-sm badge-primary badge-outline shrink-0">{{ t("common.new") }}</span>
       <span class="text-sm truncate">{{ headline }}</span>
     </div>
     <div class="flex items-center gap-2 md:ml-auto shrink-0">
@@ -15,12 +15,12 @@
         class="btn btn-ghost btn-xs"
         data-test-update-banner-changelog
         @click="openWhatsNew">
-        See what's new
+        {{ t("banner.seeWhatsNew") }}
       </button>
       <button
         type="button"
         class="btn btn-circle btn-ghost btn-xs"
-        aria-label="Dismiss"
+        :aria-label="t('common.dismiss')"
         data-test-update-banner-dismiss
         @click="dismiss">
         <svg
@@ -41,19 +41,18 @@
 
   <AppModal
     ref="whatsNewRef"
-    title="What's new in the v3 UI"
+    :title="t('banner.title')"
     box-class="max-w-4xl"
     :lazy="false"
     data-test-whats-new-v3-modal>
     <p class="text-sm opacity-70 mt-1">
-      The v3 UI is now the default: a redesign of the app focused on quick insights and
-      actions. Here are the highlights:
+      {{ t("banner.intro") }}
     </p>
 
     <div class="grid grid-cols-1 gap-4 mt-4">
       <div
         v-for="feature in v3Features"
-        :key="feature.title"
+        :key="feature.key"
         class="card bg-base-200 border border-base-300">
         <figure class="v3-feature-figure">
           <template v-for="image in feature.images" :key="image.src">
@@ -61,7 +60,7 @@
               v-if="!failedImages.has(image.src)"
               type="button"
               class="v3-feature-figure__item"
-              :aria-label="`View full size: ${image.alt}`"
+              :aria-label="t('banner.viewFullSize', { name: image.alt })"
               @click="openLightbox(image)">
               <img :src="image.src" :alt="image.alt" loading="lazy" @error="handleImageError(image.src)" />
               <span class="v3-feature-figure__zoom-hint" aria-hidden="true">
@@ -91,13 +90,11 @@
     </div>
 
     <p class="text-xs opacity-50 mt-4">
-      Prefer the previous layout? The classic UI is still available for now: switch to it here,
-      from the theme menu, or in Settings. Your builds and echoes are shared between both. If
-      you find issues or have suggestions, drop them in the Discord.
+      {{ t("banner.classicNote") }}
     </p>
     <div class="modal-action flex-wrap">
       <RouterLink to="/updates" class="btn btn-ghost btn-sm" @click="closeWhatsNew">
-        Full changelog
+        {{ t("banner.fullChangelog") }}
       </RouterLink>
       <button
         v-if="!isClassicUi"
@@ -105,7 +102,7 @@
         class="btn btn-ghost btn-sm"
         data-test-whats-new-use-classic
         @click="setClassicUiAndClose(true)">
-        Switch to the classic UI
+        {{ t("banner.switchToClassic") }}
       </button>
       <button
         v-else
@@ -113,7 +110,7 @@
         class="btn btn-primary btn-sm"
         data-test-whats-new-use-v3
         @click="setClassicUiAndClose(false)">
-        Switch to the v3 UI
+        {{ t("banner.switchToV3") }}
       </button>
     </div>
   </AppModal>
@@ -134,11 +131,14 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, onBeforeUnmount, onMounted, reactive, ref } from "vue";
 import { useSettingsStore } from "../stores/settings";
 import { useClassicUi } from "../composables/useClassicUi";
 import { currentAnnouncement, type Announcement } from "../content/updates";
 import AppModal from "./AppModal.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "AppUpdateBanner" });
 
@@ -177,77 +177,78 @@ const ASSET_BASE = "https://ryanbenson.github.io/wuthering-waves-assets/wt-info"
 
 const v3Features = [
   {
-    title: "Character control panel",
-    description:
-      "Manage a character's core info from one control panel, reachable anywhere in their build.",
+    key: "characterPanel",
+    get title() { return t("banner.features.characterPanel.title"); },
+    get description() { return t("banner.features.characterPanel.description"); },
     images: [
-      { src: `${ASSET_BASE}/v3-whats-new-character-panel.png`, alt: "Character control panel" },
+      { src: `${ASSET_BASE}/v3-whats-new-character-panel.png`, get alt() { return t("banner.images.characterControlPanel"); } },
     ],
   },
   {
-    title: "Collapsible detail panel",
-    description:
-      "Show or hide the full breakdown of stats, attacks, and rotations in one organized panel - and pin it open if you want it to stay put.",
+    key: "detailPanel",
+    get title() { return t("banner.features.detailPanel.title"); },
+    get description() { return t("banner.features.detailPanel.description"); },
     images: [
       {
         src: `${ASSET_BASE}/v3-whats-new-detail-panel.gif`,
-        alt: "Collapsible detail panel being shown, hidden, and pinned open",
+        get alt() { return t("banner.images.collapsibleDetailPanelBeingShownHiddenAndPinnedOpen"); },
       },
     ],
   },
   {
-    title: "Damage monitor",
-    description:
-      "See how an attack or rotation's damage changes live as you tweak your build, with a +/- delta callout and a running view of your key stats.",
+    key: "damageMonitor",
+    get title() { return t("banner.features.damageMonitor.title"); },
+    get description() { return t("banner.features.damageMonitor.description"); },
     images: [
       {
         src: `${ASSET_BASE}/v3-whats-new-damage-monitor-delta.gif`,
-        alt: "Damage monitor showing its normal and +/- delta states",
+        get alt() { return t("banner.images.damageMonitorShowingItsNormalAndDeltaStates"); },
       },
     ],
   },
   {
-    title: "Buffs & resonance chains",
-    description:
-      "Character buffs and resonance chains are streamlined right on the character page, so they're easier to find and manage.",
+    key: "buffsChains",
+    get title() { return t("banner.features.buffsChains.title"); },
+    get description() { return t("banner.features.buffsChains.description"); },
     images: [
-      { src: `${ASSET_BASE}/v3-whats-new-buffs-chains.png`, alt: "Buffs and resonance chains" },
+      { src: `${ASSET_BASE}/v3-whats-new-buffs-chains.png`, get alt() { return t("banner.images.buffsAndResonanceChains"); } },
     ],
   },
   {
-    title: "Weapons",
-    description:
-      "See every weapon's impact at a glance, plus a ranked list of recommended weapons per character so you can equip the best one fast.",
-    images: [{ src: `${ASSET_BASE}/v3-whats-new-weapons.png`, alt: "Weapons" }],
+    key: "weapons",
+    get title() { return t("banner.features.weapons.title"); },
+    get description() { return t("banner.features.weapons.description"); },
+    images: [{ src: `${ASSET_BASE}/v3-whats-new-weapons.png`, get alt() { return t("banner.images.weapons"); } }],
   },
   {
-    title: "Echoes",
-    description:
-      "Substats that actually matter are called out, with a rollup of your substats and rolls, an Echo Score, and an Echo Browser that shows each echo's damage impact at a glance.",
+    key: "echoes",
+    get title() { return t("banner.features.echoes.title"); },
+    get description() { return t("banner.features.echoes.description"); },
     images: [
-      { src: `${ASSET_BASE}/v3-whats-new-echoes.png`, alt: "Echo panel" },
-      { src: `${ASSET_BASE}/v3-whats-new-echo-browser.png`, alt: "Echo browser" },
+      { src: `${ASSET_BASE}/v3-whats-new-echoes.png`, get alt() { return t("banner.images.echoPanel"); } },
+      { src: `${ASSET_BASE}/v3-whats-new-echo-browser.png`, get alt() { return t("banner.images.echoBrowser"); } },
     ],
   },
   {
-    title: "Rotations",
-    description:
-      "See damage for each rotation and a per-action damage breakdown, plus faster setup - paste a text rotation and map it straight to actions.",
-    images: [{ src: `${ASSET_BASE}/v3-whats-new-rotations.png`, alt: "Rotations" }],
+    key: "rotations",
+    get title() { return t("banner.features.rotations.title"); },
+    get description() { return t("banner.features.rotations.description"); },
+    images: [{ src: `${ASSET_BASE}/v3-whats-new-rotations.png`, get alt() { return t("banner.images.rotations"); } }],
   },
   {
-    title: "Custom & team buffs",
-    description:
-      "Custom and team buffs now show live previews and summaries of their stats, so you can see the effect before you commit.",
+    key: "customTeamBuffs",
+    get title() { return t("banner.features.customTeamBuffs.title"); },
+    get description() { return t("banner.features.customTeamBuffs.description"); },
     images: [
-      { src: `${ASSET_BASE}/v3-whats-new-custom-buffs.png`, alt: "Custom buffs" },
-      { src: `${ASSET_BASE}/v3-whats-new-team-buffs.png`, alt: "Team buffs" },
+      { src: `${ASSET_BASE}/v3-whats-new-custom-buffs.png`, get alt() { return t("banner.images.customBuffs"); } },
+      { src: `${ASSET_BASE}/v3-whats-new-team-buffs.png`, get alt() { return t("banner.images.teamBuffs"); } },
     ],
   },
   {
-    title: "Inventory",
-    description: "The inventory has been redesigned end to end.",
-    images: [{ src: `${ASSET_BASE}/v3-whats-new-inventory.png`, alt: "Inventory" }],
+    key: "inventory",
+    get title() { return t("banner.features.inventory.title"); },
+    get description() { return t("banner.features.inventory.description"); },
+    images: [{ src: `${ASSET_BASE}/v3-whats-new-inventory.png`, get alt() { return t("banner.images.inventory"); } }],
   },
 ];
 

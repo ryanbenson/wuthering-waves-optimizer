@@ -1,0 +1,93 @@
+{
+  "attacks": {
+    "ConcentrationHealing": "念意治疗量",
+    "DestinedPromiseDodgeCounterDMG": "闪避反击伤害",
+    "DestinedPromiseHeavyAttackDMG": "重击伤害",
+    "DestinedPromiseMidAirAttackDMG": "空中攻击伤害",
+    "DestinedPromiseStage1DMG": "第一段伤害",
+    "DestinedPromiseStage3DMG": "第三段伤害",
+    "MomentaryUnionHealing": "刹那合弥治疗量",
+    "OverflowingFrostHealing": "覆雪流盈治疗量",
+    "RemnantEntitiesHealing": "频隙回响治疗量"
+  },
+  "buffs": {
+    "InherentSkillHarmonicRange": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">应急预案</span>时，忧昙会留下一片<span style=\"color:#ffd12f;\" class=\"font-bold\">天籁</span>，存在时间15秒。<br> </span><br><br><span class=\"Title\">天籁</span></span><br>拾取天籁的角色攻击提升15%，持续20秒。</div>",
+      "name": "固有技能: 泛音区间"
+    },
+    "InherentSkillStimulusFeedback": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>每次命中目标时，都能为附近队伍中生命值最少的角色回复生命值，回复量为白芷自身0.25%生命上限。</div>",
+      "name": "固有技能: 激策回馈"
+    }
+  },
+  "chains": {
+    "SequenceNode1ComplexSimplicity": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">应急预案</span>时，每消耗1点【念意】，白芷额外回复2.5点共鸣能量。</div>",
+      "name": "极简与繁复"
+    },
+    "SequenceNode2SilentTundra": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">应急预案</span>时，若有4点【念意】，白芷的冷凝伤害加成提升15%，治疗效果加成提升15%，持续12秒。</div>",
+      "name": "沉默的冰原"
+    },
+    "SequenceNode3VeritasLuxMea": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">覆雪流盈</span>时，白芷的生命上限提升12%，持续10秒。</div>",
+      "name": "真理的崇奉"
+    },
+    "SequenceNode4EternalVerity": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">刹那合弥</span>时，共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">频隙回响</span>获得强化：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">频隙回响</span>增加2段；<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">频隙回响</span>治疗倍率提升20%；<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">频隙回响</span>额外造成白芷1.20%生命值上限的<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</div>",
+      "name": "被追溯的本源"
+    },
+    "SequenceNode5AWishAnswered": {
+      "details": "<div>队伍中的白芷存活时，若队伍中的角色（不包含白芷）失去意识，立刻为该角色恢复意识并回复该角色生命上限100%的生命值，该效果每10分钟可触发1次。</div>",
+      "name": "被回应的祈愿"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>角色拾取固有技能<span style=\"color:#ffd12f;\" class=\"font-bold\">天籁</span>时，附近队伍中所有角色的冷凝伤害加成提升12%，持续20秒。</div>",
+      "name": "闻道者的觉悟"
+    }
+  },
+  "name": "白芷",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>指挥忧昙进行最多4段的连续攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>持续消耗耐力，牵引忧昙攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。重击期间可控制忧昙进行移动。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力，在空中召唤忧昙进行下落攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</div>",
+      "name": "常态攻击: 应许"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">忧昙</span></span><br>与白芷存在精神连接、能响应其意愿的回音生物，继承白芷的全部属性。白芷闪避时，忧昙会回到白芷身边。<br> </span><br><br><span class=\"Title\">念意</span></span><br>通过施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">应急预案</span>时，消耗所有【念意】，持续为附近队伍中所有角色回复生命值，每消耗1点【念意】则回复1次生命值，每次回复间隔2秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>消耗【念意】时，白芷额外回复协奏能量和共鸣能量。<br>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">应急预案</span>消耗【念意】时，白芷额外回复协奏能量。<br> </span><br><br><span class=\"Title\">念意获取规则</span></span><br>【念意】上限4点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>命中目标时，获得1点【念意】。</div>",
+      "name": "共鸣回路: 溯生环复"
+    },
+    "introAttacks": {
+      "description": "<div>白芷召唤忧昙，进行1次俯冲攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，并为附近队伍中所有角色回复生命值。</div>",
+      "name": "变奏技能: 覆雪流盈"
+    },
+    "liberationAttacks": {
+      "description": "<div>召唤忧昙瞬间为附近队伍中所有角色回复生命值，并依次产生4段<span style=\"color:#ffd12f;\" class=\"font-bold\">频隙回响</span>。<br> </span><br><br><span class=\"Title\">频隙回响</span></span><br>频隙回响会跟随队伍中登场角色，每2.5秒会消耗1段<span style=\"color:#ffd12f;\" class=\"font-bold\">频隙回响</span>进行协同攻击，命中目标时造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，并以命中点为中心，为附近队伍中所有角色回复生命值。</div>",
+      "name": "共鸣解放: 刹那合弥"
+    },
+    "outroAttacks": {
+      "description": "<div>持续为下一位登场角色回复生命值，每3秒回复白芷1.54%生命上限的生命值，持续30秒。受到此治疗效果时，角色全伤害加深15%，持续6秒。</div>",
+      "name": "延奏技能: 命源输送"
+    },
+    "skillAttacks": {
+      "description": "<div>呼唤忧昙攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，并立即为附近队伍中所有角色回复生命值。</div>",
+      "name": "共鸣技能: 应急预案"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·音感仪"
+    }
+  },
+  "teamBuffs": {
+    "Euphonia": {
+      "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">应急预案</span>时，忧昙会留下一片<span style=\"color:#ffd12f;\" class=\"font-bold\">天籁</span>，存在时间15秒。<span class=\"Title\">天籁</span></span> 拾取天籁的角色攻击提升15%，持续20秒。"
+    },
+    "RejuvinatingFlow": {
+      "details": "<div>持续为下一位登场角色回复生命值，每3秒回复白芷1.54%生命上限的生命值，持续30秒。受到此治疗效果时，角色全伤害加深15%，持续6秒。",
+      "name": "命源输送"
+    },
+    "SequenceNode6SeekersDevotion": {
+      "details": "<div>角色拾取固有技能<span style=\"color:#ffd12f;\" class=\"font-bold\">天籁</span>时，附近队伍中所有角色的冷凝伤害加成提升12%，持续20秒。",
+      "name": "Sequence Node 6: 闻道者的觉悟"
+    }
+  }
+}

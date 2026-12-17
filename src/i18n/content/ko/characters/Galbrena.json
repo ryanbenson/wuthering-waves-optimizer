@@ -1,0 +1,109 @@
+{
+  "attacks": {
+    "BasicAttackSeraphicExecutionStage1DMG": "일반 공격 · 데빌 헌터의 처형 1단 피해",
+    "BasicAttackSeraphicExecutionStage2DMG": "일반 공격 · 데빌 헌터의 처형 2단 피해",
+    "BasicAttackSeraphicExecutionStage3DMG": "일반 공격 · 데빌 헌터의 처형 3단 피해",
+    "BasicAttackSeraphicExecutionStage4DMG": "일반 공격 · 데빌 헌터의 처형 4단 피해",
+    "BasicAttackSeraphicExecutionStage5DMG": "일반 공격 · 데빌 헌터의 처형 5단 피해",
+    "BasicAttackStage1DMG": "일반 공격 1단 피해",
+    "BasicAttackStage2DMG": "일반 공격 2단 피해",
+    "BasicAttackStage3DMG": "일반 공격 3단 피해",
+    "BasicAttackStage4DMG": "일반 공격 4단 피해",
+    "DodgeCounterBloodforBloodDMG": "회피 반격 · 피의 복수 피해",
+    "DodgeCounterPurgatoryScourgeDMG": "회피 반격 · 죄와 벌 피해",
+    "HeavyAttackFlamewingVerdictStage1DMG": "강공격 · 불타는 깃털의 단죄 1단 피해",
+    "HeavyAttackFlamewingVerdictStage2DMG": "강공격 · 불타는 깃털의 단죄 2단 피해",
+    "HeavyAttackFlamewingVerdictStage3DMG": "강공격 · 불타는 깃털의 단죄 3단 피해",
+    "HeavyAttackVolleyofDeathStage1DMG": "강공격 · 살육 점화 1단 피해",
+    "HeavyAttackVolleyofDeathStage2DMG": "강공격 · 살육 점화 2단 피해",
+    "HeavyAttackVolleyofDeathStage3DMG": "강공격 · 살육 점화 3단 피해",
+    "HellstrideDMG": "지옥 관통 피해",
+    "MidairAttackAshfallBarragePlungingAttackDMG": "공중 공격 · 탄알 폭우 낙하 공격 피해",
+    "MidairAttackAshfallBarrageSustainedFireDMG": "공중 공격 · 탄알 폭우 지속 연사 피해",
+    "MidairAttackHellsentBarragePlungingAttackDMG": "공중 공격 · 불지옥 폭풍 낙하 공격 피해",
+    "MidairAttackHellsentBarrageSustainedFireDMG": "공중 공격 · 불지옥 폭풍 지속 연사 피해",
+    "ResonanceSkillAscentofMaliceDMG": "공명 스킬 · 어둠 날개의 비상 피해",
+    "ResonanceSkillEncroachDMG": "공명 스킬 · 임박 피해",
+    "ResonanceSkillRavageDMG": "공명 스킬 · 기습 약탈 피해"
+  },
+  "buffs": {
+    "BurningDrive": {
+      "details": "<div><span class=\"Title\">내부 연소</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">지옥 관통</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 4단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 임박</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 어둠 날개의 비상</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 기습 약탈</span> 발동 시, 갈브레나의 공격력이 20% 증가되고 경직 저항력이 증가되며 4초간 지속된다.</span></div>",
+      "name": "내부 연소"
+    },
+    "HellfireAbsolution": {
+      "details": "<div>목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히고, 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">에코 어빌리티 피해</span>로 적용되며 <span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span> 기간 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 불타는 깃털의 단죄</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불지옥 폭풍</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 죄와 벌</span>의 피해 배율을 85% 상승시키고 14초간 지속된다.</div>"
+    },
+    "InherentSkillOathboundHunt": {
+      "details": "<div>갈브레나의 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 살육 점화</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 불타는 깃털의 단죄</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">지옥 관통</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 임박</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 어둠 날개의 비상</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 기습 약탈</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방</span>이 목표에 명중 시, 목표에게 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">정해진 죽음</span>을 추가하며, 1스택마다 갈브레나가 <span style=\"color:#ffd12f;\" class=\"font-bold\">기본 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 회로</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">반주 스킬</span>로 입히는 피해를 5% 부스트시키고 최대 4스택까지 중첩이 가능하며 5.5초간 지속된다. 동일한 유형의 스킬은 동일한 목표에게 5초 내 1회만 추가할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 임박</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 기습 약탈</span>은 같은 스킬 유형으로 간주된다</div>",
+      "name": "고유 스킬: 사냥의 맹세"
+    },
+    "InherentSkillSinFeaster": {
+      "details": "<div>갈브레나가 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 5단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 살육 점화 3단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 불타는 깃털의 단죄 3단</span> 발동 시, 10pt의 스태미나가 회복된다</div>",
+      "name": "고유 스킬: 폭식의 죄"
+    }
+  },
+  "chains": {
+    "SequenceNode1HeartofDefianceEverAblaze": {
+      "details": "<div>갈브레나가 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 어둠 날개의 비상</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「남은 불꽃」</span> 1pt 당 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 불타는 깃털의 단죄</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불지옥 폭풍</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 기습 약탈</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 죄와 벌</span>의 크리티컬 피해를 추가로 2% 증가시키고 최대 80%까지 증가시킬 수 있으며, <span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span> 종료 시 제거된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span> 기간 동안 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 5단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 불타는 깃털의 단죄 3단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불지옥 폭풍</span>은 목표의 공격에 의해 중단되지 않는다</div>",
+      "name": "영원히 타오르는 저항의 마음"
+    },
+    "SequenceNode2HellboundDiveofFireandAbyss": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">내부 연소</span>가 제공하는 공격력 보너스가 350% 증가된다</div>",
+      "name": "연옥과 암흑을 지나는 길"
+    },
+    "SequenceNode3HuntersBloodOathRekindled": {
+      "details": "<div>공명 해방 피해 배율이 130% 상승된다</div>",
+      "name": "타오른 피로 쓴 사냥의 맹세"
+    },
+    "SequenceNode4CarryForthThisFadingSpark": {
+      "details": "<div>파티 내 캐릭터가 에코 어빌리티 발동 시, 파티 내 모든 캐릭터의 전체 속성 피해 보너스를 20% 증가시키고, 20초간 지속된다</div>",
+      "name": "홀로 짊어진 고통의 불길"
+    },
+    "SequenceNode5ThoughLightFadesTormentConsumes": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 임박</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 어둠 날개의 비상</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 기습 약탈</span>의 피해 배율이 150% 상승된다</div>",
+      "name": "빛이 멀어져도, 재앙에 타들어가도"
+    },
+    "SequenceNode6IRemainWhoIamEternalMyFlame": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span>이 <span style=\"color:#ffd12f;\" class=\"font-bold\">불멸의 자격</span>으로 진화하며 <span style=\"color:#ffd12f;\" class=\"font-bold\">불멸의 자격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span>의 모든 효과를 이어받는다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">불멸의 자격</span> 기간 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 불타는 깃털의 단죄</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불지옥 폭풍</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 죄와 벌</span>의 피해 배율이 60% 상승된다.</span><br><br>갈브레나가 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 어둠 날개의 비상</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「남은 불꽃」</span> 1pt 당 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 불타는 깃털의 단죄</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불지옥 폭풍</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 기습 약탈</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 죄와 벌</span>의 용융 피해가 추가로 0.875% 부스트되고, 최대 35%까지 부스트되며 <span style=\"color:#ffd12f;\" class=\"font-bold\">불멸의 자격</span> 종료 시 제거된다</div>",
+      "name": "영원히 불태워 자신을 증명해"
+    }
+  },
+  "name": "갈브레나",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히고 일반 공격 1단, 일반 공격 2단, 일반 공격 3단 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 피해</span>로 적용되며, 일반 공격 4단 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">에코 어빌리티 피해</span>로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span> 발동 후 일정 시간 내에 일반 공격을 짧게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동할 수 있다.</span><br><br><span class=\"Title\">강공격 · 살육 점화</span></span><br>스태미나를 소모하여 목표에게 최대 3단 연속 공격을 가하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, 3단 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">에코 어빌리티 피해</span>로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 살육 점화 1단</span> 발동 후 일정 시간 내에 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동할 수 있다. <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 살육 점화 2, 3단</span> 발동 후 일정 시간 내에 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>을 발동할 수 있다.</span><br><br><span class=\"Title\">공중 공격 · 탄알 폭우</span></span><br>공중에 있을 시, 일반 공격을 짧게 누르면 스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 피해</span>로 적용된다.<br>공중에 있을 시, 일반 공격을 길게 누르면 스태미나를 지속적으로 소모하여 아래의 목표에게 연사를 가하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 피해</span>로 적용된다. 해당 스킬이 중단된 후 착지하지 않으면 다시 발동할 수 없다. 연사 기간 동안 일반 공격에서 손을 떼면 공중 낙하 공격을 가한다.<br>공중 낙하 공격 후, 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>을 발동할 수 있다.</span><br><br><span class=\"Title\">회피 반격 · 피의 복수</span></span><br>회피 성공 후 일정 시간 내에 일반 공격을 짧게 누르면 목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 피해</span>로 적용된다.<br>해당 스킬 발동 후 일정 시간 내에 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>을 발동할 수 있다</div>",
+      "name": "기본 공격: 헌터의 트리거"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">초월 상태</span></span><br>갈브레나는 기본적으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">초월 상태</span>에 처해있다. <span style=\"color:#ffd12f;\" class=\"font-bold\">초월 상태</span>에서 갈브레나는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「남은 불꽃」</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">「죄의 불꽃」</span>을 축적할 수 있다.</span><br><br><span class=\"Title\">악마의 자격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span> 기간 동안, 갈브레나의 일반 공격, 강공격 · 살육 점화, 공중 공격 · 탄알 폭우, 회피 반격 · 피의 복수, 공명 스킬 · 임박은 각각 일반 공격 · 데빌 헌터의 처형, 강공격 · 불타는 깃털의 단죄, 공중 공격 · 불지옥 폭풍, 회피 반격 · 죄와 벌, 공명 스킬 · 기습 약탈로 대체된다. 대체 후의 스킬로 목표 명중 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「정화의 불」</span>이 소모된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span> 기간 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">「남은 불꽃」</span> 1pt마다 목표가 갈브레나의 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 불타는 깃털의 단죄</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불지옥 폭풍</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 기습 약탈</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 죄와 벌</span>로부터 받는 피해를 1.5% 증가시키고, 최대 60%까지 증가시킬 수 있으며 <span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span> 종료 시 제거된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「정화의 불」</span>이 모두 소모되거나 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span>을 50초 동안 유지한 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span>이 종료된다.</span><br><br><span class=\"Title\">일반 공격 · 데빌 헌터의 처형</span></span><br>최대 5단 연속 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 목표 명중 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「정화의 불」</span>이 소모되고, 1, 2, 3단 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 피해</span>로 적용되며, 4, 5단 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">에코 어빌리티 피해</span>로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 5단</span> 발동 후, 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 3단</span>을 발동할 수 있다.</span><br><br><span class=\"Title\">강공격 · 불타는 깃털의 단죄</span></span><br>스태미나를 소모하여 목표에게 최대 3단 연속 공격을 가하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 목표 명중 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「정화의 불」</span>이 소모되고, 3단 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">에코 어빌리티 피해</span>로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 불타는 깃털의 단죄 1단</span> 발동 후, 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 2단</span>을 발동할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 불타는 깃털의 단죄 2, 3단</span> 발동 후, 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 3단</span>을 발동할 수 있다.</span><br><br><span class=\"Title\">공중 공격 · 불지옥 폭풍</span></span><br>공중에 있을 시, 일반 공격을 짧게 누르면 스태미나를 소모하여 공중 공격을 가하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 피해</span>로 적용되고, 목표 명중 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「정화의 불」</span>이 소모된다.<br>공중에 있을 시, 일반 공격을 길게 누르면 스태미나를 지속적으로 소모하여 목표에게 연사를 가하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 피해</span>로 적용되고, 목표 명중 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「정화의 불」</span>이 지속적으로 소모되며, 해당 스킬이 중단된 후 착지하지 않으면 다시 발동할 수 없다. 연사 기간 동안 일반 공격에서 손을 떼면 공중 낙하 공격을 발동한다.<br>공중 낙하 공격 후, 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 3단</span>을 발동할 수 있다.</span><br><br><span class=\"Title\">회피 반격 · 죄와 벌</span></span><br>회피 성공 후 일정 시간 내에 일반 공격을 짧게 누르면 목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며, 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 피해</span>로 적용된다.<br>해당 스킬 발동 후 일정 시간 내에 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 4단</span>을 발동할 수 있다.</span><br><br><span class=\"Title\">공명 스킬 · 기습 약탈</span></span><br>전방으로 돌진하고 도약하며 목표 명중 후 뒤로 점프하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 피해</span>로 적용되고, 목표 명중 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「정화의 불」</span>이 소모된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 기습 약탈</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 임박</span>은 같은 쿨타임을 공유한다.</span><br><br><span class=\"Title\">지옥 관통</span></span><br>갈브레나가 <span style=\"color:#ffd12f;\" class=\"font-bold\">자신의 스킬</span> 발동 기간 지면에 있을 시, 회피를 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">지옥 관통</span>을 발동하여 고정 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힐 수 있다. 해당 피해는 일반 공격 피해로 적용되고, 피해 보너스의 영향을 받지 않으며, <span style=\"color:#ffd12f;\" class=\"font-bold\">지옥 관통</span>은 회피 성공 효과를 발생시킬 수 있다. <span style=\"color:#ffd12f;\" class=\"font-bold\">지옥 관통</span>은 연속 발동이 불가하다.<br>해당 스킬 발동 후, 일정 시간 내에 다단 공격은 리셋되지 않는다.</span><br><br><span class=\"Title\">내부 연소</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">지옥 관통</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 4단</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 임박</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 어둠 날개의 비상</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 기습 약탈</span> 발동 시, 갈브레나의 공격력이 20% 증가되고 경직 저항력이 증가되며 4초간 지속된다.</span><br><br><span class=\"Title\">「남은 불꽃」 획득 규칙</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「남은 불꽃」</span> 최대 누적 가능: 40pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">초월 상태</span> 기간 동안, 근처 파티 내 모든 캐릭터가 에코 어빌리티 발동 시, 갈브레나는 8pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「남은 불꽃」</span>을 회복하고, 같은 이름의 에코는 1회만 적용되며, <span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span>이 종료 시 리셋된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span> 종료 시 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">「남은 불꽃」</span>이 제거된다.</span><br><br><span class=\"Title\">「죄의 불꽃」 획득 규칙</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「죄의 불꽃」</span> 최대 누적 가능: 100pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">초월 상태</span> 기간 동안, 일반 공격, 강공격 · 살육 점화, 공중 공격 · 탄알 폭우, 공명 스킬 · 임박, 변주 스킬 · 불멸의 불꽃 장전으로 목표 명중 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">「죄의 불꽃」</span>을 회복한다</div>",
+      "name": "공명 회로: 초월한 경계"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다.<br>해당 스킬 발동 후 일반 공격을 길게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 살육 점화 2단</span>을 발동할 수 있으며 <span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span> 기간 동안 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 불타는 깃털의 단죄 2단</span>으로 대체되어 발동된다.<br>해당 스킬 발동 후 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동할 수 있으며, <span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span> 기간 동안 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 2단</span>으로 대체되어 발동된다</div>",
+      "name": "변주 스킬: 불멸의 불꽃 장전"
+    },
+    "liberationAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히고, 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">에코 어빌리티 피해</span>로 적용되며 <span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span> 기간 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 불타는 깃털의 단죄</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 불지옥 폭풍</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 죄와 벌</span>의 피해 배율을 85% 상승시키고 14초간 지속된다.<br>공명 해방 발동 후, 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동할 수 있으며 <span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span> 기간 동안 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 2단</span>으로 대체되어 발동된다.<br>낮은 공중에서 발동 가능하다</div>",
+      "name": "공명 해방: 연옥 정화"
+    },
+    "outroAttacks": {
+      "description": "<div>목표를 공격하여, 갈브레나 공격력의 79.5%*3+556.5%에 해당하는 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다</div>",
+      "name": "반주 스킬: 섬멸의 추격"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">공명 스킬 · 임박</span></span><br>전방으로 돌진하고 도약하며 목표 명중 후 뒤로 점프하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 피해</span>로 적용된다.</span><br><br><span class=\"Title\">공명 스킬 · 어둠 날개의 비상</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">「죄의 불꽃」</span>이 100pt에 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 어둠 날개의 비상</span>으로 대체된다.<br>날개로 목표에게 참격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입히며 해당 피해는 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 피해</span>로 간주된다. <br>발동 시:<br>· 갈브레나는 <span style=\"color:#ffd12f;\" class=\"font-bold\">악마의 자격</span>에 진입한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">「죄의 불꽃」</span>이 동일한 값의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「정화의 불」</span>로 전환된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 데빌 헌터의 처형 2단</span>을 연계할 수 있다</div>",
+      "name": "공명 스킬: 경계를 넘는 날개짓"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권총"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4CarryForthThisFadingSpark": {
+      "details": "<div>파티 내 캐릭터가 에코 어빌리티 발동 시, 파티 내 모든 캐릭터의 전체 속성 피해 보너스를 20% 증가시키고, 20초간 지속된다</div>",
+      "name": "Sequence Node 4: 홀로 짊어진 고통의 불길"
+    }
+  }
+}

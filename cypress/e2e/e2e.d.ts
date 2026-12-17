@@ -17,6 +17,7 @@ declare global {
         value: string,
         options?: { search?: string },
       ): Chainable<void>;
+      equipOptimizerLoadout(selector: string): Chainable<void>;
       selectWorkspaceCharacter(key: string): Chainable<void>;
       selectTeamRotationSlotCharacter(
         slot: number,

@@ -150,6 +150,8 @@ export type AppRichSelectOption = {
   imageStyle?: Record<string, string> | string | null;
   group?: string;
   disabled?: boolean;
+  /** Also matched by the search, e.g. the English name of a translated label (#783). */
+  searchText?: string;
   [key: string]: unknown;
 };
 
@@ -334,7 +336,8 @@ const filteredOptions = computed(() => {
   return allOptions.value.filter((option) => {
     const label = option.label.toLowerCase();
     const value = String(option.value ?? "").toLowerCase();
-    return label.includes(query) || value.includes(query);
+    const extra = typeof option.searchText === "string" ? option.searchText.toLowerCase() : "";
+    return label.includes(query) || value.includes(query) || extra.includes(query);
   });
 });
 

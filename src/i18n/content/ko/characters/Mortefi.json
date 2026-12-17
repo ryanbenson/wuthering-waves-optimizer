@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "ImpromptuShowDodgeCounterDMG": "회피 반격 피해",
+    "ImpromptuShowStage1DMG": "1단 피해",
+    "ImpromptuShowStage2DMG": "2단 피해",
+    "ImpromptuShowStage3DMG": "3단 피해"
+  },
+  "buffs": {
+    "InherentSkillHarmonicControl": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">분노의 연주</span> 발동 후 8초 내에 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">분노의 후가</span>의 피해가 25% 증가한다</div>",
+      "name": "고유 스킬: 친절한 접대"
+    },
+    "InherentSkillRhythmicVibrato": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">드래곤의 광상곡</span> 지속 기간, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화음</span>으로 목표 명중 시마다, 다음 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화음</span>의 피해를 1.5% 증가시키며, 0.35초마다 1회 발생할 수 있으며, 최대 50스택 중첩이 가능하다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">드래곤의 광상곡</span> 종료 후 효과 스택은 리셋된다</div>",
+      "name": "고유 스킬: 자유로운 리듬"
+    }
+  },
+  "chains": {
+    "SequenceNode1SolitaryEtude": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">드래곤의 광상곡</span> 지속 기간 동안, 파티 내 등장 캐릭터가 공명 스킬 발동 시, 모르테피는 협동 공격을 가하고, 2발의 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화음</span>을 발사하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다</div>",
+      "name": "고독의 연주"
+    },
+    "SequenceNode2HypocriticalHymn": {
+      "details": "<div>에코 어빌리티를 사용한 후, 추가로 10pt의 공명 에너지를 회복하며, 20초마다 1회 발동된다</div>",
+      "name": "거짓된 찬사"
+    },
+    "SequenceNode3FlamingRecitativo": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">드래곤의 광상곡</span> 지속 기간 동안, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화음</span>의 크리티컬 피해가 30% 증가된다</div>",
+      "name": "예열된 조율"
+    },
+    "SequenceNode4CatharticWaltz": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">드래곤의 광상곡</span>의 지속 시간이 7초 연장된다</div>",
+      "name": "분노의 왈츠"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>공명 해방<span style=\"color:#ffd12f;\" class=\"font-bold\"> 격렬한 피날레</span>를 사용할 시, 파티 내 캐릭터의 공격력이 20% 상승하며, 20초간 지속된다</div>",
+      "name": "극노의 침묵"
+    },
+    "SequenceNodeFuneraryQuartet": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">분노의 연주</span>와 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">분노의 후가</span>로 목표 명중 시 협동 공격을 가하게 되며, 4발의 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화음</span>을 발사하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다. 이번 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화음</span>의 피해가 50% 감소한다</div>"
+    }
+  },
+  "name": "모르테피",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br> <br>쌍권총과 화염을 사용하여 목표를 최대 4단 연속 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다. <br> </span><br><br><span class=\"Title\">강공격</span></span><br> <br>조준 상태로 진입하여 더욱 강력한 사격을 진행한다. <br>차지 완료 후 목표를 공격하면 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다.<br> </span><br> <br><span class=\"Title\">공중 공격</span></span><br> <br>스태미나를 소모하여 공중에서 연속 공격을 진행하고 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다. <br> </span><br> <br><span class=\"Title\">회피 반격</span></span><br> <br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 눌러 목표를 공격하면 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다</div>",
+      "name": "기본 공격: 즉흥적 발휘"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">공명 스킬·분노의 후가</span></span><br>모르테피의 「분노 게이지」가 100에 도달하면 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">분노의 후가</span>로 대체된다.<br>분노의 후가 발동 시, 모든 「분노 게이지」를 소모하여 고속 화염 번개 공격을 가하여 <span style=\"color:#fbcaad;\">용융 피해</span>을 입히며, 해당 피해는 공명 스킬 피해로 적용된다.</span><br><br><span class=\"Title\">「분노 게이지」 획득 규칙</span></span><br>「분노 게이지」 최대 누적 가능: 100pt<br>기본 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">즉흥적 발휘</span>가 목표에 명중 시, 「분노 게이지」가 회복된다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">불협화음</span>이 목표에 명중 시, 「분노 게이지」가 회복된다. <br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">분노의 연주</span>가 목표에 명중 시, 「분노 게이지」가 회복된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">분노의 연주</span> 발동 후, 5초 이내에 기본 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">즉흥적 발휘</span>를 발동하여 목표를 명중시키면 「분노 게이지」가 회복된다</div>",
+      "name": "공명 회로: 분노의 후가"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다</div>",
+      "name": "변주 스킬: 불협화음"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#fbcaad;\">용융 피해</span>를 입히고 파티 내 모든 캐릭터에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">드래곤의 광상곡</span>을 추가한다.<br> </span><br> <br><span class=\"Title\">드래곤의 광상곡</span></span><br>· 파티 내 등장 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>이 목표에 명중 시, 협동 공격을 하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화음</span>을 1발 발사한다.<br>· 파티 내 등장 캐릭터의 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격</span>이 목표에 명중 시, 협동 공격을 하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화음</span>을 2발 발사한다.<br>· 0.35초마다 1회의 협동 공격을 진행할 수 있다.<br> </span><br><br><span class=\"Title\">강화음</span></span><br><span style=\"color:#fbcaad;\">용융 피해</span>를 입힌다</div>",
+      "name": "공명 해방: 격렬한 피날레"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 강공격 피해가 38% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다</div>",
+      "name": "반주 스킬: 분노의 노래"
+    },
+    "skillAttacks": {
+      "description": "<div>정면으로 고속 화염 번개를 쏘아, <span style=\"color:#fbcaad;\">용융 피해</span>를 가한다</div>",
+      "name": "공명 스킬: 분노의 연주"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권총"
+    }
+  },
+  "teamBuffs": {
+    "RageTransposition": {
+      "details": "<div>다음 등장 캐릭터의 강공격 피해가 38% 부스트하며, 14초간 지속된다.",
+      "name": "Outro: 분노의 노래"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>공명 해방<span style=\"color:#ffd12f;\" class=\"font-bold\"> 격렬한 피날레</span>를 사용할 시, 파티 내 캐릭터의 공격력이 20% 상승하며, 20초간 지속된다</div>",
+      "name": "Sequence Node 6: 극노의 침묵"
+    }
+  }
+}

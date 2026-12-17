@@ -117,6 +117,11 @@ made for this whole redesign wave.
   (up to 3 characters share one enemy config), and adopting this redesign's
   vocabulary there is a separate, smaller follow-up if wanted.
 
+  **Superseded 2026-12-10:** that follow-up shipped in issue #529. The panel
+  now lives in `EnemySettingsPanel.vue`, shared by `CalculatorEnemyWorkspace.vue`
+  and, in the v3 UI, `TeamRotationEnemySettings.vue` (status effects any
+  teammate's kit uses count as relevant). See `docs/src-components.md`.
+
 ## Related
 
 - `src/components/CalculatorEnemyWorkspace.vue` (new)

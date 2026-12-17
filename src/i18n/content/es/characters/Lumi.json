@@ -1,0 +1,97 @@
+{
+  "attacks": {
+    "EnergizedPounceDMG": "Daño de Salto adelante potenciado",
+    "EnergizedReboundDMG": "Daño de Retirada potenciada",
+    "FlyingStars": "Destello",
+    "GlareDMG": "Daño de Resplandor",
+    "PounceDMG": "Daño de Salto adelante",
+    "ReboundDMG": "Daño de Retirada",
+    "RedLightDodgeCounterDMG": "Daño de Luz roja: Contraataque evasivo",
+    "RedLightHeavyAttack": "Daño de Luz roja: ATQ cargado",
+    "RedLightStage1DMG": "Luz roja: Daño del 1.º ATQ básico",
+    "RedSpotlightBasicAttack1DMG": "Foco rojo: Daño del 1.º ATQ básico",
+    "RedSpotlightBasicAttack2DMG": "Foco rojo: Daño del 2.º ATQ básico",
+    "RedSpotlightBasicAttack3DMG": "Foco rojo: Daño del 3.º ATQ básico",
+    "RedSpotlightHeavyAttackDMG": "Daño de Foco rojo: ATQ cargado",
+    "SingleLaserBeamDMG": "Daño de Láser",
+    "YellowLightBasicAttack": "Luz amarilla: ATQ básico",
+    "YellowLightPlungingAttack": "Luz amarilla: ATQ descendente"
+  },
+  "buffs": {
+    "InherentSkillExpediting": {
+      "details": "<div>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Salto adelante potenciado</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Retirada potenciada</span>, el ATQ de Lumi aumenta en un 10% durante 5 s.</div>",
+      "name": "Habilidad inherente: Expedición"
+    },
+    "InherentSkillPathfinding": {
+      "details": "<div>Durante el Modo de luz roja, la Bonif. de Daño Electro de Lumi aumenta en un 10%.</div>",
+      "name": "Habilidad inherente: Búsqueda de ruta"
+    }
+  },
+  "chains": {
+    "SequenceNode1ParcelToBeDelivered": {
+      "details": "<div>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Retirada potenciada</span>, se restaura 60 de resistencia gradualmente durante 3 s.</div>",
+      "name": "Paquete listo para ser recogido"
+    },
+    "SequenceNode2LolloLogisticsReadytoHelp": {
+      "details": "<div>Al atacar a los enemigos con <span style=\"color:#ffd12f;\" class=\"font-bold\">Salto adelante potenciado</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Retirada potenciada</span>, se ignora un 20% de la DEF del objetivo.</div>",
+      "name": "Logística Lollo, aquí para ayudar"
+    },
+    "SequenceNode3PriorityParcelInTransit": {
+      "details": "<div>El daño infligido por la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Squeakie Express</span> aumenta en un 30%.</div>",
+      "name": "Paquete en camino"
+    },
+    "SequenceNode4CaptainLumiAtYourService": {
+      "details": "<div>La Bonif. de daño de Ataque básico de Lumi aumenta en un 30%.</div>",
+      "name": "Capitana Lumi, ¡a su servicio!"
+    },
+    "SequenceNode5ParcelCollectedOnTime": {
+      "details": "<div>Cuando la Chispa está llena, el multiplicador de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Láser</span> aumenta en un 100%.</div>",
+      "name": "Paquete entregado a tiempo"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Squeakie Express</span>, el ATQ de los personajes del equipo aumenta un 20% durante 20 s.</div>",
+      "name": "Calificación de cinco estrellas"
+    }
+  },
+  "name": "Lumi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\"> Luz amarilla: Ataque básico</span></span><br>Invoca a Squeakie para realizar un disparo triple, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br><br><span class=\"Title\">Luz amarilla: Esprintar</span></span><br>Pulsa Esquivar para <span style=\"color:#ffd12f;\" class=\"font-bold\">esprintar</span> y entra en modo <span style=\"color:#ffd12f;\" class=\"font-bold\">Aceleración</span>. No se puede esquivar los ataques del enemigo con <span style=\"color:#ffd12f;\" class=\"font-bold\">esprintar</span>.<br><br><span class=\"Title\">Luz amarilla: Aceleración</span></span><br>Durante este estado, se lanzan automáticamente <span style=\"color:#ffd12f;\" class=\"font-bold\">Destellos</span> para atacar a los enemigos seleccionados, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>, considerado como daño de Ataque básico.<br><br><span class=\"Title\">Luz amarilla: Ataque descendente</span></span><br>Consume resistencia para realizar un Ataque descendente, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br><br><span class=\"Title\">Luz roja: Ataque básico</span></span><br>Realiza hasta 3 ataques consecutivos, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br><br><span class=\"Title\">Luz roja: Ataque cargado</span></span><br>Lumi y Squeakie atacan al objetivo, cosumiendo resistencia e infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>, considerado como daño de Ataque básico.<br><br><span class=\"Title\">Luz roja: Ataque descendente</span></span><br>Consume resistencia para realizar un Ataque descendente, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.<br><br><span class=\"Title\">Luz roja: Contraataque evasivo</span></span><br>Tras una Evasión exitosa, pulsa Ataque básico para atacar al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Ataque normal: Apoyo de navegación"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Salto adelante potenciado</span></span><br>Cuando la Chispa de luz amarilla esté llena, la Habilidad de resonancia se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Salto adelante potenciado</span>, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span> y entrando en modo <span style=\"color:#ffd12f;\" class=\"font-bold\">Foco rojo</span>. Este daño se considera como daño de Ataque básico.<br>Durante el modo <span style=\"color:#ffd12f;\" class=\"font-bold\">Foco rojo</span>, el multiplicador de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Luz roja: Ataque básico</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Luz roja: Ataque cargado</span> aumenta, y restaura más Chispas.<br>Después de realizar 4 ataques básicos o ataques cargados, el modo <span style=\"color:#ffd12f;\" class=\"font-bold\">Foco rojo</span> termina.<br><br><span class=\"Title\">Retirada potenciada</span></span><br>Cuando la Chispa de luz roja esté llena, la Habilidad de resonancia se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Retirada potenciada</span>, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span> y entrando en modo <span style=\"color:#ffd12f;\" class=\"font-bold\">Foco amarillo</span>. Este daño se considera como daño de Ataque básico.<br>Durante el modo <span style=\"color:#ffd12f;\" class=\"font-bold\">Foco amarillo</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Destello</span> se reemplaza por <span style=\"color:#ffd12f;\" class=\"font-bold\">Resplandor</span>, aumentando el multiplicador de daño infligido y restaurando más Chispas.<br>Tras lanzar 6 veces <span style=\"color:#ffd12f;\" class=\"font-bold\">Resplandor</span>, termina el modo <span style=\"color:#ffd12f;\" class=\"font-bold\">foco amarillo</span>.<br><br><span class=\"Title\">Láser</span></span><br>Cuando Lumi lanza la Habilidad Outro, consume toda la Chispa acumulada en el modo actual.<br>Al consumir 25 o más Chispas, se puede lanzar Láser, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>, considerado como daño de Ataque básico.<br>Por cada 25 Chispas, el número de golpes del Láser aumenta en 1, hasta un máximo de 4 golpes.<br><br><span class=\"Title\">Chispa de luz amarilla</span></span><br>Lumi puede tener hasta 100 Chispas de luz amarilla.<br>Al golpear al objetivo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Luz amarilla: Ataque básico</span>, se obtiene Chispas de luz amarilla.<br>Al golpear al objetivo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Destello</span>, se obtiene Chispas de luz amarilla.<br>Al golpear al objetivo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Resplandor</span>, se obtiene Chispas de luz amarilla.<br>Al golpear al objetivo con la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Retirada potenciada</span>, se obtiene Chispas de luz amarilla.<br>Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Entrega especial</span>, se obtiene Chispas de luz amarilla.<br><br><span class=\"Title\">Chispa de luz roja</span></span><br>Lumi puede tener hasta 100 Chispas de luz roja.<br>Durante el <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo de luz roja</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Foco rojo</span>, al golpear al objetivo con el ataque normal <span style=\"color:#ffd12f;\" class=\"font-bold\">Apoyo de navegación</span>, se obtiene Chispas de luz roja.</div>",
+      "name": "Circuito del Forte: Luz de señal"
+    },
+    "introAttacks": {
+      "description": "<div>Entra en <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo de luz amarilla</span> y ataca al objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Habilidad Intro: Entrega especial"
+    },
+    "liberationAttacks": {
+      "description": "<div>Lumi lanza Squeakie gigante hacia el objetivo, infligiendo <span style=\"color:#ebb0ff;\">Daño Electro</span>.</div>",
+      "name": "Liberación de resonancia: Squeakie Express"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene el daño de su Habilidad de resonancia amplificado en un 38% durante 10 s o hasta que se cambie.</div>",
+      "name": "Habilidad Outro: Escolta"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Salto adelante</span></span><br>Durante el <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo de luz amarilla</span>, la Habilidad de resonancia se reemplaza por Salto adelante. Lumi consume resistencia y lanza un ataque con las garras, cambiando al <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo de luz roja</span>.<br>Al entrar en combate, Lumi lanza un <span style=\"color:#ffd12f;\" class=\"font-bold\">Salto adelante</span> sin consumir resistencia.<br><br><span class=\"Title\">Retirada</span></span><br>Durante el <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo de luz roja</span>, la Habilidad de resonancia se reemplaza por Retirada. Lumi consume resistencia para retirarse hacia atrás, atacando al objetivo y cambiando al <span style=\"color:#ffd12f;\" class=\"font-bold\">Modo de luz amarilla</span>.<br><br><span class=\"Title\">Modo de luz amarilla</span></span><br>Durante el Modo de luz amarilla, se realizan ataques a distancia.<br><br><span class=\"Title\">Modo de luz roja</span></span><br>Durante el Modo de luz roja, se realizan ataques cuerpo a cuerpo.</div>",
+      "name": "Habilidad de resonancia: Servicio de reflector"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Mandoble"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillEscorting": {
+      "details": "<div>El personaje entrante tiene el daño de su Habilidad de resonancia amplificado en un 38% durante 10 s o hasta que se cambie.</div>",
+      "name": "Outro Skill: Escolta"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>Al lanzar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Squeakie Express</span>, el ATQ de los personajes del equipo aumenta un 20% durante 20 s.</div>",
+      "name": "Sequence Node 6: Calificación de cinco estrellas"
+    }
+  }
+}

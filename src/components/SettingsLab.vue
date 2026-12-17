@@ -3,14 +3,15 @@
     <div class="flex flex-col gap-1">
       <div class="flex items-center gap-2">
         <span class="font-bold text-base">{{ label }}</span>
-        <span class="badge badge-sm badge-primary badge-outline">Labs</span>
+        <span class="badge badge-sm badge-primary badge-outline">{{ t("nav.labs") }}</span>
       </div>
       <p class="text-sm opacity-70 max-w-xl">{{ details }}</p>
     </div>
     <input
       v-model="isEnabled"
       type="checkbox"
-      class="toggle toggle-primary mt-1 shrink-0" />
+      class="toggle toggle-primary mt-1 shrink-0"
+      :data-test-lab-toggle="labKey" />
   </div>
   <div v-else class="labs-list">
     <div class="form-control mt-4">
@@ -18,7 +19,8 @@
         <input
           v-model="isEnabled"
           type="checkbox"
-          class="toggle toggle-primary" />
+          class="toggle toggle-primary"
+          :data-test-lab-toggle="labKey" />
         <span class="label-text font-bold">{{ label }}</span>
         <p class="text-neutral-content">{{ details }}</p>
       </label>
@@ -27,9 +29,12 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
 import { useSettingsStore } from "../stores/settings";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

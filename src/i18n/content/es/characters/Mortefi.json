@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "ImpromptuShowDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "ImpromptuShowStage1DMG": "Daño de 1.ª etapa",
+    "ImpromptuShowStage2DMG": "Daño de 2.ª etapa",
+    "ImpromptuShowStage3DMG": "Daño de 3.ª etapa"
+  },
+  "buffs": {
+    "InherentSkillHarmonicControl": {
+      "details": "<div>Después de lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Variación apasionada</span>, el daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Fuga de furia</span> se incrementa en 25% durante 8 s.</div>",
+      "name": "Habilidad inherente: Control armónico"
+    },
+    "InherentSkillRhythmicVibrato": {
+      "details": "<div>Durante la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Rapsodia ardiente</span>, cada vez que la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> golpea, incrementa el daño de la siguiente Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> en un 1.5%. Se puede activar una vez cada 0.35 s, con un límite de 50 acumulaciones.<br>Al finalizar la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Rapsodia ardiente</span>, se reinician las acumulaciones de efecto</div>",
+      "name": "Habilidad inherente: Vibrato rítmico"
+    }
+  },
+  "chains": {
+    "SequenceNode1SolitaryEtude": {
+      "details": "<div>Durante la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Rapsodia ardiente</span>, Mortefi lanza Ataques coordinados cuando el personaje en el campo realiza sus Habilidades de resonancia, disparando 2 golpes de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span>, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Estudio solitario"
+    },
+    "SequenceNode2HypocriticalHymn": {
+      "details": "<div>Tras usar la Habilidad de Eco, Mortefi restaura una energía de resonancia adicional de 10. Esto puede ser activado una vez cada 20 s.</div>",
+      "name": "Himno hipócrita"
+    },
+    "SequenceNode3FlamingRecitativo": {
+      "details": "<div>Durante la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Rapsodia ardiente</span>, el Daño CRIT de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> aumenta un 30%.</div>",
+      "name": "Recitativo llameante"
+    },
+    "SequenceNode4CatharticWaltz": {
+      "details": "<div>La duración de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Rapsodia ardiente</span> aumenta 7 s.</div>",
+      "name": "Vals catártico"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>Cuando se lanza la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Final violento</span>, el ATQ de todos los personajes del equipo se incrementa en un 20% durante 20 s.</div>",
+      "name": "Instrumental Apopléjico"
+    },
+    "SequenceNodeFuneraryQuartet": {
+      "details": "<div>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Variación apasionada</span> o la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Fuga de furia</span> golpea a un objetivo, realizan los Ataques coordinados y se dispararán 4 golpes de <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> de la Liberación de resonancia, causando <span style=\"color:#fbcaad;\">Daño Fusión</span>. El daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span> de la Liberación de resonancia disparado de esta manera se reduce en un 50%.</div>"
+    }
+  },
+  "name": "Mortefi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Mortefi usa sus pistolas duales y fuego para realizar hasta 4 Ataques continuos que infligen <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Mortefi entra en el estado de apuntado para un disparo más poderoso.<br>El disparo inflige <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume continuamente resistencia y realiza múltiples disparos continuos al objetivo en el aire, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para atacar al objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Ataque normal: Espectáculo improvisado"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Habilidad de resonancia: Fuga de Furia</span></span><br>Cuando la \"Molestia\" de Mortefi alcanza 100, su <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> es reemplazada por <span style=\"color:#ffd12f;\" class=\"font-bold\">Fuga de Furia</span>.<br>Al lanzar Fuga de Furia, Mortefi consume toda la \"Molestia\" para desatar un relámpago de fuego de alta velocidad, causando <span style=\"color:#fbcaad;\">Daño Fusión</span>, considerado como daño de la Habilidad de resonancia.<br> </span><br><br><span class=\"Title\">Molestia</span></span><br>Mortefi puede acumular hasta 100 de Molestia.<br>Cuando el Ataque Normal <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectáculo improvisado</span> alcanza el objetivo, la \"Molestia\" es restaurada.<br>Cuando la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Discordancia</span> alcanza el objetivo, la \"Molestia\" es restaurada.<br>Cuando la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Variación Apasionada</span> alcanza el objetivo, la \"Molestia\" es restaurada.<br>Dentro de 5 s después de lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Variación Apasionada</span>, el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectáculo improvisado</span> que alcanza el objetivo restaura adicionalmente la \"Molestia\".</div>",
+      "name": "Circuito del Forte: Fuga de furia"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Habilidad Intro: Discordancia"
+    },
+    "liberationAttacks": {
+      "description": "<div>Inflige <span style=\"color:#fbcaad;\">Daño Fusión</span>, y aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Rapsodia ardiente</span> a todos los personajes del equipo.<br> </span><br><br><span class=\"Title\">Rapsodia ardiente</span></span><br>Cuando el personaje activo realiza un <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> y acierta al objetivo, Mortefi realiza un Ataque coordinado, disparando 1 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span>.<br>Cuando el personaje activo realiza un <span style=\"color:#ffd12f;\" class=\"font-bold\">ataque cargado</span> y acierta al objetivo, Mortefi realiza un Ataque coordinado, disparando 2 de <span style=\"color:#ffd12f;\" class=\"font-bold\">Marcato</span>.<br>Mortefi puede lanzar un Ataque coordinado cada 0.35 s.<br> </span><br><br><span class=\"Title\">Marcato</span></span><br>Inflige <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Liberación de resonancia: Final violento"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene su daño cargado amplificado en un 38% durante 14 s o hasta que se cambie.</div>",
+      "name": "Habilidad Outro: Transposición de ira"
+    },
+    "skillAttacks": {
+      "description": "<div>Lanza un relámpago parpadeante de llamas hacia adelante, causando <span style=\"color:#fbcaad;\">Daño Fusión</span>.</div>",
+      "name": "Habilidad de resonancia: Variación apasionada"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Pistolas"
+    }
+  },
+  "teamBuffs": {
+    "RageTransposition": {
+      "details": "<div>El personaje entrante tiene su daño cargado amplificado en un 38% durante 14 s o hasta que se cambie.</div>",
+      "name": "Outro: Transposición de ira"
+    },
+    "SequenceNode6ApoplecticInstrumental": {
+      "details": "<div>Cuando se lanza la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Final violento</span>, el ATQ de todos los personajes del equipo se incrementa en un 20% durante 20 s.</div>",
+      "name": "Sequence Node 6: Instrumental Apopléjico"
+    }
+  }
+}

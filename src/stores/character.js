@@ -10,8 +10,7 @@ import {
 import { randomString } from "../utils/strings";
 import { extractBuildFields, applyBuildFields, omitBuildMetadata } from "../characters/buildFields";
 import { readSavedTeams, teamBuffsWithTeam, teamFromTeamBuffs } from "../characters/savedTeams";
-import { getCuratedSubstatWeights } from "../characters/substatPriorities";
-import { resolveSubstatWeights, DEFAULT_SUBSTAT_WEIGHTS, ZERO_SUBSTAT_WEIGHTS } from "../echoes/rating";
+import { resolveCharacterSubstatWeights } from "../characters/substatPriorities";
 
 export const useCharacterStore = defineStore("character", {
   state: () => ({
@@ -66,12 +65,8 @@ export const useCharacterStore = defineStore("character", {
     // not the neutral 1 — an uncurated character has no such basis, so it
     // falls back to the neutral profile instead.
     getCharacterSubstatWeights: (state) => {
-      return (characterId) => {
-        const curated = getCuratedSubstatWeights(characterId);
-        const override = state.characters?.[characterId]?.substatWeights;
-        const baseline = curated ? ZERO_SUBSTAT_WEIGHTS : DEFAULT_SUBSTAT_WEIGHTS;
-        return resolveSubstatWeights(baseline, curated, override);
-      };
+      return (characterId) =>
+        resolveCharacterSubstatWeights(characterId, state.characters?.[characterId]?.substatWeights);
     },
   },
   actions: {
@@ -204,11 +199,13 @@ export const useCharacterStore = defineStore("character", {
       }
       this.detachTeam(characterId);
 
-      this.characters[characterId].teamBuffs = {
+      // Empties the team but keeps the tab's view toggles (they're preferences,
+      // not part of a team). Also how the Team Buffs tab's New team starts (#758).
+      this.characters[characterId].teamBuffs = teamBuffsWithTeam(this.characters[characterId].teamBuffs, {
         selectedCharacter1: null,
         selectedCharacter2: null,
         buffs: {},
-      };
+      });
     },
     getCharacterWeaponData(characterId) {
       return this.characters[characterId] || {};

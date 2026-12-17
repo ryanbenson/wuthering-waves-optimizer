@@ -100,7 +100,7 @@
         type="button"
         class="pin-strip__chip"
         v-tooltip="'View full breakdown'"
-        @click="activeTab = 'overview'; emit('stat-selected', row.label)">
+        @click="setActiveTab('overview'); emit('stat-selected', row.label)">
         <span class="pin-strip__label">{{ row.label }}</span>
         <span class="pin-strip__value font-mono font-bold tabular-nums">{{ row.value }}</span>
       </button>
@@ -113,7 +113,7 @@
         class="tab"
         :class="{ 'tab-active': activeTab === 'overview' }"
         data-test-live-result-detail-tab-overview
-        @click="activeTab = 'overview'">
+        @click="setActiveTab('overview')">
         Overview
       </button>
       <button
@@ -122,7 +122,7 @@
         class="tab"
         :class="{ 'tab-active': activeTab === 'attacks' }"
         data-test-live-result-detail-tab-attacks
-        @click="activeTab = 'attacks'">
+        @click="setActiveTab('attacks')">
         Attacks
       </button>
       <button
@@ -131,7 +131,7 @@
         class="tab"
         :class="{ 'tab-active': activeTab === 'rotations' }"
         data-test-live-result-detail-tab-rotations
-        @click="activeTab = 'rotations'">
+        @click="setActiveTab('rotations')">
         Rotations
       </button>
     </div>
@@ -180,6 +180,7 @@
         :rotations-list="rotationsList"
         :char-buffs-data="charBuffsData"
         :char-resonance-chains-data="charResonanceChainsData"
+        :target="target"
         @selected-attack="(...args) => emit('selected-attack', ...args)"></CalculatorLiveResultRotations>
     </div>
   </div>
@@ -194,6 +195,7 @@ import CalculatorLiveResultRotations from "./CalculatorLiveResultRotations.vue";
 import { useSettingsStore } from "../stores/settings";
 import { usePinnedStats } from "../composables/usePinnedStats";
 import { useLiveResultStatRows } from "../composables/useLiveResultStatRows";
+import { useLiveResultPanelMemory } from "../composables/useLiveResultPanelMemory";
 import type { LiveStatValues } from "../calculator/buildOnlyStats";
 
 defineOptions({ name: "CalculatorLiveResultDetail" });
@@ -249,13 +251,15 @@ const emit = defineEmits<{
   "selected-attack": [attackKey: string, damage: Record<string, any>, label: string];
 }>();
 
-const activeTab = ref<"overview" | "attacks" | "rotations">("overview");
 
 const elementFilter = computed(
   () => props.chosenChar?.value?.basic?.element ?? null,
 );
 
 const characterRef = computed(() => props.character);
+// The open tab is saved per character (#734), so reopening the panel,
+// switching character or reloading keeps each character's tab.
+const { activeTab, setActiveTab } = useLiveResultPanelMemory(characterRef);
 const defaultPinnedStatsRef = computed(() => props.defaultPinnedStats);
 const { pinnedKeys, togglePin } = usePinnedStats(characterRef, defaultPinnedStatsRef);
 

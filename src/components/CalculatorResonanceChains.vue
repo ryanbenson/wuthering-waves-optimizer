@@ -1,21 +1,21 @@
 <template>
   <div>
     <div class="buffs__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
-      <h3 class="text-sm font-semibold">Resonance Chains</h3>
+      <h3 class="text-sm font-semibold">{{ t("nav.resonanceChains") }}</h3>
       <div class="flex flex-wrap gap-2">
         <button
           type="button"
           class="btn btn-sm"
           data-test-resonance-chains-enable-all
           @click="enableAllResonanceChains">
-          Enable all
+          {{ t("common.enableAll") }}
         </button>
         <button
           type="button"
           class="btn btn-sm"
           data-test-resonance-chains-max-all
           @click="maxAllResonanceChains">
-          Max all
+          {{ t("common.maxAll") }}
         </button>
       </div>
     </div>
@@ -47,6 +47,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, onBeforeUnmount, onMounted } from "vue";
 import { storeToRefs } from "pinia";
 import { getRealisticMaxStacks } from "../characters/effectiveBuffStacks";
@@ -57,6 +58,8 @@ import {
 } from "../characters/mutuallyExclusiveBuffs";
 import { useCharacterStore } from "../stores/character";
 import CalculatorResonanceChainsItem from "./CalculatorResonanceChainsItem.vue";
+
+const { t } = useUiText();
 
 export type ResonanceChainBuffAttackTargetOption = {
   value: string;

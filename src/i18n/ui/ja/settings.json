@@ -1,0 +1,91 @@
+{
+  "toast": {
+    "copied": "キャラクターデータをクリップボードにコピーしました",
+    "downloaded": "キャラクターデータをダウンロードしました",
+    "importedEchoes": "音骸を{count}個インポートしました。 | 音骸を{count}個インポートしました。",
+    "deleted": "データを削除しました！",
+    "noData": "キャラクターデータがありません",
+    "invalid": "キャラクターデータが正しくありません",
+    "overwritten": "データを上書きしました！",
+    "parseError": "JSONファイルを読み込めませんでした",
+    "invalidFile": "有効なJSONファイルをアップロードしてください。"
+  },
+  "export": "エクスポート",
+  "import": "インポート",
+  "advanced": "詳細",
+  "delete": {
+    "confirm": "本当にすべて削除しますか？",
+    "title": "データを削除",
+    "description": "データを空の状態にリセットします。",
+    "button": "削除"
+  },
+  "exportTitle": "データベースをエクスポート",
+  "backupTitle": "データをバックアップ",
+  "exportQuestion": "キャラクターデータをエクスポートしますか？",
+  "copyToClipboard": "クリップボードにコピー",
+  "download": "ダウンロード",
+  "overwriteTitle": "既存のデータを上書き",
+  "importFromText": "テキストからインポート",
+  "importTextDescription": "キャラクターデータをインポートしますか？ここにデータを貼り付けてください。既存のデータは上書きされます。",
+  "confirmImport": "インポートを確定",
+  "importFromFile": "ファイルからインポート",
+  "importFileDescription": "キャラクターデータをアップロードしますか？既存のデータは上書きされます。",
+  "confirmOverwriteFile": "ファイルのデータで上書きを確定",
+  "importEchoes": "音骸をインポート",
+  "confirmImportEchoes": "音骸のインポートを確定",
+  "importEchoesDescription": "音骸のリストをインポートして所持品に追加します。所持品は置き換えられません。JSON形式の音骸オブジェクトの配列である必要があります。",
+  "backup": "バックアップ",
+  "backupDescription": "キャラクター、所持品、チームローテーションのバックアップを保存します。",
+  "downloadJson": ".jsonをダウンロード",
+  "importEchoesAddDescription": "スキャンまたは共有された音骸のリストを所持品に追加します。既存のデータには影響しません。JSON形式の音骸オブジェクトの配列である必要があります。",
+  "importOverwrite": "インポートして上書き",
+  "overwriteWarning": "既存のデータがすべて置き換えられます。元に戻すことはできません。",
+  "pasteBackup": "以前エクスポートしたバックアップを貼り付けてください。",
+  "overwriteFromText": "テキストで上書き",
+  "uploadBackup": "またはバックアップファイルをアップロードしてください。",
+  "overwriteFromFile": "ファイルで上書き",
+  "chartGroupBy": {
+    "damageType": "ダメージタイプ別",
+    "forte": "スキル別"
+  },
+  "theme": "テーマ",
+  "density": "表示密度",
+  "interface": "インターフェース",
+  "densityComfy": "ゆったり",
+  "densityCompact": "コンパクト",
+  "uiV3": "v3（標準）",
+  "uiClassic": "クラシック",
+  "changeTheme": "テーマを変更",
+  "languageMenuTitle": "言語",
+  "labs": {
+    "intro": "開発中の機能です。オンにすると先行して試せます。粗い部分もあるので、気づいたことはDiscordで教えてください。",
+    "legacyTitle": "開発中の機能",
+    "legacyNone": "現在実施中のラボはありません。またチェックしてください！",
+    "more": "準備ができ次第、新しい実験がここに追加されます。",
+    "none": "現在実施中の実験はありません。準備ができ次第、ここに追加されます。",
+    "legacyIntro": "試してみたい機能を有効にしてください。開発中のため、不具合や問題がある場合があります。",
+    "legacyDiscord": "何か見つけたら、Discordで教えてください。",
+    "recommendedTeams": {
+      "label": "おすすめチーム",
+      "details": "チームバフのタブにおすすめのチームを追加します。1つ選ぶとワンクリックで両方の仲間枠が埋まります。チームがあるキャラクターはまだ一部だけです。"
+    },
+    "languages": {
+      "label": "言語",
+      "details": "アプリを中国語、日本語、韓国語、ドイツ語、フランス語、スペイン語で表示します。設定 → 環境設定で選べます。ゲームのテキストはゲームから取得しています。現在翻訳済みなのはメニューと設定で、残りのアプリのテキストも順次対応します。"
+    }
+  },
+  "prefs": {
+    "classicTitle": "クラシックUIを使う",
+    "classicDescription": "以前のレイアウトに戻します。ビルド、音骸、設定は両方で共有されるので、いつでも切り替えられます。テーマメニューからも切り替えられます。",
+    "hideWontBuildTitle": "「育成しない」キャラクターを隠す",
+    "hideWontBuildDescription": "「育成しない」に設定したキャラクターをキャラクター一覧から除外します。",
+    "chartMetricTitle": "ダメージグラフの初期値",
+    "chartMetricDescription": "新しいダメージグラフはこのダメージ値で始まります。グラフごとに変更することもできます。",
+    "chartGroupTitle": "ダメージグラフの初期グループ",
+    "chartGroupDescription": "新しいダメージグラフはこのグループ分けで始まります。グラフごとに変更することもできます。",
+    "workersTitle": "最適化のワーカー数",
+    "workersDescription": "音骸の組み合わせを探すバックグラウンドスレッドの数です。ワーカーが多いほど早く終わりますが、CPU、バッテリー、メモリを多く使います。端末のCPUコア数を超えても、たいてい効果はありません。初期値：8。",
+    "languageDescription": "ゲームのテキストとアプリのメニューがこの言語で表示されます。検索では英語名も使え、保存したビルドは変わりません。",
+    "machineTranslated": "アプリのテキストは機械翻訳です。間違いを見つけたら教えてください："
+  }
+}

@@ -74,7 +74,7 @@ export type LiveResultBarDamageType = "Normal" | "Average" | "Crit";
 
 // Matches optimizer.ts's own two field maps (individual attacks vs.
 // rotation aggregates use different field names for the same three modes).
-const ATTACK_DAMAGE_FIELD: Record<LiveResultBarDamageType, string> = {
+export const ATTACK_DAMAGE_FIELD: Record<LiveResultBarDamageType, string> = {
   Normal: "totalDamage",
   Average: "avgDamage",
   Crit: "critDamage",
@@ -242,4 +242,17 @@ export function attackIdForTarget(
   if (pipeIndex === -1) return null;
 
   return rest;
+}
+
+/**
+ * The rotation id of a `"Rotation:<id>"` target, so the Rotations tab can
+ * open and tag the rotation the optimizer is targeting (#734). Other
+ * targets and empty ids resolve to `null`.
+ */
+export function rotationIdForTarget(
+  target: string | null | undefined,
+): string | null {
+  if (!target?.startsWith("Rotation:")) return null;
+  const id = target.slice("Rotation:".length);
+  return id || null;
 }

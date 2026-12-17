@@ -14,7 +14,8 @@
             loading="lazy" />
           {{ displayBuffName }}
         </h2>
-        <div v-html="details"></div>
+        <div v-html="shownText.details"></div>
+        <KitUntranslatedNote v-if="shownText.untranslated" />
         <div class="flex gap-2 items-center">
           <div class="form-control" @click.stop>
             <label
@@ -101,9 +102,11 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
+import { teamBuffText, type TeamBuffSource } from "../i18n/teamBuffText";
+import KitUntranslatedNote from "./KitUntranslatedNote.vue";
 import { computed, onMounted, watch } from "vue";
 import { storeToRefs } from "pinia";
-import { getCharacterRosterDisplayName } from "../characters/characters";
 import { useCharacterStore } from "../stores/character";
 import AppRichSelect from "./AppRichSelect.vue";
 import { buildSimpleSelectOptions } from "../utils/richSelectOptions";
@@ -134,6 +137,8 @@ const props = withDefaults(
     modifierBasedOn?: string | null;
     realisticBaseAttrValue?: number;
     buffImageUrl?: string;
+    /** Where the buff comes from, to show its text in the chosen language (#783). Display only. */
+    textSource?: TeamBuffSource;
   }>(),
   {
     alwaysEnabled: false,
@@ -157,15 +162,26 @@ const characterStore = useCharacterStore();
 const { characters } = storeToRefs(characterStore);
 const { setCharacterData } = characterStore;
 
+// In the chosen language (#783); English when there's no source.
+const shownText = computed(() =>
+  props.textSource
+    ? teamBuffText(props.textSource, {
+        key: props.uniqueKey,
+        name: props.name ?? "",
+        details: props.details ?? "",
+      })
+    : { name: props.name ?? "", details: props.details ?? "", untranslated: false },
+);
+
 const displayBuffName = computed(() =>
-  getCharacterRosterDisplayName(props.name ?? ""),
+  shownText.value.name !== (props.name ?? "") ? shownText.value.name : characterDisplayName(props.name ?? ""),
 );
 
 const displayModifierBasedOn = computed(() => {
   if (props.modifierBasedOn == null) {
     return "";
   }
-  return getCharacterRosterDisplayName(props.modifierBasedOn);
+  return characterDisplayName(props.modifierBasedOn);
 });
 
 const currentCharacter = computed(

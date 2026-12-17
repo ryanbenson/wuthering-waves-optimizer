@@ -1,23 +1,23 @@
 <template>
   <div class="bg-base-200 rounded-xl p-4 flex flex-col gap-3">
     <div class="flex items-center justify-between gap-3 flex-wrap">
-      <h3 class="text-sm font-semibold">Character Buffs</h3>
+      <h3 class="text-sm font-semibold">{{ t("character.buffsTitle") }}</h3>
       <div class="flex gap-2">
         <button type="button" class="btn btn-xs" data-test-workspace-buffs-enable-all @click="enableAll">
-          Enable All
+          {{ t("common.enableAllTitle") }}
         </button>
         <button type="button" class="btn btn-xs" data-test-workspace-buffs-max-all @click="maxAll">
-          Max All
+          {{ t("common.maxAllTitle") }}
         </button>
         <button type="button" class="btn btn-xs" data-test-workspace-buffs-disable-all @click="disableAll">
-          Disable All
+          {{ t("common.disableAllTitle") }}
         </button>
       </div>
     </div>
 
     <div v-if="statBonusChips.length" class="pt-1 pb-3 border-b border-base-300">
       <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50 mb-2">
-        Stat Bonuses
+        {{ t("character.statBonuses") }}
       </div>
       <div class="flex flex-wrap gap-x-3 gap-y-2">
         <div
@@ -61,6 +61,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { computed, onBeforeUnmount, onMounted, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { getEffectiveMaxStacks, getSelectedTeammateBuffs, getRealisticMaxStacks } from "../../characters/effectiveBuffStacks";
@@ -73,6 +74,8 @@ import { isStatBonusBuff } from "../../characters/statBonusBuffs";
 import { getReadableSubStatLabel, getSubStatIconByType } from "../../echoes/stats";
 import { useCharacterStore } from "../../stores/character";
 import WorkspaceBuffCard from "./WorkspaceBuffCard.vue";
+
+const { t } = useUiText();
 
 interface BuffModifier {
   modifier?: string;

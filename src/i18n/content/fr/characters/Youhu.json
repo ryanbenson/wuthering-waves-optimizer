@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "DoublePunBonusHealing": "Soin additionnel Double sens",
+    "FrostyPunchesDodgeCounterDMG": "Dégâts Contre-attaque d'Esquive",
+    "FrostyPunchesMidAirAttackDMG": "Dégâts Attaque aérienne",
+    "FrostyPunchesStage1DMG": "Dégâts I",
+    "FrostyPunchesStage4DMG": "Dégât IV",
+    "PoeticEssenceHealing": "Soins Essence poétique",
+    "PoeticEssenceSkillDMG": "Dégâts de compétence-Essence poétique",
+    "ScrollDivinationHealing": "Soin de Rouleau de la chance"
+  },
+  "buffs": {
+    "InherentSkillRareFind": {
+      "details": "<div>Le bonus de dégâts Glacio de Youhu augmente de 15% pendant 14 secondes quand elle lance la Compétence d'Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Rouleau des merveilles</span>.</div>",
+      "name": "Compétence essentielle: Trouvaille rare"
+    },
+    "InherentSkillTreasuredPiece": {
+      "details": "<div>Quand vous lancez la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Evaluation des antiques</span>, restaurez le PV de tous les membres de l'équipe à proximité. Le PV restauré est équivalent à 30% de soin fourni par la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rouleau de la chance</span> ».</div>",
+      "name": "Compétence essentielle: Pièce précieuse"
+    }
+  },
+  "chains": {
+    "SequenceNode1WatersideRespite": {
+      "details": "<div>Quand Youhu lance le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Tirage au sort</span> », elle a 10% chance d'être immunisée contre les dégâts et l'interruption pendant 5 secondes. Ce bonus disparaît si vous changez de personnage.</div>",
+      "name": "Repos au bord de l'eau"
+    },
+    "SequenceNode2SunroomSiesta": {
+      "details": "<div>L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Antithèse</span>, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Triplet</span> et la <span style=\"color:#ffd12f;\" class=\"font-bold\">Rime parfaite</span> augmentent une fois de plus les Dégâts d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Essence poétique</span>.</div>",
+      "name": "Sieste au solarium"
+    },
+    "SequenceNode3RestlessSleep": {
+      "details": "<div>L'ATQ de Youhu augmente de 20%.</div>",
+      "name": "Sommeil agité"
+    },
+    "SequenceNode4FrostedLullaby": {
+      "details": "<div>Chaque fois que vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rouleau de la chance</span> », il y a 20% de chances que la compétence n'entre pas en temps de recharge.</div>",
+      "name": "Berceuse givrée"
+    },
+    "SequenceNode5DreamlandMeander": {
+      "details": "<div>Quand Youhu lance la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rouleau des merveilles</span> », son Taux critique augmente de 15% pendant 14 secondes.</div>",
+      "name": "Errance au pays des rêves"
+    },
+    "SequenceNode6SlumberEvermore": {
+      "details": "<div>Quand vous lancez la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Evaluation des antiques</span> », vous obtenez 1 pile(s) de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciel bleu</span>. L'effet est cumulable jusqu'à 4 fois et il dure 7 secondes, chaque pile de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ciel bleu</span> augmente les dégâts critiques de Youhu de 15%.</div>",
+      "name": "Sommeil sans fin"
+    }
+  },
+  "name": "Youhu",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Effectuez jusqu'à 4 attaques consécutives pour infliger  les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>- Lorsque la « Glace » est pleine, maintenez la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque Normale</span> pour lancer la <span style=\"color:#ffd12f;\" class=\"font-bold\">Chute de glace</span>.<br>- Quand la Glace est pleine en état de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Roulette de fortune</span> », relâchez la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer <span style=\"color:#ffd12f;\" class=\"font-bold\">Chute de Glace</span>. Si Youhu ne peut pas lancer la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Chute de Glace</span> » à ce moment, elle effectue un « <span style=\"color:#ffd12f;\" class=\"font-bold\">Tirage au sort</span> ».<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Youhu peut obtenir la « Glace » de manières suivantes</span> :<br>- Quand la « Glace » n'est pas pleine, maintenez la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour entrer en état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Roulette de Fortune</span> et restaurer la « Glace » continuellement.<br>- Vous obtenez de « Glace » quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> atteint une cible.<br> </span><br><br><span class=\"Title\">Attaque lourde : Chute de Glace</span></span><br>Youhu fait une ruée en avant pour infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> et effectuer une fois le <span style=\"color:#ffd12f;\" class=\"font-bold\">Tirage au sort</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour effectuer une Attaque plongeante qui inflige des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\">Contre-attaque d'Esquive</span></span><br>Appuyer sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque Normale</span> juste après une <span style=\"color:#ffd12f;\" class=\"font-bold\">esquive</span> réussie pour se ruer vers l'avant quand Youhu n'a pas d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquité</span>. Elle inflige des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> et effectue un <span style=\"color:#ffd12f;\" class=\"font-bold\">Tirage au sort</span>.</div>",
+      "name": "Attaques normales: Glaçon"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Quand Youhu a quatre « Auspices », maintenez <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer « <span style=\"color:#ffd12f;\" class=\"font-bold\">Essence poétique</span> » et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>, qui sont considérés comme des Dégâts de compétence résonatrice. Et vous restaurez le PV de tous les membres de l'équipe à proximité.<br>Youhu peut avoir jusqu'à quatre Auspices.<br> </span><br><br><span class=\"Title\">Essences poétiques</span></span><br>Infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> aux ennemis environnants en obtenant l'un des effets suivants selon la combinaison d'« Auspices » :<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Vers libres</span> : Quand vous avez quatre types d'Auspices différents, réduisez le Taux de vibration des ennemis de manière supplémentaire.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Antithèse</span> : Quand vous avez une paire d'Auspices, augmentez les Dégâts d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Essence poétique</span> de 70%.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Double sens</span> : Quand vous avez deux paires d'Auspices, restaurer le PV de tous les membres de l'équipe à proximité.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Triplet</span> : Quand vous avez trois Auspices identiques, augmentez les Dégâts d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Essence poétique</span> de 175%.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Rime parfaite</span> : Quand vous avez quatre Auspices identiques, vous activez les effets de <span style=\"color:#ffd12f;\" class=\"font-bold\">Vers libres</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Double sens</span> et <span style=\"color:#ffd12f;\" class=\"font-bold\">Triplet</span>.<br>Le lancement de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Essence poétique</span> consomme tous les Auspices.<br> </span><br><br><span class=\"Title\">Auspice</span></span><br>- Quand Youhu lance la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rouleau de la chance</span> », la Compétence d'Intro « <span style=\"color:#ffd12f;\" class=\"font-bold\">Rouleau des merveilles</span> », l'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Chute de Glace</span> », la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Faveur de la fortune</span> » ou la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span>, elle obtient l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquité</span>. <br>- Et quand Youhu lance l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> quand elle possède l' « <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquité</span> », elle effectue l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Evaluation des antiques</span> selon son <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquité</span> et obtient l'« Auspice ».</div>",
+      "name": "Forte Circuit: Essence poétique"
+    },
+    "introAttacks": {
+      "description": "<div>Lancer le rouleau et effectuer un <span style=\"color:#ffd12f;\" class=\"font-bold\">Tirage au sort</span>.</div>",
+      "name": "Compétence d'Intro: Rouleau des merveilles"
+    },
+    "liberationAttacks": {
+      "description": "<div>Youhu lance son rouleau pour attaquer l'ennemi et provoque une explosion, qui inflige des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> dans la zone.<br>Quand les touches apparaissent, appuyez sur l'une d'elles dans le temps imparti pour obtenir l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquité</span> correspondante. Sinon, obtenez une <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquité</span> aléatoire.</div>",
+      "name": "Libération résonatrice: Faveur de la fortune"
+    },
+    "outroAttacks": {
+      "description": "<div>Intensifie les dégâts de l'attaque coopérative du prochain membre actif de 100% pendant 28 secondes.</div>",
+      "name": "Compétence d'Outro: Classiques intemporels"
+    },
+    "skillAttacks": {
+      "description": "<div>Youhu frappe l'ennemi avec son rouleau et inflige des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>. Elle restaure le PV de tous les membres de l'équipe à proximité et effectue un <span style=\"color:#ffd12f;\" class=\"font-bold\">Tirage au sort</span>.<br> </span><br><br><span class=\"Title\">Tirage au sort</span></span><br>Youhu obtient une <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquité</span> aléatoire après le <span style=\"color:#ffd12f;\" class=\"font-bold\">Tirage au sort</span>. Quand Youhu possède une <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquité</span>, appuyez sur la touche d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque noramle</span> pour commencer l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Evaluation des antiques</span>.<br>Si vous obtenez une <span style=\"color:#ffd12f;\" class=\"font-bold\">Antiquité</span> quand vous en avez une autre, cette dernière sera remplacée.<br> </span><br><br><span class=\"Title\">Evaluation des antiques</span></span><br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Carillon</span>: Attaquer l'ennemi avec un Carillon et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>. Cette attaque peut réduire le Taux de vibration de l'ennemi de manière plus efficace.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruyi</span>: Frapper l'ennemi avec un Ruyi et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>. Le multiplicateur de dégâts de Ruyi est plus considérable.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Ding</span>: Foncer sur l'ennemi avec un Ding et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>. Le Ding brise la posture de l'ennemi de manière plus efficace.<br>- <span style=\"color:#ffd12f;\" class=\"font-bold\">Masque</span>: Lancer un Masque pour attaquer les ennemis devant vous et infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>. Le Masque peut tirer les ennemis sur son chemin.</div>",
+      "name": "Compétence résonatrice: Rouleau de la chance"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Gantelets"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillTimelessClassics": {
+      "details": "<div>Intensifie les dégâts de l'attaque coopérative du prochain membre actif de 100% pendant 28 secondes.</div>",
+      "name": "Outro Skill: Classiques intemporels"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "SCH von Standardangriff I",
+    "ChromaticSplendorDMG": "SCH der Chromatischen Pracht",
+    "ContainmentTacticsDMG": "SCH der Eindämmungstaktiken",
+    "CustomaryGreetingsDMG": "SCH der Gewohnheitsgrüße",
+    "DeathKnellDMG": "Todesklage-SCH",
+    "DodgeCounterDMG": "Ausweichangriff-SCH",
+    "FatalFinaleDMG": "SCH des Fatalen Abschlusses",
+    "HeavyAttackDMG": "Schwerer Angriffsschaden",
+    "ImminentOblivionDMG": "SCH der Beinahen Vergessenheit",
+    "MidairAttackDMG": "Luftangriffsschaden",
+    "NecessaryMeasuresStage1DMG": "SCH von Phase I der Notwendigen Maßnahmen",
+    "NecessaryMeasuresStage2DMG": "SCH von Phase II der Notwendigen Maßnahmen",
+    "NecessaryMeasuresStage3DMG": "SCH von Phase III der Notwendigen Maßnahmen"
+  },
+  "buffs": {
+    "InherentSkillArsGratiaArtis": {
+      "details": "<div>Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Winterliche Arie</span>, Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Chromatische Pracht</span>, Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklage</span> und schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Beinahe Vergessenheit</span> können <span style=\"color:#ffd12f;\" class=\"font-bold\">Dekonstruktion</span> verursachen.</div>",
+      "name": "Angeborener Skill: Ars Gratia Artis"
+    },
+    "InherentSkillFlawlessPurity": {
+      "details": "<div>Führt Carlotta kurz nach dem Ausführen des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Chromatische Pracht</span> einen <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff</span>, ist sie gegen jeglichen Schaden oder Unterbrechungen immun, bevor ihr Luftangriff Schaden verursacht.<br>Der Schweben-Ausdauerverbrauch des aktiven Charakters wird um 20% verringert, wenn Carlotta im Team ist.</div>",
+      "name": "Angeborener Skill: Makellose Reinheit"
+    }
+  },
+  "chains": {
+    "SequenceNode1BeautyBlazesBrightestBeforeItFades": {
+      "details": "<div>Carlottas Angriff auf Ziele im Status von <span style=\"color:#ffd12f;\" class=\"font-bold\">Dekonstruktion</span> hat eine um 12.5% erhöhte Krit-Rate.  <br>Trifft der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Chromatische Pracht</span> ein Ziel, das von <span style=\"color:#ffd12f;\" class=\"font-bold\">Dispersion</span> betroffen ist, stellt Carlotta zusätzlich 30 Punkte Substanz wieder her.</div>",
+      "name": "Die Schönheit erstrahlt am hellsten, bevor sie verblasst"
+    },
+    "SequenceNode2FallenPetalsGiveLifetoNewBlooms": {
+      "details": "<div>Erhöht den Schaden-Multiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Fataler Abschluss</span> um 126%.</div>",
+      "name": "Gefallene Blütenblätter schenken Leben neuen Blüten"
+    },
+    "SequenceNode3AdelanteCortadoSpinninginGrace": {
+      "details": "<div>Outro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Kaleidoskopfunken</span>: Carlotta führt nach dem Einsatz des Outro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Abschließende Bemerkung</span> einen zusätzlichen Angriff aus, der Glacio-SCH in Höhe von 1032.18% von Carlottas ANG verursacht. Der Schadensmultiplikator des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Kunst der Gewalt</span> und des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Chromatische Pracht</span> wird um 93% erhöht.</div>",
+      "name": "Adelante, Cortado, drehend in Anmut"
+    },
+    "SequenceNode4YesterdaysRaindropsMakeFinestWine": {
+      "details": "<div>Das Ausführen vom Schweren Angriff, Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Eindämmungstaktiken</span> oder Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Beinahe Vergessenheit</span> gewährt allen Teammitgliedern 25% Resonanzskill-SCH-Bonus für 30s.</div>",
+      "name": "Die gestrigen Regentropfen machen den feinsten Wein"
+    },
+    "SequenceNode5ToasttoPastTodayandEveryDaytoCome": {
+      "details": "<div>Erhöht den Schadensmultiplikator des Schweren Angriffs: <span style=\"color:#ffd12f;\" class=\"font-bold\">Beinahe Vergessenheit</span> um 47%.</div>",
+      "name": "Ein Hoch auf die Vergangenheit, die Gegenwart und jeden kommenden Tag"
+    },
+    "SequenceNode6AstheCurtainFallsIRemainWhatIAm": {
+      "details": "<div>Die Schüsse der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklage</span> verursachen erhöhten Schaden und feuern die doppelte Anzahl an Kristallsplittern ab. Dadurch lässt sich der Schadensmultiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklage</span> insgesamt um 186.6% erhöhen.<br>Die Schüsse der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklage</span> fügen den getroffenen Zielen <span style=\"color:#ffd12f;\" class=\"font-bold\">Zerstreuung</span> hinzu, während der die Ziele bewegungsunfähig sind. Dieser Effekt endet nach 1.5 s oder wenn das Ziel Schaden erleidet.</div>",
+      "name": "Wenn der Vorhang fällt, bleibe ich, wer ich bin"
+    }
+  },
+  "name": "Carlotta",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Führt bis zu 2 aufeinanderfolgende Angriffe aus und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>.<br> </span><br><br><span class=\"Title\">Standardangriff – Notwendige Maßnahmen</span></span><br>Wenn formbarer Kristall vorhanden ist, wird Carlottas <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Notwendige Maßnahmen</span> ersetzt.  <br><span style=\"color:#ffd12f;\" class=\"font-bold\">Notwendige Maßnahmen</span>: Carlotta führt bis zu 3 Angriffe aus, die <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursachen. Jeder Angriff verbraucht 1 formbaren Kristall.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Verbraucht Ausdauer, um einen schweren Angriff auszuführen und dabei <span style=\"color:#a2fbfc;\">Glacio-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff – Eindämmungstaktiken</span></span><br>Wenn Carlottas Substanz voll ist, wird ihr <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Eindämmungstaktiken</span> ersetzt; diese verbrauchen die gesamte Substanz, verursachen <span style=\"color:#a2fbfc;\">Glacio-SCH</span> und verkürzen die Abklingzeit des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Kunst der Gewalt</span> um 6 Sekunden.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Verbraucht Ausdauer, um einen Sturzangriff auszuführen und dabei <span style=\"color:#a2fbfc;\">Glacio-SCH</span> zu verursachen. Wenn du kurz nach der Landung den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> verwendest, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Gewohnheitsgrüße</span> ausgeführt.<br> </span><br><br><span class=\"Title\">Luftangriff – Gewohnheitsgrüße</span></span><br>Führt einen Rückwärtssalto aus und schießt dabei einmal ab, was <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>{Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> kurz nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um einen Konter-Schuss auszuführen, der <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursacht. Dies verbraucht 1 formbare Kristalle.</div>",
+      "name": "Normaler Angriff: Stille Exekution"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Schwerer Angriff - Beinahe Vergessenheit</span></span><br>Carlotta kann alle 22s <span style=\"color:#ffd12f;\" class=\"font-bold\">Getönten Kristall</span> aktivieren. Wenn Substanz voll ist und <span style=\"color:#ffd12f;\" class=\"font-bold\">Getönter Kristall</span> aktiviert wird, halte den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt, um die gesamte Substanz zu verbrauchen und den schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Beinahe Vergessenheit</span> auszuführen, danach geht <span style=\"color:#ffd12f;\" class=\"font-bold\">Getönter Kristall</span> in die Abklingzeit über.(Dieser Schaden gilt als Resonanzskill-Schaden)<br>Schwerer Angriff - Beinahe Vergessenheit verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span> und verkürzt die Abklingzeit des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Kunst der Gewalt</span> um 6 s.<br> </span><br><br><span class=\"Title\">Vorbotin</span></span><br>Carlotta erhält den Effekt: <span style=\"color:#ffd12f;\" class=\"font-bold\">Vorbotin</span>, wenn Substanz voll ist.<br>Erhöht den Schadensfaktor der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Ära der Neuen Welle</span>, der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklage</span> und der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Finaler Abschluss</span> um 80%. Dieser Effekt wird entfernt, wenn Carlotta im Status <span style=\"color:#ffd12f;\" class=\"font-bold\">Dämmerungstango</span> ausgewechselt wird oder wenn das <span style=\"color:#ffd12f;\" class=\"font-bold\">Dämmerungstango</span> endet.<br> </span><br><br><span class=\"Title\">Substanz</span></span><br>Carlotta kann bis zu 120 Punkte Substanz halten und kann keine Substanz erhalten, wenn sie sich im Status der Resonanzbefreiung: <span style=\"color:#ffd12f;\" class=\"font-bold\">Dämmerungstango</span> befindet.<br>Das Ausführen des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Winterliche Arie</span> stellt 30 Punkte Substanz wieder her.<br>Das Ausführen des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Chromatische Pracht</span> stellt 10 Pkt. Substanz für 1 verbrauchten formbaren Kristall wieder her.<br>Das Ausführen des Standardangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Notwendige Maßnahmen</span> stellt 10 Pkt. Substanz für 1 verbrauchten formbaren Kristall wieder her.<br>Wenn Carlotta beim Ausführen von <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> 1 formbaren Kristall verbraucht, stellt sie 10 Punkte Substanz wieder her.<br> </span><br><br><span class=\"Title\">Formbarer Kristall</span></span><br>Carlotta kann bis zu 6 formbare Kristalle halten und kann keine formbaren Kristalle erhalten, wenn sie sich im Status der Resonanzbefreiung: <span style=\"color:#ffd12f;\" class=\"font-bold\">Dämmerungstango</span> befindet.<br>Das Ausführen des <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriffs II</span> stellt 3 formbare Kristalle  wieder her.<br>Das Ausführen des <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriffs</span> stellt 3 formbare Kristalle  wieder her. <br>Das Ausführen des Luftangriffs: <span style=\"color:#ffd12f;\" class=\"font-bold\">Gewohnheitsgrüße</span> stellt 3 formbare Kristalle  wieder her.<br>Das Ausführen des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Winterliche Arie</span> stellt 3 formbare Kristalle  wieder her.<br>Das Ausführen des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Kunst der Gewalt</span>  stellt 3 formbare Kristalle wieder her.<br>Ein erfolgreiches <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span> stellt 3 formbare Kristalle  wieder her.</div>",
+      "name": "Kraftkreislauf: Tödliches Repertoire"
+    },
+    "introAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>.</div>",
+      "name": "Intro-Skill: Winterliche Arie"
+    },
+    "liberationAttacks": {
+      "description": "<div>Carlotta verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>(wird als Resonanzskill-Schaden betrachtet) bei allen Zielen in einem Bereich und fügt den getroffenen Zielen <span style=\"color:#ffd12f;\" class=\"font-bold\">Dekonstruktion</span> zu, tritt dann in den Status <span style=\"color:#ffd12f;\" class=\"font-bold\">Dämmerungstango</span> ein.<br>Kann in der Luft ausgeführt werden.<br> </span><br><br><span class=\"Title\">Dekonstruktion</span></span><br>Carlottas Angriffe auf Ziele mit <span style=\"color:#ffd12f;\" class=\"font-bold\">Dekonstruktion</span> ignorieren 18% ihrer VTD.<br> </span><br><br><span class=\"Title\">Dämmerungstango</span></span><br>{Cus:Ipt,Touch=tippe PC=Drücke Gamepad=Drücke} im Status <span style=\"color:#ffd12f;\" class=\"font-bold\">Dämmerungstango</span> den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> oder die <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzbefreiung</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklage</span> auszuführen. Jedes Ausführen der <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklage</span> gewährt 1 Meta Vektoren. {Cus:Ipt,Touch=tippe PC=Drücke Gamepad=Drücke} bei 4 Meta-Vektoren den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> oder die <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzbefreiung</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Fatalen Abschluss</span> auszuführen.<br>Alle Substanzen werden beim Eintritt in oder beim Beenden des Status von <span style=\"color:#ffd12f;\" class=\"font-bold\">Dämmerungstango</span> entfernt. Im Status von <span style=\"color:#ffd12f;\" class=\"font-bold\">Dämmerungstango</span> können keine Standardangriffe: <span style=\"color:#ffd12f;\" class=\"font-bold\">Notwendige Maßnahmen</span>, schweren Angriffe: <span style=\"color:#ffd12f;\" class=\"font-bold\">Eindämmungstaktiken</span> und schweren Angriffe: <span style=\"color:#ffd12f;\" class=\"font-bold\">Beinahe Vergessenheit</span> ausgeführt werden.<br> </span><br><br><span class=\"Title\">Todesklage</span></span><br>Carlotta feuert mächtige Schüsse mit ihrer Musketen und beschwört 4 Kristallsplitter, die <span style=\"color:#a2fbfc;\">Glacio-SCH</span> verursachen. Dieser Schaden gilt als Resonanzskill-Schaden.<br>Carlotta bewegt sich in Richtung der Bewegungseingabe mit jedem Schuss von <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklage</span>.<br> </span><br><br><span class=\"Title\">Fataler Abschluss</span></span><br>Verursacht in einem Bereich <span style=\"color:#a2fbfc;\">Glacio-SCH</span> an Gegnern und gilt als Resonanzskill-Schaden.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Dämmerungstango</span> endet nach dem Ausführen vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Fatalen Abschluss</span>.</div>",
+      "name": "Resonanzbefreiung: Ära der Neuen Welle"
+    },
+    "outroAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span> gleichwertig zu 794.2% von Carlottas ANG</div>",
+      "name": "Outro-Skill: Abschließende Bemerkung"
+    },
+    "skillAttacks": {
+      "description": "<div>Verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span> und fügt dem Ziel <span style=\"color:#ffd12f;\" class=\"font-bold\">Dispersion</span> zu. {Cus:Ipt,Touch=Tippe PC=Drücke Gamepad=Drücke} den <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> erneut kurz danach, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Chromatische Pracht</span> auszuführen.<br> </span><br><br><span class=\"Title\">Dispersion</span></span><br>Ziele, die von Dispersion betroffen sind, können sich für 1.5 Sekunden nicht bewegen.<br> </span><br><br><span class=\"Title\">Chromatische Pracht</span></span><br>Carlotta verbraucht alle vorhandenen formbaren Kristalle und verursacht <span style=\"color:#a2fbfc;\">Glacio-SCH</span>.<br>Der Resonanzskill geht in eine Abklingzeit über, wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Chromatische Pracht</span> nicht ausgeführt wird oder Carlotta ausgewechselt wird.</div>",
+      "name": "Resonanzskill: Kunst der Gewalt"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Pistolen"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4WithOldRainaHymnofBitterWine": {
+      "details": "<div>Das Ausführen vom Schweren Angriff, Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Eindämmungstaktiken</span> oder Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Beinahe Vergessenheit</span> gewährt allen Teammitgliedern 25% Resonanzskill-SCH-Bonus für 30s.</div>"
+    }
+  }
+}

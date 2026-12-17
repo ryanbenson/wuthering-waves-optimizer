@@ -133,7 +133,7 @@
                     backgroundImage: `url(${echo.image})`,
                   }"></div>
                 <div class="text-center text-sm grow">
-                  {{ echo.name }}
+                  {{ echoDisplayName(echo.key, echo.name) }}
                 </div>
                 <div class="card-actions">
                   <button
@@ -201,7 +201,7 @@
                   :key="echo.key"
                   :character="character"
                   :echo-key="echo.key"
-                  :name="echo.name"
+                  :name="echoDisplayName(echo.key, echo.name)"
                   :echo-class="echo.class"
                   :image="echo.image"
                   :sets="echo.sets"
@@ -369,6 +369,7 @@
 </template>
 
 <script setup lang="ts">
+import { echoDisplayName } from "../i18n/displayNames";
 import type { CurrentStatParts } from "../utils/statDeltas";
 import { computed, onMounted, reactive, ref } from "vue";
 import { echoSetLabelMap, getEchoSetIconByType } from "../echoes/stats";

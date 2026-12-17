@@ -9,6 +9,7 @@
 </template>
 
 <script setup lang="ts">
+import { kitAttack } from "../i18n/kitText";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../stores/character";
@@ -118,7 +119,9 @@ const targetSelectOptions = computed((): AppRichSelectOption[] => {
     for (const attack of attacks) {
       options.push({
         value: `Attack:${attackKey}|${attack.key}`,
-        label: attack.label,
+        // In the chosen language (#783); the search still finds the English name.
+        label: kitAttack(props.character, attack.key, attack.label),
+        searchText: attack.label,
         group: label,
       });
     }

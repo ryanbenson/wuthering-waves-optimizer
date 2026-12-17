@@ -1,0 +1,82 @@
+{
+  "attacks": {
+    "FengyiquanHeavyAttackDMG": "Schwerer Angriffsschaden",
+    "FengyiquanMidAirAttackDMG": "Luftangriffsschaden",
+    "FengyiquanStage1DMG": "SCH der Phase 1",
+    "FengyiquanStage3DMG": "SCH Phase 3",
+    "FengyiquanStage4DMG": "SCH Phase 4"
+  },
+  "buffs": {
+    "InherentSkillFormlessRelease": {
+      "details": "<div>Schaden der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Reinigungskraftfeld</span> wird um 20% erhöht.</div>",
+      "name": "Angeborener Skill: Formlose Entfaltung"
+    },
+    "InherentSkillReflection": {
+      "details": "<div>Der durch Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Urzeitliche Chi-Spirale</span> erhaltene Schild wird um 20% erhöht.</div>",
+      "name": "Angeborener Skill: Reflexion"
+    }
+  },
+  "chains": {
+    "SequenceNode1VerdantBranchlet": {
+      "details": "<div>Nach dem Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Essenz des Tao</span> erhält Jianxin für 10s 100% zusätzliches Chi durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriffe</span>.</div>",
+      "name": "Grüne Zweige"
+    },
+    "SequenceNode2TaoSeekersJourney": {
+      "details": "<div>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Beruhigende Luft</span> kann 1 Mal mehr verwendet werden.</div>",
+      "name": "Reise des Tao-Suchers"
+    },
+    "SequenceNode3PrinciplesofWuwei": {
+      "details": "<div>Nachdem Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Beruhigende Luft</span> in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Parieren-Haltung</span> für 2.5s gelangt war, wird Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Chi-Abwehr</span> sofort verfügbar.</div>",
+      "name": "Prinzipien von Wuwei"
+    },
+    "SequenceNode4MultitideReflection": {
+      "details": "<div>Beim Einsatz des Kraftkreislaufs <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Urzeitliche Chi-Spirale</span> wird der Schaden der Jianxins Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Reinigungskraftfeld</span> um 80% für 14s erhöht.</div>",
+      "name": "Reflexion der Vielfalt"
+    },
+    "SequenceNode5MirroringIntrospection": {
+      "details": "<div>Die Reichweite der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Reinigungskraftfeld</span> wird um 33% erhöht.</div>",
+      "name": "Erlebte Welt, erlebter Spiegel"
+    },
+    "SequenceNode6TruthfromWithin": {
+      "details": "<div>Während des Kraftkreislaufs <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Urzeitliche Chi-Spirale</span>, wenn Jianxin den <span style=\"color:#ffd12f;\" class=\"font-bold\">Schiebenden Schlag</span> einsetzt, kann der verstärkte Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Spezielle Chi-Abwehr</span> 1 Mal in 5s verwendet werden. <span style=\"color:#ffd12f;\" class=\"font-bold\">Spezielle Chi-Abwehr</span>: Verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span> in Höhe von 556.67% von Jianxins ANG, der als Schwerer Angriffsschaden gilt. Erhalte einen Zhoutian-Fortschritt-4-Schild (Profitiert vom Bonuseffekt des angeborenen Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Reflexion</span>).</div>",
+      "name": "Gegenüber sich selbst geboren"
+    }
+  },
+  "name": "Jianxin",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Jianxin führt bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#c7ffed\";>Aero-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Jianxin verbraucht Ausdauer, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Jianxin verbraucht Ausdauer, um schnell aus der Luft zu fallen und einen Trittangriff auszuführen, der <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Fengyiquan"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Schwerer Angriff: Urzeitliche Chi-Spirale</span></span><br>Wenn „Chi“ die max. Stapelanzahl erreicht, halte <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff</span> gedrückt, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Urzeitliche Chi-Spirale</span> einzusetzen und den <span style=\"color:#ffd12f;\" class=\"font-bold\">Zhoutian-Fortschritt</span> zu starten.<br> </span><br><br><span class=\"Title\">Zhoutian-Fortschritt</span></span><br>Jianxins Anti-Unterbrechung wird erhöht und ihr erlittener Schaden wird um 50% reduziert:<br>Jianxin verbraucht kontinuierlich „Chi“ und setzt <span style=\"color:#ffd12f;\" class=\"font-bold\">Chi-Schlag</span>, um Ziele in der Nähe anzugreifen und dabei <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.<br>Während sich <span style=\"color:#ffd12f;\" class=\"font-bold\">Zhoutian-Fortschritt</span> ansammelt, erreicht Jianxin unterschiedliche Zhoutian und erhält entsprechend Effekte.<br>Vor Kleinem Zhoutian: Erhalte 1 Zhoutian-Fortschrittsschild. Wenn Zhoutian-Fortschritt unterbrochen wird, setzt du <span style=\"color:#ffd12f;\" class=\"font-bold\">Schiebenden Schlag</span> ein, um das Ziel anzugreifen und dabei <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.<br>Kleiner Zhoutian: Erhalte 2 Zhoutian-Fortschrittsschild und setze <span style=\"color:#ffd12f;\" class=\"font-bold\">Schock</span> ein, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen. Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Zhoutian-Fortschritt</span> unterbrochen wird, setzt du <span style=\"color:#ffd12f;\" class=\"font-bold\">Nachgiebigen Zug</span> ein, um das Ziel anzugreifen und dabei <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.<br>Hauptmann Zhoutian: Inner: Erhalte 3 Zhoutian-Fortschrittsschild und setze <span style=\"color:#ffd12f;\" class=\"font-bold\">Schock</span> ein, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen. Wenn Zhoutian-Fortschritt unterbrochen wird, setzt du <span style=\"color:#ffd12f;\" class=\"font-bold\">Nachgiebigen Zug</span> ein, um das Ziel anzugreifen und dabei <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.<br>Hauptmann Zhoutian: Außen: Erhalte 3 Zhoutian-Fortschrittsschild und setze  <span style=\"color:#ffd12f;\" class=\"font-bold\">Schock</span> ein, um das Ziel anzugreifen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.<br>Wenn du die Taste <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> loslassen, unterbreche <span style=\"color:#ffd12f;\" class=\"font-bold\">Zhoutian-Fortschritt</span> und verlieren das gesamte „Chi“;<br>Wenn das gesamte „Chi“ verbraucht ist, beende <span style=\"color:#ffd12f;\" class=\"font-bold\">Zhoutian-Fortschritt</span>.<br> </span><br><br>Wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Zhoutian-Fortschritt</span> endet, erhalte einen Schild zurück, entsprechend dem Zhoutian-Fortschritt, den du erreicht hast.<br>Da der durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff: Urzeitliche Chi-Spirale</span> bereitgestellte Schild bestehen bleibt, stelle alle 6s LP für den Charakter auf dem Spielfeld wieder her.<br> </span><br><br><span class=\"Title\">Chi</span></span><br>Jianxin kann bis zu 120 Chi halten.<br>Chi wird erhalten, wenn ein normaler Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Fengyiquan</span> das Ziel trifft.<br>Chi wird erhalten, wenn der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Beruhigende Luft</span> eingesetzt wird.<br>Chi wird erhalten, wenn der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Chi-Abwehr</span> oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Chi-Parieren</span> das Ziel trifft.<br>Chi wird erhalten, wenn der Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Essenz des Tao</span> das Ziel trifft.</div>",
+      "name": "Kraftkreislauf: Urzeitliche Chi-Spirale"
+    },
+    "introAttacks": {
+      "description": "<div>Zieht Ziele innerhalb des Bereichs an und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>.</div>",
+      "name": "Intro-Skill: Essenz des Tao"
+    },
+    "liberationAttacks": {
+      "description": "<div>Erzeugt ein starkes Windfeld, zieht kontinuierlich Ziele innerhalb des Windfeldes zum Zentrum und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>. Wenn das Windfeld verschwindet, verursacht es erneut <span style=\"color:#c7ffed\";>Aero-SCH</span> bei allen Zielen innerhalb des Bereichs.</div>",
+      "name": "Resonanzbefreiung: Reinigungskraftfeld"
+    },
+    "outroAttacks": {
+      "description": "<div>Der als Nächstes eingewechselte Resonator erhält eine 38% Resonanzbefreiungs-Schadensverstärkung. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro-Skill: Transzendenz"
+    },
+    "skillAttacks": {
+      "description": "<div>Drücke auf <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> lange, um in die <span style=\"color:#ffd12f;\" class=\"font-bold\">Parierhaltung</span> zu gelangen.<br> </span><br><br><span class=\"Title\">Chi-Abwehr</span></span><br>Wenn Jianxin in der <span style=\"color:#ffd12f;\" class=\"font-bold\">Parierhaltung</span> angegriffen wird, nimmt sie keinen Schaden und führt sofort die <span style=\"color:#ffd12f;\" class=\"font-bold\">Chi-Abwehr</span> aus, die <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Chi-Parieren</span></span><br>Lasse die Taste <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> während der <span style=\"color:#ffd12f;\" class=\"font-bold\">Parierhaltung</span> los, um die <span style=\"color:#ffd12f;\" class=\"font-bold\">Parierhaltung</span> zu unterbrechen und führe das <span style=\"color:#ffd12f;\" class=\"font-bold\">Chi-Parieren</span> aus, das <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.</div>",
+      "name": "Resonanzskill: Beruhigende Luft"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Armpanzerung"
+    }
+  },
+  "teamBuffs": {
+    "Transcendence": {
+      "details": "<div>Der als Nächstes eingewechselte Resonator erhält eine 38% Resonanzbefreiungs-Schadensverstärkung. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Transzendenz"
+    }
+  }
+}

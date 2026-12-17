@@ -33,6 +33,8 @@ The research, designs and plan are in a published Artifact ("Frame-Timed Rotatio
 - **wuwalab's rotations are test material only.** They are never presets, never shipped, never imported by `src/`, and never committed: each one is written by a member of their community. `npm run fixtures:wuwalab` fetches trimmed copies into the gitignored `tests/fixtures/frames/reference/`, and the tests that use them skip when it's empty. What is committed:
   - the ability snapshots (`tests/fixtures/frames/abilities/`), which is the frame data we have permission for;
   - our own expected results (`reference-expectations.ts`), which hold row numbers and reasons, not rotation contents;
+
+    **Updated 2026-12-13:** wuwalab's community edits these rotations, so a refetch can move rows under the recorded row numbers. Each expectation now also holds a fingerprint (a hash, not the rows) of the rotation it was recorded on, and the test skips a rotation whose fingerprint no longer matches, with a note to re-record. The expectations were re-recorded on the copies fetched 2026-12-09.
   - hand-built rule cases;
   - a snapshot of every preset's length.
 - **Credit:** wuwalab is listed on the Credits page. Wherever frame-based numbers appear in the UI (from the next PR on), they carry a "Frame data: wuwalab" note.
@@ -41,7 +43,7 @@ The research, designs and plan are in a published Artifact ("Frame-Timed Rotatio
 
 - Pros:
   - 1,142 of 1,236 attack entries across the 49 characters wuwalab covers have frames.
-  - The engine reproduces 85% of the gaps in the reference rotations to the frame. Every other gap has a recorded reason, mostly waits after a swap that the frame data doesn't record.
+  - The engine reproduces 85% of the gaps in the reference rotations to the frame. (88% on the copies re-recorded 2026-12-13.) Every other gap has a recorded reason, mostly waits after a swap that the frame data doesn't record.
   - The data and the engine are additive. Nothing in the UI reads them yet, so this ships with no behavior change.
     **Updated 2026-10-29:** the character and team rotation pages now show the frame-data length and DPS beside the typed duration, and each action can set how it ends, behind the `frameTiming` Settings > Labs flag (see "Frame-data timing" in `docs/src-components.md`). Results views and the team summary's charts followed in ADR [0048](./0048-frame-timing-in-results.md).
 

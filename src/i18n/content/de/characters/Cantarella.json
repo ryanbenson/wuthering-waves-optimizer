@@ -1,0 +1,94 @@
+{
+  "attacks": {
+    "AbysmalVortexDMG": "SCH des Abgründigen Wirbels",
+    "DelusiveDiveDMG": "Täuschungs-Tauchen-SCH",
+    "DiffusionDMG": "SCH der Ausbreitung",
+    "DodgeCounterDMG": "Ausweichangriff-SCH",
+    "FlickeringReverieDMG": "Flackernde Träumerei-SCH",
+    "FlowingSuffocationDMG": "SCH der Fließenden Erstickung",
+    "GracefulStepDMG": "Anmutiger Schritt-SCH",
+    "HealingByConsumingTrance": "Heilungsmenge beim Verbrauch von Trance",
+    "HeavyAttackDMG": "Schwerer Angriff-SCH",
+    "JoltDMG": "Erweckung-SCH",
+    "MidAirAttackDMG": "Luftangriffsschaden",
+    "PerceptionDrainDMG": "SCH des Wahrnehmungsentzugs",
+    "PerceptionDrainHealing": "Heilungsmenge des Wahrnehmungsentzugs",
+    "PhantomStingStage1DMG": "SCH der Phase 1 vom Phantomstich",
+    "PhantomStingStage2DMG": "SCH der Phase 2 vom Phantomstich",
+    "PhantomStingStage3DMG": "SCH der Phase 3 vom Phantomstich",
+    "RippleDMG": "SCH des Rippels",
+    "ShadowySweepDMG": "SCH des Schattenhiebs",
+    "Stage1DMG": "SCH der Phase I",
+    "Stage2DMG": "SCH der Phase II",
+    "Stage3DMG": "SCH Phase III",
+    "TidalSurgeDMG": "SCH der Gezeitenwoge"
+  },
+  "buffs": {
+    "InherentSkillCure": {
+      "details": "<div>Erhöht den Heilungsbonus um 20%.</div>",
+      "name": "Angeborener Skill: Elixier"
+    },
+    "InherentSkillPoison": {
+      "details": "<div>Der Einsatz eines <span style=\"color:#ffd12f;\" class=\"font-bold\">Echo-Skills</span> gewährt Cantarella einen 6%-Bonus für Chaos-SCH für 10 s, bis zu 2 Mal stapelbar.</div>",
+      "name": "Angeborener Skill: Unheil"
+    }
+  },
+  "chains": {
+    "SequenceNode1EmbracetheEndlessWaves": {
+      "details": "<div>Das Ausführen des <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskills</span> stellt 1 Punkt Trance wieder her. Der Schadensmultiplikator des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Anmutiger Schritt</span>, des Resonanzskills: <span style=\"color:#ffd12f;\" class=\"font-bold\">Flackernde Träumerei</span> und des Kraftkreislaufs: <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrnehmungsentzug</span> wird um 50% erhöht. Kraftkreislauf: <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrnehmungsentzug</span> ist immun gegen Unterbrechungen.</div>",
+      "name": "Die endlosen Wellen umarmen"
+    },
+    "SequenceNode2SurrendertotheIllusiveReverie": {
+      "details": "<div>Resonanzbefreiung: <span style=\"color:#ffd12f;\" class=\"font-bold\">Fließende Erstickung</span> versetzt das Ziel nun in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Verschwommenen Traum</span>. Der Schadensmultiplikator der von Cantarella ausgelösten <span style=\"color:#ffd12f;\" class=\"font-bold\">Erweckung</span> wird um 245% erhöht.</div>",
+      "name": "In einen verwirrenden Traum gefallen"
+    },
+    "SequenceNode3GazeintotheAbyss": {
+      "details": "<div>Der Schadensmultiplikator der Resonanzbefreiung: <span style=\"color:#ffd12f;\" class=\"font-bold\">Fließende Erstickung</span> wird um 370% erhöht. Cantarella tritt nach dem Einsatz von Resonanzbefreiung: Fließende Erstickung direkt in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Trugbild-Zustand</span> ein. Befindet sich Cantarella bereits im <span style=\"color:#ffd12f;\" class=\"font-bold\">Trugbild-Zustand</span>, wird dieser durch den erneuten Einsatz von Resonanzbefreiung: Fließende Erstickung nicht erneut ausgelöst.</div>",
+      "name": "In den Abgrund blicken"
+    },
+    "SequenceNode4PoreonYourOwnSoul": {
+      "details": "<div>Befindest sich Cantarella im <span style=\"color:#ffd12f;\" class=\"font-bold\">Trugbild-Zustand</span>, wird der Heilungsbonus um 25% erhöht.</div>"
+    },
+    "SequenceNode5RestinYourReflection": {
+      "details": "<div>Die maximale Anzahl der <span style=\"color:#ffd12f;\" class=\"font-bold\">Traumweber</span>, die Cantarella durch Resonanzbefreiung: <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausbreitung</span> beschwören kann, steigt um 5.</div>",
+      "name": "Ruhe in Deiner Reflektion"
+    }
+  },
+  "name": "Cantarella",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Führt bis zu 3 aufeinanderfolgende Angriffe aus und verursacht <span style=\"color:#fcc4db;\">Chaos-SCH</span>.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Verbraucht Ausdauer, um das Ziel anzugreifen und <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff – Trügerischer Tauchgang</span></span><br>Wenn Cantarella „Trance“ besitzt, wird ihr <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> durch den <span style=\"color:#ffd12f;\" class=\"font-bold\">Trügerischen Tauchgang</span> ersetzt, der <span style=\"color:#fcc4db;\">Chaos-Schaden</span> verursacht und sie in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Trugbild-Zustand</span> versetzt.<br>Befindet sich Cantarella bereits im <span style=\"color:#ffd12f;\" class=\"font-bold\">Trugbild-Zustand</span>, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Trügerischer Tauchgang</span> diesen Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">nicht erneut aktivieren</span>.<br>Kann auch im Wasser eingesetzt werden.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Verbraucht Ausdauer, um einen Sturzangriff auszuführen, der <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>{Cus:Ipt,Tippst=Tap PC=Drückst Gamepad=Drückst} du den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> kurz nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, führst du dann einen Gegenangriff aus, der <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht.</div>",
+      "name": "Normaler Angriff: Illusionskollaps"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Trugbild-Zustand</span></span><br>- Der <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> wird durch Standardangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantomstich</span> ersetzt.<br>Phantomstich: Führt bis zu 3 aufeinanderfolgende Angriffe aus und fügt <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu. Der Standardangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantomstich</span> kann in der Luft ausgeführt werden, verbraucht dabei aber Ausdauer. Zudem wird der Zyklus des Standardangriffs:<span style=\"color:#ffd12f;\" class=\"font-bold\">Phantomstich</span> nicht zurückgesetzt.<br>- Der Standardangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantomstich</span> verbraucht beim Treffer 1 Trance, um 1 Schauer zu erhalten und alle nahegelegenen Resonatoren im Team zu heilen.<br>- Die Phase 3 des Standardangriffs: <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantomstich</span> löst beim Treffer 3 koordinierte Angriffe aus, die <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursachen.<br>- Der <span style=\"color:#ffd12f;\" class=\"font-bold\">Luftangriff</span> wird durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Abgründigen Wirbel</span> ersetzt. Abgründiger Wirbel: {Cus:Ipt,Touch=Tippst PC=Drückst Gamepad=Drückst} du in der Luft die <span style=\"color:#ffd12f;\" class=\"font-bold\">Sprungtaste</span>, wird ein Sturzangriff auf Kosten von Ausdauer ausgeführt, der <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht.<br>- Der <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> wird durch den <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff: Schattenhieb</span> ersetzt.<br>Schattenhieb: Greift das Ziel an und fügt ihm <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu.<br>Drückst du nach dem Einsatz des Schattenhiebs kurz den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, wird die <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 2 des Standardangriffs: Phantomstich</span> ausgeführt.<br>- Der Luftangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Abgründiger Wirbel</span> oder der <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff: Schattenhieb</span> verbrauchen beim Treffer 1 Trance, um 1 Schauer zu erhalten und alle nahegelegenen Resonatoren im Team zu heilen.<br>- Der Trugbild-Zustand hält 8 s an.<br>- Der <span style=\"color:#ffd12f;\" class=\"font-bold\">Trugbild-Zustand</span> endet, sobald die gesamte Trance aufgebraucht ist.<br> </span><br><br><span class=\"Title\">Kraftkreislauf: Wahrnehmungsentzug</span></span><br>- Stehen Cantarella im <span style=\"color:#ffd12f;\" class=\"font-bold\">Trugbild-Zustand</span> 3 Schauer zur Verfügung, wird ihr <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrnehmungsentzug</span> ersetzt.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Wahrnehmungsentzug</span>: Cantarella verbraucht alle Schauer, um das Ziel anzugreifen und <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu verursachen (gilt als Standardangriffsschaden), versetzt es dabei in den <span style=\"color:#ffd12f;\" class=\"font-bold\">Verschwommenen Traum</span>-Zustand und heilt alle Resonatoren im Team.<br>Der Einsatz des Wahrnehmungsentzugs gilt als Einsatz eines <span style=\"color:#ffd12f;\" class=\"font-bold\">Echo-Skills</span>.<br>Dies kann in der Luft eingesetzt werden.<br> </span><br><br><span class=\"Title\">Abgründige Wiedergeburt</span></span><br>Nach dem Einsatz des <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skills</span> gewinnt Cantarella bei jedem Einsatz des <span style=\"color:#ffd12f;\" class=\"font-bold\">Echo-Skills</span> durch einen Resonator im Team 6 Concerto-Energie wieder zurück. Zwei Echos mit demselben Namen lösen den Effekt nur einmal aus. Dieser Effekt kann bis zu 6-mal ausgelöst werden und hält 25 s an (maximal einmal alle 25 Sekunden auslösbar).<br>Befindet sich Cantarella im Wasser, kann sie schneller schwimmen und dabei wird weniger Ausdauer verbraucht.<br> </span><br><br><span class=\"Title\">Trance</span></span><br>Cantarella kann bis zu 5 Trance-Punkte speichern.<br>Der Einsatz des <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skills</span> stellt 1 Punkt Trance wieder her.<br>Die <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 3 des Standardangriffs</span> stellt beim Treffer 1 Punkt Trance wieder her.<br>Der Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Anmutiger Schritt</span> stellt 1 Punkt Trance wieder her.<br>Der Einsatz der Resonanzbefreiung: <span style=\"color:#ffd12f;\" class=\"font-bold\">Fließende Erstickung</span> stellt 3 Punkte Trance wieder her.<br>Befindet sich Cantarella im Wasser, wird alle 5 Sekunden 1 Punkt Trance regeneriert.<br> </span><br><br><span class=\"Title\">Schauer</span></span><br>Cantarella kann bis zu 3 Schauer-Punkte speichern.<br>Der Standardangriff:<span style=\"color:#ffd12f;\" class=\"font-bold\">Phantomstich</span> stellt beim Treffer 1 Punkt Schauer wieder her.<br>Der Luftangriff: <span style=\"color:#ffd12f;\" class=\"font-bold\">Abgründiger Wirbel</span> oder der <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff: Schattenhieb</span> stellen beim Treffer jeweils 1 Punkt Schauer wieder her.</div>",
+      "name": "Kraftkreislauf: Zwischen Illusion und Realität"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">Rippel</span></span><br>Greift das Ziel an und fügt <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu.<br>Drückst du kurz nach dem Einsatz dieses Skills den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, wird die <span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 3 des Standardangriffs</span> direkt ausgeführt.<br> </span><br><br><span class=\"Title\">Gezeitenwoge</span></span><br>Befindet sich Cantarella im <span style=\"color:#ffd12f;\" class=\"font-bold\">Trugbild</span>-Zustand, wird ihr <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Gezeitenwoge</span> ersetzt.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Gezeitenwoge</span> löst beim Angreifen 3 koordinierte Angriffe aus, die <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursachen. Nach dem Einsatz der <span style=\"color:#ffd12f;\" class=\"font-bold\">Gezeitenwoge</span> wird der Zyklus des Standardangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantomstich</span> zurückgesetzt.</div>",
+      "name": "Intro-Skill: Kreuzfahrt"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">Fließende Erstickung</span></span><br>Greift das Ziel an und fügt ihm <span style=\"color:#fcc4db;\">Chaos-SCH</span>(gilt als Standardangriffsschaden) zu. Gewährt allen Resonatoren im Team den Effekt <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausbreitung</span>. Der Einsatz der Fließenden Erstickung gilt als Einsatz eines <span style=\"color:#ffd12f;\" class=\"font-bold\">Echo-Skills</span> und dies kann in der Luft nahe dem Boden ausgeführt werden.<br> </span><br><br><span class=\"Title\">Ausbreitung</span></span><br>Verursacht der aktive Resonator Schaden, werden <span style=\"color:#ffd12f;\" class=\"font-bold\">Traumweber</span> beschworen, die Koordinierte Angriffe durchführen und <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursachen. (gilt als Standardangriffsschaden)<br>- Verursacht der aktive Resonator Schaden, wird in den kommenden 3 Sekunden pro Sekunde 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Traumweber</span> beschworen. Dieser Effekt kann einmal pro Sekunde ausgelöst werden. Der von <span style=\"color:#ffd12f;\" class=\"font-bold\">Traumwebern</span> verursachte Schaden löst diesen Effekt nicht erneut aus.<br>- Pro Sekunde kann 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Traumweber</span> beschworen werden, maximal 21 <span style=\"color:#ffd12f;\" class=\"font-bold\">Traumweber</span> insgesamt.<br>- Dieser Effekt hält 30 s an oder bis die maximale Anzahl an <span style=\"color:#ffd12f;\" class=\"font-bold\">Traumwebern</span> erreicht ist.</div>",
+      "name": "Resonanzbefreiung: Tief unten im Meer"
+    },
+    "outroAttacks": {
+      "description": "<div>Erhöht den Chaos-SCH des Resonators, der als nächstes einzuwechseln ist, um 20% und seinen Resonanzskill-SCH um 25%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>",
+      "name": "Outro-Skill: Sanfte Tentakel"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Anmutiger Schritt</span></span><br>Greift das Ziel an und fügt <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu.<br> </span><br><br><span class=\"Title\">Flackernde Träumerei</span></span><br>Befindet sich Cantarella im <span style=\"color:#ffd12f;\" class=\"font-bold\">Trugbild-Zustand</span>, wird ihr <span style=\"color:#ffd12f;\" class=\"font-bold\">Resonanzskill</span> durch <span style=\"color:#ffd12f;\" class=\"font-bold\">Flackernde Träumerei</span> ersetzt. Der Einsatz dieses Skills gilt als Einsatz eines <span style=\"color:#ffd12f;\" class=\"font-bold\">Echo-Skills</span>. Flackernde Träumerei: Cantarella greift ein Ziel an, fügt ihm <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu und versetzt es in den Zustand: <span style=\"color:#ffd12f;\" class=\"font-bold\">Verschwommener Traum</span>.<br>Flackernde Träumerei kann auch in der Luft eingesetzt werden.<br> </span><br><br><span class=\"Title\">Verschwommener Traum</span></span><br>Verlangsamt die Aktionsgeschwindigkeit des betroffenen Ziels für 6.5 s. Erleidet das Ziel Schaden, wird einmal die <span style=\"color:#ffd12f;\" class=\"font-bold\">Erweckung</span> ausgelöst – dabei wird <span style=\"color:#fcc4db;\">Chaos-SCH</span> zugefügt und der <span style=\"color:#ffd12f;\" class=\"font-bold\">Verschwommene Traum</span> entfernt. Dieser Schaden gilt als Standardangriffsschaden.<br>Angriffe anderer Resonatoren im Team entfernen den <span style=\"color:#ffd12f;\" class=\"font-bold\">Verschwommenen Traum</span> des Ziels, ohne <span style=\"color:#ffd12f;\" class=\"font-bold\">Erweckung</span> auszulösen.<br>Koordinierte Angriffe sowie Schaden durch Ausstattung lösen keine <span style=\"color:#ffd12f;\" class=\"font-bold\">Erweckung</span> aus.</div>",
+      "name": "Resonanzskill: Tanz mit Schatten"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Gleichrichter"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillGentleTentacles": {
+      "details": "<div>Erhöht den Chaos-SCH des Resonators, der als nächstes einzuwechseln ist, um 20% und seinen Resonanzskill-SCH um 25%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>",
+      "name": "Outro Skill: Sanfte Tentakel"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "attacks": {
+    "AwakeningSpringDMG": "醒春潮伤害",
+    "BasicAttackDrizzleStanceStage1DMG": "普攻·濯雨时第一段伤害",
+    "BasicAttackDrizzleStanceStage2DMG": "普攻·濯雨时第二段伤害",
+    "BasicAttackDrizzleStanceStage3DMG": "普攻·濯雨时第三段伤害",
+    "BasicAttackDrizzleStanceStage4DMG": "普攻·濯雨时第四段伤害",
+    "BasicAttackZephyrStanceStage1DMG": "普攻·浣尘时第一段伤害",
+    "BasicAttackZephyrStanceStage2DMG": "普攻·浣尘时第二段伤害",
+    "BasicAttackZephyrStanceStage3DMG": "普攻·浣尘时第三段伤害",
+    "BasicAttackZephyrStanceStage4DMG": "普攻·浣尘时第四段伤害",
+    "DodgeCounterZephyrStanceDMG": "闪避反击·浣尘时伤害",
+    "EnrichmentHealing": "润物治疗量",
+    "HealingPerPlumeStep": "每次翾舞治疗量",
+    "HeavyAttackDrizzleStance": "重击·濯雨时伤害",
+    "IlluminatingDewDMG": "重明枕露伤害",
+    "MidAirAttackZephyrStanceDMG": "空中攻击·浣尘时伤害",
+    "ResonanceSkillDrizzleStanceDMG": "共鸣技能·濯雨时伤害",
+    "ResonanceSkillZephyrStanceDMG": "共鸣技能·浣尘时伤害",
+    "SwallowSCutDMG": "飞燕裁风伤害"
+  },
+  "buffs": {
+    "InherentSkillGlimmeringGold": {
+      "details": "<div>队伍中有穗穗以外的角色受到致死伤害时，此次伤害不会使该角色倒下并获得穗穗当前50%生命值，穗穗扣除等量生命值。穗穗最少保留1点生命值。该效果每10分钟可触发一次。</div>",
+      "name": "固有技能: 浮光跃金处"
+    },
+    "InherentSkillSkyOverWater": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">润物</span>被消耗时，该角色还会获得10层<span style=\"color:#ffd12f;\" class=\"font-bold\">春生</span>，上限10层。拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">春生</span>的角色如果当前生命值未达生命上限，则每2秒消耗1层<span style=\"color:#ffd12f;\" class=\"font-bold\">春生</span>，穗穗为其回复62+0.34%穗穗生命上限的生命值。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·醒春潮</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·泠泠漱玉声</span>命中目标时，额外回复18点协奏和13点共鸣能量，并使该次攻击的暴击率提升80%，造成的冷凝伤害提升240%。每25秒最多触发1次。</div>",
+      "name": "固有技能: 近水纳天光"
+    }
+  },
+  "chains": {
+    "SequenceNode1MountainsWashedIntoPaintings": {
+      "details": "<div>持有<span style=\"color:#ffd12f;\" class=\"font-bold\">烟岚</span>的角色为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【异常效应】</span>或造成<span style=\"color:#ffd12f;\" class=\"font-bold\">异常效应伤害</span>后，也可以触发攻击提升效果。<br>第3次<span style=\"color:#ffd12f;\" class=\"font-bold\">翾舞</span>的时候获得的<span style=\"color:#ffd12f;\" class=\"font-bold\">重明照影</span>的时间提升100%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·濯雨时</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·濯雨时</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">下落攻击·重明枕露</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">下落攻击·飞燕裁风</span>免疫打断。</div>",
+      "name": "雨洗千山皆入画"
+    },
+    "SequenceNode2CloudsPourLikeMoltenGold": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>内附近队伍中所有角色触发以下效果后，使触发效果的角色暴击伤害提升50%，持续30秒：<br>·为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>，或造成对应异常效应伤害。<br>·消耗目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚湮效应】</span>层数。<br>队伍中登场角色不处于<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>内时，该暴击伤害提升效果暂时失效。</div>",
+      "name": "霞铺万顷欲流金"
+    },
+    "SequenceNode3SparseCurtainsInviteEveningGlow": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·濯雨时</span>后的一定时间内，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·濯雨时第4段</span>。</span><br><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·濯雨时</span>时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">点翠</span>，切换至其他角色时移除。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·濯雨时第4段</span>时，会消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">点翠</span>，回复自身20点协奏，并回复350点<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>。每25秒最多消耗1次<span style=\"color:#ffd12f;\" class=\"font-bold\">点翠</span>。</div>",
+      "name": "半卷疏帘邀晚照"
+    },
+    "SequenceNode4AutumnMountainsInChoirSing": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">润物</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">春生</span>造成的治疗量提升50%。</div>",
+      "name": "一桁秋山共我吟"
+    },
+    "SequenceNode5ILongToRideTheEasternWind": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·濯雨时</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·濯雨时</span>的伤害倍率提升100%。</div>",
+      "name": "愿乘东风千万里"
+    },
+    "SequenceNode6StayingTrueToThisSplendidRealm": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·泠泠漱玉声</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·醒春潮</span>的暴击伤害提升500%。</div>",
+      "name": "不负江山锦绣心"
+    }
+  },
+  "name": "穗穗",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻·浣尘时</span></span><br>连续短按或按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，进行最多4段的连续攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，命中目标时，回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【水云息】</span>。</span><br><br><span class=\"Title\">空中攻击·浣尘时</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</span><br><br><span class=\"Title\">闪避反击·浣尘时</span></span><br>成功闪避后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，命中目标时，回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【水云息】</span>。<br>施放该技能后在一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·浣尘时第4段</span>。</div>",
+      "name": "常态攻击: 解春风"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">浣尘时</span></span><br>穗穗初始处于<span style=\"color:#ffd12f;\" class=\"font-bold\">浣尘时</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">浣尘时</span>期间，可通过特定技能回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【水云息】</span>。</span><br><br><span class=\"Title\">濯雨时</span></span><br>进入<span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>时，清除所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>期间：<br>·解锁全新的战斗形态，可通过特定技能回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>。<br>·穗穗的抗打断提升。<br>·穗穗施放<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避技能</span>触发成功闪避后的一定时间内，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·濯雨时第一段</span>。<br>进入<span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>15秒后，退出<span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>，退出时，清除所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>。</span><br><br><span class=\"Title\">闪避·拨云雾见</span></span><br>地面攻击动作期间，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>，会消耗耐力，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避·拨云雾见</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">浣尘时</span>期间，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避·拨云雾见</span>触发成功闪避时，回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【水云息】</span>，且一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·浣尘时</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>期间，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避·拨云雾见</span>触发成功闪避时，回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>，且一定时间内不会重置<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·濯雨时</span>连段。</span><br><br><span class=\"Title\">普攻·濯雨时</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·浣尘时</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·濯雨时</span>。<br>连续短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，进行最多4段的连续攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，命中目标时，回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·濯雨时第3段</span>期间，持续牵引周围的目标。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·濯雨时第4段</span>会为命中的目标附加1次<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>。</span><br><br><span class=\"Title\">重击·濯雨时</span></span><br>消耗耐力，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，命中目标时，回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>。</span><br><br><span class=\"Title\">重明枕露</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>期间，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·濯雨时</span>后，保持按住<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>施放。<br>消耗耐力进行空中下落攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</span><br><br><span class=\"Title\">飞燕裁风</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>期间，可通过以下方式施放：<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·濯雨时</span>期间，松开<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>施放。<br>·穗穗处于空中时，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>施放。<br>消耗耐力进行空中下落攻击，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。</span><br><br><span class=\"Title\">【水云息】获取规则</span></span><br>上限120点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">浣尘时</span>期间：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·浣尘时</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·浣尘时</span>命中目标时，回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【水云息】</span>。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·浣尘时</span>期间为队伍中登场角色时，回复40点<span style=\"color:#ffd12f;\" class=\"font-bold\">【水云息】</span>。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避·拨云雾见</span>触发成功闪避时，回复35点<span style=\"color:#ffd12f;\" class=\"font-bold\">【水云息】</span>。</span><br><br><span class=\"Title\">【芳菲信】获取规则</span></span><br>上限600点。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>期间：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·濯雨时</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·濯雨时</span>命中目标时，回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·濯雨时</span>期间为队伍中登场角色时，回复100点<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避·拨云雾见</span>触发成功闪避时，回复102点<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>。</div>",
+      "name": "共鸣回路: 穗摇金"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，为命中的目标附加1次<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>。<br>施放时，消耗所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【水云息】</span>，牵引周围的目标，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>。</div>",
+      "name": "变奏技能: 泠泠漱玉声"
+    },
+    "liberationAttacks": {
+      "description": "<div>施放时，在场上展开<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>，持续30秒。<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>存在期间，穗穗施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能·渌水盈盈</span>时，会进入<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>内附近队伍中所有角色获得以下效果：<br>·为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>，或造成对应异常效应伤害后，使目标对应的<span style=\"color:#ffd12f;\" class=\"font-bold\">【异常效应】</span>层数上限增加3层，持续15秒，该效果无法叠加。<br>·为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>，或造成对应异常效应伤害后，使目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁爆发】</span>的层数上限增加3层，持续15秒，该效果无法叠加。<br>·消耗目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚湮效应】</span>层数后，使自身造成的湮灭伤害无视目标6%防御，且无视目标12%湮灭抗性，持续30秒，该效果无法叠加。<br>可在低空中施放。</div>",
+      "name": "共鸣解放: 康衢之谣"
+    },
+    "outroAttacks": {
+      "description": "<div>队伍中的角色全伤害加深25%，持续30秒。</span><br><br>施放时，若当前场上存在<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>，则穗穗进入<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态。<br>施放时，退出<span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>，并消耗所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>，且根据消耗的<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>解锁以下效果：</span><br><br>消耗至少0点<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>：<br>·附近队伍中所有角色获得6秒的<span style=\"color:#ffd12f;\" class=\"font-bold\">重明照影</span>。持有<span style=\"color:#ffd12f;\" class=\"font-bold\">重明照影</span>的角色抗打断提升。</span><br><br>消耗至少200点<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>：<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>存在时，<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态下，飞仙演舞一定时间后会进行第1次<span style=\"color:#ffd12f;\" class=\"font-bold\">翾舞</span>。</span><br><br>消耗至少400点<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>：<br>·本次<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>内登场角色获得额外效果：若持有<span style=\"color:#ffd12f;\" class=\"font-bold\">重明照影</span>，则造成的伤害提升：穗穗自身共鸣效率大于200%时，每超过1%的共鸣效率计算为0.2%的伤害提升，上限12%。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>存在时，<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态下，飞仙演舞一定时间后会进行第2次<span style=\"color:#ffd12f;\" class=\"font-bold\">翾舞</span>。</span><br><br>消耗至少600点<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>：<br>·第1次<span style=\"color:#ffd12f;\" class=\"font-bold\">翾舞</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>内附近队伍中登场角色在穗穗本次<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>期间获得额外效果：下一次施放延奏技能时，穗穗使下一个登场角色获得<span style=\"color:#ffd12f;\" class=\"font-bold\">烟岚</span>，持续14秒。持有<span style=\"color:#ffd12f;\" class=\"font-bold\">烟岚</span>的角色消耗目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【异常效应】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁爆发】</span>层数后，攻击提升：穗穗自身共鸣效率大于200%时，每超过0.12%的共鸣效率计算为0.1%的攻击提升，上限50%，持续6秒，<span style=\"color:#ffd12f;\" class=\"font-bold\">烟岚</span>被移除时移除攻击提升效果，若切换至其他角色则提前移除<span style=\"color:#ffd12f;\" class=\"font-bold\">烟岚</span>。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>存在时，<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态下，飞仙演舞一定时间后会进行第3次<span style=\"color:#ffd12f;\" class=\"font-bold\">翾舞</span>。</span><br><br><span class=\"Title\">仙游碧落</span></span><br>持续30秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态期间，穗穗不是队伍中登场角色时，会依附于<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>之上进行飞仙演舞，并根据施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能·渌水盈盈</span>时消耗的<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>，每隔一定时间进行一次<span style=\"color:#ffd12f;\" class=\"font-bold\">翾舞</span>。<br>穗穗为队伍中登场角色时，暂停飞仙演舞。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>不存在时，退出<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态。</span><br><br><span class=\"Title\">翾舞</span></span><br>每次进行<span style=\"color:#ffd12f;\" class=\"font-bold\">翾舞</span>时，使附近队伍中所有角色获得6秒的<span style=\"color:#ffd12f;\" class=\"font-bold\">重明照影</span>，为<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>内敌方目标附加一层<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>，为<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>内附近队伍中登场角色回复生命值。</div>",
+      "name": "延奏技能: 渌水盈盈"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">共鸣技能·浣尘时</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">浣尘时</span>期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">【水云息】</span>没满时，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>施放。穗穗向前突进，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。施放期间，若穗穗为队伍中登场角色，则回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【水云息】</span>。<br>可在低空中施放。<br>该技能与<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·濯雨时</span>共享冷却时间。</span><br><br><span class=\"Title\">醒春潮</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">浣尘时</span>期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">【水云息】</span>满时，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·浣尘时</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">醒春潮</span>。施放时，消耗所有<span style=\"color:#ffd12f;\" class=\"font-bold\">【水云息】</span>，牵引周围的目标，进入<span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，为命中的目标附加1次<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>。</span><br><br><span class=\"Title\">润物</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">醒春潮</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·泠泠漱玉声</span>时，使附近队伍中所有角色获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">润物</span>，每25秒最多触发1次。角色登场时，会消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">润物</span>，使穗穗为其回复生命值。</span><br><br><span class=\"Title\">共鸣技能·濯雨时</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">濯雨时</span>期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·浣尘时</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·濯雨时</span>。<br>短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>施放。穗穗向前突进，造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>。施放期间，若穗穗为队伍中登场角色，则回复<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>。<br>可在低空中施放。<br>该技能与<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·浣尘时</span>共享冷却时间。</div>",
+      "name": "共鸣技能: 翠落画屏"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·音感仪"
+    }
+  },
+  "teamBuffs": {
+    "CarelessLandscape": {
+      "details": "<div>施放时，在场上展开<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>，持续30秒。<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>存在期间，穗穗施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能·渌水盈盈</span>时，会进入<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态。<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>内附近队伍中所有角色获得以下效果： ·为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【风蚀效应】</span>，或造成对应异常效应伤害后，使目标对应的<span style=\"color:#ffd12f;\" class=\"font-bold\">【异常效应】</span>层数上限增加3层，持续15秒，该效果无法叠加。·为目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>，或造成对应异常效应伤害后，使目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁效应】</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">【电磁爆发】</span>的层数上限增加3层，持续15秒，该效果无法叠加。·消耗目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚湮效应】</span>层数后，使自身造成的湮灭伤害无视目标6%防御，且无视目标12%湮灭抗性，持续30秒，该效果无法叠加。"
+    },
+    "OutroSkillRipplingWaters": {
+      "details": "<div>队伍中的角色全伤害加深25%，持续30秒。",
+      "name": "Outro Skill: 渌水盈盈"
+    },
+    "OutroSkillRipplingWaters400FloralEpistle": {
+      "details": "消耗至少400点<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>： ·本次<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>内登场角色获得额外效果：若持有<span style=\"color:#ffd12f;\" class=\"font-bold\">重明照影</span>，则造成的伤害提升：穗穗自身共鸣效率大于200%时，每超过1%的共鸣效率计算为0.2%的伤害提升，上限12%。"
+    }
+  }
+}

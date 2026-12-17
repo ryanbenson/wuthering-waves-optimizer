@@ -58,6 +58,88 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-16",
+    dateLabel: "December 16, 2026",
+    items: [
+      "Languages lab: the Character and Weapon screens now show in your language too",
+    ],
+    itemDetails: { 0: { tag: "labs" } },
+  },
+  {
+    date: "2026-12-15",
+    dateLabel: "December 15, 2026",
+    items: [
+      "Languages lab: weapon, echo set and enemy names now show in your language too. Searching still finds the English names",
+      "The build summary now shows your weapon's name instead of its internal ID",
+      "Languages lab: echo names now show in your language too. Searching still finds the English names",
+      "Languages lab: weapon passives and echo set effects now show in your language too. Anything still in English has a link to send us the in-game text",
+      "Languages lab: main echo skills and their buffs now show in your language too",
+      "Languages lab: team buffs from teammates, echoes, sets and weapons now show in your language too",
+      "Main echo damage now matches the game at every echo rank: Hecate, Capitaneus and Reminiscence: Suhsin (when equipped by Hsin) were using old values, and many echoes had the wrong rank 1 value",
+      "Main echo skill text now matches the game, with every rank's values and the cooldown. Echoes that showed a description of the monster now explain their skill",
+      "Languages lab: the menus and Settings now show in your language too. This text is machine-translated, so tell us if something reads wrong",
+    ],
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "fix" }, 2: { tag: "labs" }, 3: { tag: "labs" }, 4: { tag: "labs" }, 5: { tag: "labs" }, 6: { tag: "fix" }, 7: { tag: "fix" }, 8: { tag: "labs" } },
+  },
+  {
+    date: "2026-12-14",
+    dateLabel: "December 14, 2026",
+    items: [
+      "New Lab: see character names in Chinese, Japanese, Korean, German, French or Spanish. Turn on Languages in Settings → Labs, then pick one in Preferences. Search still finds the English names, and your saved builds don't change",
+      "Languages lab: character skills, sequences and inherent skills now show in your language too. Anything still in English has a link to send us the in-game text",
+      "Languages lab: change the language from the new Language button in the side bar (on phones: More → Language)",
+      "Jinhsi's plain Heavy Attack now uses its own timing in rotations (it was borrowing the Incarnation one's). Your saved rotations, pins and optimizer targets are updated automatically",
+      "Languages lab: attack names in damage results, rotations and the optimizer now show in your language too. Searching still finds the English names",
+    ],
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" }, 2: { tag: "labs" }, 3: { tag: "fix" }, 4: { tag: "labs" } },
+  },
+  {
+    date: "2026-12-13",
+    dateLabel: "December 13, 2026",
+    items: [
+      "Fixed Yuanwu's Sequence 3: Thunder Wedge's Coordinated Attacks now get the extra damage from 20% of his DEF",
+      "Fixed the top and bottom bars on phones endlessly shrinking and growing at some scroll positions",
+    ],
+    itemDetails: { 0: { tag: "fix" }, 1: { tag: "fix" } },
+  },
+  {
+    date: "2026-12-12",
+    dateLabel: "December 12, 2026",
+    items: [
+      "The Full breakdown panel remembers which tab you had open for each resonator",
+      "Rotations in the Full breakdown panel can now be collapsed, with only the first open to start and each closed one showing its total average damage",
+    ],
+    itemDetails: { 0: { tag: "qol" }, 1: { tag: "improvement" } },
+  },
+  {
+    date: "2026-12-11",
+    dateLabel: "December 11, 2026",
+    items: [
+      "Enemy settings on the Teams page now look and work like the calculator's Enemy tab, with quick level buttons, recently used enemies and per-attribute resistance on the element chips",
+      "Added a 110 quick button for enemy level, for Tower of Adversity's second round",
+      "Electro Flare stacks on the Teams page now go up to 16, the same as the calculator",
+    ],
+    itemDetails: { 0: { tag: "improvement" }, 1: { tag: "qol" }, 2: { tag: "fix" } },
+  },
+  {
+    date: "2026-12-08",
+    dateLabel: "December 8, 2026",
+    items: [
+      "Equipping an optimizer loadout now waits 3 seconds with a Cancel button, so a misclick doesn't replace your echoes",
+    ],
+    itemDetails: { 0: { tag: "improvement" } },
+  },
+  {
+    date: "2026-12-07",
+    dateLabel: "December 7, 2026",
+    items: [
+      "Start a fresh team in one click with the new New team button in Team Buffs. If your current team isn't saved, you're asked whether to save it first",
+      "Reset all in Team Buffs no longer turns off your Hide unused and Hide impossible settings",
+      "Reorder your teammates by dragging them, or with the move buttons, on the Teams page and in Team Buffs. Rotations keep each action on the right character",
+    ],
+    itemDetails: { 0: { tag: "qol" }, 1: { tag: "fix" }, 2: { tag: "feature" } },
+  },
+  {
     date: "2026-12-06",
     dateLabel: "December 6, 2026",
     items: [

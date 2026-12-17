@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "PowPowDodgeCounterDMG": "回避反撃ダメージ",
+    "PowPowFullChargeHeavyAttackDMG": "完全溜め重撃ダメージ",
+    "PowPowHeavyAttackDMG": "重撃ダメージ",
+    "PowPowMidAirAttackDMG": "空中攻撃ダメージ",
+    "PowPowStage1DMG": "1段目ダメージ",
+    "PowPowStage2DMG": "2段目ダメージ",
+    "PowPowStage3DMG": "3段目ダメージ",
+    "PowPowStage4DMG": "4段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillNumbinglySpicy": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">ドカンカン制圧</span>時間中、【熾炎弾】が敵に命中すると、1発につき攻撃力が1%アップ、10秒間持続。最大30スタック。</div>",
+      "name": "固有スキル: 辛さ増し増し"
+    },
+    "InherentSkillScorchingMagazine": {
+      "details": "<div>【熾炎弾】の容量上限が10発増加。共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">ドカン！</span>のダメージが50%アップ。</div>",
+      "name": "固有スキル: 灼熱の弾倉"
+    }
+  },
+  "chains": {
+    "SequenceNode1No1HeroPlayFan": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">ドカン！</span>が必ずクリティカルヒットになる。</div>",
+      "name": "劇場のヒーローショー"
+    },
+    "SequenceNode2LeapingSparkles": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">燃える烈火</span>発動中、敵を1体倒すたびに、共鳴エネルギーを5Pt獲得する。毎回最大20Pt獲得できる。</div>",
+      "name": "揺れ動く灯り"
+    },
+    "SequenceNode3EternalFlames": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">燃える烈火</span>がHP50%未満の敵に与えるダメージが40%アップ。</div>",
+      "name": "不滅の松明"
+    },
+    "SequenceNode4HerosUltimateMove": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">燃える烈火</span>発動時、60枚の【熾炎弾】を獲得し、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">燃える闘志</span>のクールタイムがリセットされる。</div>",
+      "name": "ヒーローの必殺技"
+    },
+    "SequenceNode5TriumphantExplosions": {
+      "details": "<div>固有スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">辛さ増し増し</span>が最大スタックになった時、攻撃力が追加で30%アップ。</div>",
+      "name": "勝利を告げる弾丸"
+    },
+    "SequenceNode6EasterEggPerformance": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・ドカン！</span>発動後、チーム内全員の通常攻撃ダメージが25%アップ、持続時間15秒。</div>",
+      "name": "大詰めのおまけ"
+    }
+  },
+  "name": "熾霞",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段で、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>照準モードに入り、より強力な射撃を行える。<br>溜め完了後に射撃を行うと、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費し、空中から連続射撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、敵を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: ババン！"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">共鳴スキル・ドカンカン制圧</span></span><br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">燃える闘志</span>を長押しすると、熾霞は<span style=\"color:#ffd12f;\" class=\"font-bold\">制圧射撃</span>状態になる。この状態では：<br>·【熾炎弾】を継続的に消費し、敵を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。<br>·制圧射撃中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を押すと<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与えて、制圧射撃を終了する。このダメージは通常攻撃ダメージと見なされる。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を押す時、すでに【熾炎弾】を30発使った場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">【ドカン！】</span>を発動し、制圧射撃を終了する。<br>·【熾炎弾】を使い切ると、制圧射撃が終了する。<br> </span><br><br><span class=\"Title\">共鳴スキル・ドカン！</span></span><br><span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。<br> </span><br><br><span class=\"Title\">熾炎弾獲得方法</span></span><br>【熾炎弾】最大容量60発。<br>固有スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">灼熱の弾倉</span>は、最大容量を10発増加させることが可能。<br>基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">【ババン！】</span>が敵に命中すると、【熾炎弾】を獲得。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">【颯爽登場】</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">【燃える闘志】</span>を使うと、【熾炎弾】を獲得。</div>",
+      "name": "共鳴回路: 流れる烈火の英魂"
+    },
+    "introAttacks": {
+      "description": "<div>颯爽登場し、敵に連続射撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 颯爽登場"
+    },
+    "liberationAttacks": {
+      "description": "<div>体内に熱を巡らせ、周囲の敵を素早く射撃して<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "共鳴解放: 燃える烈火"
+    },
+    "outroAttacks": {
+      "description": "<div>スキルの目標を中心に衝撃波を放つ。範囲内の敵に、熾霞の攻撃力530.00%の<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "終奏スキル: 躍動する炎"
+    },
+    "skillAttacks": {
+      "description": "<div>闘志が湧いて敵に高速連続射撃を仕掛け、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br>  </span><br><br> <span style=\"color:#ffd12f;\" class=\"font-bold\">燃える闘志</span>の発動可能回数は2回まで溜め可能で、最初から2回溜まった状態になる。</div>",
+      "name": "共鳴スキル: 燃える闘志"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・拳銃"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6EasterEggPerformance": {
+      "details": "</span>発動後、チーム内全員の通常攻撃ダメージが25%アップ、持続時間15秒。",
+      "name": "Sequence Node 6: 大詰めのおまけ"
+    }
+  }
+}

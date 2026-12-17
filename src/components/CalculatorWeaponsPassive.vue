@@ -5,7 +5,8 @@
     :data-test-weapon-passive="passiveKey">
     <div class="card-body">
       <div :class="{ 'weapon-passive': !alwaysEnabled }" @click="toggleEnabled">
-        <div v-html="details"></div>
+        <div v-html="shownText.details"></div>
+        <KitUntranslatedNote v-if="shownText.untranslated" />
         <div class="flex gap-2 items-center">
           <div class="form-control" @click.stop>
             <label
@@ -17,7 +18,7 @@
                 v-model="isEnabled"
                 @change="updateStats"
                 :disabled="alwaysEnabled" />
-              <span class="label-text ml-2">Enabled?</span>
+              <span class="label-text ml-2">{{ t("common.enabledQuestion") }}</span>
             </label>
           </div>
           <div v-if="hasStacks" class="form-control" @click.stop>
@@ -32,8 +33,8 @@
                 :max="maxStacks"
                 @input="ensureMaxStacks"
                 @change="updateStats" />
-              <span class="label-text ml-2">Stacks</span>
-              <span class="ml-1 text-sm italic">(Max {{ maxStacks }})</span>
+              <span class="label-text ml-2">{{ t("common.stacks") }}</span>
+              <span class="ml-1 text-sm italic">{{ t("common.maxStacks", { max: maxStacks }) }}</span>
             </label>
           </div>
         </div>
@@ -43,11 +44,16 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+import { weaponPassiveText } from "../i18n/passiveText";
+import KitUntranslatedNote from "./KitUntranslatedNote.vue";
 import { computed, onBeforeUnmount, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { buildBuffToggleUpdate, type MutuallyExclusiveRef } from "../characters/mutuallyExclusiveBuffs";
 import { useCharacterStore } from "../stores/character";
 import { resolveWeaponPassiveInstance } from "../weapons/weaponPassives";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{
@@ -61,6 +67,8 @@ const props = withDefaults(
     alwaysEnabled?: boolean;
     refinement?: string;
     passiveKey?: string;
+    /** The weapon's key, for its text in another language (#783). */
+    weaponKey?: string | null;
     mutuallyExclusiveWith?: MutuallyExclusiveRef[];
   }>(),
   {
@@ -71,6 +79,9 @@ const props = withDefaults(
     alwaysEnabled: false,
   },
 );
+
+// The toggle's text in the chosen language (#783), English as the fallback.
+const shownText = computed(() => weaponPassiveText(props.weaponKey, props.passiveKey, props.details ?? ""));
 
 const emit = defineEmits<{
   "updated-weapon-stats": [

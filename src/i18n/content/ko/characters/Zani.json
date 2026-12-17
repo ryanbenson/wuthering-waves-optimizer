@@ -1,0 +1,95 @@
+{
+  "attacks": {
+    "BreakthroughDMG": "핵심적 진전 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "ForcibleRiposteDMG": "습격 반격 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "HeavySlashDawningDMG": "중참 · 해오름 피해",
+    "HeavySlashDaybreakDMG": "중참 · 파효 피해",
+    "HeavySlashLightsmashDMG": "중참 · 섬광 피해",
+    "HeavySlashNightfallDMG": "중참 · 온밤 피해",
+    "PinpointStrikeDMG": "정확한 반격 피해",
+    "PlungingAttackDMG": "공중 공격 피해",
+    "RekindleDMG": "재연소 피해",
+    "Stage1DMG": "1단 피해",
+    "Stage2DMG": "2단 피해",
+    "Stage3DMG": "3단 피해",
+    "Stage4DMG": "4단 피해",
+    "StandardDefenseProtocolDMG": "표준 방위 예방책 피해",
+    "TargetedActionDMG": "집중 압박 피해",
+    "TheLastStandDMG": "최후의 순간 피해"
+  },
+  "buffs": {
+    "InherentSkillFearNoPain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">준비 태세</span> 기간 동안 받는 피해가 40% 감소된다</div>",
+      "name": "고유 스킬: 고통에 대한 저항"
+    },
+    "InherentSkillQuickResponse": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">즉시 집행</span> 발동 시, 회절 피해 보너스가 12% 증가되고 14초간 지속된다</div>",
+      "name": "고유 스킬: 빠른 응답"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhentheAlarmClockRings": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">집중 압박</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">습격 반격</span> 발동 시, 회절 피해 보너스가 50% 증가되고, 14초간 지속된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 온밤</span>은 적의 공격에 의해 중단되지 않는다</div>",
+      "name": "아침 알람이 울릴 때"
+    },
+    "SequenceNode2StaleBreadWithEnergyDrink": {
+      "details": "<div>크리티컬이 20% 증가한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">집중 압박</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">습격 반격</span>의 배율이 80% 상승된다</div>",
+      "name": "차가운 빵과 음료"
+    },
+    "SequenceNode3EachDayANewCommute": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span>에 있을 경우, 1pt의 「불빛」을 소모할 때마다 이번 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">최후의 순간</span>의 마지막 1단 배율이 8% 상승하며, 최대 1200% 상승된다</div>",
+      "name": "매일 반복되는 통근"
+    },
+    "SequenceNode4MoreEfficiencyLessDrama": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">즉시 집행</span> 발동 시, 파티 내 캐릭터의 공격력이 20% 증가하며, 30초간 지속된다</div>",
+      "name": "고효율 에너지 절약 주의자"
+    },
+    "SequenceNode5DeliveredInFullOnTime": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">재연소</span> 배율이 120% 상승된다</div>",
+      "name": "모든 일은 제때 처리"
+    },
+    "SequenceNode6FirstThingsFirstClockOut": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 파효</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 해오름</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 온밤</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 섬광</span>의 배율이 40% 상승된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 온밤</span>으로 목표 명중 시 소모된 「불빛」 1pt마다 추가로 배율 상승 효과를 40% 증가시킨다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span>일 경우 다음과 같은 효과를 획득한다.<br>· 「불빛」이 70pt 이하 시 즉시 70pt를 회복하며, <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span> 기간 동안 1회 발생할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span> 진입 후 8초 이내에 치명적인 피해를 입을 시 의식을 잃지 않고, 최소 1pt의 HP를 유지한다</div>",
+      "name": "급한 일? 퇴근!"
+    }
+  },
+  "name": "젠니",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span> 후 적당한 타이밍에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">핵심적 진전</span>을 발동할 수 있으며, 다시 일반 공격을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span>을 발동할 수 있다.<br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>을 발동할 수 있다.<br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>을 발동할 수 있다.<br><br><span class=\"Title\">회피 반격</span></span><br>회피 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 이후 적당한 타이밍에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">핵심적 진전</span>을 발동할 수 있다</div>",
+      "name": "기본 공격: 관례적 교섭"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강렬한 불기운</span></span><br>젠니가 파티에 있을 시, 근처 파티 내 캐릭터가 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>를 추가하면, 즉시 모든 스택 피해를 입히고 동일한 스택의 「강렬한 불기운」으로 전환된다. 전환될 때마다, 젠니는 전환 스택에 따라 「불빛」을 흡수한다. 「강렬한 불기운」의 스택 최대치는 60스택이며, 스택마다 6초간 지속된다. 해당 스택은 「영원의 광채」 화음 이펙트를 발생시킬 수 있다.<br><br><span class=\"Title\">점등</span></span><br>젠니가 <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span>에 있을 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 파효</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 해오름</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 온밤</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 섬광</span>을 해제하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, 해당 피해는 강공격 피해로 적용되는 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span> 피해로 간주된다.<br>「불빛」이 30pt 이상일 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">표준 방위 예방책</span>은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">점등</span>으로 대체된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 누르고 있으면 <span style=\"color:#ffd12f;\" class=\"font-bold\">준비 태세</span>로 진입할 수 있으며, <span style=\"color:#ffd12f;\" class=\"font-bold\">준비 태세</span> 기간 동안 적의 공격에 의해 중단되지 않는다. 다른 캐릭터로 전환할 시 즉시 종료된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">준비 태세</span> 기간 동안 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>에서 손을 떼면 <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 파효</span>를 발동할 수 있으며 「불빛」이 소모된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">준비 태세</span>에 진입 후 일정 시간 내에 적군 목표의 공격을 받을 경우, 해당 피해가 100% 감소되는 동시에 주변 목표를 정체시키고 <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 섬광</span>을 발동할 수 있으며 「불빛」이 소모되고, 공진 수치 10%를 추가로 감소시킨다. 젠니가 2초 동안 받는 피해가 30% 감소된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 섬광</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 온밤</span>으로 대체된다. <br><span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 온밤</span> 명중 시 젠니가 보유한 최대 40pt의 「불빛」을 소모할 수 있으며, 1pt의 「불빛」을 소모할 때마다 이번 <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 온밤</span>의 피해 배율을 추가로 증가시킨다. <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 온밤 1단</span> 발동 기간 동안 적의 공격에 의해 중단될 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 온밤 2단</span>을 발동할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">준비 태세</span>가 일정 시간 지속된 후 손을 떼거나 지속 시간이 종료되면 즉시 <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 온밤</span>을 발동한다. <br>「불빛」이 30pt 이상일 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 파효</span>로 대체된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span> 진입 후, 즉시 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 발동하면 해당 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">점등</span>으로 대체되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">준비 태세</span>에 진입할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 파효</span> 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 즉시 발동하면 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 해오름</span>을 발동할 수 있으며 「불빛」이 소모된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 해오름</span> 발동 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 온밤</span>으로 대체된다.<br>회피 성공 후, 이때 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>이 <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 온밤</span>으로 대체되지 않고 「불빛」이 30pt 이상일 경우, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">중참 · 섬광</span>을 발동할 수 있으며 「불빛」이 소모된다.<br><br><span class=\"Title\">잉여 에너지 획득 규칙</span></span><br>「잉여 에너지」 최대 누적 가능: 100pt<br>기본 공격이 목표에 명중 시 「잉여 에너지」를 획득한다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">즉시 집행</span> 발동 시 「잉여 에너지」를 획득한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">표준 방위 예방책</span> 발동 시 「잉여 에너지」를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">정확한 반격</span>이 목표에 명중 시 「잉여 에너지」를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span>에 있을 시, 「잉여 에너지」를 획득할 수 없다.<br><br><span class=\"Title\">불빛 획득 규칙</span></span><br>젠니가 <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span>가 아닐 시 「불빛」의 최대치는 100pt이다.<br>젠니가 <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span>에 있을 시 「불빛」의 최대치는 150pt이다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">집중 압박</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">습격 반격</span>을 발동 후, 「불빛」 10pt를 획득한다.<br>1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span>가 「강렬한 불기운」으로 전환할 때마다 「불빛」 5pt를 획득한다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">재연소</span> 발동 시, 「불빛」 50pt를 획득한다</div>",
+      "name": "공명 회로: 어둠이 밝을 무렵"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 즉시 집행"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">재연소</span></span><br><span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고 <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span>에 진입하며, 「불빛」의 최대치를 100pt에서 150pt로 증가시키고 즉시 50pt의 「불빛」을 획득한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span> 기간 동안 일반 공격 배율이 상승한다.<br><br><span class=\"Title\">최후의 순간</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span> 지속 기간 동안 「불빛」이 30pt 이하 시 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span>가 8초간 지속된 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방</span>은 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">최후의 순간</span>으로 대체된다.<br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">최후의 순간</span>을 발동하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고 <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span>를 종료한다</div>",
+      "name": "공명 해방: 명암 경계선이 바뀔 무렵"
+    },
+    "outroAttacks": {
+      "description": "<div>목표를 공격하여, 젠니 공격력의 150%에 해당되는 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고 보유한 모든 「강렬한 불기운」을 제거한다. 피해를 입히기 전 목표가 1스택의 「강렬한 불기운」을 보유할 때마다 받는 피해가 10% 증가하고 해당 피해는 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span> 피해로 간주된다. 파티 내 젠니를 제외한 캐릭터의 「강렬한 불기운」을 보유한 목표에 대한 회절 피해가 20% 부스트되고, 20초간 지속된다</div>",
+      "name": "반주 스킬: 미래 목표"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">표준 방위 예방책</span></span><br>목표를 공격하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고 가드 상태에 진입하며, 다른 캐릭터로 전환하면 즉시 종료된다.<br>일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>을 연계할 수 있으며, 명중 시 「잉여 에너지」 10pt를 추가로 획득하고 동시에 목표를 정체시킨다.<br>가드 기간 동안 적군 목표의 공격을 받으면 해당 피해가 100% 감소되는 동시에 주변 목표를 정체시키고 <span style=\"color:#ffd12f;\" class=\"font-bold\">정확한 반격</span>을 발동하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 공진 수치 5%를 추가로 감소시킨다. 젠니가 2초 동안 받는 피해가 30% 감소된다.<br><br><span class=\"Title\">위기 처리 예방책</span></span><br>젠니가 <span style=\"color:#ffd12f;\" class=\"font-bold\">화염 형태</span>에 진입하지 않은 상태에서 「잉여 에너지」가 가득 찰 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">위기 처리 예방책</span>으로 대체된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">준비 태세</span>에 진입할 수 있으며, <span style=\"color:#ffd12f;\" class=\"font-bold\">준비 태세</span> 기간 동안 적의 공격에 의해 중단되지 않는다. 다른 캐릭터로 전환하면 즉시 종료된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">준비 태세</span> 기간 동안 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>에서 손을 떼거나 혹은 지속 시간이 종료되면 「잉여 에너지」를 모두 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">집중 압박</span>을 발동하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 해당 피해는 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span> 피해로 간주된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">준비 태세</span>에 진입 후 일정 시간 내에 적군 목표의 공격을 받을 경우, 해당 피해가 100% 감소되는 동시에 주변 목표를 정체시키고 모든 「잉여 에너지」를 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">습격 반격</span>을 발동하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 해당 피해는 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span> 피해로 간주되며, 공진 수치 5%를 추가로 감소시킨다. 젠니가 2초 동안 받는 피해가 30% 감소된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">집중 압박</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">습격 반격</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">참극</span> 상태에 진입하며, 명중한 목표에게 1스택의 「강렬한 불기운」을 추가한다. 마지막 1단 공격 발동 후 자신은 「불빛」을 획득한다.<br><br><span class=\"Title\">참극</span></span><br>자신이 직접 입히는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「광학 효과」</span> 피해가 20% 부스트된다</div>",
+      "name": "공명 스킬: 잠 못 이루는 파수"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권갑"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillBeaconFortheFuture": {
+      "details": "파티 내 젠니를 제외한 캐릭터의 「강렬한 불기운」을 보유한 목표에 대한 회절 피해가 20% 부스트되고, 20초간 지속된다</div>",
+      "name": "Outro Skill: 미래 목표"
+    }
+  }
+}

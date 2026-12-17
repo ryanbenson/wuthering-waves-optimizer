@@ -1,0 +1,96 @@
+{
+  "attacks": {
+    "AimedShotDMG": "Dégâts Attaque visée",
+    "DodgeCounterDMG": "Dégâts Contreattaque d'Esquive",
+    "FullyChargedAimedShotDMG": "Dégâts Visé et Chargé complètement",
+    "HeavyAttackDMG": "Dégâts Attaque lourde",
+    "ImprovisedSymphonicPoemSkillDMG": "Dégâts Improvisation symphonique",
+    "MidairAttackStage1DMG": "Dégâts Attaque aérienne I",
+    "MidairAttackStage2DMG": "Dégâts Attaque aérienne II",
+    "QuadrupleDownbeatDMG": "Dégâts Temps fort sur quatre",
+    "Stage1DMG": "Dégâts I",
+    "Stage2DMG": "Dégâts II",
+    "Stage3DMG": "Dégâts III",
+    "Stage4DMG": "Dégâts IV",
+    "SymphonicPoemTonicDMG": "Dégâts Poème : Tonique"
+  },
+  "buffs": {
+    "InherentSkillInterludeTune": {
+      "details": "<div>Quand Ciaccona lance la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Cadence de cantatrice en trio</span> », elle obtient un bouclier de 100% de son PV maximum qui dure 4 secondes. Il n'est pas possible de transférer ce bouclier à un autre membre.</div>",
+      "name": "Compétence essentielle: Air d'entracte"
+    },
+    "InherentSkillWindsofRinascita": {
+      "details": "<div>Les Dégâts infligés par l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Temps fort sur quatre »</span> sont augmentés de 30%.</div>",
+      "name": "Compétence essentielle: Vents de Rinascita"
+    },
+    "OutroSkillWindcallingTune": {
+      "details": "<div>Les Dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'érosion aéronautique</span> subis par les cibles à proximité du membre actif sont intensifiés de 100% pendant 30 seconde(s).</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhereWindSings": {
+      "details": "<div>Quand Ciaccona lance la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Allegro sauvage</span> », elle est immunisée contre l'interruption pendant 3 seconde(s). Quand elle lance l'Attaque normale, son ATQ est augmentée de 35% pendant 10 secondes.</div>",
+      "name": "Là où le vent chante"
+    },
+    "SequenceNode2SongoftheFourSeasons": {
+      "details": "<div>Pendant la durée de la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Cadence de cantatrice en trio</span> », le Bonus de Dégâts Aero de tous les membres de l'équipe est augmenté de 40%.</div>",
+      "name": "Mélodie des quatre saisons"
+    },
+    "SequenceNode3StarlitImprov": {
+      "details": "<div>Obtenir 1 « Essence musicale » supplémentaire quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span> est lancée. La tentative de lancer la Compétence résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Allegro sauvage</span> » est augmenté de 1.</div>",
+      "name": "Improvisation étoilée"
+    },
+    "SequenceNode4ToccataandFugue": {
+      "details": "<div>Les Dégâts infligés par l'Attaque lourde « <span style=\"color:#ffd12f;\" class=\"font-bold\">Temps fort sur quatre</span> » de Ciaccona ignorent 45% de la DEF de la cible. <br>Les Dégâts de Libération résonatrice infligés par Ciaccona ignorent 45% de la DEF de la cible.</div>",
+      "name": "Toccata et fugue"
+    },
+    "SequenceNode5EternalIdylltoLastingSummer": {
+      "details": "<div>Le Bonus de Dégâts de Libération résonatrice de Ciaccona est augmenté de 40%.<br>Les Dégâts subis par les personnages dans la portée de la Libération résonatrice « <span style=\"color:#ffd12f;\" class=\"font-bold\">Cadence de cantatrice en trio</span> » sont diminués de 30%.</div>",
+      "name": "Vers estivaux sans fin"
+    },
+    "SequenceNode6UnendingCadence": {
+      "details": "<div>Quand Ciaccona ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ombre d'ensemble</span> entre en état du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Concert Solo</span> », 220% de <span style=\"color:#c7ffed\";>Dégâts Aero</span> seront infligés aux cibles autour d'elle. Ces dégâts sont considérés comme ceux de Libération résonatrice.</div>",
+      "name": "Finale reste à jouer"
+    }
+  },
+  "name": "Ciaccona",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br> Lancer jusqu'à 4 attaques consécutives qui infligent des <span style=\"color:#c7ffed\";>Dégâts Aero</span>. L'Attaque normale IV peut imposer 1 pile de <span style=\"color:#ffd12f;\" class=\"font-bold\">l'Erosion aéronautique</span>.<br> - Si une Esquive interrompt les trois premiers combos d'Attaque normale, appuyez brièvement sur l'Attaque normale pour lancer le coup de combo correspondant.<br> - Après l'Attaque normale IV, Ciaccona entre en état de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Concert Solo</span> ». Quand l'Attaque normale IV de Ciaccona ou le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Concert Solo</span> » est interrompu, une « <span style=\"color:#ffd12f;\" class=\"font-bold\">Ombre d'ensemble</span> » sera générée.<br><br><span class=\"Title\">« Concert Solo »</span></span><br> Si Ciaccona ou l'Ombre d'ensemble entre en état de « Concert Solo », le Bonus de Dégâts Aero de tous les membres de l'équipe à proximité autour d'elles est augmenté de 24 %. L'effet ne peut pas être cumulé.<br><br><span class=\"Title\">Ombre d'ensemble</span></span><br> On peut avoir jusqu'à 2 Ombres d'ensemble.<br> - Si l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span> de Ciaccona a été interrompue, cette attaque sera complétée par l'Ombre d'ensemble. Entrer en état du <span style=\"color:#ffd12f;\" class=\"font-bold\">Concert Solo</span> ».<br> - Si l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Concert Solo</span> de Ciaccona a été interrompu, cet <span style=\"color:#ffd12f;\" class=\"font-bold\">état</span> sera prolongé par l'Ombre d'ensemble.<br> - Quand la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> est lancée pour générer l'« Ombre d'ensemble », sauf dans les deux cas précédents, l'attaque sera complétée par l'Ombre d'ensemble, mais Ciaccona n'entre pas en état du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Concert Solo</span> ».<br><br><span class=\"Title\">Attaque lourde</span></span><br> Sauter et consommer les points de l'Endurance pour attaquer et infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.<br><br><span class=\"Title\">Attaque visée</span></span><br> Appuyer sur la touche de visée pour viser et effectuer une attaque.<br> Après que le chargement est terminé, une attaque sera lancée pour infliger les <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Ces dégâts sont considérés comme ceux de l'Attaque lourde.<br><br><span class=\"Title\">Attaque aérienne</span></span><br> Consommer les points d'Endurance pour lancer une attaque de 2 coups et infliger les <span style=\"color:#c7ffed\";>Dégâts Aero</span>.<br> Appuyer brièvement sur la touche de l'Attaque normale pour lancer l'Attaque normale VI après l'Attaque aérienne II pendant une certaine durée.<br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br> Appuyer brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive réussie</span> pour attaquer la cible et infliger des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.</div>",
+      "name": "Attaques normales: Danse à quatre temps"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Attaque lourde « Temps fort sur quatre »</span></span><br> Quand Ciaccona a 3 « Essences musicales », son Attaque lourde devient l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Temps fort sur quatre »</span>.<br> Consommer toutes les « Essences musicales » pour lancer la « <span style=\"color:#ffd12f;\" class=\"font-bold\">Note accablante</span> ». Cela inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span> et attire les cibles. Elle impose 1 pile de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'érosion aéronautique</span> à la cible touchée. L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde « Temps fort sur quatre »</span> peut être lancée en l'air proche du sol.<br><br><span class=\"Title\">« Essence musicale »</span></span><br> Vous pouvez accumuler 3 « Essences musicales ».<br> Quand vous lancez l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span> et la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro</span>, vous obtenez 1 « Essence musicale ».</div>",
+      "name": "Forte Circuit: Symphonie du vent et des vers"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer la cible pour infliger les <span style=\"color:#c7ffed\";>Dégâts Aero</span> et imposer 1 pile d'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'érosion aéronautique</span>.<br>Après le lancement de ceci, appuyer brièvement sur la touche de l'Attaque normale pour lancer l'Attaque normale III pendant une certaine durée.</div>",
+      "name": "Compétence d'Intro: Au gré du vent"
+    },
+    "liberationAttacks": {
+      "description": "<div>Ciaccona et l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ombre d'ensemble</span> jouent l'« <span style=\"color:#ffd12f;\" class=\"font-bold\">Improvisation symphonique</span> », qui inflige 1 fois de <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Et elle entre en état de « <span style=\"color:#ffd12f;\" class=\"font-bold\">Récital</span> ».<br><br><span class=\"Title\">« Récital »</span></span><br> - Pendant le « Récital », appuyez sur les touches (verte ou jaune) au bon moment pour générer les <span style=\"color:#ffd12f;\" class=\"font-bold\">Poèmes : Tonique</span> des couleurs correspondantes. Vous obtenez de l'énergie concertante.<br> - Pendant le « Récital », cet état va durer même si vous avez changé le membre actif et on va continuer à générer les « <span style=\"color:#ffd12f;\" class=\"font-bold\">Poèmes : Tonique</span> » automatiquement. Sa couleur est déterminée par celle du dernier avant le changement du membre. Si on n'a pas appuyé sur la touche pour interagir avant le changement, le <span style=\"color:#ffd12f;\" class=\"font-bold\">Poème : Tonique</span> aura la couleur verte.<br> - Pendant le « Récital », Ciaccona est immunisée contre toutes les interruptions et les Dégâts qu'elle subit sont diminués de 50%.<br> - Appuyez brièvement sur la Libération résonatrice ou ramenez Ciaccona en tant que le membre actif pour terminer le « Récital ».<br> - Pendant le « Récital », l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Ombre d'ensemble</span> peut déclencher l'effet d'augmenter le Bonus de Dégâts Aero du « <span style=\"color:#ffd12f;\" class=\"font-bold\">Concert Solo</span> ».<br><br><span class=\"Title\">« Poème : Tonique »</span></span><br> Quand il est vert, il inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span> et impose 1 pile de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'érosion aéronautique</span> aux cibles touchées.<br> Quand il est jaune, il inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span> et impose 1 pile de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de la lumière spectro</span> aux cibles touchées.</div>",
+      "name": "Libération résonatrice: Cadence de cantatrice en trio"
+    },
+    "outroAttacks": {
+      "description": "<div>Les Dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'érosion aéronautique</span> subis par les cibles à proximité du membre actif sont intensifiés de 100% pendant 30 seconde(s).</div>",
+      "name": "Compétence d'Outro: Appel du vent"
+    },
+    "skillAttacks": {
+      "description": "<div>Se déplacer et attaquer pour infliger les <span style=\"color:#c7ffed\";>Dégâts Aero</span>. Imposer 1 pile de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'érosion aéronautique</span> à la cible touchée.<br>Appuyer brièvement sur la touche de l'Attaque normale pour lancer l'Attaque normale II pendant une certaine durée.<br> - Si Ciaccona lance une Compétence résonatrice pour interrompre l'Attaque normale, l'Attaque lourde, l'Attaque aérienne ou le « <span style=\"color:#ffd12f;\" class=\"font-bold\">Concert Solo</span> », une <span style=\"color:#ffd12f;\" class=\"font-bold\">Ombre d'ensemble</span> sera générée.<br> - La Compétence résonatrice de Ciaccona peut être lancée en l'air.</div>",
+      "name": "Compétence résonatrice: Allegro sauvage"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Pistolets"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillWindcallingTune": {
+      "details": "<div>Les Dégâts de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Effet de l'érosion aéronautique</span> subis par les cibles à proximité du membre actif sont intensifiés de 100% pendant 30 seconde(s).</div>",
+      "name": "Outro Skill: Appel du vent"
+    },
+    "SoloConcert": {
+      "details": "Si Ciaccona ou l'Ombre d'ensemble entre en état de « Concert Solo », le Bonus de Dégâts Aero de tous les membres de l'équipe à proximité autour d'elles est augmenté de 24 %."
+    }
+  }
+}

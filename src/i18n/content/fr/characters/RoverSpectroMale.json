@@ -1,0 +1,88 @@
+{
+  "attacks": {
+    "ResonatingEchoesStage1DMG": "Dégât (I) : Voix échoïque",
+    "ResonatingEchoesStage2DMG": "Dégât (II) : Voix échoïque",
+    "ResonatingSpinDMG": "Dégâts : Voix Spirale",
+    "ResonatingWhirlDMG": "Dégâts : Voix Tournante",
+    "VibrationManifestationBasicAttack1DMG": "Dégât (I)",
+    "VibrationManifestationDodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "VibrationManifestationHeavyAttackAftertuneDMG": "Dégât : Retenance",
+    "VibrationManifestationHeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "VibrationManifestationMidAirAttackDMG": "Dégâts (Attaque aérienne)",
+    "VibrationManifestationStage3DMG": "Dégât (III)",
+    "VibrationManifestationStage4DMG": "Dégât (IV)"
+  },
+  "buffs": {
+    "InherentSkillReticence": {
+      "details": "<div>Augmenter les Dégâts de l'Attaque normale <span style=\"color:#ffd12f;\" class=\"font-bold\">Voix échoïque</span> de 60%.</div>",
+      "name": "Compétence essentielle: Murmurs"
+    },
+    "InherentSkillSilentListener": {
+      "details": "<div>Après l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Carillonner</span>, l'ATQ de Nomade augmente de 15% pendant 5 secondes.</div>",
+      "name": "Compétence essentielle: Ecouter le silence"
+    }
+  },
+  "chains": {
+    "SequenceNode1OdysseyofBeginnings": {
+      "details": "<div>Lors de l'utilisation de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Coups résonants</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\">Voix Spirale</span>, le Taux critique de Nomade augmenté de 15% pendant 7 secondes.</div>",
+      "name": "Préambule de l'Odyssée"
+    },
+    "SequenceNode2MicrocosmicMurmurs": {
+      "details": "<div>Les dégâts Spectro de Nomade augmentent de 20%</div>",
+      "name": "Murmures mimétiques"
+    },
+    "SequenceNode3VisagesofDust": {
+      "details": "<div>L'efficacité de récupérer l'Énergie résonatrice de Nomade augmente de 20%.</div>",
+      "name": "Visages des cendres"
+    },
+    "SequenceNode4ResonatingLamella": {
+      "details": "<div>Après avoir utilisé la <span style=\"color:#ffd12f;\" class=\"font-bold\">Libération résonatrice : Orchestre échoïque</span>, les personnages de l'équipe récupèrent PVs pendant 5 secondes. PVs récupérés : 20% de l'ATQ de Nomade.</div>",
+      "name": "Lamelle résonante"
+    },
+    "SequenceNode5TemporalVirtuoso": {
+      "details": "<div>Augmenter les dégâts de la Libération résonatrice de 40%.</div>",
+      "name": "Mélodie fluctante"
+    },
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>Quand la Compétence résonatrice :<span style=\"color:#ffd12f;\" class=\"font-bold\">Coups résonants</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\">Voix échoïque</span> atteint l'adversaire, la résistance de l'adversaire aux dégâts Spectro réduit : 10% pendant 20 secondes.</div>",
+      "name": "Esprit audacieux"
+    }
+  },
+  "name": "Nomade-Spectro ♂",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaque l'ennemi jusqu'à quatre fois, infligeant des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span><br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Attaque l'ennemi en consommant des points d'Endurance, infligeant des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde : Carillonner</span></span><br>Après l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale III</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span>, effectuer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Carillonner</span> qui inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde : Retenance</span></span><br>Après l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Carionner</span> ou la <span style=\"color:#ffd12f;\" class=\"font-bold\">Contre-attaque d'esquive</span>, effectuer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer une Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Retenance</span> qui inflige des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Attaquer l'ennemi en consommant des points d'Endurance, infligeant des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.<br> </span><br><br><span class=\"Title\">Contre-attaque d'esquive</span></span><br>Après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive réussie</span>, effectuer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'ennemi, infligeant des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</div>",
+      "name": "Attaques normales: La voix formante"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Compétence résonatrice : Voix Spirale</span></span><br>Lorsque vous utiliser la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span>, si le nombre de « Voix de la poussière » dépasse 50, 50 « Voix de la poussière » seront consommées pour lancer <span style=\"color:#ffd12f;\" class=\"font-bold\">Voix Spirale</span> qui attaque l'ennemi devant vous en infligeant des <span style=\"color:#f8e56cff;\">Dégâts de Spectro</span>. Ces dégâts sont considérés comme ceux de la Compétence résonatrice.<br> </span><br><br>L'<color=Title>Attaque normale : Voix échoïque</span></span><br><br>Après avoir utilisé la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Voix Spirale</span>, effectuer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour lancer <span style=\"color:#ffd12f;\" class=\"font-bold\">Voix échoïque</span>. Cette attaque inflige des <span style=\"color:#f8e56cff;\">Dégâts de Spectro</span>. Ces dégâts sont considérés comme ceux de la Compétence résonatrice.<br> </span><br><br><span class=\"Title\">Règles de la récupération des « Voix de la poussière »</span></span><br>« Voix de la poussière » maximales : 100.<br>Récupérer la « Voix de la poussière » quand l'Attaque normale <span style=\"color:#ffd12f;\" class=\"font-bold\">La voix formante</span> atteint l'ennemi.<br>Récupérer la « Voix de la poussière » quand l'Attaque lourde <span style=\"color:#ffd12f;\" class=\"font-bold\">Retenance</span> atteint l'ennemi.<br>Récupérer la « Voix de la poussière » lorsque vous utiliser la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Voix vibrante</span>.</div>",
+      "name": "Forte Circuit: Poussières du monde"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer l'adversaire et infliger les <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</div>",
+      "name": "Compétence d'Intro: Tremblement"
+    },
+    "liberationAttacks": {
+      "description": "<div>Attaquer la zone cible avec l'énergie Spectro. Après un court délai, la zone explose en infligeant des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</div>",
+      "name": "Libération résonatrice: Orchestre échoïque"
+    },
+    "outroAttacks": {
+      "description": "<div>Le prochain personnage qui entre en scène crée une Zone stagnante qui dure 3 secondes.</div>",
+      "name": "Compétence d'Outro: Instance"
+    },
+    "skillAttacks": {
+      "description": "<div>Attaquer l'ennemi devant vous et infliger des <span style=\"color:#f8e56cff;\">Dégâts Spectro</span>.</div>",
+      "name": "Compétence résonatrice: Coups résonants"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Sabre"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6EchoesofWanderlust": {
+      "details": "<div>Quand la Compétence résonatrice :<span style=\"color:#ffd12f;\" class=\"font-bold\">Coups résonants</span> ou <span style=\"color:#ffd12f;\" class=\"font-bold\">Voix échoïque</span> atteint l'adversaire, la résistance de l'adversaire aux dégâts Spectro réduit : 10% pendant 20 secondes.</div>",
+      "name": "Sequence Node 6: Esprit audacieux"
+    }
+  }
+}

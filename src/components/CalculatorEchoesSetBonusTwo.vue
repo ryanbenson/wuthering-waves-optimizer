@@ -39,6 +39,8 @@
 </template>
 
 <script setup lang="ts">
+import { setDisplayName } from "../i18n/displayNames";
+import { getEchoSetKeyFromBonusLabel } from "../echoes/sets";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { useCharacterStore } from "../stores/character";
 import CalculatorEchoSetPassive from "./CalculatorEchoSetPassive.vue";
@@ -150,7 +152,9 @@ const setAlwaysEnabled = computed(() =>
 const setName = computed(() => {
   const t = type.value;
   if (!t) return "";
-  return setBonusEffects[t]?.name ?? "";
+  const name = setBonusEffects[t]?.name ?? "";
+  // In the chosen language (#783).
+  return name ? setDisplayName(getEchoSetKeyFromBonusLabel(t), name) : "";
 });
 
 const setPassives = computed(() => setPassivesList.value);

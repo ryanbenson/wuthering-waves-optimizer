@@ -1,0 +1,109 @@
+{
+  "attacks": {
+    "BasicAttackSeraphicExecutionStage1DMG": "通常攻撃・デビルハント・バーニング1段目ダメージ",
+    "BasicAttackSeraphicExecutionStage2DMG": "通常攻撃・デビルハント・バーニング2段目ダメージ",
+    "BasicAttackSeraphicExecutionStage3DMG": "通常攻撃・デビルハント・バーニング3段目ダメージ",
+    "BasicAttackSeraphicExecutionStage4DMG": "通常攻撃・デビルハント・バーニング4段目ダメージ",
+    "BasicAttackSeraphicExecutionStage5DMG": "通常攻撃・デビルハント・バーニング5段目ダメージ",
+    "BasicAttackStage1DMG": "通常攻撃1段目ダメージ",
+    "BasicAttackStage2DMG": "通常攻撃2段目ダメージ",
+    "BasicAttackStage3DMG": "通常攻撃3段目ダメージ",
+    "BasicAttackStage4DMG": "通常攻撃4段目ダメージ",
+    "DodgeCounterBloodforBloodDMG": "回避反撃・悪には悪をダメージ",
+    "DodgeCounterPurgatoryScourgeDMG": "回避反撃・罪には罰をダメージ",
+    "HeavyAttackFlamewingVerdictStage1DMG": "重撃・燃える羽の断罪1段目ダメージ",
+    "HeavyAttackFlamewingVerdictStage2DMG": "重撃・燃える羽の断罪2段目ダメージ",
+    "HeavyAttackFlamewingVerdictStage3DMG": "重撃・燃える羽の断罪3段目ダメージ",
+    "HeavyAttackVolleyofDeathStage1DMG": "重撃・殺戮の狼煙1段目ダメージ",
+    "HeavyAttackVolleyofDeathStage2DMG": "重撃・殺戮の狼煙2段目ダメージ",
+    "HeavyAttackVolleyofDeathStage3DMG": "重撃・殺戮の狼煙3段目ダメージ",
+    "HellstrideDMG": "地獄渡りダメージ",
+    "MidairAttackAshfallBarragePlungingAttackDMG": "空中攻撃・銃弾の嵐落下攻撃ダメージ",
+    "MidairAttackAshfallBarrageSustainedFireDMG": "空中攻撃・銃弾の嵐持続掃射ダメージ",
+    "MidairAttackHellsentBarragePlungingAttackDMG": "空中攻撃・八熱の嵐落下攻撃ダメージ",
+    "MidairAttackHellsentBarrageSustainedFireDMG": "空中攻撃・八熱の嵐持続掃射ダメージ",
+    "ResonanceSkillAscentofMaliceDMG": "共鳴スキル・悪魔の翼撃ダメージ",
+    "ResonanceSkillEncroachDMG": "共鳴スキル・急接近ダメージ",
+    "ResonanceSkillRavageDMG": "共鳴スキル・襲掠ダメージ"
+  },
+  "buffs": {
+    "BurningDrive": {
+      "details": "<div><span class=\"Title\">内燃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">地獄渡り</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング4段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・急接近</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・悪魔の翼撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・襲掠</span>を発動時、ガルブレーナの攻撃力が20%アップ、中断耐性がアップ、4秒間持続。</span></div>",
+      "name": "内燃"
+    },
+    "HellfireAbsolution": {
+      "details": "<div>目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>の持続中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・燃える羽の断罪</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・八熱の嵐</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・罪には罰を</span>のダメージ倍率が85%アップ、14秒間持続。</div>"
+    },
+    "InherentSkillOathboundHunt": {
+      "details": "<div>ガルブレーナの<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・殺戮の狼煙</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・燃える羽の断罪</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">地獄渡り</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・急接近</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・悪魔の翼撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・襲掠</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>が目標に命中時、<span style=\"color:#ffd12f;\" class=\"font-bold\">定まりし死</span>を1スタック付与する。1スタックにつき、ガルブレーナの<span style=\"color:#ffd12f;\" class=\"font-bold\">基本攻撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴回路</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴解放</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">終奏スキル</span>に5%のダメージブーストを付与し、最大4スタック、5.5秒間持続。同種のスキルは、同じ目標に対して5秒内に最大1回までスタック可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・急接近</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・襲掠</span>は同種のスキルと見なされる。</div>",
+      "name": "固有スキル: 獲物を狩り尽くす"
+    },
+    "InherentSkillSinFeaster": {
+      "details": "<div>ガルブレーナが<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング5段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・殺戮の狼煙3段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・燃える羽の断罪3段目</span>を発動時、スタミナを10回復する。</div>",
+      "name": "固有スキル: 罪を喰らい尽くす"
+    }
+  },
+  "chains": {
+    "SequenceNode1HeartofDefianceEverAblaze": {
+      "details": "<div>ガルブレーナが<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・悪魔の翼撃</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【余炎】</span>1Ptにつき、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・燃える羽の断罪</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・八熱の嵐</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・襲掠</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・罪には罰を</span>のクリティカルダメージが追加で2%アップ、最大80%まで。<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>終了時、この効果は消える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>の持続中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング5段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・燃える羽の断罪3段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・八熱の嵐</span>は中断されない。</div>",
+      "name": "永遠に燃え続ける抗争の心は"
+    },
+    "SequenceNode2HellboundDiveofFireandAbyss": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">内燃</span>の攻撃力アップ効果が350%アップ。</div>",
+      "name": "煉獄と冥路を歩き渡り"
+    },
+    "SequenceNode3HuntersBloodOathRekindled": {
+      "details": "<div>共鳴解放のダメージ倍率が130%アップ。</div>",
+      "name": "命尽きるまで狩り続けると誓い"
+    },
+    "SequenceNode4CarryForthThisFadingSpark": {
+      "details": "<div>チーム内キャラが音骸スキルを発動時、チーム内全員の全属性ダメージが20%アップ、20秒間持続。</div>",
+      "name": "薪なき業火をひとりで担う"
+    },
+    "SequenceNode5ThoughLightFadesTormentConsumes": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・急接近</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・悪魔の翼撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・襲掠</span>のダメージ倍率が150%アップ。</div>",
+      "name": "光が遠ざかり、災いに焼き尽くされようとも"
+    },
+    "SequenceNode6IRemainWhoIamEternalMyFlame": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・イターニティ</span>に強化され、<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>の効果をすべて引き継ぐ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・イターニティ</span>の持続中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・燃える羽の断罪</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・八熱の嵐</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・罪には罰を</span>のダメージ倍率が60%アップ。</span><br><br>ガルブレーナが<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・悪魔の翼撃</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【余炎】</span>1Ptにつき、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・燃える羽の断罪</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・八熱の嵐</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・襲掠</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・罪には罰を</span>に追加で0.875%の焦熱ダメージブーストを付与、最大35%まで。<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・イターニティ</span>終了時、この効果は消える。</div>",
+      "name": "心に灯す炎の輝きが、自分自身の証"
+    }
+  },
+  "name": "ガルブレーナ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段の連続攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。通常攻撃の1~3段目は<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃ダメージ</span>、4段目は<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>を発動した直後に通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動できる。</span><br><br><span class=\"Title\">重撃・殺戮の狼煙</span></span><br>スタミナを消費して目標に最大3段の連続攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。3段目は<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・殺戮の狼煙1段目</span>を発動した直後に通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動できる。<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・殺戮の狼煙2、3段目</span>を発動した直後に通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動できる。</span><br><br><span class=\"Title\">空中攻撃・銃弾の嵐</span></span><br>空中にいる時、通常攻撃を一回押しすると、スタミナを消費して落下攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃ダメージ</span>と見なされる。<br>空中にいる時、通常攻撃を長押しすると、スタミナを消費しつつ下の目標を掃射し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃ダメージ</span>と見なされる。発動が中断された後、地面に戻るまでの間は再発動できない。掃射中に通常攻撃を離すと、落下攻撃を発動する。<br>落下攻撃を発動後、通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動できる。</span><br><br><span class=\"Title\">回避反撃・悪には悪を</span></span><br>回避成功直後に通常攻撃を一回押しすると、目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃ダメージ</span>と見なされる。<br>このスキルを発動直後に通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>を発動できる。</div>",
+      "name": "基本攻撃: デビルハント・トリガー"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">スレッショルド状態</span></span><br>ガルブレーナは最初から<span style=\"color:#ffd12f;\" class=\"font-bold\">スレッショルド状態</span>に入る。<span style=\"color:#ffd12f;\" class=\"font-bold\">スレッショルド状態</span>中、ガルブレーナは<span style=\"color:#ffd12f;\" class=\"font-bold\">【余炎】</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">【魔炎】</span>を溜めることができる。</span><br><br><span class=\"Title\">ハイポスタシス・デビル</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>の持続中は、ガルブレーナの通常攻撃、重撃・殺戮の狼煙、空中攻撃・銃弾の嵐、回避反撃・悪には悪を、共鳴スキル・急接近は通常攻撃・デビルハント・バーニング、重撃・燃える羽の断罪、空中攻撃・八熱の嵐、回避反撃・罪には罰を、共鳴スキル・掠襲に代わり、目標に命中すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【浄化の炎】</span>が消費される。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>の持続中は、<span style=\"color:#ffd12f;\" class=\"font-bold\">【余炎】</span>1Ptにつき、目標が受ける<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・燃える羽の断罪</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・八熱の嵐</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・掠襲</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・罪には罰を</span>のダメージが1.5%アップ、最大60%までアップ可能。<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>終了時、この効果は消える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【浄化の炎】</span>がすべて消費される、または<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>に入ってから50秒後、<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>は終了する。</span><br><br><span class=\"Title\">通常攻撃・デビルハント・バーニング</span></span><br>最大5段の連続攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。目標に命中すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【浄化の炎】</span>が消費される。1~3段目のダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃ダメージ</span>、4~5段目のダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング5段目</span>を発動後、通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング3段目</span>を発動できる。</span><br><br><span class=\"Title\">重撃・燃える羽の断罪</span></span><br>スタミナを消費して目標に最大3段の連続攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。目標に命中すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【浄化の炎】</span>が消費される。3段目のダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・燃える羽の断罪1段目</span>を発動後、通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング2段目</span>を発動できる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・燃える羽の断罪2、3段目</span>を発動後、通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング3段目</span>を発動できる。</span><br><br><span class=\"Title\">空中攻撃・八熱の嵐</span></span><br>空中にいる時、通常攻撃を一回押しすると、スタミナを消費して空中攻撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃ダメージ</span>と見なされる。目標に命中すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【浄化の炎】</span>が消費される。<br>空中にいる時、通常攻撃を長押しすると、スタミナを消費しつつ下の目標を掃射し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃ダメージ</span>と見なされる。目標に命中すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【浄化の炎】</span>が持続的に消費される。発動が中断された後、地面に戻るまでの間は再発動できない。掃射中に通常攻撃を離すと、落下攻撃を発動する。<br>落下攻撃を発動後、通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング3段目</span>を発動できる。</span><br><br><span class=\"Title\">回避反撃・罪には罰を</span></span><br>回避成功直後に通常攻撃を一回押しすると、目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃ダメージ</span>と見なされる。<br>このスキルを発動した直後に通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング4段目</span>を発動できる。</span><br><br><span class=\"Title\">共鳴スキル・襲掠</span></span><br>前にダッシュして飛び上がり、目標に命中するとバックジャンプして<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃ダメージ</span>と見なされる。目標に命中すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【浄化の炎】</span>が消費される。<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・掠襲</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・急接近</span>は同じクールタイムを共有する。</span><br><br><span class=\"Title\">地獄渡り</span></span><br>ガルブレーナが<span style=\"color:#ffd12f;\" class=\"font-bold\">自身のスキル</span>を発動中、かつ地面にいる時、回避を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">地獄渡り</span>を発動し、固定数値の<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされ、ダメージアップ効果の影響を受けない。<span style=\"color:#ffd12f;\" class=\"font-bold\">地獄渡り</span>は、回避成功効果を発動できる。<span style=\"color:#ffd12f;\" class=\"font-bold\">地獄渡り</span>は連続で発動できない。<br>このスキルを発動してから一定時間内、段数カウントはリセットされない。</span><br><br><span class=\"Title\">内燃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">変奏スキル</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">地獄渡り</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング4段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・急接近</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・悪魔の翼撃</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・襲掠</span>を発動時、ガルブレーナの攻撃力が20%アップ、中断耐性がアップ、4秒間持続。</span><br><br><span class=\"Title\">余炎の獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【余炎】</span>は最大40Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">スレッショルド状態</span>中、近くにいるチーム内キャラが音骸スキルを発動時、ガルブレーナは<span style=\"color:#ffd12f;\" class=\"font-bold\">【余炎】</span>を8Pt獲得。同名音骸スキルの発動では1回まで獲得可能で、<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>終了時、発動記録もリセットされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>終了時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【余炎】</span>をすべて消費する。</span><br><br><span class=\"Title\">魔炎の獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【魔炎】</span>は最大100Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">スレッショルド状態</span>中、通常攻撃、重撃・殺戮の狼煙、空中攻撃・銃弾の嵐、共鳴スキル・急接近、変奏スキル・永火、装填が目標に命中時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【魔炎】</span>を獲得。</div>",
+      "name": "共鳴回路: オーバースレッショルド"
+    },
+    "introAttacks": {
+      "description": "<div>目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br>このスキルを発動後に通常攻撃を長押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・殺戮の狼煙2段目</span>を発動できる。<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>の持続中は、代わりに<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・燃える羽の断罪2段目</span>を発動する。<br>このスキルを発動後に通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動できる。<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>の持続中は、代わりに<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング2段目</span>を発動する。</div>",
+      "name": "変奏スキル: 永火、装填"
+    },
+    "liberationAttacks": {
+      "description": "<div>目標を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>の持続中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・燃える羽の断罪</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻撃・八熱の嵐</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃・罪には罰を</span>のダメージ倍率が85%アップ、14秒間持続。<br>共鳴解放を発動後、通常攻撃を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動できる。<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>の持続中は、代わりに<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング2段目</span>を発動できる。<br>低空で発動可能。</div>",
+      "name": "共鳴解放: 浄煉"
+    },
+    "outroAttacks": {
+      "description": "<div>目標を攻撃し、ガルブレーナの攻撃力79.5%*3+556.5%の<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "終奏スキル: 残灰一掃"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">共鳴スキル・急接近</span></span><br>前にダッシュして飛び上がり、目標に命中するとバックジャンプして<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃ダメージ</span>と見なされる。</span><br><br><span class=\"Title\">共鳴スキル・悪魔の翼撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【魔炎】</span>が100Ptに達した場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル・悪魔の翼撃</span>に代わる。<br>翼で敵に斬撃を行い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃ダメージ</span>と見なされる。発動時：<br>· ガルブレーナは<span style=\"color:#ffd12f;\" class=\"font-bold\">ハイポスタシス・デビル</span>に入る。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">【魔炎】</span>は、値に応じて同等の<span style=\"color:#ffd12f;\" class=\"font-bold\">【浄化の炎】</span>に変換される。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・デビルハント・バーニング2段目</span>に繋げることができる。</div>",
+      "name": "共鳴スキル: 越境の鼓翼"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・拳銃"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4CarryForthThisFadingSpark": {
+      "details": "<div>チーム内キャラが音骸スキルを発動時、チーム内全員の全属性ダメージが20%アップ、20秒間持続。",
+      "name": "Sequence Node 4: 薪なき業火をひとりで担う"
+    }
+  }
+}

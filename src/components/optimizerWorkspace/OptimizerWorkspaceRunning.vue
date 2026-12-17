@@ -132,6 +132,8 @@ import OptimizerWorkspaceEchoAvatarStack from "./OptimizerWorkspaceEchoAvatarSta
 defineOptions({ name: "OptimizerWorkspaceRunning" });
 
 const props = defineProps<{
+  /** For the target attack's name in the chosen language (#783). */
+  character?: string;
   totalCombos: number;
   processedCombos: number;
   optimizerElapsedMs: number;
@@ -166,7 +168,7 @@ const etaDisplay = computed(() => {
 });
 
 const liveBestLabel = computed(() =>
-  getTargetLabel(props.targetType, props.targetValue, props.liveBestResult?.context),
+  getTargetLabel(props.targetType, props.targetValue, props.liveBestResult?.context, props.character),
 );
 
 const liveBestValueDisplay = computed(() =>

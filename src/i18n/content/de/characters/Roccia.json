@@ -1,0 +1,93 @@
+{
+  "attacks": {
+    "AerialAttackDMG": "Luftangriffsschaden",
+    "BasicAttackStage1DMG": "SCH der Phase 1",
+    "BasicAttackStage2DMG": "SCH der Phase 2",
+    "BasicAttackStage4DMG": "SCH Phase 4",
+    "DodgeCounterattackDMG": "Ausweichangriff-SCH",
+    "HeavyAttackDMG": "Schwerer Angriffsschaden"
+  },
+  "buffs": {
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "<div>Nach dem Ausführen des Outro-Skills wird die Ausstattung des als Nächstes eingewechselten Resonators durch den ZauberKoffer ersetzt.<br> </span><br><br><span class=\"Title\">Zauberkoffer</span></span><br>- Der Resonator zieht nahegelegene Ziele zum Zauberkoffer, und verursacht insgesamt 100 Punkte <span style=\"color:#fcc4db;\">Chaos-SCH</span>. Dieser Schaden gilt als Ausstattungsschaden und dieser Skill gilt als Echo-Skill.<br>- Der Zauberkoffer bleibt aktiv für 14s, oder bis der Resonator ausgewechselt wird.</div>",
+      "name": "Angeborener Skill: Mega Zauberkoffer"
+    },
+    "InheritSkillImmersivePerformance": {
+      "details": "<div>Beim Einsetzen des Resonanzskills oder eines Schweren Angriffs erhöht sich Roccias ANG um 20% für 12s.</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1WhenShadowsEngulftheHull": {
+      "details": "<div>Der Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Akrobatisches Kunststück</span> gewährt 100 zusätzliche Vorstellungskraft und 10 Concerto-Energie.  <br>- Immun gegen Unterbrechungen beim Einsatz des Standardangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Reale Fantasie</span>.</div>",
+      "name": "Wenn die Schatten den Schiffrumpf umhüllen"
+    },
+    "SequenceNode3WhentheHeartSeesandHandsFeel": {
+      "details": "<div>Der Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Pero, Hilfe</span> erhöht Roccias Krit. Rate um 10% und Krit. SCH um 30% für 15 Sekunden.</div>",
+      "name": "Wenn das Herz sieht und die Hände fühlen"
+    },
+    "SequenceNode4WhenWondersGatherintheBox": {
+      "details": "<div>Beim Einsatz des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Akrobatischer Trick</span> erhöht sich der SCH-Multiplikator des Standardangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Reale Fantasie</span> um 60% für 12 Sekunden.</div>",
+      "name": "Wenn Wunder sich im Koffer versammeln"
+    },
+    "SequenceNode5WhenDreamsAreRebornonStage": {
+      "details": "<div>Die SCH-Multiplikator der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Improvisierte Komödie</span> und des <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriffs</span> werden jeweils <br> um 20% und 80% erhöht.</div>",
+      "name": "Wenn Träume auf der Bühne wiedergeboren werden"
+    },
+    "SequenceNode6WhentheGoldenWingsFly": {
+      "details": "<div>Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Improvisierte Komödie</span> gewährt die folgenden Effekte innerhalb von 12 Sekunden:  <br>- Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Reale Fantasie</span> ignoriert 60% der Verteidigung der Gegner.  <br>- Wenn Roccia nach der Ausführung des Standardangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Reale Fantasie</span> Phase 3 landet, wird sie in die Luft katapultiert und aktiviert den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Jenseits der Vorstellung</span>. Drückst du dann den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>, wird der Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Aufbau der Realität</span> ausgeführt, der immun gegen Unterbrechungen ist und Schaden in Höhe von 100% des Schadens von <span style=\"color:#ffd12f;\" class=\"font-bold\">Reale Fantasie</span> Phase 3 verursacht. Dieser Schaden gilt als Schaden des Schweren Angriffs.  <br>- Wenn Roccia nach der Ausführung des Standardangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Aufbau der Realität</span> landet, wird sie erneut in die Luft katapultiert und aktiviert den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Jenseits der Vorstellung</span>. Der Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Aufbau der Realität</span> kann nur im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Jenseits der Vorstellung</span> ausgeführt werden.</div>",
+      "name": "Fliegt, auf Flügeln des Gesanges"
+    }
+  },
+  "name": "Roccia",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Roccia führt bis zu 4 aufeinanderfolgende Angriffe aus und fügt <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Roccia verbraucht Ausdauer, um anzugreifen und <span style=\"color:#fcc4db;\">Chaos-SCH</span> zuzufügen. Wenn Roccia beim Treffer über mehr als 100 „Vorstellungskraft“ verfügt, wird sie in die Luft geschickt, und der Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Jenseits der Vorstellung</span> wird aktiviert.  <br>Je länger du die <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-Taste</span> gedrückt hältst, desto mehr Vorstellungskraft gewinnt Roccia. Roccia kann sich weiterhin aufladen, selbst wenn die Ausdauer aufgebraucht ist.  <br>Der schwere Angriff wird automatisch ausgeführt, wenn du die <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff-Taste</span> während des Aufladens loslässt oder wenn die Aufladezeit das maximale Limit erreicht.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Roccia verbraucht Ausdauer, um einen Sturzangriff auszuführen und <span style=\"color:#fcc4db;\">Chaos-SCH</span> zuzufügen.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Drückst du den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> direkt nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, wird Roccia das Ziel angreifen und ihm <span style=\"color:#fcc4db;\">Chaos-SCH</span> zufügen.</div>",
+      "name": "Normaler Angriff: Pero, komm runter"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Jenseits der Vorstellung</span></span><br>- Wenn Roccia sich im Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Jenseits der Vorstellung</span> befindet und mehr als 100 Vorstellungskraft hat, kannst du die <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span>-Taste drücken, um 100 Vorstellungskraft zu verbrauchen und den Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Reale Fantasie</span> einzusetzen.<br>- Dieser Zustand endet, wenn Roccia nicht in der Luft oder nicht aktiv ist.<br> </span><br><br><span class=\"Title\">Standardangriff: Reale Fantasie</span></span><br>- Roccia führt bis zu 3 aufeinanderfolgende Angriffe aus, um <span style=\"color:#fcc4db;\">Chao-SCH</span> zu verursachen, der als Schaden des Schweren Angriffs gilt. Wenn Roccia nach den Angriff-Phasen 1 und 2 mit mehr als 100 Vorstellungskraft landet, wird sie in die Luft geschickt und der Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Jenseits der Vorstellung</span> wird aktiviert.<br> </span><br><br><span class=\"Title\">Vorstellungskraft</span></span><br>- Roccia kann bis zu 300 Vorstellungskraft behalten.<br>- Der durch normalen Angriff verursachte Schaden stellt Vorstellungskraft wieder her.<br>- Halte <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> gedrückt, um den nächsten Angriff aufzuladen und Vorstellungskraft wiederherzustellen.<br>- Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Akrobatisches Kunststück</span> stellt 100 Vorstellungskraft wieder her.<br>- Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Pero, Hilfe</span> stellt 100 Vorstellungskraft wieder her.</div>",
+      "name": "Kraftkreislauf: Requisitenmeisterin"
+    },
+    "introAttacks": {
+      "description": "<div>Roccia greift das Ziel an und verursacht <span style=\"color:#fcc4db;\">Chao-SCH</span>. Drückst du den <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> direkt nach dem Ausführen dieses Skills, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff Phase 4</span> eingesetzt.</div>",
+      "name": "Intro-Skill: Pero, Hilfe"
+    },
+    "liberationAttacks": {
+      "description": "<div>Roccias improvisierte Komödie beginnt! Sie fügt dem Ziel <span style=\"color:#fcc4db;\">Chao-SCH</span> zu, der als Schaden des Schweren Angriffs gilt. Für jede 0.1% zusätzliche Krit. Rate von Roccia über 50% erhöht dieser Skill den Angriff aller Teammitglieder um 1 Punkt(e) für 30 Sekunden, bis zu 200 Punkten.</div>",
+      "name": "Resonanzbefreiung: Improvisierte Komödie"
+    },
+    "outroAttacks": {
+      "description": "<div>Erhöht den Chaos-SCH des Resonators, der als Nächstes einzuwechseln ist, um 20% und seinen Standardangriff-SCH um 25%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>",
+      "name": "Outro-Skill: Applaus, bitte!"
+    },
+    "skillAttacks": {
+      "description": "<div>Roccia projiziert ihre Kreativität in die Realität, zieht nahegelegene Ziele an und verursacht <span style=\"color:#fcc4db;\">Chao-SCH</span>. Dann wird sie in die Luft geschickt und der Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Jenseits der Vorstellung</span> wird aktiviert.</div>",
+      "name": "Resonanzskill: Akrobatisches Kunststück"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Armpanzerung"
+    }
+  },
+  "teamBuffs": {
+    "CommediaImprovvisoATK": {
+      "details": "Für jede 0.1% zusätzliche Krit. Rate von Roccia über 50% erhöht dieser Skill den Angriff aller Teammitglieder um 1 Punkt(e) für 30 Sekunden, bis zu 200 Punkten.</div>",
+      "name": "Improvisierte Komödie"
+    },
+    "InherentSkillSuperAttractiveMagicBox": {
+      "details": "- Der Resonator zieht nahegelegene Ziele zum Zauberkoffer, und verursacht insgesamt 100 Punkte <span style=\"color:#fcc4db;\">Chaos-SCH</span>. Dieser Schaden gilt als Ausstattungsschaden und dieser Skill gilt als Echo-Skill. - Der Zauberkoffer bleibt aktiv für 14s, oder bis der Resonator ausgewechselt wird.</div>",
+      "name": "Inherent Skill: Mega Zauberkoffer"
+    },
+    "OutroSkillApplausePlease": {
+      "details": "<div>Erhöht den Chaos-SCH des Resonators, der als Nächstes einzuwechseln ist, um 20% und seinen Standardangriff-SCH um 25%. Dauer: 14 Sekunden oder bis er ausgewechselt wird.</div>"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "details": "<div>Der Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Reale Fantasie</span> gewährt allen Teammitgliedern 10% Chaos-Schaden-Bonus für 30 Sekunden, der bis zu 3 gestapelt werden kann.",
+      "name": "Sequence Node 2: Wenn der Luceanit erstrahlt"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavocMaxed": {
+      "details": "Sobald die maximalen Stapel erreicht sind, erhalten alle Teammitglieder 10% zusätzlichen Chaos-Schaden-Bonus für 30 Sekunden.</div>",
+      "name": "Sequence Node 2: Wenn der Luceanit erstrahlt"
+    }
+  }
+}

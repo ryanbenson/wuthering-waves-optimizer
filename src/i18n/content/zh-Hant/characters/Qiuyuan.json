@@ -1,0 +1,108 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "HeavyAttackDMG": "重擊傷害",
+    "MidairAttackDMG": "空中攻擊傷害",
+    "Stage1DMG": "第一段傷害",
+    "Stage2DMG": "第二段傷害",
+    "Stage3DMG": "第三段傷害",
+    "ThusSpoketheBladeInkwashStage1DMG": "答劍·質黑相青第一段傷害",
+    "ThusSpoketheBladeInkwashStage2DMG": "答劍·質黑相青第二段傷害",
+    "ThusSpoketheBladeInkwashStage3DMG": "答劍·質黑相青第三段傷害",
+    "ThusSpoketheBladeInkwashStage4DMG": "答劍·質黑相青第四段傷害",
+    "ThusSpoketheBladeToSacrificeDMG": "答劍·忠烈死節傷害",
+    "ThusSpoketheBladeToSaveDMG": "答劍·割股之心傷害",
+    "ThusSpoketheBladeToTeachDMG": "答劍·弦歌不輟傷害",
+    "UndauntedWayfarerDMG": "不辭遠傷害"
+  },
+  "buffs": {
+    "InherentSkillDrinkAwayWoesAgeOld": {
+      "details": "<div>仇遠施放聲骸技能時，仇遠的竹壺會吸收溢散的能量轉化為<span style=\"color:#ffd12f;\" class=\"font-bold\">【金藥玉饌】</span>。<br>下次獲得【挑燈問劍】時，消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【金藥玉饌】</span>，仇遠攻擊提升10%，持續20秒。</div>",
+      "name": "固有技能: 與爾同銷萬古愁"
+    },
+    "InherentSkillQuietudeWithin": {
+      "details": "<div>進入【淋漓醉墨】狀態時，仇遠獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">且從容</span>效果，持續10秒，該效果每22秒可觸發1次。<br>目標受到重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·弦歌不輟</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·割股之心</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·忠烈死節</span>的傷害提升50%。<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·忠烈死節</span>在命中目標時，額外回復30點協奏能量。<br>·切換至其他角色時，效果提前結束。</div>",
+      "name": "固有技能: 且從容"
+    },
+    "SunderingStrike": {
+      "details": "<div>仇遠暴擊高於50%時，每多出1%暴擊，施放該技能時，附近隊伍中的登場角色提升2%暴擊傷害，持續30秒。最高可提升30%暴擊傷害。</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1SwordSheathedMindUnclouded": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·弦歌不輟</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·割股之心</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·忠烈死節</span>免疫打斷。<br>仇遠暴擊提升20%。</div>",
+      "name": "如劍不動，相由心生"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>【竹照】獲得時增加額外效果：附近隊伍中的角色聲骸技能傷害加深30%。</div>",
+      "name": "劍啊，謂我棄絕弦歌不輟"
+    },
+    "SequenceNode3OBladeIWhoSaveNoMore": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">萬鈞一斷</span>傷害倍率增加500%。<br>協奏能量充滿且不處於【淋漓醉墨】狀態下時，仇遠的<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>替換為共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">荷蓑出林</span>，每20秒可施放1次。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">荷蓑出林</span>時，提前結束<span style=\"color:#ffd12f;\" class=\"font-bold\">且從容</span>效果，消耗60點協奏能量並回復【挑燈問劍】400點，對目標造成仇遠自身500%攻擊的<span style=\"color:#c7ffed\";>氣動傷害</span>，此次傷害視為聲骸技能傷害，下一次常態攻擊<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·質黑相青</span>第三段。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">荷蓑出林</span>後，下次仇遠進入【淋漓醉墨】狀態時無法獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">且從容</span>效果，<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·弦歌不輟</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·割股之心</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·忠烈死節</span>傷害倍率增加600%，<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·忠烈死節</span>命中時額外獲得協奏能量30點。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">荷蓑出林</span>後，非多人遊戲狀態下下次<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能</span>替換為延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">新筠墜籜</span>，造成仇遠自身500%攻擊的<span style=\"color:#c7ffed\";>氣動傷害</span>，此次傷害視為聲骸技能傷害。</div>",
+      "name": "劍啊，謂我棄絕割股之心"
+    },
+    "SequenceNode4OBladeIWhoSacrificeNoMore": {
+      "details": "<div>仇遠攻擊提升20%。</div>",
+      "name": "劍啊，謂我棄絕忠烈死節"
+    },
+    "SequenceNode5OBladeIWhoAwaittobeWielded": {
+      "details": "<div>仇遠無視目標15%的防禦。</div>",
+      "name": "劍啊，如今我彈鋏而歌"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpoke": {
+      "details": "<div>施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·忠烈死節</span>時，停滯周圍的敵人，持續5秒，該效果多人遊戲狀態下不會生效。切換至其他角色或目標受到傷害時提前清除停滯效果。<br>退出【淋漓醉墨】狀態且為隊伍中登場角色時，對範圍內敵人造成自身600%攻擊的<span style=\"color:#c7ffed\";>氣動傷害</span>，該傷害視為聲骸技能傷害。<br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">荷蓑出林</span>時，仇遠暴擊傷害增加100%，持續6秒。切換至其他角色時，效果提前結束。</div>",
+      "name": "如是我聞、我見、我言"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpokeStrawCapeinDrizzlyRain": {
+      "details": "<div>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">荷蓑出林</span>時，仇遠暴擊傷害增加100%，持續6秒。切換至其他角色時，效果提前結束。</div>"
+    }
+  },
+  "name": "仇遠",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多三段的連續攻擊，造成<span style=\"color:#c7ffed\";>氣動傷害</span>。</span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#c7ffed\";>氣動傷害</span>。施放後一定時間內，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·質黑相青</span>第四段。</span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#c7ffed\";>氣動傷害</span>。</span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後，短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>將會攻擊目標，造成<span style=\"color:#c7ffed\";>氣動傷害</span>，此次傷害視為重擊傷害。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>後一定時間內，若受到敵方目標攻擊，免疫此次傷害並施放<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>，攻擊目標並造成<span style=\"color:#c7ffed\";>氣動傷害</span>。</div>",
+      "name": "常態攻擊: 質黑相青"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">普攻·答劍·質黑相青</span></span><br>【挑燈問劍】達到200點時，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替換為普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·質黑相青</span>，進行最多四段的連續攻擊，造成<span style=\"color:#c7ffed\";>氣動傷害</span>，此次傷害視為重擊傷害。</span><br><br></span><br><span class=\"Title\">竹照</span></span><br>【挑燈問劍】達到400點時，獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【竹照】</span>效果，附近隊伍中的登場角色聲骸技能傷害加成提升30%，持續30秒。</span><br><br><span class=\"Title\">淋漓醉墨</span></span><br>【挑燈問劍】滿時，仇遠進入<span style=\"color:#ffd12f;\" class=\"font-bold\">【淋漓醉墨】</span>狀態，<span style=\"color:#ffd12f;\" class=\"font-bold\">重擊</span>替換為重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·割股之心</span>，持續8秒。<br>【淋漓醉墨】狀態下，長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>可消耗【挑燈問劍】依次施放重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·弦歌不輟</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·割股之心</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·忠烈死節</span>，造成<span style=\"color:#c7ffed\";>氣動傷害</span>，此傷害視為重擊傷害。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·弦歌不輟</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·割股之心</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·忠烈死節</span>時，視為施放<span style=\"color:#ffd12f;\" class=\"font-bold\">聲骸技能</span>。<br>·【挑燈問劍】耗盡時，仇遠提前退出【淋漓醉墨】狀態。</span><br><br><span class=\"Title\">【挑燈問劍】獲取規則</span></span><br>【挑燈問劍】上限為600點。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>第三段時，獲得【挑燈問劍】100點。<br>·施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·質黑相青</span>每段可獲得【挑燈問劍】100點。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>時，獲得【挑燈問劍】100點。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">變奏技能</span>時，獲得【挑燈問劍】400點。<br>·【淋漓醉墨】狀態期間，無法獲得【挑燈問劍】。<br>·【淋漓醉墨】狀態結束時，清空【挑燈問劍】。</div>",
+      "name": "共鳴回路: 裁竹為鋒"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#c7ffed\";>氣動傷害</span>，此次傷害視為重擊傷害。<br>施放該技能後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">答劍·質黑相青</span>第三段。</div>",
+      "name": "變奏技能: 攻其必救"
+    },
+    "liberationAttacks": {
+      "description": "<div>對範圍內的目標造成<span style=\"color:#c7ffed\";>氣動傷害</span>，此次傷害視為聲骸技能傷害。<br>仇遠暴擊高於50%時，每多出1%暴擊，施放該技能時，附近隊伍中的登場角色提升2%暴擊傷害，持續30秒。最高可提升30%暴擊傷害。</div>",
+      "name": "共鳴解放: 萬鈞一斷"
+    },
+    "outroAttacks": {
+      "description": "<div>攻擊目標，造成仇遠自身100%攻擊的<span style=\"color:#c7ffed\";>氣動傷害</span>，此次傷害視為聲骸技能傷害。<br>下一個登場角色聲骸技能傷害加深50%，持續14秒，若切換至其他角色則該效果提前結束。</div>",
+      "name": "延奏技能: 出其不趨"
+    },
+    "skillAttacks": {
+      "description": "<div>短按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>，仇遠向前突進一段距離，造成<span style=\"color:#c7ffed\";>氣動傷害</span>，此次傷害視為聲骸技能傷害。即將受到敵方目標攻擊時，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>，免疫此次傷害並停滯周圍敵人，此次<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>免疫打斷。<br>切換至其他角色時提前清除停滯效果。</span><br><br><span class=\"Title\">不辭遠</span></span><br>長按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>，仇遠向前突進一段距離，對目標造成<span style=\"color:#c7ffed\";>氣動傷害</span>，此次傷害視為聲骸技能傷害。<br>按住<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>時，若周圍沒有目標，仇遠會升入空中向前奔襲並持續消耗耐力，奔襲可持續一段時間。在空中時，耐力耗盡或鬆開<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>將提前結束奔襲，奔襲結束時若周圍有目標，會對目標造成<span style=\"color:#c7ffed\";>氣動傷害</span>，此次傷害視為聲骸技能傷害。此技能可在空中施放。</div>",
+      "name": "共鳴技能: 穿林打葉"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·迅刀"
+    }
+  },
+  "teamBuffs": {
+    "BamboosShade": {
+      "details": "【挑燈問劍】達到400點時，獲得<span style=\"color:#ffd12f;\" class=\"font-bold\">【竹照】</span>效果，附近隊伍中的登場角色聲骸技能傷害加成提升30%，持續30秒。"
+    },
+    "OutroSkillStrikeBeforeReady": {
+      "details": "下一個登場角色聲骸技能傷害加深50%，持續14秒，若切換至其他角色則該效果提前結束。",
+      "name": "Outro Skill: 出其不趨"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>【竹照】獲得時增加額外效果：附近隊伍中的角色聲骸技能傷害加深30%。",
+      "name": "Sequence Node 2: 劍啊，謂我棄絕弦歌不輟"
+    },
+    "SunderingStrike": {
+      "details": "仇遠暴擊高於50%時，每多出1%暴擊，施放該技能時，附近隊伍中的登場角色提升2%暴擊傷害，持續30秒。最高可提升30%暴擊傷害。",
+      "name": "萬鈞一斷"
+    }
+  }
+}

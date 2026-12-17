@@ -1,0 +1,86 @@
+{
+  "attacks": {
+    "AtonementDMG": "속죄 피해",
+    "BasicAttack1DMG": "1단 피해",
+    "BasicAttack2DMG": "2단 피해",
+    "BasicAttack3DMG": "3단 피해",
+    "BasicAttack4DMG": "4단 피해",
+    "BasicAttack5DMG": "5단 피해",
+    "BlazingWaltzDMG": "타오르는 넝쿨의 춤 피해",
+    "CrimsonBlossomDMG": "피어난 동백꽃 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "EphemeralDMG": "일순의 꽃 피해",
+    "FloralRavageDMG": "암흑 꽃술의 마음 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "MidAirAttackDMG": "공중 공격 피해",
+    "ViningRondeDMG": "회전의 춤 피해",
+    "ViningWaltz1DMG": "넝쿨의 춤 1단 피해",
+    "ViningWaltz2DMG": "넝쿨의 춤 2단 피해",
+    "ViningWaltz3DMG": "넝쿨의 춤 3단 피해",
+    "ViningWaltz4DMG": "넝쿨의 춤 4단 피해"
+  },
+  "buffs": {
+    "InherentSkillEpiphyte": {
+      "details": "<div>일반 공격 피해 보너스가 15% 증가하고, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>과 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">넝쿨의 춤</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">타오르는 넝쿨의 춤</span>의 경직 저항력이 증가한다</div>",
+      "name": "고유 스킬: 점유"
+    },
+    "InherentSkillSeedbed": {
+      "details": "<div>인멸 피해 보너스가 15% 증가되고, 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">전지</span> 피해는 일반 공격 피해로 적용된다</div>",
+      "name": "고유 스킬: 온실"
+    }
+  },
+  "chains": {
+    "S1SomewhereNoOneTravelled": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">팔천의 춘추</span> 발동 시, 크리티컬 피해가 28% 증가되며, 18초간 지속되고, 25초마다 1회 발생할 수 있다.<br>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span> 상태는 적의 공격에 의해 중단되지 않는다</div>"
+    },
+    "S2CallingUpontheSilentRose": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span>의 피해 배율이 120% 상승된다</div>"
+    },
+    "S4RootsSetDeepInEternity": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">팔천의 춘추</span>를 발동 후, 파티 내 캐릭터의 일반 공격 피해 보너스가 25% 증가하며, 30초간 지속된다</div>"
+    },
+    "S6BBloomForYouThousandTimesOverDeepSlumberBuff": {
+      "details": "<div>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">달콤한 꿈</span>의 피해 배율 상승 효과가 추가로 150% 상승된다.<br>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">시들지 않는 꽃</span>: 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span> 발동 후 15초 이내에 협주 에너지가 가득 찰 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">시들지 않는 꽃</span>이 사용 가능한 상태일 경우, 공명 스킬은 <span style=\"color:#ffd12f;\" class=\"font-bold\">시들지 않는 꽃</span>으로 대체된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">시들지 않는 꽃</span> 발동 시, 협주 에너지 50pt를 소모하고, 「붉은 동백꽃 · 꽃술」 50pt를 회복하며, 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span> 피해량의 100%에 해당하는 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히고, 해당 피해는 일반 공격 피해로 적용되며, 25초마다 1회 발동한다.<br>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">시들지 않는 꽃</span> 상태는 적의 공격에 의해 중단되지 않는다</div>"
+    },
+    "S6BloomingforYouThousandsofTimesDeepSlumberEternalFlowerBuff": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">시들지 않는 꽃</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">만개 직전 상태</span>에 진입하여, 모든 「붉은 동백꽃 · 꽃망울」을 제거하고, 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">달콤한 꿈</span>의 피해 배율 상승 효과를 250%까지 상승시킨다.</div>"
+    }
+  },
+  "name": "카멜리아",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 5단 연속 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다. <br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span> 혹은 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">전지</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면, 지속적으로 목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span> 종료 후, 자동으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 5단</span>을 발동한다.</span><br><br><span class=\"Title\">강공격 · 전지</span></span><br>스태미나를 소모하여 목표를 공격하고 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다.</span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다.</span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, 목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 육성"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">기본 공격</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">넝쿨의 춤</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">타오르는 넝쿨의 춤</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">회전의 춤</span>, 회피 반격 <span style=\"color:#ffd12f;\" class=\"font-bold\">속죄</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">피어난 동백꽃</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">암흑 꽃술의 마음</span>으로 목표 명중 시, 「붉은 동백꽃 · 꽃술」을 소모하고, 해당 공격의 기초 공명 에너지 회복 효율이 150% 증가된다.<br>10pt의 「붉은 동백꽃 · 꽃술」을 소모할 때마다, 4pt의 협주 에너지가 회복되고, 「붉은 동백꽃 · 꽃망울」 1스택을 획득하며, 15초간 지속되고, 최대 10스택 중첩이 가능하다.<br> </span><br><br><span class=\"Title\">공명 회로 · 일순의 꽃</span></span><br>협주 에너지가 가득 찰 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span>이 사용 가능한 상태일 경우, 공명 스킬은 <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span>으로 대체된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span> 발동 시, 70pt 협주 에너지를 소모하여 목표를 공격하고, <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히며, 해당 피해는 일반 공격 피해로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">만개 직전 상태</span>에 진입한다.<br>공중에서 발동이 가능하다.</span><br><br><span class=\"Title\">만개 직전 상태</span></span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">달콤한 꿈</span>: <span style=\"color:#ffd12f;\" class=\"font-bold\">기본 공격</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">넝쿨의 춤</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">타오르는 넝쿨의 춤</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">회전의 춤</span>, 회피 반격 <span style=\"color:#ffd12f;\" class=\"font-bold\">속죄</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">피어난 동백꽃</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">암흑 꽃술의 마음</span>의 피해 배율이 50% 상승된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span> 발동 시, 모든 「붉은 동백꽃 · 꽃망울」을 제거하고, 「붉은 동백꽃 · 꽃망울」 1스택당 <span style=\"color:#ffd12f;\" class=\"font-bold\">달콤한 꿈</span>의 피해 배율 상승 효과를 추가로 5% 상승시키며, 최대 50%의 추가 상승이 가능하다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">만개 직전 상태</span> 기간, 「붉은 동백꽃 · 꽃망울」을 획득할 수 없다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">만개 직전 상태</span> 기간, <span style=\"color:#ffd12f;\" class=\"font-bold\"> 기본 공격</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">넝쿨의 춤</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">타오르는 넝쿨의 춤</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">회전의 춤</span>, 회피 반격 <span style=\"color:#ffd12f;\" class=\"font-bold\">속죄</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">피어난 동백꽃</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">암흑 꽃술의 마음</span>의 기초 공명 에너지 회복 효율이 0%로 감소된다.<br>· 다른 캐릭터로 전환 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">만개 직전 상태</span>가 즉시 종료된다.<br>· 「붉은 동백꽃 · 꽃술」을 모두 소모 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">만개 직전 상태</span>가 즉시 종료된다.<br> </span><br><br><span class=\"Title\">「붉은 동백꽃 · 꽃술」 획득 규칙</span></span><br>「붉은 동백꽃 · 꽃술」 최대 누적 가능: 100pt<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">팔천의 춘추</span> 발동 시, 「붉은 동백꽃 · 꽃술」 100pt를 회복한다.<br>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span> 발동 시, 「붉은 동백꽃 · 꽃술」 100pt를 회복한다</div>",
+      "name": "공명 회로: 식물성 우주"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 팔천의 춘추"
+    },
+    "liberationAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다.<br>낮은 공중에서 발동 가능하다</div>",
+      "name": "공명 해방: 아름다운 결말"
+    },
+    "outroAttacks": {
+      "description": "<div>목표를 공격하여, 카멜리아 공격력의 329.24%에 해당하는 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다.<br>공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">일순의 꽃</span> 발동 후, 다음번 반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">뒤엉킨 넝쿨</span>은 추가로 카멜리아 공격력의 459.02%에 해당하는 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입힌다</div>",
+      "name": "반주 스킬: 뒤엉킨 넝쿨"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">피어난 동백꽃</span></span><br>목표를 공격하여, <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히고, <span style=\"color:#ffd12f;\" class=\"font-bold\">만개 상태</span>에 진입하며, 해당 피해는 일반 공격 피해로 적용된다.<br>공중에서 발동 가능하다.</span><br><br><span class=\"Title\">만개 상태</span></span><br>· 카멜리아는 넝쿨을 뒤감고 있는 동안 이동할 수 없다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>과 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">전지</span>는 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">넝쿨의 춤</span>으로 대체되고, 최대 4단 연속 공격을 가하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히고, 해당 피해는 일반 공격 피해로 적용된다.<br>· 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">넝쿨의 춤 3단</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">타오르는 넝쿨의 춤</span>을 발동하여 <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히고, 자동으로 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">넝쿨의 춤 4단</span>을 발동한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>은 회피 반격 <span style=\"color:#ffd12f;\" class=\"font-bold\">속죄</span>로 대체되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후, 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, 목표를 공격하여, <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히고, 해당 피해는 일반 공격 피해로 적용된다.<br>· 공명 스킬은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">암흑 꽃술의 마음</span>으로 대체되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">암흑 꽃술의 마음</span> 발동 시, 목표를 공격하여, <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히고, 해당 피해는 일반 공격 피해로 적용된다.<br>· 공중에서 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">암흑 꽃술의 마음</span>을 발동할 수 있다.<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">암흑 꽃술의 마음</span> 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">만개 상태</span>가 종료된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">컨트롤</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">만개 상태</span>가 종료된다.<br>· 점프는 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">회전의 춤</span>으로 대체되고, 점프를 짧게 누르면, 스태미나를 소모하여 목표를 공격하여, <span style=\"color:#fcc4db;\">인멸 피해</span>를 입히며, 해당 피해는 일반 공격 피해로 적용되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">만개 상태</span>가 종료된다.<br>· 공중에서 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">넝쿨의 춤</span>, 일반 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">타오르는 넝쿨의 춤</span>을 발동하면 스태미나가 소모된다.<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">암흑 꽃술의 마음</span> 발동 시, 스태미나를 회복할 수 없다.<br>· 공중에서 넝쿨을 뒤감고 있는 동안 지속적으로 스태미나를 소모한다</div>",
+      "name": "공명 스킬: 만개와 시듦의 춤"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 직검"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4RootsSetDeepInEternity": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">팔천의 춘추</span>를 발동 후, 파티 내 캐릭터의 일반 공격 피해 보너스가 25% 증가하며, 30초간 지속된다</div>",
+      "name": "Sequence Node 4: 영원한 생명력을 가진 뿌리"
+    }
+  }
+}

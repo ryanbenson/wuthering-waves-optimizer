@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "HeavyAttackDMG": "Dégâts : Attaque lourde",
+    "MidAirAttackDMG": "Dégâts (Attaque aérienne)"
+  },
+  "buffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>Pendant la durée de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\"> Mur de protection</span>, la DEF du personnage augmente de 15%.</div>",
+      "name": "Compétence essentielle: Protection du Coeur"
+    }
+  },
+  "chains": {
+    "SequenceNode1EssenseofTranquility": {
+      "details": "<div>Le bouclier de la Forte circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Changement de formation</span> augmente de 40%.</div>",
+      "name": "Esprit détendu"
+    },
+    "SequenceNode2SilentStrengthCR": {
+      "details": "<div>Le taux critique de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Libération résonatrice : Inébranlable</span> augmente de 20%. Les dégâts critiques de celle-ci augmentent de 20%.</div>"
+    },
+    "SequenceNode3KeeneyedObserver": {
+      "details": "<div>Prolonger la durée de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Mur de protection</span> jusqu'aux 30 secondes.</div>",
+      "name": "Observatrice silencieuse"
+    },
+    "SequenceNode4HeavyliftingDuty": {
+      "details": "<div>Lorsque la <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde : Parer stratégique</span> est déclenchée, Taoqi récupère 25% points de PVs. Sa DEF augmente de 50% pendant 5 secondes. L'effet peut être déclenché une fois toutes les 15 secondes.</div>",
+      "name": "Responsabilité inébranlable"
+    },
+    "SequenceNode5BenevolentGuardian": {
+      "details": "<div>Augmenter les dégâts de la Forte circuit : <span style=\"color:#ffd12f;\" class=\"font-bold\">Changement de formation</span> de 50%. Lorsque la Forte Circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Changement de formation</span> atteint l'ennemi, vous récupérez 20 points d'Énergie résonatrice.</div>",
+      "name": "La Bienfaitrice"
+    },
+    "SequenceNode6DefenderofPeace": {
+      "details": "<div>Si vous possédez le bouclier de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Mur de protection</span>, les dégâts de l'Attaque normale et de l'Attaque lourde de Taoqi augmentent de 40%.</div>",
+      "name": "Protectrice de la paix"
+    }
+  },
+  "name": "Taoqi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaquer l'ennemi successivement 4 et infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer des points d'Endurance pour infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. <br>Tapez longuement l'Attaque normale pour entrer en <span style=\"color:#ffd12f;\" class=\"font-bold\">Garde rocheuse</span>.<br> </span><br><br><span class=\"Title\">Garde rocheuse</span></span><br>- Réduire les dégâts subis par Taoqi : 35%.<br>- Si Taoqi est attaquée pendant la <span style=\"color:#ffd12f;\" class=\"font-bold\">Garde rocheuse</span>, elle effectue automatiquement un <span style=\"color:#ffd12f;\" class=\"font-bold\">Parer stratégique</span>.<br>- 3 secondes après que le buff : <span style=\"color:#ffd12f;\" class=\"font-bold\">Garde rocheuse</span> est activé, Taoqi effectue automatiquement un <span style=\"color:#ffd12f;\" class=\"font-bold\">Parer stratégique</span>.<br>- Si Taoqi est attaquée pendant l'utilisation de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Mur de protection</span>, elle effectue automatiquement un <span style=\"color:#ffd12f;\" class=\"font-bold\">Parer stratégique</span>.<br> </span><br><br><span class=\"Title\">Parer stratégique</span></span><br>Attaquer l'ennemi et infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour effectuer une Attaque plongeante. Cette attaque inflige les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'esquive </span></span><br>Utiliser l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> pour esquiver l'attaque de l'ennemi, puis appuyer brièvement la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire. Cette attaque inflige les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Attaques normales: Epée cachée"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Compteur renversé</span></span><br>Si vous possédez la « Flexion rigide », lancez l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Parer stratégique</span> ou la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Formation de défense</span>, puis tapez brièvement la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour utiliser la Forte circuit : <span style=\"color:#ffd12f;\" class=\"font-bold\">Compteur renversé</span>.<br>De cette manière, vous attaquez l'ennemi pour trois fois et infliger les <span style=\"color:#fcc4db;\">Dégâts Havoc</span>. Ces dégâts sont considérés comme ceux de l'Attaque normale.<br>Quand la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Formation de défense</span> atteint l'ennemi, elle consomme 1 point de « Force de la souplesse » et obtient un bouclier.<br>Après avoir utilisé la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Formation de défense</span>, effectuer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour utiliser le <span style=\"color:#ffd12f;\" class=\"font-bold\">Compteur renversé</span>.<br> </span><br><br><span class=\"Title\">Règles de récupération de la « Flexion rigide »</span></span><br>« Flexion rigide » maximale : 3 points.<br>- L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale IV</span> de Taoqi consomme tous les <span style=\"color:#ffd12f;\" class=\"font-bold\">« Mur de protection »</span>, puis, elle obtient le même nombre des points de la « Flexion rigide ».<br>- Si le buff : <span style=\"color:#ffd12f;\" class=\"font-bold\">Mur de protection</span> est actif, quand le personnage de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Équipe</span> est attaqué, Taoqi consomme 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Mur de protection</span> pour protéger les membres de l'équipe et elle récupère la « Flexion rigide ».<br>- Quand le buff : <span style=\"color:#ffd12f;\" class=\"font-bold\">Mur de protection</span> est terminé, il consomme le reste de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Mur de protection</span> et obtient le même nombre des points de la « Flexion rigide ».</div>",
+      "name": "Forte Circuit: Changement de formation"
+    },
+    "introAttacks": {
+      "description": "<div>Attaquer l'adversaire pour infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Compétence d'Intro: Formation de défense"
+    },
+    "liberationAttacks": {
+      "description": "<div>Lance une attaque basée sur la DEF de Taoqi pour infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span>.</div>",
+      "name": "Libération résonatrice: Inébranlable"
+    },
+    "outroAttacks": {
+      "description": "<div>Intensifie les dégâts de Compétence résonatrice du prochain membre actif de 38% pendant 14 secondes. Cet effet se termine lorsque le membre actif est changé.</div>",
+      "name": "Compétence d'Outro: Coup lourd"
+    },
+    "skillAttacks": {
+      "description": "<div>Infliger des <span style=\"color:#fcc4db;\">Dégâts Havoc</span> aux ennemis aux alentours et restaurer les PVs de Taoqi. Générer 3 « Mur(s) de protection ».<br>Si Taoqi est attaquée pendant l'utilisation de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Impénétrable</span>, elle lancera automatiquement l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Parer stratégique</span>.<br> </span><br><br><span class=\"Title\">Mur de protection</span></span><br>Quand les membres de l'équipe sont attaqués, consommer 1 « Mur de protection » pour réduire ses dégâts subis.</div>",
+      "name": "Compétence résonatrice: Impénétrable"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Epée"
+    }
+  },
+  "teamBuffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>Pendant la durée de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\"> Mur de protection</span>, la DEF du personnage augmente de 15%.</div>",
+      "name": "Inherent Skill: Protection du Coeur"
+    },
+    "IronWill": {
+      "details": "<div>Intensifie les dégâts de Compétence résonatrice du prochain membre actif de 38% pendant 14 secondes.",
+      "name": "Coup lourd"
+    }
+  }
+}

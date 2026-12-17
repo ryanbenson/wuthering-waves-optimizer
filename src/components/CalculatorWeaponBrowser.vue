@@ -1,7 +1,7 @@
 <template>
   <AppModal
     ref="modalElementRef"
-    title="Browse weapons"
+    :title="t('weapon.browse')"
     box-class="max-w-5xl"
     close-test-attr="data-test-weapon-browser-close"
     data-test-weapon-browser>
@@ -64,7 +64,7 @@
     <div class="weapons__list">
       <template v-if="!weaponsListed.length">
         <div class="weapons__list--empty py-12 text-center w-full" data-test-weapon-browser-empty>
-          No weapons found
+          {{ t("weapon.noneFound") }}
         </div>
       </template>
       <template v-else>
@@ -73,7 +73,7 @@
           <CalculatorWeaponCard
             v-for="weapon in weaponsListed"
             :key="weapon.key"
-            :name="weapon.name"
+            :name="weaponDisplayName(weapon.key, weapon.name)"
             :name-key="weapon.key"
             :rarity="weapon.rarity ?? 1"
             :is-active="false"
@@ -86,7 +86,7 @@
               @click="chooseWeapon(weapon)"
               class="btn btn-sm btn-primary"
               :data-test-weapon-browser-list-cta="weapon.key">
-              Use weapon
+              {{ t("weapon.use") }}
             </button>
           </CalculatorWeaponCard>
         </div>
@@ -96,12 +96,16 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+import { weaponDisplayName } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import CalculatorWeaponCard from "./CalculatorWeaponCard.vue";
 import AppFilterPanel from "./AppFilterPanel.vue";
 import AppModal from "./AppModal.vue";
 import { sortWeaponsWithSignatureFirst } from "../weapons/weaponSort";
 import { useWeaponBrowserFilters } from "../composables/useWeaponBrowserFilters";
+
+const { t } = useUiText();
 
 type WeaponRow = { key: string; name: string; rarity?: number; [k: string]: unknown };
 

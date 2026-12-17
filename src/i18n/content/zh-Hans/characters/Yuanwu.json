@@ -1,0 +1,84 @@
+{
+  "attacks": {
+    "LeihuangquanDodgeCounterDMG": "闪避反击伤害",
+    "LeihuangquanHeavyAttackDMG": "重击伤害",
+    "LeihuangquanMidairAttackDMG": "空中攻击伤害",
+    "LeihuangquanStage1DMG": "第一段伤害",
+    "LightningInfusedBasicAttackStage1DMG": "雷厉风行普攻第一段伤害",
+    "LightningInfusedBasicAttackStage2DMG": "雷厉风行普攻第二段伤害",
+    "LightningInfusedBasicAttackStage3DMG": "雷厉风行普攻第三段伤害",
+    "LightningInfusedBasicAttackStage4DMG": "雷厉风行普攻第四段伤害",
+    "LightningInfusedDodgeCounterDMG": "雷厉风行闪避反击伤害",
+    "LightningInfusedHeavyAttackDMG": "雷厉风行重击伤害",
+    "ThunderWedgeCoordinatedAttackDMG": "雷之楔协同攻击伤害"
+  },
+  "buffs": {
+    "InherentSkillThunderousDetermination": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">掀雷</span>的伤害倍率获得提升40%，并且削减怪物共振度的能力提升。</div>",
+      "name": "固有技能: 决电"
+    }
+  },
+  "chains": {
+    "SequenceNode1SteamingCupofJustice": {
+      "details": "<div>渊武处在共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">雷厉风行</span>状态时，自身的普攻攻速提升20%，重击攻速提升20%。</div>",
+      "name": "点一盏清茗"
+    },
+    "SequenceNode2FierceHeartSereneMind": {
+      "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">轰雷</span>时，渊武额外回复15点共鸣能量。</div>",
+      "name": "敛狂戾之心"
+    },
+    "SequenceNode3UpholderofIntegrity": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>的协同攻击命中目标时，基于渊武20%防御额外提升伤害。</div>",
+      "name": "正周身之气"
+    },
+    "SequenceNode4RetributiveKnuckles": {
+      "details": "<div>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">寂土重明</span>时，队伍中在场角色获得渊武自身200%防御的护盾，持续10秒。</div>",
+      "name": "挥刚猛之拳"
+    },
+    "SequenceNode5NeighborhoodProtector": {
+      "details": "<div>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>在场时，渊武的共鸣解放伤害加成提升50%。</div>",
+      "name": "顾一方天地"
+    },
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>处在共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>范围内的附近队伍中所有角色将持续获得效果：防御提升32%，该效果持续时间3秒。</div>",
+      "name": "保八方平安"
+    }
+  },
+  "name": "渊武",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>进行最多5段的连续攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br> </span><br><br><span class=\"Title\">重击</span></span><br>消耗耐力攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br> </span><br><br><span class=\"Title\">空中攻击</span></span><br>消耗耐力进行空中下落攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br> </span><br><br><span class=\"Title\">闪避反击</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>后一定时间内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "常态攻击: 雷煌拳"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">万壑雷</span></span><br> 【锋芒】充满时，长按<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能</span>，将会消耗所有【锋芒】，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">万壑雷</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，并使渊武进入<span style=\"color:#ffd12f;\" class=\"font-bold\">雷厉风行</span>状态。<br> </span><br><br><span class=\"Title\">掀雷</span></span><br>【锋芒】充满时，共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">掀雷</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br> </span><br><br> <span class=\"Title\">雷厉风行</span></span><br> 在<span style=\"color:#ffd12f;\" class=\"font-bold\">雷厉风行</span>状态下的角色抗打断能力提升。<br> 渊武处于该状态下时：<br> ·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>的攻击范围扩大，削减怪物共振度的能力提升；<br> ·<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>的攻击更为迅猛，削减怪物共振度的能力提升；<br> ·<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>的攻击更为迅猛，削减怪物共振度的能力提升；<br> ·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>或成功触发<span style=\"color:#ffd12f;\" class=\"font-bold\">逆势回击</span>后3秒内短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，将会施放<span style=\"color:#ffd12f;\" class=\"font-bold\">蹑风追雷</span>攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为普攻伤害；<br> ·不会回复【锋芒】。<br>  </span><br><br> <span class=\"Title\">锋芒获取规则</span></span><br> 【锋芒】上限100点。<br> 场上存在共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>时，每秒回复6点【锋芒】，渊武不在场时该效果依然生效。<br> 共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>协同攻击命中目标时，回复5点【锋芒】。</div>",
+      "name": "共鸣回路: 沉雷藏锋"
+    },
+    "introAttacks": {
+      "description": "<div>攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。</div>",
+      "name": "变奏技能: 轰雷"
+    },
+    "liberationAttacks": {
+      "description": "<div>唤醒雷电之力，为附近队伍中所有角色提供共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">雷厉风行</span>状态，持续10秒，并全力攻击目标，造成<span style=\"color:#ebb0ff;\">导电伤害</span>。<br> </span><br></div>",
+      "name": "共鸣解放: 寂土重明"
+    },
+    "outroAttacks": {
+      "description": "<div>以技能目标为中心，降落闪电，对命中的敌人造成大量共振值伤害。</div>",
+      "name": "延奏技能: 驱雷"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">雷之楔</span></span><br>召唤<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，并以<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>为中心，形成<span style=\"color:#ffd12f;\" class=\"font-bold\">雷池</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>持续12秒。<br>施放共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">万壑雷</span>及共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">寂土重明</span>时会立刻引爆场上的共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，此次伤害为共鸣技能伤害。<br> </span><br><br><span class=\"Title\">雷池</span></span><br>队伍中登场角色处于<span style=\"color:#ffd12f;\" class=\"font-bold\">雷池</span>内将持续获得效果：攻击命中目标时，共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>会进行协同攻击，造成<span style=\"color:#ebb0ff;\">导电伤害</span>，每1.2秒可触发1次，该效果持续时间1.5秒。</div>",
+      "name": "共鸣技能: 拳震凌武"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目标<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>满时，可对其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>。</div>",
+      "name": "谐度破坏·臂铠"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6DefenderofAllRealms": {
+      "details": "<div>处在共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">雷之楔</span>范围内的附近队伍中所有角色将持续获得效果：防御提升32%，该效果持续时间3秒。",
+      "name": "Sequence Node 6: 保八方平安"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "attacks": {
+    "AureoleofExecutionBreachDMG": "斬殺日冕·破傷害",
+    "AureoleofExecutionGlareDMG": "斬殺日冕·曜傷害",
+    "AureoleofExecutionRingDMG": "斬殺日冕·環傷害",
+    "BasicAttackGoldenImpaleDMG": "普攻·流金貫行傷害",
+    "BasicAttackStage1DMG": "普攻第一段傷害",
+    "BasicAttackStage2DMG": "普攻第二段傷害",
+    "BasicAttackStage3DMG": "普攻第三段傷害",
+    "BasicAttackStage4DMG": "普攻第四段傷害",
+    "GavelofEarthshakerDMG": "判決大地裂響傷害",
+    "GoldenRefluxDMG": "流金回潮傷害",
+    "GroundDodgeCounterDMG": "地面閃避反擊傷害",
+    "HeavyAttackDMG": "重擊傷害",
+    "IchorDepositDMG": "日髓陣列傷害",
+    "MidairAttackStage1DMG": "空中攻擊第一段傷害",
+    "MidairAttackStage2ScytheDissectionDMG": "空中攻擊第二段·鐮刀·剖解傷害",
+    "MidairAttackStage2ScytheResctionDMG": "空中攻擊第二段·鐮刀·裁斷傷害",
+    "MidairAttackStage3ScytheDissectionDMG": "空中攻擊第三段·鐮刀·剖解傷害",
+    "MidairAttackStage3ScytheResctionDMG": "空中攻擊第三段·鐮刀·裁斷傷害",
+    "MidairAttackStage4DMG": "空中攻擊第四段傷害",
+    "MidairDodgeCounterDMG": "空中閃避反擊傷害"
+  },
+  "buffs": {
+    "EndnotesontheEndgame": {
+      "details": "<div>使共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">於永凍中釋義</span>傷害倍率提升25%，可疊加3層，施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">於永凍中釋義</span>或切換至下個角色後移除。</div>",
+      "name": "終局之釋義"
+    },
+    "InherentSkillPulsesUndertheSnow": {
+      "details": "<div>隊伍中的角色直接造成的傷害擊敗帶有<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>效果的目標時：<br>如果陸·赫斯沒有【續寫白晝】效果，則獲得【續寫白晝】效果，且層數與目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>層數相同。<br>如果陸·赫斯已有【續寫白晝】效果，且目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>層數大於陸·赫斯的【續寫白晝】層數，則使陸·赫斯的【續寫白晝】層數變為與目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>層數相同。</span><br><br><span class=\"Title\">【續寫白晝】</span></span><br>隊伍中的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>時，如果目標有<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>效果，則陸·赫斯失去所有【續寫白晝】層數，使目標額外獲得相同層數的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>，最高可疊加至當前目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>層數上限，該效果冷卻時間為1秒。<br>陸·赫斯失去意識時，不會繼續獲得【續寫白晝】效果，同時已有的【續寫白晝】效果失效。<br>【續寫白晝】效果最多可疊加2層。</div>",
+      "name": "固有技能: 雪下的脈搏"
+    },
+    "InherentSkillUncausedDiagnosis": {
+      "details": "<div>自身施放的技能對有<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>的目標直接造成傷害時，陸·赫斯每擁有10點諧度破壞增幅，本次傷害加深5%，最高加深30%。<br>附近隊伍中所有角色為敵方怪物附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>或造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害後，陸·赫斯攻擊提升25%，持續20秒。</div>",
+      "name": "固有技能: 無因的醫諭"
+    },
+    "InherentSkillUncausedDiagnosisATK": {
+      "details": "<div>附近隊伍中所有角色為敵方怪物附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>或造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害後，陸·赫斯攻擊提升25%，持續20秒。</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1GoldKindledinAsh": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>傷害加成提升150%。<br>【日輝庇覆】層數上限提升1層。<br>處於<span style=\"color:#ffd12f;\" class=\"font-bold\">黃金的裁量</span>狀態時，施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕</span>可獲得1層【日輝庇覆】。</div>",
+      "name": "流金於灰白中灼燒"
+    },
+    "SequenceNode2AvalancheRoaringinEyes": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">於永凍中釋義</span>傷害倍率提升60%，該倍率提升效果與【終局之釋義】的倍率提升效果相互疊加。<br>固有技能<span style=\"color:#ffd12f;\" class=\"font-bold\">無因的醫諭</span>效果中：對有<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>的目標造成傷害時，陸·赫斯每擁有10點諧度破壞增幅，傷害加深效果提升至10%，此效果最高加深由30%提升至60%</div>",
+      "name": "眼底尚有雪崩未止"
+    },
+    "SequenceNode3SpineTemperedbyGoldenRain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">黃金的裁量</span>狀態下所有形態的共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕</span>傷害倍率提升136%，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕·曜</span>後，使接下來的<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·判決大地裂響</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓陣列</span>傷害倍率提升136%。該倍率提升效果與共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">黃金的裁量</span>的倍率提升效果相互疊加。<br>固有技能<span style=\"color:#ffd12f;\" class=\"font-bold\">雪下的脈搏</span>獲得強化：【續寫白晝】效果可疊加上限提升至4層。</div>",
+      "name": "金雨澆築你的脊骨"
+    },
+    "SequenceNode4PulseThrummingUnderRime": {
+      "details": "<div>隊伍中的角色造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害後，使隊伍中所有角色造成的傷害提升20%，持續20秒，無法疊加。</div>",
+      "name": "凍土之下，亦有新生"
+    },
+    "SequenceNode5ThroughtheStillnessofSnowstorm": {
+      "details": "<div>變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">注入黎明以前</span>和延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">致瀕死以答</span>傷害加成提升80%。<br>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">流金回潮</span>傷害倍率提升50%，冷卻時間減少2秒，可施放次數增加1次。</div>",
+      "name": "穿過風雪構築的靜場"
+    },
+    "SequenceNode6DawnUnfurlingoverFrostlands": {
+      "details": "<div>附近隊伍中所有角色造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害時，使目標受到陸·赫斯所有形態的共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓陣列</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·判決大地裂響</span>的傷害提升30%，持續25秒。<br>陸·赫斯每層【終局之釋義】額外使共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">於永凍中釋義</span>傷害加成提升40%，最高120%。<br>陸·赫斯對有<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>的目標造成傷害時，視為將目標當前的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>提升2層，且此效果無視層數上限。</div>",
+      "name": "冰原之上，鋪開無垠曦光"
+    }
+  },
+  "name": "陸·赫斯",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多4段的連續攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。<br>第3段攻擊會發出飛刃，施放其他可造成傷害的技能或陸·赫斯處於後台時，飛刃會消失。</span><br><br><span class=\"Title\">重擊</span></span><br>消耗耐力跳至空中，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。</span><br><br><span class=\"Title\">空中攻擊</span></span><br>在空中進行最多4段的連續攻擊，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，第4段為消耗耐力進行空中下落攻擊。<br>空中的第2、3段<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，可以通過<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">短按跳躍</span>施放。<br>通過<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>施放時，使用<span style=\"color:#ffd12f;\" class=\"font-bold\">鐮刀·剖解</span>進行攻擊。<br>通過<span style=\"color:#ffd12f;\" class=\"font-bold\">短按跳躍</span>施放時，使用<span style=\"color:#ffd12f;\" class=\"font-bold\">鐮刀·裁斷</span>進行攻擊，對命中目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>，持續25秒，並使自己在1秒內受到的傷害降低15%。<br>作為登場角色在空中時，該技能連擊段數不會被重置。<br>在空中時，<span style=\"color:#ffd12f;\" class=\"font-bold\">長按普攻</span>，消耗耐力進行空中下落攻擊。</span><br><br><span class=\"Title\">閃避反擊</span></span><br>在地面成功閃避後一定時間內<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，將造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。施放該技能後一定時間內<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，將施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第3段</span>。<br>在空中成功閃避後一定時間內<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>，將會高速位移至目標位置，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>。</div>",
+      "name": "常態攻擊: 光猶如此"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">空中攻擊·判決大地裂響</span></span><br>共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕·曜</span>投擲固相日髓後，一定時間內在空中<span style=\"color:#ffd12f;\" class=\"font-bold\">按下普攻</span>，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·判決大地裂響</span>。<br>一躍而下，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此傷害為普攻傷害，落地時立即引爆<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓陣列</span>，並回復全部耐力。<br>如果在該時間內施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">於永凍中釋義</span>或切換至其他角色，則無法再施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·判決大地裂響</span>。</span><br><br><span class=\"Title\">黃金的裁量</span></span><br>【日髓能流】滿時，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">黃金的裁量</span>狀態，獲得以下效果：<br>無法回復【日髓能流】，所有形態的共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕</span>傷害倍率提升110%。<br>施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕·曜</span>後，使接下來的<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·判決大地裂響</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓陣列</span>傷害倍率提升110%。<br>每次施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕</span>，消耗100點【日髓能流】。<br>當【日髓能流】清空時，退出<span style=\"color:#ffd12f;\" class=\"font-bold\">黃金的裁量</span>狀態。</span><br><br><span class=\"Title\">黃金診律</span></span><br>陸·赫斯處於編隊中時，使隊伍其他角色獲得【黃金診律】，擁有【黃金診律】的角色施放延奏技能時，如果下一個登場的角色是陸·赫斯，則移除隊伍中所有角色的【黃金診律】，使陸·赫斯獲得200點【日髓能流】和12點協奏能量，24秒後使隊伍中其他角色再次獲得【黃金診律】。該效果多人遊戲狀態下不會生效。</span><br><br><span class=\"Title\">日輝庇覆</span></span><br>處於非戰鬥狀態大於4秒或施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">注入黎明以前</span>時，獲得1層【日輝庇覆】。<br>【日輝庇覆】上限為1層，受到敵方怪物攻擊造成的傷害時，可消耗1層【日輝庇覆】，使自身免疫打斷且受到傷害降低60%，持續1秒。該效果每秒可觸發1次。</span><br><br><span class=\"Title\">光雨裁下</span></span><br>在空中施放閃避時，陸·赫斯會短暫懸於空中，並發出<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓碎刃</span>。<br>陸·赫斯懸於空中期間，持續消耗耐力。<br>陸·赫斯被擊飛至落地期間，<span style=\"color:#ffd12f;\" class=\"font-bold\">短按閃避</span>，也可以觸發該效果，但最多只能觸發3次。處於地面狀態或切換至其他角色3秒後，刷新該次數。</span><br><br><span class=\"Title\">日髓碎刃</span></span><br>造成固定<span style=\"color:#f8e56cff;\">衍射傷害</span>，此傷害為普攻傷害，不受傷害加成影響。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">日髓碎刃</span>同時只能存在一個，且無法觸發<span style=\"color:#ffd12f;\" class=\"font-bold\">逆勢回擊</span>。<br>當附近沒有可攻擊的目標時，<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓碎刃</span>無法發出。<br>施放其他可造成傷害的技能或陸·赫斯處於後台時，<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓碎刃</span>會消失。</span><br><br><span class=\"Title\">【日髓能流】獲取規則</span></span><br>【日髓能流】上限為300點。<br>常態攻擊、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">流金回潮</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·流金貫行</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊·判決大地裂響</span>命中時，能回復【日髓能流】。<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">注入黎明以前</span>時，回復100點【日髓能流】。</div>",
+      "name": "共鳴回路: 自霜中誕生的火光"
+    },
+    "introAttacks": {
+      "description": "<div>造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，為命中目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>，並發出<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓碎刃</span>。<br>施放該技能後在空中可<span style=\"color:#ffd12f;\" class=\"font-bold\">短按普攻</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第二段·鐮刀·剖解</span>，或<span style=\"color:#ffd12f;\" class=\"font-bold\">短按跳躍</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第二段·鐮刀·裁斷</span>。</div>",
+      "name": "變奏技能: 注入黎明以前"
+    },
+    "liberationAttacks": {
+      "description": "<div>造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此傷害為普攻傷害。<br>可在空中施放。</div>",
+      "name": "共鳴解放: 於永凍中釋義"
+    },
+    "outroAttacks": {
+      "description": "<div>造成陸·赫斯500%攻擊的<span style=\"color:#f8e56cff;\">衍射傷害</span>。</div>",
+      "name": "延奏技能: 致瀕死以答"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">流金回潮</span></span><br>高速位移至目標位置，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，並為命中目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>，持續25秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">流金回潮</span>擁有2次可施放次數。<br>可在空中施放。</span><br><br><span class=\"Title\">斬殺日冕</span></span><br>每次施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第4段</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊第3段</span>時，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕</span>造成的傷害為普攻傷害，並為命中目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>，持續25秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕</span>共有3個形態，依次為：<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕·環</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕·破</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕·曜</span>。<br>施放任意形態<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕</span>時，獲得1層【終局之釋義】，且下次施放的<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕</span>會變為下個形態。<br>若切換至其他角色，則<span style=\"color:#ffd12f;\" class=\"font-bold\">斬殺日冕</span>的形態順序會重置，且<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴技能</span>會替換回<span style=\"color:#ffd12f;\" class=\"font-bold\">流金回潮</span>。<br>可在空中施放。</span><br><br><span class=\"Title\">斬殺日冕·環</span></span><br>造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，並使<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>重置為第1段。<br>下次<span style=\"color:#ffd12f;\" class=\"font-bold\">按下普攻</span>，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·流金貫行</span>。<br>期間如果切換至其他角色或在空中施放<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>，則無法再施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·流金貫行</span>。</span><br><br><span class=\"Title\">斬殺日冕·破</span></span><br>旋轉衝鋒，對沿途敵人造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，使<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻擊</span>重置為第1段，並發出<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓碎刃</span>。<br>下次<span style=\"color:#ffd12f;\" class=\"font-bold\">按下普攻</span>，可以施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·流金貫行</span>。<br>期間如果切換至其他角色或在空中施放<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>，則無法再施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·流金貫行</span>。</span><br><br><span class=\"Title\">斬殺日冕·曜</span></span><br>投擲固相日髓，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，並在地上形成<span style=\"color:#ffd12f;\" class=\"font-bold\">日髓陣列</span>。</span><br><br><span class=\"Title\">普攻·流金貫行</span></span><br>高速位移至目標位置，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此傷害為普攻傷害。</span><br><br><span class=\"Title\">日髓陣列</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">日髓陣列</span>在5秒後會自動爆炸，造成<span style=\"color:#f8e56cff;\">衍射傷害</span>，此傷害為普攻傷害。</span><br><br><span class=\"Title\">終局之釋義</span></span><br>使共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">於永凍中釋義</span>傷害倍率提升25%，可疊加3層，施放共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">於永凍中釋義</span>或切換至下個角色後移除。</div>",
+      "name": "共鳴技能: 所有隕落在此重逢"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>陸·赫斯擁有為目標附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·偏移】</span>的能力。<br>陸·赫斯擁有響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>的能力。<br>響應<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>：目標每有一層<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>效果，陸·赫斯自身的每點諧度破壞增幅會使自身對該目標造成的最終傷害提升0.12%。陸·赫斯在編隊中時，目標的<span style=\"color:#ffd12f;\" class=\"font-bold\">【集諧·干涉】</span>效果的層數上限增加1層。<br>此外，目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，陸·赫斯可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞: 一場關於光的默辯"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4PulseThrummingUnderRime": {
+      "details": "<div>隊伍中的角色造成<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>傷害後，使隊伍中所有角色造成的傷害提升20%，持續20秒，無法疊加。",
+      "name": "Sequence Node 4: 凍土之下，亦有新生"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "회피 반격 피해",
+    "DodgeCounterHeavyAttackSteelclashDMG": "회피 반격 · 강공격 · 철의 울림 피해",
+    "DodgeCounterThunderoarBackstepDMG": "회피 반격 · 섬뢰 · 후퇴 피해",
+    "HeavyAttackSteelclashDMG": "강공격 · 철의 울림 피해",
+    "HeavyAttackThunderoarBackstepDMG": "강공격 · 섬뢰 · 후퇴 피해",
+    "HeavyAttackThunderoarSpinslashDMG": "강공격 · 섬뢰 · 회전 베기 피해",
+    "HeavyAttackThunderoarUppercutDMG": "강공격 · 섬뢰 · 올려치기 피해",
+    "MidairAttackDMG": "공중 공격 피해",
+    "MidairDodgeCounterDMG": "공중 회피 반격 피해",
+    "MidairDodgeCounterUndyingSunlightStrikeDMG": "공중 회피 반격 · 영원한 불패의 태양 · 신속 공격 피해",
+    "ResonanceSkillUndyingSunlightLeapDMG": "공명 스킬 · 영원한 불패의 태양 · 공중 도약 피해",
+    "ResonanceSkillUndyingSunlightPlungeDMG": "공명 스킬 · 영원한 불패의 태양 · 습격 피해",
+    "ResonanceSkillUndyingSunlightStrikeDMG": "공명 스킬 · 영원한 불패의 태양 · 신속 공격 피해",
+    "Stage1DMG": "1단 피해",
+    "Stage2DMG": "2단 피해",
+    "Stage3DMG": "3단 피해",
+    "Stage4DMG": "4단 피해",
+    "SublimeistheSunEverbrightProtectorDMG": "뜨거운 태양의 강림 · 불멸자의 보우 피해",
+    "SublimeistheSunSunborneDMG": "뜨거운 태양의 강림 · 뜨거운 태양 피해"
+  },
+  "buffs": {
+    "CrownofWills": {
+      "details": "<div>각 스택마다 전도 피해 보너스가 15% 증가되고, 최대 스택은 1스택이다. <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 뜨거운 태양의 강림 · 불멸자의 보우</span> 종료 시 자신의 모든 「만민의 염원, 영광의 왕관」이 제거된다</div>",
+      "name": "「만민의 염원, 영광의 왕관」"
+    },
+    "InherentSkillBlazingValor": {
+      "details": "<div>아우구스타의 비전투 상태 지속 시간이 4초를 초과할 시, 다음과 같은 효과를 획득하며, 4초마다 1회만 적용된다. <br>· 「위협」이 1스택 미만일 시 1스택까지 보충된다. <br>· 「만민의 염원, 영광의 왕관」이 최대치까지 보충된다</div>",
+      "name": "고유 스킬: 타오르는 결의"
+    },
+    "InherentSkillGlorysFavor": {
+      "details": "<div>아우구스타가 피해를 입힐 시 HP 최대치의 2.5%+350에 해당하는 실드를 획득한다. 해당 효과는 중첩이 불가하며, 5초간 지속되고 0.5초마다 1회만 적용된다.<br>다른 캐릭터는 해당 실드를 이어받을 수 없다</div>",
+      "name": "고유 스킬: 영예의 가호"
+    }
+  },
+  "chains": {
+    "SequenceNode1StainedinScorchedEarth": {
+      "details": "<div>· 「만민의 염원, 영광의 왕관」 각 스택마다 크리티컬 피해를 추가로 15% 증가시킨다.<br>· 「만민의 염원, 영광의 왕관」의 최대 스택이 2스택까지 증가된다.<br>·  아우구스타가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 불타는 황금빛 여정</span> 발동 시에도 「만민의 염원, 영광의 왕관」 1스택을 획득할 수 있다. <br>·  <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 신속 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 ·  공중 도약</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 습격</span>은 적의 공격에 의해 중단되지 않는다</div>",
+      "name": "검게 탄 흙 속 먼지에 뒤덮혀"
+    },
+    "SequenceNode2CleansedinCrimsonWar": {
+      "details": "<div>· 「만민의 염원, 영광의 왕관」은 다음과 같은 추가 효과를 획득한다.<br>각 스택마다 크리티컬을 20% 증가시킨다.<br>· 아우구스타의 크리티컬이 100%를 초과할 경우, 초과한 크리티컬 1% 당, 아우구스타의 크리티컬 피해를 2% 증가시키고, 최대 100%까지 증가시킬 수 있다</div>",
+      "name": "살육 속에서 먼지를 씻어내"
+    },
+    "SequenceNode3ForgedinRotandRuin": {
+      "details": "<div>다음 스킬의 피해 배율이 25% 상승된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 후퇴</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 섬뢰 · 후퇴</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 회전 베기</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 올려치기</span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 습격</span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 뜨거운 태양의 강림 · 뜨거운 태양</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 뜨거운 태양의 강림 · 불멸자의 보우</span></div>",
+      "name": "부패한 세상 속에서 연마된 뼈"
+    },
+    "SequenceNode4AscentinSunandGlory": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 불타는 황금빛 여정</span> 발동 시, 파티 내 캐릭터의 공격력이 20% 증가되고, 30초간 지속된다</div>",
+      "name": "영광 속에서 나 홀로"
+    },
+    "SequenceNode5UnshakeninWrathfulTides": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">고유 스킬 · 영예의 가호</span>로 획득한 실드량이 50% 증가된다</div>",
+      "name": "성난 조수 속에 우뚝 서서"
+    },
+    "SequenceNode6EngravedinRadiantLight": {
+      "details": "<div>· 「만민의 염원, 영광의 왕관」의 최대 스택이 4스택까지 증가된다. <br>· 아우구스타의 크리티컬이 150%를 초과할 경우, 초과한 크리티컬 1% 당, 아우구스타의 크리티컬 피해가 2% 증가되고, 최대 50%까지 증가시킬 수 있다.<br>· 아우구스타가 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 회전 베기</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 올려치기</span> 발동 시, 「만민의 염원, 영광의 왕관」을 2스택 획득할 수 있고, 1초마다 <span style=\"color:#ffd12f;\" class=\"font-bold\">찬란한 빛 속에 새긴 이름</span>의 효과만을 통해 「만민의 염원, 영광의 왕관」을 2스택 획득할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 회전 베기</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 올려치기</span> 발동 과정 중 제자리에서 「분노의 번개」를 추가로 일으켜 아우구스타 공격력의 100%에 해당하는 <span style=\"color:#ebb0ff;\">전도 피해</span>를 2회 입히고, 해당 피해는 강공격 피해로 적용된다</div>",
+      "name": "찬란한 빛 속에 새긴 이름"
+    }
+  },
+  "name": "아우구스타",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단의 연속 공격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">강공격 · 철의 울림</span></span><br>스태미나를 소모하여 목표를 공격하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다. 발동 후 짧은 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 2단</span>을 발동할 수 있다.</span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">회피 반격</span></span><br>회피 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, 목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">공중 회피 반격</span></span><br>공중에서 회피 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, 스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">강공격 · 섬뢰 · 후퇴</span></span><br>「전세」가 가득 찰 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 철의 울림</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 후퇴</span>로 대체되고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 발동 시 모든 「전세」가 소모된다.<br>· 스킬 발동 시, 일정 시간 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 떼거나 혹은 다시 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 회전 베기</span>를 발동할 수 있다.<br>· 스킬이 중단된 후 일정 시간 내에 지면을 떠나지 않으면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 회전 베기</span> 또한 발동할 수 있다.</span><br><br><span class=\"Title\">강공격 · 섬뢰 · 회전 베기</span></span><br>아우구스타가 검을 휘두르며 회전하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.</span><br><br><span class=\"Title\">강공격 · 섬뢰 · 올려치기</span></span><br>「전세」가 가득 찰 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">점프</span>를 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 올려치기</span>를 발동하고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 발동 시 모든 「전세」가 소모된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬· 검날</span> 발동 시, 「전세」가 가득 찰 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">점프</span>를 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 올려치기</span>를 발동하고, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 발동 시 모든 「전세」가 소모된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 철의 울림</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 강공격 · 철의 울림</span> 발동 시, 「전세」가 가득 찰 경우 일정 시간 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 떼거나 다시 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">점프</span>를 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 올려치기</span>를 발동하고, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 발동 시 모든 「전세」가 소모된다.</span><br><br><span class=\"Title\">회피 반격 · 강공격 · 철의 울림</span></span><br>「전세」가 가득 찰 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 강공격 · 철의 울림</span>으로 대체되고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다.</span><br><br><span class=\"Title\">회피 반격 · 섬뢰 · 후퇴</span></span><br>「찬란한 권력」이 가득 찰 시, 지면에서 회피 성공 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span> 및 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 강공격 · 철의 울림</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 섬뢰 · 후퇴</span>로 대체되고 발동 시 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다.<br>· 스킬 발동 시, 일정 시간 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 떼거나 혹은 다시 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 회전 베기</span>를 발동할 수 있다.<br>· 스킬이 중단된 후 일정 시간 내에 지면을 떠나지 않으면 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 섬뢰 · 회전 베기</span> 또한 발동할 수 있다.</span><br><br><span class=\"Title\">「전세」 획득 규칙</span></span><br>「전세」 최대 누적 가능: 100pt<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 철의 울림</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 회피 반격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 검날</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 강공격 · 철의 울림</span>으로 피해를 입힐 시 「전세」를 획득할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 불타는 황금빛 여정</span> 발동 시 「전세」가 최대치까지 회복된다</div>",
+      "name": "기본 공격: 사냥"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">공명 스킬 · 영원한 불패의 태양 · 신속 공격</span></span><br>「찬란한 권력」이 가득 찰 시, 아우구스타의 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 검날</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 신속 공격</span>으로 대체되고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>· 스킬 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 혹은 공명 스킬</span>을 짧게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 공중 도약</span>을 발동할 수 있다.<br>· 짧은 시간 내에 해당 스킬이 중단될 경우 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 신속 공격</span>을 다시 발동할 수 있다.<br>· 일정 시간 후에 해당 스킬이 중단될 경우 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 공중 도약</span>을 발동할 수 있다.<br>· 공중에서만 발동할 수 있다.</span><br><br><span class=\"Title\">공명 스킬 · 영원한 불패의 태양 · 공중 도약</span></span><br><span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br>· 스킬 발동 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 혹은 공명 스킬</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 습격</span>을 발동할 수 있다.<br>· 짧은 시간 내에 해당 스킬이 중단될 경우 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 공중 도약</span>을 다시 발동할 수 있다.<br>· 일정 시간 후에 해당 스킬이 중단될 경우 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 습격</span>을 발동할 수 있다.<br>· 공중에서만 발동할 수 있다.</span><br><br><span class=\"Title\">공명 스킬 · 영원한 불패의 태양 · 습격</span></span><br>발동 시 모든 「찬란한 권력」이 소모되고, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 해당 피해는 강공격 피해로 적용된다.<br>· 발동 시 1스택의 「위협」을 획득한다.<br>· 공중에서만 발동할 수 있다.</span><br><br><span class=\"Title\">회피 반격 · 영원한 불패의 태양 · 신속 공격</span></span><br>「찬란한 권력」이 가득 찰 시, 지면에서 회피 성공 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>을 짧게 누르거나 혹은 공중 회피 성공 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 혹은 공명 스킬</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격 · 영원한 불패의 태양 · 신속 공격</span>을 발동할 수 있고, 발동 시 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히며, 해당 피해는 공명 스킬 피해로 적용된다.<br>· 스킬 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 혹은 공명 스킬</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 공중 도약</span>을 발동할 수 있다.<br>· 일정 시간 후에 해당 스킬이 중단될 경우 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 공중 도약</span>을 발동할 수 있다.</span><br><br><span class=\"Title\">「찬란한 권력」 획득 규칙</span></span><br>「찬란한 권력」 최대 누적 가능: 100pt<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">기본 공격</span>으로 피해를 입힐 시 「찬란한 권력」을 획득할 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 불타는 황금빛 여정</span> 발동 시 「찬란한 권력」이 20% 회복된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 검날</span> 발동 시 「찬란한 권력」이 10% 회복된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 꺾이지 않는 검의 맹세</span> 발동 시 「찬란한 권력」이 40% 회복된다</div>",
+      "name": "공명 회로: 나처럼 빛나는 태양"
+    },
+    "introAttacks": {
+      "description": "<div><span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 불타는 황금빛 여정"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">공명 해방 · 꺾이지 않는 검의 맹세</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방을 짧게 누르고 떼면</span> 해당 스킬을 발동할 수 있다. 아우구스타가 검을 휘둘러 참격을 가하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, 해당 피해는 강공격 피해로 적용된다.</span><br><br><span class=\"Title\">공명 해방 · 뜨거운 태양의 강림</span></span><br>2스택의 「위협」이 존재할 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방을 길게 누르면</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 뜨거운 태양의 강림</span>을 발동할 수 있다. <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 뜨거운 태양의 강림</span> 발동 시 공명 에너지가 아닌, 2스택의 「위협」이 소모된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 뜨거운 태양의 강림</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">왕의 경계</span>를 전개하고 7초 동안 지속되는 <span style=\"color:#ffd12f;\" class=\"font-bold\">머리를 숙이는 순간</span>에 진입하며, <span style=\"color:#ffd12f;\" class=\"font-bold\">머리를 숙이는 순간</span>이 지속 되는 동안 시간이 일시적으로 정지되며, <span style=\"color:#ffd12f;\" class=\"font-bold\">캐릭터 교체가 불가능하고</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 태양의 강림 · 뜨거운 태양</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 태양의 강림 · 불멸자의 보우</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span>만 발동할 수 있다. 공중 상태일 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>을 발동할 수 있다.  <br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">머리를 숙이는 순간</span> 기간 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르거나 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 태양의 강림 · 뜨거운 태양</span>을 발동할 수 있다. 스태미나 소모 없이 물 위를 걸을 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">필드, 플레이, 혹은 기능 상호 작용</span>을 진행할 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">머리를 숙이는 순간</span>이 강제로 종료되며, <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 태양의 강림 · 불멸자의 보우</span>가 자동으로 발동되지 않는다.</span><br><br><span class=\"Title\">뜨거운 태양의 강림 · 뜨거운 태양</span></span><br><span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, 해당 피해는 강공격 피해로 적용된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 태양의 강림 · 뜨거운 태양</span>을 9회 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 혹은 공명 해방</span>을 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 태양의 강림 · 불멸자의 보우</span>를 발동할 수 있다.</span><br><br><span class=\"Title\">뜨거운 태양의 강림 · 불멸자의 보우</span></span><br><span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, 해당 피해는 강공격 피해로 적용된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 태양의 강림 · 불멸자의 보우</span> 발동 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">머리를 숙이는 순간</span>을 해제하고, 스킬 종료 시 「만민의 염원, 영광의 왕관」이 모두 소모되며, 파티 내 아우구스타를 제외한 다른 캐릭터는 퇴장한다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">머리를 숙이는 순간</span> 종료 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 태양의 강림 · 불멸자의 보우</span>가 자동으로 발동된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">머리를 숙이는 순간</span>이 지속되는 동안 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방</span>을 길게 누르면, <span style=\"color:#ffd12f;\" class=\"font-bold\">뜨거운 태양의 강림 · 불멸자의 보우</span>를 미리 발동할 수 있다.</span><br><br><span class=\"Title\">왕의 경계</span></span><br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">왕의 경계</span>가 30초간 지속된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">왕의 경계</span>가 존재할 경우: 파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 </span> 발동 시, 아우구스타의 HP 최대치의 5%+650에 해당하는 실드를 획득하고, 중첩이 불가하며, 10초간 지속된다. 다른 캐릭터는 해당 실드를 이어받을 수 없다.</span><br><br><span class=\"Title\">「위협」 획득 방식</span></span><br>「위협」 최대 누적 가능: 2스택<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 영원한 불패의 태양 · 습격</span> 발동 시, 아우구스타는 1스택의 「위협」을 획득한다.<br>· 아우구스타의 <span style=\"color:#ffd12f;\" class=\"font-bold\">반주 스킬 · 불굴의 군가</span> 효과가 지속되는 동안, 파티원이 <span style=\"color:#ffd12f;\" class=\"font-bold\">반주 스킬</span> 발동 시, 아우구스타는 1스택의 「위협」을 획득한다</div>",
+      "name": "공명 해방: 태양의 정벌"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터는 다음과 같은 효과를 획득하고, 14초간 지속되며, 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다.<br>· 전체 피해가 15% 부스트된다.<br>· 반주 스킬 발동 시, 파티 내 아우구스타는 1스택의 「위협」과 1스택의 「만민의 염원, 영광의 왕관」을 획득한다.</span><br><br><span class=\"Title\">「만민의 염원, 영광의 왕관」</span></span><br>각 스택마다 전도 피해 보너스가 15% 증가되고, 최대 스택은 1스택이다. <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 뜨거운 태양의 강림 · 불멸자의 보우</span> 종료 시 자신의 모든 「만민의 염원, 영광의 왕관」이 제거된다</div>",
+      "name": "반주 스킬: 불굴의 군가"
+    },
+    "skillAttacks": {
+      "description": "<div>아우구스타가 검을 휘두르며 도약하여 내리찍고 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "공명 스킬: 검날"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 대검"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillBattlesongoftheUnyielding": {
+      "details": "<div>다음 등장 캐릭터는 다음과 같은 효과를 획득하고, 14초간 지속되며, 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다. · 전체 피해가 15% 부스트된다.",
+      "name": "Outro Skill: 불굴의 군가"
+    },
+    "SequenceNode4AscentinSunandGlory": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 불타는 황금빛 여정</span> 발동 시, 파티 내 캐릭터의 공격력이 20% 증가되고, 30초간 지속된다</div>",
+      "name": "Sequence Node 4: 영광 속에서 나 홀로"
+    }
+  }
+}

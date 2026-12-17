@@ -1,5 +1,6 @@
 import { defineStore } from "pinia";
 import { randomString } from "../utils/strings";
+import { moveTeamSlot } from "../teamRotations/moveSlot";
 
 const defaultEnemyConfig = () => ({
   enemyLevel: 90,
@@ -122,6 +123,25 @@ export const useTeamRotationsStore = defineStore("teamRotations", {
         team.buildIds = [null, null, null];
       }
       team.buildIds[slot] = null;
+    },
+    /**
+     * Moves the character in slot `from` to slot `to` (issue #760), carrying
+     * its pinned build and its actions along; the others shift. Unlike
+     * setTeamCharacter, no actions are dropped.
+     */
+    moveTeamCharacter(teamId, from, to) {
+      const team = this.teams.find((t) => t.id === teamId);
+      if (!team) {
+        return false;
+      }
+      const moved = moveTeamSlot(team, from, to);
+      if (!moved) {
+        return false;
+      }
+      team.characterIds = moved.characterIds;
+      team.buildIds = moved.buildIds;
+      team.actions = moved.actions;
+      return true;
     },
     setTeamCharacterBuild(teamId, slot, buildId) {
       const team = this.teams.find((t) => t.id === teamId);

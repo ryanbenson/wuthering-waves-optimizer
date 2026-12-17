@@ -1,0 +1,97 @@
+{
+  "attacks": {
+    "EnergizedPounceDMG": "강화 · 덮치기 피해",
+    "EnergizedReboundDMG": "강화 · 후퇴 피해",
+    "FlyingStars": "비성",
+    "GlareDMG": "강한 빛 피해",
+    "PounceDMG": "덮치기 피해",
+    "ReboundDMG": "후퇴 피해",
+    "RedLightDodgeCounterDMG": "빨간 불 · 회피 반격 피해",
+    "RedLightHeavyAttack": "빨간 불 · 강공격",
+    "RedLightStage1DMG": "빨간 불 · 일반 공격 1단 피해",
+    "RedSpotlightBasicAttack1DMG": "빨간 불 스포트라이트 · 일반 공격 1단 피해",
+    "RedSpotlightBasicAttack2DMG": "빨간 불 스포트라이트 · 일반 공격 2단 피해",
+    "RedSpotlightBasicAttack3DMG": "빨간 불 스포트라이트 · 일반 공격 3단 피해",
+    "RedSpotlightHeavyAttackDMG": "빨간 불 스포트라이트 · 강공격 피해",
+    "SingleLaserBeamDMG": "강한 빛 투사 단계별 피해",
+    "YellowLightBasicAttack": "노란 불 · 일반 공격",
+    "YellowLightPlungingAttack": "노란 불 · 낙하 공격"
+  },
+  "buffs": {
+    "InherentSkillExpediting": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강화 · 덮치기</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화 · 후퇴</span> 발동 시, 5초 내에 루미의 공격력이 10% 증가된다</div>",
+      "name": "고유 스킬: 달리기"
+    },
+    "InherentSkillPathfinding": {
+      "details": "<div>「빨간 불 모드」 기간, 루미의 전도 피해 보너스가 10% 증가된다</div>",
+      "name": "고유 스킬: 길 찾기"
+    }
+  },
+  "chains": {
+    "SequenceNode1ParcelToBeDelivered": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강화 · 후퇴</span> 발동 후 3초 내에, 점차적으로 스태미나를 60pt 회복한다</div>",
+      "name": "소포 픽업 대기 중"
+    },
+    "SequenceNode2LolloLogisticsReadytoHelp": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강화 · 덮치기</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화 · 후퇴</span>로 적 공격 시 , 적의 20% 방어력을 무시한다</div>",
+      "name": "무무물류 픽업 완료"
+    },
+    "SequenceNode3PriorityParcelInTransit": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">찍찍 특송</span>으로 입히는 피해가 30% 증가한다</div>",
+      "name": "빠른 배송 진행 중"
+    },
+    "SequenceNode4CaptainLumiAtYourService": {
+      "details": "<div>루미의 일반 공격 피해 보너스가 30% 증가한다</div>",
+      "name": "루미가 배송 진행 중"
+    },
+    "SequenceNode5ParcelCollectedOnTime": {
+      "details": "<div>「불빛 에너지」가 가득 찰 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">강한 빛의 투사</span>로 입히는 피해 배율이 100% 상승된다</div>",
+      "name": "무사히 배송 완료"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">찍찍 특송</span> 발동 시, 파티 내 캐릭터의 공격력이 20% 증가하고, 20초간 지속된다</div>",
+      "name": "별점 5개 꼭이요"
+    }
+  },
+  "name": "루미",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">노란 불 · 일반 공격</span></span><br>찍찍을 소환하여 3연속 사격을 진행하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br><br><span class=\"Title\">노란 불 · 가속</span></span><br>회피를 짧게 눌러, <span style=\"color:#ffd12f;\" class=\"font-bold\">가속</span>을 발동하고, <span style=\"color:#ffd12f;\" class=\"font-bold\">질주</span> 상태에 진입한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">가속</span> 시, 적의 공격은 「회피 성공」을 할 수 없다.<br> <br><span class=\"Title\">노란 불 · 질주</span></span><br>해당 상태에서 자동으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">비성</span>을 발동하여 타겟팅된 적에게 공격하여, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다. 해당 피해는 일반 공격 피해로 적용된다.<br><br><span class=\"Title\">노란 불 · 낙하 공격</span></span><br>스태미나를 소모하여, 공중 낙하 공격으로 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br> <br><span class=\"Title\">빨간 불 · 일반 공격</span></span><br>최대 3단 연속 공격을 진행하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br> <br><span class=\"Title\">빨간 불 · 강공격</span></span><br>스태미나를 소모하여, 찍찍과 루미가 함께 내리치기로 목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다. 해당 피해는 일반 공격 피해로 적용된다.<br> <br><span class=\"Title\">빨간 불 · 낙하 공격</span></span><br>스태미나를 소모하여, 공중 낙하 공격으로 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다.<br> <br><span class=\"Title\">빨간 불 · 회피 반격</span></span><br>회피 성공 후 일정 시간 내에 일반 공격을 짧게 누르면, 목표를 공격하여, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 전방 인도"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">강화 · 덮치기</span></span><br>「노란 불빛 에너지」가 가득 찰 시, 공명 스킬은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화 · 덮치기</span>로 대체되어, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, <span style=\"color:#ffd12f;\" class=\"font-bold\">빨간 불 스포트라이트</span> 모드에 진입한다. 해당 피해는 일반 공격 피해로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">빨간 불 스포트라이트</span> 모드 기간, <span style=\"color:#ffd12f;\" class=\"font-bold\">빨간 불 · 일반 공격</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">빨간 불 · 강공격</span>의 피해 배율이 상승하고, 「빛 에너지」 회복량이 증가한다.<br>일반 공격 혹은 강공격을 4회 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">빨간 불 스포트라이트</span> 모드가 종료된다.<br> <br><span class=\"Title\">강화 · 후퇴</span></span><br>「빨간 불빛 에너지」가 가득 찰 시, 공명 스킬은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화 · 후퇴</span>로 대체되어, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, <span style=\"color:#ffd12f;\" class=\"font-bold\">노란 불 스포트라이트</span> 모드에 진입하고, 해당 피해는 일반 공격 피해로 적용된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">노란 불 스포트라이트</span> 모드 기간, <span style=\"color:#ffd12f;\" class=\"font-bold\">비성</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강한 빛</span>으로 대체되고, 피해 배율이 상승하며, 「빛 에너지」 회복량이 증가한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강한 빛</span> 6회 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">노란 불 스포트라이트</span> 모드가 종료된다.<br> <br><span class=\"Title\">강한 빛의 투사</span></span><br>루미가 반주 스킬을 발동 시, 현재 모드의 모든 「빛 에너지」를 소모한다.<br>소모한 「빛 에너지」가 25pt보다 많거나 같을 경우, 「강한 빛의 투사」를 발동하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입히고, 해당 피해는 일반 공격 피해로 적용된다.<br>「빛 에너지」 25pt를 소모할 때마다 「강한 빛의 투사」 피해 단수를 1씩 추가하고, 최대 4단까지 중첩이 가능하다.<br> <br><span class=\"Title\">「노란 불빛 에너지」 획득 규칙</span></span><br>「노란 불빛 에너지」 최대 누적 가능: 100pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">노란 불 · 일반 공격</span>으로 목표 명중 시, 「노란 불빛 에너지」를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">비성</span>으로 목표 명중 시, 「노란 불빛 에너지」를 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강한 빛</span>으로 목표 명중 시, 「노란 불빛 에너지」를 획득한다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">강화 · 후퇴</span>로 목표 명중 시, 「노란 불빛 에너지」를 획득한다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">전문 배송</span> 발동 시 , 「노란 불빛 에너지」를 획득한다.<br><br><span class=\"Title\">「빨간 불빛 에너지」 획득 규칙</span></span><br>「빨간 불빛 에너지」 최대 누적 가능: 100pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">빨간 불</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">빨간 불 스포트라이트</span> 모드 기간, 기본 공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">전방 인도</span>로 목표 명중 시, 「빨간 불빛 에너지」를 획득한다</div>",
+      "name": "공명 회로: 반짝이는 신호"
+    },
+    "introAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">노란 불 모드</span>에 진입하여 목표를 공격하여, <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 전문 배송"
+    },
+    "liberationAttacks": {
+      "description": "<div>루미가 찍찍을 거대화 시킨 뒤 던져, 목표를 공격하여 <span style=\"color:#ebb0ff;\">전도 피해</span>를 입힌다</div>",
+      "name": "공명 해방: 찍찍 특송"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 공명 스킬 피해가 38% 부스트 되고, 10초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다</div>",
+      "name": "반주 스킬: 호송"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">덮치기</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">노란 불</span> 모드 기간, 공명 스킬은 「덮치기」로 전환되고, 스태미나를 소모하여, 루미가 목표의 위치로 덮쳐 발톱 공격 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">빨간 불</span> 모드로 전환된다.<br>루미가 등장 시 스태미나를 소모하지 않는 <span style=\"color:#ffd12f;\" class=\"font-bold\">덮치기</span>를 1회 발동한다.<br> <br><span class=\"Title\">후퇴</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">빨간 불</span> 모드 기간, 공명 스킬은 「후퇴」로 전환되고, 스태미나를 소모하여, 루미가 뒤쪽으로 후퇴하고, 목표를 공격 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">노란 불</span> 모드로 전환된다.<br> <br><span class=\"Title\">노란 불 모드</span></span><br>「노란 불 모드」 기간, 원거리 공격을 진행한다.<br> <br><span class=\"Title\">빨간 불 모드</span></span><br>「빨간 불 모드」 기간, 근거리 공격을 진행한다</div>",
+      "name": "공명 스킬: 불빛 탐색"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 대검"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillEscorting": {
+      "details": "<div>다음 등장 캐릭터의 공명 스킬 피해가 38% 부스트 되고, 10초간 지속된다.",
+      "name": "Outro Skill: 호송"
+    },
+    "SequenceNode6GiveMeAFivestarRating": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">찍찍 특송</span> 발동 시, 파티 내 캐릭터의 공격력이 20% 증가하고, 20초간 지속된다</div>",
+      "name": "Sequence Node 6: 별점 5개 꼭이요"
+    }
+  }
+}

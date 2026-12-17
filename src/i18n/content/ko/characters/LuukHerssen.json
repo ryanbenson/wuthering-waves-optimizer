@@ -1,0 +1,104 @@
+{
+  "attacks": {
+    "AureoleofExecutionBreachDMG": "햇무리 참살 · 균열 피해",
+    "AureoleofExecutionGlareDMG": "햇무리 참살 · 요광 피해",
+    "AureoleofExecutionRingDMG": "햇무리 참살 · 고리 피해",
+    "BasicAttackGoldenImpaleDMG": "일반 공격 · 나란히 흐르는 금빛 피해",
+    "BasicAttackStage1DMG": "일반 공격 1단 피해",
+    "BasicAttackStage2DMG": "일반 공격 2단 피해",
+    "BasicAttackStage3DMG": "일반 공격 3단 피해",
+    "BasicAttackStage4DMG": "일반 공격 4단 피해",
+    "GavelofEarthshakerDMG": "대지를 가르는 판결 피해",
+    "GoldenRefluxDMG": "되살아난 금빛의 흐름 피해",
+    "GroundDodgeCounterDMG": "지면 회피 반격 피해",
+    "HeavyAttackDMG": "강공격 피해",
+    "IchorDepositDMG": "이코르 배열 피해",
+    "MidairAttackStage1DMG": "공중 공격 1단 피해",
+    "MidairAttackStage2ScytheDissectionDMG": "공중 공격 2단 · 낫 · 해부 피해",
+    "MidairAttackStage2ScytheResctionDMG": "공중 공격 2단 · 낫 · 재단 피해",
+    "MidairAttackStage3ScytheDissectionDMG": "공중 공격 3단 · 낫 · 해부 피해",
+    "MidairAttackStage3ScytheResctionDMG": "공중 공격 3단 · 낫 · 재단 피해",
+    "MidairAttackStage4DMG": "공중 공격 4단 피해",
+    "MidairDodgeCounterDMG": "공중 회피 반격 피해"
+  },
+  "buffs": {
+    "EndnotesontheEndgame": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">얼음 속의 의미</span>의 피해 배율을 25% 상승시키고, 3스택 중첩이 가능하며, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">얼음 속의 의미</span>를 발동하거나 다음 캐릭터로 전환 후 제거된다</div>",
+      "name": "최후의 해석"
+    },
+    "InherentSkillPulsesUndertheSnow": {
+      "details": "<div>파티 내 캐릭터가 직접 입히는 피해로 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>이 있는 목표 격파 시:<br>루크 · 헤르센이 「연이어 쓰여진 한낮」 효과가 없을 경우, 「연이어 쓰여진 한낮」 효과를 획득하고, 스택은 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 스택과 동일하다.<br>루크 · 헤르센이 「연이어 쓰여진 한낮」 효과가 있고, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 스택이 루크 · 헤르센의 「연이어 쓰여진 한낮」 스택보다 많을 경우, 루크 · 헤르센의 「연이어 쓰여진 한낮」 스택은 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 스택과 동일한 스택으로 변한다.</span><br><br><span class=\"Title\">「연이어 쓰여진 한낮」</span></span><br>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 발동 시, 목표가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>이 있을 경우, 루크 · 헤르센은 「연이어 쓰여진 한낮」의 모든 스택을 잃게 되고, 목표가 동일한 스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>을 추가로 획득하게 된다. 현재 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 스택 최대치까지 중첩이 가능하고, 해당 효과의 쿨타임은 1초이다.<br>루크 · 헤르센이 의식을 잃을 시, 더 이상 「연이어 쓰여진 한낮」 효과를 획득할 수 없고, 동시에 이미 보유한 「연이어 쓰여진 한낮」 효과도 종료된다.<br>「연이어 쓰여진 한낮」 효과는 최대 2스택 중첩이 가능하다</div>",
+      "name": "고유 스킬: 눈속에 묻힌 맥박"
+    },
+    "InherentSkillUncausedDiagnosis": {
+      "details": "<div>자신이 발동한 스킬이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>이 있는 목표에게 직접 피해를 입힐 시, 루크 · 헤르센이 조화도 파괴 증폭을 10pt 보유할 때마다,해당 피해는 5% 부스트되고, 최대 30%까지 부스트된다.<br>근처 파티 내 모든 캐릭터가 적에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하거나 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입힌 후, 루크 · 헤르센의 공격력이 25% 증가되고, 20초간 지속된다</div>",
+      "name": "고유 스킬: 이유 없이 찾아온 치유의 계시"
+    },
+    "InherentSkillUncausedDiagnosisATK": {
+      "details": "<div>근처 파티 내 모든 캐릭터가 적에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하거나 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입힌 후, 루크 · 헤르센의 공격력이 25% 증가되고, 20초간 지속된다</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1GoldKindledinAsh": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span> 피해 보너스가 150% 증가된다.<br>「햇살의 비호」의 스택 최대치가 1스택 증가된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">황금의 재량</span> 상태에 있을 시, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살</span>을 발동하면 1스택의 「햇살의 비호」를 획득할 수 있다</div>",
+      "name": "잿빛 속에 타오르는 금빛"
+    },
+    "SequenceNode2AvalancheRoaringinEyes": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">얼음 속의 의미</span>의 피해 배율이 60% 상승된다. 해당 배율 상승 효과는 「최후의 해석」의 배율 상승 효과와 서로 중첩된다.<br>고유 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">이유 없이 찾아온 치유의 계시</span> 효과 중, <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>이 있는 목표에게 피해를 입힐 시, 루크 · 헤르센이 조화도 파괴 증폭을 10pt 보유할 때마다, 피해 부스트 효과가 10%로 증가되고, 해당 부스트 효과의 최대치가 30%에서 60%까지 증가된다</div>",
+      "name": "끊이지 않고 펼쳐지는 눈사태"
+    },
+    "SequenceNode3SpineTemperedbyGoldenRain": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">황금의 재량</span> 상태에서 모든 형태의 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살</span>의 피해 배율이 136% 상승된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살 · 요광</span> 발동 후, 이어진 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 대지를 가르는 판결</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">이코르 배열</span>의 피해 배율을 136% 상승시킨다. 해당 배율 상승 효과는 공명 회로 <span style=\"color:#ffd12f;\" class=\"font-bold\">황금의 재량</span>의 배율 상승 효과와 서로 중첩된다.<br>고유 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">눈속에 묻힌 맥박</span>이 강화된다.<br>· 「연이어 쓰여진 한낮」 효과는 최대 4스택까지 중첩이 가능하다</div>",
+      "name": "그대의 의지를 일깨우는 금비"
+    },
+    "SequenceNode4PulseThrummingUnderRime": {
+      "details": "<div>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입힌 후, 파티 내 모든 캐릭터가 입히는 피해를 20% 증가시키고, 20초간 지속되며, 중첩이 불가하다</div>",
+      "name": "얼어붙은 땅 아래에도, 새 생명은 움트니"
+    },
+    "SequenceNode5ThroughtheStillnessofSnowstorm": {
+      "details": "<div>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">새벽빛을 주입하기 전에</span>와 반주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">죽음으로 내린 답</span>의 피해 보너스가 80% 증가된다.<br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">되살아난 금빛의 흐름</span>의 피해 배율이 50% 상승되고, 쿨타임이 2초 감소되며, 발동 가능 횟수가 1회 증가된다</div>",
+      "name": "눈보라가 만든 침묵의 장을 지나"
+    },
+    "SequenceNode6DawnUnfurlingoverFrostlands": {
+      "details": "<div>근처 파티 내 모든 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입힐 시, 목표가 루크 · 헤르센의 모든 형태의 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">이코르 배열</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 대지를 가르는 판결</span>로부터 받는 피해를 30% 증가시키고, 25초간 지속된다.<br>루크 · 헤르센의 「최후의 해석」 1스택마다 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">얼음 속의 의미</span>의 피해 보너스를 추가로 40% 증가시키며, 최대 120%까지 증가시킨다.<br>루크 · 헤르센이 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>이 있는 목표에게 피해를 입힐 시, 목표 현재의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>을 2스택 증가시키는 것으로 간주되고, 해당 효과는 스택 최대치를 무시한다</div>",
+      "name": "빙원 위, 끝없이 펼쳐진 새벽빛"
+    }
+  },
+  "name": "루크 · 헤르센",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 4단 연속 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>3단 공격은 날아드는 날을 발사하고, 피해를 입히는 기타 스킬을 발동하거나 루크 · 헤르센이 미출전 상태일 시, 날아드는 날은 사라진다.</span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 공중으로 뛰어올라, <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.</span><br><br><span class=\"Title\">공중 공격</span></span><br>공중에서 최대 4단 연속 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, 4단은 스태미나를 소모하여 공중 낙하 공격을 가한다.<br>공중에서의 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 2, 3단은 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르거나</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">점프를 짧게 눌러</span> 발동할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 눌러</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">낫 · 해부</span>를 사용하여 공격한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">점프를 짧게 눌러</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">낫 · 재단</span>을 사용하여 공격한다. 명중한 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하고, 25초간 지속되며, 1초 동안 자신이 받는 피해를 15% 감소시킨다.<br>등장 캐릭터로 공중에 있을 시, 해당 스킬의 연속 공격 단수는 리셋되지 않는다.<br>공중에 있을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 길게 누르면</span> 스태미나를 소모하여 공중 낙하 공격을 가한다.</span><br><br><span class=\"Title\">회피 반격</span></span><br>지면에서 회피 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 해당 스킬 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span>을 발동한다.<br>공중에서 회피 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 누르면</span> 목표 위치로 빠르게 이동하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 변치 않는 빛"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">공중 공격 · 대지를 가르는 판결</span></span><br>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살 · 요광</span>으로 굳어버린 이코르를 던진 후, 일정 시간 내에 공중에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 누르면</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 대지를 가르는 판결</span>을 발동할 수 있다.<br>뛰어 내려, <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, 해당 피해는 일반 공격 피해로 적용된다. 착지 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">이코르 배열</span>을 즉시 폭발시키며, 모든 스태미나를 회복한다.<br>만약 해당 기간 내에 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">얼음 속의 의미</span>를 발동하거나 다른 캐릭터로 전환하면, 더 이상 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 대지를 가르는 판결</span>을 발동할 수 없다.</span><br><br><span class=\"Title\">황금의 재량</span></span><br>「이코르 에너지의 흐름」이 가득 찰 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">황금의 재량</span> 상태에 진입하고, 다음과 같은 효과를 획득한다.<br>· 「이코르 에너지의 흐름」을 회복할 수 없고, 모든 형태의 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살</span>의 피해 배율이 110% 상승된다.<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살 · 요광</span> 발동 후, 이어진 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 대지를 가르는 판결</span>과 <span style=\"color:#ffd12f;\" class=\"font-bold\">이코르 배열</span>의 피해 배율이 110% 상승된다.<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살</span>을 발동할 때마다, 100pt의 「이코르 에너지의 흐름」이 소모된다.<br>· 모든 「이코르 에너지의 흐름」이 소모될 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">황금의 재량</span> 상태가 종료된다.</span><br><br><span class=\"Title\">황금의 법칙</span></span><br>루크 · 헤르센이 파티에 있을 시, 파티 내 다른 캐릭터는 「황금의 법칙」을 획득하게 된다. 「황금의 법칙」을 보유한 캐릭터가 반주 스킬 발동 시, 다음 등장하는 캐릭터가 루크 · 헤르센일 경우, 파티 내 모든 캐릭터의 「황금의 법칙」이 제거되며, 루크 · 헤르센은 200pt의 「이코르 에너지의 흐름」과 12pt의 협주 에너지를 획득하게 된다. 24초 후, 파티 내 다른 캐릭터는 다시 「황금의 법칙」을 획득하게 된다. 해당 효과는 멀티플레이 모드에서 적용되지 않는다.</span><br><br><span class=\"Title\">햇살의 비호</span></span><br>비전투 상태 지속 시간이 4초를 초과하거나 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">새벽빛을 주입하기 전에</span>를 발동할 시, 1스택의 「햇살의 비호」를 획득한다.<br>「햇살의 비호」 의 스택 최대치는 1스택이다. 적으로부터 피해를 받을 시, 1스택의 「햇살의 비호」를 소모하여, 자신이 받는 피해를 60% 감소시키고 적의 공격에 의해 중단되지 않으며, 1초간 지속된다. 해당 효과는 1초마다 1회 발생할 수 있다.</span><br><br><span class=\"Title\">금빛비의 재단</span></span><br>공중에서 회피 발동 시, 루크 · 헤르센은 잠깐 공중에 떠있게 되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">부서진 이코르의 칼날</span>을 발사한다.<br>루크 · 헤르센이 공중에 떠있는 기간 동안, 스태미나가 지속적으로 소모된다.<br>루크 · 헤르센이 피격으로 공중에 뜬 상태에서 착지하기 전까지, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피를 짧게 눌러</span>도 해당 효과를 발생시킬 수 있지만, 최대 3회만 발생시킬 수 있다. 지면 상태에 있거나 다른 캐릭터로 전환하고 3초가 지난 후, 해당 횟수는 리셋된다.</span><br><br><span class=\"Title\">부서진 이코르의 칼날</span></span><br>고정 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, 해당 피해는 일반 공격 피해로 적용되며, 피해 보너스의 영향을 받지 않는다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">부서진 이코르의 칼날</span>은 동시에 한 개만 존재할 수 있고, <span style=\"color:#ffd12f;\" class=\"font-bold\">패링</span>을 발생시킬 수 없다.<br>근처에 공격할 목표가 없을 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">부서진 이코르의 칼날</span>을 발사할 수 없다.<br>피해를 입힐 수 있는 기타 스킬을 발동하거나 루크 · 헤르센이 미출전 상태일 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">부서진 이코르의 칼날</span>은 사라진다.</span><br><br><span class=\"Title\">「이코르 에너지의 흐름」 획득 규칙</span></span><br>「이코르 에너지의 흐름」 최대 누적 가능: 300pt<br>기본 공격, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">되살아난 금빛의 흐름</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 나란히 흐르는 금빛</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 · 대지를 가르는 판결</span>로 명중 시, 「이코르 에너지의 흐름」을 회복할 수 있다.<br>변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">새벽빛을 주입하기 전에</span> 발동 시, 100pt의 「이코르 에너지의 흐름」을 회복한다</div>",
+      "name": "공명 회로: 서리 속에서 태어난 불빛"
+    },
+    "introAttacks": {
+      "description": "<div><span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, 명중한 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하며, <span style=\"color:#ffd12f;\" class=\"font-bold\">부서진 이코르의 칼날</span>을 발사한다.<br>해당 스킬 발동 후 공중에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 짧게 눌러</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 2단 · 낫 · 해부</span>를 발동할 수 있고, 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">점프를 짧게 눌러</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 2단 · 낫 · 재단</span>을 발동할 수 있다</div>",
+      "name": "변주 스킬: 새벽빛을 주입하기 전에"
+    },
+    "liberationAttacks": {
+      "description": "<div><span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 해당 피해는 일반 공격 피해로 적용된다.<br>공중에서 발동 가능하다</div>",
+      "name": "공명 해방: 얼음 속의 의미"
+    },
+    "outroAttacks": {
+      "description": "<div>루크 · 헤르센의 공격력의 500%에 해당하는 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다</div>",
+      "name": "반주 스킬: 죽음으로 내린 답"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">되살아난 금빛의 흐름</span></span><br>목표 위치로 빠르게 이동하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, 명중한 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하며, 25초간 지속된다. <br><span style=\"color:#ffd12f;\" class=\"font-bold\">되살아난 금빛의 흐름</span>은 2회의 발동 가능 횟수를 보유한다.<br>공중에서 발동 가능하다.</span><br><br><span class=\"Title\">햇무리 참살</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 4단</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격 3단</span>을 발동할 때마다, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살</span>로 대체되고 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살</span>로 입히는 피해는 일반 공격 피해로 적용되며, 명중한 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하고, 25초간 지속된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살 · 고리</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살 · 균열</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살 · 요광</span>을 포함한 총 3가지 형태가 있다.<br>임의의 형태의 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살</span> 발동 시, 1스택의 「최후의 해석」을 획득하고, 다음번 발동하는 <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살</span>은 다음 형태로 변한다.<br>다른 캐릭터로 전환 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">햇무리 참살</span>의 형태 순서는 리셋되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">되살아난 금빛의 흐름</span>으로 대체된다.<br>공중에서 발동 가능하다.</span><br><br><span class=\"Title\">햇무리 참살 · 고리</span></span><br><span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>을 1단으로 리셋시킨다.<br>다음에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 누르면</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 나란히 흐르는 금빛</span>을 발동할 수 있다.<br>해당 기간에 다른 캐릭터로 전환하거나 공중에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>을 발동하면 더 이상 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 나란히 흐르는 금빛</span>을 발동할 수 없다.</span><br><br><span class=\"Title\">햇무리 참살 · 균열</span></span><br>회전하면서 돌진하여 경로에 있는 적에게 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>을 1단으로 리셋시키며, <span style=\"color:#ffd12f;\" class=\"font-bold\">부서진 이코르의 칼날</span>을 발사한다.<br>다음에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격을 누르면</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 나란히 흐르는 금빛</span>을 발동할 수 있다.<br>해당 기간 동안 다른 캐릭터로 전환하거나 공중에서 <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>을 발동하면 더 이상 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 · 나란히 흐르는 금빛</span>을 발동할 수 없다.</span><br><br><span class=\"Title\">햇무리 참살 · 요광</span></span><br>굳어버린 이코르를 던져 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, 지면에 <span style=\"color:#ffd12f;\" class=\"font-bold\">이코르 배열</span>을 형성한다.</span><br><br><span class=\"Title\">일반 공격 · 나란히 흐르는 금빛</span></span><br>목표 위치로 빠르게 이동하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히고, 해당 피해는 일반 공격 피해로 적용된다.</span><br><br><span class=\"Title\">이코르 배열</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">이코르 배열</span>은 5초 후에 자동으로 폭발하고, <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 해당 피해는 일반 공격 피해로 적용된다.</span><br><br><span class=\"Title\">최후의 해석</span></span><br>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">얼음 속의 의미</span>의 피해 배율을 25% 상승시키고, 3스택 중첩이 가능하며, 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">얼음 속의 의미</span>를 발동하거나 다음 캐릭터로 전환 후 제거된다</div>",
+      "name": "공명 스킬: 이곳에 지는 모든 것들, 결국 재회하리니"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>루크 · 헤르센은 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 이탈」</span>을 추가하는 능력이 있다.<br>루크 · 헤르센은 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>에 대응하는 능력이 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span> 대응:<br>목표가 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>이 있을 때마다, 루크 · 헤르센 자신의 조화도 파괴 증폭 1pt당 자신이 해당 목표에게 입히는 최종 피해를 0.12% 증가시킨다. 루크 · 헤르센이 파티에 있을 시, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화 밀집 · 간섭」</span>의 스택 최대치가 1스택 증가된다.<br>그외, 목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 루크 · 헤르센은 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동할 수 있다</div>",
+      "name": "조화도 파괴: 빛에 대한 무언의 논쟁"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4PulseThrummingUnderRime": {
+      "details": "<div>파티 내 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span> 피해를 입힌 후, 파티 내 모든 캐릭터가 입히는 피해를 20% 증가시키고, 20초간 지속되며, 중첩이 불가하다</div>",
+      "name": "Sequence Node 4: 얼어붙은 땅 아래에도, 새 생명은 움트니"
+    }
+  }
+}

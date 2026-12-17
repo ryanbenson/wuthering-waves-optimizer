@@ -1,0 +1,61 @@
+{
+  "seeWhatsNew": "查看新內容",
+  "title": "v3 介面的新內容",
+  "fullChangelog": "完整更新日誌",
+  "switchToClassic": "切換到經典介面",
+  "switchToV3": "切換到 v3 介面",
+  "intro": "v3 介面現已成為預設介面：應用程式經過重新設計，著重於快速洞察與操作。以下是重點：",
+  "classicNote": "比較喜歡先前的版面？經典介面暫時仍可使用：可以在這裡、主題選單或設定中切換。配裝和聲骸在兩者之間共用。如果發現問題或有建議，請在 Discord 告訴我們。",
+  "viewFullSize": "檢視大圖：{name}",
+  "features": {
+    "characterPanel": {
+      "title": "角色控制面板",
+      "description": "在一個控制面板中管理角色的核心資訊，在配裝的任何位置都能開啟。"
+    },
+    "detailPanel": {
+      "title": "可摺疊的詳細資訊面板",
+      "description": "在一個整齊的面板中顯示或隱藏屬性、攻擊和循環的完整明細，也可以將其固定展開。"
+    },
+    "damageMonitor": {
+      "title": "傷害監視器",
+      "description": "調整配裝時即時查看攻擊或循環的傷害變化，附帶 +/- 差值提示和關鍵屬性一覽。"
+    },
+    "buffsChains": {
+      "title": "增益與共鳴鏈",
+      "description": "角色增益和共鳴鏈直接整合在角色頁面上，更容易尋找和管理。"
+    },
+    "weapons": {
+      "title": "武器",
+      "description": "一眼看出每把武器的影響，並為每個角色提供推薦武器排名，快速裝備最合適的武器。"
+    },
+    "echoes": {
+      "title": "聲骸",
+      "description": "突顯真正重要的副詞條，並彙整你的副詞條和強化次數，提供聲骸評分，以及一眼看出每個聲骸傷害影響的聲骸瀏覽器。"
+    },
+    "rotations": {
+      "title": "輸出循環",
+      "description": "查看每個循環的傷害和每個動作的傷害明細，設定也更快：貼上文字循環即可直接對應到動作。"
+    },
+    "customTeamBuffs": {
+      "title": "自訂增益與隊伍增益",
+      "description": "自訂增益和隊伍增益現在會即時預覽並彙整其屬性，確認前就能看到效果。"
+    },
+    "inventory": {
+      "title": "背包",
+      "description": "背包已全面重新設計。"
+    }
+  },
+  "images": {
+    "characterControlPanel": "角色控制面板",
+    "collapsibleDetailPanelBeingShownHiddenAndPinnedOpen": "詳細資訊面板的顯示、隱藏和固定展開",
+    "damageMonitorShowingItsNormalAndDeltaStates": "傷害監視器的普通和 +/- 差值狀態",
+    "buffsAndResonanceChains": "增益與共鳴鏈",
+    "weapons": "武器",
+    "echoPanel": "聲骸面板",
+    "echoBrowser": "聲骸瀏覽器",
+    "rotations": "輸出循環",
+    "customBuffs": "自訂增益",
+    "teamBuffs": "隊伍增益",
+    "inventory": "背包"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "Daño de Contraataque evasivo",
+    "HeavyAttackDMG": "Daño de ATQ cargado",
+    "MidairAttackDMG": "Daño de ATQ aéreo",
+    "Stage1DMG": "Daño de 1.ª etapa",
+    "Stage2DMG": "Daño de 2.ª etapa",
+    "Stage3DMG": "Daño de 3.ª etapa",
+    "ThusSpoketheBladeInkwashStage1DMG": "Daño de 1.ª Respuesta de la espada: Tinta lavada",
+    "ThusSpoketheBladeInkwashStage2DMG": "Daño de 2.ª Respuesta de la espada: Tinta lavada",
+    "ThusSpoketheBladeInkwashStage3DMG": "Daño de 3.ª Respuesta de la espada: Tinta lavada",
+    "ThusSpoketheBladeInkwashStage4DMG": "Daño de 4.ª Respuesta de la espada: Tinta lavada",
+    "ThusSpoketheBladeToSacrificeDMG": "Daño de Respuesta de la espada: A sacrificar",
+    "ThusSpoketheBladeToSaveDMG": "Daño de Respuesta de la espada: A salvar",
+    "ThusSpoketheBladeToTeachDMG": "Daño de Respuesta de la espada: A enseñar",
+    "UndauntedWayfarerDMG": "Daño de Viajero intrépido"
+  },
+  "buffs": {
+    "InherentSkillDrinkAwayWoesAgeOld": {
+      "details": "<div>Al lanzar la Habilidad de Eco, el frasco de bambú absorbe la energía desbordante y la transforma en <span style=\"color:#ffd12f;\" class=\"font-bold\">Panacea fluida</span>.<br>La próxima vez que obtenga Soliloquio del espadachín, consumirá <span style=\"color:#ffd12f;\" class=\"font-bold\">Panacea fluida</span> para aumentar el ATQ de Qiuyuan un 10% durante 20 s.</div>",
+      "name": "Habilidad inherente: Ahoguemos las penas en vino"
+    },
+    "InherentSkillQuietudeWithin": {
+      "details": "<div>En estado Salpicadura de tinta, Qiuyuan obtiene el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Quietud interior</span> durante 10 s. Este efecto solo puede activarse una vez cada 22 s.<br>Los Ataques cargados <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A enseñar</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A salvar</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A sacrificar</span> infligen un 50% más de daño. Al golpear con <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A sacrificar</span>, se restauran 30 puntos adicionales de Energía de Concierto.<br>· Este efecto termina de forma anticipada al cambiar de personaje.</div>",
+      "name": "Habilidad inherente: Quietud interior"
+    },
+    "SunderingStrike": {
+      "details": "<div>Por cada 1% de Prob. CRIT de Qiuyuan que exceda el 50%, esta habilidad aumenta en un 2% el Daño CRIT de los aliados activos cercanos durante 30 s, hasta un máximo acumulado del 30%.</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1SwordSheathedMindUnclouded": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A enseñar</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A salvar</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A sacrificar</span> no pueden interrumpirse.<br>La Prob. CRIT de Qiuyuan aumenta un 20%.</div>",
+      "name": "Espada enfundada, mente despejada"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>Sombra del bambú adquiere un efecto adicional: Los aliados cercanos tienen su daño de Habilidad de Eco amplificado en un 30%.</div>",
+      "name": "Oh espada, yo, que ya no enseño"
+    },
+    "SequenceNode3OBladeIWhoSaveNoMore": {
+      "details": "<div>El multiplicador de daño de la Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Golpe hendiente</span> aumenta un 500%.<br>Con la Energía de Concierto llena y sin estar en estado Salpicadura de tinta, la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> se reemplaza por la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Capa de paja bajo la llovizna</span>, disponible cada 20 s.<br>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Capa de paja bajo la llovizna</span>, Qiuyuan termina de forma anticipada el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Quietud interior</span>, consume 60 puntos de Energía de Concierto y restaura 400 puntos de Soliloquio del espadachín, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span> equivalente al 500% del ATQ, considerado daño de Habilidad de Eco. El siguiente Ataque normal <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> se reemplaza por la 3.ª etapa del Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: Tinta lavada</span>.<br>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Capa de paja bajo la llovizna</span>, Qiuyuan no puede obtener el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Quietud interior</span> en estado Salpicadura de tinta. Aumenta un 600% el multiplicador de daño de los Ataques cargados <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A enseñar</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A salvar</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A sacrificar</span>. Se restauran 30 puntos adicionales de Energía de Concierto al golpear con <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A sacrificar</span>.<br>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Capa de paja bajo la llovizna</span>, la siguiente <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Outro</span> se reemplaza por la Habilidad Outro <span style=\"color:#ffd12f;\" class=\"font-bold\">Vaina caída, nuevos brotes revelados</span>, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span> equivalente al 500% del ATQ de Qiuyuan, considerado daño de Habilidad de Eco. (En el modo co-op no surte efecto).</div>",
+      "name": "Oh espada, yo, que ya no salvo"
+    },
+    "SequenceNode4OBladeIWhoSacrificeNoMore": {
+      "details": "<div>El ATQ de Qiuyuan aumenta un 20%.</div>",
+      "name": "Oh espada, yo, que ya no sacrifico"
+    },
+    "SequenceNode5OBladeIWhoAwaittobeWielded": {
+      "details": "<div>El daño de Qiuyuan ignora un 15% de la DEF del objetivo.</div>",
+      "name": "Oh espada, yo, que aguardo ser empuñada"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpoke": {
+      "details": "<div>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A sacrificar</span> estanca a los objetivos golpeados durante 5 s. En el modo co-op no surte efecto. Este efecto de estancamiento termina al cambiar de personaje o al infligirles daño de nuevo.<br>Si Qiuyuan es el personaje activo, al finalizar Salpicadura de tinta inflige <span style=\"color:#c7ffed\";>Daño Aero</span> equivalente al 600% de su ATQ a los objetivos del área, considerado daño de Habilidad de Eco.<br>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Capa de paja bajo la llovizna</span>, el Daño CRIT de Qiuyuan aumenta un 100% durante 6 s o hasta cambiar de personaje.</div>",
+      "name": "Así lo oí, así lo vi, así lo hablé"
+    },
+    "SequenceNode6ThusIHeardThusISawThusISpokeStrawCapeinDrizzlyRain": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Capa de paja bajo la llovizna</span>, el Daño CRIT de Qiuyuan aumenta un 100% durante 6 s o hasta cambiar de personaje.</div>"
+    }
+  },
+  "name": "Qiuyuan",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 3 ataques consecutivos que infligen <span style=\"color:#c7ffed\";>Daño Aero</span>.</span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Consume resistencia para atacar al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>. Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de esta habilidad para ejecutar la 4.ª etapa del Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: Tinta lavada</span>.</span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar un Ataque descendente, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>.</span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Tras una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión</span> exitosa, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para atacar al objetivo e infligir <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado daño de Ataque cargado.<br>Al lanzar un <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">cargado</span>, si es atacado por un objetivo dentro de un tiempo determinado, Qiuyuan es inmune a este daño y se ejecuta un <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span> que inflige <span style=\"color:#c7ffed\";>Daño Aero</span>.</div>",
+      "name": "Ataque normal: Tinta lavada"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico: Respuesta de la espada: Tinta lavada</span></span><br>Al alcanzar 200 puntos de Soliloquio del espadachín, el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> se reemplaza por el Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: Tinta lavada</span>, realizando hasta 4 ataques consecutivos e infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span> considerado daño de Ataque cargado.</span><br><br><span class=\"Title\">Sombra del bambú</span></span><br>Al alcanzar 400 puntos de Soliloquio del espadachín, se obtiene el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Sombra del bambú</span>, que aumenta en un 30% durante 30 s la Bonif. de daño de Habilidad de Eco de los aliados activos cercanos.</span><br><br><span class=\"Title\">Salpicadura de tinta</span></span><br>Con el Soliloquio del espadachín lleno, Qiuyuan entra en estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Salpicadura de tinta</span> durante 8 s, reemplazando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque cargado</span> por el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A salvar</span>.<br>En estado Salpicadura de tinta, mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para consumir Soliloquio del espadachín y lanzar los Ataques cargados <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A enseñar</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A salvar</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A sacrificar</span> en orden, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado daño de Ataque cargado.<br>· Usar <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A enseñar</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A salvar</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: A sacrificar</span> cuenta como utilizar una <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de Eco</span>.<br>· Si el Soliloquio del espadachín se agota, Qiuyuan finaliza Salpicadura de tinta.</span><br><br><span class=\"Title\">Soliloquio del espadachín</span></span><br>Máximo 600 de Soliloquio del espadachín.<br>· Se restauran 100 de Soliloquio del espadachín al lanzar el 3.º <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>.<br>· Se restauran 100 de Soliloquio del espadachín al lanzar cada etapa del Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: Tinta lavada</span>.<br>· Se restauran 100 de Soliloquio del espadachín al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span>.<br>· Se restauran 400 de Soliloquio del espadachín al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad Intro</span>.<br>· No se puede restaurar Soliloquio del espadachín en estado Salpicadura de tinta.<br>· Se elimina Soliloquio del espadachín al finalizar Salpicadura de tinta.</div>",
+      "name": "Circuito del Forte: Filo verde"
+    },
+    "introAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado daño de Ataque cargado.<br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> poco después de esta habilidad para ejecutar la 3.ª etapa del Ataque básico <span style=\"color:#ffd12f;\" class=\"font-bold\">Respuesta de la espada: Tinta lavada</span>.</div>",
+      "name": "Habilidad Intro: Atacar lo que hay que defender"
+    },
+    "liberationAttacks": {
+      "description": "<div>Inflige <span style=\"color:#c7ffed\";>Daño Aero</span> a los objetivos del área, considerado daño de Habilidad de Eco.<br>Por cada 1% de Prob. CRIT de Qiuyuan que exceda el 50%, esta habilidad aumenta en un 2% el Daño CRIT de los aliados activos cercanos durante 30 s, hasta un máximo acumulado del 30%.</div>",
+      "name": "Liberación de resonancia: Golpe hendiente"
+    },
+    "outroAttacks": {
+      "description": "<div>Ataca al objetivo, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span> equivalente al 100% del ATQ de Qiuyuan, considerado daño de Habilidad de Eco.<br>El personaje entrante tiene su daño de Habilidad de Eco amplificado en un 50% durante 14 s o hasta cambiar de personaje.</div>",
+      "name": "Habilidad Outro: Golpear por sorpresa"
+    },
+    "skillAttacks": {
+      "description": "<div>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para esprintar hacia adelante e infligir <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado daño de Habilidad de Eco. Si está a punto de ser atacado, al lanzar la <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span>, Qiuyuan es inmune al daño de ese ataque y estanca a los enemigos cercanos; esta <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> no puede ser interrumpida.<br>Este efecto de estancamiento termina al cambiar de personaje.</span><br><br><span class=\"Title\">Viajero intrépido</span></span><br>Mantén pulsada <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para esprintar hacia adelante, infligiendo <span style=\"color:#c7ffed\";>Daño Aero</span>, considerado daño de Habilidad de Eco.<br>Si no hay objetivos cercanos, Qiuyuan saltará y esprintará por el aire, consumiendo resistencia hasta agotarla. Suelta <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> en el aire para aterrizar e infligir <span style=\"color:#c7ffed\";>Daño Aero</span> a los objetivos cercanos, considerado daño de Habilidad de Eco.<br>Se puede lanzar en el aire.</div>",
+      "name": "Habilidad de resonancia: A través de los bosques"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Espada"
+    }
+  },
+  "teamBuffs": {
+    "BamboosShade": {
+      "details": "Al alcanzar 400 puntos de Soliloquio del espadachín, se obtiene el efecto <span style=\"color:#ffd12f;\" class=\"font-bold\">Sombra del bambú</span>, que aumenta en un 30% durante 30 s la Bonif. de daño de Habilidad de Eco de los aliados activos cercanos.</span>"
+    },
+    "OutroSkillStrikeBeforeReady": {
+      "details": "El personaje entrante tiene su daño de Habilidad de Eco amplificado en un 50% durante 14 s o hasta cambiar de personaje.</div>",
+      "name": "Outro Skill: Golpear por sorpresa"
+    },
+    "SequenceNode2OBladeIWhoTeachNoMore": {
+      "details": "<div>Sombra del bambú adquiere un efecto adicional: Los aliados cercanos tienen su daño de Habilidad de Eco amplificado en un 30%.</div>",
+      "name": "Sequence Node 2: Oh espada, yo, que ya no enseño"
+    },
+    "SunderingStrike": {
+      "details": "Por cada 1% de Prob. CRIT de Qiuyuan que exceda el 50%, esta habilidad aumenta en un 2% el Daño CRIT de los aliados activos cercanos durante 30 s, hasta un máximo acumulado del 30%.</div>",
+      "name": "Golpe hendiente"
+    }
+  }
+}

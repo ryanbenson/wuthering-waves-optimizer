@@ -7,7 +7,7 @@
           <button
             type="button"
             class="btn btn-sm btn-ghost rounded-none gap-1.5"
-            title="Jump to Weapons"
+            :title="t('character.jumpToWeapons')"
             data-test-workspace-weapon-chip
             @click="$emit('change-screen', 'weapon')">
             <span
@@ -21,10 +21,10 @@
           <button
             type="button"
             class="btn btn-sm btn-ghost rounded-none gap-1.5"
-            title="Jump to Echoes"
+            :title="t('character.jumpToEchoes')"
             data-test-workspace-score-chip
             @click="$emit('change-screen', 'echoes')">
-            Build Score
+            {{ t("character.buildScore") }}
             <template v-if="scoreRollup">
               <span class="font-mono font-bold" :class="scoreAccent?.text">{{ scoreRollup.grade }}</span>
               <span class="font-mono" :class="scoreAccent?.text">
@@ -61,26 +61,29 @@
             stroke-linejoin="round"
             d="M4 20.5l4-1 11-11-3-3-11 11-1 4z" />
         </svg>
-        <span class="truncate italic">{{ notesDraft || "Add a build note" }}</span>
+        <span class="truncate italic">{{ notesDraft || t("character.addNote") }}</span>
       </button>
       <textarea
         v-else
         ref="notesInputRef"
         v-model="notesDraft"
         rows="1"
-        placeholder="What's this build for? (e.g. off-field support, solo content...)"
+        :placeholder="t('character.notePlaceholder')"
         class="textarea textarea-ghost textarea-xs flex-1 min-w-[16rem] italic resize-none"
         data-test-workspace-build-notes
         @change="commitNotes"
         @blur="isEditingNotes = false" />
       <span class="text-xs opacity-50 font-mono whitespace-nowrap shrink-0" data-test-workspace-build-updated>
-        Updated {{ updatedLabel }}
+        {{ t("character.updated", { when: updatedLabel }) }}
       </span>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
+import { weaponDisplayName } from "../../i18n/displayNames";
+import { getWeaponRegistryName } from "../../weapons/weapons";
 import { computed, nextTick, ref, watch, watchEffect } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../../stores/character";
@@ -90,6 +93,8 @@ import { getWeaponByName } from "../../weapons/weapons";
 import { getCharacterBuildStatus } from "../../characters/characterBuildStatus";
 import CharacterBuildStatus from "../CharacterBuildStatus.vue";
 import WorkspaceProgress from "./WorkspaceProgress.vue";
+
+const { t } = useUiText();
 
 interface Props {
   character: string;
@@ -115,16 +120,16 @@ const buildStatus = computed(() => getCharacterBuildStatus(props.character, char
 const updatedLabel = computed(() => {
   const updatedAt = activeBuild.value?.updatedAt;
   if (!updatedAt) {
-    return "just now";
+    return t("common.justNow");
   }
   const diffMs = Date.now() - Number(updatedAt);
   const minutes = Math.floor(diffMs / 60000);
-  if (minutes < 1) return "just now";
-  if (minutes < 60) return `${minutes}m ago`;
+  if (minutes < 1) return t("common.justNow");
+  if (minutes < 60) return t("common.minutesAgo", { n: minutes });
   const hours = Math.floor(minutes / 60);
-  if (hours < 24) return `${hours}h ago`;
+  if (hours < 24) return t("common.hoursAgo", { n: hours });
   const days = Math.floor(hours / 24);
-  return `${days}d ago`;
+  return t("common.daysAgo", { n: days });
 });
 
 const notesDraft = ref((currentCharacter.value.notes as string | undefined) ?? "");
@@ -152,7 +157,12 @@ const weaponKey = computed(
   () => (currentCharacter.value as { weapon?: string | null }).weapon ?? null,
 );
 
-const weaponName = computed(() => weaponKey.value ?? "No weapon assigned");
+// The weapon's name (in the chosen language, #783), not its key.
+const weaponName = computed(() =>
+  weaponKey.value
+    ? weaponDisplayName(weaponKey.value, getWeaponRegistryName(weaponKey.value) ?? weaponKey.value)
+    : t("weapon.noneAssigned"),
+);
 
 const weaponRefinement = computed(() => {
   if (!weaponKey.value) return null;

@@ -556,6 +556,7 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import Nav from "./navigation/Nav.vue";
@@ -582,7 +583,7 @@ import { useCharacterStore } from "../stores/character";
 import { useInventoryStore } from "../stores/inventory";
 import { useConfirm } from "../composables/useConfirm";
 import { useToast } from "../composables/useToast";
-import { getCharacterRosterDisplayName, getCharactersAvailable } from "../characters/characters";
+import { getCharactersAvailable } from "../characters/characters";
 import { calcTeamRotationDamage, calcStrongestHit, headlineDps, rotationDpsReadings } from "../calculator/teamRotation";
 import { framesToSeconds, rotationLength, type RotationLength } from "../calculator/rotationTiming";
 import { resolveCharactersForBuild } from "../calculator/buildOverride";
@@ -631,7 +632,7 @@ watch(viewMode, (mode) => {
 });
 
 function displayName(characterId: string) {
-  return getCharacterRosterDisplayName(characterId);
+  return characterDisplayName(characterId);
 }
 
 function characterImage(characterId: string) {
@@ -682,7 +683,7 @@ const characterFilterOptions = computed((): AppRichSelectOption[] => {
   const mapBucket = (chars: typeof roster.five, group: string): AppRichSelectOption[] =>
     chars.map((char) => ({
       value: char.key,
-      label: char.name,
+      label: characterDisplayName(char.key, char.name),
       group,
       image: characterImage(char.key),
     }));

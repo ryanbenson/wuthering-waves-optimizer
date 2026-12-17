@@ -1,0 +1,83 @@
+{
+  "attacks": {
+    "HalfTruthsAimedShotDMG": "Dégât : Pointé",
+    "HalfTruthsChargedAimedShotDMG": "Dégât : Pointé et chargé",
+    "HalfTruthsDodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "HalfTruthsMidAirAttackDMG": "Attaque aérienne",
+    "HalfTruthsStage1DMG": "Dégât (I)",
+    "HalfTruthsStage2DMG": "Dégât (II)",
+    "HalfTruthsStage3DMG": "Dégât (III)",
+    "HalfTruthsStage4DMG": "Dégât (IV)",
+    "HalfTruthsStage5DMG": "Dégât (V)",
+    "MistBulletDMG": "Dégâts : Balles de brume"
+  },
+  "buffs": {
+    "InherentSkillPerfectPerformance": {
+      "details": "<div>L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> d'Aalto est toujours un coup critique. Elle peut être déclenchée une fois toutes les 30 secondes.</div>",
+      "name": "Compétence essentielle: Interprétation précise"
+    }
+  },
+  "chains": {
+    "SequenceNode1TrickstersOpeningShow": {
+      "details": "<div>Le temps de recharge de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Astuce : changement</span> réduit : 4 secondes.</div>",
+      "name": "Début d'une farce"
+    },
+    "SequenceNode2MistweaversDebut": {
+      "details": "<div>« Avatar de brume » obtient 100% plus de PVs d'Aalto. Quand Aalto attaque attaque une cible tauntée, son ATQ est augmentée de 15%.</div>",
+      "name": "Débuts brumeux"
+    },
+    "SequenceNode3HazeyTransition": {
+      "details": "<div>Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span> d'Aalto traverse la « Brume », deux balles supplémentaires sont générées. Elles infligent 50% de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> ou de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span>.</div>",
+      "name": "Transition brumeuse"
+    },
+    "SequenceNode4BlakeBloomforFinale": {
+      "details": "<div>Augmenter les Dégâts de la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Balles de brume</span> de 30%. Quand le buff de la Forte Circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Forme de brume</span> est activé, les dégâts subits par Aalto se réduisent de 30%.</div>",
+      "name": "Fleur noire de la finale"
+    },
+    "SequenceNode5ApplauseoftheLost": {
+      "details": "<div>Quand le buff de la Forte Circuit <span style=\"color:#ffd12f;\" class=\"font-bold\">Forme de brume</span> est activé, les Dégâts Aero d'Aalto augmentent de 25% pendant 6 secondes.</div>",
+      "name": "Saluation des perdus"
+    },
+    "SequenceNode6BrokersSecrets": {
+      "details": "<div>L'effet de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Vision floue</span> augmente le Taux critique supplémentaire de 8%. Quand l'Attaque lourde d'Aalto passant par la <span style=\"color:#ffd12f;\" class=\"font-bold\">Porte du dilemme</span>, les dégâts augmentent de 50%.</div>",
+      "name": "Le vendeur en coulisses"
+    }
+  },
+  "name": "Aalto",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaque l'ennemi cinq fois de manière consécutive et infliger des <span style=\"color:#c7ffed\";>Dégâts AERO</span>. L'Attaque normale IV crée la « Brume » qui dure 1.5 secondes.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Pointer pour effectuer une attaque plus puissante. <br>Après avoir chargé, attaquez l'ennemi pour infliger des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommez les points d'Endurance pour attaquer en l'air et infliger des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'esquive</span></span><br>Après une <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquive</span> réussie, appuyez brièvement sur l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'ennemi et infliger des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.</div>",
+      "name": "Attaques normales: Moitié-moitié"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Quand Aalto traverse la « Brume » ou la « Porte du dilemme », il entre en état de <span style=\"color:#ffd12f;\" class=\"font-bold\">Forme de brume</span>.<br> </span><br><br><span class=\"Title\">Forme de brume</span></span><br>- Augmenter la vitesse de déplacement.<br>- Pendant cette période, il peut consommer continuellement des « Gouttes de brume ». Pour chaque 1 « Gouttes de brume » consommée, il génère 1 « Balles de brume » de la Compétence résonatrice.<br> </span><br><br><span class=\"Title\">Règles de récupération : Gouttes de brume</span></span><br>« Gouttes de brume » maximales : 6.<br>Quand l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> ou l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque aérienne</span> traverse la « Brume » et atteint l'ennemi, vous récupérez 1 « Gouttes de brume ».</div>",
+      "name": "Forte Circuit: Couverture brumeuse"
+    },
+    "introAttacks": {
+      "description": "<div>Aalto apparaît de nulle part pour effectuer un tir continu rapide. Cette attaque inflige des <span style=\"color:#c7ffed\";>Dégâts Aero</span>.</div>",
+      "name": "Compétence d'Intro: Coup de feinte"
+    },
+    "liberationAttacks": {
+      "description": "<div>Créer une « Porte du dilemme » devant vous et infliger des <span style=\"color:#c7ffed\";>Dégâts AERO</span>. Quand votre attaque traverse cette porte, l'ATQ est augmentée. La « Porte du dilemme » dure 10 secondes.</div>",
+      "name": "Libération résonatrice: Vision floue"
+    },
+    "outroAttacks": {
+      "description": "<div>Intensifie les Dégâts Aero du prochain membre actif de 23% pendant 14 secondes. Cet effet se termine lorsque le membre actif est changé.</div>",
+      "name": "Compétence d'Outro: Désmasquer"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Brume illusive</span></span><br>Lancer la « Brume » et 1 « Avatar de brume » pour narguer les cibles environnantes. L'avatar obtient d'une partie de PV d'Aalto et générera 6 Balles de brume, qui infligent des <span style=\"color:#c7ffed\";>Dégâts AERO</span>.<br> </span><br><br><span class=\"Title\">Balles de brume</span></span><br>Infliger les <span style=\"color:#c7ffed\";>Dégâts AERO</span>. Ces dégâts sont ceux de la Compétence résonatrice.</div>",
+      "name": "Compétence résonatrice: Astuce : changement"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Pistolets"
+    }
+  },
+  "teamBuffs": {
+    "DissolvingMist": {
+      "details": "<div>Intensifie les Dégâts Aero du prochain membre actif de 23% pendant 14 secondes.",
+      "name": "Désmasquer"
+    }
+  }
+}

@@ -5,7 +5,7 @@
       v-if="isSignature"
       class="weapon__item__signature badge badge-secondary badge-sm absolute right-2 top-2"
       data-test-weapon-signature-badge>
-      Signature
+      {{ t("weapon.signature") }}
     </span>
     <div class="card-body">
       <div class="weapon__content flex gap-6 flex-col justify-center items-center">
@@ -44,6 +44,9 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+
+const { t } = useUiText();
 withDefaults(
   defineProps<{
     name: string;

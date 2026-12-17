@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "FeatherasBladeDodgeCounterDMG": "Ausweichangriffsschaden",
+    "FeatherasBladeHeavyAttackDMG": "Schwerer Angriffsschaden",
+    "FeatherasBladeMidAirAttackDMG": "Luftangriffsschaden",
+    "FeatherasBladeStage1DMG": "SCH der Phase 1",
+    "FeatherasBladeStage2DMG": "SCH der Phase 2",
+    "FeatherasBladeStage3DMG": "SCH Phase 3"
+  },
+  "buffs": {
+    "InherentSkillLazulineMercy": {
+      "details": "<div>Yangyangs Aero-SCH-Bonus erhöht sich um 8% für 8s nach dem Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Himmelblaues Lied</span>.</div>",
+      "name": "Angeborener Skill: Lazuline Gnade"
+    }
+  },
+  "chains": {
+    "SequenceNode1SapphireSkiesSoaringSparrows": {
+      "details": "<div>Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Himmelblaues Lied</span> erhöht Yangyangs Aero-SCH-Bonus um zusätzliche 15% für 8s.</div>",
+      "name": "Durchsichtiges Hellblau"
+    },
+    "SequenceNode2NestingTwigsinBeaksTheyHarrow": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> stellt zusätzlich 10 Resonanzenergie für Yangyang wieder her, wenn es ein Ziel trifft, was einmal alle 20s ausgelöst werden kann.</div>",
+      "name": "Vogel fliegt mit Zweigen im Schnabel"
+    },
+    "SequenceNode3NatureSingsinSymphony": {
+      "details": "<div>SCH-Bonus des Resonanzskills wird um 40% erhöht. Die Zugwirkung des Windfelds auf umliegende Ziele wird verstärkt und der Zugbereich um 33% erweitert.</div>",
+      "name": "Endloser Strom von Geräuschen"
+    },
+    "SequenceNode4CloseYourEyesandListenin": {
+      "details": "<div>SCH vom Luftangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Federfreigabe</span> wird um 95% erhöht.</div>",
+      "name": "Aufmerksames Zuhören"
+    },
+    "SequenceNode5WindsWhisperinHarmony": {
+      "details": "<div>SCH der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Windspiralen</span> wird um 85% erhöht.</div>",
+      "name": "Die widerhallende Brise"
+    },
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>Nach dem Einsatz des Luftangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Federfreigabe</span> wird der ANG aller Teammitglieder um 20% für 20s erhöht.</div>",
+      "name": "Eine Hymne an die Schönheit"
+    }
+  },
+  "name": "Yangyang",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Yangyang führt bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#c7ffed\";>Aero-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Yangyang verbraucht Ausdauer, um vorwärtszustürmen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff: Zephyr-Lied</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach dem Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span>, um Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Zephyr-Lied</span> auszuführen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Yangyang verbraucht Ausdauer, um einen Sturzangriff aus der Luft auszuführen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um vorwärtszustürmen und <span style=\"color:#c7ffed\";>Aero-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Feder als Klinge"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Schwerer Angriff: Sturmschlag</span></span><br>Wenn Yangyang 3 Melodien hat, kann sie nach dem Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> <span style=\"color:#ffd12f;\" class=\"font-bold\">Sturmschlag</span> einsetzen, der <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Luftangriff: Federfreigabe</span></span><br>Wenn Yangyang 3 Melodien hat, verursacht sie durch den Einsatz von <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriffen</span> in der Luft, dass sie alle Melodien verbraucht, aufeinanderfolgende Angriffe ausführt und aus der Luft stürzt, wodurch <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht wird. Wenn Yangyang landet, steckt sie ihr Schwert mit einem Angriff zurück, der <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht und als Standardangriffsschaden gilt.<br> </span><br><br><span class=\"Title\">Melodie</span></span><br>Yangyang kann bis zu 3 Melodien halten.<br>Yangyang erhält 1 Melodie, wenn <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff Phase 4</span> das Ziel trifft.<br>Yangyang erhält 1 Melodie, wenn Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Zephyr-Lied</span> das Ziel triftt.<br>Yangyang erhält 1 Melodie, wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Zephyr-Domäne</span> das Ziel triftt.<br>Yangyang erhält 1 Melodie beim Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Himmelblaues Lied</span>.</div>",
+      "name": "Kraftkreislauf: Widerhallende Federn"
+    },
+    "introAttacks": {
+      "description": "<div>Yangyang schleudert das Ziel in die Luft und verursacht <span style=\"color:#c7ffed\";>Aero-SCH</span>.</div>",
+      "name": "Intro-Skill: Himmelblaues Lied"
+    },
+    "liberationAttacks": {
+      "description": "<div>Yangyang beschwört einen mächtigen Zyklon, der nahegelegene Feinde sammelt und <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.</div>",
+      "name": "Resonanzbefreiung: Windspiralen"
+    },
+    "outroAttacks": {
+      "description": "<div>Stellt 4 Resonanzenergie pro Sekunde für 5s für den als Nächstes eingewechselten Resonator wieder her.</div>",
+      "name": "Outro-Skill: Flüsternde Brise"
+    },
+    "skillAttacks": {
+      "description": "<div>Yangyang schwingt ihr Schwert, um einen wirbelnden Windwirbel zu erzeugen, der nahegelegene Feinde in die Mitte zieht und <span style=\"color:#c7ffed\";>Aero-SCH</span> verursacht.</div>",
+      "name": "Resonanzskill: Zephyr-Domäne"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Schwert"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>Nach dem Einsatz des Luftangriffs <span style=\"color:#ffd12f;\" class=\"font-bold\">Federfreigabe</span> wird der ANG aller Teammitglieder um 20% für 20s erhöht.</div>",
+      "name": "Sequence Node 6: Eine Hymne an die Schönheit"
+    }
+  }
+}

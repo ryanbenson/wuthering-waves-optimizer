@@ -1,0 +1,85 @@
+{
+  "attacks": {
+    "DoublePunBonusHealing": "Curación adicional de Calambur",
+    "FrostyPunchesDodgeCounterDMG": "Daño de Contraataque evasivo",
+    "FrostyPunchesMidAirAttackDMG": "Daño de ATQ aéreo",
+    "FrostyPunchesStage1DMG": "Daño de 1.ª etapa",
+    "FrostyPunchesStage4DMG": "Daño de 4.ª etapa",
+    "PoeticEssenceHealing": "Curación de Esencia poética",
+    "PoeticEssenceSkillDMG": "Daño de Esencia poética",
+    "ScrollDivinationHealing": "Curación de Sorteo con pergaminos"
+  },
+  "buffs": {
+    "InherentSkillRareFind": {
+      "details": "<div>La Bonif. de Daño Gelio de Youhu aumenta en un 15% durante 14 s al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Rollo de maravillas</span>.</div>",
+      "name": "Habilidad inherente: Hallazgo raro"
+    },
+    "InherentSkillTreasuredPiece": {
+      "details": "<div>Al usar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tasación de antigüedades</span>, se restauran los PS de todos los personajes cercanos del equipo. La curación es el 30% de la cantidad de PS restaurada por <span style=\"color:#ffd12f;\" class=\"font-bold\">Sorteo con pergaminos</span>.</div>",
+      "name": "Habilidad inherente: Pieza valiosa"
+    }
+  },
+  "chains": {
+    "SequenceNode1WatersideRespite": {
+      "details": "<div>Youhu tiene un 10% de probabilidad de ganar inmunidad al daño y a las interrupciones después de lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Sorteo</span>. Este efecto dura 5 s o hasta que se cambie a otro personaje.</div>",
+      "name": "Descanso a la orilla"
+    },
+    "SequenceNode2SunroomSiesta": {
+      "details": "<div>El efecto de aumento de daño del Circuito del Forte <span style=\"color:#ffd12f;\" class=\"font-bold\">Esencia poética</span>, provocado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Antítesis</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Tríada</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Rima perfecta</span>, se activa una vez más.</div>",
+      "name": "Siesta en el patio"
+    },
+    "SequenceNode3RestlessSleep": {
+      "details": "<div>El ATQ de Youhu aumenta en un 20%.</div>",
+      "name": "Sueño inquieto"
+    },
+    "SequenceNode4FrostedLullaby": {
+      "details": "<div>Cada vez que se lanza la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Sorteo con pergaminos</span>, hay un 20% de probabilidad de que la habilidad no entre en tiempo de reutilización.</div>",
+      "name": "Arrullo gélido"
+    },
+    "SequenceNode5DreamlandMeander": {
+      "details": "<div>Al lanzar la Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Rollo de maravillas</span>, la Prob. CRIT de Youhu aumenta en un 15% durante 14 s.</div>",
+      "name": "Paseo onírico"
+    },
+    "SequenceNode6SlumberEvermore": {
+      "details": "<div>Al lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Tasación de antigüedades</span>, se obtiene 1 acumulación de <span style=\"color:#ffd12f;\" class=\"font-bold\">Azul celeste</span>, acumulable hasta 4 veces, durante 7 s. Cada acumulación aumenta el Daño CRIT de Youhu en un 15%.</div>",
+      "name": "Sueño eterno"
+    }
+  },
+  "name": "Youhu",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Realiza hasta 4 ataques consecutivos, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Cuando [Escarcha] alcanza su límite, mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Caída de escarcha</span>.<br>Mientras estás en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Rueda de la fortuna</span> y has acumulado completamente [Escarcha], suelta el <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Caída de escarcha</span>. Si Youhu no puede lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Caída de escarcha</span> en ese momento, realizará un <span style=\"color:#ffd12f;\" class=\"font-bold\">Sorteo</span>.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">[Escarcha]:</span><br>Cuando [Escarcha] no ha alcanzado su límite, mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para entrar en el estado <span style=\"color:#ffd12f;\" class=\"font-bold\">Rueda de la fortuna</span> y acumular [Escarcha].<br>Al golpear a un enemigo con <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, Youhu obtiene [Escarcha].<br> </span><br><br><span class=\"Title\">Ataque cargado: Caída de escarcha</span></span><br>Youhu se lanza hacia adelante, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span> y realizando un <span style=\"color:#ffd12f;\" class=\"font-bold\">Sorteo</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar un Ataque descendente, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br> <br>Si Youhu no posee ninguna <span style=\"color:#ffd12f;\" class=\"font-bold\">Antigüedad</span>, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> justo después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">evasión</span> exitosa para lanzarse hacia adelante, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span> y realizando un <span style=\"color:#ffd12f;\" class=\"font-bold\">Sorteo</span>.</div>",
+      "name": "Ataque normal: Golpe gélido"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div>Cuando Youhu tiene cuatro [Auspicios], mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Esencia poética</span>, causando <span style=\"color:#a2fbfc;\">Daño Gelio</span> considerado como daño de Habilidad de resonancia, y curando a todos los personajes cercanos del equipo.<br>Youhu puede tener hasta cuatro [Auspicios].<br> </span><br><br><span class=\"Title\">Esencia poética</span></span><br>Causa <span style=\"color:#a2fbfc;\">Daño Gelio</span> a los enemigos en el área y obtiene uno de los siguientes efectos adicionales según la combinación de [Auspicios]:<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Verso libre</span>: Cuatro tipos diferentes de Auspicios. Reduce la fuerza de vibración de los enemigos golpeados.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Antítesis</span>: Un par de Auspicios iguales. Aumenta el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Esencia poética</span> en un 70%.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Calambur</span>: Dos pares de Auspicio iguales. Restaura los PS a todos los personajes cercanos del equipo.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Tríada</span>: Tres Auspicios iguales. Aumenta el daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Esencia poética</span> en un 175%.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Rima perfecta</span>: Cuatro Auspicios iguales. Activa simultáneamente los efectos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Verso libre</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Calambur</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Tríada</span>.<br>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Esencia poética</span>, se eliminan todos los Auspicios.<br> </span><br><br><span class=\"Title\">Auspicio</span></span><br>Youhu obtiene <span style=\"color:#ffd12f;\" class=\"font-bold\">Antigüedad</span> al lanzar Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Sorteo con pergaminos</span>, Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Rollo de maravillas</span>, Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Caída de escarcha</span>, Liberación de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Favor de la Fortuna</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span>.<br>Cuando Youhu tiene <span style=\"color:#ffd12f;\" class=\"font-bold\">Antigüedad</span>, al usar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, realizará la correspondiente <span style=\"color:#ffd12f;\" class=\"font-bold\">Tasación de antigüedades</span> basada en la <span style=\"color:#ffd12f;\" class=\"font-bold\">Antigüedad</span> y obtendrá el correspondiente [Auspicio].</div>",
+      "name": "Circuito del Forte: Esencia poética"
+    },
+    "introAttacks": {
+      "description": "<div>Youhu lanza la caja y realiza un <span style=\"color:#ffd12f;\" class=\"font-bold\">Sorteo</span>.</div>",
+      "name": "Habilidad Intro: Rollo de maravillas"
+    },
+    "liberationAttacks": {
+      "description": "<div>Youhu lanza la caja, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span> a los enemigos en el área.<br>Durante la explosión, aparecerán 4 botones. Si pulsas uno dentro del tiempo límite, obtendrás la <span style=\"color:#ffd12f;\" class=\"font-bold\">Antigüedad</span> correspondiente. Si no lo haces a tiempo, recibirás una <span style=\"color:#ffd12f;\" class=\"font-bold\">Antigüedad</span> al azar.</div>",
+      "name": "Liberación de resonancia: Favor de la fortuna"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene su daño de Ataque coordinado amplificado en un 100% durante 28 s.</div>",
+      "name": "Habilidad Outro: Clásicos eternos"
+    },
+    "skillAttacks": {
+      "description": "<div>Youhu lanza su caja, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>, restaurando los PS de todos los personajes cercanos del equipo, y realiza un <span style=\"color:#ffd12f;\" class=\"font-bold\">Sorteo</span>.<br> </span><br><br><span class=\"Title\">Sorteo</span></span><br>Después de realizar el <span style=\"color:#ffd12f;\" class=\"font-bold\">Sorteo</span>, hay una probabilidad de obtener diferentes <span style=\"color:#ffd12f;\" class=\"font-bold\">Antigüedades</span>.<br>Mientras estés bajo el efecto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Antigüedad</span>, al pulsar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span>, activará la <span style=\"color:#ffd12f;\" class=\"font-bold\">Tasación de antigüedades</span> correspondiente según la <span style=\"color:#ffd12f;\" class=\"font-bold\">Antigüedad</span> obtenida.<br>Si obtienes una nueva <span style=\"color:#ffd12f;\" class=\"font-bold\">Antigüedad</span> mientras ya tienes una activa, la nueva <span style=\"color:#ffd12f;\" class=\"font-bold\">Antigüedad</span> reemplazará a la anterior.<br> </span><br><br><span class=\"Title\">Tasación de antigüedades</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Carillón</span>: Utiliza el Carillón para atacar, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>. El Carillón tiene una alta capacidad para reducir la fuerza de vibración de los enemigos.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Ruyi</span>: Golpea hacia adelante con el Ruyi, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>. El ruyi tiene un alto multiplicador de daño.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Ding</span>: Salta sobre el Ding, avanza hacia adelante y golpea a los enemigos, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>. El Ding tiene una alta capacidad de interrupción.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Máscara</span>: Lanza una máscara que ataca a los enemigos frente a Youhu, infligiendo <span style=\"color:#a2fbfc;\">Daño Gelio</span>. La máscara puede atraer a los enemigos en su trayectoria.</div>",
+      "name": "Habilidad de resonancia: Sorteo con pergaminos"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Brazales"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillTimelessClassics": {
+      "details": "<div>El personaje entrante tiene su daño de Ataque coordinado amplificado en un 100% durante 28 s.</div>",
+      "name": "Outro Skill: Clásicos eternos"
+    }
+  }
+}

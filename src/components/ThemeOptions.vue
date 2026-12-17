@@ -1,6 +1,6 @@
 <template>
   <ul class="menu w-56">
-    <li class="menu-title text-xs">Theme</li>
+    <li class="menu-title text-xs">{{ t("settings.theme") }}</li>
     <li v-for="option in themeOptions" :key="option">
       <button
         type="button"
@@ -29,7 +29,7 @@
         </svg>
       </button>
     </li>
-    <li class="menu-title text-xs mt-2">Density</li>
+    <li class="menu-title text-xs mt-2">{{ t("settings.density") }}</li>
     <li v-for="option in densityOptions" :key="option.value">
       <button
         type="button"
@@ -51,8 +51,8 @@
       </button>
     </li>
     <template v-if="showInterface">
-      <li class="menu-title text-xs mt-2">Interface</li>
-      <li v-for="option in uiOptions" :key="option.label">
+      <li class="menu-title text-xs mt-2">{{ t("settings.interface") }}</li>
+      <li v-for="option in uiOptions" :key="String(option.classic)">
         <button
           type="button"
           class="gap-3 px-2"
@@ -77,10 +77,13 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, onMounted, ref } from "vue";
 import { THEME_OPTIONS, useTheme } from "../composables/useTheme";
 import { useUiDensity, type UiDensity } from "../composables/useUiDensity";
 import { useClassicUi } from "../composables/useClassicUi";
+
+const { t } = useUiText();
 
 // The theme, density and interface lists, shared by ThemeChooser.vue's
 // dropdown and the phone More menu (NavUtilityMenu.vue). Mounting it applies
@@ -95,15 +98,15 @@ const { density, setDensity, initDensity } = useUiDensity();
 
 const themeOptions = THEME_OPTIONS;
 const densityOptions: Array<{ value: UiDensity; label: string }> = [
-  { value: "comfy", label: "Comfy" },
-  { value: "compact", label: "Compact" },
+  { value: "comfy", get label() { return t("settings.densityComfy"); } },
+  { value: "compact", get label() { return t("settings.densityCompact"); } },
 ];
 
 // v3 is the default; classic is an opt-in until it's retired (ADR 0038).
 const { isClassicUi, setClassicUi } = useClassicUi();
 const uiOptions = [
-  { classic: false, label: "v3 (default)" },
-  { classic: true, label: "Classic" },
+  { classic: false, get label() { return t("settings.uiV3"); } },
+  { classic: true, get label() { return t("settings.uiClassic"); } },
 ];
 
 const theme = ref("dark");

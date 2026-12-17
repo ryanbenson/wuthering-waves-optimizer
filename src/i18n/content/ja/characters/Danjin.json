@@ -1,0 +1,76 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "回避反撃ダメージ",
+    "HeavyAttackDMG2": "重撃ダメージ",
+    "MidAirAttackDMG2": "空中攻撃ダメージ"
+  },
+  "buffs": {
+    "IncineratingWill": {
+      "details": "<div>丹瑾の<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕の刻印</span>の付いた敵への与ダメージが20%アップ。</div>",
+      "name": "朱蝕の刻印"
+    },
+    "InherentSkillCrimsonLight": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃：影追</span>で発動した共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕</span>のダメージが20%アップ。それにより消費されるHPと【心紅】の回復量が2倍になる。</div>",
+      "name": "固有スキル: 緋光"
+    },
+    "InherentSkillOverflow": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">燼滅</span>発動後、丹瑾の重撃ダメージが30%アップ、5秒間持続。</div>",
+      "name": "固有スキル: 満溢"
+    }
+  },
+  "chains": {
+    "SequenceNode1": {
+      "details": "<div>丹瑾が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕の刻印</span>の付いた敵を攻撃する場合、自身の攻撃力が5%アップ、6秒間持続。最大6スタック。ダメージを受けるたびに1スタック減少。</div>"
+    },
+    "SequenceNode2": {
+      "details": "<div>丹瑾が共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕の刻印</span>の付いた敵を攻撃する場合、ダメージが20%アップ。</div>"
+    },
+    "SequenceNode3": {
+      "details": "<div>共鳴解放ダメージ30%アップ。</div>"
+    },
+    "SequenceNode6": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">繚乱</span>を行うと、チーム内全員の攻撃力が20%アップ、20秒間持続。</div>"
+    }
+  },
+  "name": "丹瑾",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>古剣譜・飛花落葉の型を使い、最大3段の連続攻撃で、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>共鳴能力を武器に施し、スタミナを消費し連続攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費し、落下攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、剣譜の型で攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">【回避反撃・影追】</span></span><br>回避反撃成功後、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">【朱華残章】</span>を使うと、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">【朱蝕】</span>が発動される。</div>",
+      "name": "基本攻撃: 剣法"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重撃・繚乱</span></span><br>【心紅】が60Pt以上溜まった場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を長押しすると、全ての【心紅】を消費して<span style=\"color:#ffd12f;\" class=\"font-bold\">繚乱</span>で敵を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与え、自身のHPを回復。このダメージは重撃ダメージと見なされる。<br>【心紅】が120Pt以上溜まった場合、【心紅】を120Pt消費してさらに<span style=\"color:#ffd12f;\" class=\"font-bold\">繚乱</span>と<span style=\"color:#ffd12f;\" class=\"font-bold\">零れ華</span>のダメージ倍率を上げる。<br> </span><br><br><span class=\"Title\">重撃・零れ華</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・繚乱</span>発動後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">零れ華</span>を発動し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<span style=\"color:#ffd12f;\" class=\"font-bold\">零れ華</span>は重撃ダメージと見なされる。<br><br> </span><br><br><span class=\"Title\">【心紅】獲得方法</span></span><br>【心紅】は最大120Pt。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">朱華残章</span>を使うたびに、【心紅】を獲得。</div>",
+      "name": "共鳴回路: 碧玉赤心"
+    },
+    "introAttacks": {
+      "description": "<div>復讐の意思と剣を一体化し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 仇討"
+    },
+    "liberationAttacks": {
+      "description": "<div>憎しみの焔を灯らせ、敵に狂乱の双刃を振りかざし、連続の斬撃を仕掛てから緋色の刹爆発を1段放ち、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "共鳴解放: 緋色狂咲"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラに23%の消滅ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。</div>",
+      "name": "終奏スキル: 晦冥"
+    },
+    "skillAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">朱華残章</span>を使うと、毎回の攻撃で丹瑾HP上限の3%に相当するHPが削られる。HPが1%以下はHPを削られなくなる。<br> </span><br><br><span class=\"Title\">赤華</span></span><br>敵を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">朱蝕</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>、変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">仇討</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を使うと、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える最大2段の攻撃を発動可能。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕</span>の2段目で敵に命中すると、その敵に<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕の刻印</span>が付与される。<br> </span><br><br><span class=\"Title\">朱蝕の刻印</span></span><br>丹瑾の<span style=\"color:#ffd12f;\" class=\"font-bold\">朱蝕の刻印</span>の付いた敵への与ダメージが20%アップ。<br> </span><br><br><span class=\"Title\">燼滅</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を使った後に<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を使うと、最大3段の連続攻撃を発動可能。燼滅は<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</div>",
+      "name": "共鳴スキル: 朱華残章"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・迅刀"
+    }
+  },
+  "teamBuffs": {
+    "Duality": {
+      "details": "<div>次の登場キャラに23%の消滅ダメージブーストを付与する。14秒間持続。",
+      "name": "晦冥"
+    },
+    "SequenceNode6BloodiedJade": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">繚乱</span>を行うと、チーム内全員の攻撃力が20%アップ、20秒間持続。",
+      "name": "Sequence Node 6: 赤く染められた玉"
+    }
+  }
+}

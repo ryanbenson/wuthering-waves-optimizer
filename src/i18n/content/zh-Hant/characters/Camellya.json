@@ -1,0 +1,86 @@
+{
+  "attacks": {
+    "AtonementDMG": "償贖傷害",
+    "BasicAttack1DMG": "第一段傷害",
+    "BasicAttack2DMG": "第二段傷害",
+    "BasicAttack3DMG": "第三段傷害",
+    "BasicAttack4DMG": "第四段傷害",
+    "BasicAttack5DMG": "第五段傷害",
+    "BlazingWaltzDMG": "燼華蔓舞傷害",
+    "CrimsonBlossomDMG": "紅椿盛綻傷害",
+    "DodgeCounterDMG": "閃避反擊傷害",
+    "EphemeralDMG": "一日花傷害",
+    "FloralRavageDMG": "黯蕊獵心傷害",
+    "HeavyAttackDMG": "重擊傷害",
+    "MidAirAttackDMG": "空中攻擊傷害",
+    "ViningRondeDMG": "旋舞傷害",
+    "ViningWaltz1DMG": "蔓舞第一段傷害",
+    "ViningWaltz2DMG": "蔓舞第二段傷害",
+    "ViningWaltz3DMG": "蔓舞第三段傷害",
+    "ViningWaltz4DMG": "蔓舞第四段傷害"
+  },
+  "buffs": {
+    "InherentSkillEpiphyte": {
+      "details": "<div>普攻傷害加成提升15%，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>和普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">燼華蔓舞</span>的抗打斷能力提升。</div>",
+      "name": "固有技能: 侵占"
+    },
+    "InherentSkillSeedbed": {
+      "details": "<div>湮滅傷害加成提升15%，重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">修枝</span>傷害視為普攻傷害。</div>",
+      "name": "固有技能: 溫床"
+    }
+  },
+  "chains": {
+    "S1SomewhereNoOneTravelled": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>時，暴擊傷害提升28%，持續18秒，每25秒可觸發1次。<br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>免疫打斷。</div>"
+    },
+    "S2CallingUpontheSilentRose": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>傷害倍率提升120%。</div>"
+    },
+    "S4RootsSetDeepInEternity": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>後，隊伍中的角色普攻傷害加成提升25%，持續30秒。</div>"
+    },
+    "S6BBloomForYouThousandTimesOverDeepSlumberBuff": {
+      "details": "<div>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">酣夢</span>的傷害倍率提升效果額外提升150%；<br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>：施放共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>後15秒內，協奏能量充滿時，若<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>不處於冷卻狀態，共鳴技能替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>時，消耗50點協奏值，回復50點【紅椿·蕊】，造成共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>100%的<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為普攻傷害，每25秒可施放1次。<br>共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>免疫打斷。</div>"
+    },
+    "S6BloomingforYouThousandsofTimesDeepSlumberEternalFlowerBuff": {
+      "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>後，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">含苞狀態</span>，清除所有紅椿·蕾，並將共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">酣夢</span>的傷害倍率提升效果提升至250%。</div>"
+    }
+  },
+  "name": "椿",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">普攻</span></span><br>進行最多5段的連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第3段普攻</span>或重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">修枝</span>後，長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會持續攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">第4段普攻</span>結束後，將會自動施放<span style=\"color:#ffd12f;\" class=\"font-bold\">第5段普攻</span>。<br> </span><br><br><span class=\"Title\">重擊·修枝</span></span><br>消耗耐力攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">空中攻擊</span></span><br>消耗耐力進行空中下落攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br> </span><br><br><span class=\"Title\">閃避反擊</span></span><br>成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。</div>",
+      "name": "常態攻擊: 育種"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">常態攻擊</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">燼華蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">旋舞</span>、閃避反擊<span style=\"color:#ffd12f;\" class=\"font-bold\">償贖</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">紅椿盛綻</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊獵心</span>命中目標時，消耗【紅椿·蕊】，此次攻擊的基礎共鳴能量回復效率提升150%。<br>每消耗10點【紅椿·蕊】，回復4點協奏能量，並獲得1層紅椿·蕾，持續15秒，可疊加10層。<br> </span><br><br><span class=\"Title\">共鳴回路·一日花</span></span><br>當協奏能量充滿時，若<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>不處於冷卻狀態，共鳴技能替換為<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>時，消耗70點協奏能量，並攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為普攻傷害。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>時，進入<span style=\"color:#ffd12f;\" class=\"font-bold\">含苞狀態</span>。<br>可在空中施放。<br> </span><br><br><span class=\"Title\">含苞狀態</span></span><br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">酣夢</span>：<span style=\"color:#ffd12f;\" class=\"font-bold\">常態攻擊</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">燼華蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">旋舞</span>、閃避反擊<span style=\"color:#ffd12f;\" class=\"font-bold\">償贖</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">紅椿盛綻</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊獵心</span>的傷害倍率提升50%；<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>時，清除所有紅椿·蕾，每層紅椿·蕾使<span style=\"color:#ffd12f;\" class=\"font-bold\">酣夢</span>的傷害倍率提升效果額外提升5%，最多可額外提升50%； <br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">含苞狀態</span>期間，無法獲得紅椿·蕾；<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">含苞狀態</span>期間，<span style=\"color:#ffd12f;\" class=\"font-bold\">常態攻擊</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">燼華蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">旋舞</span>、閃避反擊<span style=\"color:#ffd12f;\" class=\"font-bold\">償贖</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">紅椿盛綻</span>、共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊獵心</span>的基礎共鳴能量回復效率降低至0%；<br>·切換至其他角色時，將提前結束<span style=\"color:#ffd12f;\" class=\"font-bold\">含苞狀態</span>；<br>·消耗完【紅椿·蕊】時，將提前結束<span style=\"color:#ffd12f;\" class=\"font-bold\">含苞狀態</span>。<br> </span><br><br><span class=\"Title\">紅椿·蕊獲取規則</span></span><br>上限100點。<br>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>時，回復100點【紅椿·蕊】。<br>施放共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>時，回復100點【紅椿·蕊】。</div>",
+      "name": "共鳴回路: 植物性宇宙"
+    },
+    "introAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。</div>",
+      "name": "變奏技能: 八千春秋"
+    },
+    "liberationAttacks": {
+      "description": "<div>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br>可在低空中施放。</div>",
+      "name": "共鳴解放: 芳華綻燼"
+    },
+    "outroAttacks": {
+      "description": "<div>攻擊目標，造成椿329.24%攻擊的<span style=\"color:#fcc4db;\">湮滅傷害</span>。<br>施放共鳴回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>後，下次延奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">纏繞</span>額外造成椿459.02%攻擊的<span style=\"color:#fcc4db;\">湮滅傷害</span>。</div>",
+      "name": "延奏技能: 纏繞"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">紅椿盛綻</span></span><br>攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，並進入<span style=\"color:#ffd12f;\" class=\"font-bold\">盛綻狀態</span>，此次傷害為普攻傷害。<br>可在空中施放。<br> </span><br><br><span class=\"Title\">盛綻狀態</span></span><br>·椿纏繞藤蔓期間無法移動；<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>和重擊<span style=\"color:#ffd12f;\" class=\"font-bold\">修枝</span>替換為普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓舞</span>，進行最多4段的連續攻擊，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為普攻傷害;<br>·施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">第3段蔓舞</span>時，長按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">燼華蔓舞</span>，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，並自動施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">第4段蔓舞</span>;<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避反擊</span>替換為閃避反擊<span style=\"color:#ffd12f;\" class=\"font-bold\">償贖</span>，成功<span style=\"color:#ffd12f;\" class=\"font-bold\">閃避</span>後一定時間內短按<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>，將會攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為普攻傷害；<br>·共鳴技能替換為共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊獵心</span>，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊獵心</span>時，將會攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為普攻傷害；<br>·可在空中施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊獵心</span>；<br>·施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊獵心</span>後，將會退出<span style=\"color:#ffd12f;\" class=\"font-bold\">盛綻狀態</span>;<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">控物</span>時，將會退出<span style=\"color:#ffd12f;\" class=\"font-bold\">盛綻狀態</span>；<br>·跳躍替換為普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">旋舞</span>，短按跳躍，將會消耗耐力攻擊目標，造成<span style=\"color:#fcc4db;\">湮滅傷害</span>，此次傷害為普攻傷害，並退出<span style=\"color:#ffd12f;\" class=\"font-bold\">盛綻狀態</span>；<br>·在空中施放普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">蔓舞</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">燼華蔓舞</span>，將會消耗耐力；<br>·施放共鳴技能<span style=\"color:#ffd12f;\" class=\"font-bold\">黯蕊獵心</span>時，無法回復耐力；<br>·在空中纏繞藤蔓期間，持續消耗耐力。</div>",
+      "name": "共鳴技能: 盛放與凋零的輪舞"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏諧值】</span>滿時，可對其施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【諧度破壞】</span>。</div>",
+      "name": "諧度破壞·迅刀"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4RootsSetDeepInEternity": {
+      "details": "<div>施放變奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>後，隊伍中的角色普攻傷害加成提升25%，持續30秒。",
+      "name": "Sequence Node 4: 它的根莖持續到永恆中"
+    }
+  }
+}

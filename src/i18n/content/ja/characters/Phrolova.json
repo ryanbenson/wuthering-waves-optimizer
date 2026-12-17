@@ -1,0 +1,101 @@
+{
+  "attacks": {
+    "BasicAttackHecateStage1DMG": "通常攻撃・ヘカテー1段目ダメージ",
+    "BasicAttackHecateStage2DMG": "通常攻撃・ヘカテー2段目ダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "EnhancedAttackHecateCadenzaDMG": "強化攻撃・カデンツァ・ヘカテーダメージ",
+    "EnhancedAttackHecateStringsDMG": "強化攻撃・弦楽・ヘカテーダメージ",
+    "EnhancedAttackHecateWindsDMG": "強化攻撃・管楽・ヘカテーダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "MidairAttackDMG": "空中攻撃ダメージ",
+    "MovementOfFateAndFinalityDMG": "滅びと終焉のカンタータダメージ",
+    "MurmursInAHauntingDreamDMG": "果てなき夢語りダメージ",
+    "ScarletCodaDMG": "終の楽譜の書き手ダメージ",
+    "Stage1DMG": "1段目ダメージ",
+    "Stage2DMG": "2段目ダメージ",
+    "Stage3DMG": "3段目ダメージ",
+    "SuiteofImmortalityDMG": "永遠なる命の組曲ダメージ",
+    "SuiteofQuietusDMG": "死を告げる組曲ダメージ"
+  },
+  "buffs": {
+    "InherentSkillAccidental": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキル</span>を発動時、中断耐性がアップ、かつ被ダメージが30%軽減され、15秒間持続。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">死を告げる組曲</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる命の組曲</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキル</span>を発動時、次に獲得する<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音・カデンツァ】</span>に転換される。</div>",
+      "name": "固有スキル: 変化記号"
+    },
+    "InherentSkillOctet": {
+      "details": "<div>戦闘状態に入ると<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>を10スタック獲得する。戦闘離脱状態に入ってから4秒間はこの効果を発動できない。<br>所持する<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>1スタックにつき、クリティカルダメージが2.5%アップ。<br>スタック数が上限に達している状態で、さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>を獲得した場合、超過した<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>1スタックにつき、フローヴァのクリティカルダメージが1%アップ、この方法で最大100%まで。<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>のスタックがリセットされると、この方法によるクリティカルダメージアップ効果も同時に解除される。</div>",
+      "name": "固有スキル: オクテット"
+    },
+    "Maestro": {
+      "details": "<div>攻撃力120%アップ。</div>",
+      "name": "コンダクター状態"
+    }
+  },
+  "chains": {
+    "SequenceNode1AKeytoNetherworldsSecrets": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">滅びと終焉のカンタータ</span>のダメージ倍率が80%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">果てなき夢語り</span>のダメージ倍率が80%アップ。<br>フローヴァが<span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>でなく、戦闘離脱状態に入ってから4秒経過、かつ<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>が2Pt未満の場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音・カデンツァ】</span>を獲得する。この効果は<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>が2Pt以上になるまで続く。</div>",
+      "name": "鍵、其は冥府の扉を開くもの"
+    },
+    "SequenceNode2ARopeTiedtoaLifeBeyond": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">終の楽譜の書き手</span>のダメージ倍率が75%アップし、<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>による<span style=\"color:#ffd12f;\" class=\"font-bold\">終の楽譜の書き手</span>への倍率増加効果が75%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">終の楽譜の書き手</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>を14スタック獲得できる。</div>",
+      "name": "綱、其は再生と更新の絆"
+    },
+    "SequenceNode3ADaggertoCutCleanObsessions": {
+      "details": "<div>音骸スキルダメージに80%のダメージブーストが付与される。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">終の楽譜の書き手</span>を発動中、全ての<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音・カデンツァ】</span>に順次転換される。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・カデンツァ・ヘカテー</span>が命中した目標は、攻撃力が20%ダウン、15秒間持続。</div>",
+      "name": "刃、其は妄想を断つ力"
+    },
+    "SequenceNode4ATorchIlluminatingthePath": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキル</span>を発動時、チーム内全員の全属性ダメージが20%アップ。この効果は30秒間持続。</div>",
+      "name": "灯火、其は未知なる旅路の標"
+    },
+    "SequenceNode5AForkedRoadinFatesHeartland": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>に入ると、周囲の目標を停滞させる領域を展開し、領域は4秒間持続。<span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>を終了するか、他のキャラに切り替えると、停滞効果は消える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>中、被ダメージが30%軽減される。</div>",
+      "name": "岐路、其は生が交差する場所"
+    },
+    "SequenceNode6ANighttoDepartFromEternalRest": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・ヘカテー</span>のダメージ倍率が24%アップ。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">滅びと終焉のカンタータ</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">果てなき夢語り</span>の発動期間中、ヘカテーを召喚し、<span style=\"color:#ffd12f;\" class=\"font-bold\">幾重世界の幻像・ヘカテー</span>を1回発動させ、フローヴァの攻撃力216.42%分の<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。目標に命中した時、<span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>を8スタック獲得する。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>中、フローヴァがチーム内の登場キャラではない場合、目標が受けるヘカテーとフローヴァからのダメージが40%アップ。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>中、フローヴァがチーム内の登場キャラの場合、消滅ダメージが60%アップ。</div>",
+      "name": "闇夜、其は安息と終焉より目覚めし時"
+    }
+  },
+  "name": "フローヴァ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大3段の連続攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">幾重世界</span>状態に入る。</span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費して目標を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>このスキルを発動後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃2段目</span>を発動する。</span><br><br><span class=\"Title\">終の楽譜の書き手</span></span><br>フローヴァは25秒間隔で<span style=\"color:#ffd12f;\" class=\"font-bold\">作曲</span>を有効化する。<br>以下3つの条件を同時に満たすと、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">終の楽譜の書き手</span>に代わる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>を6Pt所持。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">作曲</span>が有効状態。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">【基音】</span>状態ではない。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">終の楽譜の書き手</span>を発動すると、スタミナを消費して近くの目標を停滞させ牽引し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキルダメージ</span>と見なされる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">余韻</span>1スタックにつき、今回のダメージ倍率が追加で増加する。<br>このスキルの発動は、<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキル</span>の発動とも見なされる。<br>このスキルを発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">作曲</span>はクールタイムに入り、<span style=\"color:#ffd12f;\" class=\"font-bold\">【基音】</span>状態を獲得する。</span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費して落下攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。</span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、目標を攻撃して<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>このスキルを発動した直後に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動する。</div>",
+      "name": "基本攻撃: 滅びと終焉のカンタータ"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃・滅びと終焉のカンタータ</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">幾重世界</span>状態中、地面で<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">滅びと終焉のカンタータ</span>を発動し、命中した目標を停滞させ、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキルダメージ</span>と見なされる。<br>発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">幾重世界</span>状態を終了する。</span><br><br><span class=\"Title\">共鳴スキル・果てなき夢語り</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">幾重世界</span>状態中、地面で<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">果てなき夢語り</span>を発動し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキルダメージ</span>と見なされる。<br>発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">幾重世界</span>状態を終了する。</span><br><br><span class=\"Title\">余韻獲得方法</span></span><br>余韻は最大24スタック。<br>フローヴァがチーム内の登場キャラでない場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・弦楽・ヘカテー</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・管楽・ヘカテー</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・カデンツァ・ヘカテー</span>を発動時、余韻を1スタック獲得できる。<br>フローヴァが戦闘離脱状態中は、30秒ごとに全ての余韻スタックがリセットされる。</span><br><br><span class=\"Title\">【楽の音】獲得方法</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>は最大6Pt。上限に達している状態で、さらに<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>を獲得した場合、全ての<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>が左に1スロット移動し、一番左の<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音・弦楽】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音・管楽】</span>は取り除かれる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">滅びと終焉のカンタータ</span>が目標に命中時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音・弦楽】</span>を1Pt獲得できる。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">泡沫の夢語り</span>、共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">果てなき夢語り</span>が目標に命中時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音・管楽】</span>を1Pt獲得できる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">固有スキル・変化記号</span>を有効にした後、死を告げる組曲、永遠なる命の組曲、音骸スキルを発動すると、次に獲得する楽の音が<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音・カデンツァ】</span>に転換される。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【基音】</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>は獲得できない。</div>",
+      "name": "共鳴回路: 新世界へ至るラプソディー"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">死を告げる組曲</span></span><br>目標を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>このスキルを発動後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押しすると、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動する。</span><br><br><span class=\"Title\">永遠なる命の組曲</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>に入ると、次回の<span style=\"color:#ffd12f;\" class=\"font-bold\">死を告げる組曲</span>が<span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる命の組曲</span>に代わる。期間中<span style=\"color:#ffd12f;\" class=\"font-bold\">終幕</span>を発動すると、この効果は無効となる。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">永遠なる命の組曲</span>を発動後、目標を停滞させ、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキルダメージ</span>と見なされる。<br>このスキルを発動後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を一回押すと、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃3段目</span>を発動する。</div>",
+      "name": "変奏スキル: 死を告げる組曲"
+    },
+    "liberationAttacks": {
+      "description": "<div><span class=\"Title\">忘れられし深淵のワルツ</span></span><br>フローヴァの共鳴エネルギー上限は0であり、<span style=\"color:#ffd12f;\" class=\"font-bold\">忘れられし深淵のワルツ</span>は共鳴エネルギーを消費しない。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【基音】</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">忘れられし深淵のワルツ</span>が発動可能になる。<br>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">【基音】</span>状態を終了し、24秒間持続する<span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>に入る。</span><br><br><span class=\"Title\">コンダクター状態</span></span><br>攻撃力120%アップ。<br>フローヴァは空中に浮遊し、ヘカテーを指揮して戦闘を行う。ヘカテーはフローヴァのステータスを継承する。ヘカテーによるダメージは目標のまどろみの夢状態を解除しない。<br>状態中、獲得順で<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>を演奏する。<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>1Ptにつき、演奏は4秒間続く。<br>フローヴァがチーム内登場キャラの場合、以下の指令を出してヘカテーに攻撃させることができる。この場合、ヘカテーが攻撃を受けるとフローヴァもダメージを受ける。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">指令・通常攻撃</span>：通常攻撃を行うと、ヘカテーを指揮して<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・ヘカテー</span>を発動させる。フローヴァがチーム内登場キャラ、かつヘカテーが通常攻撃を累計2回発動すると、次回の<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・ヘカテー</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・ヘカテー</span>に代わる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">指令・回避</span>：回避を使うと、ヘカテーを指揮して回避させる。回避に成功すると、ダメージを受けない。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">指令・復帰</span>：ジャンプを使うと、ヘカテーの位置がリセットされる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">指令・終幕</span>：共鳴解放を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>を終了する。<br>フローヴァがチーム内登場キャラでない場合、ヘカテーはダメージを受けず、自動で<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃・ヘカテー</span>を発動して目標を攻撃する。チーム内キャラが音骸スキルを発動時、ヘカテーは<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・ヘカテー</span>を発動して目標を攻撃する。<span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>中、この効果を最大10回まで発動可能で、同名音骸は最大1回まで発動可能。<br>フローヴァに切り替えると、<span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>は早めに終了する。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>終了時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>をすべて消費する。</span><br><br><span class=\"Title\">通常攻撃・ヘカテー</span></span><br>最大2段の連続攻撃を行い、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。</span><br><br><span class=\"Title\">強化攻撃・弦楽・ヘカテー</span></span><br>フローヴァが<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音・弦楽】</span>を演奏中、ヘカテーが発動する<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・ヘカテー</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・弦楽・ヘカテー</span>となり、目標を停滞させ、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。</span><br><br><span class=\"Title\">強化攻撃・管楽・ヘカテー</span></span><br>フローヴァが<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音・管楽】</span>を演奏中、ヘカテーが発動する<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・ヘカテー</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・管楽・ヘカテー</span>となり、近くの目標を牽引し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。</span><br><br><span class=\"Title\">強化攻撃・カデンツァ・ヘカテー</span></span><br>フローヴァが<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音・カデンツァ】</span>を演奏中、ヘカテーが発動する<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・ヘカテー</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・カデンツァ・ヘカテー</span>となり、近くの目標を停滞させ牽引し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。このダメージは<span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキルダメージ</span>と見なされる。</span><br><br><span class=\"Title\">終幕</span></span><br>以下5種類の操作で、<span style=\"color:#ffd12f;\" class=\"font-bold\">終幕</span>を発動し、目標を停滞させ<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与えることが可能。<br>· フローヴァがチーム内登場キャラの場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>を終了する。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>中、変奏スキル発動せずにフローヴァを登場させる。<br>· フローヴァがチーム内登場キャラでない場合、<span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>終了後、次に登場時、変奏スキル発動せずにフローヴァを登場させる。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>中、共鳴解放を一回押しする。<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">【基音】</span>状態中、共鳴解放を長押しする。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【基音】</span>状態中、<span style=\"color:#ffd12f;\" class=\"font-bold\">終幕</span>を発動すると、<span style=\"color:#ffd12f;\" class=\"font-bold\">【楽の音】</span>をすべて消費し、<span style=\"color:#ffd12f;\" class=\"font-bold\">【基音】</span>状態を終了する。</div>",
+      "name": "共鳴解放: 忘れられし深淵のワルツ"
+    },
+    "outroAttacks": {
+      "description": "<div>次に登場するキャラに20%の消滅ダメージブーストと25%の重撃ダメージブーストを付与する、14秒間持続。 他のキャラに切り替えると、この効果は消える。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>中にこのスキルを発動し、その<span style=\"color:#ffd12f;\" class=\"font-bold\">コンダクター状態</span>中にフローヴァが他のキャラに切り替わると、ヘカテーは追加で<span style=\"color:#ffd12f;\" class=\"font-bold\">強化攻撃・ヘカテー</span>を2回発動する。</div>",
+      "name": "終奏スキル: 未完成の楽曲"
+    },
+    "skillAttacks": {
+      "description": "<div>目標を攻撃し、<span style=\"color:#fcc4db;\">消滅ダメージ</span>を与える。<br>発動時、<span style=\"color:#ffd12f;\" class=\"font-bold\">幾重世界</span>状態に入る。</div>",
+      "name": "共鳴スキル: 泡沫の夢語り"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・増幅器"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillUnfinishedPiece": {
+      "details": "<div>次に登場するキャラに20%の消滅ダメージブーストと25%の重撃ダメージブーストを付与する、14秒間持続。",
+      "name": "Outro Skill: 未完成の楽曲"
+    },
+    "SequenceNode4ATorchIlluminatingthePath": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">音骸スキル</span>を発動時、チーム内全員の全属性ダメージが20%アップ。この効果は30秒間持続。",
+      "name": "Sequence Node 4: 灯火、其は未知なる旅路の標"
+    }
+  }
+}

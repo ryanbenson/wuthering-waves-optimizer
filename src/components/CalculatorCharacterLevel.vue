@@ -1,7 +1,7 @@
 <template>
   <div class="character-level flex flex-col mt-6 relative">
     <label for="character-level" class="talent__label">
-      Level
+      {{ t("common.level") }}
       <span class="text-primary" data-test-character-level-label>{{ characterLevel }}</span>
     </label>
     <Range
@@ -17,10 +17,13 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../stores/character";
 import Range from "./input/Range.vue";
+
+const { t } = useUiText();
 
 interface Props {
   character: string;

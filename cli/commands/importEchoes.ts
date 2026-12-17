@@ -10,6 +10,8 @@ import {
 } from "../lib/echoes.js";
 import { withSpinner } from "../lib/progress.js";
 import { printReviewChecklist } from "../lib/reviewNotices.js";
+import { refreshNames, refreshPassiveText, updateTextAfterGenerate } from "./backfillText.js";
+import { checkAllEchoValues, echoValueNotices } from "./checkEchoValues.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(__dirname, "../..");
@@ -51,5 +53,20 @@ export async function runImportEchoes(options: {
   fs.writeFileSync(echoesIndexPath, result.content);
 
   console.log(`Updated ${path.relative(projectRoot, echoesIndexPath)}`);
-  printReviewChecklist(getEchoImportNotices(result));
+  const textNotices = await updateTextAfterGenerate("Updating names and set text in other languages", async () => {
+    await refreshNames(["echoes", "sets"]);
+    await refreshPassiveText({ setsOnly: true });
+    return [];
+  });
+  // Echo skill text takes one request per echo and language, too many for every import.
+  textNotices.push(
+    "If echoes were added or their text changed, run `npm run cli -- refresh echo-text` (the game's skill text, every rank's values) and then `npm run cli -- backfill text` so it shows in other languages.",
+  );
+  // Hand-written attack values against the game's, per echo rank (#801).
+  const valueNotices = await withSpinner(
+    "Comparing echo attack values with the game",
+    async () => echoValueNotices(await checkAllEchoValues({ beta }), false),
+    (notices) => `${notices.length} echo attack values to review`,
+  );
+  printReviewChecklist([...textNotices, ...getEchoImportNotices(result), ...valueNotices]);
 }

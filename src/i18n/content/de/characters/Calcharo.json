@@ -1,0 +1,81 @@
+{
+  "attacks": {
+    "HeavyAttackDamage": "Schwerer Angriffsschaden",
+    "MidAirAttackDamage": "Luftangriffsschaden",
+    "Part1Damage": "SCH der Phase 1",
+    "Part2Damage": "SCH der Phase 2"
+  },
+  "buffs": {
+    "InherentSkillBloodshedAwaken": {
+      "details": "<div>Beim Einsatz vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Erbarmen“</span> wird Calcharos SCH-Bonus der Resonanzbefreiung für 15 s um 10% erhöht.</div>",
+      "name": "Angeborener Skill: Blutvergießen-Erwachen"
+    },
+    "InherentSkillRevenantRush": {
+      "details": "<div>Wenn Schwerer Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Todesbote“</span> das Ziel trifft, wird der von Calcharo erlittene Schaden für 5s um 15% reduziert.</div>",
+      "name": "Angeborener Skill: Wiedergänger-Rausch"
+    }
+  },
+  "chains": {
+    "SequenceNode1CovertNegotiation": {
+      "details": "<div>Wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Vernichtungsbefehl</span> ein Ziel trifft, wird zusätzlich 10 Resonanzenergie wiederhergestellt. Dies kann einmal alle 20s ausgelöst werden.</div>",
+      "name": "Verhandlungen im Verborgenen"
+    },
+    "SequenceNode2ZeroSumGame": {
+      "details": "<div>Nachdem Calcharo den Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesuchter Verbrecher</span> oder Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">„Notwendige Mittel“</span> einsetzt, erhöht sich SCH-Bonus seines Resonanzskills um 30% für 15s.</div>",
+      "name": "Nullsummenspiel"
+    },
+    "SequenceNode3IronFistDiplomacy": {
+      "details": "<div>Während der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklingen-Ausrüstung</span> erhöht sich Calcharos Electro-SCH-Bonus um 25%.</div>",
+      "name": "Eiserne Diplomatie"
+    },
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>Beim Einsatz des Outro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Schattenüberfall</span> wird der Electro-SCH-Bonus aller Teammitglieder für 30s um 20% erhöht.</div>",
+      "name": "Bedrohung der Masse"
+    },
+    "SequenceNode5UnconventionalCompact": {
+      "details": "<div>Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">Gesuchter Verbrecher</span> und Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">„Notwendige Mittel“:</span> verursachen 50% mehr Schaden.</div>",
+      "name": "Ersatzvereinbarung"
+    },
+    "SequenceNode6TheUltimatum": {
+      "details": "<div>Beim Einsatz vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Todesbote“</span> wird Calcharo 2 <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantome</span> beschwören, um koordinierte Angriffe durchzuführen. Jedes <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantom</span> verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span> in Höhe von 100.00% des Calcharos ANG, was als Resonanzbefreiungs-SCH gilt.</div>",
+      "name": "Letzte Warnung"
+    }
+  },
+  "name": "Calcharo",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Calcharo führt bis zu 4 aufeinanderfolgende Angriffe aus, die <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursachen.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Verbraucht Ausdauer, um das Ziel anzugreifen und <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu verursachen.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Verbraucht Ausdauer, um einen Sturzangriff aus der Luft auszuführen, der <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Nagende Reißzähne"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Schwerer Angriff: „Erbarmen“</span></span><br>Wenn Calcharo 3 „Grausamkeit“ hat, wird sein <span style=\"color:#ffd12f;\" class=\"font-bold\">Schwerer Angriff</span> durch Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Erbarmen“</span> ersetzt.<br>Beim Einsatz vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Erbarmen“</span> verbraucht Calcharo 3 „Grausamkeit“, um <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu verursachen, der als Schwerer Angriffsschaden gilt, und stellt Resonanzenergie und Concerto-Energie wieder her.<br> </span><br><br><span class=\"Title\">„Grausamkeit“</span></span><br>Calcharo kann bis zu 3 „Grausamkeit“ halten.<br>Im Zustand der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklingen-Ausrüstung</span> kann „Grausamkeit“ nicht erworben werden.<br>Wenn Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Vernichtungsbefehl</span> das Ziel trifft, erhält man 1 „Grausamkeit“.<br> </span><br><br><color=Title>Schwerer Angriff: „Todesbote“</span><br>Wenn Calcharo 5 „Tötungsabsicht“ hat, wird sein <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> durch Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Todesbote“</span> ersetzt.<br>Beim Einsatz vom Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">„Todesbote“</span> verbraucht Calcharo 5 „Tötungsabsicht“, um <span style=\"color:#ebb0ff;\">Electro-SCH</span> zu verursachen, der als Resonanzbefreiungs-SCH gilt, und stellt Resonanzenergie und Concerto-Energie wieder her.<br> </span><br><br><span class=\"Title\">„Tötungsabsicht“</span></span><br>Im Zustand der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklingen-Ausrüstung</span> wird Calcharos Kraftanzeige durch „Tötungsabsicht“ ersetzt, stapelbar bis zu 5-mal.<br>Wenn Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Gebrüll der Hunde</span> das Ziel trifft, erhält Calcharo 1 „Tötungsabsicht“.</div>",
+      "name": "Kraftkreislauf: Jagdmission"
+    },
+    "introAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>.</div>",
+      "name": "Intro-Skill: Gesuchter Verbrecher"
+    },
+    "liberationAttacks": {
+      "description": "<div>Calcharo greift das Ziel an, verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span> und tritt in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklingen-Ausrüstung</span> ein. Nachdem der Zustand der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Todesklingen-Ausrüstung</span> endet, wird Calcharos nächster Intro-Skill durch den Intro-Skill <span style=\"color:#ffd12f;\" class=\"font-bold\">„Notwendige Mittel“</span> ersetzt. Dieser verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span>, welcher als Intro-Skill-SCH gilt.<br> </span><br><br><span class=\"Title\">Todesklingen-Ausrüstung</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> wird durch den Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Gebrüll der Hunde</span> ersetzt.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichangriff</span> verursacht erhöhten Schaden, der als Resonanzbefreiungsschaden gilt.<br> </span><br><br><span class=\"Title\">Gebrüll der Hunde</span></span><br>Calcharo führt bis zu 5 aufeinanderfolgende Angriffe aus, die <span style=\"color:#ebb0ff;\">Electro-SCH</span> verursachen. Dieser Schaden gilt als Standardangriffsschaden.</div>",
+      "name": "Resonanzbefreiung: Phantomätzung"
+    },
+    "outroAttacks": {
+      "description": "<div>Calcharo beschwört <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantom</span> zur Unterstützung des Resonators, das die Ziele vor ihm mit einem Schlag beseitigt. Der Angriff des <span style=\"color:#ffd12f;\" class=\"font-bold\">Phantoms</span> verursacht <span style=\"color:#ebb0ff;\">Electro-SCH</span> in Höhe von 195.98%+391.96% des Calcharos ANG.</div>",
+      "name": "Outro-Skill: Schattenüberfall"
+    },
+    "skillAttacks": {
+      "description": "<div>Führe bis zu 3 Angriffe aus. Verursache <span style=\"color:#ebb0ff;\">Electro-SCH</span>.<br>Wenn Calcharo ausgetauscht wird oder Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Vernichtungsbefehl</span> eine Weile nicht wiederholt wird, wird sie auf Abkühlung gesetzt.<br>Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Vernichtungsbefehl</span> setzt nicht die Phase deines Standardangriffs zurück.</div>",
+      "name": "Resonanzskill: Vernichtungsbefehl"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Breitschwert"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4DarkAlliance": {
+      "details": "<div>Beim Einsatz des Outro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Schattenüberfall</span> wird der Electro-SCH-Bonus aller Teammitglieder für 30s um 20% erhöht.</div>",
+      "name": "Sequence Node 4: Bedrohung der Masse"
+    }
+  }
+}

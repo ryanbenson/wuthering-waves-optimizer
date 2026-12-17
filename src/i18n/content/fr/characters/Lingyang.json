@@ -1,0 +1,78 @@
+{
+  "attacks": {
+    "FeralGyrateStage1DMG": "Dégâts (I) : Le rage du lion",
+    "FeralGyrateStage2DMG": "Dégâts (II) : Le rage du lion",
+    "MajesticFistDodgeCounterDMG": "Dégâts (Contreattaque d'Esquive)",
+    "MajesticFistHeavyAttackDMG": "Dégâts (Attaque lourde)",
+    "MajesticFistMidAirAttackDMG": "Dégâts (Attaque aérienne)",
+    "MajesticFistStage1DMG": "Dégât (I)",
+    "MajesticFistStage2DMG": "Dégât (II)",
+    "MajesticFistStage3DMG": "Dégât (III)",
+    "MajesticFistStage5DMG": "Dégât (V)"
+  },
+  "buffs": {
+    "InherentSkillDiligentPractice": {
+      "details": "<div>Si le Forte Circuit de Lingyang « <span style=\"color:#ffd12f;\" class=\"font-bold\">Marche du lion</span> » est activé, 3 secondes après chaque <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span>, le Forte Circuit « <span style=\"color:#ffd12f;\" class=\"font-bold\">Traverser les montagnes</span> » inflige une fois le <span style=\"color:#a2fbfc;\">Dégât Glacio</span> supplémentaire équivalent à 150% du Forte Circuit :<span style=\"color:#ffd12f;\" class=\"font-bold\">Traverser les montagnes</span>. Ils sont considérés comme ceux de la Compétence résonatrice.</div>",
+      "name": "Compétence essentielle: Les dents forts"
+    },
+    "InherentSkillLionsPride": {
+      "details": "<div>Les dégâts de la <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence d'Intro : Le réveil du lion</span> augmentent de 50%.</div>",
+      "name": "Compétence essentielle: La fierté du lion"
+    }
+  },
+  "chains": {
+    "SequenceNode3JawDroppingFeatsLoudandWide": {
+      "details": "<div>Quand le buff de la Libération résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Lion énergique</span>, les dégâts de l'Attaque normale de Lingyang augmentent de 20%. Ceux de la Compétence résonatrice augmentent de 10%.</div>",
+      "name": "La voix forte et éclatante"
+    },
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>Quand Lingyang utilise la Compétence d'Outro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Marque glacée</span>, augmenter les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> de tous les personnages de l'équipe de 20% pendant 30 secondes.</div>",
+      "name": "Le hurle étonnant"
+    },
+    "SequenceNode5SevenStarsShineSteppeduponHigh": {
+      "details": "<div>Quand Lingyang utilise La Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">La Danse joyeuse du Lion</span>, il inflige des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> supplémentaires équivalents à 200% de son ATQ.</div>",
+      "name": "Le chemin longue avec les étoiles brillants."
+    },
+    "SequenceNode6DemonsTrembleDivinePowerNigh": {
+      "details": "<div>Quand la Forte Circuit de Lingyang <span style=\"color:#ffd12f;\" class=\"font-bold\">Marche du lion</span> est activé, dans 3 secondes après l'utilisation de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Traverser les montagnes</span>, les dégâts de la prochaine Attaque normale augmentent de 100%.</div>",
+      "name": "Le pouvoir divin"
+    }
+  },
+  "name": "Lingyang",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Attaque normale</span></span><br>Attaquer l'ennemi succèssivement 5 fois et infliger les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\">Attaque normale : Coup du rugissement</span></span><br>Après l'utilisation de la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Rage talonnant</span>, le <span style=\"color:#ffd12f;\" class=\"font-bold\">cinquième coup de l'Attaque normale</span> est remplacé par le <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup du rugissement</span>. Ils infligent les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\">Attaque lourde</span></span><br>Consommer des points d'Endurance pour attaquer l'adversaire en infligeant les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\">Attaque aérienne</span></span><br>Consommer des points d'Endurance pour effectuer une Attaque plongeant qui infligent les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\"> Contre-attaque d'esquive</span></span><br>Après avoir <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquivé</span> une attaque de l'ennemi, appuyez brièvement sur la touche de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour attaquer l'adversaire. Cette attaque inflige les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.</div>",
+      "name": "Attaques normales: Poings majestueux"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Attaque lourde : Les pas glorieux</span></span><br>Si votre « Esprit du lion » atteint le maximum, une Attaque lourde est remplacée par <span style=\"color:#ffd12f;\" class=\"font-bold\">Les pas glorieux</span>, qui infligent des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> à l'ennemi.<br> </span><br><br><span class=\"Title\">Attaque aérienne : Coup de queue</span></span><br>Si votre « Esprit du lion » n'a pas atteint son maximum, tapez brièvement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> après une  <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque lourde</span> pour effectuer un <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de queue</span> qui inflige des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\">Marche du lion</span></span><br>Après avoir effectué une Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Les pas glorieux</span>, vous entrez dans l'état « Marche du lion ». <br>Après avoir utilisé la Compétece d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Le réveil du lion</span> ou la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">la Danse joyeuse du Lion</span>, si l'« Esprit du lion » est plein, tapez l'Attaque normale pour entrer dans l'état « Marche du lion ».<br>Dans l'état « « Marche du lion » : <br>- Vous pouvez effectuer les Attaques aériennes. Si vous êtes atterri, l'Attaque lourde : <span style=\"color:#ffd12f;\" class=\"font-bold\">Les pas glorieux</span> vous permet de sauter encore une fois.<br>- Ce buff consomme continuellement l'« Esprit du lion ». L'état « Marche du lion » se termine si l'« Esprit du lion » est vide. Cet état peut durer 5 secondes.<br>- Si les buffs : « <span style=\"color:#ffd12f;\" class=\"font-bold\">Marche du lion</span> »  et « <span style=\"color:#ffd12f;\" class=\"font-bold\">Lion énergique</span> » sont activés simultanément, la consommation d'« Esprit du lion » réduit : 50%. Le buff « <span style=\"color:#ffd12f;\" class=\"font-bold\">Marche du lion</span> » peut durer jusqu'à 10 secondes.<br>- L'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> de Lingyang est remplacée par l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Le rage du lion</span>, qui peut effectuer jusqu'à deux attaques consécutives. Ces attaques infligent des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span><br>- La <span style=\"color:#ffd12f;\" class=\"font-bold\">Compétence résonatrice</span> de Lingyang est remplacée par la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Traverser les montagnes</span>. Ces attaques infligent des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br>- Quand vous avez moins de 10 points d' « Esprit du lion », tapez brièvement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour effectuer <span style=\"color:#ffd12f;\" class=\"font-bold\">Coups de pieds rapides</span>. Ces attaques infligent des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>. Puis, vous pouvez effectuer une Attaque aérienne : <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup de queue</span>.<br>- Quand vous consommez l'« Esprit du lion », vous récupérez l'Énergie concertante. <br> </span><br><br><span class=\"Title\">Règles de récupération de l'« Esprit du lion »</span></span><br> : <br>« Esprits du lion » maximums : 100 points.<br>Vous pouvez utiliser la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Rage talonnant</span>, la Compétence d'Intro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Le réveil du lion</span> et la Libération résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">la Danse joyeuse du Lion</span> pour récupérer l'« Esprit du lion ».</div>",
+      "name": "Forte Circuit: Unisson"
+    },
+    "introAttacks": {
+      "description": "<div>Quand Lingyang entre en scène, il inflige des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.</div>",
+      "name": "Compétence d'Intro: Le réveil du Lion"
+    },
+    "liberationAttacks": {
+      "description": "<div>Infliger des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> et recevoir la bénédiction « <span style=\"color:#ffd12f;\" class=\"font-bold\">Lion énergique</span> ». </span><br><br><span class=\"Title\">Lion énergique</span></span><br>Le bonus de <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> de Lingyang augmente de 50%.</div>",
+      "name": "Libération résonatrice: La Danse joyeuse du Lion"
+    },
+    "outroAttacks": {
+      "description": "<div>Lancer une onde de choc centrée sur la cible. Cette attaque inflige des dégâts <span style=\"color:#a2fbfc;\">Glacio</span> égaux à 587.94% l'ATQ de Lingyang aux cibles à portée.</div>",
+      "name": "Compétence d'Outro: Marque glacée"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">Arts traditionnels</span></span><br>Attaquer l'adversaire et inflige des <span style=\"color:#a2fbfc;\">Dégâts Glacio</span>.<br> </span><br><br><span class=\"Title\">Rage talonnant</span></span><br>Lorsque les 3e, 4e et 5e coups de l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> ou l'Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup du rugissement</span> atteint l'adversaire, la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Arts traditionnels</span> est remplacée par la Compétence résonatrice <span style=\"color:#ffd12f;\" class=\"font-bold\">Rage talonnant</span>.<br>Après avoir effectué une Attaque normale : <span style=\"color:#ffd12f;\" class=\"font-bold\">Coup du rugissement</span> et utilisé la Compétence résonatrice : <span style=\"color:#ffd12f;\" class=\"font-bold\">Rage talonnant</span>, tapez brièvement l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale</span> pour effectuer une <span style=\"color:#ffd12f;\" class=\"font-bold\">Attaque normale (III)</span>.<br> </span><br><br>Utiliser la Compétence résonatrice ne rompt pas le combo de l'Attaque normale de Lingyang .</div>",
+      "name": "Compétence résonatrice: Arts traditionnels"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Si les <span style=\"color:#ffd12f;\" class=\"font-bold\">points de dissonance</span> de la cible atteignent la limite max, l'<span style=\"color:#ffd12f;\" class=\"font-bold\">Interruption de tonalité</span> peut être lancée.</div>",
+      "name": "Interruption de tonalité - Gantelets"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4ImmortalsBowinReverenceFlawed": {
+      "details": "<div>Quand Lingyang utilise la Compétence d'Outro : <span style=\"color:#ffd12f;\" class=\"font-bold\">Marque glacée</span>, augmenter les <span style=\"color:#a2fbfc;\">Dégâts Glacio</span> de tous les personnages de l'équipe de 20% pendant 30 secondes.</div>",
+      "name": "Sequence Node 4: Le hurle étonnant"
+    }
+  }
+}

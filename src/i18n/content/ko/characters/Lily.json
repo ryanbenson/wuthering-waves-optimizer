@@ -1,0 +1,104 @@
+{
+  "attacks": {
+    "BasicAttackStage1DMG": "일반 공격 1단 피해",
+    "BasicAttackStage2DMG": "일반 공격 2단 피해",
+    "BasicAttackStage3DMG": "일반 공격 3단 피해",
+    "BasicAttackStage4DMG": "일반 공격 4단 피해",
+    "DodgeCounterDMG": "회피 반격 피해",
+    "DreambindContinuousDMG": "꿈의 속박 지속 피해",
+    "HeavyAttackFairytaleSFinaleDMG": "강공격 · 꿈으로 엮은 동화의 종막 피해",
+    "HeavyAttackPhantasmSEndDMG": "강공격 · 꿈으로 엮은 악몽의 종말 피해",
+    "HeavyAttackWovenFairytaleDMG": "강공격 · 꿈으로 엮은 동화 피해",
+    "HeavyAttackWovenFairytaleHealing": "강공격 · 꿈으로 엮은 동화 치료량",
+    "HeavyAttackWovenPhantasmDMG": "강공격 · 꿈으로 엮은 악몽 피해",
+    "HeavyAttackWovenPhantasmHealing": "강공격 · 꿈으로 엮은 악몽 치료량",
+    "IntroSkillEternalBloomDMG": "변주 스킬 · 영원한 피어남 피해",
+    "IntroSkillFirstBloomDMG": "변주 스킬 · 첫 피어남 피해",
+    "PlungingAttackDMG": "낙하 공격 피해",
+    "ResonanceSkillNightmareBlendDMG": "공명 스킬 · 악몽의 조율 피해",
+    "ResonanceSkillReverieBlendDMG": "공명 스킬 · 단꿈의 조율 피해",
+    "SlumberlandHealing": "꿈의 안식처 치료량"
+  },
+  "buffs": {
+    "InherentSkillFlowersForYou": {
+      "details": "<div>근처 파티 내 등장 캐릭터의 HP가 50% 이상일 시, 릴리는 해당 캐릭터에게 10%의 피해 감소를 제공한다.<br>파티 내 캐릭터가 치명적인 피해를 입었을 경우, 해당 피해로 인해 캐릭터는 의식을 잃지 않고, 릴리 HP 최대치의 10%에 해당하는 실드를 획득하며, 실드 지속 시간은 10초이다. 해당 효과는 5분마다 1회 발생할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화의 종막</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽의 종말</span> 발동 시, 릴리는 <span style=\"color:#ffd12f;\" class=\"font-bold\">꽃다발의 축복</span>을 획득한다.</span><br><br><span class=\"Title\">꽃다발의 축복</span></span><br>지속 시간은 60초이다. 파티 내 생존 캐릭터의 현재 HP가 HP 최대치의 50% 미만일 시, 해당 캐릭터의 HP 최대치의 50%에 해당하는 HP를 회복시키고, <span style=\"color:#ffd12f;\" class=\"font-bold\">꽃다발의 축복</span>이 제거된다. 해당 효과는 120초마다 1회 발생할 수 있다</div>",
+      "name": "고유 스킬: 그대에게 꽃을"
+    },
+    "InherentSkillWovenScent": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 영원한 피어남</span> 발동 시, 협주 에너지 10pt를 추가로 회복하고, 20초마다 1회 발생할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화의 종막</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽의 종말</span> 발동 시, 협주 에너지 15pt를 추가로 회복하고, 20초마다 1회 발생할 수 있다</div>",
+      "name": "고유 스킬: 꿈을 엮는 향기"
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>파티 내 캐릭터의 전체 피해가 25% 부스트되고, 30초간 지속된다</div>"
+    }
+  },
+  "chains": {
+    "SequenceNode1LookWhiteFlowersFromTheRuinsOfDreams": {
+      "details": "<div>릴리가 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화의 종막</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽의 종말</span>을 발동하는 기간 동안, 적의 공격에 의해 중단되지 않는다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">「요람의 레퀴엠」</span> 지속 기간 동안, 파티 내 릴리를 제외한 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 시, 획득하는 <span style=\"color:#ffd12f;\" class=\"font-bold\">「꿈내음」</span>이 2스택으로 증가된다</div>",
+      "name": "보세요, 꿈의 폐허에 피어난 저 하얀 꽃을"
+    },
+    "SequenceNode2ListenARequiemFromTheDreamCradle": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">「요람의 레퀴엠」</span> 지속 기간 동안, 파티 내 릴리를 제외한 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">「꿈내음」</span> 1스택 당 크리티컬을 2%, 크리티컬 피해를 6% 추가로 증가시킨다</div>",
+      "name": "들으세요, 요람에서 들려 오는 레퀴엠을"
+    },
+    "SequenceNode3MayYourSoulWanderNoMore": {
+      "details": "<div>릴리가 전투 상태에 진입 시, 170pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「꿈결에 숨 쉬는 향기」</span>를 추가로 획득하고, 해당 효과는 12초마다 1회 발생할 수 있다. 릴리가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 영원한 피어남</span> 발동 후, 170pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「꿈결에 숨 쉬는 향기」</span>를 추가로 획득한다.<br>릴리가 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 꿈결의 요람으로</span> 발동 시, 10pt의 협주 에너지를 추가로 회복한다.<br>릴리가 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화의 종막</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽의 종말</span>로 피해를 입힐 시, 10pt의 공명 에너지를 추가로 회복한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span>와 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span> 지속 기간 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈방울에 실린 기도</span>의 획득 효율이 증가된다</div>",
+      "name": "당신의 영혼이 더 이상 헤매지 않기를"
+    },
+    "SequenceNode4MayYourPastSinkIntoSilence": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 안식처</span>가 제공하는 치료량이 30% 증가된다</div>",
+      "name": "당신의 지난날이 고요한 항구에 잠기기를"
+    },
+    "SequenceNode5MayYouFindPeaceInEndlessLight": {
+      "details": "<div>릴리가 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 안식처</span>에 진입한 기간 동안, 파티 내 릴리를 제외한 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 시, 목표를 끌어당기는 범위가 50% 증가된다</div>",
+      "name": "당신이 끝없는 빛 속에 평안히 잠들기를"
+    },
+    "SequenceNode6MayMyReverieNeverEnd": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화의 종막</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽의 종말</span>로 입히는 <span style=\"color:#f8e56cff;\">회절 피해</span>가 100% 증가되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 영원한 피어남</span>으로 입히는 <span style=\"color:#f8e56cff;\">회절 피해</span>가 700% 증가된다</div>",
+      "name": "이토록 고운 꿈이 영영 저물지 않기를"
+    }
+  },
+  "name": "릴리",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 연속으로 짧게 누르거나 혹은 길게 누르면 최대 4단 연속 공격을 가하여 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.</span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중 낙하 공격을 가하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.</span><br><br><span class=\"Title\">회피 반격</span></span><br>회피 성공 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하고, <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 해당 스킬 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 일반 공격 4단을 발동한다</div>",
+      "name": "기본 공격: 꿈결에 씻긴 상처"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">꿈결에 숨 쉬는 향기</span></span><br>최대 누적 가능: 300pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">공중 공격</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">회피 반격</span>으로 피해를 입힐 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈결에 숨 쉬는 향기</span>를 회복한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 단꿈의 조율</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 악몽의 조율</span> 발동 후, 130pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈결에 숨 쉬는 향기</span>를 회복한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 영원한 피어남</span> 발동 후, 130pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈결에 숨 쉬는 향기</span>를 회복한다.</span><br><br><span class=\"Title\">꿈방울에 실린 기도</span></span><br>최대 누적 가능: 300pt<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span> 기간 동안 지속적으로 획득할 수 있다. 소모되지 않은 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈방울에 실린 기도</span>는 동일한 수치의 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈결에 숨 쉬는 향기</span>로 전환된다.</span><br><br><span class=\"Title\">강공격 · 꿈으로 엮은 동화</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">꿈결에 숨 쉬는 향기</span>가 가득 찰 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 눌러 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span>를 발동하면, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈결에 숨 쉬는 향기</span>를 소모하고, 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 가호</span>를 획득한다. 스킬 기간 동안 릴리는 주변 목표를 끌어당기고, 주변 목표에게 지속적으로 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 1초마다 파티 내 모든 캐릭터의 HP를 회복시키고, 2초간 지속된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span> 발동 시, 릴리는 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈에 올린 염원</span>을 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span> 발동 기간 동안 다른 캐릭터로 전환하면 즉시 종료된다.<br>스킬 기간 동안 릴리는 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈방울에 실린 기도</span>를 지속적으로 획득하고, 협주 에너지를 지속적으로 회복하기 시작하며 최대 30pt까지 회복할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">꿈방울에 실린 기도</span>가 300pt에 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르거나 혹은 길게 눌러 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span>를 즉시 종료하고, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화의 종막</span>을 발동할 수 있다. <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span> 종료 후, 자동으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화의 종막</span>을 발동한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화의 종막</span> 발동 후, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈방울에 실린 기도</span>가 소모된다.</span><br><br><span class=\"Title\">강공격 · 꿈으로 엮은 동화의 종막</span></span><br>범위 내의 목표를 공격하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>릴리 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당 해당 스킬로 입히는 피해의 크리티컬을 0.5% 증가시키고, 최대 80%까지 증가시킬 수 있으며, 입히는 크리티컬 피해를 1% 증가시키고, 최대 160%까지 증가시킬 수 있다.<br>해당 스킬 발동 기간 동안, 자신은 <span style=\"color:#ffd12f;\" class=\"font-bold\">흩어진 향기</span>를 획득하고, 6초간 지속된다. 반주 스킬 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">흩어진 향기</span>를 소모하고, 파티 내 캐릭터에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「빛바랜 꿈결」</span>을 부여하며, 20초마다 1회 발생할 수 있다.<br>해당 스킬 발동 기간 동안, 다른 캐릭터로 전환할 수 없다.</span><br><br><span class=\"Title\">강공격 · 꿈으로 엮은 악몽</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">꿈결에 숨 쉬는 향기</span>가 가득 찰 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 길게 눌러 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span>을 발동하면, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈결에 숨 쉬는 향기</span>를 소모하고, 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 가호</span>를 획득한다. 스킬 기간 동안 릴리는 주변 목표를 지속적으로 끌어당기고, 주변 목표에게 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입히며, 1초마다 파티 내 모든 캐릭터의 HP를 회복시키고, 2초간 지속된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span> 발동 시, 릴리는 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈에 올린 염원</span>을 획득한다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span> 발동 기간 동안 다른 캐릭터로 전환하면 즉시 종료된다.<br>스킬 기간 동안 릴리는 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈방울에 실린 기도</span>를 지속적으로 획득하고, 협주 에너지를 지속적으로 회복하기 시작하며 최대 30pt까지 회복할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">꿈방울에 실린 기도</span>가 300pt에 도달 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르거나 혹은 길게 눌러 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span>을 즉시 종료하고, <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽의 종말</span>을 발동할 수 있다. <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span> 종료 후, 자동으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽의 종말</span>을 발동한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽의 종말</span> 발동 후, 모든 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈방울에 실린 기도</span>가 소모된다.</span><br><br><span class=\"Title\">강공격 · 꿈으로 엮은 악몽의 종말</span></span><br>범위 내의 목표를 공격하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>릴리 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당 해당 스킬로 입히는 피해의 크리티컬을 0.5% 증가시키고, 최대 80%까지 증가시킬 수 있으며, 입히는 크리티컬 피해를 1% 증가시키고, 최대 160%까지 증가시킬 수 있다.<br>해당 스킬 발동 기간 동안, 자신은 <span style=\"color:#ffd12f;\" class=\"font-bold\">흩어진 향기</span>를 획득하고, 6초간 지속된다. 반주 스킬 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">흩어진 향기</span>를 소모하고, 파티 내 캐릭터에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「빛바랜 꿈결」</span>을 부여하며, 20초마다 1회 발생할 수 있다.<br>해당 스킬 발동 기간 동안, 다른 캐릭터로 전환할 수 없다.</span><br><br><span class=\"Title\">빛바랜 꿈결</span></span><br>지속 시간은 30초이다.<br>해당 캐릭터가 파티 내 등장 캐릭터이고, 합일 대응이 가능할 시, 파티가 보유한 <span style=\"color:#ffd12f;\" class=\"font-bold\">「합일 버프」</span> 1스택 당 해당 캐릭터의 공격력을 증가시킨다. 릴리 자신의 공명 효율이 190%를 초과할 경우, 초과한 공명 효율 1% 당 공격력을 0.1% 증가시키고, 최대 7%까지 증가시키며, 최대 4스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「합일 버프」</span>에 적용된다.<br>파티 내 등장 캐릭터가 입히는 에코 어빌리티 피해의 크리티컬과 크리티컬 피해를 증가시킨다. 릴리 자신의 공명 효율이 190%를 초과할 경우, 초과한 공명 효율 0.7% 당 에코 어빌리티 피해의 크리티컬을 0.1% 증가시키고, 최대 10%까지 증가시키며, 초과한 공명 효율 0.7% 당 에코 어빌리티 피해의 크리티컬 피해를 0.2% 증가시키고, 최대 20%까지 증가시킨다.<br>파티 내 모든 캐릭터의 경직 저항력이 증가된다.</span><br><br><span class=\"Title\">꿈의 가호</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span> 발동 시, 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 가호</span>를 획득한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 가호</span> 스택 최대치는 1스택이다. <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화의 종막</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽의 종말</span> 종료 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 가호</span>가 제거된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span>이 적의 공격에 의해 중단될 시에도 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 가호</span>가 제거된다. 적의 공격이 입히는 피해를 받을 시, 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 가호</span>를 소모하여, 적의 공격에 의해 자신의 공격이 중단되지 않게 하고, 받는 피해를 60% 감소시키며, 1초간 지속된다. 해당 효과는 1초마다 1회 발생할 수 있다.</span><br><br><span class=\"Title\">꿈에 올린 염원</span></span><br>25초마다 1회 획득할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">꿈에 올린 염원</span> 보유 시, 이번 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈에 올린 염원</span>을 소모하여 제공하는 치료량을 400% 증가시킨다</div>",
+      "name": "공명 회로: 꿈터에 가득 핀 꽃"
+    },
+    "introAttacks": {
+      "description": "<div><span class=\"Title\">첫 피어남</span></span><br>목표를 공격하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 해당 스킬 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 일반 공격 3단을 발동한다.</span><br><br><span class=\"Title\">영원한 피어남</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">공명 해방 · 꿈결의 요람으로</span> 발동 후, 릴리의 다음번 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">첫 피어남</span>은 변주 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">영원한 피어남</span>으로 대체된다. 발동 시, 목표를 공격하고 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다.<br>릴리 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 1% 당 해당 스킬로 입히는 피해의 크리티컬을 0.5% 증가시키고, 최대 80%까지 증가시킬 수 있으며, 입히는 크리티컬 피해를 1% 증가시키고, 최대 160%까지 증가시킬 수 있다.<br>해당 스킬 발동 후, <span style=\"color:#ffd12f;\" class=\"font-bold\">깊은 꿈속 꽃향기</span>를 획득하고, 8초간 지속된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span> 혹은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span> 발동 시, <span style=\"color:#ffd12f;\" class=\"font-bold\">깊은 꿈속 꽃향기</span>를 소모하고, 100pt의 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈방울에 실린 기도</span>를 추가로 획득할 수 있다.<br>해당 스킬 발동 후 일정 시간 내에, <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 일반 공격 3단을 발동한다</div>",
+      "name": "변주 스킬: 꿈결에 피어난 향기"
+    },
+    "liberationAttacks": {
+      "description": "<div>발동 시, 릴리는 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 안식처</span>에 진입하고, 동시에 <span style=\"color:#ffd12f;\" class=\"font-bold\">「요람의 레퀴엠」</span>을 획득한다.<br>발동 시, 자신의 HP 최대치의 100%에 해당하는 실드를 획득하고, 4초간 지속된다. 다른 캐릭터는 해당 실드를 이어받을 수 없다.<br>낮은 공중에서 발동 가능하다.</span><br><br><span class=\"Title\">꿈의 안식처</span></span><br>지속 시간은 50초이다. 릴리가 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 안식처</span>에 진입한 기간 동안, 3초마다 근처 파티 내 등장 캐릭터의 HP를 회복시킨다. <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 안식처</span> 기간 동안 이동하면 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 속박</span>을 조종하여 공격을 가하고, 주변 목표에게 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힐 수 있다. <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 속박</span> 공격 기간 동안, 5초마다 일정 범위 내의 목표를 끌어당기고, <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 속박</span>은 이동을 멈추고 10초가 지난 후 공격을 중단한다. <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 안식처</span> 기간 동안, 공명 해방을 다시 짧게 누르면 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 안식처</span>를 즉시 종료할 수 있다.<br>릴리가 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 안식처</span> 진입한 기간 동안, 파티 내 릴리를 제외한 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 시, 일정 범위 내의 목표를 끌어당기고, 10초마다 1회 발생할 수 있다. <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 안식처</span> 기간 동안, 릴리는 적의 공격에 의해 중단되거나 제어를 받지 않으며, 받는 피해가 50% 감소된다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 안식처</span> 기간 동안, 다른 캐릭터로 전환해도 릴리는 지속적으로 필드에 남아있지만, <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 속박</span> 공격은 중단된다. <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 안식처</span> 종료 후 릴리가 퇴장하며, 파티 내 등장 캐릭터와 릴리의 거리가 너무 멀어져도 즉시 퇴장한다. 릴리가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬 · 영원한 피어남</span>을 발동하면 <span style=\"color:#ffd12f;\" class=\"font-bold\">꿈의 안식처</span>가 즉시 종료된다.</span><br><br><span class=\"Title\">요람의 레퀴엠</span></span><br>지속 시간은 25초이다. 지속 기간 동안, 파티 내 릴리를 제외한 캐릭터가 <span style=\"color:#ffd12f;\" class=\"font-bold\">변주 스킬</span> 발동 시, 1스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「꿈내음」</span>을 획득하고, 릴리가 등장 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">요람의 레퀴엠</span>이 제거된다.</span><br><br><span class=\"Title\">꿈내음</span></span><br>스택 최대치는 4스택이다. 1스택 당 파티 내 모든 캐릭터의 공격력을 증가시킨다. 릴리 자신의 공명 효율이 190%를 초과할 경우, 초과한 공명 효율 1% 당 공격력을 0.1% 증가시키고, 최대 7%까지 증가시킨다. 릴리가 등장 시 해당 효과가 제거되고, <span style=\"color:#ffd12f;\" class=\"font-bold\">요람의 레퀴엠</span> 지속 시간 종료 시에도 해당 효과가 제거된다</div>",
+      "name": "공명 해방: 꿈결의 요람으로"
+    },
+    "outroAttacks": {
+      "description": "<div>파티 내 캐릭터의 전체 피해가 25% 부스트되고, 30초간 지속된다</div>",
+      "name": "반주 스킬: 향이여, 피어나라"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">공명 스킬 · 악몽의 조율</span></span><br>릴리의 강공격은 기본적으로 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span>에 처해있다. 강공격이 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span>일 시, 공명 스킬을 짧게 누르면 주변 목표에게 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 스킬 발동 후 강공격은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span>으로 전환된다.<br>해당 스킬과 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 단꿈의 조율</span>은 같은 쿨타임을 공유한다.</span><br><br><span class=\"Title\">공명 스킬 · 단꿈의 조율</span></span><br>강공격이 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 악몽</span>일 시, 공명 스킬을 짧게 누르면 주변 목표에게 <span style=\"color:#f8e56cff;\">회절 피해</span>를 입힌다. 스킬 발동 후 강공격은 <span style=\"color:#ffd12f;\" class=\"font-bold\">강공격 · 꿈으로 엮은 동화</span>로 전환된다.<br>해당 스킬과 <span style=\"color:#ffd12f;\" class=\"font-bold\">공명 스킬 · 악몽의 조율</span>은 같은 쿨타임을 공유한다</div>",
+      "name": "공명 스킬: 꿈결의 조율"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 권총"
+    }
+  },
+  "teamBuffs": {
+    "DreamAroma": {
+      "details": "스택 최대치는 4스택이다. 1스택 당 파티 내 모든 캐릭터의 공격력을 증가시킨다. 릴리 자신의 공명 효율이 190%를 초과할 경우, 초과한 공명 효율 1% 당 공격력을 0.1% 증가시키고, 최대 7%까지 증가시킨다."
+    },
+    "OutroSkillBloomingFragrance": {
+      "details": "<div>파티 내 캐릭터의 전체 피해가 25% 부스트되고, 30초간 지속된다</div>",
+      "name": "Outro Skill: 향이여, 피어나라"
+    },
+    "SilveredDreamATK": {
+      "details": "릴리 자신의 공명 효율이 190%를 초과할 경우, 초과한 공명 효율 1% 당 공격력을 0.1% 증가시키고, 최대 7%까지 증가시키며, 최대 4스택의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「합일 버프」</span>에 적용된다."
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "attacks": {
+    "DodgeCounterDMG2": "Daño de Contraataque evasivo",
+    "HeavyAttackDMG2": "Daño de ATQ cargado",
+    "MidAirAttackDMG2": "Daño de ATQ aéreo"
+  },
+  "buffs": {
+    "IncineratingWill": {
+      "details": "<div>El daño infligido por Danjin a los objetivos marcados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Voluntad incineradora</span> se incrementa en un 20%.</div>",
+      "name": "Voluntad incineradora"
+    },
+    "InherentSkillCrimsonLight": {
+      "details": "<div>El daño de la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión Carmesí</span> activada por <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo: Sombras de rubí</span> aumenta en un 20%. El coste de PS y Flor rubí que se restauran se duplican.</div>",
+      "name": "Habilidad inherente: Luz carmesí"
+    },
+    "InherentSkillOverflow": {
+      "details": "<div>Después de lanzar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Pulso Sanguíneo</span>, el daño de Ataque cargado de Danjin se incrementa por 30% durante 5 s.</div>",
+      "name": "Habilidad inherente: Desbordamiento"
+    }
+  },
+  "chains": {
+    "SequenceNode1": {
+      "details": "<div>Cuando Danjin ataca a un objetivo con la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Voluntad incineradora</span>, su ATQ aumenta un 5% durante 6 s, acumulándose hasta 6 veces. Danjin pierde 1 acumulaciones de este efecto cada vez que recibe daño.</div>"
+    },
+    "SequenceNode2": {
+      "details": "<div>Cuando Danjin ataca a un objetivo con la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Voluntad incineradora</span>, el daño infligido aumenta un 20% adicional.</div>"
+    },
+    "SequenceNode3": {
+      "details": "<div>La Bonif. de daño de Liberación de resonancia aumenta un 30%.</div>"
+    },
+    "SequenceNode6": {
+      "details": "<div>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Hendidura del caos</span> aumenta el ATQ de todos los personajes del equipo en un 20% durante 20 s.</div>"
+    }
+  },
+  "name": "Danjin",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Ataque básico</span></span><br>Danjin realiza hasta 3 ataques consecutivos, causando <span style=\"color:#fcc4db;\">Destrucción Daño</span>.<br> </span><br><br><span class=\"Title\">Ataque cargado</span></span><br>Danjin combina su Forte con la espada en su mano y consume resistencia para lanzar ataques consecutivos, causando <span style=\"color:#fcc4db;\">Destrucción Daño</span>.<br> </span><br><br><span class=\"Title\">Ataque aéreo</span></span><br>Consume resistencia para realizar un Ataque descendente en el aire, causando <span style=\"color:#fcc4db;\">Destrucción Daño</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después de una <span style=\"color:#ffd12f;\" class=\"font-bold\">Esquiva</span> exitosa para lanzar un ATQ, causando <span style=\"color:#fcc4db;\">Destrucción Daño</span>.<br> </span><br><br><span class=\"Title\">Contraataque evasivo: Sombras de rubí</span></span><br>Después de un exitoso Contraataque evasivo, Danjin puede usar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Fragmento carmesí</span> para realizar Habilidad de resonancia: <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión carmesí</span>.</div>",
+      "name": "Ataque normal: Ejecución"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Ataque cargado: Hendidura del caos</span></span><br>Después de acumular 60 \"Flor rubí\", mantén pulsado <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> para consumir todas las \"Flor rubí\" y lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Hendidura del caos</span>, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span> considerado como daño de Ataque cargado, y restaurar PS para Danjin.<br>Si la \"Flor rubí\" actual supera 120, esta habilidad consume 120 \"Flor rubí\" para aumentar el multiplicador de daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Hendidura del caos</span> y <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor de dispersión</span> realizados esta vez.<br> </span><br><br><span class=\"Title\">Ataque cargado: Flor de dispersión</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico</span> después del Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Hendidura del caos</span> para lanzar el Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Flor de dispersión</span> atacando al objetivo e infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>, considerado como daño de Ataque cargado.<br> </span><br><br><span class=\"Title\">Flor rubí</span></span><br>Danjin puede tener hasta 120 Flores rubí.<br>Danjin obtiene \"Flor rubí\" al usar la Habilidad de resonancia <span style=\"color:#ffd12f;\" class=\"font-bold\">Fragmento carmesí</span>.</div>",
+      "name": "Circuito del Forte: Vigilia serena"
+    },
+    "introAttacks": {
+      "description": "<div>Con una determinación inquebrantable, Danjin desata un golpe, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.</div>",
+      "name": "Habilidad Intro: Vindicación"
+    },
+    "liberationAttacks": {
+      "description": "<div>La ira de Danjin se intensifica mientras ella agita frenéticamente sus espadas dobles, realizando múltiples ataques consecutivos rápidos, y 1 ataque de Estallido escarlata, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.</div>",
+      "name": "Liberación de resonancia: Flor carmesí"
+    },
+    "outroAttacks": {
+      "description": "<div>El personaje entrante tiene su daño de Destrucción amplificado en un 23% durante 14 s o hasta que se cambie.</div>",
+      "name": "Habilidad Outro: Lúmenes"
+    },
+    "skillAttacks": {
+      "description": "<div>Al lanzar <span style=\"color:#ffd12f;\" class=\"font-bold\">Voluntad incineradora</span>, cada ataque consume 3% de los PS máx. de Danjin. Cuando los PS de Danjin son menos de 1%, esto ya no consume PS.<br> </span><br><br><span class=\"Title\">Brillo carmín</span></span><br>Danjin ataca al objetivo, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br> </span><br><br><span class=\"Title\">Erosión carmesí</span></span><br>Después de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico II</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">Contraataque evasivo</span> o Habilidad Intro <span style=\"color:#ffd12f;\" class=\"font-bold\">Vindicación</span>, pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> para realizar hasta 2 golpes consecutivos, infligiendo <span style=\"color:#fcc4db;\">Daño Destrucción</span>.<br>Cuando <span style=\"color:#ffd12f;\" class=\"font-bold\">Erosión carmesí II</span> golpea a un objetivo, aplica <span style=\"color:#ffd12f;\" class=\"font-bold\">Voluntad incineradora</span> a este.<br> </span><br><br><span class=\"Title\">Voluntad incineradora</span></span><br>El daño infligido por Danjin a los objetivos marcados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Voluntad incineradora</span> se incrementa en un 20%.<br> </span><br><br><span class=\"Title\">Pulso sanguíneo</span></span><br>Pulsa <span style=\"color:#ffd12f;\" class=\"font-bold\">Habilidad de resonancia</span> después de <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico III</span> para realizar hasta 3 ataques consecutivos, infligiendo <span style=\"color:#fcc4db;\">daño Destrucción</span>.</div>",
+      "name": "Habilidad de resonancia: Fragmento carmesí"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Cuando el <span style=\"color:#ffd12f;\" class=\"font-bold\">Nivel de Desentono</span> del objetivo está lleno, se puede ejecutar <span style=\"color:#ffd12f;\" class=\"font-bold\">Ruptura de Tonalidad</span> contra él.</div>",
+      "name": "Ruptura de Tonalidad: Espada"
+    }
+  },
+  "teamBuffs": {
+    "Duality": {
+      "details": "<div>El personaje entrante tiene su daño de Destrucción amplificado en un 23% durante 14 s o hasta que se cambie.</div>",
+      "name": "Lúmenes"
+    },
+    "SequenceNode6BloodiedJade": {
+      "details": "<div>El Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Hendidura del caos</span> aumenta el ATQ de todos los personajes del equipo en un 20% durante 20 s.</div>",
+      "name": "Sequence Node 6: Jade ensangrentado"
+    }
+  }
+}

@@ -29,7 +29,8 @@
           Cancel
         </button>
       </template>
-      <template v-else>
+      <!-- Nothing to name when the team is unsaved and truly empty (#758). -->
+      <template v-else-if="activeTeam || !liveTeamEmpty">
         <span class="text-sm opacity-70">Team:</span>
         <span class="text-sm font-bold truncate max-w-[16rem]" data-test-current-team-label>{{ currentTeamName }}</span>
         <template v-if="activeTeam">
@@ -65,6 +66,14 @@
           data-test-current-team-save-as-new
           @click="startSave">
           Save as new
+        </button>
+        <button
+          type="button"
+          class="btn btn-sm"
+          :disabled="!activeTeam && liveTeamEmpty"
+          data-test-current-team-new
+          @click="startNewTeam">
+          New team
         </button>
         <button
           type="button"
@@ -115,11 +124,34 @@
     <p v-if="query && !anySearchMatch" class="text-sm opacity-50 text-center py-8">No buffs match "{{ query }}".</p>
 
     <!-- Teammate 1 -->
-    <div class="bg-base-200 border border-base-300 rounded-xl mb-3">
+    <div
+      class="bg-base-200 border border-base-300 rounded-xl mb-1 transition"
+      :class="[
+        teammateDropIndex === 0 && teammateDragIndex !== null && teammateDragIndex !== 0 ? 'ring-2 ring-primary' : '',
+        teammateDragIndex === 0 ? 'opacity-40' : '',
+      ]"
+      data-test-team-buffs-teammate-card="1"
+      @dragover.prevent="onTeammateDragOver(0, $event)"
+      @dragenter.prevent="onTeammateDragEnter(0)"
+      @drop.prevent="onTeammateDrop(0)">
       <div
         class="p-3 flex items-center gap-3"
         :class="{ 'cursor-pointer': selectedCharacter1 }"
         @click="selectedCharacter1 && (openTeam1 = !openTeam1)">
+        <span
+          v-if="selectedCharacter1"
+          class="inline-flex items-center justify-center w-5 h-10 -ml-1 -mr-1 shrink-0 rounded cursor-grab active:cursor-grabbing text-base-content/50 hover:text-base-content select-none"
+          draggable="true"
+          :aria-label="`Drag ${partyMember1DisplayName} to swap teammates`"
+          title="Drag to swap teammates"
+          data-test-team-buffs-teammate-handle="1"
+          @click.stop
+          @dragstart="onTeammateHandleDragStart(0, $event)"
+          @dragend="onTeammateDragEnd">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4 pointer-events-none" aria-hidden="true">
+            <path d="M7 4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM7 10a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM7 16a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 10a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 16a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" />
+          </svg>
+        </span>
         <AppHoverZoomAvatar
           class="team-buffs-workspace__avatar shrink-0"
           :class="{
@@ -167,6 +199,7 @@
             <BuffRow
               v-for="def in section1"
               :key="def.key"
+              :text-source="{ kind: 'character', characterKey: selectedCharacter1 }"
               :ref="(el) => setRowRef(def.key, el)"
               :def="def"
               :enabled="isBuffEnabled(def)"
@@ -196,12 +229,50 @@
         @character-browser:chosen-character="handlePartyMember1Chosen" />
     </div>
 
+    <!-- Issue #760: swap teammates without dragging (touch, keyboard). -->
+    <div class="flex justify-center mb-1">
+      <button
+        type="button"
+        class="btn btn-ghost btn-xs gap-1 font-normal opacity-80"
+        :disabled="!selectedCharacter1 && !selectedCharacter2"
+        data-test-team-buffs-swap-teammates
+        @click="swapTeammates">
+        <svg class="size-3.5 rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 4l-4 4 4 4M3 8h14M17 20l4-4-4-4M21 16H7" />
+        </svg>
+        Swap teammates
+      </button>
+    </div>
+
     <!-- Teammate 2 -->
-    <div class="bg-base-200 border border-base-300 rounded-xl mb-3">
+    <div
+      class="bg-base-200 border border-base-300 rounded-xl mb-3 transition"
+      :class="[
+        teammateDropIndex === 1 && teammateDragIndex !== null && teammateDragIndex !== 1 ? 'ring-2 ring-primary' : '',
+        teammateDragIndex === 1 ? 'opacity-40' : '',
+      ]"
+      data-test-team-buffs-teammate-card="2"
+      @dragover.prevent="onTeammateDragOver(1, $event)"
+      @dragenter.prevent="onTeammateDragEnter(1)"
+      @drop.prevent="onTeammateDrop(1)">
       <div
         class="p-3 flex items-center gap-3"
         :class="{ 'cursor-pointer': selectedCharacter2 }"
         @click="selectedCharacter2 && (openTeam2 = !openTeam2)">
+        <span
+          v-if="selectedCharacter2"
+          class="inline-flex items-center justify-center w-5 h-10 -ml-1 -mr-1 shrink-0 rounded cursor-grab active:cursor-grabbing text-base-content/50 hover:text-base-content select-none"
+          draggable="true"
+          :aria-label="`Drag ${partyMember2DisplayName} to swap teammates`"
+          title="Drag to swap teammates"
+          data-test-team-buffs-teammate-handle="2"
+          @click.stop
+          @dragstart="onTeammateHandleDragStart(1, $event)"
+          @dragend="onTeammateDragEnd">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4 pointer-events-none" aria-hidden="true">
+            <path d="M7 4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM7 10a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM7 16a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 10a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM15 16a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" />
+          </svg>
+        </span>
         <AppHoverZoomAvatar
           class="team-buffs-workspace__avatar shrink-0"
           :class="{
@@ -249,6 +320,7 @@
             <BuffRow
               v-for="def in section2"
               :key="def.key"
+              :text-source="{ kind: 'character', characterKey: selectedCharacter2 }"
               :ref="(el) => setRowRef(def.key, el)"
               :def="def"
               :enabled="isBuffEnabled(def)"
@@ -307,6 +379,7 @@
             <BuffRow
               v-for="def in sectionEcho"
               :key="def.key"
+              :text-source="{ kind: 'echo' }"
               :ref="(el) => setRowRef(def.key, el)"
               :def="def"
               :enabled="isBuffEnabled(def)"
@@ -357,6 +430,7 @@
             <BuffRow
               v-for="def in sectionWeapon"
               :key="def.key"
+              :text-source="{ kind: 'weapon', weaponKey: teamBuffWeaponKey(def.imageUrl) }"
               :ref="(el) => setRowRef(def.key, el)"
               :def="def"
               :enabled="isBuffEnabled(def)"
@@ -455,11 +529,13 @@
 </template>
 
 <script setup lang="ts">
+import { teamBuffText, teamBuffWeaponKey, type TeamBuffSource } from "../i18n/teamBuffText";
+import { characterDisplayName } from "../i18n/displayNames";
 import { computed, nextTick, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import WorkspaceSplitLayout from "./characterWorkspace/WorkspaceSplitLayout.vue";
 import { buffsByCharacter, allEchoBuffs, allWeaponTeamBuffs } from "../buffs/index.ts";
-import { allCharactersList, getCharacterRosterDisplayName } from "../characters/characters.ts";
+import { allCharactersList } from "../characters/characters.ts";
 import AppHoverZoomAvatar from "./AppHoverZoomAvatar.vue";
 import WorkspaceCharacterBrowser from "./characterWorkspace/WorkspaceCharacterBrowser.vue";
 import BuffRow from "./teamBuffsWorkspace/TeamBuffsWorkspaceRow.vue";
@@ -474,6 +550,7 @@ import {
 } from "../buffs/teamBuffs";
 import { buffIsPossibleForTeam, buffIsUsed, buffMatchesSearch, resolveHideImpossible } from "../buffs/buffFilters";
 import { useFilterPanelOpen } from "../composables/useFilterPanelOpen";
+import { setDragPreview, useDragReorder } from "../composables/useDragReorder";
 import { getRealisticMaxStacks } from "../characters/effectiveBuffStacks";
 import TeamBuffsRecommendedTeams, { type UseTeamRequest } from "./teamBuffsWorkspace/TeamBuffsRecommendedTeams.vue";
 import TeamBuffsMyTeams, { type MyTeamsEntry } from "./teamBuffsWorkspace/TeamBuffsMyTeams.vue";
@@ -730,10 +807,13 @@ function activeCount(defs: PartyBuffDef[]): number {
   return defs.filter(isBuffEnabled).length;
 }
 
-function trayEntriesFor(defs: PartyBuffDef[]) {
+function trayEntriesFor(defs: PartyBuffDef[], source: TeamBuffSource | ((def: PartyBuffDef) => TeamBuffSource)) {
   return defs.filter(isBuffEnabled).map((def) => ({
     key: def.key,
-    label: def.name.replace(/^Sequence Node \d+: /, "").replace(/^Outro( Skill)?:\s*/, ""),
+    // In the chosen language (#783 PR 3e).
+    label: teamBuffText(typeof source === "function" ? source(def) : source, def)
+      .name.replace(/^Sequence Node \d+: /, "")
+      .replace(/^Outro( Skill)?:\s*/, ""),
     contributions: resolvedContributions(def),
   }));
 }
@@ -749,16 +829,16 @@ const activeTrayGroups = computed(() =>
       id: "team1",
       label: partyMember1DisplayName.value,
       image: selectedCharacter1.value ? getCharacterImage(selectedCharacter1.value) : null,
-      entries: trayEntriesFor(char1Buffs.value),
+      entries: trayEntriesFor(char1Buffs.value, { kind: "character", characterKey: selectedCharacter1.value }),
     },
     {
       id: "team2",
       label: partyMember2DisplayName.value,
       image: selectedCharacter2.value ? getCharacterImage(selectedCharacter2.value) : null,
-      entries: trayEntriesFor(char2Buffs.value),
+      entries: trayEntriesFor(char2Buffs.value, { kind: "character", characterKey: selectedCharacter2.value }),
     },
-    { id: "echo", label: "Echo Buffs", image: null, entries: trayEntriesFor(echoBuffList) },
-    { id: "weapon", label: "Weapon Buffs", image: null, entries: trayEntriesFor(weaponTeamBuffList) },
+    { id: "echo", label: "Echo Buffs", image: null, entries: trayEntriesFor(echoBuffList, { kind: "echo" }) },
+    { id: "weapon", label: "Weapon Buffs", image: null, entries: trayEntriesFor(weaponTeamBuffList, (def) => ({ kind: "weapon", weaponKey: teamBuffWeaponKey(def.imageUrl) })) },
   ].filter((group) => group.entries.length > 0),
 );
 
@@ -833,7 +913,7 @@ const { showToast } = useToast();
 async function handleResetAll() {
   const saved = activeTeam.value;
   const confirmed = await confirm(
-    `Reset all team buffs for ${getCharacterRosterDisplayName(props.character)}?` +
+    `Reset all team buffs for ${characterDisplayName(props.character)}?` +
       (saved ? ` Your saved team "${saved.name}" won't change.` : ""),
     {
       title: "Reset team buffs",
@@ -899,25 +979,42 @@ watch(
   () => cancelName(),
 );
 
+/**
+ * Before replacing the live team: false when the player cancels. Asks only
+ * when the current team is unsaved and not empty; a saved current team is
+ * already synced, so nothing is lost by switching.
+ */
+async function keepUnsavedTeam(action: string): Promise<boolean> {
+  if (activeTeam.value || liveTeamEmpty.value) return true;
+  const choice = await ask(`${action} replaces your current teammates and buffs. Save them as a team first?`, {
+    title: "Your current team isn't saved",
+    confirmLabel: "Save first",
+    discardLabel: "Discard",
+    cancelLabel: "Cancel",
+  });
+  if (choice === "cancel") return false;
+  if (choice === "confirm") characterStore.saveTeam(props.character, liveDefaultName());
+  return true;
+}
+
 async function applySavedTeam(teamId: string) {
   const target = savedTeams.value.find((team) => team.id === teamId);
   if (!target) return;
-  // A saved current team is already synced, so nothing is lost by switching.
-  if (!activeTeam.value && !liveTeamEmpty.value) {
-    const choice = await ask(
-      `Applying "${target.name}" replaces your current teammates and buffs. Save them as a team first?`,
-      {
-        title: "Your current team isn't saved",
-        confirmLabel: "Save first",
-        discardLabel: "Discard",
-        cancelLabel: "Cancel",
-      },
-    );
-    if (choice === "cancel") return;
-    if (choice === "confirm") characterStore.saveTeam(props.character, liveDefaultName());
-  }
+  if (!(await keepUnsavedTeam(`Applying "${target.name}"`))) return;
   cancelName();
   characterStore.applyTeam(props.character, teamId);
+}
+
+// Issue #758: start an empty, unsaved team. Same result as Reset all, but
+// asks to save an unsaved team first instead of a plain confirm.
+async function startNewTeam() {
+  const saved = activeTeam.value;
+  if (!(await keepUnsavedTeam("Starting a new team"))) return;
+  cancelName();
+  characterStore.clearAllTeamBuffs(props.character);
+  if (saved) {
+    showToast(`Started a new team. "${saved.name}" wasn't changed.`);
+  }
 }
 
 async function deleteSavedTeam(teamId: string) {
@@ -939,7 +1036,7 @@ function memberSummary(key: string | null) {
   if (!key) return null;
   return {
     key,
-    name: getCharacterRosterDisplayName(key),
+    name: characterDisplayName(key),
     rarity: allCharactersList.find((c) => c.key === key)?.rarity ?? null,
   };
 }
@@ -950,7 +1047,7 @@ const myTeamsEntries = computed<MyTeamsEntry[]>(() =>
       buffsByCharacter: buffsByCharacterIndex,
       echoBuffs: echoBuffList,
       weaponBuffs: weaponTeamBuffList,
-      displayName: getCharacterRosterDisplayName,
+      displayName: (key: string) => characterDisplayName(key),
       modifierLabel: getModifierLabel,
     });
     return {
@@ -1008,10 +1105,10 @@ const partyMemberBrowser2Ref = ref<{
 } | null>(null);
 
 const partyMember1DisplayName = computed(() =>
-  selectedCharacter1.value ? getCharacterRosterDisplayName(selectedCharacter1.value) : "",
+  selectedCharacter1.value ? characterDisplayName(selectedCharacter1.value) : "",
 );
 const partyMember2DisplayName = computed(() =>
-  selectedCharacter2.value ? getCharacterRosterDisplayName(selectedCharacter2.value) : "",
+  selectedCharacter2.value ? characterDisplayName(selectedCharacter2.value) : "",
 );
 
 const partyMember1Rarity = computed(() => {
@@ -1035,7 +1132,7 @@ function openPartyMember2Browser() {
 const settingsStore = useSettingsStore();
 const showRecommendedTeams = computed(() => isRecommendedTeamsEnabled(settingsStore));
 const recommendedTeams = computed(() => getRecommendedTeams(props.character, props.suggestedTeams));
-const mainCharacterName = computed(() => getCharacterRosterDisplayName(props.character));
+const mainCharacterName = computed(() => characterDisplayName(props.character));
 // Each teammate's sequence and signature weapon, remembered across characters.
 const teammateCopies = computed(() => {
   const saved = (settingsStore.config as { teammateCopies?: unknown })?.teammateCopies;
@@ -1084,6 +1181,44 @@ function clearCharacter1() {
 }
 function clearCharacter2() {
   selectedCharacter2.value = null;
+}
+
+// Issue #760: swap the two teammates, by dragging one card's handle onto the
+// other or with the Swap teammates button. Both slots are read the same way
+// by the calculator, so numbers don't change; one write, so a saved team in
+// use syncs once. Each card's open/closed state goes with its teammate.
+function swapTeammates() {
+  const first = selectedCharacter1.value;
+  const second = selectedCharacter2.value;
+  if (!first && !second) return;
+  void setCharacterData(props.character, { teamBuffs: { selectedCharacter1: second, selectedCharacter2: first } });
+  const wasOpen1 = openTeam1.value;
+  openTeam1.value = openTeam2.value;
+  openTeam2.value = wasOpen1;
+}
+
+const {
+  dragIndex: teammateDragIndex,
+  dropIndex: teammateDropIndex,
+  onDragStart: onTeammateDragStart,
+  onDragEnter: onTeammateDragEnter,
+  onDragOver: onTeammateDragOver,
+  onDrop: onTeammateDrop,
+  onDragEnd: onTeammateDragEnd,
+} = useDragReorder(() => swapTeammates());
+
+function onTeammateHandleDragStart(index: number, event: DragEvent) {
+  // Must set dataTransfer during dragstart on the draggable node (esp. Safari/Firefox)
+  if (event.dataTransfer) {
+    event.dataTransfer.effectAllowed = "move";
+    event.dataTransfer.setData("text/plain", String(index));
+  }
+  setDragPreview(
+    event,
+    (event.currentTarget as HTMLElement | null)?.closest<HTMLElement>("[data-test-team-buffs-teammate-card]"),
+    { maxHeight: 64 },
+  );
+  onTeammateDragStart(index);
 }
 
 function getCharacterImage(character: string) {

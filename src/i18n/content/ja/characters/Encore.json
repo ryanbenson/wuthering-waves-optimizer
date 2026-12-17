@@ -1,0 +1,89 @@
+{
+  "attacks": {
+    "CosmosDodgeCounterDMG": "黒メェ・回避反撃ダメージ",
+    "CosmosFrolickingStage1DMG": "黒メェ・茶番1段目ダメージ",
+    "CosmosFrolickingStage2DMG": "黒メェ・茶番2段目ダメージ",
+    "CosmosFrolickingStage3DMG": "黒メェ・茶番3段目ダメージ",
+    "CosmosHeavyAttackDMG": "黒メェ・重撃ダメージ",
+    "DodgeCounterDMG": "回避反撃ダメージ",
+    "HeavyAttackDMG": "重撃ダメージ",
+    "MidAirAttack": "空中攻撃",
+    "Stage1DMG": "1段目ダメージ",
+    "Stage2DMG": "2段目ダメージ",
+    "Stage3DMG": "3段目ダメージ",
+    "Stage4DMG": "4段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillAngryCosmos": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">黒メェ大暴走</span>発動中、アンコのHPが70%以上の時、ダメージが10%アップ。</div>",
+      "name": "固有スキル: 黒メェ怒った！"
+    },
+    "InherentSkillWooliesCheerDance": {
+      "details": "<div>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">アツアツ攻撃！</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">黒メェ・大暴れ</span>発動後、アンコの焦熱ダメージが10%アップ、10秒間持続。</div>",
+      "name": "固有スキル: メェメェ応援歌"
+    }
+  },
+  "chains": {
+    "SequenceNode1WoolysFairyTale": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>が敵に命中すると、焦熱ダメージが3%アップ、最大4スタック、6秒間持続。</div>",
+      "name": "メェの絵本"
+    },
+    "SequenceNode2SheepcountingLullaby": {
+      "details": "<div>通常攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">メェメェ</span>または共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">アツアツお迎え！</span>を発動すると、共鳴エネルギーを10Pt獲得し、10秒ごとに1回発動可能。</div>",
+      "name": "メェの子守唄"
+    },
+    "SequenceNode3FogTheBlackShores": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">白メェ・狂乱の炎</span>と重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">黒メェ・暴走の炎</span>のダメージ倍率が40%アップ。</div>",
+      "name": "迷霧？黒海岸！"
+    },
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">黒メェ・暴走の炎</span>を使う時、チーム内全員の焦熱ダメージが20%アップ、30秒間持続。</div>",
+      "name": "冒険？楽しい！"
+    },
+    "SequenceNode5HeroTakestheStage": {
+      "details": "<div>共鳴スキルのダメージ35%アップ。</div>",
+      "name": "騎士の登場だ！"
+    },
+    "SequenceNode6WooliesSavetheWorld": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">黒メェ大暴走</span>発動中、ダメージを与える度自身に【彷徨う子羊】を1スタック付与する。1スタックごとに攻撃力が5%アップ、10秒間持続、最大5スタック。</div>",
+      "name": "メェが、世界を救う！"
+    }
+  },
+  "name": "アンコ",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>メェメェを召喚し、最大4段の攻撃をさせ、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">通常攻撃・メェメェ</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>命中後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を再度行うと、敵に<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費し、メェメェに敵を攻撃させ、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>アンコがスタミナを消費し、空中から落下攻撃を行い、炎で周りを焼き払い、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>に成功後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、敵に<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: メェ、出撃！"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重撃・白メェ・狂乱の炎</span></span><br>【錯乱値】が満タンの時に<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>を使うと、アンコがすべての【錯乱値】を消費して錯乱状態に入る。錯乱状態では、アンコの被ダメージが70%軽減される。他のキャラクターに切り替えても、錯乱状態は終了しない。<br>錯乱状態終了後、<span style=\"color:#ffd12f;\" class=\"font-bold\">狂乱の炎</span>を発動し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは共鳴解放ダメージと見なされる。<br> </span><br><br><span class=\"Title\">重撃・黒メェ・暴走の炎</span></span><br>黒メェ大暴走発動中、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>を使うと、アンコがすべての【錯乱値】を消費して錯乱状態・黒メェに入る。錯乱状態・黒メェでは、アンコの被ダメージが70%軽減される。他のキャラクターに切り替えても、錯乱状態・黒メェは終了しない。<br>錯乱状態・黒メェ状態終了時は<span style=\"color:#ffd12f;\" class=\"font-bold\">暴走の炎</span>を発動し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは共鳴解放ダメージと見なされる。<br> </span><br><br><span class=\"Title\">錯乱値獲得方法</span></span><br>【錯乱値】は最大100Pt。<br>基本攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">【メェ、出撃！】</span>で敵に命中すると、【錯乱値】を回復。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">【アツアツ攻撃！】</span>で敵に命中すると、【錯乱値】を回復。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">【アツアツお迎え！】</span>で敵に命中すると、【錯乱値】を回復。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">【メェ、助けて！】</span>で敵に命中すると、【錯乱値】を回復。<br>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">【黒メェ大暴走】</span>発動中に敵に命中すると、【錯乱値】を回復。</div>",
+      "name": "共鳴回路: 黒メェと白メェ"
+    },
+    "introAttacks": {
+      "description": "<div>黒メェと空中から落下して敵を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: メェ、助けて！"
+    },
+    "liberationAttacks": {
+      "description": "<div>暴走した黒メェが出現し、敵を攻撃開始。<br> </span><br><br><span class=\"Title\">【通常攻撃・黒メェ・茶番】</span></span><br>【黒メェ大暴走】発動中、<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">【黒メェ・茶番】</span>に代わり、最大4段の攻撃で<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。<br> </span><br><br><span class=\"Title\">【黒メェ・重撃】</span></span><br>【黒メェ大暴走】発動中、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">黒メェ・重撃</span>に代わる。スタミナを消費し、メェメェに敵を全力で攻撃させ、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは重撃ダメージと見なされる。<br> </span><br><br><span class=\"Title\">【共鳴スキル：黒メェ・大暴れ】</span></span><br>【黒メェ大暴走】発動中、<span style=\"color:#ffd12f;\" class=\"font-bold\">【アツアツ攻撃！】</span>は<span style=\"color:#ffd12f;\" class=\"font-bold\">【黒メェ・大暴れ】</span>に代わり、暴走する炎で敵を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは共鳴スキルダメージと見なされる。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br>【黒メェ大暴走】発動中、<span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>に成功後、一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、敵を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。このダメージは通常攻撃ダメージと見なされる。</div>",
+      "name": "共鳴解放: 黒メェ大暴走"
+    },
+    "outroAttacks": {
+      "description": "<div>スキルの目標を中心に、半径3メートルの炎を生成する。炎は範囲内の敵を継続的に燃やし、1.5秒ごとに、アンコの攻撃の176.76%の<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与え、持続時間6秒。</div>",
+      "name": "終奏スキル: アツアツステージ！"
+    },
+    "skillAttacks": {
+      "description": "<div><span class=\"Title\">アツアツ攻撃！</span></span><br>白メェと黒メェを召喚し、灼熱光線で敵を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">アツアツお迎え！</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">アツアツ攻撃！</span>発動直後に<br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鳴スキル</span>を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">アツアツお迎え！</span>を使って敵を攻撃し、<span style=\"color:#fbcaad;\">焦熱ダメージ</span>を与える。</div>",
+      "name": "共鳴スキル: アツアツ攻撃！"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・増幅器"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode4AdventureLetsgo": {
+      "details": "<div>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">黒メェ・暴走の炎</span>を使う時、チーム内全員の焦熱ダメージが20%アップ、30秒間持続。",
+      "name": "Sequence Node 4: 冒険？楽しい！"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "DodgeCounterDMG": "Ausweichangriffsschaden",
+    "HeavyAttackDMG": "Schwerer Angriffsschaden",
+    "MidAirAttackDMG": "Luftangriffsschaden"
+  },
+  "buffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>Während der Wirkungsdauer des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Schild</span> erhöht sich die VTD um 15%.</div>",
+      "name": "Angeborener Skill: Standhafte Verteidigung"
+    }
+  },
+  "chains": {
+    "SequenceNode1EssenseofTranquility": {
+      "details": "<div>Die durch den Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Kraftverschiebung</span> gewährte Schildstärke wird um 40% erhöht.</div>",
+      "name": "Gelassenes Gemüt"
+    },
+    "SequenceNode2SilentStrengthCR": {
+      "details": "<div>Die Krit. Rate und der Krit. SCH der Resonanzbefreiung <span style=\"color:#ffd12f;\" class=\"font-bold\">Unbeweglich</span> werden jeweils um 20% und 20% erhöht.</div>"
+    },
+    "SequenceNode3KeeneyedObserver": {
+      "details": "<div>Die Wirkungsdauer des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Schild</span> wird auf 30 Sek. verlängert.</div>",
+      "name": "Detailreichtum"
+    },
+    "SequenceNode4HeavyliftingDuty": {
+      "details": "<div>Wenn Taoqi erfolgreich Schweren Angriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Strategisches Parieren</span> auslöst, stellt sie 25% ihrer max. LP wieder her und erhöht ihre VTD um 50% für 5s. Dies kann einmal alle 15s ausgelöst werden.</div>",
+      "name": "Schwere Last"
+    },
+    "SequenceNode5BenevolentGuardian": {
+      "details": "<div>Der Schaden von Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Kraftverschiebung</span> wird um 50% erhöht. Wenn der Kraftkreislauf <span style=\"color:#ffd12f;\" class=\"font-bold\">Kraftverschiebung</span> ein Ziel trifft, werden 20 Pkt. Resonanzenergie wiederhergestellt.</div>",
+      "name": "Wohlwollender Wächter"
+    },
+    "SequenceNode6DefenderofPeace": {
+      "details": "<div>SCH vom Taoqis Standardangriff und Schweren Angriff wird um 40% erhöht, während der vom Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Schild</span> gewährte Schild hält.</div>",
+      "name": "Sicherheit der Stadtstaaten"
+    }
+  },
+  "name": "Taoqi",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">Standardangriff</span></span><br>Taoqi führt bis zu 4 kontinuierliche Angriffe aus und verursacht <span style=\"color:#fcc4db;\">Chaos-SCH</span>.<br> </span><br><br><span class=\"Title\">Schwerer Angriff</span></span><br>Taoqi verbraucht Ausdauer und tritt in den Zustand <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Verteidigung</span> ein.<br> </span><br><br><span class=\"Title\">Rocksteady-Verteidigung</span></span><br>Taoqis erlittener Schaden wird um 35% reduziert;<br>Wenn Taoqi während der <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Verteidigung</span> angegriffen wird, führt sie automatisch ein <span style=\"color:#ffd12f;\" class=\"font-bold\">Strategisches Parieren</span> aus;<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Strategisches Parieren</span> wird 3 Sek. nach der <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Verteidigung</span> automatisch ausgeführt. Wenn Taoqi angegriffen wird, während sie den Resonanzskill <span style=\"color:#ffd12f;\" class=\"font-bold\">Befestigte Verteidigung</span> ausführt, wird <span style=\"color:#ffd12f;\" class=\"font-bold\">Strategisches Parieren</span> automatisch ausgeführt.<br> </span><br><br><span class=\"Title\">Strategisches Parieren</span></span><br>Taoqi greift das Ziel an und verursacht <span style=\"color:#fcc4db;\">Chaos-SCH</span>.<br> </span><br><br><span class=\"Title\">Luftangriff</span></span><br>Taoqi verbraucht Ausdauer, um einen Luft-Sturzangriff auszuführen, der <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht.<br> </span><br><br><span class=\"Title\">Ausweichangriff</span></span><br>Verwende <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach einem erfolgreichen <span style=\"color:#ffd12f;\" class=\"font-bold\">Ausweichen</span>, um das Ziel anzugreifen und <span style=\"color:#fcc4db;\">Chaos-SCH</span> zu verursachen.</div>",
+      "name": "Normaler Angriff: Versteckte Klinge"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">Zeitzählungen</span></span><br>Wenn Taoqi „Auflösungskaliber“ besitzt, nutze <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nach dem Einsatz vom <span style=\"color:#ffd12f;\" class=\"font-bold\">Schweren Angriff: Strategisches Parieren</span> oder <span style=\"color:#ffd12f;\" class=\"font-bold\">Intro-Skill: Verteidigungsformation</span>, um <span style=\"color:#ffd12f;\" class=\"font-bold\">Zeitzählungen</span> einzusetzen und bis zu 3 aufeinanderfolgende Angriffe auszuführen, die <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursachen(gilt als Standardangriffsschaden).<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Zeitzählungen</span> verbrauchen beim Treffer 1 „Auflösungskaliber“, um einen Schild zu gewähren.<br>Nach dem Einsatz des Intro-Skills <span style=\"color:#ffd12f;\" class=\"font-bold\">Verteidigungsformation</span> kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Standardangriff</span> nutzen, um direkt <span style=\"color:#ffd12f;\" class=\"font-bold\">Zeitzählungen</span> auszuführen.</span><br><br><span class=\"Title\">Auflösungskaliber</span></span><br>Taoqi kann bis zu 3 Auflösungskaliber halten.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">Phase 4 des Standardangriffs</span> verbraucht alle Stapel <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Schild</span>, um so viele „Auflösungskaliber“ zu erhalten.<br>Solange <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Schild</span> vorhanden ist und der aktive Resonator angegriffen wird, wird 1 <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Schild</span> verbraucht und „Auflösungskaliber“ wiederhergestellt.<br>Nachdem der <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Schild</span> endet, verbraucht Taoqi alle verbleibenden Stapel von <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Schild</span>, um so viele „Auflösungskaliber“ zu erhalten.</div>",
+      "name": "Kraftkreislauf: Kraftverschiebung"
+    },
+    "introAttacks": {
+      "description": "<div>Greift das Ziel an und verursacht <span style=\"color:#fcc4db;\">Chaos-SCH</span>.</div>",
+      "name": "Intro-Skill: Verteidigungsformation"
+    },
+    "liberationAttacks": {
+      "description": "<div>Führe einen Angriff basierend auf Taoqis VTD auf das Ziel aus, was <span style=\"color:#fcc4db;\">Chaos-SCH</span> verursacht.</div>",
+      "name": "Resonanzbefreiung: Unbeweglich"
+    },
+    "outroAttacks": {
+      "description": "<div>Erhöht den Resonanzskill-SCH des als Nächstes eingewechselten Resonators um 38%. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Outro-Skill: Eiserner Wille"
+    },
+    "skillAttacks": {
+      "description": "<div>Taoqi verursacht <span style=\"color:#fcc4db;\">Chaos-SCH</span> bei umliegenden Zielen, erzeugt 3 „Rocksteady-Schild“ und stellt bei Taoqi LP wieder her.<br>Wenn beim Einsatz der <span style=\"color:#ffd12f;\" class=\"font-bold\">Befestigten Verteidigung</span> angegriffen wird, wird Standardangriff <span style=\"color:#ffd12f;\" class=\"font-bold\">Strategisches Parieren</span> automatisch ausgeführt.<br> </span><br><br><span class=\"Title\">Rocksteady-Schild</span></span><br>Wenn der aktive Resonator angegriffen wird, wird 1 „Rocksteady-Schild“ verbraucht, um diesmal den erlittenen Schaden zu reduzieren.</div>",
+      "name": "Resonanzskill: Befestigte Verteidigung"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>Erreicht das Ziel die max. <span style=\"color:#ffd12f;\" class=\"font-bold\">Verstimmungspunkte</span>, kannst du <span style=\"color:#ffd12f;\" class=\"font-bold\">Harmoniebruch</span> auf es anwenden.</div>",
+      "name": "Harmoniebruch: Breitschwert"
+    }
+  },
+  "teamBuffs": {
+    "InherentSkillSteadfastProtection": {
+      "details": "<div>Während der Wirkungsdauer des Resonanzskills <span style=\"color:#ffd12f;\" class=\"font-bold\">Rocksteady-Schild</span> erhöht sich die VTD um 15%.</div>",
+      "name": "Inherent Skill: Standhafte Verteidigung"
+    },
+    "IronWill": {
+      "details": "<div>Erhöht den Resonanzskill-SCH des als Nächstes eingewechselten Resonators um 38%. Dauer: 14 Sekunden oder bis sie ausgewechselt werden.</div>",
+      "name": "Eiserner Wille"
+    }
+  }
+}

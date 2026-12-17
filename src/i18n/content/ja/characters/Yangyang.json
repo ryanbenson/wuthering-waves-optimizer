@@ -1,0 +1,79 @@
+{
+  "attacks": {
+    "FeatherasBladeDodgeCounterDMG": "回避反撃ダメージ",
+    "FeatherasBladeHeavyAttackDMG": "重撃ダメージ",
+    "FeatherasBladeMidAirAttackDMG": "空中攻撃ダメージ",
+    "FeatherasBladeStage1DMG": "1段目ダメージ",
+    "FeatherasBladeStage2DMG": "2段目ダメージ",
+    "FeatherasBladeStage3DMG": "3段目ダメージ"
+  },
+  "buffs": {
+    "InherentSkillLazulineMercy": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">紺色礼賛</span>発動後、秧秧の気動ダメージが8%アップ、8秒間持続。</div>",
+      "name": "固有スキル: 慈しみ"
+    }
+  },
+  "chains": {
+    "SequenceNode1SapphireSkiesSoaringSparrows": {
+      "details": "<div>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">紺色礼賛</span>発動後、秧秧の気動ダメージが15%アップ、8秒間持続。</div>",
+      "name": "碧く透ける空色"
+    },
+    "SequenceNode2NestingTwigsinBeaksTheyHarrow": {
+      "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>が敵に命中すると、共鳴エネルギーを10Pt獲得する。20秒ごとに1回発動可能。</div>",
+      "name": "枝を咥える小鳥"
+    },
+    "SequenceNode3NatureSingsinSymphony": {
+      "details": "<div>共鳴スキルダメージが40%アップ。風の領域の引き寄せ効果強化、範囲が33%拡大。</div>",
+      "name": "止まない流れに"
+    },
+    "SequenceNode4CloseYourEyesandListenin": {
+      "details": "<div>空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">羽乱舞</span>のダメージが95%アップ。</div>",
+      "name": "耳を傾けよう"
+    },
+    "SequenceNode5WindsWhisperinHarmony": {
+      "details": "<div>共鳴解放<span style=\"color:#ffd12f;\" class=\"font-bold\">旋風</span>のダメージ85%アップ。</div>",
+      "name": "響き渡る緒風"
+    },
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">羽乱舞</span>発動後、チーム内全員の攻撃力が20%アップ、20秒間持続。</div>",
+      "name": "美しさに賛歌を"
+    }
+  },
+  "name": "秧秧",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">通常攻撃</span></span><br>最大4段で<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃</span></span><br>スタミナを消費し、前方へ突進し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">重撃・風の唄</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>発動後一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃・風の唄</span>を発動し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃</span></span><br>スタミナを消費し落下攻撃を行い、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">回避反撃</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">回避</span>成功後一定時間内に<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、敵を攻撃し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "基本攻撃: 羽の刃"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">重撃・風一閃</span></span><br>【流れる響き】が3Pt溜まった時に<span style=\"color:#ffd12f;\" class=\"font-bold\">重撃</span>または<span style=\"color:#ffd12f;\" class=\"font-bold\">回避反撃</span>発動後、<span style=\"color:#ffd12f;\" class=\"font-bold\">風一閃</span>を発動し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。<br> </span><br><br><span class=\"Title\">空中攻撃・羽乱舞</span></span><br>【流れる響き】が3Pt溜まった時、空中で<span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃</span>を使うと、すべての【流れる響き】を消費し、連続攻撃を行ってから空から急降下し、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。着地後、納刀攻撃を放ち、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。この攻撃は通常攻撃と見なされる。<br> </span><br><br><span class=\"Title\">流れる響き獲得方法</span></span><br>【流れる響き】は最大3Pt。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">通常攻撃4段目</span>で敵に命中すると【流れる響き】1Pt獲得。<br>重撃<span style=\"color:#ffd12f;\" class=\"font-bold\">風の唄</span>で敵に命中すると【流れる響き】1Pt獲得。<br>共鳴スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">流風</span>で敵に命中すると【流れる響き】1Pt獲得。<br>変奏スキル<span style=\"color:#ffd12f;\" class=\"font-bold\">紺色礼賛</span>を使うと【流れる響き】1Pt獲得。</div>",
+      "name": "共鳴回路: 音を乗せる軽羽"
+    },
+    "introAttacks": {
+      "description": "<div>迅刀で敵を吹っ飛ばし、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "変奏スキル: 紺色礼賛"
+    },
+    "liberationAttacks": {
+      "description": "<div>旋風を作り、周囲にいる敵をその中心に引き寄せ、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "共鳴解放: 旋風"
+    },
+    "outroAttacks": {
+      "description": "<div>次の登場キャラの共鳴エネルギーを継続的にチャージする。1秒ごとに共鳴エネルギーを4Ptチャージ、5秒間持続。</div>",
+      "name": "終奏スキル: 息継ぎ"
+    },
+    "skillAttacks": {
+      "description": "<div>迅刀を使って風を分け、周囲にいる敵をその中心に引き付け、<span style=\"color:#c7ffed\";>気動ダメージ</span>を与える。</div>",
+      "name": "共鳴スキル: 流風"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>目標の<span style=\"color:#ffd12f;\" class=\"font-bold\">【不協和値】</span>が最大まで溜まった時、<span style=\"color:#ffd12f;\" class=\"font-bold\">【協和破壊】</span>を発動することができる。</div>",
+      "name": "協和破壊・迅刀"
+    }
+  },
+  "teamBuffs": {
+    "SequenceNode6ATributetoLifesSweetHymn": {
+      "details": "<div>空中攻撃<span style=\"color:#ffd12f;\" class=\"font-bold\">羽乱舞</span>発動後、チーム内全員の攻撃力が20%アップ、20秒間持続。",
+      "name": "Sequence Node 6: 美しさに賛歌を"
+    }
+  }
+}

@@ -13,6 +13,15 @@
       </div>
     </div>
     <div class="collapse-content">
+      <!-- v3 UI: the same enemy panel as the calculator's Enemy tab (#529). -->
+      <EnemySettingsPanel
+        v-if="isV3Ui"
+        :model-value="props.modelValue"
+        :character-element="characterElement"
+        :team-elements="teamElements ?? []"
+        :status-relevance="statusRelevance"
+        @update:model-value="emit('update:modelValue', $event as TeamEnemySettingsValue)" />
+      <template v-else>
       <div
         class="card card-bordered shadow mb-6 overflow-hidden"
         data-test-team-rotation-enemy-preset-card>
@@ -23,14 +32,14 @@
                 selectedEnemyEntry?.imageUrl ??
                 'https://ryanbenson.github.io/wuthering-waves-assets/images/enemy.png'
               "
-              :alt="selectedEnemyEntry?.name"
+              :alt="selectedEnemyName ?? undefined"
               class="w-full h-full object-cover" />
           </figure>
           <div class="min-w-0 flex flex-col justify-center gap-2">
             <h4
-              v-if="selectedEnemyEntry?.name"
+              v-if="selectedEnemyName"
               class="font-bold text-lg text-primary my-0 py-0">
-              {{ selectedEnemyEntry?.name }}
+              {{ selectedEnemyName }}
             </h4>
             <p v-if="selectedEnemyEntry?.type" class="text-sm opacity-80">
               Type: {{ mapEnemyTypeToBrowserCategory(selectedEnemyEntry.type) }}
@@ -269,7 +278,7 @@
             v-model.number="electroFlareStacks"
             type="range"
             min="0"
-            max="13"
+            max="16"
             step="1"
             class="range range-xs"
             data-test-team-rotation-enemy-electro-flare-input />
@@ -305,13 +314,18 @@
             data-test-team-rotation-enemy-electro-rage-input />
         </div>
       </div>
+      </template>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { enemyDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import CalculatorEnemyBrowser from "./CalculatorEnemyBrowser.vue";
+import EnemySettingsPanel, { type EnemyStatusRelevance } from "./EnemySettingsPanel.vue";
+import { useSettingsStore } from "../stores/settings";
+import { isV3UiEnabled } from "../utils/uiVersion";
 import enemiesCatalog, {
   getEnemyResistFractionForElement,
   mapEnemyTypeToBrowserCategory,
@@ -341,7 +355,12 @@ const props = defineProps<{
   // Distinct attributes of the team's current members — which per-attribute
   // resistance sliders to show.
   teamElements?: string[];
+  // Which negative statuses any teammate's kit uses (v3 panel only).
+  statusRelevance?: EnemyStatusRelevance;
 }>();
+
+const settingsStore = useSettingsStore();
+const isV3Ui = computed(() => isV3UiEnabled(settingsStore));
 
 const ALL_RESIST_ELEMENTS = ["Aero", "Electro", "Fusion", "Glacio", "Havoc", "Physical", "Spectro"];
 
@@ -470,12 +489,17 @@ const selectedEnemyEntry = computed((): Enemy | null => {
   if (!k) return null;
   return enemiesCatalog[k] ?? null;
 });
+// The selected enemy's name in the chosen language (#783).
+const selectedEnemyName = computed(() =>
+  selectedEnemyEntry.value ? enemyDisplayName(enemyBrowserKey.value, selectedEnemyEntry.value.name) : null,
+);
+
 
 // Split across two lines (name, then the rest) rather than one long joined
 // string — a single line long enough to include the enemy's name plus all
 // metadata can run under the collapse-arrow icon on narrow/mobile widths.
 const enemySummaryName = computed(
-  () => selectedEnemyEntry.value?.name ?? "Enemy Settings",
+  () => selectedEnemyName.value ?? "Enemy Settings",
 );
 
 const enemySummaryMeta = computed(() => {
@@ -519,7 +543,8 @@ watch(
   () => props.characterElement,
   (element) => {
     const key = enemyBrowserKey.value;
-    if (!key || !element) return;
+    // The v3 panel does this itself.
+    if (isV3Ui.value || !key || !element) return;
     const entry = enemiesCatalog[key];
     if (!entry) return;
     enemyResist.value = getEnemyResistFractionForElement(entry.resist, element);

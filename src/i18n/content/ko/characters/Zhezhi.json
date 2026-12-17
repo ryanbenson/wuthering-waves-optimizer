@@ -1,0 +1,75 @@
+{
+  "attacks": {
+    "CreationsZenithDMG": "궁극 · 천재의 붓놀림 피해",
+    "InklitSpiritDMG": "재두루미 피해",
+    "NormalAttackDodgeCounterDMG": "회피 반격 피해",
+    "NormalAttackStage1DMG": "1단 피해",
+    "NormalAttackStage2DMG": "2단 피해",
+    "NormalAttackStage3DMG": "3단 피해",
+    "StrokeOfGeniusDMG": "천재의 붓놀림 피해"
+  },
+  "buffs": {
+    "InherentSkillCalligraphersTouch": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천재의 붓놀림</span> 혹은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">궁극 · 천재의 붓놀림</span> 발동 시, 공격력이 6% 증가되고, 최대 3스택 중첩이 가능하며, 27초간 지속된다</div>",
+      "name": "고유 스킬: 일필휘지"
+    }
+  },
+  "chains": {
+    "SequenceNode3ReflectionsGrace": {
+      "details": "<div>절지가 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">무형의 형상화</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천재의 붓놀림</span> 혹은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">궁극 · 천재의 붓놀림</span>을 발동할 시 공격력이 15% 증가되고, 최대 3스택 중첩이 가능하며, 27초간 지속된다</div>",
+      "name": "응물상형(應物象形)"
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>절지가 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">상상과 현실</span>을 발동할 시 파티 내 캐릭터의 공격력이 20% 증가되며, 30초간 지속된다</div>",
+      "name": "수류부채(隨類賦彩)"
+    },
+    "SequenceNode5CompositionsClue": {
+      "details": "<div>공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">상상과 현실</span>이 지속되는 동안, <span style=\"color:#ffd12f;\" class=\"font-bold\">재두루미</span> 3마리를 소환할 때마다 <span style=\"color:#ffd12f;\" class=\"font-bold\">재두루미</span> 1마리를 추가로 소환하여 협동 공격을 가하고 재두루미 피해량의 140%에 해당하는 피해를 입힐 수 있다. 해당 피해는 일반 공격 피해로 적용되고, 재두루미 소환 효과를 발생시키지 않는다</div>",
+      "name": "경영위치(經營位置)"
+    },
+    "SequenceNode6InfiniteLegacy": {
+      "details": "<div>공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천재의 붓놀림</span> 혹은 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">궁극 · 천재의 붓놀림</span>을 발동할 시 <span style=\"color:#ffd12f;\" class=\"font-bold\">흰두루미</span> 1마리를 추가로 소환하여 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천재의 붓놀림</span> 피해량의 120%에 해당하는 피해를 입힐 수 있으며, 해당 피해는 일반 공격 피해로 적용된다</div>",
+      "name": "전이모사(傳移模寫)"
+    }
+  },
+  "name": "절지",
+  "skills": {
+    "basicAttacks": {
+      "description": "<div><span class=\"Title\">일반 공격</span></span><br>최대 3단 연속 공격을 가하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">강공격</span></span><br>스태미나를 소모하여 목표를 공격하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다.<br>강공격은 일반 공격 단수를 중단시키지 않는다.<br> </span><br><br><span class=\"Title\">공중 공격</span></span><br>스태미나를 소모하여 공중에서 최대 2단 연속 공격을 가하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다.<br> </span><br><br><span class=\"Title\">회피 반격</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span>을 짧게 누르면 목표를 공격하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다</div>",
+      "name": "기본 공격: 수묵담채화"
+    },
+    "forteCircuitAttacks": {
+      "description": "<div><span class=\"Title\">두루미의 그림자</span></span><br>절지가 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">무형의 형상화</span> 혹은 강공격 <span style=\"color:#ffd12f;\" class=\"font-bold\">구성</span> 발동 시, 「영감」을 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자</span>를 소환할 수 있다.<br><span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자</span>는 <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자 · 좌</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자 · 중</span>, <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자 · 우</span>로 나뉘며, 각 유형은 최대 1개까지 존재할 수 있고, 15초간 지속된다.<br> </span><br><br><span class=\"Title\">강공격 · 구성</span></span><br>다음 5가지 조작을 수행할 때, 스태미나를 소모하여 해당 스킬을 발동하며, 목표에게 공격을 가하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힐 수 있다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격 3단</span> 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 길게 누르기<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">무형의 형상화</span> 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 짧게 누르기<br>· 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">천재의 붓놀림</span>, 공명 스킬 <span style=\"color:#ffd12f;\" class=\"font-bold\">궁극 · 천재의 붓놀림</span> 발동 후 일정 시간 내에 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 길게 누르기<br>· 공중 상태일 경우 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 길게 누르기<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">회피</span> 성공 후 <span style=\"color:#ffd12f;\" class=\"font-bold\">일반 공격</span> 길게 누르기<br>발동 시 절지가 30pt 이상의 「영감」을 보유하면, 「영감」 30pt를 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자 · 중</span>을 소환한다.<br> </span><br><br><span class=\"Title\">공명 스킬 · 천재의 붓놀림</span></span><br>절지의 주변에 <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자</span>가 있는 경우, 공명 스킬은 <span style=\"color:#ffd12f;\" class=\"font-bold\">천재의 붓놀림</span>으로 대체된다. <br>해당 스킬 발동 시:<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자</span> 위치로 이동하여 두루미의 그림자를 제거한 후, 흰두루미를 소환하여 목표를 공격하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히며, 해당 피해는 일반 공격 피해로 적용된다. 공중에 있는 <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자</span> 위치로 이동할 경우 공중 회피 횟수가 리셋된다.<br>· 「궁극」 1스택을 획득하게 되고, 8초간 지속되며, 최대 2스택 중첩이 가능하다.<br>· 공중에서 발동 가능하다.<br> </span><br><br><span class=\"Title\">공명 스킬 · 궁극 · 천재의 붓놀림</span></span><br>절지의 주변에 <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자 </span>가 있고 「궁극」 스택이 2스택일 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">천재의 붓놀림</span>은 <span style=\"color:#ffd12f;\" class=\"font-bold\">궁극 · 천재의 붓놀림</span>으로 대체된다.<br>해당 스킬 발동 시:<br>· 궁극이 모두 제거된다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자</span> 위치로 이동하여 두루미의 그림자를 제거한 후, 흰두루미를 소환하여 목표를 공격하여 더 높은 피해량의 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히며, 해당 피해는 일반 공격 피해로 적용된다. 동시에 절지의 일반 공격 피해 보너스를 18% 증가시키며, 27초간 지속된다. 공중에 있는 <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자</span> 위치로 이동할 경우 공중 회피 횟수가 리셋된다.<br>· 공중에서 발동 가능하다.<br> </span><br><br><span class=\"Title\">「영감」 획득 규칙</span></span><br>「영감」 최대 누적 가능: 90pt<br>기본 공격으로 피해를 입힐 시 「영감」을 회복할 수 있다.<br>변주 스킬 발동 시 「영감」을 회복할 수 있다</div>",
+      "name": "공명 회로: 명작의 탄생"
+    },
+    "introAttacks": {
+      "description": "<div>목표를 공격하여 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다</div>",
+      "name": "변주 스킬: 붓끝의 빛"
+    },
+    "liberationAttacks": {
+      "description": "<div>절지가 <span style=\"color:#ffd12f;\" class=\"font-bold\">재두루미</span>를 소환하여 전투를 지원한다.<br>공중 발동이 가능하다.<br> </span><br><br><span class=\"Title\">재두루미</span></span><br>파티 내의 출전 캐릭터가 피해를 입힐 경우, <span style=\"color:#ffd12f;\" class=\"font-bold\">재두루미</span>를 소환하여 목표에게 협동 공격을 가하고 <span style=\"color:#a2fbfc;\">응결 피해</span>를 입히며, 해당 피해는 일반 공격 피해로 적용된다.<br>· 피해를 입힌 후 3초 내에 초당 <span style=\"color:#ffd12f;\" class=\"font-bold\">재두루미</span> 1마리를 소환할 수 있으며, 해당 효과는 초당 1회 발생할 수 있다. 재두루미가 입힌 피해는 해당 효과를 발생시키지 않는다.<br>· <span style=\"color:#ffd12f;\" class=\"font-bold\">재두루미</span>는 초당 최대 1마리까지 소환할 수 있으며, 누적 21마리를 소환할 수 있다.<br>· 해당 효과는 30초간 지속되거나, <span style=\"color:#ffd12f;\" class=\"font-bold\">재두루미</span>가 소환 가능한 수량에 도달할 때까지 지속된다</div>",
+      "name": "공명 해방: 상상과 현실"
+    },
+    "outroAttacks": {
+      "description": "<div>다음 등장 캐릭터의 응결 피해를 20% 부스트하고, 공명 스킬 피해를 25% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다</div>",
+      "name": "반주 스킬: 글레이징 기법"
+    },
+    "skillAttacks": {
+      "description": "<div><span style=\"color:#a2fbfc;\">응결 피해</span>를 입힌다. 절지가 60pt 이상의 「영감」을 보유하면 「영감」 60pt를 소모하여 <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자 · 좌</span> 및 <span style=\"color:#ffd12f;\" class=\"font-bold\">두루미의 그림자 · 우</span>를 소환한다.<br>· 지상에서 짧게 누르면 지상에 두루미의 그림자가 소환된다.<br>· 지상에서 길게 누르거나 공중에서 짧게 누르면 공중에 두루미의 그림자가 소환된다</div>",
+      "name": "공명 스킬: 무형의 형상화"
+    },
+    "tuneBreakAttacks": {
+      "description": "<div>목표의 <span style=\"color:#ffd12f;\" class=\"font-bold\">「부조화 수치」</span>가 가득 찰 시, 해당 목표에게 <span style=\"color:#ffd12f;\" class=\"font-bold\">「조화도 파괴」</span>를 발동한다</div>",
+      "name": "조화도 파괴 · 증폭기"
+    }
+  },
+  "teamBuffs": {
+    "OutroSkillWhitening": {
+      "details": "<div>다음 등장 캐릭터의 응결 피해를 20% 부스트하고, 공명 스킬 피해를 25% 부스트하며, 14초간 지속된다."
+    },
+    "SequenceNode4HuesSpectrum": {
+      "details": "<div>절지가 공명 해방 <span style=\"color:#ffd12f;\" class=\"font-bold\">상상과 현실</span>을 발동할 시 파티 내 캐릭터의 공격력이 20% 증가되며, 30초간 지속된다</div>",
+      "name": "Sequence Node 4: 수류부채(隨類賦彩)"
+    }
+  }
+}
