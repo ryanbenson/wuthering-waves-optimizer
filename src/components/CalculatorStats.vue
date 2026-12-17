@@ -9,14 +9,14 @@
           <img
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/hp.png" />
         </td>
-        <td class="stat-name">HP</td>
+        <td class="stat-name">{{ statDisplayName("HP") }}</td>
         <td
           class="text-right"
           v-tooltip="{
             content: hpTooltipContent,
             html: true,
           }">
-          {{ displayInt(totalHp) }}
+          {{ formatInt(totalHp) }}
         </td>
       </tr>
       <tr
@@ -27,14 +27,14 @@
           <img
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/atk.png" />
         </td>
-        <td class="stat-name">ATK</td>
+        <td class="stat-name">{{ statDisplayName("ATK") }}</td>
         <td
           class="text-right"
           v-tooltip="{
             content: atkTooltipContent,
             html: true,
           }">
-          {{ displayInt(totalAtk) }}
+          {{ formatInt(totalAtk) }}
         </td>
       </tr>
       <tr
@@ -45,14 +45,14 @@
           <img
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/def.png" />
         </td>
-        <td class="stat-name">DEF</td>
+        <td class="stat-name">{{ statDisplayName("DEF") }}</td>
         <td
           class="text-right"
           v-tooltip="{
             content: defTooltipContent,
             html: true,
           }">
-          {{ displayInt(totalDef) }}
+          {{ formatInt(totalDef) }}
         </td>
       </tr>
       <tr
@@ -63,8 +63,8 @@
           <img
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/critrate.png" />
         </td>
-        <td class="stat-name">Crit Rate</td>
-        <td class="text-right">{{ displayPercentage(totalCritRate * 100) }}</td>
+        <td class="stat-name">{{ statDisplayName("Crit Rate") }}</td>
+        <td class="text-right">{{ formatPercent(totalCritRate * 100) }}</td>
       </tr>
       <tr
         class="stat-cd"
@@ -74,8 +74,8 @@
           <img
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/critdamage.png" />
         </td>
-        <td class="stat-name">Crit DMG</td>
-        <td class="text-right">{{ displayPercentage(totalCritDmg * 100) }}</td>
+        <td class="stat-name">{{ statDisplayName("Crit DMG") }}</td>
+        <td class="text-right">{{ formatPercent(totalCritDmg * 100) }}</td>
       </tr>
       <tr
         class="stat-er"
@@ -85,8 +85,8 @@
           <img
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/energyregen.png" />
         </td>
-        <td class="stat-name">Energy Regen</td>
-        <td class="text-right">{{ displayPercentage(energyRegen * 100) }}</td>
+        <td class="stat-name">{{ statDisplayName("Energy Regen") }}</td>
+        <td class="text-right">{{ formatPercent(energyRegen * 100) }}</td>
       </tr>
       <tr
         class="stat-basic"
@@ -96,8 +96,8 @@
           <img
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/basicatkdmgbonus.png" />
         </td>
-        <td class="stat-name">Basic Attack DMG Bonus</td>
-        <td class="text-right">{{ displayPercentage(basicAttackDmgBonus) }}</td>
+        <td class="stat-name">{{ statDisplayName("Basic Attack DMG Bonus") }}</td>
+        <td class="text-right">{{ formatPercent(basicAttackDmgBonus) }}</td>
       </tr>
       <tr
         class="stat-heavy"
@@ -107,8 +107,8 @@
           <img
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/heavyatkdmgbonus.png" />
         </td>
-        <td class="stat-name">Heavy Attack DMG Bonus</td>
-        <td class="text-right">{{ displayPercentage(heavyAttackDmgBonus) }}</td>
+        <td class="stat-name">{{ statDisplayName("Heavy Attack DMG Bonus") }}</td>
+        <td class="text-right">{{ formatPercent(heavyAttackDmgBonus) }}</td>
       </tr>
       <tr
         class="stat-skill"
@@ -118,9 +118,9 @@
           <img
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/skilldmgbonus.png" />
         </td>
-        <td class="stat-name">Resonance Skill DMG Bonus</td>
+        <td class="stat-name">{{ statDisplayName("Resonance Skill DMG Bonus") }}</td>
         <td class="text-right">
-          {{ displayPercentage(resonanceSkillDmgBonus) }}
+          {{ formatPercent(resonanceSkillDmgBonus) }}
         </td>
       </tr>
       <tr
@@ -131,9 +131,9 @@
           <img
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/liberationdmgbonus.png" />
         </td>
-        <td class="stat-name">Resonance Liberation DMG Bonus</td>
+        <td class="stat-name">{{ statDisplayName("Resonance Liberation DMG Bonus") }}</td>
         <td class="text-right">
-          {{ displayPercentage(resonanceLiberationDmgBonus) }}
+          {{ formatPercent(resonanceLiberationDmgBonus) }}
         </td>
       </tr>
       <tr
@@ -146,8 +146,8 @@
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/glaciodmgbonus.png"
             class="glacio--active" />
         </td>
-        <td class="stat-name">Glacio DMG Bonus</td>
-        <td class="text-right">{{ displayPercentage(glacio) }}</td>
+        <td class="stat-name">{{ statDisplayName("Glacio DMG Bonus") }}</td>
+        <td class="text-right">{{ formatPercent(glacio) }}</td>
       </tr>
       <tr
         v-if="showElement('Fusion')"
@@ -159,8 +159,8 @@
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/fusiondmgbonus.png"
             class="fusion--active" />
         </td>
-        <td class="stat-name">Fusion DMG Bonus</td>
-        <td class="text-right">{{ displayPercentage(fusion) }}</td>
+        <td class="stat-name">{{ statDisplayName("Fusion DMG Bonus") }}</td>
+        <td class="text-right">{{ formatPercent(fusion) }}</td>
       </tr>
       <tr
         v-if="showElement('Electro')"
@@ -172,8 +172,8 @@
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/electrodmgbonus.png"
             class="electro--active" />
         </td>
-        <td class="stat-name">Electro DMG Bonus</td>
-        <td class="text-right">{{ displayPercentage(electro) }}</td>
+        <td class="stat-name">{{ statDisplayName("Electro DMG Bonus") }}</td>
+        <td class="text-right">{{ formatPercent(electro) }}</td>
       </tr>
       <tr
         v-if="showElement('Aero')"
@@ -185,8 +185,8 @@
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/aerodmgbonus.png"
             class="aero--active" />
         </td>
-        <td class="stat-name">Aero DMG Bonus</td>
-        <td class="text-right">{{ displayPercentage(aero) }}</td>
+        <td class="stat-name">{{ statDisplayName("Aero DMG Bonus") }}</td>
+        <td class="text-right">{{ formatPercent(aero) }}</td>
       </tr>
       <tr
         v-if="showElement('Spectro')"
@@ -198,8 +198,8 @@
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/spectrodmgbonus.png"
             class="spectro--active" />
         </td>
-        <td class="stat-name">Spectro DMG Bonus</td>
-        <td class="text-right">{{ displayPercentage(spectro) }}</td>
+        <td class="stat-name">{{ statDisplayName("Spectro DMG Bonus") }}</td>
+        <td class="text-right">{{ formatPercent(spectro) }}</td>
       </tr>
       <tr
         v-if="showElement('Havoc')"
@@ -211,8 +211,8 @@
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/havocdmgbonus.png"
             class="havoc--active" />
         </td>
-        <td class="stat-name">Havoc DMG Bonus</td>
-        <td class="text-right">{{ displayPercentage(havoc) }}</td>
+        <td class="stat-name">{{ statDisplayName("Havoc DMG Bonus") }}</td>
+        <td class="text-right">{{ formatPercent(havoc) }}</td>
       </tr>
       <tr
         class="stat-healing"
@@ -222,8 +222,8 @@
           <img
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/healingbonus.png" />
         </td>
-        <td class="stat-name">Healing Bonus</td>
-        <td class="text-right">{{ displayPercentage(healingBonus * 100) }}</td>
+        <td class="stat-name">{{ statDisplayName("Healing Bonus") }}</td>
+        <td class="text-right">{{ formatPercent(healingBonus * 100) }}</td>
       </tr>
       <tr
         class="stat-tune-break-boost"
@@ -233,9 +233,9 @@
           <img
             src="https://ryanbenson.github.io/wuthering-waves-assets/images/tunebreakboost.png" />
         </td>
-        <td class="stat-name">Tune Break Boost</td>
+        <td class="stat-name">{{ statDisplayName("Tune Break Boost") }}</td>
         <td class="text-right">
-          {{ displayInt((tuneBreakBoost || 0) * 100) }}
+          {{ formatInt((tuneBreakBoost || 0) * 100) }}
         </td>
       </tr>
     </tbody>
@@ -244,7 +244,8 @@
 
 <script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
-import { displayPercentage, displayInt } from "../utils/numbers";
+import { formatInt, formatPercent, formatPlain } from "../i18n/formatNumber";
+import { statDisplayName } from "../i18n/ui/labels";
 import { getCharByName } from "../characters/characters";
 
 const props = withDefaults(
@@ -300,17 +301,17 @@ const baseDef = ref(0);
 
 const hpTooltipContent = computed(
   () =>
-    `<span class="Highlight">${baseHp.value}</span> * (1 + <span class="Highlight">${props.totalHpPercent}%</span>) + <span class="Highlight">${props.totalHpFlat}</span>`,
+    `<span class="Highlight">${formatPlain(baseHp.value)}</span> * (1 + <span class="Highlight">${formatPlain(props.totalHpPercent)}%</span>) + <span class="Highlight">${formatPlain(props.totalHpFlat)}</span>`,
 );
 
 const atkTooltipContent = computed(
   () =>
-    `(<span class="Highlight">${baseAtk.value}</span> + <span class="Highlight">${props.weaponAtk}</span>) * (1 + <span class="Highlight">${props.totalAtkPercent}%</span>) + <span class="Highlight">${props.totalAtkFlat}</span>`,
+    `(<span class="Highlight">${formatPlain(baseAtk.value)}</span> + <span class="Highlight">${formatPlain(props.weaponAtk)}</span>) * (1 + <span class="Highlight">${formatPlain(props.totalAtkPercent)}%</span>) + <span class="Highlight">${formatPlain(props.totalAtkFlat)}</span>`,
 );
 
 const defTooltipContent = computed(
   () =>
-    `<span class="Highlight">${baseDef.value}</span> * (1 + <span class="Highlight">${props.totalDefPercent}%</span>) + <span class="Highlight">${props.totalDefFlat}</span>`,
+    `<span class="Highlight">${formatPlain(baseDef.value)}</span> * (1 + <span class="Highlight">${formatPlain(props.totalDefPercent)}%</span>) + <span class="Highlight">${formatPlain(props.totalDefFlat)}</span>`,
 );
 
 onMounted(async () => {

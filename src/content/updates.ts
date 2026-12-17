@@ -58,6 +58,14 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-17",
+    dateLabel: "December 17, 2026",
+    items: [
+      "Languages lab: stats, damage results and their breakdowns now show in your language too, with numbers written the way your language writes them",
+    ],
+    itemDetails: { 0: { tag: "labs" } },
+  },
+  {
     date: "2026-12-16",
     dateLabel: "December 16, 2026",
     items: [

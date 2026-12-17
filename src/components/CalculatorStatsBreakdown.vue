@@ -1,88 +1,88 @@
 <template>
 <div class="stats-breakdown">
-  <div class="font-bold mt-2 text-lg">Total {{ statLabel }}: <span class="font-bold text-secondary">{{ displayTotal }}</span></div>
-  <div>Base {{ statLabel }}: <span class="font-bold text-primary">{{ baseValue }}<template v-if="!hasBaseStat && stat !== 'Crit Rate' && stat !== 'Crit DMG' && stat !== 'Tune Break Boost'"><template v-if="stat === 'Tune Break Boost'"></template>%</template></span></div>
-  <div v-if="stat === 'ATK'">Weapon ATK: <span class="font-bold text-primary">{{ displayInt(weaponAtk) }}</span></div>
+  <div class="font-bold mt-2 text-lg">{{ t("stats.totalOf", { stat: statLabel }) }} <span class="font-bold text-secondary">{{ displayTotal }}</span></div>
+  <div>{{ t("stats.baseOf", { stat: statLabel }) }} <span class="font-bold text-primary">{{ baseValue }}<template v-if="!hasBaseStat && stat !== 'Crit Rate' && stat !== 'Crit DMG' && stat !== 'Tune Break Boost'"><template v-if="stat === 'Tune Break Boost'"></template>%</template></span></div>
+  <div v-if="stat === 'ATK'">{{ t("stats.weaponOf", { stat: statLabel }) }} <span class="font-bold text-primary">{{ formatInt(weaponAtk) }}</span></div>
   <h3 class="text-base font-bold mt-2 text-primary">{{ statLabel }}<template v-if="hasBaseStat">%</template>:</h3>
   <table class="table table-zebra table-xs p-0 m-0">
     <tbody>
       <tr>
-        <td class="text-base">Weapon</td>
+        <td class="text-base">{{ t("nav.weapon") }}</td>
         <td class="text-base text-right">{{ weaponBuffsPercent }}</td>
       </tr>
       <tr>
-        <td class="text-base">Self Buffs</td>
+        <td class="text-base">{{ t("stats.selfBuffsTitle") }}</td>
         <td class="text-base text-right">{{ charBuffsPercent }}</td>
       </tr>
       <tr>
-        <td class="text-base">Resonance Chains</td>
+        <td class="text-base">{{ t("nav.resonanceChains") }}</td>
         <td class="text-base text-right">{{ charResonanceChainsPercent }}</td>
       </tr>
       <tr>
-        <td class="text-base">Echoes</td>
+        <td class="text-base">{{ t("nav.echoes") }}</td>
         <td class="text-base text-right">{{ echoStatsPercent }}</td>
       </tr>
       <tr>
-        <td class="text-base">Custom Buffs</td>
+        <td class="text-base">{{ t("nav.customBuffs") }}</td>
         <td class="text-base text-right">{{ customBuffsPercent }}</td>
       </tr>
       <tr>
-        <td class="text-base">Team Buffs</td>
+        <td class="text-base">{{ t("nav.teamBuffs") }}</td>
         <td class="text-base text-right">{{ teamBuffsPercent }}</td>
       </tr>
     </tbody>
     <tfoot>
       <tr>
-        <td class="text-base">Total</td>
+        <td class="text-base">{{ t("stats.total") }}</td>
         <td class="text-base text-right">
           <span v-if="stat === 'Crit Rate'">
-            {{ displayPercentage((totalValue - .05) * 100) }}
+            {{ formatPercent((totalValue - .05) * 100) }}
           </span>
           <span v-else-if="stat === 'Crit DMG'">
-            {{ displayPercentage((totalValue - 1.5) * 100) }}
+            {{ formatPercent((totalValue - 1.5) * 100) }}
           </span>
           <span v-else-if="stat === 'Tune Break Boost'">
-            {{ displayInt(totalValue * 100) }}
+            {{ formatInt(totalValue * 100) }}
           </span>
           <span v-else-if="!hasBaseStat">
             {{ displayTotal }}
           </span>
           <span v-else>
-            {{ displayPercentage(totalPercent) }}
+            {{ formatPercent(totalPercent) }}
           </span>
         </td>
       </tr>
     </tfoot>
   </table>
   <template v-if="hasFlatStat">
-  <h3 class="text-base font-bold mt-2 text-primary">{{ statLabel }} Flat:</h3>
+  <h3 class="text-base font-bold mt-2 text-primary">{{ t("stats.flatOf", { stat: statLabel }) }}</h3>
     <table class="table table-zebra table-xs p-0 m-0">
       <tbody>
         <tr>
-          <td class="text-base">Self Buffs</td>
+          <td class="text-base">{{ t("stats.selfBuffsTitle") }}</td>
           <td class="text-base text-right">{{ charBuffsFlat }}</td>
         </tr>
         <tr>
-          <td class="text-base">Resonance Chains</td>
+          <td class="text-base">{{ t("nav.resonanceChains") }}</td>
           <td class="text-base text-right">{{ charResonanceChainsFlat }}</td>
         </tr>
         <tr>
-          <td class="text-base">Echoes</td>
+          <td class="text-base">{{ t("nav.echoes") }}</td>
           <td class="text-base text-right">{{ echoStatsFlat }}</td>
         </tr>
         <tr>
-          <td class="text-base">Custom Buffs</td>
+          <td class="text-base">{{ t("nav.customBuffs") }}</td>
           <td class="text-base text-right">{{ customBuffsFlat }}</td>
         </tr>
         <tr>
-          <td class="text-base">Team Buffs</td>
+          <td class="text-base">{{ t("nav.teamBuffs") }}</td>
           <td class="text-base text-right">{{ teamBuffsFlat }}</td>
         </tr>
       </tbody>
       <tfoot>
         <tr>
-          <td class="text-base">Total</td>
-          <td class="text-base text-right">{{ displayInt(totalFlat) }}</td>
+          <td class="text-base">{{ t("stats.total") }}</td>
+          <td class="text-base text-right">{{ formatInt(totalFlat) }}</td>
         </tr>
       </tfoot>
     </table>
@@ -90,13 +90,13 @@
 </div>
 <template v-if="stat === 'ATK' || stat === 'HP' || stat === 'DEF'">
   <div class="divider mt-2"></div>
-  <h3 class="text-base font-bold mt-2 text-primary">Formula:</h3>
+  <h3 class="text-base font-bold mt-2 text-primary">{{ t("stats.formula") }}:</h3>
   <div class="stat-formula bg-base-200 p-2 rounded-md font-mono">
     <div v-if="stat === 'ATK'">
-      <div><span class="font-bold text-secondary">{{ displayTotal }}</span> = (<span class="font-bold text-primary">{{ baseAtk }}</span> + <span class="font-bold text-primary">{{ weaponAtk }}</span>) × (1 + <span class="font-bold text-primary">{{ totalAtkPercent }}%</span>) + <span class="font-bold text-primary">{{ totalAtkFlat }}</span></div>
+      <div><span class="font-bold text-secondary">{{ displayTotal }}</span> = (<span class="font-bold text-primary">{{ formatPlain(baseAtk) }}</span> + <span class="font-bold text-primary">{{ formatPlain(weaponAtk) }}</span>) × (1 + <span class="font-bold text-primary">{{ formatPlain(totalAtkPercent) }}%</span>) + <span class="font-bold text-primary">{{ formatPlain(totalAtkFlat) }}</span></div>
     </div>
     <div v-else-if="stat === 'HP' || stat === 'DEF'">
-      <div><span class="font-bold text-secondary">{{ displayTotal }}</span> = <span class="font-bold text-primary">{{ baseValue }}</span> × (1 + <span class="font-bold text-primary">{{ totalPercent }}%</span>) + <span class="font-bold text-primary">{{ totalFlat }}</span></div>
+      <div><span class="font-bold text-secondary">{{ displayTotal }}</span> = <span class="font-bold text-primary">{{ baseValue }}</span> × (1 + <span class="font-bold text-primary">{{ formatPlain(totalPercent) }}%</span>) + <span class="font-bold text-primary">{{ formatPlain(totalFlat) }}</span></div>
     </div>
   </div>
   </template>
@@ -104,7 +104,9 @@
 
 <script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
-import { displayPercentage, displayInt } from "../utils/numbers";
+import { formatInt, formatPercent, formatPlain } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
+import { statDisplayName } from "../i18n/ui/labels";
 import { computeTotalTuneBreakBoost } from "../calculator/stats";
 import { getCharByName } from "../characters/characters";
 
@@ -124,6 +126,8 @@ export type StatsBreakdownWeaponData = {
     weaponPassiveStats?: Record<string, number>;
   };
 };
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{
@@ -254,7 +258,7 @@ function getFlatStatKey() {
   return null;
 }
 
-const statLabel = computed(() => props.stat);
+const statLabel = computed(() => statDisplayName(props.stat));
 
 const statKey = computed(() => getStatKey());
 
@@ -348,37 +352,37 @@ const totalValue = computed(() => {
 
 const displayTotal = computed(() => {
   if (hasBaseStat.value) {
-    return displayInt(totalValue.value);
+    return formatInt(totalValue.value);
   }
   if (
     ["CritRate", "CritDMG", "EnergyRegen", "HealingBonus"].includes(
       statKey.value,
     )
   ) {
-    return displayPercentage(totalValue.value * 100);
+    return formatPercent(totalValue.value * 100);
   }
   if (statKey.value === "tuneBreakBoost") {
-    return displayInt(totalValue.value * 100);
+    return formatInt(totalValue.value * 100);
   }
-  return displayPercentage(totalValue.value);
+  return formatPercent(totalValue.value);
 });
 
 const baseValue = computed(() => {
   switch (statKey.value) {
     case "HP":
-      return displayInt(props.baseHp);
+      return formatInt(props.baseHp);
     case "ATK":
-      return displayInt(props.baseAtk);
+      return formatInt(props.baseAtk);
     case "DEF":
-      return displayInt(props.baseDef);
+      return formatInt(props.baseDef);
     case "CritRate":
-      return displayPercentage(5);
+      return formatPercent(5);
     case "CritDMG":
-      return displayPercentage(150);
+      return formatPercent(150);
     case "tuneBreakBoost":
-      return displayInt(characterBaseTuneBreakBoost.value * 100);
+      return formatInt(characterBaseTuneBreakBoost.value * 100);
     default:
-      return displayInt(0);
+      return formatInt(0);
   }
 });
 
@@ -410,11 +414,11 @@ const totalFlat = computed(() => {
 
 const weaponModifierValue = computed(() => {
   if (props.weaponData?.value?.modifier === statKey.value) {
-    return displayPercentage(
+    return formatPercent(
       (props.weaponData?.value?.modifierValue ?? 0) * 100,
     );
   }
-  return displayPercentage(0);
+  return formatPercent(0);
 });
 
 const weaponBuffsPercent = computed(() => {
@@ -434,10 +438,10 @@ const weaponBuffsPercent = computed(() => {
     value += allElementAttributeBonus;
   }
   if (statKey.value === "tuneBreakBoost") {
-    return displayInt(value * 100);
+    return formatInt(value * 100);
   }
-  if (value === 0) return displayPercentage(0);
-  return displayPercentage(value * 100);
+  if (value === 0) return formatPercent(0);
+  return formatPercent(value * 100);
 });
 
 const customBuffsPercent = computed(() => {
@@ -453,23 +457,23 @@ const customBuffsPercent = computed(() => {
     value += allElementAttributeBonus;
   }
   if (statKey.value === "tuneBreakBoost") {
-    return displayInt(value * 100);
+    return formatInt(value * 100);
   }
-  if (value === 0) return displayPercentage(0);
+  if (value === 0) return formatPercent(0);
   if (
     ["CritRate", "CritDMG", "EnergyRegen", "HealingBonus"].includes(
       statKey.value,
     )
   ) {
-    return displayPercentage(value * 100);
+    return formatPercent(value * 100);
   }
-  return displayPercentage(value * 100);
+  return formatPercent(value * 100);
 });
 
 const customBuffsFlat = computed(() => {
-  if (!flatStatKey.value) return displayInt(0);
+  if (!flatStatKey.value) return formatInt(0);
   const value = props.customBuffs?.value?.[flatStatKey.value];
-  return displayInt(value || 0);
+  return formatInt(value || 0);
 });
 
 const teamBuffsPercent = computed(() => {
@@ -490,23 +494,23 @@ const teamBuffsPercent = computed(() => {
     value += allElementAttributeBonus;
   }
   if (statKey.value === "tuneBreakBoost") {
-    return displayInt(value * 100);
+    return formatInt(value * 100);
   }
-  if (value === 0) return displayPercentage(0);
+  if (value === 0) return formatPercent(0);
   if (
     ["CritRate", "CritDMG", "EnergyRegen", "HealingBonus"].includes(
       statKey.value,
     )
   ) {
-    return displayPercentage(value * 100);
+    return formatPercent(value * 100);
   }
-  return displayPercentage(value * 100);
+  return formatPercent(value * 100);
 });
 
 const teamBuffsFlat = computed(() => {
-  if (!flatStatKey.value) return displayInt(0);
+  if (!flatStatKey.value) return formatInt(0);
   const value = props.teamBuffsData?.value?.[flatStatKey.value];
-  return displayInt(value || 0);
+  return formatInt(value || 0);
 });
 
 const charBuffsPercent = computed(() => {
@@ -528,25 +532,25 @@ const charBuffsPercent = computed(() => {
     value += allElementAttributeBonus;
   }
   if (statKey.value === "tuneBreakBoost") {
-    return displayInt(value * 100);
+    return formatInt(value * 100);
   }
-  if (value === 0) return displayPercentage(0);
+  if (value === 0) return formatPercent(0);
   if (
     ["CritRate", "CritDMG", "EnergyRegen", "HealingBonus"].includes(
       statKey.value,
     )
   ) {
-    return displayPercentage(value * 100);
+    return formatPercent(value * 100);
   }
-  return displayPercentage(value * 100);
+  return formatPercent(value * 100);
 });
 
 const charBuffsFlat = computed(() => {
-  if (!flatStatKey.value) return displayInt(0);
+  if (!flatStatKey.value) return formatInt(0);
   const value =
     (props.charBuffsData?.value?.[flatStatKey.value] || 0) -
     getEchoSetAdditionalBaseStatValue(flatStatKey.value);
-  return displayInt(value || 0);
+  return formatInt(value || 0);
 });
 
 const charResonanceChainsPercent = computed(() => {
@@ -562,23 +566,23 @@ const charResonanceChainsPercent = computed(() => {
     value += allElementAttributeBonus;
   }
   if (statKey.value === "tuneBreakBoost") {
-    return displayInt(value * 100);
+    return formatInt(value * 100);
   }
-  if (value === 0) return displayPercentage(0);
+  if (value === 0) return formatPercent(0);
   if (
     ["CritRate", "CritDMG", "EnergyRegen", "HealingBonus"].includes(
       statKey.value,
     )
   ) {
-    return displayPercentage(value * 100);
+    return formatPercent(value * 100);
   }
-  return displayPercentage(value * 100);
+  return formatPercent(value * 100);
 });
 
 const charResonanceChainsFlat = computed(() => {
-  if (!flatStatKey.value) return displayInt(0);
+  if (!flatStatKey.value) return formatInt(0);
   const value = props.charResonanceChainsData?.value?.[flatStatKey.value];
-  return displayInt(value || 0);
+  return formatInt(value || 0);
 });
 
 const echoStatsPercent = computed(() => {
@@ -602,17 +606,17 @@ const echoStatsPercent = computed(() => {
   }
   if (statKey.value === "tuneBreakBoost") {
     const decimalValue = value < 1 ? value : value / 100;
-    return displayInt(decimalValue * 100);
+    return formatInt(decimalValue * 100);
   }
-  if (value === 0) return displayPercentage(0);
-  return displayPercentage(value);
+  if (value === 0) return formatPercent(0);
+  return formatPercent(value);
 });
 
 const echoStatsFlat = computed(() => {
-  if (!flatStatKey.value) return displayInt(0);
+  if (!flatStatKey.value) return formatInt(0);
   const value =
     (props.echoStats?.value?.[flatStatKey.value] || 0) +
     getEchoSetAdditionalBaseStatValue(flatStatKey.value);
-  return displayInt(value || 0);
+  return formatInt(value || 0);
 });
 </script>

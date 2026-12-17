@@ -23,7 +23,7 @@
           :class="{ 'btn-primary': groupBy === option.value }"
           :data-test-chart-group-by="option.value"
           @click="groupBy = option.value">
-          {{ option.label }}
+          {{ t(option.labelKey) }}
         </button>
       </div>
     </div>
@@ -36,6 +36,9 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+import { chartBucketText } from "../i18n/ui/labels";
+import { formatPercent } from "../i18n/formatNumber";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import Chart from "chart.js/auto";
@@ -53,11 +56,13 @@ import {
   type ChartGroupBy,
 } from "../utils/chartPreferences";
 
+const { t } = useUiText();
+
 Chart.register(ChartDataLabels);
 
-const chartGroupByOptions: Array<{ value: ChartGroupBy; label: string }> = [
-  { value: "damageType", label: "Damage type" },
-  { value: "forte", label: "Forte" },
+const chartGroupByOptions: Array<{ value: ChartGroupBy; labelKey: string }> = [
+  { value: "damageType", labelKey: "calculator.damageType" },
+  { value: "forte", labelKey: "results.chart.forte" },
 ];
 
 type ChartAttack = {
@@ -265,7 +270,7 @@ const chartData = computed(() => {
   });
 
   const data = Object.keys(buckets).map((key) => ({
-    label: key,
+    label: chartBucketText(key),
     value: buckets[key],
     color: colors[key] ?? "rgb(120, 120, 120)",
   }));
@@ -305,16 +310,16 @@ function initChart() {
           },
           formatter: (value) => {
             const percentage = (value / total) * 100;
-            return percentage >= 8 ? `${percentage.toFixed(1)}%` : null;
+            return percentage >= 8 ? formatPercent(percentage) : null;
           },
         },
         tooltip: {
           callbacks: {
             label: (context: any) => {
               const value = context.parsed as number;
-              const percentage = ((value / total) * 100).toFixed(1);
+              const percentage = formatPercent((value / total) * 100);
               const label = context.label || "";
-              return `${label}: ${value} (${percentage}%)`;
+              return `${label}: ${value} (${percentage})`;
             },
           },
         },

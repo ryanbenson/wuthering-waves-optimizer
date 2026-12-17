@@ -6,8 +6,8 @@
     class="pin-toggle"
     :class="{ 'pin-toggle--pinned': pinned }"
     :aria-pressed="pinned"
-    :aria-label="pinned ? `Unpin ${label}` : `Pin ${label}`"
-    v-tooltip="pinned ? 'Unpin attack' : 'Pin to the top'"
+    :aria-label="pinned ? t('results.unpinNamed', { name: label }) : t('results.pinNamed', { name: label })"
+    v-tooltip="pinned ? t('results.unpinAttack') : t('results.pinAttack')"
     data-test-live-result-attack-pin
     @click.stop="emit('toggle')">
     <svg
@@ -24,6 +24,9 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+const { t } = useUiText();
+
 defineOptions({ name: "CalculatorLiveResultAttackPin" });
 
 defineProps<{

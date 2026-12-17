@@ -34,3 +34,33 @@ export function formatNumber(value: number, options: Intl.NumberFormatOptions = 
   }
   return formatter.format(value);
 }
+
+// TypeScript's Intl types don't know roundingMode yet; every browser the app supports does.
+const FLOOR = { roundingMode: "floor" } as Intl.NumberFormatOptions;
+const INT: Intl.NumberFormatOptions = { maximumFractionDigits: 0, minimumFractionDigits: 0, ...FLOOR };
+
+/** `displayInt` (src/utils/numbers.ts) for the language showing: rounds down the same way. */
+export function formatInt(value: number): string {
+  return formatNumber(value, INT);
+}
+
+/**
+ * `displayPercentage` for the language showing: the same decimals and
+ * rounding. "%" follows the number directly in every language, as in the game.
+ */
+export function formatPercent(value: number, decimalPlaces = 1): string {
+  return `${formatNumber(value, {
+    maximumFractionDigits: decimalPlaces,
+    minimumFractionDigits: decimalPlaces,
+    ...(decimalPlaces > 1 ? FLOOR : {}),
+  })}%`;
+}
+
+/** A number as it is, with no rounding or grouping: only its decimal mark follows the language. */
+export function formatPlain(value: number | string | null | undefined): string {
+  const text = String(value ?? "");
+  return formatNumber(0.5).includes(",") ? text.replace(".", ",") : text;
+}
+
+/** For `formatLiveStatValue`, `statShare` and `formatSplitRow` (src/calculator/statSplit.ts). */
+export const SCREEN_STAT_FORMAT = { int: formatInt, percent: formatPercent };

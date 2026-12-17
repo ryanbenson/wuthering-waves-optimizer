@@ -22,14 +22,14 @@
 
           <div class="flex items-center gap-2 mb-3">
             <h2 id="command-sheet-title" class="font-bold truncate">
-              {{ section === "character" ? characterName : "Damage" }}
+              {{ section === "character" ? characterName : t("results.sheet.damage") }}
             </h2>
             <button
               v-if="section === 'character'"
               type="button"
               class="btn btn-circle btn-ghost btn-sm shrink-0"
               :class="{ 'text-pink-400': isFavorite }"
-              :aria-label="isFavorite ? 'Remove from favorites' : 'Add to favorites'"
+              :aria-label="isFavorite ? t('character.removeFavorite') : t('character.addFavorite')"
               :aria-pressed="isFavorite"
               @click="characterStore.toggleFavoriteCharacter(character)">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="size-4" aria-hidden="true">
@@ -44,7 +44,7 @@
               ref="closeRef"
               type="button"
               class="btn btn-circle btn-ghost btn-sm ml-auto shrink-0"
-              aria-label="Close"
+              :aria-label="t('results.close')"
               data-test-command-sheet-close
               @click="emit('close')">
               <svg xmlns="http://www.w3.org/2000/svg" class="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -54,7 +54,7 @@
           </div>
 
           <div v-if="section === 'character'" class="grid grid-cols-[auto_1fr] items-center gap-x-3 gap-y-3">
-            <span class="command-sheet__label">Level</span>
+            <span class="command-sheet__label">{{ t("common.level") }}</span>
             <div class="font-mono text-sm">
               <WorkspaceLevelStepper
                 class="w-fit"
@@ -62,7 +62,7 @@
                 @character-level-updated="emit('character-level-updated', $event)" />
             </div>
 
-            <span class="command-sheet__label">Build</span>
+            <span class="command-sheet__label">{{ t("results.sheet.build") }}</span>
             <div class="flex items-center gap-1 min-w-0">
               <CalculatorBuildSelect :character="character" size="sm" root-class="flex-1 min-w-0" />
               <button
@@ -70,13 +70,13 @@
                 class="btn btn-sm btn-ghost shrink-0"
                 data-test-command-sheet-manage-builds
                 @click="emit('manage-builds')">
-                Manage
+                {{ t("results.sheet.manage") }}
               </button>
             </div>
 
             <template v-if="stanceOptions.length > 1">
-              <span class="command-sheet__label">Mode</span>
-              <div class="join w-full" role="group" aria-label="Mode">
+              <span class="command-sheet__label">{{ t("character.mode") }}</span>
+              <div class="join w-full" role="group" :aria-label="t('character.mode')">
                 <button
                   v-for="option in stanceOptions"
                   :key="String(option.value)"
@@ -100,7 +100,7 @@
           </div>
 
           <div v-else class="grid grid-cols-[auto_1fr] items-center gap-x-3 gap-y-3">
-            <span class="command-sheet__label">Measure</span>
+            <span class="command-sheet__label">{{ t("results.sheet.measure") }}</span>
             <CalculatorOptimizerTarget
               :key="character"
               class="w-full"
@@ -108,7 +108,7 @@
               :current-optimization-target="target"
               @optimizer:target-updated="emit('update:target', $event)"></CalculatorOptimizerTarget>
 
-            <span class="command-sheet__label">Damage</span>
+            <span class="command-sheet__label">{{ t("results.sheet.damage") }}</span>
             <CalculatorOptimizerDamageType
               name="command-sheet-damage-type"
               :character="character"
@@ -124,7 +124,7 @@
                 type="button"
                 class="flex flex-col items-start rounded-box bg-base-200 px-3 py-2 text-left leading-tight"
                 @click="emit('stat-selected', chip.label)">
-                <span class="text-[10px] uppercase tracking-wide opacity-60 truncate max-w-full">{{ chip.label }}</span>
+                <span class="text-[10px] uppercase tracking-wide opacity-60 truncate max-w-full">{{ statDisplayName(chip.label) }}</span>
                 <span class="font-mono font-bold text-sm tabular-nums">{{ chip.display }}</span>
                 <span
                   v-if="chip.share"
@@ -142,7 +142,7 @@
               class="btn btn-block btn-sm mt-4"
               data-test-command-sheet-breakdown
               @click="emit('open-detail')">
-              Full breakdown
+              {{ t("results.fullBreakdown") }}
             </button>
           </template>
         </div>
@@ -152,6 +152,8 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+import { statDisplayName } from "../i18n/ui/labels";
 import { computed, nextTick, ref, watch } from "vue";
 import CalculatorOptimizerTarget from "./CalculatorOptimizerTarget.vue";
 import CalculatorOptimizerDamageType from "./CalculatorOptimizerDamageType.vue";
@@ -160,6 +162,8 @@ import WorkspaceLevelStepper from "./characterWorkspace/WorkspaceLevelStepper.vu
 import type { AppRichSelectOption } from "./AppRichSelect.vue";
 import { useCharacterStore } from "../stores/character";
 import type { StatShare } from "../calculator/statSplit";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorCommandSheet" });
 

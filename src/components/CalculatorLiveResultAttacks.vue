@@ -1,8 +1,8 @@
 <template>
   <div class="live-result-attacks">
     <div class="toolbar">
-      <div class="pin-side" role="group" aria-label="Pin buttons on the left or right">
-        <span class="pin-side__label">Pins</span>
+      <div class="pin-side" role="group" :aria-label="t('results.pinSide')">
+        <span class="pin-side__label">{{ t("results.pins") }}</span>
         <div class="join">
           <button
             v-for="option in PIN_SIDE_OPTIONS"
@@ -13,20 +13,20 @@
             :aria-pressed="pinSide === option.value"
             :data-test-live-result-attacks-pin-side="option.value"
             @click="setPinSide(option.value)">
-            {{ option.label }}
+            {{ t(option.labelKey) }}
           </button>
         </div>
       </div>
       <button type="button" class="toolbar__link" data-test-live-result-attacks-expand-all @click="setAllExpanded(true)">
-        Expand all
+        {{ t("results.expandAll") }}
       </button>
       <button type="button" class="toolbar__link" data-test-live-result-attacks-collapse-all @click="setAllExpanded(false)">
-        Collapse all
+        {{ t("results.collapseAll") }}
       </button>
     </div>
     <CalculatorLiveResultAttackGroup
       :group-key="PINNED_ATTACKS_GROUP_KEY"
-      label="Pinned"
+      :label="t('results.pinned')"
       variant="pinned"
       :character="character"
       :attacks="pinnedAttacks"
@@ -41,7 +41,7 @@
       v-for="group in visibleGroups"
       :key="group.key"
       :group-key="group.key"
-      :label="group.label"
+      :label="t(`results.group.${group.key}`)"
       :character="character"
       :attacks="group.attacks"
       :is-target="group.key === targetGroupKey"
@@ -56,6 +56,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import CalculatorLiveResultAttackGroup from "./CalculatorLiveResultAttackGroup.vue";
 import {
@@ -70,25 +71,27 @@ import {
 } from "../calculator/pinnedAttacks";
 import { usePinnedAttacks } from "../composables/usePinnedAttacks";
 
+const { t } = useUiText();
+
 defineOptions({ name: "CalculatorLiveResultAttacks" });
 
-// Human labels for FALLBACK_ATTACK_GROUP_PRIORITY's keys, in the same
+// FALLBACK_ATTACK_GROUP_PRIORITY's keys (labelled by results.group.<key>), in the same
 // display order CalculatorDamages.vue's hand-written sections already use
 // (Basic, Skill, Liberation, Forte Circuit, Intro, Outro, Tune Break) —
 // FALLBACK_ATTACK_GROUP_PRIORITY itself is ordered by optimizer relevance,
 // not display order, so it's re-sequenced here for the accordion.
-const GROUP_DISPLAY_ORDER: Array<{ key: string; label: string }> = [
-  { key: "basicAttacks", label: "Basic Attacks" },
-  { key: "skillAttacks", label: "Skill Attacks" },
-  { key: "liberationAttacks", label: "Liberation Attacks" },
-  { key: "forteCircuitAttacks", label: "Forte Circuit Attacks" },
-  { key: "introAttacks", label: "Intro Attacks" },
-  { key: "outroAttacks", label: "Outro Attacks" },
-  { key: "tuneBreakAttacks", label: "Tune Break Attacks" },
-  { key: "echoSetAttacks", label: "Echo Set Attacks" },
-  { key: "utilityAttacks", label: "Utility Attacks" },
-  { key: "elementalReactions", label: "Elemental Effects" },
-  { key: "echoAttacks", label: "Echo Attacks" },
+const GROUP_DISPLAY_ORDER: Array<{ key: string }> = [
+  { key: "basicAttacks" },
+  { key: "skillAttacks" },
+  { key: "liberationAttacks" },
+  { key: "forteCircuitAttacks" },
+  { key: "introAttacks" },
+  { key: "outroAttacks" },
+  { key: "tuneBreakAttacks" },
+  { key: "echoSetAttacks" },
+  { key: "utilityAttacks" },
+  { key: "elementalReactions" },
+  { key: "echoAttacks" },
 ];
 
 // Sanity check (dev-only): every FALLBACK_ATTACK_GROUP_PRIORITY key must
@@ -131,9 +134,9 @@ const visibleGroups = computed(() => {
 // build change), character switches and reloads. With nothing saved, the
 // Pinned section and the optimizer's target group start open.
 const characterRef = computed(() => props.character);
-const PIN_SIDE_OPTIONS: Array<{ value: AttackPinSide; label: string }> = [
-  { value: "left", label: "Left" },
-  { value: "right", label: "Right" },
+const PIN_SIDE_OPTIONS: Array<{ value: AttackPinSide; labelKey: string }> = [
+  { value: "left", labelKey: "results.left" },
+  { value: "right", labelKey: "results.right" },
 ];
 
 const { pinnedIds, togglePin, isGroupOpen, setGroupsOpen, pinSide, setPinSide } = usePinnedAttacks(
@@ -150,7 +153,7 @@ const pinnedAttacks = computed(() =>
       .map((attack: Record<string, any>) => ({
         ...attack,
         pinGroupKey: group.key,
-        sourceLabel: group.label.replace(/ Attacks$/, ""),
+        sourceLabel: t(`results.short.${group.key}`),
       })),
   ),
 );

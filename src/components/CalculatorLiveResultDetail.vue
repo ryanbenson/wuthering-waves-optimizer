@@ -12,12 +12,12 @@
       class="live-result-detail__resizer"
       role="separator"
       aria-orientation="vertical"
-      aria-label="Resize panel"
+      :aria-label="t('results.resizePanel')"
       :aria-valuenow="panelWidth"
       :aria-valuemin="MIN_PANEL_WIDTH"
       :aria-valuemax="MAX_PANEL_WIDTH"
       tabindex="0"
-      v-tooltip="'Drag to resize · double-click to reset'"
+      v-tooltip="t('results.resizeTip')"
       data-test-live-result-detail-resizer
       @pointerdown="startResize"
       @dblclick="resetWidth"
@@ -36,7 +36,7 @@
     <div class="live-result-detail__handle" aria-hidden="true"></div>
     <div
       class="flex items-center justify-between gap-2 px-4 py-2 border-b border-base-300 shrink-0">
-      <h4 class="font-bold text-sm">Full breakdown</h4>
+      <h4 class="font-bold text-sm">{{ t("results.fullBreakdown") }}</h4>
       <div class="flex items-center gap-1">
         <button
           type="button"
@@ -44,9 +44,7 @@
           :class="{ 'btn-primary': isPinned }"
           :aria-pressed="isPinned"
           v-tooltip="
-            isPinned
-              ? 'Pinned — stays open across reloads'
-              : 'Pin — keep this open across reloads'
+            isPinned ? t('results.panelPinned') : t('results.panelPin')
           "
           data-test-live-result-detail-pin
           @click="emit('toggle-pin')">
@@ -70,7 +68,7 @@
         <button
           type="button"
           class="btn btn-xs btn-circle btn-ghost"
-          aria-label="Close"
+          :aria-label="t('results.close')"
           data-test-live-result-detail-close
           @click="emit('close')">
           <svg
@@ -90,7 +88,7 @@
     <div
       v-if="isPinned"
       class="text-xs text-primary bg-primary/10 px-4 py-1.5 shrink-0">
-      Pinned — stays open while you switch tabs and after a reload.
+      {{ t("results.panelPinnedNote") }}
     </div>
 
     <div v-if="pinnedRows.length" class="pin-strip shrink-0" data-test-live-result-detail-pin-strip>
@@ -99,9 +97,9 @@
         :key="row.key"
         type="button"
         class="pin-strip__chip"
-        v-tooltip="'View full breakdown'"
+        v-tooltip="t('calculator.chipTooltip')"
         @click="setActiveTab('overview'); emit('stat-selected', row.label)">
-        <span class="pin-strip__label">{{ row.label }}</span>
+        <span class="pin-strip__label">{{ statDisplayName(row.label) }}</span>
         <span class="pin-strip__value font-mono font-bold tabular-nums">{{ row.value }}</span>
       </button>
     </div>
@@ -114,7 +112,7 @@
         :class="{ 'tab-active': activeTab === 'overview' }"
         data-test-live-result-detail-tab-overview
         @click="setActiveTab('overview')">
-        Overview
+        {{ t("nav.overview") }}
       </button>
       <button
         type="button"
@@ -123,7 +121,7 @@
         :class="{ 'tab-active': activeTab === 'attacks' }"
         data-test-live-result-detail-tab-attacks
         @click="setActiveTab('attacks')">
-        Attacks
+        {{ t("results.tab.attacks") }}
       </button>
       <button
         type="button"
@@ -132,7 +130,7 @@
         :class="{ 'tab-active': activeTab === 'rotations' }"
         data-test-live-result-detail-tab-rotations
         @click="setActiveTab('rotations')">
-        Rotations
+        {{ t("nav.rotations") }}
       </button>
     </div>
 
@@ -187,6 +185,8 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+import { statDisplayName } from "../i18n/ui/labels";
 import { computed, onBeforeUnmount, ref } from "vue";
 import { storeToRefs } from "pinia";
 import CalculatorLiveResultOverview from "./CalculatorLiveResultOverview.vue";
@@ -197,6 +197,8 @@ import { usePinnedStats } from "../composables/usePinnedStats";
 import { useLiveResultStatRows } from "../composables/useLiveResultStatRows";
 import { useLiveResultPanelMemory } from "../composables/useLiveResultPanelMemory";
 import type { LiveStatValues } from "../calculator/buildOnlyStats";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorLiveResultDetail" });
 

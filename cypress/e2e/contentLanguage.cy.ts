@@ -293,6 +293,23 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-workspace-weapon-browser-search]").should("have.attr", "placeholder", "武器を検索…");
   });
 
+  it("shows the stats and results in the chosen language with the same numbers (#784)", () => {
+    const stats = (language: string) => {
+      visit("/", { config: { language }, labs: { contentLanguage: { isEnabled: true } } });
+      cy.selectWorkspaceCharacter("Carlotta");
+      cy.get("[data-test-live-result-bar-toggle]").click();
+      return cy.get('[data-test-live-result-stat-row-key="totalAtk"]');
+    };
+    stats("en").should("contain.text", "ATK").find("td").eq(2).invoke("text").then((english) => {
+      stats("ja").should("contain.text", "攻撃力").find("td").eq(2).should("have.text", english);
+    });
+    cy.get("[data-test-workspace-stat-bonus]").first().should("contain.text", "クリティカル").and("contain.text", "+1.2%");
+    // The breakdown opens from the translated row, so its English id still works.
+    cy.get('[data-test-live-result-stat-row-key="totalAtk"]').click();
+    cy.get("[data-test-stat-split]").should("contain.text", "攻撃力").and("contain.text", "計算式");
+    cy.get("[data-test-live-result-detail-tab-attacks]").should("contain.text", "攻撃");
+  });
+
   it("keeps the menus and Settings English with the lab off, or with English chosen", () => {
     visit("/settings", { config: { language: "ja" }, labs: {} });
     cy.get("[data-test-nav-calculator]").should("contain.text", "Calculator");

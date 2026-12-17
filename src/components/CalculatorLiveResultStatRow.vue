@@ -9,7 +9,7 @@
     <td class="w-6">
       <img :src="icon" class="size-4" />
     </td>
-    <td class="stat-name">{{ label }}</td>
+    <td class="stat-name">{{ shownLabel }}</td>
     <td class="text-right whitespace-nowrap">
       <span
         v-if="share?.hasBuffs"
@@ -23,8 +23,8 @@
         class="pin-toggle"
         :class="{ 'pin-toggle--pinned': pinned }"
         :aria-pressed="pinned"
-        :aria-label="pinned ? `Unpin ${label}` : `Pin ${label}`"
-        v-tooltip="pinned ? 'Unpin from favorites' : 'Pin to favorites'"
+        :aria-label="pinned ? t('results.unpinNamed', { name: shownLabel }) : t('results.pinNamed', { name: shownLabel })"
+        v-tooltip="pinned ? t('stats.unpinFavorite') : t('stats.pinFavorite')"
         data-test-live-result-stat-row-pin
         @click.stop="emit('toggle-pin', statKey)">
         <svg
@@ -68,14 +68,19 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+import { statDisplayName } from "../i18n/ui/labels";
 import { computed } from "vue";
 import type { StatShare } from "../calculator/statSplit";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorLiveResultStatRow" });
 
 const props = defineProps<{
   statKey: string;
   icon: string;
+  /** The stat's English name: shown translated, emitted as is (`stat-selected`). */
   label: string;
   value: string;
   pinned: boolean;
@@ -83,9 +88,11 @@ const props = defineProps<{
   share?: StatShare | null;
 }>();
 
+const shownLabel = computed(() => statDisplayName(props.label));
+
 const splitTooltip = computed(() =>
   props.share?.hasBuffs
-    ? `Build ${props.share.buildText} · Buffs ${props.share.buffsText}`
+    ? t("stats.splitTooltip", { build: props.share.buildText, buffs: props.share.buffsText })
     : null,
 );
 

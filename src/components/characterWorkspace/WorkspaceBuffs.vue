@@ -34,7 +34,7 @@
             :data-test-workspace-stat-bonus="chip.key"
             @click="toggleStatBonus(chip.key)">
             <img v-if="chip.icon" :src="chip.icon" class="size-3.5" alt="" />
-            {{ chip.label }}
+            {{ statDisplayName(chip.label) }}
             <span class="font-mono">+{{ chip.formattedValue }}</span>
           </button>
         </div>
@@ -70,6 +70,8 @@ import {
   type BuffCategory,
   type MutuallyExclusiveRef,
 } from "../../characters/mutuallyExclusiveBuffs";
+import { formatPercent } from "../../i18n/formatNumber";
+import { statBonusTooltip, statDisplayName } from "../../i18n/ui/labels";
 import { isStatBonusBuff } from "../../characters/statBonusBuffs";
 import { getReadableSubStatLabel, getSubStatIconByType } from "../../echoes/stats";
 import { useCharacterStore } from "../../stores/character";
@@ -128,10 +130,10 @@ const statBonusChips = computed(() =>
       return {
         key: buff.key,
         type,
-        details: buff.details,
+        details: statBonusTooltip(buff.details, getReadableSubStatLabel(type) ?? type, rawValue),
         icon: getSubStatIconByType(type),
         label: getReadableSubStatLabel(type) ?? type,
-        formattedValue: `${(rawValue * 100).toFixed(1)}%`,
+        formattedValue: formatPercent(rawValue * 100),
         enabled: isStatBonusEnabled(buff.key),
       };
     }),

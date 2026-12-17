@@ -1,0 +1,71 @@
+{
+  "name": {
+    "hp": "HP",
+    "atk": "공격력",
+    "def": "방어력",
+    "critRate": "크리티컬",
+    "critDmg": "크리티컬 피해",
+    "energyRegen": "공명 효율",
+    "basicDmgBonus": "일반 공격 피해 보너스",
+    "heavyDmgBonus": "강공격 피해 보너스",
+    "skillDmgBonus": "공명 스킬 피해 보너스",
+    "liberationDmgBonus": "공명 해방 피해 보너스",
+    "glacioDmgBonus": "응결 피해 보너스",
+    "fusionDmgBonus": "용융 피해 보너스",
+    "electroDmgBonus": "전도 피해 보너스",
+    "aeroDmgBonus": "기류 피해 보너스",
+    "spectroDmgBonus": "회절 피해 보너스",
+    "havocDmgBonus": "인멸 피해 보너스",
+    "elementDmgBonus": "속성 피해 보너스",
+    "healingBonus": "치료 효과 보너스",
+    "tuneBreakBoost": "조화도 파괴 증폭"
+  },
+  "element": {
+    "Glacio": "응결",
+    "Fusion": "용융",
+    "Electro": "전도",
+    "Aero": "기류",
+    "Spectro": "회절",
+    "Havoc": "인멸"
+  },
+  "weaponType": {
+    "Broadblades": "대검",
+    "Swords": "직검",
+    "Pistols": "권총",
+    "Gauntlets": "권갑",
+    "Rectifiers": "증폭기"
+  },
+  "group": {
+    "core": "기본",
+    "crit": "크리티컬",
+    "dmgBonuses": "피해 보너스"
+  },
+  "source": {
+    "base": "캐릭터 기본값",
+    "weapon": "무기",
+    "selfBuffs": "자기 버프",
+    "resonanceChains": "공명 체인",
+    "echoes": "에코",
+    "teamBuffs": "팀 버프",
+    "customBuffs": "사용자 버프",
+    "other": "기타"
+  },
+  "selfBuffsTitle": "자기 버프",
+  "characterBase": "캐릭터 기본 {stat}",
+  "weaponStat": "무기 {stat}",
+  "totalOf": "총 {stat}:",
+  "baseOf": "기본 {stat}:",
+  "weaponOf": "무기 {stat}:",
+  "flatOf": "{stat} (고정값):",
+  "total": "합계",
+  "formula": "공식",
+  "yourBuild": "내 빌드",
+  "buffs": "버프",
+  "live": "현재",
+  "fromBuild": "내 빌드에서",
+  "fromBuffs": "버프에서",
+  "nothingRaising": "지금 이 스탯을 올리는 효과가 없습니다.",
+  "splitTooltip": "빌드 {build} · 버프 {buffs}",
+  "pinFavorite": "즐겨찾기에 고정",
+  "unpinFavorite": "즐겨찾기 고정 해제"
+}

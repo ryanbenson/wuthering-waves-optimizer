@@ -3,12 +3,26 @@ import { CHARACTER_BUILD_STATUSES } from "../../src/characters/characterBuildSta
 import { setContentLanguage } from "../../src/i18n/contentLanguage";
 import { i18n, loadUiText } from "../../src/i18n/ui";
 import english from "../../src/i18n/ui/en/weapon.json";
+import { LIVE_RESULT_BAR_STAT_META } from "../../src/calculator/liveResultBar";
+import { STAT_GROUPS } from "../../src/calculator/pinnedStats";
+import { resolveStatSelection, STAT_SOURCE_LABELS, type StatSourceKey } from "../../src/calculator/statSplit";
+import { rotationDpsReadings } from "../../src/calculator/teamRotation";
+import { subStatLabelMap } from "../../src/echoes/stats";
 import {
   buildStatusText,
+  chartBucketText,
+  dpsReadingText,
+  elementText,
   FORTE_BRANCHES,
   forteBranchText,
+  STAT_NAMES,
+  statBonusTooltip,
+  statDisplayName,
+  statGroupText,
+  statSourceText,
   WEAPON_SUGGESTION_MESSAGE_KEYS,
   weaponSuggestionText,
+  weaponTypeText,
 } from "../../src/i18n/ui/labels";
 
 afterEach(async () => {
@@ -42,5 +56,59 @@ describe("labels translated where they're shown (#784)", () => {
 
   it("leave a suggestion tag the app doesn't know as written", () => {
     expect(weaponSuggestionText("Budget pick")).toBe("Budget pick");
+  });
+});
+
+describe("stat names and result labels (#784)", () => {
+  async function useLanguage(lang: "ja" | "de") {
+    await setContentLanguage(lang);
+    await vi.waitFor(() => expect(i18n.global.locale.value).toBe(lang));
+  }
+
+  it("read as before in English", () => {
+    for (const name of STAT_NAMES) expect(statDisplayName(name)).toBe(name);
+    for (const group of STAT_GROUPS) expect(statGroupText(group.label)).toBe(group.label);
+    for (const [source, label] of Object.entries(STAT_SOURCE_LABELS)) {
+      expect(statSourceText({ source: source as StatSourceKey }, "HP")).toBe(label);
+    }
+    expect(statSourceText({ source: "base", isAbsolute: true }, "HP")).toBe("Character base HP");
+    expect(statSourceText({ source: "weapon", isAbsolute: true }, "ATK")).toBe("Weapon ATK");
+    for (const reading of rotationDpsReadings({ normalDamage: 1, avgDamage: 1, critDamage: 1 } as any, 12.5, {
+      gameFrames: 790,
+      missing: 0,
+    } as any)) {
+      expect(dpsReadingText(reading)).toBe(reading.label);
+    }
+    expect(elementText("Glacio")).toBe("Glacio");
+    expect(weaponTypeText("Broadblades")).toBe("Broadblades");
+    expect(chartBucketText("Basic")).toBe("Basic");
+    expect(statBonusTooltip("Crit. Rate increased by 1.20%.", "Crit Rate", 0.012)).toBe("Crit. Rate increased by 1.20%.");
+  });
+
+  it("cover every stat the results and weapons show", async () => {
+    await useLanguage("ja");
+    const shown = [...Object.values(LIVE_RESULT_BAR_STAT_META).map((meta) => meta.label), ...Object.values(subStatLabelMap)];
+    for (const label of shown.filter((name) => name && name !== "Echo DMG Bonus")) {
+      const bare = label!.replace("%", "");
+      expect(STAT_NAMES, label).toContain(bare);
+    }
+    expect(statDisplayName("ATK%")).toBe("攻撃力%");
+    expect(statDisplayName("Fusion DMG Bonus")).toBe("焦熱ダメージアップ");
+    expect(statSourceText({ source: "base", isAbsolute: true }, "ATK")).toBe("キャラクター基礎攻撃力");
+    expect(weaponTypeText("Pistols")).toBe("拳銃");
+    expect(statBonusTooltip("ATK increased by 1.80%.", "ATK%", 0.018)).toBe("攻撃力% +1.8%");
+  });
+
+  it("leave what the app doesn't know as written", async () => {
+    await useLanguage("de");
+    expect(statDisplayName("Luck")).toBe("Luck");
+    expect(chartBucketText("Mystery")).toBe("Mystery");
+    expect(elementText("Physical")).toBe("Physical");
+  });
+
+  it("never replace the English id the breakdown reads", () => {
+    for (const name of STAT_NAMES.filter((stat) => stat !== "Element DMG Bonus")) {
+      expect(resolveStatSelection(name), name).not.toBeNull();
+    }
   });
 });
