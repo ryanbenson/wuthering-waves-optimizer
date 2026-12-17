@@ -16,6 +16,8 @@ import {
   FORTE_BRANCHES,
   forteBranchText,
   STAT_NAMES,
+  echoClassText,
+  echoStatText,
   statBonusTooltip,
   statDisplayName,
   statGroupText,
@@ -88,7 +90,7 @@ describe("stat names and result labels (#784)", () => {
   it("cover every stat the results and weapons show", async () => {
     await useLanguage("ja");
     const shown = [...Object.values(LIVE_RESULT_BAR_STAT_META).map((meta) => meta.label), ...Object.values(subStatLabelMap)];
-    for (const label of shown.filter((name) => name && name !== "Echo DMG Bonus")) {
+    for (const label of shown.filter(Boolean)) {
       const bare = label!.replace("%", "");
       expect(STAT_NAMES, label).toContain(bare);
     }
@@ -99,6 +101,21 @@ describe("stat names and result labels (#784)", () => {
     expect(statBonusTooltip("ATK increased by 1.80%.", "ATK%", 0.018)).toBe("攻撃力% +1.8%");
   });
 
+  it("name echo stats and classes by their ids (#784 PR 3a)", async () => {
+    expect(echoStatText("ATK")).toBe("ATK%");
+    expect(echoStatText("ATK_FLAT")).toBe("ATK");
+    expect(echoStatText("CritRate")).toBe("Crit Rate");
+    expect(echoStatText("none")).toBe("");
+    expect(echoClassText("Calamity")).toBe("Calamity");
+    await useLanguage("ja");
+    expect(echoStatText("ATK")).toBe("攻撃力%");
+    expect(echoStatText("HP_FLAT")).toBe("HP");
+    expect(echoStatText("EchoDMGBonus")).toBe("音骸ダメージアップ");
+    expect(echoClassText("Overlord")).toBe("怒涛級");
+    expect(echoClassText("Unknown")).toBe("Unknown");
+    for (const type of Object.keys(subStatLabelMap)) expect(echoStatText(type), type).not.toMatch(/[A-Za-z]{4}/);
+  });
+
   it("leave what the app doesn't know as written", async () => {
     await useLanguage("de");
     expect(statDisplayName("Luck")).toBe("Luck");
@@ -107,7 +124,8 @@ describe("stat names and result labels (#784)", () => {
   });
 
   it("never replace the English id the breakdown reads", () => {
-    for (const name of STAT_NAMES.filter((stat) => stat !== "Element DMG Bonus")) {
+    // Echo DMG Bonus is only an echo stat's name; the breakdown has no row for it.
+    for (const name of STAT_NAMES.filter((stat) => stat !== "Element DMG Bonus" && stat !== "Echo DMG Bonus")) {
       expect(resolveStatSelection(name), name).not.toBeNull();
     }
   });

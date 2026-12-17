@@ -6,6 +6,7 @@
 import type { CharacterBuildStatus } from "../../characters/characterBuildStatus";
 import type { StatSplitRow } from "../../calculator/statSplit";
 import type { DpsReading } from "../../calculator/teamRotation";
+import { getReadableSubStatLabel } from "../../echoes/stats";
 import { contentLanguage } from "../contentLanguage";
 import { formatNumber, formatPercent, formatPlain } from "../formatNumber";
 import { uiText } from "./index";
@@ -73,6 +74,7 @@ const STAT_NAME_KEYS: Record<string, string> = {
   "Element DMG Bonus": "elementDmgBonus",
   "Healing Bonus": "healingBonus",
   "Tune Break Boost": "tuneBreakBoost",
+  "Echo DMG Bonus": "echoDmgBonus",
 };
 
 /** A stat's name in the language showing, from its English ("ATK", "ATK%"); one the app doesn't know stays as written. */
@@ -88,6 +90,23 @@ export function statDisplayName(english: string): string {
  */
 export function statBonusTooltip(details: string, statLabel: string, fraction: number): string {
   return contentLanguage() === "en" ? details : `${statDisplayName(statLabel)} +${formatPercent(fraction * 100)}`;
+}
+
+/**
+ * An echo stat's name by its type ("CritRate", "ATK_FLAT", "ATK" for ATK%), in
+ * the language showing; the type stays the id everywhere else.
+ */
+export function echoStatText(type: string | null | undefined): string {
+  if (!type || type === "none") return "";
+  const english = getReadableSubStatLabel(type);
+  return english ? statDisplayName(english) : type;
+}
+
+const ECHO_CLASSES = ["Common", "Elite", "Overlord", "Calamity"];
+
+/** "Calamity", "Overlord"… (an echo's class, which sets its cost) in the language showing. */
+export function echoClassText(echoClass: string): string {
+  return ECHO_CLASSES.includes(echoClass) ? uiText(`echoes.class.${echoClass}`) : echoClass;
 }
 
 /** For the tests: every stat's English name. */

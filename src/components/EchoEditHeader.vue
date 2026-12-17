@@ -6,26 +6,26 @@
       :style="{ backgroundImage: `url(${echoImage})` }"
       @click="!isEchoLocked && pickerRef?.openPicker()"></div>
     <div class="flex-1 min-w-0">
-      <div class="font-bold text-sm truncate">{{ echoName ?? "No echo selected" }}</div>
+      <div class="font-bold text-sm truncate">{{ echoName ?? t("echoes.noEchoSelected") }}</div>
       <div v-if="hasSubStats" class="flex items-center gap-1.5 flex-wrap mt-0.5">
         <span class="badge badge-xs text-nowrap" :class="critValueBadgeClass">
-          CV {{ formattedCritValue }}%
+          {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
         </span>
         <span v-if="SHOW_ROLL_VALUE_BADGE" class="badge badge-xs text-nowrap" :class="rollValueBadgeClass">
-          RV {{ echoRollValue }}%
+          {{ t("echoes.rv", { value: formatPlain(echoRollValue) }) }}
         </span>
         <span
           v-if="substatScore"
           class="badge badge-xs text-nowrap"
           :class="substatScoreBadgeClass"
-          v-tooltip="'Substat Score — this echo\'s rolls weighted for this character'">
+          v-tooltip="t('echoes.substatScoreTip')">
           {{ substatScore.grade }} {{ Math.round(substatScore.percent) }}%{{ substatScore.provisional ? "*" : "" }}
         </span>
         <span
           v-else
           class="badge badge-xs text-nowrap"
           :class="echoRatingBadgeClass"
-          v-tooltip="'Echo Rating — overall substat roll quality'">
+          v-tooltip="t('echoes.echoRatingTip')">
           {{ echoRating.grade }} {{ Math.round(echoRating.percent) }}%{{ echoRating.provisional ? "*" : "" }}
         </span>
       </div>
@@ -36,7 +36,7 @@
           :disabled="isEchoLocked"
           data-test-echo-edit-find
           @click="pickerRef?.openPicker()">
-          Find
+          {{ t("echoes.find") }}
         </button>
         <button
           v-if="showBrowse"
@@ -44,7 +44,7 @@
           class="btn btn-xs btn-ghost"
           data-test-echo-edit-browse
           @click="emit('open-echoes-browser')">
-          Browse
+          {{ t("echoes.browse") }}
         </button>
         <button
           v-if="showOdds && echo && (target.context === 'build' || !isFullyTuned)"
@@ -52,7 +52,7 @@
           class="btn btn-xs btn-ghost"
           data-test-echo-edit-odds
           @click="emit('open-odds')">
-          Odds
+          {{ t("echoes.odds") }}
         </button>
       </div>
       <div v-if="echoSets.length" class="flex items-center gap-1.5 mt-1.5">
@@ -73,7 +73,7 @@
     <button
       type="button"
       class="btn btn-sm btn-circle btn-ghost"
-      :aria-label="closeLabel"
+      :aria-label="closeLabel ?? t('common.close')"
       data-test-echo-edit-panel-close
       @click="emit('close')">
       <svg xmlns="http://www.w3.org/2000/svg" class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -86,6 +86,8 @@
 </template>
 
 <script setup lang="ts">
+import { formatPlain } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
 // Header chrome (avatar, name, CV/rating badges, Find/Browse, set icons,
 // close) extracted from CalculatorEchoEditPanel.vue so the scanner's
 // inline editor (EchoScannerSavedCard.vue) can reuse it — see
@@ -101,6 +103,8 @@ import { useEchoCardStats, type EchoCardStatsProps } from "../composables/useEch
 import { useEchoRating, type EchoRatingProps } from "../composables/useEchoRating";
 import EchoPickerDialog from "./EchoPickerDialog.vue";
 
+const { t } = useUiText();
+
 defineOptions({ name: "EchoEditHeader" });
 
 const props = withDefaults(
@@ -115,7 +119,7 @@ const props = withDefaults(
     showOdds?: boolean;
     closeLabel?: string;
   }>(),
-  { showBrowse: false, showOdds: false, closeLabel: "Close" },
+  { showBrowse: false, showOdds: false, closeLabel: undefined },
 );
 
 const emit = defineEmits<{

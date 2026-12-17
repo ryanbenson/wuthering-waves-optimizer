@@ -1,7 +1,7 @@
 <template>
   <AppModal
     ref="modalRef"
-    :title="`Browse inventory${slotLabel}`"
+    :title="slotLabel"
     close-test-attr="data-test-workspace-echoes-browser-close">
     <template #toolbar>
       <AppFilterPanel
@@ -13,17 +13,17 @@
           <input
             v-model="search"
             type="search"
-            placeholder="Search echoes…"
+            :placeholder="t('echoes.searchPlaceholder')"
             class="input input-bordered input-sm flex-1 min-w-40"
-            aria-label="Search echoes"
+            :aria-label="t('echoes.search')"
             data-test-workspace-echoes-browser-search />
           <select
             v-model="sortBy"
             class="select select-bordered select-sm"
-            aria-label="Sort echoes"
+            :aria-label="t('echoes.browser.sort')"
             data-test-workspace-echoes-browser-sort>
-            <option value="default">Sort: Inventory order</option>
-            <option value="impact">Sort: Damage impact</option>
+            <option value="default">{{ t("echoes.browser.sortInventory") }}</option>
+            <option value="impact">{{ t("echoes.browser.sortImpact") }}</option>
           </select>
         </template>
 
@@ -32,22 +32,22 @@
             v-model="costFilter"
             :options="costFilterOptions"
             allow-empty
-            empty-label="Cost"
-            aria-label="Cost filter"
+            :empty-label="t('echoes.cost')"
+            :aria-label="t('echoes.browser.costFilter')"
             class="w-fit min-w-[150px]" />
           <AppRichSelect
             v-model="mainStatFilter"
             :options="mainStatFilterOptions"
             allow-empty
-            empty-label="Main stat"
-            aria-label="Main stat filter"
+            :empty-label="t('echoes.mainStat')"
+            :aria-label="t('echoes.browser.mainStatFilter')"
             class="w-fit min-w-[150px]" />
           <AppRichSelect
             v-model="equippedFilter"
             :options="equippedFilterOptions"
             allow-empty
-            empty-label="Show all"
-            aria-label="Equipped filter"
+            :empty-label="t('echoes.browser.showAll')"
+            :aria-label="t('echoes.browser.equippedFilter')"
             class="w-fit" />
           <AppRichSelect
             v-model:selected-values="substatFilter"
@@ -55,15 +55,15 @@
             multiple
             searchable
             allow-empty
-            empty-label="Substat"
-            aria-label="Substat filter"
+            :empty-label="t('echoes.substat')"
+            :aria-label="t('echoes.browser.substatFilter')"
             class="w-fit min-w-[160px]" />
           <button
             type="button"
             class="btn btn-sm btn-ghost rounded inline-flex items-center gap-1.5 px-2"
             :class="{ 'btn-active': favoriteFilter }"
-            v-tooltip="'Show only favorite echoes'"
-            aria-label="Show favorites only"
+            v-tooltip="t('echoes.browser.favoritesTip')"
+            :aria-label="t('echoes.browser.favorites')"
             data-test-filter-favorites
             @click="favoriteFilter = !favoriteFilter">
             <svg
@@ -99,7 +99,7 @@
         </div>
 
         <div class="flex flex-wrap items-center gap-2">
-          <span class="text-xs font-medium opacity-60 mr-1">Set</span>
+          <span class="text-xs font-medium opacity-60 mr-1">{{ t("echoes.set") }}</span>
           <div
             class="echo-filters__sets flex flex-wrap"
             :class="{ 'echo-filters__sets--active': echoSet !== null }">
@@ -118,19 +118,19 @@
 
       <div class="flex items-center justify-between gap-2 mt-2">
         <span class="text-xs opacity-60" data-test-workspace-echoes-browser-count>
-          {{ echoesList.length }} {{ echoesList.length === 1 ? "echo" : "echoes" }}
+          {{ t("echoes.count", { n: echoesList.length }, echoesList.length) }}
         </span>
         <span
           v-if="impactsLoading"
           class="text-xs opacity-60"
           data-test-workspace-echoes-browser-impact-loading>
-          Estimating damage impact…
+          {{ t("echoes.browser.estimating") }}
         </span>
       </div>
     </template>
 
     <div v-if="!echoesList.length" class="py-12 text-center w-full opacity-60">
-      No echoes found
+      {{ t("echoes.noEchoes") }}
     </div>
     <template v-else>
       <div class="flex justify-center py-2">
@@ -177,7 +177,7 @@
               <span
                 v-if="item.echoId === equippedEchoIdInSlot"
                 class="badge badge-primary badge-sm">
-                Equipped
+                {{ t("common.equipped") }}
               </span>
               <span
                 v-else-if="impactByEchoId[item.echoId]"
@@ -191,7 +191,7 @@
                 class="btn btn-primary btn-sm"
                 :data-test-workspace-echoes-browser-use="item.echoId"
                 @click="assignEcho(item.echoId)">
-                Use echo
+                {{ t("echoes.useEcho") }}
               </button>
             </div>
           </div>
@@ -205,6 +205,9 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../../i18n/displayNames";
+import { echoStatText } from "../../i18n/ui/labels";
+import { useUiText } from "../../i18n/ui";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import {
@@ -214,7 +217,6 @@ import {
   getEchoRollValue,
   getEchoSetIconByType,
   getEchoSubStatEntries,
-  getReadableSubStatLabel,
   echoSetLabelMap,
   statsTable,
   subStats,
@@ -247,6 +249,8 @@ import {
   useEchoBrowserFilters,
 } from "../../composables/useEchoBrowserFilters";
 import { deltaToneBadgeClass, signedImpact } from "../../utils/signedDelta";
+
+const { t } = useUiText();
 
 const { showToast } = useToast();
 const { isCompact } = useUiDensity();
@@ -293,7 +297,7 @@ const impactsLoading = ref(false);
 let impactRequestToken = 0;
 
 const slotLabel = computed(() =>
-  echoIndex.value == null ? "" : ` · Slot ${echoIndex.value + 1}`,
+  echoIndex.value == null ? t("echoes.browser.title") : t("echoes.browser.titleSlot", { n: echoIndex.value + 1 }),
 );
 
 const equippedEchoIdInSlot = computed(() => {
@@ -532,19 +536,15 @@ const allMainStats = computed(() => {
   return [...new Set(allOptions)];
 });
 
-const costFilterOptions = buildSimpleSelectOptions([4, 3, 1], (cost) => `${cost} Cost`);
+const costFilterOptions = computed(() => buildSimpleSelectOptions([4, 3, 1], (cost) => t("echoes.costOption", { n: cost })));
 const mainStatFilterOptions = computed((): AppRichSelectOption[] =>
-  buildSimpleSelectOptions(allMainStats.value, (stat) =>
-    getReadableSubStatLabel(String(stat)),
-  ),
+  buildSimpleSelectOptions(allMainStats.value, (stat) => echoStatText(String(stat))),
 );
 const equippedFilterOptions = computed((): AppRichSelectOption[] => [
-  { value: "self", label: `Hide equipped by ${props.character}` },
-  { value: "any", label: "Hide equipped by anyone" },
+  { value: "self", label: t("echoes.browser.hideEquippedBy", { name: characterDisplayName(props.character) }) },
+  { value: "any", label: t("echoes.browser.hideEquippedAny") },
 ]);
-const substatFilterOptions = buildSimpleSelectOptions(subStats, (stat) =>
-  getReadableSubStatLabel(String(stat)),
-);
+const substatFilterOptions = computed(() => buildSimpleSelectOptions(subStats, (stat) => echoStatText(String(stat))));
 
 function resetFilters() {
   search.value = "";
@@ -592,7 +592,7 @@ async function assignEcho(echoId: string) {
   );
   if (!result.ok) {
     if (result.reason === "already-equipped") {
-      showToast("Echo is already being used.", "warning");
+      showToast(t("echoes.browser.alreadyUsed"), "warning");
     } else {
       console.error("Could not find echo", echoId);
     }

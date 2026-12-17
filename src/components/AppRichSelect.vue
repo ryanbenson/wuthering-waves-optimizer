@@ -68,7 +68,7 @@
           v-model="searchQuery"
           type="search"
           class="input input-bordered input-xs w-full"
-          :placeholder="searchPlaceholder"
+          :placeholder="searchPlaceholder ?? t('common.typeToFind')"
           data-test-rich-select-search
           @click.stop
           @keydown.escape.prevent="close" />
@@ -78,7 +78,7 @@
         class="menu menu-xs text-xs p-0 max-h-64 overflow-y-auto flex-col flex-nowrap w-full">
         <template v-if="!visibleGroups.length">
           <li class="disabled w-full">
-            <span class="opacity-60 py-2 px-2">No results</span>
+            <span class="opacity-60 py-2 px-2">{{ t("common.noResults") }}</span>
           </li>
         </template>
         <template v-else>
@@ -128,6 +128,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import {
   computed,
   nextTick,
@@ -137,6 +138,8 @@ import {
   useAttrs,
   watch,
 } from "vue";
+
+const { t } = useUiText();
 
 export type AppRichSelectValue = string | number | null;
 
@@ -186,9 +189,9 @@ const props = withDefaults(
     selectedValues: () => [],
     multiple: false,
     searchable: false,
-    searchPlaceholder: "Type to find…",
+    searchPlaceholder: undefined,
     allowEmpty: false,
-    emptyLabel: "None",
+    emptyLabel: undefined,
     placeholder: "Select…",
     disabled: false,
     variant: "bordered",
@@ -268,7 +271,7 @@ const allOptions = computed((): AppRichSelectOption[] => {
   if (props.allowEmpty && !props.multiple) {
     options.unshift({
       value: null,
-      label: props.emptyLabel,
+      label: props.emptyLabel ?? t("common.none"),
     });
   }
   return options;
@@ -288,7 +291,7 @@ const selectedLabel = computed(() => {
   if (props.multiple) {
     const values = props.selectedValues;
     if (!values.length) {
-      return props.emptyLabel;
+      return props.emptyLabel ?? t("common.none");
     }
     if (values.length <= 2) {
       return values

@@ -7,9 +7,9 @@
       'favorite-heart-button--overlay': overlay,
       'favorite-heart-button--ghost': !overlay,
     }"
-    :aria-label="active ? 'Remove from favorites' : 'Add to favorites'"
+    :aria-label="active ? t('common.removeFavorite') : t('common.addFavorite')"
     :data-test-favorite="testId || undefined"
-    v-tooltip="active ? 'Remove from favorites' : 'Add to favorites'"
+    v-tooltip="active ? t('common.removeFavorite') : t('common.addFavorite')"
     @click.stop="$emit('toggle')">
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -33,6 +33,9 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+
+const { t } = useUiText();
 withDefaults(
   defineProps<{
     active: boolean;

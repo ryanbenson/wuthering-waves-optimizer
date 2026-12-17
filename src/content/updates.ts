@@ -62,8 +62,9 @@ export const updateEntries: UpdateEntry[] = [
     dateLabel: "December 17, 2026",
     items: [
       "Languages lab: stats, damage results and their breakdowns now show in your language too, with numbers written the way your language writes them",
+      "Languages lab: the Echoes screen now shows in your language too, including echo tiles, the echo editor and picker, set bonuses and the main echo",
     ],
-    itemDetails: { 0: { tag: "labs" } },
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" } },
   },
   {
     date: "2026-12-16",

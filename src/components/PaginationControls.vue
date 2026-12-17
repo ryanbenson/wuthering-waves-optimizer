@@ -4,7 +4,7 @@
       type="button"
       class="join-item btn btn-sm"
       :disabled="page <= 1"
-      aria-label="First page"
+      :aria-label="t('common.firstPage')"
       @click="goToPage(1)">
       ««
     </button>
@@ -12,7 +12,7 @@
       type="button"
       class="join-item btn btn-sm"
       :disabled="page <= 1"
-      aria-label="Previous page"
+      :aria-label="t('common.previousPage')"
       @click="goToPage(page - 1)">
       «
     </button>
@@ -22,7 +22,7 @@
       type="button"
       class="join-item btn btn-sm"
       :class="{ 'btn-active': pageNum === page }"
-      :aria-label="`Page ${pageNum}`"
+      :aria-label="t('common.page', { n: pageNum })"
       :aria-current="pageNum === page ? 'page' : undefined"
       @click="goToPage(pageNum)">
       {{ pageNum }}
@@ -31,7 +31,7 @@
       type="button"
       class="join-item btn btn-sm"
       :disabled="page >= totalPages"
-      aria-label="Next page"
+      :aria-label="t('common.nextPage')"
       @click="goToPage(page + 1)">
       »
     </button>
@@ -39,7 +39,7 @@
       type="button"
       class="join-item btn btn-sm"
       :disabled="page >= totalPages"
-      aria-label="Last page"
+      :aria-label="t('common.lastPage')"
       @click="goToPage(totalPages)">
       »»
     </button>
@@ -47,7 +47,10 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
+
+const { t } = useUiText();
 
 const page = defineModel<number>({ required: true });
 

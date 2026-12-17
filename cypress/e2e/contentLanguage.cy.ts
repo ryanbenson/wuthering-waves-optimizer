@@ -150,7 +150,7 @@ describe("Game text language (Labs)", () => {
 
     // Echo set: picked by its English name, shown in Japanese; "5 Set" is the app's text.
     cy.get('[data-test-calculator-nav="echoes"]').click();
-    cy.get("[data-test-set-override-toggle]").scrollIntoView().contains("Manual override").click();
+    cy.get("[data-test-set-override-toggle]").scrollIntoView().contains("手動").click();
     cy.richSelect('[data-test-echo-set-bonus-slot="setBonusTwo"] [data-test-echo-set-bonus-picker]', "Freezing Frost 5 Set", {
       search: "Freezing Frost",
     });
@@ -211,7 +211,7 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-workspace-weapon-passives]").should("contain.text", "侵食");
 
     cy.get('[data-test-calculator-nav="echoes"]').click();
-    cy.get("[data-test-set-override-toggle]").scrollIntoView().contains("Manual override").click();
+    cy.get("[data-test-set-override-toggle]").scrollIntoView().contains("手動").click();
     cy.richSelect('[data-test-echo-set-bonus-slot="setBonusOne"] [data-test-echo-set-bonus-picker]', "Freezing Frost 2 Set", {
       search: "Freezing Frost",
     });
@@ -308,6 +308,38 @@ describe("Game text language (Labs)", () => {
     cy.get('[data-test-live-result-stat-row-key="totalAtk"]').click();
     cy.get("[data-test-stat-split]").should("contain.text", "攻撃力").and("contain.text", "計算式");
     cy.get("[data-test-live-result-detail-tab-attacks]").should("contain.text", "攻撃");
+  });
+
+  it("shows the Echoes screen in the chosen language, and saves the same stat ids (#784 PR 3a)", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get("[data-test-echo-set-bonus-panel]").should("contain.text", "ソナタ効果");
+    cy.get("[data-test-main-echo-panel]").should("contain.text", "メイン音骸");
+    cy.get('[data-test-echo-item="0"]').click();
+    cy.get("[data-test-echo-edit-find]").should("contain.text", "探す").click();
+    cy.get("[data-test-echo-picker-search]").type("Sentry Construct", { force: true });
+    cy.get('[data-test-echo-picker-option="SentryConstruct"]').should("contain.text", "コスト4").click();
+    cy.richSelect('[data-test="echo-edit-main-stat"]', "CritRate");
+    cy.get('[data-test="echo-edit-main-stat"]').should("contain.text", "クリティカル");
+    cy.get("[data-test-echo-item-collapse]").click();
+    cy.get('[data-test-echo-item="0"]').should("contain.text", "クリティカル").and("contain.text", "22%");
+    // The stat is saved by its id, as in English.
+    cy.window().then((win) => {
+      const saved = Object.values(win.localStorage).join("");
+      expect(saved).to.contain('"stat":"CritRate"');
+      expect(saved).not.to.contain("クリティカル");
+    });
+  });
+
+  it("keeps the Echoes screen English with English chosen", () => {
+    visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+    cy.get("[data-test-echo-set-bonus-panel]").should("contain.text", "Set Bonuses");
+    cy.get("[data-test-set-override-toggle]").should("contain.text", "Manual override");
+    cy.get("[data-test-main-echo-panel]").should("contain.text", "Main Echo");
   });
 
   it("keeps the menus and Settings English with the lab off, or with English chosen", () => {

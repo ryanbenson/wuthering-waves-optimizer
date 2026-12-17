@@ -35,5 +35,20 @@
   "disableAllTitle": "Desactivar todo",
   "hide": "Ocultar",
   "show": "Mostrar",
-  "equipped": "Equipada"
+  "equipped": "Equipada",
+  "close": "Cerrar",
+  "back": "Atrás",
+  "filters": "Filtros",
+  "clearAll": "Borrar todo",
+  "noResults": "Sin resultados",
+  "typeToFind": "Escribe para buscar…",
+  "firstPage": "Primera página",
+  "previousPage": "Página anterior",
+  "nextPage": "Página siguiente",
+  "lastPage": "Última página",
+  "addFavorite": "Añadir a favoritos",
+  "removeFavorite": "Quitar de favoritos",
+  "none": "Ninguno",
+  "page": "Página {n}",
+  "closeBackdrop": "cerrar"
 }

@@ -35,5 +35,20 @@
   "disableAllTitle": "Alle deaktivieren",
   "hide": "Ausblenden",
   "show": "Anzeigen",
-  "equipped": "Ausgerüstet"
+  "equipped": "Ausgerüstet",
+  "close": "Schließen",
+  "back": "Zurück",
+  "filters": "Filter",
+  "clearAll": "Alle löschen",
+  "noResults": "Keine Treffer",
+  "typeToFind": "Zum Suchen tippen…",
+  "firstPage": "Erste Seite",
+  "previousPage": "Vorherige Seite",
+  "nextPage": "Nächste Seite",
+  "lastPage": "Letzte Seite",
+  "addFavorite": "Zu Favoriten hinzufügen",
+  "removeFavorite": "Aus Favoriten entfernen",
+  "none": "Keins",
+  "page": "Seite {n}",
+  "closeBackdrop": "schließen"
 }

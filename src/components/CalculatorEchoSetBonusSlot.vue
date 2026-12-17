@@ -11,8 +11,8 @@
           searchable
           variant="ghost"
           :allow-empty="allowEmpty"
-          empty-label="None"
-          :aria-label="`Choose ${slotLabel}`"
+          :empty-label="t('echoes.sets.none')"
+          :aria-label="t('echoes.sets.choose', { slot: slotLabel })"
           data-test-echo-set-bonus-picker />
       </div>
       <div v-else class="flex items-center gap-2.5">
@@ -57,9 +57,9 @@
           @updated-echo-passive-stats="handleUpdatedEchoPassiveStats"></CalculatorEchoSetPassive>
       </template>
       <template v-else>
-        <p class="text-xs opacity-60 mt-3 mb-0">No bonus active yet.</p>
+        <p class="text-xs opacity-60 mt-3 mb-0">{{ t("echoes.sets.noBonus") }}</p>
         <p class="text-[11px] opacity-50 mt-0.5 mb-0">
-          {{ isOverrideEnabled ? "Choose a set above." : "Equip echoes to see this bonus." }}
+          {{ isOverrideEnabled ? t("echoes.sets.chooseAbove") : t("echoes.sets.equipToSee") }}
         </p>
       </template>
     </div>
@@ -67,6 +67,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { setBonusDisplayName, setDisplayName } from "../i18n/displayNames";
 // v3-only redesign of CalculatorEchoesSetBonusOnePiece/One/Two.vue (see
 // docs/adr/0028) — those three legacy components stay byte-identical and
@@ -81,6 +82,8 @@ import AppRichSelect, { type AppRichSelectOption, type AppRichSelectValue } from
 import { getEchoSetIconByType } from "../echoes/stats";
 import { getEchoSetKeyFromBonusLabel } from "../echoes/sets";
 import { aggregateEchoSetPassiveStats } from "../echoes/echoSetPassives";
+
+const { t } = useUiText();
 
 type SetBonusEntry = {
   name?: string;
@@ -143,7 +146,7 @@ const setKey = computed(() => (type.value ? getEchoSetKeyFromBonusLabel(type.val
 const setIcon = computed(() => (setKey.value ? getEchoSetIconByType(setKey.value) : null));
 const tierBadge = computed(() => {
   const match = type.value.match(/(\d+) Set$/);
-  return match ? `${match[1]}pc` : null;
+  return match ? t("echoes.sets.tier", { n: match[1] }) : null;
 });
 
 /**

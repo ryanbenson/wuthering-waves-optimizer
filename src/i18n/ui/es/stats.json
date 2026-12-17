@@ -18,7 +18,8 @@
     "havocDmgBonus": "Bonif. de Daño Destrucción",
     "elementDmgBonus": "Bonif. de Daño elemental",
     "healingBonus": "Bonif. de curación",
-    "tuneBreakBoost": "Impulso de Ruptura de Tonalidad"
+    "tuneBreakBoost": "Impulso de Ruptura de Tonalidad",
+    "echoDmgBonus": "Bonif. de Daño de eco"
   },
   "element": {
     "Glacio": "Gelio",

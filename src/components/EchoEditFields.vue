@@ -1,6 +1,6 @@
 <template>
   <div class="px-4 pt-3 shrink-0">
-    <div class="text-xs font-semibold uppercase tracking-wide opacity-60 mb-1">Rank</div>
+    <div class="text-xs font-semibold uppercase tracking-wide opacity-60 mb-1">{{ t("echoes.rank") }}</div>
     <div class="flex gap-1">
       <button
         v-for="r in [2, 3, 4, 5]"
@@ -21,7 +21,7 @@
     v-if="isEchoLocked"
     class="mx-4 mt-3 alert alert-warning p-2 text-xs"
     data-test-echo-edit-locked-notice>
-    This echo is locked — unlock it to change its stats.
+    {{ t("echoes.lockedNotice") }}
   </div>
 
   <div :class="scrollable ? 'flex-1 overflow-y-auto p-4 flex flex-col gap-4' : 'p-4 flex flex-col gap-4'">
@@ -32,29 +32,29 @@
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
-        v-tooltip="'Set by which echo you picked'">
+        v-tooltip="t('echoes.costSetBy')">
         <rect x="5" y="11" width="14" height="9" rx="2" stroke-width="1.8" />
         <path d="M8 11V8a4 4 0 018 0v3" stroke-width="1.8" />
       </svg>
-      <span class="badge badge-sm font-mono">Cost {{ type ?? "—" }}</span>
+      <span class="badge badge-sm font-mono">{{ t("echoes.costN", { cost: type ?? "—" }) }}</span>
       <span v-if="freeStatType" class="badge badge-sm badge-ghost font-mono">
-        {{ freeStatLabel }} +{{ freeStatValue }}
+        {{ echoStatText(freeStatType) }} +{{ formatPlain(freeStatValue) }}
       </span>
     </div>
 
     <div>
-      <div class="text-xs font-semibold uppercase tracking-wide opacity-60 mb-1">Main stat</div>
+      <div class="text-xs font-semibold uppercase tracking-wide opacity-60 mb-1">{{ t("echoes.mainStat") }}</div>
       <AppRichSelect
         v-model="stat"
         :options="mainStatOptions"
         :disabled="!type || isEchoLocked"
-        placeholder="Select stat"
-        aria-label="Main stat"
+        :placeholder="t('echoes.selectStat')"
+        :aria-label="t('echoes.mainStat')"
         data-test="echo-edit-main-stat" />
     </div>
 
     <div>
-      <div class="text-xs font-semibold uppercase tracking-wide opacity-60 mb-1">Substats</div>
+      <div class="text-xs font-semibold uppercase tracking-wide opacity-60 mb-1">{{ t("echoes.substats") }}</div>
       <div class="flex flex-col gap-2">
         <div
           v-for="(slot, i) in slots"
@@ -70,9 +70,9 @@
               :options="getSubstatOptions(i)"
               allow-empty
               :disabled="isEchoLocked"
-              empty-label="Choose substat"
-              placeholder="Choose substat"
-              :aria-label="`Substat ${i + 1} type`"
+              :empty-label="t('echoes.chooseSubstat')"
+              :placeholder="t('echoes.chooseSubstat')"
+              :aria-label="t('echoes.substatType', { n: i + 1 })"
               :data-test="`echo-edit-slot-type-${i}`"
               @update:model-value="(v) => assignSlotIfUnlocked(i, v as string | null)" />
           </div>
@@ -83,7 +83,7 @@
               :model-value="slot.value.value"
               :unit="slot.type.value.includes('FLAT') ? '' : '%'"
               :disabled="isEchoLocked"
-              :aria-label="`Substat ${i + 1} value`"
+              :aria-label="t('echoes.substatValue', { n: i + 1 })"
               :data-test-echo-edit-slot-value="i"
               @update:model-value="(v) => setSlotValueIfUnlocked(i, v)" />
           </div>
@@ -94,6 +94,9 @@
 </template>
 
 <script setup lang="ts">
+import { formatPlain } from "../i18n/formatNumber";
+import { echoStatText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 // Field-editing body extracted from CalculatorEchoEditPanel.vue — see
 // docs/adr/0030-echoes-tab-v3-redesign.md decision #6. Header chrome
 // (avatar/name/badges/Find/Browse/set-icon row/close button) stays
@@ -107,9 +110,11 @@ import { computed } from "vue";
 import { useEchoEditFields, type EchoEditTarget } from "../composables/useEchoEditFields";
 import { useEchoInventory } from "../composables/useEchoInventory";
 import { getSubstatFamily } from "../echoes/substatFamilies";
-import { subStats, getReadableSubStatLabel } from "../echoes/stats";
+import { subStats } from "../echoes/stats";
 import AppRichSelect from "./AppRichSelect.vue";
 import EchoSubstatSlider from "./EchoSubstatSlider.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "EchoEditFields" });
 
@@ -133,7 +138,6 @@ const {
   slots,
   freeStatType,
   freeStatValue,
-  freeStatLabel,
   mainStatOptions,
   getSubStatRange,
 } = useEchoEditFields(() => props.target);
@@ -156,18 +160,14 @@ function setSlotValueIfUnlocked(i: number, value: number) {
   slots[i].value.value = value;
 }
 
-const FAMILY_LABELS: Record<string, string> = {
-  crit: "Crit",
-  dmg: "DMG Bonus",
-  util: "Utility",
-  flat: "Flat / %",
-};
-
-const substatOptions = subStats.map((key) => ({
-  value: key,
-  label: getReadableSubStatLabel(key),
-  group: FAMILY_LABELS[getSubstatFamily(key)],
-}));
+// In the language showing; the option values stay the stat types.
+const substatOptions = computed(() =>
+  subStats.map((key) => ({
+    value: key,
+    label: echoStatText(key),
+    group: t(`echoes.family.${getSubstatFamily(key)}`),
+  })),
+);
 
 // Each substat can only appear in one slot on a given echo — disable an
 // option in slot `i`'s list once it's already chosen in a different slot,
@@ -179,8 +179,8 @@ function getSubstatOptions(i: number) {
       .map((s) => s.type.value)
       .filter((t) => t && t !== "none"),
   );
-  if (!usedElsewhere.size) return substatOptions;
-  return substatOptions.map((option) =>
+  if (!usedElsewhere.size) return substatOptions.value;
+  return substatOptions.value.map((option) =>
     usedElsewhere.has(option.value as string)
       ? { ...option, disabled: true }
       : option,

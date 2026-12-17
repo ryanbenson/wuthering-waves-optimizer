@@ -10,7 +10,7 @@
         :aria-controls="panelId"
         data-test-filter-panel-toggle
         @click="open = !open">
-        {{ label }}
+        {{ label ?? t("common.filters") }}
         <span
           v-if="activeCount"
           class="badge badge-sm badge-primary ml-1"
@@ -33,7 +33,7 @@
         :disabled="clearDisabled"
         data-test-filter-panel-clear
         @click="$emit('clear')">
-        Clear all
+        {{ t("common.clearAll") }}
       </button>
     </div>
     <div
@@ -51,8 +51,11 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { randomString } from "../utils/strings";
 import { useFilterPanelOpen } from "../composables/useFilterPanelOpen";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{
@@ -62,7 +65,7 @@ const props = withDefaults(
     clearDisabled?: boolean;
   }>(),
   {
-    label: "Filters",
+    label: undefined,
     activeCount: 0,
     clearDisabled: false,
   },

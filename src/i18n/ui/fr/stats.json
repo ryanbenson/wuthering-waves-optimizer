@@ -18,7 +18,8 @@
     "havocDmgBonus": "Bonus de dégâts Havoc",
     "elementDmgBonus": "Bonus de dégâts élémentaires",
     "healingBonus": "Bonus de soins",
-    "tuneBreakBoost": "Bonus de rupture"
+    "tuneBreakBoost": "Bonus de rupture",
+    "echoDmgBonus": "Bonus de dégâts d'écho"
   },
   "element": {
     "Glacio": "Glacio",

@@ -5,17 +5,17 @@
       <label v-if="isOverrideEnabled" class="form-control mb-4">
         <div class="label pt-0">
           <span class="label-text mr-2 flex items-center gap-1">
-            Choose second set
+            {{ t("echoes.sets.chooseSecond") }}
           </span>
         </div>
         <AppRichSelect
           v-model="type"
           :options="setSelectOptions"
           searchable
-          aria-label="Choose second set" />
+          :aria-label="t('echoes.sets.chooseSecond')" />
       </label>
       <h2 v-if="setName" class="card-title">{{ setName }}</h2>
-      <div v-else>No second echo set bonus is configured.</div>
+      <div v-else>{{ t("echoes.sets.noSecond") }}</div>
       <template v-if="setName">
         <CalculatorEchoSetPassive
           v-for="passive in setPassives"
@@ -39,6 +39,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { setDisplayName } from "../i18n/displayNames";
 import { getEchoSetKeyFromBonusLabel } from "../echoes/sets";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
@@ -55,6 +56,8 @@ import {
   fiveSetBonuses,
   setBonusEffectsTwo,
 } from "../echoes/sets";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

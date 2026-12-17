@@ -13,7 +13,7 @@
           class="shrink-0"
           :class="size === 'xs' ? 'size-3.5' : 'size-4'" />
         <span class="truncate" :class="textClass(slot)">
-          {{ slot.filled ? getReadableSubStatLabel(slot.type) : "Empty" }}
+          {{ slot.filled ? echoStatText(slot.type) : t("echoes.empty") }}
         </span>
       </span>
       <span class="font-mono font-bold shrink-0" :class="textClass(slot)">
@@ -24,12 +24,15 @@
 </template>
 
 <script setup lang="ts">
+import { echoStatText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
-import { getReadableSubStatLabel } from "../echoes/stats";
 import { getSubstatRollQualityClasses } from "../composables/useEchoCardStats";
 import { usePrioritySubstats } from "../composables/usePrioritySubstats";
 import { useSettingsStore } from "../stores/settings";
 import { isV3UiEnabled } from "../utils/uiVersion";
+
+const { t } = useUiText();
 
 export interface EchoCardSubstatSlot {
   index: number;

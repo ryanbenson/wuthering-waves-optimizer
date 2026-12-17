@@ -18,7 +18,8 @@
     "havocDmgBonus": "인멸 피해 보너스",
     "elementDmgBonus": "속성 피해 보너스",
     "healingBonus": "치료 효과 보너스",
-    "tuneBreakBoost": "조화도 파괴 증폭"
+    "tuneBreakBoost": "조화도 파괴 증폭",
+    "echoDmgBonus": "에코 피해 보너스"
   },
   "element": {
     "Glacio": "응결",
