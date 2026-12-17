@@ -86,6 +86,15 @@
         </div>
       </div>
 
+      <div class="mb-4">
+        <h3 class="text-2xl font-bold mb-2 ml-2">Defense Level</h3>
+        <EnemyDefenseLevelControl
+          :key="enemyBrowserKey"
+          v-model="enemyBaseDef"
+          classic
+          :enemy-level="enemyLevel" />
+      </div>
+
       <label class="label cursor-pointer justify-start gap-2 mt-2">
         <input
           v-model="isPerAttributeResist"
@@ -320,6 +329,9 @@
 </template>
 
 <script setup lang="ts">
+import { DEFAULT_ENEMY_BASE_DEF } from "@wutheringtools/formulas";
+import { getDefenseLevel, resolveEnemyBaseDef } from "../enemies/defenseLevel";
+import EnemyDefenseLevelControl from "./EnemyDefenseLevelControl.vue";
 import { enemyDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import CalculatorEnemyBrowser from "./CalculatorEnemyBrowser.vue";
@@ -334,6 +346,7 @@ import enemiesCatalog, {
 
 export interface TeamEnemySettingsValue {
   enemyLevel: number;
+  enemyBaseDef?: number;
   enemyResist: number;
   enemyType: string;
   enemyResistByElement?: Record<string, number> | null;
@@ -389,6 +402,11 @@ function patch(next: Partial<TeamEnemySettingsValue>) {
 const enemyLevel = computed({
   get: () => props.modelValue.enemyLevel ?? 90,
   set: (value: number) => patch({ enemyLevel: value }),
+});
+
+const enemyBaseDef = computed({
+  get: () => resolveEnemyBaseDef(props.modelValue.enemyBaseDef),
+  set: (value: number) => patch({ enemyBaseDef: value }),
 });
 
 const enemyResist = computed({
@@ -509,6 +527,9 @@ const enemySummaryMeta = computed(() => {
         .join(" / ")
     : `${Math.round(enemyResist.value * 100)}% Resist`;
   const parts: string[] = [`Lv ${enemyLevel.value}`, resistPart, enemyType.value];
+  if (enemyBaseDef.value !== DEFAULT_ENEMY_BASE_DEF) {
+    parts.splice(1, 0, `Defense Level ${getDefenseLevel(enemyBaseDef.value)}`);
+  }
   return parts.join(" · ");
 });
 
@@ -534,6 +555,7 @@ function onEnemyChosenFromBrowser(key: string) {
   patch({
     enemyBrowserKey: key,
     enemyType: mapEnemyTypeToBrowserCategory(entry.type),
+    enemyBaseDef: resolveEnemyBaseDef(entry.baseDef),
     enemyResist: resist,
     enemyResistByElement: usePerAttribute ? seedResistByElement(entry) : null,
   });

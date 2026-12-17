@@ -1,3 +1,5 @@
+import { resolveEnemyBaseDef } from "./defenseLevel";
+
 export interface ResistStats {
   Aero?: number;
   Electro?: number;
@@ -13,6 +15,8 @@ export interface Enemy {
   name: string;
   type: string;
   resist: ResistStats;
+  /** Base DEF before level scaling; only listed when it isn't 800 (#791). */
+  baseDef?: number;
 }
 
 const enemies: Record<string, Enemy> = {
@@ -3867,6 +3871,7 @@ export interface ListedEnemy {
   browserType: EnemyBrowserUiType;
   imageUrl: string;
   resist: ResistStats;
+  baseDef: number;
 }
 
 export const allEnemiesList: ListedEnemy[] = (
@@ -3878,6 +3883,7 @@ export const allEnemiesList: ListedEnemy[] = (
   browserType: mapEnemyTypeToBrowserCategory(e.type),
   imageUrl: e.imageUrl,
   resist: e.resist,
+  baseDef: resolveEnemyBaseDef(e.baseDef),
 }));
 
 /**

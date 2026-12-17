@@ -172,6 +172,9 @@
         <div class="text-sm">
           <div v-if="selectedEnemyEntry" class="font-semibold">{{ selectedEnemyEntry.name }}</div>
           <div>Lv {{ team.enemyConfig?.enemyLevel ?? 90 }}</div>
+          <div v-if="enemyBaseDef !== DEFAULT_ENEMY_BASE_DEF" data-test-team-rotation-summary-defense-level>
+            Defense Level {{ getDefenseLevel(enemyBaseDef) }} (base DEF {{ enemyBaseDef }})
+          </div>
           <template v-if="team.enemyConfig?.enemyResistByElement && teamElements.length">
             <div
               v-for="element in teamElements"
@@ -192,6 +195,8 @@
 </template>
 
 <script setup lang="ts">
+import { DEFAULT_ENEMY_BASE_DEF } from "@wutheringtools/formulas";
+import { getDefenseLevel, resolveEnemyBaseDef } from "../enemies/defenseLevel";
 import { weaponDisplayName } from "../i18n/displayNames";
 import { kitAttack } from "../i18n/kitText";
 import { characterDisplayName } from "../i18n/displayNames";
@@ -251,6 +256,7 @@ const damageMetric = ref<ChartDamageMetric>(
 );
 
 const team = computed(() => teamRotationsStore.getTeamById(props.teamId));
+const enemyBaseDef = computed(() => resolveEnemyBaseDef(team.value?.enemyConfig?.enemyBaseDef));
 
 function displayName(characterId: string) {
   return characterDisplayName(characterId);

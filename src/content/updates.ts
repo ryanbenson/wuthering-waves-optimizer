@@ -58,6 +58,14 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-17",
+    dateLabel: "December 17, 2026",
+    items: [
+      "You can now set an enemy's Defense Level, so damage against tougher 4.0 bosses is accurate",
+    ],
+    itemDetails: { 0: { tag: "feature" } },
+  },
+  {
     date: "2026-12-16",
     dateLabel: "December 16, 2026",
     items: [

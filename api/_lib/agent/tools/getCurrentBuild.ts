@@ -37,7 +37,7 @@ export const getCurrentBuild = defineAgentTool({
               : {}),
           }
         : null,
-      enemy: { level: build.enemy.level, type: build.enemy.type, resistancePct: round(build.enemy.resistancePct) },
+      enemy: { level: build.enemy.level, baseDef: build.enemy.baseDef, type: build.enemy.type, resistancePct: round(build.enemy.resistancePct) },
     };
   },
 });

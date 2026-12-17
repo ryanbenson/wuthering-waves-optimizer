@@ -71,6 +71,7 @@ export const forteCircuitAttacks = {
         "10": "198.81%",
       },
       type: "TuneBreak",
+      subType: "TuneConcord", // ignores all DEF
       elementalTuneBreak: true,
     }
   ],

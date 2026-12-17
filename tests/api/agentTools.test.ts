@@ -48,7 +48,7 @@ describe("agent tools (ADR 0065)", () => {
         { attack: "Art of Violence DMG", type: "Forte Circuit", damage: 121040, timesUsed: 2, sharePct: 14.9 },
       ],
     });
-    expect(build.enemy).toEqual({ level: 90, type: "Calamity", resistancePct: 10 });
+    expect(build.enemy).toEqual({ level: 90, baseDef: 800, type: "Calamity", resistancePct: 10 });
     expect(getCurrentBuild.execute({}, run(emptyAgentSnapshot("Carlotta")).context)).toMatchObject({ error: "no_build" });
   });
 

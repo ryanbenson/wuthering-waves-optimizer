@@ -72,6 +72,11 @@
               <span class="badge badge-sm" :class="typeBadgeClass(enemy.browserType)">
                 {{ enemy.browserType }}
               </span>
+              <span
+                class="badge badge-sm badge-ghost"
+                :data-test-enemy-browser-defense-level="enemy.key">
+                Defense Level {{ getDefenseLevel(enemy.baseDef) }}
+              </span>
             </div>
             <!-- The resistances that actually change this character's numbers
             lead: their own element first, then Physical, then the rest. -->
@@ -109,6 +114,7 @@
 </template>
 
 <script setup lang="ts">
+import { getDefenseLevel } from "../enemies/defenseLevel";
 import { enemyDisplayName, enemyMatches } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import {

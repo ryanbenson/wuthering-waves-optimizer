@@ -112,6 +112,7 @@
 </template>
 
 <script setup lang="ts">
+import { resolveEnemyBaseDef } from "../../enemies/defenseLevel";
 import { useUiText } from "../../i18n/ui";
 import { weaponInfoText, weaponPassiveText } from "../../i18n/passiveText";
 import { weaponDisplayName } from "../../i18n/displayNames";
@@ -216,6 +217,7 @@ const enemyConfig = computed(() => {
     enemyLevel: data.enemyLevel ?? 90,
     enemyResist: data.enemyResist ?? 0.1,
     enemyType: data.enemyType ?? "Calamity",
+    enemyBaseDef: resolveEnemyBaseDef(data.enemyBaseDef),
   };
 });
 

@@ -65,7 +65,7 @@ const snapshot: z.ZodType<AgentSnapshot> = z.object({
             .optional(),
         })
         .nullable(),
-      enemy: z.object({ level: num, type: z.string().max(40), resistancePct: num }),
+      enemy: z.object({ level: num, baseDef: num.default(800), type: z.string().max(40), resistancePct: num }),
       prioritySubstats: z.array(z.string().max(40)).max(13),
     })
     .nullable(),

@@ -6,6 +6,7 @@ import {
   buildOverwrittenEnemiesFile,
   buildResistFromProperties,
   getEnemyTypeFromRarity,
+  getNonDefaultBaseDef,
   hasUsableResistData,
   insertEnemyBlocks,
   parseEnemiesFile,
@@ -127,6 +128,23 @@ describe("buildResistFromProperties", () => {
     const resist = buildResistFromProperties({});
     expect(resist.Physical).toBe(0);
     expect(resist.Glacio).toBe(0);
+  });
+});
+
+describe("base DEF (#791)", () => {
+  const monster = { Id: 1, Icon: "", Name: "Test", Rarity: "Calamity Class", RarityId: 4, Element: { Id: 0, Name: "" } };
+  const withDef = (value: number) => {
+    const detail = makeDetail({});
+    return { ...detail, Properties: { ...detail.Properties, Def: { Value: value, Name: "DEF" } } };
+  };
+
+  it("is written only when it isn't 800", () => {
+    expect(buildEnemyEntryBlock(monster, "test", withDef(1600))).toContain("    baseDef: 1600,");
+    expect(buildEnemyEntryBlock(monster, "test", withDef(800))).not.toContain("baseDef");
+  });
+
+  it("is left out when the API has none", () => {
+    expect(getNonDefaultBaseDef({})).toBeUndefined();
   });
 });
 

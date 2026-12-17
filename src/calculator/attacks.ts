@@ -8,6 +8,7 @@ import {
 
 import {
   calcFixedDamage,
+  DEFAULT_ENEMY_BASE_DEF,
   calcMidnightVeilDMG,
   getSpectroFrazzleDamage,
   getAeroErosionDamage,
@@ -1124,6 +1125,10 @@ export const calculateAttackDamage = (
       resistReduction = totalResistReduction;
       resistIgnore = totalResistIgnore;
     }
+    // Tune Concord DMG ignores all of the enemy's DEF (#791). Set, not added:
+    // other DEF Ignore on top would push the DEF multiplier above 1.
+    const tuneBreakDefIgnore =
+      attack.subType === "TuneConcord" ? 1 : totalDefIgnore;
     const tuneBreakDmgBonus = n(context.buffs.customBuffs?.TuneBreakDMGBonus);
     // typically Tune Break cannot crit, but some buffs exist to make it crit
     let baseCritRate = 0;
@@ -1149,7 +1154,7 @@ export const calculateAttackDamage = (
       enemyResistVal,
       context.enemy.enemyType,
       resistReduction,
-      totalDefIgnore,
+      tuneBreakDefIgnore,
       totalDefReduction,
       totalTuneBreakBoost, // tuneBreakBoost
       totalTalentModifierMultiply,
@@ -1159,6 +1164,7 @@ export const calculateAttackDamage = (
       totalCritDmg,
       count,
       resistIgnore,
+      context.enemy.enemyBaseDef,
     );
   }
 
@@ -1214,6 +1220,7 @@ export const calculateAttackDamage = (
       count,
       talent,
       totalDamageEndgame,
+      context.enemy.enemyBaseDef,
     );
   }
 
@@ -1275,6 +1282,7 @@ export const calculateAttackDamage = (
         totalCritDmg,
         attack?.count ?? 1,
         attack?.stacks ?? 0,
+        context.enemy.enemyBaseDef,
       );
       return elementalEffectDmg;
     }
@@ -1334,6 +1342,7 @@ export const calculateAttackDamage = (
       totalCritDmg,
       attack?.count ?? 1,
       attack?.stacks ?? 0,
+      context.enemy.enemyBaseDef,
     );
     return elementalEffectDmg;
   }
@@ -1434,6 +1443,7 @@ export const calculateAttackDamage = (
       attack?.count ?? 1,
       heartOfThunderTargetStacks,
       0,
+      context.enemy.enemyBaseDef,
     );
   }
 
@@ -1497,6 +1507,7 @@ export const calculateAttackDamage = (
         attack?.count ?? 1,
         attack?.stacks ?? 0,
         attack?.electroRageStacks ?? 0,
+        context.enemy.enemyBaseDef,
       );
       return elementalEffectDmg;
     }
@@ -1561,6 +1572,7 @@ export const calculateAttackDamage = (
         totalCritDmg,
         attack?.count ?? 1,
         attack?.stacks ?? 0,
+        context.enemy.enemyBaseDef,
       );
       return elementalEffectDmg;
     }
@@ -1626,6 +1638,7 @@ export const calculateAttackDamage = (
         totalCritDmg,
         attack?.count ?? 1,
         glacioChafeStacks,
+        context.enemy.enemyBaseDef,
       );
       return elementalEffectDmg;
     }
@@ -1793,6 +1806,7 @@ export const calculateAttackDamage = (
     totalResistIgnore,
     totalDamageMultiplier,
     totalDamageEndgame,
+    context.enemy.enemyBaseDef,
   );
 };
 
@@ -2212,6 +2226,8 @@ interface CalculationContext {
   // Enemy data
   enemy: {
     enemyLevel: number;
+    /** Base DEF before level scaling: 800 for most enemies (#791). */
+    enemyBaseDef: number;
     enemyResist: number;
     enemyType: string;
     spectroFrazzle: {
@@ -2308,6 +2324,7 @@ export const getCalculationContext = (
   character: any = "",
   enemyType: string = "",
   strainStacks: number = 0,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
 ): CalculationContext => {
   return {
     character: {
@@ -2380,6 +2397,7 @@ export const getCalculationContext = (
     // Enemy data
     enemy: {
       enemyLevel,
+      enemyBaseDef,
       enemyResist,
       enemyType,
       spectroFrazzle: {

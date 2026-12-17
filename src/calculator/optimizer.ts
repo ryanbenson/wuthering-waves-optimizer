@@ -413,6 +413,7 @@ export interface OptimizerContext {
 
   // Enemy data
   enemyLevel: number;
+  enemyBaseDef?: number;
   enemyResist: number;
   enemyType: string;
   isSpectroFrazzleEnabled: boolean;
@@ -653,6 +654,7 @@ export function buildOptimizerCalculationContext(
     context.character,
     context.enemyType,
     context.strainStacks,
+    context.enemyBaseDef,
   );
 }
 
@@ -1001,6 +1003,8 @@ export function optimize(
       talent: attackInfo?.talent,
       type: attackInfo.type,
       subType: attackInfo.subType,
+      elementalTuneBreak: attackInfo?.elementalTuneBreak,
+      talentRef: attackInfo?.talentRef,
       element: attackInfo.element,
       attribute: attackInfo?.attribute ?? null,
       alwaysCrit: attackInfo?.alwaysCrit ?? false,
