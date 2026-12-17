@@ -18,7 +18,8 @@
     "havocDmgBonus": "湮灭伤害加成",
     "elementDmgBonus": "属性伤害加成",
     "healingBonus": "治疗效果加成",
-    "tuneBreakBoost": "谐度破坏增幅"
+    "tuneBreakBoost": "谐度破坏增幅",
+    "echoDmgBonus": "声骸伤害加成"
   },
   "element": {
     "Glacio": "冷凝",

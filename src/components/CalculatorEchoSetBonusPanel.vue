@@ -2,9 +2,9 @@
   <div class="mt-6" data-test-echo-set-bonus-panel>
     <div class="flex items-end justify-between gap-2 mb-3">
       <div>
-        <h2 class="text-lg font-bold">Set Bonuses</h2>
+        <h2 class="text-lg font-bold">{{ t("echoes.setBonuses") }}</h2>
         <div class="text-xs opacity-60 mt-0.5">
-          {{ setOverride ? "Manually chosen, independent of your equipped echoes" : "Auto-detected from your equipped echoes" }}
+          {{ setOverride ? t("echoes.sets.manualHint") : t("echoes.sets.autoHint") }}
         </div>
       </div>
       <div class="join" data-test-set-override-toggle>
@@ -13,14 +13,14 @@
           class="btn btn-xs join-item"
           :class="setOverride ? 'btn-ghost' : 'btn-primary'"
           @click="setOverride = false">
-          Auto
+          {{ t("echoes.sets.auto") }}
         </button>
         <button
           type="button"
           class="btn btn-xs join-item"
           :class="setOverride ? 'btn-primary' : 'btn-ghost'"
           @click="setOverride = true">
-          Manual override
+          {{ t("echoes.sets.manual") }}
         </button>
       </div>
     </div>
@@ -42,7 +42,7 @@
         :candidate-sets="oneSetBonuses"
         :effects-map="setBonusEffectsOnePiece"
         allow-empty
-        slot-label="1-piece set"
+        :slot-label="t('echoes.sets.slotOnePiece')"
         :is-override-enabled="setOverride"
         @update-stats="(stats) => emitSlotStats('onePiece', stats)"></CalculatorEchoSetBonusSlot>
       <CalculatorEchoSetBonusSlot
@@ -51,7 +51,7 @@
         :candidate-sets="twoSetBonuses"
         :effects-map="setBonusEffectsOne"
         allow-empty
-        slot-label="2-piece set"
+        :slot-label="t('echoes.sets.slotTwoPiece')"
         :is-override-enabled="setOverride"
         @update-stats="(stats) => emitSlotStats('one', stats)"></CalculatorEchoSetBonusSlot>
       <CalculatorEchoSetBonusSlot
@@ -59,7 +59,7 @@
         field-key="setBonusTwo"
         :candidate-sets="twoAndHigherSetBonuses"
         :effects-map="setBonusEffectsTwo"
-        slot-label="2/3/5-piece set"
+        :slot-label="t('echoes.sets.slotAny')"
         :is-override-enabled="setOverride"
         @update-stats="(stats) => emitSlotStats('two', stats)"></CalculatorEchoSetBonusSlot>
     </div>
@@ -67,6 +67,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 // v3-only redesign of the "Set Bonuses" block in CalculatorEchoes.vue (see
 // docs/adr/0028) — the legacy block (CalculatorEchoesSetBonusOnePiece/One/
 // Two.vue + the bare "Enable set override" checkbox) is untouched and still
@@ -83,6 +84,8 @@ import {
   setBonusEffectsOne,
   setBonusEffectsTwo,
 } from "../echoes/sets";
+
+const { t } = useUiText();
 
 const props = defineProps<{ character: string }>();
 

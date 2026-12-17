@@ -18,7 +18,8 @@
     "havocDmgBonus": "Chaos-SCH-Bonus",
     "elementDmgBonus": "Element-SCH-Bonus",
     "healingBonus": "Heilungsbonus",
-    "tuneBreakBoost": "Harmoniebruch-Verstärkung"
+    "tuneBreakBoost": "Harmoniebruch-Verstärkung",
+    "echoDmgBonus": "Echo-SCH-Bonus"
   },
   "element": {
     "Glacio": "Glacio",

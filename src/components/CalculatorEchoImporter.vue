@@ -1,7 +1,7 @@
 <template>
   <AppModal
     ref="modalRef"
-    title="Import echoes from a screenshot"
+    :title="t('echoes.importTitle')"
     box-class="max-w-5xl"
     @close="resetDuplicateReview">
     <CalculatorEchoParser
@@ -20,11 +20,14 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { ref } from "vue";
 import AppModal from "./AppModal.vue";
 import CalculatorEchoParser from "./CalculatorEchoParser.vue";
 import EchoDuplicateReviewList from "./EchoDuplicateReviewList.vue";
 import { useEchoDuplicateReview } from "../composables/useEchoDuplicateReview";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

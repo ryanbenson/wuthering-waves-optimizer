@@ -18,7 +18,8 @@
     "havocDmgBonus": "Havoc DMG Bonus",
     "elementDmgBonus": "Element DMG Bonus",
     "healingBonus": "Healing Bonus",
-    "tuneBreakBoost": "Tune Break Boost"
+    "tuneBreakBoost": "Tune Break Boost",
+    "echoDmgBonus": "Echo DMG Bonus"
   },
   "element": {
     "Glacio": "Glacio",

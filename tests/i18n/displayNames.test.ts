@@ -1,4 +1,5 @@
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { i18n } from "../../src/i18n/ui";
 import { setContentLanguage } from "../../src/i18n/contentLanguage";
 import {
   echoDisplayName,
@@ -32,9 +33,10 @@ describe("weapon, set and enemy names (#783 PR 3a)", () => {
     expect(weaponDisplayName(null, "Mystery")).toBe("Mystery");
   });
 
-  it("translate only the set name in a saved set bonus label, keeping \"5 Set\"", async () => {
+  it("translate a saved set bonus label for showing, set name and piece count (#784)", async () => {
     await setContentLanguage("ja");
-    expect(setBonusDisplayName("Freezing Frost 5 Set")).toBe("夜にこびり付く白霜 5 Set");
+    await vi.waitFor(() => expect(i18n.global.locale.value).toBe("ja"));
+    expect(setBonusDisplayName("Freezing Frost 5 Set")).toBe("夜にこびり付く白霜 5セット");
     expect(setBonusDisplayName("Not A Set 5 Set")).toBe("Not A Set 5 Set");
     expect(setBonusDisplayName("Freezing Frost")).toBe("Freezing Frost");
   });

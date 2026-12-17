@@ -6,6 +6,7 @@
 import { getCharacterRosterDisplayName } from "../characters/characters";
 import { getEchoSetKeyFromBonusLabel } from "../echoes/sets";
 import { contentName, matchesContentName } from "./contentLanguage";
+import { uiText } from "./ui";
 
 /** A character's name in the chosen language. */
 export function characterDisplayName(key: string, english = getCharacterRosterDisplayName(key)): string {
@@ -48,14 +49,14 @@ export function enemyMatches(enemy: { key: string; name: string }, query: string
 }
 
 /**
- * A set bonus label such as "Celestial Light 5 Set" with the set's name in the
- * chosen language. These labels are also saved data, so this is for showing
- * only; "5 Set" is the app's text and stays English (#784).
+ * A set bonus label such as "Celestial Light 5 Set" in the chosen language:
+ * the set's name and its piece count. These labels are also saved data, so
+ * this is for showing only (#784).
  */
 export function setBonusDisplayName(label: string): string {
-  const match = /^(.+) (\d+ Set)$/.exec(label);
+  const match = /^(.+) (\d+) Set$/.exec(label);
   const key = match ? getEchoSetKeyFromBonusLabel(label) : null;
-  return match && key ? `${setDisplayName(key, match[1]!)} ${match[2]}` : label;
+  return match && key ? `${setDisplayName(key, match[1]!)} ${uiText("echoes.sets.pieces", { n: match[2] })}` : label;
 }
 
 /** An echo's name in the chosen language (#783 PR 3b), by echo key. */

@@ -24,7 +24,7 @@
             class="echo__item__image group relative rounded-full border border-solid neutral-content size-12 bg-cover shrink-0 overflow-hidden"
             :class="[rankBorderClass, isEchoLocked ? 'opacity-60' : 'cursor-pointer']"
             :style="{ backgroundImage: `url(${echoImage})` }"
-            :aria-label="isEchoLocked ? undefined : 'Choose a different echo'"
+            :aria-label="isEchoLocked ? undefined : t('echoes.chooseDifferent')"
             @click="!isEchoLocked && pickerRef?.openPicker()">
             <!--
               Hover-only affordance so it's clear the avatar itself opens the
@@ -47,26 +47,26 @@
             </div>
           </div>
           <div class="flex-1 min-w-0">
-            <div class="font-bold text-sm truncate">{{ echoName ?? "No echo selected" }}</div>
+            <div class="font-bold text-sm truncate">{{ echoName ?? t("echoes.noEchoSelected") }}</div>
             <div v-if="hasSubStats" class="flex items-center gap-1.5 flex-wrap mt-0.5">
               <span class="badge badge-xs text-nowrap" :class="critValueBadgeClass">
-                CV {{ formattedCritValue }}%
+                {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
               </span>
               <span v-if="SHOW_ROLL_VALUE_BADGE" class="badge badge-xs text-nowrap" :class="rollValueBadgeClass">
-                RV {{ echoRollValue }}%
+                {{ t("echoes.rv", { value: formatPlain(echoRollValue) }) }}
               </span>
               <span
                 v-if="substatScore"
                 class="badge badge-xs text-nowrap"
                 :class="substatScoreBadgeClass"
-                v-tooltip="'Substat Score — this echo\'s rolls weighted for this character'">
+                v-tooltip="t('echoes.substatScoreTip')">
                 {{ substatScore.grade }} {{ Math.round(substatScore.percent) }}%{{ substatScore.provisional ? "*" : "" }}
               </span>
               <span
                 v-else
                 class="badge badge-xs text-nowrap"
                 :class="echoRatingBadgeClass"
-                v-tooltip="'Echo Rating — overall substat roll quality'">
+                v-tooltip="t('echoes.echoRatingTip')">
                 {{ echoRating.grade }} {{ Math.round(echoRating.percent) }}%{{ echoRating.provisional ? "*" : "" }}
               </span>
             </div>
@@ -77,14 +77,14 @@
                 :disabled="isEchoLocked"
                 data-test-echo-edit-find
                 @click="pickerRef?.openPicker()">
-                Find
+                {{ t("echoes.find") }}
               </button>
               <button
                 type="button"
                 class="btn btn-xs btn-ghost"
                 data-test-echo-edit-browse
                 @click="openEchoBrowser">
-                Browse
+                {{ t("echoes.browse") }}
               </button>
               <button
                 v-if="echo"
@@ -93,7 +93,7 @@
                 v-tooltip="oddsTooltip"
                 :data-test-echo-item-odds="index"
                 @click="oddsDialogRef?.open()">
-                Odds
+                {{ t("echoes.odds") }}
               </button>
             </div>
             <div v-if="echoSets.length" class="flex items-center gap-1.5 mt-1.5">
@@ -114,7 +114,7 @@
           <button
             type="button"
             class="btn btn-sm btn-circle btn-ghost"
-            aria-label="Collapse editor"
+            :aria-label="t('echoes.collapseEditor')"
             data-test-echo-item-collapse
             @click="emit('toggle-edit', index)">
             <svg xmlns="http://www.w3.org/2000/svg" class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -143,14 +143,14 @@
                 d="M367.2 412.5L99.5 144.8C77.1 176.1 64 214.5 64 256c0 106 86 192 192 192c41.5 0 79.9-13.1 111.2-35.5zm45.3-45.3C434.9 335.9 448 297.5 448 256c0-106-86-192-192-192c-41.5 0-79.9 13.1-111.2 35.5L412.5 367.2zM0 256a256 256 0 1 1 512 0A256 256 0 1 1 0 256z"
                 fill="currentColor" />
             </svg>
-            Reset
+            {{ t("echoes.reset") }}
           </button>
           <button
             type="button"
             class="btn btn-xs"
             :class="isEchoSaved ? 'btn-ghost' : 'btn-primary'"
             :disabled="isEchoSaved"
-            v-tooltip="isEchoSaved ? 'Saved — further edits to a saved echo save automatically' : 'Save this echo to your inventory'"
+            v-tooltip="isEchoSaved ? t('echoes.savedTip') : t('echoes.saveTip')"
             @click="saveEchoItem">
             <svg
               v-if="isEchoSaved"
@@ -171,9 +171,9 @@
                 d="M48 96l0 320c0 8.8 7.2 16 16 16l320 0c8.8 0 16-7.2 16-16l0-245.5c0-4.2-1.7-8.3-4.7-11.3l33.9-33.9c12 12 18.7 28.3 18.7 45.3L448 416c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32l245.5 0c17 0 33.3 6.7 45.3 18.7l74.5 74.5-33.9 33.9L320.8 84.7c-.3-.3-.5-.5-.8-.8L320 184c0 13.3-10.7 24-24 24l-192 0c-13.3 0-24-10.7-24-24L80 80 64 80c-8.8 0-16 7.2-16 16zm80-16l0 80 144 0 0-80L128 80zm32 240a64 64 0 1 1 128 0 64 64 0 1 1 -128 0z"
                 fill="currentColor" />
             </svg>
-            {{ isEchoSaved ? "Saved" : "Save" }}
+            {{ isEchoSaved ? t("echoes.saved") : t("echoes.save") }}
           </button>
-          <span v-if="isEchoSaved" class="text-xs opacity-60">Changes save automatically</span>
+          <span v-if="isEchoSaved" class="text-xs opacity-60">{{ t("echoes.autoSave") }}</span>
         </div>
       </template>
 
@@ -185,7 +185,7 @@
               v-if="isEchoIncomplete"
               class="echo__item__incomplete absolute top-0 left-0 z-10 flex items-center justify-center rounded-full"
               data-test-incomplete-echo
-              v-tooltip="'Incomplete echo'">
+              v-tooltip="t('echoes.incomplete')">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="size-4">
                 <path
                   d="M12 2 1 21h22L12 2zm0 5.5 6.9 11.6H5.1L12 7.5zM11 10v4h2v-4h-2zm0 5.5v2h2v-2h-2z"
@@ -204,13 +204,13 @@
         <div class="flex-1 min-w-0">
           <div class="flex items-center gap-2 flex-wrap">
             <span class="font-bold text-sm truncate" :class="rankTextClass">
-              {{ echoName ?? "Select echo" }}
+              {{ echoName ?? t("echoes.selectEcho") }}
             </span>
             <span
               v-if="index === 0"
               class="badge badge-sm badge-primary badge-outline font-semibold"
               data-test-echo-item-main-badge>
-              Main echo
+              {{ t("echoes.mainEcho") }}
             </span>
           </div>
           <div class="flex items-center gap-1.5 flex-wrap mt-0.5">
@@ -225,23 +225,23 @@
             </span>
             <template v-if="hasSubStats">
               <span class="badge badge-xs text-nowrap" :class="critValueBadgeClass">
-                CV {{ formattedCritValue }}%
+                {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
               </span>
               <span v-if="SHOW_ROLL_VALUE_BADGE" class="badge badge-xs text-nowrap" :class="rollValueBadgeClass">
-                RV {{ echoRollValue }}%
+                {{ t("echoes.rv", { value: formatPlain(echoRollValue) }) }}
               </span>
               <span
                 v-if="substatScore"
                 class="badge badge-xs text-nowrap"
                 :class="substatScoreBadgeClass"
-                v-tooltip="'Substat Score — this echo\'s rolls weighted for this character'">
+                v-tooltip="t('echoes.substatScoreTip')">
                 {{ substatScore.grade }} {{ Math.round(substatScore.percent) }}%{{ substatScore.provisional ? "*" : "" }}
               </span>
               <span
                 v-else
                 class="badge badge-xs text-nowrap"
                 :class="echoRatingBadgeClass"
-                v-tooltip="'Echo Rating — overall substat roll quality'">
+                v-tooltip="t('echoes.echoRatingTip')">
                 {{ echoRating.grade }} {{ Math.round(echoRating.percent) }}%{{ echoRating.provisional ? "*" : "" }}
               </span>
             </template>
@@ -270,8 +270,8 @@
         <button
           type="button"
           class="echo__tile__grip btn btn-ghost btn-xs btn-square shrink-0 -mr-1 cursor-grab active:cursor-grabbing text-base-content/40 hover:text-base-content"
-          :aria-label="`Reorder slot ${index + 1}: drag the tile, or press the up and down arrow keys`"
-          v-tooltip="'Drag to swap slots'"
+          :aria-label="t('echoes.reorderSlot', { n: index + 1 })"
+          v-tooltip="t('echoes.dragToSwap')"
           :data-test-echo-item-grip="index"
           @click.stop
           @keydown.enter.stop
@@ -291,9 +291,9 @@
       </div>
 
       <div v-if="mainStatValue" class="flex items-center gap-3 mt-2 text-xs flex-wrap">
-        <span>{{ getReadableSubStatLabel(stat) }} <b class="font-mono">{{ mainStatValue }}%</b></span>
+        <span>{{ echoStatText(stat) }} <b class="font-mono">{{ formatPlain(mainStatValue) }}%</b></span>
         <span v-if="freeStatType" class="opacity-60">
-          {{ freeStatLabel }} <b class="font-mono">+{{ freeStatValue }}</b>
+          {{ echoStatText(freeStatType) }} <b class="font-mono">+{{ formatPlain(freeStatValue) }}</b>
         </span>
       </div>
 
@@ -314,7 +314,7 @@
                 d="M441 58.9L453.1 71c9.4 9.4 9.4 24.6 0 33.9L424 134.1 377.9 88 407 58.9c9.4-9.4 24.6-9.4 33.9 0zM209.8 256.2L344 121.9 390.1 168 255.8 302.2c-2.9 2.9-6.5 5-10.4 6.1l-58.5 16.7 16.7-58.5c1.1-3.9 3.2-7.5 6.1-10.4zM373.1 25L175.8 222.2c-8.7 8.7-15 19.4-18.3 31.1l-28.6 100c-2.4 8.4-.1 17.4 6.1 23.6s15.2 8.5 23.6 6.1l100-28.6c11.8-3.4 22.5-9.7 31.1-18.3L487 138.9c28.1-28.1 28.1-73.7 0-101.8L474.9 25C446.8-3.1 401.2-3.1 373.1 25zM88 64C39.4 64 0 103.4 0 152L0 424c0 48.6 39.4 88 88 88l272 0c48.6 0 88-39.4 88-88l0-112c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 112c0 22.1-17.9 40-40 40L88 464c-22.1 0-40-17.9-40-40l0-272c0-22.1 17.9-40 40-40l112 0c13.3 0 24-10.7 24-24s-10.7-24-24-24L88 64z"
                 fill="currentColor" />
             </svg>
-            Edit
+            {{ t("echoes.edit") }}
           </button>
           <button type="button" class="btn btn-xs btn-ghost justify-start" :data-test-echo-item-reset="index" @click="reset">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-3.5" aria-hidden="true">
@@ -322,14 +322,14 @@
                 d="M367.2 412.5L99.5 144.8C77.1 176.1 64 214.5 64 256c0 106 86 192 192 192c41.5 0 79.9-13.1 111.2-35.5zm45.3-45.3C434.9 335.9 448 297.5 448 256c0-106-86-192-192-192c-41.5 0-79.9 13.1-111.2 35.5L412.5 367.2zM0 256a256 256 0 1 1 512 0A256 256 0 1 1 0 256z"
                 fill="currentColor" />
             </svg>
-            Reset
+            {{ t("echoes.reset") }}
           </button>
           <button
             type="button"
             class="btn btn-xs"
             :class="isEchoSaved ? 'btn-ghost justify-start' : 'btn-primary justify-start'"
             :disabled="isEchoSaved"
-            v-tooltip="isEchoSaved ? 'Saved — further edits to a saved echo save automatically' : 'Save this echo to your inventory'"
+            v-tooltip="isEchoSaved ? t('echoes.savedTip') : t('echoes.saveTip')"
             :data-test-echo-item-save="index"
             @click="saveEchoItem">
             <svg
@@ -351,7 +351,7 @@
                 d="M48 96l0 320c0 8.8 7.2 16 16 16l320 0c8.8 0 16-7.2 16-16l0-245.5c0-4.2-1.7-8.3-4.7-11.3l33.9-33.9c12 12 18.7 28.3 18.7 45.3L448 416c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32l245.5 0c17 0 33.3 6.7 45.3 18.7l74.5 74.5-33.9 33.9L320.8 84.7c-.3-.3-.5-.5-.8-.8L320 184c0 13.3-10.7 24-24 24l-192 0c-13.3 0-24-10.7-24-24L80 80 64 80c-8.8 0-16 7.2-16 16zm80-16l0 80 144 0 0-80L128 80zm32 240a64 64 0 1 1 128 0 64 64 0 1 1 -128 0z"
                 fill="currentColor" />
             </svg>
-            {{ isEchoSaved ? "Saved" : "Save" }}
+            {{ isEchoSaved ? t("echoes.saved") : t("echoes.save") }}
           </button>
           <button type="button" class="btn btn-xs btn-ghost justify-start" :data-test-echo-item-browse="index" @click="openEchoBrowser">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" class="size-3.5" aria-hidden="true">
@@ -359,7 +359,7 @@
                 d="M384 480l48 0c11.4 0 21.9-6 27.6-15.9l112-192c5.8-9.9 5.8-22.1 .1-32.1S555.5 224 544 224l-400 0c-11.4 0-21.9 6-27.6 15.9L48 357.1 48 96c0-8.8 7.2-16 16-16l117.5 0c4.2 0 8.3 1.7 11.3 4.7l26.5 26.5c21 21 49.5 32.8 79.2 32.8L416 144c8.8 0 16 7.2 16 16l0 32 48 0 0-32c0-35.3-28.7-64-64-64L298.5 96c-17 0-33.3-6.7-45.3-18.7L226.7 50.7c-12-12-28.3-18.7-45.3-18.7L64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l23.7 0L384 480z"
                 fill="currentColor" />
             </svg>
-            Browse
+            {{ t("echoes.browse") }}
           </button>
           <button
             v-if="echo"
@@ -372,7 +372,7 @@
               <path d="M4 17l6-6 4 4 6-8" />
               <path d="M14 7h6v6" />
             </svg>
-            Odds
+            {{ t("echoes.odds") }}
           </button>
         </div>
         <div class="flex flex-col gap-1 flex-1 min-w-0">
@@ -396,7 +396,7 @@
                 :src="getSubStatIconByType(slot.type.value)"
                 class="size-4 shrink-0 echo-tile__substat-icon" />
               <span class="truncate" :class="slotIsFilled(slot) ? qualityClasses(slot)?.text : 'opacity-40'">
-                {{ slotIsFilled(slot) ? getReadableSubStatLabel(slot.type.value) : "Empty" }}
+                {{ slotIsFilled(slot) ? echoStatText(slot.type.value) : t("echoes.empty") }}
               </span>
             </span>
             <span
@@ -418,7 +418,7 @@
             d="M384 192c35.3 0 64 28.7 64 64l0 192c0 35.3-28.7 64-64 64L64 512c-35.3 0-64-28.7-64-64L0 256c0-35.3 28.7-64 64-64l16 0 0-48C80 64.5 144.5 0 224 0s144 64.5 144 144l0 48 16 0zM224 80c-35.3 0-64 28.7-64 64l0 48 128 0 0-48c0-35.3-28.7-64-64-64z"
             fill="currentColor" />
         </svg>
-        Substats locked — unlock to edit
+        {{ t("echoes.substatsLocked") }}
       </div>
 
       </template>
@@ -433,6 +433,9 @@
 </template>
 
 <script setup lang="ts">
+import { formatPlain } from "../i18n/formatNumber";
+import { echoStatText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { setDisplayName } from "../i18n/displayNames";
 // Labs-flagged replacement for CalculatorEcho.vue's per-slot card, used only
 // when the liveResultBar flag is on (see docs/adr/0014). CalculatorEcho.vue
@@ -443,7 +446,7 @@ import { computed, ref, watch } from "vue";
 import { useCharacterStore } from "../stores/character";
 import { useInventoryStore } from "../stores/inventory";
 import { useEchoInventory } from "../composables/useEchoInventory";
-import { getReadableSubStatLabel, getSubStatIconByType, getEchoSetLabelByType, SHOW_ROLL_VALUE_BADGE } from "../echoes/stats";
+import { getSubStatIconByType, getEchoSetLabelByType, SHOW_ROLL_VALUE_BADGE } from "../echoes/stats";
 import { useEchoCardStats, getSubstatRollQualityClasses, type EchoCardStatsProps } from "../composables/useEchoCardStats";
 import { useEchoRating, type EchoRatingProps } from "../composables/useEchoRating";
 import { useEchoEditFields, type EchoEditTarget, type EchoSubstatSlot } from "../composables/useEchoEditFields";
@@ -454,6 +457,8 @@ import EchoFavoriteButton from "./EchoFavoriteButton.vue";
 import EchoEditFields from "./EchoEditFields.vue";
 import EchoOddsDialog from "./EchoOddsDialog.vue";
 import EchoPickerDialog from "./EchoPickerDialog.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorEchoTile" });
 
@@ -495,7 +500,6 @@ const {
   slots,
   freeStatType,
   freeStatValue,
-  freeStatLabel,
   mainStatValue,
   isEchoIncomplete,
   echoName,
@@ -532,8 +536,8 @@ const isEchoFinished = computed(
 );
 const oddsTooltip = computed(() =>
   isEchoFinished.value
-    ? "Odds a fresh echo beats this one's substats"
-    : "Odds of tuning this echo into what you want",
+    ? t("echoes.oddsBeat")
+    : t("echoes.oddsTune"),
 );
 
 // Root is a div (not a button) because the expanded state embeds
@@ -601,7 +605,7 @@ function slotIsFilled(slot: EchoSubstatSlot) {
   return Boolean(slot.type.value) && slot.type.value !== "none";
 }
 function slotValueDisplay(slot: EchoSubstatSlot) {
-  return slot.type.value.includes("FLAT") ? slot.value.value : `${slot.value.value}%`;
+  return slot.type.value.includes("FLAT") ? formatPlain(slot.value.value) : `${formatPlain(slot.value.value)}%`;
 }
 
 // In the chosen language (#783).

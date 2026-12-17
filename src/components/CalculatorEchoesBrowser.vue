@@ -1,7 +1,7 @@
 <template>
   <AppModal
     ref="modalElementRef"
-    title="Browse inventory"
+    :title="t('echoes.browser.title')"
     box-class="max-w-5xl min-h-[37.5rem]">
     <AppFilterPanel
       panel-key="calculator-echoes"
@@ -13,9 +13,9 @@
         <input
           v-model="search"
           type="search"
-          placeholder="Search echoes…"
+          :placeholder="t('echoes.searchPlaceholder')"
           class="input input-bordered input-sm flex-1 min-w-40"
-          aria-label="Search echoes"
+          :aria-label="t('echoes.search')"
           data-test-echoes-browser-search />
       </template>
       <div class="echoes__filters__row flex flex-wrap items-center gap-2">
@@ -23,22 +23,22 @@
           v-model="costFilter"
           :options="costFilterOptions"
           allow-empty
-          empty-label="Cost"
-          aria-label="Cost filter"
+          :empty-label="t('echoes.cost')"
+          :aria-label="t('echoes.browser.costFilter')"
           class="w-fit min-w-[150px]" />
         <AppRichSelect
           v-model="mainStatFilter"
           :options="mainStatFilterOptions"
           allow-empty
-          empty-label="Main stat"
-          aria-label="Main stat filter"
+          :empty-label="t('echoes.mainStat')"
+          :aria-label="t('echoes.browser.mainStatFilter')"
           class="w-fit min-w-[150px]" />
         <AppRichSelect
           v-model="equippedFilter"
           :options="equippedFilterOptions"
           allow-empty
-          empty-label="Show all"
-          aria-label="Equipped filter"
+          :empty-label="t('echoes.browser.showAll')"
+          :aria-label="t('echoes.browser.equippedFilter')"
           class="w-fit" />
         <AppRichSelect
           v-model:selected-values="substatFilter"
@@ -46,16 +46,16 @@
           multiple
           searchable
           allow-empty
-          empty-label="Substat"
-          aria-label="Substat filter"
+          :empty-label="t('echoes.substat')"
+          :aria-label="t('echoes.browser.substatFilter')"
           class="w-fit min-w-[160px]" />
         <div class="join">
           <button
             type="button"
             class="btn btn-sm btn-ghost join-item"
             :class="{ 'btn-active': favoriteFilter }"
-            v-tooltip="'Show only favorite echoes'"
-            aria-label="Show favorites only"
+            v-tooltip="t('echoes.browser.favoritesTip')"
+            :aria-label="t('echoes.browser.favorites')"
             data-test-filter-favorites
             @click="favoriteFilter = !favoriteFilter">
             <svg
@@ -92,7 +92,7 @@
       </div>
 
       <div class="echoes__filters__row flex flex-wrap items-center gap-2">
-        <span class="text-xs font-medium opacity-60 mr-1">Set</span>
+        <span class="text-xs font-medium opacity-60 mr-1">{{ t("echoes.set") }}</span>
         <div
           class="echoes__filters__sets echo-filters__sets flex flex-wrap"
           :class="{ 'echo-filters__sets--active': echoSet !== null }">
@@ -115,7 +115,7 @@
     <div class="echoes__list">
       <template v-if="!echoesList.length">
         <div class="echoes__list--empty py-12 text-center w-full">
-          No echoes found
+          {{ t("echoes.noEchoes") }}
         </div>
       </template>
       <template v-else>
@@ -169,7 +169,7 @@
                 <button
                   @click="assignEcho(echo.echoId)"
                   class="btn btn-primary btn-sm">
-                  Use echo
+                  {{ t("echoes.useEcho") }}
                 </button>
               </div>
             </div>
@@ -184,6 +184,9 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
+import { echoStatText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import {
@@ -194,7 +197,6 @@ import {
   getEchoRollValue,
   getEchoSetIconByType,
   getEchoSubStatEntries,
-  getReadableSubStatLabel,
   statsTable,
   subStats,
 } from "../echoes/stats";
@@ -220,6 +222,8 @@ import {
   ECHO_RATING_PERCENT_MIN,
   useEchoBrowserFilters,
 } from "../composables/useEchoBrowserFilters";
+
+const { t } = useUiText();
 
 const { showToast } = useToast();
 const { isCompact } = useUiDensity();
@@ -382,18 +386,11 @@ const allMainStats = computed(() => {
       ];
       return [...new Set(allOptions)];
     });
-const costFilterOptions = buildSimpleSelectOptions(
-  [4, 3, 1],
-  (cost) => `${cost} Cost`,
-);
+const costFilterOptions = computed(() => buildSimpleSelectOptions([4, 3, 1], (cost) => t("echoes.costOption", { n: cost })));
 const mainStatFilterOptions = computed((): AppRichSelectOption[] =>
-  buildSimpleSelectOptions(allMainStats.value, (stat) =>
-    getReadableSubStatLabel(String(stat)),
-  ),
+  buildSimpleSelectOptions(allMainStats.value, (stat) => echoStatText(String(stat))),
 );
-const substatFilterOptions = buildSimpleSelectOptions(subStats, (stat) =>
-  getReadableSubStatLabel(String(stat)),
-);
+const substatFilterOptions = computed(() => buildSimpleSelectOptions(subStats, (stat) => echoStatText(String(stat))));
 
 function getEchoSetImage(set: string) {
   return getEchoSetIconByType(set);
@@ -408,8 +405,8 @@ function isEchoSetFilterActive(set: string) {
 }
 
 const equippedFilterOptions = computed((): AppRichSelectOption[] => [
-  { value: "self", label: `Hide equipped by ${props.character}` },
-  { value: "any", label: "Hide equipped by anyone" },
+  { value: "self", label: t("echoes.browser.hideEquippedBy", { name: characterDisplayName(props.character) }) },
+  { value: "any", label: t("echoes.browser.hideEquippedAny") },
 ]);
 
 async function triggerOpenModal(index: number) {
@@ -427,7 +424,7 @@ async function assignEcho(echoId: string) {
       );
       if (!result.ok) {
         if (result.reason === "already-equipped") {
-          showToast("Echo is already being used.", "warning");
+          showToast(t("echoes.browser.alreadyUsed"), "warning");
         } else {
           console.error("Could not find echo", echoId);
         }

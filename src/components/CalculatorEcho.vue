@@ -2,7 +2,7 @@
   <AppModal
     :id="modalId"
     ref="editModalRef"
-    title="Edit echo"
+    :title="t('echoes.classic.editEcho')"
     box-class="max-w-2xl"
     close-test-attr="data-test-echo-modal-close">
     <div
@@ -35,7 +35,7 @@
               d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"
               fill="#FFFFFF" />
           </svg>
-          Find
+          {{ t("echoes.find") }}
         </button>
       </div>
       <div class="echo__item__main-selection flex flex-col gap-4 w-full min-w-0 flex-1">
@@ -46,8 +46,8 @@
           :options="mainEchoSelectOptions"
           :disabled="isEchoLocked"
           searchable
-          placeholder="Select echo"
-          aria-label="Main echo" />
+          :placeholder="t('echoes.selectEcho')"
+          :aria-label="t('echoes.mainEcho')" />
 
         <AppRichSelect
           v-model="stat"
@@ -55,14 +55,14 @@
           data-test-echo-main-stat
           :options="mainStatSelectOptions"
           :disabled="!type || isEchoLocked"
-          placeholder="Select Stat"
-          aria-label="Main stat"
+          :placeholder="t('echoes.selectStat')"
+          :aria-label="t('echoes.mainStat')"
           @update:model-value="updateTotalStats" />
       </div>
       <div class="echo__item__set relative w-full sm:w-24 shrink-0">
         <span
           class="font-bold mb-2 inline-flex w-full justify-center sm:justify-start">
-          Echo Set
+          {{ t("echoes.echoSet") }}
         </span>
         <div
           class="echo__item__set-selection flex gap-3 justify-center sm:justify-start flex-wrap"
@@ -85,22 +85,21 @@
       <img
         src="https://ryanbenson.github.io/wuthering-waves-assets/images/backpack.png"
         class="size-8" />
-      This echo is in your inventory.
+      {{ t("echoes.classic.inInventory") }}
       <template v-if="echoPresetsFoundWithEcho.length">
-        This echo is found in {{ echoPresetsFoundWithEcho.length }} presets.
-        Any changes will affect those too.
+        {{ t("echoes.classic.inPresets", { n: echoPresetsFoundWithEcho.length }, echoPresetsFoundWithEcho.length) }}
       </template>
     </div>
     <div
       v-if="isEchoLocked"
       class="echo__locked-notice alert alert-warning my-2 flex items-center p-2"
       data-test-echo-locked-notice>
-      This echo is locked — unlock it to change its stats.
+      {{ t("echoes.lockedNotice") }}
     </div>
     <div class="echo__selection__input w-full mt-8">
       <div class="echo__selection__rank flex flex-col pb-7 relative">
         <label for="rank" class="rank__label">
-          Rank
+          {{ t("echoes.rank") }}
           <span class="text-primary">{{ rank }}</span>
         </label>
         <input
@@ -116,7 +115,7 @@
       </div>
     </div>
     <div class="echo__selection_substats w-full">
-      <span class="font-bold text-2xl mb-6 inline-flex">Substats</span>
+      <span class="font-bold text-2xl mb-6 inline-flex">{{ t("echoes.substats") }}</span>
       <div class="echo__selection_substats__list">
         <div class="echo__selection_substat relative">
           <div
@@ -133,9 +132,9 @@
               class="label-text"
               :class="{ substat__label: isCritRateChecked }"
               data-test-substat-label="CritRate">
-              Crit Rate
+              {{ echoStatText("CritRate") }}
               <span v-if="isCritRateChecked" class="text-primary">
-                {{ critRateValue }}
+                {{ formatPlain(critRateValue) }}
               </span>
             </span>
             <Range
@@ -165,9 +164,9 @@
               class="label-text"
               :class="{ substat__label: isCritDMGChecked }"
               data-test-substat-label="CritDMG">
-              Crit DMG
+              {{ echoStatText("CritDMG") }}
               <span v-if="isCritDMGChecked" class="text-primary">
-                {{ critDmgValue }}
+                {{ formatPlain(critDmgValue) }}
               </span>
             </span>
             <Range
@@ -197,9 +196,9 @@
               class="label-text"
               :class="{ substat__label: isAtkChecked }"
               data-test-substat-label="ATK">
-              ATK%
+              {{ echoStatText("ATK") }}
               <span v-if="isAtkChecked" class="text-primary">
-                {{ atkValue }}
+                {{ formatPlain(atkValue) }}
               </span>
             </span>
             <Range
@@ -229,9 +228,9 @@
               class="label-text"
               :class="{ substat__label: isFlatAtkChecked }"
               data-test-substat-label="ATK_FLAT">
-              ATK
+              {{ echoStatText("ATK_FLAT") }}
               <span v-if="isFlatAtkChecked" class="text-primary">
-                {{ atkFlatValue }}
+                {{ formatPlain(atkFlatValue) }}
               </span>
             </span>
             <Range
@@ -261,9 +260,9 @@
               class="label-text"
               :class="{ substat__label: isHpChecked }"
               data-test-substat-label="HP">
-              HP%
+              {{ echoStatText("HP") }}
               <span v-if="isHpChecked" class="text-primary">
-                {{ hpValue }}
+                {{ formatPlain(hpValue) }}
               </span>
             </span>
             <Range
@@ -293,9 +292,9 @@
               class="label-text"
               :class="{ substat__label: isFlatHpChecked }"
               data-test-substat-label="HP_FLAT">
-              HP
+              {{ echoStatText("HP_FLAT") }}
               <span v-if="isFlatHpChecked" class="text-primary">
-                {{ hpFlatValue }}
+                {{ formatPlain(hpFlatValue) }}
               </span>
             </span>
             <Range
@@ -325,9 +324,9 @@
               class="label-text"
               :class="{ substat__label: isDefChecked }"
               data-test-substat-label="DEF">
-              DEF%
+              {{ echoStatText("DEF") }}
               <span v-if="isDefChecked" class="text-primary">
-                {{ defValue }}
+                {{ formatPlain(defValue) }}
               </span>
             </span>
             <Range
@@ -357,9 +356,9 @@
               class="label-text"
               :class="{ substat__label: isFlatDefChecked }"
               data-test-substat-label="DEF_FLAT">
-              DEF
+              {{ echoStatText("DEF_FLAT") }}
               <span v-if="isFlatDefChecked" class="text-primary">
-                {{ defFlatValue }}
+                {{ formatPlain(defFlatValue) }}
               </span>
             </span>
             <Range
@@ -389,9 +388,9 @@
               class="label-text"
               :class="{ substat__label: isBasicChecked }"
               data-test-substat-label="BasicAttackDMGBonus">
-              Basic Attack DMG Bonus
+              {{ echoStatText("BasicAttackDMGBonus") }}
               <span v-if="isBasicChecked" class="text-primary">
-                {{ basicValue }}
+                {{ formatPlain(basicValue) }}
               </span>
             </span>
             <Range
@@ -421,9 +420,9 @@
               class="label-text"
               :class="{ substat__label: isHeavyChecked }"
               data-test-substat-label="HeavyAttackDMGBonus">
-              Heavy Attack DMG Bonus
+              {{ echoStatText("HeavyAttackDMGBonus") }}
               <span v-if="isHeavyChecked" class="text-primary">
-                {{ heavyValue }}
+                {{ formatPlain(heavyValue) }}
               </span>
             </span>
             <Range
@@ -453,9 +452,9 @@
               class="label-text"
               :class="{ substat__label: isSkillChecked }"
               data-test-substat-label="ResonanceSkillDMGBonus">
-              Skill DMG Bonus
+              {{ echoStatText("ResonanceSkillDMGBonus") }}
               <span v-if="isSkillChecked" class="text-primary">
-                {{ skillValue }}
+                {{ formatPlain(skillValue) }}
               </span>
             </span>
             <Range
@@ -485,9 +484,9 @@
               class="label-text"
               :class="{ substat__label: isLiberationChecked }"
               data-test-substat-label="ResonanceLiberationDMGBonus">
-              Liberation DMG Bonus
+              {{ echoStatText("ResonanceLiberationDMGBonus") }}
               <span v-if="isLiberationChecked" class="text-primary">
-                {{ liberationValue }}
+                {{ formatPlain(liberationValue) }}
               </span>
             </span>
             <Range
@@ -519,9 +518,9 @@
               class="label-text"
               :class="{ substat__label: isEnergyRechargeChecked }"
               data-test-substat-label="EnergyRegen">
-              Energy Regen
+              {{ echoStatText("EnergyRegen") }}
               <span v-if="isEnergyRechargeChecked" class="text-primary">
-                {{ energyRegenValue }}
+                {{ formatPlain(energyRegenValue) }}
               </span>
             </span>
             <Range
@@ -541,11 +540,11 @@
     </div>
   </AppModal>
 
-  <AppModal ref="pickerRef" title="Choose echo" box-class="max-w-5xl">
+  <AppModal ref="pickerRef" :title="t('echoes.chooseEcho')" box-class="max-w-5xl">
     <div
       class="echoes__filters echo-filters__sets flex align-center gap-1 mb-6 items-center flex-wrap"
       :class="{ 'echo-filters__sets--active': echoSetFilter !== null }">
-      <span class="mr-2">Filter</span>
+      <span class="mr-2">{{ t("echoes.classic.filter") }}</span>
       <button
         v-for="echoSet in echoSetsList"
         :key="echoSet"
@@ -558,13 +557,13 @@
           :class="echoSet" />
       </button>
       <button @click="resetFilters" class="btn btn-sm btn-ghost">
-        Clear
+        {{ t("echoes.classic.clear") }}
       </button>
     </div>
     <div class="echoes__list grid grid-cols-1 md:grid-cols-4 gap-4">
       <template v-if="!allEchoesListFiltered.length">
         <div class="echoes__list--empty py-12 text-center w-full col-span-2">
-          No echoes found
+          {{ t("echoes.noEchoes") }}
         </div>
       </template>
       <template v-else>
@@ -583,7 +582,7 @@
             <h2 class="card-title text-center text-lg">
               {{ echoDisplayName(echoesToChoose.key, echoesToChoose.name) }}
             </h2>
-            <h3 class="text-sm">{{ echoesToChoose.class }}</h3>
+            <h3 class="text-sm">{{ echoClassText(echoesToChoose.class) }}</h3>
             <div
               class="echo__item__set-selection flex gap-3 justify-center sm:justify-start flex-wrap">
               <div
@@ -598,7 +597,7 @@
             <button
               @click="chooseMainEcho(echoesToChoose.key)"
               class="btn btn-sm btn-primary">
-              Use echo
+              {{ t("echoes.useEcho") }}
             </button>
           </div>
         </div>
@@ -618,7 +617,7 @@
               v-if="isEchoIncomplete"
               class="echo__item__incomplete absolute top-0 left-0 z-10 flex items-center justify-center rounded-full"
               data-test-incomplete-echo
-              v-tooltip="'Incomplete echo'">
+              v-tooltip="t('echoes.incomplete')">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 24 24"
@@ -656,7 +655,7 @@
                   d="M441 58.9L453.1 71c9.4 9.4 9.4 24.6 0 33.9L424 134.1 377.9 88 407 58.9c9.4-9.4 24.6-9.4 33.9 0zM209.8 256.2L344 121.9 390.1 168 255.8 302.2c-2.9 2.9-6.5 5-10.4 6.1l-58.5 16.7 16.7-58.5c1.1-3.9 3.2-7.5 6.1-10.4zM373.1 25L175.8 222.2c-8.7 8.7-15 19.4-18.3 31.1l-28.6 100c-2.4 8.4-.1 17.4 6.1 23.6s15.2 8.5 23.6 6.1l100-28.6c11.8-3.4 22.5-9.7 31.1-18.3L487 138.9c28.1-28.1 28.1-73.7 0-101.8L474.9 25C446.8-3.1 401.2-3.1 373.1 25zM88 64C39.4 64 0 103.4 0 152L0 424c0 48.6 39.4 88 88 88l272 0c48.6 0 88-39.4 88-88l0-112c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 112c0 22.1-17.9 40-40 40L88 464c-22.1 0-40-17.9-40-40l0-272c0-22.1 17.9-40 40-40l112 0c13.3 0 24-10.7 24-24s-10.7-24-24-24L88 64z"
                   fill="currentColor" />
               </svg>
-              Edit
+              {{ t("echoes.edit") }}
             </button>
             <button
               type="button"
@@ -671,7 +670,7 @@
                   d="M367.2 412.5L99.5 144.8C77.1 176.1 64 214.5 64 256c0 106 86 192 192 192c41.5 0 79.9-13.1 111.2-35.5zm45.3-45.3C434.9 335.9 448 297.5 448 256c0-106-86-192-192-192c-41.5 0-79.9 13.1-111.2 35.5L412.5 367.2zM0 256a256 256 0 1 1 512 0A256 256 0 1 1 0 256z"
                   fill="currentColor" />
               </svg>
-              Reset
+              {{ t("echoes.reset") }}
             </button>
             <button
               type="button"
@@ -686,7 +685,7 @@
                   d="M48 96l0 320c0 8.8 7.2 16 16 16l320 0c8.8 0 16-7.2 16-16l0-245.5c0-4.2-1.7-8.3-4.7-11.3l33.9-33.9c12 12 18.7 28.3 18.7 45.3L448 416c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32l245.5 0c17 0 33.3 6.7 45.3 18.7l74.5 74.5-33.9 33.9L320.8 84.7c-.3-.3-.5-.5-.8-.8L320 184c0 13.3-10.7 24-24 24l-192 0c-13.3 0-24-10.7-24-24L80 80 64 80c-8.8 0-16 7.2-16 16zm80-16l0 80 144 0 0-80L128 80zm32 240a64 64 0 1 1 128 0 64 64 0 1 1 -128 0z"
                   fill="currentColor" />
               </svg>
-              Save
+              {{ t("echoes.save") }}
             </button>
             <button
               type="button"
@@ -701,7 +700,7 @@
                   d="M384 480l48 0c11.4 0 21.9-6 27.6-15.9l112-192c5.8-9.9 5.8-22.1 .1-32.1S555.5 224 544 224l-400 0c-11.4 0-21.9 6-27.6 15.9L48 357.1 48 96c0-8.8 7.2-16 16-16l117.5 0c4.2 0 8.3 1.7 11.3 4.7l26.5 26.5c21 21 49.5 32.8 79.2 32.8L416 144c8.8 0 16 7.2 16 16l0 32 48 0 0-32c0-35.3-28.7-64-64-64L298.5 96c-17 0-33.3-6.7-45.3-18.7L226.7 50.7c-12-12-28.3-18.7-45.3-18.7L64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l23.7 0L384 480z"
                   fill="currentColor" />
               </svg>
-              Browse
+              {{ t("echoes.browse") }}
             </button>
             <EchoLockTrashActions
               v-if="echoId"
@@ -709,7 +708,7 @@
               class="justify-start" />
           </div>
           <div v-if="echoId && equippedChars.length" class="equipped-by border-t border-neutral pt-2 mt-2">
-            <div class="font-bold text-xs text-center">Equipped by</div>
+            <div class="font-bold text-xs text-center">{{ t("echoes.classic.equippedBy") }}</div>
             <div
               v-if="echoId && equippedChars.length"
               class="echo__item__equipped mt-3">
@@ -718,7 +717,7 @@
                   class="echo__item__equipped-avatar"
                   v-for="char in equippedChars"
                   :key="char">
-                  <img :src="getCharImg(char)" :alt="char" />
+                  <img :src="getCharImg(char)" :alt="characterDisplayName(char)" />
                 </div>
               </div>
             </div>
@@ -741,13 +740,13 @@
                 <span
                   class="echo__item__cv badge text-nowrap"
                   :class="critValueBadgeClass">
-                  CV {{ formattedCritValue }}%
+                  {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
                 </span>
                 <span
                   v-if="SHOW_ROLL_VALUE_BADGE"
                   class="echo__item__rv badge text-nowrap"
                   :class="rollValueBadgeClass">
-                  RV {{ echoRollValue }}%
+                  {{ t("echoes.rv", { value: formatPlain(echoRollValue) }) }}
                 </span>
                 <span
                   class="echo__item__substat-score badge text-nowrap"
@@ -758,7 +757,7 @@
                   class="echo__item__explain-rv-cv"
                   v-tooltip="{
                     content:
-                      'CV = Crit value. That\'s the amount of Crit you have on your echo. <br>The letter grade + percent is the Substat Score, this echo\'s rolls weighted for this character\'s stat priorities. An asterisk means the echo has fewer than 5 revealed substats.',
+                      cvTooltip,
                     html: true,
                   }">
                   <svg
@@ -782,7 +781,7 @@
               </span>
               <span
                 class="echo__item__cost badge badge-primary min-w-16 text-nowrap">
-                Cost {{ type }}
+                {{ t("echoes.costN", { cost: type }) }}
               </span>
             </div>
           </h2>
@@ -791,19 +790,19 @@
               <tr v-if="mainStatValue" :key="stat">
                 <td class="flex gap-2 items-center">
                   <img :src="getSubStatIconByType(stat)" />
-                  {{ getReadableSubStatLabel(stat) }}
+                  {{ echoStatText(stat) }}
                 </td>
-                <td class="text-right">{{ mainStatValue }}%</td>
+                <td class="text-right">{{ formatPlain(mainStatValue) }}%</td>
               </tr>
               <tr v-if="mainStatValue">
                 <td class="flex gap-2 items-center">
                   <img :src="echoFreeSubStatIcon" />
                   {{ subStatLabel(echoFreeSubStatType) }}
                 </td>
-                <td class="text-right">{{ echoFreeSubStatValue }}</td>
+                <td class="text-right">{{ formatPlain(echoFreeSubStatValue) }}</td>
               </tr>
               <tr v-if="hasSubStats" class="substats__label">
-                <td class="font-bold font-size-8">Substats</td>
+                <td class="font-bold font-size-8">{{ t("echoes.substats") }}</td>
               </tr>
               <tr v-if="echoSubStatsType1" class="relative" style="z-index: 1">
                 <td class="flex gap-2 items-center">
@@ -812,35 +811,35 @@
                     :src="echoSubStat1Icon" />
                   {{ subStatLabel(echoSubStatsType1) }}
                 </td>
-                <td class="text-right">{{ echoSubStatsValue1Display }}</td>
+                <td class="text-right">{{ formatPlain(echoSubStatsValue1Display) }}</td>
               </tr>
               <tr v-if="echoSubStatsType2 && echoSubStatsType2 !== 'none'">
                 <td class="flex gap-2 items-center">
                   <img :src="echoSubStat2Icon" />
                   {{ subStatLabel(echoSubStatsType2) }}
                 </td>
-                <td class="text-right">{{ echoSubStatsValue2Display }}</td>
+                <td class="text-right">{{ formatPlain(echoSubStatsValue2Display) }}</td>
               </tr>
               <tr v-if="echoSubStatsType3 && echoSubStatsType3 !== 'none'">
                 <td class="flex gap-2 items-center">
                   <img v-if="echoSubStatsType3" :src="echoSubStat3Icon" />
                   {{ subStatLabel(echoSubStatsType3) }}
                 </td>
-                <td class="text-right">{{ echoSubStatsValue3Display }}</td>
+                <td class="text-right">{{ formatPlain(echoSubStatsValue3Display) }}</td>
               </tr>
               <tr v-if="echoSubStatsType4 && echoSubStatsType4 !== 'none'">
                 <td class="flex gap-2 items-center">
                   <img :src="echoSubStat4Icon" />
                   {{ subStatLabel(echoSubStatsType4) }}
                 </td>
-                <td class="text-right">{{ echoSubStatsValue4Display }}</td>
+                <td class="text-right">{{ formatPlain(echoSubStatsValue4Display) }}</td>
               </tr>
               <tr v-if="echoSubStatsType5 && echoSubStatsType5 !== 'none'">
                 <td class="flex gap-2 items-center">
                   <img :src="echoSubStat5Icon" />
                   {{ subStatLabel(echoSubStatsType5) }}
                 </td>
-                <td class="text-right">{{ echoSubStatsValue5Display }}</td>
+                <td class="text-right">{{ formatPlain(echoSubStatsValue5Display) }}</td>
               </tr>
             </tbody>
           </table>
@@ -851,6 +850,11 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
+import { formatPlain } from "../i18n/formatNumber";
+import { echoClassText, echoStatText } from "../i18n/ui/labels";
+import { escapeHtml } from "../utils/escapeHtml";
+import { useUiText } from "../i18n/ui";
 import { echoDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { useCharacterStore } from "../stores/character";
@@ -859,7 +863,6 @@ import { useSettingsStore } from "../stores/settings";
 import {
   statsTable,
   flatBonusesByRankByType,
-  getReadableSubStatLabel,
   getSubStatIconByType,
   getEchoSetIconByType,
   echoSetLabelMap,
@@ -886,6 +889,11 @@ import { buildEchoSelectOptions } from "../utils/richSelectOptions";
 import { randomString } from "../utils/strings.ts";
 import { isApplyingEchoLoadout } from "../echoes/echoLoadout";
 import { useEchoFinderFilters } from "../composables/useEchoFinderFilters";
+
+const { t } = useUiText();
+
+// The CV badge's help, escaped, one message per line.
+const cvTooltip = computed(() => [t("echoes.classic.cvTipCv"), t("echoes.classic.cvTipScore")].map(escapeHtml).join(" <br>"));
 
 const props = defineProps<{
   character: string;
@@ -1153,10 +1161,10 @@ const mainEchoSelectOptions = computed((): AppRichSelectOption[] =>
 );
 
 const mainStatSelectOptions = computed((): AppRichSelectOption[] => [
-  { value: "none", label: "Select Stat" },
+  { value: "none", label: t("echoes.selectStat") },
   ...getStats(type.value).map((s) => ({
     value: s,
-    label: getReadableSubStatLabel(s),
+    label: echoStatText(s),
   })),
 ]);
 
@@ -1611,9 +1619,8 @@ function onSubStatValueUpdate(statName: string, val: number) {
   subStatUpdated(statName, val);
 }
 
-function subStatLabel(t: string | null) {
-  if (!t || t === "none") return "";
-  return getReadableSubStatLabel(t);
+function subStatLabel(type: string | null) {
+  return echoStatText(type);
 }
 
 function syncMainStats() {

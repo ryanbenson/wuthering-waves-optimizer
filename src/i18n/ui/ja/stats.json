@@ -18,7 +18,8 @@
     "havocDmgBonus": "消滅ダメージアップ",
     "elementDmgBonus": "属性ダメージアップ",
     "healingBonus": "HP回復効果アップ",
-    "tuneBreakBoost": "協和破壊増強"
+    "tuneBreakBoost": "協和破壊増強",
+    "echoDmgBonus": "音骸ダメージアップ"
   },
   "element": {
     "Glacio": "凝縮",

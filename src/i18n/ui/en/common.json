@@ -35,5 +35,20 @@
   "disableAllTitle": "Disable All",
   "hide": "Hide",
   "show": "Show",
-  "equipped": "Equipped"
+  "equipped": "Equipped",
+  "close": "Close",
+  "back": "Back",
+  "filters": "Filters",
+  "clearAll": "Clear all",
+  "noResults": "No results",
+  "typeToFind": "Type to find…",
+  "firstPage": "First page",
+  "previousPage": "Previous page",
+  "nextPage": "Next page",
+  "lastPage": "Last page",
+  "addFavorite": "Add to favorites",
+  "removeFavorite": "Remove from favorites",
+  "none": "None",
+  "page": "Page {n}",
+  "closeBackdrop": "close"
 }

@@ -4,7 +4,7 @@
       <label v-if="isOverrideEnabled" class="form-control mb-4">
         <div class="label pt-0">
           <span class="label-text mr-2 flex items-center gap-1">
-            Choose 1-piece set
+            {{ t("echoes.sets.chooseOnePiece") }}
           </span>
         </div>
         <AppRichSelect
@@ -12,11 +12,11 @@
           :options="setSelectOptions"
           searchable
           allow-empty
-          empty-label="None"
-          aria-label="Choose 1-piece set" />
+          :empty-label="t('echoes.sets.none')"
+          :aria-label="t('echoes.sets.chooseOnePiece')" />
       </label>
       <h2 v-if="setName" class="card-title">{{ setName }}</h2>
-      <div v-else>No 1-piece echo set bonus is configured.</div>
+      <div v-else>{{ t("echoes.sets.noOnePiece") }}</div>
       <template v-if="setName">
         <CalculatorEchoSetPassive
           v-for="passive in setPassives"
@@ -40,6 +40,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { setDisplayName } from "../i18n/displayNames";
 import { getEchoSetKeyFromBonusLabel } from "../echoes/sets";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
@@ -52,6 +53,8 @@ import AppRichSelect, {
 import { buildEchoSetSelectOptions } from "../utils/richSelectOptions";
 import { oneSetBonuses, setBonusEffectsOnePiece } from "../echoes/sets";
 import { aggregateEchoSetPassiveStats } from "../echoes/echoSetPassives";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

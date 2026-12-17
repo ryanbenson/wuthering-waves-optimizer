@@ -1,5 +1,5 @@
 <template>
-  <AppModal ref="pickerRef" title="Choose echo" box-class="max-w-5xl" @close="echoSearch = ''">
+  <AppModal ref="pickerRef" :title="t('echoes.chooseEcho')" box-class="max-w-5xl" @close="echoSearch = ''">
     <AppFilterPanel
       panel-key="echo-edit-picker"
       class="mb-4"
@@ -10,14 +10,14 @@
         <input
           v-model="echoSearch"
           type="search"
-          placeholder="Search echoes…"
+          :placeholder="t('echoes.searchPlaceholder')"
           class="input input-bordered input-sm flex-1 min-w-40"
-          aria-label="Search echoes"
+          :aria-label="t('echoes.search')"
           data-test-echo-picker-search />
       </template>
 
       <div class="flex flex-wrap items-center gap-2">
-        <span class="text-xs font-medium opacity-60">Cost</span>
+        <span class="text-xs font-medium opacity-60">{{ t("echoes.cost") }}</span>
         <div class="join">
           <button
             v-for="cost in ECHO_COST_TIERS"
@@ -35,7 +35,7 @@
       <div
         class="echoes__filters echo-filters__sets flex align-center gap-1 items-center flex-wrap"
         :class="{ 'echo-filters__sets--active': echoSetFilter !== null }">
-        <span class="text-xs font-medium opacity-60 mr-1">Set</span>
+        <span class="text-xs font-medium opacity-60 mr-1">{{ t("echoes.set") }}</span>
         <button
           v-for="echoSetKey in echoSetsList"
           :key="echoSetKey"
@@ -51,12 +51,11 @@
       </div>
     </AppFilterPanel>
     <div class="text-xs opacity-60 mb-2" data-test-echo-picker-count>
-      {{ allEchoesListFiltered.length }}
-      {{ allEchoesListFiltered.length === 1 ? "echo" : "echoes" }}
+      {{ t("echoes.count", { n: allEchoesListFiltered.length }, allEchoesListFiltered.length) }}
     </div>
     <div class="echoes__list grid grid-cols-1 md:grid-cols-4 gap-4">
       <template v-if="!allEchoesListFiltered.length">
-        <div class="echoes__list--empty py-12 text-center w-full col-span-2">No echoes found</div>
+        <div class="echoes__list--empty py-12 text-center w-full col-span-2">{{ t("echoes.noEchoes") }}</div>
       </template>
       <template v-else>
         <div
@@ -71,9 +70,9 @@
               :style="{ backgroundImage: `url(${echoesToChoose.image})` }"></div>
             <h2 class="card-title text-center text-lg">{{ echoDisplayName(echoesToChoose.key, echoesToChoose.name) }}</h2>
             <h3 class="flex items-center gap-1.5">
-              <span class="badge badge-sm badge-ghost">{{ echoesToChoose.class }}</span>
+              <span class="badge badge-sm badge-ghost">{{ echoClassText(echoesToChoose.class) }}</span>
               <span class="badge badge-sm font-mono">
-                Cost {{ getCostByClass(echoesToChoose.class) }}
+                {{ t("echoes.costN", { cost: getCostByClass(echoesToChoose.class) }) }}
               </span>
             </h3>
             <div class="echo__item__set-selection flex gap-3 justify-center sm:justify-start flex-wrap">
@@ -85,7 +84,7 @@
               </div>
             </div>
             <button type="button" class="btn btn-sm btn-primary" @click="chooseMainEcho(echoesToChoose.key)">
-              Use echo
+              {{ t("echoes.useEcho") }}
             </button>
           </div>
         </div>
@@ -95,6 +94,8 @@
 </template>
 
 <script setup lang="ts">
+import { echoClassText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { echoDisplayName, echoMatches } from "../i18n/displayNames";
 // Echo/set picker dialog extracted from CalculatorEchoEditPanel.vue — see
 // docs/adr/0030-echoes-tab-v3-redesign.md decision #6. Self-sources via
@@ -110,6 +111,8 @@ import { mainEchoesData, getCostByClass } from "../echoes/index.ts";
 import AppFilterPanel from "./AppFilterPanel.vue";
 import { useEchoFinderFilters } from "../composables/useEchoFinderFilters";
 import AppModal from "./AppModal.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "EchoPickerDialog" });
 

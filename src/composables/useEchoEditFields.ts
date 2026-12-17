@@ -1,4 +1,6 @@
 import { echoDisplayName } from "../i18n/displayNames";
+import { uiText } from "../i18n/ui";
+import { echoStatText } from "../i18n/ui/labels";
 import { computed, watch, type WritableComputedRef } from "vue";
 import { useCharacterStore } from "../stores/character";
 import { useInventoryStore } from "../stores/inventory";
@@ -6,7 +8,6 @@ import {
   statsTable,
   flatBonusesByRankByType,
   subStatsTable,
-  getReadableSubStatLabel,
   getEchoSetIconByType,
 } from "../echoes/stats";
 import { getEchoData, getCostByClass } from "../echoes/index.ts";
@@ -112,7 +113,7 @@ export function useEchoEditFields(getTarget: () => EchoEditTarget) {
       : null,
   );
   const freeStatLabel = computed(() =>
-    freeStatType.value ? getReadableSubStatLabel(freeStatType.value) : "",
+    freeStatType.value ? echoStatText(freeStatType.value) : "",
   );
 
   const mainStatValue = computed(() => {
@@ -139,10 +140,10 @@ export function useEchoEditFields(getTarget: () => EchoEditTarget) {
   });
 
   const mainStatOptions = computed(() => [
-    { value: "none", label: "Select Stat" },
+    { value: "none", label: uiText("echoes.selectStat") },
     ...getStatsForCost(type.value).map((s) => ({
       value: s,
-      label: getReadableSubStatLabel(s),
+      label: echoStatText(s),
     })),
   ]);
 

@@ -1,7 +1,7 @@
 <template>
   <div class="echo-rating-filters min-w-[12rem] flex-1 max-w-sm">
     <div class="flex justify-between items-baseline gap-2 text-xs mb-1">
-      <span class="font-medium opacity-80">Rating</span>
+      <span class="font-medium opacity-80">{{ t("echoes.rating") }}</span>
       <span class="tabular-nums opacity-70">{{ ratingMin }}% – {{ ratingMax }}%</span>
     </div>
     <RangeMinMax
@@ -10,15 +10,18 @@
       :max="RATING_PERCENT_MAX"
       :step="1"
       size="xs"
-      min-aria-label="Minimum echo rating"
-      max-aria-label="Maximum echo rating"
+      :min-aria-label="t('echoes.ratingMin')"
+      :max-aria-label="t('echoes.ratingMax')"
       v-model:model-min="ratingMin"
       v-model:model-max="ratingMax" />
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import RangeMinMax from "./input/RangeMinMax.vue";
+
+const { t } = useUiText();
 
 // Matches the 0-100% shown on the Echo Rating badge itself (see
 // EchoRating.percent in src/echoes/rating.ts), not the internal 5-40 raw
