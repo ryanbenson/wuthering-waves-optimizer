@@ -127,6 +127,24 @@ const CONVERTED = [
   "src/components/AppRichSelect.vue",
   "src/components/PaginationControls.vue",
   "src/components/characterWorkspace/WorkspaceEchoesBrowser.vue",
+  // Echo tools (#784 3b)
+  "src/components/CalculatorEchoesPresets.vue",
+  "src/components/CalculatorEchoesPresetsMenu.vue",
+  "src/components/CalculatorSaveEchoesPreset.vue",
+  "src/components/EchoCustomPreset.vue",
+  "src/components/EchoPresetV3Card.vue",
+  "src/components/CalculatorEchoesPresetsGuide.vue",
+  "src/components/CalculatorEchoRatingGuide.vue",
+  "src/components/EchoRatingWeightsEditor.vue",
+  "src/components/CalculatorEchoInsightsPanel.vue",
+  "src/components/EchoInsightsSubstatTable.vue",
+  "src/components/EchoInsightsTryChange.vue",
+  "src/components/EchoOddsDialog.vue",
+  "src/components/EchoTuneOddsTab.vue",
+  "src/components/EchoScoreOdds.vue",
+  "src/components/EchoResourceCostTable.vue",
+  "src/components/EchoDuplicateReviewList.vue",
+  "src/components/TuningGoalEditor.vue",
 ];
 
 /** Text that is the same in every language: names of other products. */

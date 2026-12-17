@@ -50,5 +50,9 @@
   "removeFavorite": "Quitar de favoritos",
   "none": "Ninguno",
   "page": "Página {n}",
-  "closeBackdrop": "cerrar"
+  "closeBackdrop": "cerrar",
+  "save": "Guardar",
+  "cancel": "Cancelar",
+  "reset": "Restablecer",
+  "clear": "Borrar"
 }

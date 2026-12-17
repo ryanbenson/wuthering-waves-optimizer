@@ -10,6 +10,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 // The "Odds" button on calculator and inventory echo tiles (and the
 // inventory's edit panel) opens this: the echo's Tune odds (a partly tuned
 // echo) or, in a build, the odds of a fresh echo beating it (a finished
@@ -23,6 +24,8 @@ import { ECHO_SUBSTAT_SLOTS } from "../echoes/tuningOdds";
 import AppModal from "./AppModal.vue";
 import EchoTuneOddsTab from "./EchoTuneOddsTab.vue";
 
+const { t } = useUiText();
+
 defineOptions({ name: "EchoOddsDialog" });
 
 const props = defineProps<{ target: EchoEditTarget }>();
@@ -32,7 +35,7 @@ const { slots, echoName } = useEchoEditFields(() => props.target);
 const title = computed(() => {
   const tunedCount = slots.filter((slot) => slot.type.value && slot.type.value !== "none").length;
   const finished = props.target.context === "build" && tunedCount >= ECHO_SUBSTAT_SLOTS;
-  const label = finished ? "Better echo odds" : "Tune odds";
+  const label = finished ? t("echoes.tuneOdds.betterTitle") : t("echoes.tuneOdds.tuneTitle");
   return echoName.value ? `${label} · ${echoName.value}` : label;
 });
 

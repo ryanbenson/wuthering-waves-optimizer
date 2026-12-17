@@ -9,7 +9,7 @@
     class="flex flex-wrap items-center gap-1.5 rounded-lg bg-base-200 border border-base-300 px-2.5 py-2 text-xs"
     data-test-echo-insights-try-change
     @submit.prevent>
-    <label :for="amountId" class="opacity-70">Try a change:</label>
+    <label :for="amountId" class="opacity-70">{{ t("echoes.insights.tryChange") }}</label>
     <span aria-hidden="true">+</span>
     <input
       :id="amountId"
@@ -25,7 +25,7 @@
       :id="statId"
       v-model="stat"
       class="select select-bordered select-xs"
-      aria-label="Substat"
+      :aria-label="t('echoes.insights.substat')"
       data-test-echo-insights-try-change-stat>
       <option v-for="key in stats" :key="key" :value="key">
         {{ optionLabel(key) }}
@@ -37,15 +37,19 @@
       :class="result == null ? 'opacity-40' : 'text-success'"
       aria-live="polite"
       data-test-echo-insights-try-change-result>
-      {{ result == null ? "–" : formatRollGain(result) }}
+      {{ result == null ? "–" : rollGainText(result) }}
     </output>
   </form>
 </template>
 
 <script setup lang="ts">
+import { echoStatText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { onScopeDispose, ref, useId, watch } from "vue";
-import { getReadableSubStatLabel } from "../echoes/stats";
-import { formatRollGain, isFlatSubstat } from "../echoes/substatRollValue";
+import { isFlatSubstat } from "../echoes/substatRollValue";
+import { rollGainText } from "../i18n/ui/echoOdds";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   /** Substats to offer, best first. */
@@ -70,8 +74,8 @@ function defaultAmount(key: string): number {
 
 // The % sits after the amount, so "+ 2.5 % ATK", and flat stats say so: "ATK (flat)".
 function optionLabel(key: string): string {
-  const label = getReadableSubStatLabel(key);
-  return isFlatSubstat(key) ? `${label} (flat)` : label.replace(/%$/, "");
+  const label = echoStatText(key);
+  return isFlatSubstat(key) ? t("echoes.insights.flat", { stat: label }) : label.replace(/%$/, "");
 }
 
 // Switching between a % and a flat stat resets the amount to that kind's default.

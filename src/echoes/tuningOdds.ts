@@ -404,17 +404,27 @@ export interface TuningGoalPresetOption {
 const FLAT_SUBSTATS = new Set(["HP_FLAT", "ATK_FLAT", "DEF_FLAT"]);
 
 /** A roll value with its unit: "8.1%" or "430". */
-export function formatSubstatRoll(stat: string, value: number): string {
-  return FLAT_SUBSTATS.has(stat) ? String(value) : `${value}%`;
+/** Writes a number; English by default. Screens pass `formatNumber` (src/i18n) for the language showing. */
+export type NumberFormat = (value: number, options?: Intl.NumberFormatOptions) => string;
+const formatEnglish: NumberFormat = (value, options) => value.toLocaleString("en-US", options);
+
+export function formatSubstatRoll(stat: string, value: number, format: NumberFormat = formatEnglish): string {
+  const text = format(value, { useGrouping: false, maximumFractionDigits: 2 });
+  return FLAT_SUBSTATS.has(stat) ? text : `${text}%`;
 }
 
 /** Formats a 0-1 chance for display: "12.8%", "0.36%", "<0.01%". */
-export function formatTuningChance(chance: number): string {
-  if (chance >= 0.9995) return "100%";
-  if (chance <= 0) return "0%";
+export function formatTuningChance(chance: number, format: NumberFormat = formatEnglish): string {
+  const written = (value: number, decimals: number) =>
+    format(value, { minimumFractionDigits: decimals, maximumFractionDigits: decimals, useGrouping: false });
+  if (chance >= 0.9995) return `${written(100, 0)}%`;
+  if (chance <= 0) return `${written(0, 0)}%`;
   const pct = chance * 100;
-  if (pct < 0.01) return "<0.01%";
-  if (pct < 1) return `${pct.toFixed(2)}%`;
-  if (pct < 10) return `${pct.toFixed(2).replace(/0$/, "")}%`;
-  return `${pct.toFixed(1)}%`;
+  if (pct < 0.01) return `<${written(0.01, 2)}%`;
+  if (pct < 1) return `${written(Number(pct.toFixed(2)), 2)}%`;
+  if (pct < 10) {
+    const rounded = Number(pct.toFixed(2));
+    return `${written(rounded, pct.toFixed(2).endsWith("0") ? 1 : 2)}%`;
+  }
+  return `${written(Number(pct.toFixed(1)), 1)}%`;
 }

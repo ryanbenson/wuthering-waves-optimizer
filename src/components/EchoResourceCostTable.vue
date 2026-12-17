@@ -3,9 +3,9 @@
     <thead>
       <tr class="text-xs opacity-60">
         <th class="text-left font-normal pb-1"></th>
-        <th class="text-right font-normal pb-1 pl-2">EXP</th>
-        <th class="text-right font-normal pb-1 pl-2">Tuners</th>
-        <th class="text-right font-normal pb-1 pl-2">Shell Credits</th>
+        <th class="text-right font-normal pb-1 pl-2">{{ t("echoes.resources.exp") }}</th>
+        <th class="text-right font-normal pb-1 pl-2">{{ t("echoes.resources.tuners") }}</th>
+        <th class="text-right font-normal pb-1 pl-2">{{ t("echoes.resources.shellCredits") }}</th>
       </tr>
     </thead>
     <tbody>
@@ -16,9 +16,9 @@
         :data-test-echo-resource-cost-row="row.key">
         <td class="py-0.5 pr-2" :class="{ 'opacity-80': !row.emphasis }">{{ row.label }}</td>
         <template v-if="row.resources">
-          <td class="text-right tabular-nums pl-2" data-test-echo-resource-exp>{{ formatResourceAmount(row.resources.exp) }}</td>
-          <td class="text-right tabular-nums pl-2" data-test-echo-resource-tuners>{{ Math.round(row.resources.tuners).toLocaleString("en-US") }}</td>
-          <td class="text-right tabular-nums pl-2" data-test-echo-resource-credits>{{ formatResourceAmount(row.resources.shellCredits) }}</td>
+          <td class="text-right tabular-nums pl-2" data-test-echo-resource-exp>{{ resourceAmountText(row.resources.exp) }}</td>
+          <td class="text-right tabular-nums pl-2" data-test-echo-resource-tuners>{{ formatNumber(Math.round(row.resources.tuners)) }}</td>
+          <td class="text-right tabular-nums pl-2" data-test-echo-resource-credits>{{ resourceAmountText(row.resources.shellCredits) }}</td>
         </template>
         <td v-else colspan="3" class="text-right opacity-60 pl-2">—</td>
       </tr>
@@ -38,9 +38,13 @@ export interface EchoResourceCostRow {
 </script>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 // EXP / tuners / Shell Credits rows for the Odds dialog and the tuning
 // planner. Numbers come from src/echoes/levelingCost.ts.
-import { formatResourceAmount } from "../echoes/levelingCost";
+import { formatNumber } from "../i18n/formatNumber";
+import { resourceAmountText } from "../i18n/ui/echoOdds";
+
+const { t } = useUiText();
 
 defineOptions({ name: "EchoResourceCostTable" });
 

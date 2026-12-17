@@ -3,8 +3,8 @@
   <div class="flex flex-col gap-5" data-test-echo-tune-odds>
     <section class="flex flex-col gap-2">
       <div class="flex justify-between items-baseline">
-        <h3 class="text-xs font-semibold uppercase tracking-wide opacity-60">Tuned so far</h3>
-        <span class="text-xs tabular-nums opacity-60">{{ tuned.length }} / {{ ECHO_SUBSTAT_SLOTS }} slots</span>
+        <h3 class="text-xs font-semibold uppercase tracking-wide opacity-60">{{ t("echoes.tuneOdds.tunedSoFar") }}</h3>
+        <span class="text-xs tabular-nums opacity-60">{{ t("echoes.tuneOdds.slots", { n: tuned.length, total: ECHO_SUBSTAT_SLOTS }) }}</span>
       </div>
       <div
         v-for="row in tunedRows"
@@ -12,20 +12,20 @@
         class="flex items-center gap-3 rounded-lg bg-base-200 px-3 py-2"
         :data-test-echo-tune-odds-tuned="row.stat">
         <span class="flex-1 min-w-0 truncate text-sm">{{ row.label }}</span>
-        <span class="text-sm font-semibold tabular-nums">{{ row.value ? formatSubstatRoll(row.stat, row.value) : "—" }}</span>
+        <span class="text-sm font-semibold tabular-nums">{{ row.value ? substatRollText(row.stat, row.value) : "—" }}</span>
         <span
           v-if="row.percentile != null"
           class="badge badge-sm tabular-nums"
           :class="row.percentile <= 0.35 ? 'badge-info' : 'badge-ghost'"
-          v-tooltip="'Share of rolls of this substat that are this good or better'">
-          top {{ Math.max(1, Math.round(row.percentile * 100)) }}%
+          v-tooltip="t('echoes.tuneOdds.percentileTip')">
+          {{ t("echoes.tuneOdds.topPercent", { pct: formatNumber(Math.max(1, Math.round(row.percentile * 100))) }) }}
         </span>
       </div>
       <div
         v-if="untunedSlots > 0"
         class="rounded-lg border border-dashed border-base-300 px-3 py-2 text-sm opacity-70">
-        {{ untunedSlots }} untuned {{ untunedSlots === 1 ? "slot" : "slots" }} ·
-        {{ TOTAL_SUBSTAT_TYPES - tuned.length }} substats still possible
+        {{ t("echoes.tuneOdds.untuned", { n: untunedSlots }, untunedSlots) }} ·
+        {{ t("echoes.tuneOdds.stillPossible", { n: TOTAL_SUBSTAT_TYPES - tuned.length }) }}
       </div>
     </section>
 
@@ -36,39 +36,39 @@
       @edit-weights="emit('edit-weights')" />
 
     <section v-if="untunedSlots > 0 && wantedSource !== 'none'" class="flex flex-col gap-2">
-      <h3 class="text-xs font-semibold uppercase tracking-wide opacity-60">Remaining tunes</h3>
+      <h3 class="text-xs font-semibold uppercase tracking-wide opacity-60">{{ t("echoes.tuneOdds.remaining") }}</h3>
       <div class="grid grid-cols-3 gap-2">
         <div class="rounded-lg bg-base-200 p-2.5 flex flex-col gap-1">
-          <span class="text-lg font-semibold tabular-nums" data-test-echo-tune-odds-next>{{ formatTuningChance(draws.next) }}</span>
-          <span class="text-xs opacity-70 leading-snug">next tune is a stat you want</span>
+          <span class="text-lg font-semibold tabular-nums" data-test-echo-tune-odds-next>{{ chanceText(draws.next) }}</span>
+          <span class="text-xs opacity-70 leading-snug">{{ t("echoes.tuneOdds.nextWanted") }}</span>
         </div>
         <div class="rounded-lg bg-base-200 p-2.5 flex flex-col gap-1">
-          <span class="text-lg font-semibold tabular-nums">{{ formatTuningChance(draws.atLeastOne) }}</span>
-          <span class="text-xs opacity-70 leading-snug">at least 1 more stat you want</span>
+          <span class="text-lg font-semibold tabular-nums">{{ chanceText(draws.atLeastOne) }}</span>
+          <span class="text-xs opacity-70 leading-snug">{{ t("echoes.tuneOdds.atLeastOne") }}</span>
         </div>
         <div class="rounded-lg bg-base-200 p-2.5 flex flex-col gap-1">
-          <span class="text-lg font-semibold tabular-nums">{{ formatTuningChance(draws.atLeastTwo) }}</span>
-          <span class="text-xs opacity-70 leading-snug">2 or more stats you want</span>
+          <span class="text-lg font-semibold tabular-nums">{{ chanceText(draws.atLeastTwo) }}</span>
+          <span class="text-xs opacity-70 leading-snug">{{ t("echoes.tuneOdds.atLeastTwo") }}</span>
         </div>
       </div>
       <p class="text-xs opacity-70">
-        <template v-if="wantedSource === 'character'">
-          Stats you want come from this character's substat weights:
-        </template>
-        <template v-else>Stats you want are your goal's substats:</template>
-        {{ wantedLabels || "none yet" }}.
+        {{
+          t(wantedSource === "character" ? "echoes.tuneOdds.wantedCharacter" : "echoes.tuneOdds.wantedGoal", {
+            list: wantedLabels || t("echoes.tuneOdds.noneYet"),
+          })
+        }}
       </p>
     </section>
 
     <!-- No build character (the inventory): odds of a goal you pick. -->
     <section v-if="!weightsCharacter" class="rounded-xl bg-base-200 p-4 flex flex-col gap-3">
-      <h3 class="text-xs font-semibold uppercase tracking-wide opacity-60">Your goal</h3>
+      <h3 class="text-xs font-semibold uppercase tracking-wide opacity-60">{{ t("echoes.tuneOdds.yourGoal") }}</h3>
       <TuningGoalEditor :model-value="goal" @update:model-value="setGoal" />
 
       <template v-if="goal.length">
         <div class="flex items-end gap-3 flex-wrap">
           <span class="text-4xl font-semibold leading-none tabular-nums" data-test-echo-tune-odds-chance>
-            {{ formatTuningChance(odds.chance) }}
+            {{ chanceText(odds.chance) }}
           </span>
           <div class="flex flex-col gap-0.5 pb-0.5">
             <span class="text-sm font-semibold" :class="verdictClass">{{ verdictLabel }}</span>
@@ -80,7 +80,7 @@
           :class="verdictProgressClass"
           :value="Math.max(odds.chance * 100, 0.5)"
           max="100"
-          :aria-label="`Chance this echo meets the goal: ${formatTuningChance(odds.chance)}`"></progress>
+          :aria-label="t('echoes.tuneOdds.chanceAria', { chance: chanceText(odds.chance) })"></progress>
 
         <div
           v-for="line in breakdown"
@@ -89,19 +89,18 @@
           :data-test-echo-tune-odds-line="line.stat">
           <template v-if="line.status === 'open'">
             <div class="flex flex-col gap-0.5">
-              <span class="text-xs opacity-70">Needs {{ getReadableSubStatLabel(line.stat) }} in</span>
+              <span class="text-xs opacity-70">{{ t("echoes.tuneOdds.needsIn", { stat: echoStatText(line.stat) }) }}</span>
               <span class="tabular-nums">
-                {{ line.draws }} / {{ line.pool }} draws · {{ formatTuningChance(line.drawChance) }}
+                {{ t("echoes.tuneOdds.draws", { draws: line.draws, pool: line.pool, chance: chanceText(line.drawChance) }) }}
               </span>
             </div>
             <div v-if="line.min != null" class="flex flex-col gap-0.5">
-              <span class="text-xs opacity-70">Then rolls ≥ {{ formatSubstatRoll(line.stat, line.min) }}</span>
-              <span class="tabular-nums">{{ formatTuningChance(line.rollChance) }}</span>
+              <span class="text-xs opacity-70">{{ t("echoes.tuneOdds.thenRolls", { roll: substatRollText(line.stat, line.min) }) }}</span>
+              <span class="tabular-nums">{{ chanceText(line.rollChance) }}</span>
             </div>
           </template>
           <span v-else class="col-span-2" :class="line.status === 'met' ? 'text-success' : 'text-error'">
-            {{ getReadableSubStatLabel(line.stat) }}
-            {{ line.status === "met" ? "already rolled high enough" : "already rolled too low" }}
+            {{ t(line.status === "met" ? "echoes.tuneOdds.metLine" : "echoes.tuneOdds.lowLine", { stat: echoStatText(line.stat) }) }}
           </span>
         </div>
       </template>
@@ -121,8 +120,8 @@
     <section v-if="!weightsCharacter && (advice === 'keep' || advice === 'fresh-better')" class="flex flex-col gap-1.5 text-sm">
       <EchoResourceCostTable :rows="fromHereCostRows" />
       <div class="flex justify-between gap-3">
-        <span class="opacity-70">Stop when</span>
-        <span class="text-right">the goal is met, a goal substat rolls too low, or too few slots are left</span>
+        <span class="opacity-70">{{ t("echoes.tuneOdds.stopWhen") }}</span>
+        <span class="text-right">{{ t("echoes.tuneOdds.stopWhenBody") }}</span>
       </div>
     </section>
 
@@ -130,31 +129,33 @@
       :to="{ path: '/info/tuning-odds', query: plannerQuery }"
       class="btn btn-sm btn-outline mt-auto"
       data-test-echo-tune-odds-planner-link>
-      Plan a goal from scratch
+      {{ t("echoes.tuneOdds.planner") }}
     </RouterLink>
-    <p class="text-xs opacity-60 text-center">Odds from the developer's published substat rates.</p>
+    <p class="text-xs opacity-60 text-center">{{ t("echoes.tuneOdds.source") }}</p>
   </div>
 </template>
 
 <script setup lang="ts">
+import { echoStatText, listText } from "../i18n/ui/labels";
+import { formatNumber } from "../i18n/formatNumber";
+import { chanceText, oneInText, substatRollText, tuningVerdictText } from "../i18n/ui/echoOdds";
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { RouterLink } from "vue-router";
 import { echoResources } from "../echoes/levelingCost";
 import EchoResourceCostTable, { type EchoResourceCostRow } from "./EchoResourceCostTable.vue";
-import { getReadableSubStatLabel } from "../echoes/stats";
 import {
   ECHO_SUBSTAT_SLOTS,
   TOTAL_SUBSTAT_TYPES,
-  formatSubstatRoll,
-  formatTuningChance,
   getTuningVerdict,
-  tuningVerdictLabels,
 } from "../echoes/tuningOdds";
 import type { EchoEditTarget } from "../composables/useEchoEditFields";
 import { useEchoTuneOdds } from "../composables/useEchoTuneOdds";
 import { encodeTuningGoalQuery } from "../utils/tuningGoalQuery";
 import TuningGoalEditor from "./TuningGoalEditor.vue";
 import EchoScoreOdds from "./EchoScoreOdds.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "EchoTuneOddsTab" });
 
@@ -183,20 +184,20 @@ const {
 const fromHereCostRows = computed<EchoResourceCostRow[]>(() => [
   {
     key: "from-here",
-    label: "Avg from here, stopping early",
+    label: t("echoes.tuneOdds.costFromHere"),
     resources: echoResources(odds.value.expectedExp, odds.value.expectedTuners),
   },
 ]);
 
 const wantedLabels = computed(() =>
-  wantedStats.value.map((stat) => getReadableSubStatLabel(stat)).join(", "),
+  listText(wantedStats.value.map((stat) => echoStatText(stat))),
 );
 
 const verdict = computed(() => getTuningVerdict(odds.value.chance));
 const verdictLabel = computed(() => {
-  if (odds.value.chance >= 1) return "Goal met";
-  if (odds.value.chance <= 0) return "Not possible";
-  return tuningVerdictLabels[verdict.value];
+  if (odds.value.chance >= 1) return t("echoes.tuneOdds.goalMet");
+  if (odds.value.chance <= 0) return t("echoes.tuneOdds.notPossible");
+  return tuningVerdictText(verdict.value);
 });
 const verdictClass = computed(() => {
   if (odds.value.chance >= 1) return "text-success";
@@ -213,52 +214,56 @@ const verdictProgressClass = computed(() =>
 );
 const oneInLabel = computed(() => {
   const p = odds.value.chance;
-  if (p >= 1) return "every echo like this";
-  if (p <= 0) return "no remaining tunes can get there";
-  return `about 1 in ${Math.round(1 / p).toLocaleString("en-US")} echoes like this`;
+  if (p >= 1) return t("echoes.tuneOdds.everyEcho");
+  if (p <= 0) return t("echoes.tuneOdds.noTunes");
+  return t("echoes.tuneOdds.aboutOneIn", { n: oneInText(p) });
 });
 
 const adviceTitle = computed(
   () =>
     ({
-      met: "Goal met",
-      impossible: "This echo can't reach the goal",
-      keep: "Keep tuning this one",
-      "fresh-better": "A fresh echo is the better bet",
+      met: t("echoes.tuneOdds.goalMet"),
+      impossible: t("echoes.tuneOdds.advice.impossible"),
+      keep: t("echoes.tuneOdds.advice.keep"),
+      "fresh-better": t("echoes.tuneOdds.advice.freshBetter"),
       "no-goal": "",
     })[advice.value],
 );
 const adviceBody = computed(() => {
-  const fresh = formatTuningChance(freshOdds.value.chance);
+  const fresh = chanceText(freshOdds.value.chance);
   switch (advice.value) {
     case "met":
-      return "Every goal substat is already on this echo at or above its minimum.";
+      return t("echoes.tuneOdds.adviceBody.met");
     case "impossible":
-      return `A goal substat rolled too low or there aren't enough slots left. A fresh +0 echo gets there ${fresh} of the time.`;
+      return t("echoes.tuneOdds.adviceBody.impossible", { fresh });
     case "keep": {
-      const line = finalLine.value
-        .map(({ stat, min }) =>
-          min == null
-            ? getReadableSubStatLabel(stat)
-            : `${getReadableSubStatLabel(stat)} ≥ ${formatSubstatRoll(stat, min)}`,
-        )
-        .join(", ");
+      const line = listText(
+        finalLine.value.map(({ stat, min }) =>
+          min == null ? echoStatText(stat) : `${echoStatText(stat)} ≥ ${substatRollText(stat, min)}`,
+        ),
+      );
       const lineChance = freshLineOdds.value.chance;
-      const oneIn = lineChance > 0 ? `, or 1 in ${Math.round(1 / lineChance).toLocaleString("en-US")}` : "";
+      const chance = chanceText(lineChance);
+      const sentence =
+        lineChance > 0
+          ? t("echoes.tuneOdds.adviceBody.keepOneIn", { line, chance, n: oneInText(lineChance) })
+          : t("echoes.tuneOdds.adviceBody.keep", { line, chance });
       const times = timesFreshLine.value;
       const closer =
-        times && times >= 1.05 ? ` This echo is about ${formatTimes(times)}× closer.` : "";
-      return `A fresh echo landing this same final line (${line}) is ${formatTuningChance(lineChance)}${oneIn}.${closer}`;
+        times && times >= 1.05 ? ` ${t("echoes.tuneOdds.adviceBody.closer", { times: formatTimes(times) })}` : "";
+      return `${sentence}${closer}`;
     }
     case "fresh-better":
-      return `A fresh +0 echo gets there ${fresh} of the time, more than this one's ${formatTuningChance(odds.value.chance)}.`;
+      return t("echoes.tuneOdds.adviceBody.freshBetter", { fresh, mine: chanceText(odds.value.chance) });
     default:
       return "";
   }
 });
 
 function formatTimes(times: number): string {
-  return times >= 10 ? Math.round(times).toLocaleString("en-US") : times.toFixed(1);
+  return times >= 10
+    ? formatNumber(Math.round(times))
+    : formatNumber(times, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 }
 
 const plannerQuery = computed(() => encodeTuningGoalQuery(goal.value));

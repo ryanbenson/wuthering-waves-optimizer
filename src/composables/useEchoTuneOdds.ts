@@ -1,6 +1,7 @@
+import { echoStatText } from "../i18n/ui/labels";
 import { computed } from "vue";
 import { useCharacterStore } from "../stores/character";
-import { getReadableSubStatLabel, subStats } from "../echoes/stats";
+import { subStats } from "../echoes/stats";
 import {
   ECHO_SUBSTAT_SLOTS,
   finalLineGoal,
@@ -34,7 +35,7 @@ export function useEchoTuneOdds(getTarget: () => EchoEditTarget) {
   const tunedRows = computed(() =>
     tuned.value.map(([stat, value]) => ({
       stat,
-      label: getReadableSubStatLabel(stat),
+      label: echoStatText(stat),
       value,
       percentile: value ? rollPercentile(stat, value) : null,
     })),

@@ -333,6 +333,69 @@ describe("Game text language (Labs)", () => {
     });
   });
 
+  it("shows Echo Insights, the Odds dialog and echo presets in the chosen language (#784 PR 3b)", () => {
+    const echo = (subs: Array<[string, number]>) => ({
+      echo: "BellBorneGeochelone",
+      echoSet: "VoidThunder",
+      type: 4,
+      rank: "5",
+      stat: "CritRate",
+      ...Object.fromEntries(
+        subs.flatMap(([type, value], i) => [
+          [`echoSubStatsType${i + 1}`, type],
+          [`echoSubStatsValue${i + 1}`, value],
+        ]),
+      ),
+    });
+    cy.visit("/", {
+      onBeforeLoad(win) {
+        win.localStorage.setItem(
+          "settings",
+          JSON.stringify({ config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } }),
+        );
+        win.localStorage.setItem(
+          "character",
+          JSON.stringify({
+            activeCharacter: "Brant",
+            characters: {
+              Brant: {
+                echoes: {
+                  0: echo([
+                    ["CritRate", 8.1],
+                    ["CritDMG", 16.2],
+                    ["ATK", 8.6],
+                    ["HP", 7.9],
+                    ["DEF_FLAT", 50],
+                  ]),
+                },
+              },
+            },
+          }),
+        );
+      },
+    });
+    cy.selectWorkspaceCharacter("Brant");
+    cy.get('[data-test-calculator-nav="echoes"]').click();
+
+    cy.get(".echoes-sidebar [data-test-echo-insights-panel]")
+      .should("contain.text", "ビルドスコア")
+      .and("contain.text", "音骸分析");
+    cy.get(".echoes-sidebar [data-test-echo-insights-equipped-count]").should("contain.text", "音骸 1/5 装備中");
+
+    cy.get('[data-test-echo-item-odds="0"]').click();
+    cy.get("[data-test-echo-better-odds]").should("contain.text", "より良い音骸の確率");
+    cy.get("[data-test-echo-score-percentile]").should("contain.text", "サブステータススコア").and("contain.text", "C 33%");
+    cy.get('[data-test-echo-score-target="higher"]').should("contain.text", "より高いスコア").click();
+    cy.get("[data-test-echo-better-odds]").should("contain.text", "新しい音骸の約13個に1個");
+    cy.get("[data-test-echo-resource-cost]").first().should("contain.text", "チュナ").and("contain.text", "シェルコイン");
+    cy.get("[data-test-echo-odds-close]").click();
+
+    cy.get('[data-test="calculator-echoes-presets-menu"]').should("contain.text", "プリセット").click();
+    cy.get("[data-test-echoes-presets-status]").should("contain.text", "未保存のビルド");
+    cy.get("[data-test-echoes-presets-open]").should("contain.text", "すべてのプリセットを見る").click();
+    cy.get("#modal-echoes-presets").should("contain.text", "音骸プリセット").and("contain.text", "理論派ビルド");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");
