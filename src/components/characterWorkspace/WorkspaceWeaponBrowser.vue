@@ -145,6 +145,7 @@
 
 <script setup lang="ts">
 import { useUiText } from "../../i18n/ui";
+import { formatNumber } from "../../i18n/formatNumber";
 import { weaponDisplayName, weaponMatches } from "../../i18n/displayNames";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
@@ -297,7 +298,7 @@ function rarityTextClasses(rarity: number) {
 
 function formatImpact(range: WeaponImpactRange | null | undefined): string {
   if (!range) return "";
-  return signedImpact(range.fullyBuffedDelta, range.fullyBuffedPct).text;
+  return signedImpact(range.fullyBuffedDelta, range.fullyBuffedPct, { format: formatNumber }).text;
 }
 
 function impactBadgeClasses(range: WeaponImpactRange | null | undefined) {

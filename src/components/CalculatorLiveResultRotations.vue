@@ -1,15 +1,15 @@
 <template>
   <div class="live-result-rotations">
     <template v-if="!rotationsList.length || !allDamages?.value?.rotations">
-      <div class="empty-state">No rotations saved for this character yet.</div>
+      <div class="empty-state">{{ t("results.noRotations") }}</div>
     </template>
     <template v-else>
       <div class="toolbar">
         <button type="button" class="toolbar__link" data-test-live-result-rotations-expand-all @click="setAllOpen(true)">
-          Expand all
+          {{ t("results.expandAll") }}
         </button>
         <button type="button" class="toolbar__link" data-test-live-result-rotations-collapse-all @click="setAllOpen(false)">
-          Collapse all
+          {{ t("results.collapseAll") }}
         </button>
       </div>
       <div
@@ -37,14 +37,14 @@
           </svg>
           <span class="rotation__title">
             {{ rotation.name }}
-            <span v-if="rotation.id === targetRotationId" class="rotation__target-badge">Target</span>
+            <span v-if="rotation.id === targetRotationId" class="rotation__target-badge">{{ t("calculator.target") }}</span>
           </span>
           <span
             v-if="!isOpen(rotation, index) && rotation.damageAggregation?.avgDamage"
             class="rotation__peek font-mono tabular-nums"
             data-test-live-result-rotation-peek>
             {{ formatAggregateDamage(rotation.damageAggregation.avgDamage) }}
-            <span class="rotation__peek-unit">avg</span>
+            <span class="rotation__peek-unit">{{ t("results.avg") }}</span>
           </span>
         </button>
 
@@ -67,24 +67,24 @@
             <div
               v-if="rotation.damageAggregation.healing"
               class="rotation__summary-chip rotation__summary-chip--healing">
-              <span class="rotation__summary-chip-label">Total Healing</span>
+              <span class="rotation__summary-chip-label">{{ t("results.totalHealing") }}</span>
               <span class="rotation__summary-chip-value font-mono font-bold tabular-nums">{{
-                displayDamage(rotation.damageAggregation.healing).toLocaleString()
+                formatAggregateDamage(rotation.damageAggregation.healing)
               }}</span>
             </div>
             <div
               v-if="rotation.damageAggregation.shield"
               class="rotation__summary-chip rotation__summary-chip--shield">
-              <span class="rotation__summary-chip-label">Total Shield</span>
+              <span class="rotation__summary-chip-label">{{ t("results.totalShield") }}</span>
               <span class="rotation__summary-chip-value font-mono font-bold tabular-nums">{{
-                displayDamage(rotation.damageAggregation.shield).toLocaleString()
+                formatAggregateDamage(rotation.damageAggregation.shield)
               }}</span>
             </div>
             <FrameDataNote v-if="hasFrameReading(rotation)" :missing="rotation.frameLength?.missing ?? 0" />
           </div>
 
           <template v-if="!rotation.attacks?.length">
-            <div class="calculation__damage__item">No attacks in this rotation</div>
+            <div class="calculation__damage__item">{{ t("results.noAttacks") }}</div>
           </template>
           <template v-else>
             <CalculatorDamageChart
@@ -100,9 +100,9 @@
               <thead>
                 <tr>
                   <th>&nbsp;</th>
-                  <th class="w-20">Normal</th>
-                  <th class="w-20">Average</th>
-                  <th class="w-20">Crit</th>
+                  <th class="w-20">{{ t("common.damage.normal") }}</th>
+                  <th class="w-20">{{ t("common.damage.average") }}</th>
+                  <th class="w-20">{{ t("common.damage.crit") }}</th>
                 </tr>
               </thead>
               <tbody>
@@ -127,7 +127,7 @@
                 <tr
                   v-if="rotation.damageAggregation.normalDamage"
                   class="rotation-total-damage">
-                  <td>Total Damage</td>
+                  <td>{{ t("results.totalDamage") }}</td>
                   <td>
                     {{ displayDamage(rotation.damageAggregation.normalDamage) }}
                   </td>
@@ -139,7 +139,7 @@
                 <tr
                   v-if="rotation.damageAggregation.healing"
                   class="calculation__damage__item--healing">
-                  <td>Total Healing</td>
+                  <td>{{ t("results.totalHealing") }}</td>
                   <td>{{ displayDamage(rotation.damageAggregation.healing) }}</td>
                   <td></td>
                   <td></td>
@@ -147,7 +147,7 @@
                 <tr
                   v-if="rotation.damageAggregation.shield"
                   class="calculation__damage__item--shield">
-                  <td>Total Shield</td>
+                  <td>{{ t("results.totalShield") }}</td>
                   <td>{{ displayDamage(rotation.damageAggregation.shield) }}</td>
                   <td></td>
                   <td></td>
@@ -162,6 +162,9 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+import { dpsReadingText } from "../i18n/ui/labels";
+import { formatInt } from "../i18n/formatNumber";
 import { kitAttack } from "../i18n/kitText";
 import { computed } from "vue";
 import { displayDamage } from "../utils/numbers";
@@ -172,6 +175,8 @@ import type { RotationLength } from "../calculator/rotationTiming";
 import CalculatorDamage from "./CalculatorDamage.vue";
 import CalculatorDamageChart from "./CalculatorDamageChart.vue";
 import FrameDataNote from "./FrameDataNote.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorLiveResultRotations" });
 
@@ -238,7 +243,7 @@ function setAllOpen(open: boolean) {
 // worth it here since these are the headline aggregate numbers for the
 // rotation, unlike the many small per-attack cells in the table below.
 function formatAggregateDamage(value: number): string {
-  return displayDamage(value).toLocaleString();
+  return formatInt(displayDamage(value));
 }
 
 function rotationSummaryBlocks(rotation: { damageAggregation: any; duration: unknown; frameLength?: RotationLength | null }) {
@@ -246,22 +251,22 @@ function rotationSummaryBlocks(rotation: { damageAggregation: any; duration: unk
   const blocks = [
     {
       key: "total",
-      label: "Total DMG",
+      label: t("results.totalDmg"),
       cells: [
-        { label: "Normal", value: formatAggregateDamage(agg.normalDamage) },
-        { label: "Average", value: formatAggregateDamage(agg.avgDamage) },
-        { label: "Crit", value: formatAggregateDamage(agg.critDamage) },
+        { label: t("common.damage.normal"), value: formatAggregateDamage(agg.normalDamage) },
+        { label: t("common.damage.average"), value: formatAggregateDamage(agg.avgDamage) },
+        { label: t("common.damage.crit"), value: formatAggregateDamage(agg.critDamage) },
       ],
     },
   ];
   for (const reading of dpsReadings(rotation)) {
     blocks.push({
       key: reading.source === "typed" ? "dps" : "dps-frames",
-      label: reading.label,
+      label: dpsReadingText(reading),
       cells: [
-        { label: "Normal", value: formatAggregateDamage(reading.dps.normal) },
-        { label: "Average", value: formatAggregateDamage(reading.dps.avg) },
-        { label: "Crit", value: formatAggregateDamage(reading.dps.crit) },
+        { label: t("common.damage.normal"), value: formatAggregateDamage(reading.dps.normal) },
+        { label: t("common.damage.average"), value: formatAggregateDamage(reading.dps.avg) },
+        { label: t("common.damage.crit"), value: formatAggregateDamage(reading.dps.crit) },
       ],
     });
   }

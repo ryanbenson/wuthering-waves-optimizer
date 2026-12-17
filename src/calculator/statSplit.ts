@@ -459,17 +459,29 @@ function statFormat(statKey: string): StatFormat {
   }
 }
 
+/**
+ * How the numbers are written. English by default; the screen passes the
+ * language's own (SCREEN_STAT_FORMAT, next to formatNumber), since this
+ * module can't read the language (ADR 0069).
+ */
+export interface StatNumberFormat {
+  int: (value: number) => string;
+  percent: (value: number) => string;
+}
+
+const ENGLISH_FORMAT: StatNumberFormat = { int: displayInt, percent: (value) => displayPercentage(value) };
+
 /** Formats a live-unit stat value the same way the Overview rows do. */
-export function formatLiveStatValue(statKey: string, value: number): string {
+export function formatLiveStatValue(statKey: string, value: number, format = ENGLISH_FORMAT): string {
   switch (statFormat(statKey)) {
     case "int":
-      return displayInt(value);
+      return format.int(value);
     case "percentDecimal":
-      return displayPercentage(value * 100);
+      return format.percent(value * 100);
     case "tuneBreak":
-      return displayInt((value || 0) * 100);
+      return format.int((value || 0) * 100);
     default:
-      return displayPercentage(value);
+      return format.percent(value);
   }
 }
 
@@ -505,7 +517,12 @@ export interface StatShare {
  * The two-tone bar's widths plus its "build + buffs" text, or null when
  * there's nothing to draw (live value is zero/negative).
  */
-export function statShare(statKey: string, build: number, live: number): StatShare | null {
+export function statShare(
+  statKey: string,
+  build: number,
+  live: number,
+  format = ENGLISH_FORMAT,
+): StatShare | null {
   if (!(live > EPSILON)) return null;
   const shownBuild = displayedNumber(statKey, build);
   const shownLive = displayedNumber(statKey, live);
@@ -516,39 +533,39 @@ export function statShare(statKey: string, build: number, live: number): StatSha
     build: hasBuffs ? ratio : 1,
     buffs: hasBuffs && delta > 0 ? 1 - ratio : 0,
     hasBuffs,
-    buildText: formatLiveStatValue(statKey, build),
-    buffsText: hasBuffs ? formatDelta(statKey, delta) : "",
+    buildText: formatLiveStatValue(statKey, build, format),
+    buffsText: hasBuffs ? formatDelta(statKey, delta, format) : "",
   };
 }
 
-function formatDelta(statKey: string, shownDelta: number): string {
+function formatDelta(statKey: string, shownDelta: number, format: StatNumberFormat): string {
   const sign = shownDelta < 0 ? "−" : "+";
   const abs = Math.abs(shownDelta);
-  const format = statFormat(statKey);
-  if (format === "int" || format === "tuneBreak") {
-    return `${sign}${displayInt(abs)}`;
+  const kind = statFormat(statKey);
+  if (kind === "int" || kind === "tuneBreak") {
+    return `${sign}${format.int(abs)}`;
   }
-  return `${sign}${displayPercentage(abs)}`;
+  return `${sign}${format.percent(abs)}`;
 }
 
 /** Formats one split row's amount for the stat detail ("+68.0% · +200",
  *  "412", "+12.0%"). */
-export function formatSplitRow(statKey: string, row: StatSplitRow): string {
+export function formatSplitRow(statKey: string, row: StatSplitRow, format = ENGLISH_FORMAT): string {
   if (row.isAbsolute) {
     if (row.source === "other") {
-      return signed(formatLiveStatValue(statKey, Math.abs(row.amount)), row.amount);
+      return signed(formatLiveStatValue(statKey, Math.abs(row.amount), format), row.amount);
     }
-    return formatLiveStatValue(statKey, row.amount);
+    return formatLiveStatValue(statKey, row.amount, format);
   }
   if (STAT_SPECS[statKey]?.kind === "scaled") {
     const parts: string[] = [];
-    const percentText = displayPercentage(Math.abs(row.amount));
-    const flatText = displayInt(Math.abs(row.flat ?? 0));
+    const percentText = format.percent(Math.abs(row.amount));
+    const flatText = format.int(Math.abs(row.flat ?? 0));
     if (!isZeroText(percentText)) parts.push(signed(percentText, row.amount));
     if (!isZeroText(flatText)) parts.push(signed(flatText, row.flat ?? 0));
-    return parts.join(" · ") || "0.0%";
+    return parts.join(" · ") || format.percent(0);
   }
-  const text = formatLiveStatValue(statKey, Math.abs(row.amount));
+  const text = formatLiveStatValue(statKey, Math.abs(row.amount), format);
   return row.source === "base" ? text : signed(text, row.amount);
 }
 

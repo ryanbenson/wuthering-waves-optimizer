@@ -12,20 +12,20 @@
         </span>
         = (
         <span class="text-primary">
-          {{ displayPercentage(damage.totalDamageContext.talentVal * 100, 10) }}
+          {{ formatPercent(damage.totalDamageContext.talentVal * 100, 10) }}
         </span>
         ×
         <span class="text-primary">
-          {{ damage.totalDamageContext.finalAtkDefHpVal }}
+          {{ formatPlain(damage.totalDamageContext.finalAtkDefHpVal) }}
         </span>
         +
         <span class="text-primary">
-          {{ damage.totalDamageContext.flatBase }}
+          {{ formatPlain(damage.totalDamageContext.flatBase) }}
         </span>
         ) × (1 +
         <span class="text-primary">
           {{
-            displayPercentage(damage.totalDamageContext.totalHealBonus * 100)
+            formatPercent(damage.totalDamageContext.totalHealBonus * 100)
           }}
         </span>
         )
@@ -33,12 +33,12 @@
       <div class="divider mt-2"></div>
       <div class="mv-breakdown">
         <div class="total-mv">
-          <div class="font-bold mt-2 text-lg text-primary">Total MV</div>
+          <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.totalMv") }}</div>
           <div class="formula bg-base-200 p-2 rounded-md font-mono">
             (
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.originalTalentVal * 100,
                   2,
                 )
@@ -46,12 +46,12 @@
             </span>
             +
             <span class="text-primary">
-              {{ damage.totalDamageContext.talentModifierAdd }}
+              {{ formatPlain(damage.totalDamageContext.talentModifierAdd) }}
             </span>
             × ( 1 +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.talentModifierMultiply * 100,
                   2,
                 )
@@ -60,7 +60,7 @@
             ) × ( 1 +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.talentModifierSpecialMultiply * 100,
                   2,
                 )
@@ -68,12 +68,12 @@
             </span>
             ) ) +
             <span class="text-primary">
-              {{ damage.totalDamageContext.originalFlatBase }}
+              {{ formatPlain(damage.totalDamageContext.originalFlatBase) }}
             </span>
             × ( 1 +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.talentModifierMultiply * 100,
                   2,
                 )
@@ -82,7 +82,7 @@
             ) × ( 1 +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.talentModifierSpecialMultiply * 100,
                   2,
                 )
@@ -93,12 +93,12 @@
         </div>
         <div class="total-mv">
           <div class="font-bold mt-2 text-lg text-primary">
-            Total Healing Bonus
+            {{ t("results.breakdown.totalHealingBonus") }}
           </div>
           <div class="formula bg-base-200 p-2 rounded-md font-mono">
             <span class="text-secondary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.totalHealBonus * 100,
                   2,
                 )
@@ -117,20 +117,20 @@
         </span>
         = (
         <span class="text-primary">
-          {{ displayPercentage(damage.totalDamageContext.talentVal * 100, 10) }}
+          {{ formatPercent(damage.totalDamageContext.talentVal * 100, 10) }}
         </span>
         ×
         <span class="text-primary">
-          {{ damage.totalDamageContext.finalAtkDefHpVal }}
+          {{ formatPlain(damage.totalDamageContext.finalAtkDefHpVal) }}
         </span>
         +
         <span class="text-primary">
-          {{ damage.totalDamageContext.flatBase }}
+          {{ formatPlain(damage.totalDamageContext.flatBase) }}
         </span>
         ) × (1 +
         <span class="text-primary">
           {{
-            displayPercentage(damage.totalDamageContext.totalShieldBonus * 100)
+            formatPercent(damage.totalDamageContext.totalShieldBonus * 100)
           }}
         </span>
         )
@@ -138,12 +138,12 @@
       <div class="divider mt-2"></div>
       <div class="mv-breakdown">
         <div class="total-mv">
-          <div class="font-bold mt-2 text-lg text-primary">Total MV</div>
+          <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.totalMv") }}</div>
           <div class="formula bg-base-200 p-2 rounded-md font-mono">
             (
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.originalTalentVal * 100,
                   2,
                 )
@@ -151,12 +151,12 @@
             </span>
             +
             <span class="text-primary">
-              {{ damage.totalDamageContext.talentModifierAdd }}
+              {{ formatPlain(damage.totalDamageContext.talentModifierAdd) }}
             </span>
             × ( 1 +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.talentModifierMultiply * 100,
                   2,
                 )
@@ -164,12 +164,12 @@
             </span>
             ) ) +
             <span class="text-primary">
-              {{ damage.totalDamageContext.originalFlatBase }}
+              {{ formatPlain(damage.totalDamageContext.originalFlatBase) }}
             </span>
             × ( 1 +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.talentModifierMultiply * 100,
                   2,
                 )
@@ -180,12 +180,12 @@
         </div>
         <div class="total-mv">
           <div class="font-bold mt-2 text-lg text-primary">
-            Total Shield Bonus
+            {{ t("results.breakdown.totalShieldBonus") }}
           </div>
           <div class="formula bg-base-200 p-2 rounded-md font-mono">
             <span class="text-secondary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.totalShieldBonus * 100,
                   2,
                 )
@@ -221,7 +221,7 @@
           =
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.totalTalentValue * 100,
                 10,
               )
@@ -229,18 +229,18 @@
           </span>
           ×
           <span class="text-primary">
-            {{ damage.totalDamageContext.attack }}
+            {{ formatPlain(damage.totalDamageContext.attack) }}
           </span>
           × (1 +
           <span class="text-primary">
             {{
-              displayPercentage(damage.totalDamageContext.totalDmgBonus * 100)
+              formatPercent(damage.totalDamageContext.totalDmgBonus * 100)
             }}
           </span>
           ) × (1 +
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.totalDeepenEffect * 100,
               )
             }}
@@ -248,7 +248,7 @@
           ) × (1 +
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.specialMultiplier * 100,
               )
             }}
@@ -256,7 +256,7 @@
           ) × (1 +
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 (damage.totalDamageContext.totalDamage ?? 0) * 100,
               )
             }}
@@ -264,7 +264,7 @@
           ) ×
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.defenseModifier * 100,
                 10,
               )
@@ -272,18 +272,18 @@
           </span>
           ×
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.resistValue * 100) }}
+            {{ formatPercent(damage.totalDamageContext.resistValue * 100) }}
           </span>
         </div>
       </div>
       <div class="divider mt-2"></div>
       <div class="mv-breakdown">
         <div class="total-mv">
-          <div class="font-bold mt-2 text-lg text-primary">Total MV</div>
+          <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.totalMv") }}</div>
           <div class="formula bg-base-200 p-2 rounded-md font-mono">
             <span class="text-secondary font-bold">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.totalTalentValue * 100,
                   2,
                 )
@@ -292,7 +292,7 @@
             = (
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.rawTotalTalent * 100,
                   2,
                 )
@@ -301,7 +301,7 @@
             +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.talentModifierAdd * 100,
                 )
               }}
@@ -309,7 +309,7 @@
             ) × (1 +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.talentModifierMultiply * 100,
                 )
               }}
@@ -317,7 +317,7 @@
             ) × (1 +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.totalTalentModifierSpecialMultiply * 100,
                 )
               }}
@@ -327,12 +327,12 @@
         </div>
         <div class="defense-breakdown">
           <div class="font-bold mt-2 text-lg text-primary">
-            Defense modifier
+            {{ t("results.breakdown.defenseModifier") }}
           </div>
           <div class="formula bg-base-200 p-2 rounded-md font-mono">
             <span class="text-secondary font-bold">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.defenseModifier * 100,
                   10,
                 )
@@ -340,48 +340,48 @@
             </span>
             = (800 + 8 ×
             <span class="text-primary">
-              {{ damage.totalDamageContext.charLevel }}
+              {{ formatPlain(damage.totalDamageContext.charLevel) }}
             </span>
             ) / (800 + 8 ×
             <span class="text-primary">
-              {{ damage.totalDamageContext.charLevel }}
+              {{ formatPlain(damage.totalDamageContext.charLevel) }}
             </span>
             + (8 ×
             <span class="text-primary">
-              {{ damage.totalDamageContext.enemyLevel }}
+              {{ formatPlain(damage.totalDamageContext.enemyLevel) }}
             </span>
             + 792) (1 -
             <span class="text-primary">
-              {{ displayPercentage(damage.totalDamageContext.defIgnore * 100) }}
+              {{ formatPercent(damage.totalDamageContext.defIgnore * 100) }}
             </span>
             ) × (1 -
             <span class="text-primary">
               {{
-                displayPercentage(damage.totalDamageContext.defReduction * 100)
+                formatPercent(damage.totalDamageContext.defReduction * 100)
               }}
             </span>
             ))
           </div>
         </div>
         <div class="font-bold mt-2 text-lg text-primary">
-          Resistance modifier
+          {{ t("results.breakdown.resistanceModifier") }}
         </div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="text-secondary font-bold">
-            {{ displayPercentage(damage.totalDamageContext.resistValue * 100) }}
+            {{ formatPercent(damage.totalDamageContext.resistValue * 100) }}
           </span>
           <template
             v-if="usesPositiveResistFormula(damage.totalDamageContext)">
             = 1 - (
             <span class="text-primary">
               {{
-                displayPercentage(damage.totalDamageContext.enemyResist * 100)
+                formatPercent(damage.totalDamageContext.enemyResist * 100)
               }}
             </span>
             - (
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.resistanceReduction * 100,
                 )
               }}
@@ -389,7 +389,7 @@
             +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   resistanceIgnoreValue(damage.totalDamageContext) * 100,
                 )
               }}
@@ -401,13 +401,13 @@
             = 1 - (
             <span class="text-primary">
               {{
-                displayPercentage(damage.totalDamageContext.enemyResist * 100)
+                formatPercent(damage.totalDamageContext.enemyResist * 100)
               }}
             </span>
             - (
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.resistanceReduction * 100,
                 )
               }}
@@ -415,7 +415,7 @@
             +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   resistanceIgnoreValue(damage.totalDamageContext) * 100,
                 )
               }}
@@ -426,7 +426,7 @@
             = 1 + ((
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.resistanceReduction * 100,
                 )
               }}
@@ -434,7 +434,7 @@
             +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   resistanceIgnoreValue(damage.totalDamageContext) * 100,
                 )
               }}
@@ -442,7 +442,7 @@
             ) -
             <span class="text-primary">
               {{
-                displayPercentage(damage.totalDamageContext.enemyResist * 100)
+                formatPercent(damage.totalDamageContext.enemyResist * 100)
               }}
             </span>
             ) / 2
@@ -450,21 +450,21 @@
         </div>
       </div>
       <div class="total-dmg-bonus">
-        <div class="font-bold mt-2 text-lg text-primary">Total DMG Bonus</div>
+        <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.totalDmgBonus") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <div class="font-bold text-secondary">
             {{
-              displayPercentage(damage.totalDamageContext.totalDmgBonus * 100)
+              formatPercent(damage.totalDamageContext.totalDmgBonus * 100)
             }}
           </div>
         </div>
       </div>
       <div class="total-dmg-bonus">
-        <div class="font-bold mt-2 text-lg text-primary">Total Amplify</div>
+        <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.totalAmplify") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <div class="font-bold text-secondary">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.totalDeepenEffect * 100,
               )
             }}
@@ -473,12 +473,12 @@
       </div>
       <div class="total-dmg-bonus">
         <div class="font-bold mt-2 text-lg text-primary">
-          Total Special Multiplier (Vuln)
+          {{ t("results.breakdown.totalSpecialMultiplier") }}
         </div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <div class="font-bold text-secondary">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.specialMultiplier * 100,
               )
             }}
@@ -486,7 +486,7 @@
         </div>
       </div>
       <div class="total-dmg-bonus">
-        <div class="font-bold mt-2 text-lg text-primary">Total Damage Multiplier</div>
+        <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.totalDamageMultiplier") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <template
             v-if="(damage.totalDamageContext.totalDamageEndgame ?? 0) !== 0">
@@ -494,7 +494,7 @@
               class="text-secondary font-bold"
               data-test-breakdown-total-dmg-multiplier>
               {{
-                displayPercentage(
+                formatPercent(
                   (damage.totalDamageContext.totalDamageMultiplier ?? 1) * 100,
                 )
               }}
@@ -502,7 +502,7 @@
             = (1 +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   (damage.totalDamageContext.totalDamage ?? 0) * 100,
                 )
               }}
@@ -510,7 +510,7 @@
             ) x (1 +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.totalDamageEndgame * 100,
                 )
               }}
@@ -519,7 +519,7 @@
           </template>
           <div v-else class="font-bold text-secondary">
             {{
-              displayPercentage(
+              formatPercent(
                 (damage.totalDamageContext.totalDamage ?? 0) * 100,
               )
             }}
@@ -528,7 +528,7 @@
       </div>
       <div class="divider"></div>
       <div class="crit-dmg">
-        <div class="font-bold mt-2 text-lg text-primary">Crit Damage</div>
+        <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.critDamage") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="font-bold text-secondary">
             {{ displayDamage(damage.critDamage) }}
@@ -539,12 +539,12 @@
           </span>
           ×
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.critDamage * 100) }}
+            {{ formatPercent(damage.totalDamageContext.critDamage * 100) }}
           </span>
         </div>
       </div>
       <div class="avg-dmg">
-        <div class="font-bold mt-2 text-lg text-primary">Average Damage</div>
+        <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.averageDamage") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="font-bold text-secondary">
             {{ displayDamage(damage.avgDamage) }}
@@ -557,12 +557,12 @@
           <template v-if="damage.totalDamageContext.critRate > 1">
             (
             <span class="text-primary">
-              {{ displayPercentage(damage.totalDamageContext.critRate * 100) }}
+              {{ formatPercent(damage.totalDamageContext.critRate * 100) }}
             </span>
             -
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   (damage.totalDamageContext.critRate - 1) * 100,
                 )
               }}
@@ -571,12 +571,12 @@
           </template>
           <template v-else>
             <span class="text-primary">
-              {{ displayPercentage(damage.totalDamageContext.critRate * 100) }}
+              {{ formatPercent(damage.totalDamageContext.critRate * 100) }}
             </span>
           </template>
           × (
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.critDamage * 100) }}
+            {{ formatPercent(damage.totalDamageContext.critDamage * 100) }}
           </span>
           - 1))
         </div>
@@ -591,13 +591,13 @@
         </span>
         =
         <span class="text-primary">
-          {{ damage.totalDamageContext.levelModifier }}
+          {{ formatPlain(damage.totalDamageContext.levelModifier) }}
         </span>
         × (
         <span class="text-primary">
           1 +
           {{
-            displayPercentage(
+            formatPercent(
               damage.totalDamageContext.talentModifierMultiply * 100,
               2,
             )
@@ -607,7 +607,7 @@
         <span class="text-primary">
           1 +
           {{
-            displayPercentage(
+            formatPercent(
               damage.totalDamageContext.specialMultiplier * 100,
               2,
             )
@@ -616,13 +616,13 @@
         ) ×
         <span class="text-primary">
           {{
-            displayPercentage(damage.totalDamageContext.totalTalent * 100, 2)
+            formatPercent(damage.totalDamageContext.totalTalent * 100, 2)
           }}
         </span>
         ×
         <span class="text-primary">
           {{
-            displayPercentage(
+            formatPercent(
               damage.totalDamageContext.defenseModifier * 100,
               10,
             )
@@ -631,55 +631,55 @@
         ×
         <span class="text-primary">
           {{
-            displayPercentage(damage.totalDamageContext.resistModifier * 100)
+            formatPercent(damage.totalDamageContext.resistModifier * 100)
           }}
         </span>
         × (
         <span class="text-primary">
           1 +
-          {{ displayPercentage(damage.totalDamageContext.bonusDmg * 100) }}
+          {{ formatPercent(damage.totalDamageContext.bonusDmg * 100) }}
         </span>
         ) ×
         <span class="text-primary">
-          {{ damage.totalDamageContext.enemyTypeMultiplier }}
+          {{ formatPlain(damage.totalDamageContext.enemyTypeMultiplier) }}
         </span>
         × (
         <span class="text-primary">
           1 +
           {{
-            displayPercentage(damage.totalDamageContext.tuneBreakBoost * 100)
+            formatPercent(damage.totalDamageContext.tuneBreakBoost * 100)
           }}
         </span>
         )
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">Level Modifier</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.levelModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
-          {{ damage.totalDamageContext.levelModifier }}
+          {{ formatPlain(damage.totalDamageContext.levelModifier) }}
         </span>
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">DMG Multiplier</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.dmgMultiplier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
           {{
-            displayPercentage(
+            formatPercent(
               damage.totalDamageContext.talentModifierMultiply * 100,
               2,
             )
           }}
         </span>
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">Tune AMP</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.tuneAmp") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
-          {{ damage.totalDamageContext.talent }}
+          {{ formatPlain(damage.totalDamageContext.talent) }}
         </span>
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">Defense modifier</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.defenseModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
           {{
-            displayPercentage(
+            formatPercent(
               damage.totalDamageContext.defenseModifier * 100,
               10,
             )
@@ -687,43 +687,43 @@
         </span>
         = (800 + 8 ×
         <span class="text-primary">
-          {{ damage.totalDamageContext.charLevel }}
+          {{ formatPlain(damage.totalDamageContext.charLevel) }}
         </span>
         ) / (800 + 8 ×
         <span class="text-primary">
-          {{ damage.totalDamageContext.charLevel }}
+          {{ formatPlain(damage.totalDamageContext.charLevel) }}
         </span>
         + (8 ×
         <span class="text-primary">
-          {{ damage.totalDamageContext.enemyLevel }}
+          {{ formatPlain(damage.totalDamageContext.enemyLevel) }}
         </span>
         + 792) × (1 -
         <span class="text-primary">
-          {{ displayPercentage(damage.totalDamageContext.defIgnore * 100) }}
+          {{ formatPercent(damage.totalDamageContext.defIgnore * 100) }}
         </span>
         ) × (1 -
         <span class="text-primary">
-          {{ displayPercentage(damage.totalDamageContext.defReduction * 100) }}
+          {{ formatPercent(damage.totalDamageContext.defReduction * 100) }}
         </span>
         ))
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">Resistance modifier</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.resistanceModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
           {{
-            displayPercentage(damage.totalDamageContext.resistModifier * 100)
+            formatPercent(damage.totalDamageContext.resistModifier * 100)
           }}
         </span>
         <template
           v-if="usesPositiveResistFormula(damage.totalDamageContext)">
           = 1 - (
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.enemyResist * 100) }}
+            {{ formatPercent(damage.totalDamageContext.enemyResist * 100) }}
           </span>
           - (
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.resistanceReduction * 100,
               )
             }}
@@ -731,7 +731,7 @@
           +
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 resistanceIgnoreValue(damage.totalDamageContext) * 100,
               )
             }}
@@ -742,12 +742,12 @@
           v-else-if="usesNegativeBaseResistFormula(damage.totalDamageContext)">
           = 1 - (
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.enemyResist * 100) }}
+            {{ formatPercent(damage.totalDamageContext.enemyResist * 100) }}
           </span>
           - (
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.resistanceReduction * 100,
               )
             }}
@@ -755,7 +755,7 @@
           +
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 resistanceIgnoreValue(damage.totalDamageContext) * 100,
               )
             }}
@@ -766,7 +766,7 @@
           = 1 + ((
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.resistanceReduction * 100,
               )
             }}
@@ -774,43 +774,43 @@
           +
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 resistanceIgnoreValue(damage.totalDamageContext) * 100,
               )
             }}
           </span>
           ) -
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.enemyResist * 100) }}
+            {{ formatPercent(damage.totalDamageContext.enemyResist * 100) }}
           </span>
           ) / 2
         </template>
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">Bonus DMG</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.bonusDmg") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
-          {{ displayPercentage(damage.totalDamageContext.bonusDmg * 100) }}
+          {{ formatPercent(damage.totalDamageContext.bonusDmg * 100) }}
         </span>
       </div>
       <div class="font-bold mt-2 text-lg text-primary">
-        Enemy Type Multiplier
+        {{ t("results.breakdown.enemyTypeMultiplier") }}
       </div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
-          {{ damage.totalDamageContext.enemyTypeMultiplier }}
+          {{ formatPlain(damage.totalDamageContext.enemyTypeMultiplier) }}
         </span>
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">Tune Break Boost</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ statDisplayName("Tune Break Boost") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
           {{
-            displayPercentage(damage.totalDamageContext.tuneBreakBoost * 100)
+            formatPercent(damage.totalDamageContext.tuneBreakBoost * 100)
           }}
         </span>
       </div>
       <div class="divider"></div>
       <div class="crit-dmg">
-        <div class="font-bold mt-2 text-lg text-primary">Crit Damage</div>
+        <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.critDamage") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="font-bold text-secondary">
             {{ displayDamage(damage.critDamage) }}
@@ -821,12 +821,12 @@
           </span>
           ×
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.critDamage * 100) }}
+            {{ formatPercent(damage.totalDamageContext.critDamage * 100) }}
           </span>
         </div>
       </div>
       <div class="avg-dmg">
-        <div class="font-bold mt-2 text-lg text-primary">Average Damage</div>
+        <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.averageDamage") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="font-bold text-secondary">
             {{ displayDamage(damage.avgDamage) }}
@@ -839,12 +839,12 @@
           <template v-if="damage.totalDamageContext.critRate > 1">
             (
             <span class="text-primary">
-              {{ displayPercentage(damage.totalDamageContext.critRate * 100) }}
+              {{ formatPercent(damage.totalDamageContext.critRate * 100) }}
             </span>
             -
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   (damage.totalDamageContext.critRate - 1) * 100,
                 )
               }}
@@ -853,12 +853,12 @@
           </template>
           <template v-else>
             <span class="text-primary">
-              {{ displayPercentage(damage.totalDamageContext.critRate * 100) }}
+              {{ formatPercent(damage.totalDamageContext.critRate * 100) }}
             </span>
           </template>
           × (
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.critDamage * 100) }}
+            {{ formatPercent(damage.totalDamageContext.critDamage * 100) }}
           </span>
           - 1))
         </div>
@@ -880,13 +880,13 @@
         </span>
         =
         <span class="text-primary">
-          {{ damage.totalDamageContext.levelConstant }}
+          {{ formatPlain(damage.totalDamageContext.levelConstant) }}
         </span>
         × (
         <span class="text-primary">
           1 +
           {{
-            displayPercentage(
+            formatPercent(
               damage.totalDamageContext.talentModifierMultiply * 100,
               2,
             )
@@ -895,13 +895,13 @@
         ) × (
         <span class="text-primary">
           {{
-            displayInt(damage.totalDamageContext.motionValue + (damage.totalDamageContext.motionValueRage ?? 0))
+            formatInt(damage.totalDamageContext.motionValue + (damage.totalDamageContext.motionValueRage ?? 0))
           }}
         </span> ÷ 10000 )
         ×
         <span class="text-primary">
           {{
-            displayPercentage(
+            formatPercent(
               damage.totalDamageContext.defenseModifier * 100,
               10,
             )
@@ -910,13 +910,13 @@
         ×
         <span class="text-primary">
           {{
-            displayPercentage(damage.totalDamageContext.resistModifier * 100)
+            formatPercent(damage.totalDamageContext.resistModifier * 100)
           }}
         </span>
         × (
         <span class="text-primary">
           1 +
-          {{ displayPercentage(damage.totalDamageContext.totalDeepenEffect * 100) }}
+          {{ formatPercent(damage.totalDamageContext.totalDeepenEffect * 100) }}
         </span>
         )
         <template
@@ -928,7 +928,7 @@
           <span class="text-primary">
             1 +
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.specialMultiplier * 100,
                 2,
               )
@@ -945,7 +945,7 @@
           <span class="text-primary">
             1 +
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.totalDamage * 100,
                 2,
               )
@@ -954,34 +954,34 @@
           )
         </template>
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">Level Modifier</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.levelModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
-          {{ damage.totalDamageContext.levelConstant }}
+          {{ formatPlain(damage.totalDamageContext.levelConstant) }}
         </span>
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">DMG Multiplier</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.dmgMultiplier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
           {{
-            displayPercentage(
+            formatPercent(
               damage.totalDamageContext.talentModifierMultiply * 100,
               2,
             )
           }}
         </span>
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">Motion Value</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.motionValue") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
-          {{ damage.totalDamageContext.motionValue + (damage.totalDamageContext.motionValueRage ?? 0) }}
-        </span><template v-if="damage.totalDamageContext.motionValueRage"> = {{ damage.totalDamageContext.motionValue }} + {{ damage.totalDamageContext.motionValueRage }}</template>
+          {{ formatPlain(damage.totalDamageContext.motionValue + (damage.totalDamageContext.motionValueRage ?? 0)) }}
+        </span><template v-if="damage.totalDamageContext.motionValueRage"> = {{ formatPlain(damage.totalDamageContext.motionValue) }} + {{ formatPlain(damage.totalDamageContext.motionValueRage) }}</template>
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">Defense modifier</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.defenseModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
           {{
-            displayPercentage(
+            formatPercent(
               damage.totalDamageContext.defenseModifier * 100,
               10,
             )
@@ -989,39 +989,39 @@
         </span>
         = (800 + 8 ×
         <span class="text-primary">
-          {{ damage.totalDamageContext.charLevel }}
+          {{ formatPlain(damage.totalDamageContext.charLevel) }}
         </span>
         ) / (800 + 8 ×
         <span class="text-primary">
-          {{ damage.totalDamageContext.charLevel }}
+          {{ formatPlain(damage.totalDamageContext.charLevel) }}
         </span>
         + (8 ×
         <span class="text-primary">
-          {{ damage.totalDamageContext.enemyLevel }}
+          {{ formatPlain(damage.totalDamageContext.enemyLevel) }}
         </span>
         + 792) × (1 -
         <span class="text-primary">
-          {{ displayPercentage(damage.totalDamageContext.defReduction * 100) }}
+          {{ formatPercent(damage.totalDamageContext.defReduction * 100) }}
         </span>
         ))
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">Resistance modifier</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.resistanceModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
           {{
-            displayPercentage(damage.totalDamageContext.resistModifier * 100)
+            formatPercent(damage.totalDamageContext.resistModifier * 100)
           }}
         </span>
         <template
           v-if="usesPositiveResistFormula(damage.totalDamageContext)">
           = 1 - (
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.enemyResist * 100) }}
+            {{ formatPercent(damage.totalDamageContext.enemyResist * 100) }}
           </span>
           - (
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.resistanceReduction * 100,
               )
             }}
@@ -1029,7 +1029,7 @@
           +
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 resistanceIgnoreValue(damage.totalDamageContext) * 100,
               )
             }}
@@ -1040,12 +1040,12 @@
           v-else-if="usesNegativeBaseResistFormula(damage.totalDamageContext)">
           = 1 - (
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.enemyResist * 100) }}
+            {{ formatPercent(damage.totalDamageContext.enemyResist * 100) }}
           </span>
           - (
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.resistanceReduction * 100,
               )
             }}
@@ -1053,7 +1053,7 @@
           +
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 resistanceIgnoreValue(damage.totalDamageContext) * 100,
               )
             }}
@@ -1064,7 +1064,7 @@
           = 1 + ((
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.resistanceReduction * 100,
               )
             }}
@@ -1072,23 +1072,23 @@
           +
           <span class="text-primary">
             {{
-              displayPercentage(
+              formatPercent(
                 resistanceIgnoreValue(damage.totalDamageContext) * 100,
               )
             }}
           </span>
           ) -
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.enemyResist * 100) }}
+            {{ formatPercent(damage.totalDamageContext.enemyResist * 100) }}
           </span>
           ) / 2
         </template>
       </div>
-      <div class="font-bold mt-2 text-lg text-primary">Total Amplify</div>
+      <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.totalAmplify") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
           {{
-            displayPercentage(damage.totalDamageContext.totalDeepenEffect * 100)
+            formatPercent(damage.totalDamageContext.totalDeepenEffect * 100)
           }}
         </span>
       </div>
@@ -1098,12 +1098,12 @@
           damage.totalDamageContext.specialMultiplier !== 0
         ">
         <div class="font-bold mt-2 text-lg text-primary">
-          Total Special Multiplier (Vuln)
+          {{ t("results.breakdown.totalSpecialMultiplier") }}
         </div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="text-secondary font-bold">
             {{
-              displayPercentage(
+              formatPercent(
                 damage.totalDamageContext.specialMultiplier * 100,
               )
             }}
@@ -1116,7 +1116,7 @@
             damage.totalDamageContext.totalDamage !== 0) ||
           (damage.totalDamageContext.totalDamageEndgame ?? 0) !== 0
         ">
-        <div class="font-bold mt-2 text-lg text-primary">Total Damage Multiplier</div>
+        <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.totalDamageMultiplier") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <template
             v-if="(damage.totalDamageContext.totalDamageEndgame ?? 0) !== 0">
@@ -1124,7 +1124,7 @@
               class="text-secondary font-bold"
               data-test-breakdown-total-dmg-multiplier>
               {{
-                displayPercentage(
+                formatPercent(
                   (damage.totalDamageContext.totalDamageMultiplier ?? 1) * 100,
                 )
               }}
@@ -1132,7 +1132,7 @@
             = (1 +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   (damage.totalDamageContext.totalDamage ?? 0) * 100,
                 )
               }}
@@ -1140,7 +1140,7 @@
             ) x (1 +
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   damage.totalDamageContext.totalDamageEndgame * 100,
                 )
               }}
@@ -1149,14 +1149,14 @@
           </template>
           <span v-else class="text-secondary font-bold">
             {{
-              displayPercentage(damage.totalDamageContext.totalDamage * 100)
+              formatPercent(damage.totalDamageContext.totalDamage * 100)
             }}
           </span>
         </div>
       </template>
       <div class="divider"></div>
       <div class="crit-dmg">
-        <div class="font-bold mt-2 text-lg text-primary">Crit Damage</div>
+        <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.critDamage") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="font-bold text-secondary">
             {{ displayDamage(damage.critDamage) }}
@@ -1167,12 +1167,12 @@
           </span>
           ×
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.critDamage * 100) }}
+            {{ formatPercent(damage.totalDamageContext.critDamage * 100) }}
           </span>
         </div>
       </div>
       <div class="avg-dmg">
-        <div class="font-bold mt-2 text-lg text-primary">Average Damage</div>
+        <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.averageDamage") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="font-bold text-secondary">
             {{ displayDamage(damage.avgDamage) }}
@@ -1185,12 +1185,12 @@
           <template v-if="damage.totalDamageContext.critRate > 1">
             (
             <span class="text-primary">
-              {{ displayPercentage(damage.totalDamageContext.critRate * 100) }}
+              {{ formatPercent(damage.totalDamageContext.critRate * 100) }}
             </span>
             -
             <span class="text-primary">
               {{
-                displayPercentage(
+                formatPercent(
                   (damage.totalDamageContext.critRate - 1) * 100,
                 )
               }}
@@ -1199,12 +1199,12 @@
           </template>
           <template v-else>
             <span class="text-primary">
-              {{ displayPercentage(damage.totalDamageContext.critRate * 100) }}
+              {{ formatPercent(damage.totalDamageContext.critRate * 100) }}
             </span>
           </template>
           × (
           <span class="text-primary">
-            {{ displayPercentage(damage.totalDamageContext.critDamage * 100) }}
+            {{ formatPercent(damage.totalDamageContext.critDamage * 100) }}
           </span>
           - 1))
         </div>
@@ -1214,7 +1214,12 @@
 </template>
 
 <script setup lang="ts">
-import { displayDamage, displayInt, displayPercentage } from "../utils/numbers";
+import { displayDamage } from "../utils/numbers";
+import { formatInt, formatPercent, formatPlain } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
+import { statDisplayName } from "../i18n/ui/labels";
+
+const { t } = useUiText();
 
 defineProps<{
   character: string;

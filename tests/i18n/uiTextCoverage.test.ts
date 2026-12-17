@@ -74,10 +74,28 @@ const CONVERTED = [
   "src/components/characterWorkspace/WorkspaceWeaponPanel.vue",
   "src/components/characterWorkspace/WorkspaceWeaponPreview.vue",
   "src/components/CharacterBuildStatus.vue",
+  // PR 2b: stats, damage results and their breakdowns.
+  "src/components/CalculatorCommandSheet.vue",
+  "src/components/CalculatorDamage.vue",
+  "src/components/CalculatorDamageBreakdown.vue",
+  "src/components/CalculatorDamageChart.vue",
+  "src/components/CalculatorDamages.vue",
+  "src/components/CalculatorLiveResultAttackGroup.vue",
+  "src/components/CalculatorLiveResultAttackPin.vue",
+  "src/components/CalculatorLiveResultAttacks.vue",
+  "src/components/CalculatorLiveResultDetail.vue",
+  "src/components/CalculatorLiveResultOverview.vue",
+  "src/components/CalculatorLiveResultRotations.vue",
+  "src/components/CalculatorLiveResultStatRow.vue",
+  "src/components/CalculatorOptimizerDamageType.vue",
+  "src/components/CalculatorStats.vue",
+  "src/components/CalculatorStatsBreakdown.vue",
+  "src/components/CalculatorStatsBreakdownV3.vue",
+  "src/components/FrameDataNote.vue",
 ];
 
 /** Text that is the same in every language: names of other products. */
-const SAME_IN_EVERY_LANGUAGE = new Set(["Discord", "GitHub", "·", "&middot;", "…"]);
+const SAME_IN_EVERY_LANGUAGE = new Set(["Discord", "GitHub", "wuwalab", "·", "&middot;", "&nbsp;", "…"]);
 
 type Messages = { [key: string]: string | Messages };
 

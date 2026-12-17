@@ -1,0 +1,71 @@
+{
+  "name": {
+    "hp": "LP",
+    "atk": "ANG",
+    "def": "VTD",
+    "critRate": "Krit. Rate",
+    "critDmg": "Krit. SCH",
+    "energyRegen": "Energieregeneration",
+    "basicDmgBonus": "Standardangriffs-SCH-Bonus",
+    "heavyDmgBonus": "SCH-Bonus des Schweren Angriffs",
+    "skillDmgBonus": "Resonanzskill-SCH-Bonus",
+    "liberationDmgBonus": "Resonanzbefreiungs-SCH-Bonus",
+    "glacioDmgBonus": "Glacio-SCH-Bonus",
+    "fusionDmgBonus": "Fusion-SCH-Bonus",
+    "electroDmgBonus": "Electro-SCH-Bonus",
+    "aeroDmgBonus": "Aero-SCH-Bonus",
+    "spectroDmgBonus": "Spectro-SCH-Bonus",
+    "havocDmgBonus": "Chaos-SCH-Bonus",
+    "elementDmgBonus": "Element-SCH-Bonus",
+    "healingBonus": "Heilungsbonus",
+    "tuneBreakBoost": "Harmoniebruch-Verstärkung"
+  },
+  "element": {
+    "Glacio": "Glacio",
+    "Fusion": "Fusion",
+    "Electro": "Electro",
+    "Aero": "Aero",
+    "Spectro": "Spectro",
+    "Havoc": "Chaos"
+  },
+  "weaponType": {
+    "Broadblades": "Breitschwert",
+    "Swords": "Schwert",
+    "Pistols": "Pistole",
+    "Gauntlets": "Armpanzerung",
+    "Rectifiers": "Gleichrichter"
+  },
+  "group": {
+    "core": "Grundwerte",
+    "crit": "Krit.",
+    "dmgBonuses": "SCH-Boni"
+  },
+  "source": {
+    "base": "Charakter-Basis",
+    "weapon": "Waffe",
+    "selfBuffs": "Eigene Fähigkeiten",
+    "resonanceChains": "Resonanzketten",
+    "echoes": "Echos",
+    "teamBuffs": "Team-Buffs",
+    "customBuffs": "Eigene Buffs",
+    "other": "Sonstiges"
+  },
+  "selfBuffsTitle": "Eigene Fähigkeiten",
+  "characterBase": "{stat} des Charakters (Basis)",
+  "weaponStat": "{stat} der Waffe",
+  "totalOf": "{stat} gesamt:",
+  "baseOf": "{stat} (Basis):",
+  "weaponOf": "{stat} der Waffe:",
+  "flatOf": "{stat} (fester Wert):",
+  "total": "Gesamt",
+  "formula": "Formel",
+  "yourBuild": "Dein Build",
+  "buffs": "Buffs",
+  "live": "Aktuell",
+  "fromBuild": "Aus deinem Build",
+  "fromBuffs": "Aus Buffs",
+  "nothingRaising": "Gerade erhöht nichts diesen Wert.",
+  "splitTooltip": "Build {build} · Buffs {buffs}",
+  "pinFavorite": "Als Favorit anheften",
+  "unpinFavorite": "Von Favoriten lösen"
+}

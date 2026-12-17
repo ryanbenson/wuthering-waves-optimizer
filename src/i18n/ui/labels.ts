@@ -4,6 +4,10 @@
  * and those modules stay free of Vue.
  */
 import type { CharacterBuildStatus } from "../../characters/characterBuildStatus";
+import type { StatSplitRow } from "../../calculator/statSplit";
+import type { DpsReading } from "../../calculator/teamRotation";
+import { contentLanguage } from "../contentLanguage";
+import { formatNumber, formatPercent, formatPlain } from "../formatNumber";
 import { uiText } from "./index";
 
 /** "Won't build", "Finished"… in the language showing. */
@@ -43,3 +47,113 @@ export function weaponSuggestionText(label: string): string {
 
 /** For the tests: every known tag's message key. */
 export const WEAPON_SUGGESTION_MESSAGE_KEYS = Object.values(WEAPON_SUGGESTION_KEYS).map((key) => `weapon.suggestion.${key}`);
+
+/**
+ * Stat names by their English, which is also the id the stat rows emit and the
+ * breakdown reads (`stat-selected`, `resolveStatSelection`): the id stays
+ * English and only what's shown is translated.
+ */
+const STAT_NAME_KEYS: Record<string, string> = {
+  HP: "hp",
+  ATK: "atk",
+  DEF: "def",
+  "Crit Rate": "critRate",
+  "Crit DMG": "critDmg",
+  "Energy Regen": "energyRegen",
+  "Basic Attack DMG Bonus": "basicDmgBonus",
+  "Heavy Attack DMG Bonus": "heavyDmgBonus",
+  "Resonance Skill DMG Bonus": "skillDmgBonus",
+  "Resonance Liberation DMG Bonus": "liberationDmgBonus",
+  "Glacio DMG Bonus": "glacioDmgBonus",
+  "Fusion DMG Bonus": "fusionDmgBonus",
+  "Electro DMG Bonus": "electroDmgBonus",
+  "Aero DMG Bonus": "aeroDmgBonus",
+  "Spectro DMG Bonus": "spectroDmgBonus",
+  "Havoc DMG Bonus": "havocDmgBonus",
+  "Element DMG Bonus": "elementDmgBonus",
+  "Healing Bonus": "healingBonus",
+  "Tune Break Boost": "tuneBreakBoost",
+};
+
+/** A stat's name in the language showing, from its English ("ATK", "ATK%"); one the app doesn't know stays as written. */
+export function statDisplayName(english: string): string {
+  const isPercent = english.endsWith("%");
+  const key = STAT_NAME_KEYS[isPercent ? english.slice(0, -1) : english];
+  return key ? `${uiText(`stats.name.${key}`)}${isPercent ? "%" : ""}` : english;
+}
+
+/**
+ * A stat bonus node's tooltip: its own English text, or the stat and its value
+ * in another language ("攻撃力% +1.8%"), since those texts aren't in the kit files.
+ */
+export function statBonusTooltip(details: string, statLabel: string, fraction: number): string {
+  return contentLanguage() === "en" ? details : `${statDisplayName(statLabel)} +${formatPercent(fraction * 100)}`;
+}
+
+/** For the tests: every stat's English name. */
+export const STAT_NAMES = Object.keys(STAT_NAME_KEYS);
+
+/** "Core", "Crit", "DMG Bonuses": the Overview's groups (STAT_GROUPS), by their English. */
+const STAT_GROUP_KEYS: Record<string, string> = { Core: "core", Crit: "crit", "DMG Bonuses": "dmgBonuses" };
+
+export function statGroupText(english: string): string {
+  const key = STAT_GROUP_KEYS[english];
+  return key ? uiText(`stats.group.${key}`) : english;
+}
+
+/** A stat breakdown row's source: "Team buffs", or "Character base ATK" for HP, ATK and DEF's own base rows. */
+export function statSourceText(row: Pick<StatSplitRow, "source" | "isAbsolute">, stat: string): string {
+  if (row.isAbsolute && row.source === "base") return uiText("stats.characterBase", { stat: statDisplayName(stat) });
+  if (row.isAbsolute && row.source === "weapon") return uiText("stats.weaponStat", { stat: statDisplayName(stat) });
+  return uiText(`stats.source.${row.source}`);
+}
+
+const ELEMENTS = ["Glacio", "Fusion", "Electro", "Aero", "Spectro", "Havoc"];
+const WEAPON_TYPES = ["Broadblades", "Swords", "Pistols", "Gauntlets", "Rectifiers"];
+
+/** An element's name in the language showing (the game's words). */
+export function elementText(element: string): string {
+  return ELEMENTS.includes(element) ? uiText(`stats.element.${element}`) : element;
+}
+
+/** "Broadblades", "Swords"… in the language showing (the game's words). */
+export function weaponTypeText(weaponType: string): string {
+  return WEAPON_TYPES.includes(weaponType) ? uiText(`stats.weaponType.${weaponType}`) : weaponType;
+}
+
+/** A rotation DPS reading's label: its seconds come from frame data or the typed duration (ADR 0048). */
+export function dpsReadingText(reading: Pick<DpsReading, "source" | "seconds">): string {
+  return reading.source === "frames"
+    ? uiText("results.dpsFromFrames", {
+        seconds: formatNumber(reading.seconds, { minimumFractionDigits: 2, maximumFractionDigits: 2 }),
+      })
+    : uiText("results.dps", { seconds: formatPlain(reading.seconds) });
+}
+
+/** The damage charts' slices, by the bucket names CalculatorDamageChart.vue groups into. */
+const CHART_BUCKET_KEYS: Record<string, string> = {
+  Basic: "basic",
+  Skill: "skill",
+  Liberation: "liberation",
+  Heavy: "heavy",
+  Intro: "intro",
+  Outro: "outro",
+  Utility: "utility",
+  Shield: "shield",
+  Healing: "healing",
+  Echo: "echo",
+  TuneBreak: "tuneBreak",
+  "Tune Break": "tuneBreak",
+  NegativeStatus: "negativeStatus",
+  "Negative Status": "negativeStatus",
+  "Normal Attack": "normalAttack",
+  "Resonance Skill": "resonanceSkill",
+  "Resonance Liberation": "resonanceLiberation",
+  "Forte Circuit": "forteCircuit",
+};
+
+/** A chart slice's name in the language showing; a bucket the app doesn't know stays as written. */
+export function chartBucketText(bucket: string): string {
+  const key = CHART_BUCKET_KEYS[bucket];
+  return key ? uiText(`results.chart.bucket.${key}`) : bucket;
+}

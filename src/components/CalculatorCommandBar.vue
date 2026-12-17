@@ -83,9 +83,9 @@
             </svg>
           </button>
           <span v-if="element || weaponType" class="hidden md:inline text-[10px] opacity-60 whitespace-nowrap">
-            <template v-if="element">{{ element }}</template
+            <template v-if="element">{{ elementText(element) }}</template
             ><template v-if="element && weaponType"> &middot; </template
-            ><template v-if="weaponType">{{ weaponType }}</template>
+            ><template v-if="weaponType">{{ weaponTypeText(weaponType) }}</template>
           </span>
         </div>
         <div class="hidden md:flex items-center gap-1.5 flex-wrap text-[11px] opacity-70 mt-0.5 font-mono">
@@ -157,7 +157,7 @@
           v-tooltip="chip.tooltip"
           :data-test-live-result-bar-stat="chip.key"
           @click="emit('stat-selected', chip.label)">
-          <span class="text-[10px] uppercase tracking-wide opacity-60">{{ chip.label }}</span>
+          <span class="text-[10px] uppercase tracking-wide opacity-60">{{ statDisplayName(chip.label) }}</span>
           <span class="font-mono font-bold text-sm tabular-nums">{{ chip.display }}</span>
           <span
             v-if="chip.share"
@@ -373,7 +373,8 @@ import AppRichSelect, {
   type AppRichSelectValue,
 } from "./AppRichSelect.vue";
 import WorkspaceLevelStepper from "./characterWorkspace/WorkspaceLevelStepper.vue";
-import { displayInt, displayPercentage } from "../utils/numbers";
+import { formatInt, formatNumber, formatPercent, SCREEN_STAT_FORMAT } from "../i18n/formatNumber";
+import { elementText, statDisplayName, weaponTypeText } from "../i18n/ui/labels";
 import { statShare, type StatShare } from "../calculator/statSplit";
 import {
   LIVE_RESULT_BAR_STAT_META,
@@ -506,8 +507,8 @@ const characterName = computed(() => props.characterName ?? props.character);
 
 function formatStatValue(key: string, value: number): string {
   const meta = LIVE_RESULT_BAR_STAT_META[key];
-  if (meta?.format === "percent") return displayPercentage(value * 100);
-  return displayInt(value ?? 0);
+  if (meta?.format === "percent") return formatPercent(value * 100);
+  return formatInt(value ?? 0);
 }
 
 const statChips = computed(() =>
@@ -523,7 +524,7 @@ const statChips = computed(() =>
 
 function chipSplit(key: string): { share: StatShare | null; tooltip: string } {
   const share = props.buildStats
-    ? statShare(key, props.buildStats[key] ?? 0, props.stats[key] ?? 0)
+    ? statShare(key, props.buildStats[key] ?? 0, props.stats[key] ?? 0, SCREEN_STAT_FORMAT)
     : null;
   return {
     share,
@@ -542,12 +543,13 @@ const resolved = computed(() =>
   ),
 );
 
-// An attack target's name in the chosen language (#783); rotation and stat names are the user's or the app's.
+// An attack target's name in the chosen language (#783); a stat target's is app text; a rotation's is the user's.
 const heroLabel = computed(() => {
   const label = resolved.value?.label;
   if (!label) return t("calculator.noTarget");
   const attackId = attackIdForTarget(props.target);
-  return attackId ? kitAttack(props.character, attackId.slice(attackId.indexOf("|") + 1), label) : label;
+  if (attackId) return kitAttack(props.character, attackId.slice(attackId.indexOf("|") + 1), label);
+  return props.target?.startsWith("Stat:") ? statDisplayName(label) : label;
 });
 // Reads as "unresolved" (no delta flash on the value that eventually
 // lands) while a character switch is still settling, rather than flashing
@@ -566,12 +568,12 @@ const heroValueSource = computed(() =>
 const heroValueIdentity = computed(() => `${props.target ?? ""}::${props.damageType}`);
 const { displayValue, delta } = useAnimatedNumber(heroValueSource, heroValueIdentity);
 const heroDisplay = computed(() =>
-  displayValue.value === null ? "–" : displayInt(displayValue.value),
+  displayValue.value === null ? "–" : formatInt(displayValue.value),
 );
 // Sign, color and visibility all come from the rounded change, so a change
 // under 1 doesn't flash a green "+0" or red "−0" (#703).
 const deltaSigned = computed(() =>
-  delta.value === null ? null : signedInt(delta.value, { minus: "−" }),
+  delta.value === null ? null : signedInt(delta.value, { minus: "−", format: formatNumber }),
 );
 const deltaShown = computed(() => deltaSigned.value !== null && deltaSigned.value.tone !== "neutral");
 const deltaLabel = computed(() => deltaSigned.value?.text ?? "");

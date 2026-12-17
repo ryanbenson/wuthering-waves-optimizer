@@ -61,7 +61,7 @@
                 <span
                   v-if="weaponModifierLabel && weaponModifierValue"
                   class="badge badge-ghost badge-sm">
-                  {{ weaponModifierLabel }} {{ weaponModifierValue }}
+                  {{ statDisplayName(weaponModifierLabel) }} {{ weaponModifierValue }}
                 </span>
               </div>
             </div>
@@ -266,7 +266,7 @@
 </template>
 
 <script setup lang="ts">
-import { weaponSuggestionText } from "../../i18n/ui/labels";
+import { statDisplayName, weaponSuggestionText } from "../../i18n/ui/labels";
 import { useUiText } from "../../i18n/ui";
 import { weaponInfoText } from "../../i18n/passiveText";
 import { weaponDisplayName } from "../../i18n/displayNames";
@@ -286,7 +286,7 @@ import WorkspaceWeaponPreview from "./WorkspaceWeaponPreview.vue";
 import { useCharacterStore } from "../../stores/character";
 import { useInventoryStore } from "../../stores/inventory";
 import { subStatLabelMap } from "../../echoes/stats";
-import { displayPercentage } from "../../utils/numbers";
+import { formatNumber, formatPercent } from "../../i18n/formatNumber";
 import { aggregateWeaponPassiveStats } from "../../weapons/weaponPassives";
 import { deltaToneBadgeClass, signedImpact } from "../../utils/signedDelta";
 
@@ -532,7 +532,7 @@ const weaponModifierLabel = computed(() =>
 const weaponModifierValue = computed(() => {
   const value = weaponStatsData.value?.modifierValue ?? null;
   if (!value) return null;
-  return displayPercentage(value * 100);
+  return formatPercent(value * 100);
 });
 
 const weaponImage = computed(() =>
@@ -738,7 +738,7 @@ const enemyConfig = computed(() => ({
 
 function formatImpact(range: WeaponImpactRange | null | undefined): string {
   if (!range) return "";
-  return signedImpact(range.fullyBuffedDelta, range.fullyBuffedPct).text;
+  return signedImpact(range.fullyBuffedDelta, range.fullyBuffedPct, { format: formatNumber }).text;
 }
 
 function impactBadgeClasses(range: WeaponImpactRange | null | undefined) {

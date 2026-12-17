@@ -17,6 +17,8 @@ export type SignedDeltaOptions = {
   decimals?: number;
   /** Minus character. The optimizer uses "-", the newer v3 stat displays "−". */
   minus?: "-" | "−";
+  /** Writes the number. English by default; screens pass `formatNumber` (src/i18n) for the language showing. */
+  format?: (value: number, options: Intl.NumberFormatOptions) => string;
 };
 
 /**
@@ -41,6 +43,8 @@ export function deltaTone(value: number, decimals = 1): DeltaTone {
   return "neutral";
 }
 
+const formatEnglish = (value: number, options: Intl.NumberFormatOptions) => value.toLocaleString("en-US", options);
+
 function withSign(magnitudeText: string, tone: DeltaTone, minus: string): string {
   if (tone === "positive") return `+${magnitudeText}`;
   if (tone === "negative") return `${minus}${magnitudeText}`;
@@ -52,7 +56,7 @@ export function signedPercent(value: number, options: SignedDeltaOptions = {}): 
   const decimals = options.decimals ?? 1;
   const rounded = roundDelta(value, decimals);
   const tone = deltaTone(value, decimals);
-  const magnitude = Math.abs(rounded).toLocaleString("en-US", {
+  const magnitude = (options.format ?? formatEnglish)(Math.abs(rounded), {
     minimumFractionDigits: decimals,
     maximumFractionDigits: decimals,
   });
@@ -60,10 +64,10 @@ export function signedPercent(value: number, options: SignedDeltaOptions = {}): 
 }
 
 /** "+1,234", "-56", "0" — a whole-number difference, rounded to nearest. */
-export function signedInt(value: number, options: Pick<SignedDeltaOptions, "minus"> = {}): SignedDelta {
+export function signedInt(value: number, options: Pick<SignedDeltaOptions, "minus" | "format"> = {}): SignedDelta {
   const rounded = roundDelta(value, 0);
   const tone = deltaTone(value, 0);
-  const magnitude = Math.abs(rounded).toLocaleString("en-US", { maximumFractionDigits: 0 });
+  const magnitude = (options.format ?? formatEnglish)(Math.abs(rounded), { maximumFractionDigits: 0 });
   return { text: withSign(magnitude, tone, options.minus ?? "-"), tone };
 }
 
@@ -87,8 +91,12 @@ export function deltaToneBadgeClass(tone: DeltaTone): string {
  * the badge's tone follows the percent, as the badges always have.
  * `fraction` is a ratio (0.021 means 2.1%).
  */
-export function signedImpact(delta: number, fraction: number): SignedDelta {
-  const amount = signedInt(delta);
-  const percent = signedPercent(fraction * 100);
+export function signedImpact(
+  delta: number,
+  fraction: number,
+  options: Pick<SignedDeltaOptions, "format"> = {},
+): SignedDelta {
+  const amount = signedInt(delta, options);
+  const percent = signedPercent(fraction * 100, options);
   return { text: `${amount.text} · ${percent.text}`, tone: percent.tone };
 }

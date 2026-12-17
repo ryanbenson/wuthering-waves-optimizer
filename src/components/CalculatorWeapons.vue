@@ -107,7 +107,7 @@
               <span>
                 <img v-if="weaponModifierImage" :src="weaponModifierImage" />
               </span>
-              <span class="font-bold">{{ weaponModifierLabel }}:</span>
+              <span class="font-bold">{{ statDisplayName(weaponModifierLabel) }}:</span>
               <span>{{ weaponModifierValue }}</span>
             </div>
           </div>
@@ -157,6 +157,8 @@
 import { useUiText } from "../i18n/ui";
 import { weaponInfoText } from "../i18n/passiveText";
 import { weaponDisplayName } from "../i18n/displayNames";
+import { formatPercent } from "../i18n/formatNumber";
+import { statDisplayName } from "../i18n/ui/labels";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { getWeaponsByType, getWeaponByName } from "../weapons/weapons";
@@ -470,12 +472,7 @@ const weaponModifierValue = computed(() => {
   if (!modifierValue) {
     return null;
   }
-  const decimalFormatter = new Intl.NumberFormat("en", {
-    style: "decimal",
-    maximumFractionDigits: 1,
-    minimumFractionDigits: 1,
-  });
-  return decimalFormatter.format(modifierValue * 100) + "%";
+  return formatPercent(modifierValue * 100);
 });
 
 const weaponImageStyles = computed(() => {

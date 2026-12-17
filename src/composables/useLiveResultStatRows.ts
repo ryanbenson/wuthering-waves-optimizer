@@ -1,5 +1,6 @@
 import { computed, type ComputedRef } from "vue";
 import { formatLiveStatValue, statShare, type StatShare } from "../calculator/statSplit";
+import { SCREEN_STAT_FORMAT } from "../i18n/formatNumber";
 import type { LiveStatValues } from "../calculator/buildOnlyStats";
 
 // Same asset host + filenames CalculatorStats.vue already uses for these
@@ -27,6 +28,7 @@ export interface LiveResultStatRow {
    *  LIVE_RESULT_BAR_STAT_META's key vocabulary, not the raw prop name. */
   key: string;
   icon: string;
+  /** English: the id `stat-selected` carries. Show it with `statDisplayName`. */
   label: string;
   value: string;
   /** Build-vs-live split for the two-tone bar (ADR 0051); null when no
@@ -102,8 +104,8 @@ export function useLiveResultStatRows(
       key,
       icon,
       label,
-      value: formatLiveStatValue(key, live),
-      share: build === null ? null : statShare(key, build, live),
+      value: formatLiveStatValue(key, live, SCREEN_STAT_FORMAT),
+      share: build === null ? null : statShare(key, build, live, SCREEN_STAT_FORMAT),
     });
     const rows: LiveResultStatRow[] = RAW_ROWS.map((row) =>
       toRow(row.key, row.icon, row.label, row.raw(s), b ? row.raw(b) : null),
