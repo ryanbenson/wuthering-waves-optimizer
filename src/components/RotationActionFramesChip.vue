@@ -28,13 +28,17 @@
 </template>
 
 <script setup lang="ts">
+import { actionEndText } from "../i18n/ui/rotationLabels";
+import { formatNumber } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import {
-  ACTION_END_LABELS,
   framesToSeconds,
   type ActionEnd,
   type ActionTimingSummary,
 } from "../calculator/rotationTiming";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{
@@ -52,20 +56,21 @@ const emit = defineEmits<{ toggle: [] }>();
 
 const text = computed(() => {
   const timing = props.timing;
-  if (!timing || timing.missing) return "no frames";
+  if (!timing || timing.missing) return t("rotations.chip.noFrames");
   const stopped = timing.realFrames - timing.gameFrames;
-  const stop = stopped > 0 ? ` (+${stopped}f time stop)` : "";
-  return `${timing.gameFrames}f · ${framesToSeconds(timing.gameFrames).toFixed(2)}s${stop}`;
+  const stop = stopped > 0 ? ` ${t("rotations.chip.timeStop", { n: stopped })}` : "";
+  const seconds = formatNumber(framesToSeconds(timing.gameFrames), { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return `${t("rotations.chip.length", { frames: timing.gameFrames, seconds })}${stop}`;
 });
 
 const endLabel = computed(() => {
-  const label = ACTION_END_LABELS[props.end?.type ?? "full"];
-  return props.end?.wait ? `${label} +${props.end.wait}f` : label;
+  const label = actionEndText(props.end?.type ?? "full");
+  return props.end?.wait ? t("rotations.chip.endWait", { label, n: props.end.wait }) : label;
 });
 
 const title = computed(() =>
   props.timing?.missing
-    ? "No frame data for this action, so it counts as 0s. Click to set how it ends."
-    : `Ends with: ${endLabel.value}. Click to change how this action ends (plays out, cancel, dash, jump or swap out).`,
+    ? t("rotations.chip.missingTitle")
+    : t("rotations.chip.title", { label: endLabel.value }),
 );
 </script>

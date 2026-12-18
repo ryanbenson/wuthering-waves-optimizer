@@ -1,5 +1,6 @@
 import { ref } from "vue";
-import { ACTION_END_LABELS } from "../calculator/rotationTiming";
+import { uiText } from "../i18n/ui";
+import { actionEndText } from "../i18n/ui/rotationLabels";
 import type { StripBlock } from "../calculator/rotationTimelineStrip";
 import type { ReadoutItem } from "../components/RotationChartReadout.vue";
 import { fullNumber, secondsText } from "../utils/rotationChart";
@@ -7,13 +8,15 @@ import { fullNumber, secondsText } from "../utils/rotationChart";
 /** What the readout says about one action; `who` names its character on a team. */
 export function describeBlock(block: StripBlock, who?: string | null): ReadoutItem {
   const title = who ? `${who}: ${block.label}` : block.label;
-  const amount = `${fullNumber(block.value)} ${block.isDamage ? "damage" : "healing or shield"}`;
+  const amount = uiText(block.isDamage ? "rotations.chart.damageAmount" : "rotations.chart.healAmount", {
+    amount: fullNumber(block.value),
+  });
   let detail: string;
-  if (block.missing) detail = `No frame data, so it takes no time · ${amount}`;
-  else if (block.frames === 0) detail = `Lands at ${secondsText(block.landingFrame)} · no field time · ${amount}`;
+  if (block.missing) detail = uiText("rotations.chart.readoutMissing", { amount });
+  else if (block.frames === 0) detail = uiText("rotations.chart.readoutInstant", { time: secondsText(block.landingFrame), amount });
   else {
     const span = `${secondsText(block.startFrame)}–${secondsText(block.startFrame + block.frames)}`;
-    detail = `${span} (${secondsText(block.frames)}) · ${amount} · ${ACTION_END_LABELS[block.end]}`;
+    detail = `${span} (${secondsText(block.frames)}) · ${amount} · ${actionEndText(block.end)}`;
   }
   return { title, detail, actionId: block.id };
 }

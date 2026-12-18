@@ -426,6 +426,21 @@ describe("Game text language (Labs)", () => {
     cy.contains("結霜効果ダメージ深化").should("be.visible");
   });
 
+  it("shows Rotations in Japanese", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="rotations"]').click();
+
+    cy.get("[data-test-rotations-empty-state]").should("contain.text", "ローテーションはまだありません");
+    cy.get('[data-test-rotations-action="create"]').should("contain.text", "作成").click();
+
+    // A new rotation's name is a prefill in the language showing.
+    cy.get('[data-test-rotation-name-input="無題のローテーション"]').should("be.visible");
+    cy.get('[data-test-rotation-action-add="無題のローテーション"]').should("contain.text", "アクションを追加");
+    cy.get("[data-test-rotation-quick-add]").should("contain.text", "アクションを1つ追加");
+    cy.get("[data-test-rotation-detail-back]").should("contain.text", "ローテーション一覧に戻る");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");

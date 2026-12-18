@@ -59,13 +59,13 @@
         class="btn btn-xs"
         :data-test-rotation-action-configure-buffs="action.id"
         @click.stop="showAdvancedBuffs = !showAdvancedBuffs">
-        {{ showAdvancedBuffs ? "Hide" : "Configure" }} Buffs
+        {{ showAdvancedBuffs ? t("rotations.action.hideBuffs") : t("rotations.action.configureBuffs") }}
       </button>
       <span
         v-if="enemyOverrideCount > 0"
         class="badge badge-xs badge-warning"
         :data-test-rotation-action-enemy-sync-status="action.id">
-        {{ enemyOverrideCount }} stack{{ enemyOverrideCount === 1 ? "" : "s" }} overridden
+        {{ t("rotations.action.overridden", { n: enemyOverrideCount }, enemyOverrideCount) }}
       </span>
       <button
         v-if="!isLiveResultBarEnabled"
@@ -74,7 +74,7 @@
         :data-test-rotation-action-configure-enemy="action.id"
         @click.stop="showEnemySettings = !showEnemySettings">
         <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/enemy.png" class="size-3" alt="" />
-        {{ showEnemySettings ? "Hide" : "Configure" }} Enemy Settings
+        {{ showEnemySettings ? t("rotations.action.hideEnemySettings") : t("rotations.action.configureEnemy") }}
       </button>
     </template>
     <template v-if="showEndEditor || (definitions && (showAdvancedBuffs || showEnemySettings))" #extra-panel>
@@ -92,7 +92,7 @@
             class="btn btn-xs btn-neutral self-start"
             :data-test-rotation-action-copy-previous="action.id"
             @click="copyPreviousSettings">
-            Copy previous action settings
+            {{ t("rotations.action.copyPrevious") }}
           </button>
           <button
             type="button"
@@ -100,16 +100,16 @@
             :disabled="syncState === 'synced'"
             :data-test-rotation-action-resync="action.id"
             @click="resyncWithCharacter">
-            Stay synced with character
+            {{ t("rotations.action.stayInSync") }}
           </button>
           <button
             type="button"
             class="btn btn-xs btn-neutral self-start"
             :disabled="syncState === 'full-custom'"
-            title="Bake every current buff/passive value into this action, fully detaching it from the character"
+            :title="t('rotations.action.detachTitle')"
             :data-test-rotation-action-detach="action.id"
             @click="detachCompletely">
-            Detach completely
+            {{ t("rotations.action.detach") }}
           </button>
         </div>
         <TeamRotationAdvancedBuffs
@@ -143,6 +143,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, ref } from "vue";
 import { useSettingsStore } from "../stores/settings";
 import { isV3UiEnabled } from "../utils/uiVersion";
@@ -173,6 +174,8 @@ import {
   type EnemyStacksOverride,
 } from "../calculator/rotationEnemyStacksOverride";
 import { resolveTeamEnemyConfig, type CharacterCalculationContext } from "../calculator/buildCharacterContext";
+
+const { t } = useUiText();
 
 /** Rotation Flow (Labs) — a display-only chip for a currently-enabled
  * advancedConfig entry, resolved here (this wrapper owns advancedConfig) so
@@ -292,9 +295,9 @@ const displayedAdvancedConfig = computed(() =>
 const syncState = computed(() => getAdvancedConfigSyncState(props.action.advancedConfig, props.definitions ?? null));
 const isCustomized = computed(() => syncState.value !== "synced");
 const badgeText = computed(() => {
-  if (syncState.value === "synced") return "Synced with character";
-  if (syncState.value === "full-custom") return "Fully customized";
-  return `Partially synced (${countOverriddenAdvancedConfigFields(props.action.advancedConfig)} overrides)`;
+  if (syncState.value === "synced") return t("rotations.action.synced");
+  if (syncState.value === "full-custom") return t("rotations.action.fullCustom");
+  return t("rotations.action.partial", { n: countOverriddenAdvancedConfigFields(props.action.advancedConfig) });
 });
 
 // Rotation Flow (Labs) — resolves the currently-enabled advancedConfig
@@ -336,7 +339,7 @@ const advancedBuffChips = computed<AdvancedBuffChip[]>(() => {
     chips.push({
       category: "mainEchoBuff",
       key: "mainEchoBuff",
-      label: props.definitions.mainEchoDef?.name ?? "Main Echo Buff",
+      label: props.definitions.mainEchoDef?.name ?? t("rotations.action.mainEchoBuff"),
     });
   }
   return chips;

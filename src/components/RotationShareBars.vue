@@ -1,7 +1,7 @@
 <template>
   <div class="grid gap-1.5 text-xs" data-test-rotation-share-bars>
     <div v-for="bar in bars" :key="bar.label" class="grid grid-cols-[4.5rem_1fr] items-center gap-2">
-      <span class="font-semibold">{{ bar.label }}</span>
+      <span class="font-semibold">{{ bar.text }}</span>
       <div class="flex h-6 gap-[2px]">
         <div
           v-for="segment in bar.segments"
@@ -17,14 +17,14 @@
       </div>
     </div>
     <details class="mt-1">
-      <summary class="cursor-pointer opacity-70 w-fit">Show as a table</summary>
+      <summary class="cursor-pointer opacity-70 w-fit">{{ t("rotations.share.table") }}</summary>
       <div class="overflow-x-auto mt-1">
         <table class="table table-xs" data-test-rotation-share-table>
           <thead>
             <tr>
               <th>{{ groupLabel }}</th>
-              <th class="text-right">Field time</th>
-              <th class="text-right">Damage</th>
+              <th class="text-right">{{ t("rotations.share.fieldTime") }}</th>
+              <th class="text-right">{{ t("rotations.share.damage") }}</th>
             </tr>
           </thead>
           <tbody>
@@ -43,8 +43,11 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { fullNumber, secondsText } from "../utils/rotationChart";
+
+const { t } = useUiText();
 
 export interface ShareBarRow {
   key: string;
@@ -75,6 +78,7 @@ const bars = computed(() =>
     ] as const
   ).map(([label, field]) => ({
     label,
+    text: field === "frames" ? t("rotations.share.fieldTime") : t("rotations.share.damage"),
     segments: props.rows
       .filter((row) => row[field] > 0)
       .map((row) => {
@@ -85,7 +89,11 @@ const bars = computed(() =>
           color: row.color,
           ink: row.ink,
           pct,
-          title: `${row.name}: ${amount} · ${Math.round(pct)}% of ${label.toLowerCase()}`,
+          title: t(field === "frames" ? "rotations.share.segmentFieldTime" : "rotations.share.segmentDamage", {
+            name: row.name,
+            amount,
+            pct: Math.round(pct),
+          }),
         };
       }),
   })),

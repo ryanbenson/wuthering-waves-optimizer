@@ -1,6 +1,6 @@
 <template>
   <div class="rotation__quick-add mt-2" data-test-rotation-quick-add>
-    <div class="text-xs font-semibold opacity-70 mb-1">Add one action</div>
+    <div class="text-xs font-semibold opacity-70 mb-1">{{ t("rotations.quickAdd.title") }}</div>
     <div class="rotation__quick-add__row relative">
       <input
         ref="inputEl"
@@ -12,7 +12,7 @@
         :aria-controls="`${inputId}-listbox`"
         :aria-activedescendant="inputActiveDescendant"
         class="input input-bordered input-sm w-full"
-        placeholder="Type an action name or kind (intro, skill, lib…), Enter to add"
+        :placeholder="t('rotations.quickAdd.placeholder')"
         autocomplete="off"
         data-test-rotation-quick-add-input
         @focus="inputOpen = true"
@@ -30,7 +30,7 @@
         @choose="chooseSuggestion" />
     </div>
 
-    <div class="divider my-1 text-xs opacity-50" data-test-rotation-quick-add-divider>or</div>
+    <div class="divider my-1 text-xs opacity-50" data-test-rotation-quick-add-divider>{{ t("rotations.quickAdd.or") }}</div>
     <button
       type="button"
       class="btn btn-sm btn-neutral w-full"
@@ -40,13 +40,12 @@
         <path
           d="M448 96L439.4 96C428.4 76.9 407.7 64 384 64L256 64C232.3 64 211.6 76.9 200.6 96L192 96C156.7 96 128 124.7 128 160L128 512C128 547.3 156.7 576 192 576L448 576C483.3 576 512 547.3 512 512L512 160C512 124.7 483.3 96 448 96zM264 176C250.7 176 240 165.3 240 152C240 138.7 250.7 128 264 128L376 128C389.3 128 400 138.7 400 152C400 165.3 389.3 176 376 176L264 176z" />
       </svg>
-      {{ showPaste ? "Hide paste panel" : "Paste a whole rotation" }}
+      {{ showPaste ? t("rotations.quickAdd.hidePaste") : t("rotations.quickAdd.showPaste") }}
     </button>
 
     <div v-if="showPaste" class="rotation__quick-add__paste mt-3 flex flex-col gap-2" data-test-rotation-quick-add-paste>
       <label :for="`${pasteId}-textarea`" class="text-xs opacity-70">
-        One action name per line — a trailing "x2"/"×2" sets that line's hit count. Suggestions appear as you type;
-        ↑↓ to pick, Enter or Tab to fill the line.
+        {{ t("rotations.quickAdd.pasteHint") }}
       </label>
       <div class="relative">
         <textarea
@@ -60,7 +59,7 @@
           :aria-activedescendant="pasteActiveDescendant"
           class="textarea textarea-bordered textarea-sm w-full"
           rows="4"
-          placeholder="Intro&#10;Skill&#10;Heavy Attack x2"
+          :placeholder="t('rotations.quickAdd.pastePlaceholder')"
           data-test-rotation-quick-add-textarea
           @input="onPasteInput"
           @click="updatePasteLine"
@@ -110,11 +109,11 @@
               v-model="resolvedByLine[i]"
               class="select select-bordered select-xs w-full min-w-0 sm:w-auto sm:max-w-xs"
               :data-test-rotation-quick-add-paste-pick="i">
-              <option :value="null" disabled>Pick one…</option>
+              <option :value="null" disabled>{{ t("rotations.quickAdd.pickOne") }}</option>
               <optgroup
                 v-for="bucket in groupCandidates(line.candidates)"
                 :key="bucket.group ?? ''"
-                :label="formatActionGroup(bucket.group) || 'Other'">
+                :label="actionGroupText(bucket.group)">
                 <option v-for="c in bucket.items" :key="c.key" :value="c.key">{{ c.label }}</option>
               </optgroup>
             </select>
@@ -123,11 +122,11 @@
               v-model="resolvedByLine[i]"
               class="select select-bordered select-xs w-full min-w-0 sm:w-auto sm:max-w-xs"
               :data-test-rotation-quick-add-paste-unmatched-pick="i">
-              <option :value="null">No match — skip</option>
+              <option :value="null">{{ t("rotations.quickAdd.skip") }}</option>
               <optgroup
                 v-for="bucket in allActionGroups"
                 :key="bucket.group ?? ''"
-                :label="formatActionGroup(bucket.group) || 'Other'">
+                :label="actionGroupText(bucket.group)">
                 <option v-for="c in bucket.items" :key="c.key" :value="c.key">{{ c.label }}</option>
               </optgroup>
             </select>
@@ -140,7 +139,7 @@
         :disabled="!canAddPasted"
         data-test-rotation-quick-add-submit
         @click="addPasted">
-        Add {{ pastedMatchedCount }} action{{ pastedMatchedCount === 1 ? "" : "s" }}
+        {{ t("rotations.quickAdd.add", { n: pastedMatchedCount }, pastedMatchedCount) }}
       </button>
     </div>
   </div>
@@ -151,6 +150,8 @@ let instanceCounter = 0;
 </script>
 
 <script setup lang="ts">
+import { actionGroupText } from "../i18n/ui/rotationLabels";
+import { useUiText } from "../i18n/ui";
 import { computed, nextTick, ref, watch } from "vue";
 import ActionSuggestList from "./ActionSuggestList.vue";
 import { useSuggestNavigation } from "../composables/useSuggestNavigation";
@@ -166,6 +167,8 @@ import {
   type MatchableAction,
   type MatchCandidate,
 } from "../utils/actionTextMatch";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   actions: MatchableAction[];

@@ -14,10 +14,10 @@
       <div class="min-w-[8rem] flex-1">
         <div class="font-semibold truncate">{{ name }}</div>
         <div class="text-xs opacity-70 flex flex-wrap gap-x-2">
-          <span>{{ actionsCount }} action{{ actionsCount === 1 ? "" : "s" }}</span>
-          <span v-if="duration">{{ duration }}s rotation</span>
+          <span>{{ t("rotations.actions", { n: actionsCount }, actionsCount) }}</span>
+          <span v-if="duration">{{ t("rotations.rowDuration", { n: duration }) }}</span>
           <span v-else-if="frameSeconds" data-test-rotations-row-frame-length>
-            {{ frameSeconds.toFixed(2) }}s rotation (frame data)
+            {{ t("rotations.rowFrameLength", { n: formatNumber(frameSeconds, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) }) }}
           </span>
         </div>
         <!-- <768px: sits under the actions/duration line above, in the same
@@ -27,22 +27,22 @@
           v-if="statValue !== null && statValue > 0"
           class="text-sm md:hidden"
           data-test-rotations-row-stat-mobile>
-          <span class="font-bold">{{ statLabel }} DMG:</span> {{ Math.round(statValue).toLocaleString() }}
+          <span class="font-bold">{{ t("rotations.statDmg", { label: statLabel }) }}</span> {{ formatInt(Math.round(statValue)) }}
         </div>
       </div>
       <div
         v-if="statValue !== null && statValue > 0"
         class="text-sm shrink-0 hidden md:block"
         data-test-rotations-row-stat>
-        <span class="font-bold">{{ statLabel }} DMG:</span> {{ Math.round(statValue).toLocaleString() }}
+        <span class="font-bold">{{ t("rotations.statDmg", { label: statLabel }) }}</span> {{ formatInt(Math.round(statValue)) }}
       </div>
       <div class="flex items-center gap-1 shrink-0" @click.stop>
         <FavoriteHeartButton :active="favorite" :test-id="name" @toggle="$emit('toggle-favorite')" />
         <button
           type="button"
           class="btn btn-ghost btn-sm btn-square"
-          v-tooltip="'Delete rotation'"
-          aria-label="Delete rotation"
+          v-tooltip="t('rotations.deleteTitle')"
+          :aria-label="t('rotations.deleteTitle')"
           :data-test-rotations-row-delete="name"
           @click="$emit('delete')">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-4">
@@ -57,9 +57,13 @@
 </template>
 
 <script setup lang="ts">
+import { formatInt, formatNumber } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import FavoriteHeartButton from "./FavoriteHeartButton.vue";
 import { getEchoData } from "../echoes/index.ts";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

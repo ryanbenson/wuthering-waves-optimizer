@@ -1,6 +1,8 @@
 // Layout helpers shared by the rotation editors' SVG charts (ADR 0049).
 import { FRAMES_PER_SECOND } from "../calculator/frameData";
 import { framesToSeconds } from "../calculator/rotationTiming";
+import { formatInt, formatNumber } from "../i18n/formatNumber";
+import { uiText } from "../i18n/ui";
 
 /** A round axis maximum at or above `value`. */
 export function niceMax(value: number): number {
@@ -26,7 +28,7 @@ function trimZero(text: string): string {
 }
 
 export function fullNumber(value: number): string {
-  return Math.round(value).toLocaleString();
+  return formatInt(Math.round(value));
 }
 
 export function secondsToFrames(seconds: number): number {
@@ -34,7 +36,8 @@ export function secondsToFrames(seconds: number): number {
 }
 
 export function secondsText(frames: number): string {
-  return `${framesToSeconds(frames).toFixed(2)}s`;
+  const seconds = formatNumber(framesToSeconds(frames), { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return uiText("rotations.chart.seconds", { n: seconds });
 }
 
 /** An action's label for a chart mark, without the " DMG" most attack names

@@ -6,7 +6,7 @@
         class="action-suggest__group menu-title w-full px-2 py-1"
         :data-test-rotation-quick-add-group="bucket.group ?? ''">
         <span class="text-[0.65rem] uppercase tracking-wide opacity-60">
-          {{ formatActionGroup(bucket.group) || "Other" }}
+          {{ actionGroupText(bucket.group) }}
         </span>
       </li>
       <li
@@ -36,8 +36,9 @@
 </template>
 
 <script setup lang="ts">
+import { actionGroupText } from "../i18n/ui/rotationLabels";
 import { computed, nextTick, ref, watch } from "vue";
-import { formatActionGroup, type CandidateGroup, type MatchCandidate } from "../utils/actionTextMatch";
+import type { CandidateGroup, MatchCandidate } from "../utils/actionTextMatch";
 
 const props = defineProps<{
   groups: CandidateGroup[];

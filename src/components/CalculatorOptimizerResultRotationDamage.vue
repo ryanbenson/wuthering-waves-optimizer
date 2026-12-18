@@ -4,16 +4,16 @@
     class="optimizer-rotation-actions flex justify-center items-center"
     data-test-optimizer-result-rotation-info>
     <button class="btn btn-xs btn-outline" @click="toggleIsDamagesListShown">
-      {{ isDamagesListShown ? "Hide Details" : "Show Details" }}
+      {{ isDamagesListShown ? t("rotations.hideDetails") : t("rotations.showDetails") }}
     </button>
   </div>
   <table class="calculator-optimizer__damages table table-zebra table-xs">
     <thead>
       <tr>
         <th>&nbsp;</th>
-        <th class="w-20">Normal</th>
-        <th class="w-20">Average</th>
-        <th class="w-20">Crit</th>
+        <th class="w-20">{{ t("common.damage.normal") }}</th>
+        <th class="w-20">{{ t("common.damage.average") }}</th>
+        <th class="w-20">{{ t("common.damage.crit") }}</th>
       </tr>
     </thead>
     <tbody>
@@ -42,7 +42,7 @@
       <tr
         v-if="rotation.damageAggregation.normalDamage"
         class="rotation-total-damage">
-        <td>Total Damage</td>
+        <td>{{ t("results.totalDamage") }}</td>
         <td data-test-optimizer-rotation-damage-total>
           {{ displayDamage(rotation.damageAggregation.normalDamage ?? 0) }}
           <AppDeltaPercent :value="normalDiffPercentage" parens data-test-optimizer-result-rotation-total-dmg-diff />
@@ -59,7 +59,7 @@
       <tr
         v-if="rotation.damageAggregation.healing"
         class="calculation__damage__item--healing">
-        <td>Total Healing</td>
+        <td>{{ t("results.totalHealing") }}</td>
         <td data-test-optimizer-result-rotation-total-healing>
           {{ displayDamage(rotation.damageAggregation.healing ?? 0) }}
           <AppDeltaPercent :value="healingDiffPercentage" parens data-test-optimizer-result-rotation-total-healing-diff />
@@ -70,7 +70,7 @@
       <tr
         v-if="rotation.damageAggregation.shield"
         class="calculation__damage__item--shield">
-        <td>Total Shield</td>
+        <td>{{ t("results.totalShield") }}</td>
         <td data-test-optimizer-result-rotation-total-shield>
           {{ displayDamage(rotation.damageAggregation.shield ?? 0) }}
           <AppDeltaPercent :value="shieldDiffPercentage" parens data-test-optimizer-result-rotation-total-shield-diff />
@@ -83,11 +83,14 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { kitAttack } from "../i18n/kitText";
 import AppDeltaPercent from "./AppDeltaPercent.vue";
 import { computed, ref } from "vue";
 import { displayDamage } from "../utils/numbers";
 import CalculatorOptimizerResultRotationDamageItem from "./CalculatorOptimizerResultRotationDamageItem.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorOptimizerResultRotationDamage" });
 

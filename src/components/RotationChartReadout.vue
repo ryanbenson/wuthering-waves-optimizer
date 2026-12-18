@@ -14,7 +14,7 @@
         class="link link-primary ml-auto"
         data-test-rotation-chart-goto
         @click="emit('select', item.actionId)">
-        Go to action
+        {{ t("rotations.chart.goTo") }}
       </button>
     </template>
     <span v-else class="opacity-50">{{ hint }}</span>
@@ -22,6 +22,9 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
+
+const { t } = useUiText();
 export interface ReadoutItem {
   title: string;
   detail: string;
