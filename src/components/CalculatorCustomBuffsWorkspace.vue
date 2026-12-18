@@ -1,16 +1,16 @@
 <template>
   <div class="custom-buffs-workspace">
-    <WorkspaceSplitLayout label="Active Overrides" :count="activeFields.length">
+    <WorkspaceSplitLayout :label="t('customBuffs.splitLabel')" :count="activeFields.length">
     <div
       class="custom-buffs-workspace__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
-      <h3 class="text-sm font-semibold">Custom Buffs</h3>
+      <h3 class="text-sm font-semibold">{{ t("customBuffs.title") }}</h3>
       <div class="flex flex-wrap gap-2">
         <button
           type="button"
           class="btn btn-sm"
           @click="handleReset"
           data-test-custom-buffs-workspace-reset>
-          Reset All
+          {{ t("customBuffs.resetAll") }}
         </button>
       </div>
     </div>
@@ -25,7 +25,7 @@
           <input
             v-model="query"
             type="search"
-            placeholder="Search all 35 buffs…"
+            :placeholder="t('teamBuffs.searchAll', { n: 35 })"
             class="grow"
             data-test-custom-buffs-workspace-search />
         </label>
@@ -34,7 +34,7 @@
     </div>
 
     <p v-if="query && !visibleSections.length" class="text-sm opacity-50 text-center py-8">
-      No buffs match "{{ query }}".
+      {{ t("teamBuffs.noMatch", { query }) }}
     </p>
 
     <div
@@ -50,11 +50,10 @@
         <span class="flex items-center justify-center size-7 rounded-lg bg-base-100 opacity-70 shrink-0" v-html="section.icon"></span>
         <span class="flex-1 min-w-0">
           <span class="flex items-center gap-2 text-sm font-semibold">
-            {{ section.title }}
+            {{ section.title() }}
             <span v-if="section.activeCount" class="badge badge-sm badge-primary font-mono">{{ section.activeCount }}</span>
           </span>
-          <span v-if="section.sub" class="block text-xs opacity-50 mt-0.5">{{ section.sub }}</span>
-        </span>
+                  </span>
         <svg
           xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 2048"
           class="size-2.5 shrink-0 opacity-60 fill-current transition-transform"
@@ -83,7 +82,7 @@
               </span>
               <span class="flex items-center gap-1 shrink-0">
                 <template v-if="f.flatKey">
-                  <span class="text-[.6rem] font-bold uppercase opacity-40">Flat</span>
+                  <span class="text-[.6rem] font-bold uppercase opacity-40">{{ t("customBuffs.flat") }}</span>
                   <input
                     type="number"
                     :value="getValue(f.flatKey) || ''"
@@ -113,8 +112,12 @@
                 class="toggle toggle-primary toggle-xs"
                 :checked="revealAll.has(section.id)"
                 @change="toggleReveal(section.id)" />
-              Show all elements
-              <span class="opacity-60">({{ section.hiddenByElementCount }} hidden — not {{ characterElement || "set" }})</span>
+              {{ t("customBuffs.showAllElements") }}
+              <span class="opacity-60">{{
+                characterElement
+                  ? t("customBuffs.hiddenNot", { n: section.hiddenByElementCount, element: elementText(characterElement) })
+                  : t("customBuffs.hiddenNoElement", { n: section.hiddenByElementCount })
+              }}</span>
             </label>
           </div>
         </div>
@@ -126,17 +129,15 @@
           v-if="!activeFields.length"
           class="flex flex-col items-center gap-1.5 text-center py-8 px-4"
           data-test-custom-buffs-empty>
-          <span class="text-sm font-semibold">No overrides active</span>
+          <span class="text-sm font-semibold">{{ t("customBuffs.emptyTitle") }}</span>
           <p class="text-xs opacity-60 max-w-xs">
-            Custom buffs let you add your own stat bonuses on top of the calculated build — for example extra ATK%
-            or Crit Rate from something the app doesn't model. Enter a value in any field and it will be listed
-            here so you can see and clear it at a glance.
+            {{ t("customBuffs.emptyHint") }}
           </p>
         </div>
         <template v-else>
       <div>
         <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50 mb-2">
-          Active overrides
+          {{ t("customBuffs.activeOverrides") }}
           <span class="font-mono normal-case tracking-normal opacity-70">({{ activeFields.length }})</span>
         </div>
         <div class="flex flex-wrap gap-1.5">
@@ -151,7 +152,7 @@
             <button
               type="button"
               class="opacity-70 hover:opacity-100 shrink-0 px-1"
-              :aria-label="`Clear ${f.trayLabel}`"
+              :aria-label="t('customBuffs.clearAria', { name: f.trayLabel })"
               :data-test-custom-buffs-tray-clear="f.key"
               @click="setValue(f.key, 0)">
               ✕
@@ -167,6 +168,9 @@
 </template>
 
 <script setup lang="ts">
+import { elementText, statDisplayName } from "../i18n/ui/labels";
+import { formatNumber } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
 import { computed, nextTick, reactive, ref, watch } from "vue";
 import { useCharacterStore } from "../stores/character";
 import WorkspaceSplitLayout from "./characterWorkspace/WorkspaceSplitLayout.vue";
@@ -176,6 +180,8 @@ import {
 } from "../calculator/customBuffs";
 import { getSubStatIconByType } from "../echoes/stats";
 import { useFilterPanelOpen } from "../composables/useFilterPanelOpen";
+
+const { t } = useUiText();
 
 interface StoreCharacterSlice {
   customBuffs?: Partial<Record<CustomBuffKey, number>>;
@@ -222,19 +228,21 @@ const ELEMENTS = ["Glacio", "Fusion", "Electro", "Aero", "Spectro", "Havoc"] as 
 
 interface FieldDef {
   key: CustomBuffKey;
+  /** English, kept for search. */
   label: string;
+  /** The name in the language showing. */
+  text: () => string;
   unit?: "%";
   flatKey?: CustomBuffKey;
   element?: (typeof ELEMENTS)[number];
-  small?: string;
+  small?: () => string;
   fallbackIcon?: (typeof ELEMENTS)[number];
 }
 
 interface SectionDef {
   id: string;
-  title: string;
+  title: () => string;
   icon: string;
-  sub?: string;
   elementAware?: boolean;
   fields: FieldDef[];
 }
@@ -252,86 +260,94 @@ const ICONS = {
 const SECTIONS: SectionDef[] = [
   {
     id: "core",
-    title: "Core Stats",
+    title: () => t("customBuffs.section.core"),
     icon: ICONS.core,
     fields: [
-      { key: "ATK", label: "Attack", unit: "%", flatKey: "ATK_FLAT" },
-      { key: "HP", label: "HP", unit: "%", flatKey: "HP_FLAT" },
-      { key: "DEF", label: "Defense", unit: "%", flatKey: "DEF_FLAT" },
+      { key: "ATK", label: "Attack", text: () => t("customBuffs.field.attack"), unit: "%", flatKey: "ATK_FLAT" },
+      { key: "HP", label: "HP", text: () => statDisplayName("HP"), unit: "%", flatKey: "HP_FLAT" },
+      { key: "DEF", label: "Defense", text: () => t("customBuffs.field.defense"), unit: "%", flatKey: "DEF_FLAT" },
     ],
   },
   {
     id: "crit",
-    title: "Crit & Support",
+    title: () => t("customBuffs.section.crit"),
     icon: ICONS.bolt,
     fields: [
-      { key: "CritRate", label: "Crit Rate", unit: "%" },
-      { key: "CritDMG", label: "Crit DMG", unit: "%" },
-      { key: "EnergyRegen", label: "Energy Regen", unit: "%" },
-      { key: "HealingBonus", label: "Healing Bonus", unit: "%" },
+      { key: "CritRate", label: "Crit Rate", text: () => statDisplayName("Crit Rate"), unit: "%" },
+      { key: "CritDMG", label: "Crit DMG", text: () => statDisplayName("Crit DMG"), unit: "%" },
+      { key: "EnergyRegen", label: "Energy Regen", text: () => statDisplayName("Energy Regen"), unit: "%" },
+      { key: "HealingBonus", label: "Healing Bonus", text: () => statDisplayName("Healing Bonus"), unit: "%" },
     ],
   },
   {
     id: "dmgtype",
-    title: "Damage Type Bonus",
+    title: () => t("customBuffs.section.dmgtype"),
     icon: ICONS.sword,
     fields: [
-      { key: "BasicAttackDMGBonus", label: "Basic Attack DMG", unit: "%" },
-      { key: "HeavyAttackDMGBonus", label: "Heavy Attack DMG", unit: "%" },
-      { key: "ResonanceSkillDMGBonus", label: "Resonance Skill DMG", unit: "%" },
-      { key: "ResonanceLiberationDMGBonus", label: "Resonance Liberation DMG", unit: "%" },
-      { key: "EchoDMGBonus", label: "Echo DMG", unit: "%" },
-      { key: "CoordinatedDMGBonus", label: "Coordinated Attack DMG", unit: "%" },
-      { key: "TuneBreakDMGBonus", label: "Tune Break DMG", unit: "%" },
+      { key: "BasicAttackDMGBonus", label: "Basic Attack DMG", text: () => t("customBuffs.field.basic"), unit: "%" },
+      { key: "HeavyAttackDMGBonus", label: "Heavy Attack DMG", text: () => t("customBuffs.field.heavy"), unit: "%" },
+      { key: "ResonanceSkillDMGBonus", label: "Resonance Skill DMG", text: () => t("customBuffs.field.skill"), unit: "%" },
+      { key: "ResonanceLiberationDMGBonus", label: "Resonance Liberation DMG", text: () => t("customBuffs.field.liberation"), unit: "%" },
+      { key: "EchoDMGBonus", label: "Echo DMG", text: () => t("customBuffs.field.echo"), unit: "%" },
+      { key: "CoordinatedDMGBonus", label: "Coordinated Attack DMG", text: () => t("customBuffs.field.coordinated"), unit: "%" },
+      { key: "TuneBreakDMGBonus", label: "Tune Break DMG", text: () => t("customBuffs.field.tuneBreak"), unit: "%" },
     ],
   },
   {
     id: "elemental",
-    title: "Elemental DMG Bonus",
+    title: () => t("customBuffs.section.elemental"),
     icon: ICONS.element,
     elementAware: true,
     fields: ELEMENTS.map((el) => ({
       key: el as CustomBuffKey,
       label: `${el} DMG`,
+      text: () => t("customBuffs.field.elementDmg", { element: elementText(el) }),
       unit: "%" as const,
       element: el,
     })),
   },
   {
     id: "amplify",
-    title: "Damage Amplify",
+    title: () => t("customBuffs.section.amplify"),
     icon: ICONS.amplify,
     elementAware: true,
     fields: [
-      { key: "DamageAmplify", label: "DMG Amplify", small: "applies to all damage", unit: "%" },
-      { key: "DamageAmplifyGlacioChafe", label: "Glacio Chafe Amplify", unit: "%", element: "Glacio", fallbackIcon: "Glacio" },
-      { key: "DamageAmplifyFusionBurst", label: "Fusion Burst Amplify", unit: "%", element: "Fusion", fallbackIcon: "Fusion" },
-      { key: "DamageAmplifyElectroFlare", label: "Electro Flare Amplify", unit: "%", element: "Electro", fallbackIcon: "Electro" },
-      { key: "DamageAmplifyAeroErosion", label: "Aero Erosion Amplify", unit: "%", element: "Aero", fallbackIcon: "Aero" },
-      { key: "DamageAmplifySpectroFrazzle", label: "Spectro Frazzle Amplify", unit: "%", element: "Spectro", fallbackIcon: "Spectro" },
+      {
+        key: "DamageAmplify",
+        label: "DMG Amplify",
+        text: () => t("teamBuffs.modifier.amplify"),
+        small: () => t("customBuffs.field.amplifyAll"),
+        unit: "%",
+      },
+      { key: "DamageAmplifyGlacioChafe", label: "Glacio Chafe Amplify", text: () => statusAmplify("GlacioChafe"), unit: "%", element: "Glacio", fallbackIcon: "Glacio" },
+      { key: "DamageAmplifyFusionBurst", label: "Fusion Burst Amplify", text: () => statusAmplify("FusionBurst"), unit: "%", element: "Fusion", fallbackIcon: "Fusion" },
+      { key: "DamageAmplifyElectroFlare", label: "Electro Flare Amplify", text: () => statusAmplify("ElectroFlare"), unit: "%", element: "Electro", fallbackIcon: "Electro" },
+      { key: "DamageAmplifyAeroErosion", label: "Aero Erosion Amplify", text: () => statusAmplify("AeroErosion"), unit: "%", element: "Aero", fallbackIcon: "Aero" },
+      { key: "DamageAmplifySpectroFrazzle", label: "Spectro Frazzle Amplify", text: () => statusAmplify("SpectroFrazzle"), unit: "%", element: "Spectro", fallbackIcon: "Spectro" },
     ],
   },
   {
     id: "debuff",
-    title: "Enemy Debuffs",
+    title: () => t("customBuffs.section.debuff"),
     icon: ICONS.shield,
     fields: [
-      { key: "ResistShred", label: "RES Shred", unit: "%" },
-      { key: "ResistIgnore", label: "RES Ignore", unit: "%" },
-      { key: "DefIgnore", label: "DEF Ignore", unit: "%" },
-      { key: "DefReduction", label: "DEF Reduction", unit: "%" },
+      { key: "ResistShred", label: "RES Shred", text: () => t("customBuffs.field.resShred"), unit: "%" },
+      { key: "ResistIgnore", label: "RES Ignore", text: () => t("customBuffs.field.resIgnore"), unit: "%" },
+      { key: "DefIgnore", label: "DEF Ignore", text: () => t("teamBuffs.modifier.defIgnore"), unit: "%" },
+      { key: "DefReduction", label: "DEF Reduction", text: () => t("teamBuffs.modifier.defReduction"), unit: "%" },
     ],
   },
   {
     id: "advanced",
-    title: "Advanced Multipliers",
+    title: () => t("customBuffs.section.advanced"),
     icon: ICONS.infinity,
     fields: [
-      { key: "SpecialMultiplier", label: "Vulnerability", unit: "%" },
-      { key: "TotalDamage", label: "Total DMG", unit: "%" },
+      { key: "SpecialMultiplier", label: "Vulnerability", text: () => t("teamBuffs.modifier.vulnerability"), unit: "%" },
+      { key: "TotalDamage", label: "Total DMG", text: () => t("customBuffs.field.totalDmg"), unit: "%" },
       {
         key: "TotalDamageEndgame",
         label: "Total DMG (Endgame buff)",
+        text: () => t("customBuffs.field.totalEndgame"),
         unit: "%",
       },
     ],
@@ -348,7 +364,12 @@ const SECTIONS: SectionDef[] = [
  * clean, unsuffixed label as its single source of truth instead.
  */
 function labelFor(f: FieldDef): string {
-  return f.label;
+  return f.text();
+}
+
+/** "Glacio Chafe Amplify": the status effect by the game's name for it. */
+function statusAmplify(status: string): string {
+  return t("customBuffs.field.statusAmplify", { status: t(`customBuffs.status.${status}`) });
 }
 
 function iconFor(f: FieldDef): string | undefined {
@@ -377,7 +398,8 @@ function toggleReveal(id: string) {
 
 function matchesQuery(f: FieldDef, q: string): boolean {
   if (!q) return true;
-  const hay = `${f.label} ${f.small ?? ""} ${f.key}`.toLowerCase();
+  // The English name too, so a search in English still finds it.
+  const hay = `${f.text()} ${f.small?.() ?? ""} ${f.label} ${f.key}`.toLowerCase();
   return hay.includes(q);
 }
 
@@ -407,6 +429,7 @@ const visibleSections = computed(() => {
     const shownFields = [...matched, ...extra].map((f) => ({
       ...f,
       label: labelFor(f),
+      small: f.small?.(),
       icon: iconFor(f),
       iconClass: f.element ? `${f.element.toLowerCase()}--active` : undefined,
       dimmed: extra.includes(f),
@@ -422,13 +445,13 @@ const activeFields = computed(() => {
   for (const f of ALL_FIELDS) {
     const label = labelFor(f);
     if (getValue(f.key)) out.push({ key: f.key, trayLabel: f.flatKey ? `${label} %` : label, isPercent: true });
-    if (f.flatKey && getValue(f.flatKey)) out.push({ key: f.flatKey, trayLabel: `${label} (flat)`, isPercent: false });
+    if (f.flatKey && getValue(f.flatKey)) out.push({ key: f.flatKey, trayLabel: t("customBuffs.trayFlat", { stat: label }), isPercent: false });
   }
   return out;
 });
 
 function formatValue(f: { key: CustomBuffKey; isPercent: boolean }): string {
-  return `${getValue(f.key)}${f.isPercent ? "%" : ""}`;
+  return `${formatNumber(getValue(f.key), { maximumFractionDigits: 20 })}${f.isPercent ? "%" : ""}`;
 }
 
 const sectionRefs: Record<string, HTMLElement> = {};
