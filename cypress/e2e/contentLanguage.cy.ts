@@ -534,6 +534,17 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-wavescan-import-echoes]").should("contain.text", "音骸を取り込む");
   });
 
+  it("shows the enemy settings in Japanese", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="enemy"]').click();
+    cy.get("[data-test-enemy-workspace-reset]").should("contain.text", "すべてリセット");
+    cy.get("[data-test-enemy-workspace-status]").should("contain.text", "異常効果");
+    cy.get("[data-test-enemy-workspace-type]").should("contain.text", "巨浪級").and("contain.text", "津波級");
+    cy.get("[data-test-enemy-workspace-browse-open]").should("contain.text", "敵を探す").click();
+    cy.get("dialog[open]").should("contain.text", "敵を選ぶ");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");

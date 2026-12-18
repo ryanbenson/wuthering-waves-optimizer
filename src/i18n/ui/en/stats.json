@@ -27,7 +27,8 @@
     "Electro": "Electro",
     "Aero": "Aero",
     "Spectro": "Spectro",
-    "Havoc": "Havoc"
+    "Havoc": "Havoc",
+    "Physical": "Physical"
   },
   "weaponType": {
     "Broadblades": "Broadblades",

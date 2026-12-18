@@ -57,5 +57,6 @@
   "clear": "Effacer",
   "discard": "Abandonner",
   "selectedCount": "{n} sélectionné | {n} sélectionnés",
-  "moreActions": "Plus d'actions"
+  "moreActions": "Plus d'actions",
+  "closeSidebar": "fermer le panneau latéral"
 }

@@ -27,7 +27,8 @@
     "Electro": "電導",
     "Aero": "気動",
     "Spectro": "回折",
-    "Havoc": "消滅"
+    "Havoc": "消滅",
+    "Physical": "物理"
   },
   "weaponType": {
     "Broadblades": "長刃",

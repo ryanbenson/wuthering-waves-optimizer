@@ -57,5 +57,6 @@
   "clear": "Clear",
   "discard": "Discard",
   "selectedCount": "{n} selected | {n} selected",
-  "moreActions": "More actions"
+  "moreActions": "More actions",
+  "closeSidebar": "close sidebar"
 }

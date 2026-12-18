@@ -57,5 +57,6 @@
   "clear": "Borrar",
   "discard": "Descartar",
   "selectedCount": "{n} seleccionado | {n} seleccionados",
-  "moreActions": "Más acciones"
+  "moreActions": "Más acciones",
+  "closeSidebar": "cerrar panel lateral"
 }

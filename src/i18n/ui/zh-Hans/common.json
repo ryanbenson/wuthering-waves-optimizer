@@ -57,5 +57,6 @@
   "clear": "清除",
   "discard": "放弃",
   "selectedCount": "已选{n}项 | 已选{n}项",
-  "moreActions": "更多操作"
+  "moreActions": "更多操作",
+  "closeSidebar": "关闭侧边栏"
 }

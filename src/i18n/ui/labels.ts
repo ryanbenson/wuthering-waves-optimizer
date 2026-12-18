@@ -131,9 +131,9 @@ export function statSourceText(row: Pick<StatSplitRow, "source" | "isAbsolute">,
 const ELEMENTS = ["Glacio", "Fusion", "Electro", "Aero", "Spectro", "Havoc"];
 const WEAPON_TYPES = ["Broadblades", "Swords", "Pistols", "Gauntlets", "Rectifiers"];
 
-/** An element's name in the language showing (the game's words). */
+/** An element's name in the language showing (the game's words), Physical included. */
 export function elementText(element: string): string {
-  return ELEMENTS.includes(element) ? uiText(`stats.element.${element}`) : element;
+  return ELEMENTS.includes(element) || element === "Physical" ? uiText(`stats.element.${element}`) : element;
 }
 
 /** "Broadblades", "Swords"… in the language showing (the game's words). */

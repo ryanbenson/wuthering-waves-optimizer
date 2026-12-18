@@ -1,15 +1,14 @@
 <template>
   <AppModal
     ref="modalElementRef"
-    title="Choose enemy"
+    :title="t('enemy.browser.title')"
     box-class="max-w-5xl"
     @close="resetFilters">
     <p
       v-if="!characterElement"
       class="text-sm opacity-80 mb-4"
       data-test-enemy-browser-no-element>
-      No character element is set yet. Enemy resistance will default to 10%
-      until your character has an element.
+      {{ t("enemy.browser.noElement") }}
     </p>
     <AppFilterPanel
       panel-key="calculator-enemies"
@@ -21,12 +20,12 @@
         <input
           v-model="filterName"
           type="search"
-          placeholder="Search by name"
+          :placeholder="t('enemy.browser.searchPlaceholder')"
           class="input input-bordered input-sm w-full max-w-xs"
           data-test-enemy-browser-search />
       </template>
       <div class="flex flex-wrap gap-1 items-center">
-        <span class="text-sm opacity-70 mr-1">Type:</span>
+        <span class="text-sm opacity-70 mr-1">{{ t("enemy.browser.type") }}</span>
         <button
           v-for="t in ENEMY_BROWSER_UI_TYPES"
           :key="t"
@@ -34,7 +33,7 @@
           class="btn btn-sm rounded"
           :class="{ 'btn-active': filterType === t }"
           @click="toggleTypeFilter(t)">
-          {{ t }}
+          {{ echoClassText(t) }}
         </button>
       </div>
     </AppFilterPanel>
@@ -42,7 +41,7 @@
     <div class="enemies__list">
       <template v-if="!enemiesFilteredSorted.length">
         <div class="enemies__list--empty py-12 text-center w-full">
-          No enemies found
+          {{ t("enemy.browser.empty") }}
         </div>
       </template>
       <template v-else>
@@ -63,13 +62,13 @@
               <h3 class="card-title text-base leading-tight line-clamp-2">
                 {{ enemyDisplayName(enemy.key, enemy.name) }}
               </h3>
-              <p class="text-xs opacity-70">{{ enemy.browserType }}</p>
+              <p class="text-xs opacity-70">{{ echoClassText(enemy.browserType) }}</p>
               <button
                 type="button"
                 class="btn btn-sm btn-primary self-start"
                 :data-test-enemy-browser-choose="enemy.key"
                 @click="chooseEnemy(enemy)">
-                Choose
+                {{ t("enemy.browser.choose") }}
               </button>
             </div>
           </div>
@@ -80,6 +79,8 @@
 </template>
 
 <script setup lang="ts">
+import { echoClassText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { enemyDisplayName, enemyMatches } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import {
@@ -90,6 +91,8 @@ import {
 } from "../enemies/index";
 import AppFilterPanel from "./AppFilterPanel.vue";
 import AppModal from "./AppModal.vue";
+
+const { t } = useUiText();
 
 interface Props {
   characterElement?: string;

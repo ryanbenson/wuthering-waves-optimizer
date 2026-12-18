@@ -1,0 +1,31 @@
+{
+  "title": "敵",
+  "none": "敵が選ばれていません",
+  "clearPreset": "プリセットを解除",
+  "recent": "最近使った敵",
+  "perAttributeBody": "各メンバーのダメージには、そのキャラ自身の属性の耐性を使います。",
+  "resistances": "耐性",
+  "noElement": "キャラの属性がまだ決まっていません。わかるまで敵の耐性は10%になります。",
+  "levelMax": "{n}（最大）",
+  "statusEffects": "異常効果",
+  "activeCount": "{n}件有効",
+  "relevantTeam": "このチームのスキルに関係する効果を最初から表示しています。",
+  "relevantCharacter": "このキャラのスキルに関係する効果を最初から表示しています。",
+  "hideTeam": "このチームのスキル以外の効果を隠す",
+  "hideCharacter": "このキャラのスキル以外の効果を隠す",
+  "showMore": "ほかの効果を{n}件表示 | ほかの効果を{n}件表示",
+  "tuneStrain": "密集協和",
+  "interferedStacks": "インターフェア スタック",
+  "toaNote": "Tower of Adversity（ToA）の敵は耐性が高く、たいてい20%と60%です。",
+  "browser": {
+    "title": "敵を選ぶ",
+    "noElement": "キャラの属性がまだ決まっていません。属性が決まるまで敵の耐性は10%になります。",
+    "searchPlaceholder": "名前で検索",
+    "search": "敵を検索",
+    "type": "タイプ：",
+    "count": "敵{n}体 | 敵{n}体",
+    "empty": "敵が見つかりません",
+    "selected": "選択中",
+    "choose": "選ぶ"
+  }
+}

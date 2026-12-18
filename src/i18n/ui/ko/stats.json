@@ -27,7 +27,8 @@
     "Electro": "전도",
     "Aero": "기류",
     "Spectro": "회절",
-    "Havoc": "인멸"
+    "Havoc": "인멸",
+    "Physical": "물리"
   },
   "weaponType": {
     "Broadblades": "대검",

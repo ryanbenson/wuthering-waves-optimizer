@@ -1,0 +1,31 @@
+{
+  "title": "Enemigo",
+  "none": "Ningún enemigo seleccionado",
+  "clearPreset": "Quitar plantilla",
+  "recent": "Usados recientemente",
+  "perAttributeBody": "El daño de cada compañero usa la resistencia de su propio atributo.",
+  "resistances": "Resistencias",
+  "noElement": "Aún no hay elemento de personaje: la resistencia del enemigo es del 10 % hasta que se conozca uno.",
+  "levelMax": "{n} máx.",
+  "statusEffects": "Efectos de estado",
+  "activeCount": "{n} activos",
+  "relevantTeam": "Por defecto se muestran los efectos relevantes para los kits de este equipo.",
+  "relevantCharacter": "Por defecto se muestran los efectos relevantes para el kit de este personaje.",
+  "hideTeam": "Ocultar efectos fuera de los kits de este equipo",
+  "hideCharacter": "Ocultar efectos fuera del kit de este personaje",
+  "showMore": "Mostrar {n} efecto más | Mostrar {n} efectos más",
+  "tuneStrain": "Tensión de Tonalidad",
+  "interferedStacks": "Acumulaciones de Interferencia",
+  "toaNote": "Los enemigos de Tower of Adversity (ToA) tienen más resistencia, normalmente del 20 % y el 60 %.",
+  "browser": {
+    "title": "Elegir enemigo",
+    "noElement": "Aún no hay elemento de personaje. La resistencia del enemigo será del 10 % hasta que tu personaje tenga un elemento.",
+    "searchPlaceholder": "Buscar por nombre",
+    "search": "Buscar enemigos",
+    "type": "Tipo:",
+    "count": "{n} enemigo | {n} enemigos",
+    "empty": "No se encontraron enemigos",
+    "selected": "Seleccionado",
+    "choose": "Elegir"
+  }
+}

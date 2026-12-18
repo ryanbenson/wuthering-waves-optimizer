@@ -6,14 +6,14 @@
     </datalist>
     <div
       class="enemy__header flex flex-wrap items-center justify-between gap-4 rounded-lg bg-base-200 p-1 pl-3">
-      <h3 class="text-sm font-semibold">Enemy</h3>
+      <h3 class="text-sm font-semibold">{{ t("enemy.title") }}</h3>
       <div class="flex flex-wrap gap-2">
         <button
           type="button"
           class="btn btn-sm"
           data-test-enemy-workspace-reset
           @click="handleReset">
-          Reset All
+          {{ t("customBuffs.resetAll") }}
         </button>
       </div>
     </div>
@@ -28,7 +28,7 @@
             @click="openEnemyBrowser">
             <img
               :src="portraitUrl"
-              :alt="selectedEnemyName ?? 'No enemy selected'"
+              :alt="selectedEnemyName ?? t('enemy.none')"
               class="w-full h-full object-cover" />
           </button>
           <div class="min-w-0 flex flex-col justify-center gap-1.5">
@@ -36,10 +36,10 @@
               <h4
                 class="font-bold text-lg leading-tight truncate"
                 data-test-enemy-workspace-name>
-                {{ selectedEnemyName ?? "No enemy selected" }}
+                {{ selectedEnemyName ?? t("enemy.none") }}
               </h4>
               <span class="badge badge-sm" :class="enemyTypeBadgeClass" data-test-enemy-workspace-type-badge>
-                {{ enemyType }}
+                {{ echoClassText(enemyType) }}
               </span>
             </div>
             <div class="flex gap-2 flex-wrap">
@@ -48,7 +48,7 @@
                 class="btn btn-xs"
                 data-test-enemy-workspace-browse-open
                 @click="openEnemyBrowser">
-                Browse enemies
+                {{ t("teamRotations.enemy.browse") }}
               </button>
               <button
                 v-if="enemyBrowserKey"
@@ -56,14 +56,14 @@
                 class="btn btn-xs btn-ghost"
                 data-test-enemy-workspace-clear
                 @click="clearEnemyPreset">
-                Clear preset
+                {{ t("enemy.clearPreset") }}
               </button>
             </div>
           </div>
         </div>
 
         <div v-if="recentEnemyKeys.length" class="flex flex-col gap-1.5" data-test-enemy-workspace-recents>
-          <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">Recently used</div>
+          <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">{{ t("enemy.recent") }}</div>
           <div class="flex gap-1.5">
             <button
               v-for="key in recentEnemyKeys"
@@ -97,16 +97,16 @@
             type="checkbox"
             class="toggle toggle-sm toggle-primary"
             data-test-enemy-workspace-per-attribute-toggle />
-          <span class="text-sm">Per-attribute resistance</span>
+          <span class="text-sm">{{ t("teamRotations.enemy.perAttribute") }}</span>
         </label>
         <p class="text-xs opacity-60 mt-1">
-          Each teammate's damage uses the resistance for their own attribute.
+          {{ t("enemy.perAttributeBody") }}
         </p>
       </div>
 
       <div v-if="selectedEnemyEntry" class="border-t border-base-300 pt-3" data-test-enemy-workspace-resist>
         <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50 mb-2">
-          Resistances
+          {{ t("enemy.resistances") }}
         </div>
         <div class="flex flex-wrap gap-1.5">
           <div
@@ -119,7 +119,7 @@
             :data-test-enemy-workspace-resist-chip="el">
             <img v-if="elementIcon(el)" :src="elementIcon(el)!" class="size-3.5" :alt="el" />
             <span v-else class="size-3.5 inline-flex items-center justify-center text-[.6rem] opacity-70">◆</span>
-            {{ el }}
+            {{ elementText(el) }}
             <template v-if="isEditableResist(el)">
               <input
                 type="range"
@@ -142,9 +142,9 @@
           v-if="!props.characterElement && !isPerAttributeResist"
           class="text-xs opacity-60 mt-2"
           data-test-enemy-workspace-no-element>
-          No character element set yet — Enemy Resistance defaults to 10% until one is known.
+          {{ t("enemy.noElement") }}
           <span class="inline-flex items-center gap-2">
-            <span class="text-[.65rem] uppercase tracking-wide font-bold">Enemy Resistance</span>
+            <span class="text-[.65rem] uppercase tracking-wide font-bold">{{ t("teamRotations.enemy.resist") }}</span>
             <input
               type="range"
               min="0"
@@ -169,7 +169,7 @@
           class="flex items-center gap-2"
           :data-test-enemy-workspace-resist-element="el">
           <img v-if="elementIcon(el)" :src="elementIcon(el)!" class="size-3.5" :alt="el" />
-          <span class="text-[.65rem] font-bold uppercase tracking-wider opacity-50 w-28">{{ el }} Resistance</span>
+          <span class="text-[.65rem] font-bold uppercase tracking-wider opacity-50 w-28">{{ t("teamRotations.enemy.elementResist", { element: elementText(el) }) }}</span>
           <input
             type="range"
             min="0"
@@ -185,7 +185,7 @@
       </div>
 
       <div v-else class="border-t border-base-300 pt-3 flex items-center gap-2" data-test-enemy-workspace-resist-manual>
-        <span class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">Enemy Resistance</span>
+        <span class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">{{ t("teamRotations.enemy.resist") }}</span>
         <input
           type="range"
           min="0"
@@ -202,7 +202,7 @@
     <div class="grid gap-3 sm:grid-cols-2">
       <div class="bg-base-200 rounded-xl p-3">
         <div class="flex items-baseline justify-between mb-1">
-          <span class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">Enemy Level</span>
+          <span class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">{{ t("teamRotations.enemy.level") }}</span>
           <span class="font-mono text-sm font-bold" data-test-enemy-workspace-level-value>{{ enemyLevel }}</span>
         </div>
         <input
@@ -233,13 +233,13 @@
             :class="enemyLevel === lvl ? 'btn-primary' : 'btn-ghost'"
             :data-test-enemy-workspace-level-quickset="lvl"
             @click="enemyLevel = lvl">
-            {{ lvl === 120 ? "120 max" : lvl }}
+            {{ lvl === 120 ? t("enemy.levelMax", { n: lvl }) : lvl }}
           </button>
         </div>
       </div>
 
       <div class="bg-base-200 rounded-xl p-3">
-        <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50 mb-2">Enemy Type</div>
+        <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50 mb-2">{{ t("teamRotations.enemy.enemyType") }}</div>
         <div class="join w-full" data-test-enemy-workspace-type>
           <button
             v-for="t in ENEMY_TYPE_OPTIONS"
@@ -249,7 +249,7 @@
             :class="enemyType === t ? 'btn-active' : ''"
             :data-test-enemy-workspace-type-option="t"
             @click="enemyType = t">
-            {{ t }}
+            {{ echoClassText(t) }}
           </button>
         </div>
       </div>
@@ -257,13 +257,13 @@
 
     <div class="bg-base-200 rounded-xl p-4" data-test-enemy-workspace-status>
       <div class="flex items-center gap-2 mb-1">
-        <span class="text-sm font-semibold">Status Effects</span>
+        <span class="text-sm font-semibold">{{ t("enemy.statusEffects") }}</span>
         <span class="badge badge-sm badge-primary font-mono" data-test-enemy-workspace-status-count>
-          {{ activeStatusCount }} active
+          {{ t("enemy.activeCount", { n: activeStatusCount }) }}
         </span>
       </div>
       <p class="text-xs opacity-50 mb-3">
-        {{ isTeam ? "Effects relevant to this team's kits show by default." : "Effects relevant to this character's kit show by default." }}
+        {{ isTeam ? t("enemy.relevantTeam") : t("enemy.relevantCharacter") }}
       </p>
 
       <div class="grid gap-1.5 sm:grid-cols-2">
@@ -317,8 +317,10 @@
         @click="showMoreStatus = !showMoreStatus">
         {{
           showMoreStatus
-            ? `Hide effects outside ${isTeam ? "this team's kits" : "this character's kit"}`
-            : `Show ${hiddenStatusDefs.length} more effect${hiddenStatusDefs.length === 1 ? "" : "s"}`
+            ? isTeam
+              ? t("enemy.hideTeam")
+              : t("enemy.hideCharacter")
+            : t("enemy.showMore", { n: hiddenStatusDefs.length }, hiddenStatusDefs.length)
         }}
       </button>
     </div>
@@ -326,6 +328,8 @@
 </template>
 
 <script setup lang="ts">
+import { echoClassText, elementText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { enemyDisplayName } from "../i18n/displayNames";
 /**
  * The enemy settings panel (v3 UI), shared by the calculator's Enemy tab
@@ -346,6 +350,8 @@ import enemiesCatalog, {
   type Enemy,
 } from "../enemies/index";
 import WorkspaceEnemyBrowser from "./WorkspaceEnemyBrowser.vue";
+
+const { t } = useUiText();
 
 export interface EnemySettingsValue {
   enemyLevel?: number;
@@ -579,14 +585,14 @@ function statusValue(key: StatusKey): number {
 const STATUS_DEFS = computed(() => {
   const r = props.statusRelevance;
   return [
-    { key: "strainStacks" as const, label: "Tune Strain", small: "Interfered Stacks", max: 9, relevant: true },
-    { key: "havocBaneStacks" as const, label: "Havoc Bane", small: "Stacks", max: 9, relevant: true },
-    { key: "spectroFrazzleStacks" as const, label: "Spectro Frazzle", small: "Stacks", max: 13, relevant: !!r.spectroFrazzle },
-    { key: "aeroErosionStacks" as const, label: "Aero Erosion", small: "Stacks", max: 12, relevant: !!r.aeroErosion },
-    { key: "fusionBurstStacks" as const, label: "Fusion Burst", small: "Stacks", max: 13, relevant: !!r.fusionBurst },
-    { key: "electroFlareStacks" as const, label: "Electro Flare", small: "Stacks", max: 16, relevant: !!r.electroFlare },
-    { key: "electroRageStacks" as const, label: "Electro Rage", small: "Stacks", max: 13, relevant: !!r.electroFlare },
-    { key: "glacioChafeStacks" as const, label: "Glacio Chafe", small: "Stacks", max: 13, relevant: !!r.glacioChafe },
+    { key: "strainStacks" as const, label: t("enemy.tuneStrain"), small: t("enemy.interferedStacks"), max: 9, relevant: true },
+    { key: "havocBaneStacks" as const, label: t("teamRotations.enemy.havocBane"), small: t("common.stacks"), max: 9, relevant: true },
+    { key: "spectroFrazzleStacks" as const, label: t("customBuffs.status.SpectroFrazzle"), small: t("common.stacks"), max: 13, relevant: !!r.spectroFrazzle },
+    { key: "aeroErosionStacks" as const, label: t("customBuffs.status.AeroErosion"), small: t("common.stacks"), max: 12, relevant: !!r.aeroErosion },
+    { key: "fusionBurstStacks" as const, label: t("customBuffs.status.FusionBurst"), small: t("common.stacks"), max: 13, relevant: !!r.fusionBurst },
+    { key: "electroFlareStacks" as const, label: t("customBuffs.status.ElectroFlare"), small: t("common.stacks"), max: 16, relevant: !!r.electroFlare },
+    { key: "electroRageStacks" as const, label: t("teamRotations.enemy.electroRage"), small: t("common.stacks"), max: 13, relevant: !!r.electroFlare },
+    { key: "glacioChafeStacks" as const, label: t("customBuffs.status.GlacioChafe"), small: t("common.stacks"), max: 13, relevant: !!r.glacioChafe },
   ];
 });
 

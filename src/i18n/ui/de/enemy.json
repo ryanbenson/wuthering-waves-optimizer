@@ -1,0 +1,31 @@
+{
+  "title": "Gegner",
+  "none": "Kein Gegner ausgewählt",
+  "clearPreset": "Vorlage entfernen",
+  "recent": "Zuletzt verwendet",
+  "perAttributeBody": "Der Schaden jedes Teammitglieds nutzt den Widerstand für sein eigenes Attribut.",
+  "resistances": "Widerstände",
+  "noElement": "Noch kein Charakter-Element festgelegt: Der Gegnerwiderstand ist 10 %, bis eines bekannt ist.",
+  "levelMax": "{n} max.",
+  "statusEffects": "Statuseffekte",
+  "activeCount": "{n} aktiv",
+  "relevantTeam": "Effekte, die für die Kits dieses Teams wichtig sind, werden standardmäßig angezeigt.",
+  "relevantCharacter": "Effekte, die für das Kit dieses Charakters wichtig sind, werden standardmäßig angezeigt.",
+  "hideTeam": "Effekte außerhalb der Kits dieses Teams ausblenden",
+  "hideCharacter": "Effekte außerhalb des Kits dieses Charakters ausblenden",
+  "showMore": "{n} weiteren Effekt zeigen | {n} weitere Effekte zeigen",
+  "tuneStrain": "Klanglast",
+  "interferedStacks": "Störungs-Stapel",
+  "toaNote": "Gegner im Tower of Adversity (ToA) haben erhöhten Widerstand, meist 20 % und 60 %.",
+  "browser": {
+    "title": "Gegner wählen",
+    "noElement": "Noch kein Charakter-Element festgelegt. Der Gegnerwiderstand ist 10 %, bis dein Charakter ein Element hat.",
+    "searchPlaceholder": "Nach Namen suchen",
+    "search": "Gegner suchen",
+    "type": "Typ:",
+    "count": "{n} Gegner | {n} Gegner",
+    "empty": "Keine Gegner gefunden",
+    "selected": "Ausgewählt",
+    "choose": "Wählen"
+  }
+}

@@ -27,7 +27,8 @@
     "Electro": "Electro",
     "Aero": "Aero",
     "Spectro": "Espectro",
-    "Havoc": "Destrucción"
+    "Havoc": "Destrucción",
+    "Physical": "Físico"
   },
   "weaponType": {
     "Broadblades": "Mandoble",
