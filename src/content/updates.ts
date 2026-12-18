@@ -67,8 +67,9 @@ export const updateEntries: UpdateEntry[] = [
       "Languages lab: the Scanners page, the echo scanner and the build card importer now show in your language too",
       "Languages lab: the Wavescan import in Settings now shows in your language too, including its loadout cards",
       "Languages lab: enemy settings and the enemy pickers now show in your language too, in both UIs",
+      "Languages lab: the build card now shows in your language too, including the card image you download or copy",
     ],
-    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" }, 2: { tag: "labs" }, 3: { tag: "labs" }, 4: { tag: "labs" }, 5: { tag: "labs" } },
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" }, 2: { tag: "labs" }, 3: { tag: "labs" }, 4: { tag: "labs" }, 5: { tag: "labs" }, 6: { tag: "labs" } },
   },
   {
     date: "2026-12-17",

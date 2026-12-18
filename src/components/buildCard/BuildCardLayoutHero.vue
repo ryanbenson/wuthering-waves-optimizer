@@ -23,10 +23,10 @@
       </div>
       <div class="flex items-center gap-4 mt-3.5">
         <BuildCardStars :count="card.rarity" :size="22" />
-        <span class="build-card__level">Lv. {{ card.level }}</span>
+        <span class="build-card__level">{{ t("buildCard.level", { n: card.level }) }}</span>
       </div>
       <BuildCardResonance class="mt-5" direction="row" :nodes="card.resonance" :size="46" :gap="10" />
-      <div v-if="card.credits.length" class="build-card__credit mt-4">Art: {{ card.credits.join(", ") }}</div>
+      <div v-if="card.credits.length" class="build-card__credit mt-4">{{ t("buildCard.credit", { names: card.credits.join(", ") }) }}</div>
     </div>
 
     <div class="build-card-hero__content">
@@ -39,7 +39,7 @@
         </div>
         <div class="build-card-hero__side">
           <BuildCardWeapon v-if="card.weapon" :weapon="card.weapon" :icon-size="100" :name-size="22" />
-          <div v-else class="build-card__empty">No weapon selected</div>
+          <div v-else class="build-card__empty">{{ t("buildCard.noWeapon") }}</div>
           <div class="build-card-hero__forte">
             <BuildCardForte :talents="card.talents" :icons="card.forteIcons" :size="46" />
           </div>
@@ -62,6 +62,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import type { BuildCardView } from "../../buildCard/view";
 import CalculatorBuildCardPortraitUpload from "../CalculatorBuildCardPortraitUpload.vue";
 import BuildCardEcho from "./BuildCardEcho.vue";
@@ -74,6 +75,8 @@ import BuildCardStars from "./BuildCardStars.vue";
 import BuildCardStatList from "./BuildCardStatList.vue";
 import BuildCardWatermark from "./BuildCardWatermark.vue";
 import BuildCardWeapon from "./BuildCardWeapon.vue";
+
+const { t } = useUiText();
 
 defineProps<{ card: BuildCardView }>();
 </script>

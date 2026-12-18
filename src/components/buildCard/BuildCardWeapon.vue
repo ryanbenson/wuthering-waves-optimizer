@@ -10,11 +10,11 @@
       <div class="flex items-center gap-2.5 mt-1.5">
         <BuildCardStars :count="starCount" :size="13" />
         <span class="build-card-weapon__refine" data-test-build-card-weapon-refinement>R{{ weapon.refinement }}</span>
-        <span class="build-card-weapon__level">Lv. {{ weapon.level }}</span>
+        <span class="build-card-weapon__level">{{ t("buildCard.level", { n: weapon.level }) }}</span>
       </div>
       <div class="flex items-center gap-5 mt-2.5">
         <span v-if="weapon.attack != null" class="build-card-weapon__stat">
-          <img :src="atkIcon" alt="ATK" class="size-5" />{{ displayInt(weapon.attack) }}
+          <img :src="atkIcon" :alt="statDisplayName('ATK')" class="size-5" />{{ displayInt(weapon.attack) }}
         </span>
         <span v-if="weapon.modifierLabel && weapon.modifierValue != null" class="build-card-weapon__stat">
           <img v-if="weapon.modifierImage" :src="weapon.modifierImage" :alt="weapon.modifierLabel" class="size-5" />{{
@@ -27,11 +27,15 @@
 </template>
 
 <script setup lang="ts">
+import { statDisplayName } from "../../i18n/ui/labels";
+import { useUiText } from "../../i18n/ui";
 import { computed } from "vue";
 import { displayInt, displayPercentage } from "../../utils/numbers";
 import { ICON_BASE } from "../../buildCard/theme";
 import type { BuildCardWeaponView } from "../../buildCard/view";
 import BuildCardStars from "./BuildCardStars.vue";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{ weapon: BuildCardWeaponView; iconSize?: number; nameSize?: number }>(),

@@ -1,0 +1,105 @@
+{
+  "title": "ビルドカード",
+  "copy": "クリップボードにコピー",
+  "download": "ダウンロード",
+  "customize": "カスタマイズ",
+  "layout": "カードのレイアウト",
+  "layouts": {
+    "columns": {
+      "label": "列",
+      "description": "イラスト、ステータス、音骸を横に並べる"
+    },
+    "hero": {
+      "label": "ヒーロー",
+      "description": "大きなイラストと、下に並んだ音骸"
+    },
+    "showcase": {
+      "label": "ショーケース",
+      "description": "イラストがカード全体に広がり、ステータスは1枚のパネルに"
+    }
+  },
+  "username": "ユーザー名（任意）",
+  "usernamePlaceholder": "ユーザー名",
+  "uid": "UID（任意）",
+  "uidPlaceholder": "UID",
+  "uidLine": "UID {uid}",
+  "uploadBackground": "背景をアップロード",
+  "resetBackground": "背景をリセット",
+  "primaryColor": "メインカラー",
+  "resetColor": "色をリセット",
+  "opacity": "背景の不透明度（{n}%）",
+  "artOver": "背景の上にキャラのイラストを表示",
+  "art": {
+    "character": "キャラのイラスト（カード上のイラストをクリックすると自分の画像をアップロードできます）",
+    "background": "背景（このキャラのみ）",
+    "default": "標準",
+    "upload": "アップロードした画像",
+    "blurred": "ぼかしたイラスト",
+    "sharedUpload": "共有の画像",
+    "sharedUploadTip": "以前の背景で、すべてのカードで共有されています。このキャラだけに使うには新しい画像をアップロードしてください。"
+  },
+  "adjust": {
+    "background": "背景",
+    "portrait": "キャラのイラスト",
+    "backgroundButton": "背景を調整",
+    "portraitButton": "イラストを調整",
+    "aria": "{what}の画像を調整",
+    "style": "背景の表示方法",
+    "scale": "拡大率（{n}%）",
+    "horizontal": "横の位置",
+    "vertical": "縦の位置",
+    "reset": "位置をリセット"
+  },
+  "fit": {
+    "cover": "全体を覆う",
+    "contain": "全体を収める",
+    "none": "原寸",
+    "repeat": "繰り返し"
+  },
+  "toast": {
+    "notImage": "画像ファイルを選んでください",
+    "backgroundUpdated": "背景を更新しました",
+    "processFailed": "画像を処理できませんでした",
+    "loadFailed": "画像を読み込めませんでした",
+    "backgroundReset": "背景をリセットしました",
+    "colorReset": "メインカラーをリセットしました",
+    "customizationReset": "ビルドカードのカスタマイズをリセットしました",
+    "copied": "ビルドカードをクリップボードにコピーしました",
+    "copyFailed": "ビルドカードの画像をコピーできませんでした",
+    "downloaded": "ビルドカードをダウンロードしました",
+    "downloadFailed": "ビルドカードの画像をダウンロードできませんでした",
+    "portraitUpdated": "イラストを更新しました",
+    "portraitReset": "標準のイラストに戻しました"
+  },
+  "level": "Lv.{n}",
+  "credit": "イラスト：{names}",
+  "noWeapon": "武器が選ばれていません",
+  "totalCv": "CV合計",
+  "emptySlot": "空き枠",
+  "cost": "コスト{n}",
+  "costShort": "{n}C",
+  "forte": {
+    "basic": "基本攻撃"
+  },
+  "forteShort": {
+    "basic": "通常",
+    "skill": "スキル",
+    "liberation": "解放",
+    "forte": "回路",
+    "intro": "変奏"
+  },
+  "short": {
+    "basic": "通常攻撃ダメージ",
+    "heavy": "重撃ダメージ",
+    "skill": "スキルダメージ",
+    "liberation": "解放ダメージ",
+    "element": "{element}ダメージ",
+    "healing": "HP回復"
+  },
+  "preview": {
+    "loading": "ビルドの詳細を読み込み中…",
+    "noWeapon": "武器なし",
+    "noSets": "音骸セットなし",
+    "noTeammates": "編成メンバーなし"
+  }
+}

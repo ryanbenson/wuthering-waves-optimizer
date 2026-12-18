@@ -1,0 +1,105 @@
+{
+  "title": "配装卡片",
+  "copy": "复制到剪贴板",
+  "download": "下载",
+  "customize": "自定义",
+  "layout": "卡片布局",
+  "layouts": {
+    "columns": {
+      "label": "分栏",
+      "description": "立绘、属性和声骸并排显示"
+    },
+    "hero": {
+      "label": "主视觉",
+      "description": "大立绘，声骸在底部排成一行"
+    },
+    "showcase": {
+      "label": "展示",
+      "description": "立绘铺满卡片，所有属性集中在一个面板"
+    }
+  },
+  "username": "用户名（可选）",
+  "usernamePlaceholder": "用户名",
+  "uid": "UID（可选）",
+  "uidPlaceholder": "UID",
+  "uidLine": "UID {uid}",
+  "uploadBackground": "上传背景",
+  "resetBackground": "重置背景",
+  "primaryColor": "主色",
+  "resetColor": "重置颜色",
+  "opacity": "背景不透明度（{n}%）",
+  "artOver": "在背景上显示角色立绘",
+  "art": {
+    "character": "角色立绘（点击卡片上的立绘可上传自己的图片）",
+    "background": "背景（仅此角色）",
+    "default": "默认",
+    "upload": "你上传的图片",
+    "blurred": "模糊立绘",
+    "sharedUpload": "共享图片",
+    "sharedUploadTip": "你之前的背景，所有卡片共用。上传新图片即可仅用于此角色。"
+  },
+  "adjust": {
+    "background": "背景",
+    "portrait": "角色立绘",
+    "backgroundButton": "调整背景",
+    "portraitButton": "调整立绘",
+    "aria": "调整{what}图片",
+    "style": "背景样式",
+    "scale": "缩放（{n}%）",
+    "horizontal": "水平位置",
+    "vertical": "垂直位置",
+    "reset": "重置位置"
+  },
+  "fit": {
+    "cover": "填充",
+    "contain": "适应",
+    "none": "原始大小",
+    "repeat": "平铺"
+  },
+  "toast": {
+    "notImage": "请选择图片文件",
+    "backgroundUpdated": "背景已更新",
+    "processFailed": "图片处理失败",
+    "loadFailed": "图片加载失败",
+    "backgroundReset": "背景已重置",
+    "colorReset": "主色已重置",
+    "customizationReset": "配装卡片的自定义已重置",
+    "copied": "配装卡片已复制到剪贴板",
+    "copyFailed": "配装卡片图片复制失败",
+    "downloaded": "配装卡片已下载",
+    "downloadFailed": "配装卡片图片下载失败",
+    "portraitUpdated": "立绘已更新",
+    "portraitReset": "已恢复默认立绘"
+  },
+  "level": "Lv.{n}",
+  "credit": "立绘：{names}",
+  "noWeapon": "未选择武器",
+  "totalCv": "总 CV",
+  "emptySlot": "空槽位",
+  "cost": "COST {n}",
+  "costShort": "{n}C",
+  "forte": {
+    "basic": "常态攻击"
+  },
+  "forteShort": {
+    "basic": "普攻",
+    "skill": "技能",
+    "liberation": "解放",
+    "forte": "回路",
+    "intro": "变奏"
+  },
+  "short": {
+    "basic": "普攻伤害",
+    "heavy": "重击伤害",
+    "skill": "技能伤害",
+    "liberation": "解放伤害",
+    "element": "{element}伤害",
+    "healing": "治疗"
+  },
+  "preview": {
+    "loading": "正在加载配装详情…",
+    "noWeapon": "无武器",
+    "noSets": "无声骸套装",
+    "noTeammates": "无队友"
+  }
+}

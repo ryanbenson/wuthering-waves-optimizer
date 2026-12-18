@@ -5,7 +5,7 @@
       :key="col.key"
       class="flex flex-col items-center"
       :style="{ gap: '6px' }"
-      :title="`${col.label} Lv. ${col.level}`">
+      :title="`${col.label} ${t('buildCard.level', { n: col.level })}`">
       <div class="build-card-forte__icon" :style="{ width: `${size}px`, height: `${size}px` }">
         <img v-if="col.icon" :src="col.icon" alt="" class="w-[80%] h-[80%] object-contain" />
         <svg v-else viewBox="0 0 24 24" class="size-1/2" fill="currentColor" aria-hidden="true">
@@ -19,8 +19,12 @@
 </template>
 
 <script setup lang="ts">
+import { forteBranchText } from "../../i18n/ui/labels";
+import { useUiText } from "../../i18n/ui";
 import { computed } from "vue";
 import type { BuildCardForteIcons, BuildCardTalents } from "../../buildCard/view";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{
@@ -34,11 +38,11 @@ const props = withDefaults(
 
 // Order: normal, skill, liberation, forte circuit, intro.
 const columns = computed(() => [
-  { key: "basic", label: "Normal Attack", shortLabel: "Basic", level: props.talents.basic ?? 10, icon: props.icons?.basic },
-  { key: "skill", label: "Resonance Skill", shortLabel: "Skill", level: props.talents.skill ?? 10, icon: props.icons?.skill },
-  { key: "liberation", label: "Resonance Liberation", shortLabel: "Liberation", level: props.talents.liberation ?? 10, icon: props.icons?.liberation },
-  { key: "forte", label: "Forte Circuit", shortLabel: "Forte", level: props.talents.forte ?? 10, icon: props.icons?.forte },
-  { key: "intro", label: "Intro Skill", shortLabel: "Intro", level: props.talents.intro ?? 10, icon: props.icons?.intro },
+  { key: "basic", label: t("buildCard.forte.basic"), shortLabel: t("buildCard.forteShort.basic"), level: props.talents.basic ?? 10, icon: props.icons?.basic },
+  { key: "skill", label: forteBranchText("skill"), shortLabel: t("buildCard.forteShort.skill"), level: props.talents.skill ?? 10, icon: props.icons?.skill },
+  { key: "liberation", label: forteBranchText("liberation"), shortLabel: t("buildCard.forteShort.liberation"), level: props.talents.liberation ?? 10, icon: props.icons?.liberation },
+  { key: "forte", label: forteBranchText("forte"), shortLabel: t("buildCard.forteShort.forte"), level: props.talents.forte ?? 10, icon: props.icons?.forte },
+  { key: "intro", label: forteBranchText("intro"), shortLabel: t("buildCard.forteShort.intro"), level: props.talents.intro ?? 10, icon: props.icons?.intro },
 ]);
 </script>
 

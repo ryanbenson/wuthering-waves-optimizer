@@ -245,10 +245,31 @@ const CONVERTED = [
   "src/components/Toast.vue",
   "src/components/ToastContainer.vue",
   "src/pages/HomeView.vue",
+  // PR 8b: the build card, its controls and the image itself.
+  "src/components/CalculatorBuildCard.vue",
+  "src/components/CalculatorBuildPreviewRow.vue",
+  "src/components/CalculatorBuildCardImageAdjustPanel.vue",
+  "src/components/CalculatorBuildCardPortraitUpload.vue",
+  "src/components/buildCard/BuildCardArtPicker.vue",
+  "src/components/buildCard/BuildCardBackdrop.vue",
+  "src/components/buildCard/BuildCardEcho.vue",
+  "src/components/buildCard/BuildCardForte.vue",
+  "src/components/buildCard/BuildCardLayoutColumns.vue",
+  "src/components/buildCard/BuildCardLayoutHero.vue",
+  "src/components/buildCard/BuildCardLayoutIcon.vue",
+  "src/components/buildCard/BuildCardLayoutShowcase.vue",
+  "src/components/buildCard/BuildCardProfile.vue",
+  "src/components/buildCard/BuildCardResonance.vue",
+  "src/components/buildCard/BuildCardScore.vue",
+  "src/components/buildCard/BuildCardSetPills.vue",
+  "src/components/buildCard/BuildCardStars.vue",
+  "src/components/buildCard/BuildCardStatList.vue",
+  "src/components/buildCard/BuildCardWatermark.vue",
+  "src/components/buildCard/BuildCardWeapon.vue",
 ];
 
 /** Text that is the same in every language: names of other products. */
-const SAME_IN_EVERY_LANGUAGE = new Set(["Discord", "GitHub", "wuwalab", "Wavescan", "·", "&middot;", "&nbsp;", "…"]);
+const SAME_IN_EVERY_LANGUAGE = new Set(["Discord", "GitHub", "wuwalab", "Wavescan", "WUTHERINGTOOLS.COM", "·", "&middot;", "&nbsp;", "…"]);
 
 type Messages = { [key: string]: string | Messages };
 

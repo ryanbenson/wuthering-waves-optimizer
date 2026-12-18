@@ -1,0 +1,105 @@
+{
+  "title": "빌드 카드",
+  "copy": "클립보드에 복사",
+  "download": "다운로드",
+  "customize": "꾸미기",
+  "layout": "카드 레이아웃",
+  "layouts": {
+    "columns": {
+      "label": "열",
+      "description": "일러스트, 능력치, 에코를 나란히"
+    },
+    "hero": {
+      "label": "히어로",
+      "description": "큰 일러스트, 아래에 한 줄로 에코"
+    },
+    "showcase": {
+      "label": "쇼케이스",
+      "description": "일러스트가 카드를 채우고, 모든 능력치는 한 패널에"
+    }
+  },
+  "username": "사용자 이름 (선택)",
+  "usernamePlaceholder": "사용자 이름",
+  "uid": "UID (선택)",
+  "uidPlaceholder": "UID",
+  "uidLine": "UID {uid}",
+  "uploadBackground": "배경 업로드",
+  "resetBackground": "배경 초기화",
+  "primaryColor": "기본 색상",
+  "resetColor": "색상 초기화",
+  "opacity": "배경 불투명도 ({n}%)",
+  "artOver": "배경 위에 캐릭터 일러스트 표시",
+  "art": {
+    "character": "캐릭터 일러스트 (카드의 일러스트를 클릭해 직접 업로드)",
+    "background": "배경 (이 캐릭터만)",
+    "default": "기본",
+    "upload": "업로드한 이미지",
+    "blurred": "흐린 일러스트",
+    "sharedUpload": "공유 이미지",
+    "sharedUploadTip": "이전 배경으로, 모든 카드가 함께 씁니다. 이 캐릭터에만 쓰려면 새 이미지를 업로드하세요."
+  },
+  "adjust": {
+    "background": "배경",
+    "portrait": "캐릭터 일러스트",
+    "backgroundButton": "배경 조정",
+    "portraitButton": "일러스트 조정",
+    "aria": "{what} 이미지 조정",
+    "style": "배경 스타일",
+    "scale": "크기 ({n}%)",
+    "horizontal": "가로 위치",
+    "vertical": "세로 위치",
+    "reset": "위치 초기화"
+  },
+  "fit": {
+    "cover": "채우기",
+    "contain": "맞추기",
+    "none": "원본 크기",
+    "repeat": "반복"
+  },
+  "toast": {
+    "notImage": "이미지 파일을 선택하세요",
+    "backgroundUpdated": "배경을 바꿨습니다",
+    "processFailed": "이미지를 처리하지 못했습니다",
+    "loadFailed": "이미지를 불러오지 못했습니다",
+    "backgroundReset": "배경을 초기화했습니다",
+    "colorReset": "기본 색상을 초기화했습니다",
+    "customizationReset": "빌드 카드 꾸미기를 초기화했습니다",
+    "copied": "빌드 카드를 클립보드에 복사했습니다",
+    "copyFailed": "빌드 카드 이미지를 복사하지 못했습니다",
+    "downloaded": "빌드 카드를 다운로드했습니다",
+    "downloadFailed": "빌드 카드 이미지를 다운로드하지 못했습니다",
+    "portraitUpdated": "일러스트를 바꿨습니다",
+    "portraitReset": "기본 일러스트로 되돌렸습니다"
+  },
+  "level": "Lv.{n}",
+  "credit": "일러스트: {names}",
+  "noWeapon": "선택한 무기 없음",
+  "totalCv": "총 CV",
+  "emptySlot": "빈 슬롯",
+  "cost": "코스트 {n}",
+  "costShort": "{n}C",
+  "forte": {
+    "basic": "기본 공격"
+  },
+  "forteShort": {
+    "basic": "기본",
+    "skill": "스킬",
+    "liberation": "해방",
+    "forte": "회로",
+    "intro": "변주"
+  },
+  "short": {
+    "basic": "일반 공격 피해",
+    "heavy": "강공격 피해",
+    "skill": "스킬 피해",
+    "liberation": "해방 피해",
+    "element": "{element} 피해",
+    "healing": "치료"
+  },
+  "preview": {
+    "loading": "빌드 정보를 불러오는 중…",
+    "noWeapon": "무기 없음",
+    "noSets": "에코 세트 없음",
+    "noTeammates": "팀원 없음"
+  }
+}

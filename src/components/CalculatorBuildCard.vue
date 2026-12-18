@@ -2,7 +2,7 @@
   <div class="build-card" data-test-build-card>
     <div
       class="build-card__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
-      <h3 class="text-sm font-semibold">Build Card</h3>
+      <h3 class="text-sm font-semibold">{{ t("buildCard.title") }}</h3>
       <div class="flex flex-wrap gap-2">
         <button
           v-if="clipboardSupported"
@@ -11,7 +11,7 @@
           :disabled="isExporting"
           @click="handleCopy"
           data-test-build-card-copy>
-          Copy to Clipboard
+          {{ t("buildCard.copy") }}
         </button>
         <button
           type="button"
@@ -19,7 +19,7 @@
           :disabled="isExporting"
           @click="handleDownload"
           data-test-build-card-download>
-          Download
+          {{ t("buildCard.download") }}
         </button>
       </div>
     </div>
@@ -27,12 +27,12 @@
     <AppFilterPanel
       panel-key="build-card-customize"
       class="mb-4"
-      label="Customize"
+      :label="t('buildCard.customize')"
       :active-count="customizationActiveCount"
       :clear-disabled="!customizationActiveCount"
       @clear="handleClearCustomization">
       <template #bar>
-        <span id="build-card-layout-label" class="text-sm font-medium">Card layout</span>
+        <span id="build-card-layout-label" class="text-sm font-medium">{{ t("buildCard.layout") }}</span>
         <div
           class="join"
           role="group"
@@ -45,11 +45,11 @@
             class="btn btn-sm join-item gap-2"
             :class="{ 'btn-active btn-primary': option.id === buildCardLayout }"
             :aria-pressed="option.id === buildCardLayout"
-            :title="option.description"
+            :title="t(`buildCard.layouts.${option.id}.description`)"
             :data-test-build-card-layout-option="option.id"
             @click="buildCardLayout = option.id">
             <BuildCardLayoutIcon :layout="option.id" />
-            {{ option.label }}
+            {{ t(`buildCard.layouts.${option.id}.label`) }}
           </button>
         </div>
         <span class="text-xs text-base-content/70" data-test-build-card-layout-description>
@@ -59,24 +59,24 @@
       <div class="build-card__profile-fields flex flex-wrap items-end gap-2">
         <label class="form-control">
           <div class="label py-1">
-            <span class="label-text text-xs">Username (optional)</span>
+            <span class="label-text text-xs">{{ t("buildCard.username") }}</span>
           </div>
           <input
             v-model="buildCardUsername"
             type="text"
             class="input input-bordered input-sm w-40"
-            placeholder="Username"
+            :placeholder="t('buildCard.usernamePlaceholder')"
             data-test-build-card-username-input />
         </label>
         <label class="form-control">
           <div class="label py-1">
-            <span class="label-text text-xs">UID (optional)</span>
+            <span class="label-text text-xs">{{ t("buildCard.uid") }}</span>
           </div>
           <input
             v-model="buildCardUid"
             type="text"
             class="input input-bordered input-sm w-32"
-            placeholder="UID"
+            :placeholder="t('buildCard.uidPlaceholder')"
             data-test-build-card-uid-input />
         </label>
         <button
@@ -84,7 +84,7 @@
           class="btn btn-sm"
           @click="triggerBackgroundUpload"
           data-test-build-card-background-trigger>
-          Upload Background
+          {{ t("buildCard.uploadBackground") }}
         </button>
         <button
           v-if="buildCardBackground"
@@ -92,13 +92,13 @@
           class="btn btn-sm btn-ghost"
           @click="resetBackground"
           data-test-build-card-background-reset>
-          Reset Background
+          {{ t("buildCard.resetBackground") }}
         </button>
         <CalculatorBuildCardImageAdjustPanel
           v-if="buildCardBackground"
-          label="background"
+          :label="t('buildCard.adjust.background')"
           test-id="background"
-          text-label="Adjust background"
+          :text-label="t('buildCard.adjust.backgroundButton')"
           :model-value="buildCardBackgroundTransform"
           @update:model-value="buildCardBackgroundTransform = $event"
           @reset="buildCardBackgroundTransform = null" />
@@ -111,7 +111,7 @@
           data-test-build-card-background-input />
         <label class="form-control">
           <div class="label py-1">
-            <span class="label-text text-xs">Primary Color</span>
+            <span class="label-text text-xs">{{ t("buildCard.primaryColor") }}</span>
           </div>
           <input
             v-model="buildCardPrimaryColor"
@@ -125,34 +125,34 @@
           class="btn btn-sm btn-ghost"
           @click="resetPrimaryColor"
           data-test-build-card-primary-color-reset>
-          Reset Color
+          {{ t("buildCard.resetColor") }}
         </button>
         <CalculatorBuildCardImageAdjustPanel
           v-if="characterData.customPortrait"
-          label="character art"
+          :label="t('buildCard.adjust.portrait')"
           test-id="portrait"
-          text-label="Adjust portrait"
+          :text-label="t('buildCard.adjust.portraitButton')"
           :model-value="portraitTransform"
           @update:model-value="portraitTransform = $event"
           @reset="portraitTransform = null" />
       </div>
       <div class="build-card__art-fields flex flex-wrap items-start gap-6 mt-4">
         <BuildCardArtPicker
-          legend="Character art (click the art on the card to upload your own)"
+          :legend="t('buildCard.art.character')"
           test-id="character"
           :options="characterArtOptions"
           :selected-id="characterArtSelectedId"
           @select="selectCharacterArt" />
         <div class="flex flex-col gap-2">
           <BuildCardArtPicker
-            legend="Background (this character only)"
+            :legend="t('buildCard.art.background')"
             test-id="background"
             :options="backgroundOptions"
             :selected-id="backgroundSelectedId"
             @select="selectBackground" />
           <label class="form-control w-64">
             <div class="label py-1">
-              <span class="label-text text-xs">Background opacity ({{ backgroundOpacity }}%)</span>
+              <span class="label-text text-xs">{{ t("buildCard.opacity", { n: backgroundOpacity }) }}</span>
             </div>
             <input
               v-model.number="backgroundOpacity"
@@ -170,7 +170,7 @@
         class="label cursor-pointer justify-start gap-2 mt-2"
         data-test-build-card-show-art>
         <input v-model="showArtOverBackground" type="checkbox" class="checkbox checkbox-sm" />
-        <span class="label-text">Show the character art over your background</span>
+        <span class="label-text">{{ t("buildCard.artOver") }}</span>
       </label>
     </AppFilterPanel>
 
@@ -199,6 +199,9 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName, setDisplayName, weaponDisplayName } from "../i18n/displayNames";
+import { echoStatText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../stores/character";
@@ -211,7 +214,6 @@ import { useToast } from "../composables/useToast";
 import { useTeamSubstatScoreRollup } from "../composables/useTeamSubstatScoreRollup";
 import {
   subStatIconMap,
-  subStatLabelMap,
   getEchoSetIconByType,
   getEchoSetLabelByType,
 } from "../echoes/stats";
@@ -254,6 +256,8 @@ import BuildCardLayoutColumns from "./buildCard/BuildCardLayoutColumns.vue";
 import BuildCardLayoutIcon from "./buildCard/BuildCardLayoutIcon.vue";
 import BuildCardLayoutHero from "./buildCard/BuildCardLayoutHero.vue";
 import BuildCardLayoutShowcase from "./buildCard/BuildCardLayoutShowcase.vue";
+
+const { t } = useUiText();
 
 interface ChosenCharRef {
   value?: {
@@ -310,7 +314,7 @@ const buildCardLayout = computed<BuildCardLayoutId>({
   set: (value) => settingsStore.addToConfig({ buildCard: { layout: value } }),
 });
 const activeLayoutDescription = computed(
-  () => BUILD_CARD_LAYOUTS.find((option) => option.id === buildCardLayout.value)?.description ?? "",
+  () => t(`buildCard.layouts.${buildCardLayout.value}.description`),
 );
 const layoutComponent = computed(
   () =>
@@ -380,7 +384,7 @@ function onBackgroundFileChange(e: Event) {
 
 async function handleBackgroundFile(file: File) {
   if (!file.type.startsWith("image/")) {
-    showToast("Please choose an image file", "error");
+    showToast(t("buildCard.toast.notImage"), "error");
     return;
   }
 
@@ -400,15 +404,15 @@ async function handleBackgroundFile(file: File) {
         buildCardBackgroundTransform: null,
         buildCardBackgroundSource: ART_SOURCE_UPLOAD,
       });
-      showToast("Background updated", "success");
+      showToast(t("buildCard.toast.backgroundUpdated"), "success");
     } catch {
-      showToast("Failed to process image", "error");
+      showToast(t("buildCard.toast.processFailed"), "error");
     } finally {
       URL.revokeObjectURL(objectUrl);
     }
   };
   img.onerror = () => {
-    showToast("Failed to load image", "error");
+    showToast(t("buildCard.toast.loadFailed"), "error");
     URL.revokeObjectURL(objectUrl);
   };
   img.src = objectUrl;
@@ -424,7 +428,7 @@ function resetBackground() {
     });
   }
   clearCharacterBackground();
-  showToast("Background reset", "success");
+  showToast(t("buildCard.toast.backgroundReset"), "success");
 }
 
 function clearCharacterBackground() {
@@ -474,7 +478,7 @@ function resetPrimaryColor() {
   characterStore.setCharacterData(props.character, {
     buildCardPrimaryColor: null,
   });
-  showToast("Primary color reset", "success");
+  showToast(t("buildCard.toast.colorReset"), "success");
 }
 
 const customizationActiveCount = computed(() => {
@@ -503,7 +507,7 @@ function handleClearCustomization() {
     buildCardBackgroundOpacity: null,
     buildCardShowArtOverBackground: false,
   });
-  showToast("Build card customization reset", "success");
+  showToast(t("buildCard.toast.customizationReset"), "success");
 }
 
 // The build card represents equipment alone (issue #383): base
@@ -629,7 +633,7 @@ const echoSetSummary = computed(() => {
     .map(([key, count]) => ({
       key,
       count,
-      label: getEchoSetLabelByType(key),
+      label: setDisplayName(key, getEchoSetLabelByType(key)),
       icon: getEchoSetIconByType(key),
     }));
 });
@@ -684,7 +688,7 @@ const weaponModifierValue = computed(
 );
 const weaponModifierLabel = computed(() =>
   weaponModifierKey.value
-    ? (subStatLabelMap[weaponModifierKey.value] ?? null)
+    ? echoStatText(weaponModifierKey.value) || null
     : null,
 );
 const weaponModifierImage = computed(() =>
@@ -739,23 +743,23 @@ const backgroundSelectedId = computed(() => {
 });
 
 const characterArtOptions = computed<BuildCardArtPickerOption[]>(() => [
-  { id: ART_SOURCE_DEFAULT, label: "Default", url: defaultPortraitUrl.value },
+  { id: ART_SOURCE_DEFAULT, label: t("buildCard.art.default"), url: defaultPortraitUrl.value },
   ...characterArtCurated.value.map((art) => ({ id: art.id, label: art.label, url: art.url })),
   ...(characterData.value.customPortrait
-    ? [{ id: ART_SOURCE_UPLOAD, label: "Your upload", url: characterData.value.customPortrait }]
+    ? [{ id: ART_SOURCE_UPLOAD, label: t("buildCard.art.upload"), url: characterData.value.customPortrait }]
     : []),
 ]);
 const backgroundOptions = computed<BuildCardArtPickerOption[]>(() => [
-  { id: ART_SOURCE_DEFAULT, label: "Blurred art", url: characterArtUrl.value, blurred: true },
+  { id: ART_SOURCE_DEFAULT, label: t("buildCard.art.blurred"), url: characterArtUrl.value, blurred: true },
   ...backgroundCurated.value.map((art) => ({ id: art.id, label: art.label, url: art.url })),
   ...(buildCardBackground.value
     ? [
         {
           id: ART_SOURCE_UPLOAD,
-          label: backgroundSettings.value.uploadIsShared ? "Shared upload" : "Your upload",
+          label: backgroundSettings.value.uploadIsShared ? t("buildCard.art.sharedUpload") : t("buildCard.art.upload"),
           url: buildCardBackground.value,
           title: backgroundSettings.value.uploadIsShared
-            ? "Your earlier background, shared by every card. Upload a new one to use it on this character only."
+            ? t("buildCard.art.sharedUploadTip")
             : undefined,
         },
       ]
@@ -790,7 +794,7 @@ const cardView = computed<BuildCardView>(() => {
     .filter((credit): credit is string => Boolean(credit));
   return {
     characterId: props.character,
-    name: characterBasic.value?.name ?? null,
+    name: characterBasic.value?.name ? characterDisplayName(props.character, characterBasic.value.name) : null,
     rarity: Number(characterBasic.value?.rarity) || 0,
     level: props.characterLevel,
     element: characterBasic.value?.element ?? null,
@@ -822,7 +826,7 @@ const cardView = computed<BuildCardView>(() => {
     forteIcons: forteIcons.value,
     weapon: weaponInfo.value
       ? {
-          name: weaponInfo.value.name,
+          name: weaponDisplayName(weaponKey.value, weaponInfo.value.name),
           image: weaponImage.value,
           rarity: weaponInfo.value.rarity,
           level: weaponLevel.value,
@@ -896,9 +900,9 @@ async function handleCopy() {
   isExporting.value = true;
   try {
     await withUnscaledCard(() => copyCardImageToClipboard(cardRef.value!));
-    showToast("Build card copied to clipboard", "success");
+    showToast(t("buildCard.toast.copied"), "success");
   } catch {
-    showToast("Failed to copy build card image", "error");
+    showToast(t("buildCard.toast.copyFailed"), "error");
   } finally {
     isExporting.value = false;
   }
@@ -911,9 +915,9 @@ async function handleDownload() {
     await withUnscaledCard(() =>
       downloadCardImage(cardRef.value!, `${props.character}-build-card.png`),
     );
-    showToast("Build card downloaded", "success");
+    showToast(t("buildCard.toast.downloaded"), "success");
   } catch {
-    showToast("Failed to download build card image", "error");
+    showToast(t("buildCard.toast.downloadFailed"), "error");
   } finally {
     isExporting.value = false;
   }

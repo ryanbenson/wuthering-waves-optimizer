@@ -2,7 +2,7 @@
   <div class="build-preview" :data-test-build-preview="buildId">
     <div v-if="!preview" class="build-preview__loading flex items-center gap-2 text-xs opacity-60 py-2">
       <span class="loading loading-spinner loading-xs"></span>
-      Loading build details…
+      {{ t("buildCard.preview.loading") }}
     </div>
     <div v-else class="build-preview__body grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 text-xs">
       <div
@@ -26,7 +26,7 @@
           class="size-8 rounded-full shrink-0 bg-base-300 object-cover" />
         <div v-else class="size-8 rounded-full shrink-0 bg-base-300"></div>
         <span class="truncate" data-test-build-preview-weapon>
-          {{ preview.weaponName ? weaponDisplayName(preview.weaponKey, preview.weaponName) : "No weapon" }}
+          {{ preview.weaponName ? weaponDisplayName(preview.weaponKey, preview.weaponName) : t("buildCard.preview.noWeapon") }}
         </span>
       </div>
 
@@ -38,10 +38,10 @@
             class="flex items-center gap-1"
             data-test-build-preview-echo-set>
             <img :src="set.icon" alt="" class="size-5 shrink-0" />
-            <span class="whitespace-nowrap">{{ set.count }}pc {{ setDisplayName(set.key, set.label) }}</span>
+            <span class="whitespace-nowrap">{{ t("echoes.presets.setLine", { count: set.count, set: setDisplayName(set.key, set.label) }) }}</span>
           </div>
         </template>
-        <span v-else class="opacity-60">No echo sets</span>
+        <span v-else class="opacity-60">{{ t("buildCard.preview.noSets") }}</span>
       </div>
 
       <div class="build-preview__teammates flex items-center gap-3 min-w-0">
@@ -57,31 +57,31 @@
             <span class="truncate">{{ characterDisplayName(teammate.key, teammate.name) }}</span>
           </div>
         </template>
-        <span v-else class="opacity-60">No teammates</span>
+        <span v-else class="opacity-60">{{ t("buildCard.preview.noTeammates") }}</span>
       </div>
 
       <div v-if="preview.stats" class="build-preview__stats grid grid-cols-3 gap-x-2 gap-y-1">
-        <div class="flex items-center gap-1" v-tooltip="'HP'">
+        <div class="flex items-center gap-1" v-tooltip="statDisplayName('HP')">
           <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/hp.png" class="size-4" />
           <span>{{ displayInt(preview.stats.totalHp) }}</span>
         </div>
-        <div class="flex items-center gap-1" v-tooltip="'ATK'">
+        <div class="flex items-center gap-1" v-tooltip="statDisplayName('ATK')">
           <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/atk.png" class="size-4" />
           <span>{{ displayInt(preview.stats.totalAtk) }}</span>
         </div>
-        <div class="flex items-center gap-1" v-tooltip="'DEF'">
+        <div class="flex items-center gap-1" v-tooltip="statDisplayName('DEF')">
           <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/def.png" class="size-4" />
           <span>{{ displayInt(preview.stats.totalDef) }}</span>
         </div>
-        <div class="flex items-center gap-1" v-tooltip="'Crit Rate'">
+        <div class="flex items-center gap-1" v-tooltip="statDisplayName('Crit Rate')">
           <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/critrate.png" class="size-4" />
           <span>{{ displayPercentage(preview.stats.critRate) }}</span>
         </div>
-        <div class="flex items-center gap-1" v-tooltip="'Crit DMG'">
+        <div class="flex items-center gap-1" v-tooltip="statDisplayName('Crit DMG')">
           <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/critdamage.png" class="size-4" />
           <span>{{ displayPercentage(preview.stats.critDMG) }}</span>
         </div>
-        <div class="flex items-center gap-1" v-tooltip="'Energy Regen'">
+        <div class="flex items-center gap-1" v-tooltip="statDisplayName('Energy Regen')">
           <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/energyregen.png" class="size-4" />
           <span>{{ displayPercentage(preview.stats.energyRegen) }}</span>
         </div>
@@ -91,6 +91,8 @@
 </template>
 
 <script setup lang="ts">
+import { statDisplayName } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { setDisplayName, weaponDisplayName } from "../i18n/displayNames";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
@@ -100,6 +102,8 @@ import { useInventoryStore } from "../stores/inventory";
 import { computeBuildPreview, type BuildPreview } from "../calculator/buildPreview";
 import { getStanceIconConfig } from "../calculator/stanceIcons";
 import { displayInt, displayPercentage } from "../utils/numbers";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorBuildPreviewRow" });
 

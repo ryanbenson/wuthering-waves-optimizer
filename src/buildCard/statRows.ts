@@ -1,11 +1,14 @@
 import { displayInt, displayPercentage } from "../utils/numbers";
 import { ELEMENT_ICONS, ICON_BASE } from "./theme";
+import { shortStatText, statDisplayName } from "../i18n/ui/labels";
 
-const SHORT_STAT_LABELS: Record<string, string> = {
-  basicAttackDMGBonus: "Basic ATK DMG",
-  heavyAttackDMGBonus: "Heavy ATK DMG",
-  resonanceSkillDMGBonus: "Skill DMG",
-  resonanceLiberationDMGBonus: "Liberation DMG",
+// Rows with a short name, by the echo stat type that names it (#784: in the language showing).
+const SHORT_STAT_TYPES: Record<string, string> = {
+  basicAttackDMGBonus: "BasicAttackDMGBonus",
+  heavyAttackDMGBonus: "HeavyAttackDMGBonus",
+  resonanceSkillDMGBonus: "ResonanceSkillDMGBonus",
+  resonanceLiberationDMGBonus: "ResonanceLiberationDMGBonus",
+  healingBonus: "HealingBonus",
 };
 
 export interface BuildCardStatRow {
@@ -44,8 +47,12 @@ export function buildCardStatRows(
   ) =>
     rows.push({
       key,
-      label,
-      shortLabel: SHORT_STAT_LABELS[key] ?? label.replace(/ Bonus$/, ""),
+      label: statDisplayName(label),
+      shortLabel: SHORT_STAT_TYPES[key]
+        ? shortStatText(SHORT_STAT_TYPES[key])
+        : element && key === element.toLowerCase()
+          ? shortStatText(element)
+          : statDisplayName(label),
       icon,
       value,
       isZero: raw === 0,
