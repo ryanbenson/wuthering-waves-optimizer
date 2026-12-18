@@ -44,7 +44,7 @@
 
     <div :class="variant === 'v3' ? 'bg-base-200 rounded-xl p-4' : 'card card-bordered card-compact bg-base-100 shadow'">
       <div :class="variant === 'v3' ? 'flex flex-col gap-4' : 'card-body gap-4'">
-        <div v-if="languageEnabled" data-test-content-language-pref>
+        <div data-test-content-language-pref>
           <label
             for="content-language"
             :class="variant === 'v3' ? 'font-bold text-base block mb-1' : 'label-text font-bold block mb-1'">
@@ -181,7 +181,7 @@ type ChartPrefsConfig = {
   optimizerWorkerCount?: OptimizerWorkerCount;
 };
 
-const { enabled: languageEnabled, language } = useContentLanguage();
+const { language } = useContentLanguage();
 
 const { isClassicUi, setClassicUi } = useClassicUi();
 const useClassicUiPref = computed({

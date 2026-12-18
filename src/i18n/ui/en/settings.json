@@ -68,10 +68,6 @@
     "recommendedTeams": {
       "label": "Recommended teams",
       "details": "Adds suggested teams to the Team Buffs tab. Pick one to fill both teammate slots in one click. Only a few characters have teams so far."
-    },
-    "languages": {
-      "label": "Languages",
-      "details": "Shows the app in Chinese, Japanese, Korean, German, French or Spanish. Pick one in Settings → Preferences. Game text comes from the game; menus and Settings are translated so far, and the rest of the app's text will follow."
     }
   },
   "prefs": {

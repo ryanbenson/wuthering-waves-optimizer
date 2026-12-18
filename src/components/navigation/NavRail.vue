@@ -65,7 +65,7 @@
       {{ t("nav.ask") }}
     </button>
 
-    <!-- The game text language (#783), while the Languages lab is on. -->
+    <!-- The language (#783). -->
     <LanguageChooser placement="right">
       <template #trigger>
         <div tabindex="0" role="button" class="nav-rail__item" :aria-label="t('common.language')" :title="t('common.language')" data-test-nav-language>

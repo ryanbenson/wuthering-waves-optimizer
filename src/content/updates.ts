@@ -61,6 +61,7 @@ export const updateEntries: UpdateEntry[] = [
     date: "2026-12-18",
     dateLabel: "December 18, 2026",
     items: [
+      "The app now speaks your language: choose Chinese (Simplified or Traditional), Japanese, Korean, German, French or Spanish from the Language button or Settings → Preferences. Game names and skill text use the game's own words, and the app's own text is machine-translated, so tell us in the Discord if something reads wrong. It starts in your browser's language, and the guides are still English for now",
       "Languages lab: Team Rotations now show in your language too, including the team editor, enemy settings, the lanes chart and the summary page",
       "Languages lab: the Optimizer now shows in your language too, from setup and the live progress to the results and the classic optimizer",
       "Languages lab: the Inventory page now shows in your language too, including filters, bulk actions, the echo editor and Manage Presets",
@@ -71,7 +72,7 @@ export const updateEntries: UpdateEntry[] = [
       "Languages lab: the Info pages now show in your language too: the overview, CV & Echo Rating, the tuning planner, formulas and credits",
       "Languages lab: the Convene odds page now shows in your language too, including its milestone chart",
     ],
-    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" }, 2: { tag: "labs" }, 3: { tag: "labs" }, 4: { tag: "labs" }, 5: { tag: "labs" }, 6: { tag: "labs" }, 7: { tag: "labs" }, 8: { tag: "labs" } },
+    itemDetails: { 0: { tag: "feature" }, 1: { tag: "labs" }, 2: { tag: "labs" }, 3: { tag: "labs" }, 4: { tag: "labs" }, 5: { tag: "labs" }, 6: { tag: "labs" }, 7: { tag: "labs" }, 8: { tag: "labs" }, 9: { tag: "labs" } },
   },
   {
     date: "2026-12-17",

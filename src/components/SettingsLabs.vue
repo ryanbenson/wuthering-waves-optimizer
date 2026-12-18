@@ -63,7 +63,7 @@
 import { useUiText } from "../i18n/ui";
 import { ref } from "vue";
 import SettingsLab from "./SettingsLab.vue";
-import { CONTENT_LANGUAGE_LAB, RECOMMENDED_TEAMS_LAB } from "../utils/labs";
+import { RECOMMENDED_TEAMS_LAB } from "../utils/labs";
 
 const { t } = useUiText();
 
@@ -76,7 +76,8 @@ type LabFeature = { key: string; label: string; details: string };
 // Echo scanning graduated on 2026-10-27 and frame timing on 2026-11-06; any
 // stored `labs.echoScanning` or `labs.frameTiming` is simply ignored now. The
 // team optimizer was parked on the `labs/team-optimizer` branch on 2026-11-23
-// (#748), so a stored `labs.teamOptimizer` is ignored too.
+// (#748), so a stored `labs.teamOptimizer` is ignored too. Languages graduated
+// on 2026-12-18 (#784); a stored `labs.contentLanguage` is ignored.
 const labsFeatures = ref<LabFeature[]>([
   {
     key: RECOMMENDED_TEAMS_LAB,
@@ -85,15 +86,6 @@ const labsFeatures = ref<LabFeature[]>([
     },
     get details() {
       return t("settings.labs.recommendedTeams.details");
-    },
-  },
-  {
-    key: CONTENT_LANGUAGE_LAB,
-    get label() {
-      return t("settings.labs.languages.label");
-    },
-    get details() {
-      return t("settings.labs.languages.details");
     },
   },
 ]);
