@@ -10,10 +10,10 @@
     <table class="w-full text-xs border-separate border-spacing-y-1">
       <thead>
         <tr class="text-[0.65rem] font-semibold uppercase tracking-wide opacity-60">
-          <th class="text-left font-semibold pb-0.5">Substat</th>
-          <th v-if="showValues" class="text-right font-semibold px-2 pb-0.5">Per 1%</th>
-          <th v-if="showValues" class="text-right font-semibold px-2 pb-0.5">Typical roll</th>
-          <th v-if="showValues" class="echo-substat-table__top text-right font-semibold pl-2 pb-0.5">Top roll</th>
+          <th class="text-left font-semibold pb-0.5">{{ t("echoes.insights.substat") }}</th>
+          <th v-if="showValues" class="text-right font-semibold px-2 pb-0.5">{{ t("echoes.insights.perStep") }}</th>
+          <th v-if="showValues" class="text-right font-semibold px-2 pb-0.5">{{ t("echoes.insights.typical") }}</th>
+          <th v-if="showValues" class="echo-substat-table__top text-right font-semibold pl-2 pb-0.5">{{ t("echoes.insights.top") }}</th>
         </tr>
       </thead>
       <tbody v-for="group in groups" :key="group.key" :data-test-echo-insights-group="group.key">
@@ -35,10 +35,10 @@
             <div class="flex items-start gap-2">
               <img :src="row.icon" class="size-4 shrink-0 mt-px" alt="" />
               <div class="min-w-0">
-                <div>{{ row.label }}</div>
+                <div>{{ echoStatText(row.type) }}</div>
                 <div class="font-mono text-[0.65rem] opacity-60" data-test-echo-insights-row-have>
                   <span :class="{ 'text-error font-bold opacity-100': row.missing }">{{ row.count }}/5</span>
-                  <template v-if="row.count > 0"> · {{ row.formattedTotal }}</template>
+                  <template v-if="row.count > 0"> · {{ formatPlain(row.formattedTotal) }}</template>
                 </div>
               </div>
             </div>
@@ -53,30 +53,30 @@
               colspan="3"
               class="text-left opacity-60 text-[0.7rem]"
               :data-test-echo-insights-no-damage="row.type">
-              {{ row.type === "EnergyRegen" ? "No direct damage. Your rotation may need it to run." : "Adds nothing to this target" }}
+              {{ row.type === "EnergyRegen" ? t("echoes.insights.noDamageEnergy") : t("echoes.insights.noDamage") }}
             </td>
             <template v-else>
               <td class="text-right px-2 align-top" :data-test-echo-insights-per-step="row.type">
-                <div class="font-mono font-semibold">{{ formatRollGain(value(row.type)!.perStep) }}</div>
+                <div class="font-mono font-semibold">{{ rollGainText(value(row.type)!.perStep) }}</div>
                 <div v-if="value(row.type)!.step !== 1" class="font-mono text-[0.65rem] opacity-60">
-                  per {{ value(row.type)!.step }}
+                  {{ t("echoes.insights.perAmount", { n: formatPlain(value(row.type)!.step) }) }}
                 </div>
               </td>
               <td class="echo-substat-table__typical text-right px-2 align-top" :data-test-echo-insights-typical="row.type">
-                <div class="font-mono font-semibold text-success">{{ formatRollGain(value(row.type)!.typical.delta) }}</div>
+                <div class="font-mono font-semibold text-success">{{ rollGainText(value(row.type)!.typical.delta) }}</div>
                 <div class="font-mono text-[0.65rem] opacity-60">
-                  {{ formatRollSize(row.type, value(row.type)!.typical.roll) }}
+                  {{ rollSizeText(row.type, value(row.type)!.typical.roll) }}
                 </div>
                 <div class="echo-substat-table__top-inline font-mono text-[0.65rem] opacity-60">
-                  top {{ formatRollGain(value(row.type)!.top.delta) }} ·
-                  {{ formatTopRollChance(value(row.type)!.top.chance) }}
+                  {{ t("echoes.insights.topInline", { gain: rollGainText(value(row.type)!.top.delta) }) }} ·
+                  {{ topRollChanceText(value(row.type)!.top.chance) }}
                 </div>
               </td>
               <td class="echo-substat-table__top text-right pl-2 align-top" :data-test-echo-insights-top="row.type">
-                <div class="font-mono font-semibold">{{ formatRollGain(value(row.type)!.top.delta) }}</div>
+                <div class="font-mono font-semibold">{{ rollGainText(value(row.type)!.top.delta) }}</div>
                 <div class="font-mono text-[0.65rem] opacity-60 whitespace-nowrap">
-                  {{ formatRollSize(row.type, value(row.type)!.top.roll) }} ·
-                  {{ formatTopRollChance(value(row.type)!.top.chance) }}
+                  {{ rollSizeText(row.type, value(row.type)!.top.roll) }} ·
+                  {{ topRollChanceText(value(row.type)!.top.chance) }}
                 </div>
               </td>
             </template>
@@ -88,14 +88,15 @@
 </template>
 
 <script setup lang="ts">
+import { echoStatText } from "../i18n/ui/labels";
+import { formatPlain } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import type { EchoInsightRow } from "../composables/useEchoInsights";
-import {
-  formatRollGain,
-  formatRollSize,
-  formatTopRollChance,
-  type SubstatValue,
-} from "../echoes/substatRollValue";
+import type { SubstatValue } from "../echoes/substatRollValue";
+import { rollGainText, rollSizeText, topRollChanceText } from "../i18n/ui/echoOdds";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   /** Row groups, in order; a group's label shows as a sub-heading row. */

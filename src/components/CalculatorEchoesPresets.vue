@@ -2,7 +2,7 @@
   <AppModal
     id="modal-echoes-presets"
     ref="modalRef"
-    :title="isV3 ? 'Echo presets' : 'Choose a preset to apply to your build'"
+    :title="isV3 ? t('echoes.presets.title') : t('echoes.presets.titleClassic')"
     box-class="max-w-5xl">
     <!--
       Cards only mount while the dialog is open (AppModal is lazy). This
@@ -15,13 +15,13 @@
       opening the modal doesn't run previews for a list nobody is looking at.
     -->
     <div v-if="isV3" class="flex flex-col gap-4">
-      <p class="text-sm opacity-70">{{ character }}</p>
+      <p class="text-sm opacity-70">{{ characterDisplayName(character) }}</p>
 
       <div
         class="flex flex-wrap items-center justify-between gap-3 rounded-lg bg-base-200 p-3"
         data-test-echo-presets-current>
         <div class="flex min-w-0 flex-col gap-0.5">
-          <span class="text-xs opacity-70">Current echoes</span>
+          <span class="text-xs opacity-70">{{ t("echoes.presets.current") }}</span>
           <span class="truncate font-semibold">{{ currentTitle }}</span>
           <span v-if="currentDetail" class="text-xs" :class="status.kind === 'edited' ? 'text-warning' : 'opacity-70'">
             {{ currentDetail }}
@@ -33,11 +33,11 @@
           class="btn btn-sm btn-primary"
           data-test-echo-presets-save
           @click="handleSave">
-          Save as preset
+          {{ t("echoes.presets.saveAs") }}
         </button>
       </div>
 
-      <div class="grid grid-cols-1 gap-2 sm:grid-cols-2" role="group" aria-label="Preset source">
+      <div class="grid grid-cols-1 gap-2 sm:grid-cols-2" role="group" :aria-label="t('echoes.presets.source')">
         <button
           v-for="source in sources"
           :key="source.key"
@@ -90,15 +90,13 @@
           v-if="!hasEchoPresets"
           class="flex flex-col items-start gap-3 rounded-lg border border-dashed border-base-content/20 p-5"
           data-test-echo-presets-mine-empty>
-          <p class="font-semibold">No saved presets yet</p>
+          <p class="font-semibold">{{ t("echoes.presets.noneSaved") }}</p>
           <p class="max-w-xl text-sm opacity-80">
-            A preset remembers which five echoes from your inventory a character
-            uses, so you can switch between builds or share echoes between
-            characters without picking them again.
+            {{ t("echoes.presets.noneSavedHint") }}
           </p>
           <div class="flex flex-wrap gap-2">
             <button v-if="canSaveCurrent" type="button" class="btn btn-sm btn-primary" @click="handleSave">
-              Save current echoes as a preset
+              {{ t("echoes.presets.saveCurrent") }}
             </button>
             <button
               v-if="hasDefaultEchoPresets"
@@ -106,12 +104,12 @@
               class="btn btn-sm btn-outline"
               data-test-echo-presets-browse-community
               @click="activeTab = 'community'">
-              See theorycrafter builds
+              {{ t("echoes.presets.seeCommunity") }}
             </button>
           </div>
         </div>
         <template v-else>
-          <p class="text-sm opacity-70">Your presets are shared across all your characters.</p>
+          <p class="text-sm opacity-70">{{ t("echoes.presets.shared") }}</p>
           <div class="echoes-presets-list">
             <EchoPresetV3Card
               v-for="echoPreset in echoPresets"
@@ -129,7 +127,7 @@
                   v-if="appliedPresetId === echoPreset.presetId"
                   class="badge badge-success badge-outline text-nowrap"
                   data-test-echo-preset-applied>
-                  {{ status.kind === "edited" ? "Applied, changed" : "Applied" }}
+                  {{ status.kind === "edited" ? t("echoes.presets.appliedChanged") : t("echoes.presets.applied") }}
                 </span>
                 <span class="text-xs opacity-60">{{ equippedOnLabel(echoPreset.presetId) }}</span>
               </template>
@@ -139,11 +137,10 @@
       </template>
 
       <template v-else>
-        <p v-if="!hasDefaultEchoPresets">No theorycrafter builds for this character yet.</p>
+        <p v-if="!hasDefaultEchoPresets">{{ t("echoes.presets.noCommunity") }}</p>
         <template v-else>
           <p class="text-sm opacity-70" data-test-echo-presets-community-intro>
-            Use one as a target to compare against, or as a quick setup for a
-            support or healer you don't want to build by hand.
+            {{ t("echoes.presets.communityIntro") }}
           </p>
           <div class="echoes-presets-list">
             <EchoPresetV3Card
@@ -161,9 +158,9 @@
 
       <div class="flex flex-wrap items-center justify-between gap-3 border-t border-base-content/10 pt-3 text-xs">
         <button type="button" class="link link-primary" data-test-echo-presets-guide @click="handleGuide">
-          How presets work
+          {{ t("echoes.presets.howItWorks") }}
         </button>
-        <span class="opacity-60">The damage badge on each preset compares it with your current echoes.</span>
+        <span class="opacity-60">{{ t("echoes.presets.impactNote") }}</span>
       </div>
     </div>
 
@@ -174,13 +171,13 @@
           name="echoes_presets_tabs"
           role="tab"
           class="tab whitespace-nowrap"
-          aria-label="My Presets"
+          :aria-label="t('echoes.presets.myPresetsTab')"
           :checked="activeTab === 'mine'"
           data-test-echo-presets-tab="mine"
           @change="activeTab = 'mine'" />
         <div role="tabpanel" class="tab-content mt-6">
           <template v-if="activeTab === 'mine'">
-            <p v-if="!hasEchoPresets">No echo presets available</p>
+            <p v-if="!hasEchoPresets">{{ t("echoes.presets.noPresets") }}</p>
             <div v-else class="echoes-presets-list">
               <EchoCustomPreset
                 v-for="echoPreset in echoPresets"
@@ -203,14 +200,14 @@
           name="echoes_presets_tabs"
           role="tab"
           class="tab whitespace-nowrap"
-          aria-label="Other Presets"
+          :aria-label="t('echoes.presets.otherPresetsTab')"
           :checked="activeTab === 'community'"
           data-test-echo-presets-tab="community"
           @change="activeTab = 'community'" />
         <div role="tabpanel" class="tab-content mt-6">
           <template v-if="activeTab === 'community'">
             <p v-if="!hasDefaultEchoPresets">
-              No default echo presets available
+              {{ t("echoes.presets.noDefault") }}
             </p>
             <div v-else class="echoes-presets-list">
               <div
@@ -220,11 +217,11 @@
                 <div class="card-body">
                   <h2 class="card-title">{{ defaultEchoPreset.name }}</h2>
                   <p>{{ defaultEchoPreset.description }}</p>
-                  <p class="italic">Author: {{ defaultEchoPreset.author }}</p>
+                  <p class="italic">{{ t("echoes.presets.author", { name: defaultEchoPreset.author }) }}</p>
                   <button
                     class="btn btn-sm btn-primary max-w-40 mt-2"
                     @click="applyPreset(defaultEchoPreset)">
-                    Apply preset
+                    {{ t("echoes.presets.apply") }}
                   </button>
                 </div>
               </div>
@@ -237,6 +234,9 @@
 </template>
 
 <script setup lang="ts">
+import { characterDisplayName } from "../i18n/displayNames";
+import { listText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { computed, nextTick, ref } from "vue";
 import { storeToRefs } from "pinia";
 import { useCharacterStore } from "../stores/character";
@@ -253,6 +253,8 @@ import {
 } from "../composables/useCommunityEchoPresets";
 import { useEchoPresetStatus } from "../composables/useEchoPresetStatus";
 import { trackEvent } from "../utils/analytics";
+
+const { t } = useUiText();
 
 const props = defineProps<{ character: string }>();
 const emit = defineEmits<{
@@ -277,18 +279,17 @@ const status = useEchoPresetStatus(() => props.character);
 const sources = computed(() => [
   {
     key: "mine" as const,
-    title: "My presets",
+    title: t("echoes.presets.mine"),
     count: echoPresets.value?.length ?? 0,
-    description: "Echoes from your own inventory. Applying equips those exact echoes.",
+    description: t("echoes.presets.mineDescription"),
     activeClass: "border-primary bg-primary/5",
     iconClass: "bg-primary/15 text-primary",
   },
   {
     key: "community" as const,
-    title: "Theorycrafter builds",
+    title: t("echoes.presets.community"),
     count: defaultEchoPresets.value.length,
-    description:
-      "Recommended reference builds for this character. Applying fills your slots with idealized echoes, so your inventory isn't touched.",
+    description: t("echoes.presets.communityDescription"),
     activeClass: "border-accent bg-accent/5",
     iconClass: "bg-accent/15 text-accent",
   },
@@ -296,18 +297,18 @@ const sources = computed(() => [
 
 const currentTitle = computed(() => {
   const current = status.value;
-  if (current.kind === "empty") return "No echoes equipped";
-  if (current.kind === "unsaved") return "Unsaved build";
-  if (current.kind === "theorycrafter") return `Theorycrafter: ${current.name}`;
-  return `My preset: ${current.name}`;
+  if (current.kind === "empty") return t("echoes.presets.noEchoes");
+  if (current.kind === "unsaved") return t("echoes.presets.unsaved");
+  if (current.kind === "theorycrafter") return t("echoes.presets.theorycrafterName", { name: current.name });
+  return t("echoes.presets.myPresetName", { name: current.name });
 });
 
 const currentDetail = computed(() => {
   const current = status.value;
   if (current.kind === "edited") {
-    return `${current.changedSlots} ${current.changedSlots === 1 ? "echo" : "echoes"} changed since you applied it.`;
+    return t("echoes.presets.changed", { n: current.changedSlots }, current.changedSlots);
   }
-  if (current.kind === "theorycrafter" && current.author) return `by ${current.author}`;
+  if (current.kind === "theorycrafter" && current.author) return t("echoes.presets.by", { name: current.author });
   return null;
 });
 
@@ -320,7 +321,9 @@ const appliedPresetId = computed(() =>
 
 function equippedOnLabel(presetId: string) {
   const characters = inventoryStore.getEchoPresetCharacters(presetId) as string[];
-  return characters.length ? `Equipped on ${characters.join(", ")}` : "Not equipped";
+  return characters.length
+    ? t("echoes.presets.equippedOn", { names: listText(characters.map((key) => characterDisplayName(key))) })
+    : t("echoes.presets.notEquipped");
 }
 
 // Stable per-preset slot maps (keyed by presetId) so the card's preview

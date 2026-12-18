@@ -50,5 +50,9 @@
   "removeFavorite": "즐겨찾기에서 제거",
   "none": "없음",
   "page": "{n}페이지",
-  "closeBackdrop": "닫기"
+  "closeBackdrop": "닫기",
+  "save": "저장",
+  "cancel": "취소",
+  "reset": "초기화",
+  "clear": "지우기"
 }

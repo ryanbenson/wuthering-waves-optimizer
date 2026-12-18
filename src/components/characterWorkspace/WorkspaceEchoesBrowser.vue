@@ -208,6 +208,7 @@
 import { characterDisplayName } from "../../i18n/displayNames";
 import { echoStatText } from "../../i18n/ui/labels";
 import { useUiText } from "../../i18n/ui";
+import { formatNumber } from "../../i18n/formatNumber";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import {
@@ -519,7 +520,7 @@ watch(echoIndex, () => {
 
 function formatImpact(delta: EchoImpactDelta | null | undefined): string {
   if (!delta) return "";
-  return signedImpact(delta.delta, delta.pct).text;
+  return signedImpact(delta.delta, delta.pct, { format: formatNumber }).text;
 }
 
 function impactBadgeClasses(delta: EchoImpactDelta | null | undefined) {

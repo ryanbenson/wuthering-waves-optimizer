@@ -92,8 +92,12 @@ export function scaleResources(r: EchoResources, factor: number): EchoResources 
 }
 
 /** "142.6K", "1.2M": compact, for EXP and Shell Credits. */
-export function formatResourceAmount(amount: number): string {
+export function formatResourceAmount(
+  amount: number,
+  format: (value: number, options?: Intl.NumberFormatOptions) => string = (value, options) =>
+    value.toLocaleString("en-US", options),
+): string {
   const rounded = Math.round(amount);
-  if (rounded < 10000) return rounded.toLocaleString("en-US");
-  return rounded.toLocaleString("en-US", { notation: "compact", maximumFractionDigits: 1 });
+  if (rounded < 10000) return format(rounded);
+  return format(rounded, { notation: "compact", maximumFractionDigits: 1 });
 }

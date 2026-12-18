@@ -176,3 +176,9 @@ export function chartBucketText(bucket: string): string {
   const key = CHART_BUCKET_KEYS[bucket];
   return key ? uiText(`results.chart.bucket.${key}`) : bucket;
 }
+
+/** Items joined as a plain list: "A, B, C", or "A、B、C" in Japanese and Chinese. */
+export function listText(items: string[]): string {
+  const lang = contentLanguage();
+  return items.join(lang === "ja" || lang === "zh-Hans" || lang === "zh-Hant" ? "、" : ", ");
+}

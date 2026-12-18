@@ -4,19 +4,20 @@
     v-if="isFinished"
     class="rounded-xl bg-base-200 p-4 flex flex-col gap-3"
     data-test-echo-better-odds>
-    <h3 class="text-xs font-semibold uppercase tracking-wide opacity-60">Odds of a better echo</h3>
+    <h3 class="text-xs font-semibold uppercase tracking-wide opacity-60">{{ t("echoes.scoreOdds.betterTitle") }}</h3>
     <p class="text-sm" data-test-echo-score-percentile>
-      Substat Score for {{ characterName }}:
-      <span class="badge badge-sm border tabular-nums" :class="gradeBadge(score.grade)">
-        {{ score.grade }} {{ Math.round(score.percent) }}%</span>.
-      That's better than
-      <span class="font-semibold tabular-nums">{{ formatShare(percentile) }}</span>
-      of fresh echoes tuned to +25.
+      <template v-for="(part, i) in finishedParts" :key="i">
+        <span v-if="part.slot === 'badge'" class="badge badge-sm border tabular-nums" :class="gradeBadge(score.grade)">
+          {{ score.grade }} {{ formatNumber(Math.round(score.percent)) }}%</span
+        >
+        <span v-else-if="part.slot === 'share'" class="font-semibold tabular-nums">{{ formatShare(percentile) }}</span>
+        <template v-else>{{ part.text }}</template>
+      </template>
     </p>
 
     <div class="flex flex-col gap-1.5">
-      <span class="text-xs opacity-70">Better means</span>
-      <div class="flex flex-wrap gap-1.5" role="group" aria-label="What counts as a better echo">
+      <span class="text-xs opacity-70">{{ t("echoes.scoreOdds.betterMeans") }}</span>
+      <div class="flex flex-wrap gap-1.5" role="group" :aria-label="t('echoes.scoreOdds.betterMeansAria')">
         <button
           v-for="option in targetOptions"
           :key="option.key"
@@ -31,33 +32,31 @@
       </div>
     </div>
 
-    <p class="text-sm">A fresh +0 echo gets to {{ targetLabel }}:</p>
+    <p class="text-sm">{{ t("echoes.scoreOdds.freshGetsTo", { target: targetLabel }) }}</p>
     <div class="flex items-end gap-3 flex-wrap">
       <span class="text-4xl font-semibold leading-none tabular-nums" data-test-echo-better-odds-chance>
-        {{ formatTuningChance(freshOdds.chance) }}
+        {{ chanceText(freshOdds.chance) }}
       </span>
       <div class="flex flex-col gap-0.5 pb-0.5">
         <span class="text-sm font-semibold" :class="betterVerdictClass">{{ betterVerdictLabel }}</span>
-        <span class="text-xs opacity-70">{{ oneInLabel(freshOdds.chance, "fresh echoes") }}</span>
+        <span class="text-xs opacity-70">{{ oneInLabel(freshOdds.chance, "fresh") }}</span>
       </div>
     </div>
     <div v-if="freshOdds.chance > 0" class="grid grid-cols-2 gap-2 text-sm">
       <div class="flex flex-col gap-0.5">
-        <span class="text-xs opacity-70">Coin-flip odds by</span>
+        <span class="text-xs opacity-70">{{ t("echoes.scoreOdds.coinFlip") }}</span>
         <span class="tabular-nums">{{ formatEchoCount(echoesForConfidence(freshOdds.chance, 0.5)) }}</span>
       </div>
       <div class="flex flex-col gap-0.5">
-        <span class="text-xs opacity-70">90% sure by</span>
+        <span class="text-xs opacity-70">{{ t("echoes.scoreOdds.sure90") }}</span>
         <span class="tabular-nums">{{ formatEchoCount(echoesForConfidence(freshOdds.chance, 0.9)) }}</span>
       </div>
     </div>
     <div v-if="freshOdds.chance > 0" class="flex flex-col gap-1" data-test-echo-better-odds-cost>
-      <span class="text-xs opacity-70">Resources to find one</span>
+      <span class="text-xs opacity-70">{{ t("echoes.scoreOdds.resourcesToFind") }}</span>
       <EchoResourceCostTable :rows="betterCostRows" />
       <span class="text-xs opacity-60">
-        Each fresh echo is tuned until it reaches {{ targetLabel }} or can't, so most stop early.
-        Feeding a leveled echo into the next returns {{ FEED_EXP_PERCENT }}% of its EXP and
-        {{ FEED_TUNER_PERCENT }}% of its tuners. Shell Credits aren't returned.
+        {{ t("echoes.scoreOdds.feedNote", { target: targetLabel, exp: FEED_EXP_PERCENT, tuners: FEED_TUNER_PERCENT }) }}
       </span>
     </div>
     <p class="text-xs opacity-70" data-test-echo-score-explainer>
@@ -67,7 +66,7 @@
         class="link link-primary"
         data-test-echo-tune-odds-edit-weights
         @click="emit('edit-weights')">
-        Edit weights
+        {{ t("echoes.scoreOdds.editWeights") }}
       </button>
     </p>
   </section>
@@ -75,19 +74,21 @@
   <!-- A partly tuned echo: where it can finish, against a fresh one. -->
   <template v-else>
     <section class="rounded-xl bg-base-200 p-4 flex flex-col gap-3" data-test-echo-score-odds>
-      <h3 class="text-xs font-semibold uppercase tracking-wide opacity-60">Where this echo can finish</h3>
+      <h3 class="text-xs font-semibold uppercase tracking-wide opacity-60">{{ t("echoes.scoreOdds.whereFinish") }}</h3>
       <p class="text-sm">
-        Substat Score for {{ characterName }} so far:
-        <span class="badge badge-sm border tabular-nums" :class="gradeBadge(score.grade)">
-          {{ score.grade }} {{ Math.round(score.percent) }}%</span>
-        with {{ tuned.length }} of {{ ECHO_SUBSTAT_SLOTS }} substats. Pick the grade you're after:
+        <template v-for="(part, i) in soFarParts" :key="i">
+          <span v-if="part.slot === 'badge'" class="badge badge-sm border tabular-nums" :class="gradeBadge(score.grade)">
+            {{ score.grade }} {{ formatNumber(Math.round(score.percent)) }}%</span
+          >
+          <template v-else>{{ part.text }}</template>
+        </template>
       </p>
       <table class="w-full text-sm">
         <thead>
           <tr class="text-xs opacity-60">
-            <th class="text-left font-normal pb-1">Finishes at</th>
-            <th class="text-right font-normal pb-1 pl-2">This echo</th>
-            <th class="text-right font-normal pb-1 pl-2">A fresh echo</th>
+            <th class="text-left font-normal pb-1">{{ t("echoes.scoreOdds.finishesAt") }}</th>
+            <th class="text-right font-normal pb-1 pl-2">{{ t("echoes.scoreOdds.thisEcho") }}</th>
+            <th class="text-right font-normal pb-1 pl-2">{{ t("echoes.scoreOdds.freshEcho") }}</th>
           </tr>
         </thead>
         <tbody>
@@ -101,21 +102,21 @@
             <td class="py-1 pl-1">
               <button type="button" class="flex items-center gap-1.5" :aria-pressed="option.key === targetKey">
                 <span class="badge badge-sm border" :class="gradeBadge(option.key)">{{ option.key }}</span>
-                <span class="opacity-80">or higher</span>
+                <span class="opacity-80">{{ t("echoes.scoreOdds.orHigher") }}</span>
               </button>
             </td>
-            <td class="text-right tabular-nums pl-2">{{ formatTuningChance(option.echoChance ?? 0) }}</td>
-            <td class="text-right tabular-nums pl-2 pr-1">{{ formatTuningChance(option.freshChance) }}</td>
+            <td class="text-right tabular-nums pl-2">{{ chanceText(option.echoChance ?? 0) }}</td>
+            <td class="text-right tabular-nums pl-2 pr-1">{{ chanceText(option.freshChance) }}</td>
           </tr>
         </tbody>
       </table>
       <div v-if="echoOdds" class="flex items-end gap-3 flex-wrap">
         <span class="text-4xl font-semibold leading-none tabular-nums" data-test-echo-score-chance>
-          {{ formatTuningChance(echoOdds.chance) }}
+          {{ chanceText(echoOdds.chance) }}
         </span>
         <div class="flex flex-col gap-0.5 pb-0.5">
           <span class="text-sm font-semibold" :class="verdictClass">{{ verdictLabel }}</span>
-          <span class="text-xs opacity-70">to reach {{ targetLabel }} · {{ oneInLabel(echoOdds.chance, "echoes like this") }}</span>
+          <span class="text-xs opacity-70">{{ t("echoes.scoreOdds.toReach", { target: targetLabel, oneIn: oneInLabel(echoOdds.chance, "likeThis") }) }}</span>
         </div>
       </div>
     </section>
@@ -134,8 +135,7 @@
     <section v-if="echoOdds && echoOdds.chance > 0" class="flex flex-col gap-1.5" data-test-echo-score-cost>
       <EchoResourceCostTable :rows="unfinishedCostRows" />
       <span class="text-xs opacity-60">
-        Tuning stops once an echo reaches {{ targetLabel }} or can't. Fresh echoes feed each miss into
-        the next ({{ FEED_EXP_PERCENT }}% of EXP and {{ FEED_TUNER_PERCENT }}% of tuners back).
+        {{ t("echoes.scoreOdds.unfinishedNote", { target: targetLabel, exp: FEED_EXP_PERCENT, tuners: FEED_TUNER_PERCENT }) }}
       </span>
     </section>
 
@@ -146,13 +146,17 @@
         class="link link-primary"
         data-test-echo-tune-odds-edit-weights
         @click="emit('edit-weights')">
-        Edit weights
+        {{ t("echoes.scoreOdds.editWeights") }}
       </button>
     </p>
   </template>
 </template>
 
 <script setup lang="ts">
+import { formatNumber } from "../i18n/formatNumber";
+import { messageParts } from "../i18n/ui/messageParts";
+import { chanceText, oneInText, tuningVerdictText } from "../i18n/ui/echoOdds";
+import { useUiText } from "../i18n/ui";
 // The build's Odds (EchoTuneOddsTab, build context): the echo judged by
 // the build character's Substat Score, by grade. "Better" is a grade the
 // user can pick — by default the next one up. See useEchoScoreOdds and
@@ -162,14 +166,14 @@ import { FEED_EXP_REFUND, FEED_TUNER_REFUND } from "../echoes/levelingCost";
 import {
   ECHO_SUBSTAT_SLOTS,
   echoesForConfidence,
-  formatTuningChance,
   getTuningVerdict,
-  tuningVerdictLabels,
   type TunedSubstats,
 } from "../echoes/tuningOdds";
 import { getRatingBadgeClasses } from "../composables/useEchoRating";
 import { SCORE_GRADE_COLORS, useEchoScoreOdds } from "../composables/useEchoScoreOdds";
 import EchoResourceCostTable, { type EchoResourceCostRow } from "./EchoResourceCostTable.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "EchoScoreOdds" });
 
@@ -203,33 +207,47 @@ function gradeBadge(grade: string): string[] {
   return getRatingBadgeClasses(SCORE_GRADE_COLORS[grade] ?? "white");
 }
 
-const explainer = computed(
-  () =>
-    `Substat Score adds up each substat's roll, weighted by ${characterName.value}'s priorities, ` +
-    `against ${characterName.value}'s ideal echo, so one high roll on a top stat can outweigh two weaker ones. ` +
-    "Better means a higher total, not every stat higher. Main stat and set aren't counted.",
+const explainer = computed(() => t("echoes.scoreOdds.explainer", { name: characterName.value }));
+
+// The two sentences around the styled score badge (and share), in each language's word order.
+const finishedParts = computed(() =>
+  messageParts((values) => t("echoes.scoreOdds.finished", values), ["badge", "share"], {
+    name: characterName.value,
+  }),
+);
+const soFarParts = computed(() =>
+  messageParts((values) => t("echoes.scoreOdds.soFar", values), ["badge"], {
+    name: characterName.value,
+    n: tuned.value.length,
+    total: ECHO_SUBSTAT_SLOTS,
+  }),
 );
 
 function formatShare(share: number): string {
   const pct = share * 100;
-  if (pct >= 99.95) return "99.9%";
-  return pct >= 10 ? `${Math.floor(pct)}%` : `${pct.toFixed(1)}%`;
+  if (pct >= 99.95) return `${formatNumber(99.9)}%`;
+  return pct >= 10
+    ? `${formatNumber(Math.floor(pct))}%`
+    : `${formatNumber(pct, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
 }
 
-function oneInLabel(chance: number, noun: string): string {
-  if (chance >= 1) return `every one of the ${noun}`;
-  if (chance <= 0) return "no rolls left get there";
-  return `about 1 in ${Math.round(1 / chance).toLocaleString("en-US")} ${noun}`;
+function oneInLabel(chance: number, kind: "fresh" | "likeThis"): string {
+  if (chance >= 1) return kind === "fresh" ? t("echoes.scoreOdds.everyFresh") : t("echoes.tuneOdds.everyEcho");
+  if (chance <= 0) return t("echoes.scoreOdds.noRolls");
+  const n = oneInText(chance);
+  return kind === "fresh" ? t("echoes.scoreOdds.aboutFresh", { n }) : t("echoes.tuneOdds.aboutOneIn", { n });
 }
 
 function formatEchoCount(count: number): string {
-  if (!Number.isFinite(count)) return "never";
-  return count === 1 ? "1 echo" : `${count.toLocaleString("en-US")} echoes`;
+  if (!Number.isFinite(count)) return t("echoes.scoreOdds.never");
+  return t("echoes.scoreOdds.echoCount", { n: formatNumber(count) }, count);
 }
 
 // A finished echo that's hard to beat is good news, so rare reads green.
 const betterVerdictLabel = computed(() =>
-  freshOdds.value.chance <= 0 ? "Can't be beaten" : tuningVerdictLabels[getTuningVerdict(freshOdds.value.chance)],
+  freshOdds.value.chance <= 0
+    ? t("echoes.scoreOdds.cantBeBeaten")
+    : tuningVerdictText(getTuningVerdict(freshOdds.value.chance)),
 );
 const betterVerdictClass = computed(() => {
   if (freshOdds.value.chance <= 0) return "text-success";
@@ -243,9 +261,9 @@ const betterVerdictClass = computed(() => {
 
 const verdictLabel = computed(() => {
   const chance = echoOdds.value?.chance ?? 0;
-  if (chance >= 1) return "Already there";
-  if (chance <= 0) return "Not possible";
-  return tuningVerdictLabels[getTuningVerdict(chance)];
+  if (chance >= 1) return t("echoes.scoreOdds.alreadyThere");
+  if (chance <= 0) return t("echoes.tuneOdds.notPossible");
+  return tuningVerdictText(getTuningVerdict(chance));
 });
 const verdictClass = computed(() => {
   const chance = echoOdds.value?.chance ?? 0;
@@ -260,21 +278,21 @@ const verdictClass = computed(() => {
 });
 
 const betterCostRows = computed<EchoResourceCostRow[]>(() => [
-  { key: "each", label: "Each fresh echo, on average", resources: freshResources.value.perAttempt },
-  { key: "per-better", label: "Per better echo", resources: freshResources.value.perSuccess },
+  { key: "each", label: t("echoes.scoreOdds.costEach"), resources: freshResources.value.perAttempt },
+  { key: "per-better", label: t("echoes.scoreOdds.costPerBetter"), resources: freshResources.value.perSuccess },
   {
     key: "per-better-fed",
-    label: "Feeding the misses back",
+    label: t("echoes.scoreOdds.costFed"),
     resources: freshResources.value.perSuccessFed,
     emphasis: true,
   },
 ]);
 
 const unfinishedCostRows = computed<EchoResourceCostRow[]>(() => [
-  { key: "from-here", label: "This echo, on average from here", resources: echoResourcesFromHere.value },
+  { key: "from-here", label: t("echoes.scoreOdds.costThisFromHere"), resources: echoResourcesFromHere.value },
   {
     key: "fresh-per-success",
-    label: "Fresh echoes, per success",
+    label: t("echoes.scoreOdds.costFreshPerSuccess"),
     resources: freshResources.value.perSuccessFed,
   },
 ]);
@@ -282,24 +300,24 @@ const unfinishedCostRows = computed<EchoResourceCostRow[]>(() => [
 const adviceTitle = computed(
   () =>
     ({
-      met: `Already ${targetLabel.value}`,
-      impossible: `This echo can't reach ${targetLabel.value}`,
-      keep: "Keep tuning this one",
-      "fresh-better": "A fresh echo is the better bet",
+      met: t("echoes.scoreOdds.advice.already", { target: targetLabel.value }),
+      impossible: t("echoes.scoreOdds.advice.cantReach", { target: targetLabel.value }),
+      keep: t("echoes.tuneOdds.advice.keep"),
+      "fresh-better": t("echoes.tuneOdds.advice.freshBetter"),
     })[advice.value ?? "keep"],
 );
 const adviceBody = computed(() => {
-  const fresh = formatTuningChance(freshOdds.value.chance);
-  const mine = formatTuningChance(echoOdds.value?.chance ?? 0);
+  const fresh = chanceText(freshOdds.value.chance);
+  const mine = chanceText(echoOdds.value?.chance ?? 0);
   switch (advice.value) {
     case "met":
-      return "Substats only add to the score, so it can't drop below that.";
+      return t("echoes.scoreOdds.adviceBody.met");
     case "impossible":
-      return `Even top rolls on the tunes left fall short. A fresh +0 echo gets there ${fresh} of the time.`;
+      return t("echoes.scoreOdds.adviceBody.impossible", { fresh });
     case "keep":
-      return `It reaches ${targetLabel.value} ${mine} of the time, against ${fresh} for a fresh +0 echo.`;
+      return t("echoes.scoreOdds.adviceBody.keep", { target: targetLabel.value, mine, fresh });
     case "fresh-better":
-      return `A fresh +0 echo reaches ${targetLabel.value} ${fresh} of the time, more than this one's ${mine}.`;
+      return t("echoes.scoreOdds.adviceBody.freshBetter", { target: targetLabel.value, mine, fresh });
     default:
       return "";
   }

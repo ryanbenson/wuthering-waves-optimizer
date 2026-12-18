@@ -69,7 +69,7 @@
       class="menu-title flex flex-col gap-1 font-normal text-base-content"
       data-test-echoes-presets-status>
       <span class="text-xs font-semibold uppercase tracking-wide opacity-60">
-        Current echoes
+        {{ t("echoes.presets.current") }}
       </span>
       <span class="flex min-w-0 items-center gap-2">
         <span
@@ -154,9 +154,9 @@
           <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" />
         </svg>
         <span class="flex flex-1 flex-col items-start">
-          <span class="font-semibold">Browse all presets</span>
+          <span class="font-semibold">{{ t("echoes.presets.menu.browseAll") }}</span>
           <span class="text-xs opacity-60">
-            {{ savedCount }} yours · {{ communityCount }} theorycrafter
+            {{ t("echoes.presets.menu.counts", { saved: savedCount, community: communityCount }) }}
           </span>
         </span>
         <svg
@@ -188,16 +188,19 @@
           <circle cx="12" cy="12" r="10" />
           <path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01" />
         </svg>
-        How presets work
+        {{ t("echoes.presets.howItWorks") }}
       </button>
     </li>
   </AppOverflowMenu>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import AppOverflowMenu from "./AppOverflowMenu.vue";
 import type { EchoPresetStatus } from "../echoes/presetStatus";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   status: EchoPresetStatus;
@@ -232,7 +235,7 @@ const actions = computed<MenuAction[]>(() => {
       return [
         {
           event: "save",
-          label: "Save current echoes as preset",
+          label: t("echoes.presets.menu.saveCurrent"),
           dataTest: "data-test-echoes-presets-save",
           icon: ICON_PLUS,
         },
@@ -241,19 +244,19 @@ const actions = computed<MenuAction[]>(() => {
       return [
         {
           event: "update",
-          label: "Update preset with these echoes",
+          label: t("echoes.presets.menu.update"),
           dataTest: "data-test-echoes-presets-update",
           icon: ICON_REFRESH,
         },
         {
           event: "save",
-          label: "Save as new preset",
+          label: t("echoes.presets.menu.saveNew"),
           dataTest: "data-test-echoes-presets-save",
           icon: ICON_COPY,
         },
         {
           event: "revert",
-          label: "Revert to preset",
+          label: t("echoes.presets.menu.revert"),
           dataTest: "data-test-echoes-presets-revert",
           icon: ICON_UNDO,
         },
@@ -262,7 +265,7 @@ const actions = computed<MenuAction[]>(() => {
       return [
         {
           event: "save",
-          label: "Save a copy as a new preset",
+          label: t("echoes.presets.menu.saveCopy"),
           dataTest: "data-test-echoes-presets-save",
           icon: ICON_COPY,
         },
@@ -271,7 +274,7 @@ const actions = computed<MenuAction[]>(() => {
       return [
         {
           event: "save",
-          label: "Save to my presets",
+          label: t("echoes.presets.menu.saveToMine"),
           dataTest: "data-test-echoes-presets-save",
           icon: ICON_PLUS,
         },
@@ -304,13 +307,13 @@ const presetName = computed(() =>
   "name" in props.status ? props.status.name : null,
 );
 
-const buttonLabel = computed(() => presetName.value ?? "Presets");
+const buttonLabel = computed(() => presetName.value ?? t("echoes.presets.menu.button"));
 
 const ariaLabel = computed(() => {
   if (props.status.kind === "edited")
-    return `Presets: ${presetName.value}, changed since applied`;
-  if (presetName.value) return `Presets: ${presetName.value}`;
-  return "Presets";
+    return t("echoes.presets.menu.ariaChanged", { name: presetName.value });
+  if (presetName.value) return t("echoes.presets.menu.ariaName", { name: presetName.value });
+  return t("echoes.presets.menu.button");
 });
 
 const iconClass = computed(() => {
@@ -320,14 +323,14 @@ const iconClass = computed(() => {
 });
 
 const chipLabel = computed(() => {
-  if (hasPreset.value) return "My preset";
-  if (props.status.kind === "theorycrafter") return "Theorycrafter";
+  if (hasPreset.value) return t("echoes.presets.menu.myPreset");
+  if (props.status.kind === "theorycrafter") return t("echoes.presets.menu.theorycrafter");
   return null;
 });
 
 const statusTitle = computed(() => {
-  if (props.status.kind === "empty") return "No echoes equipped";
-  if (props.status.kind === "unsaved") return "Unsaved build";
+  if (props.status.kind === "empty") return t("echoes.presets.noEchoes");
+  if (props.status.kind === "unsaved") return t("echoes.presets.unsaved");
   return presetName.value;
 });
 
@@ -335,13 +338,13 @@ const statusDetail = computed(() => {
   const status = props.status;
   switch (status.kind) {
     case "empty":
-      return "Apply one of your presets or a theorycrafter build to fill all five slots at once.";
+      return t("echoes.presets.menu.emptyDetail");
     case "unsaved":
-      return "Save these five echoes to switch back to them later, or reuse them on another character.";
+      return t("echoes.presets.menu.unsavedDetail");
     case "active":
-      return "Matches your current echoes.";
+      return t("echoes.presets.menu.activeDetail");
     case "edited":
-      return `${status.changedSlots} ${status.changedSlots === 1 ? "echo" : "echoes"} changed since you applied it.`;
+      return t("echoes.presets.changed", { n: status.changedSlots }, status.changedSlots);
     default:
       return "";
   }

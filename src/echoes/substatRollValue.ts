@@ -210,22 +210,34 @@ export async function estimateSubstatRollValues(
 }
 
 /** "+2,987", shortened from 100K up so a rotation's total fits a cell ("+123K", "+1.23M"). */
-export function formatRollGain(delta: number): string {
+/** Writes a number; English by default. Screens pass `formatNumber` (src/i18n) for the language showing. */
+export type NumberFormat = (value: number, options?: Intl.NumberFormatOptions) => string;
+const formatEnglish: NumberFormat = (value, options) => value.toLocaleString("en-US", options);
+
+export function formatRollGain(delta: number, format: NumberFormat = formatEnglish): string {
   const sign = delta < 0 ? "−" : "+";
   const abs = Math.abs(delta);
-  if (abs >= 1_000_000) return `${sign}${(abs / 1_000_000).toFixed(2)}M`;
-  if (abs >= 100_000) return `${sign}${Math.round(abs / 1000)}K`;
-  return `${sign}${Math.round(abs).toLocaleString("en-US")}`;
+  if (abs >= 1_000_000) return `${sign}${format(abs / 1_000_000, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}M`;
+  if (abs >= 100_000) return `${sign}${format(Math.round(abs / 1000))}K`;
+  return `${sign}${format(Math.round(abs))}`;
 }
 
 /** A roll size for display: "7.5%" for percent stats, "44" for flat ones. */
-export function formatRollSize(key: string, value: number): string {
-  return isFlatSubstat(key) ? String(Math.round(value)) : `${Number(value.toFixed(1))}%`;
+export function formatRollSize(key: string, value: number, format: NumberFormat = formatEnglish): string {
+  return isFlatSubstat(key)
+    ? format(Math.round(value), { useGrouping: false })
+    : `${format(Number(value.toFixed(1)), { maximumFractionDigits: 1 })}%`;
 }
 
 /** How often the top roll drops, as a plain chance: "3 in 100", or "1 in 250" when rarer than 1 in 100. */
 export function formatTopRollChance(chance: number): string {
-  if (!(chance > 0)) return "";
-  if (chance * 100 >= 0.5) return `${Math.round(chance * 100)} in 100`;
-  return `1 in ${Math.round(1 / chance)}`;
+  const parts = topRollChanceParts(chance);
+  return parts ? `${parts.count} in ${parts.outOf}` : "";
+}
+
+/** The two numbers of `formatTopRollChance`, for screens that word it in another language. */
+export function topRollChanceParts(chance: number): { count: number; outOf: number } | null {
+  if (!(chance > 0)) return null;
+  if (chance * 100 >= 0.5) return { count: Math.round(chance * 100), outOf: 100 };
+  return { count: 1, outOf: Math.round(1 / chance) };
 }

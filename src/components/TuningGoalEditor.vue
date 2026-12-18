@@ -10,7 +10,7 @@
         :aria-pressed="activePresetKey === preset.key"
         :data-test-tuning-goal-preset="preset.key"
         @click="emit('update:modelValue', preset.goal.map((l) => ({ ...l })))">
-        {{ preset.label }}
+        {{ tuningGoalPresetText(preset.key, preset.label) }}
       </button>
       <button
         type="button"
@@ -18,7 +18,7 @@
         :disabled="!modelValue.length"
         data-test-tuning-goal-clear
         @click="emit('update:modelValue', [])">
-        Clear
+        {{ t("common.clear") }}
       </button>
     </div>
 
@@ -27,13 +27,13 @@
       :key="line.stat"
       class="flex items-center gap-2"
       :data-test-tuning-goal-line="line.stat">
-      <span class="text-sm flex-1 min-w-0 truncate">{{ getReadableSubStatLabel(line.stat) }}</span>
+      <span class="text-sm flex-1 min-w-0 truncate">{{ echoStatText(line.stat) }}</span>
       <select
         class="select select-bordered select-sm w-40"
-        :aria-label="`Lowest ${getReadableSubStatLabel(line.stat)} roll you'd accept`"
+        :aria-label="t('echoes.goal.minAria', { stat: echoStatText(line.stat) })"
         :value="line.min == null ? '' : String(line.min)"
         @change="setMin(line.stat, ($event.target as HTMLSelectElement).value)">
-        <option value="">Any roll</option>
+        <option value="">{{ t("echoes.goal.anyRoll") }}</option>
         <option v-for="option in getMinOptions(line.stat)" :key="option.value" :value="String(option.value)">
           ≥ {{ option.label }} · {{ option.chance }}
         </option>
@@ -41,7 +41,7 @@
       <button
         type="button"
         class="btn btn-xs btn-ghost btn-square"
-        :aria-label="`Remove ${getReadableSubStatLabel(line.stat)}`"
+        :aria-label="t('echoes.goal.remove', { stat: echoStatText(line.stat) })"
         @click="removeLine(line.stat)">
         <svg xmlns="http://www.w3.org/2000/svg" class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
           <path stroke-linecap="round" stroke-width="2" d="M6 6l12 12M18 6 6 18" />
@@ -52,31 +52,34 @@
     <select
       v-if="modelValue.length < ECHO_SUBSTAT_SLOTS"
       class="select select-bordered select-sm"
-      aria-label="Add a substat to the goal"
+      :aria-label="t('echoes.goal.addAria')"
       data-test-tuning-goal-add
       value=""
       @change="addLine($event)">
-      <option value="" disabled>Add a substat…</option>
+      <option value="" disabled>{{ t("echoes.goal.add") }}</option>
       <option v-for="stat in addableStats" :key="stat" :value="stat">
-        {{ getReadableSubStatLabel(stat) }}
+        {{ echoStatText(stat) }}
       </option>
     </select>
   </div>
 </template>
 
 <script setup lang="ts">
+import { echoStatText } from "../i18n/ui/labels";
+import { chanceText, substatRollText, tuningGoalPresetText } from "../i18n/ui/echoOdds";
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
-import { getReadableSubStatLabel, subStats, subStatsTable } from "../echoes/stats";
+import { subStats, subStatsTable } from "../echoes/stats";
 import {
   ECHO_SUBSTAT_SLOTS,
   TUNING_GOAL_PRESETS,
-  formatSubstatRoll,
-  formatTuningChance,
   getTuningGoalKey,
   rollChanceAtLeast,
   type TuningGoal,
   type TuningGoalPresetOption,
 } from "../echoes/tuningOdds";
+
+const { t } = useUiText();
 
 defineOptions({ name: "TuningGoalEditor" });
 
@@ -105,8 +108,8 @@ function getMinOptions(stat: string) {
   // The lowest tier is the same as "Any roll", so start from the second.
   return (subStatsTable[stat] ?? []).slice(1).map((value) => ({
     value,
-    label: formatSubstatRoll(stat, value),
-    chance: formatTuningChance(rollChanceAtLeast(stat, value)),
+    label: substatRollText(stat, value),
+    chance: chanceText(rollChanceAtLeast(stat, value)),
   }));
 }
 
