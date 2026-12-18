@@ -570,6 +570,15 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-info-credits]").should("contain.text", "開発者");
   });
 
+  it("shows the Convene odds page in Japanese", () => {
+    visit("/convene", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.get("[data-test-convene-intro]").should("contain.text", "ガチャの確率");
+    cy.get("[data-test-convene-method]").should("contain.text", "確率の計算方法");
+    cy.get("[data-test-convene-astrite]").clear().type("16000");
+    cy.contains("目標に届く確率").should("be.visible");
+    cy.contains("各段階の確率").should("be.visible");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");
