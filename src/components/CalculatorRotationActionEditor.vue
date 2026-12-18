@@ -46,11 +46,7 @@
         class="badge badge-xs"
         :class="syncState === 'synced' ? 'badge-ghost' : 'badge-warning'"
         :data-test-rotation-action-sync-status="action.id"
-        v-tooltip="
-          syncState === 'synced'
-            ? 'This action follows the character\'s current buff settings automatically'
-            : 'This action has its own buff overrides — changing the character\'s buffs won\'t affect the fields you\'ve customized here (everything else still follows the character)'
-        ">
+        v-tooltip="syncState === 'synced' ? t('rotations.action.syncedTitle') : t('rotations.action.customTitle')">
         {{ badgeText }}
       </span>
       <button

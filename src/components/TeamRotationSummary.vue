@@ -6,7 +6,7 @@
         class="btn btn-ghost btn-sm"
         data-test-team-rotation-summary-back
         @click="emit('back')">
-        ← Back to Team
+        {{ t("teamRotations.backToTeam") }}
       </button>
       <h2 class="text-xl font-semibold truncate">{{ team.name }}</h2>
       <div class="flex -space-x-2">
@@ -23,48 +23,48 @@
       class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-6"
       data-test-team-rotation-summary-stats>
       <div class="card bg-base-200 p-3">
-        <div class="text-xs opacity-70 mb-1">Total DMG</div>
-        <div class="text-sm">Normal: {{ displayDamage(result.total.normalDamage ?? 0).toLocaleString() }}</div>
-        <div class="text-sm">Average: {{ displayDamage(result.total.avgDamage ?? 0).toLocaleString() }}</div>
-        <div class="text-sm">Crit: {{ displayDamage(result.total.critDamage ?? 0).toLocaleString() }}</div>
+        <div class="text-xs opacity-70 mb-1">{{ t("teamRotations.totalDmg") }}</div>
+        <div class="text-sm">{{ t("teamRotations.damageNormal", { n: formatInt(displayDamage(result.total.normalDamage ?? 0)) }) }}</div>
+        <div class="text-sm">{{ t("teamRotations.damageAverage", { n: formatInt(displayDamage(result.total.avgDamage ?? 0)) }) }}</div>
+        <div class="text-sm">{{ t("teamRotations.damageCrit", { n: formatInt(displayDamage(result.total.critDamage ?? 0)) }) }}</div>
       </div>
       <div class="card bg-base-200 p-3 gap-2" data-test-team-rotation-summary-dps>
         <template v-if="dpsReadings.length">
           <div v-for="reading in dpsReadings" :key="reading.source" :data-test-team-rotation-summary-dps-reading="reading.source">
-            <div class="text-xs opacity-70 mb-1">{{ reading.label }}</div>
-            <div class="text-sm">Normal: {{ displayDamage(reading.dps.normal).toLocaleString() }}</div>
-            <div class="text-sm">Average: {{ displayDamage(reading.dps.avg).toLocaleString() }}</div>
-            <div class="text-sm">Crit: {{ displayDamage(reading.dps.crit).toLocaleString() }}</div>
+            <div class="text-xs opacity-70 mb-1">{{ dpsReadingText(reading) }}</div>
+            <div class="text-sm">{{ t("teamRotations.damageNormal", { n: formatInt(displayDamage(reading.dps.normal)) }) }}</div>
+            <div class="text-sm">{{ t("teamRotations.damageAverage", { n: formatInt(displayDamage(reading.dps.avg)) }) }}</div>
+            <div class="text-sm">{{ t("teamRotations.damageCrit", { n: formatInt(displayDamage(reading.dps.crit)) }) }}</div>
           </div>
           <FrameDataNote v-if="frameLength && frameLength.gameFrames > 0" :missing="frameLength.missing" />
         </template>
         <template v-else>
-          <div class="text-xs opacity-70 mb-1">DPS</div>
-          <div class="text-sm opacity-70">Set the team's duration to see DPS.</div>
+          <div class="text-xs opacity-70 mb-1">{{ t("teamRotations.summary.dps") }}</div>
+          <div class="text-sm opacity-70">{{ t("teamRotations.summary.setDuration") }}</div>
         </template>
       </div>
       <div class="card bg-base-200 p-3" data-test-team-rotation-summary-strongest-hit>
-        <div class="text-xs opacity-70 mb-1">Strongest Hit</div>
-        <div class="text-sm">Normal: {{ displayDamage(strongestHit.normal).toLocaleString() }}</div>
-        <div class="text-sm">Average: {{ displayDamage(strongestHit.avg).toLocaleString() }}</div>
-        <div class="text-sm">Crit: {{ displayDamage(strongestHit.crit).toLocaleString() }}</div>
+        <div class="text-xs opacity-70 mb-1">{{ t("rotations.strongestHit") }}</div>
+        <div class="text-sm">{{ t("teamRotations.damageNormal", { n: formatInt(displayDamage(strongestHit.normal)) }) }}</div>
+        <div class="text-sm">{{ t("teamRotations.damageAverage", { n: formatInt(displayDamage(strongestHit.avg)) }) }}</div>
+        <div class="text-sm">{{ t("teamRotations.damageCrit", { n: formatInt(displayDamage(strongestHit.crit)) }) }}</div>
         <div v-if="strongestHit.strongestAction" class="text-xs opacity-60 mt-1 truncate">
           {{ displayName(strongestHit.strongestAction.characterId) }} —
           {{ kitAttack(strongestHit.strongestAction.characterId, strongestHit.strongestAction.attack.key, strongestHit.strongestAction.attack.label) }}
         </div>
       </div>
       <div v-if="result.total.healing" class="card bg-base-200 p-3">
-        <div class="text-xs opacity-70 mb-1">Total Healing</div>
-        <div class="text-sm">{{ displayDamage(result.total.healing).toLocaleString() }}</div>
+        <div class="text-xs opacity-70 mb-1">{{ t("results.totalHealing") }}</div>
+        <div class="text-sm">{{ formatInt(displayDamage(result.total.healing)) }}</div>
       </div>
       <div v-if="result.total.shield" class="card bg-base-200 p-3">
-        <div class="text-xs opacity-70 mb-1">Total Shield</div>
-        <div class="text-sm">{{ displayDamage(result.total.shield).toLocaleString() }}</div>
+        <div class="text-xs opacity-70 mb-1">{{ t("results.totalShield") }}</div>
+        <div class="text-sm">{{ formatInt(displayDamage(result.total.shield)) }}</div>
       </div>
     </div>
 
     <div class="flex items-center justify-end gap-2 mb-2">
-      <span class="text-xs opacity-70">Chart damage:</span>
+      <span class="text-xs opacity-70">{{ t("teamRotations.summary.chartDamage") }}</span>
       <div class="join" data-test-team-rotation-summary-chart-metric>
         <button
           v-for="option in CHART_DAMAGE_METRIC_OPTIONS"
@@ -80,27 +80,27 @@
     </div>
 
     <p v-if="frameTimeline" class="text-xs opacity-70 mb-2" data-test-team-rotation-summary-frame-timeline>
-      Charts are timed from frame data, so each action sits where it lands in the rotation.
+      {{ t("teamRotations.summary.framesNote") }}
       <FrameDataNote :missing="frameTimeline.timing.missing.length" />
     </p>
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-6">
       <div class="card bg-base-200 p-4">
-        <h3 class="font-semibold mb-2">Damage Over Time</h3>
+        <h3 class="font-semibold mb-2">{{ t("teamRotations.summary.damageOverTime") }}</h3>
         <TeamRotationTimelineChart :points="timeline" :duration="chartDuration" />
       </div>
       <div class="card bg-base-200 p-4">
-        <h3 class="font-semibold mb-2">Damage Over Time by Character</h3>
+        <h3 class="font-semibold mb-2">{{ t("teamRotations.summary.damageOverTimeByCharacter") }}</h3>
         <TeamRotationCharacterTimelineChart :points="timeline" :metric="damageMetric" />
       </div>
     </div>
 
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-6">
       <div class="card bg-base-200 p-4">
-        <h3 class="font-semibold mb-2">Damage by Character</h3>
+        <h3 class="font-semibold mb-2">{{ t("teamRotations.summary.damageByCharacter") }}</h3>
         <TeamRotationDamageChart :per-character="result.perCharacter" :metric="damageMetric" />
       </div>
       <div class="card bg-base-200 p-4">
-        <h3 class="font-semibold mb-2">Cumulative Damage by Character</h3>
+        <h3 class="font-semibold mb-2">{{ t("teamRotations.summary.cumulativeByCharacter") }}</h3>
         <TeamRotationCumulativeDamageChart :points="timeline" :metric="damageMetric" />
       </div>
     </div>
@@ -127,34 +127,34 @@
             :name-key="weaponInfoForSlot[slot]!.nameKey"
             :rarity="weaponInfoForSlot[slot]!.rarity">
             <div class="text-sm opacity-70">
-              Refinement {{ weaponInfoForSlot[slot]!.refinement }}
+              {{ t("teamRotations.summary.refinement", { n: weaponInfoForSlot[slot]!.refinement }) }}
             </div>
           </CalculatorWeaponCard>
 
           <div v-if="slotStats[slot]" class="grid grid-cols-3 gap-x-2 gap-y-1 text-sm">
             <div class="flex items-center gap-1" data-test-team-rotation-summary-slot-stat="hp">
               <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/hp.png" class="size-4" />
-              <span>{{ displayInt(slotStats[slot]!.totalHp) }}</span>
+              <span>{{ formatInt(slotStats[slot]!.totalHp) }}</span>
             </div>
             <div class="flex items-center gap-1" data-test-team-rotation-summary-slot-stat="def">
               <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/def.png" class="size-4" />
-              <span>{{ displayInt(slotStats[slot]!.totalDef) }}</span>
+              <span>{{ formatInt(slotStats[slot]!.totalDef) }}</span>
             </div>
             <div class="flex items-center gap-1" data-test-team-rotation-summary-slot-stat="atk">
               <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/atk.png" class="size-4" />
-              <span>{{ displayInt(slotStats[slot]!.totalAtk) }}</span>
+              <span>{{ formatInt(slotStats[slot]!.totalAtk) }}</span>
             </div>
             <div class="flex items-center gap-1" data-test-team-rotation-summary-slot-stat="critRate">
               <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/critrate.png" class="size-4" />
-              <span>{{ displayPercentage(slotStats[slot]!.critRate) }}</span>
+              <span>{{ formatPercent(slotStats[slot]!.critRate) }}</span>
             </div>
             <div class="flex items-center gap-1" data-test-team-rotation-summary-slot-stat="critDMG">
               <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/critdamage.png" class="size-4" />
-              <span>{{ displayPercentage(slotStats[slot]!.critDMG) }}</span>
+              <span>{{ formatPercent(slotStats[slot]!.critDMG) }}</span>
             </div>
             <div class="flex items-center gap-1" data-test-team-rotation-summary-slot-stat="energyRegen">
               <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/energyregen.png" class="size-4" />
-              <span>{{ displayPercentage(slotStats[slot]!.energyRegen) }}</span>
+              <span>{{ formatPercent(slotStats[slot]!.energyRegen) }}</span>
             </div>
           </div>
         </div>
@@ -162,28 +162,28 @@
     </div>
 
     <div class="card bg-base-200 p-4" data-test-team-rotation-summary-enemy>
-      <h3 class="font-semibold mb-2">Enemy</h3>
+      <h3 class="font-semibold mb-2">{{ t("teamRotations.summary.enemy") }}</h3>
       <div class="flex items-center gap-4">
         <figure
           v-if="selectedEnemyEntry"
           class="w-16 h-16 shrink-0 rounded-lg overflow-hidden bg-base-300">
-          <img :src="selectedEnemyEntry.imageUrl" :alt="selectedEnemyEntry.name" class="w-full h-full object-cover" />
+          <img :src="selectedEnemyEntry.imageUrl" :alt="enemyDisplayName(team.enemyConfig?.enemyBrowserKey, selectedEnemyEntry.name)" class="w-full h-full object-cover" />
         </figure>
         <div class="text-sm">
-          <div v-if="selectedEnemyEntry" class="font-semibold">{{ selectedEnemyEntry.name }}</div>
-          <div>Lv {{ team.enemyConfig?.enemyLevel ?? 90 }}</div>
+          <div v-if="selectedEnemyEntry" class="font-semibold">{{ enemyDisplayName(team.enemyConfig?.enemyBrowserKey, selectedEnemyEntry.name) }}</div>
+          <div>{{ t("teamRotations.enemy.lv", { n: team.enemyConfig?.enemyLevel ?? 90 }) }}</div>
           <template v-if="team.enemyConfig?.enemyResistByElement && teamElements.length">
             <div
               v-for="element in teamElements"
               :key="element"
               :data-test-team-rotation-summary-element-resist="element">
-              {{ element }} {{ Math.round(resolveEnemyResistForElement(team.enemyConfig, element) * 100) }}% Resist
+              {{ t("teamRotations.summary.elementResist", { element: elementText(element), pct: Math.round(resolveEnemyResistForElement(team.enemyConfig, element) * 100) }) }}
             </div>
           </template>
-          <div v-else>{{ Math.round((team.enemyConfig?.enemyResist ?? 0.1) * 100) }}% Resist</div>
-          <div>{{ team.enemyConfig?.enemyType ?? "Calamity" }}</div>
+          <div v-else>{{ t("teamRotations.summary.resist", { pct: Math.round((team.enemyConfig?.enemyResist ?? 0.1) * 100) }) }}</div>
+          <div>{{ echoClassText(team.enemyConfig?.enemyType ?? "Calamity") }}</div>
           <div v-if="team.enemyConfig?.havocBaneStacks">
-            Havoc Bane Stacks: {{ team.enemyConfig.havocBaneStacks }}
+            {{ t("teamRotations.summary.havocBaneStacks", { n: team.enemyConfig.havocBaneStacks }) }}
           </div>
         </div>
       </div>
@@ -192,6 +192,10 @@
 </template>
 
 <script setup lang="ts">
+import { formatInt, formatPercent } from "../i18n/formatNumber";
+import { dpsReadingText, echoClassText, elementText } from "../i18n/ui/labels";
+import { enemyDisplayName } from "../i18n/displayNames";
+import { useUiText } from "../i18n/ui";
 import { weaponDisplayName } from "../i18n/displayNames";
 import { kitAttack } from "../i18n/kitText";
 import { characterDisplayName } from "../i18n/displayNames";
@@ -205,7 +209,7 @@ import { rotationLength, type RotationTiming } from "../calculator/rotationTimin
 import FrameDataNote from "./FrameDataNote.vue";
 import { getWeaponByName } from "../weapons/weapons";
 import enemiesCatalog, { type Enemy } from "../enemies/index";
-import { displayDamage, displayInt, displayPercentage } from "../utils/numbers";
+import { displayDamage } from "../utils/numbers";
 import {
   CHART_DAMAGE_METRIC_OPTIONS,
   resolveChartDamageMetric,
@@ -234,6 +238,8 @@ import TeamRotationTimelineChart from "./TeamRotationTimelineChart.vue";
 import TeamRotationCharacterTimelineChart from "./TeamRotationCharacterTimelineChart.vue";
 import TeamRotationDamageChart from "./TeamRotationDamageChart.vue";
 import TeamRotationCumulativeDamageChart from "./TeamRotationCumulativeDamageChart.vue";
+
+const { t } = useUiText();
 
 const props = defineProps<{ teamId: string }>();
 const emit = defineEmits<{ back: [] }>();

@@ -3,32 +3,31 @@
   <div class="page-team-rotations w-full px-4 py-6 md:px-6 lg:px-10 text-base-content">
     <template v-if="!selectedTeamId">
       <header class="mb-6 max-w-4xl">
-        <h1 class="text-2xl md:text-3xl font-semibold mb-2">Team Rotations</h1>
+        <h1 class="text-2xl md:text-3xl font-semibold mb-2">{{ t("teamRotations.title") }}</h1>
         <p class="text-base-content/80 text-sm md:text-base">
-          Build a team of up to 3 characters, chain together their actions into a
-          rotation, and see the team's total damage and DPS.
+          {{ t("teamRotations.intro") }}
         </p>
       </header>
 
       <div class="teams__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
-        <h3 class="text-sm font-semibold">Teams</h3>
+        <h3 class="text-sm font-semibold">{{ t("teamRotations.teams") }}</h3>
         <div class="flex items-center gap-2 flex-wrap">
           <button
             type="button"
             class="btn btn-sm btn-primary"
             data-test-team-rotations-new
             @click="handleCreateTeam">
-            + New Team
+            + {{ t("teamRotations.newTeam") }}
           </button>
           <AppOverflowMenu
-            aria-label="More team actions"
+            :aria-label="t('teamRotations.moreActions')"
             data-test="team-rotations-overflow-menu">
             <li>
               <button
                 type="button"
                 data-test-team-rotations-toggle-import
                 @click="isImportOpen = true">
-                Import Team
+                {{ t("teamRotations.importTeam") }}
               </button>
             </li>
             <li>
@@ -36,7 +35,7 @@
                 type="button"
                 data-test-team-rotations-toggle-presets
                 @click="isPresetsOpen = true">
-                List Presets
+                {{ t("rotations.listPresets") }}
               </button>
             </li>
           </AppOverflowMenu>
@@ -55,8 +54,8 @@
               type="button"
               class="btn btn-sm join-item"
               :class="{ 'btn-active': viewMode === 'grid' }"
-              title="Grid view"
-              aria-label="Grid view"
+              :title="t('common.gridView')"
+              :aria-label="t('common.gridView')"
               data-test-team-rotations-view-grid
               @click="viewMode = 'grid'">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-4">
@@ -69,8 +68,8 @@
               type="button"
               class="btn btn-sm join-item"
               :class="{ 'btn-active': viewMode === 'list' }"
-              title="List view"
-              aria-label="List view"
+              :title="t('common.listView')"
+              :aria-label="t('common.listView')"
               data-test-team-rotations-view-list
               @click="viewMode = 'list'">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-4">
@@ -89,9 +88,9 @@
             :options="characterFilterOptions"
             searchable
             allow-empty
-            empty-label="Filter by character"
-            placeholder="Filter by character"
-            aria-label="Filter teams by character"
+            :empty-label="t('teamRotations.filterByCharacter')"
+            :placeholder="t('teamRotations.filterByCharacter')"
+            :aria-label="t('teamRotations.filterTeamsByCharacter')"
             size="sm"
             data-test-team-rotations-filter />
           <div class="w-48">
@@ -99,8 +98,8 @@
               v-model="statusFilter"
               :options="statusFilterOptions"
               allow-empty
-              empty-label="All statuses"
-              aria-label="Filter teams by status"
+              :empty-label="t('teamRotations.allStatuses')"
+              :aria-label="t('teamRotations.filterTeamsByStatus')"
               size="sm"
               data-test-team-rotations-status-filter>
               <template #selected="{ option }">
@@ -109,7 +108,7 @@
                     v-if="option?.dotClass"
                     class="size-2 rounded-full shrink-0"
                     :class="String(option.dotClass)"></span>
-                  <span class="truncate">{{ option?.label ?? "All statuses" }}</span>
+                  <span class="truncate">{{ option?.label ?? t("teamRotations.allStatuses") }}</span>
                 </span>
               </template>
               <template #option="{ option }">
@@ -145,7 +144,7 @@
                 stroke-linecap="round"
                 stroke-linejoin="round" />
             </svg>
-            <span>Favorites</span>
+            <span>{{ t("character.favorites") }}</span>
           </button>
         </div>
       </AppFilterPanel>
@@ -162,13 +161,12 @@
           <path
             d="M320 96a80 80 0 1 1 0 160 80 80 0 1 1 0-160zM96 224a64 64 0 1 1 0 128 64 64 0 1 1 0-128zM640 288a64 64 0 1 1 -128 0 64 64 0 1 1 128 0zM144 480c0-53 43-96 96-96l160 0c53 0 96 43 96 96l0 16c0 17.7-14.3 32-32 32L176 528c-17.7 0-32-14.3-32-32l0-16zM48 528c-8.8 0-16-7.2-16-16l0-16c0-38.2 21.4-71.4 52.9-88.2C82 415.4 80 423.5 80 432l0 96c0 5.6 .9 11 2.6 16L48 528zM592 528l-34.6 0c1.7-5 2.6-10.4 2.6-16l0-96c0-8.5-2-16.6-5.5-23.8C586.6 408.6 608 441.8 608 480l0 16c0 8.8-7.2 16-16 16z" />
         </svg>
-        <h2 class="text-lg font-semibold mb-1">No teams yet</h2>
+        <h2 class="text-lg font-semibold mb-1">{{ t("teamRotations.empty.title") }}</h2>
         <p class="text-base-content/70 mb-4 max-w-md">
-          Create a team of up to 3 characters to start building a rotation and see
-          its total damage and DPS.
+          {{ t("teamRotations.empty.text") }}
         </p>
         <button type="button" class="btn btn-primary btn-sm" @click="handleCreateTeam">
-          + New Team
+          + {{ t("teamRotations.newTeam") }}
         </button>
       </div>
 
@@ -176,7 +174,7 @@
         v-else-if="!filteredTeams.length"
         class="teams__empty flex flex-col items-center justify-center text-center py-16 px-4 rounded-lg bg-base-200/60"
         data-test-team-rotations-no-matches>
-        <p class="text-base-content/70">No teams found with that character.</p>
+        <p class="text-base-content/70">{{ t("teamRotations.noMatches") }}</p>
       </div>
 
       <template v-else>
@@ -184,9 +182,9 @@
           class="teams__summary mb-6 rounded-lg bg-base-200 p-4"
           data-test-team-rotations-summary>
           <div class="flex items-center justify-between gap-2 flex-wrap mb-3">
-            <h3 class="text-sm font-semibold">All Teams Summary</h3>
+            <h3 class="text-sm font-semibold">{{ t("teamRotations.summaryTitle") }}</h3>
             <div class="flex items-center gap-2">
-              <span class="text-xs opacity-70">Sort teams by:</span>
+              <span class="text-xs opacity-70">{{ t("teamRotations.sortBy") }}</span>
               <div class="join" data-test-team-rotations-sort-metric>
               <input
                 v-model="sortMetric"
@@ -194,28 +192,28 @@
                 class="join-item btn btn-xs"
                 type="radio"
                 name="team-sort-metric"
-                aria-label="Normal" />
+                :aria-label="t('common.damage.normal')" />
               <input
                 v-model="sortMetric"
                 value="avg"
                 class="join-item btn btn-xs"
                 type="radio"
                 name="team-sort-metric"
-                aria-label="Average" />
+                :aria-label="t('common.damage.average')" />
               <input
                 v-model="sortMetric"
                 value="crit"
                 class="join-item btn btn-xs"
                 type="radio"
                 name="team-sort-metric"
-                aria-label="Crit" />
+                :aria-label="t('common.damage.crit')" />
               <input
                 v-model="sortMetric"
                 value="name"
                 class="join-item btn btn-xs"
                 type="radio"
                 name="team-sort-metric"
-                aria-label="Name (A-Z)" />
+                :aria-label="t('rotations.sortName')" />
               </div>
             </div>
           </div>
@@ -226,7 +224,7 @@
               class="card bg-base-100 p-3 text-left hover:bg-base-300 transition-colors"
               data-test-team-rotations-leaderboard="damage"
               @click="selectedTeamId = strongestTeamByDamage!.team.id; showSummary = false">
-              <div class="text-xs opacity-70 mb-1">Strongest Team (Dmg)</div>
+              <div class="text-xs opacity-70 mb-1">{{ t("teamRotations.strongestTeam") }}</div>
               <div class="font-semibold truncate">{{ strongestTeamByDamage.team.name }}</div>
               <div>{{ displayDamage(strongestTeamByDamage.value) }}</div>
             </button>
@@ -236,7 +234,7 @@
               class="card bg-base-100 p-3 text-left hover:bg-base-300 transition-colors"
               data-test-team-rotations-leaderboard="dps"
               @click="selectedTeamId = bestDpsTeam!.team.id; showSummary = false">
-              <div class="text-xs opacity-70 mb-1">Best DPS</div>
+              <div class="text-xs opacity-70 mb-1">{{ t("rotations.bestDps") }}</div>
               <div class="font-semibold truncate">{{ bestDpsTeam.team.name }}</div>
               <div>{{ displayDamage(bestDpsTeam.value) }}</div>
             </button>
@@ -246,7 +244,7 @@
               class="card bg-base-100 p-3 text-left hover:bg-base-300 transition-colors"
               data-test-team-rotations-leaderboard="strongest-hit"
               @click="selectedTeamId = strongestHitTeam!.team.id; showSummary = false">
-              <div class="text-xs opacity-70 mb-1">Strongest Hit</div>
+              <div class="text-xs opacity-70 mb-1">{{ t("rotations.strongestHit") }}</div>
               <div class="font-semibold truncate">{{ strongestHitTeam.team.name }}</div>
               <div>{{ displayDamage(strongestHitTeam.value) }}</div>
             </button>
@@ -256,7 +254,7 @@
               class="card bg-base-100 p-3 text-left hover:bg-base-300 transition-colors"
               data-test-team-rotations-leaderboard="healing"
               @click="selectedTeamId = mostHealingTeam!.team.id; showSummary = false">
-              <div class="text-xs opacity-70 mb-1">Most Healing</div>
+              <div class="text-xs opacity-70 mb-1">{{ t("teamRotations.mostHealing") }}</div>
               <div class="font-semibold truncate">{{ mostHealingTeam.team.name }}</div>
               <div>{{ displayDamage(mostHealingTeam.value) }}</div>
             </button>
@@ -266,7 +264,7 @@
               class="card bg-base-100 p-3 text-left hover:bg-base-300 transition-colors"
               data-test-team-rotations-leaderboard="shield"
               @click="selectedTeamId = mostShieldTeam!.team.id; showSummary = false">
-              <div class="text-xs opacity-70 mb-1">Most Shield</div>
+              <div class="text-xs opacity-70 mb-1">{{ t("teamRotations.mostShield") }}</div>
               <div class="font-semibold truncate">{{ mostShieldTeam.team.name }}</div>
               <div>{{ displayDamage(mostShieldTeam.value) }}</div>
             </button>
@@ -282,29 +280,29 @@
               class="btn btn-sm btn-ghost"
               @click="selectTeamsOnPage"
               data-test-bulk-team-select-page>
-              Select page
+              {{ t("teamRotations.selectPage") }}
             </button>
             <button
               type="button"
               class="btn btn-sm btn-ghost"
               @click="selectAllFilteredTeams"
               data-test-bulk-team-select-all>
-              Select all ({{ filteredTeams.length }})
+              {{ t("teamRotations.selectAll", { n: filteredTeams.length }) }}
             </button>
             <button
               type="button"
               class="btn btn-sm btn-ghost"
               @click="clearTeamSelection"
               data-test-bulk-team-clear>
-              Clear selection
+              {{ t("teamRotations.clearSelection") }}
             </button>
           </template>
           <div class="join">
             <button
               type="button"
               class="btn btn-sm btn-ghost join-item"
-              v-tooltip="'Favorite selected teams'"
-              aria-label="Favorite selected"
+              v-tooltip="t('teamRotations.favoriteSelectedTip')"
+              :aria-label="t('teamRotations.favoriteSelected')"
               data-test-bulk-team-favorite
               @click="bulkFavoriteTeams(true)">
               <svg
@@ -320,8 +318,8 @@
             <button
               type="button"
               class="btn btn-sm btn-ghost join-item"
-              v-tooltip="'Unfavorite selected teams'"
-              aria-label="Unfavorite selected"
+              v-tooltip="t('teamRotations.unfavoriteSelectedTip')"
+              :aria-label="t('teamRotations.unfavoriteSelected')"
               data-test-bulk-team-unfavorite
               @click="bulkFavoriteTeams(false)">
               <svg
@@ -345,7 +343,7 @@
             class="btn btn-sm btn-error"
             @click="bulkDeleteTeams"
             data-test-bulk-team-delete>
-            Delete
+            {{ t("rotations.delete") }}
           </button>
         </AppBulkActionBar>
 
@@ -364,7 +362,7 @@
             @click="selectedTeamId = team.id; showSummary = false">
             <label
               class="absolute top-0 left-0 z-10 flex items-center justify-center rounded-md p-1 cursor-pointer"
-              :aria-label="`Select team ${team.name}`"
+              :aria-label="t('teamRotations.selectTeam', { name: team.name })"
               @click.stop>
               <input
                 type="checkbox"
@@ -395,8 +393,8 @@
                   <button
                     type="button"
                     class="btn btn-ghost btn-xs"
-                    v-tooltip="'Delete team'"
-                    aria-label="Delete team"
+                    v-tooltip="t('teamRotations.deleteTeam')"
+                    :aria-label="t('teamRotations.deleteTeam')"
                     :data-test-team-rotations-delete="team.name"
                     @click="handleDeleteTeam(team.id, team.name)">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-4">
@@ -420,22 +418,20 @@
                         : {}
                     "></div>
                   <span class="text-xs truncate w-full text-center opacity-80">
-                    {{ characterId ? displayName(characterId) : "Empty" }}
+                    {{ characterId ? displayName(characterId) : t("teamRotations.emptySlot") }}
                   </span>
                 </div>
               </div>
               <div class="text-xs opacity-70 flex flex-wrap gap-x-3 gap-y-1">
-                <span>{{ team.actions.length }} action{{ team.actions.length === 1 ? "" : "s" }}</span>
-                <span v-if="team.duration">{{ team.duration }}s rotation</span>
+                <span>{{ t("rotations.actions", { n: team.actions.length }, team.actions.length) }}</span>
+                <span v-if="team.duration">{{ t("teamRotations.rotationSeconds", { n: team.duration }) }}</span>
                 <span v-else-if="frameSecondsOf(team.id)" data-test-team-rotations-frame-length>
-                  {{ frameSecondsOf(team.id)!.toFixed(2) }}s rotation (frame data)
+                  {{ t("teamRotations.rotationFrameSeconds", { n: formatNumber(frameSecondsOf(team.id)!, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) }) }}
                 </span>
               </div>
               <div class="text-sm" data-test-team-rotations-total-dmg>
-                <span class="font-bold">Total DMG:</span>
-                Normal: {{ teamTotalDamage(team.id, "normal") }} /
-                Average: {{ teamTotalDamage(team.id, "avg") }} /
-                Crit: {{ teamTotalDamage(team.id, "crit") }}
+                <span class="font-bold">{{ t("teamRotations.totalDmgColon") }}</span>
+                {{ t("teamRotations.damageLine", { normal: teamTotalDamage(team.id, "normal"), avg: teamTotalDamage(team.id, "avg"), crit: teamTotalDamage(team.id, "crit") }) }}
               </div>
             </div>
           </li>
@@ -454,7 +450,7 @@
             <div class="card-body flex-row flex-wrap items-center gap-3 p-3">
               <label
                 class="flex items-center justify-center cursor-pointer shrink-0"
-                :aria-label="`Select team ${team.name}`"
+                :aria-label="t('teamRotations.selectTeam', { name: team.name })"
                 @click.stop>
                 <input
                   type="checkbox"
@@ -483,18 +479,16 @@
               <div class="min-w-[8rem] flex-1">
                 <div class="font-semibold truncate">{{ team.name }}</div>
                 <div class="text-xs opacity-70 flex flex-wrap gap-x-2">
-                  <span>{{ team.actions.length }} action{{ team.actions.length === 1 ? "" : "s" }}</span>
-                  <span v-if="team.duration">{{ team.duration }}s rotation</span>
+                  <span>{{ t("rotations.actions", { n: team.actions.length }, team.actions.length) }}</span>
+                  <span v-if="team.duration">{{ t("teamRotations.rotationSeconds", { n: team.duration }) }}</span>
                 <span v-else-if="frameSecondsOf(team.id)" data-test-team-rotations-frame-length>
-                  {{ frameSecondsOf(team.id)!.toFixed(2) }}s rotation (frame data)
+                  {{ t("teamRotations.rotationFrameSeconds", { n: formatNumber(frameSecondsOf(team.id)!, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) }) }}
                 </span>
                 </div>
               </div>
               <div class="text-sm shrink-0" data-test-team-rotations-total-dmg>
-                <span class="font-bold">Total DMG:</span>
-                Normal: {{ teamTotalDamage(team.id, "normal") }} /
-                Average: {{ teamTotalDamage(team.id, "avg") }} /
-                Crit: {{ teamTotalDamage(team.id, "crit") }}
+                <span class="font-bold">{{ t("teamRotations.totalDmgColon") }}</span>
+                {{ t("teamRotations.damageLine", { normal: teamTotalDamage(team.id, "normal"), avg: teamTotalDamage(team.id, "avg"), crit: teamTotalDamage(team.id, "crit") }) }}
               </div>
               <div class="flex items-center gap-1 shrink-0" @click.stop>
                 <FavoriteHeartButton
@@ -508,8 +502,8 @@
                 <button
                   type="button"
                   class="btn btn-ghost btn-xs"
-                  v-tooltip="'Delete team'"
-                  aria-label="Delete team"
+                  v-tooltip="t('teamRotations.deleteTeam')"
+                  :aria-label="t('teamRotations.deleteTeam')"
                   :data-test-team-rotations-delete="team.name"
                   @click="handleDeleteTeam(team.id, team.name)">
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-4">
@@ -539,7 +533,7 @@
         class="btn btn-ghost btn-sm mb-4"
         data-test-team-rotation-back
         @click="selectedTeamId = null">
-        ← Back to Teams
+        {{ t("teamRotations.backToTeams") }}
       </button>
       <TeamRotationTeamEditor
         :key="selectedTeamId"
@@ -556,6 +550,9 @@
 </template>
 
 <script setup lang="ts">
+import { formatNumber } from "../i18n/formatNumber";
+import { buildStatusText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
@@ -575,7 +572,6 @@ import {
   TEAM_BUILD_STATUSES,
   getTeamBuildStatus,
   getTeamBuildStatusDotClass,
-  getTeamBuildStatusLabel,
   type TeamBuildStatus as TeamBuildStatusType,
 } from "../teamRotations/teamBuildStatus";
 import { useTeamRotationsStore } from "../stores/teamRotations";
@@ -590,6 +586,8 @@ import { resolveCharactersForBuild } from "../calculator/buildOverride";
 import { displayDamage } from "../utils/numbers";
 import type { TeamExportData } from "../teamRotations/exportImport";
 import { teamRotationPresets, type TeamRotationPreset } from "../teamRotations/presets";
+
+const { t } = useUiText();
 
 const teamRotationsStore = useTeamRotationsStore();
 const { teams } = storeToRefs(teamRotationsStore);
@@ -640,7 +638,7 @@ function characterImage(characterId: string) {
 }
 
 function handleCreateTeam() {
-  const team = teamRotationsStore.createTeam(`Team ${teams.value.length + 1}`);
+  const team = teamRotationsStore.createTeam(t("teamRotations.defaultName", { n: teams.value.length + 1 }));
   selectedTeamId.value = team.id;
 }
 
@@ -649,7 +647,7 @@ const isPresetsOpen = ref(false);
 
 function importTeamData(data: TeamExportData) {
   const team = teamRotationsStore.importTeam(data);
-  showToast(`"${team.name}" has been imported.`, "success");
+  showToast(t("rotations.imported", { name: team.name }), "success");
   isImportOpen.value = false;
   isPresetsOpen.value = false;
   selectedTeamId.value = team.id;
@@ -660,9 +658,9 @@ function handleImportPreset(preset: TeamRotationPreset) {
 }
 
 async function handleDeleteTeam(teamId: string, teamName: string) {
-  const confirmed = await confirm(`Do you really want to delete "${teamName}"?`, {
-    title: "Delete team",
-    confirmLabel: "Delete",
+  const confirmed = await confirm(t("rotations.deleteConfirm", { name: teamName }), {
+    title: t("teamRotations.deleteTeam"),
+    confirmLabel: t("rotations.delete"),
     variant: "error",
   });
   if (!confirmed) {
@@ -697,7 +695,7 @@ const statusFilter = ref<TeamBuildStatusType | null>(null);
 const statusFilterOptions = computed((): AppRichSelectOption[] =>
   TEAM_BUILD_STATUSES.map((status) => ({
     value: status,
-    label: getTeamBuildStatusLabel(status),
+    label: buildStatusText(status),
     dotClass: getTeamBuildStatusDotClass(status),
   })),
 );
@@ -758,8 +756,8 @@ function bulkFavoriteTeams(favorite: boolean) {
   const count = selectedTeamIds.value.length;
   showToast(
     favorite
-      ? `Favorited ${count} team${count === 1 ? "" : "s"}.`
-      : `Unfavorited ${count} team${count === 1 ? "" : "s"}.`,
+      ? t("teamRotations.favorited", { n: count }, count)
+      : t("teamRotations.unfavorited", { n: count }, count),
     "success",
   );
 }
@@ -769,10 +767,10 @@ async function bulkDeleteTeams() {
   if (!ids.length) return;
 
   const confirmed = await confirm(
-    `Delete ${ids.length} team${ids.length === 1 ? "" : "s"}? This cannot be undone.`,
+    t("teamRotations.bulkDeleteConfirm", { n: ids.length }, ids.length),
     {
-      title: "Delete selected teams",
-      confirmLabel: "Delete",
+      title: t("teamRotations.bulkDeleteTitle"),
+      confirmLabel: t("rotations.delete"),
       variant: "error",
     },
   );
@@ -785,7 +783,7 @@ async function bulkDeleteTeams() {
     }
   }
   clearTeamSelection();
-  showToast(`Deleted ${ids.length} team${ids.length === 1 ? "" : "s"}.`, "success");
+  showToast(t("teamRotations.deleted", { n: ids.length }, ids.length), "success");
 }
 
 const filteredTeams = computed(() => {

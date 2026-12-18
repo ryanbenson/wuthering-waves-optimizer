@@ -58,6 +58,14 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-18",
+    dateLabel: "December 18, 2026",
+    items: [
+      "Languages lab: Team Rotations now show in your language too, including the team editor, enemy settings, the lanes chart and the summary page",
+    ],
+    itemDetails: { 0: { tag: "labs" } },
+  },
+  {
     date: "2026-12-17",
     dateLabel: "December 17, 2026",
     items: [

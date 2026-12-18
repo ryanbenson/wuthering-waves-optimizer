@@ -426,6 +426,20 @@ describe("Game text language (Labs)", () => {
     cy.contains("結霜効果ダメージ深化").should("be.visible");
   });
 
+  it("shows Team Rotations in Japanese", () => {
+    visit("/teams", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+
+    cy.get("[data-test-team-rotations-empty]").should("contain.text", "チームはまだありません");
+    cy.get("[data-test-team-rotations-new]").should("contain.text", "新しいチーム").click();
+
+    // A new team's name is a prefill in the language showing.
+    cy.get("[data-test-team-rotation-editor]").should("contain.text", "キャラクター1");
+    cy.get("[data-test-team-rotation-enemy-summary]").should("contain.text", "Lv.");
+    cy.get("[data-test-team-rotation-back]").should("contain.text", "チーム一覧に戻る").click();
+    cy.get("[data-test-team-rotations-summary]").should("contain.text", "全チームのまとめ");
+    cy.contains("チーム1").should("be.visible");
+  });
+
   it("shows Rotations in Japanese", () => {
     visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");

@@ -6,7 +6,7 @@
         :key="segment.characterId"
         class="h-full"
         :style="{ width: `${segment.percentage}%`, backgroundColor: palette[index % palette.length] }"
-        :title="`${segment.label}: ${displayDamage(segment.value)} (${segment.percentage.toFixed(1)}%)`"
+        :title="`${segment.label}: ${displayDamage(segment.value)} (${formatPercent(segment.percentage)})`"
         :data-test-team-rotation-damage-bar-segment="segment.characterId"></div>
     </div>
     <div v-if="!compact" class="flex flex-wrap gap-x-3 gap-y-0.5 text-xs opacity-80">
@@ -17,13 +17,14 @@
         <span
           class="size-2 rounded-full shrink-0"
           :style="{ backgroundColor: palette[index % palette.length] }"></span>
-        {{ segment.label }} {{ segment.percentage.toFixed(0) }}%
+        {{ segment.label }} {{ formatPercent(segment.percentage, 0) }}
       </span>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { formatPercent } from "../i18n/formatNumber";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed } from "vue";
 import { displayDamage } from "../utils/numbers";

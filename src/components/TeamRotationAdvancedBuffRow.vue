@@ -26,19 +26,19 @@
         v-if="canBulkApply"
         type="button"
         class="btn btn-xs shrink-0"
-        title="Apply this buff's current setting across a range of actions"
+        :title="t('teamRotations.buffs.bulkTitle')"
         :data-test-advanced-buff-duration-open="dataTestKey"
         @click.stop.prevent="showDurationPanel = !showDurationPanel">
-        Duration
+        {{ t("rotations.duration") }}
       </button>
       <button
         v-if="isOverridden"
         type="button"
         class="btn btn-xs btn-ghost shrink-0"
-        title="Revert this buff to follow the character's current setting"
+        :title="t('teamRotations.buffs.resetTitle')"
         :data-test-advanced-buff-reset="dataTestKey"
         @click.stop.prevent="$emit('reset')">
-        ↺ Sync
+        ↺ {{ t("teamRotations.buffs.sync") }}
       </button>
     </label>
 
@@ -53,9 +53,12 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, ref } from "vue";
 import RotationDurationPanel from "./RotationDurationPanel.vue";
 import { getDurationPool, type DurationRangeAction } from "../utils/rotationDurationRange";
+
+const { t } = useUiText();
 
 export type { DurationRangeAction };
 

@@ -89,7 +89,9 @@
     "synced": "Sincronizada con el personaje",
     "fullCustom": "Totalmente personalizada",
     "partial": "Sincronizada en parte ({n} cambios)",
-    "mainEchoBuff": "Bonificación del eco principal"
+    "mainEchoBuff": "Bonificación del eco principal",
+    "syncedTitle": "Esta acción sigue automáticamente los ajustes de bonificaciones actuales del personaje",
+    "customTitle": "Esta acción tiene sus propios ajustes de bonificaciones: cambiar las bonificaciones del personaje no afecta a los campos que personalizaste aquí (lo demás sigue al personaje)"
   },
   "category": {
     "buffs": "Bonificaciones propias",

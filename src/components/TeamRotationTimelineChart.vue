@@ -6,15 +6,19 @@
     <canvas :id="chartId" ref="chartCanvas"></canvas>
   </div>
   <div v-else class="opacity-70 text-sm" data-test-team-rotation-timeline-chart-empty>
-    Add actions and a duration to see damage over time.
+    {{ t("teamRotations.charts.emptyTime") }}
   </div>
 </template>
 
 <script setup lang="ts">
+import { formatInt, formatNumber } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import Chart from "chart.js/auto";
 import { displayDamage } from "../utils/numbers";
 import type { TimelinePoint } from "../calculator/teamRotation";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   points: TimelinePoint[];
@@ -39,21 +43,21 @@ function initChart() {
     data: {
       datasets: [
         {
-          label: "Normal",
+          label: t("common.damage.normal"),
           data: props.points.map((p) => ({ x: p.time, y: p.normalDamage })),
           borderColor: "rgb(54, 162, 235)",
           backgroundColor: "rgb(54, 162, 235)",
           tension: 0.1,
         },
         {
-          label: "Average",
+          label: t("common.damage.average"),
           data: props.points.map((p) => ({ x: p.time, y: p.avgDamage })),
           borderColor: "rgb(75, 192, 192)",
           backgroundColor: "rgb(75, 192, 192)",
           tension: 0.1,
         },
         {
-          label: "Crit",
+          label: t("common.damage.crit"),
           data: props.points.map((p) => ({ x: p.time, y: p.critDamage })),
           borderColor: "rgb(255, 99, 132)",
           backgroundColor: "rgb(255, 99, 132)",
@@ -69,12 +73,12 @@ function initChart() {
           type: "linear",
           min: 0,
           max: durationNum.value,
-          title: { display: true, text: "Time (s)" },
+          title: { display: true, text: t("teamRotations.chart.time") },
         },
         y: {
-          title: { display: true, text: "Damage" },
+          title: { display: true, text: t("teamRotations.chart.damage") },
           ticks: {
-            callback: (value) => displayDamage(Number(value)).toLocaleString(),
+            callback: (value) => formatInt(displayDamage(Number(value))),
           },
         },
       },
@@ -90,7 +94,7 @@ function initChart() {
           callbacks: {
             label: (context) => {
               const parsed = context.parsed as { x: number; y: number };
-              return `${context.dataset.label}: ${displayDamage(parsed.y).toLocaleString()} at ${parsed.x.toFixed(1)}s`;
+              return t("teamRotations.chart.at", { label: context.dataset.label ?? "", amount: formatInt(displayDamage(parsed.y)), t: formatNumber(parsed.x, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) });
             },
           },
         },

@@ -1,38 +1,34 @@
 <template>
   <div class="card bg-base-100 shadow p-4" data-test-team-rotation-damages>
-    <h3 class="font-semibold text-lg mb-2">Team Damage</h3>
+    <h3 class="font-semibold text-lg mb-2">{{ t("teamRotations.damages.title") }}</h3>
     <div v-if="!hasActions" class="opacity-70 text-sm">
-      Add actions to see the team's total damage.
+      {{ t("teamRotations.damages.empty") }}
     </div>
     <template v-else>
       <h4 class="text">
-        <span class="font-bold">Total DMG</span>
-        Normal: {{ displayDamage(result.total.normalDamage ?? 0) }} /
-        Average: {{ displayDamage(result.total.avgDamage ?? 0) }} /
-        Crit: {{ displayDamage(result.total.critDamage ?? 0) }}
+        <span class="font-bold">{{ t("teamRotations.totalDmg") }}</span>
+        {{ t("teamRotations.damageLine", { normal: displayDamage(result.total.normalDamage ?? 0), avg: displayDamage(result.total.avgDamage ?? 0), crit: displayDamage(result.total.critDamage ?? 0) }) }}
       </h4>
       <h4
         v-for="reading in dpsReadings"
         :key="reading.source"
         class="text"
         :data-test-team-rotation-dps="reading.source === 'typed' ? '' : reading.source">
-        <span class="font-bold">{{ reading.label }}</span>
-        Normal: {{ displayDamage(reading.dps.normal) }} /
-        Average: {{ displayDamage(reading.dps.avg) }} /
-        Crit: {{ displayDamage(reading.dps.crit) }}
+        <span class="font-bold">{{ dpsReadingText(reading) }}</span>
+        {{ t("teamRotations.damageLine", { normal: displayDamage(reading.dps.normal), avg: displayDamage(reading.dps.avg), crit: displayDamage(reading.dps.crit) }) }}
       </h4>
       <FrameDataNote v-if="frameLength && frameLength.gameFrames > 0" :missing="frameLength.missing" />
       <h4 v-if="result.total.healing" class="text calculation__damage__item--healing">
-        <span class="font-bold">Total Healing</span>
+        <span class="font-bold">{{ t("results.totalHealing") }}</span>
         {{ displayDamage(result.total.healing) }}
       </h4>
       <h4 v-if="result.total.shield" class="text calculation__damage__item--shield">
-        <span class="font-bold">Total Shield</span>
+        <span class="font-bold">{{ t("results.totalShield") }}</span>
         {{ displayDamage(result.total.shield) }}
       </h4>
 
       <div class="flex items-center justify-between gap-2 mt-4 mb-2 flex-wrap">
-        <h4 class="font-semibold">Damage by Character</h4>
+        <h4 class="font-semibold">{{ t("teamRotations.summary.damageByCharacter") }}</h4>
         <div class="join">
           <button
             v-for="option in CHART_DAMAGE_METRIC_OPTIONS"
@@ -52,9 +48,9 @@
         <thead>
           <tr>
             <th>&nbsp;</th>
-            <th class="w-20">Normal</th>
-            <th class="w-20">Average</th>
-            <th class="w-20">Crit</th>
+            <th class="w-20">{{ t("common.damage.normal") }}</th>
+            <th class="w-20">{{ t("common.damage.average") }}</th>
+            <th class="w-20">{{ t("common.damage.crit") }}</th>
           </tr>
         </thead>
         <tbody>
@@ -86,6 +82,8 @@
 </template>
 
 <script setup lang="ts">
+import { dpsReadingText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { kitAttack } from "../i18n/kitText";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
@@ -107,6 +105,8 @@ import {
   type TeamRotationCharacterResult,
 } from "../calculator/teamRotation";
 import type { RotationLength } from "../calculator/rotationTiming";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   result: {

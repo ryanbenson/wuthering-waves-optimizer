@@ -24,14 +24,12 @@
           class="size-6 rounded-full border-2 border-base-200 bg-cover bg-center"
           :style="characterId ? { backgroundImage: `url(${characterImage(characterId)})` } : {}"></div>
       </div>
-      <span class="opacity-70 shrink-0">{{ actionCount }} action{{ actionCount === 1 ? "" : "s" }}</span>
+      <span class="opacity-70 shrink-0">{{ t("rotations.actions", { n: actionCount }, actionCount) }}</span>
       <span class="font-semibold shrink-0">
-        Normal: {{ displayDamage(result.total.normalDamage ?? 0) }} /
-        Average: {{ displayDamage(result.total.avgDamage ?? 0) }} /
-        Crit: {{ displayDamage(result.total.critDamage ?? 0) }}
+        {{ t("teamRotations.damageLine", { normal: displayDamage(result.total.normalDamage ?? 0), avg: displayDamage(result.total.avgDamage ?? 0), crit: displayDamage(result.total.critDamage ?? 0) }) }}
       </span>
-      <span v-if="headline" class="opacity-70 shrink-0" :title="headline.label" data-test-team-rotation-header-dps>
-        {{ displayDamage(headline.dps.normal) }} DPS{{ headline.source === "frames" ? " (frame data)" : "" }}
+      <span v-if="headline" class="opacity-70 shrink-0" :title="dpsReadingText(headline)" data-test-team-rotation-header-dps>
+        {{ t(headline.source === "frames" ? "teamRotations.header.dpsFrames" : "teamRotations.header.dps", { n: displayDamage(headline.dps.normal) }) }}
       </span>
       <div class="flex-1 min-w-[100px] max-w-xs">
         <TeamRotationDamageBar :per-character="result.perCharacter" compact />
@@ -41,14 +39,14 @@
         class="btn btn-xs btn-primary shrink-0 ml-auto"
         data-test-team-rotation-summary-view-damages
         @click="emit('view-damages')">
-        View Damages
+        {{ t("teamRotations.header.viewDamages") }}
       </button>
       <button
         type="button"
         class="btn btn-xs btn-secondary shrink-0"
         data-test-team-rotation-summary-view-summary
         @click="emit('view-summary')">
-        View Summary
+        {{ t("teamRotations.header.viewSummary") }}
       </button>
     </div>
     <div v-else class="flex flex-col gap-3">
@@ -60,29 +58,27 @@
             class="btn btn-sm btn-primary"
             data-test-team-rotation-summary-view-damages
             @click="emit('view-damages')">
-            View Damages
+            {{ t("teamRotations.header.viewDamages") }}
           </button>
           <button
             type="button"
             class="btn btn-sm btn-secondary"
             data-test-team-rotation-summary-view-summary
             @click="emit('view-summary')">
-            View Summary
+            {{ t("teamRotations.header.viewSummary") }}
           </button>
         </div>
       </div>
       <div class="flex flex-wrap gap-x-6 gap-y-1 text-sm">
         <span>
-          <span class="font-bold">Total DMG:</span>
-          Normal: {{ displayDamage(result.total.normalDamage ?? 0) }} /
-          Average: {{ displayDamage(result.total.avgDamage ?? 0) }} /
-          Crit: {{ displayDamage(result.total.critDamage ?? 0) }}
+          <span class="font-bold">{{ t("teamRotations.totalDmgColon") }}</span>
+          {{ t("teamRotations.damageLine", { normal: displayDamage(result.total.normalDamage ?? 0), avg: displayDamage(result.total.avgDamage ?? 0), crit: displayDamage(result.total.critDamage ?? 0) }) }}
         </span>
-        <span v-if="headline" :title="headline.label" data-test-team-rotation-header-dps>
-          <span class="font-bold">DPS{{ headline.source === "frames" ? " (frame data)" : "" }}:</span>
+        <span v-if="headline" :title="dpsReadingText(headline)" data-test-team-rotation-header-dps>
+          <span class="font-bold">{{ t(headline.source === "frames" ? "teamRotations.header.dpsFramesColon" : "teamRotations.header.dpsColon") }}</span>
           {{ displayDamage(headline.dps.normal) }}
         </span>
-        <span class="opacity-70">{{ actionCount }} action{{ actionCount === 1 ? "" : "s" }}</span>
+        <span class="opacity-70">{{ t("rotations.actions", { n: actionCount }, actionCount) }}</span>
       </div>
       <TeamRotationDamageBar :per-character="result.perCharacter" />
     </div>
@@ -90,6 +86,8 @@
 </template>
 
 <script setup lang="ts">
+import { dpsReadingText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
 import TeamRotationDamageBar from "./TeamRotationDamageBar.vue";
 import { displayDamage } from "../utils/numbers";
@@ -101,6 +99,8 @@ import {
   type TeamRotationCharacterResult,
 } from "../calculator/teamRotation";
 import type { RotationLength } from "../calculator/rotationTiming";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   teamName: string;
