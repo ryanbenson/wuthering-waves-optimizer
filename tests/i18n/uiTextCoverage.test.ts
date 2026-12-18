@@ -272,6 +272,8 @@ const CONVERTED = [
   "src/components/info/InfoTuningOdds.vue",
   "src/components/info/InfoFormulas.vue",
   "src/components/info/InfoCredits.vue",
+  // PR 8d: the Convene odds page.
+  "src/pages/ConveneView.vue",
 ];
 
 /** Text that is the same in every language: names of other products. */
