@@ -54,5 +54,6 @@
   "save": "Enregistrer",
   "cancel": "Annuler",
   "reset": "Réinitialiser",
-  "clear": "Effacer"
+  "clear": "Effacer",
+  "discard": "Abandonner"
 }

@@ -132,6 +132,9 @@ const MODIFIER_LABELS: Record<string, string> = {
   tuneBreakBoost: "Tune Break Boost",
 };
 
+/** Every modifier key with a label, for the tests of its translation. */
+export const MODIFIER_LABEL_KEYS = Object.keys(MODIFIER_LABELS);
+
 export function getModifierLabel(modifierKey: string): string {
   return MODIFIER_LABELS[modifierKey] ?? modifierKey;
 }

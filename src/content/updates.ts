@@ -64,8 +64,9 @@ export const updateEntries: UpdateEntry[] = [
       "Languages lab: stats, damage results and their breakdowns now show in your language too, with numbers written the way your language writes them",
       "Languages lab: the Echoes screen now shows in your language too, including echo tiles, the echo editor and picker, set bonuses and the main echo",
       "Languages lab: echo presets, Echo Insights, the rating guide and weights, and the Odds dialog now show in your language too",
+      "Languages lab: Team Buffs now show in your language too, including My teams, Recommended teams and the classic team buffs",
     ],
-    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" }, 2: { tag: "labs" } },
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" }, 2: { tag: "labs" }, 3: { tag: "labs" } },
   },
   {
     date: "2026-12-16",

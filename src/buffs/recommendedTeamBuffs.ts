@@ -76,10 +76,15 @@ export function hasTeamBuffDefaults(teammate: string): boolean {
 
 /** Names of the teammate's usual echo buffs (set or main echo), for the card's note. */
 export function getTeammateEchoBuffNames(teammate: string): string[] {
+  return getTeammateEchoBuffDefs(teammate).map((def) => def.name);
+}
+
+/** The echo team buffs among a teammate's typical buffs, for showing their names in another language. */
+export function getTeammateEchoBuffDefs(teammate: string) {
   return (TEAM_BUFF_DEFAULTS[teammate] ?? [])
     .map((d) => findTeamBuffDef(teammate, d.key))
     .filter((found): found is NonNullable<typeof found> => found?.source === "echo")
-    .map((found) => found.def.name);
+    .map((found) => found.def);
 }
 
 /** The typical buffs that apply to this copy of the teammate in this team. */

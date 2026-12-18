@@ -54,5 +54,6 @@
   "save": "저장",
   "cancel": "취소",
   "reset": "초기화",
-  "clear": "지우기"
+  "clear": "지우기",
+  "discard": "버리기"
 }
