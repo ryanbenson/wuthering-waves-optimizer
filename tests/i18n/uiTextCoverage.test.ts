@@ -266,6 +266,12 @@ const CONVERTED = [
   "src/components/buildCard/BuildCardStatList.vue",
   "src/components/buildCard/BuildCardWatermark.vue",
   "src/components/buildCard/BuildCardWeapon.vue",
+  // PR 8c: the Info pages (the guides come later; the classic UI's single article stays English).
+  "src/components/info/InfoOverview.vue",
+  "src/components/info/InfoCvRv.vue",
+  "src/components/info/InfoTuningOdds.vue",
+  "src/components/info/InfoFormulas.vue",
+  "src/components/info/InfoCredits.vue",
 ];
 
 /** Text that is the same in every language: names of other products. */
