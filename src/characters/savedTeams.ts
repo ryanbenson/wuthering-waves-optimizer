@@ -110,13 +110,17 @@ export function groupTeamPreview(
     weaponBuffs: PreviewBuffDef[];
     displayName: (characterKey: string) => string;
     modifierLabel: (modifier: string) => string;
+    /** Screen text in the language showing; English when left out. */
+    echoLabel?: string;
+    weaponLabel?: string;
+    buffName?: (def: PreviewBuffDef, groupId: string, memberKey: string | null) => string;
   },
 ): TeamPreviewGroup[] {
   const isOn = (def: PreviewBuffDef) => def.alwaysEnabled === true || team.buffs?.[def.key]?.isEnabled === true;
-  const entriesFor = (defs: PreviewBuffDef[]) =>
+  const entriesFor = (defs: PreviewBuffDef[], groupId: string, memberKey: string | null = null) =>
     defs.filter(isOn).map((def) => ({
       key: def.key,
-      name: def.name,
+      name: sources.buffName ? sources.buffName(def, groupId, memberKey) : def.name,
       stats: [
         ...new Set(
           (def.modifiers ?? [])
@@ -130,12 +134,12 @@ export function groupTeamPreview(
     id,
     label: key ? sources.displayName(key) : "",
     memberKey: key,
-    entries: key ? entriesFor(sources.buffsByCharacter[key] ?? []) : [],
+    entries: key ? entriesFor(sources.buffsByCharacter[key] ?? [], id, key) : [],
   });
   return [
     member("team1", team.selectedCharacter1),
     member("team2", team.selectedCharacter2),
-    { id: "echo", label: "Echo Buffs", memberKey: null, entries: entriesFor(sources.echoBuffs) },
-    { id: "weapon", label: "Weapon Buffs", memberKey: null, entries: entriesFor(sources.weaponBuffs) },
+    { id: "echo", label: sources.echoLabel ?? "Echo Buffs", memberKey: null, entries: entriesFor(sources.echoBuffs, "echo") },
+    { id: "weapon", label: sources.weaponLabel ?? "Weapon Buffs", memberKey: null, entries: entriesFor(sources.weaponBuffs, "weapon") },
   ].filter((group) => group.entries.length > 0);
 }

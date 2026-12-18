@@ -1,28 +1,28 @@
 <template>
   <div>
     <div class="party-buffs__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
-      <h3 class="text-sm font-semibold">Team Buffs</h3>
+      <h3 class="text-sm font-semibold">{{ t("teamBuffs.title") }}</h3>
       <div class="flex flex-wrap gap-2">
         <button
           type="button"
           class="btn btn-sm"
           data-test-party-buffs-clear-all
           @click="clearAllPartyBuffs">
-          Clear all
+          {{ t("teamBuffs.classic.clearAll") }}
         </button>
         <button
           type="button"
           class="btn btn-sm"
           data-test-party-buffs-clear-weapons
           @click="clearWeaponPartyBuffs">
-          Clear weapons
+          {{ t("teamBuffs.classic.clearWeapons") }}
         </button>
         <button
           type="button"
           class="btn btn-sm"
           data-test-party-buffs-clear-echoes
           @click="clearEchoPartyBuffs">
-          Clear echoes
+          {{ t("teamBuffs.classic.clearEchoes") }}
         </button>
       </div>
     </div>
@@ -30,7 +30,7 @@
       <input
         v-model="searchQuery"
         type="search"
-        placeholder="Search buffs by name or description"
+        :placeholder="t('teamBuffs.classic.search')"
         class="input input-bordered input-sm w-full max-w-xs"
         data-test-party-buffs-search />
       <button
@@ -38,7 +38,7 @@
         class="btn btn-sm btn-ghost"
         data-test-party-buffs-search-clear
         @click="resetSearch">
-        Clear
+        {{ t("common.clear") }}
       </button>
       <div class="form-control sm:ml-auto">
         <label class="label cursor-pointer flex gap-2 justify-start">
@@ -47,17 +47,17 @@
             type="checkbox"
             class="toggle toggle-primary toggle-sm"
             data-test-party-buffs-hide-unused />
-          <span class="label-text">Hide unused buffs</span>
+          <span class="label-text">{{ t("teamBuffs.classic.hideUnused") }}</span>
         </label>
       </div>
-      <div class="form-control" title="Hide weapon buffs from weapon types your selected teammates can't equip">
+      <div class="form-control" :title="t('teamBuffs.hideImpossibleTitle')">
         <label class="label cursor-pointer flex gap-2 justify-start">
           <input
             v-model="hideImpossibleBuffs"
             type="checkbox"
             class="toggle toggle-primary toggle-sm"
             data-test-party-buffs-hide-impossible />
-          <span class="label-text">Hide impossible buffs</span>
+          <span class="label-text">{{ t("teamBuffs.classic.hideImpossible") }}</span>
         </label>
       </div>
     </div>
@@ -95,12 +95,12 @@
               :options="partyMember1Options"
               searchable
               allow-empty
-              empty-label="None"
-              search-placeholder="Type to find a character…"
-              aria-label="Choose first team member"
+              :empty-label="t('common.none')"
+              :search-placeholder="t('teamBuffs.classic.findCharacter')"
+              :aria-label="t('teamBuffs.classic.chooseFirst')"
               data-test-party-member-1-input />
             <div class="btn btn-xs btn-primary mt-2" @click="clearCharacter1">
-              Clear
+              {{ t("common.clear") }}
             </div>
           </div>
         </div>
@@ -143,12 +143,12 @@
               :options="partyMember2Options"
               searchable
               allow-empty
-              empty-label="None"
-              search-placeholder="Type to find a character…"
-              aria-label="Choose second team member"
+              :empty-label="t('common.none')"
+              :search-placeholder="t('teamBuffs.classic.findCharacter')"
+              :aria-label="t('teamBuffs.classic.chooseSecond')"
               data-test-party-member-2-input />
             <div class="btn btn-xs btn-primary mt-2" @click="clearCharacter2">
-              Clear
+              {{ t("common.clear") }}
             </div>
           </div>
         </div>
@@ -166,17 +166,17 @@
       data-test-party-buff-char-1-collapse-bar>
       <input type="checkbox" />
       <h3 class="collapse-title text-xl party-buffs__collapse-title" data-test-party-member-1-name>
-        <span>Buffs for {{ partyMember1DisplayName }}</span>
+        <span>{{ t("teamBuffs.classic.buffsFor", { name: partyMember1DisplayName }) }}</span>
         <span class="badge badge-neutral badge-sm shrink-0">
           {{ partyMember1BuffCount }}
         </span>
       </h3>
       <div class="collapse-content">
         <template v-if="!buffsByCharacterIndex[selectedCharacter1]">
-          <p>No buffs found for {{ partyMember1DisplayName }}</p>
+          <p>{{ t("teamBuffs.noBuffsFor", { name: partyMember1DisplayName }) }}</p>
         </template>
         <template v-else-if="filteredChar1Buffs.length === 0">
-          <p>No buffs match your filters.</p>
+          <p>{{ t("teamBuffs.classic.noMatch") }}</p>
         </template>
         <template v-else>
           <CalculatorPartyBuff
@@ -209,17 +209,17 @@
       data-test-party-buff-char-2-collapse-bar>
       <input type="checkbox" />
       <h3 class="collapse-title text-xl party-buffs__collapse-title" data-test-party-member-2-name>
-        <span>Buffs for {{ partyMember2DisplayName }}</span>
+        <span>{{ t("teamBuffs.classic.buffsFor", { name: partyMember2DisplayName }) }}</span>
         <span class="badge badge-neutral badge-sm shrink-0">
           {{ partyMember2BuffCount }}
         </span>
       </h3>
       <div class="collapse-content">
         <template v-if="!buffsByCharacterIndex[selectedCharacter2]">
-          <p>No buffs found for {{ partyMember2DisplayName }}</p>
+          <p>{{ t("teamBuffs.noBuffsFor", { name: partyMember2DisplayName }) }}</p>
         </template>
         <template v-else-if="filteredChar2Buffs.length === 0">
-          <p>No buffs match your filters.</p>
+          <p>{{ t("teamBuffs.classic.noMatch") }}</p>
         </template>
         <template v-else>
           <CalculatorPartyBuff
@@ -251,13 +251,13 @@
       data-test-party-buff-echoes-collapse-bar>
       <input type="checkbox" v-model="echoBuffsExpanded" />
       <h3 class="collapse-title text-xl party-buffs__collapse-title">
-        <span>Echo Buffs</span>
+        <span>{{ t("teamBuffs.echoBuffs") }}</span>
         <span class="badge badge-neutral badge-sm shrink-0">
           {{ echoBuffCount }}
         </span>
       </h3>
       <div class="collapse-content">
-        <p v-if="filteredEchoBuffs.length === 0" class="text-sm opacity-70">No buffs match your filters.</p>
+        <p v-if="filteredEchoBuffs.length === 0" class="text-sm opacity-70">{{ t("teamBuffs.classic.noMatch") }}</p>
         <CalculatorPartyBuff
           v-for="buff in filteredEchoBuffs"
           :key="buff.key"
@@ -287,13 +287,13 @@
       data-test-party-buff-weapons-collapse-bar>
       <input type="checkbox" v-model="weaponBuffsExpanded" />
       <h3 class="collapse-title text-xl party-buffs__collapse-title">
-        <span>Weapon Buffs</span>
+        <span>{{ t("teamBuffs.weaponBuffs") }}</span>
         <span class="badge badge-neutral badge-sm shrink-0">
           {{ weaponBuffCount }}
         </span>
       </h3>
       <div class="collapse-content">
-        <p v-if="filteredWeaponBuffs.length === 0" class="text-sm opacity-70">No buffs match your filters.</p>
+        <p v-if="filteredWeaponBuffs.length === 0" class="text-sm opacity-70">{{ t("teamBuffs.classic.noMatch") }}</p>
         <CalculatorPartyBuff
           v-for="buff in filteredWeaponBuffs"
           :key="buff.key"
@@ -322,6 +322,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { teamBuffWeaponKey } from "../i18n/teamBuffText";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
@@ -346,6 +347,8 @@ import { useConfirm } from "../composables/useConfirm";
 import type { PartyBuffModifier } from "./CalculatorPartyBuff.vue";
 import { aggregateTeamBuffStats } from "../buffs/teamBuffs";
 import { buffIsPossibleForTeam, buffIsUsed, buffMatchesSearch, resolveHideImpossible } from "../buffs/buffFilters";
+
+const { t } = useUiText();
 
 type PartyBuffEmit = { key: string; data: Record<string, unknown> };
 
@@ -737,9 +740,9 @@ function clearLocalBuffData(keys: Set<string>) {
 const { confirm } = useConfirm();
 
 async function clearAllPartyBuffs() {
-  const confirmed = await confirm(`Clear all team buffs for ${characterDisplayName(props.character)}?`, {
-    title: "Clear team buffs",
-    confirmLabel: "Clear all",
+  const confirmed = await confirm(t("teamBuffs.classic.clearConfirm", { name: characterDisplayName(props.character) }), {
+    title: t("teamBuffs.classic.clearTitle"),
+    confirmLabel: t("teamBuffs.classic.clearAll"),
     variant: "warning",
   });
   if (!confirmed) {

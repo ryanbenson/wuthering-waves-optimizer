@@ -396,6 +396,21 @@ describe("Game text language (Labs)", () => {
     cy.get("#modal-echoes-presets").should("contain.text", "音骸プリセット").and("contain.text", "理論派ビルド");
   });
 
+  it("shows the Team Buffs screen in Japanese", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="team"]').click();
+
+    cy.get("[data-test-my-teams-empty]").should("contain.text", "現在のチームを保存すると");
+    cy.get("[data-test-team-buffs-workspace-reset]").should("contain.text", "すべてリセット");
+    cy.get('[data-test-team-buffs-section="echo"]').should("contain.text", "音骸バフ");
+    cy.get('[data-test-team-buffs-section="weapon"]').should("contain.text", "武器バフ");
+
+    cy.selectTeamBuffsSlotCharacter(1, "Shorekeeper");
+    cy.get("[data-test-current-team-unsaved]").should("contain.text", "未保存");
+    cy.get("[data-test-current-team-save]").should("contain.text", "チームを保存");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");

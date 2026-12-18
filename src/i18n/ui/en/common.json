@@ -54,5 +54,6 @@
   "save": "Save",
   "cancel": "Cancel",
   "reset": "Reset",
-  "clear": "Clear"
+  "clear": "Clear",
+  "discard": "Discard"
 }

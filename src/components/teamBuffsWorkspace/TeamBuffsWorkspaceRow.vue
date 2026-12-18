@@ -29,7 +29,7 @@
       <KitUntranslatedNote v-if="shownText.untranslated" />
       <div v-if="def.hasStacks || def.hasRefinements || def.inputBase" class="flex flex-wrap items-center gap-2 mt-1.5" @click.stop>
         <template v-if="def.hasStacks">
-          <span class="text-[.6rem] font-bold uppercase opacity-40">Stacks</span>
+          <span class="text-[.6rem] font-bold uppercase opacity-40">{{ t("common.stacks") }}</span>
           <input
             type="number"
             class="input input-xs input-bordered w-14 text-right font-mono"
@@ -45,14 +45,14 @@
             :data-test-team-buffs-buff-stacks-max="def.key"
             :title="
               hasLowerRealisticMax
-                ? `Set to a realistically achievable ${def.realisticMaxStacks} stacks instead of the raw ${def.maxStacks} cap`
+                ? t('common.realisticMaxTitle', { realistic: def.realisticMaxStacks, max: def.maxStacks })
                 : undefined
             ">
-            Max ({{ hasLowerRealisticMax ? def.realisticMaxStacks : def.maxStacks }})
+            {{ t("teamBuffs.maxCount", { n: hasLowerRealisticMax ? def.realisticMaxStacks : def.maxStacks }) }}
           </button>
         </template>
         <template v-if="def.hasRefinements">
-          <span class="text-[.6rem] font-bold uppercase opacity-40">Refinement</span>
+          <span class="text-[.6rem] font-bold uppercase opacity-40">{{ t("teamBuffs.refinement") }}</span>
           <select
             class="select select-xs select-bordered"
             :value="refinement"
@@ -62,7 +62,7 @@
           </select>
         </template>
         <template v-if="def.inputBase">
-          <span class="text-[.6rem] font-bold uppercase opacity-40">{{ def.modifierBasedOn }}</span>
+          <span class="text-[.6rem] font-bold uppercase opacity-40">{{ modifierBasedOnText(def.modifierBasedOn ?? "") }}</span>
           <input
             type="number"
             class="input input-xs input-bordered w-16 text-right font-mono"
@@ -75,8 +75,8 @@
             class="btn btn-xs btn-ghost"
             @click="emit('set-base-attr-value', String(def.realisticBaseAttrValue))"
             :data-test-team-buffs-buff-input-base-suggested="def.key"
-            :title="`Set a suggested/realistic ${def.modifierBasedOn} of ${def.realisticBaseAttrValue}`">
-            Suggested ({{ def.realisticBaseAttrValue }})
+            :title="t('teamBuffs.suggestedTitle', { stat: modifierBasedOnText(def.modifierBasedOn ?? ''), value: def.realisticBaseAttrValue })">
+            {{ t("teamBuffs.suggested", { value: def.realisticBaseAttrValue }) }}
           </button>
         </template>
       </div>
@@ -88,11 +88,14 @@
 </template>
 
 <script setup lang="ts">
+import { modifierBasedOnText, sequenceRequirementText } from "../../i18n/ui/teamBuffLabels";
+import { useUiText } from "../../i18n/ui";
 import { computed } from "vue";
-import { getSequenceNodeRequirement } from "../../buffs/teamBuffs";
 import type { PartyBuffDef } from "../CalculatorTeamBuffsWorkspace.vue";
 import { teamBuffText, type TeamBuffSource } from "../../i18n/teamBuffText";
 import KitUntranslatedNote from "../KitUntranslatedNote.vue";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   /** Where the buff comes from, to show its text in the chosen language (#783). Display only. */
@@ -118,7 +121,7 @@ const emit = defineEmits<{
   "set-base-attr-value": [value: string];
 }>();
 
-const sequenceNodeRequirement = computed(() => getSequenceNodeRequirement(props.def.name));
+const sequenceNodeRequirement = computed(() => sequenceRequirementText(props.def.name));
 
 const hasLowerRealisticMax = computed(
   () => props.def.realisticMaxStacks !== undefined && props.def.realisticMaxStacks < props.def.maxStacks,

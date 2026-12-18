@@ -145,6 +145,12 @@ const CONVERTED = [
   "src/components/EchoResourceCostTable.vue",
   "src/components/EchoDuplicateReviewList.vue",
   "src/components/TuningGoalEditor.vue",
+  "src/components/CalculatorTeamBuffsWorkspace.vue",
+  "src/components/teamBuffsWorkspace/TeamBuffsWorkspaceRow.vue",
+  "src/components/teamBuffsWorkspace/TeamBuffsMyTeams.vue",
+  "src/components/teamBuffsWorkspace/TeamBuffsRecommendedTeams.vue",
+  "src/components/CalculatorPartyBuff.vue",
+  "src/components/CalculatorPartyBuffs.vue",
 ];
 
 /** Text that is the same in every language: names of other products. */

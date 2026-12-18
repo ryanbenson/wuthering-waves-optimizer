@@ -54,5 +54,6 @@
   "save": "Speichern",
   "cancel": "Abbrechen",
   "reset": "Zurücksetzen",
-  "clear": "Leeren"
+  "clear": "Leeren",
+  "discard": "Verwerfen"
 }
