@@ -556,6 +556,20 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-build-card]").should("contain.text", "武器が選ばれていません").and("contain.text", "Lv.90");
   });
 
+  it("shows the Info pages in Japanese", () => {
+    visit("/info", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.get("[data-test-overview-calculator]").should("contain.text", "計算機を開く");
+    cy.get("[data-test-overview-more]").should("contain.text", "ほかの機能");
+    cy.visit("/info/cv-echo-rating");
+    cy.get("[data-test-cv-scorer]").should("contain.text", "クリティカル値（CV）").and("contain.text", "共鳴効率");
+    cy.visit("/info/tuning-odds");
+    cy.get("[data-test-tuning-planner]").should("contain.text", "調律プランナー").and("contain.text", "クリティカル");
+    cy.visit("/info/formulas");
+    cy.get("[data-test-info-formulas]").should("contain.text", "総攻撃力");
+    cy.visit("/info/credits");
+    cy.get("[data-test-info-credits]").should("contain.text", "開発者");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");

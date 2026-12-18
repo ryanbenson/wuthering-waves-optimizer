@@ -1,0 +1,177 @@
+{
+  "overview": {
+    "title": "Mira exactamente cuánto pega tu build y haz que pegue más fuerte",
+    "intro": "Un conjunto de herramientas gratuito para planificar tu cuenta de Wuthering Waves. Configura un personaje como en el juego y obtén cifras reales. Sin cuenta, y todo se queda en tu navegador.",
+    "openCalculator": "Abrir la calculadora",
+    "getEchoesIn": "Importa tus ecos",
+    "readGuide": "Leer la guía",
+    "alsoInApp": "También en la app",
+    "accuracy": "Los cálculos han coincidido con el juego al probarlos con personajes y builds reales, y llega contenido nuevo con regularidad. Mira las novedades en la página {updates}.",
+    "updates": "Novedades",
+    "features": {
+      "calculator": {
+        "title": "Arma un personaje y mira cada golpe",
+        "body": "Arma, ecos, cadena de resonancia, mejoras de equipo y rotación cuentan. Obtienes el golpe normal, el promedio y el crítico de cada ataque."
+      },
+      "optimizer": {
+        "title": "Deja que el optimizador elija tus cinco mejores ecos",
+        "body": "Busca en todo tu inventario la combinación que más saca de una build y muestra cuánto supera cada opción a lo que llevas ahora. Funciona en segundo plano, así que las búsquedas grandes no congelan la página.",
+        "link": "Usar el optimizador"
+      },
+      "inventory": {
+        "title": "Cada eco calificado en cuanto lo añades",
+        "body": "Guarda tus ecos y armas en un solo lugar y equípalos en cualquier build. Cada eco recibe una nota de E a SSS al instante, así sabes qué conservar mientras sigues farmeando.",
+        "link": "Abrir el inventario",
+        "link2": "Cómo funcionan las notas"
+      },
+      "rotations": {
+        "title": "Evalúa una rotación real, no un solo golpe",
+        "body": "Empieza con un preset o crea el tuyo, y encadena las acciones de hasta 3 personajes para ver el daño y el DPS de todo el equipo.",
+        "link": "Abrir equipos",
+        "link2": "Crear una rotación"
+      },
+      "convene": {
+        "title": "Conoce tus probabilidades antes de tirar",
+        "body": "El simulador de tiradas usa tu pity y tus recursos para estimar tu probabilidad de conseguir un número de copias en un banner de personaje o de arma.",
+        "link": "Abrir tiradas"
+      }
+    },
+    "tools": {
+      "scanners": {
+        "title": "Escáneres de ecos",
+        "body": "Llena tu inventario desde el juego sin teclear."
+      },
+      "tuning": {
+        "title": "Planificador de ajuste",
+        "body": "Mira con qué frecuencia un eco nuevo alcanza los atributos secundarios que buscas."
+      },
+      "weapons": {
+        "title": "Armas recomendadas",
+        "body": "Selección por personaje, con el cambio de daño para tu build."
+      },
+      "buildCard": {
+        "title": "Tarjeta de build",
+        "body": "Convierte tu build en una imagen para compartir."
+      }
+    }
+  },
+  "credits": {
+    "title": "Hecho con la comunidad",
+    "discord": "Únete al Discord",
+    "discordBody": "Entérate de lo último, comparte ideas o informa de un error.",
+    "source": "Explora el código",
+    "sourceBody": "Lee el código o abre una incidencia directamente en GitHub.",
+    "github": "Verlo en GitHub",
+    "developers": "Desarrolladores",
+    "person": "{name}, {role}",
+    "role": {
+      "author": "autor",
+      "contributor": "colaborador"
+    },
+    "thanks": "Los números son correctos gracias a ellos",
+    "groups": {
+      "ideas": "Cálculos y grandes ideas",
+      "frazzle": "Fórmula de Espectro estridente",
+      "tuneBreak": "Ruptura de Tonalidad",
+      "erosion": "Datos de Erosión eólica",
+      "frames": "Datos de fotogramas de acciones para los tiempos de rotación"
+    },
+    "privacy": "Política de privacidad"
+  },
+  "cv": {
+    "title": "Qué significan las insignias de tus ecos",
+    "intro": "Cada eco muestra un valor crítico y una nota. Haz clic en las tiradas de abajo para ver cómo cambian.",
+    "tryIt": "Pruébalo: puntúa un eco",
+    "rollAria": "{stat} {roll} %, vale {points} puntos",
+    "points": "Puntos",
+    "ofMax": " de {max}",
+    "pointsBody": "Cada tirada vale de 1 a 8. ATQ plano y DEF plana solo tienen 4 tiradas y se escalan para encajar.",
+    "echoRating": "Puntuación del eco",
+    "echoRatingBody": "El total de puntos como nota, con todos los atributos secundarios contando igual.",
+    "critValue": "Valor crítico (CV)",
+    "critValueBody": "Prob. CRIT × 2 + Daño CRIT:",
+    "twoGrades": "Por qué el mismo eco muestra dos notas",
+    "twoGradesBody": "Este es un {echo}. En tu inventario recibe una {echoRating}, juzgado por sí solo. Equipado en {name} recibe una {substatScore}, comparado con el mejor eco posible para {name} según las prioridades de atributos secundarios de {name}.",
+    "substatScore": "Puntuación de atributos secundarios",
+    "inventoryCaption": "En tu inventario: S 48 %.",
+    "inventoryCaptionBody": "Buenas tiradas para cualquier personaje.",
+    "equippedCaption": "Equipado en {name}: B 39 %.",
+    "equippedCaptionBody": "No tiene Prob. CRIT, que {name} necesita, y eso le resta.",
+    "bands": "La puntuación de atributos secundarios tiene sus propios tramos, iguales",
+    "weightsBody": "Por eso un 48 % puede ser una S como puntuación del eco y una B como puntuación de atributos secundarios. Los personajes sin prioridades propias ponderan todos los atributos secundarios por igual. Puedes cambiar las prioridades de un personaje con {button} en su pantalla de ecos.",
+    "customizeWeights": "Personalizar pesos",
+    "asterisk": "Un asterisco (*) tras una nota significa que el eco tiene menos de 5 atributos secundarios revelados, así que la puntuación probablemente cambie al revelar el resto. Estas puntuaciones sustituyen al antiguo RV (Roll Value), que no tenía en cuenta qué atributos secundarios importan.",
+    "next": "Siguiente: {link}.",
+    "nextLink": "planifica tus probabilidades de ajuste"
+  },
+  "formulas": {
+    "title": "Cómo un golpe se convierte en el número que ves",
+    "intro": "El daño es una larga multiplicación. Sigue un crítico de ejemplo desde el ATQ hasta el número final y mira qué pasos lo aumentan y cuáles resta el enemigo. Son las mismas fórmulas que la Wuthering Waves Wiki, salvo el daño especial, que aún no está en el juego.",
+    "step": {
+      "atk": "ATQ total",
+      "mv": "Multiplicador de habilidad (MV)",
+      "bonus": "Bonif. de daño",
+      "critDmg": "Daño CRIT",
+      "defense": "DEF enemiga",
+      "resist": "Resistencia enemiga"
+    },
+    "sample": "Valores de ejemplo, no un personaje real: multiplicador del {mv} %, {critDmg} % de daño CRIT, atacante de nivel {level} contra un enemigo de nivel {level}, sin amplificación, ignorar DEF ni reducción de resistencia.",
+    "groups": {
+      "steps": "Cada paso, con exactitud",
+      "enemy": "Lo que resta el enemigo y otros daños"
+    },
+    "blocks": {
+      "full": "La fórmula completa",
+      "atk": "ATQ (o VIT/DEF)",
+      "mv": "MV",
+      "amplify": "Amplificación",
+      "bonus": "Bonificación de daño",
+      "crit": "Crítico",
+      "defense": "Multiplicador de defensa",
+      "resist": "Multiplicador de resistencia",
+      "healing": "Escudos y curación",
+      "status": "Daño de estados negativos (Estallido de fusión, Espectro estridente, Erosión eólica, Rozadura gélida, Llamarada eléctrica)"
+    },
+    "notes": {
+      "crit": "¿Sin crítico? Ignora esto o usa 1. ¿Buscas el daño crítico? Usa totalCritDamage y no le sumes 1.",
+      "resist": "Si resistanceReduction deja la resistencia total por debajo de 0, el resto se reduce a la mitad.",
+      "status": "Los efectos de daño en el tiempo por acumular un estado (Estallido de fusión, Espectro estridente, Erosión eólica, Rozadura gélida, Llamarada eléctrica) usan una constante según el nivel en lugar del ATQ. Ignorar DEF e ignorar resistencia no se aplican a este tipo de daño."
+    },
+    "example": "p. ej. {example}"
+  },
+  "tuning": {
+    "title": "Planificador de ajuste",
+    "intro": "Elige los atributos secundarios que quieres y la tirada más baja que aceptarías. Mira con qué frecuencia lo consigue un eco nuevo +0.",
+    "wanted": "Atributos secundarios que quieres",
+    "picked": "{n} / {total} elegidos",
+    "pool": "Cada eco obtiene {slots} de estos {total}, nunca el mismo dos veces. En cada ajuste, todos los atributos secundarios restantes son igual de probables.",
+    "lowest": "Tirada más baja que aceptarías",
+    "pickOne": "Elige al menos un atributo secundario arriba.",
+    "anyRollFine": "cualquier tirada vale",
+    "qualify": "el {chance} de las tiradas cumple",
+    "any": "Cualquiera",
+    "chancePerEcho": "Probabilidad por eco nuevo",
+    "chanceAria": "Probabilidad por eco nuevo: {chance}",
+    "everyEcho": "Todos los ecos",
+    "noGoal": "sin objetivo",
+    "notPossible": "no es posible",
+    "aboutOneIn": "aprox. 1 de cada {n} ecos",
+    "budget": "Si farmeo esta cantidad de ecos",
+    "atLeastOne": "Probabilidad de que al menos uno lo logre",
+    "resourceCost": "Coste de recursos",
+    "costNote": "Parar antes: sube de nivel y ajusta hasta cumplir el objetivo, hasta que un atributo secundario deseado salga demasiado bajo o hasta que no queden huecos suficientes. Cada ajuste cuesta {tuners} afinadores y {credits} Monedas Caparazón; la EXP cuesta {expCredits} Monedas Caparazón cada una (eco 5★). Usar un eco subido como material para el siguiente devuelve el {exp} % de su EXP y el {tunerRefund} % de sus afinadores, pero no las Monedas Caparazón.",
+    "cost": {
+      "perEcho": "Media por eco, parando antes",
+      "perSuccess": "Media por éxito",
+      "fed": "Por éxito, reciclando los fallos",
+      "full": "Si siempre ajustas hasta +25"
+    },
+    "levers": "Mayores palancas",
+    "lever": {
+      "drop": "Quitar {stat} por completo",
+      "any": "Aceptar cualquier tirada de {stat}",
+      "min": "Aceptar {stat} ≥ {roll}"
+    },
+    "source": "Probabilidades según las tasas de atributos secundarios publicadas por el desarrollador. El atributo principal y el conjunto dependen del botín y no se incluyen aquí."
+  }
+}

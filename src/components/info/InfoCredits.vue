@@ -1,43 +1,44 @@
 <template>
   <div class="flex flex-col gap-8" data-test-info-credits>
-    <h1 class="text-3xl sm:text-4xl font-extrabold text-base-content">Built with the community</h1>
+    <h1 class="text-3xl sm:text-4xl font-extrabold text-base-content">{{ t("info.credits.title") }}</h1>
 
     <section class="grid gap-4 md:grid-cols-2">
       <div class="flex flex-col items-start gap-2.5 bg-base-200 rounded-2xl p-5 sm:p-6">
-        <h2 class="text-2xl font-bold">Join the Discord</h2>
-        <p class="leading-relaxed">Keep up with the latest, share ideas or report a bug.</p>
+        <h2 class="text-2xl font-bold">{{ t("info.credits.discord") }}</h2>
+        <p class="leading-relaxed">{{ t("info.credits.discordBody") }}</p>
         <a href="https://discord.gg/pDKjxNjJWW" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-          Join the Discord
+          {{ t("info.credits.discord") }}
         </a>
       </div>
       <div class="flex flex-col items-start gap-2.5 bg-base-200 rounded-2xl p-5 sm:p-6">
-        <h2 class="text-2xl font-bold">Browse the source</h2>
-        <p class="leading-relaxed">Read the code or file an issue directly on GitHub.</p>
+        <h2 class="text-2xl font-bold">{{ t("info.credits.source") }}</h2>
+        <p class="leading-relaxed">{{ t("info.credits.sourceBody") }}</p>
         <a
           href="https://github.com/ryanbenson/wuthering-waves-optimizer"
           target="_blank"
           rel="noopener noreferrer"
           class="btn btn-outline">
-          View it on GitHub
+          {{ t("info.credits.github") }}
+
         </a>
       </div>
     </section>
 
     <section class="flex flex-col gap-3">
-      <h2 class="text-2xl font-bold">Developers</h2>
+      <h2 class="text-2xl font-bold">{{ t("info.credits.developers") }}</h2>
       <ul class="flex flex-wrap gap-2.5 list-none m-0 p-0">
         <li v-for="person in DEVELOPERS" :key="person.name" class="credit-person">
           <span class="credit-person__avatar" aria-hidden="true">{{ person.name[1].toUpperCase() }}</span>
-          {{ person.name }}, {{ person.role }}
+          {{ t("info.credits.person", { name: person.name, role: t(`info.credits.role.${person.role}`) }) }}
         </li>
       </ul>
     </section>
 
     <section class="flex flex-col gap-3">
-      <h2 class="text-2xl font-bold">The numbers are right because of them</h2>
+      <h2 class="text-2xl font-bold">{{ t("info.credits.thanks") }}</h2>
       <div class="grid gap-4 md:grid-cols-2">
         <div v-for="group in THANKS" :key="group.title" class="flex flex-col gap-3 bg-base-200 rounded-2xl p-4 sm:p-5">
-          <h3 class="text-lg font-bold">{{ group.title }}</h3>
+          <h3 class="text-lg font-bold">{{ t(`info.credits.groups.${group.key}`) }}</h3>
           <ul class="flex flex-wrap gap-2.5 list-none m-0 p-0">
             <li v-for="name in group.people" :key="name" class="credit-person bg-base-100">
               <span class="credit-person__avatar" aria-hidden="true">{{ name[0].toUpperCase() }}</span>
@@ -55,13 +56,16 @@
     </section>
 
     <p>
-      <RouterLink to="/privacy" class="link link-primary">Privacy Policy</RouterLink>
+      <RouterLink to="/privacy" class="link link-primary">{{ t("info.credits.privacy") }}</RouterLink>
     </p>
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { useDocumentTitle } from "../../composables/useDocumentTitle";
+
+const { t } = useUiText();
 
 useDocumentTitle(
   "Credits & Community — Wuthering Waves Calculator & Optimizer",
@@ -73,12 +77,13 @@ const DEVELOPERS = [
   { name: "@flysand", role: "contributor" },
 ];
 
-const THANKS: { title: string; people: string[]; link?: { name: string; href: string } }[] = [
-  { title: "Calculations and great ideas", people: ["Jäger", "Bachelor", "Nekuro (NekroLight)", "AlecJohn", "juste"] },
-  { title: "Spectro Frazzle formula", people: ["Namelag", "Dustin"] },
-  { title: "Tune Break", people: ["F.I.S.H.", "invidia.exe"] },
-  { title: "Aero Erosion data", people: ["noyaosu"] },
+const THANKS: { key: string; title: string; people: string[]; link?: { name: string; href: string } }[] = [
+  { key: "ideas", title: "Calculations and great ideas", people: ["Jäger", "Bachelor", "Nekuro (NekroLight)", "AlecJohn", "juste"] },
+  { key: "frazzle", title: "Spectro Frazzle formula", people: ["Namelag", "Dustin"] },
+  { key: "tuneBreak", title: "Tune Break", people: ["F.I.S.H.", "invidia.exe"] },
+  { key: "erosion", title: "Aero Erosion data", people: ["noyaosu"] },
   {
+    key: "frames",
     title: "Action frame data for rotation timing",
     people: [],
     link: { name: "wuwalab", href: "https://wuwalab.com" },

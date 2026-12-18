@@ -1,0 +1,177 @@
+{
+  "overview": {
+    "title": "See exactly how hard your build hits, then make it hit harder",
+    "intro": "A free toolkit for planning your Wuthering Waves account. Set up a character like you would in the game and get real numbers. No account, and everything stays in your browser.",
+    "openCalculator": "Open the Calculator",
+    "getEchoesIn": "Get your echoes in",
+    "readGuide": "Read the guide",
+    "alsoInApp": "Also in the app",
+    "accuracy": "The calculations have matched the game when tested with real characters and builds, and new content lands regularly. See what's new on the {updates} page.",
+    "updates": "Updates",
+    "features": {
+      "calculator": {
+        "title": "Build a character, read every hit",
+        "body": "Weapon, echoes, resonance chain, team buffs and rotation all count. You get the normal hit, the average and the crit for every attack."
+      },
+      "optimizer": {
+        "title": "Let the Optimizer pick your best five echoes",
+        "body": "It searches your whole inventory for the loadout that gets the most out of a build, and shows how much each option beats what you're wearing now. It runs in the background, so big searches don't freeze the page.",
+        "link": "Run the Optimizer"
+      },
+      "inventory": {
+        "title": "Every echo graded the moment you add it",
+        "body": "Keep your echoes and weapons in one place and equip them to any build. Each echo gets an E to SSS grade right away, so you know what to keep while you're still farming.",
+        "link": "Open Inventory",
+        "link2": "How grades work"
+      },
+      "rotations": {
+        "title": "Score a real rotation, not a single hit",
+        "body": "Start from a preset or build your own, then chain up to 3 characters' actions to see a whole team's damage and DPS.",
+        "link": "Open Teams",
+        "link2": "Build a rotation"
+      },
+      "convene": {
+        "title": "Know your odds before you pull",
+        "body": "The Convene simulator takes your pity and resources and estimates your chance of reaching a target number of copies on a character or weapon banner.",
+        "link": "Open Convene"
+      }
+    },
+    "tools": {
+      "scanners": {
+        "title": "Echo scanners",
+        "body": "Fill your inventory from the game without typing."
+      },
+      "tuning": {
+        "title": "Tuning Planner",
+        "body": "See how often a fresh echo reaches the substats you want."
+      },
+      "weapons": {
+        "title": "Weapon recommendations",
+        "body": "Curated picks per character, with the damage change for your build."
+      },
+      "buildCard": {
+        "title": "Build Card",
+        "body": "Turn your build into an image to share."
+      }
+    }
+  },
+  "credits": {
+    "title": "Built with the community",
+    "discord": "Join the Discord",
+    "discordBody": "Keep up with the latest, share ideas or report a bug.",
+    "source": "Browse the source",
+    "sourceBody": "Read the code or file an issue directly on GitHub.",
+    "github": "View it on GitHub",
+    "developers": "Developers",
+    "person": "{name}, {role}",
+    "role": {
+      "author": "author",
+      "contributor": "contributor"
+    },
+    "thanks": "The numbers are right because of them",
+    "groups": {
+      "ideas": "Calculations and great ideas",
+      "frazzle": "Spectro Frazzle formula",
+      "tuneBreak": "Tune Break",
+      "erosion": "Aero Erosion data",
+      "frames": "Action frame data for rotation timing"
+    },
+    "privacy": "Privacy Policy"
+  },
+  "cv": {
+    "title": "What the badges on your echoes mean",
+    "intro": "Every echo shows a Crit Value and a grade. Click the rolls below to see how they move.",
+    "tryIt": "Try it: score an echo",
+    "rollAria": "{stat} {roll}%, worth {points} points",
+    "points": "Points",
+    "ofMax": " of {max}",
+    "pointsBody": "Each roll is worth 1 to 8. Flat ATK and flat DEF have only 4 rolls and are scaled to fit.",
+    "echoRating": "Echo Rating",
+    "echoRatingBody": "The point total as a grade, with every substat counted equally.",
+    "critValue": "Crit Value (CV)",
+    "critValueBody": "Crit Rate × 2 + Crit DMG:",
+    "twoGrades": "Why the same echo shows two grades",
+    "twoGradesBody": "This is one {echo}. In your inventory it gets an {echoRating}, judged on its own. Equipped on {name} it gets a {substatScore}, judged against {name}'s best possible echo using {name}'s substat priorities.",
+    "substatScore": "Substat Score",
+    "inventoryCaption": "In your inventory: S 48%.",
+    "inventoryCaptionBody": "Good rolls for any character.",
+    "equippedCaption": "Equipped on {name}: B 39%.",
+    "equippedCaptionBody": "It has no Crit Rate, which {name} wants, and that counts against it.",
+    "bands": "Substat Score has its own, even bands",
+    "weightsBody": "That's why 48% can be an S as an Echo Rating and a B as a Substat Score. Characters without custom priorities weight every substat equally. You can change a character's priorities with {button} on their Echoes screen.",
+    "customizeWeights": "Customize Weights",
+    "asterisk": "An asterisk (*) after a grade means the echo has fewer than 5 revealed substats, so the score will likely change once the rest are revealed. These scores replaced the older RV (Roll Value), which didn't account for which substats matter.",
+    "next": "Next: {link}.",
+    "nextLink": "plan your tuning odds"
+  },
+  "formulas": {
+    "title": "How one hit becomes the number you see",
+    "intro": "Damage is one long multiplication. Follow a sample crit from ATK to the final number, and see which steps raise it and which the enemy takes away. These are the same formulas as the Wuthering Waves Wiki, minus Special Damage, which isn't in the game yet.",
+    "step": {
+      "atk": "Total ATK",
+      "mv": "Skill multiplier (MV)",
+      "bonus": "DMG Bonus",
+      "critDmg": "Crit DMG",
+      "defense": "Enemy defense",
+      "resist": "Enemy resistance"
+    },
+    "sample": "Sample values, not a real character: {mv}% multiplier, {critDmg}% Crit DMG, level {level} attacker against a level {level} enemy, with no amplify, DEF ignore or resistance reduction.",
+    "groups": {
+      "steps": "Each step, exactly",
+      "enemy": "What the enemy takes away, and other damage"
+    },
+    "blocks": {
+      "full": "The full formula",
+      "atk": "ATK (or HP/DEF)",
+      "mv": "MV",
+      "amplify": "Amplify",
+      "bonus": "Damage Bonus",
+      "crit": "Crit",
+      "defense": "Defense Multiplier",
+      "resist": "Resistance Multiplier",
+      "healing": "Shields & Healing",
+      "status": "Negative Status DMG (Fusion, Frazzle, Erosion, Chafe, Flare)"
+    },
+    "notes": {
+      "crit": "Looking at no-crit? Ignore this, or use 1. Looking for crit damage? Use totalCritDamage, and do not add 1 to it.",
+      "resist": "If resistanceReduction pushes total resistance under 0, the remainder is halved.",
+      "status": "Damage-over-time effects from stacking a status - Fusion Burst, Spectro Frazzle, Aero Erosion, Glacio Chafe, Electro Flare - use a level-based constant instead of ATK. DEF Ignore and Resist Ignore don't apply to this damage type."
+    },
+    "example": "e.g. {example}"
+  },
+  "tuning": {
+    "title": "Tuning planner",
+    "intro": "Pick the substats you want and the lowest roll you'd accept. See how often a fresh +0 echo gets there.",
+    "wanted": "Substats you want",
+    "picked": "{n} / {total} picked",
+    "pool": "Each echo gets {slots} of these {total}, never the same one twice. Every remaining substat is equally likely on each tune.",
+    "lowest": "Lowest roll you'd accept",
+    "pickOne": "Pick at least one substat above.",
+    "anyRollFine": "any roll is fine",
+    "qualify": "{chance} of rolls qualify",
+    "any": "Any",
+    "chancePerEcho": "Chance per fresh echo",
+    "chanceAria": "Chance per fresh echo: {chance}",
+    "everyEcho": "Every echo",
+    "noGoal": "no goal set",
+    "notPossible": "not possible",
+    "aboutOneIn": "about 1 in {n} echoes",
+    "budget": "If I farm this many echoes",
+    "atLeastOne": "Chance at least one hits",
+    "resourceCost": "Resource cost",
+    "costNote": "Stopping early: level and tune until the goal is met, a wanted substat rolls too low, or there aren't enough slots left for the rest. Each tune costs {tuners} tuners and {credits} Shell Credits; EXP costs {expCredits} Shell Credits each (5★ echo). Feeding a leveled echo into the next returns {exp}% of its EXP and {tunerRefund}% of its tuners, not Shell Credits.",
+    "cost": {
+      "perEcho": "Avg per echo, stopping early",
+      "perSuccess": "Avg per success",
+      "fed": "Per success, feeding misses back",
+      "full": "If you always tune to +25"
+    },
+    "levers": "Biggest levers",
+    "lever": {
+      "drop": "Drop {stat} entirely",
+      "any": "Accept any {stat} roll",
+      "min": "Accept {stat} ≥ {roll}"
+    },
+    "source": "Odds from the developer's published substat rates. Main stat and set come from the drop and aren't covered here."
+  }
+}

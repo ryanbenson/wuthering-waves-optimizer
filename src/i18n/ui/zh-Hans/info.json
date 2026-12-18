@@ -1,0 +1,177 @@
+{
+  "overview": {
+    "title": "精确看到配装的伤害，再让它打得更痛",
+    "intro": "一套免费的鸣潮账号规划工具。像在游戏里一样设置角色，就能得到真实数值。无需账号，所有数据都保存在你的浏览器中。",
+    "openCalculator": "打开计算器",
+    "getEchoesIn": "导入你的声骸",
+    "readGuide": "阅读指南",
+    "alsoInApp": "其他功能",
+    "accuracy": "用真实角色和配装测试时，计算结果与游戏一致，新内容也会定期加入。最新内容请看{updates}页面。",
+    "updates": "更新日志",
+    "features": {
+      "calculator": {
+        "title": "组建角色，看清每一击",
+        "body": "武器、声骸、共鸣链、队伍增益和轮转都会计入。每个攻击都能看到普通伤害、期望伤害和暴击伤害。"
+      },
+      "optimizer": {
+        "title": "让优化器挑出你最好的五个声骸",
+        "body": "它会在整个背包里搜索最能发挥配装实力的搭配，并显示每个选项比当前装备强多少。它在后台运行，大规模搜索也不会让页面卡住。",
+        "link": "运行优化器"
+      },
+      "inventory": {
+        "title": "每个声骸加入时立即评级",
+        "body": "把声骸和武器集中管理，并装备到任意配装。每个声骸都会立刻得到 E 到 SSS 的评级，刷取时就知道该留哪些。",
+        "link": "打开背包",
+        "link2": "评级如何计算"
+      },
+      "rotations": {
+        "title": "评估完整轮转，而不是单次攻击",
+        "body": "从预设开始或自己搭建，再串联最多 3 名角色的动作，查看整个队伍的伤害和 DPS。",
+        "link": "打开队伍",
+        "link2": "搭建轮转"
+      },
+      "convene": {
+        "title": "抽卡前先了解概率",
+        "body": "唤取模拟器会根据你的保底进度和资源，估算你在角色或武器卡池中抽到目标数量的概率。",
+        "link": "打开唤取"
+      }
+    },
+    "tools": {
+      "scanners": {
+        "title": "声骸扫描",
+        "body": "无需手动输入，直接从游戏填充背包。"
+      },
+      "tuning": {
+        "title": "调谐规划",
+        "body": "看看新声骸有多大概率调谐出你想要的副词条。"
+      },
+      "weapons": {
+        "title": "武器推荐",
+        "body": "按角色精选推荐，并显示对你配装的伤害变化。"
+      },
+      "buildCard": {
+        "title": "配装卡片",
+        "body": "把配装做成可分享的图片。"
+      }
+    }
+  },
+  "credits": {
+    "title": "与社区共建",
+    "discord": "加入 Discord",
+    "discordBody": "获取最新动态、分享想法或报告问题。",
+    "source": "浏览源代码",
+    "sourceBody": "在 GitHub 上阅读代码或直接提交问题。",
+    "github": "在 GitHub 上查看",
+    "developers": "开发者",
+    "person": "{name}（{role}）",
+    "role": {
+      "author": "作者",
+      "contributor": "贡献者"
+    },
+    "thanks": "数值准确，多亏了他们",
+    "groups": {
+      "ideas": "计算与好点子",
+      "frazzle": "光噪效应公式",
+      "tuneBreak": "谐度破坏",
+      "erosion": "风蚀效应数据",
+      "frames": "用于轮转时间轴的动作帧数据"
+    },
+    "privacy": "隐私政策"
+  },
+  "cv": {
+    "title": "声骸徽章的含义",
+    "intro": "每个声骸都会显示 CV 和评级。点击下方的数值，看看它们如何变化。",
+    "tryIt": "试一试：给声骸打分",
+    "rollAria": "{stat} {roll}%，计 {points} 分",
+    "points": "分数",
+    "ofMax": "/{max}",
+    "pointsBody": "每个数值计 1 到 8 分。固定攻击和固定防御只有 4 档，会按比例换算。",
+    "echoRating": "声骸评级",
+    "echoRatingBody": "把总分换算成评级，每个副词条权重相同。",
+    "critValue": "双暴值（CV）",
+    "critValueBody": "暴击 × 2 + 暴击伤害：",
+    "twoGrades": "为什么同一个声骸有两个评级",
+    "twoGradesBody": "这是一个{echo}。在背包里，它得到的是单独判断的{echoRating}。装备在{name}身上时，它得到的是{substatScore}，按{name}的副词条优先级与{name}的最佳声骸比较。",
+    "substatScore": "副词条评分",
+    "inventoryCaption": "在背包中：S 48%。",
+    "inventoryCaptionBody": "对任何角色来说都是好数值。",
+    "equippedCaption": "装备在{name}身上：B 39%。",
+    "equippedCaptionBody": "它没有{name}需要的暴击，所以评分较低。",
+    "bands": "副词条评分有自己的均等分档",
+    "weightsBody": "所以同样是 48%，作为声骸评级可能是 S，作为副词条评分却可能是 B。没有自定义优先级的角色会平均对待每个副词条。你可以在角色的声骸页面用{button}修改优先级。",
+    "customizeWeights": "自定义权重",
+    "asterisk": "评级后的星号（*）表示该声骸已解锁的副词条少于 5 个，其余解锁后分数可能会变化。这些评分取代了旧的 RV（Roll Value），它不考虑哪些副词条更重要。",
+    "next": "下一步：{link}。",
+    "nextLink": "规划调谐概率"
+  },
+  "formulas": {
+    "title": "一次攻击如何变成你看到的数字",
+    "intro": "伤害是一长串乘法。跟着一个示例暴击从攻击走到最终数值，看看哪些步骤提高了它，哪些被敌人削减。这些公式与 Wuthering Waves Wiki 相同，只是去掉了游戏中尚未出现的特殊伤害。",
+    "step": {
+      "atk": "总攻击",
+      "mv": "技能倍率（MV）",
+      "bonus": "伤害加成",
+      "critDmg": "暴击伤害",
+      "defense": "敌人防御",
+      "resist": "敌人抗性"
+    },
+    "sample": "示例数值，并非真实角色：倍率 {mv}%，暴击伤害 {critDmg}%，{level} 级攻击者对 {level} 级敌人，无伤害加深、无视防御或抗性降低。",
+    "groups": {
+      "steps": "每一步的精确公式",
+      "enemy": "敌人削减的部分与其他伤害"
+    },
+    "blocks": {
+      "full": "完整公式",
+      "atk": "攻击（或生命/防御）",
+      "mv": "MV",
+      "amplify": "伤害加深",
+      "bonus": "伤害加成",
+      "crit": "暴击",
+      "defense": "防御乘区",
+      "resist": "抗性乘区",
+      "healing": "护盾与治疗",
+      "status": "异常效应伤害（聚爆、光噪、风蚀、霜渐、电磁）"
+    },
+    "notes": {
+      "crit": "不暴击？忽略这一项或用 1。要算暴击伤害？用 totalCritDamage，不要再加 1。",
+      "resist": "如果 resistanceReduction 让总抗性低于 0，超出部分减半。",
+      "status": "叠加异常效应造成的持续伤害（聚爆效应、光噪效应、风蚀效应、霜渐效应、电磁效应）使用与等级相关的常数代替攻击。无视防御和无视抗性对这类伤害无效。"
+    },
+    "example": "例：{example}"
+  },
+  "tuning": {
+    "title": "调谐规划",
+    "intro": "选择你想要的副词条和能接受的最低数值，看看新的 +0 声骸有多大概率达成。",
+    "wanted": "想要的副词条",
+    "picked": "已选 {n} / {total}",
+    "pool": "每个声骸从这 {total} 种中获得 {slots} 个，不会重复。每次调谐时，剩下的副词条概率相同。",
+    "lowest": "能接受的最低数值",
+    "pickOne": "请在上方至少选择一个副词条。",
+    "anyRollFine": "任何数值都行",
+    "qualify": "{chance} 的数值符合",
+    "any": "不限",
+    "chancePerEcho": "每个新声骸的概率",
+    "chanceAria": "每个新声骸的概率：{chance}",
+    "everyEcho": "每个声骸",
+    "noGoal": "未设定目标",
+    "notPossible": "不可能",
+    "aboutOneIn": "约每 {n} 个声骸出 1 个",
+    "budget": "如果我刷这么多声骸",
+    "atLeastOne": "至少成功一个的概率",
+    "resourceCost": "资源消耗",
+    "costNote": "提前停止：升级并调谐，直到达成目标、某个想要的副词条数值过低，或剩余槽位不够为止。每次调谐消耗 {tuners} 个调谐器和 {credits} 贝币；每点经验消耗 {expCredits} 贝币（5★ 声骸）。把升级过的声骸喂给下一个，会返还其 {exp}% 的经验和 {tunerRefund}% 的调谐器，但不返还贝币。",
+    "cost": {
+      "perEcho": "提前停止时每个声骸的平均",
+      "perSuccess": "每次成功的平均",
+      "fed": "每次成功（失败的喂回去）",
+      "full": "如果总是调谐到 +25"
+    },
+    "levers": "影响最大的调整",
+    "lever": {
+      "drop": "完全去掉{stat}",
+      "any": "{stat}接受任何数值",
+      "min": "接受{stat} ≥ {roll}"
+    },
+    "source": "概率来自开发商公布的副词条概率。主词条和套装取决于掉落，这里不计算。"
+  }
+}
