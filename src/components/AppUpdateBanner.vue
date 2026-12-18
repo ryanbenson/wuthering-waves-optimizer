@@ -4,9 +4,10 @@
     ref="bannerRef"
     class="app-update-banner flex flex-col items-center gap-2 md:flex-row md:flex-wrap md:gap-4 bg-base-200 border-b border-base-300 px-4 py-2.5"
     data-test-update-banner>
-    <div class="flex items-center gap-2 min-w-0">
+    <!-- Phones wrap a long headline instead of clipping it; wider screens keep one line. -->
+    <div class="flex items-center gap-2 min-w-0 max-w-full">
       <span class="badge badge-sm badge-primary badge-outline shrink-0">{{ t("common.new") }}</span>
-      <span class="text-sm truncate">{{ headline }}</span>
+      <span class="text-sm min-w-0 md:truncate">{{ headline }}</span>
     </div>
     <div class="flex items-center gap-2 md:ml-auto shrink-0">
       <button

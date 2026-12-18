@@ -5,7 +5,9 @@ const visitV3 = (path: string) =>
     onBeforeLoad(win) {
       win.localStorage.setItem(
         "settings",
-        JSON.stringify({ config: { useClassicUi: false }, labs: {} }),
+        // The announcement banner (uiVersion.cy.ts covers it) shifts the page as it
+        // settles, which these scroll tests would race; start it dismissed.
+        JSON.stringify({ config: { useClassicUi: false, dismissedUpdateBannerDate: "9999-12-31" }, labs: {} }),
       );
     },
   });
