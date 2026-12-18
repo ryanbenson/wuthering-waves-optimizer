@@ -1,19 +1,19 @@
 <template>
   <AppModal
     ref="editModalRef"
-    title="Edit preset"
+    :title="t('inventory.presets.editTitle')"
     box-class="max-w-2xl"
     close-test-attr="data-test-echo-modal-close"
     :lazy="false"
     :sheet="false">
     <label class="form-control w-full">
       <div class="label">
-        <span class="label-text">Update your preset name</span>
+        <span class="label-text">{{ t("inventory.presets.nameLabel") }}</span>
       </div>
       <input type="text" v-model.trim="echoPresetName" class="input input-bordered w-full" />
       <template v-if="isV3">
         <div class="label mt-2">
-          <span class="label-text">Description (optional)</span>
+          <span class="label-text">{{ t("echoes.presets.save.description") }}</span>
         </div>
         <textarea
           v-model.trim="echoPresetDescription"
@@ -22,14 +22,14 @@
           class="textarea textarea-bordered w-full"></textarea>
       </template>
     </label>
-    <button class="btn btn-primary btn-sm mt-4" @click="handleSavePreset">Update</button>
+    <button class="btn btn-primary btn-sm mt-4" @click="handleSavePreset">{{ t("inventory.presets.update") }}</button>
   </AppModal>
 
   <div class="py-4">
     <div
       class="presets__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
       <h3 class="text-sm font-semibold">
-        Manage Presets
+        {{ t("inventory.presets.title") }}
         <span class="opacity-60 font-normal">({{ echoPresets.length }})</span>
       </h3>
       <div class="flex flex-wrap items-center gap-2">
@@ -39,21 +39,21 @@
             class="join-item btn btn-sm"
             :class="{ 'btn-active': sortField === 'created' }"
             @click="sortField = 'created'">
-            Created
+            {{ t("inventory.presets.sortCreated") }}
           </button>
           <button
             type="button"
             class="join-item btn btn-sm"
             :class="{ 'btn-active': sortField === 'name' }"
             @click="sortField = 'name'">
-            Name
+            {{ t("inventory.presets.sortName") }}
           </button>
         </div>
         <button
           type="button"
           class="btn btn-sm btn-ghost"
-          :aria-label="sortDir === 'asc' ? 'Sort ascending' : 'Sort descending'"
-          v-tooltip="sortDir === 'asc' ? 'Ascending' : 'Descending'"
+          :aria-label="sortDir === 'asc' ? t('inventory.presets.sortAsc') : t('inventory.presets.sortDesc')"
+          v-tooltip="sortDir === 'asc' ? t('inventory.presets.asc') : t('inventory.presets.desc')"
           @click="sortDir = sortDir === 'asc' ? 'desc' : 'asc'">
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -71,8 +71,8 @@
             type="button"
             class="join-item btn btn-sm"
             :class="{ 'btn-active': viewMode === 'tile' }"
-            aria-label="Tile view"
-            v-tooltip="'Tile view'"
+            :aria-label="t('inventory.presets.tileView')"
+            v-tooltip="t('inventory.presets.tileView')"
             @click="setViewMode('tile')">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-3.5" aria-hidden="true">
               <path
@@ -84,8 +84,8 @@
             type="button"
             class="join-item btn btn-sm"
             :class="{ 'btn-active': viewMode === 'list' }"
-            aria-label="List view"
-            v-tooltip="'List view'"
+            :aria-label="t('common.listView')"
+            v-tooltip="t('common.listView')"
             @click="setViewMode('list')">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-3.5" aria-hidden="true">
               <path
@@ -107,22 +107,22 @@
         <input
           type="search"
           v-model.trim="nameFilter"
-          placeholder="Search by name"
-          aria-label="Search presets by name"
+          :placeholder="t('inventory.presets.search')"
+          :aria-label="t('inventory.presets.searchAria')"
           class="input input-bordered input-sm w-fit min-w-[200px]" />
         <AppRichSelect
           v-model="characterFilter"
           :options="characterFilterOptions"
           searchable
           allow-empty
-          empty-label="Character"
-          aria-label="Character filter"
+          :empty-label="t('inventory.presets.character')"
+          :aria-label="t('inventory.presets.characterFilter')"
           class="w-fit min-w-[200px]" />
       </div>
       <div class="presets__filters__row flex flex-wrap gap-6 w-full">
         <div class="presets__filters__cv min-w-[12rem] flex-1 max-w-sm">
           <div class="flex justify-between items-baseline gap-2 text-xs mb-1">
-            <span class="font-medium opacity-80">CV</span>
+            <span class="font-medium opacity-80">{{ t("echoes.cvShort") }}</span>
             <span class="tabular-nums opacity-70">{{ cvMin }} – {{ cvMax }}</span>
           </div>
           <RangeMinMax
@@ -131,8 +131,8 @@
             :max="ECHO_CV_MAX"
             :step="0.5"
             size="xs"
-            min-aria-label="Minimum crit value"
-            max-aria-label="Maximum crit value"
+            :min-aria-label="t('echoes.cvMin')"
+            :max-aria-label="t('echoes.cvMax')"
             v-model:model-min="cvMin"
             v-model:model-max="cvMax" />
         </div>
@@ -142,12 +142,12 @@
     <div class="presets__list">
       <template v-if="!echoPresets.length">
         <div class="presets__list--empty py-12 text-center w-full">
-          No presets found
+          {{ t("inventory.presets.none") }}
         </div>
       </template>
       <template v-else-if="!filteredSortedPresets.length">
         <div class="presets__list--empty py-12 text-center w-full">
-          No presets match your filters
+          {{ t("inventory.presets.noMatch") }}
         </div>
       </template>
       <template v-else>
@@ -170,12 +170,12 @@
               <button
                 @click="editEchoPresetName(echoPreset.presetId, echoPreset.name)"
                 class="btn btn-sm btn-primary">
-                Edit
+                  {{ t("inventory.edit") }}
               </button>
               <button
                 @click="handleDeleteEchoPreset(echoPreset.presetId)"
                 class="btn btn-sm btn-error">
-                Delete
+                  {{ t("inventory.delete") }}
               </button>
               <template #aside>
                 <div v-if="getCharsEquipped(echoPreset.presetId).length" class="presets__item__foot__equipped">
@@ -218,12 +218,12 @@
                 <button
                   @click="editEchoPresetName(echoPreset.presetId, echoPreset.name)"
                   class="btn btn-sm btn-primary">
-                  Edit
+                  {{ t("inventory.edit") }}
                 </button>
                 <button
                   @click="handleDeleteEchoPreset(echoPreset.presetId)"
                   class="btn btn-sm btn-error">
-                  Delete
+                  {{ t("inventory.delete") }}
                 </button>
               </div>
             </div>
@@ -238,6 +238,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
@@ -257,6 +258,8 @@ import PaginationControls from "./PaginationControls.vue";
 import { buildSimpleSelectOptions } from "../utils/richSelectOptions";
 import { usePresetsViewMode } from "../composables/usePresetsViewMode";
 import { useConfirm } from "../composables/useConfirm";
+
+const { t } = useUiText();
 
 type EchoPresetRow = {
   presetId: string;
@@ -465,10 +468,10 @@ function getCharImg(character: string) {
 async function handleDeleteEchoPreset(presetId: string) {
   const preset = getEchoPresetData(presetId) as { name?: string } | undefined;
   const confirmed = await confirm(
-    `Delete preset "${preset?.name ?? "this preset"}"? This cannot be undone.`,
+    preset?.name ? t("inventory.presets.deleteConfirm", { name: preset.name }) : t("inventory.presets.deleteConfirmUnnamed"),
     {
-      title: "Delete preset",
-      confirmLabel: "Delete",
+      title: t("echoes.presets.delete"),
+      confirmLabel: t("inventory.delete"),
       variant: "error",
     },
   );

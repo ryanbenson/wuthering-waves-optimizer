@@ -191,6 +191,14 @@ const CONVERTED = [
   "src/components/TeamRotationCumulativeDamageChart.vue",
   "src/components/TeamRotationDamageChart.vue",
   "src/components/TeamRotationDamageBar.vue",
+  "src/components/Inventory.vue",
+  "src/components/InventoryEchoesBrowser.vue",
+  "src/components/InventoryEchoEdit.vue",
+  "src/components/InventoryEchoTile.vue",
+  "src/components/InventoryPresetsBrowser.vue",
+  "src/components/EchoEquippedByOthers.vue",
+  "src/components/AppBulkActionBar.vue",
+  "src/components/AppOverflowMenu.vue",
   "src/components/CalculatorOptimizer.vue",
   "src/components/CalculatorOptimizerEchoSetPassive.vue",
   "src/components/CalculatorOptimizerMainEcho.vue",
@@ -219,7 +227,7 @@ const CONVERTED = [
 ];
 
 /** Text that is the same in every language: names of other products. */
-const SAME_IN_EVERY_LANGUAGE = new Set(["Discord", "GitHub", "wuwalab", "·", "&middot;", "&nbsp;", "…"]);
+const SAME_IN_EVERY_LANGUAGE = new Set(["Discord", "GitHub", "wuwalab", "Wavescan", "·", "&middot;", "&nbsp;", "…"]);
 
 type Messages = { [key: string]: string | Messages };
 

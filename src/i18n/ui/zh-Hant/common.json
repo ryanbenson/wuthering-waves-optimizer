@@ -55,5 +55,7 @@
   "cancel": "取消",
   "reset": "重設",
   "clear": "清除",
-  "discard": "放棄"
+  "discard": "放棄",
+  "selectedCount": "已選{n}項 | 已選{n}項",
+  "moreActions": "更多操作"
 }

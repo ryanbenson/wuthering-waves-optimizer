@@ -473,6 +473,30 @@ describe("Game text language (Labs)", () => {
     cy.get('[data-test-optimizer-workspace-check="buffs"]').should("contain.text", "未設定のバフ2個");
   });
 
+  it("shows the Inventory in Japanese", () => {
+    // An empty inventory first: its "ways to fill it" cards.
+    visit("/inventory", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.get("[data-test-inventory-empty-state]").should("contain.text", "所持品は空です").and("contain.text", "画面を共有");
+
+    const echo = {
+      echoId: "ja-echo",
+      echo: "BellBorneGeochelone",
+      echoSet: "VoidThunder",
+      rank: 5,
+      stat: "CritRate",
+      type: 4,
+      echoSubStatsType1: "CritDMG",
+      echoSubStatsValue1: 12.6,
+    };
+    cy.window().then((win) => win.localStorage.setItem("inventory", JSON.stringify({ echoes: [echo] })));
+    cy.reload();
+    cy.get("[data-test-find-duplicates]").should("contain.text", "重複を探す");
+    cy.get("[data-test-echo-action-edit]").should("contain.text", "編集");
+    cy.get('[data-test-echo-select="ja-echo"]').check();
+    cy.get("[data-test-bulk-actions]").should("contain.text", "1件選択中");
+    cy.get("[data-test-bulk-clear]").should("contain.text", "選択を解除");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");
