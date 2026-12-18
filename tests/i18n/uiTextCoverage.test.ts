@@ -233,6 +233,9 @@ const CONVERTED = [
   "src/components/EchoScannerResultCard.vue",
   "src/components/EchoScannerSavedCard.vue",
   "src/components/CalculatorEchoParser.vue",
+  // PR 7c: the Wavescan import in Settings.
+  "src/components/SettingsWavescan.vue",
+  "src/components/SettingsWavescanLoadout.vue",
 ];
 
 /** Text that is the same in every language: names of other products. */

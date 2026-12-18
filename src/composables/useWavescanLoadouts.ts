@@ -14,8 +14,12 @@ import {
   characterPortraitUrl,
 } from "../characters/characters";
 import { getEchoData, mainEchoesData } from "../echoes";
-import { echoSetImageMap, echoSetLabelMap, subStatLabelMap } from "../echoes/stats";
+import { echoSetImageMap, echoSetLabelMap } from "../echoes/stats";
 import { setDisplayName } from "../i18n/displayNames";
+import { contentLanguage } from "../i18n/contentLanguage";
+import { formatInt } from "../i18n/formatNumber";
+import { uiText } from "../i18n/ui";
+import { echoStatText, listText } from "../i18n/ui/labels";
 import type { WavescanMeta } from "../wavescan/format";
 import {
   planWavescanEchoImport,
@@ -30,6 +34,7 @@ import {
   groupWavescanLoadouts,
   isSameLoadout,
   LOADOUT_SLOTS,
+  MAX_LOADOUT_COST,
   moveLoadoutEcho,
   nextBuildName,
   padLoadout,
@@ -81,13 +86,25 @@ export type WavescanLoadoutWrite = {
 const characterKeys = allCharactersList.map((character) => character.key);
 const roverKeys = characterKeys.filter(isPlayerCharacterKey);
 
+/** "1 echo", "3 echoes", in the language showing (#784). */
 export function pluralEchoes(count: number) {
-  return `${count} ${count === 1 ? "echo" : "echoes"}`;
+  return uiText("wavescan.echoCount", { n: formatInt(count) }, count);
 }
 
 function echoLabel(echoKey: string | undefined | null) {
   // In the chosen language (#783).
-  return (echoKey && mainEchoesData[echoKey]?.name && echoDisplayName(echoKey, mainEchoesData[echoKey]!.name)) || echoKey || "Unknown echo";
+  return (echoKey && mainEchoesData[echoKey]?.name && echoDisplayName(echoKey, mainEchoesData[echoKey]!.name)) || echoKey || uiText("echoes.duplicates.unknownEcho");
+}
+
+/** A loadout's block reason in the language showing. */
+function blockedText(group: WavescanLoadoutGroup) {
+  if (group.blocked?.kind === "slots") {
+    return uiText("wavescan.blocked.slots", { n: formatInt(group.blocked.count), max: formatInt(LOADOUT_SLOTS) });
+  }
+  if (group.blocked?.kind === "cost") {
+    return uiText("wavescan.blocked.cost", { total: formatInt(group.blocked.total), max: formatInt(MAX_LOADOUT_COST) });
+  }
+  return group.blockedReason ?? "";
 }
 
 function echoImage(echoKey: string | undefined | null) {
@@ -95,8 +112,11 @@ function echoImage(echoKey: string | undefined | null) {
 }
 
 function joinNames(names: string[]) {
-  if (names.length <= 3) return names.join(", ").replace(/, ([^,]*)$/, " and $1");
-  return `${names.slice(0, 3).join(", ")} and ${names.length - 3} more`;
+  if (names.length > 3) return uiText("wavescan.namesMore", { names: listText(names.slice(0, 3)), n: formatInt(names.length - 3) });
+  if (contentLanguage() === "en") return names.join(", ").replace(/, ([^,]*)$/, " and $1");
+  // Each language's own "and" (TS's lib here predates Intl.ListFormat).
+  const { ListFormat } = Intl as unknown as { ListFormat: new (locale: string, options: { type: string }) => { format(items: string[]): string } };
+  return new ListFormat(contentLanguage(), { type: "conjunction" }).format(names);
 }
 
 export function useWavescanLoadouts(options: {
@@ -186,37 +206,33 @@ export function useWavescanLoadouts(options: {
     const { name, characterKey, existing } = card;
     const notes: WavescanLoadoutNote[] = [];
     if (group.blockedReason) {
-      notes.push({ text: `${group.blockedReason} Nothing will be equipped for ${name}.`, tone: "error" });
+      notes.push({ text: uiText("wavescan.note.blocked", { reason: blockedText(group), name }), tone: "error" });
     }
     if (group.mainEchoGuessed) {
       notes.push(
         state.touched
-          ? { text: `Main echo set to ${card.mainName}.`, tone: "success" }
-          : {
-              text: `More than one echo has the highest cost, so ${card.mainName} as the main echo is a guess. Check it before importing.`,
-              tone: "warning",
-            },
+          ? { text: uiText("wavescan.note.mainSet", { name: card.mainName }), tone: "success" }
+          : { text: uiText("wavescan.note.mainGuessed", { name: card.mainName }), tone: "warning" },
       );
     }
     if (group.skippedCount) {
-      const one = group.skippedCount === 1;
       notes.push({
-        text: `${group.skippedCount} equipped ${one ? "echo was" : "echoes were"} skipped (see the skipped echoes above), so ${one ? "that slot stays" : "those slots stay"} empty.`,
+        text: uiText("wavescan.note.skipped", { n: formatInt(group.skippedCount) }, group.skippedCount),
         tone: "warning",
       });
     }
     if (group.isPlayer && !state.rover) {
-      notes.push({ text: "Pick which Rover before importing.", tone: "error" });
+      notes.push({ text: uiText("wavescan.note.pickRover"), tone: "error" });
     }
     if (characterKey && !existing) {
-      notes.push({ text: `${name} isn't in your profile yet. Importing adds them with this loadout.`, tone: "info" });
+      notes.push({ text: uiText("wavescan.note.newCharacter", { name }), tone: "info" });
     }
     if (card.included && characterKey) {
       const builds = existing?.builds ?? [];
       if (buildTarget.value === "active" && builds.length > 1) {
         const active = builds.find((build: { id: string }) => build.id === existing?.activeBuildId);
         if (active?.name) {
-          notes.push({ text: `Replaces the echoes on your active build, “${active.name}”.`, tone: "info" });
+          notes.push({ text: uiText("wavescan.note.activeBuild", { build: active.name }), tone: "info" });
         }
       }
       const moves = findEquippedElsewhere(inventoryStore.equipped, characterKey, card.finalIds).filter(
@@ -225,13 +241,17 @@ export function useWavescanLoadouts(options: {
       for (const move of moves) {
         const echo = inventoryStore.getEchoById(move.echoId) as { echo?: string } | undefined;
         notes.push({
-          text: `${echoLabel(echo?.echo)} is equipped on ${characterDisplayName(move.characterKey)} now. It moves to ${name}, matching the game.`,
+          text: uiText("wavescan.note.moves", {
+            echo: echoLabel(echo?.echo),
+            from: characterDisplayName(move.characterKey),
+            to: name,
+          }),
           tone: "info",
         });
       }
     }
     if (card.unchanged) {
-      notes.push({ text: "Already matches your scan. Nothing to change.", tone: "success" });
+      notes.push({ text: uiText("wavescan.note.unchanged"), tone: "success" });
     }
     return notes;
   }
@@ -266,13 +286,13 @@ export function useWavescanLoadouts(options: {
           // In the chosen language (#783).
           setName: echo ? setDisplayName(echo.echoSet, echoSetLabelMap[echo.echoSet] || echo.echoSet || "") : "",
           setIcon: (echo && echoSetImageMap[echo.echoSet]) || null,
-          stat: (echo && subStatLabelMap[echo.stat]) || echo?.stat || "",
-          chip: append ? (owned ? "Already in inventory" : "New echo") : null,
+          stat: echoStatText(echo?.stat),
+          chip: append ? (owned ? uiText("scanners.result.inInventory") : uiText("wavescan.newEcho")) : null,
           chipClass: owned ? "opacity-70" : "text-success",
         };
       });
 
-      const name = characterKey ? characterDisplayName(characterKey) : "Rover";
+      const name = characterKey ? characterDisplayName(characterKey) : uiText("wavescan.rover");
       const notes = buildNotes(
         group,
         state,
@@ -306,7 +326,9 @@ export function useWavescanLoadouts(options: {
           roverOptions: group.isPlayer
             ? roverKeys.map((key) => ({
                 value: key,
-                label: `${characterDisplayName(key)}${ownedKeys.includes(key) ? "" : " · new"}`,
+                label: ownedKeys.includes(key)
+                  ? characterDisplayName(key)
+                  : uiText("wavescan.roverNew", { name: characterDisplayName(key) }),
               }))
             : null,
           roverValue: state.rover,
@@ -322,15 +344,15 @@ export function useWavescanLoadouts(options: {
 
   const importBlockedReason = computed(() =>
     loadoutCards.value.some((card) => card.included && card.group.isPlayer && !card.characterKey)
-      ? "Pick which Rover the scanned Rover echoes belong to, or turn that loadout off."
+      ? uiText("wavescan.blockedRover")
       : null,
   );
 
-  const unmatchedText = computed(() =>
+  const unmatchedItems = computed(() =>
     (loadoutPlan.value?.unmatched ?? [])
-      .map(({ wearer, count }) => `“${wearer}” (${pluralEchoes(count)})`)
-      .join(", "),
+      .map(({ wearer, count }) => uiText("wavescan.unmatchedItem", { wearer, echoes: pluralEchoes(count) })),
   );
+  const unmatchedText = computed(() => listText(unmatchedItems.value));
 
   /** Replace mode: what characters you aren't equipping here will lose. */
   const replaceLossesText = computed(() => {
@@ -347,7 +369,7 @@ export function useWavescanLoadouts(options: {
     if (!counts.size) return null;
     const total = [...counts.values()].reduce((sum, count) => sum + count, 0);
     const names = [...counts.keys()].map((key) => characterDisplayName(key));
-    return `${joinNames(names)} will lose ${pluralEchoes(total)}, and those slots will be empty.`;
+    return uiText("wavescan.replaceLosses", { names: joinNames(names), echoes: pluralEchoes(total) });
   });
 
   /**
