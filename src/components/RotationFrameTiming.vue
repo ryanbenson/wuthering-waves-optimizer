@@ -3,10 +3,10 @@
     <template v-if="hasFrameData">
       <div class="flex flex-wrap gap-x-6 gap-y-2">
         <div class="flex flex-col" data-test-rotation-frame-length>
-          <span class="text-xs opacity-70">From frame data</span>
+          <span class="text-xs opacity-70">{{ t("rotations.timing.fromFrames") }}</span>
           <span>
-            <b>{{ seconds(timing.gameFrames) }}s</b>
-            <span class="font-mono text-xs opacity-60 ml-1">{{ timing.gameFrames }}f</span>
+            <b>{{ secondsText(timing.gameFrames) }}</b>
+            <span class="font-mono text-xs opacity-60 ml-1">{{ t("rotations.timing.frames", { n: timing.gameFrames }) }}</span>
             <span
               v-if="timing.missing.length"
               class="tooltip tooltip-warning ml-1 align-middle text-warning"
@@ -23,42 +23,50 @@
             </span>
           </span>
           <span class="text-xs">
-            DPS <b data-test-rotation-frame-dps>{{ formatDps(frameDps) }}</b>
+            {{ t("rotations.timing.dps") }} <b data-test-rotation-frame-dps>{{ formatDps(frameDps) }}</b>
           </span>
         </div>
         <div class="flex flex-col" data-test-rotation-typed-length>
-          <span class="text-xs opacity-70">Your length</span>
-          <span><b>{{ typedSeconds ? `${typedSeconds}s` : "—" }}</b></span>
+          <span class="text-xs opacity-70">{{ t("rotations.timing.yourLength") }}</span>
+          <span><b>{{ typedSeconds ? t("rotations.seconds", { n: formatPlain(typedSeconds) }) : "—" }}</b></span>
           <span class="text-xs">
-            DPS <b data-test-rotation-typed-dps>{{ formatDps(typedDps) }}</b>
+            {{ t("rotations.timing.dps") }} <b data-test-rotation-typed-dps>{{ formatDps(typedDps) }}</b>
           </span>
         </div>
       </div>
       <p class="text-xs opacity-70" data-test-rotation-frame-hint>
-        Click an action's frame badge (<span class="badge badge-info badge-xs font-mono">0.62s · Plays out ▾</span>)
-        to set how it ends: plays out, cancel, dash, jump or swap out.
+        <template v-for="(part, i) in badgeHintParts" :key="i">
+          <span v-if="part.slot === 'badge'" class="badge badge-info badge-xs font-mono">{{ badgeText }}</span>
+          <template v-else>{{ part.text }}</template>
+        </template>
       </p>
       <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs opacity-70">
         <span v-if="timeStopFrames > 0">
-          {{ seconds(timing.realFrames) }}s with time stop ({{ timeStopFrames }}f stopped)
+          {{ t("rotations.timing.withTimeStop", { seconds: secondsText(timing.realFrames), n: timeStopFrames }) }}
         </span>
         <span>
-          Frame data:
+          {{ t("rotations.timing.frameDataSource") }}
           <a href="https://wuwalab.com" target="_blank" rel="noopener noreferrer" class="link">wuwalab</a>
         </span>
       </div>
     </template>
     <span v-else class="text-xs opacity-70" data-test-rotation-frame-none>
-      No frame data for {{ isTeam ? "these characters" : "this character" }} yet, so set the rotation length yourself
-      to see DPS.
+      {{ isTeam ? t("rotations.timing.noneTeam") : t("rotations.timing.noneCharacter") }}
     </span>
   </div>
 </template>
 
 <script setup lang="ts">
+import { formatInt, formatPlain } from "../i18n/formatNumber";
+import { messageParts } from "../i18n/ui/messageParts";
+import { actionEndText } from "../i18n/ui/rotationLabels";
+import { secondsText } from "../utils/rotationChart";
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
-import { damagePerSecond, framesToSeconds, type RotationTiming } from "../calculator/rotationTiming";
+import { damagePerSecond, type RotationTiming } from "../calculator/rotationTiming";
 import { displayDamage } from "../utils/numbers";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   timing: RotationTiming;
@@ -78,18 +86,18 @@ const typedSeconds = computed(() => {
 
 const missingText = computed(() => {
   const count = props.timing.missing.length;
-  return `${count} action${count === 1 ? " has" : "s have"} no frame data and count as 0s, so the real length is longer.`;
+  return t("rotations.timing.missing", { n: count }, count);
 });
 
 const timeStopFrames = computed(() => props.timing.realFrames - props.timing.gameFrames);
 const frameDps = computed(() => (props.damage ? damagePerSecond(props.damage, props.timing.gameFrames) : 0));
 const typedDps = computed(() => (props.damage && typedSeconds.value ? props.damage / typedSeconds.value : 0));
 
-function seconds(frames: number): string {
-  return framesToSeconds(frames).toFixed(2);
-}
+// The example badge reads as a real one: its length and "Plays out" in the language showing.
+const badgeText = computed(() => `${secondsText(37)} · ${actionEndText("full")} ▾`);
+const badgeHintParts = computed(() => messageParts((values) => t("rotations.timing.badgeHint", values), ["badge"]));
 
 function formatDps(value: number): string {
-  return value > 0 ? displayDamage(value).toLocaleString() : "—";
+  return value > 0 ? formatInt(displayDamage(value)) : "—";
 }
 </script>

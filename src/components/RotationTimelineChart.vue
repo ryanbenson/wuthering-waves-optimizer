@@ -2,7 +2,7 @@
   <div ref="root" class="rotation-chart grid gap-2" data-test-rotation-timeline-chart>
     <div class="flex flex-wrap items-center justify-between gap-2">
       <div class="text-xs opacity-60">{{ view === "pace" ? paceCaption : detailedCaption }}</div>
-      <div class="join" role="group" aria-label="Chart view">
+      <div class="join" role="group" :aria-label="t('rotations.chart.view')">
         <button
           v-for="option in VIEWS"
           :key="option.id"
@@ -12,7 +12,7 @@
           :aria-pressed="view === option.id"
           :data-test-rotation-chart-view="option.id"
           @click="view = option.id">
-          {{ option.label }}
+          {{ t(option.label) }}
         </button>
       </div>
     </div>
@@ -26,7 +26,7 @@
       :height="pace.height"
       :viewBox="`0 0 ${width} ${pace.height}`"
       role="img"
-      aria-label="Running damage total over the rotation's game time"
+      :aria-label="t('rotations.chart.paceAria')"
       data-test-rotation-pace-chart>
       <g class="rotation-chart__axis">
         <template v-for="line in pace.gridlines" :key="line.value">
@@ -58,7 +58,7 @@
           {{ label.text }}
         </text>
       </g>
-      <text class="rotation-chart__axis-text" :x="pace.left - 6" :y="pace.bandY + 11" text-anchor="end">Doing</text>
+      <text class="rotation-chart__axis-text" :x="pace.left - 6" :y="pace.bandY + 11" text-anchor="end">{{ t("rotations.chart.doing") }}</text>
       <template v-for="mark in pace.band" :key="mark.block.id">
         <circle
           v-if="mark.round"
@@ -84,7 +84,7 @@
       </template>
       <g class="rotation-chart__axis">
         <text v-for="tick in pace.ticks" :key="tick.t" :x="tick.x" :y="pace.tickY" text-anchor="middle">
-          {{ tick.t }}s
+          {{ t("rotations.chart.seconds", { n: tick.t }) }}
         </text>
       </g>
     </svg>
@@ -98,7 +98,7 @@
       :height="detailed.height"
       :viewBox="`0 0 ${width} ${detailed.height}`"
       role="img"
-      aria-label="Actions on a time axis above a bar per action showing its damage"
+      :aria-label="t('rotations.chart.detailedAria')"
       data-test-rotation-detailed-chart>
       <line
         class="rotation-chart__baseline"
@@ -184,50 +184,51 @@
       </g>
       <g class="rotation-chart__axis">
         <text v-for="tick in detailed.ticks" :key="tick.t" :x="tick.x" :y="detailed.tickY" text-anchor="middle">
-          {{ tick.t }}s
+          {{ t("rotations.chart.seconds", { n: tick.t }) }}
         </text>
         <text v-if="detailed.pinX !== null" :x="detailed.pinCenter" :y="detailed.tickY" text-anchor="middle">
-          no time
+          {{ t("rotations.chart.noTime") }}
         </text>
       </g>
     </svg>
 
-    <RotationChartReadout :item="active" hint="Hover or tap the chart for details." @select="emit('select', $event)" />
+    <RotationChartReadout :item="active" :hint="t('rotations.chart.hint')" @select="emit('select', $event)" />
 
     <div class="flex flex-wrap gap-x-3 gap-y-1 text-[11px] opacity-80" data-test-rotation-timeline-legend>
       <span v-for="kind in presentKinds" :key="kind" class="inline-flex items-center gap-1">
-        <span class="rotation-chart__swatch" :style="{ background: kindColor(kind) }"></span>{{ ACTION_KIND_LABELS[kind] }}
+        <span class="rotation-chart__swatch" :style="{ background: kindColor(kind) }"></span>{{ actionKindText(kind) }}
       </span>
       <template v-if="view === 'pace'">
         <span v-if="present.instant" class="inline-flex items-center gap-1">
-          <span class="rotation-chart__swatch rotation-chart__swatch--dot"></span>No field time (dot)
+          <span class="rotation-chart__swatch rotation-chart__swatch--dot"></span>{{ t("rotations.chart.noFieldTime") }}
         </span>
       </template>
       <template v-else>
         <span v-if="present.cut" class="inline-flex items-center gap-1">
-          <span class="rotation-chart__swatch rotation-chart__swatch--cut"></span>Ended early
+          <span class="rotation-chart__swatch rotation-chart__swatch--cut"></span>{{ t("rotations.chart.endedEarly") }}
         </span>
         <span v-if="present.swap" class="inline-flex items-center gap-1">
-          <span class="rotation-chart__swatch rotation-chart__swatch--swap"></span>Swap out
+          <span class="rotation-chart__swatch rotation-chart__swatch--swap"></span>{{ actionEndText("swap") }}
         </span>
       </template>
       <span v-if="present.missing" class="inline-flex items-center gap-1">
-        <span class="rotation-chart__swatch rotation-chart__mark--missing"></span>No frame data
+        <span class="rotation-chart__swatch rotation-chart__mark--missing"></span>{{ t("rotations.chart.noFrameData") }}
       </span>
     </div>
 
     <div class="grid gap-1 mt-1">
-      <div class="text-xs opacity-60">Field time vs damage, by kind of action</div>
-      <RotationShareBars :rows="shareRows" group-label="Kind" />
+      <div class="text-xs opacity-60">{{ t("rotations.chart.sharesTitle") }}</div>
+      <RotationShareBars :rows="shareRows" :group-label="t('rotations.chart.kind')" />
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { actionEndText, actionKindText } from "../i18n/ui/rotationLabels";
+import { useUiText } from "../i18n/ui";
 import { computed, ref, watch } from "vue";
 import {
   ACTION_KINDS,
-  ACTION_KIND_LABELS,
   damageAt,
   sharesBy,
   type ActionKind,
@@ -251,19 +252,21 @@ import {
 import RotationChartReadout from "./RotationChartReadout.vue";
 import RotationShareBars, { type ShareBarRow } from "./RotationShareBars.vue";
 
+const { t } = useUiText();
+
 const props = defineProps<{ strip: TimelineStrip }>();
 
 const emit = defineEmits<{ select: [id: string] }>();
 
 const VIEWS = [
-  { id: "pace", label: "Pace" },
-  { id: "detailed", label: "Detailed" },
+  { id: "pace", label: "rotations.chart.pace" },
+  { id: "detailed", label: "rotations.chart.detailed" },
 ] as const;
 type View = (typeof VIEWS)[number]["id"];
 const view = ref<View>("pace");
 
-const paceCaption = "Damage so far over the rotation's game time. Steep stretches are your burst.";
-const detailedCaption = "What you did and for how long, with each action's damage under it.";
+const paceCaption = computed(() => t("rotations.chart.paceCaption"));
+const detailedCaption = computed(() => t("rotations.chart.detailedCaption"));
 
 const root = ref<HTMLElement | null>(null);
 const width = useElementWidth(root);
@@ -457,7 +460,9 @@ function onPacePointer(event: PointerEvent) {
   );
   active.value = {
     title: secondsText(frame),
-    detail: `${fullNumber(damageAt(props.strip, frame))} damage so far${doing ? ` · doing ${doing.label}` : ""}`,
+    detail: `${t("rotations.chart.damageSoFar", { amount: fullNumber(damageAt(props.strip, frame)) })}${
+      doing ? ` ${t("rotations.chart.doingAction", { name: doing.label })}` : ""
+    }`,
   };
 }
 
@@ -482,7 +487,7 @@ const present = computed(() => {
 const shareRows = computed<ShareBarRow[]>(() =>
   sharesBy(props.strip, (block) => block.kind, ACTION_KINDS).map((row) => ({
     key: row.key,
-    name: ACTION_KIND_LABELS[row.key],
+    name: actionKindText(row.key),
     color: kindColor(row.key),
     ink: `var(--rotation-kind-${row.key}-ink, #0b0b0b)`,
     frames: row.frames,

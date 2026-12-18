@@ -66,8 +66,9 @@ export const updateEntries: UpdateEntry[] = [
       "Languages lab: echo presets, Echo Insights, the rating guide and weights, and the Odds dialog now show in your language too",
       "Languages lab: Team Buffs now show in your language too, including My teams, Recommended teams and the classic team buffs",
       "Languages lab: Custom Buffs now show in your language too, and searching by a buff's English name still finds it",
+      "Languages lab: character Rotations now show in your language too, including actions, quick add, frame timing and the timeline chart",
     ],
-    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" }, 2: { tag: "labs" }, 3: { tag: "labs" }, 4: { tag: "labs" } },
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" }, 2: { tag: "labs" }, 3: { tag: "labs" }, 4: { tag: "labs" }, 5: { tag: "labs" } },
   },
   {
     date: "2026-12-16",

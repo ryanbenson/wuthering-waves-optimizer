@@ -6,11 +6,11 @@
         class="action__buff-select"
         size="xs"
         searchable
-        search-placeholder="Search buffs…"
-        placeholder="Select buff…"
+        :search-placeholder="t('rotations.buff.search')"
+        :placeholder="t('rotations.buff.select')"
         :options="buffSelectOptions"
         :data-test-action-buff-input="modifierType ?? 'none'"
-        aria-label="Select action buff"
+        :aria-label="t('rotations.buff.selectAria')"
         @update:model-value="onBuffSelected" />
       <input
         v-model="modifierValueInput"
@@ -24,10 +24,10 @@
         v-if="canBulkApply"
         type="button"
         class="btn btn-xs shrink-0"
-        title="Apply this buff across a range of actions"
+        :title="t('rotations.buff.durationTitle')"
         :data-test-action-buff-duration-open="modifierType ?? 'none'"
         @click.stop.prevent="showDurationPanel = !showDurationPanel">
-        Duration
+        {{ t("rotations.duration") }}
       </button>
       <div class="delete" @click="removeBuff">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
@@ -49,6 +49,8 @@
 </template>
 
 <script setup lang="ts">
+import { actionBuffText } from "../i18n/ui/rotationLabels";
+import { useUiText } from "../i18n/ui";
 import { computed, onMounted, ref, watch } from "vue";
 import { subStatLabelMap } from "../echoes/stats";
 import RotationDurationPanel from "./RotationDurationPanel.vue";
@@ -57,6 +59,8 @@ import AppRichSelect, {
   type AppRichSelectOption,
   type AppRichSelectValue,
 } from "./AppRichSelect.vue";
+
+const { t } = useUiText();
 
 type BuffRow = { modifier?: string | null };
 
@@ -179,7 +183,8 @@ function optionsForKeys(
     .filter(([key]) => keys.has(key))
     .map(([key, label]) => ({
       value: key,
-      label,
+      label: actionBuffText(key, label),
+      searchText: label,
       group,
       disabled: isModifierDisabled(key),
     }));
@@ -187,13 +192,13 @@ function optionsForKeys(
 
 const buffSelectOptions = computed((): AppRichSelectOption[] => {
   return [
-    ...optionsForKeys(BASE_STAT_KEYS, "Base Stats"),
-    ...optionsForKeys(CRIT_KEYS, "Crit"),
-    ...optionsForKeys(ATTACK_TYPE_KEYS, "Attack Type Bonuses"),
-    ...optionsForKeys(ELEMENT_KEYS, "Element Bonuses"),
-    ...optionsForKeys(AMPLIFY_KEYS, "Amplify"),
-    ...optionsForKeys(DEFENSE_RESIST_KEYS, "Defense / Resist"),
-    ...optionsForKeys(MULTIPLIER_KEYS, "Multipliers"),
+    ...optionsForKeys(BASE_STAT_KEYS, t("rotations.buff.group.base")),
+    ...optionsForKeys(CRIT_KEYS, t("common.damage.crit")),
+    ...optionsForKeys(ATTACK_TYPE_KEYS, t("rotations.buff.group.attackType")),
+    ...optionsForKeys(ELEMENT_KEYS, t("rotations.buff.group.element")),
+    ...optionsForKeys(AMPLIFY_KEYS, t("rotations.buff.group.amplify")),
+    ...optionsForKeys(DEFENSE_RESIST_KEYS, t("rotations.buff.group.defense")),
+    ...optionsForKeys(MULTIPLIER_KEYS, t("rotations.buff.group.multipliers")),
   ];
 });
 
