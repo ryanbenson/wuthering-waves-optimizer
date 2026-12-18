@@ -411,6 +411,21 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-current-team-save]").should("contain.text", "チームを保存");
   });
 
+  it("shows Custom Buffs in Japanese, and finds a buff by its English name", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="customBuffs"]').click();
+
+    cy.get("[data-test-custom-buffs-empty]").should("contain.text", "有効な上書きはありません");
+    cy.get("[data-test-custom-buffs-workspace-reset]").should("contain.text", "すべてリセット");
+    cy.get('[data-test-custom-buff="CritRate"]').type("10");
+    cy.get("[data-test-custom-buffs-summary]").should("contain.text", "有効な上書き").and("contain.text", "クリティカル");
+
+    cy.get("[data-test-custom-buffs-workspace-search]").type("Glacio Chafe");
+    cy.get('[data-test-custom-buff="DamageAmplifyGlacioChafe"]').should("be.visible");
+    cy.contains("結霜効果ダメージ深化").should("be.visible");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");

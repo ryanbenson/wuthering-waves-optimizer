@@ -151,6 +151,8 @@ const CONVERTED = [
   "src/components/teamBuffsWorkspace/TeamBuffsRecommendedTeams.vue",
   "src/components/CalculatorPartyBuff.vue",
   "src/components/CalculatorPartyBuffs.vue",
+  "src/components/CalculatorCustomBuffsWorkspace.vue",
+  "src/components/CalculatorCustomBuffs.vue",
 ];
 
 /** Text that is the same in every language: names of other products. */
