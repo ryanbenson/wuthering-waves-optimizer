@@ -11,14 +11,14 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/hp.png" />
           </td>
-          <td>HP</td>
+          <td>{{ statDisplayName("HP") }}</td>
           <td
             class="text-right"
             v-tooltip="{
               content: hpTooltipContent,
               html: true,
             }">
-            {{ displayInt(finalStats.totalHp ?? 0) }}
+            {{ formatInt(finalStats.totalHp ?? 0) }}
             <template v-if="targetValue === 'totalHp'">
               <OptimizerTargetStatDelta v-if="targetDelta" :delta="targetDelta" />
             </template>
@@ -33,14 +33,14 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/atk.png" />
           </td>
-          <td>ATK</td>
+          <td>{{ statDisplayName("ATK") }}</td>
           <td
             class="text-right"
             v-tooltip="{
               content: atkTooltipContent,
               html: true,
             }">
-            {{ displayInt(finalStats.totalAtk ?? 0) }}
+            {{ formatInt(finalStats.totalAtk ?? 0) }}
             <template v-if="targetValue === 'totalAtk'">
               <OptimizerTargetStatDelta v-if="targetDelta" :delta="targetDelta" />
             </template>
@@ -55,14 +55,14 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/def.png" />
           </td>
-          <td>DEF</td>
+          <td>{{ statDisplayName("DEF") }}</td>
           <td
             class="text-right"
             v-tooltip="{
               content: defTooltipContent,
               html: true,
             }">
-            {{ displayInt(finalStats.totalDef ?? 0) }}
+            {{ formatInt(finalStats.totalDef ?? 0) }}
             <template v-if="targetValue === 'totalDef'">
               <OptimizerTargetStatDelta v-if="targetDelta" :delta="targetDelta" />
             </template>
@@ -77,9 +77,9 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/critrate.png" />
           </td>
-          <td>Crit Rate</td>
+          <td>{{ statDisplayName("Crit Rate") }}</td>
           <td class="text-right">
-            {{ displayPercentage((finalStats.totalCritRate ?? 0) * 100) }}
+            {{ formatPercent((finalStats.totalCritRate ?? 0) * 100) }}
             <template v-if="targetValue === 'totalCritRate'">
               <OptimizerTargetStatDelta v-if="targetDelta" :delta="targetDelta" />
             </template>
@@ -94,9 +94,9 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/critdamage.png" />
           </td>
-          <td>Crit DMG</td>
+          <td>{{ statDisplayName("Crit DMG") }}</td>
           <td class="text-right">
-            {{ displayPercentage((finalStats.totalCritDMG ?? 0) * 100) }}
+            {{ formatPercent((finalStats.totalCritDMG ?? 0) * 100) }}
             <template v-if="targetValue === 'totalCritDMG'">
               <OptimizerTargetStatDelta v-if="targetDelta" :delta="targetDelta" />
             </template>
@@ -111,9 +111,9 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/energyregen.png" />
           </td>
-          <td>Energy Regen</td>
+          <td>{{ statDisplayName("Energy Regen") }}</td>
           <td class="text-right">
-            {{ displayPercentage((finalStats.energyRegen ?? 0) * 100) }}
+            {{ formatPercent((finalStats.energyRegen ?? 0) * 100) }}
             <template v-if="targetValue === 'energyRegen'">
               <OptimizerTargetStatDelta v-if="targetDelta" :delta="targetDelta" />
             </template>
@@ -129,9 +129,9 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/basicatkdmgbonus.png" />
           </td>
-          <td>Basic Attack DMG Bonus</td>
+          <td>{{ statDisplayName("Basic Attack DMG Bonus") }}</td>
           <td class="text-right">
-            {{ displayPercentage(finalStats.basicAttackDMGBonus ?? 0) }}
+            {{ formatPercent(finalStats.basicAttackDMGBonus ?? 0) }}
           </td>
         </tr>
         <tr class="stat-heavy">
@@ -139,9 +139,9 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/heavyatkdmgbonus.png" />
           </td>
-          <td>Heavy Attack DMG Bonus</td>
+          <td>{{ statDisplayName("Heavy Attack DMG Bonus") }}</td>
           <td class="text-right">
-            {{ displayPercentage(finalStats.heavyAttackDMGBonus ?? 0) }}
+            {{ formatPercent(finalStats.heavyAttackDMGBonus ?? 0) }}
           </td>
         </tr>
         <tr class="stat-skill">
@@ -149,9 +149,9 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/skilldmgbonus.png" />
           </td>
-          <td>Resonance Skill DMG Bonus</td>
+          <td>{{ statDisplayName("Resonance Skill DMG Bonus") }}</td>
           <td class="text-right">
-            {{ displayPercentage(finalStats.resonanceSkillDMGBonus ?? 0) }}
+            {{ formatPercent(finalStats.resonanceSkillDMGBonus ?? 0) }}
           </td>
         </tr>
         <tr class="stat-liberation">
@@ -159,9 +159,9 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/liberationdmgbonus.png" />
           </td>
-          <td>Resonance Liberation DMG Bonus</td>
+          <td>{{ statDisplayName("Resonance Liberation DMG Bonus") }}</td>
           <td class="text-right">
-            {{ displayPercentage(finalStats.resonanceLiberationDMGBonus ?? 0) }}
+            {{ formatPercent(finalStats.resonanceLiberationDMGBonus ?? 0) }}
           </td>
         </tr>
         <tr class="stat-glacio" v-if="characterElement === 'Glacio'">
@@ -170,8 +170,8 @@
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/glaciodmgbonus.png"
               class="glacio--active" />
           </td>
-          <td>Glacio DMG Bonus</td>
-          <td class="text-right">{{ displayPercentage(finalStats.glacio ?? 0) }}</td>
+          <td>{{ statDisplayName("Glacio DMG Bonus") }}</td>
+          <td class="text-right">{{ formatPercent(finalStats.glacio ?? 0) }}</td>
         </tr>
         <tr class="stat-fusion" v-if="characterElement === 'Fusion'">
           <td>
@@ -179,8 +179,8 @@
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/fusiondmgbonus.png"
               class="fusion--active" />
           </td>
-          <td>Fusion DMG Bonus</td>
-          <td class="text-right">{{ displayPercentage(finalStats.fusion ?? 0) }}</td>
+          <td>{{ statDisplayName("Fusion DMG Bonus") }}</td>
+          <td class="text-right">{{ formatPercent(finalStats.fusion ?? 0) }}</td>
         </tr>
         <tr class="stat-electro" v-if="characterElement === 'Electro'">
           <td>
@@ -188,9 +188,9 @@
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/electrodmgbonus.png"
               class="electro--active" />
           </td>
-          <td>Electro DMG Bonus</td>
+          <td>{{ statDisplayName("Electro DMG Bonus") }}</td>
           <td class="text-right">
-            {{ displayPercentage(finalStats.electro ?? 0) }}
+            {{ formatPercent(finalStats.electro ?? 0) }}
           </td>
         </tr>
         <tr class="stat-aero" v-if="characterElement === 'Aero'">
@@ -199,8 +199,8 @@
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/aerodmgbonus.png"
               class="aero--active" />
           </td>
-          <td>Aero DMG Bonus</td>
-          <td class="text-right">{{ displayPercentage(finalStats.aero ?? 0) }}</td>
+          <td>{{ statDisplayName("Aero DMG Bonus") }}</td>
+          <td class="text-right">{{ formatPercent(finalStats.aero ?? 0) }}</td>
         </tr>
         <tr class="stat-spectro" v-if="characterElement === 'Spectro'">
           <td>
@@ -208,9 +208,9 @@
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/spectrodmgbonus.png"
               class="spectro--active" />
           </td>
-          <td>Spectro DMG Bonus</td>
+          <td>{{ statDisplayName("Spectro DMG Bonus") }}</td>
           <td class="text-right">
-            {{ displayPercentage(finalStats.spectro ?? 0) }}
+            {{ formatPercent(finalStats.spectro ?? 0) }}
           </td>
         </tr>
         <tr class="stat-havoc" v-if="characterElement === 'Havoc'">
@@ -219,17 +219,17 @@
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/havocdmgbonus.png"
               class="havoc--active" />
           </td>
-          <td>Havoc DMG Bonus</td>
-          <td class="text-right">{{ displayPercentage(finalStats.havoc ?? 0) }}</td>
+          <td>{{ statDisplayName("Havoc DMG Bonus") }}</td>
+          <td class="text-right">{{ formatPercent(finalStats.havoc ?? 0) }}</td>
         </tr>
         <tr class="stat-healing">
           <td>
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/healingbonus.png" />
           </td>
-          <td>Healing Bonus</td>
+          <td>{{ statDisplayName("Healing Bonus") }}</td>
           <td class="text-right">
-            {{ displayPercentage((finalStats.healingBonus ?? 0) * 100) }}
+            {{ formatPercent((finalStats.healingBonus ?? 0) * 100) }}
           </td>
         </tr>
       </tbody>
@@ -240,7 +240,8 @@
 <script setup lang="ts">
 import OptimizerTargetStatDelta from "./OptimizerTargetStatDelta.vue";
 import { computed } from "vue";
-import { displayPercentage, displayInt } from "../utils/numbers";
+import { formatInt, formatNumber, formatPercent } from "../i18n/formatNumber";
+import { statDisplayName } from "../i18n/ui/labels";
 import { getStatDeltas, statDeltaKeyForTarget, type CurrentStatParts } from "../utils/statDeltas";
 
 defineOptions({ name: "CalculatorOptimizerResultStats" });
@@ -277,6 +278,6 @@ const targetDelta = computed(() => {
     totalCritRate: props.totalCritRate,
     totalCritDMG: props.totalCritDmg,
     energyRegen: props.energyRegen,
-  })[key];
+  }, formatNumber)[key];
 });
 </script>

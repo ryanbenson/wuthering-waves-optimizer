@@ -62,8 +62,9 @@ export const updateEntries: UpdateEntry[] = [
     dateLabel: "December 18, 2026",
     items: [
       "Languages lab: Team Rotations now show in your language too, including the team editor, enemy settings, the lanes chart and the summary page",
+      "Languages lab: the Optimizer now shows in your language too, from setup and the live progress to the results and the classic optimizer",
     ],
-    itemDetails: { 0: { tag: "labs" } },
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" } },
   },
   {
     date: "2026-12-17",

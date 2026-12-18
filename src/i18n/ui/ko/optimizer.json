@@ -1,0 +1,157 @@
+{
+  "title": "최적화",
+  "guide": "최적화 가이드",
+  "buffStatus": {
+    "fromCalculatorTip": "계산기 설정과 같습니다. 여기서 바꾸면 최적화에만 적용됩니다.",
+    "fromCalculator": "계산기에서",
+    "useCalculator": "계산기 설정 사용",
+    "always": "항상 켜짐",
+    "unset": "설정 안 됨",
+    "zeroStacks": "켜짐 · 0중첩",
+    "off": "꺼짐",
+    "on": "켜짐",
+    "onStacks": "켜짐 · {n}중첩 | 켜짐 · {n}중첩"
+  },
+  "results": {
+    "top": "상위 {n}개 조합 | 상위 {n}개 조합",
+    "evaluated": "{time} 동안 조합 {count}개 평가",
+    "editRerun": "수정 후 다시 실행"
+  },
+  "runBar": {
+    "run": "실행",
+    "runOptimizer": "최적화 실행",
+    "echoSets": "에코 세트 {n}개 | 에코 세트 {n}개",
+    "pickSet": "에코 세트 선택",
+    "mainEchoes": "메인 에코 {n}개 | 메인 에코 {n}개",
+    "addMainEcho": "메인 에코 추가",
+    "targetChosen": "목표 선택됨",
+    "chooseTarget": "최적화 목표 선택",
+    "buffsNotSet": "설정 안 된 버프 {n}개 | 설정 안 된 버프 {n}개",
+    "statFloors": "최소 능력치 {n}개 | 최소 능력치 {n}개",
+    "noStatFloors": "최소 능력치 없음",
+    "toFix": "수정 필요 {n}개",
+    "readyBuffs": "준비됨 · 설정 안 된 버프 {n}개 | 준비됨 · 설정 안 된 버프 {n}개",
+    "ready": "준비됨"
+  },
+  "running": {
+    "searchComplete": "검색 완료",
+    "searching": "조합 검색 중",
+    "found": "{n}개 발견",
+    "foundSoFar": "지금까지 {n}개 발견",
+    "scoring": "조합 평가",
+    "inProgress": "진행 중",
+    "waiting": "대기 중",
+    "scored": "평가됨",
+    "processing": "처리 중",
+    "loadoutsScored": "/ {total}개 조합 평가됨",
+    "elapsed": "경과 시간",
+    "rate": "속도",
+    "perSec": "/초",
+    "remaining": "예상 남은 시간",
+    "bestSoFar": "지금까지 찾은 최고의 조합",
+    "live": "실시간",
+    "onlyUp": "오르기만 합니다 · 몇 초마다 갱신",
+    "bestOverTime": "시간별 최고 점수",
+    "now": "{time} · 현재"
+  },
+  "target": {
+    "rotationDamage": "로테이션 피해",
+    "attackDamage": "공격 피해",
+    "stat": "능력치",
+    "attack": "공격",
+    "rotation": "로테이션",
+    "searchAttacks": "공격 검색...",
+    "noAttacks": "\"{search}\"와(과) 일치하는 공격이 없습니다",
+    "hits": "{n}타",
+    "damageType": "피해 유형",
+    "select": "목표 선택",
+    "aria": "최적화 목표",
+    "stats": "능력치",
+    "rotations": "로테이션"
+  },
+  "overrideWarning": "이 로테이션의 액션 {n}개가 메인 에코 버프를 덮어씁니다. 최적화는 대신 기본 메인 에코 설정으로 평가합니다. 캐릭터 로테이션 화면에는 덮어쓰기가 제대로 반영되지만, 이 로테이션의 최적화 결과에는 반영되지 않습니다. | 이 로테이션의 액션 {n}개가 메인 에코 버프를 덮어씁니다. 최적화는 대신 기본 메인 에코 설정으로 평가합니다. 캐릭터 로테이션 화면에는 덮어쓰기가 제대로 반영되지만, 이 로테이션의 최적화 결과에는 반영되지 않습니다.",
+  "setup": {
+    "sets": "대상 에코 세트",
+    "setsHint": "이 세트의 에코만 고려합니다.",
+    "mainEcho": "메인 에코 · 슬롯 1",
+    "mainEchoHint": "모든 조합은 슬롯 1에 이 중 하나를 두고 만들어집니다.",
+    "addEcho": "에코 추가",
+    "remove": "제거",
+    "target": "최적화 목표",
+    "targetHint": "공격 하나, 로테이션 전체, 또는 능력치 하나.",
+    "minStats": "최소 능력치 · 선택",
+    "minStatsHint": "모든 조합은 이 값을 모두 충족해야 합니다.",
+    "advanced": "고급 설정",
+    "echoBuffs": "에코 버프",
+    "notSet": "설정 안 됨 {n}개 | 설정 안 됨 {n}개"
+  },
+  "delta": {
+    "total": "합계",
+    "flat": "고정값",
+    "stat": "능력치"
+  },
+  "spotlight": {
+    "loadout": "조합 #{n}",
+    "best": "조합 #{n} · 종합 1위",
+    "equip": "조합 장착",
+    "showDetails": "자세히 보기",
+    "hideDetails": "자세히 숨기기",
+    "highlights": "캐릭터 능력치 · 요약"
+  },
+  "settings": {
+    "ignoreEquipped": "다른 공명자가 장착한 에코 무시",
+    "loadoutFormat": "조합 형식",
+    "any": "모두",
+    "workers": "작업자 수",
+    "workersHint": "에코 조합을 찾는 백그라운드 스레드입니다. 작업자가 많을수록 빨리 끝나지만 CPU, 배터리, 메모리를 더 씁니다. 기기의 CPU 코어 수를 넘겨도 대개 도움이 되지 않습니다. 설정 → 환경설정에도 적용됩니다."
+  },
+  "minStats": {
+    "add": "최소 능력치 추가",
+    "chooseStat": "능력치 선택",
+    "statAria": "필요한 최소 능력치",
+    "valuePlaceholder": "최솟값 (예: 2500)",
+    "valueAria": "필요한 최솟값",
+    "remove": "최소 능력치 제거"
+  },
+  "result": {
+    "equip": "조합 장착",
+    "attack": "공격 결과",
+    "basicStats": "기본 능력치"
+  },
+  "equip": {
+    "equipping": "장착 중…",
+    "stopTip": "이 조합 장착 중지",
+    "syncTip": "이 결과에 쓰인 메인 에코 버프와 세트 효과를 켜서 빌드 수치를 맞춥니다",
+    "sync": "최적화 버프 사용",
+    "equippedTip": "이 에코들은 같은 메인 에코로 이 공명자에게 이미 장착되어 있습니다",
+    "equipped": "이미 장착됨"
+  },
+  "stale": {
+    "message": "이번 실행 이후 설정이 바뀌었습니다(무기, 공명 체인, 버프, 팀, 적…). 이 결과와 비교는 변경 전 기준입니다. 다시 실행하면 갱신됩니다.",
+    "rerun": "다시 실행"
+  },
+  "classic": {
+    "chooseSets": "에코 세트 선택",
+    "chooseMainEchoes": "메인 에코 선택",
+    "chooseEcho": "에코 선택",
+    "setBuffs": "에코 세트 버프",
+    "setBuffsEmpty": "에코 세트를 선택하면 세트 효과를 설정할 수 있습니다",
+    "mainEchoBuffs": "메인 에코 버프",
+    "mainEchoBuffsEmpty": "메인 에코를 선택하면 버프를 설정할 수 있습니다",
+    "minStats": "최소 능력치 (선택)",
+    "minStatsHint": "선택 사항입니다. 최솟값이 있는 능력치를 하나 이상 추가하세요. 모든 조합은 이 값을 모두 충족해야 합니다(예: 공명 효율 120, 공격력 2500).",
+    "target": "최적화 목표 선택",
+    "settings": "설정",
+    "optimize": "최적화",
+    "rotationUnsupported": "로테이션은 아직 목표로 지원하지 않습니다.",
+    "invalid": "에코, 에코 세트, 유효한 목표를 각각 하나 이상 선택하세요.",
+    "processed": "조합 {total}개 중 {processed}개 처리",
+    "elapsed": "경과 시간 {time}"
+  },
+  "empty": {
+    "no-inventory": "인벤토리에 에코가 없습니다",
+    "no-set-echoes": "선택한 세트의 에코가 없습니다",
+    "filtered": "최소 능력치 등 조건에 맞는 조합이 없습니다",
+    "none-found": "조합을 찾지 못했습니다"
+  }
+}

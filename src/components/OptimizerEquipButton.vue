@@ -3,19 +3,19 @@
     v-if="pending"
     class="flex flex-wrap items-center justify-end gap-2"
     data-test-loadout-equip-pending>
-    <span class="text-xs opacity-70" aria-live="polite">Equipping…</span>
+    <span class="text-xs opacity-70" aria-live="polite">{{ t("optimizer.equip.equipping") }}</span>
     <button
       type="button"
       class="btn btn-sm btn-outline relative overflow-hidden"
       :style="{ '--equip-delay': `${delayMs}ms` }"
-      v-tooltip="'Stop this loadout from being equipped'"
+      v-tooltip="t('optimizer.equip.stopTip')"
       v-bind="dataTestAttrs"
       data-test-loadout-equip-cancel
       @click="cancel">
       <span
         class="optimizer-equip-drain absolute inset-0 bg-primary/30 origin-left"
         aria-hidden="true"></span>
-      <span class="relative">Cancel</span>
+      <span class="relative">{{ t("common.cancel") }}</span>
     </button>
   </div>
   <div v-else-if="isEquipped" class="flex flex-wrap items-center justify-end gap-2">
@@ -23,19 +23,19 @@
       v-if="hasBuffChanges"
       type="button"
       class="btn btn-sm btn-outline"
-      v-tooltip="'Turn on the main echo buff and set effects this result used, so your build\'s numbers match'"
+      v-tooltip="t('optimizer.equip.syncTip')"
       @click="syncBuffs"
       data-test-loadout-sync-buffs>
-      Use optimizer buffs
+      {{ t("optimizer.equip.sync") }}
     </button>
-    <span v-tooltip="'These echoes are already equipped on this resonator, with the same main echo'">
+    <span v-tooltip="t('optimizer.equip.equippedTip')">
       <button
         type="button"
         class="btn btn-primary btn-sm"
         disabled
         v-bind="dataTestAttrs"
         data-test-loadout-equipped>
-        Already equipped
+        {{ t("optimizer.equip.equipped") }}
       </button>
     </span>
   </div>
@@ -50,12 +50,15 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, watch } from "vue";
 import type { LoadoutEcho } from "../calculator/syncOptimizerBuffs";
 import { useLoadoutEquipped } from "../composables/useEchoEquippedBy";
 import { useOptimizerBuffSync } from "../composables/useOptimizerBuffSync";
 import { useEquipOptimizerLoadout } from "../composables/useEquipOptimizerLoadout";
 import { useDelayedLoadoutEquip } from "../composables/useDelayedLoadoutEquip";
+
+const { t } = useUiText();
 
 defineOptions({ name: "OptimizerEquipButton" });
 

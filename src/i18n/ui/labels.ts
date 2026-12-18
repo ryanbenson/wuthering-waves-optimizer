@@ -6,6 +6,7 @@
 import type { CharacterBuildStatus } from "../../characters/characterBuildStatus";
 import type { StatSplitRow } from "../../calculator/statSplit";
 import type { DpsReading } from "../../calculator/teamRotation";
+import type { StatDeltaPart } from "../../utils/statDeltas";
 import { getReadableSubStatLabel } from "../../echoes/stats";
 import { contentLanguage } from "../contentLanguage";
 import { formatNumber, formatPercent, formatPlain } from "../formatNumber";
@@ -181,4 +182,12 @@ export function chartBucketText(bucket: string): string {
 export function listText(items: string[]): string {
   const lang = contentLanguage();
   return items.join(lang === "ja" || lang === "zh-Hans" || lang === "zh-Hant" ? "、" : ", ");
+}
+
+/** A stat change part's name (`StatDeltaPart`, src/utils/statDeltas.ts): "HP%", "Flat", "Stat". */
+export function statDeltaPartText(part: Pick<StatDeltaPart, "kind" | "stat" | "label">): string {
+  if (part.kind === "percent" && part.stat) return `${statDisplayName(part.stat)}%`;
+  if (part.kind === "flat") return uiText("optimizer.delta.flat");
+  if (part.kind === "points") return uiText("optimizer.delta.stat");
+  return part.label;
 }

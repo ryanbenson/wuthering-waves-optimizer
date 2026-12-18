@@ -11,7 +11,7 @@
     v-tooltip="{
       content:
         isEnabled && !originalIsEnabled
-          ? 'Action is not enabled, unlock this action to enable it.'
+          ? t('results.notEnabled')
           : '',
     }">
     <template v-if="type === 'Healing'">
@@ -110,11 +110,14 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import AppDeltaPercent from "./AppDeltaPercent.vue";
 import { computed } from "vue";
 import { displayDamage } from "../utils/numbers";
 import { slugify } from "../utils/strings";
 import { getEchoData } from "../echoes";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorOptimizerResultRotationDamageItem" });
 

@@ -23,14 +23,14 @@
         </span>
         <div class="text-sm">
           <span class="font-semibold">
-            {{ optimizerSearchComplete ? "Search complete" : "Searching for loadouts" }}
+            {{ optimizerSearchComplete ? t("optimizer.running.searchComplete") : t("optimizer.running.searching") }}
           </span>
           <span class="opacity-60">
             &middot;
             {{
               optimizerSearchComplete
-                ? `${displayInt(totalCombos)} found`
-                : `${displayInt(totalCombos)} found so far`
+                ? t("optimizer.running.found", { n: formatInt(totalCombos) }, totalCombos)
+                : t("optimizer.running.foundSoFar", { n: formatInt(totalCombos) }, totalCombos)
             }}
           </span>
         </div>
@@ -43,8 +43,8 @@
           <span class="size-1.5 rounded-full bg-primary-content"></span>
         </span>
         <div class="text-sm">
-          <span class="font-semibold">Scoring loadouts</span>
-          <span class="opacity-60">&middot; {{ optimizerSearchComplete ? "in progress" : "waiting" }}</span>
+          <span class="font-semibold">{{ t("optimizer.running.scoring") }}</span>
+          <span class="opacity-60">&middot; {{ optimizerSearchComplete ? t("optimizer.running.inProgress") : t("optimizer.running.waiting") }}</span>
         </div>
       </div>
     </div>
@@ -54,15 +54,15 @@
       <div class="flex-1 flex flex-col gap-4 min-w-0">
         <div>
           <div class="flex items-baseline gap-2">
-            <span class="font-mono text-2xl font-bold">{{ progressPercent }}%</span>
+            <span class="font-mono text-2xl font-bold">{{ formatPercent(progressPercent, 0) }}</span>
             <span class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">
-              {{ optimizerSearchComplete ? "scored" : "processing" }}
+              {{ optimizerSearchComplete ? t("optimizer.running.scored") : t("optimizer.running.processing") }}
             </span>
           </div>
           <div class="font-mono text-sm font-semibold mt-1">
-            {{ displayInt(processedCombos) }}
+            {{ formatInt(processedCombos) }}
             <span class="opacity-45 font-normal">
-              / {{ displayInt(totalCombos) }}{{ optimizerSearchComplete ? "" : "+" }} loadouts scored
+              {{ t("optimizer.running.loadoutsScored", { total: formatInt(totalCombos) + (optimizerSearchComplete ? "" : "+") }, totalCombos) }}
             </span>
           </div>
           <div class="h-2 rounded-full bg-base-300 mt-2 overflow-hidden">
@@ -71,22 +71,22 @@
         </div>
         <div class="flex flex-wrap gap-3">
           <div class="card card-bordered bg-base-100 px-4 py-2.5">
-            <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">Elapsed</div>
+            <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">{{ t("optimizer.running.elapsed") }}</div>
             <div class="font-mono font-bold">{{ formattedElapsed }}</div>
           </div>
           <div class="card card-bordered bg-base-100 px-4 py-2.5">
-            <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">Rate</div>
-            <div class="font-mono font-bold">{{ rateDisplay }}<span class="text-xs opacity-50 font-normal">/sec</span></div>
+            <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">{{ t("optimizer.running.rate") }}</div>
+            <div class="font-mono font-bold">{{ rateDisplay }}<span class="text-xs opacity-50 font-normal">{{ t("optimizer.running.perSec") }}</span></div>
           </div>
           <div v-if="optimizerSearchComplete" class="card card-bordered bg-base-100 px-4 py-2.5">
-            <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">Est. remaining</div>
+            <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">{{ t("optimizer.running.remaining") }}</div>
             <div class="font-mono font-bold">{{ etaDisplay }}</div>
           </div>
         </div>
       </div>
 
       <button class="btn btn-outline btn-error self-start" data-test-optimizer-workspace-cancel-btn @click="emit('cancel')">
-        Cancel
+        {{ t("common.cancel") }}
       </button>
     </div>
 
@@ -94,8 +94,8 @@
     <div v-if="liveBestResult" class="grid gap-4 lg:grid-cols-[1.15fr_1fr]">
       <div class="bg-base-200 rounded-xl p-4 flex flex-col gap-3">
         <div class="flex items-center justify-between">
-          <div class="text-xs font-bold uppercase tracking-wider opacity-50">Best loadout found so far</div>
-          <span class="badge badge-success">live</span>
+          <div class="text-xs font-bold uppercase tracking-wider opacity-50">{{ t("optimizer.running.bestSoFar") }}</div>
+          <span class="badge badge-success">{{ t("optimizer.running.live") }}</span>
         </div>
         <OptimizerWorkspaceEchoAvatarStack
           size="md"
@@ -104,18 +104,18 @@
           <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">{{ liveBestLabel }}</div>
           <div class="font-mono text-xl font-bold">{{ liveBestValueDisplay }}</div>
         </div>
-        <p class="text-xs opacity-60">Only ever goes up &middot; updates every few seconds</p>
+        <p class="text-xs opacity-60">{{ t("optimizer.running.onlyUp") }}</p>
       </div>
 
       <div class="bg-base-200 rounded-xl p-4 flex flex-col gap-2">
-        <div class="text-xs font-bold uppercase tracking-wider opacity-50">Best score over time</div>
+        <div class="text-xs font-bold uppercase tracking-wider opacity-50">{{ t("optimizer.running.bestOverTime") }}</div>
         <svg width="100%" height="110" viewBox="0 0 420 110" preserveAspectRatio="none" class="overflow-visible">
           <line x1="0" y1="109" x2="420" y2="109" class="stroke-base-300" stroke-width="1" />
           <polyline :points="sparklinePoints" fill="none" class="stroke-primary" stroke-width="3" stroke-linejoin="round" />
         </svg>
         <div class="flex justify-between text-xs opacity-60">
           <span>0:00</span>
-          <span>{{ formattedElapsed }} &middot; now</span>
+          <span>{{ t("optimizer.running.now", { time: formattedElapsed }) }}</span>
         </div>
       </div>
     </div>
@@ -123,11 +123,14 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { computed, ref, watch } from "vue";
-import { displayInt } from "../../utils/numbers";
+import { formatInt, formatPercent } from "../../i18n/formatNumber";
 import { formatOptimizerElapsed } from "./formatElapsed";
 import { formatTargetValue, getTargetLabel } from "./optimizerTargetDisplay";
 import OptimizerWorkspaceEchoAvatarStack from "./OptimizerWorkspaceEchoAvatarStack.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "OptimizerWorkspaceRunning" });
 
@@ -155,7 +158,7 @@ const formattedElapsed = computed(() => formatOptimizerElapsed(props.optimizerEl
 const rateDisplay = computed(() => {
   const seconds = props.optimizerElapsedMs / 1000;
   if (seconds <= 0) return "0";
-  return displayInt(props.processedCombos / seconds);
+  return formatInt(props.processedCombos / seconds);
 });
 
 const etaDisplay = computed(() => {

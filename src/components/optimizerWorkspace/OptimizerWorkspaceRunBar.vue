@@ -47,7 +47,7 @@
         :disabled="!isValid"
         data-test-optimizer-workspace-optimize-btn
         @click="emit('run')">
-        <span class="sm:hidden">Run</span><span class="hidden sm:inline">Run Optimizer</span>
+        <span class="sm:hidden">{{ t("optimizer.runBar.run") }}</span><span class="hidden sm:inline">{{ t("optimizer.runBar.runOptimizer") }}</span>
       </button>
     </div>
     <div v-if="isExpanded" class="flex flex-wrap gap-1.5 mt-2 sm:hidden">
@@ -65,7 +65,10 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { computed, ref } from "vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "OptimizerWorkspaceRunBar" });
 
@@ -94,24 +97,23 @@ type Check = {
   section?: OptimizerSetupSection;
 };
 
-const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
 const checks = computed<Check[]>(() => {
   const list: Check[] = [
     props.echoSetCount > 0
-      ? { id: "sets", label: plural(props.echoSetCount, "echo set", "echo sets"), state: "ok" }
-      : { id: "sets", label: "Pick an echo set", state: "missing", section: "sets" },
+      ? { id: "sets", label: t("optimizer.runBar.echoSets", { n: props.echoSetCount }, props.echoSetCount), state: "ok" }
+      : { id: "sets", label: t("optimizer.runBar.pickSet"), state: "missing", section: "sets" },
     props.mainEchoCount > 0
-      ? { id: "mainEcho", label: plural(props.mainEchoCount, "main echo", "main echoes"), state: "ok" }
-      : { id: "mainEcho", label: "Add a main echo", state: "missing", section: "mainEcho" },
+      ? { id: "mainEcho", label: t("optimizer.runBar.mainEchoes", { n: props.mainEchoCount }, props.mainEchoCount), state: "ok" }
+      : { id: "mainEcho", label: t("optimizer.runBar.addMainEcho"), state: "missing", section: "mainEcho" },
     props.hasTarget
-      ? { id: "target", label: "Target chosen", state: "ok" }
-      : { id: "target", label: "Choose what to optimize for", state: "missing", section: "target" },
+      ? { id: "target", label: t("optimizer.runBar.targetChosen"), state: "ok" }
+      : { id: "target", label: t("optimizer.runBar.chooseTarget"), state: "missing", section: "target" },
   ];
   if (props.buffsNotSetCount > 0) {
     list.push({
       id: "buffs",
-      label: `${plural(props.buffsNotSetCount, "buff", "buffs")} not set`,
+      label: t("optimizer.runBar.buffsNotSet", { n: props.buffsNotSetCount }, props.buffsNotSetCount),
       state: "warn",
       section: "buffs",
     });
@@ -119,8 +121,8 @@ const checks = computed<Check[]>(() => {
   list.push({
     id: "minStats",
     label: props.minStatsCount
-      ? plural(props.minStatsCount, "stat floor", "stat floors")
-      : "No stat floors",
+      ? t("optimizer.runBar.statFloors", { n: props.minStatsCount }, props.minStatsCount)
+      : t("optimizer.runBar.noStatFloors"),
     state: "info",
   });
   return list;
@@ -130,14 +132,14 @@ const isValid = computed(() => checks.value.every((check) => check.state !== "mi
 
 const summary = computed(() => {
   const missing = checks.value.filter((check) => check.state === "missing").length;
-  if (missing) return { label: `${missing} to fix`, class: "badge-error badge-outline" };
+  if (missing) return { label: t("optimizer.runBar.toFix", { n: missing }, missing), class: "badge-error badge-outline" };
   if (props.buffsNotSetCount) {
     return {
-      label: `Ready · ${plural(props.buffsNotSetCount, "buff", "buffs")} not set`,
+      label: t("optimizer.runBar.readyBuffs", { n: props.buffsNotSetCount }, props.buffsNotSetCount),
       class: "badge-warning badge-outline",
     };
   }
-  return { label: "Ready", class: "badge-success badge-outline" };
+  return { label: t("optimizer.runBar.ready"), class: "badge-success badge-outline" };
 });
 
 function chipClass(state: CheckState) {

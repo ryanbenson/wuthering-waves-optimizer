@@ -53,23 +53,23 @@
               </span>
               <template v-if="hasSubStats">
                 <span class="badge badge-xs text-nowrap" :class="critValueBadgeClass">
-                  CV {{ formattedCritValue }}%
+                  {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
                 </span>
                 <span v-if="SHOW_ROLL_VALUE_BADGE" class="badge badge-xs text-nowrap" :class="rollValueBadgeClass">
-                  RV {{ echoRollValue }}%
+                  {{ t("echoes.rv", { value: formatPlain(echoRollValue) }) }}
                 </span>
                 <span
                   v-if="substatScore"
                   class="badge badge-xs text-nowrap"
                   :class="substatScoreBadgeClass"
-                  v-tooltip="'Substat Score — this echo\'s rolls weighted for this character'">
+                  v-tooltip="t('echoes.substatScoreTip')">
                   {{ substatScore.grade }} {{ Math.round(substatScore.percent) }}%{{ substatScore.provisional ? "*" : "" }}
                 </span>
                 <span
                   v-else
                   class="badge badge-xs text-nowrap"
                   :class="echoRatingBadgeClass"
-                  v-tooltip="'Echo Rating — overall substat roll quality'">
+                  v-tooltip="t('echoes.echoRatingTip')">
                   {{ echoRating.grade }} {{ Math.round(echoRating.percent) }}%{{ echoRating.provisional ? "*" : "" }}
                 </span>
               </template>
@@ -78,9 +78,9 @@
         </div>
 
         <div v-if="mainStatValue" class="flex items-center gap-2 text-[11px] flex-wrap">
-          <span>{{ getReadableSubStatLabel(stat) }} <b class="font-mono">{{ mainStatValue }}%</b></span>
+          <span>{{ echoStatText(stat) }} <b class="font-mono">{{ formatPlain(mainStatValue) }}%</b></span>
           <span v-if="echoFreeSubStatType" class="opacity-60">
-            {{ getReadableSubStatLabel(echoFreeSubStatType) }} <b class="font-mono">+{{ echoFreeSubStatValue }}</b>
+            {{ echoStatText(echoFreeSubStatType) }} <b class="font-mono">+{{ formatPlain(echoFreeSubStatValue) }}</b>
           </span>
         </div>
 
@@ -123,13 +123,13 @@
           <span
             class="echo__item__cost badge text-nowrap text-sm"
             :class="critValueBadgeClass">
-            CV {{ formattedCritValue }}%
+            {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
           </span>
           <span
             v-if="SHOW_ROLL_VALUE_BADGE"
             class="echo__item__cost badge text-nowrap text-sm"
             :class="rollValueBadgeClass">
-            RV {{ echoRollValue }}%
+            {{ t("echoes.rv", { value: formatPlain(echoRollValue) }) }}
           </span>
           <span
             v-if="substatScore"
@@ -145,7 +145,7 @@
                 :src="getSubStatIconByType(stat)"
                 class="size-6"
                 :class="getMainStatColorClass" />
-              <span class="text-sm">{{ mainStatValue }}%</span>
+              <span class="text-sm">{{ formatPlain(mainStatValue) }}%</span>
             </div>
             <div v-if="echoSubStatsType1" class="flex gap-2">
               <img
@@ -193,6 +193,9 @@
 </template>
 
 <script setup lang="ts">
+import { echoStatText } from "../i18n/ui/labels";
+import { formatPlain } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { getEchoSetIconByType, SHOW_ROLL_VALUE_BADGE } from "../echoes/stats";
 import EchoFavoriteButton from "./EchoFavoriteButton.vue";
@@ -205,6 +208,8 @@ import { useSettingsStore } from "../stores/settings";
 import { isV3UiEnabled } from "../utils/uiVersion";
 import { useEchoCardStats, type EchoCardStatsProps } from "../composables/useEchoCardStats";
 import { useEchoRating, type EchoRatingProps } from "../composables/useEchoRating";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorOptimizerResultLoadoutEcho" });
 
@@ -283,7 +288,6 @@ const {
   echoRollValue,
   rollValueBadgeClass,
   getMainStatColorClass,
-  getReadableSubStatLabel,
   getSubStatIconByType,
 } = useEchoCardStats(cardStatsSource);
 

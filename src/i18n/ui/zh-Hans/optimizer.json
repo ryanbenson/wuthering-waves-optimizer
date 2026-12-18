@@ -1,0 +1,157 @@
+{
+  "title": "优化器",
+  "guide": "优化器指南",
+  "buffStatus": {
+    "fromCalculatorTip": "与计算器设置一致。在这里修改则只对优化器生效。",
+    "fromCalculator": "来自计算器",
+    "useCalculator": "使用计算器设置",
+    "always": "始终开启",
+    "unset": "未设置",
+    "zeroStacks": "开启 · 0层",
+    "off": "关闭",
+    "on": "开启",
+    "onStacks": "开启 · {n}层 | 开启 · {n}层"
+  },
+  "results": {
+    "top": "前{n}个搭配 | 前{n}个搭配",
+    "evaluated": "用时{time}，评估了{count}个搭配",
+    "editRerun": "编辑并重新运行"
+  },
+  "runBar": {
+    "run": "运行",
+    "runOptimizer": "运行优化器",
+    "echoSets": "{n}个声骸套装 | {n}个声骸套装",
+    "pickSet": "选择声骸套装",
+    "mainEchoes": "{n}个主声骸 | {n}个主声骸",
+    "addMainEcho": "添加主声骸",
+    "targetChosen": "已选目标",
+    "chooseTarget": "选择优化目标",
+    "buffsNotSet": "{n}个增益未设置 | {n}个增益未设置",
+    "statFloors": "{n}个最低属性 | {n}个最低属性",
+    "noStatFloors": "无最低属性",
+    "toFix": "{n}项待处理",
+    "readyBuffs": "就绪 · {n}个增益未设置 | 就绪 · {n}个增益未设置",
+    "ready": "就绪"
+  },
+  "running": {
+    "searchComplete": "搜索完成",
+    "searching": "正在搜索搭配",
+    "found": "找到{n}个",
+    "foundSoFar": "目前找到{n}个",
+    "scoring": "评估搭配",
+    "inProgress": "进行中",
+    "waiting": "等待中",
+    "scored": "已评估",
+    "processing": "处理中",
+    "loadoutsScored": "/ {total}个搭配已评估",
+    "elapsed": "已用时间",
+    "rate": "速度",
+    "perSec": "/秒",
+    "remaining": "预计剩余",
+    "bestSoFar": "目前找到的最佳搭配",
+    "live": "实时",
+    "onlyUp": "只升不降 · 每隔几秒更新",
+    "bestOverTime": "最佳分数变化",
+    "now": "{time} · 现在"
+  },
+  "target": {
+    "rotationDamage": "循环伤害",
+    "attackDamage": "攻击伤害",
+    "stat": "属性",
+    "attack": "攻击",
+    "rotation": "循环",
+    "searchAttacks": "搜索攻击...",
+    "noAttacks": "没有与“{search}”匹配的攻击",
+    "hits": "{n}次命中",
+    "damageType": "伤害类型",
+    "select": "选择目标",
+    "aria": "优化目标",
+    "stats": "属性",
+    "rotations": "循环"
+  },
+  "overrideWarning": "此循环中有{n}个动作覆盖了主声骸增益，优化器会改用你默认的主声骸设置来评估。角色循环页面会正确显示覆盖效果，只有此循环的优化结果不会。 | 此循环中有{n}个动作覆盖了主声骸增益，优化器会改用你默认的主声骸设置来评估。角色循环页面会正确显示覆盖效果，只有此循环的优化结果不会。",
+  "setup": {
+    "sets": "可选声骸套装",
+    "setsHint": "只考虑这些套装的声骸。",
+    "mainEcho": "主声骸 · 第1格",
+    "mainEchoHint": "每个搭配都以其中一个作为第1格。",
+    "addEcho": "添加声骸",
+    "remove": "移除",
+    "target": "优化目标",
+    "targetHint": "单个攻击、整个循环或单项属性。",
+    "minStats": "最低属性 · 可选",
+    "minStatsHint": "每个搭配都必须达到或超过所有这些数值。",
+    "advanced": "高级设置",
+    "echoBuffs": "声骸增益",
+    "notSet": "{n}个未设置 | {n}个未设置"
+  },
+  "delta": {
+    "total": "总计",
+    "flat": "固定值",
+    "stat": "属性"
+  },
+  "spotlight": {
+    "loadout": "搭配 #{n}",
+    "best": "搭配 #{n} · 总体最佳",
+    "equip": "装备此搭配",
+    "showDetails": "显示详情",
+    "hideDetails": "隐藏详情",
+    "highlights": "角色属性 · 概览"
+  },
+  "settings": {
+    "ignoreEquipped": "忽略其他共鸣者装备的声骸",
+    "loadoutFormat": "搭配格式",
+    "any": "不限",
+    "workers": "线程数",
+    "workersHint": "用于搜索声骸搭配的后台线程。线程越多完成越快，但会占用更多 CPU、电量和内存；超过设备的 CPU 核心数通常没有帮助。也会应用到设置 → 偏好设置。"
+  },
+  "minStats": {
+    "add": "添加最低属性",
+    "chooseStat": "选择属性",
+    "statAria": "要求的最低属性",
+    "valuePlaceholder": "最低数值（例如 2500）",
+    "valueAria": "要求的最低数值",
+    "remove": "移除最低属性"
+  },
+  "result": {
+    "equip": "装备此搭配",
+    "attack": "攻击结果",
+    "basicStats": "基础属性"
+  },
+  "equip": {
+    "equipping": "正在装备…",
+    "stopTip": "停止装备此搭配",
+    "syncTip": "开启此结果用到的主声骸增益和套装效果，让配装数值一致",
+    "sync": "使用优化器增益",
+    "equippedTip": "这些声骸已装备在该共鸣者上，主声骸相同",
+    "equipped": "已装备"
+  },
+  "stale": {
+    "message": "本次运行后你的设置已改变（武器、共鸣链、增益、队伍、敌人…）。这些结果和对比都是改动前的。重新运行即可更新。",
+    "rerun": "重新运行"
+  },
+  "classic": {
+    "chooseSets": "选择声骸套装",
+    "chooseMainEchoes": "选择主声骸",
+    "chooseEcho": "选择声骸",
+    "setBuffs": "声骸套装增益",
+    "setBuffsEmpty": "选择声骸套装后即可设置套装效果",
+    "mainEchoBuffs": "主声骸增益",
+    "mainEchoBuffsEmpty": "选择主声骸后即可设置其增益",
+    "minStats": "最低属性（可选）",
+    "minStatsHint": "可选。添加一个或多个带最低值的属性。每个搭配都必须达到或超过全部数值，例如共鸣效率 120 和攻击 2500。",
+    "target": "选择优化目标",
+    "settings": "设置",
+    "optimize": "优化",
+    "rotationUnsupported": "暂不支持以循环为目标。",
+    "invalid": "请至少选择一个声骸、一个声骸套装和一个有效目标。",
+    "processed": "已处理{processed}/{total}个搭配",
+    "elapsed": "已用时间 {time}"
+  },
+  "empty": {
+    "no-inventory": "你的背包中没有声骸",
+    "no-set-echoes": "没有所选套装的声骸",
+    "filtered": "没有符合筛选条件（如最低属性）的搭配",
+    "none-found": "未找到搭配"
+  }
+}
