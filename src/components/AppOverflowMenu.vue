@@ -6,7 +6,7 @@
       role="button"
       class="btn btn-ghost app-overflow-menu__trigger"
       :class="size === 'xs' ? 'btn-xs' : 'btn-sm'"
-      :aria-label="ariaLabel"
+      :aria-label="ariaLabel ?? t('common.moreActions')"
       :aria-expanded="isOpen"
       :data-test="dataTest"
       @click="toggleMenu">
@@ -51,7 +51,10 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { nextTick, onBeforeUnmount, onMounted, reactive, ref } from "vue";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{
@@ -63,7 +66,7 @@ const props = withDefaults(
     menuClass?: string;
   }>(),
   {
-    ariaLabel: "More actions",
+    ariaLabel: undefined,
     align: "end",
     size: "sm",
     dataTest: undefined,

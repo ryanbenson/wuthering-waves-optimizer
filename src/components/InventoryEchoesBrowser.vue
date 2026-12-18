@@ -14,34 +14,32 @@
   <div class="py-4">
     <div
       class="echoes__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
-      <h3 class="text-sm font-semibold">Inventory</h3>
+      <h3 class="text-sm font-semibold">{{ t("inventory.title") }}</h3>
       <div class="flex flex-wrap items-center gap-2">
         <button class="btn btn-sm btn-primary" @click="createEcho">
-          Add echo
+          {{ t("inventory.addEcho") }}
         </button>
         <button
           class="btn btn-sm btn-secondary"
           data-test-inventory-scan-echoes
           @click="handleOpenEchoScanner">
-          Scan echoes
+          {{ t("inventory.scan") }}
         </button>
         <button class="btn btn-sm" @click="handleOpenEchoesImporter">
-          Import echoes
+          {{ t("inventory.import") }}
         </button>
         <AppOverflowMenu
-          aria-label="More inventory actions"
+          :aria-label="t('inventory.moreActions')"
           data-test="inventory-overflow-menu">
           <li>
             <button
               type="button"
               class="text-error"
               :disabled="trashEchoCount === 0"
-              v-tooltip="
-                'Permanently delete all echoes marked as trash. Locked echoes are skipped.'
-              "
+              v-tooltip="t('inventory.deleteTrashTip')"
               data-test-delete-trash-echoes
               @click="deleteAllTrash">
-              Delete trash ({{ trashEchoCount }})
+              {{ t("inventory.deleteTrash", { n: trashEchoCount }) }}
             </button>
           </li>
         </AppOverflowMenu>
@@ -60,23 +58,23 @@
         <input
           v-model="search"
           type="search"
-          placeholder="Search echoes…"
+          :placeholder="t('echoes.searchPlaceholder')"
           class="input input-bordered input-sm flex-1 min-w-40"
-          aria-label="Search echoes"
+          :aria-label="t('echoes.search')"
           data-test-inventory-echoes-search />
       </template>
       <!-- Diagnostics: these filter the list too, so they live here instead
            of competing with Add/Import for header space. -->
       <div class="echoes__filters__row flex flex-wrap items-center gap-2">
-        <span class="text-xs font-medium opacity-60 mr-1">Diagnostics</span>
+        <span class="text-xs font-medium opacity-60 mr-1">{{ t("inventory.diagnostics") }}</span>
         <button
           type="button"
           class="btn btn-sm btn-neutral"
           :class="{ 'btn-active btn-warning': duplicatesFilter }"
-          v-tooltip="'Show only exact duplicate echoes in your inventory'"
+          v-tooltip="t('inventory.duplicatesTip')"
           data-test-find-duplicates
           @click="toggleDuplicatesFilter">
-          Find duplicates
+          {{ t("inventory.duplicates") }}
           <span
             v-if="duplicateEchoCount > 0"
             class="badge badge-sm"
@@ -88,12 +86,10 @@
           type="button"
           class="btn btn-sm btn-neutral"
           :class="{ 'btn-active btn-warning': incompleteFilter }"
-          v-tooltip="
-            'Show only echoes missing an echo, set, main stat, or a substat'
-          "
+          v-tooltip="t('inventory.incompleteTip')"
           data-test-find-incomplete
           @click="toggleIncompleteFilter">
-          Incomplete echoes
+          {{ t("inventory.incomplete") }}
           <span
             v-if="incompleteEchoCount > 0"
             class="badge badge-sm"
@@ -105,12 +101,10 @@
           type="button"
           class="btn btn-sm btn-neutral"
           :class="{ 'btn-active btn-primary': unfinishedFilter }"
-          v-tooltip="
-            'Show echoes with untuned slots, ranked by their chance of reaching your tuning goal'
-          "
+          v-tooltip="t('inventory.unfinishedTip')"
           data-test-find-unfinished
           @click="unfinishedFilter = !unfinishedFilter">
-          Finish these first
+          {{ t("inventory.unfinished") }}
           <span
             v-if="unfinishedEchoCount > 0"
             class="badge badge-sm"
@@ -126,15 +120,15 @@
           v-model="costFilter"
           :options="costFilterOptions"
           allow-empty
-          empty-label="Cost"
-          aria-label="Cost filter"
+          :empty-label="t('echoes.cost')"
+          :aria-label="t('echoes.browser.costFilter')"
           class="w-fit min-w-[150px]" />
         <AppRichSelect
           v-model="mainStatFilter"
           :options="mainStatFilterOptions"
           allow-empty
-          empty-label="Main stat"
-          aria-label="Main stat filter"
+          :empty-label="t('echoes.mainStat')"
+          :aria-label="t('echoes.browser.mainStatFilter')"
           class="w-fit min-w-[150px]" />
         <AppRichSelect
           v-model:selected-values="substatFilter"
@@ -142,21 +136,21 @@
           multiple
           searchable
           allow-empty
-          empty-label="Substat"
-          aria-label="Substat filter"
+          :empty-label="t('echoes.substat')"
+          :aria-label="t('echoes.browser.substatFilter')"
           class="w-fit min-w-[160px]" />
       </div>
 
       <!-- Status flags -->
       <div class="echoes__filters__row flex flex-wrap items-center gap-2">
-        <span class="text-xs font-medium opacity-60 mr-1">Status</span>
+        <span class="text-xs font-medium opacity-60 mr-1">{{ t("inventory.status") }}</span>
         <div class="join">
           <button
             type="button"
             class="btn btn-sm btn-ghost join-item"
             :class="{ 'btn-active': favoriteFilter }"
-            v-tooltip="'Show only favorite echoes'"
-            aria-label="Show favorites only"
+            v-tooltip="t('echoes.browser.favoritesTip')"
+            :aria-label="t('echoes.browser.favorites')"
             data-test-filter-favorites
             @click="favoriteFilter = !favoriteFilter">
             <svg
@@ -182,8 +176,8 @@
             type="button"
             class="btn btn-sm btn-ghost join-item"
             :class="{ 'btn-active text-accent': lockedFilter }"
-            v-tooltip="'Show only locked echoes'"
-            aria-label="Show locked only"
+            v-tooltip="t('inventory.lockedTip')"
+            :aria-label="t('inventory.locked')"
             data-test-filter-locked
             @click="lockedFilter = !lockedFilter">
             <svg
@@ -200,8 +194,8 @@
             type="button"
             class="btn btn-sm btn-ghost join-item"
             :class="{ 'btn-active text-error': trashFilter }"
-            v-tooltip="'Show only echoes marked as trash'"
-            aria-label="Show trash only"
+            v-tooltip="t('inventory.trashTip')"
+            :aria-label="t('inventory.trash')"
             data-test-filter-trash
             @click="trashFilter = !trashFilter">
             <svg
@@ -218,8 +212,8 @@
             type="button"
             class="btn btn-sm btn-ghost join-item"
             :class="{ 'btn-active text-info': tempFilter }"
-            v-tooltip="'Show only echoes marked as temporary'"
-            aria-label="Show temporary only"
+            v-tooltip="t('inventory.tempTip')"
+            :aria-label="t('inventory.temp')"
             data-test-filter-temp
             @click="tempFilter = !tempFilter">
             <svg
@@ -256,8 +250,8 @@
             type="button"
             class="btn btn-sm btn-ghost join-item"
             :class="{ 'btn-active text-warning': ignoreFromOptimizerFilter }"
-            v-tooltip="'Show only echoes excluded from the optimizer'"
-            aria-label="Show ignored from optimizer only"
+            v-tooltip="t('inventory.ignoredTip')"
+            :aria-label="t('inventory.ignored')"
             data-test-filter-ignore-optimizer
             @click="ignoreFromOptimizerFilter = !ignoreFromOptimizerFilter">
             <EchoOptimizerVisibilityIcon :hidden="ignoreFromOptimizerFilter" />
@@ -276,7 +270,7 @@
 
       <!-- Sets last -->
       <div class="echoes__filters__row flex flex-wrap items-center gap-2">
-        <span class="text-xs font-medium opacity-60 mr-1">Set</span>
+        <span class="text-xs font-medium opacity-60 mr-1">{{ t("echoes.set") }}</span>
         <div
           class="echoes__filters__sets echo-filters__sets flex flex-wrap"
           :class="{ 'echo-filters__sets--active': echoSet !== null }">
@@ -304,29 +298,29 @@
           class="btn btn-sm btn-ghost"
           @click="selectPage"
           data-test-bulk-select-page>
-          Select page
+          {{ t("inventory.bulk.selectPage") }}
         </button>
         <button
           type="button"
           class="btn btn-sm btn-ghost"
           @click="selectAllFiltered"
           data-test-bulk-select-all>
-          Select all ({{ echoesList.length }})
+          {{ t("inventory.bulk.selectAll", { n: echoesList.length }) }}
         </button>
         <button
           type="button"
           class="btn btn-sm btn-ghost"
           @click="clearSelection"
           data-test-bulk-clear>
-          Clear selection
+          {{ t("inventory.bulk.clear") }}
         </button>
       </template>
       <div class="join">
         <button
           type="button"
           class="btn btn-sm btn-ghost join-item"
-          v-tooltip="'Favorite selected echoes'"
-          aria-label="Favorite selected"
+          v-tooltip="t('inventory.bulk.favoriteTip')"
+          :aria-label="t('inventory.bulk.favorite')"
           data-test-bulk-favorite
           @click="bulkFavorite(true)">
           <svg
@@ -342,8 +336,8 @@
         <button
           type="button"
           class="btn btn-sm btn-ghost join-item"
-          v-tooltip="'Unfavorite selected echoes'"
-          aria-label="Unfavorite selected"
+          v-tooltip="t('inventory.bulk.unfavoriteTip')"
+          :aria-label="t('inventory.bulk.unfavorite')"
           data-test-bulk-unfavorite
           @click="bulkFavorite(false)">
           <svg
@@ -365,8 +359,8 @@
         <button
           type="button"
           class="btn btn-sm btn-ghost join-item"
-          v-tooltip="'Lock selected echoes'"
-          aria-label="Lock selected"
+          v-tooltip="t('inventory.bulk.lockTip')"
+          :aria-label="t('inventory.bulk.lock')"
           data-test-bulk-lock
           @click="bulkLock(true)">
           <svg
@@ -382,8 +376,8 @@
         <button
           type="button"
           class="btn btn-sm btn-ghost join-item"
-          v-tooltip="'Unlock selected echoes'"
-          aria-label="Unlock selected"
+          v-tooltip="t('inventory.bulk.unlockTip')"
+          :aria-label="t('inventory.bulk.unlock')"
           data-test-bulk-unlock
           @click="bulkLock(false)">
           <svg
@@ -401,44 +395,44 @@
         <button
           type="button"
           class="btn btn-sm btn-ghost join-item"
-          v-tooltip="'Mark selected echoes as trash'"
+          v-tooltip="t('inventory.bulk.trashTip')"
           data-test-bulk-trash
           @click="bulkTrash(true)">
-          Mark trash
+          {{ t("inventory.bulk.trash") }}
         </button>
         <button
           type="button"
           class="btn btn-sm btn-ghost join-item"
-          v-tooltip="'Remove selected echoes from trash'"
+          v-tooltip="t('inventory.bulk.untrashTip')"
           data-test-bulk-untrash
           @click="bulkTrash(false)">
-          Unmark trash
+          {{ t("inventory.bulk.untrash") }}
         </button>
       </div>
       <div class="join">
         <button
           type="button"
           class="btn btn-sm btn-ghost join-item"
-          v-tooltip="'Mark selected echoes as temporary'"
+          v-tooltip="t('inventory.bulk.tempTip')"
           data-test-bulk-temp
           @click="bulkTemp(true)">
-          Mark temp
+          {{ t("inventory.bulk.temp") }}
         </button>
         <button
           type="button"
           class="btn btn-sm btn-ghost join-item"
-          v-tooltip="'Unmark selected echoes as temporary'"
+          v-tooltip="t('inventory.bulk.untempTip')"
           data-test-bulk-untemp
           @click="bulkTemp(false)">
-          Unmark temp
+          {{ t("inventory.bulk.untemp") }}
         </button>
       </div>
       <div class="join">
         <button
           type="button"
           class="btn btn-sm btn-ghost join-item"
-          v-tooltip="'Exclude selected echoes from the optimizer'"
-          aria-label="Ignore selected from optimizer"
+          v-tooltip="t('inventory.bulk.ignoreTip')"
+          :aria-label="t('inventory.bulk.ignore')"
           data-test-bulk-ignore-optimizer
           @click="bulkIgnoreOptimizer(true)">
           <EchoOptimizerVisibilityIcon :hidden="true" />
@@ -446,8 +440,8 @@
         <button
           type="button"
           class="btn btn-sm btn-ghost join-item"
-          v-tooltip="'Include selected echoes in the optimizer'"
-          aria-label="Include selected in optimizer"
+          v-tooltip="t('inventory.bulk.includeTip')"
+          :aria-label="t('inventory.bulk.include')"
           data-test-bulk-include-optimizer
           @click="bulkIgnoreOptimizer(false)">
           <EchoOptimizerVisibilityIcon :hidden="false" />
@@ -459,7 +453,7 @@
         class="btn btn-sm btn-error"
         @click="bulkDelete"
         data-test-bulk-delete>
-        Delete
+        {{ t("inventory.delete") }}
       </button>
     </AppBulkActionBar>
     <div
@@ -469,17 +463,18 @@
       <div class="card-body p-4 gap-3">
         <div class="flex flex-wrap items-baseline justify-between gap-2">
           <h2 class="text-xs font-semibold uppercase tracking-wide opacity-60">
-            Finish these first
+            {{ t("inventory.unfinished") }}
           </h2>
-          <RouterLink to="/info/tuning-odds" class="link text-xs">How the odds work</RouterLink>
+          <RouterLink to="/info/tuning-odds" class="link text-xs">{{ t("inventory.howOdds") }}</RouterLink>
         </div>
         <p class="text-sm">
-          A fresh +0 echo meets this goal
-          <span class="font-semibold tabular-nums" data-test-unfinished-fresh-chance>{{
-            formatTuningChance(freshChance)
-          }}</span>
-          of the time. Echoes tagged <strong>Keep</strong> beat that — tune
-          them before you farm more.
+          <template v-for="(part, i) in freshGoalParts" :key="i">
+            <span v-if="part.slot === 'chance'" class="font-semibold tabular-nums" data-test-unfinished-fresh-chance>{{
+              chanceText(freshChance)
+            }}</span>
+            <strong v-else-if="part.slot === 'keep'">{{ t("inventory.tag.keep") }}</strong>
+            <template v-else>{{ part.text }}</template>
+          </template>
         </p>
         <TuningGoalEditor
           class="max-w-md"
@@ -493,8 +488,8 @@
         class="bg-base-200 border border-base-content/10 rounded-2xl p-5 sm:p-8 flex flex-col gap-5"
         data-test-inventory-empty-state>
         <div class="flex flex-col gap-1">
-          <h2 class="text-xl font-bold">Your inventory is empty</h2>
-          <p>The fastest way to fill it depends on your setup.</p>
+          <h2 class="text-xl font-bold">{{ t("inventory.empty.title") }}</h2>
+          <p>{{ t("inventory.empty.intro") }}</p>
         </div>
         <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <RouterLink
@@ -502,8 +497,8 @@
             class="inventory-empty__way flex flex-col gap-1.5 p-4 bg-base-100 text-base-content/80 border border-base-content/10 rounded-xl hover:border-primary/60 transition-colors"
             data-test-inventory-empty-way="wavescan">
             <span class="flex items-center justify-between gap-2 font-bold text-base-content">Wavescan <GuideChevron /></span>
-            <span class="text-sm">Scans your whole inventory in a few minutes.</span>
-            <span class="badge badge-sm badge-ghost mt-auto">Windows and Mac app</span>
+            <span class="text-sm">{{ t("inventory.empty.wavescanBody") }}</span>
+            <span class="badge badge-sm badge-ghost mt-auto">{{ t("inventory.empty.wavescanWhere") }}</span>
           </RouterLink>
           <button
             v-for="way in emptyInventoryWays"
@@ -518,27 +513,33 @@
           </button>
         </div>
         <p>
-          Prefer typing?
-          <button type="button" class="link link-primary" @click="createEcho">Add an echo by hand</button>,
-          or read <RouterLink to="/scanners" class="link link-primary">which scanner fits you</RouterLink>.
+          <template v-for="(part, i) in preferTypingParts" :key="i">
+            <button v-if="part.slot === 'add'" type="button" class="link link-primary" @click="createEcho">{{
+              t("inventory.empty.addByHand")
+            }}</button>
+            <RouterLink v-else-if="part.slot === 'scanners'" to="/scanners" class="link link-primary">{{
+              t("inventory.empty.whichScanner")
+            }}</RouterLink>
+            <template v-else>{{ part.text }}</template>
+          </template>
         </p>
       </section>
       <template v-else-if="!echoesList.length">
         <div class="echoes__list--empty py-12 text-center w-full">
-          No echoes found
+          {{ t("echoes.noEchoes") }}
           <template v-if="duplicatesFilter">
             <div class="mt-2 text-sm opacity-70">
-              No exact duplicate echoes in your inventory.
+              {{ t("inventory.noDuplicates") }}
             </div>
           </template>
           <template v-if="incompleteFilter">
             <div class="mt-2 text-sm opacity-70">
-              No echoes are missing an echo, set, main stat, or a substat.
+              {{ t("inventory.noIncomplete") }}
             </div>
           </template>
           <template v-if="unfinishedFilter">
             <div class="mt-2 text-sm opacity-70">
-              Every echo has all 5 substats tuned.
+              {{ t("inventory.noUnfinished") }}
             </div>
           </template>
         </div>
@@ -559,14 +560,14 @@
               v-if="unfinishedFilter && echoRow.echoId === baselineDividerEchoId"
               class="divider col-span-full my-0 text-xs uppercase tracking-wide opacity-70"
               data-test-unfinished-divider>
-              Fresh echo · {{ formatTuningChance(freshChance) }}
+              {{ t("inventory.freshDivider", { chance: chanceText(freshChance) }) }}
             </div>
             <div
               class="echo__item-wrap relative"
               :class="{ 'echo__item--selected': isSelected(echoRow.echoId) }">
               <label
                 class="echo__item__select absolute top-0 left-0 z-10 flex items-center justify-center rounded-md p-1 cursor-pointer"
-                :aria-label="`Select echo ${echoRow.echoId}`">
+                :aria-label="t('inventory.selectEcho', { id: echoRow.echoId })">
                 <input
                   type="checkbox"
                   class="checkbox checkbox-sm"
@@ -579,16 +580,16 @@
                 v-if="unfinishedFilter && unfinishedOdds.get(echoRow.echoId)"
                 type="button"
                 class="absolute top-1 right-1 z-10 flex items-center gap-1 rounded-md bg-base-100/90 px-1.5 py-0.5 shadow hover:bg-base-200"
-                v-tooltip="'Tune odds for this echo'"
+                v-tooltip="t('inventory.tuneOddsTip')"
                 :data-test-unfinished-tag="unfinishedOdds.get(echoRow.echoId)!.tag"
                 @click="openOdds(echoRow.echoId)">
                 <span class="text-sm font-semibold tabular-nums">{{
-                  formatTuningChance(unfinishedOdds.get(echoRow.echoId)!.chance)
+                  chanceText(unfinishedOdds.get(echoRow.echoId)!.chance)
                 }}</span>
                 <span
                   class="badge badge-sm"
                   :class="UNFINISHED_TAG_CLASSES[unfinishedOdds.get(echoRow.echoId)!.tag]">
-                  {{ UNFINISHED_TAG_LABELS[unfinishedOdds.get(echoRow.echoId)!.tag] }}
+                  {{ t(`inventory.tag.${unfinishedOdds.get(echoRow.echoId)!.tag}`) }}
                 </span>
               </button>
               <InventoryEchoTile
@@ -627,8 +628,8 @@
                     <button
                       type="button"
                       class="btn btn-sm btn-square btn-primary"
-                      v-tooltip="'Edit'"
-                      aria-label="Edit"
+                      v-tooltip="t('inventory.edit')"
+                      :aria-label="t('inventory.edit')"
                       @click="handleEditEcho(echoRow.echoId)">
                       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-4" aria-hidden="true">
                         <path
@@ -639,8 +640,8 @@
                     <button
                       type="button"
                       class="btn btn-sm btn-square"
-                      v-tooltip="'Duplicate'"
-                      aria-label="Duplicate"
+                      v-tooltip="t('inventory.duplicate')"
+                      :aria-label="t('inventory.duplicate')"
                       @click="duplicateEcho(echoRow.echoId)">
                       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="size-4" aria-hidden="true">
                         <path
@@ -652,8 +653,8 @@
                       v-if="echoRow.echo && isEchoUnfinished(echoRow)"
                       type="button"
                       class="btn btn-sm btn-square"
-                      v-tooltip="'Odds'"
-                      aria-label="Odds"
+                      v-tooltip="t('echoes.odds')"
+                      :aria-label="t('echoes.odds')"
                       :data-test-echo-action-odds="echoRow.echoId"
                       @click="openOdds(echoRow.echoId)">
                       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -664,13 +665,12 @@
                     <span
                       v-tooltip="
                         echoRow.locked
-                          ? 'This echo is locked and cannot be deleted'
-                          : 'Delete this echo from your inventory'
+                          ? t('inventory.lockedNoDelete') : t('inventory.deleteTip')
                       ">
                       <button
                         type="button"
                         class="btn btn-sm btn-square btn-error"
-                        aria-label="Delete"
+                        :aria-label="t('inventory.delete')"
                         :disabled="echoRow.locked"
                         @click="removeEcho(echoRow.echoId)">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="size-4" aria-hidden="true">
@@ -709,24 +709,23 @@
                     <button
                       @click="handleEditEcho(echoRow.echoId)"
                       class="btn btn-primary btn-sm min-w-16">
-                      Edit
+                      {{ t("inventory.edit") }}
                     </button>
                     <button
                       @click="duplicateEcho(echoRow.echoId)"
                       class="btn btn-primary btn-sm min-w-16">
-                      Duplicate
+                      {{ t("inventory.duplicate") }}
                     </button>
                     <span
                       v-tooltip="
                         echoRow.locked
-                          ? 'This echo is locked and cannot be deleted'
-                          : 'Delete this echo from your inventory'
+                          ? t('inventory.lockedNoDelete') : t('inventory.deleteTip')
                       ">
                       <button
                         @click="removeEcho(echoRow.echoId)"
                         class="btn btn-error btn-sm min-w-16"
                         :disabled="echoRow.locked">
-                        Delete
+                        {{ t("inventory.delete") }}
                       </button>
                     </span>
                   </div>
@@ -744,6 +743,10 @@
 </template>
 
 <script setup lang="ts">
+import { echoStatText } from "../i18n/ui/labels";
+import { messageParts } from "../i18n/ui/messageParts";
+import { chanceText } from "../i18n/ui/echoOdds";
+import { useUiText } from "../i18n/ui";
 import { echoDisplayName } from "../i18n/displayNames";
 import { computed, onMounted, ref, watch } from "vue";
 import GuideChevron from "./guides/GuideChevron.vue";
@@ -782,7 +785,6 @@ import {
   getEchoRollValue,
   getEchoSetIconByType,
   getEchoSubStatEntries,
-  getReadableSubStatLabel,
   statsTable,
   subStats,
 } from "../echoes/stats";
@@ -819,8 +821,10 @@ import {
   isEchoUnfinished,
   useUnfinishedEchoRanking,
 } from "../composables/useUnfinishedEchoRanking";
-import { formatTuningChance, type UnfinishedEchoTag } from "../echoes/tuningOdds";
+import type { UnfinishedEchoTag } from "../echoes/tuningOdds";
 import TuningGoalEditor from "./TuningGoalEditor.vue";
+
+const { t } = useUiText();
 
 const { confirm } = useConfirm();
 const { showToast } = useToast();
@@ -847,11 +851,14 @@ const inventoryEchoEditRef = ref<
 const isInventoryEmpty = computed(() => isLiveResultBarEnabled.value && !echoes.value.length);
 
 // What an empty inventory offers (v3). Both scanner modes start from the same dialog.
-const emptyInventoryWays = [
-  { id: "screen-share", title: "Share your screen", body: "Click through your echoes in the game.", where: "PC browser", open: () => handleOpenEchoScanner() },
-  { id: "video", title: "Upload a recording", body: "Record the same clicks, then upload the clip.", where: "Phones and tablets too", open: () => handleOpenEchoScanner() },
-  { id: "build-card", title: "Discord build card", body: "Import one character's echoes from the bot's image.", where: "Any device", open: () => handleOpenEchoesImporter() },
-];
+const emptyInventoryWays = computed(() => [
+  { id: "screen-share", title: t("inventory.empty.screenTitle"), body: t("inventory.empty.screenBody"), where: t("inventory.empty.screenWhere"), open: () => handleOpenEchoScanner() },
+  { id: "video", title: t("inventory.empty.videoTitle"), body: t("inventory.empty.videoBody"), where: t("inventory.empty.videoWhere"), open: () => handleOpenEchoScanner() },
+  { id: "build-card", title: t("inventory.empty.cardTitle"), body: t("inventory.empty.cardBody"), where: t("inventory.empty.cardWhere"), open: () => handleOpenEchoesImporter() },
+]);
+
+const freshGoalParts = computed(() => messageParts((values) => t("inventory.freshGoal", values), ["chance", "keep"]));
+const preferTypingParts = computed(() => messageParts((values) => t("inventory.empty.preferTyping", values), ["add", "scanners"]));
 
 const isLiveResultBarEnabled = computed(
   () => isV3UiEnabled(settingsStore),
@@ -963,11 +970,6 @@ const {
   computed(() => (unfinishedFilter.value ? ((echoes.value ?? []) as InventoryEchoRow[]) : [])),
   tuningGoal,
 );
-const UNFINISHED_TAG_LABELS: Record<UnfinishedEchoTag, string> = {
-  keep: "Keep",
-  baseline: "Baseline",
-  fodder: "Fodder",
-};
 const UNFINISHED_TAG_CLASSES: Record<UnfinishedEchoTag, string> = {
   keep: "badge-info",
   baseline: "badge-ghost",
@@ -1117,18 +1119,13 @@ const allMainStats = computed(() => {
   return [...new Set(allOptions)];
 });
 
-const costFilterOptions = buildSimpleSelectOptions(
-  [4, 3, 1],
-  (cost) => `${cost} Cost`,
-);
+const costFilterOptions = computed(() => buildSimpleSelectOptions([4, 3, 1], (cost) => t("echoes.costOption", { n: cost })));
 const mainStatFilterOptions = computed((): AppRichSelectOption[] =>
   buildSimpleSelectOptions(allMainStats.value, (stat) =>
-    getReadableSubStatLabel(String(stat)),
+    echoStatText(String(stat)),
   ),
 );
-const substatFilterOptions = buildSimpleSelectOptions(subStats, (stat) =>
-  getReadableSubStatLabel(String(stat)),
-);
+const substatFilterOptions = computed(() => buildSimpleSelectOptions(subStats, (stat) => echoStatText(String(stat))));
 
 function getEchoSetImage(set: string) {
   return getEchoSetIconByType(set);
@@ -1241,8 +1238,8 @@ function bulkFavorite(favorite: boolean) {
   bulkSetFavorite(selectedEchoIds.value, favorite);
   showToast(
     favorite
-      ? `Favorited ${selectedEchoIds.value.length} echo${selectedEchoIds.value.length === 1 ? "" : "es"}.`
-      : `Unfavorited ${selectedEchoIds.value.length} echo${selectedEchoIds.value.length === 1 ? "" : "es"}.`,
+      ? t("inventory.toast.favorited", { n: selectedEchoIds.value.length }, selectedEchoIds.value.length)
+      : t("inventory.toast.unfavorited", { n: selectedEchoIds.value.length }, selectedEchoIds.value.length),
     "success",
   );
 }
@@ -1251,8 +1248,8 @@ function bulkLock(locked: boolean) {
   bulkSetLocked(selectedEchoIds.value, locked);
   showToast(
     locked
-      ? `Locked ${selectedEchoIds.value.length} echo${selectedEchoIds.value.length === 1 ? "" : "es"}.`
-      : `Unlocked ${selectedEchoIds.value.length} echo${selectedEchoIds.value.length === 1 ? "" : "es"}.`,
+      ? t("inventory.toast.locked", { n: selectedEchoIds.value.length }, selectedEchoIds.value.length)
+      : t("inventory.toast.unlocked", { n: selectedEchoIds.value.length }, selectedEchoIds.value.length),
     "success",
   );
 }
@@ -1261,8 +1258,8 @@ function bulkTrash(trash: boolean) {
   bulkSetTrash(selectedEchoIds.value, trash);
   showToast(
     trash
-      ? `Marked ${selectedEchoIds.value.length} echo${selectedEchoIds.value.length === 1 ? "" : "es"} as trash.`
-      : `Unmarked ${selectedEchoIds.value.length} echo${selectedEchoIds.value.length === 1 ? "" : "es"} as trash.`,
+      ? t("inventory.toast.trashed", { n: selectedEchoIds.value.length }, selectedEchoIds.value.length)
+      : t("inventory.toast.untrashed", { n: selectedEchoIds.value.length }, selectedEchoIds.value.length),
     "success",
   );
 }
@@ -1271,8 +1268,8 @@ function bulkTemp(temp: boolean) {
   bulkSetTemp(selectedEchoIds.value, temp);
   showToast(
     temp
-      ? `Marked ${selectedEchoIds.value.length} echo${selectedEchoIds.value.length === 1 ? "" : "es"} as temporary.`
-      : `Unmarked ${selectedEchoIds.value.length} echo${selectedEchoIds.value.length === 1 ? "" : "es"} as temporary.`,
+      ? t("inventory.toast.temped", { n: selectedEchoIds.value.length }, selectedEchoIds.value.length)
+      : t("inventory.toast.untemped", { n: selectedEchoIds.value.length }, selectedEchoIds.value.length),
     "success",
   );
 }
@@ -1281,8 +1278,8 @@ function bulkIgnoreOptimizer(ignore: boolean) {
   bulkSetIgnoreFromOptimizer(selectedEchoIds.value, ignore);
   showToast(
     ignore
-      ? `Excluded ${selectedEchoIds.value.length} echo${selectedEchoIds.value.length === 1 ? "" : "es"} from optimizer.`
-      : `Included ${selectedEchoIds.value.length} echo${selectedEchoIds.value.length === 1 ? "" : "es"} in optimizer.`,
+      ? t("inventory.toast.ignored", { n: selectedEchoIds.value.length }, selectedEchoIds.value.length)
+      : t("inventory.toast.included", { n: selectedEchoIds.value.length }, selectedEchoIds.value.length),
     "success",
   );
 }
@@ -1290,11 +1287,11 @@ function bulkIgnoreOptimizer(ignore: boolean) {
 function describeEcho(e: { echo?: string | null; type?: unknown; rank?: number }) {
   const key = e.echo ? String(e.echo) : null;
   // In the chosen language (#783).
-  const name = key ? echoDisplayName(key, mainEchoesData[key as keyof typeof mainEchoesData]?.name || key) : "Unknown echo";
-  const cost = e.type != null && e.type !== "" ? `${e.type} Cost` : null;
-  const rank = e.rank != null ? `Rank ${e.rank}` : null;
+  const name = key ? echoDisplayName(key, mainEchoesData[key as keyof typeof mainEchoesData]?.name || key) : t("echoes.duplicates.unknownEcho");
+  const cost = e.type != null && e.type !== "" ? t("echoes.costOption", { n: e.type }) : null;
+  const rank = e.rank != null ? t("inventory.rank", { n: e.rank }) : null;
   const details = [cost, rank].filter(Boolean).join(", ");
-  return details ? `${name} (${details})` : name;
+  return details ? t("inventory.describe", { name, details }) : name;
 }
 
 async function bulkDelete() {
@@ -1305,19 +1302,16 @@ async function bulkDelete() {
   const deletableIds = ids.filter((id) => !getEchoFlags(id).locked);
   const deletableCount = deletableIds.length;
   if (deletableCount <= 0) {
-    showToast("All selected echoes are locked and cannot be deleted.", "warning");
+    showToast(t("inventory.allLocked"), "warning");
     return;
   }
 
-  const lockedNote =
-    lockedCount > 0
-      ? ` ${lockedCount} locked echo${lockedCount === 1 ? "" : "es"} will be skipped.`
-      : "";
+  const lockedNote = lockedCount > 0 ? ` ${t("inventory.lockedSkipped", { n: lockedCount }, lockedCount)}` : "";
   const confirmed = await confirm(
-    `Delete ${deletableCount} echo${deletableCount === 1 ? "" : "es"}? This cannot be undone.${lockedNote}`,
+    t("inventory.deleteConfirm", { n: deletableCount }, deletableCount) + lockedNote,
     {
-      title: "Delete selected echoes",
-      confirmLabel: "Delete",
+      title: t("inventory.deleteSelectedTitle"),
+      confirmLabel: t("inventory.delete"),
       variant: "error",
       items: deletableIds.map((id) => describeEcho(getEchoById(id) ?? {})),
     },
@@ -1328,15 +1322,13 @@ async function bulkDelete() {
   clearSelection();
   if (deleted > 0) {
     showToast(
-      `Deleted ${deleted} echo${deleted === 1 ? "" : "es"}${
-        skippedLocked
-          ? ` (${skippedLocked} locked skipped)`
-          : ""
-      }.`,
+      skippedLocked
+        ? t("inventory.toast.deletedSkipped", { n: deleted, locked: skippedLocked }, deleted)
+        : t("inventory.toast.deleted", { n: deleted }, deleted),
       "success",
     );
   } else if (skippedLocked > 0) {
-    showToast("No echoes deleted; all selected were locked.", "warning");
+    showToast(t("inventory.toast.noneDeleted"), "warning");
   }
 }
 
@@ -1351,13 +1343,13 @@ function getCharImg(character: string) {
 async function removeEcho(echoId: string) {
   const { locked } = getEchoFlags(echoId);
   if (locked) {
-    showToast("This echo is locked and cannot be deleted.", "warning");
+    showToast(t("inventory.lockedToast"), "warning");
     return;
   }
 
-  const confirmed = await confirm("Do you really want to delete this echo?", {
-    title: "Delete echo",
-    confirmLabel: "Delete",
+  const confirmed = await confirm(t("inventory.deleteOneConfirm"), {
+    title: t("inventory.deleteOneTitle"),
+    confirmLabel: t("inventory.delete"),
     variant: "error",
   });
   if (!confirmed) return;
@@ -1371,10 +1363,10 @@ async function deleteAllTrash() {
   if (count <= 0) return;
 
   const confirmed = await confirm(
-    `Delete ${count} echo${count === 1 ? "" : "es"} marked as trash? This cannot be undone.`,
+    t("inventory.deleteTrashConfirm", { n: count }, count),
     {
-      title: "Delete trash echoes",
-      confirmLabel: "Delete all",
+      title: t("inventory.deleteTrashTitle"),
+      confirmLabel: t("inventory.deleteAll"),
       variant: "error",
       items: trashEchoes.value.map((e: InventoryEchoRow) => describeEcho(e)),
     },
@@ -1385,7 +1377,7 @@ async function deleteAllTrash() {
   if (deletedCount > 0) {
     clearSelection();
     showToast(
-      `Deleted ${deletedCount} trash echo${deletedCount === 1 ? "" : "es"}.`,
+      t("inventory.toast.deletedTrash", { n: deletedCount }, deletedCount),
       "success",
     );
   }

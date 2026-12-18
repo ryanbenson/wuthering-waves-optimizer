@@ -55,5 +55,7 @@
   "cancel": "キャンセル",
   "reset": "リセット",
   "clear": "クリア",
-  "discard": "破棄"
+  "discard": "破棄",
+  "selectedCount": "{n}件選択中 | {n}件選択中",
+  "moreActions": "その他の操作"
 }

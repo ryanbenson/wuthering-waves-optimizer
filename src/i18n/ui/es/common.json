@@ -55,5 +55,7 @@
   "cancel": "Cancelar",
   "reset": "Restablecer",
   "clear": "Borrar",
-  "discard": "Descartar"
+  "discard": "Descartar",
+  "selectedCount": "{n} seleccionado | {n} seleccionados",
+  "moreActions": "Más acciones"
 }
