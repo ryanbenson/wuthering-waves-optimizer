@@ -57,5 +57,6 @@
   "clear": "Leeren",
   "discard": "Verwerfen",
   "selectedCount": "{n} ausgewählt | {n} ausgewählt",
-  "moreActions": "Weitere Aktionen"
+  "moreActions": "Weitere Aktionen",
+  "closeSidebar": "Seitenleiste schließen"
 }

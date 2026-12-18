@@ -9,7 +9,7 @@
           v-if="dismissible"
           type="button"
           class="btn btn-sm btn-circle btn-ghost"
-          aria-label="Dismiss"
+          :aria-label="t('common.dismiss')"
           @click="handleDismiss">
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -30,9 +30,12 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, onBeforeUnmount, onMounted } from "vue";
 import { toastAlertClasses, type ToastVariant } from "../composables/useToast";
 import ToastLayer from "./ToastLayer.vue";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

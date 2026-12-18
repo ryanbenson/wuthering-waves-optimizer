@@ -11,7 +11,7 @@
     <div class="drawer-side">
       <label
         for="my-drawer-4"
-        aria-label="close sidebar"
+        :aria-label="t('common.closeSidebar')"
         class="drawer-overlay"></label>
       <div id="sidebar" class="bg-base-100 text-base-content min-h-full max-w-[480px] w-full p-4"></div>
     </div>
@@ -30,9 +30,12 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { onMounted, ref } from "vue";
 import Calculator from "../components/Calculator.vue";
 import { useToast } from "../composables/useToast";
+
+const { t } = useUiText();
 
 const { showToast } = useToast();
 

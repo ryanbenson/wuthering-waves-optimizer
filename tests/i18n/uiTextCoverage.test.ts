@@ -236,6 +236,15 @@ const CONVERTED = [
   // PR 7c: the Wavescan import in Settings.
   "src/components/SettingsWavescan.vue",
   "src/components/SettingsWavescanLoadout.vue",
+  // PR 8a: enemy settings in both UIs, and small shared pieces.
+  "src/components/CalculatorEnemy.vue",
+  "src/components/CalculatorEnemyBrowser.vue",
+  "src/components/EnemySettingsPanel.vue",
+  "src/components/WorkspaceEnemyBrowser.vue",
+  "src/components/ConfirmDialog.vue",
+  "src/components/Toast.vue",
+  "src/components/ToastContainer.vue",
+  "src/pages/HomeView.vue",
 ];
 
 /** Text that is the same in every language: names of other products. */

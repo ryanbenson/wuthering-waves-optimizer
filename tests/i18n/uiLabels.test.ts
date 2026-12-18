@@ -34,6 +34,7 @@ afterEach(async () => {
 
 describe("labels translated where they're shown (#784)", () => {
   it("are the app's English by default", () => {
+    expect(elementText("Physical")).toBe("Physical");
     expect(buildStatusText("wont-build")).toBe("Won't build");
     expect(forteBranchText("basic")).toBe("Basic Attack");
     expect(weaponSuggestionText("Stat stick")).toBe("Stat stick");
@@ -120,7 +121,12 @@ describe("stat names and result labels (#784)", () => {
     await useLanguage("de");
     expect(statDisplayName("Luck")).toBe("Luck");
     expect(chartBucketText("Mystery")).toBe("Mystery");
-    expect(elementText("Physical")).toBe("Physical");
+    expect(elementText("Void")).toBe("Void");
+  });
+
+  it("name Physical with the game's word, as enemy resistances show it (#784)", async () => {
+    await useLanguage("de");
+    expect(elementText("Physical")).toBe("Physisch");
   });
 
   it("never replace the English id the breakdown reads", () => {

@@ -57,5 +57,6 @@
   "clear": "지우기",
   "discard": "버리기",
   "selectedCount": "{n}개 선택됨 | {n}개 선택됨",
-  "moreActions": "추가 작업"
+  "moreActions": "추가 작업",
+  "closeSidebar": "사이드바 닫기"
 }

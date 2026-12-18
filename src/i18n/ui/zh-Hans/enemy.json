@@ -1,0 +1,31 @@
+{
+  "title": "敌人",
+  "none": "未选择敌人",
+  "clearPreset": "清除预设",
+  "recent": "最近使用",
+  "perAttributeBody": "每位队友的伤害使用其自身属性对应的抗性。",
+  "resistances": "抗性",
+  "noElement": "尚未设置角色属性，在确定之前敌人抗性默认为 10%。",
+  "levelMax": "{n}（最高）",
+  "statusEffects": "异常效应",
+  "activeCount": "{n} 个生效",
+  "relevantTeam": "默认显示与本队技能相关的效应。",
+  "relevantCharacter": "默认显示与该角色技能相关的效应。",
+  "hideTeam": "隐藏与本队技能无关的效应",
+  "hideCharacter": "隐藏与该角色技能无关的效应",
+  "showMore": "再显示 {n} 个效应 | 再显示 {n} 个效应",
+  "tuneStrain": "集谐",
+  "interferedStacks": "干涉层数",
+  "toaNote": "Tower of Adversity（ToA）中的敌人抗性更高，通常为 20% 和 60%。",
+  "browser": {
+    "title": "选择敌人",
+    "noElement": "尚未设置角色属性。在角色有属性之前，敌人抗性默认为 10%。",
+    "searchPlaceholder": "按名称搜索",
+    "search": "搜索敌人",
+    "type": "类型：",
+    "count": "{n} 个敌人 | {n} 个敌人",
+    "empty": "未找到敌人",
+    "selected": "已选择",
+    "choose": "选择"
+  }
+}
