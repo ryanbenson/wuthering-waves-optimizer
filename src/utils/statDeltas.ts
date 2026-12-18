@@ -11,7 +11,10 @@
  * Every number is a difference of final totals, so set bonuses and buffs a
  * loadout turns on count too, not only the echoes' own stats.
  */
-import { signedInt, signedPercent, type SignedDelta } from "./signedDelta";
+import { signedInt, signedPercent, type SignedDelta, type SignedDeltaOptions } from "./signedDelta";
+
+/** Writes the numbers; English by default (see `SignedDeltaOptions.format`). */
+type DeltaFormat = SignedDeltaOptions["format"];
 
 /** Final-stat fields read here, named as `calcCharStats` returns them. Rates are fractions (0.802). */
 export type StatDeltaSource = {
@@ -49,7 +52,17 @@ export function pickStatParts(stats: StatDeltaSource | null | undefined): Curren
 
 export type StatDeltaKey = "hp" | "atk" | "def" | "critRate" | "critDmg" | "energyRegen";
 
-export type StatDeltaPart = { label: string; delta: SignedDelta };
+/**
+ * `label` is English ("HP%", "Flat", "Stat"); `kind` and `stat` let a screen
+ * name the part in the language showing.
+ */
+export type StatDeltaPart = {
+  label: string;
+  kind: "percent" | "flat" | "points";
+  /** "HP", "ATK" or "DEF" for a %-stat part. */
+  stat?: string;
+  delta: SignedDelta;
+};
 
 export type StatDelta = {
   /** Relative change of the total, in percent: -10.1 means -10.1%. */
@@ -74,6 +87,7 @@ function splitParts(
   current: StatDeltaSource,
   percentKey: "hpPercent" | "attackPercent" | "defPercent",
   flatKey: "hpFlat" | "attackFlat" | "defFlat",
+  format?: DeltaFormat,
 ): StatDeltaPart[] {
   const rp = num(result[percentKey]);
   const cp = num(current[percentKey]);
@@ -81,46 +95,47 @@ function splitParts(
   const cf = num(current[flatKey]);
   if (rp === null || cp === null || rf === null || cf === null) return [];
   return [
-    { label: `${label}%`, delta: signedPercent(rp - cp) },
-    { label: "Flat", delta: signedInt(rf - cf) },
+    { label: `${label}%`, kind: "percent", stat: label, delta: signedPercent(rp - cp, { format }) },
+    { label: "Flat", kind: "flat", delta: signedInt(rf - cf, { format }) },
   ];
 }
 
 /** A rate stored as a fraction (0.802), changed in percentage points. */
-function pointsPart(next: number, current: number): StatDeltaPart[] {
-  return [{ label: "Stat", delta: signedPercent((next - current) * 100) }];
+function pointsPart(next: number, current: number, format?: DeltaFormat): StatDeltaPart[] {
+  return [{ label: "Stat", kind: "points", delta: signedPercent((next - current) * 100, { format }) }];
 }
 
 export function getStatDeltas(
   result: StatDeltaSource,
   current: StatDeltaSource,
+  format?: DeltaFormat,
 ): Record<StatDeltaKey, StatDelta> {
   const v = (source: StatDeltaSource, key: keyof StatDeltaSource) => num(source[key]) ?? 0;
 
   return {
     hp: {
       totalPercent: relativePercent(v(result, "totalHp"), v(current, "totalHp")),
-      parts: splitParts("HP", result, current, "hpPercent", "hpFlat"),
+      parts: splitParts("HP", result, current, "hpPercent", "hpFlat", format),
     },
     atk: {
       totalPercent: relativePercent(v(result, "totalAtk"), v(current, "totalAtk")),
-      parts: splitParts("ATK", result, current, "attackPercent", "attackFlat"),
+      parts: splitParts("ATK", result, current, "attackPercent", "attackFlat", format),
     },
     def: {
       totalPercent: relativePercent(v(result, "totalDef"), v(current, "totalDef")),
-      parts: splitParts("DEF", result, current, "defPercent", "defFlat"),
+      parts: splitParts("DEF", result, current, "defPercent", "defFlat", format),
     },
     critRate: {
       totalPercent: relativePercent(v(result, "totalCritRate"), v(current, "totalCritRate")),
-      parts: pointsPart(v(result, "totalCritRate"), v(current, "totalCritRate")),
+      parts: pointsPart(v(result, "totalCritRate"), v(current, "totalCritRate"), format),
     },
     critDmg: {
       totalPercent: relativePercent(v(result, "totalCritDMG"), v(current, "totalCritDMG")),
-      parts: pointsPart(v(result, "totalCritDMG"), v(current, "totalCritDMG")),
+      parts: pointsPart(v(result, "totalCritDMG"), v(current, "totalCritDMG"), format),
     },
     energyRegen: {
       totalPercent: relativePercent(v(result, "energyRegen"), v(current, "energyRegen")),
-      parts: pointsPart(v(result, "energyRegen"), v(current, "energyRegen")),
+      parts: pointsPart(v(result, "energyRegen"), v(current, "energyRegen"), format),
     },
   };
 }

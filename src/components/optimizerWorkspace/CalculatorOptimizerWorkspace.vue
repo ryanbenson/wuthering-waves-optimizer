@@ -1,9 +1,9 @@
 <template>
   <div class="flex flex-col gap-4" data-test-optimizer-workspace>
     <div class="optimizer__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
-      <h3 class="text-sm font-semibold">Optimizer</h3>
+      <h3 class="text-sm font-semibold">{{ t("optimizer.title") }}</h3>
       <button type="button" class="btn btn-sm" data-test-optimizer-workspace-guide-btn @click="openGuide('best-loadout', 'optimizer')">
-        <span class="text-primary">Optimizer Guide</span>
+        <span class="text-primary">{{ t("optimizer.guide") }}</span>
       </button>
     </div>
 
@@ -59,6 +59,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import type { CurrentStatParts } from "../../utils/statDeltas";
 import { computed } from "vue";
 import { useGuideDrawer } from "../../composables/useGuideDrawer";
@@ -66,10 +67,11 @@ import OptimizerWorkspaceSetup from "./OptimizerWorkspaceSetup.vue";
 import OptimizerWorkspaceRunning from "./OptimizerWorkspaceRunning.vue";
 import OptimizerWorkspaceResults from "./OptimizerWorkspaceResults.vue";
 import {
-  OPTIMIZER_EMPTY_REASON_MESSAGES,
   type OptimizerEmptyReason,
   type OptimizerLoadoutFormat,
 } from "../../calculator/optimizer";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorOptimizerWorkspace" });
 
@@ -139,7 +141,7 @@ const phase = computed<"setup" | "running" | "results">(() => {
 
 const emptyReasonMessage = computed(() => {
   const reason = props.optimizerEmptyReason;
-  if (reason) return OPTIMIZER_EMPTY_REASON_MESSAGES[reason];
-  return OPTIMIZER_EMPTY_REASON_MESSAGES["none-found"];
+  if (reason) return t(`optimizer.empty.${reason}`);
+  return t("optimizer.empty.none-found");
 });
 </script>

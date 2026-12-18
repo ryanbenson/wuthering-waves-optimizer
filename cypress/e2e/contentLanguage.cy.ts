@@ -455,6 +455,24 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-rotation-detail-back]").should("contain.text", "ローテーション一覧に戻る");
   });
 
+  it("shows the Optimizer in Japanese", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
+    cy.get('[data-test-calculator-nav="optimizer"]').click();
+
+    cy.get("[data-test-optimizer-workspace]").should("contain.text", "最適化ガイド");
+    cy.get('[data-test-optimizer-workspace-check="sets"]').should("contain.text", "音骸セットを選ぶ");
+    cy.get("[data-test-optimizer-workspace-optimize-btn]").should("contain.text", "最適化を実行");
+
+    cy.get('[data-test-optimizer-workspace-echo-set="FrostyResolve"]').click();
+    cy.get('[data-test-optimizer-workspace-check="sets"]').should("contain.text", "音骸セット1個");
+    cy.get("[data-test-optimizer-workspace-add-echo]").click();
+    cy.get('[data-test-optimizer-workspace-pick-echo="SentryConstruct"]').should("contain.text", "この音骸を使う").click({ force: true });
+    cy.get("[data-test-optimizer-workspace-buffs-not-set]").should("contain.text", "未設定2個");
+    cy.get('[data-test-optimizer-workspace-check="buffs"]').should("contain.text", "未設定のバフ2個");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");

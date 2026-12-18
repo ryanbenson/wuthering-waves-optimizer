@@ -5,21 +5,21 @@
         class="tab"
         :class="{ 'tab-active': activeTab === 'Stat' }"
         @click="activeTab = 'Stat'">
-        Stat
+        {{ t("optimizer.target.stat") }}
       </a>
       <a
         v-if="hasAnyAttacks"
         class="tab"
         :class="{ 'tab-active': activeTab === 'Attack' }"
         @click="activeTab = 'Attack'">
-        Attack
+        {{ t("optimizer.target.attack") }}
       </a>
       <a
         v-if="rotations.length"
         class="tab"
         :class="{ 'tab-active': activeTab === 'Rotation' }"
         @click="activeTab = 'Rotation'">
-        Rotation
+        {{ t("optimizer.target.rotation") }}
       </a>
     </div>
 
@@ -32,7 +32,7 @@
         :class="isSelected(`Stat:${stat.key}`) ? 'btn-primary' : 'btn-outline'"
         :data-test-optimizer-workspace-target-stat="stat.key"
         @click="chooseTarget(`Stat:${stat.key}`)">
-        {{ stat.label }}
+        {{ statDisplayName(stat.label) }}
       </button>
     </div>
 
@@ -40,11 +40,11 @@
       <input
         v-model="attackSearch"
         type="text"
-        placeholder="Search attacks..."
+        :placeholder="t('optimizer.target.searchAttacks')"
         class="input input-sm input-bordered w-full max-w-xs" />
       <div class="flex flex-col gap-3 max-h-72 overflow-y-auto pr-1">
         <div v-for="group in filteredAttackGroups" :key="group.label">
-          <div class="text-xs font-semibold opacity-60 mb-1">{{ group.label }}</div>
+          <div class="text-xs font-semibold opacity-60 mb-1">{{ groupText(group.attackKey, group.label) }}</div>
           <div class="flex flex-col gap-1">
             <button
               v-for="attack in group.attacks"
@@ -63,7 +63,7 @@
           </div>
         </div>
         <div v-if="!filteredAttackGroups.length" class="text-sm opacity-60 py-4 text-center">
-          No attacks match "{{ attackSearch }}"
+          {{ t("optimizer.target.noAttacks", { search: attackSearch }) }}
         </div>
       </div>
     </div>
@@ -91,7 +91,7 @@
           <span
             v-if="rotation.actions?.length"
             class="badge badge-primary font-mono shrink-0 whitespace-nowrap px-2">
-            {{ rotation.actions.length }} hits
+            {{ t("optimizer.target.hits", { n: rotation.actions.length }, rotation.actions.length) }}
           </span>
         </div>
       </button>
@@ -101,7 +101,7 @@
       <div class="divider my-0"></div>
       <div>
         <div class="text-xs font-bold uppercase tracking-wider opacity-50 mb-2">
-          Damage type
+          {{ t("optimizer.target.damageType") }}
         </div>
         <CalculatorOptimizerDamageType
           :character="character"
@@ -117,18 +117,14 @@
       v-if="mainEchoBuffOverrideActionCount > 0"
       class="text-warning text-sm"
       data-test-optimizer-workspace-main-echo-buff-override-warning>
-      {{ mainEchoBuffOverrideActionCount }}
-      action{{ mainEchoBuffOverrideActionCount > 1 ? "s" : "" }} in this
-      rotation override the main echo buff — the Optimizer scores
-      {{ mainEchoBuffOverrideActionCount > 1 ? "them" : "it" }} using your
-      default main echo setting instead. The Character Rotation display
-      reflects the override correctly; only Optimizer results for this
-      rotation don't.
+      {{ t("optimizer.overrideWarning", { n: mainEchoBuffOverrideActionCount }, mainEchoBuffOverrideActionCount) }}
     </p>
   </div>
 </template>
 
 <script setup lang="ts">
+import { statDisplayName } from "../../i18n/ui/labels";
+import { useUiText } from "../../i18n/ui";
 import { kitAttack } from "../../i18n/kitText";
 import { computed, onMounted, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
@@ -138,6 +134,8 @@ import { mainEchoesData } from "../../echoes/index";
 import { mainEchoBuffOverrideDiffersFromCharacter } from "../../calculator/rotationAdvancedBuffs";
 import { FALLBACK_ATTACK_GROUP_PRIORITY } from "../../calculator/liveResultBar";
 import CalculatorOptimizerDamageType from "../CalculatorOptimizerDamageType.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "OptimizerWorkspaceTarget" });
 
@@ -175,6 +173,22 @@ const statOptions = [
   { key: "totalCritDMG", label: "Crit DMG" },
   { key: "energyRegen", label: "Energy Regen" },
 ];
+
+// The attack group headings, by the character data's key (#784).
+const GROUP_TEXT_KEYS: Record<string, string> = {
+  basicAttacks: "basic",
+  skillAttacks: "skill",
+  forteCircuitAttacks: "forteCircuit",
+  liberationAttacks: "liberation",
+  introAttacks: "intro",
+  outroAttacks: "outro",
+  tuneBreakAttacks: "tuneBreak",
+};
+
+function groupText(attackKey: string, english: string): string {
+  const key = GROUP_TEXT_KEYS[attackKey];
+  return key ? t(`rotations.group.${key}`) : english;
+}
 
 const attackKeyByGroup: Record<string, string> = {
   Basic: "basicAttacks",

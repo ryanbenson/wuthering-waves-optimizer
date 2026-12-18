@@ -1,0 +1,157 @@
+{
+  "title": "Optimizador",
+  "guide": "Guía del optimizador",
+  "buffStatus": {
+    "fromCalculatorTip": "Coincide con tu ajuste de la calculadora. Cámbialo aquí para fijarlo solo para el optimizador.",
+    "fromCalculator": "De la calculadora",
+    "useCalculator": "Usar ajuste de la calculadora",
+    "always": "Siempre activo",
+    "unset": "Sin definir",
+    "zeroStacks": "Activo · 0 acumulaciones",
+    "off": "Desactivado",
+    "on": "Activo",
+    "onStacks": "Activo · {n} acumulación | Activo · {n} acumulaciones"
+  },
+  "results": {
+    "top": "Mejor {n} combinación | Mejores {n} combinaciones",
+    "evaluated": "{count} combinaciones evaluadas en {time}",
+    "editRerun": "Editar y volver a ejecutar"
+  },
+  "runBar": {
+    "run": "Ejecutar",
+    "runOptimizer": "Ejecutar optimizador",
+    "echoSets": "{n} conjunto de ecos | {n} conjuntos de ecos",
+    "pickSet": "Elige un conjunto de ecos",
+    "mainEchoes": "{n} eco principal | {n} ecos principales",
+    "addMainEcho": "Añade un eco principal",
+    "targetChosen": "Objetivo elegido",
+    "chooseTarget": "Elige qué optimizar",
+    "buffsNotSet": "{n} buff sin definir | {n} buffs sin definir",
+    "statFloors": "{n} mínimo de atributo | {n} mínimos de atributos",
+    "noStatFloors": "Sin mínimos de atributos",
+    "toFix": "{n} por corregir",
+    "readyBuffs": "Listo · {n} buff sin definir | Listo · {n} buffs sin definir",
+    "ready": "Listo"
+  },
+  "running": {
+    "searchComplete": "Búsqueda completa",
+    "searching": "Buscando combinaciones",
+    "found": "{n} encontradas",
+    "foundSoFar": "{n} encontradas hasta ahora",
+    "scoring": "Puntuando combinaciones",
+    "inProgress": "en curso",
+    "waiting": "en espera",
+    "scored": "puntuadas",
+    "processing": "procesando",
+    "loadoutsScored": "/ {total} combinaciones puntuadas",
+    "elapsed": "Transcurrido",
+    "rate": "Velocidad",
+    "perSec": "/s",
+    "remaining": "Restante estimado",
+    "bestSoFar": "Mejor combinación encontrada hasta ahora",
+    "live": "en vivo",
+    "onlyUp": "Solo sube · se actualiza cada pocos segundos",
+    "bestOverTime": "Mejor puntuación en el tiempo",
+    "now": "{time} · ahora"
+  },
+  "target": {
+    "rotationDamage": "Daño de la rotación",
+    "attackDamage": "Daño del ataque",
+    "stat": "Atributo",
+    "attack": "Ataque",
+    "rotation": "Rotación",
+    "searchAttacks": "Buscar ataques...",
+    "noAttacks": "Ningún ataque coincide con «{search}»",
+    "hits": "{n} golpes",
+    "damageType": "Tipo de daño",
+    "select": "Elegir objetivo",
+    "aria": "Objetivo de optimización",
+    "stats": "Atributos",
+    "rotations": "Rotaciones"
+  },
+  "overrideWarning": "{n} acción de esta rotación anula el buff del eco principal: el optimizador la puntúa con tu ajuste predeterminado del eco principal. La rotación del personaje muestra la anulación correctamente; solo los resultados del optimizador para esta rotación no. | {n} acciones de esta rotación anulan el buff del eco principal: el optimizador las puntúa con tu ajuste predeterminado del eco principal. La rotación del personaje muestra la anulación correctamente; solo los resultados del optimizador para esta rotación no.",
+  "setup": {
+    "sets": "Conjuntos de ecos elegibles",
+    "setsHint": "Solo se tienen en cuenta los ecos de estos conjuntos.",
+    "mainEcho": "Eco principal · espacio 1",
+    "mainEchoHint": "Cada combinación se arma con uno de estos en el espacio 1.",
+    "addEcho": "Añadir eco",
+    "remove": "Quitar",
+    "target": "Optimizar para",
+    "targetHint": "Un solo ataque, una rotación completa o un atributo.",
+    "minStats": "Atributos mínimos · opcional",
+    "minStatsHint": "Cada combinación debe alcanzar o superar todos estos valores.",
+    "advanced": "Ajustes avanzados",
+    "echoBuffs": "Buffs de ecos",
+    "notSet": "{n} sin definir | {n} sin definir"
+  },
+  "delta": {
+    "total": "total",
+    "flat": "Fijo",
+    "stat": "Atributo"
+  },
+  "spotlight": {
+    "loadout": "Combinación n.º {n}",
+    "best": "Combinación n.º {n} · La mejor",
+    "equip": "Equipar combinación",
+    "showDetails": "Ver detalles",
+    "hideDetails": "Ocultar detalles",
+    "highlights": "Atributos del personaje · resumen"
+  },
+  "settings": {
+    "ignoreEquipped": "Ignorar ecos equipados por otros resonadores",
+    "loadoutFormat": "Formato de combinación",
+    "any": "Cualquiera",
+    "workers": "Número de workers",
+    "workersHint": "Hilos en segundo plano para buscar combinaciones de ecos. Más workers terminan antes, pero usan más CPU, batería y memoria; pasar del número de núcleos de tu dispositivo no suele ayudar. También se aplica en Ajustes → Preferencias."
+  },
+  "minStats": {
+    "add": "Añadir atributo mínimo",
+    "chooseStat": "Elige un atributo",
+    "statAria": "Atributo mínimo requerido",
+    "valuePlaceholder": "Valor mínimo (p. ej., 2500)",
+    "valueAria": "Valor mínimo requerido",
+    "remove": "Quitar atributo mínimo"
+  },
+  "result": {
+    "equip": "Equipar combinación",
+    "attack": "Resultado del ataque",
+    "basicStats": "Atributos básicos"
+  },
+  "equip": {
+    "equipping": "Equipando…",
+    "stopTip": "Detener el equipamiento de esta combinación",
+    "syncTip": "Activa el buff del eco principal y los efectos de conjunto que usó este resultado, para que los números de tu build coincidan",
+    "sync": "Usar buffs del optimizador",
+    "equippedTip": "Estos ecos ya están equipados en este resonador, con el mismo eco principal",
+    "equipped": "Ya equipado"
+  },
+  "stale": {
+    "message": "Tu configuración cambió desde esta ejecución (arma, cadenas de resonancia, buffs, equipo, enemigo…). Estos resultados y sus comparaciones son de antes de tus cambios. Vuelve a ejecutar para actualizarlos.",
+    "rerun": "Volver a ejecutar"
+  },
+  "classic": {
+    "chooseSets": "Elige conjuntos de ecos",
+    "chooseMainEchoes": "Elige ecos principales",
+    "chooseEcho": "Elegir eco",
+    "setBuffs": "Buffs de conjuntos de ecos",
+    "setBuffsEmpty": "Elige conjuntos de ecos para configurar sus bonos",
+    "mainEchoBuffs": "Buffs del eco principal",
+    "mainEchoBuffsEmpty": "Elige ecos principales para configurar sus buffs",
+    "minStats": "Atributos mínimos (opcional)",
+    "minStatsHint": "Opcional. Añade uno o más atributos con un valor mínimo. Cada combinación debe alcanzarlos o superarlos todos; por ejemplo, Regen. de energía 120 y ATQ 2500.",
+    "target": "Elige tu objetivo de optimización",
+    "settings": "Ajustes",
+    "optimize": "Optimizar",
+    "rotationUnsupported": "Las rotaciones como objetivo aún no son compatibles.",
+    "invalid": "Elige al menos un eco, un conjunto de ecos y un objetivo válido.",
+    "processed": "{processed} de {total} combinaciones procesadas",
+    "elapsed": "Transcurrido {time}"
+  },
+  "empty": {
+    "no-inventory": "No hay ecos en tu inventario",
+    "no-set-echoes": "No hay ecos de los conjuntos que elegiste",
+    "filtered": "No hay combinaciones con tus filtros, como los atributos mínimos",
+    "none-found": "No se encontraron combinaciones"
+  }
+}

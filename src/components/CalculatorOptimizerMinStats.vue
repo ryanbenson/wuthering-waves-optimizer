@@ -10,7 +10,7 @@
         type="button"
         class="btn btn-xs btn-outline"
         @click="addQuickStat(quickStat.stat)">
-        + {{ quickStat.label }}
+        + {{ statDisplayName(quickStat.label) }}
       </button>
     </div>
     <CalculatorOptimizerMinStat
@@ -25,16 +25,20 @@
       @remove-min-stat="handleRemoveMinStat"
       class="mt-2"></CalculatorOptimizerMinStat>
     <button @click="addNewStat" class="btn btn-primary btn-sm mt-4">
-      Add minimum stat
+      {{ t("optimizer.minStats.add") }}
     </button>
   </div>
 </template>
 
 <script setup lang="ts">
+import { statDisplayName } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { computed, onMounted, ref } from "vue";
 import CalculatorOptimizerMinStat from "./CalculatorOptimizerMinStat.vue";
 import { randomString } from "../utils/strings";
 import { useCharacterStore } from "../stores/character";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorOptimizerMinStats" });
 

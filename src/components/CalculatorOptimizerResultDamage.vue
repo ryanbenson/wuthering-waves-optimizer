@@ -3,9 +3,9 @@
     <thead>
       <tr>
         <th>&nbsp;</th>
-        <th>Normal</th>
-        <th>Average</th>
-        <th>Crit</th>
+        <th>{{ t("common.damage.normal") }}</th>
+        <th>{{ t("common.damage.average") }}</th>
+        <th>{{ t("common.damage.crit") }}</th>
       </tr>
     </thead>
     <tbody>
@@ -87,9 +87,12 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import AppDeltaPercent from "./AppDeltaPercent.vue";
 import { computed } from "vue";
 import { displayDamage } from "../utils/numbers";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorOptimizerResultDamage" });
 

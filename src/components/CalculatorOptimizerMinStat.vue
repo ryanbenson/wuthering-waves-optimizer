@@ -3,16 +3,16 @@
     <AppRichSelect
       v-model="inputStat"
       :options="statSelectOptions"
-      placeholder="Choose a stat"
-      aria-label="Minimum required stat"
+      :placeholder="t('optimizer.minStats.chooseStat')"
+      :aria-label="t('optimizer.minStats.statAria')"
       class="w-full max-w-xs" />
     <input
       type="text"
       v-model.trim="inputMinValue"
-      placeholder="Minimum value (e.g. 2500)"
-      aria-label="Minimum required value"
+      :placeholder="t('optimizer.minStats.valuePlaceholder')"
+      :aria-label="t('optimizer.minStats.valueAria')"
       class="input w-full max-w-xs" />
-    <button @click="handleRemove" class="btn btn-xs size-12">
+    <button @click="handleRemove" class="btn btn-xs size-12" :aria-label="t('optimizer.minStats.remove')">
       <svg
         xmlns="http://www.w3.org/2000/svg"
         width="24"
@@ -28,10 +28,14 @@
 </template>
 
 <script setup lang="ts">
+import { statDisplayName } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { computed, onMounted, ref, watch } from "vue";
 import AppRichSelect, {
   type AppRichSelectOption,
 } from "./AppRichSelect.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorOptimizerMinStat" });
 
@@ -83,7 +87,7 @@ const availableStats = computed(() => {
 const statSelectOptions = computed((): AppRichSelectOption[] =>
   availableStats.value.map((stat) => ({
     value: stat.stat,
-    label: stat.label,
+    label: statDisplayName(stat.label),
     disabled: stat.disabled,
   })),
 );

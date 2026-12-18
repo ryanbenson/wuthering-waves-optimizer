@@ -1,0 +1,157 @@
+{
+  "title": "Optimiseur",
+  "guide": "Guide de l'optimiseur",
+  "buffStatus": {
+    "fromCalculatorTip": "Identique au réglage de ta calculatrice. Modifie-le ici pour le définir uniquement pour l'optimiseur.",
+    "fromCalculator": "De la calculatrice",
+    "useCalculator": "Utiliser le réglage de la calculatrice",
+    "always": "Toujours actif",
+    "unset": "Non défini",
+    "zeroStacks": "Actif · 0 cumul",
+    "off": "Désactivé",
+    "on": "Actif",
+    "onStacks": "Actif · {n} cumul | Actif · {n} cumuls"
+  },
+  "results": {
+    "top": "Top {n} combinaison | Top {n} combinaisons",
+    "evaluated": "{count} combinaisons évaluées en {time}",
+    "editRerun": "Modifier et relancer"
+  },
+  "runBar": {
+    "run": "Lancer",
+    "runOptimizer": "Lancer l'optimiseur",
+    "echoSets": "{n} ensemble d'échos | {n} ensembles d'échos",
+    "pickSet": "Choisis un ensemble d'échos",
+    "mainEchoes": "{n} écho principal | {n} échos principaux",
+    "addMainEcho": "Ajoute un écho principal",
+    "targetChosen": "Objectif choisi",
+    "chooseTarget": "Choisis quoi optimiser",
+    "buffsNotSet": "{n} buff non défini | {n} buffs non définis",
+    "statFloors": "{n} minimum de stat | {n} minimums de stats",
+    "noStatFloors": "Aucun minimum de stats",
+    "toFix": "{n} à corriger",
+    "readyBuffs": "Prêt · {n} buff non défini | Prêt · {n} buffs non définis",
+    "ready": "Prêt"
+  },
+  "running": {
+    "searchComplete": "Recherche terminée",
+    "searching": "Recherche de combinaisons",
+    "found": "{n} trouvées",
+    "foundSoFar": "{n} trouvées pour l'instant",
+    "scoring": "Évaluation des combinaisons",
+    "inProgress": "en cours",
+    "waiting": "en attente",
+    "scored": "évaluées",
+    "processing": "en traitement",
+    "loadoutsScored": "/ {total} combinaisons évaluées",
+    "elapsed": "Écoulé",
+    "rate": "Vitesse",
+    "perSec": "/s",
+    "remaining": "Temps restant estimé",
+    "bestSoFar": "Meilleure combinaison trouvée pour l'instant",
+    "live": "en direct",
+    "onlyUp": "Ne fait que monter · mis à jour toutes les quelques secondes",
+    "bestOverTime": "Meilleur score au fil du temps",
+    "now": "{time} · maintenant"
+  },
+  "target": {
+    "rotationDamage": "Dégâts de la rotation",
+    "attackDamage": "Dégâts de l'attaque",
+    "stat": "Stat",
+    "attack": "Attaque",
+    "rotation": "Rotation",
+    "searchAttacks": "Rechercher des attaques...",
+    "noAttacks": "Aucune attaque ne correspond à « {search} »",
+    "hits": "{n} coups",
+    "damageType": "Type de dégâts",
+    "select": "Choisir un objectif",
+    "aria": "Objectif d'optimisation",
+    "stats": "Stats",
+    "rotations": "Rotations"
+  },
+  "overrideWarning": "{n} action de cette rotation remplace le buff de l'écho principal : l'optimiseur la note avec ton réglage par défaut de l'écho principal. La rotation du personnage affiche ce remplacement correctement ; seuls les résultats de l'optimiseur pour cette rotation ne le font pas. | {n} actions de cette rotation remplacent le buff de l'écho principal : l'optimiseur les note avec ton réglage par défaut de l'écho principal. La rotation du personnage affiche ce remplacement correctement ; seuls les résultats de l'optimiseur pour cette rotation ne le font pas.",
+  "setup": {
+    "sets": "Ensembles d'échos retenus",
+    "setsHint": "Seuls les échos de ces ensembles sont pris en compte.",
+    "mainEcho": "Écho principal · emplacement 1",
+    "mainEchoHint": "Chaque combinaison est construite autour de l'un d'eux en emplacement 1.",
+    "addEcho": "Ajouter un écho",
+    "remove": "Retirer",
+    "target": "Optimiser pour",
+    "targetHint": "Une seule attaque, une rotation complète ou une stat brute.",
+    "minStats": "Stats minimums · facultatif",
+    "minStatsHint": "Chaque combinaison doit atteindre ou dépasser toutes ces valeurs.",
+    "advanced": "Réglages avancés",
+    "echoBuffs": "Buffs d'échos",
+    "notSet": "{n} non défini | {n} non définis"
+  },
+  "delta": {
+    "total": "total",
+    "flat": "Fixe",
+    "stat": "Stat"
+  },
+  "spotlight": {
+    "loadout": "Combinaison n° {n}",
+    "best": "Combinaison n° {n} · La meilleure",
+    "equip": "Équiper la combinaison",
+    "showDetails": "Afficher les détails",
+    "hideDetails": "Masquer les détails",
+    "highlights": "Stats du personnage · aperçu"
+  },
+  "settings": {
+    "ignoreEquipped": "Ignorer les échos équipés par d'autres résonateurs",
+    "loadoutFormat": "Format de combinaison",
+    "any": "Tous",
+    "workers": "Nombre de workers",
+    "workersHint": "Threads en arrière-plan qui cherchent les combinaisons d'échos. Plus de workers finissent plus vite mais utilisent plus de CPU, de batterie et de mémoire ; dépasser le nombre de cœurs de ton appareil n'aide généralement pas. S'applique aussi dans Paramètres → Préférences."
+  },
+  "minStats": {
+    "add": "Ajouter une stat minimum",
+    "chooseStat": "Choisis une stat",
+    "statAria": "Stat minimum requise",
+    "valuePlaceholder": "Valeur minimum (ex. 2500)",
+    "valueAria": "Valeur minimum requise",
+    "remove": "Retirer la stat minimum"
+  },
+  "result": {
+    "equip": "Équiper la combinaison",
+    "attack": "Résultat de l'attaque",
+    "basicStats": "Stats de base"
+  },
+  "equip": {
+    "equipping": "Équipement…",
+    "stopTip": "Annuler l'équipement de cette combinaison",
+    "syncTip": "Active le buff de l'écho principal et les effets d'ensemble utilisés par ce résultat, pour que les chiffres de ton build correspondent",
+    "sync": "Utiliser les buffs de l'optimiseur",
+    "equippedTip": "Ces échos sont déjà équipés sur ce résonateur, avec le même écho principal",
+    "equipped": "Déjà équipé"
+  },
+  "stale": {
+    "message": "Ta configuration a changé depuis ce lancement (arme, chaînes de résonance, buffs, équipe, ennemi…). Ces résultats et leurs comparaisons datent d'avant tes changements. Relance pour les mettre à jour.",
+    "rerun": "Relancer"
+  },
+  "classic": {
+    "chooseSets": "Choisis des ensembles d'échos",
+    "chooseMainEchoes": "Choisis des échos principaux",
+    "chooseEcho": "Choisir un écho",
+    "setBuffs": "Buffs d'ensembles d'échos",
+    "setBuffsEmpty": "Choisis des ensembles d'échos pour régler leurs bonus",
+    "mainEchoBuffs": "Buffs de l'écho principal",
+    "mainEchoBuffsEmpty": "Choisis des échos principaux pour régler leurs buffs",
+    "minStats": "Stats minimums (facultatif)",
+    "minStatsHint": "Facultatif. Ajoute une ou plusieurs stats avec une valeur minimum. Chaque combinaison doit toutes les atteindre ou les dépasser — par exemple Recharge résonante 120 et ATQ 2500.",
+    "target": "Choisis ton objectif d'optimisation",
+    "settings": "Réglages",
+    "optimize": "Optimiser",
+    "rotationUnsupported": "Les rotations ne sont pas encore prises en charge comme objectif.",
+    "invalid": "Choisis au moins un écho, un ensemble d'échos et un objectif valide.",
+    "processed": "{processed} combinaisons traitées sur {total}",
+    "elapsed": "Écoulé {time}"
+  },
+  "empty": {
+    "no-inventory": "Ton inventaire ne contient aucun écho",
+    "no-set-echoes": "Aucun écho n'appartient aux ensembles choisis",
+    "filtered": "Aucune combinaison ne passe tes filtres, comme les stats minimums",
+    "none-found": "Aucune combinaison trouvée"
+  }
+}

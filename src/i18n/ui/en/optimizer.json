@@ -1,0 +1,157 @@
+{
+  "title": "Optimizer",
+  "guide": "Optimizer Guide",
+  "buffStatus": {
+    "fromCalculatorTip": "Matches your calculator setting. Change it here to set it for the optimizer only.",
+    "fromCalculator": "From calculator",
+    "useCalculator": "Use calculator setting",
+    "always": "Always on",
+    "unset": "Not set",
+    "zeroStacks": "On · 0 stacks",
+    "off": "Off",
+    "on": "On",
+    "onStacks": "On · {n} stack | On · {n} stacks"
+  },
+  "results": {
+    "top": "Top {n} loadout | Top {n} loadouts",
+    "evaluated": "Evaluated {count} loadouts in {time}",
+    "editRerun": "Edit & run again"
+  },
+  "runBar": {
+    "run": "Run",
+    "runOptimizer": "Run Optimizer",
+    "echoSets": "{n} echo set | {n} echo sets",
+    "pickSet": "Pick an echo set",
+    "mainEchoes": "{n} main echo | {n} main echoes",
+    "addMainEcho": "Add a main echo",
+    "targetChosen": "Target chosen",
+    "chooseTarget": "Choose what to optimize for",
+    "buffsNotSet": "{n} buff not set | {n} buffs not set",
+    "statFloors": "{n} stat floor | {n} stat floors",
+    "noStatFloors": "No stat floors",
+    "toFix": "{n} to fix",
+    "readyBuffs": "Ready · {n} buff not set | Ready · {n} buffs not set",
+    "ready": "Ready"
+  },
+  "running": {
+    "searchComplete": "Search complete",
+    "searching": "Searching for loadouts",
+    "found": "{n} found",
+    "foundSoFar": "{n} found so far",
+    "scoring": "Scoring loadouts",
+    "inProgress": "in progress",
+    "waiting": "waiting",
+    "scored": "scored",
+    "processing": "processing",
+    "loadoutsScored": "/ {total} loadouts scored",
+    "elapsed": "Elapsed",
+    "rate": "Rate",
+    "perSec": "/sec",
+    "remaining": "Est. remaining",
+    "bestSoFar": "Best loadout found so far",
+    "live": "live",
+    "onlyUp": "Only ever goes up · updates every few seconds",
+    "bestOverTime": "Best score over time",
+    "now": "{time} · now"
+  },
+  "target": {
+    "rotationDamage": "Rotation damage",
+    "attackDamage": "Attack damage",
+    "stat": "Stat",
+    "attack": "Attack",
+    "rotation": "Rotation",
+    "searchAttacks": "Search attacks...",
+    "noAttacks": "No attacks match \"{search}\"",
+    "hits": "{n} hits",
+    "damageType": "Damage type",
+    "select": "Select target",
+    "aria": "Optimization target",
+    "stats": "Stats",
+    "rotations": "Rotations"
+  },
+  "overrideWarning": "{n} action in this rotation override the main echo buff — the Optimizer scores it using your default main echo setting instead. The Character Rotation display reflects the override correctly; only Optimizer results for this rotation don't. | {n} actions in this rotation override the main echo buff — the Optimizer scores them using your default main echo setting instead. The Character Rotation display reflects the override correctly; only Optimizer results for this rotation don't.",
+  "setup": {
+    "sets": "Eligible echo sets",
+    "setsHint": "Only echoes from these sets are considered.",
+    "mainEcho": "Main echo · slot 1",
+    "mainEchoHint": "Every loadout is built around one of these in slot one.",
+    "addEcho": "Add echo",
+    "remove": "Remove",
+    "target": "Optimize for",
+    "targetHint": "A single attack, a full rotation, or a raw stat.",
+    "minStats": "Minimum stats · optional",
+    "minStatsHint": "Every loadout must meet or exceed all of these.",
+    "advanced": "Advanced settings",
+    "echoBuffs": "Echo buffs",
+    "notSet": "{n} not set | {n} not set"
+  },
+  "delta": {
+    "total": "total",
+    "flat": "Flat",
+    "stat": "Stat"
+  },
+  "spotlight": {
+    "loadout": "Loadout #{n}",
+    "best": "Loadout #{n} · Best overall",
+    "equip": "Equip loadout",
+    "showDetails": "Show Details",
+    "hideDetails": "Hide Details",
+    "highlights": "Character stats · highlights"
+  },
+  "settings": {
+    "ignoreEquipped": "Ignore echoes equipped by other resonators",
+    "loadoutFormat": "Loadout format",
+    "any": "Any",
+    "workers": "Worker count",
+    "workersHint": "Background threads used to search echo loadouts. More workers finish faster but use more CPU, battery, and memory — going above your device's CPU core count usually won't help. This also applies in Settings → Preferences."
+  },
+  "minStats": {
+    "add": "Add minimum stat",
+    "chooseStat": "Choose a stat",
+    "statAria": "Minimum required stat",
+    "valuePlaceholder": "Minimum value (e.g. 2500)",
+    "valueAria": "Minimum required value",
+    "remove": "Remove minimum stat"
+  },
+  "result": {
+    "equip": "Equip Loadout",
+    "attack": "Attack Result",
+    "basicStats": "Basic Stats"
+  },
+  "equip": {
+    "equipping": "Equipping…",
+    "stopTip": "Stop this loadout from being equipped",
+    "syncTip": "Turn on the main echo buff and set effects this result used, so your build's numbers match",
+    "sync": "Use optimizer buffs",
+    "equippedTip": "These echoes are already equipped on this resonator, with the same main echo",
+    "equipped": "Already equipped"
+  },
+  "stale": {
+    "message": "Your setup changed since this run (weapon, resonance chains, buffs, team, enemy…). These results and their comparisons are from before your changes. Run again to update them.",
+    "rerun": "Run again"
+  },
+  "classic": {
+    "chooseSets": "Choose echo sets",
+    "chooseMainEchoes": "Choose main echoes",
+    "chooseEcho": "Choose Echo",
+    "setBuffs": "Echo set buffs",
+    "setBuffsEmpty": "Choose echo sets to configure their set bonuses",
+    "mainEchoBuffs": "Main echo buffs",
+    "mainEchoBuffsEmpty": "Choose main echoes to configure their buffs",
+    "minStats": "Minimum stats (optional)",
+    "minStatsHint": "Optional. Add one or more stats with a minimum value. Every loadout must meet or exceed all of them — for example Energy Regen 120 and ATK 2500.",
+    "target": "Choose your optimization target",
+    "settings": "Settings",
+    "optimize": "Optimize",
+    "rotationUnsupported": "Rotation targets are not supported yet.",
+    "invalid": "Choose at least one echo, echo set, and a valid target.",
+    "processed": "Processed {processed} of {total} loadouts",
+    "elapsed": "Elapsed {time}"
+  },
+  "empty": {
+    "no-inventory": "There are no echoes in your inventory",
+    "no-set-echoes": "There are no echoes with the sets you chose",
+    "filtered": "There are no loadouts based on your filtering, such as minimum stat requirements",
+    "none-found": "No loadouts were found"
+  }
+}

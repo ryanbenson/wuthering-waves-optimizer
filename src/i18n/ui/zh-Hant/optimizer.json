@@ -1,0 +1,157 @@
+{
+  "title": "最佳化",
+  "guide": "最佳化指南",
+  "buffStatus": {
+    "fromCalculatorTip": "與計算器設定一致。在這裡修改則只對最佳化生效。",
+    "fromCalculator": "來自計算器",
+    "useCalculator": "使用計算器設定",
+    "always": "始終開啟",
+    "unset": "未設定",
+    "zeroStacks": "開啟 · 0層",
+    "off": "關閉",
+    "on": "開啟",
+    "onStacks": "開啟 · {n}層 | 開啟 · {n}層"
+  },
+  "results": {
+    "top": "前{n}個配置 | 前{n}個配置",
+    "evaluated": "用時{time}，評估了{count}個配置",
+    "editRerun": "編輯並重新執行"
+  },
+  "runBar": {
+    "run": "執行",
+    "runOptimizer": "執行最佳化",
+    "echoSets": "{n}個聲骸套裝 | {n}個聲骸套裝",
+    "pickSet": "選擇聲骸套裝",
+    "mainEchoes": "{n}個主聲骸 | {n}個主聲骸",
+    "addMainEcho": "新增主聲骸",
+    "targetChosen": "已選目標",
+    "chooseTarget": "選擇最佳化目標",
+    "buffsNotSet": "{n}個增益未設定 | {n}個增益未設定",
+    "statFloors": "{n}個最低屬性 | {n}個最低屬性",
+    "noStatFloors": "無最低屬性",
+    "toFix": "{n}項待處理",
+    "readyBuffs": "就緒 · {n}個增益未設定 | 就緒 · {n}個增益未設定",
+    "ready": "就緒"
+  },
+  "running": {
+    "searchComplete": "搜尋完成",
+    "searching": "正在搜尋配置",
+    "found": "找到{n}個",
+    "foundSoFar": "目前找到{n}個",
+    "scoring": "評估配置",
+    "inProgress": "進行中",
+    "waiting": "等待中",
+    "scored": "已評估",
+    "processing": "處理中",
+    "loadoutsScored": "/ {total}個配置已評估",
+    "elapsed": "已用時間",
+    "rate": "速度",
+    "perSec": "/秒",
+    "remaining": "預計剩餘",
+    "bestSoFar": "目前找到的最佳配置",
+    "live": "即時",
+    "onlyUp": "只升不降 · 每隔幾秒更新",
+    "bestOverTime": "最佳分數變化",
+    "now": "{time} · 現在"
+  },
+  "target": {
+    "rotationDamage": "循環傷害",
+    "attackDamage": "攻擊傷害",
+    "stat": "屬性",
+    "attack": "攻擊",
+    "rotation": "循環",
+    "searchAttacks": "搜尋攻擊...",
+    "noAttacks": "沒有與「{search}」相符的攻擊",
+    "hits": "{n}次命中",
+    "damageType": "傷害類型",
+    "select": "選擇目標",
+    "aria": "最佳化目標",
+    "stats": "屬性",
+    "rotations": "循環"
+  },
+  "overrideWarning": "此循環中有{n}個動作覆蓋了主聲骸增益，最佳化會改用你預設的主聲骸設定來評估。角色循環頁面會正確顯示覆蓋效果，只有此循環的最佳化結果不會。 | 此循環中有{n}個動作覆蓋了主聲骸增益，最佳化會改用你預設的主聲骸設定來評估。角色循環頁面會正確顯示覆蓋效果，只有此循環的最佳化結果不會。",
+  "setup": {
+    "sets": "可選聲骸套裝",
+    "setsHint": "只考慮這些套裝的聲骸。",
+    "mainEcho": "主聲骸 · 第1格",
+    "mainEchoHint": "每個配置都以其中一個作為第1格。",
+    "addEcho": "新增聲骸",
+    "remove": "移除",
+    "target": "最佳化目標",
+    "targetHint": "單個攻擊、整個循環或單項屬性。",
+    "minStats": "最低屬性 · 選填",
+    "minStatsHint": "每個配置都必須達到或超過所有這些數值。",
+    "advanced": "進階設定",
+    "echoBuffs": "聲骸增益",
+    "notSet": "{n}個未設定 | {n}個未設定"
+  },
+  "delta": {
+    "total": "總計",
+    "flat": "固定值",
+    "stat": "屬性"
+  },
+  "spotlight": {
+    "loadout": "配置 #{n}",
+    "best": "配置 #{n} · 整體最佳",
+    "equip": "裝備此配置",
+    "showDetails": "顯示詳情",
+    "hideDetails": "隱藏詳情",
+    "highlights": "角色屬性 · 概覽"
+  },
+  "settings": {
+    "ignoreEquipped": "忽略其他共鳴者裝備的聲骸",
+    "loadoutFormat": "配置格式",
+    "any": "不限",
+    "workers": "執行緒數",
+    "workersHint": "用於搜尋聲骸配置的背景執行緒。執行緒越多完成越快，但會占用更多 CPU、電量和記憶體；超過裝置的 CPU 核心數通常沒有幫助。也會套用到設定 → 偏好設定。"
+  },
+  "minStats": {
+    "add": "新增最低屬性",
+    "chooseStat": "選擇屬性",
+    "statAria": "要求的最低屬性",
+    "valuePlaceholder": "最低數值（例如 2500）",
+    "valueAria": "要求的最低數值",
+    "remove": "移除最低屬性"
+  },
+  "result": {
+    "equip": "裝備此配置",
+    "attack": "攻擊結果",
+    "basicStats": "基礎屬性"
+  },
+  "equip": {
+    "equipping": "正在裝備…",
+    "stopTip": "停止裝備此配置",
+    "syncTip": "開啟此結果用到的主聲骸增益和套裝效果，讓配裝數值一致",
+    "sync": "使用最佳化增益",
+    "equippedTip": "這些聲骸已裝備在該共鳴者上，主聲骸相同",
+    "equipped": "已裝備"
+  },
+  "stale": {
+    "message": "本次執行後你的設定已改變（武器、共鳴鏈、增益、隊伍、敵人…）。這些結果和比較都是改動前的。重新執行即可更新。",
+    "rerun": "重新執行"
+  },
+  "classic": {
+    "chooseSets": "選擇聲骸套裝",
+    "chooseMainEchoes": "選擇主聲骸",
+    "chooseEcho": "選擇聲骸",
+    "setBuffs": "聲骸套裝增益",
+    "setBuffsEmpty": "選擇聲骸套裝後即可設定套裝效果",
+    "mainEchoBuffs": "主聲骸增益",
+    "mainEchoBuffsEmpty": "選擇主聲骸後即可設定其增益",
+    "minStats": "最低屬性（選填）",
+    "minStatsHint": "選填。新增一個或多個帶最低值的屬性。每個配置都必須達到或超過全部數值，例如共鳴效率 120 和攻擊 2500。",
+    "target": "選擇最佳化目標",
+    "settings": "設定",
+    "optimize": "最佳化",
+    "rotationUnsupported": "暫不支援以循環為目標。",
+    "invalid": "請至少選擇一個聲骸、一個聲骸套裝和一個有效目標。",
+    "processed": "已處理{processed}/{total}個配置",
+    "elapsed": "已用時間 {time}"
+  },
+  "empty": {
+    "no-inventory": "你的背包中沒有聲骸",
+    "no-set-echoes": "沒有所選套裝的聲骸",
+    "filtered": "沒有符合篩選條件（如最低屬性）的配置",
+    "none-found": "未找到配置"
+  }
+}
