@@ -167,7 +167,10 @@ const visible = computed(
     !(dismissedDate.value && dismissedDate.value >= announcement.date),
 );
 
-const headline = computed(() => announcement?.headline ?? "");
+// A `headlineKey` shows the headline in the reader's language (#784).
+const headline = computed(() =>
+  announcement?.headlineKey ? t(`banner.${announcement.headlineKey}`) : (announcement?.headline ?? ""),
+);
 
 // Screenshots live on the same asset CDN as the Optimizer Guide's images
 // (CalculatorOptimizerGuide.vue) - drop files with these exact names into

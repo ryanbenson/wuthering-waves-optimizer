@@ -40,7 +40,14 @@ export interface Announcement {
    * date is on or after this, so only bump it when posting a new announcement.
    */
   date: string;
+  /** English headline; shown as is unless `headlineKey` is set. */
   headline: string;
+  /**
+   * A message key under `banner.` (src/i18n/ui/<lang>/banner.json) for a
+   * headline shown in the reader's language, like the languages launch's.
+   * `headline` stays the English record.
+   */
+  headlineKey?: string;
   /** Adds a "See what's new" button that opens the v3 UI highlights modal. */
   whatsNew?: boolean;
 }
@@ -54,7 +61,11 @@ export interface Announcement {
 //   date: "2026-09-29",
 //   headline: "Version 3.7 (first half) is up!",
 // };
-export const currentAnnouncement: Announcement | null = null;
+export const currentAnnouncement: Announcement | null = {
+  date: "2026-12-18",
+  headline: "Now in Chinese, Japanese, Korean, German, French and Spanish. Pick one from the Language button",
+  headlineKey: "languagesLaunch",
+};
 
 export const updateEntries: UpdateEntry[] = [
   {
