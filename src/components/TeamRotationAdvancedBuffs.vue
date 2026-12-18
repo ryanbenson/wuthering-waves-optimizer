@@ -1,7 +1,7 @@
 <template>
   <div class="advanced-buffs flex flex-col gap-3" data-test-team-rotation-advanced-buffs>
     <div v-if="buffDefs.length">
-      <div class="text-xs font-semibold uppercase opacity-60 mb-1">Self Buffs</div>
+      <div class="text-xs font-semibold uppercase opacity-60 mb-1">{{ t("rotations.category.buffs") }}</div>
       <TeamRotationAdvancedBuffRow
         v-for="def in buffDefs"
         :key="def.key"
@@ -22,7 +22,7 @@
     </div>
 
     <div v-if="weaponPassiveDefs.length">
-      <div class="text-xs font-semibold uppercase opacity-60 mb-1">Weapon</div>
+      <div class="text-xs font-semibold uppercase opacity-60 mb-1">{{ t("rotations.category.weaponPassives") }}</div>
       <TeamRotationAdvancedBuffRow
         v-for="def in weaponPassiveDefs"
         :key="def.key"
@@ -43,7 +43,7 @@
     </div>
 
     <div v-if="echoSetPassiveDefs.length">
-      <div class="text-xs font-semibold uppercase opacity-60 mb-1">Echo Set Bonuses</div>
+      <div class="text-xs font-semibold uppercase opacity-60 mb-1">{{ t("rotations.category.echoSetPassives") }}</div>
       <TeamRotationAdvancedBuffRow
         v-for="def in echoSetPassiveDefs"
         :key="def.key"
@@ -64,10 +64,10 @@
     </div>
 
     <div v-if="mainEchoDef">
-      <div class="text-xs font-semibold uppercase opacity-60 mb-1">Main Echo</div>
+      <div class="text-xs font-semibold uppercase opacity-60 mb-1">{{ t("rotations.category.mainEchoBuff") }}</div>
       <TeamRotationAdvancedBuffRow
         data-test-key="mainEchoBuff"
-        :title="mainEchoDef.name ?? 'Main Echo Buff'"
+        :title="mainEchoDef.name ?? t('rotations.action.mainEchoBuff')"
         :details="mainEchoDef.details ?? ''"
         :has-stacks="mainEchoDef.hasStacks"
         :min-stacks="mainEchoDef.minStacks"
@@ -83,7 +83,7 @@
     </div>
 
     <div v-if="teamBuffDefs.length">
-      <div class="text-xs font-semibold uppercase opacity-60 mb-1">Team Buffs</div>
+      <div class="text-xs font-semibold uppercase opacity-60 mb-1">{{ t("teamBuffs.title") }}</div>
       <TeamRotationAdvancedBuffRow
         v-for="def in teamBuffDefs"
         :key="def.key"
@@ -104,7 +104,7 @@
     </div>
 
     <div v-if="resonanceChainDefs.length">
-      <div class="text-xs font-semibold uppercase opacity-60 mb-1">Resonance Chains</div>
+      <div class="text-xs font-semibold uppercase opacity-60 mb-1">{{ t("rotations.category.resonanceChains") }}</div>
       <TeamRotationAdvancedBuffRow
         v-for="def in resonanceChainDefs"
         :key="def.key"
@@ -125,18 +125,21 @@
     </div>
 
     <p v-if="isEmpty" class="text-xs opacity-60">
-      No configurable buffs found — configure this character's build first.
+      {{ t("teamRotations.buffs.none") }}
     </p>
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import TeamRotationAdvancedBuffRow, {
   type AdvancedBuffOverride,
   type DurationRangeAction,
 } from "./TeamRotationAdvancedBuffRow.vue";
 import type { AdvancedConfigCategory, RotationAdvancedConfig } from "../calculator/rotationAdvancedBuffs";
+
+const { t } = useUiText();
 
 type BuffCategory = "buffs" | "weaponPassives" | "echoSetPassives" | "teamBuffs" | "resonanceChains";
 

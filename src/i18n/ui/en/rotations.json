@@ -89,7 +89,9 @@
     "synced": "Synced with character",
     "fullCustom": "Fully customized",
     "partial": "Partially synced ({n} overrides)",
-    "mainEchoBuff": "Main Echo Buff"
+    "mainEchoBuff": "Main Echo Buff",
+    "syncedTitle": "This action follows the character's current buff settings automatically",
+    "customTitle": "This action has its own buff overrides — changing the character's buffs won't affect the fields you've customized here (everything else still follows the character)"
   },
   "category": {
     "buffs": "Self Buffs",

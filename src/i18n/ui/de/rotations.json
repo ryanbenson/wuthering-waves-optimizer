@@ -89,7 +89,9 @@
     "synced": "Mit dem Charakter synchron",
     "fullCustom": "Ganz angepasst",
     "partial": "Teilweise synchron ({n} Anpassungen)",
-    "mainEchoBuff": "Haupt-Echo-Buff"
+    "mainEchoBuff": "Haupt-Echo-Buff",
+    "syncedTitle": "Diese Aktion folgt automatisch den aktuellen Buff-Einstellungen des Charakters",
+    "customTitle": "Diese Aktion hat eigene Buff-Anpassungen – Änderungen an den Buffs des Charakters wirken sich nicht auf die hier angepassten Felder aus (alles andere folgt weiterhin dem Charakter)"
   },
   "category": {
     "buffs": "Eigene Buffs",

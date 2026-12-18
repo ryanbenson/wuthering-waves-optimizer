@@ -16,7 +16,7 @@
     :options="statusOptions"
     variant="ghost"
     data-test-team-build-status-toggle
-    aria-label="Team build status"
+    :aria-label="t('teamRotations.statusAria')"
     @update:model-value="selectStatus">
     <template #selected="{ option }">
       <span class="flex items-center gap-1 min-w-0">
@@ -36,11 +36,12 @@
 </template>
 
 <script setup lang="ts">
+import { buildStatusText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import {
   TEAM_BUILD_STATUSES,
   getTeamBuildStatusDotClass,
-  getTeamBuildStatusLabel,
   type TeamBuildStatus,
 } from "../teamRotations/teamBuildStatus";
 import { useTeamRotationsStore } from "../stores/teamRotations";
@@ -48,6 +49,8 @@ import AppRichSelect, {
   type AppRichSelectOption,
   type AppRichSelectValue,
 } from "./AppRichSelect.vue";
+
+const { t } = useUiText();
 
 interface Props {
   status: TeamBuildStatus;
@@ -62,14 +65,14 @@ const props = withDefaults(defineProps<Props>(), {
 
 const teamRotationsStore = useTeamRotationsStore();
 
-const label = computed(() => getTeamBuildStatusLabel(props.status));
+const label = computed(() => buildStatusText(props.status));
 
 const dotClass = computed(() => getTeamBuildStatusDotClass(props.status));
 
 const statusOptions = computed((): AppRichSelectOption[] =>
   TEAM_BUILD_STATUSES.map((value) => ({
     value,
-    label: getTeamBuildStatusLabel(value),
+    label: buildStatusText(value),
     dotClass: getTeamBuildStatusDotClass(value),
   })),
 );

@@ -6,11 +6,13 @@
     <canvas :id="chartId" ref="chartCanvas"></canvas>
   </div>
   <div v-else class="opacity-70 text-sm" data-test-team-rotation-character-timeline-chart-empty>
-    Add actions and a duration to see damage over time by character.
+    {{ t("teamRotations.charts.emptyByCharacter") }}
   </div>
 </template>
 
 <script setup lang="ts">
+import { formatInt, formatNumber } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import Chart from "chart.js/auto";
@@ -18,6 +20,8 @@ import { displayDamage } from "../utils/numbers";
 import { palette } from "../utils/chartColors";
 import type { TimelinePoint } from "../calculator/teamRotation";
 import { CHART_DAMAGE_METRIC_OPTIONS, type ChartDamageMetric } from "../utils/chartPreferences";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{
@@ -34,7 +38,7 @@ function metricValue(p: TimelinePoint) {
 }
 
 const metricLabel = computed(
-  () => CHART_DAMAGE_METRIC_OPTIONS.find((o) => o.value === props.metric)?.label ?? "Average",
+  () => CHART_DAMAGE_METRIC_OPTIONS.find((o) => o.value === props.metric)?.label ?? t("common.damage.average"),
 );
 
 const chartId = `team-rotation-character-timeline-chart-${Math.random().toString(36).slice(2)}`;
@@ -78,12 +82,12 @@ function initChart() {
         x: {
           type: "linear",
           min: 0,
-          title: { display: true, text: "Time (s)" },
+          title: { display: true, text: t("teamRotations.chart.time") },
         },
         y: {
-          title: { display: true, text: `${metricLabel.value} Damage` },
+          title: { display: true, text: t("teamRotations.chart.metricDamage", { metric: metricLabel.value }) },
           ticks: {
-            callback: (value) => displayDamage(Number(value)).toLocaleString(),
+            callback: (value) => formatInt(displayDamage(Number(value))),
           },
         },
       },
@@ -96,7 +100,7 @@ function initChart() {
           callbacks: {
             label: (context) => {
               const parsed = context.parsed as { x: number; y: number };
-              return `${context.dataset.label}: ${displayDamage(parsed.y).toLocaleString()} at ${parsed.x.toFixed(1)}s`;
+              return t("teamRotations.chart.at", { label: context.dataset.label ?? "", amount: formatInt(displayDamage(parsed.y)), t: formatNumber(parsed.x, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) });
             },
           },
         },

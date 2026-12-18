@@ -89,7 +89,9 @@
     "synced": "Synchronisée avec le personnage",
     "fullCustom": "Entièrement personnalisée",
     "partial": "Partiellement synchronisée ({n} modifications)",
-    "mainEchoBuff": "Bonus de l'écho principal"
+    "mainEchoBuff": "Bonus de l'écho principal",
+    "syncedTitle": "Cette action suit automatiquement les réglages de bonus actuels du personnage",
+    "customTitle": "Cette action a ses propres réglages de bonus : modifier les bonus du personnage n'affecte pas les champs personnalisés ici (le reste suit toujours le personnage)"
   },
   "category": {
     "buffs": "Bonus personnels",

@@ -89,7 +89,9 @@
     "synced": "與角色同步",
     "fullCustom": "完全自訂",
     "partial": "部分同步（{n}項覆蓋）",
-    "mainEchoBuff": "主聲骸增益"
+    "mainEchoBuff": "主聲骸增益",
+    "syncedTitle": "此動作會自動跟隨角色目前的增益設定",
+    "customTitle": "此動作有自己的增益設定：變更角色的增益不會影響你在這裡自訂的項目（其餘仍跟隨角色）"
   },
   "category": {
     "buffs": "自身增益",

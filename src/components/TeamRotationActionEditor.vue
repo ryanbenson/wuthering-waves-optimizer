@@ -16,7 +16,7 @@
           "
           :style="characterId ? { backgroundImage: `url(${characterImage(characterId)})` } : {}"
           :disabled="!characterId"
-          :title="characterId ? displayName(characterId) : `Slot ${idx + 1} (empty)`"
+          :title="characterId ? displayName(characterId) : t('teamRotations.slotEmpty', { n: idx + 1 })"
           :data-test-team-rotation-action-slot-choice="idx"
           @click="chooseSlot(idx)"></button>
       </div>
@@ -69,11 +69,7 @@
             class="badge badge-xs"
             :class="syncState === 'synced' ? 'badge-ghost' : 'badge-warning'"
             :data-test-team-rotation-action-sync-status="action.id"
-            v-tooltip="
-              syncState === 'synced'
-                ? 'This action follows the character\'s current buff settings automatically'
-                : 'This action has its own buff overrides — changing the character\'s buffs won\'t affect the fields you\'ve customized here (everything else still follows the character)'
-            ">
+            v-tooltip="syncState === 'synced' ? t('rotations.action.syncedTitle') : t('rotations.action.customTitle')">
             {{ badgeText }}
           </span>
           <button
@@ -82,13 +78,13 @@
             class="btn btn-xs"
             :data-test-team-rotation-action-configure-buffs="action.id"
             @click.stop="showAdvancedBuffs = !showAdvancedBuffs">
-            {{ showAdvancedBuffs ? "Hide" : "Configure" }} Buffs
+            {{ showAdvancedBuffs ? t("rotations.action.hideBuffs") : t("rotations.action.configureBuffs") }}
           </button>
           <span
             v-if="enemyOverrideCount > 0"
             class="badge badge-xs badge-warning"
             :data-test-team-rotation-action-enemy-sync-status="action.id">
-            {{ enemyOverrideCount }} stack{{ enemyOverrideCount === 1 ? "" : "s" }} overridden
+            {{ t("rotations.action.overridden", { n: enemyOverrideCount }, enemyOverrideCount) }}
           </span>
           <button
             v-if="!isLiveResultBarEnabled"
@@ -97,7 +93,7 @@
             :data-test-team-rotation-action-configure-enemy="action.id"
             @click.stop="showEnemySettings = !showEnemySettings">
             <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/enemy.png" class="size-3" alt="" />
-            {{ showEnemySettings ? "Hide" : "Configure" }} Enemy Settings
+            {{ showEnemySettings ? t("rotations.action.hideEnemySettings") : t("rotations.action.configureEnemy") }}
           </button>
         </template>
         <template
@@ -116,7 +112,7 @@
                 class="btn btn-xs btn-neutral self-start"
                 :data-test-team-rotation-action-copy-previous="action.id"
                 @click="copyPreviousSettings">
-                Copy previous action settings
+                {{ t("rotations.action.copyPrevious") }}
               </button>
               <button
                 type="button"
@@ -124,16 +120,16 @@
                 :disabled="syncState === 'synced'"
                 :data-test-team-rotation-action-resync="action.id"
                 @click="resyncWithCharacter">
-                Stay synced with character
+                {{ t("rotations.action.stayInSync") }}
               </button>
               <button
                 type="button"
                 class="btn btn-xs btn-neutral self-start"
                 :disabled="syncState === 'full-custom'"
-                title="Bake every current buff/passive value into this action, fully detaching it from the character"
+                :title="t('rotations.action.detachTitle')"
                 :data-test-team-rotation-action-detach="action.id"
                 @click="detachCompletely">
-                Detach completely
+                {{ t("rotations.action.detach") }}
               </button>
             </div>
             <TeamRotationAdvancedBuffs
@@ -168,6 +164,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import { useSettingsStore } from "../stores/settings";
@@ -198,6 +195,8 @@ import {
   type EnemyStackKey,
 } from "../calculator/rotationEnemyStacksOverride";
 import { resolveTeamEnemyConfig, type CharacterCalculationContext, type TeamEnemyConfig } from "../calculator/buildCharacterContext";
+
+const { t } = useUiText();
 
 /** Rotation Flow (Labs) — mirrors CalculatorRotationActionEditor.vue's
  * identical type; kept separate since Team's advancedConfig plumbing is a
@@ -290,9 +289,9 @@ const syncState = computed(() =>
 );
 const isCustomized = computed(() => syncState.value !== "synced");
 const badgeText = computed(() => {
-  if (syncState.value === "synced") return "Synced with character";
-  if (syncState.value === "full-custom") return "Fully customized";
-  return `Partially synced (${countOverriddenAdvancedConfigFields(props.action.advancedConfig)} overrides)`;
+  if (syncState.value === "synced") return t("rotations.action.synced");
+  if (syncState.value === "full-custom") return t("rotations.action.fullCustom");
+  return t("rotations.action.partial", { n: countOverriddenAdvancedConfigFields(props.action.advancedConfig) });
 });
 
 // Rotation Flow (Labs) — mirrors CalculatorRotationActionEditor.vue's
@@ -333,7 +332,7 @@ const advancedBuffChips = computed<AdvancedBuffChip[]>(() => {
     chips.push({
       category: "mainEchoBuff",
       key: "mainEchoBuff",
-      label: defs.mainEchoDef?.name ?? "Main Echo Buff",
+      label: defs.mainEchoDef?.name ?? t("rotations.action.mainEchoBuff"),
     });
   }
   return chips;
