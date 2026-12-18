@@ -63,6 +63,7 @@ describe("groupWavescanLoadouts", () => {
       echoIds: ["c", "b", "d", "a", "e"],
       mainEchoGuessed: false,
       blockedReason: null,
+      blocked: null,
     });
   });
 

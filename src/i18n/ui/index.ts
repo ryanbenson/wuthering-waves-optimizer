@@ -69,7 +69,8 @@ watch(
 );
 
 /** A message for plain TypeScript (outside components), in the language showing. */
-export function uiText(key: string, values?: Record<string, unknown>): string {
+export function uiText(key: string, values?: Record<string, unknown>, count?: number): string {
+  if (count !== undefined) return i18n.global.t(key, values ?? {}, count);
   return values ? i18n.global.t(key, values) : i18n.global.t(key);
 }
 

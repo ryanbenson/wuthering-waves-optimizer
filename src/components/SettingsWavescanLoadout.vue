@@ -16,7 +16,7 @@
           <div class="flex flex-wrap items-center gap-2">
             <h3 class="font-bold text-base" data-test-wavescan-loadout-title>{{ title }}</h3>
             <span v-if="isNew" class="badge badge-success badge-outline badge-sm">
-              New to your profile
+              {{ t("wavescan.loadout.new") }}
             </span>
           </div>
           <span class="text-xs opacity-60 font-mono">{{ costLine }}</span>
@@ -35,24 +35,24 @@
     </div>
 
     <div v-if="roverOptions" class="flex flex-wrap items-center gap-2">
-      <label :for="roverSelectId" class="text-sm font-semibold">Which Rover is this?</label>
+      <label :for="roverSelectId" class="text-sm font-semibold">{{ t("wavescan.loadout.whichRover") }}</label>
       <select
         :id="roverSelectId"
         class="select select-bordered select-sm w-full sm:w-auto"
         :value="roverValue ?? ''"
         @change="emit('update:rover', ($event.target as HTMLSelectElement).value || null)"
         data-test-wavescan-loadout-rover>
-        <option value="">Choose a Rover…</option>
+        <option value="">{{ t("wavescan.loadout.chooseRover") }}</option>
         <option v-for="option in roverOptions" :key="option.value" :value="option.value">
           {{ option.label }}
         </option>
       </select>
-      <span class="text-xs opacity-60">The game shows your player name, not which Rover.</span>
+      <span class="text-xs opacity-60">{{ t("wavescan.loadout.roverNote") }}</span>
     </div>
 
     <div v-if="current" class="flex flex-col gap-1.5">
       <span class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">
-        Equipped here now
+        {{ t("wavescan.loadout.current") }}
       </span>
       <div class="flex flex-wrap gap-1.5">
         <img
@@ -62,16 +62,16 @@
           :alt="echo.name"
           :title="echo.name"
           class="size-8 rounded-lg bg-base-200 object-cover" />
-        <span v-if="!current.length" class="text-xs opacity-60">No echoes equipped</span>
+        <span v-if="!current.length" class="text-xs opacity-60">{{ t("wavescan.loadout.none") }}</span>
       </div>
       <span class="text-[.65rem] font-bold uppercase tracking-wider opacity-50 mt-1">
-        From your scan
+        {{ t("wavescan.loadout.fromScan") }}
       </span>
     </div>
 
     <ol
       class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 gap-2"
-      :aria-label="`${title} echo slots`">
+      :aria-label="t('wavescan.loadout.slots', { name: title })">
       <li
         v-for="(tile, index) in tiles"
         :key="tile.id"
@@ -90,8 +90,8 @@
         <span
           class="inline-flex items-center justify-center w-6 h-11 sm:absolute sm:top-1 sm:left-1 sm:h-7 shrink-0 rounded cursor-grab active:cursor-grabbing text-base-content/50 hover:text-base-content select-none"
           draggable="true"
-          :aria-label="`Drag ${tile.name} to reorder`"
-          title="Drag to reorder"
+          :aria-label="t('wavescan.loadout.dragName', { name: tile.name })"
+          :title="t('wavescan.loadout.drag')"
           @dragstart="onHandleDragStart(index, tile.id, $event)"
           @dragend="onDragEnd">
           <svg
@@ -112,7 +112,7 @@
             class="size-14 sm:size-20 rounded-xl bg-base-300 object-cover" />
           <span
             class="absolute -bottom-1 -right-1 badge badge-neutral badge-xs font-mono"
-            title="Cost">
+            :title="t('echoes.cost')">
             C{{ tile.cost }}
           </span>
         </div>
@@ -121,7 +121,7 @@
             class="text-[.65rem] font-bold uppercase tracking-wider"
             :class="index === 0 ? 'text-warning' : 'opacity-50'"
             data-test-wavescan-loadout-slot-label>
-            {{ index === 0 ? "Main echo" : `Slot ${index + 1}` }}
+            {{ index === 0 ? t("echoes.mainEcho") : t("wavescan.loadout.slot", { n: index + 1 }) }}
           </span>
           <span
             class="text-sm font-bold leading-tight line-clamp-2 break-words"
@@ -143,7 +143,7 @@
             class="btn btn-outline btn-warning btn-xs self-start sm:self-center mt-1"
             @click="emit('reorder', index, 0)"
             data-test-wavescan-loadout-make-main>
-            Make main
+            {{ t("wavescan.loadout.makeMain") }}
           </button>
         </div>
         <div class="flex sm:flex-row flex-col gap-1 shrink-0 sm:mt-auto">
@@ -151,7 +151,7 @@
             type="button"
             class="btn btn-ghost btn-sm btn-square"
             :disabled="index === 0"
-            :aria-label="`Move ${tile.name} earlier`"
+            :aria-label="t('wavescan.loadout.earlier', { name: tile.name })"
             @click="emit('reorder', index, index - 1)"
             data-test-wavescan-loadout-up>
             <svg aria-hidden="true" class="size-4 sm:-rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6" /></svg>
@@ -160,7 +160,7 @@
             type="button"
             class="btn btn-ghost btn-sm btn-square"
             :disabled="index === tiles.length - 1"
-            :aria-label="`Move ${tile.name} later`"
+            :aria-label="t('wavescan.loadout.later', { name: tile.name })"
             @click="emit('reorder', index, index + 1)"
             data-test-wavescan-loadout-down>
             <svg aria-hidden="true" class="size-4 sm:-rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
@@ -171,8 +171,8 @@
         v-for="slot in emptySlots"
         :key="`empty-${slot}`"
         class="flex sm:flex-col items-center justify-center gap-1 rounded-xl border border-dashed border-base-300 p-3 min-h-14 text-xs opacity-60">
-        <span class="font-bold uppercase tracking-wider">Slot {{ slot }}</span>
-        <span>stays empty</span>
+        <span class="font-bold uppercase tracking-wider">{{ t("wavescan.loadout.slot", { n: slot }) }}</span>
+        <span>{{ t("wavescan.loadout.empty") }}</span>
       </li>
     </ol>
 
@@ -191,6 +191,8 @@
 </template>
 
 <script setup lang="ts">
+import { pluralEchoes } from "../composables/useWavescanLoadouts";
+import { useUiText } from "../i18n/ui";
 /**
  * One character's scanned loadout in the Wavescan import review: the echoes
  * in slot order (slot 1 = main echo), reorderable by dragging the handle
@@ -199,6 +201,8 @@
  */
 import { computed, useId } from "vue";
 import { setDragPreview, useDragReorder } from "../composables/useDragReorder";
+
+const { t } = useUiText();
 
 export type WavescanLoadoutTile = {
   id: string;
@@ -251,7 +255,7 @@ const noteClass: Record<WavescanLoadoutNote["tone"], string> = {
 const costLine = computed(() => {
   const costs = props.tiles.map((tile) => tile.cost);
   const total = costs.reduce((sum, cost) => sum + cost, 0);
-  return `${costs.length} ${costs.length === 1 ? "echo" : "echoes"} · ${costs.join("-") || "—"} · cost ${total}/12`;
+  return t("wavescan.loadout.costLine", { echoes: pluralEchoes(costs.length), costs: costs.join("-") || "—", total });
 });
 
 const emptySlots = computed(() =>

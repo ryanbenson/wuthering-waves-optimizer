@@ -510,6 +510,30 @@ describe("Game text language (Labs)", () => {
     cy.get("dialog[open]").should("contain.text", "ゲームから音骸をスキャン").and("contain.text", "画面を共有（ライブ）");
   });
 
+  it("shows the Wavescan import in Japanese", () => {
+    visit("/settings?section=wavescan", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    const row = {
+      scanId: "scan-1",
+      echo: "ReminiscenceSuhsintheInevitable",
+      echoSet: "HeartofSwornVigil",
+      cost: 4,
+      rank: 5,
+      level: 25,
+      stat: "CritDMG",
+      substats: [{ type: "CritRate", value: 7.5 }],
+      equippedBy: "Carlotta",
+    };
+    cy.get("[data-test-wavescan-paste]").type(JSON.stringify({ format: "WutheringToolsScan", version: 1, echoes: [row] }), {
+      delay: 0,
+      parseSpecialCharSequences: false,
+    });
+    cy.get("[data-test-wavescan-paste-button]").should("contain.text", "貼り付けたデータを読み込む").click();
+    cy.get("[data-test-wavescan-echoes]").should("contain.text", "取り込める音骸").and("contain.text", "所持品に追加");
+    cy.get("[data-test-wavescan-loadouts]").should("contain.text", "装備中の音骸");
+    cy.get("[data-test-wavescan-loadout-slot-label]").first().should("contain.text", "メイン音骸");
+    cy.get("[data-test-wavescan-import-echoes]").should("contain.text", "音骸を取り込む");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");

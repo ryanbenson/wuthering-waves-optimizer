@@ -1,23 +1,21 @@
 <template>
   <div class="flex flex-col gap-4">
     <p class="text-sm opacity-70 max-w-xl">
-      Import the file exported by Wavescan, the desktop app that scans your
-      data straight from the game. Echoes are supported for now, including
-      who has them equipped. Characters and weapons will follow.
+      {{ t("wavescan.intro") }}
     </p>
 
     <div class="bg-base-200 rounded-xl p-4 flex flex-col gap-3">
       <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">
-        Wavescan data
+        {{ t("wavescan.data") }}
       </div>
-      <p class="text-sm opacity-70">Upload the exported file…</p>
+      <p class="text-sm opacity-70">{{ t("wavescan.upload") }}</p>
       <input
         type="file"
         accept=".json,application/json"
         class="file-input file-input-bordered file-input-sm max-w-sm"
         @change="handleFileChange"
         data-test-wavescan-file-input />
-      <p class="text-sm opacity-70">…or paste what Wavescan copied.</p>
+      <p class="text-sm opacity-70">{{ t("wavescan.paste") }}</p>
       <textarea
         v-model="pastedText"
         class="textarea textarea-bordered text-xs font-mono max-w-xl"
@@ -29,15 +27,15 @@
         :disabled="!pastedText.trim()"
         @click="handlePaste"
         data-test-wavescan-paste-button>
-        Read pasted data
+        {{ t("wavescan.readPasted") }}
       </button>
       <p v-if="parseError" class="text-sm text-error" data-test-wavescan-error>
         {{ parseError }}
       </p>
       <p v-else-if="meta" class="text-xs opacity-60" data-test-wavescan-meta>
-        <template v-if="scannedAtLabel">Scanned {{ scannedAtLabel }}</template>
+        <template v-if="scannedAtLabel">{{ t("wavescan.scannedAt", { date: scannedAtLabel }) }}</template>
         <template v-if="meta.scannerVersion">
-          · Wavescan v{{ meta.scannerVersion }}
+          · {{ t("wavescan.version", { version: meta.scannerVersion }) }}
         </template>
       </p>
     </div>
@@ -47,13 +45,12 @@
       class="bg-base-200 rounded-xl p-4 flex flex-col gap-3"
       data-test-wavescan-echoes>
       <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">
-        Echoes
+        {{ t("wavescan.echoes") }}
       </div>
       <p class="text-sm">
-        <span class="font-bold">{{ mapped.echoes.length }}</span>
-        {{ mapped.echoes.length === 1 ? "echo" : "echoes" }} ready to import.
+        <template v-for="(part, i) in readyParts" :key="i"><span v-if="part.slot" class="font-bold">{{ formatInt(mapped.echoes.length) }}</span><template v-else>{{ part.text }}</template></template>
         <span v-if="mapped.skipped.length" class="text-warning">
-          {{ mapped.skipped.length }} couldn't be read and will be skipped.
+          {{ t("wavescan.skipped", { n: formatInt(mapped.skipped.length) }, mapped.skipped.length) }}
         </span>
       </p>
 
@@ -61,7 +58,7 @@
         v-if="mapped.skipped.length"
         class="text-sm"
         data-test-wavescan-skipped>
-        <summary class="cursor-pointer opacity-70">Show skipped echoes</summary>
+        <summary class="cursor-pointer opacity-70">{{ t("wavescan.showSkipped") }}</summary>
         <ul class="mt-2 flex flex-col gap-1 opacity-80">
           <li v-for="skip in mapped.skipped" :key="skip.position">
             #{{ skip.position }}<template v-if="skip.echo"> ({{ skip.echo }})</template>:
@@ -70,7 +67,7 @@
         </ul>
       </details>
 
-      <div class="flex flex-col gap-2" role="radiogroup" aria-label="Import mode">
+      <div class="flex flex-col gap-2" role="radiogroup" :aria-label="t('wavescan.mode')">
         <label class="flex items-start gap-3 cursor-pointer">
           <input
             v-model="mode"
@@ -79,9 +76,9 @@
             class="radio radio-primary radio-sm mt-0.5"
             data-test-wavescan-mode-append />
           <span class="flex flex-col">
-            <span class="font-bold text-sm">Add to my inventory</span>
+            <span class="font-bold text-sm">{{ t("wavescan.append") }}</span>
             <span class="text-xs opacity-70">
-              Keeps your current echoes. Echoes you already have are skipped.
+              {{ t("wavescan.appendBody") }}
             </span>
           </span>
         </label>
@@ -93,10 +90,9 @@
             class="radio radio-error radio-sm mt-0.5"
             data-test-wavescan-mode-replace />
           <span class="flex flex-col">
-            <span class="font-bold text-sm">Replace my inventory</span>
+            <span class="font-bold text-sm">{{ t("wavescan.replace") }}</span>
             <span class="text-xs opacity-70">
-              Removes every unlocked echo from your inventory, then adds the
-              scanned ones. Locked echoes are kept.
+              {{ t("wavescan.replaceBody") }}
             </span>
           </span>
         </label>
@@ -108,13 +104,10 @@
         data-test-wavescan-loadouts>
         <div class="flex flex-col gap-1">
           <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">
-            Equipped echoes
+            {{ t("wavescan.equipped") }}
           </div>
           <p class="text-sm opacity-70 max-w-2xl">
-            Wavescan saw these echoes equipped in game. Check the slot order:
-            <strong class="text-warning">slot 1 is the main echo</strong>,
-            which sets the Echo Skill and main echo buffs. They're sorted by
-            cost, highest first. Drag the handle or use the arrows to reorder.
+            <template v-for="(part, i) in equippedParts" :key="i"><strong v-if="part.slot" class="text-warning">{{ t("wavescan.slotOneMain") }}</strong><template v-else>{{ part.text }}</template></template>
           </p>
         </div>
 
@@ -122,8 +115,8 @@
           v-if="loadoutCards.length"
           class="flex flex-col gap-2"
           role="radiogroup"
-          aria-label="Where to save loadouts">
-          <span class="text-sm font-semibold">Save loadouts to</span>
+          :aria-label="t('wavescan.saveTo')">
+          <span class="text-sm font-semibold">{{ t("wavescan.saveTo") }}</span>
           <label class="flex items-start gap-3 cursor-pointer">
             <input
               v-model="buildTarget"
@@ -132,10 +125,9 @@
               class="radio radio-primary radio-sm mt-0.5"
               data-test-wavescan-build-active />
             <span class="flex flex-col">
-              <span class="font-bold text-sm">Each character's active build</span>
+              <span class="font-bold text-sm">{{ t("wavescan.activeBuild") }}</span>
               <span class="text-xs opacity-70">
-                Replaces the echoes on the build that's selected now. Weapon,
-                buffs and rotations stay as they are.
+                {{ t("wavescan.activeBuildBody") }}
               </span>
             </span>
           </label>
@@ -147,10 +139,9 @@
               class="radio radio-primary radio-sm mt-0.5"
               data-test-wavescan-build-new />
             <span class="flex flex-col">
-              <span class="font-bold text-sm">A new build, “{{ newBuildBaseName }}”</span>
+              <span class="font-bold text-sm">{{ t("wavescan.newBuild", { name: newBuildBaseName }) }}</span>
               <span class="text-xs opacity-70">
-                Copies the active build, swaps in the scanned echoes, and makes
-                it active. Your current builds stay as they are.
+                {{ t("wavescan.newBuildBody") }}
               </span>
             </span>
           </label>
@@ -162,16 +153,12 @@
           class="alert alert-warning text-sm"
           data-test-wavescan-replace-losses>
           <span>
-            <strong>Replace removes every unlocked echo in your inventory</strong>,
-            including ones equipped on characters you aren't equipping here.
-            {{ replaceLossesText }} Locked echoes are kept. To keep everything,
-            use Add instead.
+            <template v-for="(part, i) in lossesParts" :key="i"><strong v-if="part.slot === 'strong'">{{ t("wavescan.losses.strong") }}</strong><template v-else-if="part.slot === 'losses'">{{ replaceLossesText }}</template><template v-else>{{ part.text }}</template></template>
           </span>
         </div>
 
         <p v-if="unmatchedText" class="text-sm text-warning" data-test-wavescan-unmatched>
-          Couldn't match a character for {{ unmatchedText }}. Those echoes are
-          imported but not equipped.
+          {{ t("wavescan.unmatched", { items: unmatchedText }) }}
         </p>
 
         <SettingsWavescanLoadout
@@ -182,7 +169,7 @@
           :is-new="card.isNew"
           :tiles="card.tiles"
           :included="card.included"
-          :toggle-label="mode === 'append' ? 'Use the scanned loadout' : 'Equip on import'"
+          :toggle-label="mode === 'append' ? t('wavescan.useLoadout') : t('wavescan.equipOnImport')"
           :toggle-disabled="card.toggleDisabled"
           :current="card.current"
           :rover-options="card.roverOptions"
@@ -206,13 +193,17 @@
         "
         @click="handleImportEchoes"
         data-test-wavescan-import-echoes>
-        {{ mode === "replace" ? "Replace echoes" : "Import echoes" }}
+        {{ mode === "replace" ? t("wavescan.replaceEchoes") : t("inventory.import") }}
       </button>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { formatInt } from "../i18n/formatNumber";
+import { messageParts } from "../i18n/ui/messageParts";
+import { listText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 /**
  * Import of a Wavescan export, uploaded as a file or pasted as text. Parsing,
  * validation and the append/replace plan live in src/wavescan/ (pure);
@@ -232,6 +223,8 @@ import {
   type WavescanEchoMapResult,
   type WavescanImportMode,
 } from "../wavescan/echoes";
+
+const { t } = useUiText();
 
 const inventoryStore = useInventoryStore();
 const { confirm } = useConfirm();
@@ -292,7 +285,7 @@ async function handleFileChange(event: Event) {
   try {
     raw = await readFileAsText(file);
   } catch {
-    parseError.value = "Couldn't read that file.";
+    parseError.value = t("wavescan.readError");
     return;
   }
   loadRaw(raw);
@@ -318,8 +311,14 @@ function loadRaw(raw: string) {
 }
 
 function pluralCharacters(count: number) {
-  return `${count} ${count === 1 ? "character" : "characters"}`;
+  return t("wavescan.characterCount", { n: formatInt(count) }, count);
 }
+
+const readyParts = computed(() =>
+  messageParts((values) => t("wavescan.ready", values, mapped.value?.echoes.length ?? 0), ["n"]),
+);
+const equippedParts = computed(() => messageParts((values) => t("wavescan.equippedBody", values), ["main"]));
+const lossesParts = computed(() => messageParts((values) => t("wavescan.losses.body", values), ["strong", "losses"]));
 
 async function handleImportEchoes() {
   if (!mapped.value || isImporting.value) return;
@@ -330,21 +329,21 @@ async function handleImportEchoes() {
 
   if (mode.value === "replace") {
     const items = [
-      `Remove ${pluralEchoes(plan.toRemoveIds.length)} from your inventory`,
-      `Add ${pluralEchoes(plan.toAdd.length)} from Wavescan`,
+      t("wavescan.confirm.remove", { echoes: pluralEchoes(plan.toRemoveIds.length) }),
+      t("wavescan.confirm.add", { echoes: pluralEchoes(plan.toAdd.length) }),
     ];
     if (plan.keptLockedCount) {
-      items.push(`Keep ${pluralEchoes(plan.keptLockedCount)} you've locked`);
+      items.push(t("wavescan.confirm.keep", { echoes: pluralEchoes(plan.keptLockedCount) }));
     }
     if (writes.length) {
-      items.push(`Equip ${pluralCharacters(writes.length)} as scanned`);
+      items.push(t("wavescan.confirm.equip", { characters: pluralCharacters(writes.length) }));
     }
     const confirmed = await confirm(
-      "This can't be undone. Back up your data first if you might want your current inventory back.",
+      t("wavescan.confirm.body"),
       {
-        title: "Replace your echo inventory?",
+        title: t("wavescan.confirm.title"),
         items,
-        confirmLabel: "Replace echoes",
+        confirmLabel: t("wavescan.replaceEchoes"),
         variant: "error",
       },
     );
@@ -360,19 +359,19 @@ async function handleImportEchoes() {
       await inventoryStore.saveEcho(echo);
     }
     applyLoadoutWrites(writes);
-    const parts = [`Imported ${pluralEchoes(plan.toAdd.length)}`];
+    const parts = [t("wavescan.done.imported", { echoes: pluralEchoes(plan.toAdd.length) })];
     if (plan.alreadyOwnedCount) {
-      parts.push(`${plan.alreadyOwnedCount} already in your inventory`);
+      parts.push(t("wavescan.done.owned", { n: formatInt(plan.alreadyOwnedCount) }));
     }
     if (plan.toRemoveIds.length) {
-      parts.push(`${plan.toRemoveIds.length} removed`);
+      parts.push(t("wavescan.done.removed", { n: formatInt(plan.toRemoveIds.length) }));
     }
     if (writes.length) {
-      parts.push(`equipped ${pluralCharacters(writes.length)}`);
+      parts.push(t("wavescan.done.equipped", { characters: pluralCharacters(writes.length) }));
     }
-    showToast(`${parts.join(", ")}.`, "success");
+    showToast(t("wavescan.done.toast", { parts: listText(parts) }), "success");
   } catch (e) {
-    showToast(`Failed to import echoes: ${e}`, "error");
+    showToast(t("wavescan.failed", { error: String(e) }), "error");
   } finally {
     isImporting.value = false;
   }
