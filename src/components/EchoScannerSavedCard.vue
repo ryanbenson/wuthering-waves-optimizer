@@ -6,10 +6,10 @@
     <div class="flex flex-wrap items-center gap-1">
       <span
         class="badge badge-sm badge-ghost font-mono"
-        v-tooltip="'Capture order: the order you clicked through echoes in this scan'">
+        v-tooltip="t('scanners.result.captureOrder')">
         #{{ captureIndex }}
       </span>
-      <span class="badge badge-sm badge-success badge-outline">Saved to inventory</span>
+      <span class="badge badge-sm badge-success badge-outline">{{ t("scanners.result.saved") }}</span>
       <div class="ml-auto flex gap-1">
         <button
           v-if="panelPreviewUrl && !expanded"
@@ -17,7 +17,7 @@
           class="btn btn-xs btn-ghost"
           :aria-expanded="showCapture"
           @click="showCapture = !showCapture">
-          {{ showCapture ? "Hide" : "Show" }} in-game capture
+          {{ showCapture ? t("scanners.result.hideCapture") : t("scanners.result.showCapture") }}
         </button>
       </div>
     </div>
@@ -33,11 +33,11 @@
     -->
     <div v-if="expanded" class="flex flex-col md:flex-row gap-3 items-start" data-test-scan-inline-editor>
       <div class="flex-1 min-w-0 w-full rounded-box border border-base-300 bg-base-100">
-        <EchoEditHeader :target="target" close-label="Done editing" @close="emit('toggle-edit')" />
+        <EchoEditHeader :target="target" :close-label="t('scanners.result.doneEditing')" @close="emit('toggle-edit')" />
         <EchoEditFields :target="target" :scrollable="false" />
         <div class="flex justify-end px-4 pb-3">
           <button type="button" class="btn btn-sm btn-primary" data-test-scan-inline-done @click="emit('toggle-edit')">
-            Done
+            {{ t("scanners.result.done") }}
           </button>
         </div>
       </div>
@@ -45,12 +45,12 @@
         v-if="panelPreviewUrl"
         type="button"
         class="shrink-0 cursor-zoom-in md:sticky md:top-0"
-        v-tooltip="'Open full size'"
+        v-tooltip="t('scanners.result.fullSize')"
         @click="emit('open-capture')">
         <img
           :src="panelPreviewUrl"
           class="max-h-[420px] w-auto object-contain rounded border border-base-300"
-          :alt="`In-game capture #${captureIndex}`" />
+          :alt="t('scanners.result.captureTitle', { n: captureIndex })" />
       </button>
     </div>
 
@@ -67,18 +67,19 @@
         v-if="showCapture && panelPreviewUrl"
         type="button"
         class="shrink-0 cursor-zoom-in"
-        v-tooltip="'Open full size'"
+        v-tooltip="t('scanners.result.fullSize')"
         @click="emit('open-capture')">
         <img
           :src="panelPreviewUrl"
           class="max-h-[280px] w-auto object-contain rounded border border-base-300"
-          :alt="`In-game capture #${captureIndex}`" />
+          :alt="t('scanners.result.captureTitle', { n: captureIndex })" />
       </button>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 /**
  * A scanned echo that's already been saved to the inventory because the
  * user clicked Edit on it (useEchoScanner's saveCandidateNow) — it stays in
@@ -93,6 +94,8 @@ import EchoEditFields from "./EchoEditFields.vue";
 import { useInventoryStore } from "../stores/inventory";
 import { useEchoInventory } from "../composables/useEchoInventory";
 import type { EchoEditTarget } from "../composables/useEchoEditFields";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   echoId: string;

@@ -497,6 +497,19 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-bulk-clear]").should("contain.text", "選択を解除");
   });
 
+  it("shows the Scanners page and the echo scanner in Japanese", () => {
+    visit("/scanners", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.get("h1").should("contain.text", "音骸を手入力せずに取り込む");
+    cy.get('[data-test-scanners-option="wavescan"]').should("contain.text", "最速");
+    cy.get('[data-test-scanners-section="privacy"]').should("contain.text", "プライバシーポリシー");
+    cy.get("[data-test-scanners-open-scanner]").should("contain.text", "スキャナーを開く").click();
+    cy.location("pathname").should("eq", "/inventory");
+    // The scanner opens on its guide the first time; "Got it" leads to the start screen.
+    cy.get("dialog[open]").should("contain.text", "音骸のスキャン方法");
+    cy.get("dialog[open]").contains("button", "わかった").click();
+    cy.get("dialog[open]").should("contain.text", "ゲームから音骸をスキャン").and("contain.text", "画面を共有（ライブ）");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");

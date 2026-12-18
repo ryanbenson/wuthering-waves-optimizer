@@ -1,0 +1,225 @@
+{
+  "page": {
+    "eyebrow": "Echo-Scanner",
+    "title": "Echos übernehmen, ohne sie abzutippen",
+    "intro": "Vier Wege, dein Inventar aus dem Spiel zu füllen: eine Desktop-App, zwei Scanner direkt hier im Browser und eine Build-Karte des Discord-Bots. Wähle, was zu deinem Gerät passt.",
+    "ways": "Scan-Möglichkeiten",
+    "fastest": "Am schnellsten",
+    "options": {
+      "wavescan": "Eine Desktop-App, die dein ganzes Echo-Inventar in wenigen Minuten scannt, samt dem, was deine Charaktere tragen.",
+      "screen": "Teile hier das Spielfenster und klicke dich durch deine Echos.",
+      "video": "Nimm auf, wie du dich durch deine Echos klickst, und lade den Clip hoch.",
+      "card": "Lade das Bild hoch, das Kuros Discord-Bot von einem Charakter-Build erstellt."
+    },
+    "wavescan": {
+      "eyebrow": "Wavescan · Desktop-App für Windows und Mac",
+      "title": "Alles mit Wavescan scannen",
+      "intro": "Wavescan ist eine Desktop-App, die die Echos in deinem Wuthering-Waves-Inventar liest und in einer Datei speichert. Importiere die Datei hier, und dein Inventar füllt sich von selbst, samt dem, was jeder Charakter trägt.",
+      "phoneNote": "Wavescan läuft auf deinem Computer. Öffne dort wavescan.app oder schick dir den Link.",
+      "get": "Wavescan holen",
+      "haveFile": "Ich habe schon eine Datei",
+      "newTab": "„Wavescan holen“ öffnet wavescan.app in einem neuen Tab.",
+      "step1": {
+        "title": "Wavescan holen",
+        "body": "Lade es von wavescan.app herunter und installiere es auf deinem Windows-PC oder Mac."
+      },
+      "step2": {
+        "title": "Im Spiel scannen",
+        "body": "Öffne deine Echo-Liste in Wuthering Waves und lass Wavescan sie durchgehen."
+      },
+      "step3": {
+        "title": "Hier importieren",
+        "body": "Lade unter Einstellungen › Wavescan die gespeicherte Datei hoch oder füge ein, was Wavescan kopiert hat."
+      },
+      "brings1": {
+        "title": "Deine Echos ins Inventar",
+        "body": "Füge sie zu deinem Bestand hinzu oder ersetze dein Inventar durch den Scan."
+      },
+      "brings2": {
+        "title": "Ausgerüstete Echos als Charakter-Builds",
+        "body": "Die Echos deiner Charaktere kommen als ihre Kombinationen herein. Du prüfst jede, bevor sie gespeichert wird."
+      }
+    },
+    "browser": {
+      "eyebrow": "Im Browser · Nichts zu installieren",
+      "title": "Im Browser scannen",
+      "intro": "Der Scanner liest jedes Echo, während du dich im Spiel durch deine Echo-Liste klickst, etwa 2 Sekunden pro Echo, und zeigt dir dann eine Liste zum Prüfen, bevor etwas gespeichert wird. Gib ihm deinen Bildschirm live oder eine Aufnahme.",
+      "screen": {
+        "bestFor": "Am besten auf einem PC, in Chrome oder Edge",
+        "step1": "Öffne im Spiel Backpack → Echoes und klicke dein erstes Echo an.",
+        "step2": "Öffne hier „Echos scannen“, wähle „Bildschirm teilen“ und dann das Spiel im Tab „Fenster“.",
+        "step3": "Klicke ein Echo an, warte etwa 2 Sekunden, klicke das nächste. Stoppe, wenn du fertig bist.",
+        "step4": "Prüfe die Liste und speichere. Das Teilen endet, sobald du stoppst oder den Scanner schließt."
+      },
+      "video": {
+        "bestFor": "Am besten auf Handy oder Tablet, die keinen Bildschirm teilen können",
+        "step1": "Nimm auf deinem PC mit OBS, GeForce Experience o. Ä. auf, wie du dich genauso durch deine Echos klickst.",
+        "step2": "Öffne diese Seite dort, wo der Clip ist: auf deinem PC oder einem Handy oder Tablet, an das du ihn geschickt hast.",
+        "step3": "Öffne „Echos scannen“, wähle „Video hochladen“ und schneide Menüs am Anfang und Ende ab.",
+        "step4": "Prüfe die Liste und speichere."
+      },
+      "requirements": "Funktioniert mit dem englischen Spielclient auf dem PC, in 16:9 oder 16:10, im Vollbild oder Fenster. Dasselbe Echo zweimal anzuklicken ist kein Problem; Wiederholungen werden zusammengeführt.",
+      "open": "Scanner öffnen"
+    },
+    "card": {
+      "eyebrow": "Discord-Bot · Ein Build nach dem anderen",
+      "title": "Build-Karte des Discord-Bots importieren",
+      "intro": "Kuros Wuthering-Waves-Discord-Bot erstellt ein Bild vom Build eines Charakters. Lade das Bild hier hoch, und seine Echos werden in dein Inventar eingelesen. So holst du dir am schnellsten die Echos eines Charakters, auf jedem Gerät.",
+      "open": "Build-Karte importieren",
+      "step1": {
+        "title": "Karte erstellen",
+        "body": "Führe im Wuthering-Waves-Discord (oder unserem) einmal /bind und dann /create aus."
+      },
+      "step2": {
+        "title": "Original speichern",
+        "body": "Lade das Bild des Bots unverändert herunter. Weitergeteilte Kopien verlieren Qualität und werden schlechter gelesen."
+      },
+      "step3": {
+        "title": "Hier hochladen",
+        "body": "Öffne im Inventar „Echos importieren“, füge das Bild hinzu und prüfe, was gelesen wurde."
+      }
+    },
+    "privacy": {
+      "eyebrow": "Datenschutz",
+      "title": "Dein Bildschirm und deine Echos bleiben bei dir",
+      "intro": "Es gibt kein Konto und keine Anmeldung. Jede Option hier liest deine Echos auf deinem eigenen Gerät, und dein Inventar wird nur in diesem Browser gespeichert.",
+      "wavescan": "Läuft auf deinem Computer. Die gespeicherte Datei wird beim Import in deinem Browser gelesen und nirgendwohin hochgeladen.",
+      "screenTitle": "Bildschirm teilen",
+      "screen": "Dein Bildschirm wird in deinem Browser gelesen. Nichts wird aufgenommen oder hochgeladen, deine Prüfliste bleibt nur in diesem Tab, bis du speicherst, neu beginnst, die Seite verlässt oder den Tab schließt, und das Teilen endet, sobald du stoppst oder den Scanner schließt.",
+      "videoTitle": "Video hochladen",
+      "video": "„Hochladen“ heißt nur, die Datei hier zu öffnen: Dein Video wird in deinem Browser gelesen und verlässt nie dein Gerät.",
+      "card": "Das Bild wird in deinem Browser gelesen und nie hochgeladen. Die Karte selbst stammt von Kuros eigenem Bot.",
+      "details": "Alle Details stehen in unserer {policy}.",
+      "policy": "Datenschutzerklärung"
+    },
+    "byHand": "Lieber selbst? Du kannst Echos jederzeit von Hand in {inventory} hinzufügen.",
+    "yourInventory": "deinem Inventar",
+    "questions": "Fragen oder Probleme? {discord}.",
+    "askDiscord": "Frag in unserem Discord"
+  },
+  "scanAgain": "Erneut scannen",
+  "modal": {
+    "title": "Echos aus dem Spiel scannen",
+    "guideTitle": "So scannst du deine Echos",
+    "gotIt": "Verstanden",
+    "howTo": "So geht's",
+    "leave": {
+      "title": "Diesen Scan verlassen?",
+      "body": "{n} Echo ist noch nicht gespeichert. „Behalten und schließen“ behält es hier: Öffne „Echos scannen“ erneut, um weiter zu prüfen. Es geht verloren, wenn du die Seite verlässt, neu lädst oder den Tab schließt. | {n} Echos sind noch nicht gespeichert. „Behalten und schließen“ behält sie hier: Öffne „Echos scannen“ erneut, um weiter zu prüfen. Sie gehen verloren, wenn du die Seite verlässt, neu lädst oder den Tab schließt.",
+      "keep": "Behalten und schließen"
+    },
+    "saved": "{n} Echo im Inventar gespeichert. | {n} Echos im Inventar gespeichert.",
+    "noneSaved": "Es wurden keine Echos gespeichert."
+  },
+  "result": {
+    "captureOrder": "Aufnahmereihenfolge: die Reihenfolge, in der du die Echos in diesem Scan angeklickt hast",
+    "checkName": "Name prüfen",
+    "checkCost": "Kosten prüfen",
+    "checkSet": "Set prüfen",
+    "checkMainStat": "Hauptwert prüfen",
+    "checkSubstats": "Nebenwerte prüfen",
+    "looksRight": "Sieht richtig aus",
+    "undo": "Rückgängig",
+    "inInventory": "Schon im Inventar",
+    "showCapture": "Spielaufnahme zeigen",
+    "hideCapture": "Spielaufnahme ausblenden",
+    "fullSize": "In voller Größe öffnen",
+    "captureTitle": "Spielaufnahme Nr. {n}",
+    "remove": "Entfernen",
+    "removeTip": "Aus den Scan-Ergebnissen entfernen (wird nicht gespeichert)",
+    "ocrText": "Zeigen, was die Texterkennung gelesen hat",
+    "saved": "Im Inventar gespeichert",
+    "doneEditing": "Bearbeitung fertig",
+    "done": "Fertig",
+    "deleteTitle": "Echo löschen",
+    "deleteConfirm": "Willst du dieses Echo wirklich aus deinem Inventar löschen?"
+  },
+  "capture": {
+    "intro": "Teile dein WuWa-Fenster (Backpack → Echoes) und klicke deine Echos einzeln an, oder lade ein Video hoch, in dem du das schon aufgenommen hast.",
+    "privacyTitle": "Nichts hiervon verlässt je dein Gerät.",
+    "privacyBody": "Bildschirmfreigabe und Video-Upload werden komplett in deinem Browser verarbeitet: kein Server, kein Upload, kein Konto, nichts wird außerhalb dieses Geräts gespeichert. Aufgenommene Frames werden nicht behalten, und die Spielbilder zur Prüfung bleiben nur im Speicher dieses Tabs: Schließt du dieses Fenster, bleiben sie, damit du weitermachen kannst; sie verschwinden, sobald du speicherst, neu beginnst, die Seite verlässt oder den Tab schließt. Es werden keine Daten gesammelt, und bei keiner der beiden Optionen musst du dir Sorgen um deine Privatsphäre machen.",
+    "requirements": "Nur Chrome oder Edge am Computer. Nur der englische Spielclient.",
+    "reviewFirst": "Nichts wird automatisch gespeichert: Du prüfst jedes Echo, bevor etwas in dein Inventar kommt.",
+    "flagged": "Unsichere Felder werden markiert, damit du sie von Hand korrigieren kannst.",
+    "beep": "Bei jeder Aufnahme piepen: Du hörst, wann ein Echo gelesen wurde, und weißt, dass du das nächste anklicken kannst (nur bei Live-Freigabe)",
+    "debug": "Debug-Modus: zeigt die Scan-Bereiche in der Vorschau und für jedes Echo einen Ausschnitt dessen, was jeder Bereich erfasst hat, damit Fehler (falsches Set, fehlende Nebenwerte) sichtbar statt geraten sind",
+    "shareScreen": "Bildschirm teilen (live)",
+    "uploadVideo": "Video hochladen",
+    "trim": {
+      "title": "Zuschneiden und Scanrate festlegen",
+      "body": "Nur der eingestellte Bereich wird gescannt: Überspringe Menüs oder Ladebildschirme vor dem Echo-Management-Bildschirm. Eine höhere Rate erfasst schnelles Klicken, braucht aber länger.",
+      "local": "Nur auf diesem Gerät verarbeitet: Die Videodatei wird nirgendwohin hochgeladen und nach dem Lesen der Frames nicht behalten.",
+      "start": "Start: {time}",
+      "end": "Ende: {time}",
+      "rate": "Abtastrate",
+      "rate1": "1 Frame/s (am schnellsten, kann schnelle Klicks verpassen)",
+      "rate2": "2 Frames/s",
+      "rate4": "4 Frames/s (Standard)",
+      "rate8": "8 Frames/s (gründlich, am langsamsten)",
+      "start2": "Scan starten"
+    },
+    "live": {
+      "unsupportedAspect": "Das Bildformat sieht nicht nach dem Echo-Management-Bildschirm von WuWa aus (16:10 oder 16:9; Ultrawide wird noch nicht unterstützt), daher wird nicht gescannt. Achte darauf, dass du das Spielfenster teilst.",
+      "layoutMismatch": "Die Scan-Bereiche scheinen nicht zum Echo-Panel zu passen: Die letzten Echos wurden nicht richtig gelesen. Achte darauf, dass der Echo-Management-Bildschirm offen ist, oder schalte den Debug-Modus ein, um zu sehen, wo die Bereiche liegen.",
+      "scanned": "Gescannt",
+      "duplicates": "Duplikate",
+      "needsReview": "Zu prüfen",
+      "skipped": "Übersprungen",
+      "reading": "Wird gelesen",
+      "step1": "Echo anklicken",
+      "step2": "ca. 2 Sekunden warten",
+      "step3": "Nächstes anklicken",
+      "step4": "Am Ende stoppen",
+      "local": "Nur auf diesem Gerät verarbeitet: Nichts wird hochgeladen, und das Teilen endet, sobald du auf Stoppen klickst (oder dieses Fenster schließt).",
+      "stop": "Scan stoppen"
+    },
+    "done": {
+      "captured": "{n} Echo erfasst | {n} Echos erfasst",
+      "stillReading": "Aufnahme gestoppt: {n} Echo wird noch gelesen… | Aufnahme gestoppt: {n} Echos werden noch gelesen…",
+      "nothing": "Es wurde nichts erfasst. Versuch es erneut und achte darauf, dass das Echo-Detailfenster (rechts im Echo-Management-Bildschirm) sichtbar ist, während du die Echos anklickst.",
+      "showAll": "Alle {n} zeigen",
+      "editNote": "„Bearbeiten“ speichert das Echo sofort in deinem Inventar und öffnet den Editor direkt hier, neben der Spielaufnahme. Die übrigen warten weiter auf den Speichern-Button unten.",
+      "saveToInventory": "Im Inventar speichern?",
+      "newCount": "{n} neues Echo wird gespeichert | {n} neue Echos werden gespeichert",
+      "inventoryCount": "{n} schon in deinem Inventar (du wählst als Nächstes) | {n} schon in deinem Inventar (du wählst als Nächstes)",
+      "flaggedCount": "{n} noch markiert (wird wie angezeigt gespeichert) | {n} noch markiert (werden wie angezeigt gespeichert)",
+      "unknownCount": "{n} unbekanntes Echo (ohne Namen gespeichert) | {n} unbekannte Echos (ohne Namen gespeichert)",
+      "continue": "Weiter",
+      "reviewDuplicates": "{n} Duplikat prüfen → | {n} Duplikate prüfen →",
+      "save": "{n} Echo speichern | {n} Echos speichern"
+    },
+    "filter": {
+      "all": "Alle",
+      "attention": "Zu prüfen",
+      "attentionEmpty": "Nichts zu prüfen: Alle Echos sehen gut aus.",
+      "unknownEmpty": "Alle Echos wurden erkannt.",
+      "inventoryEmpty": "Keines davon ist schon in deinem Inventar.",
+      "allEmpty": "Hier ist nichts."
+    }
+  },
+  "card": {
+    "intro": "Lade ein 1920×1080-Bild vom WuWa-Discord-Bot hoch oder füge es ein.",
+    "drop": "Bild hier ablegen oder einfügen",
+    "choose": "Bild auswählen",
+    "save": "Im Inventar speichern",
+    "saveBody": "Behalte diese Echos im Inventar, um sie bei anderen Charakteren wiederzuverwenden.",
+    "tipsLabel": "Import-Tipps zeigen",
+    "tips": "Tipps und wie du an das Bild kommst",
+    "parsed": "Gelesene Echos:",
+    "sizeError": "Das Bild muss 1920x1080 groß sein",
+    "classic": {
+      "title": "Lade dein Bild vom WuWa-Discord-Bot hoch oder füge es ein",
+      "size": "Die Datei muss 1920x1080 groß sein.",
+      "quality": "Hol dir das Bild in bestmöglicher Qualität, am besten direkt vom Bot: Lade es direkt herunter oder öffne es im Browser.",
+      "tips": "Tipps und Hinweise:",
+      "tip1": "Die Verarbeitung ist nicht perfekt. Eventuell musst du die Ergebnisse nachbessern.",
+      "tip2": "Teile das Bild nicht erst auf Discord, Reddit usw., um dann die dort hochgeladene Version zu nutzen, denn dabei sinkt die Qualität.",
+      "tip3": "Je besser die Bildqualität, desto besser die Ergebnisse.",
+      "tip4": "Das Auslesen dauert einen Moment.",
+      "tip5": "Bisher wird nur Englisch unterstützt. Mit anderen Sprachen sind die Ergebnisse unzuverlässig.",
+      "tip6": "Nutze den Bot im offiziellen WuWa-Discord oder in unserem WutheringTools-Discord. Gib /bind ein, um dein Konto zu verbinden, und dann /create, um das Bild zu erstellen. Der Bot stammt von Kuro, deine Kontodaten sind also sicher.",
+      "drop": "Bild hierher ziehen oder einfügen",
+      "choose": "Oder hier klicken, um ein Bild auszuwählen"
+    }
+  }
+}
