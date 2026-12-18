@@ -11,13 +11,13 @@
         <div class="build-card-echo__banner-scrim"></div>
         <div class="build-card-echo__tags">
           <img v-if="setIcon" :src="setIcon" alt="" :class="echoSet" class="size-6" />
-          <span v-if="hasEcho" class="build-card-echo__cost">{{ type }}C</span>
+          <span v-if="hasEcho" class="build-card-echo__cost">{{ t("buildCard.costShort", { n: type }) }}</span>
         </div>
-        <div v-if="echoName" class="build-card-echo__identity">
-          <div class="build-card-echo__name">{{ echoName }}</div>
+        <div v-if="echoShownName" class="build-card-echo__identity">
+          <div class="build-card-echo__name">{{ echoShownName }}</div>
           <div v-if="mainStatValue" class="build-card-echo__main">
             <img :src="getSubStatIconByType(stat)" alt="" class="size-4" />
-            <span class="build-card-echo__main-label">{{ getReadableSubStatLabel(stat) }}</span>
+            <span class="build-card-echo__main-label">{{ echoStatText(stat) }}</span>
             <span class="build-card-echo__main-value">{{ mainStatValue }}%</span>
           </div>
         </div>
@@ -33,7 +33,7 @@
         <template v-if="hasSubStats">
           <span v-if="substatScore" class="build-card-echo__grade" :style="{ color: gradeColor }" data-test-build-card-echo-grade>{{ substatScore.grade }}</span>
           <span v-if="substatScore" class="build-card-echo__grade-pct">{{ scorePercentText }}</span>
-          <span class="build-card-echo__cv-label">CV</span>
+          <span class="build-card-echo__cv-label">{{ t("echoes.cvShort") }}</span>
           <span class="build-card-echo__cv">{{ formattedCritValue }}</span>
         </template>
       </div>
@@ -49,13 +49,13 @@
             {{ substatScore.grade }}
             <span class="build-card-echo__grade-pct-inline">{{ scorePercentText }}</span>
           </span>
-          <span class="build-card-echo__cv-inline">CV {{ formattedCritValue }}</span>
+          <span class="build-card-echo__cv-inline">{{ t("echoes.cvShort") }} {{ formattedCritValue }}</span>
         </div>
         <div class="build-card-echo__tags build-card-echo__tags--right">
-          <span v-if="hasEcho" class="build-card-echo__cost">{{ type }}C</span>
+          <span v-if="hasEcho" class="build-card-echo__cost">{{ t("buildCard.costShort", { n: type }) }}</span>
           <img v-if="setIcon" :src="setIcon" alt="" :class="echoSet" class="size-5" />
         </div>
-        <div v-if="echoName" class="build-card-echo__name build-card-echo__name--header">{{ echoName }}</div>
+        <div v-if="echoShownName" class="build-card-echo__name build-card-echo__name--header">{{ echoShownName }}</div>
       </div>
       <div class="build-card-echo__body">
         <div v-if="mainStatValue" class="build-card-echo__main build-card-echo__main--row">
@@ -85,9 +85,9 @@
         <img v-if="setIcon" :src="setIcon" alt="" :class="echoSet" class="build-card-echo__thumb-set" />
       </div>
       <div class="build-card-echo__row-identity">
-        <div class="build-card-echo__name build-card-echo__name--row">{{ echoName ?? "Empty slot" }}</div>
+        <div class="build-card-echo__name build-card-echo__name--row">{{ echoShownName ?? t("buildCard.emptySlot") }}</div>
         <div v-if="hasEcho" class="build-card-echo__row-meta">
-          Cost {{ type }}<template v-if="hasSubStats"> · CV <span class="build-card-echo__cv">{{ formattedCritValue }}</span></template>
+          {{ t("buildCard.cost", { n: type }) }}<template v-if="hasSubStats"> · {{ t("echoes.cvShort") }} <span class="build-card-echo__cv">{{ formattedCritValue }}</span></template>
         </div>
       </div>
       <div class="build-card-echo__main build-card-echo__main--compact">
@@ -119,12 +119,16 @@
 </template>
 
 <script setup lang="ts">
+import { echoStatText, shortStatText } from "../../i18n/ui/labels";
+import { useUiText } from "../../i18n/ui";
 import { computed } from "vue";
 import { getEchoSetIconByType } from "../../echoes/stats";
 import { getSubstatRollTier, useEchoCardStats } from "../../composables/useEchoCardStats";
 import { useEchoRating } from "../../composables/useEchoRating";
 import { useCharacterStore } from "../../stores/character";
-import { getGradeColor, getShortSubstatLabel, ROLL_TIER_COLORS } from "../../buildCard/theme";
+import { getGradeColor, ROLL_TIER_COLORS } from "../../buildCard/theme";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{
@@ -171,7 +175,7 @@ const props = withDefaults(
 
 const {
   mainStatValue,
-  echoName,
+  echoShownName,
   echoImage,
   hasSubStats,
   echoSubStatsValue1Display,
@@ -185,7 +189,6 @@ const {
   echoSubStatsValue4Color,
   echoSubStatsValue5Color,
   formattedCritValue,
-  getReadableSubStatLabel,
   getSubStatIconByType,
 } = useEchoCardStats(props as any);
 
@@ -233,8 +236,8 @@ const substats = computed(() => {
     const rolled = getSubstatRollTier(type, value);
     rows.push({
       index: i,
-      label: getReadableSubStatLabel(type),
-      shortLabel: getShortSubstatLabel(type, getReadableSubStatLabel(type)),
+      label: echoStatText(type),
+      shortLabel: shortStatText(type),
       icon: getSubStatIconByType(type),
       display: displays[i - 1].value,
       colorClass: colors[i - 1].value,
@@ -247,7 +250,7 @@ const substats = computed(() => {
 });
 
 function shortLabel(type: string) {
-  return getShortSubstatLabel(type, getReadableSubStatLabel(type));
+  return shortStatText(type);
 }
 </script>
 
@@ -316,6 +319,9 @@ function shortLabel(type: string) {
   flex: 1 1 auto;
   min-width: 0;
   white-space: nowrap;
+  /* Longer stat names in other languages end in "…" instead of running into the value (#784). */
+  overflow: hidden;
+  text-overflow: ellipsis;
   color: var(--card-muted);
 }
 

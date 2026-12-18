@@ -3,14 +3,17 @@
   <div class="flex flex-wrap gap-2.5" :class="justifyClass" data-test-build-card-echo-sets>
     <div v-for="set in sets" :key="set.key" class="build-card-set" :style="{ fontSize: `${size}px` }">
       <img :src="set.icon" alt="" :style="{ width: `${size + 10}px`, height: `${size + 10}px` }" />
-      <span class="whitespace-nowrap"><span class="build-card-set__count">{{ set.count }}pc</span> {{ set.label }}</span>
+      <span class="whitespace-nowrap"><span class="build-card-set__count">{{ t("echoes.sets.tier", { n: set.count }) }}</span> {{ set.label }}</span>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { computed } from "vue";
 import type { BuildCardSetSummary } from "../../buildCard/view";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{ sets: BuildCardSetSummary[]; size?: number; justify?: "start" | "center" | "end" }>(),

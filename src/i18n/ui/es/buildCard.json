@@ -1,0 +1,105 @@
+{
+  "title": "Tarjeta de build",
+  "copy": "Copiar al portapapeles",
+  "download": "Descargar",
+  "customize": "Personalizar",
+  "layout": "Diseño de la tarjeta",
+  "layouts": {
+    "columns": {
+      "label": "Columnas",
+      "description": "Arte, estadísticas y ecos uno al lado del otro"
+    },
+    "hero": {
+      "label": "Protagonista",
+      "description": "Arte grande, ecos en fila abajo"
+    },
+    "showcase": {
+      "label": "Escaparate",
+      "description": "El arte llena la tarjeta, todas las estadísticas en un panel"
+    }
+  },
+  "username": "Nombre de usuario (opcional)",
+  "usernamePlaceholder": "Nombre de usuario",
+  "uid": "UID (opcional)",
+  "uidPlaceholder": "UID",
+  "uidLine": "UID {uid}",
+  "uploadBackground": "Subir fondo",
+  "resetBackground": "Restablecer fondo",
+  "primaryColor": "Color principal",
+  "resetColor": "Restablecer color",
+  "opacity": "Opacidad del fondo ({n} %)",
+  "artOver": "Mostrar el arte del personaje sobre tu fondo",
+  "art": {
+    "character": "Arte del personaje (haz clic en el arte de la tarjeta para subir el tuyo)",
+    "background": "Fondo (solo este personaje)",
+    "default": "Predeterminado",
+    "upload": "Tu imagen",
+    "blurred": "Arte difuminado",
+    "sharedUpload": "Imagen compartida",
+    "sharedUploadTip": "Tu fondo anterior, compartido por todas las tarjetas. Sube uno nuevo para usarlo solo en este personaje."
+  },
+  "adjust": {
+    "background": "fondo",
+    "portrait": "arte del personaje",
+    "backgroundButton": "Ajustar fondo",
+    "portraitButton": "Ajustar retrato",
+    "aria": "Ajustar imagen: {what}",
+    "style": "Estilo del fondo",
+    "scale": "Escala ({n} %)",
+    "horizontal": "Posición horizontal",
+    "vertical": "Posición vertical",
+    "reset": "Restablecer posición"
+  },
+  "fit": {
+    "cover": "Cubrir",
+    "contain": "Contener",
+    "none": "Tamaño real",
+    "repeat": "Repetir"
+  },
+  "toast": {
+    "notImage": "Elige un archivo de imagen",
+    "backgroundUpdated": "Fondo actualizado",
+    "processFailed": "No se pudo procesar la imagen",
+    "loadFailed": "No se pudo cargar la imagen",
+    "backgroundReset": "Fondo restablecido",
+    "colorReset": "Color principal restablecido",
+    "customizationReset": "Personalización de la tarjeta restablecida",
+    "copied": "Tarjeta copiada al portapapeles",
+    "copyFailed": "No se pudo copiar la imagen de la tarjeta",
+    "downloaded": "Tarjeta descargada",
+    "downloadFailed": "No se pudo descargar la imagen de la tarjeta",
+    "portraitUpdated": "Retrato actualizado",
+    "portraitReset": "Arte predeterminado restablecido"
+  },
+  "level": "Nv. {n}",
+  "credit": "Arte: {names}",
+  "noWeapon": "Ningún arma seleccionada",
+  "totalCv": "CV total",
+  "emptySlot": "Ranura vacía",
+  "cost": "Coste {n}",
+  "costShort": "{n}C",
+  "forte": {
+    "basic": "Ataque normal"
+  },
+  "forteShort": {
+    "basic": "Básico",
+    "skill": "Habilidad",
+    "liberation": "Liberación",
+    "forte": "Circuito",
+    "intro": "Intro"
+  },
+  "short": {
+    "basic": "Daño Atq. básico",
+    "heavy": "Daño Atq. cargado",
+    "skill": "Daño Habilidad",
+    "liberation": "Daño Liberación",
+    "element": "Daño {element}",
+    "healing": "Curación"
+  },
+  "preview": {
+    "loading": "Cargando detalles de la build…",
+    "noWeapon": "Sin arma",
+    "noSets": "Sin conjuntos de ecos",
+    "noTeammates": "Sin compañeros"
+  }
+}

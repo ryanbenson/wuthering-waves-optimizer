@@ -545,6 +545,17 @@ describe("Game text language (Labs)", () => {
     cy.get("dialog[open]").should("contain.text", "敵を選ぶ");
   });
 
+  it("shows the build card in Japanese", () => {
+    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="buildCard"]').click();
+    cy.get("[data-test-build-card-download]").should("contain.text", "ダウンロード");
+    cy.get('[data-test-build-card-layout-option="hero"]').should("contain.text", "ヒーロー");
+    cy.get("[data-test-build-card-name]").should("contain.text", "カルロッタ");
+    cy.get(".build-card-forte__label").first().should("have.text", "通常");
+    cy.get("[data-test-build-card]").should("contain.text", "武器が選ばれていません").and("contain.text", "Lv.90");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.selectWorkspaceCharacter("Carlotta");

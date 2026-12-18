@@ -1,0 +1,105 @@
+{
+  "title": "Carte de build",
+  "copy": "Copier dans le presse-papiers",
+  "download": "Télécharger",
+  "customize": "Personnaliser",
+  "layout": "Mise en page de la carte",
+  "layouts": {
+    "columns": {
+      "label": "Colonnes",
+      "description": "Illustration, stats et échos côte à côte"
+    },
+    "hero": {
+      "label": "Héros",
+      "description": "Grande illustration, échos en ligne en bas"
+    },
+    "showcase": {
+      "label": "Vitrine",
+      "description": "L'illustration remplit la carte, toutes les stats sur un panneau"
+    }
+  },
+  "username": "Nom d'utilisateur (facultatif)",
+  "usernamePlaceholder": "Nom d'utilisateur",
+  "uid": "UID (facultatif)",
+  "uidPlaceholder": "UID",
+  "uidLine": "UID {uid}",
+  "uploadBackground": "Envoyer un fond",
+  "resetBackground": "Réinitialiser le fond",
+  "primaryColor": "Couleur principale",
+  "resetColor": "Réinitialiser la couleur",
+  "opacity": "Opacité du fond ({n} %)",
+  "artOver": "Afficher l'illustration du personnage par-dessus ton fond",
+  "art": {
+    "character": "Illustration du personnage (clique sur l'illustration de la carte pour envoyer la tienne)",
+    "background": "Fond (ce personnage uniquement)",
+    "default": "Par défaut",
+    "upload": "Ton image",
+    "blurred": "Illustration floutée",
+    "sharedUpload": "Image partagée",
+    "sharedUploadTip": "Ton ancien fond, partagé par toutes les cartes. Envoie-en un nouveau pour l'utiliser sur ce personnage uniquement."
+  },
+  "adjust": {
+    "background": "fond",
+    "portrait": "illustration du personnage",
+    "backgroundButton": "Ajuster le fond",
+    "portraitButton": "Ajuster le portrait",
+    "aria": "Ajuster l'image : {what}",
+    "style": "Style du fond",
+    "scale": "Échelle ({n} %)",
+    "horizontal": "Position horizontale",
+    "vertical": "Position verticale",
+    "reset": "Réinitialiser la position"
+  },
+  "fit": {
+    "cover": "Couvrir",
+    "contain": "Contenir",
+    "none": "Taille réelle",
+    "repeat": "Répéter"
+  },
+  "toast": {
+    "notImage": "Choisis un fichier image",
+    "backgroundUpdated": "Fond mis à jour",
+    "processFailed": "Impossible de traiter l'image",
+    "loadFailed": "Impossible de charger l'image",
+    "backgroundReset": "Fond réinitialisé",
+    "colorReset": "Couleur principale réinitialisée",
+    "customizationReset": "Personnalisation de la carte réinitialisée",
+    "copied": "Carte copiée dans le presse-papiers",
+    "copyFailed": "Impossible de copier l'image de la carte",
+    "downloaded": "Carte téléchargée",
+    "downloadFailed": "Impossible de télécharger l'image de la carte",
+    "portraitUpdated": "Portrait mis à jour",
+    "portraitReset": "Illustration par défaut rétablie"
+  },
+  "level": "Niv. {n}",
+  "credit": "Illustration : {names}",
+  "noWeapon": "Aucune arme sélectionnée",
+  "totalCv": "CV total",
+  "emptySlot": "Emplacement vide",
+  "cost": "Coût {n}",
+  "costShort": "{n}C",
+  "forte": {
+    "basic": "Attaques normales"
+  },
+  "forteShort": {
+    "basic": "Normale",
+    "skill": "Compétence",
+    "liberation": "Libération",
+    "forte": "Circuit",
+    "intro": "Intro"
+  },
+  "short": {
+    "basic": "Dégâts Att. normale",
+    "heavy": "Dégâts Att. lourde",
+    "skill": "Dégâts Compétence",
+    "liberation": "Dégâts Libération",
+    "element": "Dégâts {element}",
+    "healing": "Soins"
+  },
+  "preview": {
+    "loading": "Chargement des détails du build…",
+    "noWeapon": "Aucune arme",
+    "noSets": "Aucun ensemble d'échos",
+    "noTeammates": "Aucun coéquipier"
+  }
+}

@@ -31,18 +31,21 @@
       @click.stop="resetPortrait"
       data-test-build-card-portrait-reset
       data-export-hide
-      aria-label="Reset to default art">
+      :aria-label="t('buildCard.toast.portraitReset')">
       ✕
     </button>
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, ref } from "vue";
 import { useCharacterStore } from "../stores/character";
 import { useToast } from "../composables/useToast";
 import { compressImageToDataUrl } from "../utils/imageCompression";
 import { imageLayerStyle, type ImageTransform } from "../utils/imageTransform";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{
@@ -112,7 +115,7 @@ function onDrop(e: DragEvent) {
 
 async function handleImageFile(file: File) {
   if (!file.type.startsWith("image/")) {
-    showToast("Please choose an image file", "error");
+    showToast(t("buildCard.toast.notImage"), "error");
     return;
   }
 
@@ -131,15 +134,15 @@ async function handleImageFile(file: File) {
         customPortraitTransform: null,
         buildCardArtSource: "upload",
       });
-      showToast("Portrait updated", "success");
+      showToast(t("buildCard.toast.portraitUpdated"), "success");
     } catch {
-      showToast("Failed to process image", "error");
+      showToast(t("buildCard.toast.processFailed"), "error");
     } finally {
       URL.revokeObjectURL(objectUrl);
     }
   };
   img.onerror = () => {
-    showToast("Failed to load image", "error");
+    showToast(t("buildCard.toast.loadFailed"), "error");
     URL.revokeObjectURL(objectUrl);
   };
   img.src = objectUrl;
@@ -151,6 +154,6 @@ function resetPortrait() {
     customPortraitTransform: null,
     buildCardArtSource: null,
   });
-  showToast("Reset to default art", "success");
+  showToast(t("buildCard.toast.portraitReset"), "success");
 }
 </script>

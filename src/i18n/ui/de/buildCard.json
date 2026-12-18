@@ -1,0 +1,105 @@
+{
+  "title": "Build-Karte",
+  "copy": "In die Zwischenablage kopieren",
+  "download": "Herunterladen",
+  "customize": "Anpassen",
+  "layout": "Kartenlayout",
+  "layouts": {
+    "columns": {
+      "label": "Spalten",
+      "description": "Bild, Werte und Echos nebeneinander"
+    },
+    "hero": {
+      "label": "Held",
+      "description": "Großes Bild, Echos in einer Reihe unten"
+    },
+    "showcase": {
+      "label": "Schaufenster",
+      "description": "Das Bild füllt die Karte, alle Werte auf einem Feld"
+    }
+  },
+  "username": "Benutzername (optional)",
+  "usernamePlaceholder": "Benutzername",
+  "uid": "UID (optional)",
+  "uidPlaceholder": "UID",
+  "uidLine": "UID {uid}",
+  "uploadBackground": "Hintergrund hochladen",
+  "resetBackground": "Hintergrund zurücksetzen",
+  "primaryColor": "Hauptfarbe",
+  "resetColor": "Farbe zurücksetzen",
+  "opacity": "Deckkraft des Hintergrunds ({n} %)",
+  "artOver": "Charakterbild über deinem Hintergrund zeigen",
+  "art": {
+    "character": "Charakterbild (klicke auf das Bild auf der Karte, um dein eigenes hochzuladen)",
+    "background": "Hintergrund (nur dieser Charakter)",
+    "default": "Standard",
+    "upload": "Dein Upload",
+    "blurred": "Unscharf",
+    "sharedUpload": "Gemeinsamer Upload",
+    "sharedUploadTip": "Dein früherer Hintergrund, den alle Karten teilen. Lade einen neuen hoch, um ihn nur für diesen Charakter zu nutzen."
+  },
+  "adjust": {
+    "background": "Hintergrund",
+    "portrait": "Charakterbild",
+    "backgroundButton": "Hintergrund anpassen",
+    "portraitButton": "Porträt anpassen",
+    "aria": "Bild anpassen: {what}",
+    "style": "Hintergrundstil",
+    "scale": "Größe ({n} %)",
+    "horizontal": "Horizontale Position",
+    "vertical": "Vertikale Position",
+    "reset": "Position zurücksetzen"
+  },
+  "fit": {
+    "cover": "Füllen",
+    "contain": "Einpassen",
+    "none": "Originalgröße",
+    "repeat": "Wiederholen"
+  },
+  "toast": {
+    "notImage": "Bitte wähle eine Bilddatei",
+    "backgroundUpdated": "Hintergrund aktualisiert",
+    "processFailed": "Bild konnte nicht verarbeitet werden",
+    "loadFailed": "Bild konnte nicht geladen werden",
+    "backgroundReset": "Hintergrund zurückgesetzt",
+    "colorReset": "Hauptfarbe zurückgesetzt",
+    "customizationReset": "Anpassungen der Build-Karte zurückgesetzt",
+    "copied": "Build-Karte in die Zwischenablage kopiert",
+    "copyFailed": "Bild der Build-Karte konnte nicht kopiert werden",
+    "downloaded": "Build-Karte heruntergeladen",
+    "downloadFailed": "Bild der Build-Karte konnte nicht heruntergeladen werden",
+    "portraitUpdated": "Porträt aktualisiert",
+    "portraitReset": "Auf Standardbild zurückgesetzt"
+  },
+  "level": "Lv. {n}",
+  "credit": "Bild: {names}",
+  "noWeapon": "Keine Waffe ausgewählt",
+  "totalCv": "KW gesamt",
+  "emptySlot": "Leerer Platz",
+  "cost": "Kosten {n}",
+  "costShort": "{n}C",
+  "forte": {
+    "basic": "Normaler Angriff"
+  },
+  "forteShort": {
+    "basic": "Angriff",
+    "skill": "Skill",
+    "liberation": "Befreiung",
+    "forte": "Kreislauf",
+    "intro": "Intro"
+  },
+  "short": {
+    "basic": "Standardangr.-SCH",
+    "heavy": "Schw. Angr.-SCH",
+    "skill": "Skill-SCH",
+    "liberation": "Befreiungs-SCH",
+    "element": "{element}-SCH",
+    "healing": "Heilung"
+  },
+  "preview": {
+    "loading": "Build-Details werden geladen…",
+    "noWeapon": "Keine Waffe",
+    "noSets": "Keine Echo-Sets",
+    "noTeammates": "Keine Teammitglieder"
+  }
+}

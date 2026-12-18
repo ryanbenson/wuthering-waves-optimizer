@@ -191,3 +191,22 @@ export function statDeltaPartText(part: Pick<StatDeltaPart, "kind" | "stat" | "l
   if (part.kind === "points") return uiText("optimizer.delta.stat");
   return part.label;
 }
+
+/** Echo stat types the build card shortens, by message key. */
+const SHORT_STAT_KEYS: Record<string, string> = {
+  BasicAttackDMGBonus: "basic",
+  HeavyAttackDMGBonus: "heavy",
+  ResonanceSkillDMGBonus: "skill",
+  ResonanceLiberationDMGBonus: "liberation",
+  HealingBonus: "healing",
+};
+
+/**
+ * An echo stat's short name for tight spaces (the build card): "Skill DMG",
+ * "Glacio DMG", "ATK%". Stats without a short form use their usual name.
+ */
+export function shortStatText(type: string): string {
+  if (SHORT_STAT_KEYS[type]) return uiText(`buildCard.short.${SHORT_STAT_KEYS[type]}`);
+  if (ELEMENTS.includes(type)) return uiText("buildCard.short.element", { element: elementText(type) });
+  return echoStatText(type);
+}

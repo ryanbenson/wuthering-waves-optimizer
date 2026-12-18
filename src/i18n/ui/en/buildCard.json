@@ -1,0 +1,105 @@
+{
+  "title": "Build Card",
+  "copy": "Copy to Clipboard",
+  "download": "Download",
+  "customize": "Customize",
+  "layout": "Card layout",
+  "layouts": {
+    "columns": {
+      "label": "Columns",
+      "description": "Art, stats and echoes side by side"
+    },
+    "hero": {
+      "label": "Hero",
+      "description": "Big art, echoes in a row along the bottom"
+    },
+    "showcase": {
+      "label": "Showcase",
+      "description": "Art fills the card, every stat on one panel"
+    }
+  },
+  "username": "Username (optional)",
+  "usernamePlaceholder": "Username",
+  "uid": "UID (optional)",
+  "uidPlaceholder": "UID",
+  "uidLine": "UID {uid}",
+  "uploadBackground": "Upload Background",
+  "resetBackground": "Reset Background",
+  "primaryColor": "Primary Color",
+  "resetColor": "Reset Color",
+  "opacity": "Background opacity ({n}%)",
+  "artOver": "Show the character art over your background",
+  "art": {
+    "character": "Character art (click the art on the card to upload your own)",
+    "background": "Background (this character only)",
+    "default": "Default",
+    "upload": "Your upload",
+    "blurred": "Blurred art",
+    "sharedUpload": "Shared upload",
+    "sharedUploadTip": "Your earlier background, shared by every card. Upload a new one to use it on this character only."
+  },
+  "adjust": {
+    "background": "background",
+    "portrait": "character art",
+    "backgroundButton": "Adjust background",
+    "portraitButton": "Adjust portrait",
+    "aria": "Adjust {what} image",
+    "style": "Background style",
+    "scale": "Scale ({n}%)",
+    "horizontal": "Horizontal position",
+    "vertical": "Vertical position",
+    "reset": "Reset positioning"
+  },
+  "fit": {
+    "cover": "Cover",
+    "contain": "Contain",
+    "none": "Actual Size",
+    "repeat": "Repeat"
+  },
+  "toast": {
+    "notImage": "Please choose an image file",
+    "backgroundUpdated": "Background updated",
+    "processFailed": "Failed to process image",
+    "loadFailed": "Failed to load image",
+    "backgroundReset": "Background reset",
+    "colorReset": "Primary color reset",
+    "customizationReset": "Build card customization reset",
+    "copied": "Build card copied to clipboard",
+    "copyFailed": "Failed to copy build card image",
+    "downloaded": "Build card downloaded",
+    "downloadFailed": "Failed to download build card image",
+    "portraitUpdated": "Portrait updated",
+    "portraitReset": "Reset to default art"
+  },
+  "level": "Lv. {n}",
+  "credit": "Art: {names}",
+  "noWeapon": "No weapon selected",
+  "totalCv": "Total CV",
+  "emptySlot": "Empty slot",
+  "cost": "Cost {n}",
+  "costShort": "{n}C",
+  "forte": {
+    "basic": "Normal Attack"
+  },
+  "forteShort": {
+    "basic": "Basic",
+    "skill": "Skill",
+    "liberation": "Liberation",
+    "forte": "Forte",
+    "intro": "Intro"
+  },
+  "short": {
+    "basic": "Basic ATK DMG",
+    "heavy": "Heavy ATK DMG",
+    "skill": "Skill DMG",
+    "liberation": "Liberation DMG",
+    "element": "{element} DMG",
+    "healing": "Healing"
+  },
+  "preview": {
+    "loading": "Loading build details…",
+    "noWeapon": "No weapon",
+    "noSets": "No echo sets",
+    "noTeammates": "No teammates"
+  }
+}
