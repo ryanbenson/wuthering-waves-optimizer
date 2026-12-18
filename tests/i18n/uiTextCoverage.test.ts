@@ -224,6 +224,15 @@ const CONVERTED = [
   "src/components/optimizerWorkspace/OptimizerWorkspaceSetup.vue",
   "src/components/optimizerWorkspace/OptimizerWorkspaceSpotlight.vue",
   "src/components/optimizerWorkspace/OptimizerWorkspaceTarget.vue",
+  // PR 7b: the Scanners page, the echo scanner and the build card importer. Debug mode's
+  // views (EchoScannerTimings, EchoScannerResultDebug) stay English.
+  "src/pages/ScannersView.vue",
+  "src/components/EchoScannerCapture.vue",
+  "src/components/EchoScannerGuide.vue",
+  "src/components/EchoScannerModal.vue",
+  "src/components/EchoScannerResultCard.vue",
+  "src/components/EchoScannerSavedCard.vue",
+  "src/components/CalculatorEchoParser.vue",
 ];
 
 /** Text that is the same in every language: names of other products. */

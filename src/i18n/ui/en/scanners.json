@@ -1,0 +1,225 @@
+{
+  "page": {
+    "eyebrow": "Echo scanners",
+    "title": "Get your echoes in without typing them",
+    "intro": "Four ways to fill your inventory from the game: a desktop app, two scanners that run right here in your browser, and a Discord bot build card. Pick the one that suits your setup.",
+    "ways": "Ways to scan",
+    "fastest": "Fastest",
+    "options": {
+      "wavescan": "A desktop app that scans your whole echo inventory in a few minutes, plus what your characters wear.",
+      "screen": "Share the game window here and click through your echoes.",
+      "video": "Record yourself clicking through your echoes, then upload the clip.",
+      "card": "Upload the image Kuro's Discord bot makes of a character's build."
+    },
+    "wavescan": {
+      "eyebrow": "Wavescan · Desktop app for Windows and Mac",
+      "title": "Scan everything with Wavescan",
+      "intro": "Wavescan is a desktop app that reads the echoes in your Wuthering Waves inventory and saves them to a file. Import that file here and your inventory fills itself in, along with what each character is wearing.",
+      "phoneNote": "Wavescan runs on your computer. Open wavescan.app there, or send yourself the link.",
+      "get": "Get Wavescan",
+      "haveFile": "I already have a file",
+      "newTab": "Get Wavescan opens wavescan.app in a new tab.",
+      "step1": {
+        "title": "Get Wavescan",
+        "body": "Download it from wavescan.app and install it on your Windows PC or Mac."
+      },
+      "step2": {
+        "title": "Scan in the game",
+        "body": "Open your echo list in Wuthering Waves and let Wavescan go through it."
+      },
+      "step3": {
+        "title": "Import it here",
+        "body": "Upload the file Wavescan saved, or paste what it copied, under Settings › Wavescan."
+      },
+      "brings1": {
+        "title": "Your echoes, into the inventory",
+        "body": "Add them to what you already have, or replace your inventory with the scan."
+      },
+      "brings2": {
+        "title": "Equipped echoes, as character builds",
+        "body": "The echoes your characters wear come in as their loadouts. You check each one before it's saved."
+      }
+    },
+    "browser": {
+      "eyebrow": "In your browser · Nothing to install",
+      "title": "Scan in your browser",
+      "intro": "The scanner reads each echo as you click through your echo list in the game, about 2 seconds per echo, then gives you a list to check before anything is saved. Feed it your screen live, or a recording.",
+      "screen": {
+        "bestFor": "Best on a PC, in Chrome or Edge",
+        "step1": "In the game, open Backpack → Echoes and click your first echo.",
+        "step2": "Here, open Scan echoes, choose Share screen and pick the game on the Window tab.",
+        "step3": "Click an echo, wait about 2 seconds, click the next. Stop when you're done.",
+        "step4": "Check the list and save. Sharing stops as soon as you stop or close the scanner."
+      },
+      "video": {
+        "bestFor": "Best when you're on a phone or tablet, which can't share a screen",
+        "step1": "On your PC, record yourself clicking through your echoes the same way, with OBS, GeForce Experience or similar.",
+        "step2": "Open this page wherever the clip is: your PC, or a phone or tablet you've sent it to.",
+        "step3": "Open Scan echoes, choose Upload a video and trim off any menus at the start and end.",
+        "step4": "Check the list and save."
+      },
+      "requirements": "Works with the English game client on PC, at 16:9 or 16:10, full screen or windowed. Clicking the same echo twice is fine; repeats are merged.",
+      "open": "Open the scanner"
+    },
+    "card": {
+      "eyebrow": "Discord bot · One build at a time",
+      "title": "Import a Discord bot build card",
+      "intro": "Kuro's Wuthering Waves Discord bot makes an image of a character's build. Upload that image here and its echoes are read into your inventory. It's the quickest way to grab one character's set from any device.",
+      "open": "Import a build card",
+      "step1": {
+        "title": "Make the card",
+        "body": "In the Wuthering Waves Discord (or ours), run /bind once, then /create."
+      },
+      "step2": {
+        "title": "Save the original",
+        "body": "Download the bot's image as it is. Re-shared copies lose quality and read worse."
+      },
+      "step3": {
+        "title": "Upload it here",
+        "body": "Open Import echoes in your inventory, add the image and check what it read."
+      }
+    },
+    "privacy": {
+      "eyebrow": "Privacy",
+      "title": "Your screen and your echoes stay with you",
+      "intro": "There's no account and nothing to sign in to. Every option here reads your echoes on your own device, and your inventory is saved only in this browser.",
+      "wavescan": "Runs on your computer. The file it saves is read in your browser when you import it, and isn't uploaded anywhere.",
+      "screenTitle": "Screen share",
+      "screen": "Your screen is read in your browser. Nothing is recorded or uploaded, your review stays only in this tab until you save, start over, leave this page or close the tab, and sharing ends the moment you stop or close the scanner.",
+      "videoTitle": "Video upload",
+      "video": "\"Upload\" only means opening the file here: your video is read in your browser and never leaves your device.",
+      "card": "The image is read in your browser and never uploaded. The card itself comes from Kuro's own bot.",
+      "details": "The full details are in our {policy}.",
+      "policy": "privacy policy"
+    },
+    "byHand": "Prefer to do it yourself? You can always add echoes by hand from {inventory}.",
+    "yourInventory": "your inventory",
+    "questions": "Questions or problems? {discord}.",
+    "askDiscord": "Ask in our Discord"
+  },
+  "scanAgain": "Scan again",
+  "modal": {
+    "title": "Scan echoes from the game",
+    "guideTitle": "How to scan your echoes",
+    "gotIt": "Got it",
+    "howTo": "How to scan",
+    "leave": {
+      "title": "Leave this scan?",
+      "body": "{n} echo isn't saved yet. Keep and close keeps it here: open Scan echoes again to carry on reviewing. It's lost if you leave this page, reload or close this tab. | {n} echoes aren't saved yet. Keep and close keeps them here: open Scan echoes again to carry on reviewing. They're lost if you leave this page, reload or close this tab.",
+      "keep": "Keep and close"
+    },
+    "saved": "Saved {n} echo to your inventory. | Saved {n} echoes to your inventory.",
+    "noneSaved": "No echoes were saved."
+  },
+  "result": {
+    "captureOrder": "Capture order: the order you clicked through echoes in this scan",
+    "checkName": "Check name",
+    "checkCost": "Check cost",
+    "checkSet": "Check set",
+    "checkMainStat": "Check main stat",
+    "checkSubstats": "Check substats",
+    "looksRight": "Looks right",
+    "undo": "Undo",
+    "inInventory": "Already in inventory",
+    "showCapture": "Show in-game capture",
+    "hideCapture": "Hide in-game capture",
+    "fullSize": "Open full size",
+    "captureTitle": "In-game capture #{n}",
+    "remove": "Remove",
+    "removeTip": "Remove this from the scan results (it won't be saved)",
+    "ocrText": "Show what OCR actually read",
+    "saved": "Saved to inventory",
+    "doneEditing": "Done editing",
+    "done": "Done",
+    "deleteTitle": "Delete echo",
+    "deleteConfirm": "Do you really want to delete this echo from your inventory?"
+  },
+  "capture": {
+    "intro": "Share your WuWa window (Backpack → Echoes) and click through your echoes one at a time, or upload a video you already recorded doing that.",
+    "privacyTitle": "Nothing here ever leaves your device.",
+    "privacyBody": "Screen sharing and video upload are both processed entirely in your browser — no server, no upload, no account, nothing saved anywhere but this device. Captured frames aren't kept, and the in-game snapshots shown for review stay only in this tab's memory: closing this window keeps them so you can continue, and they're gone once you save, start over, leave this page or close the tab. There's no data collection, no privacy tradeoff, and nothing to worry about using either option.",
+    "requirements": "Desktop Chrome or Edge only. English game client only.",
+    "reviewFirst": "Nothing saves automatically — you'll review every echo before anything is added to your inventory.",
+    "flagged": "Low-confidence fields are flagged so you can fix them by hand.",
+    "beep": "Beep on each capture — hear when an echo was read, so you know it's safe to click the next one (live sharing only)",
+    "debug": "Debug mode — show the ROI boxes on the preview and a crop of what each region actually captured for every echo, so mismatches (wrong set, missing substats) are visible instead of guessed at",
+    "shareScreen": "Share screen (live)",
+    "uploadVideo": "Upload a video",
+    "trim": {
+      "title": "Trim and set a scan rate",
+      "body": "Only the range you set is scanned — skip past menus or loading before you reach the Echo Management screen. A higher rate catches fast clicking but takes longer to process.",
+      "local": "Processed on this device only — the video file is never uploaded anywhere, and isn't kept once its frames are read.",
+      "start": "Start: {time}",
+      "end": "End: {time}",
+      "rate": "Sample rate",
+      "rate1": "1 frame/sec (fastest, may miss quick clicks)",
+      "rate2": "2 frames/sec",
+      "rate4": "4 frames/sec (default)",
+      "rate8": "8 frames/sec (thorough, slowest)",
+      "start2": "Start scanning"
+    },
+    "live": {
+      "unsupportedAspect": "This capture's shape doesn't look like WuWa's Echo Management screen (16:10 or 16:9, ultrawide isn't supported yet), so it isn't being scanned — make sure you're sharing the game window.",
+      "layoutMismatch": "The scan boxes don't seem to line up with the Echo panel — the last few echoes didn't read correctly. Make sure the Echo Management screen is open, or turn on Debug mode to see where the boxes land.",
+      "scanned": "Scanned",
+      "duplicates": "Duplicates",
+      "needsReview": "Needs review",
+      "skipped": "Skipped",
+      "reading": "Reading",
+      "step1": "Click an echo",
+      "step2": "Wait ~2 seconds",
+      "step3": "Click the next",
+      "step4": "Stop when done",
+      "local": "Processed on this device only — nothing is uploaded, and sharing stops the moment you click Stop (or close this window).",
+      "stop": "Stop scanning"
+    },
+    "done": {
+      "captured": "{n} echo captured | {n} echoes captured",
+      "stillReading": "Capture stopped — still reading {n} more echo… | Capture stopped — still reading {n} more echoes…",
+      "nothing": "Nothing was captured. Try again and make sure the Echo detail panel (right side of the Echo Management screen) is visible while you click through echoes.",
+      "showAll": "Show all {n}",
+      "editNote": "\"Edit\" saves that echo to your inventory right away and opens its editor in place, next to its in-game capture — the rest still wait for the save button below.",
+      "saveToInventory": "Save to Inventory?",
+      "newCount": "{n} new echo will be saved | {n} new echoes will be saved",
+      "inventoryCount": "{n} already in your inventory (you'll choose next) | {n} already in your inventory (you'll choose next)",
+      "flaggedCount": "{n} still flagged (saved as shown) | {n} still flagged (saved as shown)",
+      "unknownCount": "{n} unknown echo (saved without a name) | {n} unknown echoes (saved without a name)",
+      "continue": "Continue",
+      "reviewDuplicates": "Review {n} duplicate → | Review {n} duplicates →",
+      "save": "Save {n} echo | Save {n} echoes"
+    },
+    "filter": {
+      "all": "All",
+      "attention": "Needs attention",
+      "attentionEmpty": "Nothing needs attention — every echo looks good.",
+      "unknownEmpty": "Every echo was recognized.",
+      "inventoryEmpty": "None of these are in your inventory yet.",
+      "allEmpty": "Nothing here."
+    }
+  },
+  "card": {
+    "intro": "Upload or paste a 1920×1080 image from the WuWa Discord bot.",
+    "drop": "Drop an image here, or paste it",
+    "choose": "Choose image",
+    "save": "Save to inventory",
+    "saveBody": "Keep these echoes in your inventory so you can reuse them on other characters.",
+    "tipsLabel": "Show import tips",
+    "tips": "Tips & how to get the image",
+    "parsed": "Parsed Echoes:",
+    "sizeError": "Image must be 1920x1080",
+    "classic": {
+      "title": "Upload, or paste your image from the wuwa discord bot",
+      "size": "File must be 1920x1080.",
+      "quality": "Get the highest quality image possible, try to use the image from the bot itself. Either directly download, or open in browser to get your image from the bot.",
+      "tips": "Tips and notes:",
+      "tip1": "The processing won't be perfect. You may need to tweak the results you get.",
+      "tip2": "Don't share in Discord, Reddit, etc. then use the image that you uploaded there, because they lower the quality.",
+      "tip3": "The higher the quality the image, the better the results.",
+      "tip4": "It will take a little bit of time to parse it.",
+      "tip5": "It only supports English right now. You'll get mixed results with other languages.",
+      "tip6": "Hop into the main WuWa Discord, or our WutheringTools Discord to use the bot. Type /bind to connect your account ,then /create to generate the image. The bot is made by Kuro, so your account information is safe.",
+      "drop": "Drag & drop an image here, or paste",
+      "choose": "Or click here to choose an image"
+    }
+  }
+}

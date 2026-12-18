@@ -1,7 +1,7 @@
 <template>
   <AppModal
     ref="modalRef"
-    :title="captureRef?.isShowingGuide ? 'How to scan your echoes' : 'Scan echoes from the game'"
+    :title="captureRef?.isShowingGuide ? t('scanners.modal.guideTitle') : t('scanners.modal.title')"
     box-class="max-w-6xl"
     :lazy="false"
     :before-close="confirmLeaveScan"
@@ -12,7 +12,7 @@
         type="button"
         class="btn btn-sm"
         @click="captureRef?.closeGuide()">
-        Got it
+        {{ t("scanners.modal.gotIt") }}
       </button>
       <button
         v-if="!isReviewingDuplicates && captureRef?.canOpenGuide"
@@ -30,7 +30,7 @@
             stroke-width="2"
             d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"></path>
         </svg>
-        How to scan
+        {{ t("scanners.modal.howTo") }}
       </button>
     </template>
     <template v-if="hasOpened">
@@ -51,6 +51,8 @@
 </template>
 
 <script setup lang="ts">
+import { formatInt } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
 /**
  * Standalone "Scan echoes" entry point — its own button, its own modal,
  * deliberately separate from CalculatorEchoImporter.vue's "Import echoes"
@@ -74,6 +76,8 @@ import { useEchoDuplicateReview } from "../composables/useEchoDuplicateReview";
 import { trackEvent } from "../utils/analytics";
 import { useToast } from "../composables/useToast";
 import { useConfirm } from "../composables/useConfirm";
+
+const { t } = useUiText();
 
 const modalRef = ref<InstanceType<typeof AppModal> | null>(null);
 /**
@@ -120,10 +124,14 @@ const { ask } = useConfirm();
 async function confirmLeaveScan(): Promise<boolean> {
   const unsaved = captureRef.value?.unsavedCount() ?? 0;
   if (!unsaved) return true;
-  const echoes = unsaved === 1 ? "1 echo isn't" : `${unsaved} echoes aren't`;
   const choice = await ask(
-    `${echoes} saved yet. Keep and close keeps them here: open Scan echoes again to carry on reviewing. They're lost if you leave this page, reload or close this tab.`,
-    { title: "Leave this scan?", discardLabel: "Discard", cancelLabel: "Cancel", confirmLabel: "Keep and close" },
+    t("scanners.modal.leave.body", { n: formatInt(unsaved) }, unsaved),
+    {
+      title: t("scanners.modal.leave.title"),
+      discardLabel: t("common.discard"),
+      cancelLabel: t("common.cancel"),
+      confirmLabel: t("scanners.modal.leave.keep"),
+    },
   );
   if (choice === "cancel") return false;
   if (choice === "discard") captureRef.value?.discardScan();
@@ -149,9 +157,7 @@ function handleFinalized(savedCount: number) {
   captureRef.value?.discardScan();
   triggerCloseModal();
   showToast(
-    savedCount
-      ? `Saved ${savedCount} echo${savedCount === 1 ? "" : "es"} to your inventory.`
-      : "No echoes were saved.",
+    savedCount ? t("scanners.modal.saved", { n: formatInt(savedCount) }, savedCount) : t("scanners.modal.noneSaved"),
     savedCount ? "success" : "info",
   );
 }
