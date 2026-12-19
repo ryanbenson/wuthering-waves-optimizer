@@ -3,8 +3,7 @@
  * labels, headings, messages. English messages live in ./en/<area>.json and
  * are always the fallback, key by key; other languages are in ./<lang>/ and
  * load only when chosen. The language is the one game text uses
- * (contentLanguage.ts), so there is one setting, and it stays English while
- * the Languages lab is off.
+ * (contentLanguage.ts), so there is one setting.
  *
  * Display only: saved data, exports, the calculator and the workers never
  * import this.

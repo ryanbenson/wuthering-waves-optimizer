@@ -1,4 +1,4 @@
-// Game text in other languages (#783, ADR 0068), behind the Languages lab.
+// Game text and the app's own text in other languages (#783, #784; ADR 0068, 0069).
 // Character names first; the language's names file loads only when chosen.
 
 function visit(path: string, settings: object) {
@@ -16,15 +16,11 @@ function openPicker() {
   cy.get("[data-test-character-browser-view='list']").click();
 }
 
-describe("Game text language (Labs)", () => {
+describe("Languages", () => {
   beforeEach(() => cy.viewport(1280, 800));
 
-  it("only offers a language once the lab is on, and the choice survives a reload", () => {
+  it("offers a language in Preferences, and the choice survives a reload", () => {
     visit("/settings", { config: {}, labs: {} });
-    cy.get("[data-test-content-language-pref]").should("not.exist");
-
-    cy.get('[data-test-settings-nav="labs"]').click();
-    cy.get('[data-test-lab-toggle="contentLanguage"]').check({ force: true });
     cy.get('[data-test-settings-nav="preferences"]').click();
     // The browser asks for English here, so that's the first guess.
     cy.get("[data-test-content-language]").should("have.value", "en").select("ja");
@@ -36,11 +32,8 @@ describe("Game text language (Labs)", () => {
     });
   });
 
-  it("has a language button beside the theme button while the lab is on (desktop and phones)", () => {
+  it("has a language button beside the theme button (desktop and phones)", () => {
     visit("/", { config: { language: "en" }, labs: {} });
-    cy.get("[data-test-language-chooser]").should("not.exist");
-
-    visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
     cy.get("[data-test-nav-language]").should("contain.text", "Language").click();
     cy.get('[data-test-language-chooser] [data-set-language="ja"]').click();
     cy.get('[data-test-language-chooser] [data-set-language="ja"]').should("have.attr", "aria-pressed", "true");
@@ -57,7 +50,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows character names in the chosen language, and search finds either name", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     openPicker();
     cy.get("[data-test-character-browser-search]").type("カルロ", { force: true });
     cy.get("[data-test-character-browse-select]").should("have.length", 1).and("have.attr", "data-test-character-browse-select", "Carlotta");
@@ -69,7 +62,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows Carlotta's skills, sequences and inherent skills in the chosen language (PR 2)", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
 
     // Inherent skill from the game's data: translated. A hand-written buff: English.
@@ -87,8 +80,8 @@ describe("Game text language (Labs)", () => {
     cy.get("dialog[open]").contains("h4", "共鳴スキル: バイオレンス・ロマン").should("be.visible");
   });
 
-  it("stays English with the lab off, whatever language is saved", () => {
-    visit("/", { config: { language: "ja" }, labs: {} });
+  it("stays English with English chosen", () => {
+    visit("/", { config: { language: "en" }, labs: {} });
     openPicker();
     cy.get("[data-test-character-browser-search]").type("Carlotta", { force: true });
     cy.get('[data-test-character-browse-select="Carlotta"]').should("exist");
@@ -97,7 +90,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows Carlotta's attack names in the chosen language, in the live result bar and its breakdown (PR 2b)", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
     // The target picker shows the Japanese name, and searching the English one still finds it.
@@ -116,8 +109,8 @@ describe("Game text language (Labs)", () => {
       .and("have.class", "chromatic-splendor-dmg");
   });
 
-  it("keeps attack names English with the lab off", () => {
-    visit("/", { config: { language: "ja" }, labs: {} });
+  it("keeps attack names English with English chosen", () => {
+    visit("/", { config: { language: "en" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
     cy.get("[data-test-live-result-bar-settings-trigger]").click();
@@ -127,8 +120,8 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-live-result-bar-label]").should("contain.text", "Chromatic Splendor DMG");
   });
 
-  it("shows the kit in English with the lab off", () => {
-    visit("/", { config: { language: "ja" }, labs: {} });
+  it("shows the kit in English with English chosen", () => {
+    visit("/", { config: { language: "en" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get('[data-test-workspace-buff-card="InherentSkillFlawlessPurity"]').should("contain.text", "Inherent Skill: Flawless Purity");
     cy.contains("h4", "Sequence Node 1: Beauty Blazes Brightest Before It Fades").should("exist");
@@ -136,7 +129,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows weapon, echo set and enemy names in the chosen language, and search finds the English (PR 3a)", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
 
@@ -165,8 +158,8 @@ describe("Game text language (Labs)", () => {
     cy.contains("鳴鐘の亀").should("exist");
   });
 
-  it("keeps weapon names English with the lab off", () => {
-    visit("/", { config: { language: "ja" }, labs: {} });
+  it("keeps weapon names English with English chosen", () => {
+    visit("/", { config: { language: "en" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
     cy.get('[data-test-calculator-nav="weapon"]').click();
@@ -176,7 +169,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows echo names in the chosen language, and the picker search finds the English (PR 3b)", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
     cy.get('[data-test-calculator-nav="echoes"]').click();
@@ -187,8 +180,8 @@ describe("Game text language (Labs)", () => {
     cy.get('[data-test-echo-item="0"]').should("contain.text", "ゼノコロッサス");
   });
 
-  it("keeps echo names English with the lab off", () => {
-    visit("/", { config: { language: "ja" }, labs: {} });
+  it("keeps echo names English with English chosen", () => {
+    visit("/", { config: { language: "en" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
     cy.get('[data-test-calculator-nav="echoes"]').click();
@@ -199,7 +192,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows weapon passive and echo set effect text in the chosen language (PR 3c)", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
 
@@ -218,8 +211,8 @@ describe("Game text language (Labs)", () => {
     cy.get('[data-test-echo-set-passive="FreezingFrost2SetGlacio"]').should("contain.text", "凝縮ダメージ").and("contain.text", "10%");
   });
 
-  it("keeps weapon passive text English with the lab off", () => {
-    visit("/", { config: { language: "ja" }, labs: {} });
+  it("keeps weapon passive text English with English chosen", () => {
+    visit("/", { config: { language: "en" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
     cy.get('[data-test-calculator-nav="weapon"]').click();
@@ -231,7 +224,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows the main echo's skill text in the chosen language (PR 3d)", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
     cy.get('[data-test-calculator-nav="echoes"]').click();
@@ -242,8 +235,8 @@ describe("Game text language (Labs)", () => {
     cy.get(".main-echo__details").first().should("contain.text", "凝縮ダメージ").and("contain.text", "225.00%/270.00%/315.00%/360.00%/405.00%");
   });
 
-  it("shows team buff text in the chosen language, and English with the lab off (PR 3e)", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+  it("shows team buff text in the chosen language, and English with English chosen (PR 3e)", () => {
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get('[data-test-calculator-nav="team"]').click();
     cy.selectTeamBuffsSlotCharacter(1, "Shorekeeper");
@@ -251,7 +244,7 @@ describe("Game text language (Labs)", () => {
     cy.get('[data-test-team-buffs-buff-row="OutroSkillBinaryButterfly"]').should("contain.text", "Outro").and("not.contain.text", "Binary Butterfly");
     cy.get('[data-test-team-buffs-buff-row="MoonlitClouds"]').should("not.contain.text", "Moonlit Clouds");
 
-    visit("/", { config: { language: "ja" }, labs: {} });
+    visit("/", { config: { language: "en" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get('[data-test-calculator-nav="team"]').click();
     cy.selectTeamBuffsSlotCharacter(1, "Shorekeeper");
@@ -261,7 +254,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows a refreshed echo's skill text in English and the chosen language (#801)", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
     cy.get('[data-test-calculator-nav="echoes"]').click();
@@ -274,7 +267,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows the menus and Settings in the chosen language, with the machine translation note (#784)", () => {
-    visit("/settings", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/settings", { config: { language: "ja" }, labs: {} });
     cy.get("[data-test-nav-calculator]").should("contain.text", "計算機");
     cy.get('[data-test-settings-nav="preferences"]').should("contain.text", "環境設定");
     cy.contains("クラシックUIを使う").should("be.visible");
@@ -283,7 +276,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows the Character and Weapon screens in the chosen language (#784)", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("contain.text", "すべて有効");
     cy.get("[data-test-workspace-forte-max-all]").should("contain.text", "すべて最大");
@@ -295,7 +288,7 @@ describe("Game text language (Labs)", () => {
 
   it("shows the stats and results in the chosen language with the same numbers (#784)", () => {
     const stats = (language: string) => {
-      visit("/", { config: { language }, labs: { contentLanguage: { isEnabled: true } } });
+      visit("/", { config: { language }, labs: {} });
       cy.selectWorkspaceCharacter("Carlotta");
       cy.get("[data-test-live-result-bar-toggle]").click();
       return cy.get('[data-test-live-result-stat-row-key="totalAtk"]');
@@ -311,7 +304,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows the Echoes screen in the chosen language, and saves the same stat ids (#784 PR 3a)", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
     cy.get('[data-test-calculator-nav="echoes"]').click();
@@ -351,7 +344,7 @@ describe("Game text language (Labs)", () => {
       onBeforeLoad(win) {
         win.localStorage.setItem(
           "settings",
-          JSON.stringify({ config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } }),
+          JSON.stringify({ config: { language: "ja" }, labs: {} }),
         );
         win.localStorage.setItem(
           "character",
@@ -397,7 +390,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows the Team Buffs screen in Japanese", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get('[data-test-calculator-nav="team"]').click();
 
@@ -412,7 +405,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows Custom Buffs in Japanese, and finds a buff by its English name", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get('[data-test-calculator-nav="customBuffs"]').click();
 
@@ -427,7 +420,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows Team Rotations in Japanese", () => {
-    visit("/teams", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/teams", { config: { language: "ja" }, labs: {} });
 
     cy.get("[data-test-team-rotations-empty]").should("contain.text", "チームはまだありません");
     cy.get("[data-test-team-rotations-new]").should("contain.text", "新しいチーム").click();
@@ -441,7 +434,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows Rotations in Japanese", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get('[data-test-calculator-nav="rotations"]').click();
 
@@ -456,7 +449,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows the Optimizer in Japanese", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
     cy.get('[data-test-calculator-nav="optimizer"]').click();
@@ -475,7 +468,7 @@ describe("Game text language (Labs)", () => {
 
   it("shows the Inventory in Japanese", () => {
     // An empty inventory first: its "ways to fill it" cards.
-    visit("/inventory", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/inventory", { config: { language: "ja" }, labs: {} });
     cy.get("[data-test-inventory-empty-state]").should("contain.text", "所持品は空です").and("contain.text", "画面を共有");
 
     const echo = {
@@ -498,7 +491,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows the Scanners page and the echo scanner in Japanese", () => {
-    visit("/scanners", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/scanners", { config: { language: "ja" }, labs: {} });
     cy.get("h1").should("contain.text", "音骸を手入力せずに取り込む");
     cy.get('[data-test-scanners-option="wavescan"]').should("contain.text", "最速");
     cy.get('[data-test-scanners-section="privacy"]').should("contain.text", "プライバシーポリシー");
@@ -511,7 +504,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows the Wavescan import in Japanese", () => {
-    visit("/settings?section=wavescan", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/settings?section=wavescan", { config: { language: "ja" }, labs: {} });
     const row = {
       scanId: "scan-1",
       echo: "ReminiscenceSuhsintheInevitable",
@@ -535,7 +528,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows the enemy settings in Japanese", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get('[data-test-calculator-nav="enemy"]').click();
     cy.get("[data-test-enemy-workspace-reset]").should("contain.text", "すべてリセット");
@@ -546,7 +539,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows the build card in Japanese", () => {
-    visit("/", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "ja" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get('[data-test-calculator-nav="buildCard"]').click();
     cy.get("[data-test-build-card-download]").should("contain.text", "ダウンロード");
@@ -557,7 +550,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows the Info pages in Japanese", () => {
-    visit("/info", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/info", { config: { language: "ja" }, labs: {} });
     cy.get("[data-test-overview-calculator]").should("contain.text", "計算機を開く");
     cy.get("[data-test-overview-more]").should("contain.text", "ほかの機能");
     cy.visit("/info/cv-echo-rating");
@@ -571,7 +564,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("shows the Convene odds page in Japanese", () => {
-    visit("/convene", { config: { language: "ja" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/convene", { config: { language: "ja" }, labs: {} });
     cy.get("[data-test-convene-intro]").should("contain.text", "ガチャの確率");
     cy.get("[data-test-convene-method]").should("contain.text", "確率の計算方法");
     cy.get("[data-test-convene-astrite]").clear().type("16000");
@@ -580,7 +573,7 @@ describe("Game text language (Labs)", () => {
   });
 
   it("keeps the Echoes screen English with English chosen", () => {
-    visit("/", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/", { config: { language: "en" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get('[data-test-calculator-nav="echoes"]').click();
     cy.get("[data-test-echo-set-bonus-panel]").should("contain.text", "Set Bonuses");
@@ -588,12 +581,12 @@ describe("Game text language (Labs)", () => {
     cy.get("[data-test-main-echo-panel]").should("contain.text", "Main Echo");
   });
 
-  it("keeps the menus and Settings English with the lab off, or with English chosen", () => {
-    visit("/settings", { config: { language: "ja" }, labs: {} });
+  it("keeps the menus and Settings English with English chosen", () => {
+    visit("/settings", { config: { language: "en" }, labs: {} });
     cy.get("[data-test-nav-calculator]").should("contain.text", "Calculator");
     cy.get('[data-test-settings-nav="preferences"]').should("contain.text", "Preferences");
 
-    visit("/settings", { config: { language: "en" }, labs: { contentLanguage: { isEnabled: true } } });
+    visit("/settings", { config: { language: "en" }, labs: {} });
     cy.get('[data-test-settings-nav="preferences"]').should("contain.text", "Preferences");
     cy.get("[data-test-content-language-pref]").should("be.visible");
     cy.get("[data-test-ui-translation-note]").should("not.exist");

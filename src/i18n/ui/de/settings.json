@@ -68,10 +68,6 @@
     "recommendedTeams": {
       "label": "Empfohlene Teams",
       "details": "Fügt dem Tab „Team-Buffs“ empfohlene Teams hinzu. Wähle eines, um beide Teamplätze mit einem Klick zu füllen. Bisher haben nur wenige Charaktere Teams."
-    },
-    "languages": {
-      "label": "Sprachen",
-      "details": "Zeigt die App auf Chinesisch, Japanisch, Koreanisch, Deutsch, Französisch oder Spanisch. Wähle eine Sprache unter Einstellungen → Präferenzen. Spieltexte stammen aus dem Spiel; bisher sind Menüs und Einstellungen übersetzt, der restliche Text der App folgt."
     }
   },
   "prefs": {

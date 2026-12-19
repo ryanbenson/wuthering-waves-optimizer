@@ -12,7 +12,6 @@ import { useCharacterStore } from "../../src/stores/character";
 import { useContentLanguageSync } from "../../src/composables/useContentLanguage";
 import { CONTENT_LANGUAGES, contentLanguage, setContentLanguage } from "../../src/i18n/contentLanguage";
 import { getExportData } from "../../src/utils/settingsBackup";
-import { CONTENT_LANGUAGE_LAB } from "../../src/utils/labs";
 import { isSafeHtml } from "../../cli/lib/contentText";
 import {
   loadLocalEchoTexts,
@@ -174,7 +173,6 @@ describe("switching language never touches saved data (#783)", () => {
     const settings = useSettingsStore();
     const scope = effectScope();
     scope.run(() => useContentLanguageSync(() => ["ja"]));
-    settings.upsertLab({ [CONTENT_LANGUAGE_LAB]: { isEnabled: true } });
     for (const lang of OTHER_LANGUAGES) {
       settings.addToConfig({ language: lang });
       await vi.waitFor(() => expect(contentLanguage()).toBe(lang));

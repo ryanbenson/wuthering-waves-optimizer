@@ -68,10 +68,6 @@
     "recommendedTeams": {
       "label": "Équipes recommandées",
       "details": "Ajoute des équipes suggérées à l'onglet Buffs d'équipe. Choisissez-en une pour remplir les deux places de coéquipiers en un clic. Seuls quelques personnages ont des équipes pour l'instant."
-    },
-    "languages": {
-      "label": "Langues",
-      "details": "Affiche l'application en chinois, japonais, coréen, allemand, français ou espagnol. Choisissez une langue dans Paramètres → Préférences. Les textes du jeu viennent du jeu ; pour l'instant, les menus et les paramètres sont traduits, et le reste du texte de l'application suivra."
     }
   },
   "prefs": {

@@ -57,5 +57,6 @@
     "customBuffs": "사용자 버프",
     "teamBuffs": "팀 버프",
     "inventory": "인벤토리"
-  }
+  },
+  "languagesLaunch": "이제 중국어, 일본어, 한국어, 독일어, 프랑스어, 스페인어를 지원합니다. 언어 버튼에서 고르세요"
 }
