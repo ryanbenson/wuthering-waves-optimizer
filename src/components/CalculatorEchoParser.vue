@@ -158,7 +158,7 @@ import EchoParserWorker from "../workers/echoParser.worker?worker";
 import { useToast } from "../composables/useToast";
 import { useSettingsStore } from "../stores/settings";
 import { isV3UiEnabled } from "../utils/uiVersion";
-import { getGuide } from "../content/guides";
+import { useGuideText } from "../i18n/guides";
 import GuideContent from "./guides/GuideContent.vue";
 
 const { t } = useUiText();
@@ -166,7 +166,9 @@ const { t } = useUiText();
 const { showToast } = useToast();
 
 // Same copy as /info/guides/discord-build-card's tips (ADR 0055).
-const importTips = getGuide("discord-build-card")?.sections.filter((section) => section.id === "tips") ?? [];
+// In the chosen language (#784).
+const { guide: localizedGuide } = useGuideText();
+const importTips = computed(() => localizedGuide("discord-build-card")?.sections.filter((section) => section.id === "tips") ?? []);
 
 // Card layout, text parsing and the read order live in @wutheringtools/build-card-scanner;
 // this component supplies the OCR (tesseract.js) and image matching (echoParser.worker).

@@ -1,0 +1,492 @@
+{
+  "categories": {
+    "echoes": "Importer tes échos",
+    "build": "Construire et comparer",
+    "optimize": "Optimiser",
+    "numbers": "Comprendre les chiffres"
+  },
+  "entries": {
+    "/scanners": { "title": "Quel scanner utiliser ?", "summary": "Compare les quatre façons de remplir ton inventaire." },
+    "/scanners#wavescan": { "title": "Scanner avec Wavescan", "summary": "Une application de bureau qui scanne tout ton inventaire." },
+    "/info/guides/scan-echoes#recording": { "title": "Envoyer un enregistrement", "summary": "Enregistre les mêmes clics, puis envoie la vidéo." },
+    "/info/guides/best-loadout#slow": { "title": "Quand l'optimiseur est lent", "summary": "Réduis la recherche et utilise bien les workers." },
+    "/info/cv-echo-rating": { "title": "Noter un écho d'exemple", "summary": "Clique sur les valeurs et regarde le CV et la note changer." },
+    "/info/formulas": { "title": "Les formules de dégâts", "summary": "Comment un coup devient le chiffre que tu vois." }
+  },
+  "images": {
+    "guide-character.webp": "L'écran Personnage avec les niveaux de circuit et les buffs",
+    "guide-echoes.webp": "L'écran Échos avec un score de build et l'analyse des échos",
+    "guide-inventory.webp": "L'inventaire avec des échos, leurs notes et leurs sous-stats",
+    "guide-optimizer-setup.webp": "L'écran de configuration de l'optimiseur",
+    "guide-optimizer-results.webp": "Les 5 meilleures combinaisons de l'optimiseur et les échos de la première",
+    "guide-optimizer-top5.webp": "Les 5 meilleures combinaisons, chacune avec son gain par rapport au build actuel",
+    "guide-build-score.webp": "Score de build, valeur critique totale et rolls sur les sous-stats prioritaires",
+    "guide-stat-bar.webp": "Une rangée de stats, chacune avec une barre partagée entre build et buffs",
+    "guide-rotations.webp": "Une rotation avec sa durée, son DPS et ses dégâts au fil du temps",
+    "guide-team.webp": "Une rotation d'équipe avec trois personnages et ses dégâts totaux",
+    "guide-build-card.webp": "L'écran Carte de build avec une carte terminée",
+    "guide-tuning.webp": "Le planificateur d'accordage avec Taux critique et Dégâts critiques choisis",
+    "guide-convene.webp": "Résultats de tirage avec la chance d'atteindre l'objectif",
+    "guide-echo-inventory.webp": "Lioness of Glory dans l'inventaire : CV 16,2 %, S 48 %",
+    "guide-echo-equipped.webp": "La même Lioness of Glory équipée sur Lupa : CV 16,2 %, B 39 %"
+  },
+  "guides": {
+    "calculator-basics": {
+      "title": "Configurer ton premier personnage",
+      "summary": "Arme, échos, buffs et ennemi, dans l'ordre qui compte.",
+      "action": "Ouvrir le calculateur",
+      "sections": {
+        "set-up": {
+          "heading": "Configurer le build",
+          "blocks": [
+            { "text": "Configure ton personnage tel que tu l'as dans le jeu. Chaque écran est dans la rangée du haut, et tes stats et tes dégâts se mettent à jour au fur et à mesure." },
+            {
+              "items": [
+                { "title": "Personnage", "text": "Choisis le personnage, puis règle son niveau, ses niveaux de circuit, sa chaîne de résonance et les buffs actifs." },
+                { "title": "Arme", "text": "Choisis l'arme, son niveau et son rang." },
+                { "title": "Échos", "text": "Ajoute tes cinq échos. Si ton inventaire est vide, [importe d'abord tes échos](/scanners)." },
+                { "title": "Buffs d'équipe", "text": "Choisis tes deux coéquipiers et active les buffs qu'ils te donnent." },
+                { "title": "Ennemi", "text": "Règle le niveau et la résistance de l'ennemi, car les deux changent tes dégâts." }
+              ]
+            },
+            {}
+          ]
+        },
+        "read-numbers": {
+          "heading": "Lire les chiffres",
+          "blocks": [
+            { "text": "La barre du haut garde tes stats clés et tes dégâts sous les yeux sur chaque écran. Les dégâts se présentent sous trois formes :" },
+            {
+              "items": [
+                { "title": "Normal", "text": "Le coup sans critique." },
+                { "title": "Moyenne", "text": "Le coup en tenant compte de ton Taux critique et de tes Dégâts critiques." },
+                { "title": "Critique", "text": "Le coup avec 100 % de Taux critique." }
+              ]
+            },
+            { "text": "Ensuite, [trouve ta meilleure combinaison](/info/guides/best-loadout) ou [construis une rotation](/info/guides/rotations)." }
+          ]
+        }
+      }
+    },
+    "build-vs-buffs": {
+      "title": "Build et buffs dans tes stats",
+      "summary": "Ce que signifient tes barres de stats et d'où vient chaque chiffre.",
+      "action": "Ouvrir le calculateur",
+      "sections": {
+        "the-bar": {
+          "heading": "La barre sous chaque stat",
+          "blocks": [
+            {},
+            { "text": "Chaque stat a une barre. Le gris, c'est ton build, le même chiffre que sur ta carte de build. La partie colorée, c'est ce que tes buffs ajoutent. Le grand chiffre est le total, et c'est celui qu'utilisent tes dégâts." }
+          ]
+        },
+        "breakdown": {
+          "heading": "Voir d'où vient une stat",
+          "blocks": [
+            { "text": "Clique sur une stat dans le détail complet pour voir ton build plus tes buffs, avec chaque source listée." }
+          ]
+        }
+      }
+    },
+    "echo-presets": {
+      "title": "Comment fonctionnent les préréglages",
+      "summary": "Enregistre des groupes d'échos et passe de l'un à l'autre.",
+      "action": "Ouvrir tes échos",
+      "sections": {
+        "what": {
+          "heading": "Ce qu'est un préréglage",
+          "blocks": [
+            { "text": "Un préréglage est un groupe de références vers des échos de ton inventaire. Les stats d'un écho restent sur l'écho : si tu changes ses sous-stats, tous les préréglages qui l'utilisent changent aussi." },
+            { "text": "**Deux préréglages avec les mêmes échos sont des copies.** Si tu enregistres un préréglage, changes les sous-stats d'un écho, puis enregistres un second préréglage avec les mêmes échos, passer de l'un à l'autre ne changera pas ton build." }
+          ]
+        },
+        "save": {
+          "heading": "Enregistrer un préréglage",
+          "blocks": [
+            {
+              "items": [
+                { "title": "Équipe tes échos", "text": "Importe-les, prends-les dans ton inventaire ou crée-en de nouveaux." },
+                { "title": "Ouvre le menu des préréglages", "text": "Choisis **Enregistrer les échos actuels comme préréglage** et donne-lui un nom. Les échos absents de ton inventaire y sont enregistrés." },
+                { "title": "Utilise-le partout", "text": "Un préréglage fonctionne sur n'importe quel personnage, autant de fois que tu veux." }
+              ]
+            },
+            { "text": "Si tu retires ou remplaces un écho pendant qu'un préréglage est appliqué, le bouton des préréglages affiche un point. Son menu te permet de mettre à jour le préréglage, d'enregistrer les échos comme nouveau préréglage ou de revenir au préréglage." }
+          ]
+        },
+        "use": {
+          "heading": "Utiliser un préréglage",
+          "blocks": [
+            { "text": "Ouvre le menu des préréglages et choisis **Voir tous les préréglages**. **Mes préréglages** sont ceux que tu as enregistrés, et **Builds de theorycrafters** sont les builds recommandés pour ce personnage. Choisis **Appliquer le préréglage** pour mettre à jour ton personnage." },
+            { "text": "Les builds de theorycrafters n'utilisent pas les échos de ton inventaire, mais tu peux les enregistrer dans tes préréglages depuis le menu des préréglages." }
+          ]
+        }
+      }
+    },
+    "rotations": {
+      "title": "Construire une rotation",
+      "summary": "Évalue toute une suite d'attaques, pas un seul coup.",
+      "action": "Ouvrir les rotations",
+      "sections": {
+        "start": {
+          "heading": "Commencer une rotation",
+          "blocks": [
+            {
+              "items": [
+                { "title": "Créer", "text": "Commence une rotation vide et ajoute tes attaques dans l'ordre." },
+                { "title": "Voir les modèles", "text": "Dans le menu **...**. Pars d'une rotation faite pour ce personnage, puis ajuste-la." },
+                { "title": "Importer", "text": "Dans le menu **...**. Récupère une rotation que quelqu'un a partagée." }
+              ]
+            },
+            {}
+          ]
+        },
+        "tune": {
+          "heading": "L'adapter à ta façon de jouer",
+          "blocks": [
+            {
+              "items": [
+                { "title": "Actions", "text": "Chaque action est une attaque et le nombre de fois où elle est utilisée. Utilise **Ajouter une action**, tape le nom d'une action ou **Coller une rotation entière**." },
+                { "title": "Buffs par action", "text": "**⚙ Gérer les bonus** change les buffs d'une seule action, comme un buff qui ne dure qu'une partie de la rotation." },
+                { "title": "Timing", "text": "La puce de frames de chaque action indique sa durée. Clique dessus pour choisir comment l'action se termine (annulation, esquive, saut ou changement), et la durée et le DPS de la rotation se mettent à jour." },
+                { "title": "Durée", "text": "Facultatif. Tape la durée de la rotation en secondes pour obtenir aussi un DPS selon ton propre timing." }
+              ]
+            },
+            { "text": "Tu peux aussi faire viser une rotation à l'[optimiseur](/info/guides/best-loadout), pour qu'il trouve les meilleurs échos sur toute la suite." }
+          ]
+        }
+      }
+    },
+    "team-rotations": {
+      "title": "Rotations d'équipe",
+      "summary": "Enchaîne les actions de jusqu'à 3 personnages et vois le total de l'équipe.",
+      "action": "Ouvrir les équipes",
+      "sections": {
+        "start": {
+          "heading": "Configurer une équipe",
+          "blocks": [
+            { "text": "**Configure d'abord chaque personnage.** Une équipe utilise le build de chaque personnage du calculateur." },
+            {
+              "items": [
+                { "title": "Créer une équipe", "text": "Choisis **Nouvelle équipe**, ou **Voir les modèles** dans le menu **...** pour partir d'une équipe toute prête." },
+                { "title": "Choisir jusqu'à 3 personnages", "text": "**Configurer le personnage** t'emmène à ce personnage dans le calculateur si tu dois changer son build." },
+                { "title": "Ajouter des actions", "text": "Choisis à qui est chaque action et ajoute-la, ou utilise **Importer une rotation** pour récupérer une rotation enregistrée ou un modèle d'un personnage." },
+                { "title": "Vérifier le timing", "text": "La durée et le DPS de l'équipe viennent des données de frames de chaque action. Choisis comment une action se termine depuis sa puce de frames, ou tape ta propre durée pour comparer." }
+              ]
+            },
+            {}
+          ]
+        }
+      }
+    },
+    "build-card": {
+      "title": "Créer une carte de build",
+      "summary": "Transforme ton build en image à partager.",
+      "action": "Ouvrir la carte de build",
+      "sections": {
+        "make": {
+          "heading": "Créer ta carte",
+          "blocks": [
+            {},
+            {
+              "items": [
+                { "title": "Termine ton build", "text": "La carte montre le build de ton personnage, alors configure d'abord son arme et ses échos." },
+                { "title": "Choisis une mise en page", "text": "Utilise les boutons **Mise en page de la carte** au-dessus de la carte. **Colonnes** place l'illustration, les stats et les échos côte à côte. **Héros** montre une grande illustration avec tes échos en rangée. **Vitrine** remplit la carte avec l'illustration et met toutes les stats dans un seul panneau." },
+                { "title": "Personnalise-la", "text": "Ouvre **Personnaliser** pour ajouter ton pseudo et ton UID, choisir une illustration et un fond, ou envoyer les tiens. Chaque personnage garde son propre fond. Le curseur d'opacité atténue un fond trop chargé. Tu peux aussi choisir une couleur principale." },
+                { "title": "Partage-la", "text": "Choisis **Copier dans le presse-papiers** ou **Télécharger**." }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "best-loadout": {
+      "title": "Trouver ta meilleure combinaison",
+      "summary": "Lance l'optimiseur et équipe le résultat.",
+      "action": "Ouvrir l'optimiseur",
+      "sections": {
+        "before": {
+          "heading": "Avant de commencer",
+          "blocks": [
+            { "text": "**Il ne cherche que dans ton inventaire.** Si ton inventaire est vide, [importe d'abord tes échos](/scanners). Configure ensuite le circuit, l'arme et les buffs de ton personnage comme d'habitude, car la recherche note les combinaisons avec eux." }
+          ]
+        },
+        "set-up": {
+          "heading": "Configurer la recherche",
+          "blocks": [
+            {},
+            {
+              "items": [
+                { "title": "Ensembles d'échos retenus", "text": "Seuls les échos des ensembles choisis sont pris en compte." },
+                { "title": "Écho principal", "text": "Chaque combinaison est construite autour de l'un d'eux en emplacement un." },
+                { "title": "Optimiser pour", "text": "Une seule attaque, une rotation entière ou une stat brute, puis les dégâts normaux, moyens ou critiques." },
+                { "title": "Stats minimales", "text": "Facultatif. Chaque résultat doit [toutes les atteindre](/info/guides/minimum-stats)." },
+                { "title": "Lancer l'optimiseur", "text": "La liste à côté indique ce qui manque encore." }
+              ]
+            },
+            { "text": "En dessous, **Buffs d'échos** liste tes bonus d'ensemble et les buffs de l'écho principal. Chacun suit ton réglage du calculateur jusqu'à ce que tu le changes ici." }
+          ]
+        },
+        "results": {
+          "heading": "Lire les résultats",
+          "blocks": [
+            {},
+            {
+              "items": [
+                { "title": "Les 5 meilleures combinaisons", "text": "La meilleure d'abord. Choisis-en une pour voir ses échos en dessous." },
+                { "title": "Le gain", "text": "De combien elle dépasse ce que tu portes maintenant." },
+                { "title": "Équiper la combinaison", "text": "Met ces cinq échos sur ton personnage." }
+              ]
+            }
+          ]
+        },
+        "slow": {
+          "heading": "Si c'est lent",
+          "blocks": [
+            { "text": "Plus d'ensembles et d'échos principaux, c'est beaucoup plus de combinaisons : choisis moins d'ensembles pour réduire la recherche. **Nombre de workers** dans les réglages avancés utilise plus de processeur, de mémoire et de batterie, mais dépasser le nombre de cœurs de ton appareil n'aide généralement pas." }
+          ]
+        }
+      }
+    },
+    "minimum-stats": {
+      "title": "Utiliser les stats minimales",
+      "summary": "Fais garder à l'optimiseur les stats dont ton build ne peut pas se passer.",
+      "action": "Ouvrir l'optimiseur",
+      "sections": {
+        "what": {
+          "heading": "Ce qu'elles font",
+          "blocks": [
+            { "text": "Chaque combinaison des résultats doit atteindre ou dépasser **tous** les minimums que tu ajoutes, comme Recharge résonante 120 et ATQ 2500. Une combinaison qui en rate un est écartée, quels que soient ses dégâts." },
+            { "text": "Utilise-les pour ce dont ta rotation dépend, comme assez de Recharge résonante pour avoir ta Libération prête. Ignore-les si tu n'as besoin d'aucun plancher." },
+            { "text": "**Aucun résultat ?** Tes minimums sont peut-être trop hauts pour ton inventaire. Retires-en un et relance." }
+          ]
+        }
+      }
+    },
+    "tuning-planner": {
+      "title": "Lire le planificateur d'accordage",
+      "summary": "Calcule combien d'échos il faut pour obtenir ce que tu veux.",
+      "action": "Ouvrir le planificateur d'accordage",
+      "sections": {
+        "use": {
+          "heading": "Fixer un objectif et lire les chances",
+          "blocks": [
+            {},
+            {
+              "items": [
+                { "title": "Choisis tes sous-stats", "text": "Choisis-en jusqu'à 5, ou pars d'un préréglage comme **Double critique**." },
+                { "title": "Fixe le roll le plus bas que tu acceptes", "text": "Chaque option indique à quelle fréquence un roll convient." },
+                { "title": "Lis la chance", "text": "**Chance par écho neuf**, c'est la fréquence à laquelle un écho +0 atteint ton objectif." },
+                { "title": "Planifie ton farm", "text": "**Si je farme autant d'échos** montre la chance qu'au moins un réussisse." }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "scan-echoes": {
+      "title": "Scanner tes échos depuis le jeu",
+      "summary": "Clique sur tes échos dans le jeu, ou enregistre-le, et laisse l'application les lire.",
+      "action": "Ouvrir le scanner",
+      "sections": {
+        "share": {
+          "heading": "Partager ton écran",
+          "blocks": [
+            { "text": "Le scanner regarde ta fenêtre de jeu pendant que tu cliques sur tes échos, lit chacun d'eux et te donne une liste à vérifier avant que rien ne soit enregistré. Ça prend environ 2 secondes par écho." },
+            {
+              "items": [
+                {
+                  "title": "Avant de commencer",
+                  "points": [
+                    "Utilise **Chrome ou Edge** sur ordinateur, avec le jeu réglé en **anglais** (English).",
+                    "Lance le jeu en plein écran ou en fenêtre, dans n'importe quelle résolution **16:10 ou 16:9** (ex. 2560×1600 ou 1920×1080). L'ultra-large n'est pas encore pris en charge."
+                  ]
+                },
+                {
+                  "title": "Dans le jeu : ouvre tes échos",
+                  "points": [
+                    "Ouvre **Backpack → Echoes** (l'écran Echo Management).",
+                    "Clique sur le premier écho à scanner pour que ses détails s'affichent à droite."
+                  ]
+                },
+                {
+                  "title": "Dans l'application : commence le partage",
+                  "points": [
+                    "Clique sur **Partager l'écran (en direct)** dans le scanner.",
+                    "Dans le sélecteur du navigateur, choisis l'onglet **Fenêtre** et prends **Wuthering Waves**, pas ton écran entier."
+                  ]
+                },
+                {
+                  "title": "De retour dans le jeu : clique, attends, clique",
+                  "points": [
+                    "**Clique sur un écho → attends environ 2 secondes → clique sur le suivant.** Recommence pour chaque écho voulu.",
+                    "Garde le panneau de détails entièrement visible. Ne laisse pas d'info-bulle ni de menu par-dessus.",
+                    "Aller plus vite peut sauter des échos. Si l'un est sauté, reclique simplement dessus."
+                  ]
+                },
+                {
+                  "title": "Arrête le scan",
+                  "points": [
+                    "Reviens à l'application et clique sur **Arrêter le scan**. Ce qui est encore en lecture se termine tout seul."
+                  ]
+                },
+                {
+                  "title": "Vérifie les résultats",
+                  "points": [
+                    "La liste s'ouvre sur **À vérifier** : seulement les échos dont le scanner n'était pas sûr.",
+                    "Compare chacun avec sa **capture du jeu**. S'il correspond, clique sur **C'est bon**. Sinon, clique sur **Modifier** pour le corriger (la capture s'affiche aussi dans l'éditeur).",
+                    "**Écho inconnu** signifie que le nom n'a pas été reconnu. Choisis l'écho dans Modifier, ou retire-le.",
+                    "Chaque écho est numéroté dans l'ordre où tu as cliqué dessus, pour le retrouver dans le jeu si besoin."
+                  ]
+                },
+                {
+                  "title": "Enregistre",
+                  "points": [
+                    "Le bouton d'enregistrement dit exactement ce qui va se passer. Les échos déjà dans ton inventaire restent décochés à l'étape suivante, pour ne pas les enregistrer deux fois par erreur."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "recording": {
+          "heading": "Utiliser plutôt un enregistrement",
+          "blocks": [
+            {
+              "items": [
+                "Enregistre-toi en train de cliquer sur tes échos de la même façon (clique, attends environ 2 secondes, clique sur le suivant) avec OBS, GeForce Experience ou un outil similaire.",
+                "Choisis **Envoyer une vidéo**, fais glisser le début et la fin au-delà des menus, et garde les 4 images/s par défaut.",
+                "La vidéo reste sur ton appareil. Elle n'est jamais envoyée."
+              ]
+            }
+          ]
+        },
+        "tips": {
+          "heading": "Astuces",
+          "blocks": [
+            {
+              "items": [
+                "N'importe quel ordre de tri du jeu fonctionne.",
+                "Cliquer deux fois sur le même écho ne pose pas de problème. Les doublons sont fusionnés.",
+                "Les échos tout juste obtenus sans stat principale choisie sont ignorés.",
+                "Active **Bip à chaque capture** pour entendre quand un écho a été lu, et savoir que tu peux cliquer sur le suivant."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "discord-build-card": {
+      "title": "Importer une carte de build Discord",
+      "summary": "Lis les échos d'un personnage depuis l'image créée par le bot Discord de Kuro.",
+      "action": "Importer une carte de build",
+      "sections": {
+        "how": {
+          "heading": "Importer la carte",
+          "blocks": [
+            {
+              "items": [
+                { "title": "Crée la carte", "text": "Dans le Discord de Wuthering Waves (ou le nôtre), lance **/bind** une fois, puis **/create**." },
+                { "title": "Garde l'original", "text": "Télécharge l'image du bot telle quelle. Les copies repartagées perdent en qualité et sont moins bien lues." },
+                { "title": "Envoie-la ici", "text": "Ouvre **Importer des échos** dans ton inventaire, ajoute l'image et vérifie ce qui a été lu." }
+              ]
+            }
+          ]
+        },
+        "tips": {
+          "heading": "Astuces",
+          "blocks": [
+            {
+              "items": [
+                "Dans le Discord de WuWa (ou le nôtre), lance /bind une fois, puis /create pour générer l'image. Le bot est fait par Kuro, ton compte ne risque rien.",
+                "Utilise l'image originale du bot. Les images renvoyées via Discord, Reddit, etc. perdent en qualité et gênent la lecture.",
+                "La lecture prend un moment et n'est pas parfaite. Vérifie les résultats ensuite.",
+                "En anglais seulement pour l'instant."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "echo-ratings": {
+      "title": "Comment fonctionnent les notes des échos",
+      "summary": "Ce que mesurent la note d'écho et le score de sous-stats, avec un exemple chiffré.",
+      "action": "Essayer de noter un écho",
+      "sections": {
+        "points": {
+          "heading": "Comment fonctionnent les points",
+          "blocks": [
+            { "text": "Chaque sous-stat peut tomber sur une valeur parmi plusieurs possibles. Un roll plus haut vaut plus de points, de 1 (le pire roll possible) à 8 (le meilleur). La plupart des sous-stats ont 8 rolls possibles. Deux d'entre elles, l'ATQ fixe et la DEF fixe, n'en ont que 4." },
+            { "text": "Un écho entièrement révélé a 5 sous-stats. Additionner leurs points donne un total entre 5 (le pire possible) et 40 (le meilleur possible)." }
+          ]
+        },
+        "echo-rating": {
+          "heading": "Note d'écho (de E à SSS)",
+          "blocks": [
+            { "text": "C'est la lettre affichée sur chaque écho, partout : l'inventaire, les listes d'échos, les cartes de build et les résultats de l'optimiseur. C'est simplement le total de points converti en note. Vois tous les paliers sur [CV et note des échos](/info/cv-echo-rating)." },
+            { "text": "Par défaut, chaque sous-stat compte autant. Clique sur **Personnaliser les poids** pour dire à l'application quelles sous-stats comptent le plus pour toi. La note utilise de toute façon la même échelle de E à SSS." }
+          ]
+        },
+        "substat-score": {
+          "heading": "Score de sous-stats (de 0 % à 100 %)",
+          "blocks": [
+            { "text": "Ce score est différent : au lieu de noter l'écho seul, il note à quel point l'écho convient à un personnage précis. Tu le vois partout où un écho est lié à un personnage, comme un écho équipé ou une carte de build." },
+            { "text": "Il utilise les priorités de sous-stats propres à ce personnage et compare l'écho au meilleur écho possible pour ce personnage, pas seulement à lui-même. Si un écho n'a pas une sous-stat que le personnage veut vraiment, ça compte contre lui, même si toutes ses autres sous-stats ont parfaitement roulé." }
+          ]
+        },
+        "example": {
+          "heading": "Exemple chiffré",
+          "blocks": [
+            { "text": "Disons que les priorités d'un personnage sont Taux critique (la plus haute), Dégâts critiques (la plus haute), ATQ% (moyenne) et Bonus de dégâts de Libération résonatrice (plus basse). Voici un écho avec ces 5 sous-stats :" },
+            {
+              "items": [
+                { "title": "Dégâts critiques 15 %", "text": "Un roll correct, qui vaut 3 points sur 8." },
+                { "title": "ATQ% 8,6 %", "text": "4 points sur 8." },
+                { "title": "Recharge résonante 10 %", "text": "Pas une priorité pour ce personnage, donc 0 point." },
+                { "title": "Bonus de dégâts de Libération résonatrice 10,9 %", "text": "Un excellent roll, qui vaut 7 points sur 8." },
+                { "title": "Bonus de dégâts de Compétence résonatrice 11,6 %", "text": "Pas une priorité pour ce personnage, donc 0 point." }
+              ]
+            },
+            { "text": "Remarque que cet écho n'a aucune sous-stat de Taux critique, alors que c'est la priorité principale du personnage. C'est une vraie faiblesse, et le score le reflète : l'écho ne gagne des points que sur 3 de ses 5 sous-stats, et il est comparé à l'écho idéal de ce personnage, qui aurait aussi un bon Taux critique. Au total, cet écho obtient environ 32 %, soit un C." }
+          ]
+        },
+        "priorities": {
+          "heading": "Définir les priorités",
+          "blocks": [
+            { "text": "Certains personnages ont déjà des priorités de départ. D'autres n'en ont pas, donc chaque sous-stat compte autant jusqu'à ce que tu les personnalises. Clique sur **Personnaliser les poids** depuis l'écran Échos d'un personnage pour définir ses propres priorités." },
+            { "text": "L'ATQ fixe et la DEF fixe n'ont que 4 rolls possibles au lieu de 8. Les PV fixes en ont 8, comme une sous-stat en pourcentage. Le score en tient compte automatiquement, pour qu'une sous-stat avec moins de rolls possibles ne dépasse pas une autre juste parce qu'elle est présente." },
+            { "text": "**Un astérisque après une note** (*) signifie que l'écho a moins de 5 sous-stats révélées. Le score est provisoire et changera probablement quand l'écho montera de niveau et révélera le reste." }
+          ]
+        }
+      }
+    },
+    "convene-odds": {
+      "title": "Comment les chances de tirage sont calculées",
+      "summary": "Les taux et la courbe de pity derrière le simulateur de tirages.",
+      "action": "Ouvrir les tirages",
+      "sections": {
+        "rates": {
+          "heading": "Les taux utilisés",
+          "blocks": [
+            { "text": "**Personnage** (résonateur en vedette) : 50/50 sur le 5★ en vedette ; si tu perds, le 5★ suivant est garanti. La courbe de pity 5★ ci-dessous vient d'une analyse à grande échelle des tirages des joueurs (pas du code serveur de Kuro) : ~1,848 % des tirages sont des 5★ (~54,1 tirages en moyenne pour un 5★), ~81,15 tirages pour un 5★ en vedette ; les taux publiés sont ~1,8 % pour les 5★ et ~12 % pour les 4★." },
+            { "text": "**Arme** (arme en vedette) : même courbe 5★ que les autres bannières hors débutant ; chaque 5★ est l'arme en vedette (100 %). Les règles des armes 4★ en vedette ne sont pas modélisées ici." }
+          ]
+        },
+        "curve": {
+          "heading": "La courbe de pity 5★",
+          "blocks": [
+            {
+              "items": [
+                "0,8 % fixe sur les tirages 1–65",
+                "+4 % par tirage de 66 à 70",
+                "+8 % par tirage de 71 à 75",
+                "+10 % par tirage de 76 à 78",
+                "100 % au tirage 79"
+              ]
+            },
+            { "text": "Les tirages se comptent depuis le dernier 5★. Le 4★ garanti après neuf tirages 3★ d'affilée (le compteur repart à chaque 4★ ou 5★) est omis : le 5★ est résolu en premier, donc cela ne change pas le nombre de 5★ obtenus." }
+          ]
+        }
+      }
+    }
+  }
+}

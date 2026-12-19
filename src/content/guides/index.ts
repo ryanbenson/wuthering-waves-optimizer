@@ -592,12 +592,19 @@ function blockText(block: GuideBlock): string[] {
   return block.items.flatMap((item) => [item.title, item.text]);
 }
 
-/** Case-insensitive search over titles, summaries and, for articles, the whole text. */
-export function searchGuideEntries(query: string): GuideHubEntry[] {
+/**
+ * Case-insensitive search over titles, summaries and, for articles, the whole text. The
+ * entries and guides default to the English; src/i18n/guides passes a translation's.
+ */
+export function searchGuideEntries(
+  query: string,
+  entries: GuideHubEntry[] = GUIDE_HUB_ENTRIES,
+  guides: Guide[] = GUIDES,
+): GuideHubEntry[] {
   const q = query.trim().toLowerCase();
-  if (!q) return GUIDE_HUB_ENTRIES;
-  return GUIDE_HUB_ENTRIES.filter((entry) => {
-    const article = GUIDES.find((guide) => hubEntryFor(guide).to === entry.to);
+  if (!q) return entries;
+  return entries.filter((entry) => {
+    const article = guides.find((guide) => hubEntryFor(guide).to === entry.to);
     const body = article
       ? article.sections.flatMap((section) => [section.heading, ...section.blocks.flatMap(blockText)])
       : [];

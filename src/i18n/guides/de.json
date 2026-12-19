@@ -1,0 +1,492 @@
+{
+  "categories": {
+    "echoes": "Echos importieren",
+    "build": "Bauen und vergleichen",
+    "optimize": "Optimieren",
+    "numbers": "Die Zahlen verstehen"
+  },
+  "entries": {
+    "/scanners": { "title": "Welchen Scanner soll ich nutzen?", "summary": "Vergleiche die vier Wege, dein Inventar zu füllen." },
+    "/scanners#wavescan": { "title": "Mit Wavescan scannen", "summary": "Eine Desktop-App, die dein ganzes Inventar scannt." },
+    "/info/guides/scan-echoes#recording": { "title": "Eine Aufnahme hochladen", "summary": "Nimm dieselben Klicks auf und lade das Video hoch." },
+    "/info/guides/best-loadout#slow": { "title": "Wenn der Optimierer langsam ist", "summary": "Verkleinere die Suche und nutze die Worker gut." },
+    "/info/cv-echo-rating": { "title": "Ein Beispiel-Echo bewerten", "summary": "Klicke auf die Werte und sieh, wie sich CV und Note ändern." },
+    "/info/formulas": { "title": "Die Schadensformeln", "summary": "Wie aus einem Treffer die Zahl wird, die du siehst." }
+  },
+  "images": {
+    "guide-character.webp": "Der Charakter-Bildschirm mit Kreislauf-Stufen und Buffs",
+    "guide-echoes.webp": "Der Echo-Bildschirm mit Build-Wertung und Echo-Analyse",
+    "guide-inventory.webp": "Das Inventar mit Echos, ihren Noten und Nebenwerten",
+    "guide-optimizer-setup.webp": "Der Einrichtungsbildschirm des Optimierers",
+    "guide-optimizer-results.webp": "Die Top-5-Kombinationen des Optimierers und die Echos der ersten",
+    "guide-optimizer-top5.webp": "Die Top-5-Kombinationen, jede mit ihrem Plus gegenüber dem aktuellen Build",
+    "guide-build-score.webp": "Build-Wertung, gesamter Krit-Wert und Rolls auf wichtigen Nebenwerten",
+    "guide-stat-bar.webp": "Eine Reihe Werte, jeder mit einem Balken aus Build und Buffs",
+    "guide-rotations.webp": "Eine Rotation mit Dauer, DPS und Schaden über die Zeit",
+    "guide-team.webp": "Eine Team-Rotation mit drei Charakteren und ihrem Gesamtschaden",
+    "guide-build-card.webp": "Der Build-Karten-Bildschirm mit einer fertigen Karte",
+    "guide-tuning.webp": "Der Tuning-Planer mit Krit. Rate und Krit. SCH ausgewählt",
+    "guide-convene.webp": "Gacha-Ergebnisse mit der Chance, das Ziel zu erreichen",
+    "guide-echo-inventory.webp": "Lioness of Glory im Inventar: CV 16,2 %, S 48 %",
+    "guide-echo-equipped.webp": "Dieselbe Lioness of Glory bei Lupa ausgerüstet: CV 16,2 %, B 39 %"
+  },
+  "guides": {
+    "calculator-basics": {
+      "title": "Deinen ersten Charakter einrichten",
+      "summary": "Waffe, Echos, Buffs und Gegner, in der Reihenfolge, auf die es ankommt.",
+      "action": "Rechner öffnen",
+      "sections": {
+        "set-up": {
+          "heading": "Den Build einrichten",
+          "blocks": [
+            { "text": "Richte deinen Charakter so ein, wie du ihn im Spiel hast. Jeder Bildschirm liegt in der Reihe oben, und deine Werte und dein Schaden aktualisieren sich laufend." },
+            {
+              "items": [
+                { "title": "Charakter", "text": "Wähle den Charakter und stelle dann Stufe, Kreislauf-Stufen, Resonanzkette und aktive Buffs ein." },
+                { "title": "Waffe", "text": "Wähle die Waffe, ihre Stufe und ihren Rang." },
+                { "title": "Echos", "text": "Füge deine fünf Echos hinzu. Ist dein Inventar leer, [importiere zuerst deine Echos](/scanners)." },
+                { "title": "Team-Buffs", "text": "Wähle deine beiden Teammitglieder und schalte die Buffs ein, die sie dir geben." },
+                { "title": "Gegner", "text": "Stelle Stufe und Resistenz des Gegners ein, denn beides verändert deinen Schaden." }
+              ]
+            },
+            {}
+          ]
+        },
+        "read-numbers": {
+          "heading": "Die Zahlen lesen",
+          "blocks": [
+            { "text": "Die Leiste oben zeigt auf jedem Bildschirm deine wichtigsten Werte und deinen Schaden. Schaden gibt es in drei Arten:" },
+            {
+              "items": [
+                { "title": "Normal", "text": "Der Treffer ohne Krit." },
+                { "title": "Durchschnitt", "text": "Der Treffer mit eingerechneter Krit. Rate und Krit. SCH." },
+                { "title": "Krit.", "text": "Der Treffer bei 100 % Krit. Rate." }
+              ]
+            },
+            { "text": "Als Nächstes: [Finde deine beste Kombination](/info/guides/best-loadout) oder [baue eine Rotation](/info/guides/rotations)." }
+          ]
+        }
+      }
+    },
+    "build-vs-buffs": {
+      "title": "Build und Buffs in deinen Werten",
+      "summary": "Was deine Wertebalken bedeuten und woher jede Zahl kommt.",
+      "action": "Rechner öffnen",
+      "sections": {
+        "the-bar": {
+          "heading": "Der Balken unter jedem Wert",
+          "blocks": [
+            {},
+            { "text": "Jeder Wert hat einen Balken. Grau ist dein Build, dieselbe Zahl wie auf deiner Build-Karte. Der farbige Teil ist das, was deine Buffs obendrauf legen. Die große Zahl ist die Summe, und mit ihr rechnet dein Schaden." }
+          ]
+        },
+        "breakdown": {
+          "heading": "Sehen, woher ein Wert kommt",
+          "blocks": [
+            { "text": "Klicke in der vollständigen Aufschlüsselung auf einen Wert, um deinen Build plus deine Buffs mit jeder einzelnen Quelle zu sehen." }
+          ]
+        }
+      }
+    },
+    "echo-presets": {
+      "title": "So funktionieren Vorlagen",
+      "summary": "Speichere Gruppen von Echos und wechsle zwischen ihnen.",
+      "action": "Deine Echos öffnen",
+      "sections": {
+        "what": {
+          "heading": "Was eine Vorlage ist",
+          "blocks": [
+            { "text": "Eine Vorlage ist eine Gruppe von Verweisen auf Echos in deinem Inventar. Die Werte eines Echos bleiben beim Echo. Änderst du also seine Nebenwerte, ändern sich alle Vorlagen mit, die es verwenden." },
+            { "text": "**Zwei Vorlagen mit denselben Echos sind Kopien.** Speicherst du eine Vorlage, änderst die Nebenwerte eines Echos und speicherst dann eine zweite Vorlage mit denselben Echos, ändert ein Wechsel zwischen ihnen deinen Build nicht." }
+          ]
+        },
+        "save": {
+          "heading": "Eine Vorlage speichern",
+          "blocks": [
+            {
+              "items": [
+                { "title": "Rüste deine Echos aus", "text": "Importiere sie, nimm sie aus deinem Inventar oder erstelle neue." },
+                { "title": "Öffne das Vorlagen-Menü", "text": "Wähle **Aktuelle Echos als Vorlage speichern** und gib ihr einen Namen. Echos, die noch nicht im Inventar sind, werden dort gespeichert." },
+                { "title": "Überall nutzen", "text": "Eine Vorlage funktioniert bei jedem Charakter, so oft du willst." }
+              ]
+            },
+            { "text": "Entfernst oder ersetzt du ein Echo, während eine Vorlage angewendet ist, zeigt der Vorlagen-Knopf einen Punkt. In seinem Menü kannst du die Vorlage aktualisieren, die Echos als neue Vorlage speichern oder zur Vorlage zurückkehren." }
+          ]
+        },
+        "use": {
+          "heading": "Eine Vorlage nutzen",
+          "blocks": [
+            { "text": "Öffne das Vorlagen-Menü und wähle **Alle Vorlagen ansehen**. **Meine Vorlagen** sind die, die du gespeichert hast, und **Theorycrafter-Builds** sind empfohlene Builds für diesen Charakter. Wähle **Vorlage anwenden**, um deinen Charakter zu aktualisieren." },
+            { "text": "Theorycrafter-Builds verwenden keine Echos aus deinem Inventar, aber du kannst sie über das Vorlagen-Menü in deine Vorlagen speichern." }
+          ]
+        }
+      }
+    },
+    "rotations": {
+      "title": "Eine Rotation bauen",
+      "summary": "Bewerte eine ganze Folge von Angriffen, nicht nur einen Treffer.",
+      "action": "Rotationen öffnen",
+      "sections": {
+        "start": {
+          "heading": "Eine Rotation beginnen",
+          "blocks": [
+            {
+              "items": [
+                { "title": "Erstellen", "text": "Beginne mit einer leeren Rotation und füge deine Angriffe der Reihe nach hinzu." },
+                { "title": "Vorlagen anzeigen", "text": "Im **...**-Menü. Starte mit einer Rotation für diesen Charakter und passe sie an." },
+                { "title": "Importieren", "text": "Im **...**-Menü. Hole dir eine Rotation, die jemand geteilt hat." }
+              ]
+            },
+            {}
+          ]
+        },
+        "tune": {
+          "heading": "An deine Spielweise anpassen",
+          "blocks": [
+            {
+              "items": [
+                { "title": "Aktionen", "text": "Jede Aktion ist ein Angriff und wie oft er genutzt wird. Nutze **Aktion hinzufügen**, tippe den Namen einer Aktion ein oder nutze **Ganze Rotation einfügen**." },
+                { "title": "Buffs pro Aktion", "text": "**⚙ Buffs verwalten** ändert die Buffs für eine einzelne Aktion, etwa einen Buff, der nur einen Teil der Rotation hält." },
+                { "title": "Timing", "text": "Der Frame-Chip jeder Aktion zeigt, wie lange sie dauert. Klicke darauf, um festzulegen, wie die Aktion endet (Abbruch, Ausweichen, Sprung oder Wechsel); Dauer und DPS der Rotation passen sich an." },
+                { "title": "Dauer", "text": "Optional. Gib in Sekunden ein, wie lange die Rotation dauert, um zusätzlich eine DPS nach deinem eigenen Timing zu bekommen." }
+              ]
+            },
+            { "text": "Du kannst den [Optimierer](/info/guides/best-loadout) auch auf eine Rotation ansetzen, damit er die besten Echos für die ganze Folge findet." }
+          ]
+        }
+      }
+    },
+    "team-rotations": {
+      "title": "Team-Rotationen",
+      "summary": "Verkette die Aktionen von bis zu 3 Charakteren und sieh die Team-Summe.",
+      "action": "Teams öffnen",
+      "sections": {
+        "start": {
+          "heading": "Ein Team einrichten",
+          "blocks": [
+            { "text": "**Richte zuerst jeden Charakter ein.** Ein Team nutzt den Build jedes Charakters aus dem Rechner." },
+            {
+              "items": [
+                { "title": "Ein Team erstellen", "text": "Wähle **Neues Team** oder **Vorlagen anzeigen** im **...**-Menü, um mit einem fertigen Team zu starten." },
+                { "title": "Bis zu 3 Charaktere wählen", "text": "**Charakter anpassen** bringt dich zu diesem Charakter im Rechner, wenn du seinen Build ändern musst." },
+                { "title": "Aktionen hinzufügen", "text": "Wähle für jede Aktion, wer sie ausführt, und füge sie hinzu, oder nutze **Rotation importieren**, um eine gespeicherte oder vorgefertigte Rotation eines Charakters zu holen." },
+                { "title": "Das Timing prüfen", "text": "Dauer und DPS des Teams kommen aus den Frame-Daten jeder Aktion. Lege am Frame-Chip fest, wie eine Aktion endet, oder gib zum Vergleich deine eigene Dauer ein." }
+              ]
+            },
+            {}
+          ]
+        }
+      }
+    },
+    "build-card": {
+      "title": "Eine Build-Karte erstellen",
+      "summary": "Mach aus deinem Build ein Bild zum Teilen.",
+      "action": "Build-Karte öffnen",
+      "sections": {
+        "make": {
+          "heading": "Deine Karte erstellen",
+          "blocks": [
+            {},
+            {
+              "items": [
+                { "title": "Den Build fertigstellen", "text": "Die Karte zeigt den Build deines Charakters, also richte zuerst Waffe und Echos ein." },
+                { "title": "Ein Layout wählen", "text": "Nutze die **Kartenlayout**-Knöpfe über der Karte. **Spalten** stellt Bild, Werte und Echos nebeneinander. **Held** zeigt ein großes Bild mit deinen Echos in einer Reihe. **Schaufenster** füllt die Karte mit dem Bild und zeigt alle Werte in einem Feld." },
+                { "title": "Anpassen", "text": "Öffne **Anpassen**, um Benutzernamen und UID hinzuzufügen, Charakterbild und Hintergrund zu wählen oder eigene hochzuladen. Jeder Charakter behält seinen eigenen Hintergrund. Der Deckkraft-Regler blendet einen zu unruhigen Hintergrund ab. Du kannst auch eine Hauptfarbe wählen." },
+                { "title": "Teilen", "text": "Wähle **In die Zwischenablage kopieren** oder **Herunterladen**." }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "best-loadout": {
+      "title": "Deine beste Kombination finden",
+      "summary": "Starte den Optimierer und rüste das Ergebnis aus.",
+      "action": "Optimierer öffnen",
+      "sections": {
+        "before": {
+          "heading": "Bevor du anfängst",
+          "blocks": [
+            { "text": "**Er durchsucht nur dein Inventar.** Ist dein Inventar leer, [importiere zuerst deine Echos](/scanners). Richte dann Kreislauf, Waffe und Buffs deines Charakters wie gewohnt ein, denn die Suche bewertet Kombinationen damit." }
+          ]
+        },
+        "set-up": {
+          "heading": "Die Suche einrichten",
+          "blocks": [
+            {},
+            {
+              "items": [
+                { "title": "Zulässige Echo-Sets", "text": "Nur Echos aus den gewählten Sets werden berücksichtigt." },
+                { "title": "Haupt-Echo", "text": "Jede Kombination wird um eines davon in Slot eins gebaut." },
+                { "title": "Optimieren auf", "text": "Ein einzelner Angriff, eine ganze Rotation oder ein reiner Wert, dann normaler, durchschnittlicher oder kritischer Schaden." },
+                { "title": "Mindestwerte", "text": "Optional. Jedes Ergebnis muss [alle davon erfüllen](/info/guides/minimum-stats)." },
+                { "title": "Optimierer starten", "text": "Die Checkliste daneben zeigt, was noch fehlt." }
+              ]
+            },
+            { "text": "Darunter listet **Echo-Buffs** deine Set-Boni und Haupt-Echo-Buffs auf. Jeder folgt deiner Einstellung im Rechner, bis du ihn hier änderst." }
+          ]
+        },
+        "results": {
+          "heading": "Die Ergebnisse lesen",
+          "blocks": [
+            {},
+            {
+              "items": [
+                { "title": "Top-5-Kombinationen", "text": "Die beste zuerst. Wähle eine, um ihre Echos unten zu sehen." },
+                { "title": "Das Plus", "text": "Um wie viel sie das schlägt, was du gerade trägst." },
+                { "title": "Kombination ausrüsten", "text": "Legt diese fünf Echos deinem Charakter an." }
+              ]
+            }
+          ]
+        },
+        "slow": {
+          "heading": "Wenn es langsam ist",
+          "blocks": [
+            { "text": "Mehr Sets und Haupt-Echos bedeuten viel mehr Kombinationen, also wähle weniger Sets, um die Suche zu verkleinern. **Anzahl der Worker** unter Erweiterte Einstellungen nutzt mehr CPU, Speicher und Akku, aber mehr als die Kernzahl deines Geräts hilft meist nicht." }
+          ]
+        }
+      }
+    },
+    "minimum-stats": {
+      "title": "Mindestwerte nutzen",
+      "summary": "Lass den Optimierer die Werte halten, ohne die dein Build nicht auskommt.",
+      "action": "Optimierer öffnen",
+      "sections": {
+        "what": {
+          "heading": "Was sie tun",
+          "blocks": [
+            { "text": "Jede Kombination in den Ergebnissen muss **alle** Mindestwerte erreichen oder übertreffen, die du hinzufügst, etwa Energieregeneration 120 und ANG 2500. Eine Kombination, die einen verfehlt, fliegt raus, egal wie viel Schaden sie macht." },
+            { "text": "Nutze sie für das, worauf deine Rotation angewiesen ist, etwa genug Energieregeneration, damit deine Befreiung bereit ist. Lass sie weg, wenn du keine Untergrenzen brauchst." },
+            { "text": "**Keine Ergebnisse?** Deine Mindestwerte sind vielleicht zu hoch für dein Inventar. Entferne einen und starte erneut." }
+          ]
+        }
+      }
+    },
+    "tuning-planner": {
+      "title": "Den Tuning-Planer lesen",
+      "summary": "Finde heraus, wie viele Echos es braucht, bis du die gewünschten Werte rollst.",
+      "action": "Tuning-Planer öffnen",
+      "sections": {
+        "use": {
+          "heading": "Ziel setzen und Chancen lesen",
+          "blocks": [
+            {},
+            {
+              "items": [
+                { "title": "Nebenwerte wählen", "text": "Wähle bis zu 5 oder starte mit einer Vorlage wie **Doppel-Krit**." },
+                { "title": "Den niedrigsten Roll festlegen, den du akzeptierst", "text": "Jede Option zeigt, wie oft ein Roll ausreicht." },
+                { "title": "Die Chance lesen", "text": "**Chance pro frischem Echo** ist, wie oft ein +0-Echo dein Ziel erreicht." },
+                { "title": "Das Farmen planen", "text": "**Wenn ich so viele Echos farme** zeigt die Chance, dass mindestens eines trifft." }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "scan-echoes": {
+      "title": "Deine Echos aus dem Spiel scannen",
+      "summary": "Klicke im Spiel durch deine Echos oder nimm es auf, und lass die App sie lesen.",
+      "action": "Scanner öffnen",
+      "sections": {
+        "share": {
+          "heading": "Deinen Bildschirm teilen",
+          "blocks": [
+            { "text": "Der Scanner beobachtet dein Spielfenster, während du durch deine Echos klickst, liest jedes einzelne und gibt dir eine Liste zum Prüfen, bevor etwas gespeichert wird. Das dauert etwa 2 Sekunden pro Echo." },
+            {
+              "items": [
+                {
+                  "title": "Bevor du anfängst",
+                  "points": [
+                    "Nutze **Chrome oder Edge** am Computer, mit dem Spiel auf **Englisch** (English).",
+                    "Spiele im Vollbild oder im Fenster, bei jeder Auflösung im Format **16:10 oder 16:9** (z. B. 2560×1600 oder 1920×1080). Ultrawide wird noch nicht unterstützt."
+                  ]
+                },
+                {
+                  "title": "Im Spiel: deine Echos öffnen",
+                  "points": [
+                    "Öffne **Backpack → Echoes** (den Echo-Management-Bildschirm).",
+                    "Klicke auf das erste Echo, das gescannt werden soll, damit seine Details rechts erscheinen."
+                  ]
+                },
+                {
+                  "title": "In der App: Teilen starten",
+                  "points": [
+                    "Klicke im Scanner auf **Bildschirm teilen (live)**.",
+                    "Wähle in der Auswahl des Browsers den Reiter **Fenster** und dann **Wuthering Waves**, nicht deinen ganzen Bildschirm."
+                  ]
+                },
+                {
+                  "title": "Zurück im Spiel: klicken, warten, klicken",
+                  "points": [
+                    "**Echo anklicken → etwa 2 Sekunden warten → das nächste anklicken.** Wiederhole das für jedes gewünschte Echo.",
+                    "Lass das Detailfeld vollständig sichtbar. Lass keinen Tooltip und kein Menü darüber.",
+                    "Schneller klicken kann Echos überspringen. Wird eines übersprungen, klicke einfach zurück darauf."
+                  ]
+                },
+                {
+                  "title": "Scan stoppen",
+                  "points": [
+                    "Wechsle zurück zur App und klicke auf **Scan stoppen**. Was noch gelesen wird, läuft von selbst zu Ende."
+                  ]
+                },
+                {
+                  "title": "Die Ergebnisse prüfen",
+                  "points": [
+                    "Die Liste öffnet mit **Zu prüfen**: nur die Echos, bei denen sich der Scanner nicht sicher war.",
+                    "Vergleiche jedes mit seiner **Spielaufnahme**. Passt es, klicke auf **Sieht richtig aus**. Wenn nicht, klicke auf **Bearbeiten**, um es zu korrigieren (die Aufnahme wird auch im Editor gezeigt).",
+                    "**Unbekanntes Echo** heißt, dass der Name nicht erkannt wurde. Wähle das Echo unter Bearbeiten oder entferne es.",
+                    "Jedes Echo ist in der Reihenfolge nummeriert, in der du es angeklickt hast, damit du es bei Bedarf im Spiel findest."
+                  ]
+                },
+                {
+                  "title": "Speichern",
+                  "points": [
+                    "Der Speichern-Knopf sagt genau, was passiert. Echos, die schon in deinem Inventar sind, bleiben im nächsten Schritt abgewählt, damit du sie nicht versehentlich doppelt speicherst."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "recording": {
+          "heading": "Stattdessen eine Aufnahme nutzen",
+          "blocks": [
+            {
+              "items": [
+                "Nimm dich mit OBS, GeForce Experience oder Ähnlichem dabei auf, wie du auf dieselbe Weise durch die Echos klickst (klicken, etwa 2 Sekunden warten, das nächste klicken).",
+                "Wähle **Video hochladen**, ziehe Anfang und Ende hinter alle Menüs und behalte die voreingestellten 4 Bilder/Sek.",
+                "Das Video bleibt auf deinem Gerät. Es wird nie hochgeladen."
+              ]
+            }
+          ]
+        },
+        "tips": {
+          "heading": "Tipps",
+          "blocks": [
+            {
+              "items": [
+                "Jede Sortierung im Spiel funktioniert.",
+                "Dasselbe Echo zweimal anzuklicken ist kein Problem. Wiederholungen werden zusammengeführt.",
+                "Neu erhaltene Echos ohne gewählten Hauptwert werden übersprungen.",
+                "Schalte **Bei jeder Aufnahme piepen** ein, um zu hören, wann ein Echo gelesen wurde, damit du weißt, dass du das nächste anklicken kannst."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "discord-build-card": {
+      "title": "Eine Discord-Build-Karte importieren",
+      "summary": "Lies die Echos eines Charakters aus dem Bild, das Kuros Discord-Bot erstellt.",
+      "action": "Eine Build-Karte importieren",
+      "sections": {
+        "how": {
+          "heading": "Die Karte hereinholen",
+          "blocks": [
+            {
+              "items": [
+                { "title": "Die Karte erstellen", "text": "Führe im Wuthering-Waves-Discord (oder unserem) einmal **/bind** aus, dann **/create**." },
+                { "title": "Das Original speichern", "text": "Lade das Bild des Bots unverändert herunter. Weitergeteilte Kopien verlieren Qualität und werden schlechter gelesen." },
+                { "title": "Hier hochladen", "text": "Öffne **Echos importieren** in deinem Inventar, füge das Bild hinzu und prüfe, was gelesen wurde." }
+              ]
+            }
+          ]
+        },
+        "tips": {
+          "heading": "Tipps",
+          "blocks": [
+            {
+              "items": [
+                "Führe im WuWa-Discord (oder unserem) einmal /bind aus, dann /create, um das Bild zu erstellen. Der Bot stammt von Kuro, dein Konto ist also sicher.",
+                "Nutze das Originalbild des Bots. Erneut hochgeladene Bilder über Discord, Reddit usw. verlieren Qualität und erschweren das Lesen.",
+                "Das Lesen dauert einen Moment und ist nicht perfekt. Prüfe die Ergebnisse danach.",
+                "Vorerst nur auf Englisch."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "echo-ratings": {
+      "title": "So funktionieren Echo-Noten",
+      "summary": "Was Echo-Bewertung und Nebenwert-Wertung messen, mit Rechenbeispiel.",
+      "action": "Ein Echo bewerten",
+      "sections": {
+        "points": {
+          "heading": "So funktionieren Punkte",
+          "blocks": [
+            { "text": "Jeder Nebenwert kann einen von mehreren möglichen Werten rollen. Ein höherer Roll bringt mehr Punkte, von 1 (der schlechteste mögliche Roll) bis 8 (der beste). Die meisten Nebenwerte haben 8 mögliche Rolls. Zwei davon, flacher ANG und flache VTD, haben nur 4." },
+            { "text": "Ein voll aufgedecktes Echo hat 5 Nebenwerte. Zusammen ergeben ihre Punkte eine Summe zwischen 5 (schlechtestmöglich) und 40 (bestmöglich)." }
+          ]
+        },
+        "echo-rating": {
+          "heading": "Echo-Bewertung (E bis SSS)",
+          "blocks": [
+            { "text": "Das ist die Buchstabennote, die überall bei jedem Echo steht: im Inventar, in Echo-Browsern, auf Build-Karten und in Optimierer-Ergebnissen. Sie ist einfach die Punktesumme als Note. Alle Stufen siehst du unter [CV & Echo-Bewertung](/info/cv-echo-rating)." },
+            { "text": "Standardmäßig zählt jeder Nebenwert gleich. Klicke auf **Gewichtung anpassen**, wenn du der App sagen willst, welche Nebenwerte dir am wichtigsten sind. Die Note nutzt so oder so dieselbe Skala von E bis SSS." }
+          ]
+        },
+        "substat-score": {
+          "heading": "Nebenwert-Wertung (0 % bis 100 %)",
+          "blocks": [
+            { "text": "Diese Wertung ist anders: Statt das Echo für sich zu bewerten, bewertet sie, wie gut das Echo für einen bestimmten Charakter ist. Du siehst sie überall, wo ein Echo an einen Charakter gebunden ist, etwa bei einem ausgerüsteten Echo oder auf einer Build-Karte." },
+            { "text": "Sie nutzt die eigenen Nebenwert-Prioritäten dieses Charakters und vergleicht das Echo mit dem bestmöglichen Echo für diesen Charakter, nicht nur mit sich selbst. Fehlt einem Echo also ein Nebenwert, den der Charakter unbedingt will, zählt das gegen es, selbst wenn jeder vorhandene Nebenwert perfekt gerollt hat." }
+          ]
+        },
+        "example": {
+          "heading": "Rechenbeispiel",
+          "blocks": [
+            { "text": "Angenommen, die Prioritäten eines Charakters sind Krit. Rate (höchste), Krit. SCH (höchste), ANG% (mittel) und Resonanzbefreiungs-SCH-Bonus (niedriger). Hier ist ein Echo mit diesen 5 Nebenwerten:" },
+            {
+              "items": [
+                { "title": "Krit. SCH 15 %", "text": "Ein ordentlicher Roll, 3 von 8 Punkten wert." },
+                { "title": "ANG% 8,6 %", "text": "4 von 8 Punkten." },
+                { "title": "Energieregeneration 10 %", "text": "Keine Priorität für diesen Charakter, also 0 Punkte." },
+                { "title": "Resonanzbefreiungs-SCH-Bonus 10,9 %", "text": "Ein starker Roll, 7 von 8 Punkten wert." },
+                { "title": "Resonanzskill-SCH-Bonus 11,6 %", "text": "Keine Priorität für diesen Charakter, also 0 Punkte." }
+              ]
+            },
+            { "text": "Beachte, dass dieses Echo gar keine Krit. Rate hat, obwohl sie die höchste Priorität dieses Charakters ist. Das ist eine echte Schwäche, und die Wertung zeigt sie: Das Echo bekommt nur auf 3 seiner 5 Nebenwerte Punkte und wird mit dem idealen Echo dieses Charakters verglichen, das auch gut auf Krit. Rate rollen würde. Alles zusammen erreicht dieses Echo etwa 32 %, also C." }
+          ]
+        },
+        "priorities": {
+          "heading": "Prioritäten festlegen",
+          "blocks": [
+            { "text": "Manche Charaktere kommen mit voreingestellten Prioritäten. Andere starten ohne, sodass jeder Nebenwert gleich zählt, bis du sie anpasst. Klicke auf dem Echo-Bildschirm eines Charakters auf **Gewichtung anpassen**, um seine eigenen Prioritäten festzulegen." },
+            { "text": "Flacher ANG und flache VTD haben nur 4 statt 8 mögliche Rolls. Flache LP hat wie ein Prozent-Nebenwert alle 8. Die Wertung berücksichtigt das automatisch, sodass ein Nebenwert mit weniger möglichen Rolls einen mit mehr nicht allein durch sein Vorhandensein übertrifft." },
+            { "text": "**Ein Sternchen nach der Note** (*) bedeutet, dass das Echo weniger als 5 aufgedeckte Nebenwerte hat. Die Wertung ist vorläufig und ändert sich wahrscheinlich, wenn das Echo aufsteigt und den Rest aufdeckt." }
+          ]
+        }
+      }
+    },
+    "convene-odds": {
+      "title": "So werden die Gacha-Chancen berechnet",
+      "summary": "Die Raten und die Pity-Kurve hinter dem Gacha-Simulator.",
+      "action": "Gacha öffnen",
+      "sections": {
+        "rates": {
+          "heading": "Die verwendeten Raten",
+          "blocks": [
+            { "text": "**Charakter** (Banner-Resonator): 50/50 auf den 5★ mit erhöhter Rate; verlierst du, ist der nächste 5★ garantiert. Die 5★-Pity-Kurve unten stammt aus einer großen Auswertung von Spielerzügen (nicht aus Kuros Servercode): ~1,848 % der Züge sind 5★ (~54,1 Züge bis zu irgendeinem 5★), ~81,15 Züge bis zum Banner-5★; die veröffentlichten Raten sind ~1,8 % für 5★ und ~12 % für 4★." },
+            { "text": "**Waffe** (Banner-Waffe): dieselbe 5★-Kurve wie bei anderen Bannern außer dem Anfängerbanner; jeder 5★ ist die Bannerwaffe (100 %). Regeln für 4★-Bannerwaffen werden hier nicht abgebildet." }
+          ]
+        },
+        "curve": {
+          "heading": "Die 5★-Pity-Kurve",
+          "blocks": [
+            {
+              "items": [
+                "Konstant 0,8 % bei Zug 1–65",
+                "+4 % pro Zug bei 66–70",
+                "+8 % pro Zug bei 71–75",
+                "+10 % pro Zug bei 76–78",
+                "100 % bei Zug 79"
+              ]
+            },
+            { "text": "Die Züge zählen ab dem letzten 5★. Die 4★-Garantie nach neun 3★-Zügen in Folge (der Zähler setzt bei jedem 4★ oder 5★ zurück) ist weggelassen: 5★ wird zuerst ermittelt, sie ändert also nichts an der Anzahl deiner 5★." }
+          ]
+        }
+      }
+    }
+  }
+}

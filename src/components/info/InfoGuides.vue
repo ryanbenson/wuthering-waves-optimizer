@@ -1,22 +1,29 @@
 <template>
   <div class="flex flex-col gap-10" data-test-guides-hub>
     <header class="flex flex-col gap-3 max-w-2xl">
-      <h1 class="text-3xl sm:text-4xl font-extrabold text-base-content">Guides</h1>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-base-content">{{ t("guides.hub.title") }}</h1>
       <label class="form-control">
-        <span class="label-text pb-1.5">Search every guide</span>
+        <span class="label-text pb-1.5">{{ t("guides.hub.searchLabel") }}</span>
         <input
           v-model="query"
           type="search"
           class="input input-bordered w-full"
-          placeholder="Try &quot;Wavescan&quot; or &quot;minimum stats&quot;"
+          :placeholder="t('guides.hub.searchPlaceholder')"
           data-test-guides-search />
       </label>
     </header>
 
     <section v-if="isSearching" class="flex flex-col gap-2 max-w-3xl" aria-live="polite">
       <p v-if="!results.length" class="leading-relaxed" data-test-guides-no-results>
-        No guides match “{{ query.trim() }}”. Try another word, or
-        <a href="https://discord.gg/pDKjxNjJWW" target="_blank" rel="noopener noreferrer" class="link link-primary">ask in the Discord</a>.
+        <template v-for="(part, i) in noResultsParts" :key="i">
+          <a
+            v-if="part.slot === 'discord'"
+            href="https://discord.gg/pDKjxNjJWW"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link link-primary">{{ t("guides.hub.askDiscord") }}</a>
+          <template v-else>{{ part.text }}</template>
+        </template>
       </p>
       <RouterLink
         v-for="entry in results"
@@ -34,9 +41,9 @@
 
     <template v-else>
       <section class="flex flex-col gap-4">
-        <h2 class="text-2xl font-bold">New here? Start with these three</h2>
+        <h2 class="text-2xl font-bold">{{ t("guides.hub.startTitle") }}</h2>
         <ol class="grid gap-4 md:grid-cols-3 list-none m-0 p-0" data-test-guides-start-path>
-          <li v-for="(step, index) in GUIDE_START_PATH" :key="step.to" class="min-w-0">
+          <li v-for="(step, index) in startPath" :key="step.to" class="min-w-0">
             <RouterLink
               :to="step.to"
               class="guides__entry flex flex-col h-full bg-base-200 text-base-content/80 rounded-2xl overflow-hidden border border-base-content/10 hover:border-primary/60 transition-colors">
@@ -86,13 +93,10 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
 import { useDocumentTitle } from "../../composables/useDocumentTitle";
-import {
-  GUIDE_CATEGORIES,
-  GUIDE_HUB_ENTRIES,
-  GUIDE_START_PATH,
-  searchGuideEntries,
-} from "../../content/guides";
 import { guideImageUrl } from "../../content/guides/images";
+import { useGuideText } from "../../i18n/guides";
+import { useUiText } from "../../i18n/ui";
+import { messageParts } from "../../i18n/ui/messageParts";
 import GuideChevron from "../guides/GuideChevron.vue";
 
 useDocumentTitle(
@@ -100,13 +104,22 @@ useDocumentTitle(
   "Step-by-step guides for the Wuthering Waves Calculator & Optimizer: scan your echoes, set up a character, find your best loadout, and understand the numbers.",
 );
 
+const { t } = useUiText();
+// The guides in the chosen language (#784); search finds that language or English.
+const { hubEntries, startPath, categories: guideCategories, search } = useGuideText();
+
 const query = ref("");
 const isSearching = computed(() => query.value.trim().length > 0);
-const results = computed(() => searchGuideEntries(query.value));
-const categories = GUIDE_CATEGORIES.map((category) => ({
-  ...category,
-  entries: GUIDE_HUB_ENTRIES.filter((entry) => entry.category === category.id),
-}));
+const results = computed(() => search(query.value));
+const categories = computed(() =>
+  guideCategories.value.map((category) => ({
+    ...category,
+    entries: hubEntries.value.filter((entry) => entry.category === category.id),
+  })),
+);
+const noResultsParts = computed(() =>
+  messageParts((values) => t("guides.hub.noResults", values), ["discord"], { query: query.value.trim() }),
+);
 </script>
 
 <style scoped>

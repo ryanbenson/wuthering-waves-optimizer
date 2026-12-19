@@ -1,0 +1,48 @@
+{
+  "lead": "{title}.",
+  "hub": {
+    "title": "Guías",
+    "searchLabel": "Buscar en todas las guías",
+    "searchPlaceholder": "Prueba «Wavescan» o «estadísticas mínimas»",
+    "noResults": "Ninguna guía coincide con «{query}». Prueba otra palabra o {discord}.",
+    "askDiscord": "pregunta en el Discord",
+    "startTitle": "¿Eres nuevo? Empieza por estas tres"
+  },
+  "article": {
+    "back": "← Volver a las guías",
+    "notFoundTitle": "No encontramos esa guía",
+    "notFound": "Puede que se haya movido. {link}.",
+    "seeAll": "Ver todas las guías"
+  },
+  "drawer": {
+    "close": "Cerrar la guía",
+    "full": "Abrir la guía completa",
+    "all": "Todas las guías"
+  },
+  "optimizer": {
+    "title": "Guía del optimizador",
+    "intro": "¡Una guía rápida para entender cómo funciona el optimizador y sacarle el máximo partido!",
+    "importantLabel": "Es importante saber:",
+    "inventory": "El optimizador trabaja con tu inventario de ecos, así que necesitas importar tus ecos para que funcione.",
+    "classicBonuses": "Si no tienes activadas las bonificaciones del conjunto o del eco principal en tu pantalla de Ecos, esto no las activará por ti. Tienes que activarlas; si no, puede que veas una diferencia entre la combinación y lo que muestra el panel derecho después de equiparla.",
+    "classicSoon": "Pronto será compatible.",
+    "slow": "Más conjuntos de ecos y ecos principales significan muchas más combinaciones que revisar. {slow}, intenta reducir cuántas combinaciones procesa, por ejemplo eligiendo menos conjuntos.",
+    "slowStrong": "Si una búsqueda va lenta",
+    "howLabel": "Funciona así de fácil:",
+    "stepCharacter": "Configuras tu personaje como siempre: circuito, arma, buffs, mejoras de equipo, etc.",
+    "stepSettings": "Configuras el optimizador: eliges conjuntos de ecos, ecos principales y tu objetivo.",
+    "minimum": "Si quieres, fija {minimum}. Cada combinación resultante debe alcanzar o superar {all} los valores que añadas (por ejemplo, Regen. de energía 120 y ATQ 2500). Omítelo si no necesitas ningún mínimo.",
+    "minimumStrong": "estadísticas mínimas",
+    "minimumAll": "todos",
+    "run": "Haz clic en {button} y revisará todos los ecos de tu inventario que cumplan tus criterios, encontrará todas las combinaciones posibles y calculará las mejores para tu objetivo.",
+    "optimizeClassic": "Optimizar",
+    "stepResults": "Te mostrará las 5 mejores combinaciones para que las revises y equipes la que quieras.",
+    "example": "Ejemplo:",
+    "imageSetup": "Configuración del optimizador",
+    "imageResults": "Resultados de la optimización",
+    "fillingTitle": "Llenar tu inventario",
+    "filling": "No tienes que escribir tus ecos a mano. Mira los {scanners} para ver las cuatro formas de traerlos del juego, o añade ecos a mano desde tu inventario.",
+    "scannersLink": "escáneres",
+    "fullGuide": "Lee la guía completa con imágenes actuales"
+  }
+}

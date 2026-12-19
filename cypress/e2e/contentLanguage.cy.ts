@@ -572,6 +572,21 @@ describe("Languages", () => {
     cy.contains("各段階の確率").should("be.visible");
   });
 
+  it("shows the guides in Japanese", () => {
+    visit("/info/guides", { config: { language: "ja" }, labs: {} });
+    cy.get("[data-test-guides-hub]").should("contain.text", "はじめての方はこの3つから");
+    cy.get('[data-test-guides-category="optimize"]').should("contain.text", "最適化");
+    cy.get("[data-test-guides-search]").type("ワーカー");
+    cy.get("[data-test-guides-result]").should("have.length.at.least", 1);
+    cy.get("[data-test-guides-search]").clear().type("minimum stats");
+    cy.get("[data-test-guides-result]").should("have.length.at.least", 1);
+
+    visit("/info/guides/best-loadout", { config: { language: "ja" }, labs: {} });
+    cy.get("[data-test-guide-article]").should("contain.text", "最適な組み合わせを探す");
+    cy.get("[data-test-guide-all]").should("contain.text", "ガイド一覧に戻る");
+    cy.title().should("contain", "Find your best loadout");
+  });
+
   it("keeps the Echoes screen English with English chosen", () => {
     visit("/", { config: { language: "en" }, labs: {} });
     cy.selectWorkspaceCharacter("Carlotta");
