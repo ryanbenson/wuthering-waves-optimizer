@@ -46,6 +46,7 @@
   "substatsLocked": "副词条已锁定：解锁后可编辑",
   "rank": "品质",
   "rankN": "品质{n}",
+  "autosaveNotice": "每次选择词条时都会自动保存。",
   "lockedNotice": "此声骸已锁定，解锁后才能修改词条。",
   "costSetBy": "由所选声骸决定",
   "cost": "COST",

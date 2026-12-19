@@ -46,6 +46,7 @@
   "substatsLocked": "Nebenwerte gesperrt: zum Bearbeiten entsperren",
   "rank": "Rang",
   "rankN": "Rang {n}",
+  "autosaveNotice": "Deine Werte werden bei der Auswahl automatisch gespeichert.",
   "lockedNotice": "Dieses Echo ist gesperrt. Entsperre es, um seine Werte zu ändern.",
   "costSetBy": "Hängt vom gewählten Echo ab",
   "cost": "Kosten",

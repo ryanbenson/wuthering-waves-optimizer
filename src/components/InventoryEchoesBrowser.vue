@@ -1,12 +1,16 @@
 <template>
   <InventoryEchoEditPanel
     v-if="isLiveResultBarEnabled"
-    ref="inventoryEchoEditRef"></InventoryEchoEditPanel>
+    ref="inventoryEchoEditRef"
+    :is-creating="isCreatingEcho" />
   <EchoOddsDialog
     v-if="isLiveResultBarEnabled"
     ref="oddsDialogRef"
     :target="{ context: 'inventory', echoId: oddsEchoId }" />
-  <InventoryEchoEdit v-else ref="inventoryEchoEditRef"></InventoryEchoEdit>
+  <InventoryEchoEdit
+    v-else
+    ref="inventoryEchoEditRef"
+    :is-creating="isCreatingEcho" />
   <CalculatorEchoImporter
     ref="echoesImporter"
     inventory-only></CalculatorEchoImporter>
@@ -843,6 +847,7 @@ const {
   bulkSetFavorite,
 } = useEchoInventory();
 
+const isCreatingEcho = ref(false);
 const inventoryEchoEditRef = ref<
   | InstanceType<typeof InventoryEchoEdit>
   | InstanceType<typeof InventoryEchoEditPanel>
@@ -1163,7 +1168,8 @@ function echoCardBinder(e: InventoryEchoRow) {
   };
 }
 
-function handleEditEcho(echoId: string) {
+function handleEditEcho(echoId: string, isCreating = false) {
+  isCreatingEcho.value = isCreating;
   inventoryEchoEditRef.value?.setEchoId(echoId);
   inventoryEchoEditRef.value?.handleOpenModal();
 }
@@ -1420,7 +1426,7 @@ async function createEcho() {
     echoSubStatsValue5: null,
   };
   await saveEcho(echoData);
-  handleEditEcho(echoId);
+  handleEditEcho(echoId, true);
 }
 
 function handleOpenEchoesImporter() {

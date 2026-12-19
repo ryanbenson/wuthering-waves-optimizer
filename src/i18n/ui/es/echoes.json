@@ -46,6 +46,7 @@
   "substatsLocked": "Atributos secundarios bloqueados: desbloquea para editar",
   "rank": "Rango",
   "rankN": "Rango {n}",
+  "autosaveNotice": "Tus atributos se guardan automáticamente a medida que los seleccionas.",
   "lockedNotice": "Este eco está bloqueado. Desbloquéalo para cambiar sus atributos.",
   "costSetBy": "Depende del eco elegido",
   "cost": "Coste",

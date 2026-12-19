@@ -46,6 +46,7 @@
   "substatsLocked": "Substats locked — unlock to edit",
   "rank": "Rank",
   "rankN": "Rank {n}",
+  "autosaveNotice": "Your stats are saved automatically as you select them.",
   "lockedNotice": "This echo is locked — unlock it to change its stats.",
   "costSetBy": "Set by which echo you picked",
   "cost": "Cost",

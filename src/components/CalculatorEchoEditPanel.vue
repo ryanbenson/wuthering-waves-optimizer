@@ -21,6 +21,11 @@
         @open-echoes-browser="emit('open-echoes-browser')"
         @open-odds="oddsDialogRef?.open()" />
 
+      <p
+        v-if="context === 'inventory' && isCreating"
+        class="alert alert-info shrink-0 p-2 text-sm">
+        {{ t("echoes.autosaveNotice") }}
+      </p>
       <EchoEditFields :target="target" />
     </div>
   </template>
@@ -32,6 +37,7 @@
 
 <script setup lang="ts">
 import { computed, nextTick, onUnmounted, ref, watch } from "vue";
+import { useUiText } from "../i18n/ui";
 import type { EchoEditTarget } from "../composables/useEchoEditFields";
 import EchoEditFields from "./EchoEditFields.vue";
 import EchoEditHeader from "./EchoEditHeader.vue";
@@ -45,7 +51,10 @@ const props = defineProps<{
   character?: string;
   index?: number;
   isOpen: boolean;
+  isCreating?: boolean;
 }>();
+
+const { t } = useUiText();
 
 const emit = defineEmits<{
   close: [];
