@@ -3,6 +3,7 @@
     context="inventory"
     :echo-id="echoId"
     :is-open="isOpen"
+    :is-creating="isCreating"
     @close="handleClose"></CalculatorEchoEditPanel>
 </template>
 
@@ -16,6 +17,8 @@ import { ref } from "vue";
 import CalculatorEchoEditPanel from "./CalculatorEchoEditPanel.vue";
 
 defineOptions({ name: "InventoryEchoEditPanel" });
+
+defineProps<{ isCreating?: boolean }>();
 
 const echoId = ref<string | null>(null);
 const isOpen = ref(false);

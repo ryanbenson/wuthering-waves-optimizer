@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeEach } from "vitest";
 import { createPinia, setActivePinia } from "pinia";
-import { render, fireEvent } from "@testing-library/vue";
+import { render, fireEvent, within } from "@testing-library/vue";
 import InventoryEchoesBrowser from "../../src/components/InventoryEchoesBrowser.vue";
 import { createEmptyEchoSlot } from "../../src/echoes/echoLoadout";
 import { useInventoryStore } from "../../src/stores/inventory";
@@ -71,6 +71,32 @@ function renderBrowser(stubs: Record<string, unknown> = {}) {
     },
   });
 }
+
+describe("InventoryEchoesBrowser autosave notice", () => {
+  it.each(["newly added", "previously saved"])(
+    "clears the creation flag when editing a %s echo",
+    async (which) => {
+      setActivePinia(createPinia());
+      useSettingsStore().config = { useClassicUi: true };
+      const inventory = useInventoryStore();
+      inventory.echoes = [makeCompleteInventoryEcho("existing", ELITE_ECHO, 3, "EnergyRegen")];
+      const { container, getByText, findByText, queryByText } = renderBrowser({
+        InventoryEchoEdit: {
+          props: ["isCreating"],
+          methods: { setEchoId() {}, handleOpenModal() {} },
+          template: `<p v-if="isCreating">Autosave notice</p>`,
+        },
+      });
+
+      await fireEvent.click(getByText("Add echo"));
+      await findByText("Autosave notice");
+      const id = which === "newly added" ? inventory.echoes[1].echoId : "existing";
+      const card = container.querySelector<HTMLElement>(`[data-test-card][data-echo-id="${id}"]`)!;
+      await fireEvent.click(within(card).getByText("Edit"));
+      expect(queryByText("Autosave notice")).toBeNull();
+    },
+  );
+});
 
 describe("InventoryEchoesBrowser incomplete echoes filter", () => {
   let inventoryStore: ReturnType<typeof useInventoryStore>;

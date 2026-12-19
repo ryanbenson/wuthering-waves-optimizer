@@ -5,6 +5,9 @@
     :title="t('echoes.classic.editEcho')"
     box-class="max-w-2xl"
     :lazy="false">
+    <p v-if="isCreating" class="alert alert-info mb-3 p-2 text-sm">
+      {{ t("echoes.autosaveNotice") }}
+    </p>
     <div
       class="echo__selection flex flex-col w-full items-center gap-6 sm:flex-row sm:items-start">
       <div class="echo__item__img-actions flex flex-col gap-2 items-center shrink-0">
@@ -597,6 +600,8 @@ import AppRichSelect, {
 import { buildEchoSelectOptions } from "../utils/richSelectOptions";
 import { useEchoInventory } from "../composables/useEchoInventory";
 import { useEchoFinderFilters } from "../composables/useEchoFinderFilters";
+
+defineProps<{ isCreating?: boolean }>();
 
 const { t } = useUiText();
 

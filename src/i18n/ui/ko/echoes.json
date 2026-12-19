@@ -46,6 +46,7 @@
   "substatsLocked": "부 옵션 잠김: 편집하려면 잠금 해제",
   "rank": "등급",
   "rankN": "{n}등급",
+  "autosaveNotice": "옵션을 선택할 때마다 자동으로 저장됩니다.",
   "lockedNotice": "이 에코는 잠겨 있습니다. 옵션을 바꾸려면 잠금을 해제하세요.",
   "costSetBy": "선택한 에코에 따라 정해집니다",
   "cost": "코스트",

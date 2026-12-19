@@ -6,6 +6,7 @@ import { useCharacterStore } from "../../src/stores/character";
 import { useInventoryStore } from "../../src/stores/inventory";
 
 const CHARACTER = "TestChar";
+const AUTOSAVE_NOTICE = "Your stats are saved automatically as you select them.";
 
 function renderPanel(props: Record<string, unknown>) {
   return render(CalculatorEchoEditPanel, {
@@ -33,7 +34,10 @@ describe("CalculatorEchoEditPanel wiring", () => {
     characterStore.setCharacterData(CHARACTER, {
       echoes: { 0: { echo: "AeroDrake", type: 1, rank: "5", stat: "CritRate" } },
     });
-    const { container, getByText } = renderPanel({ context: "build", character: CHARACTER, index: 0 });
+    const { container, getByText, queryByText } = renderPanel({
+      context: "build", character: CHARACTER, index: 0, isCreating: true,
+    });
+    expect(queryByText(AUTOSAVE_NOTICE)).toBeNull();
 
     getByText("Aero Drake");
     expect(container.querySelector("[data-test-echo-edit-browse]")).not.toBeNull();
@@ -48,6 +52,18 @@ describe("CalculatorEchoEditPanel wiring", () => {
     getByText("Aero Drake");
     expect(container.querySelector("[data-test-echo-edit-browse]")).toBeNull();
     expect(container.querySelector('[data-test-echo-edit-rank="4"]')).not.toBeNull();
+  });
+
+  it("shows the autosave notice only while creating an inventory echo", async () => {
+    useInventoryStore().saveEcho({ echoId: "e1", echo: null, rank: 5, stat: null });
+    const { queryByText, rerender } = renderPanel({ context: "inventory", echoId: "e1" });
+    expect(queryByText(AUTOSAVE_NOTICE)).toBeNull();
+
+    await rerender({ isCreating: true });
+    expect(queryByText(AUTOSAVE_NOTICE)).not.toBeNull();
+
+    await rerender({ isCreating: false });
+    expect(queryByText(AUTOSAVE_NOTICE)).toBeNull();
   });
 
   it("clicking Find opens the extracted EchoPickerDialog", async () => {

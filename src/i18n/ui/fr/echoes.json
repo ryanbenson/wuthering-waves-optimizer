@@ -46,6 +46,7 @@
   "substatsLocked": "Stats secondaires verrouillées : déverrouille pour modifier",
   "rank": "Rang",
   "rankN": "Rang {n}",
+  "autosaveNotice": "Tes stats sont enregistrées automatiquement au fur et à mesure que tu les sélectionnes.",
   "lockedNotice": "Cet écho est verrouillé. Déverrouille-le pour changer ses stats.",
   "costSetBy": "Dépend de l'écho choisi",
   "cost": "Coût",
