@@ -4,7 +4,7 @@
   <div class="drawer drawer-end" data-test-guide-drawer-root>
     <input :id="DRAWER_ID" type="checkbox" class="drawer-toggle" :checked="isOpen" tabindex="-1" aria-hidden="true" @change="onToggle" />
     <div class="drawer-side" :class="{ 'z-[60]': isOpen }">
-      <label :for="DRAWER_ID" aria-label="Close guide" class="drawer-overlay" @click.prevent="closeGuide"></label>
+      <label :for="DRAWER_ID" :aria-label="t('guides.drawer.close')" class="drawer-overlay" @click.prevent="closeGuide"></label>
       <div
         v-if="guide"
         role="dialog"
@@ -19,7 +19,7 @@
             ref="closeButton"
             type="button"
             class="btn btn-sm btn-circle btn-ghost shrink-0"
-            aria-label="Close guide"
+            :aria-label="t('guides.drawer.close')"
             data-test-guide-drawer-close
             @click="closeGuide">
             ✕
@@ -29,9 +29,9 @@
         <GuideContent :sections="guide.sections" compact />
         <div class="mt-auto pt-4 border-t border-base-300 flex flex-col gap-2">
           <RouterLink :to="`/info/guides/${guide.slug}`" class="btn btn-outline" data-test-guide-drawer-full>
-            Open the full guide
+            {{ t("guides.drawer.full") }}
           </RouterLink>
-          <RouterLink to="/info/guides" class="link link-primary text-center py-1">All guides</RouterLink>
+          <RouterLink to="/info/guides" class="link link-primary text-center py-1">{{ t("guides.drawer.all") }}</RouterLink>
         </div>
       </div>
     </div>
@@ -41,14 +41,17 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, ref, watch } from "vue";
 import { useRoute } from "vue-router";
-import { getGuide } from "../../content/guides";
+import { useGuideText } from "../../i18n/guides";
+import { useUiText } from "../../i18n/ui";
 import { useGuideDrawer } from "../../composables/useGuideDrawer";
 import GuideContent from "./GuideContent.vue";
 
 const DRAWER_ID = "guide-drawer";
 
 const { openSlug, closeGuide } = useGuideDrawer();
-const guide = computed(() => (openSlug.value ? getGuide(openSlug.value) : undefined));
+const { t } = useUiText();
+const { guide: localizedGuide } = useGuideText();
+const guide = computed(() => (openSlug.value ? localizedGuide(openSlug.value) : undefined));
 const isOpen = computed(() => Boolean(guide.value));
 const closeButton = ref<HTMLButtonElement | null>(null);
 

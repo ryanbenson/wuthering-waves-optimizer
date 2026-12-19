@@ -1,88 +1,77 @@
 <template>
-  <AppModal ref="modalRef" title="Optimizer Guide" box-class="max-w-5xl" :lazy="false">
+  <AppModal ref="modalRef" :title="t('guides.optimizer.title')" box-class="max-w-5xl" :lazy="false">
     <p class="mt-2">
-      This is a quick guide to help you understand how the optimizer works
-      and to get the most out of it!
+      {{ t("guides.optimizer.intro") }}
     </p>
     <div class="mt-2">
-      <strong>Important to know:</strong>
+      <strong>{{ t("guides.optimizer.importantLabel") }}</strong>
       <ul>
         <li>
-          The optimizer works off of your inventory of echoes. So you'll
-          need to pull in your echoes for this to work.
+          {{ t("guides.optimizer.inventory") }}
         </li>
 
         <li v-if="!isV3">
-          If you do not have the echo set, or main echo bonuses enabled in
-          your Echoes screen, this will not automatically enable it for you.
-          You'll need to enable those, otherwise you may see a difference in
-          the loadout versus what the right panel says after you equip the
-          loadout.
-          <strong>This will be supported soon.</strong>
+          {{ t("guides.optimizer.classicBonuses") }}
+          <strong>{{ t("guides.optimizer.classicSoon") }}</strong>
         </li>
 
         <li>
-          More echo sets and main echoes mean many more loadouts to check.
-          <strong>If a search is slow</strong>
-          try reducing how many loadouts it would process by reducing the
-          sets selected, etc.
+          <template v-for="(part, i) in slowParts" :key="i">
+            <strong v-if="part.slot === 'slow'">{{ t("guides.optimizer.slowStrong") }}</strong>
+            <template v-else>{{ part.text }}</template>
+          </template>
         </li>
       </ul>
     </div>
     <div class="mt-2">
-      How it works is simple:
+      {{ t("guides.optimizer.howLabel") }}
       <ul>
         <li>
-          You configure your character how you normally would. Setup your
-          forte, weapon, buffs, team buffs, etc.
+          {{ t("guides.optimizer.stepCharacter") }}
         </li>
         <li>
-          You configure your optimizer settings, so choose: echo sets, main
-          echoes, and your target.
+          {{ t("guides.optimizer.stepSettings") }}
         </li>
         <li>
-          Optionally, set
-          <strong>minimum stats</strong>
-          . Every resulting loadout must meet or exceed
-          <em>all</em>
-          of the values you add (for example, Energy Regen 120 and ATK
-          2500). Skip this if you do not need any floors.
+          <template v-for="(part, i) in minimumParts" :key="i">
+            <strong v-if="part.slot === 'minimum'">{{ t("guides.optimizer.minimumStrong") }}</strong>
+            <em v-else-if="part.slot === 'all'">{{ t("guides.optimizer.minimumAll") }}</em>
+            <template v-else>{{ part.text }}</template>
+          </template>
         </li>
         <li>
-          Click
-          <strong>{{ isV3 ? "Run Optimizer" : "Optimize" }}</strong>
-          and it will look through all of your echoes in your inventory that
-          match your criteria, and it will find all possible loadouts, then
-          figure out the best loadouts given your target.
+          <template v-for="(part, i) in runParts" :key="i">
+            <strong v-if="part.slot === 'button'">{{ isV3 ? t("optimizer.runBar.runOptimizer") : t("guides.optimizer.optimizeClassic") }}</strong>
+            <template v-else>{{ part.text }}</template>
+          </template>
         </li>
         <li>
-          It will give you the top 5 loadouts, and you can review them, and
-          equip one you may want.
+          {{ t("guides.optimizer.stepResults") }}
         </li>
       </ul>
     </div>
     <div class="optimizer-images divide">
-      <h3 class="text-lg mt-4">Example:</h3>
+      <h3 class="text-lg mt-4">{{ t("guides.optimizer.example") }}</h3>
       <img
         src="https://ryanbenson.github.io/wuthering-waves-assets/wt-info/optimizer-guide-setup.png"
-        alt="Configuration of optimizer"
+        :alt="t('guides.optimizer.imageSetup')"
         class="shadow rounded my-4 block info-image" />
       <img
         src="https://ryanbenson.github.io/wuthering-waves-assets/wt-info/optimizer-guide-results.png"
-        alt="Results from optimization"
+        :alt="t('guides.optimizer.imageResults')"
         class="shadow rounded my-4 block info-image" />
     </div>
     <p class="mt-2">
-      <strong>Filling your inventory</strong>
+      <strong>{{ t("guides.optimizer.fillingTitle") }}</strong>
       <br />
-      You don't have to type your echoes in. See the
-      <RouterLink to="/scanners" class="link link-primary">scanners</RouterLink>
-      for the four ways to pull them in from the game, or add echoes by hand
-      from your inventory.
+      <template v-for="(part, i) in fillingParts" :key="i">
+        <RouterLink v-if="part.slot === 'scanners'" to="/scanners" class="link link-primary">{{ t("guides.optimizer.scannersLink") }}</RouterLink>
+        <template v-else>{{ part.text }}</template>
+      </template>
     </p>
     <p v-if="isV3" class="mt-2">
       <RouterLink to="/info/guides/best-loadout" class="link link-primary" data-test-optimizer-guide-full>
-        Read the full guide with current pictures
+        {{ t("guides.optimizer.fullGuide") }}
       </RouterLink>
     </p>
   </AppModal>
@@ -93,8 +82,16 @@ import { computed, ref } from "vue";
 import { useSettingsStore } from "../stores/settings";
 import { isV3UiEnabled } from "../utils/uiVersion";
 import AppModal from "./AppModal.vue";
+import { useUiText } from "../i18n/ui";
+import { messageParts } from "../i18n/ui/messageParts";
 
 defineOptions({ name: "CalculatorOptimizerGuide" });
+
+const { t } = useUiText();
+const slowParts = computed(() => messageParts((values) => t("guides.optimizer.slow", values), ["slow"]));
+const minimumParts = computed(() => messageParts((values) => t("guides.optimizer.minimum", values), ["minimum", "all"]));
+const runParts = computed(() => messageParts((values) => t("guides.optimizer.run", values), ["button"]));
+const fillingParts = computed(() => messageParts((values) => t("guides.optimizer.filling", values), ["scanners"]));
 
 const settingsStore = useSettingsStore() as any;
 const isV3 = computed(() => isV3UiEnabled(settingsStore));

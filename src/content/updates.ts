@@ -69,6 +69,14 @@ export const currentAnnouncement: Announcement | null = {
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-19",
+    dateLabel: "December 19, 2026",
+    items: [
+      "The guides now show in your language too, along with the guide drawer, the echo scanner's walkthrough and the Optimizer Guide",
+    ],
+    itemDetails: { 0: { tag: "feature" } },
+  },
+  {
     date: "2026-12-18",
     dateLabel: "December 18, 2026",
     items: [

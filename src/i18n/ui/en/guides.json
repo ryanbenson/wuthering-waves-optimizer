@@ -1,0 +1,48 @@
+{
+  "lead": "{title}.",
+  "hub": {
+    "title": "Guides",
+    "searchLabel": "Search every guide",
+    "searchPlaceholder": "Try \"Wavescan\" or \"minimum stats\"",
+    "noResults": "No guides match “{query}”. Try another word, or {discord}.",
+    "askDiscord": "ask in the Discord",
+    "startTitle": "New here? Start with these three"
+  },
+  "article": {
+    "back": "← Back to Guides",
+    "notFoundTitle": "We couldn't find that guide",
+    "notFound": "It may have moved. {link}.",
+    "seeAll": "See all guides"
+  },
+  "drawer": {
+    "close": "Close guide",
+    "full": "Open the full guide",
+    "all": "All guides"
+  },
+  "optimizer": {
+    "title": "Optimizer Guide",
+    "intro": "This is a quick guide to help you understand how the optimizer works and to get the most out of it!",
+    "importantLabel": "Important to know:",
+    "inventory": "The optimizer works off of your inventory of echoes. So you'll need to pull in your echoes for this to work.",
+    "classicBonuses": "If you do not have the echo set, or main echo bonuses enabled in your Echoes screen, this will not automatically enable it for you. You'll need to enable those, otherwise you may see a difference in the loadout versus what the right panel says after you equip the loadout.",
+    "classicSoon": "This will be supported soon.",
+    "slow": "More echo sets and main echoes mean many more loadouts to check. {slow} try reducing how many loadouts it would process by reducing the sets selected, etc.",
+    "slowStrong": "If a search is slow",
+    "howLabel": "How it works is simple:",
+    "stepCharacter": "You configure your character how you normally would. Setup your forte, weapon, buffs, team buffs, etc.",
+    "stepSettings": "You configure your optimizer settings, so choose: echo sets, main echoes, and your target.",
+    "minimum": "Optionally, set {minimum}. Every resulting loadout must meet or exceed {all} of the values you add (for example, Energy Regen 120 and ATK 2500). Skip this if you do not need any floors.",
+    "minimumStrong": "minimum stats",
+    "minimumAll": "all",
+    "run": "Click {button} and it will look through all of your echoes in your inventory that match your criteria, and it will find all possible loadouts, then figure out the best loadouts given your target.",
+    "optimizeClassic": "Optimize",
+    "stepResults": "It will give you the top 5 loadouts, and you can review them, and equip one you may want.",
+    "example": "Example:",
+    "imageSetup": "Configuration of optimizer",
+    "imageResults": "Results from optimization",
+    "fillingTitle": "Filling your inventory",
+    "filling": "You don't have to type your echoes in. See the {scanners} for the four ways to pull them in from the game, or add echoes by hand from your inventory.",
+    "scannersLink": "scanners",
+    "fullGuide": "Read the full guide with current pictures"
+  }
+}

@@ -8,7 +8,7 @@
       <img
         v-if="!failed"
         :src="guideImageUrl(image.file)"
-        :alt="image.alt"
+        :alt="shown.alt"
         :width="image.width"
         :height="image.height"
         :loading="eager ? 'eager' : 'lazy'"
@@ -16,7 +16,7 @@
         class="block w-full h-full"
         @error="failed = true" />
       <p v-else class="flex items-center justify-center h-full p-4 text-sm text-center" data-test-guide-screenshot-fallback>
-        {{ image.alt }}
+        {{ shown.alt }}
       </p>
       <span
         v-for="(marker, index) in markers"
@@ -34,7 +34,8 @@
 </template>
 
 <script setup lang="ts">
-import { ref, watch } from "vue";
+import { computed, ref, watch } from "vue";
+import { useGuideText } from "../../i18n/guides";
 import { guideImageUrl } from "../../content/guides/images";
 import type { GuideImage, GuideImageMarker } from "../../content/guides/types";
 
@@ -45,6 +46,10 @@ const props = defineProps<{
   /** For the first image on a page, which shouldn't wait for lazy loading. */
   eager?: boolean;
 }>();
+
+// The alt text in the chosen language (#784); the picture itself stays the English one.
+const { image: localizeImage } = useGuideText();
+const shown = computed(() => localizeImage(props.image));
 
 // A missing file shows its description, so a page never has a broken image.
 const failed = ref(false);

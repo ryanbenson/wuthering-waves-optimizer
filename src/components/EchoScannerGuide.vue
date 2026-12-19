@@ -12,8 +12,11 @@
  * would go stale with every game UI update. Keep in step with docs/scanner.md's "Using the
  * scanner" section. Its title and "Got it" sit in EchoScannerModal.vue's title bar.
  */
-import { getGuide } from "../content/guides";
+import { computed } from "vue";
+import { useGuideText } from "../i18n/guides";
 import GuideContent from "./guides/GuideContent.vue";
 
-const guide = getGuide("scan-echoes");
+// In the chosen language (#784), from the same guide.
+const { guide: localizedGuide } = useGuideText();
+const guide = computed(() => localizedGuide("scan-echoes"));
 </script>

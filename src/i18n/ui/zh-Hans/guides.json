@@ -1,0 +1,48 @@
+{
+  "lead": "{title}：",
+  "hub": {
+    "title": "指南",
+    "searchLabel": "搜索全部指南",
+    "searchPlaceholder": "试试“Wavescan”或“最低属性”",
+    "noResults": "没有与“{query}”匹配的指南。换个词试试，或{discord}。",
+    "askDiscord": "在 Discord 提问",
+    "startTitle": "新来的？从这三篇开始"
+  },
+  "article": {
+    "back": "← 返回指南",
+    "notFoundTitle": "找不到这篇指南",
+    "notFound": "它可能已被移动。{link}。",
+    "seeAll": "查看全部指南"
+  },
+  "drawer": {
+    "close": "关闭指南",
+    "full": "打开完整指南",
+    "all": "全部指南"
+  },
+  "optimizer": {
+    "title": "优化器指南",
+    "intro": "这是一份帮助你了解优化器如何运作并充分利用它的快速指南！",
+    "importantLabel": "需要了解：",
+    "inventory": "优化器基于你背包中的声骸运作，所以需要先导入你的声骸。",
+    "classicBonuses": "如果你在声骸界面没有启用套装效果或主声骸效果，优化器不会自动帮你启用。你需要自己启用，否则装备搭配后，搭配结果可能与右侧面板显示的不同。",
+    "classicSoon": "即将支持。",
+    "slow": "声骸套装和主声骸越多，要检查的搭配就越多。{slow}，可以试着少选几个套装等，减少要处理的搭配数量。",
+    "slowStrong": "如果搜索很慢",
+    "howLabel": "用法很简单：",
+    "stepCharacter": "像平常一样设置你的角色：回路、武器、增益、队伍增益等。",
+    "stepSettings": "设置优化器：选择声骸套装、主声骸和你的目标。",
+    "minimum": "可选：设置{minimum}。每个结果搭配都必须达到或超过你添加的{all}数值（例如共鸣效率 120 和攻击 2500）。如果不需要下限，可以跳过。",
+    "minimumStrong": "最低属性",
+    "minimumAll": "全部",
+    "run": "点击{button}，它会查看背包中所有符合条件的声骸，找出所有可能的搭配，再根据你的目标算出最佳搭配。",
+    "optimizeClassic": "优化",
+    "stepResults": "它会给出前 5 个搭配，你可以查看并装备想要的那个。",
+    "example": "示例：",
+    "imageSetup": "优化器设置",
+    "imageResults": "优化结果",
+    "fillingTitle": "填充你的背包",
+    "filling": "你不必手动输入声骸。查看{scanners}，了解从游戏导入的四种方式，或在背包中手动添加声骸。",
+    "scannersLink": "扫描工具",
+    "fullGuide": "阅读附最新图片的完整指南"
+  }
+}
