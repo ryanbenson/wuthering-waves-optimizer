@@ -2975,7 +2975,7 @@ While this effect is active, Suoming's Outro Skill grants the incoming Resonator
     {
       key: "OutroSkillLingeringScentTuneConcord",
       name: `Outro Skill: Lingering Scent (Tune Concord)`,
-      details: `<div>While Anna is in <span class="Highlight">Resonance Mode - Tune Concord</span>, the incoming Resonator gains 15% All DMG Amplification and 25% Basic Attack DMG Amplification for 14s. Ends early if the Resonator is switched out or Anna switches Resonance Mode.</div>`,
+      details: `<div>While Anna is in <span class="Highlight">Resonance Mode - Tune Concord</span>, the incoming Resonator gains 15% All DMG Amplification and 25% Basic Attack DMG Amplification for 16s. Ends early if the Resonator is switched out or Anna switches Resonance Mode.</div>`,
       hasStacks: false,
       modifiers: [
         {
@@ -2994,7 +2994,7 @@ While this effect is active, Suoming's Outro Skill grants the incoming Resonator
     {
       key: "OutroSkillLingeringScentTuneRupture",
       name: `Outro Skill: Lingering Scent (Tune Rupture)`,
-      details: `<div>While Anna is in <span class="Highlight">Resonance Mode - Tune Rupture</span>, the incoming Resonator gains 15% All DMG Amplification for 14s. Ends early if the Resonator is switched out or Anna switches Resonance Mode.</div>`,
+      details: `<div>While Anna is in <span class="Highlight">Resonance Mode - Tune Rupture</span>, the incoming Resonator gains 15% All DMG Amplification for 16s. Ends early if the Resonator is switched out or Anna switches Resonance Mode.</div>`,
       hasStacks: false,
       modifiers: [
         {
@@ -3024,7 +3024,7 @@ While this effect is active, Suoming's Outro Skill grants the incoming Resonator
     {
       key: "Bloodbathed",
       name: `Bloodbathed`,
-      details: `<div>Basic Attack - Crescent Moon Waltz Stage 4 consumes <span class="Highlight">Bloodthirst</span>; Anna's next Outro Skill grants the incoming Resonator <span class="Highlight">Bloodbathed</span>, which gives DMG Bonus for each stack of Bloodthirst consumed. Stacks are the Bloodthirst consumed. The beta text has scrambled numbers here: this assumes 1% DMG Bonus per stack, up to 40%. Verify before relying on it.</div>`,
+      details: `<div>Basic Attack - Crescent Moon Waltz Stage 4 consumes <span class="Highlight">Bloodthirst</span>; Anna's next Outro Skill grants the incoming Resonator <span class="Highlight">Bloodbathed</span>, which gives 1% DMG Bonus for each stack of Bloodthirst consumed, up to 40%, for 16s. Stacks are the Bloodthirst consumed.</div>`,
       // `stacks` is the Bloodthirst consumed by Crescent Moon Waltz Stage 4
       hasStacks: true,
       modifiers: [
@@ -3051,6 +3051,63 @@ While this effect is active, Suoming's Outro Skill grants the incoming Resonator
       ],
       minStacks: 0,
       maxStacks: 40,
+      alwaysEnabled: false,
+    },
+    {
+      key: "BloodbathedTuneBreakBoost",
+      name: `Bloodbathed (Tune Break Boost)`,
+      details: `<div>After a Resonator with <span class="Highlight">Bloodbathed</span> inflicts <span class="Highlight">Tune Concord - Shifting</span> or <span class="Highlight">Tune Rupture - Shifting</span> (matching Anna's Resonance Mode) for the first time during Bloodbathed, their Tune Break Boost is increased by 8 points for every 10% of their Off-Tune Buildup Rate exceeding 100%, up to 40 points, for 30s. Enter that Resonator's Off-Tune Buildup Rate.</div>`,
+      hasStacks: false,
+      modifiers: [
+        {
+          modifier: "tuneBreakBoost",
+          modifierValue: 0.08,
+          modifierStep: 0.1,
+          minStatValue: 100,
+          maximumValue: 0.4,
+        },
+      ],
+      minStacks: 0,
+      maxStacks: 0,
+      alwaysEnabled: false,
+      inputBase: true,
+      modifierBasedOn: "Off-Tune Buildup Rate",
+      realisticBaseAttrValue: 150,
+    },
+    {
+      key: "SequenceNode2NewMoonEclipsedTuneConcord",
+      name: `Sequence Node 2: New Moon Eclipsed`,
+      details: `<div>While Anna is in <span class="Highlight">Resonance Mode - Tune Concord</span>, after a Resonator with <span class="Highlight">Bloodbathed</span> inflicts <span class="Highlight">Tune Concord - Shifting</span> for the first time during Bloodbathed, their Tune Break Boost is increased by an additional 12 points for every 10% of their Off-Tune Buildup Rate exceeding 100%, up to 60 points, for 30s. Enter that Resonator's Off-Tune Buildup Rate.</div>`,
+      hasStacks: false,
+      modifiers: [
+        {
+          modifier: "tuneBreakBoost",
+          modifierValue: 0.12,
+          modifierStep: 0.1,
+          minStatValue: 100,
+          maximumValue: 0.6,
+        },
+      ],
+      minStacks: 0,
+      maxStacks: 0,
+      alwaysEnabled: false,
+      inputBase: true,
+      modifierBasedOn: "Off-Tune Buildup Rate",
+      realisticBaseAttrValue: 150,
+    },
+    {
+      key: "SequenceNode6EvernightRevelry",
+      name: `Sequence Node 6: Evernight Revelry`,
+      details: `<div>When Anna casts Outro Skill and grants <span class="Highlight">Bloodbathed</span> to the incoming Resonator, that Resonator gains 25% All DMG Amplification for 16s. This effect ends immediately if the Resonator is switched out.</div>`,
+      hasStacks: false,
+      modifiers: [
+        {
+          modifier: "DMGDeepen",
+          modifierValue: 0.25,
+        },
+      ],
+      minStacks: 0,
+      maxStacks: 0,
       alwaysEnabled: false,
     },
   ],

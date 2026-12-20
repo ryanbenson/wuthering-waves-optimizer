@@ -7,7 +7,7 @@ import type { TeamEnemyConfig } from "../../src/calculator/buildCharacterContext
 // Elemental Tune Break responses (Tune Rupture/Concord Response, Hack Response, ...)
 // read their multiplier from a skill tree's level. They used to always read the
 // Forte Circuit level; attacks marked `elementalTuneBreak: true` can name another
-// tree in `talentRef` (Lucielle's responses level with her Intro Skill).
+// tree in `talentRef` (Lucielle's responses moved to her Forte Circuit in the official 4.0 data).
 const enemyConfig: TeamEnemyConfig = {
   enemyLevel: 90,
   enemyResist: 0.1,
@@ -36,16 +36,16 @@ async function responseDamage(
 const allTen = { basic: 10, skill: 10, forte: 10, liberation: 10, intro: 10 };
 
 describe("elemental Tune Break talentRef", () => {
-  it("levels Lucielle's Tune Rupture Response with her Intro Skill, not her Forte Circuit", async () => {
+  it("levels Lucielle's Tune Rupture Response with her Forte Circuit (official 4.0 data)", async () => {
     const key = "TuneRuptureResponseChamberedRoundDMG";
-    const maxed = await responseDamage("Lucielle", "intro", key, allTen);
-    const lowForte = await responseDamage("Lucielle", "intro", key, { ...allTen, forte: 1 });
-    const lowIntro = await responseDamage("Lucielle", "intro", key, { ...allTen, intro: 1 });
+    const maxed = await responseDamage("Lucielle", "forteCircuit", key, allTen);
+    const lowIntro = await responseDamage("Lucielle", "forteCircuit", key, { ...allTen, intro: 1 });
+    const lowForte = await responseDamage("Lucielle", "forteCircuit", key, { ...allTen, forte: 1 });
 
     expect(maxed).toBeGreaterThan(0);
-    expect(lowForte).toBeCloseTo(maxed);
+    expect(lowIntro).toBeCloseTo(maxed);
     // 150.00% at level 1 vs 298.22% at level 10
-    expect(lowIntro / maxed).toBeCloseTo(150 / 298.22, 3);
+    expect(lowForte / maxed).toBeCloseTo(150 / 298.22, 3);
   });
 
   it("defaults to the Forte Circuit level when talentRef is not set (Anna)", async () => {

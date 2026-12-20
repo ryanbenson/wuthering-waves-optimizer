@@ -2,7 +2,7 @@ export const resonanceChains = [
   {
     key: `SequenceNode1QuickDrawDuel`,
     name: `Sequence Node 1: Quick-Draw Duel`,
-    details: `<div>Each time Lucielle exits combat or recovers consciousness, after she remains out of combat for 4s, her next <span style="color:#ffd12f;" class="font-bold">Quick Draw - Perfect</span> gains the following effect: When the final hit lands on a target, it additionally deals 61803 fixed <span style="color:#f8e56cff;">Spectro DMG</span>. This DMG is considered Heavy Attack DMG and is not affected by DMG Bonus.<br>Each time <span style="color:#ffd12f;" class="font-bold">Heartforge</span> is restored, Lucielle gains 1 stack of <span style="color:#ffd12f;" class="font-bold">Remnant Ward</span>.<br>When Lucielle casts Resonance Liberation, she grants <span style="color:#ffd12f;" class="font-bold">Heartforge - Synchrony</span> and <span style="color:#ffd12f;" class="font-bold">Heartforge - Pursuit</span> to all nearby Resonators in the team.</div>`,
+    details: `<div>When Lucielle casts <span style="color:#ffd12f;" class="font-bold">Resonance Liberation - Reel in the Big One</span>, she grants <span style="color:#ffd12f;" class="font-bold">Heartforge - Synchrony</span> and <span style="color:#ffd12f;" class="font-bold">Heartforge - Pursuit</span> to all nearby Resonators in the team.<br>Each time Lucielle leaves combat or is revived, once she has remained out of combat for 4s, her next <span style="color:#ffd12f;" class="font-bold">Quick Draw - Perfect</span> gains the following effect: When the final hit lands on a target, it additionally deals 1 instance of <span style="color:#f8e56cff;">Spectro DMG</span> equal to 1450% Tune AMP. This DMG is considered Tune Rupture DMG and is unaffected by the target's <span style="color:#ffd12f;" class="font-bold">Off-Tune Level</span>.<br>Each time <span style="color:#ffd12f;" class="font-bold">Heartforge</span> is restored by hitting a target with <span style="color:#ffd12f;" class="font-bold">Basic Attack - Wave Chaser</span>, Lucielle gains 1 stack of <span style="color:#ffd12f;" class="font-bold">Remnant Ward</span>.</div>`,
     icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_LuxierM1_UI.webp`,
     hasStacks: false,
     modifiers: [
@@ -18,7 +18,7 @@ export const resonanceChains = [
   {
     key: `SequenceNode2MindAndHeart`,
     name: `Sequence Node 2: Mind and Heart`,
-    details: `<div>Each time a nearby Resonator in the team inflicts <span style="color:#ffd12f;" class="font-bold">Tune Concord - Shifting</span> or <span style="color:#ffd12f;" class="font-bold">Tune Rupture - Shifting</span> on a target, Lucielle grants that Resonator <span style="color:#ffd12f;" class="font-bold">Heartforge - Ambush</span>. When a Resonator has both <span style="color:#ffd12f;" class="font-bold">Reel-In Ready</span> and <span style="color:#ffd12f;" class="font-bold">Heartforge - Ambush</span>, their Crit. DMG is increased: When Lucielle's Energy Regen exceeds 100%, every 1% Energy Regen above 100% increases their Crit. DMG dealt by 0.25%, up to 40%, and their <span style="color:#ffd12f;" class="font-bold">Off-Tune Buildup Rate</span> by 20%.</div>`,
+    details: `<div>Each time a nearby Resonator in the team inflicts <span style="color:#ffd12f;" class="font-bold">Tune Concord - Shifting</span> or <span style="color:#ffd12f;" class="font-bold">Tune Rupture - Shifting</span> on a target, Lucielle grants that Resonator <span style="color:#ffd12f;" class="font-bold">Heartforge - Ambush</span>. Lucielle gains <span style="color:#ffd12f;" class="font-bold">Heartforge - Ambush</span> when casting <span style="color:#ffd12f;" class="font-bold">Intro Skill - High Noon</span> or <span style="color:#ffd12f;" class="font-bold">Resonance Liberation - Reel in the Big One</span>.<br><span style="color:#ffd12f;" class="font-bold">Heartforge - Ambush</span> lasts for 30s. When a Resonator has both <span style="color:#ffd12f;" class="font-bold">Reel-In Ready</span> and <span style="color:#ffd12f;" class="font-bold">Heartforge - Ambush</span>, their <span style="color:#ffd12f;" class="font-bold">Off-Tune Buildup Rate</span> is increased by 20%, and their Crit. DMG is increased by 0.25% for every 1% of Lucielle's Energy Regen exceeding 100%, up to 40%.</div>`,
     icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_LuxierM2_UI.webp`,
     hasStacks: false,
     modifiers: [
@@ -40,7 +40,7 @@ export const resonanceChains = [
   {
     key: `SequenceNode3AWatchAtStormsEnd`,
     name: `Sequence Node 3: A Watch at Storm's End`,
-    details: `<div>Each time Lucielle exits combat or recovers consciousness, after she remains out of combat for 4s, her next Resonance Liberation gains the following effects:<br>- Restore 55 points of Concerto Energy to herself.<br>- Restore <span style="color:#ffd12f;" class="font-bold">Moby Jr.'s Watch</span> to its limit.<br>- Before Resonance Liberation consumes <span style="color:#ffd12f;" class="font-bold">Heartforge</span>, restore <span style="color:#ffd12f;" class="font-bold">Heartforge</span> to its limit and record the number of points restored this time. Afterward, every 0.5s, Lucielle loses HP equal to 15% of her Max HP (retaining at least 1 HP). The number of triggers equals the number of points restored this time.</div>`,
+    details: `<div>Each time Lucielle leaves combat or is revived, once she has remained out of combat for 4s, her next <span style="color:#ffd12f;" class="font-bold">Resonance Liberation - Reel in the Big One</span> gains the following effects:<br>- Restore 55 points of Concerto Energy.<br>- Fully restore <span style="color:#ffd12f;" class="font-bold">Moby Jr.'s Watch</span>.<br>- Before <span style="color:#ffd12f;" class="font-bold">Resonance Liberation - Reel in the Big One</span> consumes <span style="color:#ffd12f;" class="font-bold">Heartforge</span>, fully restore <span style="color:#ffd12f;" class="font-bold">Heartforge</span> and record the number of points restored this time. If any points are restored, Lucielle immediately loses 15% of her Max HP after restoration, then loses the same amount every 0.5s, but her HP will not drop below 1. This HP loss triggers as many times as the number of points restored.</div>`,
     icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_LuxierM3_UI.webp`,
     hasStacks: false,
     modifiers: [],
@@ -51,15 +51,18 @@ export const resonanceChains = [
   {
     key: `SequenceNode4BeyondTheSunset`,
     name: `Sequence Node 4: Beyond the Sunset`,
-    details: `<div>When <span style="color:#ffd12f;" class="font-bold">Resonance Skill - Casting Technique</span> restores HP to all nearby Resonators in the team, the healing of this effect is increased by 30%.</div>`,
+    details: `<div>When <span style="color:#ffd12f;" class="font-bold">Resonance Skill - Rod Technique</span> restores HP for all nearby Resonators in the team, the healing is increased by 50%.</span><br><br>The DMG Multiplier of the Tune Rupture DMG added by Resonance Chain <span style="color:#ffd12f;" class="font-bold">Quick-Draw Duel</span> is increased by 30%.<br>Lucielle unlocks the <span style="color:#ffd12f;" class="font-bold">Quick Charge</span> effect: When casting <span style="color:#ffd12f;" class="font-bold">Heavy Attack - Rod Technique</span> with <span style="color:#ffd12f;" class="font-bold">Quick Charge</span>, the time required to charge to <span style="color:#ffd12f;" class="font-bold">Quick Draw - Perfect</span> is significantly shortened. Once charging is complete, <span style="color:#ffd12f;" class="font-bold">Quick Draw - Perfect</span> is guaranteed to trigger at the cost of <span style="color:#ffd12f;" class="font-bold">Quick Charge</span>, making the final hit of this <span style="color:#ffd12f;" class="font-bold">Quick Draw - Perfect</span> additionally deal 1 instance of Tune Rupture DMG from Resonance Chain <span style="color:#ffd12f;" class="font-bold">Quick-Draw Duel</span> on hit.</span><br><br><span class="Title">Quick Charge</span></span><br>Max 1 stack.<br>When the Tune Rupture DMG added by Resonance Chain <span style="color:#ffd12f;" class="font-bold">Quick-Draw Duel</span> defeats a target, if Lucielle has any remaining chances to gain <span style="color:#ffd12f;" class="font-bold">Quick Charge</span>, she consumes 1 chance to gain <span style="color:#ffd12f;" class="font-bold">Quick Charge</span>, triggered up to once per second.<br>Each time Lucielle leaves combat or is revived, once she has remained out of combat for 4s, she gains 2 chances to gain <span style="color:#ffd12f;" class="font-bold">Quick Charge</span>, up to 2, and loses <span style="color:#ffd12f;" class="font-bold">Quick Charge</span>.</div>`,
     icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_LuxierM4_UI.webp`,
     hasStacks: false,
     modifiers: [
       {
-        // Same wording as Lily's Sequence Node 4: the heal's multiplier is
-        // scaled by 1.3x rather than adding Healing Bonus.
         modifier: "talentModifierMultiply",
-        modifySpecificTalents: ["ResonanceSkillCastingTechniqueHealing"],
+        modifySpecificTalents: ["ResonanceSkillRodTechniqueHealing"],
+        modifierValue: 0.5,
+      },
+      {
+        modifier: "talentModifierMultiply",
+        modifySpecificTalents: ["SequenceNode1QuickDrawDuelDMG"],
         modifierValue: 0.3,
       },
     ],
@@ -70,18 +73,29 @@ export const resonanceChains = [
   {
     key: `SequenceNode5UnspokenUnderstanding`,
     name: `Sequence Node 5: Unspoken Understanding`,
-    details: `<div>The DMG Multiplier of <span style="color:#ffd12f;" class="font-bold">Basic Attack - Wave Chaser</span> is increased by 100%.</div>`,
+    details: `<div>Every 1% of Lucielle's Energy Regen exceeding 100% increases the Crit. Rate of <span style="color:#ffd12f;" class="font-bold">Basic Attack - Wave Chaser</span> by 0.5%, up to 80%, and increases the skill's Spectro DMG by 0.25%, up to 40%.</div>`,
     icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_LuxierM5_UI.webp`,
     hasStacks: false,
     modifiers: [
       {
-        modifier: "talentModifierMultiply",
-        modifySpecificTalents: [
-          "BasicAttackWaveChaserStage1DMG",
-          "BasicAttackWaveChaserStage2DMG",
-          "BasicAttackWaveChaserStage3DMG",
-        ],
-        modifierValue: 1,
+        modifier: "CritRate:AdditionalBase",
+        modifierValue: 0.005,
+        maximumValue: 0.8,
+        modifierStep: 1,
+        modifierBasedOn: "EnergyRegen",
+        modifierTargetAttr: "CritRate",
+        minStatValue: 1,
+        modifySpecificTalents: ["BasicAttackWaveChaserStage1DMG", "BasicAttackWaveChaserStage2DMG", "BasicAttackWaveChaserStage3DMG"],
+      },
+      {
+        modifier: "DMGBonus:AdditionalBase",
+        modifierValue: 0.0025,
+        maximumValue: 0.4,
+        modifierStep: 1,
+        modifierBasedOn: "EnergyRegen",
+        modifierTargetAttr: "DMGBonus",
+        minStatValue: 1,
+        modifySpecificTalents: ["BasicAttackWaveChaserStage1DMG", "BasicAttackWaveChaserStage2DMG", "BasicAttackWaveChaserStage3DMG"],
       },
     ],
     minStacks: 0,
@@ -91,14 +105,24 @@ export const resonanceChains = [
   {
     key: `SequenceNode6WhatIBelieveIn`,
     name: `Sequence Node 6: What I Believe In`,
-    details: `<div>The Crit. DMG of <span style="color:#ffd12f;" class="font-bold">Resonance Liberation</span> is increased by 40%.<br>Each time Lucielle exits combat or recovers consciousness, after she remains out of combat for 4s, she restores Resonance Energy equal to 10% of the maximum Resonance Energy every 0.2s. This effect becomes invalid when Lucielle enters combat.</div>`,
+    details: `<div>The DMG Multiplier of <span style="color:#ffd12f;" class="font-bold">Resonance Liberation - Reel in the Big One</span> is increased by 40%.<br>The Crit. DMG of <span style="color:#ffd12f;" class="font-bold">Resonance Liberation - Reel in the Big One</span> is increased by 3.125% for every 1% of Lucielle's Energy Regen exceeding 100%, up to 500%.<br>Each time Lucielle leaves combat or is revived, once she has remained out of combat for 4s, she restores 10% of her Max Resonance Energy every 0.2s. This effect ends when Lucielle enters combat.</div>`,
     icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_LuxierM6_UI.webp`,
     hasStacks: false,
     modifiers: [
       {
-        modifier: "CritDMG",
+        modifier: "talentModifierMultiply",
         modifySpecificTalents: ["ReelInTheBigOneDMG"],
         modifierValue: 0.4,
+      },
+      {
+        modifier: "CritDMG:AdditionalBase",
+        modifierValue: 0.03125,
+        maximumValue: 5,
+        modifierStep: 1,
+        modifierBasedOn: "EnergyRegen",
+        modifierTargetAttr: "CritDMG",
+        minStatValue: 1,
+        modifySpecificTalents: ["ReelInTheBigOneDMG"],
       },
     ],
     minStacks: 0,

@@ -32,7 +32,7 @@ const enemy = (overrides: Partial<TeamEnemyConfig> = {}): TeamEnemyConfig => ({
 
 const CONCORD = [
   { character: "Anna", group: "forteCircuitAttacks", type: "forteCircuit", key: "TuneConcordResponseBloomOfVoracityDMG", rupture: "TuneRuptureResponseBloomOfVoracityDMG" },
-  { character: "Lucielle", group: "introAttacks", type: "intro", key: "TuneConcordResponseChamberedRoundDMG", rupture: "TuneRuptureResponseChamberedRoundDMG" },
+  { character: "Lucielle", group: "forteCircuitAttacks", type: "forteCircuit", key: "TuneConcordResponseChamberedRoundDMG", rupture: "TuneRuptureResponseChamberedRoundDMG" },
 ];
 
 const DEF_IGNORE_50 = { customBuffs: { DEFIgnore: 50 } };

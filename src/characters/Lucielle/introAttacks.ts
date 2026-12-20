@@ -1,6 +1,6 @@
 export const introAttacks = {
   name: "Intro Skill: High Noon",
-  description: `<div>Lucielle makes a heroic entrance, dealing <span style="color:#f8e56cff;">Spectro DMG</span> and restoring HP equal to 30% of her Max HP to herself (not affected by Healing Bonus).</div>`,
+  description: `<div>Lucielle makes a heroic entrance, dealing <span style="color:#f8e56cff;">Spectro DMG</span>. Upon casting this skill, she enters the <span style="color:#ffd12f;" class="font-bold">Rod Technique</span> form and recovers HP equal to 30% of her Max HP for herself (not affected by Healing Bonus).</div>`,
   icon: "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconLuxier/SP_IconLuxierQTE.webp",
   attacks: [
     {
@@ -20,44 +20,5 @@ export const introAttacks = {
       },
       type: "Intro",
     },
-    {
-      key: "TuneRuptureResponseChamberedRoundDMG",
-      label: "Tune Rupture Response - Chambered Round DMG",
-      talents: {
-        "1": "150.00%",
-        "2": "162.30%",
-        "3": "174.60%",
-        "4": "191.82%",
-        "5": "204.12%",
-        "6": "218.27%",
-        "7": "237.95%",
-        "8": "257.63%",
-        "9": "277.31%",
-        "10": "298.22%",
-      },
-      type: "TuneBreak",
-      elementalTuneBreak: true,
-      talentRef: "intro",
-    },
-    {
-      key: "TuneConcordResponseChamberedRoundDMG",
-      label: "Tune Concord Response - Chambered Round DMG",
-      talents: {
-        "1": "15.00%",
-        "2": "16.23%",
-        "3": "17.46%",
-        "4": "19.19%",
-        "5": "20.42%",
-        "6": "21.83%",
-        "7": "23.80%",
-        "8": "25.77%",
-        "9": "27.74%",
-        "10": "29.83%",
-      },
-      type: "TuneBreak",
-      subType: "TuneConcord", // ignores all DEF
-      elementalTuneBreak: true,
-      talentRef: "intro",
-    }
   ],
 };

@@ -73,7 +73,7 @@ export const buffs = [
   {
     key: `InherentSkillSecondHeartbeat`,
     name: `Inherent Skill: Second Heartbeat`,
-    details: `<div>When a Resonator in the team other than Lucielle takes a fatal blow, the damage will not down that Resonator. Instead, they gain HP equal to 50% of Lucielle's current HP, and Lucielle loses the same amount of HP. Lucielle retains at least 1 HP. This effect can be triggered once every 10 min.</div>`,
+    details: `<div>When a Resonator in the team other than Lucielle takes a fatal blow, they will not fall and will instead gain HP equal to 50% of Lucielle's current HP, and Lucielle loses the same amount of HP. Lucielle retains at least 1 HP. This effect can be triggered once every 10 min.</div>`,
     hasStacks: false,
     modifiers: [],
     minStacks: 0,
