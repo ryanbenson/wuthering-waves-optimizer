@@ -48,11 +48,13 @@
     "SongofFeatheredTrace5SetXuanling": "キャラが敵に【虚滅効果】を付与時、【玄翎の羽】を獲得：自身のクリティカル率が<span class=\"Param\">20%</span>アップ、重撃ダメージが<span class=\"Param\">35%</span>アップ、<span class=\"Param\">15</span>秒間持続。",
     "SoundofTrueName2Set": "キャラが音骸スキルダメージを与えた時、音骸スキルダメージのクリティカル率が<span class=\"Param\">20%</span>、自身の気動ダメージが<span class=\"Param\">15%</span>アップ、<span class=\"Param\">5</span>秒間持続。",
     "SoundofTrueName2SetAero": "気動ダメージが<span class=\"Param\">10%</span>アップ",
+    "ThornsofAmbitionFusion": "焦熱ダメージが<span class=\"Param\">10%</span>アップ",
     "ThreadofSeveredFateATKLiberation": "キャラが敵に【虚滅効果】を付与時、自身の攻撃力が<span class=\"Param\">20%</span>アップ、共鳴解放ダメージが<span class=\"Param\">30%</span>アップ、<span class=\"Param\">5</span>秒間持続。",
     "TidebreakingCourage2SetEnergyRegen": "共鳴効率が<span class=\"Param\">10%</span>アップ",
     "TrailblazingStar2Set": "焦熱ダメージが<span class=\"Param\">10%%</span>アップ",
     "TrailblazingStar5Set": "キャラが敵に【斉爆効果】または【震撃協和・オフセット】を付与時、自身のクリティカル率が<span class=\"Param\">20%</span>、焦熱ダメージが<span class=\"Param\">20%</span>アップ、<span class=\"Param\">8</span>秒間持続。",
     "VoidThunder2SetElectro": "電導ダメージが<span class=\"Param\">10%</span>アップ",
+    "VowforTomorrow": "HP回復効果<span class=\"Param\">10%</span>アップ",
     "WindwardPilgrimage2Set": "気動ダメージが<span class=\"Param\">10%</span>アップ",
     "WishesofQuietSnowfall2Set": "凝縮ダメージ<span class=\"Param\">10%</span>アップ"
   },

@@ -4,7 +4,7 @@ const weaponInfo: WeaponInfo = {
   description: "Smoke clears easily, but the gulf of desire is hard to fill.\nShe steps into the mire, beyond the divide between good and evil, and in the name of blooming, hastens toward her destined withering.",
   type: "Rectifier",
   rarity: 5,
-  passiveName: "Unknown Resonance",
+  passiveName: "Blooming Desires",
   passiveValue: "ATK is increased by 12%/15%/18%/21%/24%. Casting Resonance Skill grants the wielder 12%/15%/18%/21%/24% Basic Attack DMG Bonus for 8s. When the wielder inflicts Tune Concord - Shifting or Tune Rupture - Shifting on a target, they gain 24%/30%/36%/42%/48% Fusion DMG Bonus, and Resonators in the team deal 24%/30%/36%/42%/48% more DMG. Both effects last for 30s. Effects of the same name do not stack.",
   passiveData: [
     {

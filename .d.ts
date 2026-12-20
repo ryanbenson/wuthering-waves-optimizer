@@ -86,6 +86,8 @@ interface WeaponPassiveData {
   details?: string;
   alwaysEnabled?: boolean;
   mutuallyExclusiveWith?: import("./src/characters/mutuallyExclusiveBuffs").MutuallyExclusiveRef[];
+  /** Only this character gets the passive ("When Calcharo is the wielder"). */
+  requiredCharacter?: string;
 }
 
 interface WeaponPassiveModifierByRefinement {

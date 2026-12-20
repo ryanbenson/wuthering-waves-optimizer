@@ -26,7 +26,7 @@
   },
   "buffs": {
     "InherentSkillEphemeralRealm": {
-      "details": "<div>Una vez que Hiyuki sale del combate o revive, si permanece fuera de combate durante 4 s con menos de 1 punto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Hoja forjada en nieve</span>, se restaura 1 punto.</div>",
+      "details": "<div>Cada vez que Hiyuki sale del combate o revive, si permanece fuera de combate durante 4 s con menos de 1 punto de <span style=\"color:#ffd12f;\" class=\"font-bold\">Hoja forjada en nieve</span>, se restaura 1 punto.</div>",
       "name": "Habilidad inherente: Reino efímero"
     },
     "InherentSkillFineSnow": {
@@ -40,7 +40,7 @@
       "name": "Sin primavera"
     },
     "SequenceNode2ToBurnColdinSilence": {
-      "details": "<div>El multiplicador de daño del <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico: Iai</span> aumenta un 125%.</span><br><br>El efecto de la Habilidad inherente <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino efímero</span> pasa a ser el siguiente:<br>Una vez que Hiyuki sale del combate o revive, si permanece fuera de combate durante 4 s, se restauran 3 puntos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Hoja forjada en nieve</span>.</span><br><br>Una vez que Hiyuki sale del combate o revive, si permanece fuera de combate durante 4 s, los siguientes efectos se activan una vez:<br>· En <span style=\"color:#ffd12f;\" class=\"font-bold\">El ser anticipado</span>, se restauran 3 puntos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Iai de escarcha endurecida</span>.<br>· Se reinicia la REU de <span style=\"color:#ffd12f;\" class=\"font-bold\">Plaga de escarcha: Mella de jade</span> 2 veces.<br>· Los próximos 2 usos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Plaga de escarcha: Mella de jade</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Plaga de escarcha: Caída de pétalos</span> restauran 50 puntos adicionales de <span style=\"color:#ffd12f;\" class=\"font-bold\">Corazón de escarcha</span>.</div>",
+      "details": "<div>El multiplicador de daño del <span style=\"color:#ffd12f;\" class=\"font-bold\">Ataque básico: Iai</span> aumenta un 125%.</span><br><br>El efecto de la Habilidad inherente <span style=\"color:#ffd12f;\" class=\"font-bold\">Reino efímero</span> pasa a ser el siguiente:<br>Una vez que Hiyuki sale del combate o revive, si permanece fuera de combate durante 4 s, se restauran 3 puntos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Hoja forjada en nieve</span>.</span><br><br>Cada vez que Hiyuki sale del combate o revive, si permanece fuera de combate durante 4 s, los siguientes efectos se activan una vez:<br>· En <span style=\"color:#ffd12f;\" class=\"font-bold\">El ser anticipado</span>, se restauran 3 puntos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Iai de escarcha endurecida</span>.<br>· Se reinicia la REU de <span style=\"color:#ffd12f;\" class=\"font-bold\">Plaga de escarcha: Mella de jade</span> 2 veces.<br>· Los próximos 2 usos de <span style=\"color:#ffd12f;\" class=\"font-bold\">Plaga de escarcha: Mella de jade</span> o <span style=\"color:#ffd12f;\" class=\"font-bold\">Plaga de escarcha: Caída de pétalos</span> restauran 50 puntos adicionales de <span style=\"color:#ffd12f;\" class=\"font-bold\">Corazón de escarcha</span>.</div>",
       "name": "Abrasamiento gélido silencioso"
     },
     "SequenceNode3NoSelfNoBound": {

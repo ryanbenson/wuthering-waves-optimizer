@@ -179,12 +179,23 @@
     "Marcato": {
       "MarcatoConcertoEnergy": "Cuando se libera la Habilidad de resonancia, restaura la energía de concierto en <span class=\"param\">8/10/12/14/16</span>. Este efecto se puede activar <span class=\"param\">1</span> vez cada <span class=\"param\">20</span> s."
     },
+    "Meow": {
+      "MeowHP": "Los PS máximos aumentan un <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
     "MoongazersSigil": {
       "PleniluneRadianceATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
       "PleniluneRadianceResLibBonus": "Al lanzar la Habilidad Intro o la Liberación de resonancia, el daño de Liberación de resonancia aumenta un <span class=\"param\">20%/25%/30%/35%/40%</span> durante <span class=\"param\">15</span> s."
     },
+    "NightmaresDesire": {
+      "NightmaresDesireATK": "El ATQ aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "NightmaresDesireBasicDMGBonus": "Al lanzar la Habilidad de resonancia, el daño de Ataque básico del portador aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span> durante <span class=\"param\">8</span> s."
+    },
     "Novaburst": {
       "NovaburstATK": "Cuando el personaje esprinta o esquiva, aumenta el ATQ un <span class=\"param\">4%/5%/6%/7%/8%</span>, acumulándose hasta <span class=\"param\">3</span> veces. Este efecto dura <span class=\"param\">8</span> s."
+    },
+    "OldFang": {
+      "OldFangCalcharoLawlessZoneCritDMG": "CRIT aumenta un <span class=\"param\">100%</span>.",
+      "OldFangLiberationDMGBonus": "La Bonif. de daño de Liberación de resonancia aumenta un <span class=\"param\">12%/15%/18%/21%/24%</span>."
     },
     "Overture": {
       "OvertureConcertoEnergy": "Cuando se libera la Habilidad de resonancia, restaura la energía de concierto en <span class=\"param\">8/10/12/14/16</span>. Este efecto se puede activar <span class=\"param\">1</span> vez cada <span class=\"param\">20</span> s."
@@ -369,6 +380,9 @@
     },
     "LuminousHymn": {
       "LuminousHymnSpectroFrazzle": "Al lanzar la Habilidad Outro, el daño de Espectro estridente a los objetivos cercanos al personaje entrante se amplifica en un <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> durante <span class=\"param\">30</span> s."
+    },
+    "Meow": {
+      "MeowATK": "Al alcanzar 3 acumulaciones, se consumen todas las acumulaciones de Llamarada final para aumentar un <span class=\"param\">20%/25%/30%/35%/40%</span> el ATQ de los aliados cercanos durante 30 s."
     },
     "SpectrumBlaster": {
       "SpectrumBlasterAllDMG": "Cada vez que el portador aplica Impacto de Tonalidad: Transición o Tensión de Tonalidad: Transición durante sus Ataques básicos, el daño infligido por los personajes del equipo aumenta un <span class=\"param\">8%/10%/12%/14%/16%</span> durante <span class=\"param\">30</span> s, acumulable hasta <span class=\"param\">3</span> veces."
@@ -613,9 +627,17 @@
       "description": "Esta arma se inspira en la obra «Meditaciones de la piedad». Entre cada golpe, un guerrero enfrenta un dilema interno: ¿imponer un castigo justo o tender una mano redentora? Tras cada choque de acero, se libra una batalla entre la ira y la compasión.",
       "passiveName": "Retórica"
     },
+    "Meow": {
+      "description": "Cada cual va aprendiendo a vivir sobre la marcha, así que ¿por qué no tomárselo con calma? Déjale tus preocupaciones a la rueda de la fortuna y al mañana. A veces, está bien parar y derramar lágrimas. Cuando despiertes, estírate al sol como un gato, sin prisas.",
+      "passiveName": "Viejos sueños, nueva luz"
+    },
     "MoongazersSigil": {
       "description": "¿Por qué perduran todas las cosas? Por la luz y el calor; por la materia y la palabra; por la mecánica de la convergencia de las casualidades; por la suave disolución en el silencio; por un instante que imita lo eterno... Todas las cosas surgen y caen en un ritmo infinito, cada una con su propio significado. Y en cuanto a ella, yace aquí, al alcance de su mano.",
       "passiveName": "Resplandor de luna llena"
+    },
+    "NightmaresDesire": {
+      "description": "El humo se disipa fácilmente, pero los pantanos del deseo tardan en satisfacerse. Con decisión, ella se adentra en el lodazal, más allá del bien y del mal. En nombre de la floración, se apresura hacia su destino: marchitarse.",
+      "passiveName": "Deseos florecientes"
     },
     "Novaburst": {
       "description": "Pistolas nacidas de los extraños fenómenos en el cielo. El forjador infundió el arma con los sentimientos de presenciar la extraña estrella, haciéndola parecer hueca y ligera, pero extremadamente estable, con el poder del trueno cuando dispara.",
@@ -624,6 +646,10 @@
     "OceansGift": {
       "description": "Para los pescadores, el mar es su campo de trabajo, y la cosecha, su esperanza.",
       "passiveName": "Captura de pesca"
+    },
+    "OldFang": {
+      "description": "La arena lleva mucho tiempo enterrando el viejo colmillo del cachorro. Perteneció a Calcharo cuando aún era joven. En la empuñadura interior de la espada hay una frase tallada hace mucho tiempo: «Ojo por ojo».",
+      "passiveName": "Agarre óseo"
     },
     "OriginiteTypeI": {
       "passiveName": "Templanza"

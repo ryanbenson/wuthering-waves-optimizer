@@ -288,7 +288,7 @@ import { useCharacterStore } from "../../stores/character";
 import { useInventoryStore } from "../../stores/inventory";
 import { subStatLabelMap } from "../../echoes/stats";
 import { formatNumber, formatPercent } from "../../i18n/formatNumber";
-import { aggregateWeaponPassiveStats } from "../../weapons/weaponPassives";
+import { aggregateWeaponPassiveStats, passivesForWielder } from "../../weapons/weaponPassives";
 import { deltaToneBadgeClass, signedImpact } from "../../utils/signedDelta";
 
 const { t } = useUiText();
@@ -496,7 +496,7 @@ function stepRefinement(direction: 1 | -1) {
 }
 
 const weaponPassives = computed(() => {
-  const passives = chosenWeapon.value?.info?.passiveData ?? [];
+  const passives = passivesForWielder(chosenWeapon.value?.info?.passiveData as object[] | undefined, props.character);
   return JSON.parse(JSON.stringify(passives)) as Array<{
     key: string;
     hasStacks?: boolean;

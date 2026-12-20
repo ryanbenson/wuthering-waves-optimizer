@@ -59,6 +59,7 @@ const broadbladesList = {
     { key: "Discord", name: "Discord", mainStat: "EnergyRegen" },
     { key: "HeliosCleaver", name: "Helios Cleaver", mainStat: "ATK" },
     { key: "MeditationsonMercy", name: "Meditations on Mercy", mainStat: "ATK" },
+    { key: "OldFang", name: "Old Fang", mainStat: "CritRate" },
     { key: "WaningRedshift", name: "Waning Redshift", mainStat: "ATK" },
   ],
   three: [

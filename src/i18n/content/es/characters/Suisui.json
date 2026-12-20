@@ -21,7 +21,7 @@
   },
   "buffs": {
     "InherentSkillGlimmeringGold": {
-      "details": "<div>Cuando un personaje del equipo, excepto Suisui, reciba daño letal, no cae por ese daño y, en su lugar, recupera un 50% de los PS actuales de Suisui. Suisui pierde la misma cantidad de PS y mantiene al menos 1 PS. Este efecto solo puede activarse una vez cada 10 min.</div>",
+      "details": "<div>Cuando un personaje del equipo, excepto Suisui, reciba daño letal, no cae por ese daño y, en su lugar, recupera un 50% de los PS actuales de Suisui. Suisui pierde la misma cantidad de PS, pero mantiene al menos 1 PS. Este efecto solo puede activarse una vez cada 10 min.</div>",
       "name": "Habilidad inherente: Oro brillante"
     },
     "InherentSkillSkyOverWater": {

@@ -4,8 +4,8 @@ const weaponInfo: WeaponInfo = {
   description: "Everyone is just figuring out life as they go, so why not take it easy? Leave your worries to the wheel and tomorrow.\nIt's alright to stop and shed a few tears. When you wake from your dreams, just stretch out beneath the sunshine like a cat, long and leisurely.",
   type: "Pistols",
   rarity: 5,
-  passiveName: "Unknown Resonance",
-  passiveValue: "Max HP is increased by 12%/15%/18%/21%/24%. Casting Resonance Liberation restores 8/10/12/14/16 points of Concerto Energy for the wielder, triggered once every 20s. Each time the wielder loses HP equal to at least 10% of Max HP, the wielder gains 1 stack of Final Blaze for 10s, stacking up to 3 times. At 3 stacks of Final Blaze, consume all stacks of Final Blaze to increase the ATK of all nearby Resonators in the team by 20%/25%/30%/35%/40% for 30s. Effects of the same name do not stack.",
+  passiveName: "Old Dreams, New Light",
+  passiveValue: "Max HP is increased by 12%/15%/18%/21%/24%. Casting Resonance Liberation restores 8/10/12/14/16 points of Concerto Energy for the wielder, triggered once every 20s. Each time the wielder consumes HP equal to at least 10% of their Max HP through their own skills or effects, they gain 1 stack of Final Blaze for 10s, stacking up to 3 times. At 3 stacks of Final Blaze, consume all stacks of Final Blaze to increase the ATK of all nearby Resonators in the team by 20%/25%/30%/35%/40% for 30s. Effects of the same name do not stack.",
   passiveData: [
     {
       key: "MeowHP",
@@ -34,7 +34,7 @@ const weaponInfo: WeaponInfo = {
         "5": 0.4,
       },
       details:
-        `Each time the wielder loses HP equal to at least 10% of Max HP, they gain 1 stack of Final Blaze for 10s, up to 3 stacks. At 3 stacks, all stacks are consumed to increase the ATK of all nearby Resonators in the team by <span class="param">20%/25%/30%/35%/40%</span> for 30s. Effects of the same name do not stack.`,
+        `Each time the wielder consumes HP equal to at least 10% of their Max HP through their own skills or effects, they gain 1 stack of Final Blaze for 10s, stacking up to 3 times. At 3 stacks, all stacks are consumed to increase the ATK of all nearby Resonators in the team by <span class="param">20%/25%/30%/35%/40%</span> for 30s. Effects of the same name do not stack.`,
       alwaysEnabled: false,
     },
   ],

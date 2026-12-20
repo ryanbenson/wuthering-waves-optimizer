@@ -46,11 +46,13 @@
     "SongofFeatheredTrace5SetXuanling": "角色為敵人添加【虛湮效應】時，獲得【玄翎之羽】：自身暴擊提升<span class=\"Param\">20%</span>，重擊傷害加成提升<span class=\"Param\">35%</span>，持續<span class=\"Param\">15</span>秒。",
     "SoundofTrueName2Set": "角色造成聲骸技能傷害時，聲骸技能傷害的暴擊提升<span class=\"Param\">20%</span>，自身氣動傷害提升<span class=\"Param\">15%</span>，持續<span class=\"Param\">5</span>秒。",
     "SoundofTrueName2SetAero": "氣動傷害提升<span class=\"Param\">10%</span>",
+    "ThornsofAmbitionFusion": "熱熔傷害提升<span class=\"Param\">10%</span>",
     "ThreadofSeveredFateATKLiberation": "角色為敵人添加【虛湮效應】時，自身攻擊提升<span class=\"Param\">20%</span>，共鳴解放傷害加成提升<span class=\"Param\">30%</span>，持續<span class=\"Param\">5</span>秒。",
     "TidebreakingCourage2SetEnergyRegen": "共鳴效率提升<span class=\"Param\">10%</span>",
     "TrailblazingStar2Set": "熱熔傷害提升<span class=\"Param\">10%%</span>",
     "TrailblazingStar5Set": "角色為敵人添加【聚爆效應】或【震諧·偏移】時，自身暴擊提升<span class=\"Param\">20%</span>，熱熔傷害提升<span class=\"Param\">20%</span>，持續<span class=\"Param\">8</span>秒。",
     "VoidThunder2SetElectro": "導電傷害提升<span class=\"Param\">10%</span>",
+    "VowforTomorrow": "治療效果提升<span class=\"Param\">10%</span>",
     "WindwardPilgrimage2Set": "氣動傷害提升<span class=\"Param\">10%</span>",
     "WishesofQuietSnowfall2Set": "冷凝傷害提升<span class=\"Param\">10%</span>"
   },

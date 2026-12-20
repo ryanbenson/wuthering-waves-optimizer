@@ -3942,7 +3942,7 @@ export const allWeaponTeamBuffs = [
     ],
     minStacks: 0,
     maxStacks: 0,
-    details: `When the wielder gains 3 stacks of Final Blaze by losing HP, the ATK of all nearby Resonators in the team is increased by 20%/25%/30%/35%/40% for 30s. Effects of the same name do not stack.`,
+    details: `When the wielder gains 3 stacks of Final Blaze by consuming HP through their own skills or effects, the ATK of all nearby Resonators in the team is increased by 20%/25%/30%/35%/40% for 30s. Effects of the same name do not stack.`,
     alwaysEnabled: false,
   },
   {

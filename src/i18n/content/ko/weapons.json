@@ -156,12 +156,23 @@
     "Marcato": {
       "MarcatoConcertoEnergy": "공명 스킬 발동 시, 협주 에너지 <span class=\"param\">8/10/12/14/16</span>pt를 회복하며, <span class=\"param\">20</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다"
     },
+    "Meow": {
+      "MeowHP": "HP가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
+    },
     "MoongazersSigil": {
       "PleniluneRadianceATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
       "PleniluneRadianceResLibBonus": "변주 스킬 혹은 공명 해방 발동 시, 공명 해방 피해가 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가되고, <span class=\"param\">15</span>초간 지속된다."
     },
+    "NightmaresDesire": {
+      "NightmaresDesireATK": "공격력이 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다.",
+      "NightmaresDesireBasicDMGBonus": "공명 스킬 발동 시, 자신의 일반 공격 피해를 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가시키고, <span class=\"param\">8</span>초간 지속된다."
+    },
     "Novaburst": {
       "NovaburstATK": "캐릭터가 돌진하거나 회피할 시, 공격력이 <span class=\"param\">4%/5%/6%/7%/8%</span> 증가하고, <span class=\"param\">8</span>초간 지속되며, 최대 <span class=\"param\">3</span>스택 중첩이 가능하다"
+    },
+    "OldFang": {
+      "OldFangCalcharoLawlessZoneCritDMG": "· 무법지대에 있을 경우, 크리티컬이 <span class=\"param\">100%</span> 증가된다",
+      "OldFangLiberationDMGBonus": "공명 해방 피해 보너스가 <span class=\"param\">12%/15%/18%/21%/24%</span> 증가된다."
     },
     "Overture": {
       "OvertureConcertoEnergy": "공명 스킬 발동 시, 협주 에너지 <span class=\"param\">8/10/12/14/16</span>pt를 회복하며, <span class=\"param\">20</span>초마다 <span class=\"param\">1</span>회 발생할 수 있다"
@@ -336,6 +347,9 @@
     },
     "LuminousHymn": {
       "LuminousHymnSpectroFrazzle": "반주 스킬 발동 시, 파티 내 등장 캐릭터 주변의 목표에게 주는 「광학 효과」 피해가 <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> 부스트되고, <span class=\"param\">30</span>초간 지속된다."
+    },
+    "Meow": {
+      "MeowATK": "「남겨진 찬란함」 3스택 보유 시, 모든 「남겨진 찬란함」을 소모하여, 근처 파티 내 모든 캐릭터의 공격력을 <span class=\"param\">20%/25%/30%/35%/40%</span> 증가시키고, 30초간 지속된다."
     },
     "SpectrumBlaster": {
       "SpectrumBlasterAllDMG": "자신이 일반 공격 스킬을 발동하는 기간마다 목표에게 「조화 파동 · 이탈」 혹은 「조화 밀집 · 이탈」을 추가 시, 파티 내 캐릭터가 입히는 피해를 <span class=\"param\">8%/10%/12%/14%/16%</span> 증가시키고, 최대 <span class=\"param\">3</span>스택까지 중첩 가능하며, <span class=\"param\">30</span>초간 지속된다."
@@ -580,9 +594,17 @@
       "description": "무기의 디자인은 연극 「용서의 명상록」에서 영감을 받았다. 무사는 대검을 휘두르는 간격마다에, 무거운 용서의 책임을 고려하게 된다—— 타인의 죄악적인 운명을 끝내버릴까, 아니면 자비를 베풀어 그 영혼을 심연에서 구해낼까? 검을 휘두를 때마다 그의 마음속엔 심판의 고통이 도사렸다. 그건 분명 분노와 용서의 전쟁이다",
       "passiveName": "수식"
     },
+    "Meow": {
+      "description": "누구에게나 인생은 처음이니, 조금은 마음을 놓아도 좋다. 걱정은 룰렛과 내일에 맡겨 두면 되니까 잠시 멈춰 서서 눈물을 흘려도 좋다. 꿈에서 깨어나면, 고양이처럼 따스한 햇살 아래에서 기지개를 켜면 되니까",
+      "passiveName": "빛을 품은 옛 꿈"
+    },
     "MoongazersSigil": {
       "description": "만물은 무엇으로 존재를 이어가는가? 빛과 열, 실체, 언어, 추론과 우연히 맞물려 돌아가는 흐름, 부서져 가라앉는 가벼운 입맞춤, 영원할 듯 이어지는 찰나로... 만물은 반복되고 변화하며, 각자의 해석을 지닌다. 그리고 그녀의 해석은 바로 이곳, 자신의 손에 쥐어져 있다",
       "passiveName": "만물을 연결하는 달"
+    },
+    "NightmaresDesire": {
+      "description": "포탄 연기는 쉽게 흩어지지만, 끝없는 욕망은 메울 길 없는 법. 그녀는 진흙탕 속으로 발을 내딛고, 옳고 그름을 뒤로한 채, 꽃을 피운다는 이름으로, 피할 수 없는 시듦을 향해 나아간다",
+      "passiveName": "타오르는 욕망의 꽃"
     },
     "Novaburst": {
       "description": "공중에서의 기이한 현상으로 탄생한 권총. 제작자가 이상한 별을 목격한 느낌을 무기에 녹였다. 펀칭이 들어가 가볍게 보이지만 안정성이 매우 높고 총알이 발사될 때 마치 천둥과 같은 위력을 발휘한다",
@@ -591,6 +613,10 @@
     "OceansGift": {
       "description": "바다는 어민들에게 있어 농부의 밀밭과 같고, 수확이 많을수록 희망도 더 커진다",
       "passiveName": "어획"
+    },
+    "OldFang": {
+      "description": "모래바람은 어린 개의 옛 이빨마저 함께 묻어 버렸다. 과거 카카루가 사용했던 무기. 손잡이 안쪽에는 새로 새긴 글귀가 남아 있다—— 「원한은 반드시 갚는다」",
+      "passiveName": "뼈를 문 송곳니"
     },
     "OriginiteTypeI": {
       "passiveName": "응급 치료"

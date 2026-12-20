@@ -162,12 +162,19 @@
     "MeditationsonMercy": {
       "RhetoricATK": "對帶有【異常效應】的怪物造成傷害時，自身攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>，持續<span class=\"param\">10</span>秒，每秒可觸發1次，可疊加<span class=\"param\">4</span>層。"
     },
+    "Meow": {
+      "MeowHP": "生命提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
     "MoongazersSigil": {
       "PleniluneRadianceATK": "攻擊提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
       "PleniluneRadianceResLibBonus": "施放變奏技能或共鳴解放時，共鳴解放傷害提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持續<span class=\"param\">15</span>秒。"
     },
     "Novaburst": {
       "NovaburstATK": "角色衝刺或閃避時，攻擊提升<span class=\"param\">4%/5%/6%/7%/8%</span>，持續<span class=\"param\">8</span>秒，最多疊加<span class=\"param\">3</span>層。"
+    },
+    "OldFang": {
+      "OldFangCalcharoLawlessZoneCritDMG": "·若處於無法地帶，暴擊提升<span class=\"param\">100%</span>。",
+      "OldFangLiberationDMGBonus": "共鳴解放傷害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
     },
     "Overture": {
       "OvertureConcertoEnergy": "施放共鳴技能時，回復<span class=\"param\">8/10/12/14/16</span>點協奏能量，每<span class=\"param\">20</span>秒可觸發<span class=\"param\">1</span>次。"
@@ -340,6 +347,9 @@
     },
     "LuminousHymn": {
       "LuminousHymnSpectroFrazzle": "施放延奏技能時，使隊伍中登場角色周圍的目標受到【光噪效應】傷害加深<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持續<span class=\"param\">30</span>秒，同名效果之間不可疊加。"
+    },
+    "Meow": {
+      "MeowATK": "擁有3層【殘耀】時，消耗所有【殘耀】，使附近隊伍中所有角色攻擊提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持續30秒。"
     },
     "SpectrumBlaster": {
       "SpectrumBlasterAllDMG": "每次自身施放普攻技能期間為目標附加【震諧·偏移】或【集諧·偏移】時，使隊伍中的角色造成的傷害提升<span class=\"param\">8%/10%/12%/14%/16%</span>，最多疊加<span class=\"param\">3</span>層，持續<span class=\"param\">30</span>秒，同名效果之間不可疊加。"
@@ -584,9 +594,17 @@
       "description": "武器的設計靈感取材自劇目——《容赦的沉思錄》。 武夫揮擊長刃的間隙，思忖著沉重的寬恕之責——是終結他人罪惡的命運，抑或施予憐憫，將靈魂從深淵中解救？每一次揮劍的背後，皆隱藏著審判的痛苦，是憤怒與寬恕的搏鬥。",
       "passiveName": "修辭"
     },
+    "Meow": {
+      "description": "每一個人都是人生的新手，所以不妨輕鬆點，把煩惱交給輪盤和明日。 即使駐足落淚也沒有關係，待夢醒之後，像貓咪一樣，在陽光下伸個大大的懶腰就好。",
+      "passiveName": "舊夢承光"
+    },
     "MoongazersSigil": {
       "description": "萬物以何持存？以光熱、以實質、以言語，以推演偶合的運作，以破碎沉沒的輕吻，以彷彿永續的瞬間……萬物往復更迭，均有各自的注解，而她的，就在此處，就握在自己手中。",
       "passiveName": "晝月綴界"
+    },
+    "NightmaresDesire": {
+      "description": "硝煙易散，欲壑難填。 她走入泥沼，隔絕黑白，以盛開的名義，奔赴一場注定的凋零。",
+      "passiveName": "萬欲生花"
     },
     "Novaburst": {
       "description": "因空中奇象而生的佩槍。鍛造者將目睹異星的感受融於武器之中，使它看起來鏤空輕盈、卻穩定性極強，出槍彈雨有雷霆威力。",
@@ -595,6 +613,10 @@
     "OceansGift": {
       "description": "大海是漁民的麥田，收穫和希望等同。",
       "passiveName": "漁獲"
+    },
+    "OldFang": {
+      "description": "風沙將幼犬的舊齒一同掩埋。 卡卡羅舊時用過的武器，刀柄內側留著新鮮的刻痕——「有仇必報」。",
+      "passiveName": "銜骨"
     },
     "OriginiteTypeI": {
       "passiveName": "急療"

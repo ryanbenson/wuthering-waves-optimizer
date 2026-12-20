@@ -1,7 +1,7 @@
 import { getCharByName } from "../characters/characters";
 import { isStatBonusBuff } from "../characters/statBonusBuffs";
 import { getWeaponByName } from "../weapons/weapons";
-import { computeWeaponPassiveStats } from "../weapons/weaponPassives";
+import { computeWeaponPassiveStats, passivesForWielder } from "../weapons/weaponPassives";
 import { getCombinedEchoStats } from "../echoes/stats";
 import { resolveSetBonusStats } from "../echoes/echoSetPassives";
 import { combineEchoStats } from "../echoes/mainEcho";
@@ -258,7 +258,7 @@ export async function buildCharacterCalculationContext(
       // weapon's single passiveName (e.g. "Wallbreaker") applies to all of
       // them, so attach it for UIs (like Team Rotations' advanced buff
       // editor) that need a title alongside each passive's description.
-      weaponPassiveDefs = ((chosenWeapon.info?.passiveData ?? []) as any[]).map((passive) => ({
+      weaponPassiveDefs = passivesForWielder((chosenWeapon.info?.passiveData ?? []) as any[], characterId).map((passive) => ({
         ...passive,
         name: chosenWeapon.info?.passiveName,
       }));
@@ -269,7 +269,7 @@ export async function buildCharacterCalculationContext(
       weaponAttack = weaponStats.attack ?? 0;
       weaponModifier = weaponStats.modifier ?? null;
       weaponModifierValue = weaponStats.modifierValue ?? 0;
-      const passiveDataForCalc = ((chosenWeapon.info?.passiveData ?? []) as any[]).filter(
+      const passiveDataForCalc = passivesForWielder((chosenWeapon.info?.passiveData ?? []) as any[], characterId).filter(
         (passive) => !alwaysEnabledOnly || Boolean(passive.alwaysEnabled),
       );
       let effectivePassiveDefs = passiveDataForCalc;
