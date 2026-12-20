@@ -42,6 +42,7 @@
                 {{ echoClassText(enemyType) }}
               </span>
             </div>
+            <EnemyVulnerabilityNote :vulnerability="selectedEnemyEntry?.vulnerability" />
             <div class="flex gap-2 flex-wrap">
               <button
                 type="button"
@@ -336,6 +337,7 @@
 </template>
 
 <script setup lang="ts">
+import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
 import { resolveEnemyBaseDef } from "../enemies/defenseLevel";
 import { echoClassText, elementText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";

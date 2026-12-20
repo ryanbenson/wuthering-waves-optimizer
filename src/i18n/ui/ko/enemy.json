@@ -38,5 +38,10 @@
     "ignoresDef": "방어력 무시",
     "enemyDef": "적 방어력",
     "roundedDown": "(내림)"
+  },
+  "vulnerability": {
+    "TuneConcord": "조화 유지 피해를 {value}% 더 받음",
+    "TuneRupture": "조화 파동 피해를 {value}% 더 받음",
+    "hint": "게임과 같이 이 적의 특성입니다. 자동으로 적용됩니다."
   }
 }

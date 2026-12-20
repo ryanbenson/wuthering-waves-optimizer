@@ -38,5 +38,10 @@
     "ignoresDef": "無視防禦",
     "enemyDef": "敵人防禦",
     "roundedDown": "（無條件捨去）"
+  },
+  "vulnerability": {
+    "TuneConcord": "受到的恆諧傷害提高{value}%",
+    "TuneRupture": "受到的震諧傷害提高{value}%",
+    "hint": "與遊戲中一致，來自該敵人，自動生效。"
   }
 }

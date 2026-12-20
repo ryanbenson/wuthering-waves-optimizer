@@ -1,4 +1,5 @@
 import { getCharByName } from "../characters/characters";
+import { resolveEnemyVulnerability } from "../enemies";
 import { isStatBonusBuff } from "../characters/statBonusBuffs";
 import { getWeaponByName } from "../weapons/weapons";
 import { computeWeaponPassiveStats, passivesForWielder } from "../weapons/weaponPassives";
@@ -35,6 +36,8 @@ export interface TeamEnemyConfig {
   enemyType: string;
   /** Base DEF before level scaling (#791). Missing in older saves: 800. */
   enemyBaseDef?: number;
+  /** The picked enemy, if any: its damage-taken bonus is looked up from it (#827). */
+  enemyBrowserKey?: string | null;
   // Optional per-attribute resistance (fractions, keyed by element name, e.g.
   // `{ Fusion: 0.4, Spectro: 0.1 }`) for teams whose members don't share one
   // element (issue #530). When a character's element has an entry here, it
@@ -61,6 +64,7 @@ export function resolveTeamEnemyConfig(characterData: Record<string, any> | unde
     enemyResist: data.enemyResist ?? 0.1,
     enemyType: data.enemyType ?? "Calamity",
     enemyBaseDef: resolveEnemyBaseDef(data.enemyBaseDef),
+    enemyBrowserKey: data.enemyBrowserKey ?? null,
     spectroFrazzleStacks: data.spectroFrazzleStacks ?? 0,
     aeroErosionStacks: data.aeroErosionStacks ?? 0,
     havocBaneStacks: data.havocBaneStacks ?? 0,
@@ -508,6 +512,7 @@ export async function buildCharacterCalculationContext(
     enemyConfig.enemyType,
     enemyConfig.strainStacks ?? 0,
     resolveEnemyBaseDef(enemyConfig.enemyBaseDef),
+    resolveEnemyVulnerability(enemyConfig.enemyBrowserKey),
   );
 
   return {

@@ -38,5 +38,10 @@
     "ignoresDef": "Ignores DEF",
     "enemyDef": "Enemy DEF",
     "roundedDown": ", rounded down"
+  },
+  "vulnerability": {
+    "TuneConcord": "Takes {value}% more Tune Concord DMG",
+    "TuneRupture": "Takes {value}% more Tune Rupture DMG",
+    "hint": "From this enemy, as in the game. It's applied automatically."
   }
 }

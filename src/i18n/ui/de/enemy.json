@@ -38,5 +38,10 @@
     "ignoresDef": "Ignoriert VTD",
     "enemyDef": "Gegner-VTD",
     "roundedDown": ", abgerundet"
+  },
+  "vulnerability": {
+    "TuneConcord": "Erleidet {value} % mehr Klangharmonie-Schaden",
+    "TuneRupture": "Erleidet {value} % mehr Klangriss-Schaden",
+    "hint": "Stammt von diesem Gegner, wie im Spiel. Wird automatisch angewendet."
   }
 }

@@ -24,6 +24,7 @@
         <p v-if="selectedEnemyEntry?.type" class="text-sm opacity-80 mt-[-0.25rem] mb-2">
           {{ t("teamRotations.enemy.type", { type: echoClassText(mapEnemyTypeToBrowserCategory(selectedEnemyEntry?.type)) }) }}
         </p>
+        <EnemyVulnerabilityNote :vulnerability="selectedEnemyEntry?.vulnerability" />
         <div class="flex flex-wrap gap-2">
           <button
             type="button"
@@ -362,6 +363,7 @@
 </template>
 
 <script setup lang="ts">
+import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
 import { resolveEnemyBaseDef } from "../enemies/defenseLevel";
 import EnemyDefenseLevelControl from "./EnemyDefenseLevelControl.vue";
 import { echoClassText } from "../i18n/ui/labels";
@@ -618,6 +620,7 @@ const strainStacks = computed({
 
 watchEffect(() => {
   emit("updated-enemy-data", {
+    enemyBrowserKey: enemyBrowserKey.value || null,
     enemyLevel: enemyLevel.value,
     enemyBaseDef: enemyBaseDef.value,
     enemyResist: enemyResist.value,

@@ -75,6 +75,7 @@
                 :data-test-enemy-browser-defense-level="enemy.key">
                 {{ t("enemy.defenseLevel.level", { n: getDefenseLevel(enemy.baseDef) }) }}
               </span>
+              <EnemyVulnerabilityNote :vulnerability="enemy.vulnerability" />
             </div>
             <!-- The resistances that actually change this character's numbers
             lead: their own element first, then Physical, then the rest. -->
@@ -112,6 +113,7 @@
 </template>
 
 <script setup lang="ts">
+import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
 import { getDefenseLevel } from "../enemies/defenseLevel";
 import { echoClassText, elementText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";

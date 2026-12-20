@@ -38,5 +38,10 @@
     "ignoresDef": "防御無視",
     "enemyDef": "敵の防御力",
     "roundedDown": "（切り捨て）"
+  },
+  "vulnerability": {
+    "TuneConcord": "恒定協和ダメージを{value}%多く受ける",
+    "TuneRupture": "震撃協和ダメージを{value}%多く受ける",
+    "hint": "ゲームと同じく、この敵の特性です。自動で適用されます。"
   }
 }

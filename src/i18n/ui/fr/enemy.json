@@ -38,5 +38,10 @@
     "ignoresDef": "Ignore la DEF",
     "enemyDef": "DEF de l'ennemi",
     "roundedDown": ", arrondi à l'inférieur"
+  },
+  "vulnerability": {
+    "TuneConcord": "Subit {value} % de dégâts d'Harmonie d'accord en plus",
+    "TuneRupture": "Subit {value} % de dégâts de Rupture d'accord en plus",
+    "hint": "Vient de cet ennemi, comme dans le jeu. Appliqué automatiquement."
   }
 }

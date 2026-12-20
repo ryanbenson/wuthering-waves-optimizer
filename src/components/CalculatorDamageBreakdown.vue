@@ -620,6 +620,9 @@
         </span>
         )
       </div>
+      <div v-if="damage.totalDamageContext.enemyVulnerability" class="mt-1 text-xs opacity-80">
+        <EnemyVulnerabilityNote :vulnerability="damage.totalDamageContext.enemyVulnerability" />
+      </div>
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.levelModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
@@ -1126,6 +1129,7 @@
 </template>
 
 <script setup lang="ts">
+import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
 import { displayDamage } from "../utils/numbers";
 import { formatInt, formatPercent, formatPlain } from "../i18n/formatNumber";
 import DefenseModifierBreakdown from "./DefenseModifierBreakdown.vue";

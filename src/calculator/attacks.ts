@@ -6,6 +6,7 @@ import {
   getDamageTypeBonusByType,
 } from "./stats.ts";
 
+import { enemyVulnerabilityFor, type EnemyVulnerability } from "../enemies/vulnerability";
 import {
   calcFixedDamage,
   DEFAULT_ENEMY_BASE_DEF,
@@ -1147,7 +1148,9 @@ export const calculateAttackDamage = (
     totalCritRate = baseCritRate + tuneBreakCritRateResoanceChains;
     totalCritDmg = baseCritDmg + tuneBreakCritDmgResoanceChains;
 
-    return calcTuneBreak(
+    // The enemy's own "takes X% more Tune Concord/Rupture DMG" (#827) is Vulnerability.
+    const enemyVulnerabilityBonus = enemyVulnerabilityFor(attack, context.enemy.enemyVulnerability);
+    const tuneBreakResult = calcTuneBreak(
       talent,
       String(context.character.characterLevel),
       context.enemy.enemyLevel,
@@ -1158,7 +1161,7 @@ export const calculateAttackDamage = (
       totalDefReduction,
       totalTuneBreakBoost, // tuneBreakBoost
       totalTalentModifierMultiply,
-      totalSpecialMultiplier,
+      totalSpecialMultiplier + enemyVulnerabilityBonus,
       tuneBreakDmgBonus, // tune break bonusDmg (e.g. Hyvatia's 100% bonus)
       totalCritRate,
       totalCritDmg,
@@ -1166,6 +1169,12 @@ export const calculateAttackDamage = (
       resistIgnore,
       context.enemy.enemyBaseDef,
     );
+    if (enemyVulnerabilityBonus > 0) {
+      // Shown in the damage breakdown as where part of the Vulnerability came from.
+      (tuneBreakResult.totalDamageContext as Record<string, unknown>).enemyVulnerability =
+        context.enemy.enemyVulnerability;
+    }
+    return tuneBreakResult;
   }
 
   // set the multiplier hard set here
@@ -2228,6 +2237,8 @@ interface CalculationContext {
     enemyLevel: number;
     /** Base DEF before level scaling: 800 for most enemies (#791). */
     enemyBaseDef: number;
+    /** The picked enemy's "takes X% more Tune Concord/Rupture DMG" (#827); null for most. */
+    enemyVulnerability?: EnemyVulnerability | null;
     enemyResist: number;
     enemyType: string;
     spectroFrazzle: {
@@ -2325,6 +2336,7 @@ export const getCalculationContext = (
   enemyType: string = "",
   strainStacks: number = 0,
   enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
+  enemyVulnerability: EnemyVulnerability | null = null,
 ): CalculationContext => {
   return {
     character: {
@@ -2398,6 +2410,7 @@ export const getCalculationContext = (
     enemy: {
       enemyLevel,
       enemyBaseDef,
+      enemyVulnerability,
       enemyResist,
       enemyType,
       spectroFrazzle: {

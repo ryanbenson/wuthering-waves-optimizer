@@ -38,5 +38,10 @@
     "ignoresDef": "无视防御",
     "enemyDef": "敌人防御",
     "roundedDown": "（向下取整）"
+  },
+  "vulnerability": {
+    "TuneConcord": "受到的恒谐伤害提高{value}%",
+    "TuneRupture": "受到的震谐伤害提高{value}%",
+    "hint": "与游戏中一致，来自该敌人，自动生效。"
   }
 }

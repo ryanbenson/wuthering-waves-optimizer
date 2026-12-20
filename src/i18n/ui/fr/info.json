@@ -138,7 +138,7 @@
       "resist": "Si resistanceReduction fait passer la résistance totale sous 0, le reste est divisé par deux.",
       "status": "Les dégâts sur la durée dus à l'accumulation d'une altération (Explosion fusion, Lumière spectro, Érosion aéronautique, Givre glaçant, Effet électromagnétique) utilisent une constante selon le niveau au lieu de l'ATQ. L'ignorance de DEF et de résistance ne s'applique pas à ce type de dégâts.",
       "enemyDef": "La DEF de base dépend du niveau de défense de l'ennemi, affiché à côté de sa barre de PV : 0 au niveau 1, 800 au niveau 2 (la plupart des ennemis) et 1600 au niveau 3. Le résultat est arrondi à l'inférieur.",
-      "defense": "Les dégâts de Tune Concord ignorent toute la DEF de l'ennemi, donc leur multiplicateur de défense vaut toujours 1."
+      "defense": "Les dégâts d'Harmonie d'accord ignorent toute la DEF de l'ennemi, donc leur multiplicateur de défense vaut toujours 1."
     },
     "example": "ex. : {example}"
   },

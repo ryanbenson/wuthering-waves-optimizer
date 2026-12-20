@@ -5,10 +5,10 @@ import { DEFAULT_ENEMY_BASE_DEF } from "@wutheringtools/formulas";
  * Builds store the base DEF itself, not the level, so saved numbers don't
  * depend on what each level is taken to mean here.
  *
- * Level 1 (base DEF up to 200) has no button: no released enemy uses it and
- * its exact value isn't known. Custom covers it until then.
+ * Level 1 is base DEF 0: some 4.0 enemies have no DEF at all (#827).
  */
 export const DEFENSE_LEVEL_OPTIONS = [
+  { level: 1, baseDef: 0 },
   { level: 2, baseDef: DEFAULT_ENEMY_BASE_DEF },
   { level: 3, baseDef: 1600 },
 ] as const;
@@ -22,6 +22,6 @@ export function resolveEnemyBaseDef(value: unknown): number {
 
 /** The Defense Level the game shows for a base DEF. */
 export function getDefenseLevel(baseDef: number): 1 | 2 | 3 {
-  if (baseDef <= 200) return 1;
+  if (baseDef <= 0) return 1;
   return baseDef <= 800 ? 2 : 3;
 }

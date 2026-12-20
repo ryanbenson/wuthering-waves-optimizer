@@ -87,6 +87,7 @@ function saveEnemySettings(next: EnemySettingsValue) {
 watchEffect(() => {
   const value = enemySettings.value;
   emit("updated-enemy-data", {
+    enemyBrowserKey: value.enemyBrowserKey ?? null,
     enemyLevel: value.enemyLevel ?? 90,
     enemyBaseDef: resolveEnemyBaseDef(value.enemyBaseDef),
     enemyResist: value.enemyResist ?? 0.1,

@@ -38,5 +38,10 @@
     "ignoresDef": "Ignora la DEF",
     "enemyDef": "DEF del enemigo",
     "roundedDown": ", redondeado hacia abajo"
+  },
+  "vulnerability": {
+    "TuneConcord": "Recibe un {value} % más de daño de Concordia de Tonalidad",
+    "TuneRupture": "Recibe un {value} % más de daño de Impacto de Tonalidad",
+    "hint": "Viene de este enemigo, como en el juego. Se aplica automáticamente."
   }
 }

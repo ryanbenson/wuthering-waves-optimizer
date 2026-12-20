@@ -186,6 +186,6 @@ describe("Defense Level helpers", () => {
   });
 
   it("maps base DEF to the level shown in game", () => {
-    expect([0, 200, 201, 800, 801, 1600].map(getDefenseLevel)).toEqual([1, 1, 2, 2, 3, 3]);
+    expect([0, 1, 200, 800, 801, 1600].map(getDefenseLevel)).toEqual([1, 2, 2, 2, 3, 3]);
   });
 });
