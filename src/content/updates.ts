@@ -61,10 +61,17 @@ export interface Announcement {
 //   date: "2026-09-29",
 //   headline: "Version 3.7 (first half) is up!",
 // };
+// export const currentAnnouncement: Announcement | null = {
+//   date: "2026-12-18",
+//   headline: "Now in Chinese, Japanese, Korean, German, French and Spanish. Pick one from the Language button",
+//   headlineKey: "languagesLaunch",
+// };
+// Version 4.0 (#827): any date after the languages launch re-shows the banner,
+// so this one can stay as is on release day.
 export const currentAnnouncement: Announcement | null = {
-  date: "2026-12-18",
-  headline: "Now in Chinese, Japanese, Korean, German, French and Spanish. Pick one from the Language button",
-  headlineKey: "languagesLaunch",
+  date: "2026-12-20",
+  headline: "Version 4.0 is here: Anna, Lucielle, and the new echoes and enemies",
+  headlineKey: "version40Launch",
 };
 
 export const updateEntries: UpdateEntry[] = [

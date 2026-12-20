@@ -16,6 +16,5 @@ export function getCharacterBasicInfo(): CharacterBasicInfo {
       { key: "StaticMist", label: "Standard" },
       { key: "Cadenza", label: "4*" },
     ],
-    suggestedTeams: [],
   };
 }
