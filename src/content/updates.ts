@@ -73,9 +73,11 @@ export const updateEntries: UpdateEntry[] = [
     date: "2026-12-20",
     dateLabel: "December 20, 2026",
     items: [
+      "Version 4.0: Anna, Lucielle, Nightmare's Desire, Meow, Old Fang, and the new echoes and enemies",
       "You can now set an enemy's Defense Level, so damage against tougher 4.0 bosses is accurate",
+      "Enemies with no DEF (Defense Level 1) are calculated correctly, and 4.0 enemies that take more Tune Concord or Tune Rupture DMG apply it automatically. Builds set to one of them will show higher numbers for those hits",
     ],
-    itemDetails: { 0: { tag: "feature" } },
+    itemDetails: { 0: { tag: "content" }, 1: { tag: "feature" }, 2: { tag: "feature" } },
   },
   {
     date: "2026-12-19",
