@@ -3198,6 +3198,22 @@ CD: 20s.`,
     alwaysEnabled: false,
   },
   {
+    key: "Polemos",
+    name: "Polemos",
+    details: `Casting Outro Skill within 15s after summoning Polemos increases the incoming Resonator's ATK by 10.00% for 15s.
+CD: 20s.`,
+    imageUrl:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34035_UI.webp",
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "ATK",
+        modifierValue: 0.1,
+      },
+    ],
+    alwaysEnabled: false,
+  },
+  {
     key: "VoidwingMoth",
     name: "Voidwing Moth",
     details: `Within 15s after using this Echo skill, casting Outro Skill increases the incoming Resonator's ATK by 12.00% for 15s.</br>CD: 25s.`,
@@ -3492,7 +3508,7 @@ CD: 20s`,
   {
     key: "VowforTomorrow",
     name: "Vow for Tomorrow",
-    details: `When the Resonator heals another Resonator in the team, they gain Dusk for 3s. Each time they lose HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and all Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%, for 30s.`,
+    details: `When the Resonator heals Resonators in the team, they gain Dusk for 3s. Each time they deduct their HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and all the nearby Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%. This effect lasts for 30s.`,
     imageUrl: "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureA1.webp",
     hasStacks: false,
     modifiers: [
@@ -3514,7 +3530,7 @@ CD: 20s`,
   {
     key: "ThornsofAmbition",
     name: "Thorns of Ambition",
-    details: `When the Resonator inflicts Tune Concord - Shifting on an enemy, they gain the following effect for 10s: After casting their Outro Skill, increase the ATK of the incoming Resonator by 40% for 10s or until they are switched out.`,
+    details: `The Resonator gains Truce for 10s when they heal themselves. Inflicting Tune Concord - Shifting on an enemy grants the Resonator Compulsion for 10s. When the Resonator has both Truce and Compulsion, casting Outro Skill removes both Truce and Compulsion and increases the ATK of the incoming Resonator switched in with an Intro Skill by 40% for 15s or until they are switched out.`,
     imageUrl: "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA3.webp",
     hasStacks: false,
     modifiers: [

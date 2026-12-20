@@ -1940,7 +1940,7 @@ When Snowfall is removed, only one of the effects above can be triggered.`,
     passives: [
       {
         key: "VowforTomorrow5SetAllDMG",
-        details: `When the Resonator heals another Resonator in the team, they gain Dusk for 3s. Each time they lose HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and all Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%, for 30s.`,
+        details: `When the Resonator heals Resonators in the team, they gain Dusk for 3s. Each time they deduct their HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and all the nearby Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%. This effect lasts for 30s.`,
         modifiers: [
           {
             modifier: "AllElementAttributeBonus:AdditionalBase",
@@ -1957,14 +1957,14 @@ When Snowfall is removed, only one of the effects above can be triggered.`,
         alwaysEnabled: false,
       },
     ],
-    details: `When the Resonator heals another Resonator in the team, they gain Dusk for 3s. Each time they lose HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and all Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%, for 30s.`,
+    details: `When the Resonator heals Resonators in the team, they gain Dusk for 3s. Each time they deduct their HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and all the nearby Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%. This effect lasts for 30s.`,
   },
   "Thorns of Ambition 5 Set": {
     name: "Thorns of Ambition",
     key: "ThornsofAmbition5Set",
     // Only the incoming Resonator benefits: see ThornsofAmbition in allEchoBuffs
     passives: [],
-    details: `When the Resonator inflicts Tune Concord - Shifting on an enemy, they gain the following effect for 10s: After casting their Outro Skill, increase the ATK of the incoming Resonator by 40% for 10s or until they are switched out.`,
+    details: `The Resonator gains Truce for 10s when they heal themselves. Inflicting Tune Concord - Shifting on an enemy grants the Resonator Compulsion for 10s. When the Resonator has both Truce and Compulsion, casting Outro Skill removes both Truce and Compulsion and increases the ATK of the incoming Resonator switched in with an Intro Skill by 40% for 15s or until they are switched out.`,
   },
 };
 

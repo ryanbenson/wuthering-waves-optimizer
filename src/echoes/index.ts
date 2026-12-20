@@ -6126,5 +6126,750 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     modifiers: [],
     actions: [],
     sets: ["PactofNeonlightLeap", "RiteofGildedRevelation", "ChromaticFoam", "SoundofTrueName"],
-  }
+  },
+  BoomieZoomie: {
+    key: "BoomieZoomie",
+    name: "Boomie Zoomie",
+    class: "Common",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31112_UI.webp",
+    details: `<span class="description">Summon a Boomie Zoomie to ram enemies, dealing <span class="param">68.48%/82.17%/95.87%/109.56%/123.26%</span> Fusion DMG, followed by 6 instances of <span class="param">6.42%/7.70%/8.98%/10.27%/11.55%</span> Fusion DMG.
+    CD: <span class="param">15</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "BoomieZoomieRamDMG",
+        label: "Ram DMG",
+        description: `Ram DMG: <span class="param">68.48%/82.17%/95.87%/109.56%/123.26%</span> Fusion DMG.`,
+        talents: {
+          "1": "68.48%",
+          "2": "82.17%",
+          "3": "95.87%",
+          "4": "109.56%",
+          "5": "123.26%",
+        },
+        type: "Echo",
+        element: "Fusion",
+      },
+      {
+        key: "BoomieZoomieFollowUpDMG",
+        label: "Follow-up DMG",
+        description: `Follow-up DMG: <span class="param">6.42%/7.70%/8.98%/10.27%/11.55%</span> ×6 Fusion DMG.`,
+        talents: {
+          "1": "6.42%*6",
+          "2": "7.70%*6",
+          "3": "8.98%*6",
+          "4": "10.27%*6",
+          "5": "11.55%*6",
+        },
+        type: "Echo",
+        element: "Fusion",
+      },
+    ],
+    sets: ["ThornsofAmbition"],
+  },
+  BoomieZoomieFractured: {
+    key: "BoomieZoomieFractured",
+    name: "Boomie Zoomie: Fractured",
+    class: "Common",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31113_UI.webp",
+    details: `<span class="description">Summon a Boomie Zoomie: Fractured to ram enemies, dealing <span class="param">68.48%/82.17%/95.87%/109.56%/123.26%</span> Fusion DMG, followed by 6 instances of <span class="param">6.42%/7.70%/8.98%/10.27%/11.55%</span> Fusion DMG.
+    CD: <span class="param">15</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "BoomieZoomieFracturedRamDMG",
+        label: "Ram DMG",
+        description: `Ram DMG: <span class="param">68.48%/82.17%/95.87%/109.56%/123.26%</span> Fusion DMG.`,
+        talents: {
+          "1": "68.48%",
+          "2": "82.17%",
+          "3": "95.87%",
+          "4": "109.56%",
+          "5": "123.26%",
+        },
+        type: "Echo",
+        element: "Fusion",
+      },
+      {
+        key: "BoomieZoomieFracturedFollowUpDMG",
+        label: "Follow-up DMG",
+        description: `Follow-up DMG: <span class="param">6.42%/7.70%/8.98%/10.27%/11.55%</span> ×6 Fusion DMG.`,
+        talents: {
+          "1": "6.42%*6",
+          "2": "7.70%*6",
+          "3": "8.98%*6",
+          "4": "10.27%*6",
+          "5": "11.55%*6",
+        },
+        type: "Echo",
+        element: "Fusion",
+      },
+    ],
+    sets: ["VowforTomorrow"],
+  },
+  Ceto: {
+    key: "Ceto",
+    alwaysEnabled: true,
+    name: "Ceto",
+    class: "Overlord",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34034_UI.webp",
+    details: `<span class="description">Summon Ceto to attack enemies, dealing <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Spectro DMG.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Spectro DMG Bonus.
+    CD: <span class="param">20</span>s</span>`,
+    modifiers: [
+      {
+        modifier: "Spectro",
+        modifierValue: 0.12,
+      },
+    ],
+    actions: [
+      {
+        key: "CetoDMG",
+        label: "Summon DMG",
+        description: `Summon DMG: <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Spectro DMG.`,
+        talents: {
+          "1": "152.00%",
+          "2": "182.40%",
+          "3": "212.80%",
+          "4": "243.20%",
+          "5": "273.60%",
+        },
+        type: "Echo",
+        element: "Spectro",
+      },
+    ],
+    sets: ["VowforTomorrow"],
+  },
+  DeepDigger: {
+    key: "DeepDigger",
+    name: "Deep Digger",
+    class: "Common",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31106_UI.webp",
+    details: `<span class="description">Transform into a Deep Digger and charge at enemies, dealing <span class="param">114.00%/136.80%/159.60%/182.40%/205.20%</span> Glacio DMG. Directions can be adjusted while charging.
+    CD: <span class="param">8</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "DeepDiggerChargeDMG",
+        label: "Charge DMG",
+        description: `Charge DMG: <span class="param">114.00%/136.80%/159.60%/182.40%/205.20%</span> Glacio DMG.`,
+        talents: {
+          "1": "114.00%",
+          "2": "136.80%",
+          "3": "159.60%",
+          "4": "182.40%",
+          "5": "205.20%",
+        },
+        type: "Echo",
+        element: "Glacio",
+      },
+    ],
+    sets: ["VowforTomorrow"],
+  },
+  IbarV2Blast: {
+    key: "IbarV2Blast",
+    name: "Ibar V2: Blast",
+    class: "Elite",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32080_UI.webp",
+    details: `<span class="description">Summon an Ibar V2: Blast to slam heavily into enemies, dealing <span class="param">132.00%/158.40%/184.80%/211.20%/237.60%</span> Electro DMG.
+    CD: <span class="param">20</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "IbarV2BlastSlamDMG",
+        label: "Slam DMG",
+        description: `Slam DMG: <span class="param">132.00%/158.40%/184.80%/211.20%/237.60%</span> Electro DMG.`,
+        talents: {
+          "1": "132.00%",
+          "2": "158.40%",
+          "3": "184.80%",
+          "4": "211.20%",
+          "5": "237.60%",
+        },
+        type: "Echo",
+        element: "Electro",
+      },
+    ],
+    sets: ["ThornsofAmbition"],
+  },
+  IbarV2Laser: {
+    key: "IbarV2Laser",
+    name: "Ibar V2: Laser",
+    class: "Elite",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32079_UI.webp",
+    details: `<span class="description">Summon an Ibar V2: Laser to strafe all enemies ahead, dealing <span class="param">132.00%/158.40%/184.80%/211.20%/237.60%</span> Electro DMG.
+    CD: <span class="param">20</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "IbarV2LaserStrafeDMG",
+        label: "Strafe DMG",
+        description: `Strafe DMG: <span class="param">132.00%/158.40%/184.80%/211.20%/237.60%</span> Electro DMG.`,
+        talents: {
+          "1": "132.00%",
+          "2": "158.40%",
+          "3": "184.80%",
+          "4": "211.20%",
+          "5": "237.60%",
+        },
+        type: "Echo",
+        element: "Electro",
+      },
+    ],
+    sets: ["VowforTomorrow"],
+  },
+  IronRoar: {
+    key: "IronRoar",
+    name: "Iron Roar",
+    class: "Elite",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32077_UI.webp",
+    details: `<span class="description">Summon an Iron Roar to deal 1 instance of <span class="param">42.80%/51.36%/59.92%/68.48%/77.04%</span> and 1 instance of <span class="param">64.20%/77.04%/89.88%/102.72%/115.56%</span> Spectro DMG to enemies.
+    CD: <span class="param">15</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "IronRoarDMG",
+        label: "Summon DMG",
+        description: `Summon DMG: <span class="param">42.80%/51.36%/59.92%/68.48%/77.04%</span> and <span class="param">64.20%/77.04%/89.88%/102.72%/115.56%</span> Spectro DMG.`,
+        talents: {
+          "1": "42.80%+64.20%",
+          "2": "51.36%+77.04%",
+          "3": "59.92%+89.88%",
+          "4": "68.48%+102.72%",
+          "5": "77.04%+115.56%",
+        },
+        type: "Echo",
+        element: "Spectro",
+      },
+    ],
+    sets: ["ThornsofAmbition"],
+  },
+  IronRoarFractured: {
+    key: "IronRoarFractured",
+    name: "Iron Roar: Fractured",
+    class: "Elite",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32078_UI.webp",
+    details: `<span class="description">Transform into an Iron Roar: Fractured and slam heavily into enemies, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Spectro DMG.
+    CD: <span class="param">15</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "IronRoarFracturedSlamDMG",
+        label: "Slam DMG",
+        description: `Slam DMG: <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Spectro DMG.`,
+        talents: {
+          "1": "149.00%",
+          "2": "178.80%",
+          "3": "208.60%",
+          "4": "238.40%",
+          "5": "268.20%",
+        },
+        type: "Echo",
+        element: "Spectro",
+      },
+    ],
+    sets: ["VowforTomorrow"],
+  },
+  MirabelleMbd01: {
+    key: "MirabelleMbd01",
+    name: "Mirabelle MBD-01",
+    class: "Common",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31107_UI.webp",
+    details: `<span class="description">Summon a Mirabelle MBD-01 to continuously attack enemies, dealing up to 2 instances of <span class="param">21.40%/25.68%/29.96%/34.24%/38.52%</span> and 4 instances of <span class="param">16.05%/19.26%/22.47%/25.68%/28.89%</span> Spectro DMG.
+    CD: <span class="param">15</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "MirabelleMbd01DMG",
+        label: "Continuous Attack DMG",
+        description: `Continuous Attack DMG: <span class="param">21.40%/25.68%/29.96%/34.24%/38.52%</span> ×2 and <span class="param">16.05%/19.26%/22.47%/25.68%/28.89%</span> ×4 Spectro DMG.`,
+        talents: {
+          "1": "21.40%*2+16.05%*4",
+          "2": "25.68%*2+19.26%*4",
+          "3": "29.96%*2+22.47%*4",
+          "4": "34.24%*2+25.68%*4",
+          "5": "38.52%*2+28.89%*4",
+        },
+        type: "Echo",
+        element: "Spectro",
+      },
+    ],
+    sets: ["ThornsofAmbition"],
+  },
+  MirabelleMbd01Fractured: {
+    key: "MirabelleMbd01Fractured",
+    name: "Mirabelle MBD-01: Fractured",
+    class: "Common",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31114_UI.webp",
+    details: `<span class="description">Summon a Mirabelle MBD-01: Fractured to continuously attack enemies, dealing up to 2 instances of <span class="param">21.40%/25.68%/29.96%/34.24%/38.52%</span> and 4 instances of <span class="param">16.05%/19.26%/22.47%/25.68%/28.89%</span> Spectro DMG.
+    CD: <span class="param">15</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "MirabelleMbd01FracturedDMG",
+        label: "Continuous Attack DMG",
+        description: `Continuous Attack DMG: <span class="param">21.40%/25.68%/29.96%/34.24%/38.52%</span> ×2 and <span class="param">16.05%/19.26%/22.47%/25.68%/28.89%</span> ×4 Spectro DMG.`,
+        talents: {
+          "1": "21.40%*2+16.05%*4",
+          "2": "25.68%*2+19.26%*4",
+          "3": "29.96%*2+22.47%*4",
+          "4": "34.24%*2+25.68%*4",
+          "5": "38.52%*2+28.89%*4",
+        },
+        type: "Echo",
+        element: "Spectro",
+      },
+    ],
+    sets: ["ThornsofAmbition"],
+  },
+  Polemos: {
+    key: "Polemos",
+    name: "Polemos",
+    class: "Overlord",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34035_UI.webp",
+    details: `<span class="description">Summon Polemos to attack enemies from the air, dealing 1 instance of <span class="param">22.80%/27.36%/31.92%/36.48%/41.04%</span> and 6 instances of <span class="param">5.06%/6.07%/7.08%/8.09%/9.12%</span> Fusion DMG, and then dive down to deal <span class="param">98.80%/118.56%/138.32%/158.08%/177.84%</span> Fusion DMG.
+    Casting Outro Skill within <span class="param">15</span>s after summoning Polemos increases the incoming Resonator's ATK by <span class="param">10.00%</span> for <span class="param">15</span>s.
+    CD: <span class="param">20</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "PolemosAerialDMG",
+        label: "Aerial Assault DMG",
+        description: `Aerial Assault DMG: <span class="param">22.80%/27.36%/31.92%/36.48%/41.04%</span> and <span class="param">5.06%/6.07%/7.08%/8.09%/9.12%</span> ×6 Fusion DMG.`,
+        talents: {
+          "1": "22.80%+5.06%*6",
+          "2": "27.36%+6.07%*6",
+          "3": "31.92%+7.08%*6",
+          "4": "36.48%+8.09%*6",
+          "5": "41.04%+9.12%*6",
+        },
+        type: "Echo",
+        element: "Fusion",
+      },
+      {
+        key: "PolemosDiveDMG",
+        label: "Dive DMG",
+        description: `Dive DMG: <span class="param">98.80%/118.56%/138.32%/158.08%/177.84%</span> Fusion DMG.`,
+        talents: {
+          "1": "98.80%",
+          "2": "118.56%",
+          "3": "138.32%",
+          "4": "158.08%",
+          "5": "177.84%",
+        },
+        type: "Echo",
+        element: "Fusion",
+      },
+    ],
+    sets: ["ThornsofAmbition"],
+  },
+  R8DioLdr600: {
+    key: "R8DioLdr600",
+    name: "R8-DIO LDR600",
+    class: "Common",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31110_UI.webp",
+    details: `<span class="description">Transform into a R<span class="param">8</span>-DIO LDR600 and ram enemies, dealing 2 instances of <span class="param">57.00%/68.40%/79.80%/91.20%/102.60%</span> Electro DMG.
+    CD: 8s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "R8DioLdr600RamDMG",
+        label: "Ram DMG",
+        description: `Ram DMG: <span class="param">57.00%/68.40%/79.80%/91.20%/102.60%</span> ×2 Electro DMG.`,
+        talents: {
+          "1": "57.00%*2",
+          "2": "68.40%*2",
+          "3": "79.80%*2",
+          "4": "91.20%*2",
+          "5": "102.60%*2",
+        },
+        type: "Echo",
+        element: "Electro",
+      },
+    ],
+    sets: ["VowforTomorrow"],
+  },
+  R8DioLdr600Fractured: {
+    key: "R8DioLdr600Fractured",
+    name: "R8-DIO LDR600: Fractured",
+    class: "Common",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31111_UI.webp",
+    details: `<span class="description">Summon a R<span class="param">8</span>-DIO LDR600: Fractured to attack enemies, dealing 1 instance of <span class="param">28.80%/34.56%/40.32%/46.08%/51.84%</span> and 1 instance of <span class="param">43.20%/51.84%/60.48%/69.12%/77.76%</span> Electro DMG.
+    CD: 8s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "R8DioLdr600FracturedDMG",
+        label: "Summon DMG",
+        description: `Summon DMG: <span class="param">28.80%/34.56%/40.32%/46.08%/51.84%</span> and <span class="param">43.20%/51.84%/60.48%/69.12%/77.76%</span> Electro DMG.`,
+        talents: {
+          "1": "28.80%+43.20%",
+          "2": "34.56%+51.84%",
+          "3": "40.32%+60.48%",
+          "4": "46.08%+69.12%",
+          "5": "51.84%+77.76%",
+        },
+        type: "Echo",
+        element: "Electro",
+      },
+    ],
+    sets: ["ThornsofAmbition"],
+  },
+  ReminiscenceSatoris: {
+    key: "ReminiscenceSatoris",
+    alwaysEnabled: true,
+    name: "Reminiscence: Satoris",
+    class: "Calamity",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34038_UI.webp",
+    details: `<span class="description">Cast Echo Skill to deal Spectro DMG equal to <span class="param">5.22%/6.27%/7.31%/8.36%/9.40%</span> of the Resonator's Max HP and summon 6 thunderbolts, each dealing Spectro DMG equal to <span class="param">0.71%/0.85%/0.99%/1.14%/1.28%</span> of the Resonator's Max HP.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">10.00%</span> Energy Regen.
+    CD: <span class="param">20</span>s</span>`,
+    modifiers: [
+      {
+        modifier: "EnergyRegen",
+        modifierValue: 0.1,
+      },
+    ],
+    actions: [
+      {
+        key: "ReminiscenceSatorisEchoSkillDMG",
+        label: "Echo Skill DMG",
+        description: `Echo Skill DMG: <span class="param">5.22%/6.27%/7.31%/8.36%/9.40%</span> Spectro DMG (of Max HP).`,
+        talents: {
+          "1": "5.22%",
+          "2": "6.27%",
+          "3": "7.31%",
+          "4": "8.36%",
+          "5": "9.40%",
+        },
+        type: "Echo",
+        element: "Spectro",
+        attribute: "hp",
+      },
+      {
+        key: "ReminiscenceSatorisThunderboltDMG",
+        label: "Thunderbolt DMG",
+        description: `Thunderbolt DMG: <span class="param">0.71%/0.85%/0.99%/1.14%/1.28%</span> ×6 Spectro DMG (of Max HP).`,
+        talents: {
+          "1": "0.71%*6",
+          "2": "0.85%*6",
+          "3": "0.99%*6",
+          "4": "1.14%*6",
+          "5": "1.28%*6",
+        },
+        type: "Echo",
+        element: "Spectro",
+        attribute: "hp",
+      },
+    ],
+    sets: ["VowforTomorrow"],
+  },
+  ScavengingMiner: {
+    key: "ScavengingMiner",
+    name: "Scavenging Miner",
+    class: "Common",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31108_UI.webp",
+    details: `<span class="description">Summon a Scavenging Miner to hurl objects at enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Aero DMG.
+    CD: <span class="param">8</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "ScavengingMinerThrowDMG",
+        label: "Throw DMG",
+        description: `Throw DMG: <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Aero DMG.`,
+        talents: {
+          "1": "72.00%",
+          "2": "86.40%",
+          "3": "100.80%",
+          "4": "115.20%",
+          "5": "129.60%",
+        },
+        type: "Echo",
+        element: "Aero",
+      },
+    ],
+    sets: ["VowforTomorrow"],
+  },
+  ScavengingMinerFractured: {
+    key: "ScavengingMinerFractured",
+    name: "Scavenging Miner: Fractured",
+    class: "Common",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31109_UI.webp",
+    details: `<span class="description">Transform into a Scavenging Miner: Fractured and charge into enemies, dealing 1 instance of <span class="param">22.80%/27.36%/31.92%/36.48%/41.04%</span> and 1 instance of <span class="param">91.20%/109.44%/127.68%/145.92%/164.16%</span> Aero DMG.
+    CD: <span class="param">8</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "ScavengingMinerFracturedChargeDMG",
+        label: "Charge DMG",
+        description: `Charge DMG: <span class="param">22.80%/27.36%/31.92%/36.48%/41.04%</span> and <span class="param">91.20%/109.44%/127.68%/145.92%/164.16%</span> Aero DMG.`,
+        talents: {
+          "1": "22.80%+91.20%",
+          "2": "27.36%+109.44%",
+          "3": "31.92%+127.68%",
+          "4": "36.48%+145.92%",
+          "5": "41.04%+164.16%",
+        },
+        type: "Echo",
+        element: "Aero",
+      },
+    ],
+    sets: ["ThornsofAmbition"],
+  },
+  SpinySaucer: {
+    key: "SpinySaucer",
+    name: "Spiny Saucer",
+    class: "Elite",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32081_UI.webp",
+    details: `<span class="description">Summon a Spiny Saucer to attack enemies, dealing <span class="param">107.00%/128.40%/149.80%/171.20%/192.60%</span> Spectro DMG.
+    CD: <span class="param">15</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "SpinySaucerDMG",
+        label: "Summon DMG",
+        description: `Summon DMG: <span class="param">107.00%/128.40%/149.80%/171.20%/192.60%</span> Spectro DMG.`,
+        talents: {
+          "1": "107.00%",
+          "2": "128.40%",
+          "3": "149.80%",
+          "4": "171.20%",
+          "5": "192.60%",
+        },
+        type: "Echo",
+        element: "Spectro",
+      },
+    ],
+    sets: ["VowforTomorrow"],
+  },
+  WreckbornSiren: {
+    key: "WreckbornSiren",
+    alwaysEnabled: true,
+    name: "Wreckborn Siren",
+    class: "Elite",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32072_UI.webp",
+    details: `<span class="description">Summon a Wreckborn Siren to attack enemies, dealing <span class="param">121.60%/145.92%/170.24%/194.56%/218.88%</span> Aero DMG.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Aero DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus. Entering the field with an Intro Skill also summons the Wreckborn Siren, dealing <span class="param">30.40%/36.48%/42.56%/48.64%/54.72%</span> Aero DMG to enemies.
+    CD: <span class="param">20</span>s</span>`,
+    modifiers: [
+      {
+        modifier: "Aero",
+        modifierValue: 0.12,
+      },
+      {
+        modifier: "BasicAttackDMGBonus",
+        modifierValue: 0.12,
+      },
+    ],
+    actions: [
+      {
+        key: "WreckbornSirenDMG",
+        label: "Summon DMG",
+        description: `Summon DMG: <span class="param">121.60%/145.92%/170.24%/194.56%/218.88%</span> Aero DMG.`,
+        talents: {
+          "1": "121.60%",
+          "2": "145.92%",
+          "3": "170.24%",
+          "4": "194.56%",
+          "5": "218.88%",
+        },
+        type: "Echo",
+        element: "Aero",
+      },
+      {
+        key: "WreckbornSirenIntroDMG",
+        label: "Intro Summon DMG",
+        description: `Intro Summon DMG: <span class="param">30.40%/36.48%/42.56%/48.64%/54.72%</span> Aero DMG.`,
+        talents: {
+          "1": "30.40%",
+          "2": "36.48%",
+          "3": "42.56%",
+          "4": "48.64%",
+          "5": "54.72%",
+        },
+        type: "Echo",
+        element: "Aero",
+      },
+    ],
+    sets: ["ThornsofAmbition"],
+  },
+  WreckbornSirenFractured: {
+    key: "WreckbornSirenFractured",
+    alwaysEnabled: true,
+    name: "Wreckborn Siren: Fractured",
+    class: "Elite",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32073_UI.webp",
+    details: `<span class="description">Summon a Wreckborn Siren: Fractured to attack enemies, dealing <span class="param">121.60%/145.92%/170.24%/194.56%/218.88%</span> Aero DMG.
+    The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Aero DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus. Entering the field with an Intro Skill also summons the Wreckborn Siren: Fractured, dealing <span class="param">30.40%/36.48%/42.56%/48.64%/54.72%</span> Aero DMG to enemies.
+    CD: <span class="param">20</span>s</span>`,
+    modifiers: [
+      {
+        modifier: "Aero",
+        modifierValue: 0.12,
+      },
+      {
+        modifier: "BasicAttackDMGBonus",
+        modifierValue: 0.12,
+      },
+    ],
+    actions: [
+      {
+        key: "WreckbornSirenFracturedDMG",
+        label: "Summon DMG",
+        description: `Summon DMG: <span class="param">121.60%/145.92%/170.24%/194.56%/218.88%</span> Aero DMG.`,
+        talents: {
+          "1": "121.60%",
+          "2": "145.92%",
+          "3": "170.24%",
+          "4": "194.56%",
+          "5": "218.88%",
+        },
+        type: "Echo",
+        element: "Aero",
+      },
+      {
+        key: "WreckbornSirenFracturedIntroDMG",
+        label: "Intro Summon DMG",
+        description: `Intro Summon DMG: <span class="param">30.40%/36.48%/42.56%/48.64%/54.72%</span> Aero DMG.`,
+        talents: {
+          "1": "30.40%",
+          "2": "36.48%",
+          "3": "42.56%",
+          "4": "48.64%",
+          "5": "54.72%",
+        },
+        type: "Echo",
+        element: "Aero",
+      },
+    ],
+    sets: ["VowforTomorrow"],
+  },
+  WreckShark: {
+    key: "WreckShark",
+    name: "Wreck Shark",
+    class: "Elite",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32074_UI.webp",
+    details: `<span class="description">Summon a Wreck Shark to attack enemies from a distance, dealing up to 8 instances of <span class="param">13.37%/16.04%/18.71%/21.39%/24.06%</span> Fusion DMG, and then dive at enemies to deal <span class="param">25.01%/30.01%/35.01%/40.01%/45.01%</span> Fusion DMG.
+    CD: <span class="param">20</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "WreckSharkRangedDMG",
+        label: "Ranged DMG",
+        description: `Ranged DMG: <span class="param">13.37%/16.04%/18.71%/21.39%/24.06%</span> ×8 Fusion DMG.`,
+        talents: {
+          "1": "13.37%*8",
+          "2": "16.04%*8",
+          "3": "18.71%*8",
+          "4": "21.39%*8",
+          "5": "24.06%*8",
+        },
+        type: "Echo",
+        element: "Fusion",
+      },
+      {
+        key: "WreckSharkDiveDMG",
+        label: "Dive DMG",
+        description: `Dive DMG: <span class="param">25.01%/30.01%/35.01%/40.01%/45.01%</span> Fusion DMG.`,
+        talents: {
+          "1": "25.01%",
+          "2": "30.01%",
+          "3": "35.01%",
+          "4": "40.01%",
+          "5": "45.01%",
+        },
+        type: "Echo",
+        element: "Fusion",
+      },
+    ],
+    sets: ["VowforTomorrow"],
+  },
+  WreckSharkBlast: {
+    key: "WreckSharkBlast",
+    name: "Wreck Shark: Blast",
+    class: "Elite",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32075_UI.webp",
+    details: `<span class="description">Summon a Wreck Shark: Blast to attack enemies from a distance, dealing up to 8 instances of <span class="param">13.37%/16.04%/18.71%/21.39%/24.06%</span> Fusion DMG.
+    CD: <span class="param">15</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "WreckSharkBlastRangedDMG",
+        label: "Ranged DMG",
+        description: `Ranged DMG: <span class="param">13.37%/16.04%/18.71%/21.39%/24.06%</span> ×8 Fusion DMG.`,
+        talents: {
+          "1": "13.37%*8",
+          "2": "16.04%*8",
+          "3": "18.71%*8",
+          "4": "21.39%*8",
+          "5": "24.06%*8",
+        },
+        type: "Echo",
+        element: "Fusion",
+      },
+    ],
+    sets: ["ThornsofAmbition"],
+  },
+  WreckSharkSwift: {
+    key: "WreckSharkSwift",
+    name: "Wreck Shark: Swift",
+    class: "Elite",
+    image:
+      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32076_UI.webp",
+    details: `<span class="description">Transform into a Wreck Shark: Swift to burst out of the ground, dealing <span class="param">59.60%/71.52%/83.44%/95.36%/107.28%</span> Fusion DMG, and then plunge to deal 3 instances of <span class="param">29.80%/35.76%/41.72%/47.68%/53.64%</span> Fusion DMG to enemies.
+    CD: <span class="param">15</span>s</span>`,
+    modifiers: [],
+    actions: [
+      {
+        key: "WreckSharkSwiftBurstDMG",
+        label: "Burst DMG",
+        description: `Burst DMG: <span class="param">59.60%/71.52%/83.44%/95.36%/107.28%</span> Fusion DMG.`,
+        talents: {
+          "1": "59.60%",
+          "2": "71.52%",
+          "3": "83.44%",
+          "4": "95.36%",
+          "5": "107.28%",
+        },
+        type: "Echo",
+        element: "Fusion",
+      },
+      {
+        key: "WreckSharkSwiftPlungeDMG",
+        label: "Plunge DMG",
+        description: `Plunge DMG: <span class="param">29.80%/35.76%/41.72%/47.68%/53.64%</span> ×3 Fusion DMG.`,
+        talents: {
+          "1": "29.80%*3",
+          "2": "35.76%*3",
+          "3": "41.72%*3",
+          "4": "47.68%*3",
+          "5": "53.64%*3",
+        },
+        type: "Echo",
+        element: "Fusion",
+      },
+    ],
+    sets: ["ThornsofAmbition"],
+  },
 };

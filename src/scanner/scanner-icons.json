@@ -1364,6 +1364,95 @@
     "sha256": "71a28b8e95118e40bf65a20b54c2c2f551073e7302a1e22f45aec2c579744f3f"
    }
   },
-  "skipped": {}
+  "skipped": {
+   "BoomieZoomie": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31112_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "BoomieZoomieFractured": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31113_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "Ceto": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34034_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "DeepDigger": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31106_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "IbarV2Blast": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32080_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "IbarV2Laser": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32079_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "IronRoar": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32077_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "IronRoarFractured": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32078_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "MirabelleMbd01": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31107_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "MirabelleMbd01Fractured": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31114_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "Polemos": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34035_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "R8DioLdr600": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31110_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "R8DioLdr600Fractured": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31111_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "ReminiscenceSatoris": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34038_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "ScavengingMiner": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31108_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "ScavengingMinerFractured": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31109_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "SpinySaucer": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32081_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "WreckbornSiren": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32072_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "WreckbornSirenFractured": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32073_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "WreckShark": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32074_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "WreckSharkBlast": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32075_UI.webp",
+    "reason": "HTTP 404"
+   },
+   "WreckSharkSwift": {
+    "url": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32076_UI.webp",
+    "reason": "HTTP 404"
+   }
+  }
  }
 }
