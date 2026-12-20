@@ -1,0 +1,42 @@
+{
+  "title": "적",
+  "none": "선택한 적 없음",
+  "clearPreset": "프리셋 해제",
+  "recent": "최근 사용",
+  "perAttributeBody": "각 팀원의 피해는 자신의 속성에 맞는 저항을 사용합니다.",
+  "resistances": "저항",
+  "noElement": "아직 캐릭터 속성이 없습니다. 속성이 정해질 때까지 적 저항은 10%입니다.",
+  "levelMax": "{n} 최대",
+  "statusEffects": "이상 효과",
+  "activeCount": "{n}개 활성",
+  "relevantTeam": "이 팀의 스킬에 관련된 효과가 기본으로 표시됩니다.",
+  "relevantCharacter": "이 캐릭터의 스킬에 관련된 효과가 기본으로 표시됩니다.",
+  "hideTeam": "이 팀 스킬 외의 효과 숨기기",
+  "hideCharacter": "이 캐릭터 스킬 외의 효과 숨기기",
+  "showMore": "효과 {n}개 더 보기 | 효과 {n}개 더 보기",
+  "tuneStrain": "조화 밀집",
+  "interferedStacks": "간섭 중첩",
+  "toaNote": "Tower of Adversity(ToA)의 적은 저항이 높으며, 보통 20%와 60%입니다.",
+  "browser": {
+    "title": "적 선택",
+    "noElement": "아직 캐릭터 속성이 없습니다. 캐릭터 속성이 정해질 때까지 적 저항은 10%입니다.",
+    "searchPlaceholder": "이름으로 검색",
+    "search": "적 검색",
+    "type": "유형:",
+    "count": "적 {n}명 | 적 {n}명",
+    "empty": "적을 찾지 못했습니다",
+    "selected": "선택됨",
+    "choose": "선택"
+  },
+  "defenseLevel": {
+    "title": "방어 레벨",
+    "level": "방어 레벨 {n}",
+    "withBase": "방어 레벨 {n}(기본 방어력 {def})",
+    "custom": "직접 입력",
+    "baseDef": "기본 방어력",
+    "note": "적 방어력 {def}. 방어 레벨은 게임에서 적 HP 바 옆에 표시됩니다. 대부분의 적은 2입니다.",
+    "ignoresDef": "방어력 무시",
+    "enemyDef": "적 방어력",
+    "roundedDown": "(내림)"
+  }
+}

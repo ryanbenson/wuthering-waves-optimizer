@@ -16,7 +16,7 @@
                 v-if="isEchoIncomplete"
                 class="echo__item__incomplete echo__item__incomplete--sm absolute top-0 left-0 z-10 flex items-center justify-center rounded-full"
                 data-test-incomplete-echo
-                v-tooltip="'Incomplete echo'">
+                v-tooltip="t('echoes.incomplete')">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 24 24"
@@ -62,7 +62,7 @@
               <span
                 v-if="echoId && !hideInventory"
                 class="echo__item__set size-3.5 rounded-full shrink-0"
-                v-tooltip="'In your inventory'">
+                v-tooltip="t('echoes.card.inInventory')">
                 <img
                   src="https://ryanbenson.github.io/wuthering-waves-assets/images/backpack.png" />
               </span>
@@ -73,24 +73,24 @@
               </span>
               <template v-if="hasSubStats">
                 <span class="badge badge-xs text-nowrap" :class="critValueBadgeClass">
-                  CV {{ formattedCritValue }}%
+                  {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
                 </span>
                 <span v-if="SHOW_ROLL_VALUE_BADGE" class="badge badge-xs text-nowrap" :class="rollValueBadgeClass">
-                  RV {{ echoRollValue }}%
+                  {{ t("echoes.rv", { value: formatPlain(echoRollValue) }) }}
                 </span>
                 <template v-if="!hideRating">
                   <span
                     v-if="substatScore"
                     class="badge badge-xs text-nowrap"
                     :class="substatScoreBadgeClass"
-                    v-tooltip="'Substat Score — this echo\'s rolls weighted for this character'">
+                    v-tooltip="t('echoes.substatScoreTip')">
                     {{ substatScore.grade }} {{ Math.round(substatScore.percent) }}%{{ substatScore.provisional ? "*" : "" }}
                   </span>
                   <span
                     v-else
                     class="badge badge-xs text-nowrap"
                     :class="echoRatingBadgeClass"
-                    v-tooltip="'Echo Rating — overall substat roll quality'">
+                    v-tooltip="t('echoes.echoRatingTip')">
                     {{ echoRating.grade }} {{ Math.round(echoRating.percent) }}%{{ echoRating.provisional ? "*" : "" }}
                   </span>
                 </template>
@@ -107,9 +107,9 @@
         </div>
 
         <div v-if="mainStatValue" class="flex items-center gap-2 text-[11px] flex-wrap">
-          <span>{{ getReadableSubStatLabel(stat) }} <b class="font-mono">{{ mainStatValue }}%</b></span>
+          <span>{{ echoStatText(stat) }} <b class="font-mono">{{ formatPlain(mainStatValue) }}%</b></span>
           <span v-if="echoFreeSubStatType" class="opacity-60">
-            {{ getReadableSubStatLabel(echoFreeSubStatType) }} <b class="font-mono">+{{ echoFreeSubStatValue }}</b>
+            {{ echoStatText(echoFreeSubStatType) }} <b class="font-mono">+{{ formatPlain(echoFreeSubStatValue) }}</b>
           </span>
         </div>
 
@@ -125,7 +125,7 @@
             v-if="isEchoIncomplete"
             class="echo__item__incomplete absolute top-0 left-0 z-10 flex items-center justify-center rounded-full"
             data-test-incomplete-echo
-            v-tooltip="'Incomplete echo'">
+            v-tooltip="t('echoes.incomplete')">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -169,27 +169,27 @@
           <span
             class="echo__item__cost badge text-nowrap text-sm"
             :class="critValueBadgeClass">
-            CV {{ formattedCritValue }}%
+            {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
           </span>
           <span
             v-if="SHOW_ROLL_VALUE_BADGE"
             class="echo__item__cost badge text-nowrap text-sm"
             :class="rollValueBadgeClass">
-            RV {{ echoRollValue }}%
+            {{ t("echoes.rv", { value: formatPlain(echoRollValue) }) }}
           </span>
           <template v-if="!hideRating">
             <span
               v-if="substatScore"
               class="echo__item__cost badge text-nowrap text-sm"
               :class="substatScoreBadgeClass"
-              v-tooltip="'Substat Score — this echo\'s rolls weighted for this character'">
+              v-tooltip="t('echoes.substatScoreTip')">
               {{ substatScore.grade }} {{ Math.round(substatScore.percent) }}%{{ substatScore.provisional ? "*" : "" }}
             </span>
             <span
               v-else
               class="echo__item__cost badge text-nowrap text-sm"
               :class="echoRatingBadgeClass"
-              v-tooltip="'Echo Rating — overall substat roll quality'">
+              v-tooltip="t('echoes.echoRatingTip')">
               {{ echoRating.grade }} {{ Math.round(echoRating.percent) }}%{{ echoRating.provisional ? "*" : "" }}
             </span>
           </template>
@@ -201,7 +201,7 @@
                 :src="getSubStatIconByType(stat)"
                 class="size-6"
                 :class="getMainStatColorClass" />
-              <span class="text-sm">{{ mainStatValue }}%</span>
+              <span class="text-sm">{{ formatPlain(mainStatValue) }}%</span>
             </div>
             <div
               v-if="echoSubStatsType1"
@@ -211,14 +211,14 @@
                 v-if="echoSubStatsType1 && echoSubStatsType1 !== 'none'"
                 :src="echoSubStat1Icon"
                 class="size-6" />
-              <span class="text-sm" :class="substatColorClasses(echoSubStatsType1, echoSubStatsValue1)?.text">{{ echoSubStatsValue1Display }}</span>
+              <span class="text-sm" :class="substatColorClasses(echoSubStatsType1, echoSubStatsValue1)?.text">{{ formatPlain(echoSubStatsValue1Display) }}</span>
             </div>
             <div
               v-if="echoSubStatsType2 && echoSubStatsType2 !== 'none'"
               class="flex gap-2 items-center rounded px-1.5 py-0.5"
               :class="substatColorClasses(echoSubStatsType2, echoSubStatsValue2)?.bg">
               <img :src="echoSubStat2Icon" class="size-6" />
-              <span class="text-sm" :class="substatColorClasses(echoSubStatsType2, echoSubStatsValue2)?.text">{{ echoSubStatsValue2Display }}</span>
+              <span class="text-sm" :class="substatColorClasses(echoSubStatsType2, echoSubStatsValue2)?.text">{{ formatPlain(echoSubStatsValue2Display) }}</span>
             </div>
             <div
               v-if="echoSubStatsType3 && echoSubStatsType3 !== 'none'"
@@ -228,21 +228,21 @@
                 v-if="echoSubStatsType3"
                 :src="echoSubStat3Icon"
                 class="size-6" />
-              <span class="text-sm" :class="substatColorClasses(echoSubStatsType3, echoSubStatsValue3)?.text">{{ echoSubStatsValue3Display }}</span>
+              <span class="text-sm" :class="substatColorClasses(echoSubStatsType3, echoSubStatsValue3)?.text">{{ formatPlain(echoSubStatsValue3Display) }}</span>
             </div>
             <div
               v-if="echoSubStatsType4 && echoSubStatsType4 !== 'none'"
               class="flex gap-2 items-center rounded px-1.5 py-0.5"
               :class="substatColorClasses(echoSubStatsType4, echoSubStatsValue4)?.bg">
               <img :src="echoSubStat4Icon" class="size-6" />
-              <span class="text-sm" :class="substatColorClasses(echoSubStatsType4, echoSubStatsValue4)?.text">{{ echoSubStatsValue4Display }}</span>
+              <span class="text-sm" :class="substatColorClasses(echoSubStatsType4, echoSubStatsValue4)?.text">{{ formatPlain(echoSubStatsValue4Display) }}</span>
             </div>
             <div
               v-if="echoSubStatsType5 && echoSubStatsType5 !== 'none'"
               class="flex gap-2 items-center rounded px-1.5 py-0.5"
               :class="substatColorClasses(echoSubStatsType5, echoSubStatsValue5)?.bg">
               <img :src="echoSubStat5Icon" class="size-6" />
-              <span class="text-sm" :class="substatColorClasses(echoSubStatsType5, echoSubStatsValue5)?.text">{{ echoSubStatsValue5Display }}</span>
+              <span class="text-sm" :class="substatColorClasses(echoSubStatsType5, echoSubStatsValue5)?.text">{{ formatPlain(echoSubStatsValue5Display) }}</span>
             </div>
           </div>
         </div>
@@ -265,7 +265,7 @@
                 v-if="isEchoIncomplete"
                 class="echo__item__incomplete absolute top-0 left-0 z-10 flex items-center justify-center rounded-full"
                 data-test-incomplete-echo
-                v-tooltip="'Incomplete echo'">
+                v-tooltip="t('echoes.incomplete')">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 24 24"
@@ -311,7 +311,7 @@
               <span
                 v-if="echoId && !hideInventory"
                 class="echo__item__set size-5 rounded-full shrink-0"
-                v-tooltip="'In your inventory'">
+                v-tooltip="t('echoes.card.inInventory')">
                 <img
                   src="https://ryanbenson.github.io/wuthering-waves-assets/images/backpack.png" />
               </span>
@@ -322,24 +322,24 @@
               </span>
               <template v-if="hasSubStats">
                 <span class="badge badge-xs text-nowrap" :class="critValueBadgeClass">
-                  CV {{ formattedCritValue }}%
+                  {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
                 </span>
                 <span v-if="SHOW_ROLL_VALUE_BADGE" class="badge badge-xs text-nowrap" :class="rollValueBadgeClass">
-                  RV {{ echoRollValue }}%
+                  {{ t("echoes.rv", { value: formatPlain(echoRollValue) }) }}
                 </span>
                 <template v-if="!hideRating">
                   <span
                     v-if="substatScore"
                     class="badge badge-xs text-nowrap"
                     :class="substatScoreBadgeClass"
-                    v-tooltip="'Substat Score — this echo\'s rolls weighted for this character'">
+                    v-tooltip="t('echoes.substatScoreTip')">
                     {{ substatScore.grade }} {{ Math.round(substatScore.percent) }}%{{ substatScore.provisional ? "*" : "" }}
                   </span>
                   <span
                     v-else
                     class="badge badge-xs text-nowrap"
                     :class="echoRatingBadgeClass"
-                    v-tooltip="'Echo Rating — overall substat roll quality'">
+                    v-tooltip="t('echoes.echoRatingTip')">
                     {{ echoRating.grade }} {{ Math.round(echoRating.percent) }}%{{ echoRating.provisional ? "*" : "" }}
                   </span>
                 </template>
@@ -349,9 +349,9 @@
         </div>
 
         <div v-if="mainStatValue" class="flex items-center gap-3 text-xs flex-wrap">
-          <span>{{ getReadableSubStatLabel(stat) }} <b class="font-mono">{{ mainStatValue }}%</b></span>
+          <span>{{ echoStatText(stat) }} <b class="font-mono">{{ formatPlain(mainStatValue) }}%</b></span>
           <span v-if="echoFreeSubStatType" class="opacity-60">
-            {{ getReadableSubStatLabel(echoFreeSubStatType) }} <b class="font-mono">+{{ echoFreeSubStatValue }}</b>
+            {{ echoStatText(echoFreeSubStatType) }} <b class="font-mono">+{{ formatPlain(echoFreeSubStatValue) }}</b>
           </span>
         </div>
 
@@ -366,7 +366,7 @@
               v-if="isEchoIncomplete"
               class="echo__item__incomplete absolute top-0 left-0 z-10 flex items-center justify-center rounded-full"
               data-test-incomplete-echo
-              v-tooltip="'Incomplete echo'">
+              v-tooltip="t('echoes.incomplete')">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 24 24"
@@ -410,13 +410,13 @@
                 <span
                   class="echo__item__cost badge text-nowrap"
                   :class="critValueBadgeClass">
-                  CV {{ formattedCritValue }}%
+                  {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
                 </span>
                 <span
                   v-if="SHOW_ROLL_VALUE_BADGE"
                   class="echo__item__cost badge text-nowrap"
                   :class="rollValueBadgeClass">
-                  RV {{ echoRollValue }}%
+                  {{ t("echoes.rv", { value: formatPlain(echoRollValue) }) }}
                 </span>
                 <template v-if="!hideRating">
                   <span
@@ -436,7 +436,7 @@
                   class="echo__item__explain-rv-cv"
                   v-tooltip="{
                     content:
-                      'CV = Crit value. That\'s the amount of Crit you have on your echo. <br>The letter grade is the Echo Rating (E-SSS), a substat quality grade. An asterisk means the echo has fewer than 5 revealed substats. <br>Score % is the Substat Score, this echo\'s rolls weighted for the equipped character\'s stat priorities.',
+                      cvTooltip,
                     html: true,
                   }">
                   <svg
@@ -461,7 +461,7 @@
                 <img :src="getEchoSetIcon(echoSet)" :class="echoSet" />
               </span>
               <span class="echo__item__cost badge badge-primary text-nowrap">
-                Cost {{ type }}
+                {{ t("echoes.costN", { cost: type }) }}
               </span>
             </div>
           </h2>
@@ -470,19 +470,19 @@
               <tr v-if="mainStatValue" :key="stat">
                 <td class="flex gap-2 items-center">
                   <img :src="getSubStatIconByType(stat)" />
-                  {{ getReadableSubStatLabel(stat) }}
+                  {{ echoStatText(stat) }}
                 </td>
-                <td>{{ mainStatValue }}%</td>
+                <td>{{ formatPlain(mainStatValue) }}%</td>
               </tr>
               <tr v-if="mainStatValue">
                 <td class="flex gap-2 items-center">
                   <img :src="echoFreeSubStatIcon" />
-                  {{ getReadableSubStatLabel(echoFreeSubStatType) }}
+                  {{ echoStatText(echoFreeSubStatType) }}
                 </td>
-                <td>{{ echoFreeSubStatValue }}</td>
+                <td>{{ formatPlain(echoFreeSubStatValue) }}</td>
               </tr>
               <tr v-if="hasSubStats" class="substats__label">
-                <td class="font-bold font-size-8">Substats</td>
+                <td class="font-bold font-size-8">{{ t("echoes.substats") }}</td>
               </tr>
               <tr
                 v-if="echoSubStatsType1"
@@ -492,37 +492,37 @@
                   <img
                     v-if="echoSubStatsType1 && echoSubStatsType1 !== 'none'"
                     :src="echoSubStat1Icon" />
-                  {{ getReadableSubStatLabel(echoSubStatsType1) }}
+                  {{ echoStatText(echoSubStatsType1) }}
                 </td>
-                <td>{{ echoSubStatsValue1Display }}</td>
+                <td>{{ formatPlain(echoSubStatsValue1Display) }}</td>
               </tr>
               <tr v-if="echoSubStatsType2 && echoSubStatsType2 !== 'none'">
                 <td class="flex gap-2 items-center">
                   <img :src="echoSubStat2Icon" />
-                  {{ getReadableSubStatLabel(echoSubStatsType2) }}
+                  {{ echoStatText(echoSubStatsType2) }}
                 </td>
-                <td>{{ echoSubStatsValue2Display }}</td>
+                <td>{{ formatPlain(echoSubStatsValue2Display) }}</td>
               </tr>
               <tr v-if="echoSubStatsType3 && echoSubStatsType3 !== 'none'">
                 <td class="flex gap-2 items-center">
                   <img v-if="echoSubStatsType3" :src="echoSubStat3Icon" />
-                  {{ getReadableSubStatLabel(echoSubStatsType3) }}
+                  {{ echoStatText(echoSubStatsType3) }}
                 </td>
-                <td>{{ echoSubStatsValue3Display }}</td>
+                <td>{{ formatPlain(echoSubStatsValue3Display) }}</td>
               </tr>
               <tr v-if="echoSubStatsType4 && echoSubStatsType4 !== 'none'">
                 <td class="flex gap-2 items-center">
                   <img :src="echoSubStat4Icon" />
-                  {{ getReadableSubStatLabel(echoSubStatsType4) }}
+                  {{ echoStatText(echoSubStatsType4) }}
                 </td>
-                <td>{{ echoSubStatsValue4Display }}</td>
+                <td>{{ formatPlain(echoSubStatsValue4Display) }}</td>
               </tr>
               <tr v-if="echoSubStatsType5 && echoSubStatsType5 !== 'none'">
                 <td class="flex gap-2 items-center">
                   <img :src="echoSubStat5Icon" />
-                  {{ getReadableSubStatLabel(echoSubStatsType5) }}
+                  {{ echoStatText(echoSubStatsType5) }}
                 </td>
-                <td>{{ echoSubStatsValue5Display }}</td>
+                <td>{{ formatPlain(echoSubStatsValue5Display) }}</td>
               </tr>
             </tbody>
           </table>
@@ -534,6 +534,10 @@
 </template>
 
 <script setup lang="ts">
+import { formatPlain } from "../i18n/formatNumber";
+import { echoStatText } from "../i18n/ui/labels";
+import { escapeHtml } from "../utils/escapeHtml";
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { getEchoSetIconByType, SHOW_ROLL_VALUE_BADGE } from "../echoes/stats";
 import EchoFavoriteButton from "./EchoFavoriteButton.vue";
@@ -543,6 +547,13 @@ import { useEchoCardStats } from "../composables/useEchoCardStats";
 import { useEchoRating } from "../composables/useEchoRating";
 import { useSettingsStore } from "../stores/settings";
 import { isV3UiEnabled } from "../utils/uiVersion";
+
+const { t } = useUiText();
+
+// The CV badge's help: three messages, escaped, one per line.
+const cvTooltip = computed(() =>
+  [t("echoes.classic.cvTipCv"), t("echoes.card.cvTipRating"), t("echoes.card.cvTipScore")].map(escapeHtml).join(" <br>"),
+);
 
 const props = withDefaults(
   defineProps<{
@@ -602,7 +613,6 @@ const {
   echoRollValue,
   rollValueBadgeClass,
   getMainStatColorClass,
-  getReadableSubStatLabel,
   getSubStatIconByType,
   getSubstatRollQualityClasses,
 } = useEchoCardStats(props);

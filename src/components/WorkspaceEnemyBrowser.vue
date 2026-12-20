@@ -1,7 +1,7 @@
 <template>
   <AppModal
     ref="modalRef"
-    title="Choose enemy"
+    :title="t('enemy.browser.title')"
     close-test-attr="data-test-enemy-browser-close"
     @close="resetFilters">
     <template #toolbar>
@@ -9,8 +9,7 @@
         v-if="!characterElement"
         class="text-sm opacity-80 mb-2"
         data-test-enemy-browser-no-element>
-        No character element is set yet. Enemy resistance will default to 10%
-        until your character has an element.
+        {{ t("enemy.browser.noElement") }}
       </p>
       <AppFilterPanel
         panel-key="calculator-enemies"
@@ -21,13 +20,13 @@
           <input
             v-model="filterName"
             type="search"
-            placeholder="Search by name"
+            :placeholder="t('enemy.browser.searchPlaceholder')"
             class="input input-bordered input-sm flex-1 min-w-40"
-            aria-label="Search enemies"
+            :aria-label="t('enemy.browser.search')"
             data-test-enemy-browser-search />
         </template>
         <div class="flex flex-wrap gap-1 items-center">
-          <span class="text-sm opacity-70 mr-1">Type:</span>
+          <span class="text-sm opacity-70 mr-1">{{ t("enemy.browser.type") }}</span>
           <button
             v-for="t in ENEMY_BROWSER_UI_TYPES"
             :key="t"
@@ -35,15 +34,14 @@
             class="btn btn-sm rounded"
             :class="{ 'btn-active': filterType === t }"
             @click="toggleTypeFilter(t)">
-            {{ t }}
+            {{ echoClassText(t) }}
           </button>
         </div>
       </AppFilterPanel>
 
       <div class="flex items-center justify-between gap-2 mt-2">
         <span class="text-xs opacity-60" data-test-enemy-browser-count>
-          {{ enemiesFilteredSorted.length }}
-          {{ enemiesFilteredSorted.length === 1 ? "enemy" : "enemies" }}
+          {{ t("enemy.browser.count", { n: enemiesFilteredSorted.length }, enemiesFilteredSorted.length) }}
         </span>
       </div>
     </template>
@@ -51,7 +49,7 @@
     <div
       v-if="!enemiesFilteredSorted.length"
       class="py-12 text-center w-full opacity-60">
-      No enemies found
+      {{ t("enemy.browser.empty") }}
     </div>
     <div v-else class="flex flex-col gap-2" data-test-enemy-browser-list>
       <div
@@ -70,12 +68,12 @@
             <div class="flex items-center gap-2 flex-wrap">
               <span class="font-semibold text-sm">{{ enemyDisplayName(enemy.key, enemy.name) }}</span>
               <span class="badge badge-sm" :class="typeBadgeClass(enemy.browserType)">
-                {{ enemy.browserType }}
+                {{ echoClassText(enemy.browserType) }}
               </span>
               <span
                 class="badge badge-sm badge-ghost"
                 :data-test-enemy-browser-defense-level="enemy.key">
-                Defense Level {{ getDefenseLevel(enemy.baseDef) }}
+                {{ t("enemy.defenseLevel.level", { n: getDefenseLevel(enemy.baseDef) }) }}
               </span>
             </div>
             <!-- The resistances that actually change this character's numbers
@@ -87,7 +85,7 @@
                 class="badge badge-xs font-mono"
                 :class="entry.highlight ? 'badge-primary' : 'badge-ghost'"
                 :data-test-enemy-browser-resist="`${enemy.key}-${entry.element}`">
-                {{ entry.element }} {{ entry.value }}%
+                {{ elementText(entry.element) }} {{ entry.value }}%
               </span>
             </div>
           </div>
@@ -96,7 +94,7 @@
             <span
               v-if="enemy.key === currentEnemy"
               class="badge badge-primary badge-sm">
-              Selected
+              {{ t("enemy.browser.selected") }}
             </span>
             <button
               v-else
@@ -104,7 +102,7 @@
               class="btn btn-sm btn-primary"
               :data-test-enemy-browser-choose="enemy.key"
               @click="chooseEnemy(enemy)">
-              Use
+              {{ t("common.use") }}
             </button>
           </div>
         </div>
@@ -115,6 +113,8 @@
 
 <script setup lang="ts">
 import { getDefenseLevel } from "../enemies/defenseLevel";
+import { echoClassText, elementText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { enemyDisplayName, enemyMatches } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import {
@@ -127,6 +127,8 @@ import {
 } from "../enemies/index";
 import AppFilterPanel from "./AppFilterPanel.vue";
 import AppModal from "./AppModal.vue";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{ characterElement?: string; currentEnemy?: string | null }>(),

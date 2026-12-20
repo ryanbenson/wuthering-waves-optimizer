@@ -1,0 +1,180 @@
+{
+  "overview": {
+    "title": "Vois exactement la force de ton build, puis rends-le plus fort",
+    "intro": "Une boîte à outils gratuite pour planifier ton compte Wuthering Waves. Configure un personnage comme dans le jeu et obtiens de vrais chiffres. Pas de compte, et tout reste dans ton navigateur.",
+    "openCalculator": "Ouvrir le calculateur",
+    "getEchoesIn": "Importer tes échos",
+    "readGuide": "Lire le guide",
+    "alsoInApp": "Aussi dans l'app",
+    "accuracy": "Les calculs correspondent au jeu lors des tests avec de vrais personnages et builds, et du nouveau contenu arrive régulièrement. Découvre les nouveautés sur la page {updates}.",
+    "updates": "Nouveautés",
+    "features": {
+      "calculator": {
+        "title": "Construis un personnage, lis chaque coup",
+        "body": "Arme, échos, chaîne de résonance, bonus d'équipe et rotation comptent tous. Tu obtiens le coup normal, la moyenne et le critique de chaque attaque."
+      },
+      "optimizer": {
+        "title": "Laisse l'optimiseur choisir tes cinq meilleurs échos",
+        "body": "Il cherche dans tout ton inventaire la combinaison qui tire le meilleur d'un build, et montre de combien chaque option bat ce que tu portes. Il tourne en arrière-plan, donc les grosses recherches ne figent pas la page.",
+        "link": "Lancer l'optimiseur"
+      },
+      "inventory": {
+        "title": "Chaque écho noté dès que tu l'ajoutes",
+        "body": "Garde tes échos et tes armes au même endroit et équipe-les sur n'importe quel build. Chaque écho reçoit une note de E à SSS tout de suite, pour savoir quoi garder pendant que tu farmes.",
+        "link": "Ouvrir l'inventaire",
+        "link2": "Comment marchent les notes"
+      },
+      "rotations": {
+        "title": "Évalue une vraie rotation, pas un seul coup",
+        "body": "Pars d'un préréglage ou crée le tien, puis enchaîne les actions de jusqu'à 3 personnages pour voir les dégâts et le DPS de toute l'équipe.",
+        "link": "Ouvrir les équipes",
+        "link2": "Créer une rotation"
+      },
+      "convene": {
+        "title": "Connais tes chances avant de tirer",
+        "body": "Le simulateur de tirages prend ton pity et tes ressources, et estime ta chance d'obtenir un nombre de copies sur une bannière de personnage ou d'arme.",
+        "link": "Ouvrir les tirages"
+      }
+    },
+    "tools": {
+      "scanners": {
+        "title": "Scanners d'échos",
+        "body": "Remplis ton inventaire depuis le jeu sans rien taper."
+      },
+      "tuning": {
+        "title": "Planificateur d'accordage",
+        "body": "Vois à quelle fréquence un écho neuf atteint les stats secondaires que tu veux."
+      },
+      "weapons": {
+        "title": "Armes recommandées",
+        "body": "Une sélection par personnage, avec le changement de dégâts pour ton build."
+      },
+      "buildCard": {
+        "title": "Carte de build",
+        "body": "Transforme ton build en image à partager."
+      }
+    }
+  },
+  "credits": {
+    "title": "Construit avec la communauté",
+    "discord": "Rejoindre le Discord",
+    "discordBody": "Suis les nouveautés, partage tes idées ou signale un bug.",
+    "source": "Parcourir le code source",
+    "sourceBody": "Lis le code ou ouvre un ticket directement sur GitHub.",
+    "github": "Voir sur GitHub",
+    "developers": "Développeurs",
+    "person": "{name}, {role}",
+    "role": {
+      "author": "auteur",
+      "contributor": "contributeur"
+    },
+    "thanks": "Les chiffres sont justes grâce à eux",
+    "groups": {
+      "ideas": "Calculs et super idées",
+      "frazzle": "Formule de Lumière spectro",
+      "tuneBreak": "Interruption de tonalité",
+      "erosion": "Données d'Érosion aéronautique",
+      "frames": "Données d'images des actions pour le timing des rotations"
+    },
+    "privacy": "Politique de confidentialité"
+  },
+  "cv": {
+    "title": "Ce que signifient les badges de tes échos",
+    "intro": "Chaque écho affiche une valeur critique et une note. Clique sur les tirages ci-dessous pour voir comment elles évoluent.",
+    "tryIt": "Essaie : note un écho",
+    "rollAria": "{stat} {roll} %, vaut {points} points",
+    "points": "Points",
+    "ofMax": " sur {max}",
+    "pointsBody": "Chaque tirage vaut de 1 à 8. L'ATQ fixe et la DEF fixe n'ont que 4 paliers et sont mis à l'échelle.",
+    "echoRating": "Note de l'écho",
+    "echoRatingBody": "Le total des points sous forme de note, chaque stat secondaire comptant autant.",
+    "critValue": "Valeur critique (VC)",
+    "critValueBody": "Taux critique × 2 + Dégâts critiques :",
+    "twoGrades": "Pourquoi le même écho affiche deux notes",
+    "twoGradesBody": "Voici un {echo}. Dans ton inventaire, il reçoit une {echoRating}, jugée seule. Équipé sur {name}, il reçoit un {substatScore}, comparé au meilleur écho possible pour {name} selon les priorités de stats secondaires de {name}.",
+    "substatScore": "Score des stats secondaires",
+    "inventoryCaption": "Dans ton inventaire : S 48 %.",
+    "inventoryCaptionBody": "De bons tirages pour n'importe quel personnage.",
+    "equippedCaption": "Équipé sur {name} : B 39 %.",
+    "equippedCaptionBody": "Il n'a pas de Taux critique, que {name} recherche, et cela joue contre lui.",
+    "bands": "Le score des stats secondaires a ses propres paliers, réguliers",
+    "weightsBody": "C'est pourquoi 48 % peut être un S en note de l'écho et un B en score des stats secondaires. Les personnages sans priorités personnalisées pondèrent toutes les stats secondaires à égalité. Tu peux changer les priorités d'un personnage avec {button} sur son écran Échos.",
+    "customizeWeights": "Personnaliser les poids",
+    "asterisk": "Un astérisque (*) après une note signifie que l'écho a moins de 5 stats secondaires révélées : le score changera sans doute une fois les autres révélées. Ces scores remplacent l'ancien RV (Roll Value), qui ne tenait pas compte des stats secondaires utiles.",
+    "next": "Ensuite : {link}.",
+    "nextLink": "planifie tes chances d'accordage"
+  },
+  "formulas": {
+    "title": "Comment un coup devient le nombre que tu vois",
+    "intro": "Les dégâts sont une longue multiplication. Suis un coup critique d'exemple de l'ATQ jusqu'au nombre final, et vois quelles étapes l'augmentent et ce que l'ennemi retire. Ce sont les mêmes formules que le Wuthering Waves Wiki, sans les dégâts spéciaux, qui ne sont pas encore dans le jeu.",
+    "step": {
+      "atk": "ATQ totale",
+      "mv": "Multiplicateur de compétence (MV)",
+      "bonus": "Bonus de dégâts",
+      "critDmg": "Dégâts critiques",
+      "defense": "DEF ennemie",
+      "resist": "Résistance ennemie"
+    },
+    "sample": "Valeurs d'exemple, pas un vrai personnage : multiplicateur de {mv} %, {critDmg} % de dégâts critiques, attaquant niveau {level} contre un ennemi niveau {level}, sans amplification, ignorance de DEF ni réduction de résistance.",
+    "groups": {
+      "steps": "Chaque étape, en détail",
+      "enemy": "Ce que l'ennemi retire, et les autres dégâts"
+    },
+    "blocks": {
+      "full": "La formule complète",
+      "atk": "ATQ (ou PV/DEF)",
+      "mv": "MV",
+      "amplify": "Amplification",
+      "bonus": "Bonus de dégâts",
+      "crit": "Critique",
+      "defense": "Multiplicateur de défense",
+      "resist": "Multiplicateur de résistance",
+      "healing": "Boucliers et soins",
+      "status": "Dégâts d'altérations (Explosion fusion, Lumière spectro, Érosion aéronautique, Givre glaçant, Effet électromagnétique)",
+      "enemyDef": "DEF de l'ennemi"
+    },
+    "notes": {
+      "crit": "Sans critique ? Ignore ceci ou utilise 1. Pour les dégâts critiques, utilise totalCritDamage sans y ajouter 1.",
+      "resist": "Si resistanceReduction fait passer la résistance totale sous 0, le reste est divisé par deux.",
+      "status": "Les dégâts sur la durée dus à l'accumulation d'une altération (Explosion fusion, Lumière spectro, Érosion aéronautique, Givre glaçant, Effet électromagnétique) utilisent une constante selon le niveau au lieu de l'ATQ. L'ignorance de DEF et de résistance ne s'applique pas à ce type de dégâts.",
+      "enemyDef": "La DEF de base dépend du niveau de défense de l'ennemi, affiché à côté de sa barre de PV : 0 au niveau 1, 800 au niveau 2 (la plupart des ennemis) et 1600 au niveau 3. Le résultat est arrondi à l'inférieur.",
+      "defense": "Les dégâts de Tune Concord ignorent toute la DEF de l'ennemi, donc leur multiplicateur de défense vaut toujours 1."
+    },
+    "example": "ex. : {example}"
+  },
+  "tuning": {
+    "title": "Planificateur d'accordage",
+    "intro": "Choisis les stats secondaires voulues et le tirage le plus bas que tu accepterais. Vois à quelle fréquence un écho neuf +0 y arrive.",
+    "wanted": "Stats secondaires voulues",
+    "picked": "{n} / {total} choisies",
+    "pool": "Chaque écho en obtient {slots} parmi ces {total}, jamais deux fois la même. À chaque accordage, chaque stat secondaire restante a la même probabilité.",
+    "lowest": "Tirage le plus bas accepté",
+    "pickOne": "Choisis au moins une stat secondaire ci-dessus.",
+    "anyRollFine": "n'importe quel tirage convient",
+    "qualify": "{chance} des tirages conviennent",
+    "any": "Tout",
+    "chancePerEcho": "Chance par écho neuf",
+    "chanceAria": "Chance par écho neuf : {chance}",
+    "everyEcho": "Chaque écho",
+    "noGoal": "aucun objectif",
+    "notPossible": "impossible",
+    "aboutOneIn": "environ 1 écho sur {n}",
+    "budget": "Si je farme autant d'échos",
+    "atLeastOne": "Chance qu'au moins un réussisse",
+    "resourceCost": "Coût en ressources",
+    "costNote": "Arrêt anticipé : monter et accorder jusqu'à atteindre l'objectif, jusqu'à ce qu'une stat voulue tombe trop bas, ou qu'il ne reste plus assez d'emplacements. Chaque accordage coûte {tuners} tuners et {credits} Crédits coquille ; l'EXP coûte {expCredits} Crédits coquille chacun (écho 5★). Recycler un écho monté dans le suivant rend {exp} % de son EXP et {tunerRefund} % de ses tuners, mais pas les Crédits coquille.",
+    "cost": {
+      "perEcho": "Moyenne par écho, arrêt anticipé",
+      "perSuccess": "Moyenne par réussite",
+      "fed": "Par réussite, en recyclant les échecs",
+      "full": "Si tu accordes toujours jusqu'à +25"
+    },
+    "levers": "Plus gros leviers",
+    "lever": {
+      "drop": "Retirer complètement {stat}",
+      "any": "Accepter n'importe quel tirage de {stat}",
+      "min": "Accepter {stat} ≥ {roll}"
+    },
+    "source": "Chances basées sur les taux de stats secondaires publiés par le développeur. La stat principale et l'ensemble dépendent du butin et ne sont pas pris en compte ici."
+  }
+}

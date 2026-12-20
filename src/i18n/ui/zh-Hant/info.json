@@ -1,0 +1,180 @@
+{
+  "overview": {
+    "title": "精確看到配裝的傷害，再讓它打得更痛",
+    "intro": "一套免費的鳴潮帳號規劃工具。像在遊戲裡一樣設定角色，就能得到真實數值。無需帳號，所有資料都保存在你的瀏覽器中。",
+    "openCalculator": "開啟計算器",
+    "getEchoesIn": "匯入你的聲骸",
+    "readGuide": "閱讀指南",
+    "alsoInApp": "其他功能",
+    "accuracy": "用真實角色和配裝測試時，計算結果與遊戲一致，新內容也會定期加入。最新內容請看{updates}頁面。",
+    "updates": "更新日誌",
+    "features": {
+      "calculator": {
+        "title": "組建角色，看清每一擊",
+        "body": "武器、聲骸、共鳴鏈、隊伍增益和輪轉都會計入。每個攻擊都能看到普通傷害、期望傷害和暴擊傷害。"
+      },
+      "optimizer": {
+        "title": "讓最佳化工具挑出你最好的五個聲骸",
+        "body": "它會在整個背包裡搜尋最能發揮配裝實力的配置，並顯示每個選項比目前裝備強多少。它在背景執行，大規模搜尋也不會讓頁面卡住。",
+        "link": "執行最佳化"
+      },
+      "inventory": {
+        "title": "每個聲骸加入時立即評級",
+        "body": "把聲骸和武器集中管理，並裝備到任意配裝。每個聲骸都會立刻得到 E 到 SSS 的評級，刷取時就知道該留哪些。",
+        "link": "開啟背包",
+        "link2": "評級如何計算"
+      },
+      "rotations": {
+        "title": "評估完整輪轉，而不是單次攻擊",
+        "body": "從預設開始或自己搭建，再串聯最多 3 名角色的動作，查看整個隊伍的傷害和 DPS。",
+        "link": "開啟隊伍",
+        "link2": "搭建輪轉"
+      },
+      "convene": {
+        "title": "抽卡前先了解機率",
+        "body": "喚取模擬器會根據你的保底進度和資源，估算你在角色或武器卡池中抽到目標數量的機率。",
+        "link": "開啟喚取"
+      }
+    },
+    "tools": {
+      "scanners": {
+        "title": "聲骸掃描",
+        "body": "無需手動輸入，直接從遊戲填充背包。"
+      },
+      "tuning": {
+        "title": "調諧規劃",
+        "body": "看看新聲骸有多大機率調諧出你想要的副詞條。"
+      },
+      "weapons": {
+        "title": "武器推薦",
+        "body": "按角色精選推薦，並顯示對你配裝的傷害變化。"
+      },
+      "buildCard": {
+        "title": "配裝卡片",
+        "body": "把配裝做成可分享的圖片。"
+      }
+    }
+  },
+  "credits": {
+    "title": "與社群共建",
+    "discord": "加入 Discord",
+    "discordBody": "獲取最新動態、分享想法或回報問題。",
+    "source": "瀏覽原始碼",
+    "sourceBody": "在 GitHub 上閱讀程式碼或直接提交問題。",
+    "github": "在 GitHub 上查看",
+    "developers": "開發者",
+    "person": "{name}（{role}）",
+    "role": {
+      "author": "作者",
+      "contributor": "貢獻者"
+    },
+    "thanks": "數值準確，多虧了他們",
+    "groups": {
+      "ideas": "計算與好點子",
+      "frazzle": "光噪效應公式",
+      "tuneBreak": "諧度破壞",
+      "erosion": "風蝕效應數據",
+      "frames": "用於輪轉時間軸的動作幀數據"
+    },
+    "privacy": "隱私權政策"
+  },
+  "cv": {
+    "title": "聲骸徽章的含義",
+    "intro": "每個聲骸都會顯示 CV 和評級。點擊下方的數值，看看它們如何變化。",
+    "tryIt": "試一試：給聲骸打分",
+    "rollAria": "{stat} {roll}%，計 {points} 分",
+    "points": "分數",
+    "ofMax": "/{max}",
+    "pointsBody": "每個數值計 1 到 8 分。固定攻擊和固定防禦只有 4 檔，會按比例換算。",
+    "echoRating": "聲骸評級",
+    "echoRatingBody": "把總分換算成評級，每個副詞條權重相同。",
+    "critValue": "雙暴值（CV）",
+    "critValueBody": "暴擊 × 2 + 暴擊傷害：",
+    "twoGrades": "為什麼同一個聲骸有兩個評級",
+    "twoGradesBody": "這是一個{echo}。在背包裡，它得到的是單獨判斷的{echoRating}。裝備在{name}身上時，它得到的是{substatScore}，按{name}的副詞條優先級與{name}的最佳聲骸比較。",
+    "substatScore": "副詞條評分",
+    "inventoryCaption": "在背包中：S 48%。",
+    "inventoryCaptionBody": "對任何角色來說都是好數值。",
+    "equippedCaption": "裝備在{name}身上：B 39%。",
+    "equippedCaptionBody": "它沒有{name}需要的暴擊，所以評分較低。",
+    "bands": "副詞條評分有自己的均等分檔",
+    "weightsBody": "所以同樣是 48%，作為聲骸評級可能是 S，作為副詞條評分卻可能是 B。沒有自訂優先級的角色會平均對待每個副詞條。你可以在角色的聲骸頁面用{button}修改優先級。",
+    "customizeWeights": "自訂權重",
+    "asterisk": "評級後的星號（*）表示該聲骸已解鎖的副詞條少於 5 個，其餘解鎖後分數可能會變化。這些評分取代了舊的 RV（Roll Value），它不考慮哪些副詞條更重要。",
+    "next": "下一步：{link}。",
+    "nextLink": "規劃調諧機率"
+  },
+  "formulas": {
+    "title": "一次攻擊如何變成你看到的數字",
+    "intro": "傷害是一長串乘法。跟著一個示例暴擊從攻擊走到最終數值，看看哪些步驟提高了它，哪些被敵人削減。這些公式與 Wuthering Waves Wiki 相同，只是去掉了遊戲中尚未出現的特殊傷害。",
+    "step": {
+      "atk": "總攻擊",
+      "mv": "技能倍率（MV）",
+      "bonus": "傷害加成",
+      "critDmg": "暴擊傷害",
+      "defense": "敵人防禦",
+      "resist": "敵人抗性"
+    },
+    "sample": "示例數值，並非真實角色：倍率 {mv}%，暴擊傷害 {critDmg}%，{level} 級攻擊者對 {level} 級敵人，無傷害加深、無視防禦或抗性降低。",
+    "groups": {
+      "steps": "每一步的精確公式",
+      "enemy": "敵人削減的部分與其他傷害"
+    },
+    "blocks": {
+      "full": "完整公式",
+      "atk": "攻擊（或生命/防禦）",
+      "mv": "MV",
+      "amplify": "傷害加深",
+      "bonus": "傷害加成",
+      "crit": "暴擊",
+      "defense": "防禦乘區",
+      "resist": "抗性乘區",
+      "healing": "護盾與治療",
+      "status": "異常效應傷害（聚爆、光噪、風蝕、霜漸、電磁）",
+      "enemyDef": "敵人防禦"
+    },
+    "notes": {
+      "crit": "不暴擊？忽略這一項或用 1。要算暴擊傷害？用 totalCritDamage，不要再加 1。",
+      "resist": "如果 resistanceReduction 讓總抗性低於 0，超出部分減半。",
+      "status": "疊加異常效應造成的持續傷害（聚爆效應、光噪效應、風蝕效應、霜漸效應、電磁效應）使用與等級相關的常數代替攻擊。無視防禦和無視抗性對這類傷害無效。",
+      "enemyDef": "基礎防禦取決於敵人的防禦等級（顯示在生命條旁）：等級 1 為 0，等級 2 為 800（大多數敵人），等級 3 為 1600。結果無條件捨去。",
+      "defense": "Tune Concord 傷害無視敵人的全部防禦，所以其防禦乘區始終為 1。"
+    },
+    "example": "例：{example}"
+  },
+  "tuning": {
+    "title": "調諧規劃",
+    "intro": "選擇你想要的副詞條和能接受的最低數值，看看新的 +0 聲骸有多大機率達成。",
+    "wanted": "想要的副詞條",
+    "picked": "已選 {n} / {total}",
+    "pool": "每個聲骸從這 {total} 種中獲得 {slots} 個，不會重複。每次調諧時，剩下的副詞條機率相同。",
+    "lowest": "能接受的最低數值",
+    "pickOne": "請在上方至少選擇一個副詞條。",
+    "anyRollFine": "任何數值都行",
+    "qualify": "{chance} 的數值符合",
+    "any": "不限",
+    "chancePerEcho": "每個新聲骸的機率",
+    "chanceAria": "每個新聲骸的機率：{chance}",
+    "everyEcho": "每個聲骸",
+    "noGoal": "未設定目標",
+    "notPossible": "不可能",
+    "aboutOneIn": "約每 {n} 個聲骸出 1 個",
+    "budget": "如果我刷這麼多聲骸",
+    "atLeastOne": "至少成功一個的機率",
+    "resourceCost": "資源消耗",
+    "costNote": "提前停止：升級並調諧，直到達成目標、某個想要的副詞條數值過低，或剩餘槽位不夠為止。每次調諧消耗 {tuners} 個調諧器和 {credits} 貝幣；每點經驗消耗 {expCredits} 貝幣（5★ 聲骸）。把升級過的聲骸餵給下一個，會返還其 {exp}% 的經驗和 {tunerRefund}% 的調諧器，但不返還貝幣。",
+    "cost": {
+      "perEcho": "提前停止時每個聲骸的平均",
+      "perSuccess": "每次成功的平均",
+      "fed": "每次成功（失敗的餵回去）",
+      "full": "如果總是調諧到 +25"
+    },
+    "levers": "影響最大的調整",
+    "lever": {
+      "drop": "完全去掉{stat}",
+      "any": "{stat}接受任何數值",
+      "min": "接受{stat} ≥ {roll}"
+    },
+    "source": "機率來自開發商公布的副詞條機率。主詞條和套裝取決於掉落，這裡不計算。"
+  }
+}

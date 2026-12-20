@@ -1,0 +1,492 @@
+{
+  "categories": {
+    "echoes": "Importa tus ecos",
+    "build": "Crea y compara",
+    "optimize": "Optimiza",
+    "numbers": "Entiende los números"
+  },
+  "entries": {
+    "/scanners": { "title": "¿Qué escáner debería usar?", "summary": "Compara las cuatro formas de llenar tu inventario." },
+    "/scanners#wavescan": { "title": "Escanear con Wavescan", "summary": "Una aplicación de escritorio que escanea todo tu inventario." },
+    "/info/guides/scan-echoes#recording": { "title": "Subir una grabación", "summary": "Graba los mismos clics y luego sube el vídeo." },
+    "/info/guides/best-loadout#slow": { "title": "Cuando el optimizador va lento", "summary": "Reduce la búsqueda y aprovecha bien los workers." },
+    "/info/cv-echo-rating": { "title": "Puntúa un eco de ejemplo", "summary": "Haz clic en los valores y mira cómo cambian el CV y la nota." },
+    "/info/formulas": { "title": "Las fórmulas de daño", "summary": "Cómo un golpe se convierte en el número que ves." }
+  },
+  "images": {
+    "guide-character.webp": "La pantalla de Personaje con los niveles del circuito y los buffs",
+    "guide-echoes.webp": "La pantalla de Ecos con una puntuación de build y el análisis de ecos",
+    "guide-inventory.webp": "El inventario con ecos, sus notas y sus substats",
+    "guide-optimizer-setup.webp": "La pantalla de configuración del optimizador",
+    "guide-optimizer-results.webp": "Las 5 mejores combinaciones del optimizador y los ecos de la primera",
+    "guide-optimizer-top5.webp": "Las 5 mejores combinaciones, cada una con su mejora sobre la build actual",
+    "guide-build-score.webp": "Puntuación de build, valor crítico total y mejoras en las substats prioritarias",
+    "guide-stat-bar.webp": "Una fila de estadísticas, cada una con una barra dividida entre build y buffs",
+    "guide-rotations.webp": "Una rotación con su duración, DPS y daño a lo largo del tiempo",
+    "guide-team.webp": "Una rotación de equipo con tres personajes y su daño total",
+    "guide-build-card.webp": "La pantalla de Tarjeta de build con una tarjeta terminada",
+    "guide-tuning.webp": "El planificador de ajuste con Prob. CRIT y Daño CRIT elegidos",
+    "guide-convene.webp": "Resultados de tiradas con la probabilidad de alcanzar el objetivo",
+    "guide-echo-inventory.webp": "Lioness of Glory en el inventario: CV 16,2 %, S 48 %",
+    "guide-echo-equipped.webp": "La misma Lioness of Glory equipada en Lupa: CV 16,2 %, B 39 %"
+  },
+  "guides": {
+    "calculator-basics": {
+      "title": "Configura tu primer personaje",
+      "summary": "Arma, ecos, buffs y enemigo, en el orden que importa.",
+      "action": "Abrir la calculadora",
+      "sections": {
+        "set-up": {
+          "heading": "Configura la build",
+          "blocks": [
+            { "text": "Configura tu personaje tal como lo tienes en el juego. Cada pantalla está en la fila de arriba, y tus estadísticas y tu daño se actualizan sobre la marcha." },
+            {
+              "items": [
+                { "title": "Personaje", "text": "Elige el personaje y luego ajusta su nivel, los niveles del circuito, la cadena de resonancia y qué buffs están activos." },
+                { "title": "Arma", "text": "Elige el arma, su nivel y su rango." },
+                { "title": "Ecos", "text": "Añade tus cinco ecos. Si tu inventario está vacío, [importa primero tus ecos](/scanners)." },
+                { "title": "Mejoras de equipo", "text": "Elige a tus dos compañeros y activa los buffs que te dan." },
+                { "title": "Enemigo", "text": "Ajusta el nivel y la resistencia del enemigo, porque ambos cambian tu daño." }
+              ]
+            },
+            {}
+          ]
+        },
+        "read-numbers": {
+          "heading": "Lee los números",
+          "blocks": [
+            { "text": "La barra de arriba mantiene a la vista tus estadísticas clave y tu daño en cada pantalla. El daño viene en tres tipos:" },
+            {
+              "items": [
+                { "title": "Normal", "text": "El golpe sin crítico." },
+                { "title": "Promedio", "text": "El golpe teniendo en cuenta tu Prob. CRIT y tu Daño CRIT." },
+                { "title": "CRIT", "text": "El golpe suponiendo un 100 % de Prob. CRIT." }
+              ]
+            },
+            { "text": "Después, [encuentra tu mejor combinación](/info/guides/best-loadout) o [crea una rotación](/info/guides/rotations)." }
+          ]
+        }
+      }
+    },
+    "build-vs-buffs": {
+      "title": "Build y buffs en tus estadísticas",
+      "summary": "Qué significan tus barras de estadísticas y de dónde sale cada número.",
+      "action": "Abrir la calculadora",
+      "sections": {
+        "the-bar": {
+          "heading": "La barra bajo cada estadística",
+          "blocks": [
+            {},
+            { "text": "Cada estadística tiene una barra. El gris es tu build, el mismo número que en tu tarjeta de build. La parte de color es lo que añaden tus buffs. El número grande es el total, y es el que usa tu daño." }
+          ]
+        },
+        "breakdown": {
+          "heading": "Mira de dónde sale una estadística",
+          "blocks": [
+            { "text": "Haz clic en una estadística del desglose completo para ver tu build más tus buffs, con cada fuente detallada." }
+          ]
+        }
+      }
+    },
+    "echo-presets": {
+      "title": "Cómo funcionan los preajustes",
+      "summary": "Guarda grupos de ecos y cambia entre ellos.",
+      "action": "Abrir tus ecos",
+      "sections": {
+        "what": {
+          "heading": "Qué es un preajuste",
+          "blocks": [
+            { "text": "Un preajuste es un grupo de referencias a ecos de tu inventario. Las estadísticas de un eco se guardan en el eco, así que si cambias sus substats, cambian también todos los preajustes que lo usan." },
+            { "text": "**Dos preajustes con los mismos ecos son copias.** Si guardas un preajuste, cambias las substats de un eco y luego guardas un segundo preajuste con los mismos ecos, cambiar entre ellos no cambiará tu build." }
+          ]
+        },
+        "save": {
+          "heading": "Guarda un preajuste",
+          "blocks": [
+            {
+              "items": [
+                { "title": "Equipa tus ecos", "text": "Impórtalos, tómalos de tu inventario o crea otros nuevos." },
+                { "title": "Abre el menú de preajustes", "text": "Elige **Guardar los ecos actuales como preajuste** y ponle un nombre. Los ecos que no estén en tu inventario se guardan allí." },
+                { "title": "Úsalo donde quieras", "text": "Un preajuste sirve para cualquier personaje, tantas veces como quieras." }
+              ]
+            },
+            { "text": "Si quitas o reemplazas un eco mientras hay un preajuste aplicado, el botón de preajustes muestra un punto. Su menú te deja actualizar el preajuste, guardar los ecos como uno nuevo o volver al preajuste." }
+          ]
+        },
+        "use": {
+          "heading": "Usa un preajuste",
+          "blocks": [
+            { "text": "Abre el menú de preajustes y elige **Ver todos los preajustes**. **Mis preajustes** son los que guardaste, y **Builds de theorycrafters** son builds recomendadas para este personaje. Elige **Aplicar preajuste** para actualizar tu personaje." },
+            { "text": "Las builds de theorycrafters no usan ecos de tu inventario, pero puedes guardarlas en tus preajustes desde el menú de preajustes." }
+          ]
+        }
+      }
+    },
+    "rotations": {
+      "title": "Crea una rotación",
+      "summary": "Puntúa toda una secuencia de ataques, no solo un golpe.",
+      "action": "Abrir las rotaciones",
+      "sections": {
+        "start": {
+          "heading": "Empieza una rotación",
+          "blocks": [
+            {
+              "items": [
+                { "title": "Crear", "text": "Empieza una rotación vacía y añade tus ataques en orden." },
+                { "title": "Ver plantillas", "text": "En el menú **...**. Empieza con una rotación hecha para este personaje y ajústala." },
+                { "title": "Importar", "text": "En el menú **...**. Trae una rotación que alguien compartió." }
+              ]
+            },
+            {}
+          ]
+        },
+        "tune": {
+          "heading": "Ajústala a tu forma de jugar",
+          "blocks": [
+            {
+              "items": [
+                { "title": "Acciones", "text": "Cada acción es un ataque y cuántas veces se usa. Usa **Añadir acción**, escribe el nombre de una acción o **Pegar una rotación completa**." },
+                { "title": "Buffs por acción", "text": "**⚙ Gestionar bonificaciones** cambia los buffs de una sola acción, como un buff que solo dura parte de la rotación." },
+                { "title": "Tiempos", "text": "El chip de frames de cada acción muestra cuánto tarda. Haz clic en él para elegir cómo termina la acción (cancelar, esquivar, saltar o cambiar), y la duración y el DPS de la rotación se actualizan." },
+                { "title": "Duración", "text": "Opcional. Escribe cuántos segundos dura la rotación para obtener también un DPS según tus propios tiempos." }
+              ]
+            },
+            { "text": "También puedes apuntar el [optimizador](/info/guides/best-loadout) a una rotación, para que encuentre los mejores ecos para toda la secuencia." }
+          ]
+        }
+      }
+    },
+    "team-rotations": {
+      "title": "Rotaciones de equipo",
+      "summary": "Encadena las acciones de hasta 3 personajes y mira el total del equipo.",
+      "action": "Abrir los equipos",
+      "sections": {
+        "start": {
+          "heading": "Configura un equipo",
+          "blocks": [
+            { "text": "**Configura primero a cada personaje.** Un equipo usa la build de cada personaje de la calculadora." },
+            {
+              "items": [
+                { "title": "Crea un equipo", "text": "Elige **Nuevo equipo**, o **Ver plantillas** en el menú **...** para empezar con un equipo ya hecho." },
+                { "title": "Elige hasta 3 personajes", "text": "**Configurar personaje** te lleva a ese personaje en la calculadora si necesitas cambiar su build." },
+                { "title": "Añade acciones", "text": "Elige de quién es cada acción y añádela, o usa **Importar rotación** para traer una rotación guardada o una plantilla de un personaje." },
+                { "title": "Revisa los tiempos", "text": "La duración y el DPS del equipo salen de los datos de frames de cada acción. Elige cómo termina una acción desde su chip de frames, o escribe tu propia duración para comparar." }
+              ]
+            },
+            {}
+          ]
+        }
+      }
+    },
+    "build-card": {
+      "title": "Crea una tarjeta de build",
+      "summary": "Convierte tu build en una imagen para compartir.",
+      "action": "Abrir la tarjeta de build",
+      "sections": {
+        "make": {
+          "heading": "Crea tu tarjeta",
+          "blocks": [
+            {},
+            {
+              "items": [
+                { "title": "Termina tu build", "text": "La tarjeta muestra la build de tu personaje, así que configura primero su arma y sus ecos." },
+                { "title": "Elige un diseño", "text": "Usa los botones de **Diseño de la tarjeta** encima de la tarjeta. **Columnas** pone la ilustración, las estadísticas y los ecos uno al lado del otro. **Protagonista** muestra una ilustración grande con tus ecos en fila. **Escaparate** llena la tarjeta con la ilustración y pone todas las estadísticas en un solo panel." },
+                { "title": "Personalízala", "text": "Abre **Personalizar** para añadir tu nombre de usuario y UID, elegir ilustración y fondo, o subir los tuyos. Cada personaje guarda su propio fondo. El control de opacidad atenúa un fondo demasiado cargado. También puedes elegir un color principal." },
+                { "title": "Compártela", "text": "Elige **Copiar al portapapeles** o **Descargar**." }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "best-loadout": {
+      "title": "Encuentra tu mejor combinación",
+      "summary": "Ejecuta el optimizador y equipa el resultado.",
+      "action": "Abrir el optimizador",
+      "sections": {
+        "before": {
+          "heading": "Antes de empezar",
+          "blocks": [
+            { "text": "**Solo busca en tu inventario.** Si tu inventario está vacío, [importa primero tus ecos](/scanners). Luego configura el circuito, el arma y los buffs de tu personaje como siempre, porque la búsqueda puntúa las combinaciones con ellos." }
+          ]
+        },
+        "set-up": {
+          "heading": "Configura la búsqueda",
+          "blocks": [
+            {},
+            {
+              "items": [
+                { "title": "Conjuntos de ecos elegibles", "text": "Solo se tienen en cuenta los ecos de los conjuntos que elijas." },
+                { "title": "Eco principal", "text": "Cada combinación se construye con uno de estos en la primera ranura." },
+                { "title": "Optimizar para", "text": "Un solo ataque, una rotación completa o una estadística, y luego daño normal, promedio o crítico." },
+                { "title": "Estadísticas mínimas", "text": "Opcional. Cada resultado debe [cumplirlas todas](/info/guides/minimum-stats)." },
+                { "title": "Ejecutar optimizador", "text": "La lista de al lado muestra lo que aún falta." }
+              ]
+            },
+            { "text": "Debajo, **Buffs de ecos** muestra tus bonificaciones de conjunto y los buffs del eco principal. Cada uno sigue tu ajuste de la calculadora hasta que lo cambies aquí." }
+          ]
+        },
+        "results": {
+          "heading": "Lee los resultados",
+          "blocks": [
+            {},
+            {
+              "items": [
+                { "title": "Las 5 mejores combinaciones", "text": "La mejor primero. Elige una para ver sus ecos debajo." },
+                { "title": "La mejora", "text": "Cuánto supera a lo que llevas puesto ahora." },
+                { "title": "Equipar combinación", "text": "Pone esos cinco ecos en tu personaje." }
+              ]
+            }
+          ]
+        },
+        "slow": {
+          "heading": "Si va lento",
+          "blocks": [
+            { "text": "Más conjuntos y ecos principales significan muchas más combinaciones, así que elige menos conjuntos para reducir la búsqueda. **Número de workers** en los ajustes avanzados usa más CPU, memoria y batería, pero pasar del número de núcleos de tu dispositivo no suele ayudar." }
+          ]
+        }
+      }
+    },
+    "minimum-stats": {
+      "title": "Usa las estadísticas mínimas",
+      "summary": "Haz que el optimizador conserve las estadísticas que tu build no puede perder.",
+      "action": "Abrir el optimizador",
+      "sections": {
+        "what": {
+          "heading": "Qué hacen",
+          "blocks": [
+            { "text": "Cada combinación de los resultados debe alcanzar o superar **todos** los mínimos que añadas, como Regen. de energía 120 y ATQ 2500. Una combinación que no llegue a uno se descarta, por mucho daño que haga." },
+            { "text": "Úsalos para lo que tu rotación necesita, como suficiente Regen. de energía para tener tu Liberación lista. No los pongas si no necesitas ningún mínimo." },
+            { "text": "**¿Sin resultados?** Puede que tus mínimos sean demasiado altos para tu inventario. Quita uno y vuelve a ejecutarlo." }
+          ]
+        }
+      }
+    },
+    "tuning-planner": {
+      "title": "Cómo leer el planificador de ajuste",
+      "summary": "Calcula cuántos ecos hacen falta para conseguir lo que quieres.",
+      "action": "Abrir el planificador de ajuste",
+      "sections": {
+        "use": {
+          "heading": "Fija un objetivo y lee las probabilidades",
+          "blocks": [
+            {},
+            {
+              "items": [
+                { "title": "Elige tus substats", "text": "Elige hasta 5, o empieza con un preajuste como **Doble CRIT**." },
+                { "title": "Fija la mejora más baja que aceptarías", "text": "Cada opción muestra con qué frecuencia una mejora la cumple." },
+                { "title": "Lee la probabilidad", "text": "**Probabilidad por eco nuevo** es la frecuencia con la que un eco +0 alcanza tu objetivo." },
+                { "title": "Planifica tu farmeo", "text": "**Si farmeo esta cantidad de ecos** muestra la probabilidad de que al menos uno lo consiga." }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "scan-echoes": {
+      "title": "Escanea tus ecos desde el juego",
+      "summary": "Haz clic en tus ecos dentro del juego, o grábalo, y deja que la aplicación los lea.",
+      "action": "Abrir el escáner",
+      "sections": {
+        "share": {
+          "heading": "Comparte tu pantalla",
+          "blocks": [
+            { "text": "El escáner observa la ventana del juego mientras haces clic en tus ecos, lee cada uno y te da una lista para revisar antes de guardar nada. Tarda unos 2 segundos por eco." },
+            {
+              "items": [
+                {
+                  "title": "Antes de empezar",
+                  "points": [
+                    "Usa **Chrome o Edge** en el ordenador, con el juego en **inglés** (English).",
+                    "Ejecuta el juego a pantalla completa o en ventana, en cualquier resolución **16:10 o 16:9** (p. ej., 2560×1600 o 1920×1080). Las pantallas ultrapanorámicas aún no son compatibles."
+                  ]
+                },
+                {
+                  "title": "En el juego: abre tus ecos",
+                  "points": [
+                    "Abre **Backpack → Echoes** (la pantalla Echo Management).",
+                    "Haz clic en el primer eco que quieras escanear para que sus detalles aparezcan a la derecha."
+                  ]
+                },
+                {
+                  "title": "En la aplicación: empieza a compartir",
+                  "points": [
+                    "Haz clic en **Compartir pantalla (en directo)** en el escáner.",
+                    "En el selector del navegador, elige la pestaña **Ventana** y selecciona **Wuthering Waves**, no toda tu pantalla."
+                  ]
+                },
+                {
+                  "title": "De vuelta en el juego: clic, espera, clic",
+                  "points": [
+                    "**Haz clic en un eco → espera unos 2 segundos → haz clic en el siguiente.** Repite con cada eco que quieras.",
+                    "Mantén el panel de detalles totalmente visible. No dejes un tooltip ni un menú encima.",
+                    "Ir más rápido puede saltarse ecos. Si se salta uno, vuelve a hacer clic en él."
+                  ]
+                },
+                {
+                  "title": "Detén el escaneo",
+                  "points": [
+                    "Vuelve a la aplicación y haz clic en **Detener escaneo**. Lo que se esté leyendo termina por sí solo."
+                  ]
+                },
+                {
+                  "title": "Revisa los resultados",
+                  "points": [
+                    "La lista se abre en **Requiere atención**: solo los ecos de los que el escáner no estaba seguro.",
+                    "Compara cada uno con su **captura del juego**. Si coincide, haz clic en **Parece correcto**. Si no, haz clic en **Editar** para corregirlo (la captura también se muestra en el editor).",
+                    "**Eco desconocido** significa que no se reconoció el nombre. Elige el eco en Editar o quítalo.",
+                    "Cada eco está numerado en el orden en que hiciste clic, para que puedas encontrarlo en el juego si lo necesitas."
+                  ]
+                },
+                {
+                  "title": "Guarda",
+                  "points": [
+                    "El botón de guardar dice exactamente lo que va a pasar. Los ecos que ya están en tu inventario quedan sin marcar en el siguiente paso, para que no los guardes dos veces por error."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "recording": {
+          "heading": "Usa una grabación en su lugar",
+          "blocks": [
+            {
+              "items": [
+                "Grábate haciendo clic en tus ecos de la misma forma (clic, espera unos 2 segundos, clic en el siguiente) con OBS, GeForce Experience o algo similar.",
+                "Elige **Subir un vídeo**, arrastra el inicio y el final más allá de cualquier menú y deja los 4 fotogramas/s por defecto.",
+                "El vídeo se queda en tu dispositivo. Nunca se sube."
+              ]
+            }
+          ]
+        },
+        "tips": {
+          "heading": "Consejos",
+          "blocks": [
+            {
+              "items": [
+                "Cualquier orden del juego funciona.",
+                "Hacer clic dos veces en el mismo eco no pasa nada. Los repetidos se combinan.",
+                "Los ecos recién obtenidos sin estadística principal elegida se omiten.",
+                "Activa **Pitido en cada captura** para oír cuándo se ha leído un eco y saber que ya puedes hacer clic en el siguiente."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "discord-build-card": {
+      "title": "Importa una tarjeta de build de Discord",
+      "summary": "Lee los ecos de un personaje desde la imagen que crea el bot de Discord de Kuro.",
+      "action": "Importar una tarjeta de build",
+      "sections": {
+        "how": {
+          "heading": "Trae la tarjeta",
+          "blocks": [
+            {
+              "items": [
+                { "title": "Crea la tarjeta", "text": "En el Discord de Wuthering Waves (o en el nuestro), ejecuta **/bind** una vez y luego **/create**." },
+                { "title": "Guarda la original", "text": "Descarga la imagen del bot tal cual. Las copias compartidas de nuevo pierden calidad y se leen peor." },
+                { "title": "Súbela aquí", "text": "Abre **Importar ecos** en tu inventario, añade la imagen y revisa lo que se leyó." }
+              ]
+            }
+          ]
+        },
+        "tips": {
+          "heading": "Consejos",
+          "blocks": [
+            {
+              "items": [
+                "En el Discord de WuWa (o en el nuestro), ejecuta /bind una vez y luego /create para generar la imagen. El bot es de Kuro, así que tu cuenta está segura.",
+                "Usa la imagen original del bot. Las imágenes resubidas por Discord, Reddit, etc. pierden calidad y dificultan la lectura.",
+                "La lectura tarda un momento y no es perfecta. Revisa los resultados después.",
+                "Por ahora solo en inglés."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "echo-ratings": {
+      "title": "Cómo funcionan las notas de los ecos",
+      "summary": "Qué miden la valoración de ecos y la puntuación de substats, con un ejemplo.",
+      "action": "Prueba a puntuar un eco",
+      "sections": {
+        "points": {
+          "heading": "Cómo funcionan los puntos",
+          "blocks": [
+            { "text": "Cada substat puede salir con uno de varios valores posibles. Un valor más alto vale más puntos, de 1 (el peor posible) a 8 (el mejor). La mayoría de las substats tienen 8 valores posibles. Dos de ellas, el ATQ plano y la DEF plana, solo tienen 4." },
+            { "text": "Un eco totalmente revelado tiene 5 substats. Sumar los puntos de las 5 da un total entre 5 (el peor posible) y 40 (el mejor posible)." }
+          ]
+        },
+        "echo-rating": {
+          "heading": "Valoración de ecos (de E a SSS)",
+          "blocks": [
+            { "text": "Es la letra que aparece en cada eco, en todas partes: el inventario, los listados de ecos, las tarjetas de build y los resultados del optimizador. Es simplemente el total de puntos convertido en nota. Mira todos los tramos en [CV y valoración de ecos](/info/cv-echo-rating)." },
+            { "text": "Por defecto, todas las substats cuentan igual. Haz clic en **Personalizar pesos** si quieres decirle a la aplicación qué substats te importan más. La nota sigue usando la misma escala de E a SSS en ambos casos." }
+          ]
+        },
+        "substat-score": {
+          "heading": "Puntuación de substats (de 0 % a 100 %)",
+          "blocks": [
+            { "text": "Esta puntuación es distinta: en lugar de calificar el eco por sí solo, califica lo bueno que es el eco para un personaje concreto. La verás donde un eco esté ligado a un personaje, como un eco equipado o una tarjeta de build." },
+            { "text": "Usa las prioridades de substats de ese personaje y compara el eco con el mejor eco posible para ese personaje, no solo consigo mismo. Así que si a un eco le falta una substat que el personaje quiere de verdad, eso cuenta en su contra, aunque todas las que tiene hayan salido perfectas." }
+          ]
+        },
+        "example": {
+          "heading": "Ejemplo",
+          "blocks": [
+            { "text": "Supongamos que las prioridades de un personaje son Prob. CRIT (la más alta), Daño CRIT (la más alta), ATQ% (media) y Bonif. de Daño de Liberación de resonancia (más baja). Este es un eco con estas 5 substats:" },
+            {
+              "items": [
+                { "title": "Daño CRIT 15 %", "text": "Un valor decente, que vale 3 de 8 puntos." },
+                { "title": "ATQ% 8,6 %", "text": "4 de 8 puntos." },
+                { "title": "Regen. de energía 10 %", "text": "No es una prioridad para este personaje, así que 0 puntos." },
+                { "title": "Bonif. de Daño de Liberación de resonancia 10,9 %", "text": "Un valor alto, que vale 7 de 8 puntos." },
+                { "title": "Bonif. de Daño de Habilidad de resonancia 11,6 %", "text": "No es una prioridad para este personaje, así que 0 puntos." }
+              ]
+            },
+            { "text": "Fíjate en que este eco no tiene Prob. CRIT, aunque es la prioridad principal del personaje. Es una debilidad real, y la puntuación lo refleja: el eco solo gana puntos en 3 de sus 5 substats, y se compara con el eco ideal de este personaje, que también tendría buena Prob. CRIT. Sumándolo todo, este eco saca alrededor de un 32 %, una C." }
+          ]
+        },
+        "priorities": {
+          "heading": "Ajusta las prioridades",
+          "blocks": [
+            { "text": "Algunos personajes ya vienen con unas prioridades iniciales. Otros empiezan sin prioridades, así que todas las substats cuentan igual hasta que las personalices. Haz clic en **Personalizar pesos** desde la pantalla de Ecos de un personaje para fijar sus propias prioridades." },
+            { "text": "El ATQ plano y la DEF plana solo tienen 4 valores posibles en lugar de 8. Los PS planos tienen los 8, igual que una substat porcentual. La puntuación lo tiene en cuenta automáticamente, para que una substat con menos valores posibles no supere a otra con más solo por estar presente." },
+            { "text": "**Un asterisco después de una nota** (*) significa que el eco tiene menos de 5 substats reveladas. La puntuación es provisional y probablemente cambie cuando el eco suba de nivel y revele el resto." }
+          ]
+        }
+      }
+    },
+    "convene-odds": {
+      "title": "Cómo se calculan las probabilidades de tiradas",
+      "summary": "Las tasas y la curva de pity detrás del simulador de tiradas.",
+      "action": "Abrir las tiradas",
+      "sections": {
+        "rates": {
+          "heading": "Las tasas que usa",
+          "blocks": [
+            { "text": "**Personaje** (resonador destacado): 50/50 por el 5★ destacado; si lo pierdes, el siguiente 5★ es el destacado garantizado. La curva de pity 5★ de abajo viene de un análisis con muchas tiradas de jugadores (no del código del servidor de Kuro): ~1,848 % de las tiradas son 5★ (~54,1 tiradas de media hasta cualquier 5★), ~81,15 tiradas hasta un 5★ destacado; las tasas publicadas son ~1,8 % para 5★ y ~12 % para 4★." },
+            { "text": "**Arma** (arma destacada): la misma curva 5★ que otros banners que no son de principiante; cada 5★ es el arma destacada (100 %). Las reglas de armas 4★ destacadas no se modelan aquí." }
+          ]
+        },
+        "curve": {
+          "heading": "La curva de pity 5★",
+          "blocks": [
+            {
+              "items": [
+                "0,8 % fijo en las tiradas 1–65",
+                "+4 % por tirada en 66–70",
+                "+8 % por tirada en 71–75",
+                "+10 % por tirada en 76–78",
+                "100 % en la tirada 79"
+              ]
+            },
+            { "text": "Las tiradas se cuentan desde el último 5★. Se omite el 4★ garantizado tras nueve tiradas seguidas de 3★ (el contador se reinicia con cualquier 4★ o 5★): el 5★ se resuelve primero, así que no cambia cuántos 5★ obtienes." }
+          ]
+        }
+      }
+    }
+  }
+}

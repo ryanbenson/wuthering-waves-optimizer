@@ -13,7 +13,7 @@
     <div v-if="chosenWeapon" class="flex flex-col gap-4">
       <div class="flex items-center justify-between flex-wrap gap-3">
         <div class="flex items-center gap-2 flex-wrap">
-          <span v-if="weaponType" class="badge badge-ghost">{{ weaponType }}</span>
+          <span v-if="weaponType" class="badge badge-ghost">{{ weaponTypeText(weaponType) }}</span>
           <span v-if="isSignature" class="badge badge-primary">{{ t("weapon.signature") }}</span>
         </div>
         <button type="button" class="btn btn-primary" data-test-workspace-weapon-preview-equip @click="equip">
@@ -35,13 +35,13 @@
             <div class="flex items-baseline justify-between">
               <span class="text-sm font-medium">{{ t("common.level") }}</span>
               <span class="text-[.65rem] font-bold uppercase tracking-wider opacity-50">
-                {{ modifierLabel ? t("weapon.scalesAtkAnd", { stat: modifierLabel }) : t("weapon.scalesAtk") }}
+                {{ modifierLabel ? t("weapon.scalesAtkAnd", { stat: statDisplayName(modifierLabel) }) : t("weapon.scalesAtk") }}
               </span>
             </div>
             <div class="flex gap-2 mt-1">
               <span class="badge badge-ghost">{{ t("weapon.atk", { value: maxLevelStats?.attack ?? "—" }) }}</span>
               <span v-if="modifierLabel && maxLevelStats?.modifierValue" class="badge badge-ghost">
-                {{ modifierLabel }} {{ displayPercentage((maxLevelStats.modifierValue ?? 0) * 100) }}
+                {{ statDisplayName(modifierLabel) }} {{ formatPercent((maxLevelStats.modifierValue ?? 0) * 100) }}
               </span>
             </div>
           </div>
@@ -83,7 +83,7 @@
             <div class="flex justify-between gap-4 text-xs">
               <div>
                 <div class="font-mono font-semibold">
-                  {{ signedImpact(impactR1.statOnlyDelta, impactR1.statOnlyPct).text }}
+                  {{ signedImpact(impactR1.statOnlyDelta, impactR1.statOnlyPct, { format: formatNumber }).text }}
                 </div>
                 <div class="opacity-50 uppercase tracking-wider text-[.6rem] font-bold">{{ t("weapon.statSwapOnly") }}</div>
               </div>
@@ -91,7 +91,7 @@
                 <div
                   class="font-mono font-semibold"
                   :class="impactTextClass(impactR1.fullyBuffedDelta, impactR1.fullyBuffedPct)">
-                  {{ signedImpact(impactR1.fullyBuffedDelta, impactR1.fullyBuffedPct).text }}
+                  {{ signedImpact(impactR1.fullyBuffedDelta, impactR1.fullyBuffedPct, { format: formatNumber }).text }}
                 </div>
                 <div class="opacity-50 uppercase tracking-wider text-[.6rem] font-bold">{{ t("weapon.fullyBuffedR1") }}</div>
               </div>
@@ -99,7 +99,7 @@
                 <div
                   class="font-mono font-semibold"
                   :class="impactTextClass(impactR5.fullyBuffedDelta, impactR5.fullyBuffedPct)">
-                  {{ signedImpact(impactR5.fullyBuffedDelta, impactR5.fullyBuffedPct).text }}
+                  {{ signedImpact(impactR5.fullyBuffedDelta, impactR5.fullyBuffedPct, { format: formatNumber }).text }}
                 </div>
                 <div class="opacity-50 uppercase tracking-wider text-[.6rem] font-bold">{{ t("weapon.fullyBuffedR5") }}</div>
               </div>
@@ -123,7 +123,8 @@ import { useInventoryStore } from "../../stores/inventory";
 import { getWeaponByName } from "../../weapons/weapons";
 import { estimateWeaponSwapImpact, type WeaponImpactRange } from "../../weapons/weaponImpact";
 import { subStatLabelMap } from "../../echoes/stats";
-import { displayPercentage } from "../../utils/numbers";
+import { formatNumber, formatPercent } from "../../i18n/formatNumber";
+import { statDisplayName, weaponTypeText } from "../../i18n/ui/labels";
 import { deltaToneTextClass, signedImpact } from "../../utils/signedDelta";
 import AppModal from "../AppModal.vue";
 

@@ -1,13 +1,13 @@
 <template>
   <div class="custom__buffs">
     <div class="custom-buffs__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
-      <h3 class="text-sm font-semibold">Custom Buffs</h3>
+      <h3 class="text-sm font-semibold">{{ t("customBuffs.title") }}</h3>
       <div class="flex flex-wrap gap-2">
         <button
           class="btn btn-sm"
           @click="handleResetCustomBuffs"
           data-test-custom-buff-reset-btn>
-          Reset
+          {{ t("customBuffs.reset") }}
         </button>
       </div>
     </div>
@@ -17,7 +17,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/atk.png" />
-            ATK %
+            {{ statDisplayName("ATK") + " %" }}
           </span>
         </div>
         <input
@@ -34,7 +34,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/atk.png" />
-            Flat ATK
+            {{ t("customBuffs.flatStat", { stat: statDisplayName("ATK") }) }}
           </span>
         </div>
         <input
@@ -51,7 +51,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/hp.png" />
-            HP %
+            {{ statDisplayName("HP") + " %" }}
           </span>
         </div>
         <input
@@ -68,7 +68,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/hp.png" />
-            Flat HP
+            {{ t("customBuffs.flatStat", { stat: statDisplayName("HP") }) }}
           </span>
         </div>
         <input
@@ -85,7 +85,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/def.png" />
-            DEF %
+            {{ statDisplayName("DEF") + " %" }}
           </span>
         </div>
         <input
@@ -102,7 +102,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/def.png" />
-            Flat DEF
+            {{ t("customBuffs.flatStat", { stat: statDisplayName("DEF") }) }}
           </span>
         </div>
         <input
@@ -119,7 +119,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/critrate.png" />
-            Crit Rate
+            {{ statDisplayName("Crit Rate") }}
           </span>
         </div>
         <input
@@ -136,7 +136,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/critdamage.png" />
-            Crit DMG
+            {{ statDisplayName("Crit DMG") }}
           </span>
         </div>
         <input
@@ -152,7 +152,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/energyregen.png" />
-            Energy Regen
+            {{ statDisplayName("Energy Regen") }}
           </span>
         </div>
         <input
@@ -168,7 +168,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/basicatkdmgbonus.png" />
-            Basic Attack DMG Bonus
+            {{ statDisplayName("Basic Attack DMG Bonus") }}
           </span>
         </div>
         <input
@@ -184,7 +184,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/heavyatkdmgbonus.png" />
-            Heavy Attack DMG Bonus
+            {{ statDisplayName("Heavy Attack DMG Bonus") }}
           </span>
         </div>
         <input
@@ -200,7 +200,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/skilldmgbonus.png" />
-            Resonance Skill DMG Bonus
+            {{ statDisplayName("Resonance Skill DMG Bonus") }}
           </span>
         </div>
         <input
@@ -216,7 +216,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/liberationdmgbonus.png" />
-            Resonance Liberation DMG Bonus
+            {{ statDisplayName("Resonance Liberation DMG Bonus") }}
           </span>
         </div>
         <input
@@ -233,7 +233,7 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/glaciodmgbonus.png"
               class="glacio--active" />
-            Glacio DMG Bonus
+            {{ statDisplayName("Glacio DMG Bonus") }}
           </span>
         </div>
         <input
@@ -250,7 +250,7 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/fusiondmgbonus.png"
               class="fusion--active" />
-            Fusion DMG Bonus
+            {{ statDisplayName("Fusion DMG Bonus") }}
           </span>
         </div>
         <input
@@ -267,7 +267,7 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/electrodmgbonus.png"
               class="electro--active" />
-            Electro DMG Bonus
+            {{ statDisplayName("Electro DMG Bonus") }}
           </span>
         </div>
         <input
@@ -284,7 +284,7 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/aerodmgbonus.png"
               class="aero--active" />
-            Aero DMG Bonus
+            {{ statDisplayName("Aero DMG Bonus") }}
           </span>
         </div>
         <input
@@ -301,7 +301,7 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/spectrodmgbonus.png"
               class="spectro--active" />
-            Spectro DMG Bonus
+            {{ statDisplayName("Spectro DMG Bonus") }}
           </span>
         </div>
         <input
@@ -318,7 +318,7 @@
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/havocdmgbonus.png"
               class="havoc--active" />
-            Havoc DMG Bonus
+            {{ statDisplayName("Havoc DMG Bonus") }}
           </span>
         </div>
         <input
@@ -334,7 +334,7 @@
           <span class="label-text mr-2 flex items-center gap-1">
             <img
               src="https://ryanbenson.github.io/wuthering-waves-assets/images/healingbonus.png" />
-            Healing Bonus
+            {{ statDisplayName("Healing Bonus") }}
           </span>
         </div>
         <input
@@ -346,7 +346,7 @@
           data-test-custom-buff-healing />
       </label>
       <label class="form-control mb-4">
-        <div class="label">Coordinated DMG Bonus</div>
+        <div class="label">{{ t("customBuffs.field.coordinatedBonus") }}</div>
         <input
           type="number"
           v-model="CoordinatedDMGBonus"
@@ -356,7 +356,7 @@
           data-test-custom-buff-coordinated />
       </label>
       <label class="form-control mb-4">
-        <div class="label">Echo DMG Bonus</div>
+        <div class="label">{{ statDisplayName("Echo DMG Bonus") }}</div>
         <input
           type="number"
           v-model="EchoDMGBonus"
@@ -366,7 +366,7 @@
           data-test-custom-buff-echo />
       </label>
       <label class="form-control mb-4">
-        <div class="label">Tune Break DMG Bonus</div>
+        <div class="label">{{ t("customBuffs.field.tuneBreakBonus") }}</div>
         <input
           type="number"
           v-model="TuneBreakDMGBonus"
@@ -378,7 +378,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            DMG Amplify
+            {{ t("teamBuffs.modifier.amplify") }}
           </span>
         </div>
         <input
@@ -392,7 +392,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            Glacio Chafe DMG Amplify
+            {{ t("customBuffs.field.statusDmgAmplify", { status: t("customBuffs.status.GlacioChafe") }) }}
           </span>
         </div>
         <input
@@ -406,7 +406,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            Aero Erosion DMG Amplify
+            {{ t("customBuffs.field.statusDmgAmplify", { status: t("customBuffs.status.AeroErosion") }) }}
           </span>
         </div>
         <input
@@ -420,7 +420,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            Spectro Frazzle DMG Amplify
+            {{ t("customBuffs.field.statusDmgAmplify", { status: t("customBuffs.status.SpectroFrazzle") }) }}
           </span>
         </div>
         <input
@@ -434,7 +434,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            Electro Flare DMG Amplify
+            {{ t("customBuffs.field.statusDmgAmplify", { status: t("customBuffs.status.ElectroFlare") }) }}
           </span>
         </div>
         <input
@@ -448,7 +448,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            Fusion Burst DMG Amplify
+            {{ t("customBuffs.field.statusDmgAmplify", { status: t("customBuffs.status.FusionBurst") }) }}
           </span>
         </div>
         <input
@@ -462,7 +462,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            Resist Reduction
+            {{ t("customBuffs.field.resistReduction") }}
           </span>
         </div>
         <input
@@ -476,7 +476,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            Resist Ignore
+            {{ t("customBuffs.field.resistIgnore") }}
           </span>
         </div>
         <input
@@ -490,7 +490,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            DEF Ignore
+            {{ t("teamBuffs.modifier.defIgnore") }}
           </span>
         </div>
         <input
@@ -504,7 +504,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            DEF Reduction
+            {{ t("teamBuffs.modifier.defReduction") }}
           </span>
         </div>
         <input
@@ -518,7 +518,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            Special Multiplier (Vulnerability)
+            {{ t("customBuffs.field.specialMultiplier") }}
           </span>
         </div>
         <input
@@ -532,7 +532,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            Total Damage
+            {{ t("customBuffs.field.totalDamage") }}
           </span>
         </div>
         <input
@@ -546,7 +546,7 @@
       <label class="form-control mb-4">
         <div class="label">
           <span class="label-text mr-2 flex items-center gap-1">
-            Total DMG (Endgame buff)
+            {{ t("customBuffs.field.totalEndgame") }}
           </span>
         </div>
         <input
@@ -562,10 +562,14 @@
 </template>
 
 <script setup lang="ts">
+import { statDisplayName } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import type { WritableComputedRef } from "vue";
 import { computed, watch } from "vue";
 import { useCharacterStore } from "../stores/character";
 import type { CustomBuffKey } from "../calculator/customBuffs";
+
+const { t } = useUiText();
 
 interface StoreCharacterSlice {
   customBuffs?: Partial<Record<CustomBuffKey, number>>;

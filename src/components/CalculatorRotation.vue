@@ -1,14 +1,14 @@
 <template>
   <AppModal
     ref="pickerRef"
-    title="Choose echo"
+    :title="t('echoes.chooseEcho')"
     box-class="max-w-5xl"
     :lazy="false"
     @close="resetFilters">
     <div
       class="echoes__filters echo-filters__sets flex align-center gap-1 mb-6 items-center flex-wrap"
       :class="{ 'echo-filters__sets--active': echoSetFilter !== null }">
-      <span class="mr-2">Filter</span>
+      <span class="mr-2">{{ t("echoes.classic.filter") }}</span>
       <button
         v-for="echoSet in echoSetsList"
         :key="echoSet"
@@ -21,13 +21,13 @@
           :class="echoSet" />
       </button>
       <button @click="resetFilters" class="btn btn-sm btn-ghost">
-        Clear
+        {{ t("common.clear") }}
       </button>
     </div>
     <div class="echoes__list grid grid-cols-1 md:grid-cols-4 gap-4">
       <template v-if="!allEchoesListFiltered.length">
         <div class="echoes__list--empty py-12 text-center w-full col-span-2">
-          No echoes found
+          {{ t("echoes.noEchoes") }}
         </div>
       </template>
       <template v-else>
@@ -46,7 +46,7 @@
             <h2 class="card-title text-center text-lg">
               {{ echoDisplayName(echoesToChoose.key, echoesToChoose.name) }}
             </h2>
-            <h3 class="text-sm">{{ echoesToChoose.class }}</h3>
+            <h3 class="text-sm">{{ echoClassText(echoesToChoose.class) }}</h3>
             <div
               class="echo__item__set-selection flex gap-3 justify-center sm:justify-start flex-wrap">
               <div
@@ -61,7 +61,7 @@
             <button
               @click="chooseMainEcho(echoesToChoose.key)"
               class="btn btn-sm btn-primary">
-              Use echo
+              {{ t("echoes.useEcho") }}
             </button>
           </div>
         </div>
@@ -71,7 +71,7 @@
   <AppModal
     v-if="isLiveResultBarEnabled"
     ref="mainEchoSettingsRef"
-    title="Main Echo Settings"
+    :title="t('rotations.mainEchoSettings')"
     box-class="max-w-md"
     :lazy="false"
     :sheet="false">
@@ -96,17 +96,17 @@
         </span>
         <div class="flex gap-2">
           <button class="btn btn-sm btn-outline btn-primary" @click="openEchoChooser">
-            Choose echo
+            {{ t("echoes.chooseEcho") }}
           </button>
           <button
             class="btn btn-sm btn-outline btn-secondary"
             @click="chooseCurrentMainEcho"
             :disabled="!hasCurrentMainEcho">
-            Use current echo
+            {{ t("rotations.useCurrentEcho") }}
           </button>
         </div>
         <span class="main-echo--rank">
-          <span class="font-bold">Rank</span> <span class="text-primary">{{ mainEchoRank }}</span>
+          <span class="font-bold">{{ t("echoes.rank") }}</span> <span class="text-primary">{{ mainEchoRank }}</span>
         </span>
         <Range
           id="Rank-modal"
@@ -134,8 +134,8 @@
               draggable="true"
               role="button"
               tabindex="0"
-              aria-label="Drag to reorder rotation"
-              title="Drag to reorder"
+              :aria-label="t('rotations.dragRotation')"
+              :title="t('rotations.dragToReorder')"
               data-test-rotation-drag-handle
               @click.stop.prevent
               @dragstart.stop="onDragReorderStart"
@@ -172,7 +172,7 @@
               @click.stop
               :data-test-rotation-name-input="nameValue" />
             <div v-if="isOpen && isLiveResultBarEnabled" class="flex items-center gap-1 shrink-0">
-              <label for="duration-quick" class="text-xs opacity-70">Duration</label>
+              <label for="duration-quick" class="text-xs opacity-70">{{ t("rotations.duration") }}</label>
               <input
                 type="text"
                 name="duration-quick"
@@ -182,7 +182,7 @@
                 @input="onDurationChange"
                 @click.stop
                 data-test-rotation-duration-quick />
-              <span class="text-xs opacity-70">s</span>
+              <span class="text-xs opacity-70">{{ t("rotations.secondsUnit") }}</span>
             </div>
           </div>
 
@@ -193,7 +193,7 @@
           wrapping only when it doesn't otherwise fit, unchanged. -->
           <div class="rotation__end w-full md:w-auto">
             <div class="rotation__echo relative size-8">
-              <span v-if="!isEquippedEchoSameAsRotationEcho" class="mismatch-echo absolute top-[-8px] right-[-8px]" v-tooltip="'Rotation echo does not match your equipped main echo'">
+              <span v-if="!isEquippedEchoSameAsRotationEcho" class="mismatch-echo absolute top-[-8px] right-[-8px]" v-tooltip="t('rotations.echoMismatch')">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="size-4"><path d="M320 64C334.7 64 348.2 72.1 355.2 85L571.2 485C577.9 497.4 577.6 512.4 570.4 524.5C563.2 536.6 550.1 544 536 544L104 544C89.9 544 76.8 536.6 69.6 524.5C62.4 512.4 62.1 497.4 68.8 485L284.8 85C291.8 72.1 305.3 64 320 64zM320 416C302.3 416 288 430.3 288 448C288 465.7 302.3 480 320 480C337.7 480 352 465.7 352 448C352 430.3 337.7 416 320 416zM320 224C301.8 224 287.3 239.5 288.6 257.7L296 361.7C296.9 374.2 307.4 384 319.9 384C332.5 384 342.9 374.3 343.8 361.7L351.2 257.7C352.5 239.5 338.1 224 319.8 224z"/></svg>
               </span>
               <img
@@ -216,13 +216,13 @@
               v-if="isLiveResultBarEnabled && statValue !== null && statValue > 0"
               class="badge badge-ghost min-w-max"
               data-test-rotation-stat-badge>
-              {{ statLabel }}: {{ Math.round(statValue).toLocaleString() }}
+              {{ t("rotations.statValue", { label: statLabel }) }} {{ formatInt(Math.round(statValue)) }}
             </div>
             <div
               class="rotation__actions-count min-w-24"
               :data-test-rotation-actions-count="nameValue">
-              {{ actionsCount }} Action{{ actionsCount === 1 ? "" : "s" }}
-              <template v-if="isLiveResultBarEnabled && durationValue">· {{ durationValue }}s</template>
+              {{ t("rotations.actionsTitle", { n: actionsCount }, actionsCount) }}
+              <template v-if="isLiveResultBarEnabled && durationValue">· {{ t("rotations.seconds", { n: durationValue }) }}</template>
             </div>
             <div v-if="!alwaysOpen" class="rotation__expand">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
@@ -238,7 +238,7 @@
           name="description-quick"
           id="description-quick"
           class="input input-bordered input-xs w-full max-w-lg mt-1"
-          placeholder="Add a description…"
+          :placeholder="t('rotations.descriptionPlaceholder')"
           v-model="descriptionValue"
           @input="onDescriptionChange"
           @click.stop
@@ -248,7 +248,7 @@
             <button
               type="button"
               class="relative size-9 shrink-0 rounded-full bg-transparent border-none p-0 cursor-pointer"
-              title="Choose echo"
+              :title="t('echoes.chooseEcho')"
               data-test-rotation-echo-quick-open
               @click="openEchoChooser">
               <img
@@ -271,17 +271,17 @@
               class="btn btn-xs btn-ghost"
               data-test-rotation-settings-toggle
               @click="openMainEchoSettings">
-              Main Echo Settings
+              {{ t("rotations.mainEchoSettings") }}
             </button>
-            <AppOverflowMenu aria-label="Rotation actions" data-test="rotation-overflow-menu">
+            <AppOverflowMenu :aria-label="t('rotations.rotationActions')" data-test="rotation-overflow-menu">
               <li>
                 <button type="button" @click="handleRotationExport" :data-test-rotation-action-export="nameValue">
-                  Copy to Clipboard
+                  {{ t("calculator.copyToClipboard") }}
                 </button>
               </li>
               <li>
                 <button type="button" @click="handleRotationExportFile" :data-test-rotation-action-export-file="nameValue">
-                  Download JSON
+                  {{ t("calculator.downloadJson") }}
                 </button>
               </li>
               <li>
@@ -290,13 +290,13 @@
                   class="text-error"
                   @click="handleRotationDelete"
                   :data-test-rotation-action-delete="nameValue">
-                  Delete
+                  {{ t("rotations.delete") }}
                 </button>
               </li>
             </AppOverflowMenu>
           </div>
           <div v-if="!isLiveResultBarEnabled" class="rotation__desc flex flex-col gap-2 mt-2">
-            <label for="description">Description</label>
+            <label for="description">{{ t("rotations.description") }}</label>
             <textarea
               v-model="descriptionValue"
               name="description"
@@ -312,7 +312,7 @@
             <div class="rotation__echo">
               <div
                 class="rotation__current-echo flex flex-col gap-2 items-center">
-                <h2>Main Echo</h2>
+                <h2>{{ t("echoes.mainEchoTitle") }}</h2>
                 <img
                   :src="
                     currentEchoData?.image ||
@@ -333,16 +333,16 @@
                 <button
                   class="btn btn-sm btn-outline btn-primary"
                   @click="openEchoChooser">
-                  Choose echo
-                </button>
+            {{ t("echoes.chooseEcho") }}
+          </button>
                 <button
                   class="btn btn-sm btn-outline btn-secondary"
                   @click="chooseCurrentMainEcho"
                   :disabled="!hasCurrentMainEcho">
-                  Use current echo
-                </button>
+            {{ t("rotations.useCurrentEcho") }}
+          </button>
                 <span class="main-echo--rank">
-                  <span class="font-bold">Rank</span> <span class="text-primary">{{ mainEchoRank }}</span>
+                  <span class="font-bold">{{ t("echoes.rank") }}</span> <span class="text-primary">{{ mainEchoRank }}</span>
                 </span>
                 <Range
                   id="Rank"
@@ -355,7 +355,7 @@
               </div>
             </div>
             <div class="rotation__duration flex flex-col gap-2">
-              <label for="duration">Duration (seconds)</label>
+              <label for="duration">{{ t("rotations.durationSeconds") }}</label>
               <input
                 type="text"
                 name="duration"
@@ -371,16 +371,16 @@
             v-if="isLiveResultBarEnabled"
             class="rotation__summary-strip flex flex-wrap gap-3 items-center mt-4 text-sm"
             data-test-rotation-summary-strip>
-            <span><b>{{ actionsCount }}</b> action{{ actionsCount === 1 ? "" : "s" }}</span>
+            <span><b>{{ actionsCount }}</b> {{ t("rotations.stat.actions", actionsCount) }}</span>
             <span class="opacity-40">·</span>
-            <span><b>{{ totalHits }}</b> hit{{ totalHits === 1 ? "" : "s" }}</span>
+            <span><b>{{ totalHits }}</b> {{ t("rotations.stat.hits", totalHits) }}</span>
             <!-- With frame data, the timing panel below shows both lengths. -->
             <template v-if="!hasFrameData">
               <span class="opacity-40">·</span>
-              <span><b>{{ durationValue !== null && durationValue !== "" ? `${durationValue}s` : "—" }}</b> duration</span>
+              <span><b>{{ durationValue !== null && durationValue !== "" ? t("rotations.seconds", { n: durationValue }) : "—" }}</b> {{ t("rotations.stat.duration") }}</span>
             </template>
             <span class="opacity-40">·</span>
-            <span><b>{{ customizedActionsCount }}</b> customized</span>
+            <span><b>{{ customizedActionsCount }}</b> {{ t("rotations.stat.customized") }}</span>
           </div>
           <RotationFrameTiming
             class="mt-4"
@@ -399,7 +399,7 @@
             class="rotation__damage-strip mt-4"
             data-test-rotation-damage-strip>
             <div class="text-xs opacity-60 mb-2">
-              Damage by action, in rotation order — bar height shows which hits matter most.
+              {{ t("rotations.damageStripHint") }}
             </div>
             <div class="rotation__damage-strip__bars">
               <button
@@ -408,7 +408,7 @@
                 type="button"
                 class="rotation__damage-strip__bar"
                 :style="{ height: bar.heightPct + '%' }"
-                :title="Math.round(bar.value).toLocaleString()"
+                :title="formatInt(Math.round(bar.value))"
                 @click="scrollToAction(bar.id)"></button>
             </div>
           </div>
@@ -417,7 +417,7 @@
               class="rotation__action--add btn btn-primary btn-xs w-full"
               @click="addAction"
               :data-test-rotation-action-add="nameValue">
-              Add Action
+              {{ t("rotations.addAction") }}
             </button>
             <CalculatorRotationQuickAdd :actions="characterActionList" @add-actions="handleAddActions" />
           </div>
@@ -447,7 +447,7 @@
                 :range-actions="rangeActions"
                 :can-reorder="canReorderActions"
                 :damage-value="actionDamageById[action.id] ?? null"
-                damage-label="Avg"
+                :damage-label="t('rotations.avg')"
                 :has-frame-data="hasFrameData"
                 :attack-frames="framesFor(action)"
                 :frame-timing="actionTimingById[action.id] ?? null"
@@ -472,27 +472,27 @@
             class="rotation__action--add btn btn-primary my-4 btn-xs w-full"
             @click="addAction"
             :data-test-rotation-action-add="nameValue">
-            Add Action
-          </button>
+              {{ t("rotations.addAction") }}
+            </button>
           <div v-if="!isLiveResultBarEnabled" class="rotation__action--system">
             <button
               class="btn btn-primary btn-xs"
               @click="handleRotationExport"
               :data-test-rotation-action-export="nameValue">
-              Copy to Clipboard
-            </button>
+                  {{ t("calculator.copyToClipboard") }}
+                </button>
             <button
               class="btn btn-primary btn-xs"
               @click="handleRotationExportFile"
               :data-test-rotation-action-export-file="nameValue">
-              Download JSON
-            </button>
+                  {{ t("calculator.downloadJson") }}
+                </button>
             <button
               class="btn btn-error btn-xs"
               @click="handleRotationDelete"
               :data-test-rotation-action-delete="nameValue">
-              Delete
-            </button>
+                  {{ t("rotations.delete") }}
+                </button>
           </div>
         </div>
       </div>
@@ -501,6 +501,9 @@
 </template>
 
 <script setup lang="ts">
+import { formatInt } from "../i18n/formatNumber";
+import { echoClassText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { kitAttack } from "../i18n/kitText";
 import { characterDisplayName, echoDisplayName } from "../i18n/displayNames";
 import { computed, nextTick, onMounted, ref } from "vue";
@@ -544,6 +547,8 @@ import type { CharacterCalculationContext } from "../calculator/buildCharacterCo
 import type { FrameDataFile } from "../calculator/frameData";
 import { buildRotationExportPayload, generateRotationExportFilename } from "../characters/rotationExportImport";
 import { trackEvent } from "../utils/analytics";
+
+const { t } = useUiText();
 
 const { showToast } = useToast();
 
@@ -889,10 +894,7 @@ function handleBulkApplyBuff(payload: {
     payload.override,
   );
   emitRotation();
-  showToast(
-    `Applied to ${payload.actionIds.length} action${payload.actionIds.length === 1 ? "" : "s"}.`,
-    "success",
-  );
+  showToast(t("rotations.appliedTo", { n: payload.actionIds.length }, payload.actionIds.length), "success");
 }
 
 function handleBulkApplyEnemyStacks(payload: {
@@ -902,19 +904,13 @@ function handleBulkApplyEnemyStacks(payload: {
 }) {
   actionsList.value = applyBulkEnemyStacksOverride(actionsList.value, payload.actionIds, payload.key, payload.override);
   emitRotation();
-  showToast(
-    `Applied to ${payload.actionIds.length} action${payload.actionIds.length === 1 ? "" : "s"}.`,
-    "success",
-  );
+  showToast(t("rotations.appliedTo", { n: payload.actionIds.length }, payload.actionIds.length), "success");
 }
 
 function handleBulkApplyActionBuff(payload: { modifier: string; modifierValue: unknown; actionIds: string[] }) {
   actionsList.value = applyBulkActionBuff(actionsList.value, payload.actionIds, payload);
   emitRotation();
-  showToast(
-    `Applied to ${payload.actionIds.length} action${payload.actionIds.length === 1 ? "" : "s"}.`,
-    "success",
-  );
+  showToast(t("rotations.appliedTo", { n: payload.actionIds.length }, payload.actionIds.length), "success");
 }
 
 const echoSetsList = computed(() => Object.keys(echoSetLabelMap));
@@ -1023,7 +1019,7 @@ function currentRotationExportData() {
 function handleRotationExport() {
   const payload = buildRotationExportPayload(currentRotationExportData());
   void navigator.clipboard.writeText(JSON.stringify(payload));
-  showToast("Rotation copied to clipboard!", "success");
+  showToast(t("rotations.copied"), "success");
   trackEvent("rotation-exported", { via: "clipboard" });
 }
 
@@ -1039,7 +1035,7 @@ function handleRotationExportFile() {
   a.click();
   document.body.removeChild(a);
   URL.revokeObjectURL(url);
-  showToast("Rotation downloaded!", "success");
+  showToast(t("rotations.downloaded"), "success");
   trackEvent("rotation-exported", { via: "file" });
 }
 

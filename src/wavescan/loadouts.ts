@@ -24,6 +24,8 @@ export type WavescanLoadoutGroup = {
   skippedCount: number;
   /** Why this loadout can't be equipped as scanned, or null. */
   blockedReason: string | null;
+  /** Why it can't be equipped, for the screen to word in the language showing (#784). */
+  blocked: { kind: "slots"; count: number } | { kind: "cost"; total: number } | null;
 };
 
 export type WavescanLoadoutPlan = {
@@ -64,6 +66,7 @@ export function groupWavescanLoadouts(
         mainEchoGuessed: false,
         skippedCount: 0,
         blockedReason: null,
+        blocked: null,
       };
       groups.set(wearer, group);
     }
@@ -82,8 +85,10 @@ export function groupWavescanLoadouts(
     const total = costs.reduce((sum, cost) => sum + cost, 0);
     if (group.echoIds.length > LOADOUT_SLOTS) {
       group.blockedReason = `Wavescan listed ${group.echoIds.length} echoes, but a character can only equip ${LOADOUT_SLOTS}.`;
+      group.blocked = { kind: "slots", count: group.echoIds.length };
     } else if (total > MAX_LOADOUT_COST) {
       group.blockedReason = `These echoes cost ${total}, over the limit of ${MAX_LOADOUT_COST}.`;
+      group.blocked = { kind: "cost", total };
     }
   }
 

@@ -1,0 +1,42 @@
+{
+  "title": "敵人",
+  "none": "未選擇敵人",
+  "clearPreset": "清除預設",
+  "recent": "最近使用",
+  "perAttributeBody": "每位隊友的傷害使用其自身屬性對應的抗性。",
+  "resistances": "抗性",
+  "noElement": "尚未設定角色屬性，在確定之前敵人抗性預設為 10%。",
+  "levelMax": "{n}（最高）",
+  "statusEffects": "異常效應",
+  "activeCount": "{n} 個生效",
+  "relevantTeam": "預設顯示與本隊技能相關的效應。",
+  "relevantCharacter": "預設顯示與該角色技能相關的效應。",
+  "hideTeam": "隱藏與本隊技能無關的效應",
+  "hideCharacter": "隱藏與該角色技能無關的效應",
+  "showMore": "再顯示 {n} 個效應 | 再顯示 {n} 個效應",
+  "tuneStrain": "集諧",
+  "interferedStacks": "干涉層數",
+  "toaNote": "Tower of Adversity（ToA）中的敵人抗性更高，通常為 20% 和 60%。",
+  "browser": {
+    "title": "選擇敵人",
+    "noElement": "尚未設定角色屬性。在角色有屬性之前，敵人抗性預設為 10%。",
+    "searchPlaceholder": "依名稱搜尋",
+    "search": "搜尋敵人",
+    "type": "類型：",
+    "count": "{n} 個敵人 | {n} 個敵人",
+    "empty": "找不到敵人",
+    "selected": "已選擇",
+    "choose": "選擇"
+  },
+  "defenseLevel": {
+    "title": "防禦等級",
+    "level": "防禦等級 {n}",
+    "withBase": "防禦等級 {n}（基礎防禦 {def}）",
+    "custom": "自訂",
+    "baseDef": "基礎防禦",
+    "note": "敵人防禦 {def}。遊戲會在敵人生命條旁顯示防禦等級。大多數敵人為 2。",
+    "ignoresDef": "無視防禦",
+    "enemyDef": "敵人防禦",
+    "roundedDown": "（無條件捨去）"
+  }
+}

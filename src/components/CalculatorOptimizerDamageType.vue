@@ -6,7 +6,7 @@
       class="join-item btn btn-sm"
       type="radio"
       :name="name"
-      aria-label="Normal"
+      :aria-label="t('common.damage.normal')"
       :checked="damageType === 'Normal'" />
     <input
       v-model="damageType"
@@ -14,7 +14,7 @@
       class="join-item btn btn-sm"
       type="radio"
       :name="name"
-      aria-label="Average"
+      :aria-label="t('common.damage.average')"
       :checked="damageType === 'Average'" />
     <input
       v-model="damageType"
@@ -22,13 +22,16 @@
       class="join-item btn btn-sm"
       type="radio"
       :name="name"
-      aria-label="Crit"
+      :aria-label="t('common.damage.crit')"
       :checked="damageType === 'Crit'" />
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { onMounted, ref, watch } from "vue";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

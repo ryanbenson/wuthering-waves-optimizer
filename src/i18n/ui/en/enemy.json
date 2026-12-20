@@ -1,0 +1,42 @@
+{
+  "title": "Enemy",
+  "none": "No enemy selected",
+  "clearPreset": "Clear preset",
+  "recent": "Recently used",
+  "perAttributeBody": "Each teammate's damage uses the resistance for their own attribute.",
+  "resistances": "Resistances",
+  "noElement": "No character element set yet — Enemy Resistance defaults to 10% until one is known.",
+  "levelMax": "{n} max",
+  "statusEffects": "Status Effects",
+  "activeCount": "{n} active",
+  "relevantTeam": "Effects relevant to this team's kits show by default.",
+  "relevantCharacter": "Effects relevant to this character's kit show by default.",
+  "hideTeam": "Hide effects outside this team's kits",
+  "hideCharacter": "Hide effects outside this character's kit",
+  "showMore": "Show {n} more effect | Show {n} more effects",
+  "tuneStrain": "Tune Strain",
+  "interferedStacks": "Interfered Stacks",
+  "toaNote": "Enemies in Tower of Adversity (ToA) have increased resistance, typically 20% and 60%.",
+  "browser": {
+    "title": "Choose enemy",
+    "noElement": "No character element is set yet. Enemy resistance will default to 10% until your character has an element.",
+    "searchPlaceholder": "Search by name",
+    "search": "Search enemies",
+    "type": "Type:",
+    "count": "{n} enemy | {n} enemies",
+    "empty": "No enemies found",
+    "selected": "Selected",
+    "choose": "Choose"
+  },
+  "defenseLevel": {
+    "title": "Defense Level",
+    "level": "Defense Level {n}",
+    "withBase": "Defense Level {n} (base DEF {def})",
+    "custom": "Custom",
+    "baseDef": "Base DEF",
+    "note": "Enemy DEF {def}. The game shows the Defense Level by the enemy's HP bar. Most enemies are 2.",
+    "ignoresDef": "Ignores DEF",
+    "enemyDef": "Enemy DEF",
+    "roundedDown": ", rounded down"
+  }
+}

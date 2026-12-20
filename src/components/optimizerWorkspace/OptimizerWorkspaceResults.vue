@@ -4,19 +4,23 @@
     <div class="bg-base-200 rounded-xl p-4 flex flex-col gap-3">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div class="text-xs font-bold uppercase tracking-wider opacity-50">
-          Top {{ resultList.length }} loadout{{ resultList.length === 1 ? "" : "s" }}
+          {{ t("optimizer.results.top", { n: resultList.length }, resultList.length) }}
         </div>
         <div class="flex items-center gap-3">
           <div class="text-xs opacity-60">
-            Evaluated <span class="font-mono font-bold text-base-content">{{ displayInt(totalCombos) }}</span>
-            loadouts in <span class="font-mono font-bold text-base-content">{{ formattedElapsed }}</span>
+            <template v-for="(part, i) in evaluatedParts" :key="i">
+              <span v-if="part.slot" class="font-mono font-bold text-base-content">{{
+                part.slot === "count" ? formatInt(totalCombos) : formattedElapsed
+              }}</span>
+              <template v-else>{{ part.text }}</template>
+            </template>
           </div>
           <button
             type="button"
             class="btn btn-outline btn-xs"
             data-test-optimizer-workspace-edit-setup-btn
             @click="emit('edit-setup')">
-            Edit &amp; run again
+            {{ t("optimizer.results.editRerun") }}
           </button>
         </div>
       </div>
@@ -72,6 +76,9 @@
 </template>
 
 <script setup lang="ts">
+import { messageParts } from "../../i18n/ui/messageParts";
+import { formatInt } from "../../i18n/formatNumber";
+import { useUiText } from "../../i18n/ui";
 import type { CurrentStatParts } from "../../utils/statDeltas";
 import AppDeltaPercent from "../AppDeltaPercent.vue";
 import OptimizerStaleResultsAlert from "../OptimizerStaleResultsAlert.vue";
@@ -79,9 +86,10 @@ import { computed, ref, watch } from "vue";
 import OptimizerWorkspaceSpotlight from "./OptimizerWorkspaceSpotlight.vue";
 import OptimizerWorkspaceEchoAvatarStack from "./OptimizerWorkspaceEchoAvatarStack.vue";
 import { formatOptimizerElapsed } from "./formatElapsed";
-import { displayInt } from "../../utils/numbers";
 import { formatTargetValue, getTargetLabel } from "./optimizerTargetDisplay";
 import { getResultDeltaPercent, type OptimizerResultRow as DeltaRow } from "./optimizerResultDelta";
+
+const { t } = useUiText();
 
 defineOptions({ name: "OptimizerWorkspaceResults" });
 
@@ -130,6 +138,10 @@ watch(resultList, (list) => {
 const selectedResult = computed(() => resultList.value[selectedIndex.value]);
 
 const formattedElapsed = computed(() => formatOptimizerElapsed(props.optimizerElapsedMs));
+
+const evaluatedParts = computed(() =>
+  messageParts((values) => t("optimizer.results.evaluated", values, props.totalCombos), ["count", "time"]),
+);
 
 const targetLabel = computed(() =>
   getTargetLabel(props.targetType, props.targetValue, resultList.value[0]?.context, props.character),

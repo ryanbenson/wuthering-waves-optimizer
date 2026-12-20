@@ -1,0 +1,73 @@
+{
+  "name": {
+    "hp": "PV",
+    "atk": "ATQ",
+    "def": "DEF",
+    "critRate": "Taux critique",
+    "critDmg": "Dégâts critiques",
+    "energyRegen": "Recharge résonante",
+    "basicDmgBonus": "Bonus de dégâts d'Attaque normale",
+    "heavyDmgBonus": "Bonus de dégâts d'Attaque lourde",
+    "skillDmgBonus": "Bonus de dégâts de Compétence résonatrice",
+    "liberationDmgBonus": "Bonus de dégâts de Libération résonatrice",
+    "glacioDmgBonus": "Bonus de dégâts Glacio",
+    "fusionDmgBonus": "Bonus de dégâts Fusion",
+    "electroDmgBonus": "Bonus de dégâts Electro",
+    "aeroDmgBonus": "Bonus de dégâts Aero",
+    "spectroDmgBonus": "Bonus de dégâts Spectro",
+    "havocDmgBonus": "Bonus de dégâts Havoc",
+    "elementDmgBonus": "Bonus de dégâts élémentaires",
+    "healingBonus": "Bonus de soins",
+    "tuneBreakBoost": "Bonus de rupture",
+    "echoDmgBonus": "Bonus de dégâts d'écho"
+  },
+  "element": {
+    "Glacio": "Glacio",
+    "Fusion": "Fusion",
+    "Electro": "Electro",
+    "Aero": "Aero",
+    "Spectro": "Spectro",
+    "Havoc": "Havoc",
+    "Physical": "Physique"
+  },
+  "weaponType": {
+    "Broadblades": "Épée",
+    "Swords": "Sabre",
+    "Pistols": "Pistolets",
+    "Gauntlets": "Gantelets",
+    "Rectifiers": "Amplificateur"
+  },
+  "group": {
+    "core": "Principales",
+    "crit": "Critique",
+    "dmgBonuses": "Bonus de dégâts"
+  },
+  "source": {
+    "base": "Base du personnage",
+    "weapon": "Arme",
+    "selfBuffs": "Buffs personnels",
+    "resonanceChains": "Chaînes de résonance",
+    "echoes": "Échos",
+    "teamBuffs": "Buffs d'équipe",
+    "customBuffs": "Buffs personnalisés",
+    "other": "Autre"
+  },
+  "selfBuffsTitle": "Buffs personnels",
+  "characterBase": "{stat} de base du personnage",
+  "weaponStat": "{stat} de l'arme",
+  "totalOf": "{stat} total :",
+  "baseOf": "{stat} de base :",
+  "weaponOf": "{stat} de l'arme :",
+  "flatOf": "{stat} (valeur fixe) :",
+  "total": "Total",
+  "formula": "Formule",
+  "yourBuild": "Ton build",
+  "buffs": "Bonus",
+  "live": "Actuel",
+  "fromBuild": "De ton build",
+  "fromBuffs": "Des bonus",
+  "nothingRaising": "Rien n'augmente cette stat pour le moment.",
+  "splitTooltip": "Build {build} · Bonus {buffs}",
+  "pinFavorite": "Épingler aux favoris",
+  "unpinFavorite": "Retirer des favoris"
+}

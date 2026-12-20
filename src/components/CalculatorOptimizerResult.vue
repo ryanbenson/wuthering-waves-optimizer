@@ -5,17 +5,17 @@
     :data-test-optimizer-results-index="index">
     <div
       class="optimizer-result__header flex justify-between mb-2 items-center">
-      <span class="badge">Loadout #{{ index + 1 }}</span>
+      <span class="badge">{{ t("optimizer.spotlight.loadout", { n: index + 1 }) }}</span>
       <OptimizerEquipButton
         :character="character"
         :loadout="loadout as LoadoutEcho[]"
         test-attr="data-test-optimizer-results-equip-btn"
-        label="Equip Loadout" />
+        :label="t('optimizer.result.equip')" />
     </div>
     <CalculatorOptimizerResultLoadout :loadout="loadout" />
     <div class="optimizer_result_target">
       <div v-if="contextTargetType === 'Attack'">
-        <h3 class="my-2 text-center">Attack Result</h3>
+        <h3 class="my-2 text-center">{{ t("optimizer.result.attack") }}</h3>
         <CalculatorOptimizerResultDamage
           v-if="attackInfo"
           :attack-info="attackInfo"
@@ -35,7 +35,7 @@
       </div>
     </div>
     <div class="optimizer_result_stats">
-      <h3 class="mb-2 mt-4 text-center">Basic Stats</h3>
+      <h3 class="mb-2 mt-4 text-center">{{ t("optimizer.result.basicStats") }}</h3>
       <CalculatorOptimizerResultStats
         :character-element="characterElement"
         :final-stats="finalStats"
@@ -52,6 +52,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { kitAttack } from "../i18n/kitText";
 import OptimizerEquipButton from "./OptimizerEquipButton.vue";
 import type { CurrentStatParts } from "../utils/statDeltas";
@@ -63,6 +64,8 @@ import CalculatorOptimizerResultRotationDamage, {
   type RotationPayload,
 } from "./CalculatorOptimizerResultRotationDamage.vue";
 import type { LoadoutEcho } from "../calculator/syncOptimizerBuffs";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorOptimizerResult" });
 

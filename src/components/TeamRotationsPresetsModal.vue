@@ -1,7 +1,7 @@
 <template>
   <AppModal
     ref="modalRef"
-    title="Team presets"
+    :title="t('teamRotations.presets.title')"
     close-test-attr="data-test-team-rotations-presets-cancel"
     @close="handleClose">
     <template #toolbar>
@@ -14,9 +14,9 @@
           <input
             v-model="search"
             type="search"
-            placeholder="Search preset name…"
+            :placeholder="t('teamRotations.presets.search')"
             class="input input-bordered input-sm flex-1 min-w-40"
-            aria-label="Search team presets"
+            :aria-label="t('teamRotations.presets.searchAria')"
             data-test-team-rotations-presets-search />
         </template>
 
@@ -27,9 +27,9 @@
               :options="characterFilterOptions"
               searchable
               allow-empty
-              empty-label="Filter by character"
-              placeholder="Filter by character"
-              aria-label="Filter presets by character"
+              :empty-label="t('teamRotations.filterByCharacter')"
+              :placeholder="t('teamRotations.filterByCharacter')"
+              :aria-label="t('teamRotations.presets.filterByCharacter')"
               size="sm"
               data-test-team-rotations-presets-character-filter />
           </div>
@@ -41,7 +41,7 @@
               class="rounded mr-1"
               :class="{ 'btn-active': elementFilters.has(element) }"
               :aria-pressed="elementFilters.has(element)"
-              :title="`Filter by ${element}`"
+              :title="t('teamRotations.presets.filterByElement', { element: elementText(element) })"
               :data-test-team-rotations-presets-element-filter="element"
               @click="toggleElementFilter(element)">
               <img :src="icon" class="size-8" :class="getElementClass(element)" />
@@ -71,14 +71,14 @@
                 stroke-linecap="round"
                 stroke-linejoin="round" />
             </svg>
-            <span>Favorites</span>
+            <span>{{ t("character.favorites") }}</span>
           </button>
         </div>
       </AppFilterPanel>
 
       <div class="flex items-center justify-between gap-2 mt-2">
         <span class="text-xs opacity-60" data-test-team-rotations-presets-count>
-          {{ filteredPresets.length }} of {{ presets.length }} presets
+          {{ t("teamRotations.presets.count", { shown: filteredPresets.length, total: presets.length }) }}
         </span>
         <AppRichSelect
           v-model="sortBy"
@@ -86,7 +86,7 @@
           :options="sortOptions"
           variant="ghost"
           size="xs"
-          aria-label="Sort team presets" />
+          :aria-label="t('teamRotations.presets.sortAria')" />
       </div>
     </template>
 
@@ -94,15 +94,15 @@
       v-if="!presets.length"
       class="py-12 text-center w-full opacity-60"
       data-test-team-rotations-presets>
-      No team presets are available yet.
+      {{ t("teamRotations.presets.none") }}
     </div>
     <div
       v-else-if="!filteredPresets.length"
       class="py-12 text-center w-full opacity-60 flex flex-col items-center gap-2"
       data-test-team-rotations-presets>
-      <span>No presets match those filters.</span>
+      <span>{{ t("teamRotations.presets.noMatch") }}</span>
       <button type="button" class="btn btn-sm btn-ghost" @click="resetFilters">
-        Clear filters
+        {{ t("teamRotations.presets.clearFilters") }}
       </button>
     </div>
     <div
@@ -134,13 +134,13 @@
           <h4 class="card-title text-sm leading-snug">{{ preset.name }}</h4>
           <p class="text-xs opacity-80">{{ preset.description }}</p>
           <div class="flex items-center justify-between gap-2 mt-1">
-            <span class="text-xs italic opacity-60">by {{ preset.author }}</span>
+            <span class="text-xs italic opacity-60">{{ t("echoes.presets.by", { name: preset.author }) }}</span>
             <button
               type="button"
               class="btn btn-primary btn-xs"
               data-test-team-rotations-preset-import
               @click="emit('import', preset)">
-              Import
+              {{ t("rotations.import") }}
             </button>
           </div>
         </div>
@@ -150,6 +150,8 @@
 </template>
 
 <script setup lang="ts">
+import { elementText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
@@ -164,6 +166,8 @@ import {
 } from "../characters/characters";
 import { useTeamRotationsStore } from "../stores/teamRotations";
 import type { TeamRotationPreset } from "../teamRotations/presets";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   presets: TeamRotationPreset[];
@@ -198,11 +202,11 @@ const elementFilters = ref(new Set<string>());
 const favoritesOnly = ref(false);
 const sortBy = ref<string>("character");
 
-const sortOptions: AppRichSelectOption[] = [
-  { value: "character", label: "Sort: Character" },
-  { value: "name", label: "Sort: Name" },
-  { value: "favorite", label: "Sort: Favorites first" },
-];
+const sortOptions = computed((): AppRichSelectOption[] => [
+  { value: "character", label: t("teamRotations.presets.sortCharacter") },
+  { value: "name", label: t("teamRotations.presets.sortName") },
+  { value: "favorite", label: t("teamRotations.presets.sortFavorites") },
+]);
 
 /** characterId -> element, for the element filter and each card's avatar ring. */
 const elementByCharacter = new Map(allCharactersList.map((c) => [c.key, c.element]));

@@ -40,7 +40,14 @@ export interface Announcement {
    * date is on or after this, so only bump it when posting a new announcement.
    */
   date: string;
+  /** English headline; shown as is unless `headlineKey` is set. */
   headline: string;
+  /**
+   * A message key under `banner.` (src/i18n/ui/<lang>/banner.json) for a
+   * headline shown in the reader's language, like the languages launch's.
+   * `headline` stays the English record.
+   */
+  headlineKey?: string;
   /** Adds a "See what's new" button that opens the v3 UI highlights modal. */
   whatsNew?: boolean;
 }
@@ -54,16 +61,59 @@ export interface Announcement {
 //   date: "2026-09-29",
 //   headline: "Version 3.7 (first half) is up!",
 // };
-export const currentAnnouncement: Announcement | null = null;
+export const currentAnnouncement: Announcement | null = {
+  date: "2026-12-18",
+  headline: "Now in Chinese, Japanese, Korean, German, French and Spanish. Pick one from the Language button",
+  headlineKey: "languagesLaunch",
+};
 
 export const updateEntries: UpdateEntry[] = [
   {
-    date: "2026-12-17",
-    dateLabel: "December 17, 2026",
+    // Version 4.0 (#827): re-date this entry to release day when feat/version-4.0 merges.
+    date: "2026-12-20",
+    dateLabel: "December 20, 2026",
     items: [
       "You can now set an enemy's Defense Level, so damage against tougher 4.0 bosses is accurate",
     ],
     itemDetails: { 0: { tag: "feature" } },
+  },
+  {
+    date: "2026-12-19",
+    dateLabel: "December 19, 2026",
+    items: [
+      "The guides now show in your language too, along with the guide drawer, the echo scanner's walkthrough and the Optimizer Guide",
+    ],
+    itemDetails: { 0: { tag: "feature" } },
+  },
+  {
+    date: "2026-12-18",
+    dateLabel: "December 18, 2026",
+    items: [
+      "The app now speaks your language: choose Chinese (Simplified or Traditional), Japanese, Korean, German, French or Spanish from the Language button or Settings → Preferences. Game names and skill text use the game's own words, and the app's own text is machine-translated, so tell us in the Discord if something reads wrong. It starts in your browser's language, and the guides are still English for now",
+      "Languages lab: Team Rotations now show in your language too, including the team editor, enemy settings, the lanes chart and the summary page",
+      "Languages lab: the Optimizer now shows in your language too, from setup and the live progress to the results and the classic optimizer",
+      "Languages lab: the Inventory page now shows in your language too, including filters, bulk actions, the echo editor and Manage Presets",
+      "Languages lab: the Scanners page, the echo scanner and the build card importer now show in your language too",
+      "Languages lab: the Wavescan import in Settings now shows in your language too, including its loadout cards",
+      "Languages lab: enemy settings and the enemy pickers now show in your language too, in both UIs",
+      "Languages lab: the build card now shows in your language too, including the card image you download or copy",
+      "Languages lab: the Info pages now show in your language too: the overview, CV & Echo Rating, the tuning planner, formulas and credits",
+      "Languages lab: the Convene odds page now shows in your language too, including its milestone chart",
+    ],
+    itemDetails: { 0: { tag: "feature" }, 1: { tag: "labs" }, 2: { tag: "labs" }, 3: { tag: "labs" }, 4: { tag: "labs" }, 5: { tag: "labs" }, 6: { tag: "labs" }, 7: { tag: "labs" }, 8: { tag: "labs" }, 9: { tag: "labs" } },
+  },
+  {
+    date: "2026-12-17",
+    dateLabel: "December 17, 2026",
+    items: [
+      "Languages lab: stats, damage results and their breakdowns now show in your language too, with numbers written the way your language writes them",
+      "Languages lab: the Echoes screen now shows in your language too, including echo tiles, the echo editor and picker, set bonuses and the main echo",
+      "Languages lab: echo presets, Echo Insights, the rating guide and weights, and the Odds dialog now show in your language too",
+      "Languages lab: Team Buffs now show in your language too, including My teams, Recommended teams and the classic team buffs",
+      "Languages lab: Custom Buffs now show in your language too, and searching by a buff's English name still finds it",
+      "Languages lab: character Rotations now show in your language too, including actions, quick add, frame timing and the timeline chart",
+    ],
+    itemDetails: { 0: { tag: "labs" }, 1: { tag: "labs" }, 2: { tag: "labs" }, 3: { tag: "labs" }, 4: { tag: "labs" }, 5: { tag: "labs" } },
   },
   {
     date: "2026-12-16",

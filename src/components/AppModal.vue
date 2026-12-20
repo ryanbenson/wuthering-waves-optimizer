@@ -29,14 +29,14 @@
               aria-hidden="true">
               <path d="M19 12H5M12 19l-7-7 7-7" />
             </svg>
-            Back
+            {{ t("common.back") }}
           </button>
           <h3 class="text-lg font-semibold flex-1 min-w-0 truncate">{{ title }}</h3>
           <slot name="header-actions" />
           <button
             type="button"
             class="btn btn-sm btn-circle btn-ghost shrink-0"
-            aria-label="Close"
+            :aria-label="t('common.close')"
             v-bind="closeTestAttrs"
             @click="handleClose">
             ✕
@@ -59,14 +59,18 @@
       </div>
       <!-- After the box, as in DaisyUI's docs: showModal() focuses the first focusable element, which should be in the box, not this hidden button. -->
       <form method="dialog" class="modal-backdrop" @click.prevent="handleClose">
-        <button>close</button>
+        <!-- Lower case, as before: the backdrop's own name, apart from the ✕ button's. -->
+        <button>{{ t("common.closeBackdrop") }}</button>
       </form>
     </dialog>
   </Teleport>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, nextTick, ref } from "vue";
+
+const { t } = useUiText();
 
 // The root is a <Teleport>, so attributes (data-test-*, ids) are passed to the <dialog> by hand.
 defineOptions({ inheritAttrs: false });

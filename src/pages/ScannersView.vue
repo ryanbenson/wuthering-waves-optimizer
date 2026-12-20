@@ -3,19 +3,17 @@
 
   <div class="page-scanners" data-test-scanners-page>
     <section class="flex flex-col gap-4 max-w-2xl">
-      <p class="text-xs font-bold uppercase tracking-widest text-primary">Echo scanners</p>
+      <p class="text-xs font-bold uppercase tracking-widest text-primary">{{ t("scanners.page.eyebrow") }}</p>
       <h1 class="text-3xl sm:text-4xl font-extrabold leading-tight text-base-content">
-        Get your echoes in without typing them
+        {{ t("scanners.page.title") }}
       </h1>
       <p class="text-base sm:text-lg text-base-content/80 leading-relaxed">
-        Four ways to fill your inventory from the game: a desktop app, two
-        scanners that run right here in your browser, and a Discord bot build
-        card. Pick the one that suits your setup.
+        {{ t("scanners.page.intro") }}
       </p>
     </section>
 
     <!-- Quick picks: each card jumps to its section below. -->
-    <nav aria-label="Ways to scan" class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4" data-test-scanners-options>
+    <nav :aria-label="t('scanners.page.ways')" class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4" data-test-scanners-options>
       <a
         v-for="option in options"
         :key="option.id"
@@ -32,7 +30,7 @@
         <span class="text-sm text-base-content/75 leading-snug">{{ option.summary }}</span>
         <span class="mt-auto pt-1 flex flex-wrap gap-1.5">
           <span class="badge badge-sm badge-ghost">{{ option.where }}</span>
-          <span v-if="option.recommended" class="badge badge-sm badge-primary">Fastest</span>
+          <span v-if="option.recommended" class="badge badge-sm badge-primary">{{ t("scanners.page.fastest") }}</span>
         </span>
       </a>
     </nav>
@@ -41,16 +39,14 @@
     <section id="wavescan" class="scanners__section flex flex-col gap-5" data-test-scanners-section="wavescan">
       <div class="flex flex-col gap-3 max-w-2xl">
         <p class="text-xs font-bold uppercase tracking-widest text-primary">
-          Wavescan · Desktop app for Windows and Mac
+          {{ t("scanners.page.wavescan.eyebrow") }}
         </p>
-        <h2 class="text-2xl sm:text-3xl font-bold">Scan everything with Wavescan</h2>
+        <h2 class="text-2xl sm:text-3xl font-bold">{{ t("scanners.page.wavescan.title") }}</h2>
         <p class="text-base-content/80 leading-relaxed">
-          Wavescan is a desktop app that reads the echoes in your Wuthering Waves
-          inventory and saves them to a file. Import that file here and your
-          inventory fills itself in, along with what each character is wearing.
+          {{ t("scanners.page.wavescan.intro") }}
         </p>
         <p class="sm:hidden text-sm text-base-content/80 bg-base-200 border border-base-content/10 rounded-lg px-4 py-3">
-          Wavescan runs on your computer. Open wavescan.app there, or send yourself the link.
+          {{ t("scanners.page.wavescan.phoneNote") }}
         </p>
       </div>
       <ol class="grid gap-4 md:grid-cols-3">
@@ -82,30 +78,28 @@
           class="btn btn-primary"
           data-test-scanners-get-wavescan
           @click="trackEvent('wavescan-link-clicked', { source: 'scanners-page' })">
-          Get Wavescan
+          {{ t("scanners.page.wavescan.get") }}
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="size-4" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
         </a>
         <RouterLink
           :to="{ path: '/settings', query: { section: 'wavescan' } }"
           class="btn btn-outline"
           data-test-scanners-import>
-          I already have a file
+          {{ t("scanners.page.wavescan.haveFile") }}
         </RouterLink>
       </div>
-      <p class="text-xs text-base-content/70 -mt-2">Get Wavescan opens wavescan.app in a new tab.</p>
+      <p class="text-xs text-base-content/70 -mt-2">{{ t("scanners.page.wavescan.newTab") }}</p>
     </section>
 
     <!-- In-browser scanner: live share and video upload -->
     <section id="browser" class="scanners__section flex flex-col gap-5" data-test-scanners-section="browser">
       <div class="flex flex-col gap-3 max-w-2xl">
         <p class="text-xs font-bold uppercase tracking-widest text-primary">
-          In your browser · Nothing to install
+          {{ t("scanners.page.browser.eyebrow") }}
         </p>
-        <h2 class="text-2xl sm:text-3xl font-bold">Scan in your browser</h2>
+        <h2 class="text-2xl sm:text-3xl font-bold">{{ t("scanners.page.browser.title") }}</h2>
         <p class="text-base-content/80 leading-relaxed">
-          The scanner reads each echo as you click through your echo list in the
-          game, about 2 seconds per echo, then gives you a list to check before
-          anything is saved. Feed it your screen live, or a recording.
+          {{ t("scanners.page.browser.intro") }}
         </p>
       </div>
       <div class="grid gap-4 md:grid-cols-2">
@@ -135,15 +129,14 @@
         </article>
       </div>
       <p class="text-sm text-base-content/75 max-w-2xl">
-        Works with the English game client on PC, at 16:9 or 16:10, full screen or
-        windowed. Clicking the same echo twice is fine; repeats are merged.
+        {{ t("scanners.page.browser.requirements") }}
       </p>
       <div>
         <RouterLink
           :to="{ path: '/inventory', query: { open: 'scan' } }"
           class="btn btn-primary"
           data-test-scanners-open-scanner>
-          Open the scanner
+          {{ t("scanners.page.browser.open") }}
         </RouterLink>
       </div>
     </section>
@@ -152,13 +145,11 @@
     <section id="build-card" class="scanners__section flex flex-col gap-5" data-test-scanners-section="build-card">
       <div class="flex flex-col gap-3 max-w-2xl">
         <p class="text-xs font-bold uppercase tracking-widest text-primary">
-          Discord bot · One build at a time
+          {{ t("scanners.page.card.eyebrow") }}
         </p>
-        <h2 class="text-2xl sm:text-3xl font-bold">Import a Discord bot build card</h2>
+        <h2 class="text-2xl sm:text-3xl font-bold">{{ t("scanners.page.card.title") }}</h2>
         <p class="text-base-content/80 leading-relaxed">
-          Kuro's Wuthering Waves Discord bot makes an image of a character's build.
-          Upload that image here and its echoes are read into your inventory. It's
-          the quickest way to grab one character's set from any device.
+          {{ t("scanners.page.card.intro") }}
         </p>
       </div>
       <ol class="grid gap-4 md:grid-cols-3">
@@ -178,7 +169,7 @@
           :to="{ path: '/inventory', query: { open: 'import' } }"
           class="btn btn-outline"
           data-test-scanners-open-importer>
-          Import a build card
+          {{ t("scanners.page.card.open") }}
         </RouterLink>
       </div>
     </section>
@@ -186,12 +177,10 @@
     <!-- Privacy across all four -->
     <section id="privacy" class="flex flex-col gap-5" data-test-scanners-section="privacy">
       <div class="flex flex-col gap-3 max-w-2xl">
-        <p class="text-xs font-bold uppercase tracking-widest text-primary">Privacy</p>
-        <h2 class="text-2xl sm:text-3xl font-bold">Your screen and your echoes stay with you</h2>
+        <p class="text-xs font-bold uppercase tracking-widest text-primary">{{ t("scanners.page.privacy.eyebrow") }}</p>
+        <h2 class="text-2xl sm:text-3xl font-bold">{{ t("scanners.page.privacy.title") }}</h2>
         <p class="text-base-content/80 leading-relaxed">
-          There's no account and nothing to sign in to. Every option here reads your
-          echoes on your own device, and your inventory is saved only in this
-          browser.
+          {{ t("scanners.page.privacy.intro") }}
         </p>
       </div>
       <div class="grid gap-4 sm:grid-cols-2">
@@ -209,25 +198,42 @@
         </div>
       </div>
       <p class="text-sm text-base-content/75">
-        The full details are in our <RouterLink to="/privacy" class="link">privacy policy</RouterLink>.
+        <template v-for="(part, i) in policyParts" :key="i">
+          <RouterLink v-if="part.slot === 'policy'" to="/privacy" class="link">{{ t("scanners.page.privacy.policy") }}</RouterLink>
+          <template v-else>{{ part.text }}</template>
+        </template>
       </p>
     </section>
 
     <section class="text-sm text-base-content/80 bg-base-200 border border-base-content/10 rounded-xl px-5 py-4 flex flex-col gap-2">
       <p>
-        Prefer to do it yourself? You can always add echoes by hand from
-        <RouterLink to="/inventory" class="link">your inventory</RouterLink>.
+        <template v-for="(part, i) in byHandParts" :key="i">
+          <RouterLink v-if="part.slot === 'inventory'" to="/inventory" class="link">{{ t("scanners.page.yourInventory") }}</RouterLink>
+          <template v-else>{{ part.text }}</template>
+        </template>
       </p>
       <p>
-        Questions or problems?
-        <a href="https://discord.gg/pDKjxNjJWW" target="_blank" rel="noopener noreferrer" class="link">Ask in our Discord</a>.
+        <template v-for="(part, i) in questionsParts" :key="i">
+          <a
+            v-if="part.slot === 'discord'"
+            href="https://discord.gg/pDKjxNjJWW"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link"
+            >{{ t("scanners.page.askDiscord") }}</a
+          >
+          <template v-else>{{ part.text }}</template>
+        </template>
       </p>
     </section>
   </div>
 </template>
 
 <script setup lang="ts">
+import { computed } from "vue";
 import Nav from "../components/navigation/Nav.vue";
+import { useUiText } from "../i18n/ui";
+import { messageParts } from "../i18n/ui/messageParts";
 import { useDocumentTitle } from "../composables/useDocumentTitle";
 import { trackEvent } from "../utils/analytics";
 
@@ -236,6 +242,8 @@ import { trackEvent } from "../utils/analytics";
 // in-browser scanner (ADR 0032) and the Discord bot build card importer. The
 // last two open from the inventory via ?open=scan / ?open=import.
 const WAVESCAN_URL = "https://wavescan.app";
+
+const { t } = useUiText();
 
 useDocumentTitle(
   "Echo scanners — Wuthering Waves Calculator & Optimizer",
@@ -249,124 +257,51 @@ const ICONS = {
   card: ["M4 4h16v16H4z", "M4 15l4-4 4 4 3-3 5 5", "M15 8.5h.01"],
 };
 
-const options = [
-  {
-    id: "wavescan",
-    title: "Wavescan",
-    summary: "A desktop app that scans your whole echo inventory in a few minutes, plus what your characters wear.",
-    where: "Windows and Mac app",
-    icon: ICONS.app,
-    recommended: true,
-  },
+// The words come from the app's text in the language showing (#784). The
+// scanner reads the English game client, so the in-game menu names in the
+// steps stay English.
+const options = computed(() => [
+  { id: "wavescan", title: "Wavescan", summary: t("scanners.page.options.wavescan"), where: t("inventory.empty.wavescanWhere"), icon: ICONS.app, recommended: true },
+  { id: "screen-share", title: t("inventory.empty.screenTitle"), summary: t("scanners.page.options.screen"), where: t("inventory.empty.screenWhere"), icon: ICONS.share },
+  { id: "video", title: t("inventory.empty.videoTitle"), summary: t("scanners.page.options.video"), where: t("inventory.empty.videoWhere"), icon: ICONS.video },
+  { id: "build-card", title: t("inventory.empty.cardTitle"), summary: t("scanners.page.options.card"), where: t("inventory.empty.cardWhere"), icon: ICONS.card },
+]);
+
+const step = (key: string) => ({ title: t(`scanners.page.${key}.title`), body: t(`scanners.page.${key}.body`) });
+
+const wavescanSteps = computed(() => ["wavescan.step1", "wavescan.step2", "wavescan.step3"].map(step));
+
+const wavescanBrings = computed(() => ["wavescan.brings1", "wavescan.brings2"].map(step));
+
+const browserModes = computed(() => [
   {
     id: "screen-share",
-    title: "Share your screen",
-    summary: "Share the game window here and click through your echoes.",
-    where: "PC browser",
+    title: t("inventory.empty.screenTitle"),
+    bestFor: t("scanners.page.browser.screen.bestFor"),
     icon: ICONS.share,
+    steps: [1, 2, 3, 4].map((n) => t(`scanners.page.browser.screen.step${n}`)),
   },
   {
     id: "video",
-    title: "Upload a recording",
-    summary: "Record yourself clicking through your echoes, then upload the clip.",
-    where: "Phones and tablets too",
+    title: t("inventory.empty.videoTitle"),
+    bestFor: t("scanners.page.browser.video.bestFor"),
     icon: ICONS.video,
+    steps: [1, 2, 3, 4].map((n) => t(`scanners.page.browser.video.step${n}`)),
   },
-  {
-    id: "build-card",
-    title: "Discord build card",
-    summary: "Upload the image Kuro's Discord bot makes of a character's build.",
-    where: "Any device",
-    icon: ICONS.card,
-  },
-];
+]);
 
-const wavescanSteps = [
-  {
-    title: "Get Wavescan",
-    body: "Download it from wavescan.app and install it on your Windows PC or Mac.",
-  },
-  {
-    title: "Scan in the game",
-    body: "Open your echo list in Wuthering Waves and let Wavescan go through it.",
-  },
-  {
-    title: "Import it here",
-    body: "Upload the file Wavescan saved, or paste what it copied, under Settings › Wavescan.",
-  },
-];
+const buildCardSteps = computed(() => ["card.step1", "card.step2", "card.step3"].map(step));
 
-const wavescanBrings = [
-  {
-    title: "Your echoes, into the inventory",
-    body: "Add them to what you already have, or replace your inventory with the scan.",
-  },
-  {
-    title: "Equipped echoes, as character builds",
-    body: "The echoes your characters wear come in as their loadouts. You check each one before it's saved.",
-  },
-];
+const privacy = computed(() => [
+  { title: "Wavescan", body: t("scanners.page.privacy.wavescan") },
+  { title: t("scanners.page.privacy.screenTitle"), body: t("scanners.page.privacy.screen") },
+  { title: t("scanners.page.privacy.videoTitle"), body: t("scanners.page.privacy.video") },
+  { title: t("inventory.empty.cardTitle"), body: t("scanners.page.privacy.card") },
+]);
 
-const browserModes = [
-  {
-    id: "screen-share",
-    title: "Share your screen",
-    bestFor: "Best on a PC, in Chrome or Edge",
-    icon: ICONS.share,
-    steps: [
-      "In the game, open Backpack → Echoes and click your first echo.",
-      "Here, open Scan echoes, choose Share screen and pick the game on the Window tab.",
-      "Click an echo, wait about 2 seconds, click the next. Stop when you're done.",
-      "Check the list and save. Sharing stops as soon as you stop or close the scanner.",
-    ],
-  },
-  {
-    id: "video",
-    title: "Upload a recording",
-    bestFor: "Best when you're on a phone or tablet, which can't share a screen",
-    icon: ICONS.video,
-    steps: [
-      "On your PC, record yourself clicking through your echoes the same way, with OBS, GeForce Experience or similar.",
-      "Open this page wherever the clip is: your PC, or a phone or tablet you've sent it to.",
-      "Open Scan echoes, choose Upload a video and trim off any menus at the start and end.",
-      "Check the list and save.",
-    ],
-  },
-];
-
-const buildCardSteps = [
-  {
-    title: "Make the card",
-    body: "In the Wuthering Waves Discord (or ours), run /bind once, then /create.",
-  },
-  {
-    title: "Save the original",
-    body: "Download the bot's image as it is. Re-shared copies lose quality and read worse.",
-  },
-  {
-    title: "Upload it here",
-    body: "Open Import echoes in your inventory, add the image and check what it read.",
-  },
-];
-
-const privacy = [
-  {
-    title: "Wavescan",
-    body: "Runs on your computer. The file it saves is read in your browser when you import it, and isn't uploaded anywhere.",
-  },
-  {
-    title: "Screen share",
-    body: "Your screen is read in your browser. Nothing is recorded or uploaded, your review stays only in this tab until you save, start over, leave this page or close the tab, and sharing ends the moment you stop or close the scanner.",
-  },
-  {
-    title: "Video upload",
-    body: "\"Upload\" only means opening the file here: your video is read in your browser and never leaves your device.",
-  },
-  {
-    title: "Discord build card",
-    body: "The image is read in your browser and never uploaded. The card itself comes from Kuro's own bot.",
-  },
-];
+const policyParts = computed(() => messageParts((values) => t("scanners.page.privacy.details", values), ["policy"]));
+const byHandParts = computed(() => messageParts((values) => t("scanners.page.byHand", values), ["inventory"]));
+const questionsParts = computed(() => messageParts((values) => t("scanners.page.questions", values), ["discord"]));
 
 function scrollToSection(id: string) {
   document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });

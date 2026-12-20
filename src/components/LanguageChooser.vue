@@ -1,7 +1,6 @@
 <template>
-  <!-- Same focus-driven dropdown as ThemeChooser.vue. Only while the Languages lab is on (#783). -->
+  <!-- Same focus-driven dropdown as ThemeChooser.vue (#783). -->
   <div
-    v-if="enabled"
     :title="t('common.language')"
     class="dropdown dropdown-end block"
     :class="{ 'dropdown-right': placement === 'right' }"
@@ -25,7 +24,6 @@
 import { useUiText } from "../i18n/ui";
 import LanguageIcon from "./LanguageIcon.vue";
 import LanguageOptions from "./LanguageOptions.vue";
-import { useContentLanguage } from "../composables/useContentLanguage";
 import { closeDropdownOnTriggerReclick } from "../utils/dropdownToggle";
 
 const { t } = useUiText();
@@ -37,6 +35,4 @@ withDefaults(defineProps<{ placement?: "down" | "right" }>(), { placement: "down
 
 // The v3 rail passes its own labelled trigger, like its other items.
 defineSlots<{ trigger?(): any }>();
-
-const { enabled } = useContentLanguage();
 </script>

@@ -1,0 +1,73 @@
+{
+  "name": {
+    "hp": "HP",
+    "atk": "攻撃力",
+    "def": "防御力",
+    "critRate": "クリティカル",
+    "critDmg": "クリティカルダメージ",
+    "energyRegen": "共鳴効率",
+    "basicDmgBonus": "通常攻撃ダメージアップ",
+    "heavyDmgBonus": "重撃ダメージアップ",
+    "skillDmgBonus": "共鳴スキルダメージアップ",
+    "liberationDmgBonus": "共鳴解放ダメージアップ",
+    "glacioDmgBonus": "凝縮ダメージアップ",
+    "fusionDmgBonus": "焦熱ダメージアップ",
+    "electroDmgBonus": "電導ダメージアップ",
+    "aeroDmgBonus": "気動ダメージアップ",
+    "spectroDmgBonus": "回折ダメージアップ",
+    "havocDmgBonus": "消滅ダメージアップ",
+    "elementDmgBonus": "属性ダメージアップ",
+    "healingBonus": "HP回復効果アップ",
+    "tuneBreakBoost": "協和破壊増強",
+    "echoDmgBonus": "音骸ダメージアップ"
+  },
+  "element": {
+    "Glacio": "凝縮",
+    "Fusion": "焦熱",
+    "Electro": "電導",
+    "Aero": "気動",
+    "Spectro": "回折",
+    "Havoc": "消滅",
+    "Physical": "物理"
+  },
+  "weaponType": {
+    "Broadblades": "長刃",
+    "Swords": "迅刀",
+    "Pistols": "拳銃",
+    "Gauntlets": "手甲",
+    "Rectifiers": "増幅器"
+  },
+  "group": {
+    "core": "基本",
+    "crit": "クリティカル",
+    "dmgBonuses": "ダメージアップ"
+  },
+  "source": {
+    "base": "キャラクター基礎値",
+    "weapon": "武器",
+    "selfBuffs": "自己バフ",
+    "resonanceChains": "共鳴チェーン",
+    "echoes": "音骸",
+    "teamBuffs": "チームバフ",
+    "customBuffs": "カスタムバフ",
+    "other": "その他"
+  },
+  "selfBuffsTitle": "自己バフ",
+  "characterBase": "キャラクター基礎{stat}",
+  "weaponStat": "武器{stat}",
+  "totalOf": "合計{stat}：",
+  "baseOf": "基礎{stat}：",
+  "weaponOf": "武器{stat}：",
+  "flatOf": "{stat}（固定値）：",
+  "total": "合計",
+  "formula": "計算式",
+  "yourBuild": "ビルド",
+  "buffs": "バフ",
+  "live": "現在値",
+  "fromBuild": "ビルドから",
+  "fromBuffs": "バフから",
+  "nothingRaising": "現在このステータスを上げている効果はありません。",
+  "splitTooltip": "ビルド {build} · バフ {buffs}",
+  "pinFavorite": "お気に入りに固定",
+  "unpinFavorite": "お気に入りの固定を解除"
+}

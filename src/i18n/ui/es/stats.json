@@ -1,0 +1,73 @@
+{
+  "name": {
+    "hp": "PS",
+    "atk": "ATQ",
+    "def": "DEF",
+    "critRate": "Prob. CRIT",
+    "critDmg": "Daño CRIT",
+    "energyRegen": "Regen. de energía",
+    "basicDmgBonus": "Bonif. de Daño de Ataque básico",
+    "heavyDmgBonus": "Bonif. de Daño de Ataque cargado",
+    "skillDmgBonus": "Bonif. de Daño de Habilidad de resonancia",
+    "liberationDmgBonus": "Bonif. de Daño de Liberación de resonancia",
+    "glacioDmgBonus": "Bonif. de Daño Gelio",
+    "fusionDmgBonus": "Bonif. de Daño Fusión",
+    "electroDmgBonus": "Bonif. de Daño Electro",
+    "aeroDmgBonus": "Bonif. de Daño Aero",
+    "spectroDmgBonus": "Bonif. de Daño Espectro",
+    "havocDmgBonus": "Bonif. de Daño Destrucción",
+    "elementDmgBonus": "Bonif. de Daño elemental",
+    "healingBonus": "Bonif. de curación",
+    "tuneBreakBoost": "Impulso de Ruptura de Tonalidad",
+    "echoDmgBonus": "Bonif. de Daño de eco"
+  },
+  "element": {
+    "Glacio": "Gelio",
+    "Fusion": "Fusión",
+    "Electro": "Electro",
+    "Aero": "Aero",
+    "Spectro": "Espectro",
+    "Havoc": "Destrucción",
+    "Physical": "Físico"
+  },
+  "weaponType": {
+    "Broadblades": "Mandoble",
+    "Swords": "Espada",
+    "Pistols": "Pistolas",
+    "Gauntlets": "Brazales",
+    "Rectifiers": "Rectificador"
+  },
+  "group": {
+    "core": "Básicas",
+    "crit": "CRIT",
+    "dmgBonuses": "Bonif. de daño"
+  },
+  "source": {
+    "base": "Base del personaje",
+    "weapon": "Arma",
+    "selfBuffs": "Mejoras propias",
+    "resonanceChains": "Cadenas de resonancia",
+    "echoes": "Ecos",
+    "teamBuffs": "Mejoras de equipo",
+    "customBuffs": "Mejoras personalizadas",
+    "other": "Otros"
+  },
+  "selfBuffsTitle": "Mejoras propias",
+  "characterBase": "{stat} base del personaje",
+  "weaponStat": "{stat} del arma",
+  "totalOf": "{stat} total:",
+  "baseOf": "{stat} base:",
+  "weaponOf": "{stat} del arma:",
+  "flatOf": "{stat} (valor fijo):",
+  "total": "Total",
+  "formula": "Fórmula",
+  "yourBuild": "Tu build",
+  "buffs": "Mejoras",
+  "live": "Actual",
+  "fromBuild": "De tu build",
+  "fromBuffs": "De las mejoras",
+  "nothingRaising": "Ahora mismo nada aumenta esta estadística.",
+  "splitTooltip": "Build {build} · Mejoras {buffs}",
+  "pinFavorite": "Fijar en favoritos",
+  "unpinFavorite": "Quitar de favoritos"
+}

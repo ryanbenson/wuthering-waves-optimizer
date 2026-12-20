@@ -20,18 +20,22 @@
       </div>
     </div>
     <div>
-      <div class="build-card-score__label">Build Score</div>
+      <div class="build-card-score__label">{{ t("echoes.presets.buildScore") }}
+</div>
       <div v-if="totalCv != null" class="build-card-score__cv">
-        Total CV <span class="build-card-score__cv-value">{{ formattedCv }}</span>
+        {{ t("buildCard.totalCv") }} <span class="build-card-score__cv-value">{{ formattedCv }}</span>
       </div>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { computed } from "vue";
 import { getGradeColor } from "../../buildCard/theme";
 import type { TeamSubstatScoreRollup } from "../../composables/useTeamSubstatScoreRollup";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

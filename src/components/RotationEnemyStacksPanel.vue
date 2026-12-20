@@ -1,14 +1,13 @@
 <template>
   <div class="enemy-stacks-panel flex flex-col gap-1" data-test-rotation-enemy-stacks-panel>
     <div class="text-xs opacity-60 mb-1">
-      Override this action's enemy buff-stack settings. Fields left unchecked follow the
-      rotation's current enemy settings ({{ rangeActions.length ? "shown below" : "" }}).
+      {{ rangeActions.length ? t("rotations.enemyStacks.hintBelow") : t("rotations.enemyStacks.hint") }}
     </div>
     <TeamRotationAdvancedBuffRow
       v-for="field in ENEMY_STACK_FIELDS"
       :key="field.key"
       :data-test-key="`enemyStacks.${field.key}`"
-      :title="field.label"
+      :title="enemyStackText(field.key, field.label)"
       details=""
       has-stacks
       :min-stacks="0"
@@ -24,12 +23,16 @@
 </template>
 
 <script setup lang="ts">
+import { enemyStackText } from "../i18n/ui/rotationLabels";
+import { useUiText } from "../i18n/ui";
 import TeamRotationAdvancedBuffRow, {
   type AdvancedBuffOverride,
   type DurationRangeAction,
 } from "./TeamRotationAdvancedBuffRow.vue";
 import { ENEMY_STACK_FIELDS, type EnemyStackKey, type EnemyStacksOverride } from "../calculator/rotationEnemyStacksOverride";
 import type { TeamEnemyConfig } from "../calculator/buildCharacterContext";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

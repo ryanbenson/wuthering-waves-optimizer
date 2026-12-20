@@ -1,0 +1,48 @@
+{
+  "lead": "{title}.",
+  "hub": {
+    "title": "Anleitungen",
+    "searchLabel": "Alle Anleitungen durchsuchen",
+    "searchPlaceholder": "Probier „Wavescan“ oder „Mindestwerte“",
+    "noResults": "Keine Anleitung passt zu „{query}“. Probier ein anderes Wort oder {discord}.",
+    "askDiscord": "frag im Discord",
+    "startTitle": "Neu hier? Fang mit diesen drei an"
+  },
+  "article": {
+    "back": "← Zurück zu den Anleitungen",
+    "notFoundTitle": "Diese Anleitung haben wir nicht gefunden",
+    "notFound": "Vielleicht wurde sie verschoben. {link}.",
+    "seeAll": "Alle Anleitungen ansehen"
+  },
+  "drawer": {
+    "close": "Anleitung schließen",
+    "full": "Ganze Anleitung öffnen",
+    "all": "Alle Anleitungen"
+  },
+  "optimizer": {
+    "title": "Anleitung zum Optimierer",
+    "intro": "Eine kurze Anleitung, damit du verstehst, wie der Optimierer funktioniert, und das Beste aus ihm herausholst!",
+    "importantLabel": "Wichtig zu wissen:",
+    "inventory": "Der Optimierer arbeitet mit deinem Echo-Inventar. Du musst also deine Echos importieren, damit er funktioniert.",
+    "classicBonuses": "Wenn die Set-Boni oder Haupt-Echo-Boni auf deinem Echo-Bildschirm nicht aktiviert sind, schaltet der Optimierer sie nicht automatisch ein. Aktiviere sie selbst, sonst kann sich die Kombination von dem unterscheiden, was das rechte Feld nach dem Ausrüsten anzeigt.",
+    "classicSoon": "Das wird bald unterstützt.",
+    "slow": "Mehr Echo-Sets und Haupt-Echos bedeuten viel mehr Kombinationen zum Prüfen. {slow}, verringere die Zahl der Kombinationen, etwa indem du weniger Sets wählst.",
+    "slowStrong": "Wenn eine Suche langsam ist",
+    "howLabel": "So einfach funktioniert es:",
+    "stepCharacter": "Du richtest deinen Charakter wie gewohnt ein: Kreislauf, Waffe, Buffs, Team-Buffs usw.",
+    "stepSettings": "Du stellst den Optimierer ein und wählst Echo-Sets, Haupt-Echos und dein Ziel.",
+    "minimum": "Optional kannst du {minimum} festlegen. Jede gefundene Kombination muss {all} Werte erreichen oder übertreffen, die du hinzufügst (zum Beispiel Energieregeneration 120 und ANG 2500). Lass das weg, wenn du keine Untergrenzen brauchst.",
+    "minimumStrong": "Mindestwerte",
+    "minimumAll": "alle",
+    "run": "Klicke auf {button}: Er durchsucht alle passenden Echos in deinem Inventar, findet alle möglichen Kombinationen und ermittelt dann die besten für dein Ziel.",
+    "optimizeClassic": "Optimieren",
+    "stepResults": "Du bekommst die Top-5-Kombinationen, kannst sie dir ansehen und die gewünschte ausrüsten.",
+    "example": "Beispiel:",
+    "imageSetup": "Einrichtung des Optimierers",
+    "imageResults": "Ergebnisse der Optimierung",
+    "fillingTitle": "Dein Inventar füllen",
+    "filling": "Du musst deine Echos nicht abtippen. Unter {scanners} findest du vier Wege, sie aus dem Spiel zu holen, oder du fügst Echos von Hand in deinem Inventar hinzu.",
+    "scannersLink": "Scanner",
+    "fullGuide": "Die ganze Anleitung mit aktuellen Bildern lesen"
+  }
+}

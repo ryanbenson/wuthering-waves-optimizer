@@ -1,0 +1,225 @@
+{
+  "page": {
+    "eyebrow": "Escáneres de ecos",
+    "title": "Añade tus ecos sin escribirlos",
+    "intro": "Cuatro formas de llenar tu inventario desde el juego: una app de escritorio, dos escáneres que funcionan aquí mismo en tu navegador y una tarjeta de build del bot de Discord. Elige la que mejor te venga.",
+    "ways": "Formas de escanear",
+    "fastest": "La más rápida",
+    "options": {
+      "wavescan": "Una app de escritorio que escanea todo tu inventario de ecos en pocos minutos, además de lo que llevan tus personajes.",
+      "screen": "Comparte aquí la ventana del juego y ve haciendo clic en tus ecos.",
+      "video": "Grábate haciendo clic en tus ecos y sube el vídeo.",
+      "card": "Sube la imagen que el bot de Discord de Kuro crea de la build de un personaje."
+    },
+    "wavescan": {
+      "eyebrow": "Wavescan · App de escritorio para Windows y Mac",
+      "title": "Escanéalo todo con Wavescan",
+      "intro": "Wavescan es una app de escritorio que lee los ecos de tu inventario de Wuthering Waves y los guarda en un archivo. Importa ese archivo aquí y tu inventario se llena solo, junto con lo que lleva cada personaje.",
+      "phoneNote": "Wavescan funciona en tu ordenador. Abre wavescan.app allí o envíate el enlace.",
+      "get": "Obtener Wavescan",
+      "haveFile": "Ya tengo un archivo",
+      "newTab": "«Obtener Wavescan» abre wavescan.app en una pestaña nueva.",
+      "step1": {
+        "title": "Obtén Wavescan",
+        "body": "Descárgala desde wavescan.app e instálala en tu PC con Windows o tu Mac."
+      },
+      "step2": {
+        "title": "Escanea en el juego",
+        "body": "Abre tu lista de ecos en Wuthering Waves y deja que Wavescan la recorra."
+      },
+      "step3": {
+        "title": "Impórtalo aquí",
+        "body": "Sube el archivo que guardó Wavescan, o pega lo que copió, en Ajustes › Wavescan."
+      },
+      "brings1": {
+        "title": "Tus ecos, al inventario",
+        "body": "Añádelos a lo que ya tienes o sustituye tu inventario por el escaneo."
+      },
+      "brings2": {
+        "title": "Ecos equipados, como builds de personaje",
+        "body": "Los ecos que llevan tus personajes llegan como sus combinaciones. Revisas cada una antes de guardarla."
+      }
+    },
+    "browser": {
+      "eyebrow": "En tu navegador · Nada que instalar",
+      "title": "Escanea en tu navegador",
+      "intro": "El escáner lee cada eco mientras recorres tu lista de ecos en el juego, unos 2 segundos por eco, y luego te da una lista para revisar antes de guardar nada. Dale tu pantalla en directo o una grabación.",
+      "screen": {
+        "bestFor": "Mejor en un PC, con Chrome o Edge",
+        "step1": "En el juego, abre Backpack → Echoes y haz clic en tu primer eco.",
+        "step2": "Aquí, abre «Escanear ecos», elige «Compartir pantalla» y selecciona el juego en la pestaña «Ventana».",
+        "step3": "Haz clic en un eco, espera unos 2 segundos y haz clic en el siguiente. Detén el escaneo al terminar.",
+        "step4": "Revisa la lista y guarda. Se deja de compartir en cuanto detienes o cierras el escáner."
+      },
+      "video": {
+        "bestFor": "Mejor si usas un móvil o tableta, que no pueden compartir pantalla",
+        "step1": "En tu PC, grábate recorriendo tus ecos del mismo modo, con OBS, GeForce Experience o similar.",
+        "step2": "Abre esta página donde esté el vídeo: tu PC, o el móvil o la tableta al que lo enviaste.",
+        "step3": "Abre «Escanear ecos», elige «Subir un vídeo» y recorta los menús del principio y del final.",
+        "step4": "Revisa la lista y guarda."
+      },
+      "requirements": "Funciona con el cliente del juego en inglés en PC, a 16:9 o 16:10, en pantalla completa o en ventana. Hacer clic dos veces en el mismo eco no pasa nada: las repeticiones se combinan.",
+      "open": "Abrir el escáner"
+    },
+    "card": {
+      "eyebrow": "Bot de Discord · Una build cada vez",
+      "title": "Importa una tarjeta de build del bot de Discord",
+      "intro": "El bot de Discord de Wuthering Waves de Kuro crea una imagen de la build de un personaje. Sube esa imagen aquí y sus ecos se leen en tu inventario. Es la forma más rápida de obtener los ecos de un personaje desde cualquier dispositivo.",
+      "open": "Importar una tarjeta de build",
+      "step1": {
+        "title": "Crea la tarjeta",
+        "body": "En el Discord de Wuthering Waves (o en el nuestro), usa /bind una vez y luego /create."
+      },
+      "step2": {
+        "title": "Guarda el original",
+        "body": "Descarga la imagen del bot tal cual. Las copias reenviadas pierden calidad y se leen peor."
+      },
+      "step3": {
+        "title": "Súbela aquí",
+        "body": "Abre «Importar ecos» en tu inventario, añade la imagen y revisa lo que se leyó."
+      }
+    },
+    "privacy": {
+      "eyebrow": "Privacidad",
+      "title": "Tu pantalla y tus ecos se quedan contigo",
+      "intro": "No hay cuenta ni nada en lo que iniciar sesión. Todas las opciones leen tus ecos en tu propio dispositivo, y tu inventario solo se guarda en este navegador.",
+      "wavescan": "Funciona en tu ordenador. El archivo que guarda se lee en tu navegador al importarlo y no se sube a ningún sitio.",
+      "screenTitle": "Compartir pantalla",
+      "screen": "Tu pantalla se lee en tu navegador. No se graba ni se sube nada, tu revisión se queda solo en esta pestaña hasta que guardes, empieces de nuevo, salgas de la página o cierres la pestaña, y se deja de compartir en cuanto detienes o cierras el escáner.",
+      "videoTitle": "Subir vídeo",
+      "video": "«Subir» solo significa abrir el archivo aquí: tu vídeo se lee en tu navegador y nunca sale de tu dispositivo.",
+      "card": "La imagen se lee en tu navegador y nunca se sube. La tarjeta en sí la crea el propio bot de Kuro.",
+      "details": "Tienes todos los detalles en nuestra {policy}.",
+      "policy": "política de privacidad"
+    },
+    "byHand": "¿Prefieres hacerlo tú? Siempre puedes añadir ecos a mano desde {inventory}.",
+    "yourInventory": "tu inventario",
+    "questions": "¿Dudas o problemas? {discord}.",
+    "askDiscord": "Pregunta en nuestro Discord"
+  },
+  "scanAgain": "Escanear de nuevo",
+  "modal": {
+    "title": "Escanear ecos del juego",
+    "guideTitle": "Cómo escanear tus ecos",
+    "gotIt": "Entendido",
+    "howTo": "Cómo escanear",
+    "leave": {
+      "title": "¿Salir de este escaneo?",
+      "body": "{n} eco aún no está guardado. «Conservar y cerrar» lo mantiene aquí: abre «Escanear ecos» otra vez para seguir revisando. Se pierde si sales de esta página, recargas o cierras la pestaña. | {n} ecos aún no están guardados. «Conservar y cerrar» los mantiene aquí: abre «Escanear ecos» otra vez para seguir revisando. Se pierden si sales de esta página, recargas o cierras la pestaña.",
+      "keep": "Conservar y cerrar"
+    },
+    "saved": "Se guardó {n} eco en tu inventario. | Se guardaron {n} ecos en tu inventario.",
+    "noneSaved": "No se guardó ningún eco."
+  },
+  "result": {
+    "captureOrder": "Orden de captura: el orden en que hiciste clic en los ecos en este escaneo",
+    "checkName": "Revisar nombre",
+    "checkCost": "Revisar coste",
+    "checkSet": "Revisar conjunto",
+    "checkMainStat": "Revisar atributo principal",
+    "checkSubstats": "Revisar atributos secundarios",
+    "looksRight": "Parece correcto",
+    "undo": "Deshacer",
+    "inInventory": "Ya en el inventario",
+    "showCapture": "Mostrar captura del juego",
+    "hideCapture": "Ocultar captura del juego",
+    "fullSize": "Abrir a tamaño completo",
+    "captureTitle": "Captura del juego n.º {n}",
+    "remove": "Quitar",
+    "removeTip": "Quitar de los resultados del escaneo (no se guardará)",
+    "ocrText": "Mostrar lo que leyó el OCR",
+    "saved": "Guardado en el inventario",
+    "doneEditing": "Terminar de editar",
+    "done": "Listo",
+    "deleteTitle": "Eliminar eco",
+    "deleteConfirm": "¿Seguro que quieres eliminar este eco de tu inventario?"
+  },
+  "capture": {
+    "intro": "Comparte la ventana de WuWa (Backpack → Echoes) y haz clic en tus ecos uno a uno, o sube un vídeo en el que ya lo hayas grabado.",
+    "privacyTitle": "Nada de esto sale nunca de tu dispositivo.",
+    "privacyBody": "Compartir pantalla y subir vídeo se procesan por completo en tu navegador: sin servidor, sin subidas, sin cuenta, nada guardado fuera de este dispositivo. Los fotogramas capturados no se conservan, y las capturas del juego que se muestran para revisar solo quedan en la memoria de esta pestaña: cerrar esta ventana las conserva para que puedas continuar, y desaparecen al guardar, empezar de nuevo, salir de la página o cerrar la pestaña. No se recogen datos ni se compromete tu privacidad con ninguna de las dos opciones.",
+    "requirements": "Solo Chrome o Edge de escritorio. Solo el cliente del juego en inglés.",
+    "reviewFirst": "Nada se guarda automáticamente: revisarás cada eco antes de añadir nada a tu inventario.",
+    "flagged": "Los campos poco fiables se marcan para que puedas corregirlos a mano.",
+    "beep": "Pitido en cada captura: oirás cuándo se ha leído un eco y sabrás que ya puedes hacer clic en el siguiente (solo al compartir en directo)",
+    "debug": "Modo de depuración: muestra las zonas de escaneo en la vista previa y un recorte de lo que captó cada zona para cada eco, para que los fallos (set incorrecto, subestadísticas que faltan) se vean en vez de adivinarse",
+    "shareScreen": "Compartir pantalla (en directo)",
+    "uploadVideo": "Subir un vídeo",
+    "trim": {
+      "title": "Recorta y elige la frecuencia de escaneo",
+      "body": "Solo se escanea el rango que elijas: sáltate los menús o pantallas de carga antes de la pantalla de gestión de ecos. Una frecuencia mayor capta los clics rápidos, pero tarda más en procesarse.",
+      "local": "Se procesa solo en este dispositivo: el vídeo nunca se sube a ningún sitio y no se conserva una vez leídos sus fotogramas.",
+      "start": "Inicio: {time}",
+      "end": "Fin: {time}",
+      "rate": "Frecuencia de muestreo",
+      "rate1": "1 fotograma/s (lo más rápido, puede perder clics rápidos)",
+      "rate2": "2 fotogramas/s",
+      "rate4": "4 fotogramas/s (predeterminado)",
+      "rate8": "8 fotogramas/s (exhaustivo, lo más lento)",
+      "start2": "Empezar a escanear"
+    },
+    "live": {
+      "unsupportedAspect": "La forma de esta captura no parece la pantalla de gestión de ecos de WuWa (16:10 o 16:9; la ultrapanorámica aún no se admite), así que no se está escaneando. Asegúrate de compartir la ventana del juego.",
+      "layoutMismatch": "Las zonas de escaneo no parecen coincidir con el panel del eco: los últimos ecos no se leyeron bien. Asegúrate de que la pantalla de gestión de ecos esté abierta, o activa el modo de depuración para ver dónde caen las zonas.",
+      "scanned": "Escaneados",
+      "duplicates": "Duplicados",
+      "needsReview": "Por revisar",
+      "skipped": "Omitidos",
+      "reading": "Leyendo",
+      "step1": "Haz clic en un eco",
+      "step2": "Espera ~2 segundos",
+      "step3": "Haz clic en el siguiente",
+      "step4": "Detén al terminar",
+      "local": "Se procesa solo en este dispositivo: no se sube nada y se deja de compartir en cuanto pulsas Detener (o cierras esta ventana).",
+      "stop": "Detener escaneo"
+    },
+    "done": {
+      "captured": "{n} eco capturado | {n} ecos capturados",
+      "stillReading": "Captura detenida: aún se está leyendo {n} eco más… | Captura detenida: aún se están leyendo {n} ecos más…",
+      "nothing": "No se capturó nada. Inténtalo de nuevo y asegúrate de que el panel de detalles del eco (a la derecha de la pantalla de gestión de ecos) esté visible mientras haces clic en los ecos.",
+      "showAll": "Mostrar los {n}",
+      "editNote": "«Editar» guarda ese eco en tu inventario al momento y abre su editor aquí, junto a su captura del juego; el resto sigue esperando al botón de guardar de abajo.",
+      "saveToInventory": "¿Guardar en el inventario?",
+      "newCount": "Se guardará {n} eco nuevo | Se guardarán {n} ecos nuevos",
+      "inventoryCount": "{n} ya en tu inventario (elegirás a continuación) | {n} ya en tu inventario (elegirás a continuación)",
+      "flaggedCount": "{n} aún marcado (se guarda tal como se ve) | {n} aún marcados (se guardan tal como se ven)",
+      "unknownCount": "{n} eco desconocido (se guarda sin nombre) | {n} ecos desconocidos (se guardan sin nombre)",
+      "continue": "Continuar",
+      "reviewDuplicates": "Revisar {n} duplicado → | Revisar {n} duplicados →",
+      "save": "Guardar {n} eco | Guardar {n} ecos"
+    },
+    "filter": {
+      "all": "Todos",
+      "attention": "Requiere atención",
+      "attentionEmpty": "Nada requiere atención: todos los ecos están bien.",
+      "unknownEmpty": "Se reconocieron todos los ecos.",
+      "inventoryEmpty": "Ninguno de estos está aún en tu inventario.",
+      "allEmpty": "No hay nada aquí."
+    }
+  },
+  "card": {
+    "intro": "Sube o pega una imagen de 1920×1080 del bot de Discord de WuWa.",
+    "drop": "Suelta una imagen aquí o pégala",
+    "choose": "Elegir imagen",
+    "save": "Guardar en el inventario",
+    "saveBody": "Guarda estos ecos en tu inventario para reutilizarlos en otros personajes.",
+    "tipsLabel": "Mostrar consejos de importación",
+    "tips": "Consejos y cómo conseguir la imagen",
+    "parsed": "Ecos leídos:",
+    "sizeError": "La imagen debe ser de 1920x1080",
+    "classic": {
+      "title": "Sube o pega tu imagen del bot de Discord de WuWa",
+      "size": "El archivo debe ser de 1920x1080.",
+      "quality": "Consigue la imagen con la mejor calidad posible, idealmente la del propio bot: descárgala directamente o ábrela en el navegador.",
+      "tips": "Consejos y notas:",
+      "tip1": "El procesamiento no será perfecto. Puede que tengas que ajustar los resultados.",
+      "tip2": "No lo compartas en Discord, Reddit, etc. para luego usar la imagen subida allí, porque bajan la calidad.",
+      "tip3": "Cuanto mejor sea la calidad de la imagen, mejores serán los resultados.",
+      "tip4": "Leerla tardará un poco.",
+      "tip5": "De momento solo admite inglés. Con otros idiomas los resultados serán irregulares.",
+      "tip6": "Usa el bot en el Discord oficial de WuWa o en nuestro Discord de WutheringTools. Escribe /bind para vincular tu cuenta y luego /create para generar la imagen. El bot es de Kuro, así que los datos de tu cuenta están seguros.",
+      "drop": "Arrastra y suelta una imagen aquí, o pégala",
+      "choose": "O haz clic aquí para elegir una imagen"
+    }
+  }
+}

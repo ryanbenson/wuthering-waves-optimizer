@@ -30,7 +30,7 @@
               :data-test-optimizer-main-echo-passive-enabled="
                 storageMode === 'optimizer' ? testKey : undefined
               " />
-            <span class="label-text ml-2">Enabled?</span>
+            <span class="label-text ml-2">{{ t("common.enabledQuestion") }}</span>
           </label>
         </div>
         <div v-if="hasStacks" class="form-control" @click.stop>
@@ -46,9 +46,9 @@
               @input="ensureMaxStacks"
               @change="emitStats"
               :data-test-main-echo-stacks="testKey" />
-            <span class="label-text ml-2">Stacks</span>
+            <span class="label-text ml-2">{{ t("common.stacks") }}</span>
             <span v-if="storageMode === 'optimizer'" class="ml-1 text-sm italic"
-              >(Max {{ maxStacks }})</span
+              >{{ t("common.maxStacks", { max: maxStacks }) }}</span
             >
           </label>
         </div>
@@ -58,6 +58,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { mainEchoBuffText } from "../i18n/passiveText";
 import { getEchoData } from "../echoes/index";
 import KitUntranslatedNote from "./KitUntranslatedNote.vue";
@@ -80,6 +81,8 @@ import {
   resolveOptimizerBuff,
   type OptimizerBuffEntry,
 } from "../calculator/optimizerBuffStatus";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

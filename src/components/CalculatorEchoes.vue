@@ -38,10 +38,10 @@
       v-if="showCostOverCapToast"
       variant="error"
       @dismiss="dismissCostOverCapToast">
-      You have exceeded to total echo cost of 12 with {{ totalEchoCost }}.
+      {{ t("echoes.costOverCap", { cost: totalEchoCost }) }}
     </Toast>
     <div class="echoes__header flex flex-wrap items-center justify-between gap-4 mb-4 rounded-lg bg-base-200 p-1 pl-3">
-      <h3 class="text-sm font-semibold">Echoes</h3>
+      <h3 class="text-sm font-semibold">{{ t("echoes.title") }}</h3>
       <!--
         v3: one Presets button (issue #619). Presets are a small share of
         usage, so they live here rather than above the echo tiles; the button
@@ -59,49 +59,49 @@
           @browse="handleOpenEchoesPreset({ source: 'menu' })"
           @guide="handleOpenPresetsGuide" />
         <button class="btn btn-sm" @click="handleOpenEchoesImporter">
-          Import Echoes
+          {{ t("echoes.importEchoes") }}
         </button>
         <AppOverflowMenu
-          aria-label="More echo actions"
+          :aria-label="t('echoes.moreActions')"
           data-test="calculator-echoes-overflow-menu">
           <li>
             <button type="button" @click="handleOpenWeightsEditor">
-              Customize Weights
+              {{ t("echoes.customizeWeights") }}
             </button>
           </li>
           <li>
             <button type="button" @click="handleOpenRatingGuide">
-              <span class="text-primary">Rating Guide</span>
+              <span class="text-primary">{{ t("echoes.ratingGuide") }}</span>
             </button>
           </li>
         </AppOverflowMenu>
       </div>
       <div v-else class="flex flex-wrap items-center gap-2">
         <button class="btn btn-sm" @click="handleOpenEchoesImporter">
-          Import Echoes
+          {{ t("echoes.importEchoes") }}
         </button>
         <button class="btn btn-sm" @click="handleOpenEchoesPreset()">
-          Use Presets
+          {{ t("echoes.usePresets") }}
         </button>
         <button class="btn btn-sm" @click="handleOpenSaveEchoPreset()">
-          Save Preset
+          {{ t("echoes.savePreset") }}
         </button>
         <AppOverflowMenu
-          aria-label="More echo actions"
+          :aria-label="t('echoes.moreActions')"
           data-test="calculator-echoes-overflow-menu">
           <li>
             <button type="button" @click="handleOpenWeightsEditor">
-              Customize Weights
+              {{ t("echoes.customizeWeights") }}
             </button>
           </li>
           <li>
             <button type="button" @click="handleOpenPresetsGuide">
-              <span class="text-primary">Presets Guide</span>
+              <span class="text-primary">{{ t("echoes.presetsGuide") }}</span>
             </button>
           </li>
           <li>
             <button type="button" @click="handleOpenRatingGuide">
-              <span class="text-primary">Rating Guide</span>
+              <span class="text-primary">{{ t("echoes.ratingGuide") }}</span>
             </button>
           </li>
         </AppOverflowMenu>
@@ -131,14 +131,14 @@
       :measure-change="measureSubstatChange"></CalculatorEchoInsightsPanel>
     <div v-if="!isLiveResultBarEnabled" class="flex flex-wrap items-center gap-2 mb-4">
       <div v-if="echoPresetName" class="badge badge-primary badge-outline">
-        Preset: {{ echoPresetName }}
+        {{ t("echoes.presetBadge", { name: echoPresetName }) }}
       </div>
       <div
         v-if="teamSubstatScoreRollup"
         class="badge text-nowrap"
         :class="teamSubstatScoreRollupBadgeClass"
-        v-tooltip="'Build Score — average Substat Score across this character\'s equipped echoes'">
-        Build Score: {{ teamSubstatScoreRollup.grade }} {{ Math.round(teamSubstatScoreRollup.percent) }}%{{ teamSubstatScoreRollup.provisional ? "*" : "" }}
+        v-tooltip="t('echoes.buildScoreTip')">
+        {{ t("echoes.buildScore", { score: `${teamSubstatScoreRollup.grade} ${Math.round(teamSubstatScoreRollup.percent)}%${teamSubstatScoreRollup.provisional ? "*" : ""}` }) }}
       </div>
     </div>
     <!--
@@ -196,7 +196,7 @@
               v-if="echoDropIndex === index && echoDragIndex !== null && echoDragIndex !== index"
               class="badge badge-primary badge-sm absolute -top-2.5 left-1/2 -translate-x-1/2 z-20 pointer-events-none"
               data-test-echo-slot-drop-hint>
-              Swap with slot {{ echoDragIndex + 1 }}
+              {{ t("echoes.swapWithSlot", { n: echoDragIndex + 1 }) }}
             </span>
             <CalculatorEchoTile
               :ref="getEchoRefSetter(index)"
@@ -254,14 +254,14 @@
       </div>
       <div class="set-bonus-selector mt-6 mb-2">
         <div class="set-bonus-selector__header flex justify-between items-center">
-          <h2 class="text-lg font-bold">Set Bonuses</h2>
+          <h2 class="text-lg font-bold">{{ t("echoes.setBonuses") }}</h2>
           <div class="form-control">
             <label class="label cursor-pointer">
               <input
                 type="checkbox"
                 v-model="setOverride"
                 class="toggle toggle-primary" />
-              <span class="label-text p-0 m-0 ml-2">Enable set override</span>
+              <span class="label-text p-0 m-0 ml-2">{{ t("echoes.enableSetOverride") }}</span>
             </label>
           </div>
         </div>
@@ -283,7 +283,7 @@
           data-test-echoes-set-two></CalculatorEchoesSetBonusTwo>
       </div>
 
-      <h2 v-if="false" class="text-lg font-bold mt-6 mb-2">Main Echo Buff</h2>
+      <h2 v-if="false" class="text-lg font-bold mt-6 mb-2">{{ t("echoes.mainEchoBuff") }}</h2>
       <div class="main__echo relative mt-12">
         <h3
           v-if="echoName"
@@ -316,6 +316,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { echoDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { mainEchoesData, getEchoData, getMainEchoBuffs, mergeMainEchoBuffStats } from "../echoes/index.ts";
@@ -354,6 +355,8 @@ import { useCommunityEchoPresets, type EchoPresetsOpenOptions } from "../composa
 import { useEchoPresetStatus } from "../composables/useEchoPresetStatus";
 import { trackEvent } from "../utils/analytics";
 import { setDragPreview, useDragReorder } from "../composables/useDragReorder";
+
+const { t } = useUiText();
 
 const MAX_ECHO_COST = 12;
 

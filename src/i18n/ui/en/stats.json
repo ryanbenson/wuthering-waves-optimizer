@@ -1,0 +1,73 @@
+{
+  "name": {
+    "hp": "HP",
+    "atk": "ATK",
+    "def": "DEF",
+    "critRate": "Crit Rate",
+    "critDmg": "Crit DMG",
+    "energyRegen": "Energy Regen",
+    "basicDmgBonus": "Basic Attack DMG Bonus",
+    "heavyDmgBonus": "Heavy Attack DMG Bonus",
+    "skillDmgBonus": "Resonance Skill DMG Bonus",
+    "liberationDmgBonus": "Resonance Liberation DMG Bonus",
+    "glacioDmgBonus": "Glacio DMG Bonus",
+    "fusionDmgBonus": "Fusion DMG Bonus",
+    "electroDmgBonus": "Electro DMG Bonus",
+    "aeroDmgBonus": "Aero DMG Bonus",
+    "spectroDmgBonus": "Spectro DMG Bonus",
+    "havocDmgBonus": "Havoc DMG Bonus",
+    "elementDmgBonus": "Element DMG Bonus",
+    "healingBonus": "Healing Bonus",
+    "tuneBreakBoost": "Tune Break Boost",
+    "echoDmgBonus": "Echo DMG Bonus"
+  },
+  "element": {
+    "Glacio": "Glacio",
+    "Fusion": "Fusion",
+    "Electro": "Electro",
+    "Aero": "Aero",
+    "Spectro": "Spectro",
+    "Havoc": "Havoc",
+    "Physical": "Physical"
+  },
+  "weaponType": {
+    "Broadblades": "Broadblades",
+    "Swords": "Swords",
+    "Pistols": "Pistols",
+    "Gauntlets": "Gauntlets",
+    "Rectifiers": "Rectifiers"
+  },
+  "group": {
+    "core": "Core",
+    "crit": "Crit",
+    "dmgBonuses": "DMG Bonuses"
+  },
+  "source": {
+    "base": "Character base",
+    "weapon": "Weapon",
+    "selfBuffs": "Self buffs",
+    "resonanceChains": "Resonance chains",
+    "echoes": "Echoes",
+    "teamBuffs": "Team buffs",
+    "customBuffs": "Custom buffs",
+    "other": "Other"
+  },
+  "selfBuffsTitle": "Self Buffs",
+  "characterBase": "Character base {stat}",
+  "weaponStat": "Weapon {stat}",
+  "totalOf": "Total {stat}:",
+  "baseOf": "Base {stat}:",
+  "weaponOf": "Weapon {stat}:",
+  "flatOf": "{stat} Flat:",
+  "total": "Total",
+  "formula": "Formula",
+  "yourBuild": "Your build",
+  "buffs": "Buffs",
+  "live": "Live",
+  "fromBuild": "From your build",
+  "fromBuffs": "From buffs",
+  "nothingRaising": "Nothing is raising this stat right now.",
+  "splitTooltip": "Build {build} · Buffs {buffs}",
+  "pinFavorite": "Pin to favorites",
+  "unpinFavorite": "Unpin from favorites"
+}

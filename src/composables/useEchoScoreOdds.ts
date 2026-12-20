@@ -1,3 +1,4 @@
+import { uiText } from "../i18n/ui";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import { useCharacterStore } from "../stores/character";
@@ -75,7 +76,7 @@ export function useEchoScoreOdds(
       options.push({
         key: scoreTargetKey(beat),
         target: beat,
-        label: "Any higher score",
+        label: uiText("echoes.scoreOdds.anyHigher"),
         freshChance: betterEchoOdds(tuned.value, weights.value).better,
         echoChance: null,
       });
@@ -90,7 +91,7 @@ export function useEchoScoreOdds(
       options.push({
         key: grade,
         target: { kind: "grade", grade: i },
-        label: `${grade} or higher`,
+        label: uiText("echoes.scoreOdds.gradeOrHigher", { grade }),
         freshChance,
         echoChance,
       });
@@ -107,7 +108,7 @@ export function useEchoScoreOdds(
   );
   const targetKey = computed(() => scoreTargetKey(target.value));
   const targetLabel = computed(() =>
-    target.value.kind === "grade" ? SCORE_GRADES[target.value.grade] : "a higher score",
+    target.value.kind === "grade" ? SCORE_GRADES[target.value.grade] : uiText("echoes.scoreOdds.aHigherScore"),
   );
   function selectTarget(key: string) {
     selectedKey.value = key;

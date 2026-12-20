@@ -14,34 +14,27 @@
   </div>
   <div v-if="!isV3" class="echo-parser">
     <h2 class="text-xl font-bold">
-      Upload, or paste your image from the wuwa discord bot
+      {{ t("scanners.card.classic.title") }}
     </h2>
     <p>
-      <span class="text-primary">File must be 1920x1080.</span>
-      Get the highest quality image possible, try to use the image from the bot
-      itself. Either directly download, or open in browser to get your image
-      from the bot.
+      <span class="text-primary">{{ t("scanners.card.classic.size") }}</span>
+      {{ t("scanners.card.classic.quality") }}
     </p>
-    <p class="mt-2">Tips and notes:</p>
+    <p class="mt-2">{{ t("scanners.card.classic.tips") }}</p>
     <ul class="list-disc list-inside ml-4 mb-4">
       <li class="font-bold">
-        The processing won't be perfect. You may need to tweak the results you
-        get.
+        {{ t("scanners.card.classic.tip1") }}
       </li>
       <li>
-        Don't share in Discord, Reddit, etc. then use the image that you
-        uploaded there, because they lower the quality.
+        {{ t("scanners.card.classic.tip2") }}
       </li>
-      <li>The higher the quality the image, the better the results.</li>
-      <li>It will take a little bit of time to parse it.</li>
+      <li>{{ t("scanners.card.classic.tip3") }}</li>
+      <li>{{ t("scanners.card.classic.tip4") }}</li>
       <li>
-        It only supports English right now. You'll get mixed results with other
-        languages.
+        {{ t("scanners.card.classic.tip5") }}
       </li>
       <li>
-        Hop into the main WuWa Discord, or our WutheringTools Discord to use the
-        bot. Type /bind to connect your account ,then /create to generate the
-        image. The bot is made by Kuro, so your account information is safe.
+        {{ t("scanners.card.classic.tip6") }}
       </li>
     </ul>
     <div
@@ -53,7 +46,7 @@
             type="checkbox"
             class="checkbox checkbox-sm"
             v-model="isSavingToInventory" />
-          <span class="label-text ml-2 font-bold">Save to Inventory?</span>
+          <span class="label-text ml-2 font-bold">{{ t("scanners.capture.done.saveToInventory") }}</span>
         </label>
       </div>
     </div>
@@ -74,25 +67,25 @@
         <span
           v-if="isLoading"
           class="loading loading-spinner loading-md"></span>
-        <span>Drag &amp; drop an image here, or paste</span>
+        <span>{{ t("scanners.card.classic.drop") }}</span>
         <a
           href="#"
           @click.prevent="triggerFileSelect"
           class="text-blue-600 underline">
-          Or click here to choose an image
+          {{ t("scanners.card.classic.choose") }}
         </a>
       </div>
     </div>
     <template v-if="debug">
       <div v-if="echoes.length">
-        <h3>Parsed Echoes:</h3>
+        <h3>{{ t("scanners.card.parsed") }}</h3>
         <pre>{{ JSON.stringify(echoes, null, 2) }}</pre>
       </div>
     </template>
   </div>
   <div v-else class="echo-parser flex flex-col gap-4">
     <p class="text-sm opacity-70">
-      Upload or paste a 1920×1080 image from the WuWa Discord bot.
+      {{ t("scanners.card.intro") }}
     </p>
     <div
       class="flex flex-col items-center justify-center gap-2 p-8 border-2 border-primary/60 border-dashed rounded-lg transition-colors"
@@ -109,9 +102,9 @@
         accept="image/*"
         class="hidden" />
       <span v-if="isLoading" class="loading loading-spinner loading-md"></span>
-      <span class="font-semibold">Drop an image here, or paste it</span>
+      <span class="font-semibold">{{ t("scanners.card.drop") }}</span>
       <button type="button" class="btn btn-sm btn-primary" @click="triggerFileSelect">
-        Choose image
+        {{ t("scanners.card.choose") }}
       </button>
     </div>
     <label
@@ -119,9 +112,9 @@
       class="flex items-center justify-between gap-4 rounded-lg border border-base-300 px-4 py-3 cursor-pointer"
       @click.stop>
       <span class="flex flex-col">
-        <span class="font-semibold text-sm">Save to inventory</span>
+        <span class="font-semibold text-sm">{{ t("scanners.card.save") }}</span>
         <span class="text-xs opacity-70">
-          Keep these echoes in your inventory so you can reuse them on other characters.
+          {{ t("scanners.card.saveBody") }}
         </span>
       </span>
       <input
@@ -131,15 +124,15 @@
         v-model="isSavingToInventory" />
     </label>
     <div class="collapse collapse-arrow bg-base-200/60 rounded-lg">
-      <input type="checkbox" aria-label="Show import tips" />
-      <div class="collapse-title text-sm font-semibold">Tips &amp; how to get the image</div>
+      <input type="checkbox" :aria-label="t('scanners.card.tipsLabel')" />
+      <div class="collapse-title text-sm font-semibold">{{ t("scanners.card.tips") }}</div>
       <div class="collapse-content text-sm">
         <GuideContent :sections="importTips" compact hide-headings />
       </div>
     </div>
     <template v-if="debug">
       <div v-if="echoes.length">
-        <h3>Parsed Echoes:</h3>
+        <h3>{{ t("scanners.card.parsed") }}</h3>
         <pre>{{ JSON.stringify(echoes, null, 2) }}</pre>
       </div>
     </template>
@@ -147,6 +140,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
 import { createWorker } from "tesseract.js";
 import {
@@ -164,13 +158,17 @@ import EchoParserWorker from "../workers/echoParser.worker?worker";
 import { useToast } from "../composables/useToast";
 import { useSettingsStore } from "../stores/settings";
 import { isV3UiEnabled } from "../utils/uiVersion";
-import { getGuide } from "../content/guides";
+import { useGuideText } from "../i18n/guides";
 import GuideContent from "./guides/GuideContent.vue";
+
+const { t } = useUiText();
 
 const { showToast } = useToast();
 
 // Same copy as /info/guides/discord-build-card's tips (ADR 0055).
-const importTips = getGuide("discord-build-card")?.sections.filter((section) => section.id === "tips") ?? [];
+// In the chosen language (#784).
+const { guide: localizedGuide } = useGuideText();
+const importTips = computed(() => localizedGuide("discord-build-card")?.sections.filter((section) => section.id === "tips") ?? []);
 
 // Card layout, text parsing and the read order live in @wutheringtools/build-card-scanner;
 // this component supplies the OCR (tesseract.js) and image matching (echoParser.worker).
@@ -497,7 +495,7 @@ async function handleImageFile(file: File) {
     imageElement.value = img;
     imageSrc.value = img.src;
     if (!isBuildCardSize(img.naturalWidth, img.naturalHeight)) {
-      showToast("Image must be 1920x1080", "error");
+      showToast(t("scanners.card.sizeError"), "error");
       reset();
       return;
     }

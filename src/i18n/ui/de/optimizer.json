@@ -1,0 +1,157 @@
+{
+  "title": "Optimierer",
+  "guide": "Optimierer-Anleitung",
+  "buffStatus": {
+    "fromCalculatorTip": "Entspricht deiner Rechner-Einstellung. Ändere es hier, um es nur für den Optimierer festzulegen.",
+    "fromCalculator": "Aus dem Rechner",
+    "useCalculator": "Rechner-Einstellung verwenden",
+    "always": "Immer aktiv",
+    "unset": "Nicht festgelegt",
+    "zeroStacks": "An · 0 Stapel",
+    "off": "Aus",
+    "on": "An",
+    "onStacks": "An · {n} Stapel | An · {n} Stapel"
+  },
+  "results": {
+    "top": "Top {n} Kombination | Top {n} Kombinationen",
+    "evaluated": "{count} Kombinationen in {time} bewertet",
+    "editRerun": "Bearbeiten & erneut starten"
+  },
+  "runBar": {
+    "run": "Start",
+    "runOptimizer": "Optimierer starten",
+    "echoSets": "{n} Echo-Set | {n} Echo-Sets",
+    "pickSet": "Echo-Set wählen",
+    "mainEchoes": "{n} Haupt-Echo | {n} Haupt-Echos",
+    "addMainEcho": "Haupt-Echo hinzufügen",
+    "targetChosen": "Ziel gewählt",
+    "chooseTarget": "Wähle, worauf optimiert wird",
+    "buffsNotSet": "{n} Buff nicht festgelegt | {n} Buffs nicht festgelegt",
+    "statFloors": "{n} Mindestwert | {n} Mindestwerte",
+    "noStatFloors": "Keine Mindestwerte",
+    "toFix": "{n} zu beheben",
+    "readyBuffs": "Bereit · {n} Buff nicht festgelegt | Bereit · {n} Buffs nicht festgelegt",
+    "ready": "Bereit"
+  },
+  "running": {
+    "searchComplete": "Suche abgeschlossen",
+    "searching": "Suche nach Kombinationen",
+    "found": "{n} gefunden",
+    "foundSoFar": "bisher {n} gefunden",
+    "scoring": "Kombinationen bewerten",
+    "inProgress": "läuft",
+    "waiting": "wartet",
+    "scored": "bewertet",
+    "processing": "in Arbeit",
+    "loadoutsScored": "/ {total} Kombinationen bewertet",
+    "elapsed": "Vergangen",
+    "rate": "Tempo",
+    "perSec": "/s",
+    "remaining": "Geschätzt verbleibend",
+    "bestSoFar": "Beste bisher gefundene Kombination",
+    "live": "live",
+    "onlyUp": "Steigt nur · aktualisiert alle paar Sekunden",
+    "bestOverTime": "Bester Wert im Verlauf",
+    "now": "{time} · jetzt"
+  },
+  "target": {
+    "rotationDamage": "Rotationsschaden",
+    "attackDamage": "Angriffsschaden",
+    "stat": "Wert",
+    "attack": "Angriff",
+    "rotation": "Rotation",
+    "searchAttacks": "Angriffe suchen...",
+    "noAttacks": "Keine Angriffe passen zu „{search}“",
+    "hits": "{n} Treffer",
+    "damageType": "Schadensart",
+    "select": "Ziel wählen",
+    "aria": "Optimierungsziel",
+    "stats": "Werte",
+    "rotations": "Rotationen"
+  },
+  "overrideWarning": "{n} Aktion in dieser Rotation überschreibt den Haupt-Echo-Buff – der Optimierer bewertet sie stattdessen mit deiner Standard-Einstellung für das Haupt-Echo. Die Charakter-Rotation zeigt die Überschreibung richtig an; nur die Optimierer-Ergebnisse für diese Rotation nicht. | {n} Aktionen in dieser Rotation überschreiben den Haupt-Echo-Buff – der Optimierer bewertet sie stattdessen mit deiner Standard-Einstellung für das Haupt-Echo. Die Charakter-Rotation zeigt die Überschreibung richtig an; nur die Optimierer-Ergebnisse für diese Rotation nicht.",
+  "setup": {
+    "sets": "Zulässige Echo-Sets",
+    "setsHint": "Nur Echos aus diesen Sets werden berücksichtigt.",
+    "mainEcho": "Haupt-Echo · Platz 1",
+    "mainEchoHint": "Jede Kombination baut auf einem davon in Platz 1 auf.",
+    "addEcho": "Echo hinzufügen",
+    "remove": "Entfernen",
+    "target": "Optimieren auf",
+    "targetHint": "Ein einzelner Angriff, eine ganze Rotation oder ein reiner Wert.",
+    "minStats": "Mindestwerte · optional",
+    "minStatsHint": "Jede Kombination muss alle diese Werte erreichen oder übertreffen.",
+    "advanced": "Erweiterte Einstellungen",
+    "echoBuffs": "Echo-Buffs",
+    "notSet": "{n} nicht festgelegt | {n} nicht festgelegt"
+  },
+  "delta": {
+    "total": "gesamt",
+    "flat": "Fest",
+    "stat": "Wert"
+  },
+  "spotlight": {
+    "loadout": "Kombination #{n}",
+    "best": "Kombination #{n} · Insgesamt am besten",
+    "equip": "Kombination ausrüsten",
+    "showDetails": "Details zeigen",
+    "hideDetails": "Details ausblenden",
+    "highlights": "Charakterwerte · Überblick"
+  },
+  "settings": {
+    "ignoreEquipped": "Echos ignorieren, die andere Resonatoren tragen",
+    "loadoutFormat": "Kombinationsformat",
+    "any": "Beliebig",
+    "workers": "Anzahl der Worker",
+    "workersHint": "Hintergrund-Threads für die Suche nach Echo-Kombinationen. Mehr Worker sind schneller, brauchen aber mehr CPU, Akku und Speicher – mehr als die Anzahl der CPU-Kerne deines Geräts hilft meist nicht. Das gilt auch unter Einstellungen → Präferenzen."
+  },
+  "minStats": {
+    "add": "Mindestwert hinzufügen",
+    "chooseStat": "Wert wählen",
+    "statAria": "Erforderlicher Mindestwert: Wert",
+    "valuePlaceholder": "Mindestwert (z. B. 2500)",
+    "valueAria": "Erforderlicher Mindestwert",
+    "remove": "Mindestwert entfernen"
+  },
+  "result": {
+    "equip": "Kombination ausrüsten",
+    "attack": "Angriffsergebnis",
+    "basicStats": "Grundwerte"
+  },
+  "equip": {
+    "equipping": "Wird ausgerüstet…",
+    "stopTip": "Ausrüsten dieser Kombination abbrechen",
+    "syncTip": "Den Haupt-Echo-Buff und die Set-Effekte dieses Ergebnisses aktivieren, damit die Zahlen deines Builds übereinstimmen",
+    "sync": "Optimierer-Buffs verwenden",
+    "equippedTip": "Diese Echos sind bereits mit demselben Haupt-Echo auf diesem Resonator ausgerüstet",
+    "equipped": "Bereits ausgerüstet"
+  },
+  "stale": {
+    "message": "Dein Setup hat sich seit diesem Lauf geändert (Waffe, Resonanzketten, Buffs, Team, Gegner…). Diese Ergebnisse und ihre Vergleiche stammen von vor deinen Änderungen. Starte erneut, um sie zu aktualisieren.",
+    "rerun": "Erneut starten"
+  },
+  "classic": {
+    "chooseSets": "Echo-Sets wählen",
+    "chooseMainEchoes": "Haupt-Echos wählen",
+    "chooseEcho": "Echo wählen",
+    "setBuffs": "Echo-Set-Buffs",
+    "setBuffsEmpty": "Wähle Echo-Sets, um ihre Set-Boni einzustellen",
+    "mainEchoBuffs": "Haupt-Echo-Buffs",
+    "mainEchoBuffsEmpty": "Wähle Haupt-Echos, um ihre Buffs einzustellen",
+    "minStats": "Mindestwerte (optional)",
+    "minStatsHint": "Optional. Füge einen oder mehrere Werte mit einem Minimum hinzu. Jede Kombination muss alle erreichen oder übertreffen – zum Beispiel Energieregeneration 120 und ANG 2500.",
+    "target": "Wähle dein Optimierungsziel",
+    "settings": "Einstellungen",
+    "optimize": "Optimieren",
+    "rotationUnsupported": "Rotationen als Ziel werden noch nicht unterstützt.",
+    "invalid": "Wähle mindestens ein Echo, ein Echo-Set und ein gültiges Ziel.",
+    "processed": "{processed} von {total} Kombinationen verarbeitet",
+    "elapsed": "Vergangen {time}"
+  },
+  "empty": {
+    "no-inventory": "Dein Inventar enthält keine Echos",
+    "no-set-echoes": "Es gibt keine Echos mit den gewählten Sets",
+    "filtered": "Mit deinen Filtern, etwa Mindestwerten, gibt es keine Kombinationen",
+    "none-found": "Keine Kombinationen gefunden"
+  }
+}

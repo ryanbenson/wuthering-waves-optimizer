@@ -1,0 +1,73 @@
+{
+  "name": {
+    "hp": "生命",
+    "atk": "攻击",
+    "def": "防御",
+    "critRate": "暴击",
+    "critDmg": "暴击伤害",
+    "energyRegen": "共鸣效率",
+    "basicDmgBonus": "普攻伤害加成",
+    "heavyDmgBonus": "重击伤害加成",
+    "skillDmgBonus": "共鸣技能伤害加成",
+    "liberationDmgBonus": "共鸣解放伤害加成",
+    "glacioDmgBonus": "冷凝伤害加成",
+    "fusionDmgBonus": "热熔伤害加成",
+    "electroDmgBonus": "导电伤害加成",
+    "aeroDmgBonus": "气动伤害加成",
+    "spectroDmgBonus": "衍射伤害加成",
+    "havocDmgBonus": "湮灭伤害加成",
+    "elementDmgBonus": "属性伤害加成",
+    "healingBonus": "治疗效果加成",
+    "tuneBreakBoost": "谐度破坏增幅",
+    "echoDmgBonus": "声骸伤害加成"
+  },
+  "element": {
+    "Glacio": "冷凝",
+    "Fusion": "热熔",
+    "Electro": "导电",
+    "Aero": "气动",
+    "Spectro": "衍射",
+    "Havoc": "湮灭",
+    "Physical": "物理"
+  },
+  "weaponType": {
+    "Broadblades": "长刃",
+    "Swords": "迅刀",
+    "Pistols": "佩枪",
+    "Gauntlets": "臂铠",
+    "Rectifiers": "音感仪"
+  },
+  "group": {
+    "core": "基础",
+    "crit": "暴击",
+    "dmgBonuses": "伤害加成"
+  },
+  "source": {
+    "base": "角色基础值",
+    "weapon": "武器",
+    "selfBuffs": "自身增益",
+    "resonanceChains": "共鸣链",
+    "echoes": "声骸",
+    "teamBuffs": "队伍增益",
+    "customBuffs": "自定义增益",
+    "other": "其他"
+  },
+  "selfBuffsTitle": "自身增益",
+  "characterBase": "角色基础{stat}",
+  "weaponStat": "武器{stat}",
+  "totalOf": "总{stat}：",
+  "baseOf": "基础{stat}：",
+  "weaponOf": "武器{stat}：",
+  "flatOf": "{stat}（固定值）：",
+  "total": "合计",
+  "formula": "公式",
+  "yourBuild": "你的配装",
+  "buffs": "增益",
+  "live": "当前",
+  "fromBuild": "来自你的配装",
+  "fromBuffs": "来自增益",
+  "nothingRaising": "目前没有效果提升该属性。",
+  "splitTooltip": "配装 {build} · 增益 {buffs}",
+  "pinFavorite": "固定到收藏",
+  "unpinFavorite": "取消固定"
+}

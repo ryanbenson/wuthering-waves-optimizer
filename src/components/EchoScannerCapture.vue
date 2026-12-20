@@ -6,9 +6,7 @@
 
     <template v-else-if="status === 'idle' || status === 'error'">
       <p class="mb-2">
-        Share your WuWa window (Backpack → Echoes) and click through your
-        echoes one at a time, or upload a video you already recorded doing
-        that.
+        {{ t("scanners.capture.intro") }}
       </p>
       <div role="alert" class="alert alert-info items-start mb-4 text-sm">
         <svg
@@ -23,26 +21,16 @@
             d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
         </svg>
         <div>
-          <p class="font-semibold">Nothing here ever leaves your device.</p>
+          <p class="font-semibold">{{ t("scanners.capture.privacyTitle") }}</p>
           <p class="opacity-90">
-            Screen sharing and video upload are both processed entirely in
-            your browser — no server, no upload, no account, nothing saved
-            anywhere but this device. Captured frames aren't kept, and the
-            in-game snapshots shown for review stay only in this tab's
-            memory: closing this window keeps them so you can continue,
-            and they're gone once you save, start over, leave this page or close the tab. There's
-            no data collection, no privacy tradeoff, and nothing to worry
-            about using either option.
+            {{ t("scanners.capture.privacyBody") }}
           </p>
         </div>
       </div>
       <ul class="list-disc list-inside ml-4 mb-4 text-sm opacity-80">
-        <li>Desktop Chrome or Edge only. English game client only.</li>
-        <li>
-          Nothing saves automatically — you'll review every echo before
-          anything is added to your inventory.
-        </li>
-        <li>Low-confidence fields are flagged so you can fix them by hand.</li>
+        <li>{{ t("scanners.capture.requirements") }}</li>
+        <li>{{ t("scanners.capture.reviewFirst") }}</li>
+        <li>{{ t("scanners.capture.flagged") }}</li>
       </ul>
       <div v-if="errorMessage" class="alert alert-error mb-4 text-sm">
         {{ errorMessage }}
@@ -55,8 +43,7 @@
             v-model="captureCueEnabled"
             data-test-scanner-beep-toggle />
           <span class="label-text">
-            Beep on each capture — hear when an echo was read, so you know
-            it's safe to click the next one (live sharing only)
+            {{ t("scanners.capture.beep") }}
           </span>
         </label>
       </div>
@@ -64,19 +51,16 @@
         <label class="label inline-flex justify-start gap-2 cursor-pointer">
           <input type="checkbox" class="checkbox checkbox-sm" v-model="scanner.debugMode.value" />
           <span class="label-text">
-            Debug mode — show the ROI boxes on the preview and a crop of
-            what each region actually captured for every echo, so
-            mismatches (wrong set, missing substats) are visible instead of
-            guessed at
+            {{ t("scanners.capture.debug") }}
           </span>
         </label>
       </div>
       <div class="flex flex-wrap gap-3 items-center">
         <button class="btn btn-primary" @click="handleStartLive">
-          Share screen (live)
+          {{ t("scanners.capture.shareScreen") }}
         </button>
         <button class="btn btn-secondary" @click="triggerFileSelect">
-          Upload a video
+          {{ t("scanners.capture.uploadVideo") }}
         </button>
         <input
           ref="fileInput"
@@ -88,11 +72,9 @@
     </template>
 
     <template v-else-if="status === 'trimming'">
-      <h2 class="text-xl font-bold mb-2">Trim and set a scan rate</h2>
+      <h2 class="text-xl font-bold mb-2">{{ t("scanners.capture.trim.title") }}</h2>
       <p class="mb-3 text-sm opacity-80">
-        Only the range you set is scanned — skip past menus or loading
-        before you reach the Echo Management screen. A higher rate catches
-        fast clicking but takes longer to process.
+        {{ t("scanners.capture.trim.body") }}
       </p>
       <p class="mb-3 text-xs opacity-60 flex items-center gap-1">
         <svg
@@ -106,8 +88,7 @@
             stroke-width="2"
             d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"></path>
         </svg>
-        Processed on this device only — the video file is never uploaded
-        anywhere, and isn't kept once its frames are read.
+        {{ t("scanners.capture.trim.local") }}
       </p>
       <div class="flex flex-col items-center gap-3">
         <div class="relative w-full max-w-md" :style="previewAspectStyle">
@@ -132,7 +113,7 @@
 
         <div class="w-full max-w-md form-control">
           <label class="label py-1">
-            <span class="label-text">Start: {{ formatTime(trimStart) }}</span>
+            <span class="label-text">{{ t("scanners.capture.trim.start", { time: formatTime(trimStart) }) }}</span>
           </label>
           <input
             type="range"
@@ -145,7 +126,7 @@
         </div>
         <div class="w-full max-w-md form-control">
           <label class="label py-1">
-            <span class="label-text">End: {{ formatTime(trimEnd) }}</span>
+            <span class="label-text">{{ t("scanners.capture.trim.end", { time: formatTime(trimEnd) }) }}</span>
           </label>
           <input
             type="range"
@@ -158,20 +139,20 @@
         </div>
         <div class="w-full max-w-md form-control">
           <label class="label py-1">
-            <span class="label-text">Sample rate</span>
+            <span class="label-text">{{ t("scanners.capture.trim.rate") }}</span>
           </label>
           <select class="select select-bordered select-sm" v-model.number="sampleFps">
-            <option :value="1">1 frame/sec (fastest, may miss quick clicks)</option>
-            <option :value="2">2 frames/sec</option>
-            <option :value="4">4 frames/sec (default)</option>
-            <option :value="8">8 frames/sec (thorough, slowest)</option>
+            <option :value="1">{{ t("scanners.capture.trim.rate1") }}</option>
+            <option :value="2">{{ t("scanners.capture.trim.rate2") }}</option>
+            <option :value="4">{{ t("scanners.capture.trim.rate4") }}</option>
+            <option :value="8">{{ t("scanners.capture.trim.rate8") }}</option>
           </select>
         </div>
 
         <div class="flex gap-2 justify-end w-full max-w-md">
-          <button class="btn" @click="scanner.cancelVideo()">Cancel</button>
+          <button class="btn" @click="scanner.cancelVideo()">{{ t("common.cancel") }}</button>
           <button class="btn btn-primary" @click="handleStartVideoScan">
-            Start scanning
+            {{ t("scanners.capture.trim.start2") }}
           </button>
         </div>
       </div>
@@ -199,35 +180,30 @@
           </div>
         </div>
         <div v-if="unsupportedAspect" class="alert alert-warning text-sm">
-          This capture's shape doesn't look like WuWa's Echo Management
-          screen (16:10 or 16:9, ultrawide isn't supported yet), so it isn't
-          being scanned — make sure you're sharing the game window.
+          {{ t("scanners.capture.live.unsupportedAspect") }}
         </div>
         <div v-else-if="layoutMismatch" class="alert alert-warning text-sm">
-          The scan boxes don't seem to line up with the Echo panel — the
-          last few echoes didn't read correctly. Make sure the Echo
-          Management screen is open, or turn on Debug mode to see where the
-          boxes land.
+          {{ t("scanners.capture.live.layoutMismatch") }}
         </div>
         <div class="stats shadow">
           <div class="stat place-items-center py-2 px-4">
-            <div class="stat-title text-xs">Scanned</div>
+            <div class="stat-title text-xs">{{ t("scanners.capture.live.scanned") }}</div>
             <div class="stat-value text-lg">{{ candidates.length }}</div>
           </div>
           <div class="stat place-items-center py-2 px-4">
-            <div class="stat-title text-xs">Duplicates</div>
+            <div class="stat-title text-xs">{{ t("scanners.capture.live.duplicates") }}</div>
             <div class="stat-value text-lg">{{ duplicateCount }}</div>
           </div>
           <div class="stat place-items-center py-2 px-4">
-            <div class="stat-title text-xs">Needs review</div>
+            <div class="stat-title text-xs">{{ t("scanners.capture.live.needsReview") }}</div>
             <div class="stat-value text-lg">{{ reviewNeededCount }}</div>
           </div>
           <div class="stat place-items-center py-2 px-4">
-            <div class="stat-title text-xs">Skipped</div>
+            <div class="stat-title text-xs">{{ t("scanners.capture.live.skipped") }}</div>
             <div class="stat-value text-lg">{{ skippedCount }}</div>
           </div>
           <div class="stat place-items-center py-2 px-4">
-            <div class="stat-title text-xs">Reading</div>
+            <div class="stat-title text-xs">{{ t("scanners.capture.live.reading") }}</div>
             <div class="stat-value text-lg">{{ pendingCount }}</div>
           </div>
         </div>
@@ -237,10 +213,10 @@
           :value="progress.current"
           :max="progress.total"></progress>
         <ul v-else class="steps steps-horizontal text-xs w-full max-w-md" data-test-scanner-rhythm>
-          <li class="step step-primary">Click an echo</li>
-          <li class="step step-primary">Wait ~2 seconds</li>
-          <li class="step step-primary">Click the next</li>
-          <li class="step">Stop when done</li>
+          <li class="step step-primary">{{ t("scanners.capture.live.step1") }}</li>
+          <li class="step step-primary">{{ t("scanners.capture.live.step2") }}</li>
+          <li class="step step-primary">{{ t("scanners.capture.live.step3") }}</li>
+          <li class="step">{{ t("scanners.capture.live.step4") }}</li>
         </ul>
         <p class="text-xs opacity-60 flex items-center gap-1">
           <svg
@@ -254,29 +230,24 @@
               stroke-width="2"
               d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"></path>
           </svg>
-          Processed on this device only — nothing is uploaded, and sharing
-          stops the moment you click Stop (or close this window).
+          {{ t("scanners.capture.live.local") }}
         </p>
-        <button class="btn" @click="scanner.stop()">Stop scanning</button>
+        <button class="btn" @click="scanner.stop()">{{ t("scanners.capture.live.stop") }}</button>
         <EchoScannerTimings v-if="scanner.debugMode.value" :timings="timings" />
       </div>
     </template>
 
     <template v-else-if="status === 'stopped' || status === 'stopping'">
       <h2 class="text-xl font-bold mb-2">
-        {{ capturedCount }} echo{{ capturedCount === 1 ? "" : "es" }}
-        captured
+        {{ t("scanners.capture.done.captured", { n: formatInt(capturedCount) }, capturedCount) }}
       </h2>
       <p v-if="status === 'stopping'" class="mb-4 flex items-center gap-2 text-sm">
         <span class="loading loading-spinner loading-sm"></span>
-        Capture stopped — still reading {{ pendingCount }} more
-        echo{{ pendingCount === 1 ? "" : "es" }}…
+        {{ t("scanners.capture.done.stillReading", { n: formatInt(pendingCount) }, pendingCount) }}
       </p>
       <EchoScannerTimings v-if="scanner.debugMode.value" :timings="timings" class="mb-4" />
       <p v-if="!capturedCount && status === 'stopped'" class="mb-4 opacity-80">
-        Nothing was captured. Try again and make sure the Echo detail panel
-        (right side of the Echo Management screen) is visible while you
-        click through echoes.
+        {{ t("scanners.capture.done.nothing") }}
       </p>
       <template v-else-if="capturedCount">
         <div role="tablist" class="tabs tabs-boxed tabs-sm mb-3 w-fit flex-wrap" data-test-scanner-filters>
@@ -297,7 +268,7 @@
           <div v-if="!resultItems.length" class="py-8 text-center text-sm opacity-80">
             <p class="mb-2">{{ emptyFilterMessage }}</p>
             <button type="button" class="btn btn-sm btn-ghost" @click="activeFilter = 'all'">
-              Show all {{ summary.total }}
+              {{ t("scanners.capture.done.showAll", { n: formatInt(summary.total) }) }}
             </button>
           </div>
           <div v-else class="grid grid-cols-1 lg:grid-cols-2 gap-3 items-start">
@@ -328,9 +299,7 @@
         </div>
       </template>
       <p v-if="candidates.length && inventoryOnly" class="text-xs opacity-70 mb-2">
-        "Edit" saves that echo to your inventory right away and opens its
-        editor in place, next to its in-game capture — the rest still wait
-        for the save button below.
+        {{ t("scanners.capture.done.editNote") }}
       </p>
       <div
         v-if="!inventoryOnly"
@@ -341,7 +310,7 @@
               type="checkbox"
               class="checkbox checkbox-sm"
               v-model="isSavingToInventory" />
-            <span class="label-text ml-2 font-bold">Save to Inventory?</span>
+            <span class="label-text ml-2 font-bold">{{ t("scanners.capture.done.saveToInventory") }}</span>
           </label>
         </div>
       </div>
@@ -350,24 +319,20 @@
         class="text-sm flex flex-wrap justify-end gap-x-4 gap-y-1 mb-2"
         data-test-scanner-save-summary>
         <li>
-          <strong>{{ summary.newCount }}</strong> new
-          echo{{ summary.newCount === 1 ? "" : "es" }} will be saved
+          <template v-for="(part, i) in countParts('newCount', summary.newCount)" :key="i"><strong v-if="part.slot">{{ formatInt(summary.newCount) }}</strong><template v-else>{{ part.text }}</template></template>
         </li>
         <li v-if="summary.inventoryCount" class="text-info">
-          <strong>{{ summary.inventoryCount }}</strong> already in your
-          inventory (you'll choose next)
+          <template v-for="(part, i) in countParts('inventoryCount', summary.inventoryCount)" :key="i"><strong v-if="part.slot">{{ formatInt(summary.inventoryCount) }}</strong><template v-else>{{ part.text }}</template></template>
         </li>
         <li v-if="summary.attentionCount - summary.unknownCount > 0" class="text-warning">
-          <strong>{{ summary.attentionCount - summary.unknownCount }}</strong>
-          still flagged (saved as shown)
+          <template v-for="(part, i) in countParts('flaggedCount', summary.attentionCount - summary.unknownCount)" :key="i"><strong v-if="part.slot">{{ formatInt(summary.attentionCount - summary.unknownCount) }}</strong><template v-else>{{ part.text }}</template></template>
         </li>
         <li v-if="summary.unknownCount" class="text-warning">
-          <strong>{{ summary.unknownCount }}</strong> unknown
-          echo{{ summary.unknownCount === 1 ? "" : "es" }} (saved without a name)
+          <template v-for="(part, i) in countParts('unknownCount', summary.unknownCount)" :key="i"><strong v-if="part.slot">{{ formatInt(summary.unknownCount) }}</strong><template v-else>{{ part.text }}</template></template>
         </li>
       </ul>
       <div class="flex gap-2 justify-end">
-        <button class="btn" :disabled="status === 'stopping'" @click="handleRetry">Scan again</button>
+        <button class="btn" :disabled="status === 'stopping'" @click="handleRetry">{{ t("scanners.scanAgain") }}</button>
         <button
           class="btn btn-primary"
           :disabled="!candidates.length || status === 'stopping'"
@@ -380,7 +345,7 @@
 
     <AppModal
       ref="captureModal"
-      :title="openCaptureCandidate ? `In-game capture #${openCaptureCandidate.captureIndex}` : ''"
+      :title="openCaptureCandidate ? t('scanners.result.captureTitle', { n: openCaptureCandidate.captureIndex }) : ''"
       box-class="max-w-xl"
       :sheet="false"
       @close="openCaptureCandidate = null">
@@ -388,12 +353,15 @@
         v-if="openCaptureCandidate"
         :src="openCaptureCandidate.panelPreviewUrl"
         class="w-full h-auto max-h-[80vh] object-contain rounded"
-        :alt="`In-game capture #${openCaptureCandidate.captureIndex}`" />
+        :alt="t('scanners.result.captureTitle', { n: openCaptureCandidate.captureIndex })" />
     </AppModal>
   </div>
 </template>
 
 <script setup lang="ts">
+import { formatInt } from "../i18n/formatNumber";
+import { messageParts } from "../i18n/ui/messageParts";
+import { useUiText } from "../i18n/ui";
 import { computed, nextTick, onBeforeUnmount, ref, watch } from "vue";
 import { useEchoScanner } from "../composables/useEchoScanner";
 import { mapParsedEchoes } from "../echoes/parsedEchoMapping";
@@ -416,6 +384,8 @@ import { useEchoInventory } from "../composables/useEchoInventory";
 import { useConfirm } from "../composables/useConfirm";
 import { useToast } from "../composables/useToast";
 import type { FrameSize, RegionFrac, ScanCandidate } from "../scanner/types";
+
+const { t } = useUiText();
 
 const props = withDefaults(defineProps<{ inventoryOnly?: boolean }>(), {
   inventoryOnly: false,
@@ -569,15 +539,20 @@ const { getEchoFlags, removeEchoFully } = useEchoInventory();
 const { confirm } = useConfirm();
 const { showToast } = useToast();
 
+/** A save-summary line split around its count, which the template shows in bold. */
+function countParts(key: string, n: number) {
+  return messageParts((values) => t(`scanners.capture.done.${key}`, values, n), ["n"]);
+}
+
 /** It's a real inventory echo by now, so this is a real delete — same guard and confirm as InventoryEchoesBrowser.vue's removeEcho. */
 async function handleDeleteSaved(echoId: string) {
   if (getEchoFlags(echoId).locked) {
-    showToast("This echo is locked and cannot be deleted.", "warning");
+    showToast(t("inventory.lockedNoDelete"), "warning");
     return;
   }
-  const confirmed = await confirm("Do you really want to delete this echo from your inventory?", {
-    title: "Delete echo",
-    confirmLabel: "Delete",
+  const confirmed = await confirm(t("scanners.result.deleteConfirm"), {
+    title: t("scanners.result.deleteTitle"),
+    confirmLabel: t("inventory.delete"),
     variant: "error",
   });
   if (!confirmed) return;
@@ -713,22 +688,22 @@ watch(status, (next, previous) => {
 });
 
 const filterTabs = computed(() => [
-  { key: "all" as const, label: "All", count: summary.value.total, badgeClass: "badge-ghost" },
+  { key: "all" as const, label: t("scanners.capture.filter.all"), count: summary.value.total, badgeClass: "badge-ghost" },
   {
     key: "attention" as const,
-    label: "Needs attention",
+    label: t("scanners.capture.filter.attention"),
     count: summary.value.attentionCount,
     badgeClass: summary.value.attentionCount ? "badge-warning" : "badge-ghost",
   },
   {
     key: "unknown" as const,
-    label: "Unknown echo",
+    label: t("echoes.duplicates.unknownEcho"),
     count: summary.value.unknownCount,
     badgeClass: summary.value.unknownCount ? "badge-warning" : "badge-ghost",
   },
   {
     key: "inventory" as const,
-    label: "Already in inventory",
+    label: t("scanners.result.inInventory"),
     count: summary.value.inventoryCount,
     badgeClass: summary.value.inventoryCount ? "badge-info" : "badge-ghost",
   },
@@ -772,13 +747,13 @@ const resultItems = computed(() => {
 const emptyFilterMessage = computed(() => {
   switch (activeFilter.value) {
     case "attention":
-      return "Nothing needs attention — every echo looks good.";
+      return t("scanners.capture.filter.attentionEmpty");
     case "unknown":
-      return "Every echo was recognized.";
+      return t("scanners.capture.filter.unknownEmpty");
     case "inventory":
-      return "None of these are in your inventory yet.";
+      return t("scanners.capture.filter.inventoryEmpty");
     default:
-      return "Nothing here.";
+      return t("scanners.capture.filter.allEmpty");
   }
 });
 
@@ -796,12 +771,12 @@ const willSaveToInventory = computed(() => props.inventoryOnly || isSavingToInve
 
 /** Says what the button will actually do: save straight away, or stop at the duplicate step first. */
 const continueLabel = computed(() => {
-  if (!willSaveToInventory.value) return "Continue";
+  if (!willSaveToInventory.value) return t("scanners.capture.done.continue");
   const { total, inventoryCount } = summary.value;
   if (inventoryCount > 0) {
-    return `Review ${inventoryCount} duplicate${inventoryCount === 1 ? "" : "s"} →`;
+    return t("scanners.capture.done.reviewDuplicates", { n: formatInt(inventoryCount) }, inventoryCount);
   }
-  return `Save ${total} echo${total === 1 ? "" : "es"}`;
+  return t("scanners.capture.done.save", { n: formatInt(total) }, total);
 });
 
 function handleContinue() {

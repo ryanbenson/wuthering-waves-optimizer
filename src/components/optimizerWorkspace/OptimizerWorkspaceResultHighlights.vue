@@ -8,7 +8,7 @@
       <div class="font-mono font-bold text-sm mt-0.5">{{ tile.display }}</div>
       <div class="font-mono text-xs font-bold" data-test-stat-delta-total>
         <AppDeltaPercent :value="tile.diffPercent" />
-        <span class="ml-1 font-sans text-[.6rem] font-semibold text-base-content/60">total</span>
+        <span class="ml-1 font-sans text-[.6rem] font-semibold text-base-content/60">{{ t("optimizer.delta.total") }}</span>
       </div>
       <div
         v-if="tile.parts.length"
@@ -19,7 +19,7 @@
           :key="part.label"
           class="font-mono text-[.7rem] font-semibold whitespace-nowrap"
           data-test-stat-delta-part>
-          <span class="font-sans text-[.6rem] text-base-content/60">{{ part.label }}</span>
+          <span class="font-sans text-[.6rem] text-base-content/60">{{ statDeltaPartText(part) }}</span>
           <span class="ml-1" :class="deltaToneTextClass(part.delta.tone)" :data-delta-tone="part.delta.tone">{{
             part.delta.text
           }}</span>
@@ -30,15 +30,19 @@
 </template>
 
 <script setup lang="ts">
+import { statDeltaPartText, statDisplayName } from "../../i18n/ui/labels";
+import { formatInt, formatNumber, formatPercent } from "../../i18n/formatNumber";
+import { useUiText } from "../../i18n/ui";
 // The best loadout's six headline stats. Under each value: the total's change
 // vs the current build (as before), then the stat's own change — points for
 // Crit Rate/Crit DMG/Energy Regen, %-stat and flat-stat for HP/ATK/DEF
 // (issue #746, utils/statDeltas.ts).
 import AppDeltaPercent from "../AppDeltaPercent.vue";
 import { computed } from "vue";
-import { displayPercentage, displayInt } from "../../utils/numbers";
 import { deltaToneTextClass } from "../../utils/signedDelta";
 import { getStatDeltas, type CurrentStatParts } from "../../utils/statDeltas";
+
+const { t } = useUiText();
 
 defineOptions({ name: "OptimizerWorkspaceResultHighlights" });
 
@@ -59,7 +63,9 @@ const props = defineProps<{
 // Row 1: HP, ATK, DEF — row 2: Crit Rate, Crit DMG, Energy Regen.
 const tiles = computed(() => {
   const final = props.finalStats;
-  const deltas = getStatDeltas(final, {
+  const deltas = getStatDeltas(
+    final,
+    {
     ...(props.currentStatParts ?? {}),
     totalHp: props.totalHp,
     totalAtk: props.totalAtk,
@@ -67,31 +73,33 @@ const tiles = computed(() => {
     totalCritRate: props.totalCritRate,
     totalCritDMG: props.totalCritDmg,
     energyRegen: props.energyRegen,
-  });
+    },
+    formatNumber,
+  );
 
   return [
-    { key: "hp", label: "HP", icon: `${ICON_BASE}/hp.png`, display: displayInt(final.totalHp ?? 0), delta: deltas.hp },
-    { key: "atk", label: "ATK", icon: `${ICON_BASE}/atk.png`, display: displayInt(final.totalAtk ?? 0), delta: deltas.atk },
-    { key: "def", label: "DEF", icon: `${ICON_BASE}/def.png`, display: displayInt(final.totalDef ?? 0), delta: deltas.def },
+    { key: "hp", label: statDisplayName("HP"), icon: `${ICON_BASE}/hp.png`, display: formatInt(final.totalHp ?? 0), delta: deltas.hp },
+    { key: "atk", label: statDisplayName("ATK"), icon: `${ICON_BASE}/atk.png`, display: formatInt(final.totalAtk ?? 0), delta: deltas.atk },
+    { key: "def", label: statDisplayName("DEF"), icon: `${ICON_BASE}/def.png`, display: formatInt(final.totalDef ?? 0), delta: deltas.def },
     {
       key: "critRate",
-      label: "Crit Rate",
+      label: statDisplayName("Crit Rate"),
       icon: `${ICON_BASE}/critrate.png`,
-      display: displayPercentage((final.totalCritRate ?? 0) * 100),
+      display: formatPercent((final.totalCritRate ?? 0) * 100),
       delta: deltas.critRate,
     },
     {
       key: "critDmg",
-      label: "Crit DMG",
+      label: statDisplayName("Crit DMG"),
       icon: `${ICON_BASE}/critdamage.png`,
-      display: displayPercentage((final.totalCritDMG ?? 0) * 100),
+      display: formatPercent((final.totalCritDMG ?? 0) * 100),
       delta: deltas.critDmg,
     },
     {
       key: "energyRegen",
-      label: "Energy Regen",
+      label: statDisplayName("Energy Regen"),
       icon: `${ICON_BASE}/energyregen.png`,
-      display: displayPercentage((final.energyRegen ?? 0) * 100),
+      display: formatPercent((final.energyRegen ?? 0) * 100),
       delta: deltas.energyRegen,
     },
   ].map((tile) => ({ ...tile, diffPercent: tile.delta.totalPercent, parts: tile.delta.parts }));

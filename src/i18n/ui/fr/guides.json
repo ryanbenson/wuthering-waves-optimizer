@@ -1,0 +1,48 @@
+{
+  "lead": "{title}.",
+  "hub": {
+    "title": "Guides",
+    "searchLabel": "Chercher dans tous les guides",
+    "searchPlaceholder": "Essaie « Wavescan » ou « stats minimales »",
+    "noResults": "Aucun guide ne correspond à « {query} ». Essaie un autre mot, ou {discord}.",
+    "askDiscord": "demande sur le Discord",
+    "startTitle": "Nouveau ici ? Commence par ces trois"
+  },
+  "article": {
+    "back": "← Retour aux guides",
+    "notFoundTitle": "Nous n'avons pas trouvé ce guide",
+    "notFound": "Il a peut-être été déplacé. {link}.",
+    "seeAll": "Voir tous les guides"
+  },
+  "drawer": {
+    "close": "Fermer le guide",
+    "full": "Ouvrir le guide complet",
+    "all": "Tous les guides"
+  },
+  "optimizer": {
+    "title": "Guide de l'optimiseur",
+    "intro": "Un petit guide pour comprendre comment fonctionne l'optimiseur et en tirer le meilleur !",
+    "importantLabel": "À savoir :",
+    "inventory": "L'optimiseur travaille à partir de ton inventaire d'échos. Il faut donc importer tes échos pour qu'il fonctionne.",
+    "classicBonuses": "Si les bonus d'ensemble ou d'écho principal ne sont pas activés sur ton écran Échos, l'optimiseur ne les active pas pour toi. Active-les, sinon la combinaison peut différer de ce qu'affiche le panneau de droite une fois équipée.",
+    "classicSoon": "Ce sera bientôt pris en charge.",
+    "slow": "Plus d'ensembles d'échos et d'échos principaux, c'est beaucoup plus de combinaisons à vérifier. {slow}, essaie de réduire le nombre de combinaisons à traiter, par exemple en choisissant moins d'ensembles.",
+    "slowStrong": "Si une recherche est lente",
+    "howLabel": "Le fonctionnement est simple :",
+    "stepCharacter": "Tu configures ton personnage comme d'habitude : circuit, arme, buffs, buffs d'équipe, etc.",
+    "stepSettings": "Tu configures l'optimiseur : choisis les ensembles d'échos, les échos principaux et ta cible.",
+    "minimum": "Si tu veux, fixe des {minimum}. Chaque combinaison obtenue doit atteindre ou dépasser {all} les valeurs que tu ajoutes (par exemple, Recharge résonante 120 et ATQ 2500). Ignore cette étape si tu n'as besoin d'aucun plancher.",
+    "minimumStrong": "stats minimales",
+    "minimumAll": "toutes",
+    "run": "Clique sur {button} : il parcourt tous les échos de ton inventaire qui correspondent à tes critères, trouve toutes les combinaisons possibles, puis détermine les meilleures pour ta cible.",
+    "optimizeClassic": "Optimiser",
+    "stepResults": "Tu obtiens les 5 meilleures combinaisons, que tu peux examiner avant d'équiper celle que tu veux.",
+    "example": "Exemple :",
+    "imageSetup": "Configuration de l'optimiseur",
+    "imageResults": "Résultats de l'optimisation",
+    "fillingTitle": "Remplir ton inventaire",
+    "filling": "Pas besoin de saisir tes échos. Vois les {scanners} pour les quatre façons de les importer depuis le jeu, ou ajoute des échos à la main depuis ton inventaire.",
+    "scannersLink": "scanners",
+    "fullGuide": "Lire le guide complet avec des images à jour"
+  }
+}

@@ -4,15 +4,15 @@
       v-if="classic"
       class="select select-bordered select-sm w-full max-w-xs"
       :value="selected"
-      aria-label="Defense Level"
+      :aria-label="t('enemy.defenseLevel.title')"
       data-test-enemy-defense-level-select
       @change="choose(($event.target as HTMLSelectElement).value)">
       <option v-for="option in DEFENSE_LEVEL_OPTIONS" :key="option.level" :value="String(option.level)">
         {{ option.level }} ({{ option.baseDef }})
       </option>
-      <option value="custom">Custom</option>
+      <option value="custom">{{ t("enemy.defenseLevel.custom") }}</option>
     </select>
-    <div v-else class="join w-full" role="group" aria-label="Defense Level">
+    <div v-else class="join w-full" role="group" :aria-label="t('enemy.defenseLevel.title')">
       <button
         v-for="option in DEFENSE_LEVEL_OPTIONS"
         :key="option.level"
@@ -31,12 +31,12 @@
         :aria-pressed="selected === 'custom'"
         data-test-enemy-defense-level-option="custom"
         @click="choose('custom')">
-        Custom
+        {{ t("enemy.defenseLevel.custom") }}
       </button>
     </div>
 
     <label v-if="selected === 'custom'" class="flex items-center gap-2 mt-2 text-xs">
-      Base DEF
+      {{ t("enemy.defenseLevel.baseDef") }}
       <input
         type="number"
         min="0"
@@ -48,9 +48,10 @@
     </label>
 
     <p class="text-xs opacity-60 mt-2">
-      Enemy DEF
-      <span class="font-mono font-bold" data-test-enemy-defense-value>{{ enemyDef }}</span>.
-      The game shows the Defense Level by the enemy's HP bar. Most enemies are 2.
+      <template v-for="(part, i) in noteParts" :key="i">
+        <span v-if="part.slot === 'def'" class="font-mono font-bold" data-test-enemy-defense-value>{{ formatPlain(enemyDef) }}</span>
+        <template v-else>{{ part.text }}</template>
+      </template>
     </p>
   </div>
 </template>
@@ -63,6 +64,9 @@
 import { computed, ref } from "vue";
 import { getEnemyDefense } from "@wutheringtools/formulas";
 import { DEFENSE_LEVEL_OPTIONS } from "../enemies/defenseLevel";
+import { formatPlain } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
+import { messageParts } from "../i18n/ui/messageParts";
 
 const props = defineProps<{
   /** Base DEF, before level scaling. */
@@ -70,6 +74,9 @@ const props = defineProps<{
   enemyLevel: number;
   classic?: boolean;
 }>();
+
+const { t } = useUiText();
+const noteParts = computed(() => messageParts((values) => t("enemy.defenseLevel.note", values), ["def"]));
 
 const emit = defineEmits<{ "update:modelValue": [baseDef: number] }>();
 

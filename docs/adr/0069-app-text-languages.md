@@ -24,6 +24,8 @@ The text needs translating into seven languages, and someone has to keep it up t
 7. **Kept English:** the build assistant (its replies come from the model in English), the changelog, page titles and meta descriptions, and product names (Discord, GitHub, Wavescan).
 8. **The Languages lab is removed once every area is converted** (templates and scripts). The guides are translated after that.
 
+   **Done 2026-12-18:** removed (#784). Point 2's "English while the Languages lab is off" no longer applies: the chosen language is always used. The guides followed the same day, in per-language files under `src/i18n/guides/` that mirror the English guides by position, with the English screenshots kept (see `docs/src-i18n.md`, Guides).
+
 ## Consequences
 
 - Pros: the standard library, with plurals, placeholders and fallback built in. Each language costs a set of small lazy chunks (a few kB each). Game terms match the game. Converting area by area keeps PRs small, and the guard test stops an area from slipping back.

@@ -121,6 +121,7 @@ export type OptimizerEmptyReason =
   | "filtered"
   | "none-found";
 
+/** In English; screens show the `optimizer.empty.<reason>` message in the language showing. */
 export const OPTIMIZER_EMPTY_REASON_MESSAGES: Record<
   OptimizerEmptyReason,
   string

@@ -6,36 +6,36 @@
     <div class="flex flex-wrap items-center gap-1">
       <span
         class="badge badge-sm badge-ghost font-mono"
-        v-tooltip="'Capture order: the order you clicked through echoes in this scan'">
+        v-tooltip="t('scanners.result.captureOrder')">
         #{{ candidate.captureIndex }}
       </span>
       <span v-if="!candidate.slot.echo" class="badge badge-sm badge-warning">
-        Unknown echo
+        {{ t("echoes.duplicates.unknownEcho") }}
       </span>
       <template v-else-if="attention">
         <span v-if="candidate.confidence.name === 'low'" class="badge badge-sm badge-warning">
-          Check name
+          {{ t("scanners.result.checkName") }}
         </span>
         <span v-if="candidate.confidence.cost === 'low'" class="badge badge-sm badge-warning">
-          Check cost
+          {{ t("scanners.result.checkCost") }}
         </span>
         <span v-if="candidate.confidence.set === 'low'" class="badge badge-sm badge-warning">
-          Check set
+          {{ t("scanners.result.checkSet") }}
         </span>
         <span v-if="candidate.confidence.mainStat === 'low'" class="badge badge-sm badge-warning">
-          Check main stat
+          {{ t("scanners.result.checkMainStat") }}
         </span>
         <span
           v-if="candidate.confidence.substats.some((c) => c === 'low')"
           class="badge badge-sm badge-warning">
-          Check substats
+          {{ t("scanners.result.checkSubstats") }}
         </span>
       </template>
       <span v-if="reviewed" class="badge badge-sm badge-success badge-outline">
-        Looks right
+        {{ t("scanners.result.looksRight") }}
       </span>
       <span v-if="inInventory" class="badge badge-sm badge-info badge-outline">
-        Already in inventory
+        {{ t("scanners.result.inInventory") }}
       </span>
       <div class="ml-auto flex gap-1">
         <button
@@ -44,7 +44,7 @@
           class="btn btn-xs"
           :class="reviewed ? 'btn-ghost' : 'btn-success btn-outline'"
           @click="emit('toggle-reviewed')">
-          {{ reviewed ? "Undo" : "Looks right" }}
+          {{ reviewed ? t("scanners.result.undo") : t("scanners.result.looksRight") }}
         </button>
         <button
           v-if="candidate.panelPreviewUrl"
@@ -52,7 +52,7 @@
           class="btn btn-xs btn-ghost"
           :aria-expanded="showCapture"
           @click="showCapture = !showCapture">
-          {{ showCapture ? "Hide" : "Show" }} in-game capture
+          {{ showCapture ? t("scanners.result.hideCapture") : t("scanners.result.showCapture") }}
         </button>
       </div>
     </div>
@@ -63,8 +63,8 @@
           v-bind="tileProps"
           hide-inventory-actions
           :hide-edit="!inventoryOnly"
-          delete-label="Remove"
-          delete-tooltip="Remove this from the scan results (it won't be saved)"
+          :delete-label="t('scanners.result.remove')"
+          :delete-tooltip="t('scanners.result.removeTip')"
           @edit="emit('edit')"
           @delete="emit('remove')" />
       </div>
@@ -72,17 +72,17 @@
         v-if="showCapture && candidate.panelPreviewUrl"
         type="button"
         class="shrink-0 cursor-zoom-in"
-        v-tooltip="'Open full size'"
+        v-tooltip="t('scanners.result.fullSize')"
         @click="emit('open-capture')">
         <img
           :src="candidate.panelPreviewUrl"
           class="max-h-[280px] w-auto object-contain rounded border border-base-300"
-          :alt="`In-game capture #${candidate.captureIndex}`" />
+          :alt="t('scanners.result.captureTitle', { n: candidate.captureIndex })" />
       </button>
     </div>
 
     <details v-if="attention" class="text-xs opacity-70">
-      <summary class="cursor-pointer">Show what OCR actually read</summary>
+      <summary class="cursor-pointer">{{ t("scanners.result.ocrText") }}</summary>
       <pre class="whitespace-pre-wrap bg-base-200 rounded p-2 mt-1">{{
         candidate.rawHeaderText
       }}
@@ -90,69 +90,12 @@
 {{ candidate.rawStatsText }}</pre>
     </details>
 
-    <details v-if="candidate.debugCrops?.length" class="text-xs opacity-70" open>
-      <summary class="cursor-pointer">Debug: what each region actually captured</summary>
-      <p v-if="candidate.substatSource !== 'columns'" class="badge badge-xs badge-info mt-2">
-        Label/value columns came up short — used the
-        {{ candidate.substatSource === "rows" ? "per-row" : "substat-block" }} fallback pass instead
-      </p>
-
-      <div v-if="candidate.debugFullFrame" class="relative inline-block mt-2 max-w-full">
-        <img
-          :src="candidate.debugFullFrame"
-          class="block max-w-full border border-base-300"
-          alt="Full frame with ROI boxes"
-          @load="onDebugFrameLoad" />
-        <div class="absolute inset-0 pointer-events-none">
-          <div
-            v-if="candidate.debugContentRect"
-            class="absolute border border-info"
-            :style="contentPercentStyle(candidate.debugContentRect)"></div>
-          <div
-            v-for="r in DEBUG_REGIONS"
-            :key="r.key"
-            class="absolute border border-dashed border-warning"
-            :style="regionPercentStyle(r.region, debugFrame, candidate.debugContentRect)">
-            <span class="absolute -top-3.5 left-0 text-[9px] leading-none bg-warning text-warning-content px-0.5 rounded-sm whitespace-nowrap">
-              {{ r.label }}
-            </span>
-          </div>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-2 p-2 bg-base-200 rounded">
-        <div v-for="crop in candidate.debugCrops" :key="crop.key" class="flex flex-col gap-1">
-          <span class="font-semibold">{{ crop.label }}</span>
-          <!--
-            For setIcon specifically, show the matched reference icon
-            right next to the captured crop — a direct side-by-side,
-            not just a "Matched: <name>" label, so a bad match (or a
-            still-off scale/crop) is visible at a glance instead of
-            requiring a separate lookup of what that set's icon even
-            looks like.
-          -->
-          <div v-if="crop.key === 'setIcon'" class="flex gap-1 items-start">
-            <div class="flex flex-col gap-1 items-center">
-              <img :src="crop.dataUrl" class="border border-base-300 bg-base-100 max-w-full" :alt="crop.label" />
-              <span class="text-[9px] opacity-60">captured</span>
-            </div>
-            <div v-if="candidate.slot.set && echoSetImageMap[candidate.slot.set]" class="flex flex-col gap-1 items-center">
-              <img
-                :src="echoSetImageMap[candidate.slot.set]"
-                class="border border-base-300 bg-base-100 max-w-full"
-                :alt="`Reference: ${candidate.slot.set}`" />
-              <span class="text-[9px] opacity-60">reference</span>
-            </div>
-          </div>
-          <img v-else :src="crop.dataUrl" class="border border-base-300 bg-base-100 max-w-full" :alt="crop.label" />
-          <span class="opacity-70 break-words">{{ crop.text || "(empty)" }}</span>
-        </div>
-      </div>
-    </details>
+    <EchoScannerResultDebug v-if="candidate.debugCrops?.length" :candidate="candidate" />
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 /**
  * One scanned echo in EchoScannerCapture.vue's results grid: capture
  * number, review flags, the normal InventoryEchoTile, and the in-game
@@ -162,10 +105,11 @@
 import { computed, ref } from "vue";
 import InventoryEchoTile from "./InventoryEchoTile.vue";
 import { mapParsedEchoes } from "../echoes/parsedEchoMapping";
-import { echoSetImageMap } from "../echoes/stats";
-import { DEBUG_REGIONS, contentPercentStyle, regionPercentStyle } from "../scanner/layout";
 import { hasLowConfidence } from "../scanner/review";
-import type { FrameSize, ScanCandidate } from "../scanner/types";
+import type { ScanCandidate } from "../scanner/types";
+import EchoScannerResultDebug from "./EchoScannerResultDebug.vue";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   candidate: ScanCandidate;
@@ -185,13 +129,6 @@ const emit = defineEmits<{
 
 // Open by default on flagged echoes — those are the ones worth comparing.
 const showCapture = ref(props.attention);
-
-/** The debug full-frame snapshot's size (it keeps the capture's aspect), so the ROI boxes map onto any supported aspect — see layout.ts's regionForFrame. */
-const debugFrame = ref<FrameSize>({ width: 16, height: 10 });
-function onDebugFrameLoad(event: Event) {
-  const img = event.target as HTMLImageElement;
-  if (img.naturalWidth && img.naturalHeight) debugFrame.value = { width: img.naturalWidth, height: img.naturalHeight };
-}
 
 // Same shape as InventoryEchoesBrowser.vue's local echoCardBinder — feeds
 // the same InventoryEchoTile.vue used everywhere else echoes are shown, so

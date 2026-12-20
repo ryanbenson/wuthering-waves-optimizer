@@ -2,10 +2,10 @@
   <Nav cur-page="convene" :disable-mobile-nav="true"></Nav>
   <div class="page-convene w-full px-4 py-6 md:px-6 lg:px-10 text-base-content">
     <header v-if="isV3" class="mb-8 max-w-4xl flex flex-col gap-3" data-test-convene-intro>
-      <h1 class="text-2xl md:text-3xl font-semibold">Convene odds</h1>
+      <h1 class="text-2xl md:text-3xl font-semibold">{{ t("convene.title") }}</h1>
       <p class="text-base-content/80 text-sm md:text-base">
-        Estimate the chance of pulling enough promotional 5★ copies with your Astrite, Lunite
-        (1:1 with Astrite in the shop), and wishes. The pity curve comes from player data, not Kuro's server code.
+        {{ t("convene.intro") }}
+
       </p>
       <div>
         <button
@@ -13,34 +13,27 @@
           class="btn btn-sm btn-outline"
           data-test-convene-method
           @click="openGuide('convene-odds', 'convene')">
-          How the odds are worked out
+          {{ t("convene.howOdds") }}
+
         </button>
       </div>
     </header>
     <header v-else class="mb-8 max-w-4xl">
-      <h1 class="text-2xl md:text-3xl font-semibold mb-2">Convene odds</h1>
+      <h1 class="text-2xl md:text-3xl font-semibold mb-2">{{ t("convene.title") }}</h1>
       <p class="text-base-content/80 text-sm md:text-base space-y-3">
         <span class="block">
-          Estimate the chance of pulling enough promotional 5★ copies with your Astrite, Lunite
-          (1:1 with Astrite in the shop), and wishes.
+          {{ t("convene.classic.intro") }}
         </span>
         <span class="block">
-          <strong class="text-base-content">Character</strong>
-          (featured resonator): 50/50 on the rate-up 5★, with the next 5★ guaranteed rate-up if you
-          miss. The 5★ pity curve below comes from a large-sample analysis of player convenes (not
-          Kuro’s server code): ~1.848% of pulls are 5★ (~54.1 pulls expected to any 5★), ~81.15
-          pulls expected to a featured 5★; published banner rates are ~1.8% for 5★ and ~12% for 4★.
+          <strong class="text-base-content">{{ t("convene.character") }}</strong>
+          {{ t("convene.classic.character") }}
         </span>
         <span class="block">
-          <strong class="text-base-content">Weapon</strong>
-          (featured weapon): same 5★ curve as other non-beginner banners; every 5★ is the
-          promotional weapon (100%). Featured 4★ weapon rules are not modeled here.
+          <strong class="text-base-content">{{ t("convene.weapon") }}</strong>
+          {{ t("convene.classic.weapon") }}
         </span>
         <span class="block text-xs opacity-70">
-          5★ curve: 0.8% flat pulls 1–65; +4% per pull 66–70; +8% per pull 71–75; +10% per pull
-          76–78; 100% on pull 79 (counting from the last 5★). The 4★ floor after nine consecutive
-          3★ pulls (counter resets on any 4★ or 5★) is omitted: 5★ is resolved first, so it does not
-          change how many 5★s you get.
+          {{ t("convene.classic.curve") }}
         </span>
       </p>
     </header>
@@ -49,9 +42,9 @@
       class="convene-layout grid gap-6 lg:gap-8 grid-cols-1 lg:grid-cols-[1fr_min(34rem,44vw)] xl:grid-cols-[1fr_min(36rem,38vw)] 2xl:grid-cols-[1fr_40rem] items-start">
       <div class="card bg-base-200 shadow-lg min-w-0">
         <div class="card-body gap-4">
-          <h2 class="card-title text-lg">Your resources</h2>
+          <h2 class="card-title text-lg">{{ t("convene.resources") }}</h2>
           <label class="form-control w-full">
-            <span class="label-text">Astrite</span>
+            <span class="label-text">{{ t("convene.astrite") }}</span>
             <input
               v-model.number="astrite"
               type="number"
@@ -61,7 +54,7 @@
               data-test-convene-astrite />
           </label>
           <label class="form-control w-full">
-            <span class="label-text">Lunite (same value as Astrite for wishes)</span>
+            <span class="label-text">{{ t("convene.lunite") }}</span>
             <input
               v-model.number="lunite"
               type="number"
@@ -71,7 +64,7 @@
               data-test-convene-lunite />
           </label>
           <label class="form-control w-full">
-            <span class="label-text">Wishes (in addition to Astrite + Lunite)</span>
+            <span class="label-text">{{ t("convene.wishes") }}</span>
             <input
               v-model.number="extraWishes"
               type="number"
@@ -80,14 +73,18 @@
               data-test-convene-wishes />
           </label>
 
-          <div class="divider my-0">Days until you pull</div>
+          <div class="divider my-0">{{ t("convene.daysDivider") }}</div>
           <p class="text-xs opacity-70">
-            Daily dailies grant {{ DAILY_ASTRITE_BASE }} Astrite; the Lunite subscription adds
-            {{ DAILY_ASTRITE_SUBSCRIPTION_EXTRA }} Astrite/day on top of that ({{ dailyAstriteIfSubscribed }}/day
-            total).
+            {{
+              t("convene.dailiesNote", {
+                base: DAILY_ASTRITE_BASE,
+                extra: DAILY_ASTRITE_SUBSCRIPTION_EXTRA,
+                total: dailyAstriteIfSubscribed,
+              })
+            }}
           </p>
           <label class="form-control w-full">
-            <span class="label-text">Days until you wish on this banner</span>
+            <span class="label-text">{{ t("convene.daysUntil") }}</span>
             <input
               v-model.number="daysUntilPull"
               type="number"
@@ -98,17 +95,18 @@
           </label>
           <label class="label cursor-pointer justify-start gap-3">
             <input v-model="dailiesLuniteSubscription" type="checkbox" class="checkbox" />
-            <span class="label-text">Lunite subscription on dailies (+{{ DAILY_ASTRITE_SUBSCRIPTION_EXTRA }} Astrite/day)</span>
+            <span class="label-text">{{ t("convene.subscription", { extra: DAILY_ASTRITE_SUBSCRIPTION_EXTRA }) }}</span>
           </label>
 
-          <div class="divider my-0">Weekly &amp; monthly Astrite</div>
+          <div class="divider my-0">{{ t("convene.weeklyDivider") }}</div>
           <p class="text-xs opacity-70">
-            How many times you expect to clear this content before you pull (e.g. weeks or resets
-            left on the banner). Reward amounts are fixed per run/period.
+            {{ t("convene.weeklyNote") }}
+
           </p>
           <label class="form-control w-full">
             <span class="label-text text-xs">
-              Fantasies of the Thousand Gateways ({{ ASTRITE_FANTASIES_THOUSAND_GATEWAYS }} Astrite each)
+              {{ t("convene.fantasies", { n: ASTRITE_FANTASIES_THOUSAND_GATEWAYS }) }}
+
             </span>
             <input
               v-model.number="runsFantasiesThousandGateways"
@@ -120,7 +118,8 @@
           </label>
           <label class="form-control w-full">
             <span class="label-text text-xs">
-              Tower of Adversity ({{ ASTRITE_TOWER_OF_ADVERSITY }} Astrite each)
+              {{ t("convene.tower", { n: ASTRITE_TOWER_OF_ADVERSITY }) }}
+
             </span>
             <input
               v-model.number="runsTowerOfAdversity"
@@ -132,7 +131,8 @@
           </label>
           <label class="form-control w-full">
             <span class="label-text text-xs">
-              Whimpering Wastes ({{ ASTRITE_WHIMPERING_WASTES }} Astrite each)
+              {{ t("convene.wastes", { n: ASTRITE_WHIMPERING_WASTES }) }}
+
             </span>
             <input
               v-model.number="runsWhimperingWastes"
@@ -143,10 +143,10 @@
               data-test-convene-runs-wastes />
           </label>
 
-          <div class="divider my-0">Events &amp; other Astrite</div>
+          <div class="divider my-0">{{ t("convene.eventsDivider") }}</div>
           <p class="text-xs opacity-70">
-            Add any in-game events, mail, codes, or other Astrite you expect before you wish. Name
-            is free-form; amount is added to your Astrite pool.
+            {{ t("convene.eventsNote") }}
+
           </p>
           <div class="flex flex-col gap-2">
             <div
@@ -154,16 +154,16 @@
               :key="ev.id"
               class="flex flex-col sm:flex-row gap-2 items-stretch sm:items-end p-3 rounded-lg bg-base-300/50">
               <label class="form-control flex-1 min-w-0">
-                <span class="label-text text-xs">Event / source</span>
+                <span class="label-text text-xs">{{ t("convene.eventSource") }}</span>
                 <input
                   v-model="ev.name"
                   type="text"
                   class="input input-bordered input-sm w-full"
-                  placeholder="e.g. Version livestream codes"
+                  :placeholder="t('convene.eventPlaceholder')"
                   data-test-convene-event-name />
               </label>
               <label class="form-control w-full sm:w-36 shrink-0">
-                <span class="label-text text-xs">Astrite</span>
+                <span class="label-text text-xs">{{ t("convene.astrite") }}</span>
                 <input
                   v-model.number="ev.astrite"
                   type="number"
@@ -176,20 +176,21 @@
                 type="button"
                 class="btn btn-ghost btn-sm text-error sm:self-end shrink-0"
                 @click="removeEventAstriteRow(evIdx)">
-                Remove
+                {{ t("convene.remove") }}
               </button>
             </div>
             <button type="button" class="btn btn-outline btn-sm w-fit" @click="addEventAstriteRow">
-              Add event row
+              {{ t("convene.addEvent") }}
+
             </button>
           </div>
 
-          <div class="divider my-0">Planned Lunite top-ups</div>
+          <div class="divider my-0">{{ t("convene.topUpsDivider") }}</div>
           <p class="text-xs opacity-70">
-            Add one row per bundle line. “Initial top-up” applies only to the
-            <em>first</em> purchase in that row; further copies in the same row use normal totals.
-            If you already used a tier’s bonus, leave the box unchecked (or use another row without
-            bonus). Same tier can appear on multiple rows (e.g. 1× with bonus, 2× without).
+            <template v-for="(part, i) in topUpsNoteParts" :key="i">
+              <em v-if="part.slot === 'first'">{{ t("convene.topUpsNoteFirst") }}</em>
+              <template v-else>{{ part.text }}</template>
+            </template>
           </p>
           <div class="flex flex-col gap-3">
             <div
@@ -198,15 +199,15 @@
               class="flex flex-col gap-3 p-3 rounded-lg bg-base-300/50">
               <div class="flex flex-col sm:flex-row gap-2 items-stretch sm:items-end">
                 <label class="form-control flex-1 min-w-0">
-                  <span class="label-text text-xs">Bundle</span>
+                  <span class="label-text text-xs">{{ t("convene.bundle") }}</span>
                   <AppRichSelect
                     v-model="row.tierIndex"
                     :options="tierSelectOptions"
-                    aria-label="Lunite top-up bundle"
+                    :aria-label="t('convene.bundleAria')"
                     class="w-full" />
                 </label>
                 <label class="form-control w-full sm:w-28 shrink-0">
-                  <span class="label-text text-xs">Qty</span>
+                  <span class="label-text text-xs">{{ t("convene.qty") }}</span>
                   <input
                     v-model.number="row.quantity"
                     type="number"
@@ -218,103 +219,100 @@
                   type="button"
                   class="btn btn-ghost btn-sm text-error sm:self-end shrink-0"
                   @click="removeTopUpLine(idx)">
-                  Remove
-                </button>
+                  {{ t("convene.remove") }}
+              </button>
               </div>
               <label class="label cursor-pointer justify-start gap-3 py-0 min-h-0">
                 <input v-model="row.firstPurchaseBonus" type="checkbox" class="checkbox checkbox-sm mt-0.5 shrink-0" />
                 <span class="label-text text-xs leading-snug whitespace-normal text-left">
-                  First purchase in row uses initial top-up bonus
+                  {{ t("convene.firstBonus") }}
+
                 </span>
               </label>
             </div>
             <button type="button" class="btn btn-outline btn-sm w-fit" @click="addTopUpLine">
-              Add top-up row
+              {{ t("convene.addTopUp") }}
+
             </button>
           </div>
           <p v-if="topUpLines.length > 0" class="text-xs opacity-80">
-            Top-ups: <strong>{{ luniteFromTopUps }}</strong> Lunite,
-            <strong>${{ topUpUsdTotal.toFixed(2) }}</strong> USD
+            <template v-for="(part, i) in topUpParts" :key="i">
+              <strong v-if="part.slot === 'lunite'">{{ plainNumber(luniteFromTopUps) }}</strong>
+              <strong v-else-if="part.slot === 'usd'">${{ topUpUsdTotal.toFixed(2) }}</strong>
+              <template v-else>{{ part.text }}</template>
+            </template>
           </p>
 
           <p class="text-sm opacity-80">
-            Total wishes:
-            <strong>{{ totalWishes }}</strong>
+            {{ t("convene.totalWishes") }}
+            <strong>{{ plainNumber(totalWishes) }}</strong>
             <br />
             <span class="text-xs">
-              Astrite for wishes: <strong>{{ totalAstriteForWishes }}</strong>
-              ({{ astriteOnHand }} on hand + {{ astriteFromDailies }} from dailies over
-              {{ daysUntilPullRounded }} day{{ daysUntilPullRounded === 1 ? "" : "s" }} at
-              {{ dailyAstriteRate }}/day<template v-if="astriteFromStaticContent > 0">
-                + {{ astriteFromStaticContent }} from Tower / Gateways / Wastes</template><template v-if="astriteFromCustomEvents > 0">
-                + {{ astriteFromCustomEvents }} from events</template>)
+              {{ t("convene.astriteFor") }} <strong>{{ plainNumber(totalAstriteForWishes) }}</strong>
+              {{ astriteBreakdown }}
               <br />
-              Lunite for wishes: <strong>{{ totalLuniteForWishes }}</strong>
-              ({{ luniteOnHand }} on hand + {{ luniteFromTopUps }} from top-ups)
+              {{ t("convene.luniteFor") }} <strong>{{ plainNumber(totalLuniteForWishes) }}</strong>
+              {{ t("convene.luniteBreakdown", { onHand: plainNumber(luniteOnHand), topUps: plainNumber(luniteFromTopUps) }) }}
               <br />
-              → {{ wishesFromCurrency }} wishes at 160 Astrite+Lunite each, plus
-              {{ extraWishes }} direct wishes
+              {{ t("convene.wishesLine", { wishes: plainNumber(wishesFromCurrency), cost: ASTRITE_PER_WISH, extra: plainNumber(extraWishes) }) }}
             </span>
           </p>
 
-          <div class="divider my-0">Banner</div>
+          <div class="divider my-0">{{ t("convene.banner") }}</div>
           <div class="btn-group w-full">
             <button
               type="button"
               class="btn flex-1"
               :class="mode === 'character' ? 'btn-active' : ''"
               @click="mode = 'character'">
-              Character
+              {{ t("convene.character") }}
             </button>
             <button
               type="button"
               class="btn flex-1"
               :class="mode === 'weapon' ? 'btn-active' : ''"
               @click="mode = 'weapon'">
-              Weapon
+              {{ t("convene.weapon") }}
             </button>
           </div>
 
           <label class="form-control w-full">
             <span class="label-text">
-              {{ mode === "character" ? "Target resonance (copies)" : "Target refinement (copies)" }}
+              {{ mode === "character" ? t("convene.targetResonance") : t("convene.targetRefinement") }}
             </span>
             <AppRichSelect
               v-model="targetIndex"
               :options="targetSelectOptions"
-              aria-label="Target copies"
+              :aria-label="t('convene.targetAria')"
               class="w-full" />
           </label>
           <p class="text-xs opacity-70">
-            {{ mode === "character" ? "S0 is your first copy; S6 needs 7 featured pulls." : "R0 is your first copy; each refinement needs one more featured weapon." }}
+            {{ mode === "character" ? t("convene.targetNoteCharacter") : t("convene.targetNoteWeapon") }}
           </p>
 
           <details class="collapse collapse-arrow bg-base-300 rounded-lg">
-            <summary class="collapse-title font-medium text-sm">Advanced (optional)</summary>
+            <summary class="collapse-title font-medium text-sm">{{ t("convene.advanced") }}</summary>
             <div class="collapse-content flex flex-col gap-3 pt-2">
               <label class="form-control w-full">
                 <span class="label-text">
-                  {{
-                    mode === "character"
-                      ? "Already have this resonator (current resonance)"
-                      : "Already have this weapon (current refinement)"
-                  }}
+                  {{ mode === "character" ? t("convene.ownedCharacter") : t("convene.ownedWeapon") }}
                 </span>
                 <AppRichSelect
                   v-model="currentOwnedIndex"
                   :options="currentOwnedSelectOptions"
-                  aria-label="Current ownership"
+                  :aria-label="t('convene.ownedAria')"
                   class="w-full" />
               </label>
               <p v-if="additionalCopiesNeeded > 0" class="text-xs opacity-70">
-                Need
-                <strong>{{ additionalCopiesNeeded }}</strong>
-                more promotional 5★ pull{{ additionalCopiesNeeded > 1 ? "s" : "" }} to reach
-                {{ goalLabel }}.
+                <template v-for="(part, i) in needParts" :key="i">
+                  <strong v-if="part.slot === 'n'">{{ additionalCopiesNeeded }}</strong>
+                  <template v-else>{{ part.text }}</template>
+                </template>
               </p>
               <label class="form-control w-full">
                 <span class="label-text">
-                  5★ pity (pulls since last 5★, 0–{{ maxFiveStarPityInput }})
+                  {{ t("convene.pity", { max: maxFiveStarPityInput }) }}
+
                 </span>
                 <input
                   v-model.number="startingPity"
@@ -325,7 +323,7 @@
               </label>
               <label v-if="mode === 'character'" class="label cursor-pointer justify-start gap-3">
                 <input v-model="guaranteedNextFeatured" type="checkbox" class="checkbox" />
-                <span class="label-text">Next 5★ is guaranteed featured (lost last 50/50)</span>
+                <span class="label-text">{{ t("convene.guaranteed") }}</span>
               </label>
             </div>
           </details>
@@ -335,49 +333,51 @@
       <aside
         class="card bg-base-200 shadow-lg min-w-0 lg:sticky lg:top-24 lg:max-h-[calc(100vh-5.5rem)] lg:overflow-y-auto">
         <div class="card-body gap-4 flex flex-col">
-          <h2 class="card-title text-lg shrink-0">Results</h2>
+          <h2 class="card-title text-lg shrink-0">{{ t("convene.results") }}</h2>
           <div class="results-content shrink-0">
             <p
               v-if="additionalCopiesNeeded > 0 && totalWishes <= 0"
               class="text-warning">
-              Add Astrite, Lunite, or wishes to simulate.
+              {{ t("convene.addToSimulate") }}
+
             </p>
             <template v-else-if="additionalCopiesNeeded <= 0">
               <p class="text-lg text-success">
-                You already meet {{ goalLabel }} (or higher) with your current progress.
+                {{ t("convene.alreadyMet", { goal: goalLabel }) }}
+
               </p>
               <p v-if="totalWishes > 0" class="text-sm opacity-80">
-                Average promotional 5★
-                {{ mode === "character" ? "resonators" : "weapons" }} in {{ totalWishes }} wishes:
-                <strong>{{ result.meanFeatured.toFixed(2) }}</strong>
+                {{ averageLabel }}
+                <strong>{{ formatNumber(result.meanFeatured, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) }}</strong>
               </p>
               <p class="text-xs opacity-60">
-                Based on {{ iterations.toLocaleString() }} simulated banners. Not official; RNG and
-                banner details can differ.
+                {{ t("convene.basedOn", { n: formatNumber(iterations) }) }}
               </p>
             </template>
             <template v-else>
               <p class="text-lg">
-                Chance to reach your goal:
+                {{ t("convene.chanceGoal") }}
+
                 <strong class="text-primary">{{ formatPct(result.targetMetRate) }}</strong>
               </p>
               <p class="text-sm opacity-80">
-                Average promotional 5★
-                {{ mode === "character" ? "resonators" : "weapons" }} in {{ totalWishes }} wishes:
-                <strong>{{ result.meanFeatured.toFixed(2) }}</strong>
+                {{ averageLabel }}
+                <strong>{{ formatNumber(result.meanFeatured, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) }}</strong>
               </p>
               <p class="text-xs opacity-60">
-                Based on {{ iterations.toLocaleString() }} simulated banners. Not official; RNG and
-                banner details can differ.
+                {{ t("convene.basedOn", { n: formatNumber(iterations) }) }}
               </p>
             </template>
           </div>
 
           <div class="divider my-0 shrink-0"></div>
-          <h3 class="font-semibold text-base shrink-0">Chance for each milestone</h3>
+          <h3 class="font-semibold text-base shrink-0">{{ t("convene.milestones") }}</h3>
           <p class="text-sm opacity-70 shrink-0">
-            Probability of pulling <em>at least</em> that many <em>additional</em> promotional 5★
-            copies within your wish budget (only 5★ pity is simulated).
+            <template v-for="(part, i) in milestonesNoteParts" :key="i">
+              <em v-if="part.slot === 'atLeast'">{{ t("convene.milestonesAtLeast") }}</em>
+              <em v-else-if="part.slot === 'additional'">{{ t("convene.milestonesAdditional") }}</em>
+              <template v-else>{{ part.text }}</template>
+            </template>
           </p>
           <div
             v-if="totalWishes > 0 && result.stepProbabilities.length"
@@ -385,7 +385,8 @@
             <canvas ref="chartCanvas" class="block w-full h-full"></canvas>
           </div>
           <p v-else class="text-sm opacity-50 italic py-8 text-center border border-dashed border-base-content/20 rounded-lg">
-            Add wishes and a goal that still needs pulls to see the milestone chart here.
+            {{ t("convene.chartEmpty") }}
+
           </p>
         </div>
       </aside>
@@ -394,6 +395,10 @@
 </template>
 
 <script setup lang="ts">
+import { formatNumber } from "../i18n/formatNumber";
+import { i18n } from "../i18n/ui";
+import { messageParts } from "../i18n/ui/messageParts";
+import { useUiText } from "../i18n/ui";
 import {
   computed,
   nextTick,
@@ -435,6 +440,8 @@ import {
   astriteFromStaticContentRuns,
 } from "../convene/contentAstrite";
 import { useDocumentTitle } from "../composables/useDocumentTitle";
+
+const { t } = useUiText();
 
 useDocumentTitle(
   "Convene odds — Wuthering Waves Calculator & Optimizer",
@@ -597,14 +604,54 @@ const goalLabel = computed(() =>
     : `R${targetIndex.value}`,
 );
 
+// Text built from several numbers, in the language showing (#784).
+const astriteBreakdown = computed(() => {
+  const parts = [
+    t(
+      "convene.astriteBreakdown",
+      {
+        onHand: plainNumber(astriteOnHand.value),
+        dailies: plainNumber(astriteFromDailies.value),
+        days: daysUntilPullRounded.value,
+        rate: dailyAstriteRate.value,
+      },
+      daysUntilPullRounded.value,
+    ),
+  ];
+  if (astriteFromStaticContent.value > 0) {
+    parts.push(t("convene.fromContent", { n: plainNumber(astriteFromStaticContent.value) }));
+  }
+  if (astriteFromCustomEvents.value > 0) {
+    parts.push(t("convene.fromEvents", { n: plainNumber(astriteFromCustomEvents.value) }));
+  }
+  return t("convene.breakdownWrap", { text: parts.join(" + ") });
+});
+const needParts = computed(() =>
+  messageParts(
+    (values) => t("convene.need", values, additionalCopiesNeeded.value),
+    ["n"],
+    { goal: goalLabel.value },
+  ),
+);
+const averageLabel = computed(() =>
+  mode.value === "character"
+    ? t("convene.averageCharacter", { n: plainNumber(totalWishes.value) })
+    : t("convene.averageWeapon", { n: plainNumber(totalWishes.value) }),
+);
+const topUpsNoteParts = computed(() => messageParts((values) => t("convene.topUpsNote", values), ["first"]));
+const milestonesNoteParts = computed(() =>
+  messageParts((values) => t("convene.milestonesNote", values), ["atLeast", "additional"]),
+);
+const topUpParts = computed(() => messageParts((values) => t("convene.topUpsTotal", values), ["lunite", "usd"]));
+
 const currentOwnershipOptions = computed((): { value: number; label: string }[] => {
   const out: { value: number; label: string }[] = [
     {
       value: -1,
       label:
         mode.value === "character"
-          ? "No copy yet (0 promotional pulls on this resonator)"
-          : "No copy yet (0 promotional pulls on this weapon)",
+          ? t("convene.noCopyCharacter")
+          : t("convene.noCopyWeapon"),
     },
   ];
   const max = mode.value === "character" ? 6 : 5;
@@ -612,12 +659,12 @@ const currentOwnershipOptions = computed((): { value: number; label: string }[] 
     if (mode.value === "character") {
       out.push({
         value: i,
-        label: `S${i} (${i + 1} featured pull${i > 0 ? "s" : ""} so far)`,
+        label: t("convene.ownedOption", { level: `S${i}`, n: i + 1 }, i + 1),
       });
     } else {
       out.push({
         value: i,
-        label: `R${i} (${i + 1} featured pull${i > 0 ? "s" : ""} so far)`,
+        label: t("convene.ownedOption", { level: `R${i}`, n: i + 1 }, i + 1),
       });
     }
   }
@@ -631,12 +678,12 @@ const targetOptions = computed((): { value: number; label: string }[] => {
     if (mode.value === "character") {
       out.push({
         value: i,
-        label: `S${i} (${i + 1} featured pull${i > 0 ? "s" : ""})`,
+        label: t("convene.targetOption", { level: `S${i}`, n: i + 1 }, i + 1),
       });
     } else {
       out.push({
         value: i,
-        label: `R${i} (${i + 1} featured pull${i > 0 ? "s" : ""})`,
+        label: t("convene.targetOption", { level: `R${i}`, n: i + 1 }, i + 1),
       });
     }
   }
@@ -658,14 +705,23 @@ const targetSelectOptions = computed((): AppRichSelectOption[] =>
 );
 
 const tierSelectOptions = computed((): AppRichSelectOption[] =>
-  LUNITE_TOPUP_TIERS.map((t, ti) => ({
+  LUNITE_TOPUP_TIERS.map((tier, ti) => ({
     value: ti,
-    label: `$${t.priceUsd.toFixed(2)} — ${t.totalNormal} / ${t.totalFirstBonus} Lunite`,
+    label: t("convene.tierOption", {
+      price: `$${tier.priceUsd.toFixed(2)}`,
+      normal: plainNumber(tier.totalNormal),
+      bonus: plainNumber(tier.totalFirstBonus),
+    }),
   })),
 );
 
+/** A count written without grouping, as these totals always were ("16000"), in the language's digits. */
+function plainNumber(n: number): string {
+  return formatNumber(n, { useGrouping: false });
+}
+
 function formatPct(x: number): string {
-  return `${(100 * x).toFixed(1)}%`;
+  return `${formatNumber(100 * x, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
 }
 
 function destroyChart() {
@@ -687,7 +743,14 @@ function renderChart() {
 
   destroyChart();
 
-  const labels = result.value.stepProbabilities.map((s) => s.label);
+  // Labels in the language showing (#784); simulateConvene keeps its English label.
+  const labels = result.value.stepProbabilities.map((s) =>
+    t(
+      "convene.chartLabel",
+      { n: s.copies, level: `${mode.value === "character" ? "S" : "R"}${copiesOwnedBefore.value + s.copies - 1}` },
+      s.copies,
+    ),
+  );
   const values = result.value.stepProbabilities.map(
     (s) => Math.round(s.probability * 1000) / 10,
   );
@@ -698,7 +761,7 @@ function renderChart() {
       labels,
       datasets: [
         {
-          label: "Chance (%)",
+          label: t("convene.chartChance"),
           data: values,
           backgroundColor: "rgba(56, 189, 248, 0.55)",
           borderColor: "rgba(56, 189, 248, 1)",
@@ -713,7 +776,7 @@ function renderChart() {
         y: {
           beginAtZero: true,
           max: 100,
-          title: { display: true, text: "Probability (%)" },
+          title: { display: true, text: t("convene.chartProbability") },
         },
         x: {
           ticks: { maxRotation: 45, minRotation: 0 },
@@ -724,7 +787,7 @@ function renderChart() {
         tooltip: {
           callbacks: {
             label(ctx) {
-              return ` ${ctx.parsed.y}%`;
+              return ` ${plainNumber(ctx.parsed.y ?? 0)}%`;
             },
           },
         },
@@ -802,6 +865,11 @@ function removeEventAstriteRow(index: number) {
 }
 
 watch(astrite, scheduleSim);
+// Redraw the chart's labels when the language changes.
+watch(
+  () => i18n.global.locale.value,
+  () => void nextTick(() => renderChart()),
+);
 watch(lunite, scheduleSim);
 watch(extraWishes, scheduleSim);
 watch(daysUntilPull, scheduleSim);

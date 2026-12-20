@@ -7,9 +7,9 @@
     <span
       v-if="resolved.source === 'calculator' && resolved.status !== 'always'"
       class="badge badge-sm badge-ghost"
-      v-tooltip="'Matches your calculator setting. Change it here to set it for the optimizer only.'"
+      v-tooltip="t('optimizer.buffStatus.fromCalculatorTip')"
       data-test-optimizer-buff-from-calculator>
-      From calculator
+      {{ t("optimizer.buffStatus.fromCalculator") }}
     </span>
     <button
       v-if="resolved.canUseCalculatorSetting"
@@ -17,14 +17,17 @@
       class="btn btn-xs btn-link px-0 min-h-0 h-auto"
       data-test-optimizer-buff-use-calculator
       @click.stop="emit('use-calculator-setting')">
-      Use calculator setting
+      {{ t("optimizer.buffStatus.useCalculator") }}
     </button>
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import { computed } from "vue";
 import type { ResolvedOptimizerBuff } from "../../calculator/optimizerBuffStatus";
+
+const { t } = useUiText();
 
 defineOptions({ name: "OptimizerWorkspaceBuffStatus" });
 
@@ -39,15 +42,15 @@ const statusLabel = computed(() => {
   const { status, stacks } = props.resolved;
   switch (status) {
     case "always":
-      return "Always on";
+      return t("optimizer.buffStatus.always");
     case "unset":
-      return "Not set";
+      return t("optimizer.buffStatus.unset");
     case "zero-stacks":
-      return "On · 0 stacks";
+      return t("optimizer.buffStatus.zeroStacks");
     case "off":
-      return "Off";
+      return t("optimizer.buffStatus.off");
     case "on":
-      return props.hasStacks ? `On · ${stacks} stack${stacks === 1 ? "" : "s"}` : "On";
+      return props.hasStacks ? t("optimizer.buffStatus.onStacks", { n: stacks }, stacks) : t("optimizer.buffStatus.on");
   }
   return "";
 });

@@ -1,8 +1,7 @@
 <template>
   <div ref="root" class="rotation-chart grid gap-2" data-test-team-rotation-lanes-chart>
     <div class="text-xs opacity-60">
-      Who is on field over the rotation's game time, one row per character. Rings are off-field hits; the line under
-      the rows is the team's damage so far.
+      {{ t("teamRotations.lanes.caption") }}
     </div>
 
     <svg
@@ -11,7 +10,7 @@
       :height="layout.height"
       :viewBox="`0 0 ${width} ${layout.height}`"
       role="img"
-      aria-label="One row per character showing when each is on field, their off-field hits, and the team's running damage">
+      :aria-label="t('teamRotations.lanes.aria')">
       <g v-for="lane in layout.lanes" :key="lane.slot">
         <rect
           class="lanes-chart__lane"
@@ -97,11 +96,11 @@
         class="lanes-chart__muted"
         :x="layout.left"
         :y="layout.totalTop - 6">
-        Team damage so far · {{ layout.finalText }}
+        {{ t("teamRotations.lanes.damageSoFar", { amount: layout.finalText }) }}
       </text>
       <template v-else>
         <text class="lanes-chart__muted" :x="layout.left - 8" :y="layout.totalTop + 10" text-anchor="end">
-          Team total
+          {{ t("teamRotations.lanes.teamTotal") }}
         </text>
         <text class="lanes-chart__share" :x="width - layout.right + 8" :y="layout.totalTop + 10">
           {{ layout.finalText }}
@@ -125,45 +124,45 @@
         @pointerleave="onLeave" />
       <g class="lanes-chart__axis">
         <text v-for="tick in layout.ticks" :key="tick.t" :x="tick.x" :y="layout.tickY" text-anchor="middle">
-          {{ tick.t }}s
+          {{ t("rotations.chart.seconds", { n: tick.t }) }}
         </text>
       </g>
     </svg>
 
-    <RotationChartReadout :item="active" hint="Hover or tap the chart for details." @select="emit('select', $event)" />
+    <RotationChartReadout :item="active" :hint="t('rotations.chart.hint')" @select="emit('select', $event)" />
 
     <div class="flex flex-wrap gap-x-3 gap-y-1 text-[11px] opacity-80" data-test-rotation-timeline-legend>
       <span v-for="lane in layout.lanes" :key="lane.slot" class="inline-flex items-center gap-1">
         <span class="lanes-chart__swatch" :style="{ background: lane.color }"></span>{{ lane.name }}
       </span>
       <span v-if="present.ring" class="inline-flex items-center gap-1">
-        <span class="lanes-chart__swatch lanes-chart__swatch--ring"></span>Off-field hit (sized by damage)
+        <span class="lanes-chart__swatch lanes-chart__swatch--ring"></span>{{ t("teamRotations.lanes.offField") }}
       </span>
       <span v-if="present.cut" class="inline-flex items-center gap-1">
-        <span class="lanes-chart__swatch lanes-chart__swatch--cut"></span>Ended early
+        <span class="lanes-chart__swatch lanes-chart__swatch--cut"></span>{{ t("rotations.chart.endedEarly") }}
       </span>
       <span v-if="present.missing" class="inline-flex items-center gap-1">
-        <span class="lanes-chart__swatch lanes-chart__missing"></span>No frame data
+        <span class="lanes-chart__swatch lanes-chart__missing"></span>{{ t("rotations.chart.noFrameData") }}
       </span>
     </div>
 
     <div class="grid gap-1 mt-1">
-      <div class="text-xs opacity-60">Field time vs damage, by character</div>
-      <RotationShareBars :rows="shareRows" group-label="Character" />
+      <div class="text-xs opacity-60">{{ t("teamRotations.lanes.sharesTitle") }}</div>
+      <RotationShareBars :rows="shareRows" :group-label="t('teamRotations.lanes.character')" />
     </div>
 
     <div v-if="stintRows.length" class="grid gap-1 mt-1">
-      <div class="text-xs opacity-60">Turns on field, with the damage the whole team did during each</div>
+      <div class="text-xs opacity-60">{{ t("teamRotations.lanes.stintsCaption") }}</div>
       <div class="overflow-x-auto">
         <table class="table table-xs" data-test-team-rotation-stints>
           <thead>
             <tr>
               <th>#</th>
-              <th>On field</th>
-              <th class="hidden sm:table-cell">Actions</th>
-              <th class="text-right">From – to</th>
-              <th class="text-right">Damage</th>
-              <th class="text-right">DPS</th>
+              <th>{{ t("teamRotations.lanes.onField") }}</th>
+              <th class="hidden sm:table-cell">{{ t("teamRotations.lanes.actions") }}</th>
+              <th class="text-right">{{ t("teamRotations.lanes.span") }}</th>
+              <th class="text-right">{{ t("rotations.share.damage") }}</th>
+              <th class="text-right">{{ t("rotations.timing.dps") }}</th>
             </tr>
           </thead>
           <tbody>
@@ -186,13 +185,15 @@
         class="btn btn-ghost btn-xs w-fit"
         data-test-team-rotation-stints-toggle
         @click="showAllStints = !showAllStints">
-        {{ showAllStints ? "Show fewer" : `Show all ${stintRows.length} turns` }}
+        {{ showAllStints ? t("teamRotations.lanes.showFewer") : t("teamRotations.lanes.showAll", { n: stintRows.length }) }}
       </button>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { formatNumber } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
 import { computed, ref, watch } from "vue";
 import { framesToSeconds } from "../calculator/rotationTiming";
 import {
@@ -220,6 +221,8 @@ import {
 import RotationChartReadout from "./RotationChartReadout.vue";
 import RotationShareBars, { type ShareBarRow } from "./RotationShareBars.vue";
 
+const { t } = useUiText();
+
 const props = defineProps<{
   strip: TimelineStrip;
   /** Each slot's character name; also decides which rows show. */
@@ -240,7 +243,7 @@ function slotColor(slot: number | null): string {
 }
 
 function slotName(slot: number | null): string {
-  return (slot != null && props.slotNames[slot]) || `Slot ${(slot ?? 0) + 1}`;
+  return (slot != null && props.slotNames[slot]) || t("teamRotations.slot", { n: (slot ?? 0) + 1 });
 }
 
 const total = computed(() => Math.max(1, props.strip.totalFrames));
@@ -277,7 +280,7 @@ const layout = computed(() => {
       color: slotColor(slot),
       name: isNarrow ? slotName(slot) : fitText(slotName(slot), left - 12) || slotName(slot).slice(0, 2),
       valueText: compactNumber(value),
-      shareText: `${pct}% of damage`,
+      shareText: t("teamRotations.lanes.share", { pct }),
     };
   });
   const lanesTop = 4 + (isNarrow ? 16 : 0);
@@ -379,7 +382,7 @@ function onTotalPointer(event: PointerEvent) {
   const stint = stints.value.find((entry) => frame >= entry.startFrame && frame < entry.endFrame);
   active.value = {
     title: secondsText(frame),
-    detail: `${fullNumber(damageAt(props.strip, frame))} team damage so far${stint ? ` · ${slotName(stint.slot)} on field` : ""}`,
+    detail: `${t("teamRotations.lanes.teamDamageSoFar", { amount: fullNumber(damageAt(props.strip, frame)) })}${stint ? ` ${t("teamRotations.lanes.onFieldNow", { name: slotName(stint.slot) })}` : ""}`,
   };
 }
 
@@ -413,12 +416,16 @@ const stintRows = computed(() =>
       name: slotName(stint.slot),
       color: slotColor(stint.slot),
       actions: stint.blocks.map((block) => block.label).join(", "),
-      span: `${framesToSeconds(stint.startFrame).toFixed(1)}–${framesToSeconds(stint.endFrame).toFixed(1)}s`,
+      span: t("teamRotations.lanes.spanValue", { from: oneDecimal(framesToSeconds(stint.startFrame)), to: oneDecimal(framesToSeconds(stint.endFrame)) }),
       damage: fullNumber(stint.value),
       dps: seconds > 0 ? fullNumber(stint.value / seconds) : "—",
     };
   }),
 );
+
+function oneDecimal(value: number): string {
+  return formatNumber(value, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+}
 
 const showAllStints = ref(false);
 const shownStints = computed(() => (showAllStints.value ? stintRows.value : stintRows.value.slice(0, STINTS_SHOWN)));

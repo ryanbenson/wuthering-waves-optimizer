@@ -2,9 +2,12 @@
   <AppModal
     :id="modalId"
     ref="editModalRef"
-    title="Edit echo"
+    :title="t('echoes.classic.editEcho')"
     box-class="max-w-2xl"
     :lazy="false">
+    <p v-if="isCreating" class="alert alert-info mb-3 p-2 text-sm">
+      {{ t("echoes.autosaveNotice") }}
+    </p>
     <div
       class="echo__selection flex flex-col w-full items-center gap-6 sm:flex-row sm:items-start">
       <div class="echo__item__img-actions flex flex-col gap-2 items-center shrink-0">
@@ -35,7 +38,7 @@
               d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"
               fill="#FFFFFF" />
           </svg>
-          Find
+          {{ t("echoes.find") }}
         </button>
       </div>
       <div class="echo__item__main-selection flex flex-col gap-4 w-full min-w-0 flex-1">
@@ -44,20 +47,20 @@
           :options="mainEchoSelectOptions"
           :disabled="isEchoLocked"
           searchable
-          placeholder="Select echo"
-          aria-label="Main echo" />
+          :placeholder="t('echoes.selectEcho')"
+          :aria-label="t('echoes.mainEcho')" />
 
         <AppRichSelect
           v-model="stat"
           :options="mainStatSelectOptions"
           :disabled="!type || isEchoLocked"
-          placeholder="Select Stat"
-          aria-label="Main stat" />
+          :placeholder="t('echoes.selectStat')"
+          :aria-label="t('echoes.mainStat')" />
       </div>
       <div class="echo__item__set relative w-full sm:w-24 shrink-0">
         <span
           class="font-bold mb-2 inline-flex w-full justify-center sm:justify-start">
-          Echo Set
+          {{ t("echoes.echoSet") }}
         </span>
         <div
           class="echo__item__set-selection flex gap-3 justify-center sm:justify-start flex-wrap"
@@ -76,19 +79,18 @@
     <div
       v-if="echoPresetsFoundWithEcho.length"
       class="echo__in-preset alert alert-info my-2 flex items-center p-2">
-      This echo is found in {{ echoPresetsFoundWithEcho.length }} presets.
-      Any changes will affect those too.
+      {{ t("echoes.classic.inPresets", { n: echoPresetsFoundWithEcho.length }, echoPresetsFoundWithEcho.length) }}
     </div>
     <div
       v-if="isEchoLocked"
       class="echo__locked-notice alert alert-warning my-2 flex items-center p-2"
       data-test-echo-locked-notice>
-      This echo is locked — unlock it to change its stats.
+      {{ t("echoes.lockedNotice") }}
     </div>
     <div class="echo__selection__input w-full mt-8">
       <div class="echo__selection__rank flex flex-col pb-7 relative">
         <label for="rank" class="rank__label">
-          Rank
+          {{ t("echoes.rank") }}
           <span class="text-primary">{{ rank }}</span>
         </label>
         <input
@@ -104,7 +106,7 @@
       </div>
     </div>
     <div class="echo__selection_substats w-full">
-      <span class="font-bold text-2xl mb-6 inline-flex">Substats</span>
+      <span class="font-bold text-2xl mb-6 inline-flex">{{ t("echoes.substats") }}</span>
       <div class="echo__selection_substats__list">
         <div class="echo__selection_substat relative">
           <div
@@ -119,7 +121,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isCritRateChecked }">
-              Crit Rate
+              {{ echoStatText("CritRate") }}
               <span v-if="isCritRateChecked" class="text-primary">
                 {{ critRateValue }}
               </span>
@@ -148,7 +150,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isCritDMGChecked }">
-              Crit DMG
+              {{ echoStatText("CritDMG") }}
               <span v-if="isCritDMGChecked" class="text-primary">
                 {{ critDmgValue }}
               </span>
@@ -177,7 +179,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isAtkChecked }">
-              ATK%
+              {{ echoStatText("ATK") }}
               <span v-if="isAtkChecked" class="text-primary">
                 {{ atkValue }}
               </span>
@@ -206,7 +208,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isFlatAtkChecked }">
-              ATK
+              {{ echoStatText("ATK_FLAT") }}
               <span v-if="isFlatAtkChecked" class="text-primary">
                 {{ atkFlatValue }}
               </span>
@@ -235,7 +237,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isHpChecked }">
-              HP%
+              {{ echoStatText("HP") }}
               <span v-if="isHpChecked" class="text-primary">
                 {{ hpValue }}
               </span>
@@ -264,7 +266,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isFlatHpChecked }">
-              HP
+              {{ echoStatText("HP_FLAT") }}
               <span v-if="isFlatHpChecked" class="text-primary">
                 {{ hpFlatValue }}
               </span>
@@ -293,7 +295,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isDefChecked }">
-              DEF%
+              {{ echoStatText("DEF") }}
               <span v-if="isDefChecked" class="text-primary">
                 {{ defValue }}
               </span>
@@ -322,7 +324,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isFlatDefChecked }">
-              DEF
+              {{ echoStatText("DEF_FLAT") }}
               <span v-if="isFlatDefChecked" class="text-primary">
                 {{ defFlatValue }}
               </span>
@@ -351,7 +353,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isBasicChecked }">
-              Basic Attack DMG Bonus
+              {{ echoStatText("BasicAttackDMGBonus") }}
               <span v-if="isBasicChecked" class="text-primary">
                 {{ basicValue }}
               </span>
@@ -382,7 +384,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isHeavyChecked }">
-              Heavy Attack DMG Bonus
+              {{ echoStatText("HeavyAttackDMGBonus") }}
               <span v-if="isHeavyChecked" class="text-primary">
                 {{ heavyValue }}
               </span>
@@ -413,7 +415,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isSkillChecked }">
-              Skill DMG Bonus
+              {{ echoStatText("ResonanceSkillDMGBonus") }}
               <span v-if="isSkillChecked" class="text-primary">
                 {{ skillValue }}
               </span>
@@ -444,7 +446,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isLiberationChecked }">
-              Liberation DMG Bonus
+              {{ echoStatText("ResonanceLiberationDMGBonus") }}
               <span v-if="isLiberationChecked" class="text-primary">
                 {{ liberationValue }}
               </span>
@@ -477,7 +479,7 @@
             <span
               class="label-text"
               :class="{ substat__label: isEnergyRechargeChecked }">
-              Energy Regen
+              {{ echoStatText("EnergyRegen") }}
               <span v-if="isEnergyRechargeChecked" class="text-primary">
                 {{ energyRegenValue }}
               </span>
@@ -501,14 +503,14 @@
   <AppModal
     :id="modalIdPicker"
     ref="pickerRef"
-    title="Choose echo"
+    :title="t('echoes.chooseEcho')"
     box-class="max-w-5xl"
     :lazy="false"
     @close="closeEchoChooser">
     <div
       class="echoes__filters echo-filters__sets flex align-center gap-1 mb-6 items-center flex-wrap"
       :class="{ 'echo-filters__sets--active': echoSetFilter !== null }">
-      <span class="mr-2">Filter</span>
+      <span class="mr-2">{{ t("echoes.classic.filter") }}</span>
       <button
         v-for="echoSet in echoSetsList"
         :key="echoSet"
@@ -521,13 +523,13 @@
           :class="echoSet" />
       </button>
       <button @click="resetFilters" class="btn btn-sm btn-ghost">
-        Clear
+        {{ t("echoes.classic.clear") }}
       </button>
     </div>
     <div class="echoes__list grid grid-cols-1 md:grid-cols-4 gap-4">
       <template v-if="!allEchoesListFiltered.length">
         <div class="echoes__list--empty py-12 text-center w-full col-span-2">
-          No echoes found
+          {{ t("echoes.noEchoes") }}
         </div>
       </template>
       <template v-else>
@@ -546,7 +548,7 @@
             <h2 class="card-title text-center text-lg">
               {{ echoDisplayName(echoesToChoose.key, echoesToChoose.name) }}
             </h2>
-            <h3 class="text-sm">{{ echoesToChoose.class }}</h3>
+            <h3 class="text-sm">{{ echoClassText(echoesToChoose.class) }}</h3>
             <div
               class="echo__item__set-selection flex gap-3 justify-center sm:justify-start flex-wrap">
               <div
@@ -561,7 +563,7 @@
             <button
               @click="chooseMainEcho(echoesToChoose.key)"
               class="btn btn-sm btn-primary">
-              Use echo
+              {{ t("echoes.useEcho") }}
             </button>
           </div>
         </div>
@@ -571,6 +573,8 @@
 </template>
 
 <script setup lang="ts">
+import { echoClassText, echoStatText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { echoDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
@@ -578,7 +582,6 @@ import { useInventoryStore } from "../stores/inventory";
 import { useSettingsStore } from "../stores/settings";
 import {
   statsTable,
-  getReadableSubStatLabel,
   getEchoSetIconByType,
   echoSetLabelMap,
 } from "../echoes/stats";
@@ -597,6 +600,10 @@ import AppRichSelect, {
 import { buildEchoSelectOptions } from "../utils/richSelectOptions";
 import { useEchoInventory } from "../composables/useEchoInventory";
 import { useEchoFinderFilters } from "../composables/useEchoFinderFilters";
+
+defineProps<{ isCreating?: boolean }>();
+
+const { t } = useUiText();
 
 type MainEchoRow = (typeof mainEchoesData)[keyof typeof mainEchoesData];
 
@@ -1059,11 +1066,11 @@ const mainEchoSelectOptions = computed((): AppRichSelectOption[] =>
 );
 
 const mainStatSelectOptions = computed((): AppRichSelectOption[] => [
-  { value: "none", label: "Select Stat" },
+  { value: "none", label: t("echoes.selectStat") },
   ...(type.value != null
     ? getStats(type.value as string | number).map((s) => ({
         value: s,
-        label: getReadableSubStatLabel(s),
+        label: echoStatText(s),
       }))
     : []),
 ]);

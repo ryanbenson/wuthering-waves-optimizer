@@ -1,7 +1,7 @@
 <template>
   <AppModal
     ref="modalRef"
-    title="Save echo preset"
+    :title="t('echoes.presets.save.title')"
     box-class="max-w-lg"
     :lazy="false"
     :sheet="false"
@@ -22,48 +22,50 @@
           d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
       </svg>
       <span
-        >You already have a preset with these echoes:
-        {{ existingEchoPresetName }}</span
+        >{{ t("echoes.presets.save.existing", { name: existingEchoPresetName }) }}</span
       >
     </div>
     <label class="form-control w-full">
       <div class="label">
-        <span class="label-text">Give your preset a name</span>
+        <span class="label-text">{{ t("echoes.presets.save.name") }}</span>
       </div>
       <input
         type="text"
         v-model.trim="echoPresetName"
         class="input input-bordered w-full" />
       <div v-if="isV3" class="label mt-2">
-        <span class="label-text">Description (optional)</span>
+        <span class="label-text">{{ t("echoes.presets.save.description") }}</span>
       </div>
       <textarea
         v-if="isV3"
         v-model.trim="echoPresetDescription"
         rows="3"
         maxlength="500"
-        placeholder="What is this build for?"
+        :placeholder="t('echoes.presets.save.descriptionPlaceholder')"
         data-test-echo-preset-description
         class="textarea textarea-bordered w-full"></textarea>
       <div class="label">
         <span class="label-text-alt"
-          >Any unsaved echoes will be saved to your inventory.</span
+          >{{ t("echoes.presets.save.unsavedNote") }}</span
         >
       </div>
     </label>
     <button class="btn btn-primary btn-sm mt-4" @click="handleSavePreset">
-      Save
+      {{ t("common.save") }}
     </button>
     <div></div>
   </AppModal>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, ref } from "vue";
 import { useInventoryStore } from "../stores/inventory";
 import { useSettingsStore } from "../stores/settings";
 import { isV3UiEnabled } from "../utils/uiVersion";
 import AppModal from "./AppModal.vue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorSaveEchoesPreset" });
 

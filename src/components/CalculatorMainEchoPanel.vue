@@ -1,6 +1,6 @@
 <template>
   <div class="mt-6" data-test-main-echo-panel>
-    <h2 class="text-lg font-bold mb-3">Main Echo</h2>
+    <h2 class="text-lg font-bold mb-3">{{ t("echoes.mainEchoTitle") }}</h2>
 
     <template v-if="echoName">
       <div class="card card-bordered card-compact bg-base-100 shadow mb-2">
@@ -13,7 +13,7 @@
               :class="rankBorderClass" />
             <div class="min-w-0">
               <div class="font-extrabold text-base truncate" :class="rankTextClass">{{ echoName }}</div>
-              <span class="badge badge-outline badge-sm mt-1">Rank {{ mainEchoRank }}</span>
+              <span class="badge badge-outline badge-sm mt-1">{{ t("echoes.rankN", { n: mainEchoRank }) }}</span>
             </div>
           </div>
         </div>
@@ -37,14 +37,15 @@
 
     <div v-else class="card card-bordered border-dashed bg-transparent shadow-none">
       <div class="card-body">
-        <p class="text-xs opacity-60 mb-0">No main echo equipped.</p>
-        <p class="text-[11px] opacity-50 mt-0.5 mb-0">Equip an echo in slot 1 to configure its buffs here.</p>
+        <p class="text-xs opacity-60 mb-0">{{ t("echoes.noMainEcho") }}</p>
+        <p class="text-[11px] opacity-50 mt-0.5 mb-0">{{ t("echoes.noMainEchoHint") }}</p>
       </div>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { echoDisplayName } from "../i18n/displayNames";
 // v3-only redesign of the "Main Echo Buff" block in CalculatorEchoes.vue
 // (see docs/adr/0028) — the legacy block (a bare header + unwrapped
@@ -56,6 +57,8 @@ import { computed } from "vue";
 import { useCharacterStore } from "../stores/character";
 import CalculatorMainEchoBuff from "./CalculatorMainEchoBuff.vue";
 import { getEchoData, getMainEchoBuffs } from "../echoes/index.ts";
+
+const { t } = useUiText();
 
 const props = defineProps<{ character: string }>();
 

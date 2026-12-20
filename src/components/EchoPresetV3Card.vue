@@ -5,7 +5,7 @@
     <div class="card-body gap-3">
       <div class="min-w-0">
         <h2 class="card-title truncate">{{ name }}</h2>
-        <p v-if="author" class="text-xs opacity-60">by {{ author }}</p>
+        <p v-if="author" class="text-xs opacity-60">{{ t("echoes.presets.by", { name: author }) }}</p>
         <p v-if="description" class="text-sm opacity-80 mt-1 whitespace-pre-line">{{ description }}</p>
       </div>
 
@@ -15,10 +15,10 @@
             <template v-if="echoSets.length">
               <div v-for="set in echoSets" :key="set.key" class="flex items-center gap-1">
                 <img :src="set.icon" alt="" class="size-5 shrink-0" />
-                <span class="whitespace-nowrap">{{ set.count }}pc {{ set.label }}</span>
+                <span class="whitespace-nowrap">{{ t("echoes.presets.setLine", { count: set.count, set: set.label }) }}</span>
               </div>
             </template>
-            <span v-else class="opacity-60">No echo sets</span>
+            <span v-else class="opacity-60">{{ t("echoes.presets.noSets") }}</span>
           </div>
           <div class="flex gap-1.5">
             <div
@@ -27,7 +27,7 @@
               class="echo__item__image rounded-full border border-solid neutral-content size-11 shrink-0 bg-cover"
               :class="[rankBorderClass(echo), { 'echo__item__image--empty': !echo?.echo }]"
               :style="{ backgroundImage: `url(${echoImage(echo)})` }"
-              v-tooltip="echo?.echo ? getEchoName(echo) : 'Empty slot'"></div>
+              v-tooltip="echo?.echo ? getEchoName(echo) : t('echoes.presets.emptySlot')"></div>
           </div>
         </div>
 
@@ -43,19 +43,19 @@
           </div>
           <div v-else-if="loading && effectiveCharacter" class="flex items-center gap-2 text-xs opacity-60">
             <span class="loading loading-spinner loading-xs"></span>
-            Loading stats…
+            {{ t("echoes.presets.loadingStats") }}
           </div>
 
           <div class="flex flex-wrap items-center gap-2">
-            <span class="badge text-nowrap" :class="critValueBadgeClass" v-tooltip="'Total Crit Value'">
-              CV {{ formattedCritValue }}%
+            <span class="badge text-nowrap" :class="critValueBadgeClass" v-tooltip="t('echoes.presets.totalCv')">
+              {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
             </span>
             <span
               v-if="buildScoreRollup"
               class="badge text-nowrap"
               :class="buildScoreBadgeClass"
-              v-tooltip="'Build Score — average substat score for this character'">
-              {{ buildScoreRollup.grade }} {{ Math.round(buildScoreRollup.percent) }}%{{ buildScoreRollup.provisional ? "*" : "" }}
+              v-tooltip="t('echoes.presets.buildScoreTip')">
+              {{ buildScoreRollup.grade }} {{ formatNumber(Math.round(buildScoreRollup.percent)) }}%{{ buildScoreRollup.provisional ? "*" : "" }}
             </span>
             <template v-if="showImpact">
               <span
@@ -66,7 +66,7 @@
                 v-else-if="preview?.impact"
                 class="badge text-nowrap"
                 :class="deltaToneBadgeClass(signedImpact(preview.impact.delta, preview.impact.pct).tone)"
-                v-tooltip="'Damage change vs. your current echoes'"
+                v-tooltip="t('echoes.presets.impactTip')"
                 data-test-echo-preset-impact>
                 {{ formatImpact(preview.impact) }}
               </span>
@@ -84,14 +84,14 @@
                 data-test-echo-preset-apply
                 @click="emit('apply')">
                 <span v-if="isApplying" class="loading loading-spinner loading-xs"></span>
-                {{ isApplying ? "Applying..." : "Apply preset" }}
+                {{ isApplying ? t("echoes.presets.applying") : t("echoes.presets.apply") }}
               </button>
               <button
                 v-if="deletable"
                 class="btn btn-sm btn-error btn-outline"
                 :disabled="isApplying"
                 @click.stop="emit('delete')">
-                Delete preset
+                {{ t("echoes.presets.delete") }}
               </button>
             </template>
             <slot></slot>
@@ -105,6 +105,9 @@
 </template>
 
 <script setup lang="ts">
+import { formatInt, formatNumber, formatPercent, formatPlain } from "../i18n/formatNumber";
+import { statDisplayName } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { echoDisplayName, setDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
@@ -119,8 +122,9 @@ import { estimateEchoPresetPreview, type EchoImpactDelta, type EchoPresetPreview
 import { useInventoryStore } from "../stores/inventory";
 import { useCharacterStore } from "../stores/character";
 import { useSettingsStore } from "../stores/settings";
-import { displayInt, displayPercentage } from "../utils/numbers";
 import { deltaToneBadgeClass, signedImpact } from "../utils/signedDelta";
+
+const { t } = useUiText();
 
 defineOptions({ name: "EchoPresetV3Card" });
 
@@ -276,16 +280,16 @@ const statRows = computed(() => {
   const s = preview.value?.stats;
   if (!s) return [];
   return [
-    { label: "HP", icon: `${ASSET_BASE}/hp.png`, value: displayInt(s.totalHp) },
-    { label: "ATK", icon: `${ASSET_BASE}/atk.png`, value: displayInt(s.totalAtk) },
-    { label: "DEF", icon: `${ASSET_BASE}/def.png`, value: displayInt(s.totalDef) },
-    { label: "Crit Rate", icon: `${ASSET_BASE}/critrate.png`, value: displayPercentage(s.critRate) },
-    { label: "Crit DMG", icon: `${ASSET_BASE}/critdamage.png`, value: displayPercentage(s.critDMG) },
-    { label: "Energy Regen", icon: `${ASSET_BASE}/energyregen.png`, value: displayPercentage(s.energyRegen) },
+    { label: statDisplayName("HP"), icon: `${ASSET_BASE}/hp.png`, value: formatInt(s.totalHp) },
+    { label: statDisplayName("ATK"), icon: `${ASSET_BASE}/atk.png`, value: formatInt(s.totalAtk) },
+    { label: statDisplayName("DEF"), icon: `${ASSET_BASE}/def.png`, value: formatInt(s.totalDef) },
+    { label: statDisplayName("Crit Rate"), icon: `${ASSET_BASE}/critrate.png`, value: formatPercent(s.critRate) },
+    { label: statDisplayName("Crit DMG"), icon: `${ASSET_BASE}/critdamage.png`, value: formatPercent(s.critDMG) },
+    { label: statDisplayName("Energy Regen"), icon: `${ASSET_BASE}/energyregen.png`, value: formatPercent(s.energyRegen) },
   ];
 });
 
 function formatImpact(delta: EchoImpactDelta): string {
-  return signedImpact(delta.delta, delta.pct).text;
+  return signedImpact(delta.delta, delta.pct, { format: formatNumber }).text;
 }
 </script>

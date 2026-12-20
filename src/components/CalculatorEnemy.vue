@@ -3,8 +3,7 @@
     class="card card-bordered card-compact shadow mb-12 bg-primary"
     data-test-enemy-info>
     <div class="card-body text-white">
-      Enemies in Tower of Adversity (ToA) have increased resistance, typically
-      20% and 60%.
+      {{ t("enemy.toaNote") }}
     </div>
   </div>
 
@@ -23,7 +22,7 @@
           {{ selectedEnemyName }}
         </h3>
         <p v-if="selectedEnemyEntry?.type" class="text-sm opacity-80 mt-[-0.25rem] mb-2">
-          Type: {{ mapEnemyTypeToBrowserCategory(selectedEnemyEntry?.type) }}
+          {{ t("teamRotations.enemy.type", { type: echoClassText(mapEnemyTypeToBrowserCategory(selectedEnemyEntry?.type)) }) }}
         </p>
         <div class="flex flex-wrap gap-2">
           <button
@@ -31,7 +30,7 @@
             class="btn btn-sm btn-primary"
             data-test-enemy-browse-open
             @click="openEnemyBrowser">
-            Browse enemies
+            {{ t("teamRotations.enemy.browse") }}
           </button>
           <button
             v-if="enemyBrowserKey"
@@ -39,7 +38,7 @@
             class="btn btn-sm btn-ghost"
             data-test-enemy-browse-clear
             @click="clearEnemyPreset">
-            Clear enemy preset
+            {{ t("teamRotations.enemy.clearPreset") }}
           </button>
         </div>
       </div>
@@ -54,7 +53,7 @@
   <div class="data-input--talents mt-8" data-test-enemy-level>
     <div class="flex flex-col pb-7 relative">
       <label for="enemyLevel" class="talent__label" data-test-enemy-level-label>
-        Enemy Level
+        {{ t("teamRotations.enemy.level") }}
         <span class="text-primary">{{ enemyLevel }}</span>
       </label>
       <input
@@ -72,7 +71,7 @@
   </div>
 
   <div class="mb-12">
-    <h3 class="text-2xl font-bold mb-2 ml-2">Defense Level</h3>
+    <h3 class="text-2xl font-bold mb-2 ml-2">{{ t("enemy.defenseLevel.title") }}</h3>
     <EnemyDefenseLevelControl
       :key="enemyBrowserKey"
       v-model="enemyBaseDef"
@@ -86,7 +85,8 @@
         for="enemyResist"
         class="talent__label"
         data-test-enemy-resist-label>
-        Enemy Resistance
+        {{ t("teamRotations.enemy.resist") }}
+
         <span class="text-primary">{{ enemyResist * 100 }}%</span>
       </label>
       <input
@@ -108,7 +108,8 @@
         for="havocBane"
         class="talent__label"
         data-test-enemy-strain-label>
-        Tune Strain - Interfered Stacks
+        {{ t("teamRotations.enemy.interferedStacks") }}
+
         <span class="text-primary">{{ strainStacks }}</span>
       </label>
       <input
@@ -130,8 +131,8 @@
         for="enemyResist"
         class="talent__label"
         data-test-enemy-resist-label>
-        Enemy Type
-        <span class="text-primary">{{ enemyType }}</span>
+        {{ t("teamRotations.enemy.enemyType") }}
+        <span class="text-primary">{{ echoClassText(enemyType) }}</span>
       </label>
       <div class="flex gap-4 mt-4">
         <label class="label cursor-pointer gap-2">
@@ -141,7 +142,7 @@
             name="radio-10"
             class="radio checked:bg-primary"
             value="Common" />
-          <span class="label-text">Common</span>
+          <span class="label-text">{{ echoClassText("Common") }}</span>
         </label>
         <label class="label cursor-pointer gap-2">
           <input
@@ -150,7 +151,7 @@
             name="radio-10"
             class="radio checked:bg-primary"
             value="Elite" />
-          <span class="label-text">Elite</span>
+          <span class="label-text">{{ echoClassText("Elite") }}</span>
         </label>
         <label class="label cursor-pointer gap-2">
           <input
@@ -159,7 +160,7 @@
             name="radio-10"
             class="radio checked:bg-primary"
             value="Overlord" />
-          <span class="label-text">Overlord</span>
+          <span class="label-text">{{ echoClassText("Overlord") }}</span>
         </label>
         <label class="label cursor-pointer gap-2">
           <input
@@ -168,7 +169,7 @@
             name="radio-10"
             class="radio checked:bg-primary"
             value="Calamity" />
-          <span class="label-text">Calamity</span>
+          <span class="label-text">{{ echoClassText("Calamity") }}</span>
         </label>
       </div>
     </div>
@@ -177,7 +178,7 @@
   <h3
     class="text-4xl font-bold mb-4 text-primary"
     data-test-enemy-elemental-effects-title>
-    Negative Status Effects
+    {{ t("teamRotations.enemy.negativeStatus") }}
   </h3>
   <div
     v-if="isSpectroFrazzleEnabled"
@@ -188,7 +189,8 @@
         for="enemyResist"
         class="talent__label"
         data-test-enemy-spectro-frazzle-label>
-        Spectro Frazzle Stacks
+        {{ t("teamRotations.enemy.statusStacks", { name: t('customBuffs.status.SpectroFrazzle') }) }}
+
         <span class="text-primary">{{ spectroFrazzleStacks }}</span>
       </label>
       <input
@@ -213,7 +215,8 @@
         for="enemyResist"
         class="talent__label"
         data-test-enemy-aero-erosion-label>
-        Aero Erosion Stacks
+        {{ t("teamRotations.enemy.statusStacks", { name: t('customBuffs.status.AeroErosion') }) }}
+
         <span class="text-primary">{{ aeroErosionStacks }}</span>
       </label>
       <input
@@ -235,7 +238,8 @@
         for="havocBane"
         class="talent__label"
         data-test-enemy-havoc-bane-label>
-        Havoc Bane Stacks
+        {{ t("teamRotations.enemy.statusStacks", { name: t('teamRotations.enemy.havocBane') }) }}
+
         <span class="text-primary">{{ havocBaneStacks }}</span>
       </label>
       <input
@@ -260,7 +264,8 @@
         for="havocBane"
         class="talent__label"
         data-test-enemy-fusion-burst-label>
-        Fusion Burst Stacks
+        {{ t("teamRotations.enemy.statusStacks", { name: t('customBuffs.status.FusionBurst') }) }}
+
         <span class="text-primary">{{ fusionBurstStacks }}</span>
       </label>
       <input
@@ -285,7 +290,8 @@
         for="havocBane"
         class="talent__label"
         data-test-enemy-electro-flare-label>
-        Electro Flare Stacks
+        {{ t("teamRotations.enemy.statusStacks", { name: t('customBuffs.status.ElectroFlare') }) }}
+
         <span class="text-primary">{{ electroFlareStacks }}</span>
       </label>
       <input
@@ -310,7 +316,8 @@
         for="havocBane"
         class="talent__label"
         data-test-enemy-glacio-chafe-label>
-        Glacio Chafe Stacks
+        {{ t("teamRotations.enemy.statusStacks", { name: t('customBuffs.status.GlacioChafe') }) }}
+
         <span class="text-primary">{{ glacioChafeStacks }}</span>
       </label>
       <input
@@ -335,7 +342,8 @@
         for="havocBane"
         class="talent__label"
         data-test-enemy-electro-rage-label>
-        Electro Rage Stacks
+        {{ t("teamRotations.enemy.statusStacks", { name: t('teamRotations.enemy.electroRage') }) }}
+
         <span class="text-primary">{{ electroRageStacks }}</span>
       </label>
       <input
@@ -356,6 +364,8 @@
 <script setup lang="ts">
 import { resolveEnemyBaseDef } from "../enemies/defenseLevel";
 import EnemyDefenseLevelControl from "./EnemyDefenseLevelControl.vue";
+import { echoClassText } from "../i18n/ui/labels";
+import { useUiText } from "../i18n/ui";
 import { enemyDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch, watchEffect } from "vue";
 import { useCharacterStore } from "../stores/character";
@@ -366,6 +376,8 @@ import enemiesCatalog, {
   type Enemy,
 } from "../enemies/index";
 import CalculatorEnemyBrowser from "./CalculatorEnemyBrowser.vue";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

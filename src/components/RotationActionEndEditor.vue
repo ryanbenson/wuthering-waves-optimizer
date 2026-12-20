@@ -2,7 +2,7 @@
   <div class="card bg-base-100 p-3 flex flex-col gap-2 text-sm" data-test-rotation-action-end-editor @click.stop>
     <div class="flex flex-wrap items-end gap-3">
       <label class="flex flex-col gap-1">
-        <span class="text-xs opacity-70">Ends with</span>
+        <span class="text-xs opacity-70">{{ t("rotations.end.endsWith") }}</span>
         <select
           class="select select-bordered select-sm"
           :value="end?.type ?? 'full'"
@@ -12,7 +12,7 @@
         </select>
       </label>
       <label v-if="end && end.type !== 'full'" class="flex flex-col gap-1">
-        <span class="text-xs opacity-70">At frame</span>
+        <span class="text-xs opacity-70">{{ t("rotations.end.atFrame") }}</span>
         <input
           type="number"
           min="0"
@@ -23,7 +23,7 @@
           @change="onFrameChange(($event.target as HTMLInputElement).value)" />
       </label>
       <label class="flex flex-col gap-1">
-        <span class="text-xs opacity-70">Then wait (frames)</span>
+        <span class="text-xs opacity-70">{{ t("rotations.end.wait") }}</span>
         <input
           type="number"
           min="0"
@@ -39,24 +39,26 @@
         class="btn btn-ghost btn-xs"
         data-test-rotation-action-end-reset
         @click="emit('update:end', null)">
-        Reset
+        {{ t("customBuffs.reset") }}
       </button>
     </div>
     <div v-if="frames" class="text-xs opacity-70 font-mono" data-test-rotation-action-end-hints>
-      full {{ frames.total }}f
-      <template v-if="frames.cancel"> · earliest cancel {{ frames.cancel }}f</template>
-      <template v-if="frames.noSwap"> · swap from {{ frames.noSwap }}f</template>
-      <template v-if="frames.timeStop"> · time stop {{ frames.timeStop[0] }}–{{ frames.timeStop[1] }}f</template>
+      {{ t("rotations.end.full", { n: frames.total }) }}
+      <template v-if="frames.cancel"> {{ t("rotations.end.cancel", { n: frames.cancel }) }}</template>
+      <template v-if="frames.noSwap"> {{ t("rotations.end.swapFrom", { n: frames.noSwap }) }}</template>
+      <template v-if="frames.timeStop"> {{ t("rotations.end.timeStop", { from: frames.timeStop[0], to: frames.timeStop[1] }) }}</template>
     </div>
-    <div v-else class="text-xs text-warning">No frame data for this action, so it counts as 0s.</div>
+    <div v-else class="text-xs text-warning">{{ t("rotations.end.noFrames") }}</div>
     <div class="text-xs opacity-60">
-      Dash cancels add {{ DASH_CANCEL_FRAMES }}f and jump cancels {{ JUMP_CANCEL_FRAMES }}f. A swap never happens
-      before the "swap from" frame, and the character still finishes the attack after you swap.
+      {{ t("rotations.end.hint", { dash: DASH_CANCEL_FRAMES, jump: JUMP_CANCEL_FRAMES }) }}
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { computed } from "vue";
+import { actionEndText } from "../i18n/ui/rotationLabels";
+import { useUiText } from "../i18n/ui";
 import type { AttackFrames } from "../calculator/frameData";
 import {
   ACTION_END_LABELS,
@@ -67,6 +69,8 @@ import {
   type ActionEnd,
 } from "../calculator/rotationTiming";
 
+const { t } = useUiText();
+
 const props = defineProps<{
   end: ActionEnd | null;
   frames: AttackFrames | null;
@@ -74,10 +78,12 @@ const props = defineProps<{
 
 const emit = defineEmits<{ "update:end": [end: ActionEnd | null] }>();
 
-const typeOptions = (Object.keys(ACTION_END_LABELS) as ActionEnd["type"][]).map((value) => ({
-  value,
-  label: ACTION_END_LABELS[value],
-}));
+const typeOptions = computed(() =>
+  (Object.keys(ACTION_END_LABELS) as ActionEnd["type"][]).map((value) => ({
+    value,
+    label: actionEndText(value),
+  })),
+);
 
 function defaultFrame(type: ActionEnd["type"]): number {
   if (type === "swap") return DEFAULT_SWAP_FRAME;

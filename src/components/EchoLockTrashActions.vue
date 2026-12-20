@@ -7,10 +7,10 @@
         :class="[btnSizeClass, { 'btn-active text-accent': locked }]"
         v-tooltip="
           locked
-            ? 'Unlock this echo to allow deletion and stat edits'
-            : 'Lock this echo to prevent deletion and freeze its stats'
+            ? t('echoes.lock.unlockTip')
+            : t('echoes.lock.lockTip')
         "
-        :aria-label="locked ? 'Unlock echo' : 'Lock echo'"
+        :aria-label="locked ? t('echoes.lock.unlock') : t('echoes.lock.lock')"
         :data-test-echo-lock="echoId"
         @click="toggleEchoLocked(echoId)">
         <svg
@@ -34,10 +34,10 @@
         :class="[btnSizeClass, { 'btn-active text-error': isTrash }]"
         v-tooltip="
           isTrash
-            ? 'Remove from trash'
-            : 'Mark as trash for bulk deletion later'
+            ? t('echoes.lock.removeTrash')
+            : t('echoes.lock.markTrashTip')
         "
-        :aria-label="isTrash ? 'Remove from trash' : 'Mark as trash'"
+        :aria-label="isTrash ? t('echoes.lock.removeTrash') : t('echoes.lock.markTrash')"
         :data-test-echo-trash="echoId"
         @click="toggleEchoTrash(echoId)">
         <svg
@@ -56,10 +56,10 @@
         :class="[btnSizeClass, { 'btn-active text-info': temp }]"
         v-tooltip="
           temp
-            ? 'Unmark as temporary'
-            : 'Mark as temporary — a normal echo kept for testing, not auto-deleted'
+            ? t('echoes.lock.unmarkTemp')
+            : t('echoes.lock.markTempTip')
         "
-        :aria-label="temp ? 'Unmark as temporary' : 'Mark as temporary'"
+        :aria-label="temp ? t('echoes.lock.unmarkTemp') : t('echoes.lock.markTemp')"
         :data-test-echo-temp="echoId"
         @click="toggleEchoTemp(echoId)">
         <svg
@@ -99,13 +99,13 @@
       :class="[btnSizeClass, { 'btn-active text-warning': ignoreFromOptimizer }]"
       v-tooltip="
         ignoreFromOptimizer
-          ? 'Include this echo in optimizer loadouts'
-          : 'Exclude this echo from optimizer loadouts'
+          ? t('echoes.lock.includeTip')
+          : t('echoes.lock.excludeTip')
       "
       :aria-label="
         ignoreFromOptimizer
-          ? 'Include in optimizer'
-          : 'Ignore from optimizer'
+          ? t('echoes.lock.include')
+          : t('echoes.lock.ignore')
       "
       :data-test-echo-ignore-optimizer="echoId"
       @click="toggleEchoIgnoreFromOptimizer(echoId)">
@@ -115,11 +115,14 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
 import { useInventoryStore } from "../stores/inventory";
 import { useEchoInventory } from "../composables/useEchoInventory";
 import EchoOptimizerVisibilityIcon from "./icons/EchoOptimizerVisibilityIcon.vue";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

@@ -12,7 +12,7 @@
     <div class="build-card-showcase__floor"></div>
     <div class="build-card-showcase__footer">
       <BuildCardProfile :username="card.username" :uid="card.uid" />
-      <div v-if="card.credits.length" class="build-card__credit mt-2">Art: {{ card.credits.join(", ") }}</div>
+      <div v-if="card.credits.length" class="build-card__credit mt-2">{{ t("buildCard.credit", { names: card.credits.join(", ") }) }}</div>
     </div>
 
     <div class="build-card-showcase__slab">
@@ -22,7 +22,7 @@
           <h2 class="build-card__name" data-test-build-card-name>{{ card.name }}</h2>
           <div class="flex items-center gap-3 mt-2">
             <BuildCardStars :count="card.rarity" :size="16" />
-            <span class="build-card__level">Lv. {{ card.level }}</span>
+            <span class="build-card__level">{{ t("buildCard.level", { n: card.level }) }}</span>
           </div>
         </div>
         <BuildCardResonance class="ml-4" direction="row" :nodes="card.resonance" :size="40" :gap="8" />
@@ -33,7 +33,7 @@
       <div class="build-card-showcase__gear">
         <div class="w-[420px] shrink-0">
           <BuildCardWeapon v-if="card.weapon" :weapon="card.weapon" :icon-size="84" :name-size="22" />
-          <div v-else class="build-card__empty">No weapon selected</div>
+          <div v-else class="build-card__empty">{{ t("buildCard.noWeapon") }}</div>
         </div>
         <div class="build-card-showcase__forte">
           <BuildCardForte :talents="card.talents" :icons="card.forteIcons" :size="44" :show-labels="false" />
@@ -44,7 +44,7 @@
 
       <div data-test-build-card-echoes class="build-card-showcase__echoes">
         <div class="flex items-center justify-between">
-          <span class="build-card-showcase__section">Echoes</span>
+          <span class="build-card-showcase__section">{{ t("wavescan.echoes") }}</span>
           <BuildCardSetPills v-if="card.sets.length" :sets="card.sets" :size="14" justify="end" />
         </div>
         <BuildCardEcho
@@ -60,6 +60,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import type { BuildCardView } from "../../buildCard/view";
 import CalculatorBuildCardPortraitUpload from "../CalculatorBuildCardPortraitUpload.vue";
 import BuildCardEcho from "./BuildCardEcho.vue";
@@ -72,6 +73,8 @@ import BuildCardStars from "./BuildCardStars.vue";
 import BuildCardStatList from "./BuildCardStatList.vue";
 import BuildCardWatermark from "./BuildCardWatermark.vue";
 import BuildCardWeapon from "./BuildCardWeapon.vue";
+
+const { t } = useUiText();
 
 defineProps<{ card: BuildCardView }>();
 </script>

@@ -75,8 +75,9 @@ import {
   type BuffCategory,
   type MutuallyExclusiveRef,
 } from "../characters/mutuallyExclusiveBuffs";
+import { statBonusTooltip } from "../i18n/ui/labels";
 import { isStatBonusBuff } from "../characters/statBonusBuffs";
-import { getSubStatIconByType } from "../echoes/stats";
+import { getReadableSubStatLabel, getSubStatIconByType } from "../echoes/stats";
 import { useCharacterStore } from "../stores/character";
 import CalculatorCharacterBuff from "./CalculatorCharacterBuff.vue";
 
@@ -173,7 +174,11 @@ const statBonusGrid = computed((): StatBonusGridCell[][] | null => {
     return groupBuffs.map((buff) => ({
       key: buff.key,
       icon,
-      details: buff.details,
+      details: statBonusTooltip(
+        buff.details,
+        (modifier && getReadableSubStatLabel(modifier)) || modifier || "",
+        buff.modifiers?.[0]?.modifierValue ?? 0,
+      ),
     }));
   });
 });

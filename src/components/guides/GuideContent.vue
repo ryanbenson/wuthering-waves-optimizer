@@ -36,7 +36,7 @@
             </span>
             <div class="flex flex-col gap-1 min-w-0 pt-0.5">
               <p class="leading-relaxed">
-                <strong class="font-semibold text-base-content">{{ item.title }}{{ item.text ? "." : "" }}</strong>
+                <strong class="font-semibold text-base-content">{{ item.text ? t("guides.lead", { title: item.title }) : item.title }}</strong>
                 <template v-if="item.text">{{ " " }}<GuideInlineText :text="item.text" /></template>
               </p>
               <ul v-if="item.points?.length" class="list-disc list-outside pl-5 flex flex-col gap-1 m-0 leading-relaxed">
@@ -62,7 +62,7 @@
               {{ itemIndex + 1 }}
             </span>
             <p class="leading-relaxed min-w-0">
-              <strong class="font-semibold text-base-content">{{ item.title }}.</strong>
+              <strong class="font-semibold text-base-content">{{ t("guides.lead", { title: item.title }) }}</strong>
               {{ " " }}<GuideInlineText :text="item.text" />
             </p>
           </li>
@@ -73,6 +73,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../../i18n/ui";
 import GuideInlineText from "./GuideInlineText.vue";
 import GuideScreenshot from "./GuideScreenshot.vue";
 import type { GuideBlock, GuideSection } from "../../content/guides/types";
@@ -84,6 +85,8 @@ defineProps<{
   /** For a section shown inside something that already titles it. */
   hideHeadings?: boolean;
 }>();
+
+const { t } = useUiText();
 
 /** A keyed list explains the numbered markers on the image right before it. */
 function followsMarkers(blocks: GuideBlock[], index: number): boolean {

@@ -68,10 +68,6 @@
     "recommendedTeams": {
       "label": "Equipos recomendados",
       "details": "Añade equipos sugeridos a la pestaña Mejoras de equipo. Elige uno para llenar los dos huecos de compañeros con un clic. Por ahora solo unos pocos personajes tienen equipos."
-    },
-    "languages": {
-      "label": "Idiomas",
-      "details": "Muestra la aplicación en chino, japonés, coreano, alemán, francés o español. Elige uno en Ajustes → Preferencias. El texto del juego viene del propio juego; por ahora están traducidos los menús y los ajustes, y el resto del texto de la aplicación llegará después."
     }
   },
   "prefs": {

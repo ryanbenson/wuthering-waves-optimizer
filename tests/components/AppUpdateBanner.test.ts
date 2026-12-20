@@ -47,6 +47,13 @@ describe("AppUpdateBanner", () => {
     expect(getByText("Version 3.7 (first half) is up!")).toBeTruthy();
   });
 
+  it("shows a headlineKey's message instead of the English headline (#784)", () => {
+    const { getByText } = renderBanner({
+      announcement: { date: "2026-12-18", headline: "English record", headlineKey: "languagesLaunch" },
+    });
+    expect(getByText(/Now in Chinese, Japanese/)).toBeTruthy();
+  });
+
   it("shows only dismiss for an announcement without whatsNew", () => {
     const { container } = renderBanner({
       announcement: { date: "2026-09-29", headline: "Version 3.7 (first half) is up!" },

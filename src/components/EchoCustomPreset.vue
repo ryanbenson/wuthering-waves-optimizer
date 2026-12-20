@@ -14,11 +14,11 @@
       <span
         class="echo__item__cost badge badge-sm text-nowrap"
         :class="critValueBadgeClass">
-        CV {{ formattedCritValue }}%
+        {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
       </span>
       <span
         class="echo__item__cost badge badge-sm text-nowrap"
-        v-tooltip="'Build Score'"
+        v-tooltip="t('echoes.presets.buildScore')"
         :class="buildScoreBadgeClass">
         {{ buildScoreLabel }}
       </span>
@@ -30,14 +30,14 @@
         :disabled="isApplying"
         @click="emit('apply')">
         <span v-if="isApplying" class="loading loading-spinner loading-xs"></span>
-        {{ isApplying ? "Applying..." : "Apply preset" }}
+        {{ isApplying ? t("echoes.presets.applying") : t("echoes.presets.apply") }}
       </button>
       <button
         @click.stop="deletePreset"
         class="btn btn-xs btn-error"
         :disabled="isApplying">
-        Delete preset
-      </button>
+        {{ t("echoes.presets.delete") }}
+        </button>
     </div>
     <slot></slot>
   </div>
@@ -52,11 +52,11 @@
           <span
             class="echo__item__cost badge text-nowrap"
             :class="critValueBadgeClass">
-            CV {{ formattedCritValue }}%
+            {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
           </span>
           <span
             class="echo__item__cost badge text-nowrap"
-            v-tooltip="'Build Score'"
+            v-tooltip="t('echoes.presets.buildScore')"
             :class="buildScoreBadgeClass">
             {{ buildScoreLabel }}
           </span>
@@ -76,13 +76,13 @@
           :disabled="isApplying"
           @click="emit('apply')">
           <span v-if="isApplying" class="loading loading-spinner loading-xs"></span>
-          {{ isApplying ? "Applying..." : "Apply preset" }}
+          {{ isApplying ? t("echoes.presets.applying") : t("echoes.presets.apply") }}
         </button>
         <button
           @click.stop="deletePreset"
           class="btn btn-sm btn-error max-w-40 mt-2"
           :disabled="isApplying">
-          Delete preset
+          {{ t("echoes.presets.delete") }}
         </button>
       </div>
       <slot></slot>
@@ -91,6 +91,8 @@
 </template>
 
 <script setup lang="ts">
+import { formatNumber, formatPlain } from "../i18n/formatNumber";
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import EchoCustomPresetEcho from "./EchoCustomPresetEcho.vue";
 import { getEchoCritValue, type EchoSubStatsSource } from "../echoes/stats";
@@ -99,6 +101,8 @@ import { useCharacterStore } from "../stores/character";
 import { getBadgeClass } from "../composables/useEchoCardStats";
 import { getRatingBadgeClasses } from "../composables/useEchoRating";
 import { usePresetBuildScore } from "../composables/usePresetBuildScore";
+
+const { t } = useUiText();
 
 const emit = defineEmits<{
   apply: [];
@@ -182,8 +186,10 @@ const { rollup: buildScoreRollup } = usePresetBuildScore(
 
 const buildScoreLabel = computed(() => {
   const rollup = buildScoreRollup.value;
-  if (!rollup) return "BS —";
-  return `BS ${rollup.grade} ${Math.round(rollup.percent)}%${rollup.provisional ? "*" : ""}`;
+  if (!rollup) return t("echoes.presets.buildScoreShort", { score: "—" });
+  return t("echoes.presets.buildScoreShort", {
+    score: `${rollup.grade} ${formatNumber(Math.round(rollup.percent))}%${rollup.provisional ? "*" : ""}`,
+  });
 });
 
 const buildScoreBadgeClass = computed(() => {

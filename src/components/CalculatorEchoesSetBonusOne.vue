@@ -4,17 +4,17 @@
       <label v-if="isOverrideEnabled" class="form-control mb-4">
         <div class="label pt-0">
           <span class="label-text mr-2 flex items-center gap-1">
-            Choose first set
+            {{ t("echoes.sets.chooseFirst") }}
           </span>
         </div>
         <AppRichSelect
           v-model="type"
           :options="setSelectOptions"
           searchable
-          aria-label="Choose first set" />
+          :aria-label="t('echoes.sets.chooseFirst')" />
       </label>
       <h2 v-if="setName" class="card-title">{{ setName }}</h2>
-      <div v-else>No first echo set bonus is configured.</div>
+      <div v-else>{{ t("echoes.sets.noFirst") }}</div>
       <template v-if="setName">
         <CalculatorEchoSetPassive
           v-for="passive in setPassives"
@@ -38,6 +38,7 @@
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { setDisplayName } from "../i18n/displayNames";
 import { getEchoSetKeyFromBonusLabel } from "../echoes/sets";
 import { computed, onBeforeUnmount, ref, watch } from "vue";
@@ -49,6 +50,8 @@ import AppRichSelect, {
 import { buildEchoSetSelectOptions } from "../utils/richSelectOptions";
 import { aggregateEchoSetPassiveStats } from "../echoes/echoSetPassives";
 import { twoSetBonuses, setBonusEffectsOne } from "../echoes/sets";
+
+const { t } = useUiText();
 
 const props = withDefaults(
   defineProps<{

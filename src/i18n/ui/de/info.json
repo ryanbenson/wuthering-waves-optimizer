@@ -1,0 +1,180 @@
+{
+  "overview": {
+    "title": "Sieh genau, wie hart dein Build zuschlägt – und lass ihn härter zuschlagen",
+    "intro": "Ein kostenloses Werkzeug zum Planen deines Wuthering-Waves-Kontos. Richte einen Charakter wie im Spiel ein und erhalte echte Zahlen. Kein Konto nötig, und alles bleibt in deinem Browser.",
+    "openCalculator": "Rechner öffnen",
+    "getEchoesIn": "Echos importieren",
+    "readGuide": "Anleitung lesen",
+    "alsoInApp": "Außerdem in der App",
+    "accuracy": "Die Berechnungen stimmten in Tests mit echten Charakteren und Builds mit dem Spiel überein, und neue Inhalte kommen regelmäßig dazu. Was neu ist, steht auf der Seite {updates}.",
+    "updates": "Neuigkeiten",
+    "features": {
+      "calculator": {
+        "title": "Charakter bauen, jeden Treffer ablesen",
+        "body": "Waffe, Echos, Resonanzkette, Team-Buffs und Rotation zählen alle mit. Für jeden Angriff siehst du den normalen Treffer, den Durchschnitt und den kritischen Treffer."
+      },
+      "optimizer": {
+        "title": "Lass den Optimierer deine besten fünf Echos wählen",
+        "body": "Er durchsucht dein ganzes Inventar nach der Kombination, die am meisten aus einem Build herausholt, und zeigt, wie viel besser jede Option ist als deine aktuelle Ausrüstung. Er läuft im Hintergrund, damit große Suchen die Seite nicht einfrieren.",
+        "link": "Optimierer starten"
+      },
+      "inventory": {
+        "title": "Jedes Echo wird bewertet, sobald du es hinzufügst",
+        "body": "Bewahre deine Echos und Waffen an einem Ort auf und rüste sie jedem Build aus. Jedes Echo bekommt sofort eine Note von E bis SSS, damit du schon beim Farmen weißt, was du behältst.",
+        "link": "Inventar öffnen",
+        "link2": "So funktionieren die Noten"
+      },
+      "rotations": {
+        "title": "Bewerte eine echte Rotation, nicht nur einen Treffer",
+        "body": "Starte mit einer Vorlage oder baue deine eigene und verkette dann die Aktionen von bis zu 3 Charakteren, um Schaden und DPS des ganzen Teams zu sehen.",
+        "link": "Teams öffnen",
+        "link2": "Rotation bauen"
+      },
+      "convene": {
+        "title": "Kenne deine Chancen, bevor du ziehst",
+        "body": "Der Gacha-Simulator nimmt deinen Pity-Stand und deine Ressourcen und schätzt deine Chance, auf einem Charakter- oder Waffenbanner eine gewünschte Anzahl an Kopien zu erreichen.",
+        "link": "Gacha öffnen"
+      }
+    },
+    "tools": {
+      "scanners": {
+        "title": "Echo-Scanner",
+        "body": "Fülle dein Inventar aus dem Spiel, ohne zu tippen."
+      },
+      "tuning": {
+        "title": "Tuning-Planer",
+        "body": "Sieh, wie oft ein frisches Echo die gewünschten Nebenwerte erreicht."
+      },
+      "weapons": {
+        "title": "Waffenempfehlungen",
+        "body": "Ausgewählte Empfehlungen pro Charakter, mit der Schadensänderung für deinen Build."
+      },
+      "buildCard": {
+        "title": "Build-Karte",
+        "body": "Mach aus deinem Build ein Bild zum Teilen."
+      }
+    }
+  },
+  "credits": {
+    "title": "Gemeinsam mit der Community gebaut",
+    "discord": "Dem Discord beitreten",
+    "discordBody": "Bleib auf dem Laufenden, teile Ideen oder melde einen Fehler.",
+    "source": "Quellcode ansehen",
+    "sourceBody": "Lies den Code oder melde ein Problem direkt auf GitHub.",
+    "github": "Auf GitHub ansehen",
+    "developers": "Entwickler",
+    "person": "{name}, {role}",
+    "role": {
+      "author": "Autor",
+      "contributor": "Mitwirkender"
+    },
+    "thanks": "Dank ihnen stimmen die Zahlen",
+    "groups": {
+      "ideas": "Berechnungen und tolle Ideen",
+      "frazzle": "Formel für Spectro-Frazzle",
+      "tuneBreak": "Harmoniebruch",
+      "erosion": "Daten zur Aeroerosion",
+      "frames": "Frame-Daten der Aktionen für das Rotations-Timing"
+    },
+    "privacy": "Datenschutzerklärung"
+  },
+  "cv": {
+    "title": "Was die Abzeichen auf deinen Echos bedeuten",
+    "intro": "Jedes Echo zeigt einen Krit-Wert und eine Note. Klicke unten auf die Werte, um zu sehen, wie sie sich ändern.",
+    "tryIt": "Probier es aus: Bewerte ein Echo",
+    "rollAria": "{stat} {roll} %, {points} Punkte wert",
+    "points": "Punkte",
+    "ofMax": " von {max}",
+    "pointsBody": "Jeder Wert zählt 1 bis 8. Flacher ANG und flache VTD haben nur 4 Stufen und werden passend hochgerechnet.",
+    "echoRating": "Echo-Wertung",
+    "echoRatingBody": "Die Punktsumme als Note, wobei jeder Nebenwert gleich zählt.",
+    "critValue": "Krit-Wert (KW)",
+    "critValueBody": "Krit. Rate × 2 + Krit. SCH:",
+    "twoGrades": "Warum dasselbe Echo zwei Noten zeigt",
+    "twoGradesBody": "Das ist ein {echo}. Im Inventar bekommt es eine {echoRating}, für sich allein beurteilt. An {name} ausgerüstet bekommt es eine {substatScore}, gemessen an {name}s bestmöglichem Echo mit {name}s Nebenwert-Prioritäten.",
+    "substatScore": "Nebenwert-Wertung",
+    "inventoryCaption": "Im Inventar: S 48 %.",
+    "inventoryCaptionBody": "Gute Werte für jeden Charakter.",
+    "equippedCaption": "An {name} ausgerüstet: B 39 %.",
+    "equippedCaptionBody": "Es hat keine Krit. Rate, die {name} braucht, und das zählt dagegen.",
+    "bands": "Die Nebenwert-Wertung hat eigene, gleichmäßige Stufen",
+    "weightsBody": "Deshalb kann 48 % als Echo-Wertung ein S und als Nebenwert-Wertung ein B sein. Charaktere ohne eigene Prioritäten gewichten jeden Nebenwert gleich. Du kannst die Prioritäten eines Charakters mit {button} auf seinem Echo-Bildschirm ändern.",
+    "customizeWeights": "Gewichtung anpassen",
+    "asterisk": "Ein Sternchen (*) nach einer Note bedeutet, dass das Echo weniger als 5 aufgedeckte Nebenwerte hat. Die Wertung ändert sich also wahrscheinlich, sobald der Rest aufgedeckt ist. Diese Wertungen ersetzen den älteren RV (Roll Value), der nicht berücksichtigte, welche Nebenwerte wichtig sind.",
+    "next": "Weiter: {link}.",
+    "nextLink": "plane deine Tuning-Chancen"
+  },
+  "formulas": {
+    "title": "Wie aus einem Treffer die Zahl wird, die du siehst",
+    "intro": "Schaden ist eine lange Multiplikation. Verfolge einen Beispiel-Krit vom ANG bis zur Endzahl und sieh, welche Schritte ihn erhöhen und was der Gegner abzieht. Es sind dieselben Formeln wie im Wuthering Waves Wiki, ohne Spezialschaden, den es im Spiel noch nicht gibt.",
+    "step": {
+      "atk": "ANG gesamt",
+      "mv": "Skill-Multiplikator (MV)",
+      "bonus": "SCH-Bonus",
+      "critDmg": "Krit. SCH",
+      "defense": "Gegnerische VTD",
+      "resist": "Gegnerische Resistenz"
+    },
+    "sample": "Beispielwerte, kein echter Charakter: {mv} % Multiplikator, {critDmg} % Krit. SCH, Angreifer auf Stufe {level} gegen einen Gegner auf Stufe {level}, ohne Verstärkung, VTD-Ignorieren oder Resistenzsenkung.",
+    "groups": {
+      "steps": "Jeder Schritt im Detail",
+      "enemy": "Was der Gegner abzieht, und anderer Schaden"
+    },
+    "blocks": {
+      "full": "Die vollständige Formel",
+      "atk": "ANG (oder LP/VTD)",
+      "mv": "MV",
+      "amplify": "Verstärkung",
+      "bonus": "Schadensbonus",
+      "crit": "Krit",
+      "defense": "Verteidigungsmultiplikator",
+      "resist": "Resistenzmultiplikator",
+      "healing": "Schilde und Heilung",
+      "status": "Schaden durch negative Status (Fusionsausbruch, Spectro-Frazzle, Aeroerosion, Glacio-Reibung, Elektroflamme)",
+      "enemyDef": "Gegner-VTD"
+    },
+    "notes": {
+      "crit": "Ohne Krit? Ignoriere das oder nimm 1. Für Krit-Schaden nimm totalCritDamage und addiere nicht 1 dazu.",
+      "resist": "Drückt resistanceReduction die Gesamtresistenz unter 0, wird der Rest halbiert.",
+      "status": "Schaden über Zeit durch gestapelte Status – Fusionsausbruch, Spectro-Frazzle, Aeroerosion, Glacio-Reibung, Elektroflamme – nutzt statt ANG eine stufenabhängige Konstante. VTD-Ignorieren und Resistenz-Ignorieren gelten für diese Schadensart nicht.",
+      "enemyDef": "Die Basis-VTD hängt von der Verteidigungsstufe des Gegners ab, die neben seiner HP-Leiste steht: 0 für Stufe 1, 800 für Stufe 2 (die meisten Gegner) und 1600 für Stufe 3. Das Ergebnis wird abgerundet.",
+      "defense": "Tune-Concord-Schaden ignoriert die gesamte VTD des Gegners, daher ist sein Verteidigungsmultiplikator immer 1."
+    },
+    "example": "z. B. {example}"
+  },
+  "tuning": {
+    "title": "Tuning-Planer",
+    "intro": "Wähle die gewünschten Nebenwerte und den niedrigsten Wert, den du akzeptierst. Sieh, wie oft ein frisches +0-Echo das schafft.",
+    "wanted": "Gewünschte Nebenwerte",
+    "picked": "{n} / {total} gewählt",
+    "pool": "Jedes Echo bekommt {slots} dieser {total}, nie denselben zweimal. Bei jedem Tuning ist jeder verbleibende Nebenwert gleich wahrscheinlich.",
+    "lowest": "Niedrigster akzeptierter Wert",
+    "pickOne": "Wähle oben mindestens einen Nebenwert.",
+    "anyRollFine": "jeder Wert ist ok",
+    "qualify": "{chance} der Werte reichen",
+    "any": "Beliebig",
+    "chancePerEcho": "Chance pro frischem Echo",
+    "chanceAria": "Chance pro frischem Echo: {chance}",
+    "everyEcho": "Jedes Echo",
+    "noGoal": "kein Ziel festgelegt",
+    "notPossible": "nicht möglich",
+    "aboutOneIn": "etwa 1 von {n} Echos",
+    "budget": "Wenn ich so viele Echos farme",
+    "atLeastOne": "Chance, dass mindestens eines klappt",
+    "resourceCost": "Ressourcenkosten",
+    "costNote": "Früh aufhören: leveln und tunen, bis das Ziel erreicht ist, ein gewünschter Nebenwert zu niedrig ausfällt oder nicht mehr genug Plätze für den Rest übrig sind. Jedes Tuning kostet {tuners} Tuner und {credits} Shell-Kredite; EXP kostet je {expCredits} Shell-Kredite (5★-Echo). Ein gelevteltes Echo ans nächste zu verfüttern, gibt {exp} % seiner EXP und {tunerRefund} % seiner Tuner zurück, aber keine Shell-Kredite.",
+    "cost": {
+      "perEcho": "Ø pro Echo, mit frühem Abbruch",
+      "perSuccess": "Ø pro Erfolg",
+      "fed": "Pro Erfolg, Fehlschläge verfüttert",
+      "full": "Wenn du immer auf +25 tunst"
+    },
+    "levers": "Größte Hebel",
+    "lever": {
+      "drop": "{stat} ganz weglassen",
+      "any": "Jeden {stat}-Wert akzeptieren",
+      "min": "{stat} ≥ {roll} akzeptieren"
+    },
+    "source": "Chancen aus den vom Entwickler veröffentlichten Nebenwert-Raten. Hauptwert und Set hängen vom Drop ab und sind hier nicht berücksichtigt."
+  }
+}

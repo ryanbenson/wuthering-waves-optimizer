@@ -1,0 +1,157 @@
+{
+  "title": "最適化",
+  "guide": "最適化ガイド",
+  "buffStatus": {
+    "fromCalculatorTip": "計算機の設定と同じです。ここで変えると最適化だけに適用されます。",
+    "fromCalculator": "計算機から",
+    "useCalculator": "計算機の設定を使う",
+    "always": "常に有効",
+    "unset": "未設定",
+    "zeroStacks": "有効・0スタック",
+    "off": "無効",
+    "on": "有効",
+    "onStacks": "有効・{n}スタック | 有効・{n}スタック"
+  },
+  "results": {
+    "top": "上位{n}件の組み合わせ | 上位{n}件の組み合わせ",
+    "evaluated": "{time}で{count}件の組み合わせを評価",
+    "editRerun": "編集して再実行"
+  },
+  "runBar": {
+    "run": "実行",
+    "runOptimizer": "最適化を実行",
+    "echoSets": "音骸セット{n}個 | 音骸セット{n}個",
+    "pickSet": "音骸セットを選ぶ",
+    "mainEchoes": "メイン音骸{n}個 | メイン音骸{n}個",
+    "addMainEcho": "メイン音骸を追加",
+    "targetChosen": "目標を選択済み",
+    "chooseTarget": "最適化の目標を選ぶ",
+    "buffsNotSet": "未設定のバフ{n}個 | 未設定のバフ{n}個",
+    "statFloors": "最低ステータス{n}個 | 最低ステータス{n}個",
+    "noStatFloors": "最低ステータスなし",
+    "toFix": "要修正：{n}",
+    "readyBuffs": "準備完了・未設定のバフ{n}個 | 準備完了・未設定のバフ{n}個",
+    "ready": "準備完了"
+  },
+  "running": {
+    "searchComplete": "検索完了",
+    "searching": "組み合わせを検索中",
+    "found": "{n}件見つかりました",
+    "foundSoFar": "これまでに{n}件",
+    "scoring": "組み合わせを評価",
+    "inProgress": "進行中",
+    "waiting": "待機中",
+    "scored": "評価済み",
+    "processing": "処理中",
+    "loadoutsScored": "/ {total}件の組み合わせを評価済み",
+    "elapsed": "経過時間",
+    "rate": "速度",
+    "perSec": "/秒",
+    "remaining": "残り時間（目安）",
+    "bestSoFar": "これまでで最良の組み合わせ",
+    "live": "ライブ",
+    "onlyUp": "上がる一方です・数秒ごとに更新",
+    "bestOverTime": "最高値の推移",
+    "now": "{time}・現在"
+  },
+  "target": {
+    "rotationDamage": "ローテーションのダメージ",
+    "attackDamage": "攻撃のダメージ",
+    "stat": "ステータス",
+    "attack": "攻撃",
+    "rotation": "ローテーション",
+    "searchAttacks": "攻撃を検索...",
+    "noAttacks": "「{search}」に一致する攻撃はありません",
+    "hits": "{n}ヒット",
+    "damageType": "ダメージの種類",
+    "select": "目標を選ぶ",
+    "aria": "最適化の目標",
+    "stats": "ステータス",
+    "rotations": "ローテーション"
+  },
+  "overrideWarning": "このローテーションの{n}個の行動がメイン音骸のバフを上書きしています。最適化では代わりに通常のメイン音骸の設定で評価します。キャラのローテーション表示には上書きが正しく反映されますが、このローテーションの最適化結果には反映されません。 | このローテーションの{n}個の行動がメイン音骸のバフを上書きしています。最適化では代わりに通常のメイン音骸の設定で評価します。キャラのローテーション表示には上書きが正しく反映されますが、このローテーションの最適化結果には反映されません。",
+  "setup": {
+    "sets": "対象の音骸セット",
+    "setsHint": "これらのセットの音骸だけが対象です。",
+    "mainEcho": "メイン音骸・スロット1",
+    "mainEchoHint": "どの組み合わせも、スロット1にこのどれかを置いて作られます。",
+    "addEcho": "音骸を追加",
+    "remove": "外す",
+    "target": "最適化の目標",
+    "targetHint": "1つの攻撃、ローテーション全体、またはステータスそのもの。",
+    "minStats": "最低ステータス・任意",
+    "minStatsHint": "どの組み合わせも、これらすべてを満たす必要があります。",
+    "advanced": "詳細設定",
+    "echoBuffs": "音骸のバフ",
+    "notSet": "未設定{n}個 | 未設定{n}個"
+  },
+  "delta": {
+    "total": "合計",
+    "flat": "固定値",
+    "stat": "ステータス"
+  },
+  "spotlight": {
+    "loadout": "組み合わせ#{n}",
+    "best": "組み合わせ#{n}・総合1位",
+    "equip": "この組み合わせを装備",
+    "showDetails": "詳細を表示",
+    "hideDetails": "詳細を隠す",
+    "highlights": "キャラのステータス・要点"
+  },
+  "settings": {
+    "ignoreEquipped": "他の共鳴者が装備中の音骸は使わない",
+    "loadoutFormat": "組み合わせの形",
+    "any": "指定なし",
+    "workers": "ワーカー数",
+    "workersHint": "音骸の組み合わせを探すバックグラウンドスレッドです。ワーカーが多いほど早く終わりますが、CPU、バッテリー、メモリを多く使います。端末のCPUコア数を超えても、たいてい効果はありません。設定 → 環境設定にも反映されます。"
+  },
+  "minStats": {
+    "add": "最低ステータスを追加",
+    "chooseStat": "ステータスを選ぶ",
+    "statAria": "必要な最低ステータス",
+    "valuePlaceholder": "最低値（例：2500）",
+    "valueAria": "必要な最低値",
+    "remove": "最低ステータスを削除"
+  },
+  "result": {
+    "equip": "この組み合わせを装備",
+    "attack": "攻撃の結果",
+    "basicStats": "基本ステータス"
+  },
+  "equip": {
+    "equipping": "装備中…",
+    "stopTip": "この組み合わせの装備をやめる",
+    "syncTip": "この結果で使ったメイン音骸のバフとセット効果を有効にして、ビルドの数値を合わせます",
+    "sync": "最適化のバフを使う",
+    "equippedTip": "これらの音骸は、同じメイン音骸でこの共鳴者に装備済みです",
+    "equipped": "装備済み"
+  },
+  "stale": {
+    "message": "この実行のあと、設定が変わりました（武器、共鳴チェーン、バフ、チーム、敵…）。この結果と比較は変更前のものです。再実行すると更新されます。",
+    "rerun": "再実行"
+  },
+  "classic": {
+    "chooseSets": "音骸セットを選ぶ",
+    "chooseMainEchoes": "メイン音骸を選ぶ",
+    "chooseEcho": "音骸を選ぶ",
+    "setBuffs": "音骸セットのバフ",
+    "setBuffsEmpty": "音骸セットを選ぶと、セット効果を設定できます",
+    "mainEchoBuffs": "メイン音骸のバフ",
+    "mainEchoBuffsEmpty": "メイン音骸を選ぶと、バフを設定できます",
+    "minStats": "最低ステータス（任意）",
+    "minStatsHint": "任意。最低値のあるステータスを1つ以上追加します。どの組み合わせもすべてを満たす必要があります（例：共鳴効率120、攻撃力2500）。",
+    "target": "最適化の目標を選ぶ",
+    "settings": "設定",
+    "optimize": "最適化",
+    "rotationUnsupported": "ローテーションはまだ目標にできません。",
+    "invalid": "音骸、音骸セット、有効な目標をそれぞれ1つ以上選んでください。",
+    "processed": "{total}件中{processed}件の組み合わせを処理",
+    "elapsed": "経過時間 {time}"
+  },
+  "empty": {
+    "no-inventory": "所持品に音骸がありません",
+    "no-set-echoes": "選んだセットの音骸がありません",
+    "filtered": "最低ステータスなどの条件に合う組み合わせがありません",
+    "none-found": "組み合わせが見つかりませんでした"
+  }
+}

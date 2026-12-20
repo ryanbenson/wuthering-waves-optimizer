@@ -1,4 +1,7 @@
-import { displayDamage, displayInt, displayPercentage } from "../../utils/numbers";
+import { displayDamage } from "../../utils/numbers";
+import { formatInt, formatPercent, formatPlain } from "../../i18n/formatNumber";
+import { uiText } from "../../i18n/ui";
+import { statDisplayName } from "../../i18n/ui/labels";
 import { kitAttack } from "../../i18n/kitText";
 
 const STAT_LABELS: Record<string, string> = {
@@ -21,15 +24,16 @@ export function getTargetLabel(
   characterKey?: string | null,
 ): string {
   if (targetType === "Stat") {
-    return STAT_LABELS[targetValue] ?? targetValue;
+    const english = STAT_LABELS[targetValue];
+    return english ? statDisplayName(english) : targetValue;
   }
   const ctx = context ?? {};
   if (targetType === "Rotation") {
-    return (ctx.rotation as { name?: string } | undefined)?.name ?? "Rotation damage";
+    return (ctx.rotation as { name?: string } | undefined)?.name ?? uiText("optimizer.target.rotationDamage");
   }
   const attacks = ctx.attacks as Array<{ key?: string; label?: string }> | undefined;
   const label = attacks?.[0]?.label;
-  return label ? kitAttack(characterKey, attacks?.[0]?.key, label) : "Attack damage";
+  return label ? kitAttack(characterKey, attacks?.[0]?.key, label) : uiText("optimizer.target.attackDamage");
 }
 
 /** Formats a raw targetValue number the way its target type expects. */
@@ -39,8 +43,8 @@ export function formatTargetValue(
   rawValue: number,
 ): string {
   if (targetType === "Stat") {
-    if (PERCENT_STATS.has(targetValue)) return displayPercentage(rawValue * 100);
-    return displayInt(rawValue);
+    if (PERCENT_STATS.has(targetValue)) return formatPercent(rawValue * 100);
+    return formatInt(rawValue);
   }
-  return String(displayDamage(rawValue));
+  return formatPlain(displayDamage(rawValue));
 }

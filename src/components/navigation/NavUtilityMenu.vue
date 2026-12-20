@@ -125,7 +125,7 @@
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" class="size-4 ml-auto opacity-60"><path d="M9 18l6-6-6-6"></path></svg>
           </button>
         </li>
-        <li v-if="appearance && languageEnabled" class="mb-1">
+        <li v-if="appearance" class="mb-1">
           <button
             ref="languageButtonRef"
             type="button"
@@ -259,8 +259,8 @@
         <ThemeOptions :show-interface="false" />
       </div>
 
-      <!-- Phones: the game text language (#783), while the Languages lab is on. -->
-      <div v-if="isV3 && appearance && languageEnabled" v-show="panel === 'language'" data-test-options-language-panel>
+      <!-- Phones: the language (#783). -->
+      <div v-if="isV3 && appearance" v-show="panel === 'language'" data-test-options-language-panel>
         <ul class="menu subnav--v3 w-56 pb-0">
           <li>
             <button
@@ -352,7 +352,7 @@ async function openPanel(next: Panel | null) {
 }
 
 // The game text language (#783): its own panel on phones, like Appearance.
-const { enabled: languageEnabled, language } = useContentLanguage();
+const { language } = useContentLanguage();
 const languageLabel = computed(() => CONTENT_LANGUAGES.find((option) => option.code === language.value)?.label ?? "");
 
 // Private sign-in (ADR 0064): Log out shows only while logged in; there's no Log in here.

@@ -5,7 +5,7 @@
       class="echo-status-icon text-accent"
       :data-test-echo-status-badge="echoId"
       data-test-echo-status="locked"
-      v-tooltip="'Locked — stats frozen, protected from deletion'">
+      v-tooltip="t('echoes.status.locked')">
       <svg
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 448 512"
@@ -21,7 +21,7 @@
       class="echo-status-icon text-error"
       :data-test-echo-status-badge="echoId"
       data-test-echo-status="trash"
-      v-tooltip="'Marked as trash — pending bulk deletion'">
+      v-tooltip="t('echoes.status.trash')">
       <svg
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 448 512"
@@ -37,7 +37,7 @@
       class="echo-status-icon text-info"
       :data-test-echo-status-badge="echoId"
       data-test-echo-status="temp"
-      v-tooltip="'Temporary echo — stats editable, not auto-deleted'">
+      v-tooltip="t('echoes.status.temp')">
       <svg
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 20 20"
@@ -73,17 +73,20 @@
       class="echo-status-icon text-warning"
       :data-test-echo-status-badge="echoId"
       data-test-echo-status="hidden"
-      v-tooltip="'Hidden from optimizer'">
+      v-tooltip="t('echoes.status.hidden')">
       <EchoOptimizerVisibilityIcon :hidden="true" />
     </span>
   </template>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
 import { useInventoryStore } from "../stores/inventory";
 import EchoOptimizerVisibilityIcon from "./icons/EchoOptimizerVisibilityIcon.vue";
+
+const { t } = useUiText();
 
 const props = defineProps<{
   echoId: string | null | undefined;

@@ -63,31 +63,5 @@ export const ROLL_TIER_COLORS = {
   top: "#facc15",
 } as const;
 
-// Shorter labels for the narrow echo layouts (Hero columns). The Columns
-// layout has room for the game's full names and keeps using those.
-const SHORT_SUBSTAT_LABELS: Record<string, string> = {
-  HP_FLAT: "HP",
-  ATK_FLAT: "ATK",
-  DEF_FLAT: "DEF",
-  ATK: "ATK%",
-  HP: "HP%",
-  DEF: "DEF%",
-  EnergyRegen: "Energy Regen",
-  CritRate: "Crit Rate",
-  CritDMG: "Crit DMG",
-  BasicAttackDMGBonus: "Basic ATK DMG",
-  HeavyAttackDMGBonus: "Heavy ATK DMG",
-  ResonanceSkillDMGBonus: "Skill DMG",
-  ResonanceLiberationDMGBonus: "Liberation DMG",
-  Glacio: "Glacio DMG",
-  Fusion: "Fusion DMG",
-  Electro: "Electro DMG",
-  Aero: "Aero DMG",
-  Spectro: "Spectro DMG",
-  Havoc: "Havoc DMG",
-  HealingBonus: "Healing",
-};
-
-export function getShortSubstatLabel(key: string, fallback?: string): string {
-  return SHORT_SUBSTAT_LABELS[key] ?? fallback ?? key;
-}
+// Shorter stat names for the narrow echo layouts (Hero columns) live in
+// shortStatText (src/i18n/ui/labels.ts), in the language showing (#784).

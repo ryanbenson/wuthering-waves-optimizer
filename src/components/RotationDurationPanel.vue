@@ -1,20 +1,20 @@
 <template>
   <div class="flex flex-wrap items-center gap-2 text-xs" v-bind="testAttr('duration-panel')">
-    <span class="opacity-70">Apply current setting starting here for</span>
+    <span class="opacity-70">{{ t("rotations.range.intro") }}</span>
     <div class="join">
       <button
         type="button"
         class="btn btn-xs join-item"
         :class="{ 'btn-active': durationMode === 'count' }"
         @click="durationMode = 'count'">
-        # actions
+        {{ t("rotations.range.count") }}
       </button>
       <button
         type="button"
         class="btn btn-xs join-item"
         :class="{ 'btn-active': durationMode === 'until' }"
         @click="durationMode = 'until'">
-        Until action
+        {{ t("rotations.range.until") }}
       </button>
     </div>
     <input
@@ -38,12 +38,13 @@
       class="btn btn-xs btn-primary"
       v-bind="testAttr('duration-apply')"
       @click="apply">
-      Apply
+      {{ t("rotations.range.apply") }}
     </button>
   </div>
 </template>
 
 <script setup lang="ts">
+import { useUiText } from "../i18n/ui";
 import { computed, ref, watch } from "vue";
 import AppRichSelect from "./AppRichSelect.vue";
 import {
@@ -52,6 +53,8 @@ import {
   type DurationMode,
   type DurationRangeAction,
 } from "../utils/rotationDurationRange";
+
+const { t } = useUiText();
 
 /**
  * The "lasts for X actions" / "until action Y" range picker shared by every

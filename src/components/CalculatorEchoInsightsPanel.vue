@@ -18,7 +18,7 @@
         :data-test-echo-insights-toggle="canToggle ? '' : undefined"
         @click="canToggle && (isExpanded = !isExpanded)">
         <span class="text-sm font-semibold uppercase tracking-widest opacity-60">
-          Build Score
+          {{ t("echoes.presets.buildScore") }}
         </span>
         <div class="flex items-center gap-2">
           <div v-if="substatScoreRollup" class="flex items-baseline gap-2">
@@ -26,7 +26,7 @@
               {{ substatScoreRollup.grade }}
             </span>
             <span class="text-4xl font-extrabold" :class="substatScoreRollupAccent?.text">
-              {{ Math.round(substatScoreRollup.percent) }}%{{ substatScoreRollup.provisional ? "*" : "" }}
+              {{ formatNumber(Math.round(substatScoreRollup.percent)) }}%{{ substatScoreRollup.provisional ? "*" : "" }}
             </span>
           </div>
           <svg
@@ -48,30 +48,30 @@
         class="echo-insights__build-score rounded-lg bg-base-200 border-l-4 border-l-base-300 px-4 py-3 flex items-center justify-between gap-3"
         data-test-echo-insights-build-score>
         <span class="text-sm font-semibold uppercase tracking-widest opacity-60">
-          Build Score
+          {{ t("echoes.presets.buildScore") }}
         </span>
-        <span class="text-xs opacity-60">Equip an echo to see build insights here</span>
+        <span class="text-xs opacity-60">{{ t("echoes.insights.equipToSee") }}</span>
       </div>
 
       <template v-if="showDetails && insights.equippedCount > 0">
         <div class="flex items-center justify-between gap-2 mb-3">
-          <h3 class="text-sm font-semibold">Echo Insights</h3>
+          <h3 class="text-sm font-semibold">{{ t("echoes.insights.title") }}</h3>
           <span class="text-xs opacity-60" data-test-echo-insights-equipped-count>
-            {{ insights.equippedCount }}/5 echoes equipped
+            {{ t("echoes.insights.equippedCount", { n: insights.equippedCount }) }}
           </span>
         </div>
 
         <div class="echo-insights__stat flex items-center justify-between mb-3">
-          <span class="text-xs opacity-60">Total Crit Value</span>
+          <span class="text-xs opacity-60">{{ t("echoes.presets.totalCv") }}</span>
           <span class="font-mono font-bold" data-test-echo-insights-total-cv>
-            {{ insights.totalCV.toFixed(1) }}%
+            {{ formatNumber(insights.totalCV, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) }}%
           </span>
         </div>
 
         <div v-if="insights.relevantRollPercent !== null" class="mb-4" data-test-echo-insights-relevance>
           <div class="flex items-center justify-between text-xs mb-1">
-            <span class="opacity-60">Rolls on priority substats</span>
-            <span class="font-mono font-bold">{{ insights.relevantRollPercent }}%</span>
+            <span class="opacity-60">{{ t("echoes.insights.priorityRolls") }}</span>
+            <span class="font-mono font-bold">{{ formatNumber(insights.relevantRollPercent) }}%</span>
           </div>
           <progress
             class="progress progress-primary w-full"
@@ -80,18 +80,23 @@
         </div>
 
         <p v-if="!insights.isCurated" class="text-xs opacity-60 mb-2">
-          Substat priorities aren't set for this character, so
-          {{ rollValues ? "substats are ordered by damage." : "this shows raw totals only." }}
+          {{ rollValues ? t("echoes.insights.notCuratedValues") : t("echoes.insights.notCuratedTotals") }}
         </p>
 
         <div v-if="tableGroups.length" class="flex flex-col gap-0.5 mb-1" data-test-echo-insights-roll-note>
           <span class="text-xs font-semibold uppercase tracking-wide opacity-60">
-            {{ insights.isCurated ? "Priority substats" : "Your substats" }}
+            {{ insights.isCurated ? t("echoes.insights.prioritySubstats") : t("echoes.insights.yourSubstats") }}
           </span>
           <span v-if="rollValues" class="text-xs opacity-60">
-            What each one adds to
-            <span class="font-semibold opacity-100">{{ kitAttack(character, rollValues.attackKey, rollValues.label) }}</span> ({{ rollValues.damageType }}),
-            <span class="font-mono">{{ Math.round(rollValues.baseline).toLocaleString("en-US") }}</span> now
+            <template v-for="(part, i) in addsToParts" :key="i">
+              <span v-if="part.slot === 'attack'" class="font-semibold opacity-100">{{
+                kitAttack(character, rollValues.attackKey, rollValues.label)
+              }}</span>
+              <span v-else-if="part.slot === 'baseline'" class="font-mono">{{
+                formatNumber(Math.round(rollValues.baseline))
+              }}</span>
+              <template v-else>{{ part.text }}</template>
+            </template>
           </span>
         </div>
 
@@ -105,13 +110,13 @@
           v-if="nothingRows.length"
           class="flex flex-wrap items-center gap-1.5 mt-2"
           data-test-echo-insights-adds-nothing>
-          <span class="text-[0.65rem] font-semibold uppercase tracking-wide opacity-60">Adds nothing here</span>
+          <span class="text-[0.65rem] font-semibold uppercase tracking-wide opacity-60">{{ t("echoes.insights.addsNothing") }}</span>
           <span
             v-for="row in nothingRows"
             :key="row.type"
             class="rounded-full border border-dashed border-base-300 px-2 py-0.5 text-[0.7rem] opacity-70"
             :data-test-echo-insights-row="row.type">
-            {{ row.label }} · {{ row.count }}/5
+            {{ echoStatText(row.type) }} · {{ row.count }}/5
           </span>
         </div>
 
@@ -123,15 +128,16 @@
           :revision="rollValues" />
 
         <p v-if="rollValues" class="text-xs opacity-60 mt-2">
-          <em>Per 1%</em> works for any change: 2% more is twice that number, whether it's a new roll
-          or a better one. <em>Typical roll</em> is the size a roll usually drops at; <em>Top roll</em>
-          is the biggest, and how often it drops.
+          <template v-for="(part, i) in footnoteParts" :key="i">
+            <em v-if="part.slot">{{ t(`echoes.insights.${part.slot}`) }}</em>
+            <template v-else>{{ part.text }}</template>
+          </template>
         </p>
         <p
           v-else-if="!rollValuesLoading && rollValuesUnavailable"
           class="text-xs opacity-60 mt-3"
           data-test-echo-insights-roll-unavailable>
-          Pick an attack or rotation in the Live Result Bar to see what each substat adds.
+          {{ t("echoes.insights.unavailable") }}
         </p>
       </template>
     </div>
@@ -139,6 +145,10 @@
 </template>
 
 <script setup lang="ts">
+import { echoStatText } from "../i18n/ui/labels";
+import { formatNumber } from "../i18n/formatNumber";
+import { messageParts } from "../i18n/ui/messageParts";
+import { useUiText } from "../i18n/ui";
 import { kitAttack } from "../i18n/kitText";
 import { ref, computed } from "vue";
 import { useEchoInsights } from "../composables/useEchoInsights";
@@ -149,6 +159,8 @@ import EchoInsightsSubstatTable from "./EchoInsightsSubstatTable.vue";
 import EchoInsightsTryChange from "./EchoInsightsTryChange.vue";
 import { getReadableSubStatLabel, getSubStatIconByType, subStats } from "../echoes/stats";
 import type { SubstatRollValues } from "../echoes/substatRollValue";
+
+const { t } = useUiText();
 
 defineOptions({ name: "CalculatorEchoInsightsPanel" });
 
@@ -236,8 +248,8 @@ const tableGroups = computed(() => {
     const label = !priorityRows.length
       ? undefined
       : props.rollValues
-        ? "Other substats that add damage"
-        : "Other rolled substats";
+        ? t("echoes.insights.otherAddDamage")
+        : t("echoes.insights.otherRolled");
     groups.push({ key: "other", label, rows: otherRows.value });
   }
   return groups;
@@ -246,6 +258,18 @@ const nothingRows = computed(() =>
   props.rollValues ? insights.value.otherRows.filter((row) => !addsDamage(row.type)) : [],
 );
 const tryChangeStats = computed(() => subStats.filter(addsDamage).sort(byTypicalGain));
+// "What each one adds to <attack> (<type>), <baseline> now", with the attack and number styled.
+const addsToParts = computed(() =>
+  props.rollValues
+    ? messageParts((values) => t("echoes.insights.addsTo", values), ["attack", "baseline"], {
+        type: t(`echoes.insights.damage.${props.rollValues.damageType}`),
+      })
+    : [],
+);
+const footnoteParts = computed(() =>
+  messageParts((values) => t("echoes.insights.footnote", values), ["perStep", "typical", "top"]),
+);
+
 const canToggle = computed(() => !props.alwaysExpanded && insights.value.equippedCount > 0);
 const showDetails = computed(() => props.alwaysExpanded || isExpanded.value);
 </script>
