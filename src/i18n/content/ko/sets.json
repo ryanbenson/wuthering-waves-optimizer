@@ -56,6 +56,7 @@
     "VoidThunder2SetElectro": "전도 피해가 <span class=\"Param\">10%</span> 증가된다",
     "VoidThunder5SetElectro": "강공격 또는 공명 스킬 사용 시, 전도 피해가 <span class=\"Param\">15%</span> 증가된다, 해당 효과는 2스택 중첩이 가능하다, 각 스택당 15초 동안 지속된다",
     "VowforTomorrow": "치료 효과가 <span class=\"Param\">10%</span> 증가된다",
+    "VowforTomorrow5SetAllDMG": "캐릭터가 파티원 치료 시, 자신이 「해 질 무렵」을 획득하며, <span class=\"Param\">3</span>초간 지속된다. 자신의 HP를 차감할 때마다 「동틀 무렵」을 획득하며, <span class=\"Param\">3</span>초간 지속된다. 자신이 「해 질 무렵」과 「동틀 무렵」을 동시에 보유 시, 「해 질 무렵」과 「동틀 무렵」을 제거하고, 자신의 공명 효율 <span class=\"Param\">0.1%</span> 당 근처 파티 내 캐릭터의 전체 속성 피해를 <span class=\"Param\">0.01%</span> 증가시키고, 최대 <span class=\"Param\">25%</span>까지 증가시키며, <span class=\"Param\">30</span>초간 지속된다",
     "WindwardPilgrimage2Set": "기류 피해가 <span class=\"Param\">10%</span> 증가된다",
     "WishesofQuietSnowfall2Set": "응결 피해가 <span class=\"Param\">10%</span> 증가된다"
   },
@@ -69,6 +70,8 @@
     "ReelofSplicedMemories": "캐릭터가 목표에게 「조화 파동 · 이탈」 혹은 「조화 밀집 · 이탈」 추가 시, 파티 내 캐릭터의 조화도 파괴 증폭이 <span class=\"Param\">20</span> 증가되고, <span class=\"Param\">30</span>초간 지속된다.",
     "RejuvenatingGlow": "파티원 치료 시, 파티 전체의 공격력이 <span class=\"Param\">15%</span> 증가하며, 30초간 지속된다",
     "SongofFeatheredTrace": "자신의 공명 효율 <span class=\"Param\">1%</span> 당 파티 내 캐릭터의 공격력을 <span class=\"Param\">0.1%</span> 증가시키고, 최대 <span class=\"Param\">25%</span>까지 증가시키며, <span class=\"Param\">10</span>초간 지속된다",
+    "ThornsofAmbition": "캐릭터가 자신에게 치료를 제공할 시, 「휴전」을 획득하고, <span class=\"Param\">10</span>초간 지속된다. 캐릭터가 적에게 「조화 유지 · 이탈」 추가 시, 자신은 「탐욕」을 획득하고, <span class=\"Param\">10</span>초간 지속된다. 자신이 「휴전」과 「탐욕」을 동시에 보유할 시, 반주 스킬을 발동한 후 「휴전」과 「탐욕」이 제거되고, 다음 변주 스킬로 등장하는 캐릭터의 공격력을 <span class=\"Param\">40%</span> 증가시키고, <span class=\"Param\">15</span>초간 지속된다.",
+    "VowforTomorrow": "캐릭터가 파티원 치료 시, 자신이 「해 질 무렵」을 획득하며, <span class=\"Param\">3</span>초간 지속된다. 자신의 HP를 차감할 때마다 「동틀 무렵」을 획득하며, <span class=\"Param\">3</span>초간 지속된다. 자신이 「해 질 무렵」과 「동틀 무렵」을 동시에 보유 시, 「해 질 무렵」과 「동틀 무렵」을 제거하고, 자신의 공명 효율 <span class=\"Param\">0.1%</span> 당 근처 파티 내 캐릭터의 전체 속성 피해를 <span class=\"Param\">0.01%</span> 증가시키고, 최대 <span class=\"Param\">25%</span>까지 증가시키며, <span class=\"Param\">30</span>초간 지속된다",
     "WishesofQuietSnowfall": "· 캐릭터가 반주 스킬 발동 시, 「강설」 효과를 제거하고 다음번 변주 스킬로 등장하는 캐릭터의 응결 피해를 <span class=\"Param\">25%</span> 증가시키며 <span class=\"Param\">15</span>초간 지속된다."
   }
 }

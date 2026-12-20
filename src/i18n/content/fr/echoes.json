@@ -32,6 +32,12 @@
   "BloomburstPuppet": {
     "details": "<span class=\"description\">Lance la compétence d’Écho pour invoquer l'Automate à floraison explosive, infligeant <span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span> de Dégâts Glacio. Inflige ensuite à deux reprises des Dégâts Glacio équivalents à <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span>, puis une fois des Dégâts Glacio équivalents à <span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span>.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
   },
+  "BoomieZoomie": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Boomie Zoomie et infliger <span class=\"param\">68.48%/82.17%/95.87%/109.56%/123.26%</span> de Dégâts Fusion aux ennemis autour, puis infliger six fois <span class=\"param\">6.42%/7.70%/8.98%/10.27%/11.55%</span> de Dégâts Fusion.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "BoomieZoomieFractured": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Boomie Zoomie endommagé pour infliger <span class=\"param\">68.48%/82.17%/95.87%/109.56%/123.26%</span> de Dégâts Fusion, puis infliger six fois <span class=\"param\">6.42%/7.70%/8.98%/10.27%/11.55%</span> de Dégâts Fusion.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
   "CalamityEffigy": {
     "details": "<span class=\"description\">Lance la Compétence d'Écho pour se transformer en Effigie de la Calamité et infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Aero.\nSi l'Écho est équipé en tant qu'Écho principal, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">10.00%</span>. Le Bonus de Dégâts Aero augmente de <span class=\"param\">10.00%</span> de manière additionnelle pendant <span class=\"param\">15</span> secondes lorsque la Tension d'accord - Basculement a été appliquée à la cible.\nTemps de recharge : <span class=\"param\">25</span> secondes</span>"
   },
@@ -43,6 +49,9 @@
   },
   "Carapace": {
     "details": "<span class=\"description\">Se transformer en Rasoir chasseur pour effectuer une attaque en rotation qui inflige <span class=\"param\">70.00%/80.50%/91.00%/101.50%/112.00%</span> Dégâts AERO, suivie d'un coup qui inflige <span class=\"param\">105.00%/120.75%/136.50%/152.25%/168.00%</span> Dégâts AERO.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
+  },
+  "Ceto": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer Ceto qui attaque l'ennemi pour infliger <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Dégâts Spectro.\nSi l'Écho est équipé en tant que l'Écho principal, le Bonus de Dégâts Spectro est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
   },
   "ChasmGuardian": {
     "details": "<span class=\"description\">Se transformer en Gardien de l'abîme pour effectuer une Attaque sautée qui inflige <span class=\"param\">171.00%/196.65%/222.30%/247.95%/273.60%</span> Dégâts Havoc. Le personnage actuel perd <span class=\"param\">10.00%</span> PV après l'attaque. Restaurer périodiquement les PV du personnage actuel après <span class=\"param\">5</span>s jusqu'à <span class=\"param\">10.00%</span> de leurs PV max.\nTemps de recharge : <span class=\"param\">15</span>s.</span>"
@@ -82,6 +91,9 @@
   },
   "CyanFeatheredHeron": {
     "details": "<span class=\"description\">Se transformer en Héron cyan et charger les ennemis en infligeant <span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span> Dégâts AERO. Cette Compétence d'Écho interrompt les Compétences spéciales ennemies lorsqu'elle inflige des dégâts.\nTemps de recharge : <span class=\"param\">15</span>s</span>"
+  },
+  "DeepDigger": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour se transformer en Fouisseur des profondeurs et infliger <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> de Dégâts Glacio à l'ennemi devant vous. Peut changer la direction pendant le lancement de l'attaque.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
   },
   "DevoteesFlesh": {
     "details": "<span class=\"description\">Invoquer un Chair du dévot pour infliger 3 fois <span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">8</span> secondes.</span>"
@@ -226,6 +238,12 @@
     "details": "<span class=\"description\">Invoquez une Hyvatia pour lancer des rayons en infligeant <span class=\"param\">15.20%/18.24%/21.28%/24.32%/27.36%</span> de Dégâts Spectro à 10 reprises.\nSi le personnage lance la Compétence d'Outro dans <span class=\"param\">15</span> secondes après le lancement de cette compétence, le bonus de degâts de tous les attributs du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">10.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>",
     "teamBuff": "Si le personnage lance la Compétence d'Outro dans <span class=\"param\">15</span> secondes après le lancement de cette compétence, le bonus de degâts de tous les attributs du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">10.00%</span> pendant <span class=\"param\">15</span> secondes."
   },
+  "IbarV2Blast": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour vous transformer en Rugissement de fer endommagé et infliger <span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span> de dégâts Electro.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "IbarV2Laser": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer Ibar V2 : Laser et infliger <span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span> de Dégâts Electro aux ennemis devant.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
   "IceglintDancer": {
     "details": "<span class=\"description\">Lance la Compétence d'Écho pour se transformer en Danseuse des glaces et infliger <span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span> de Dégâts Glacio.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
   },
@@ -235,6 +253,12 @@
   },
   "InfernoRider": {
     "details": "<span class=\"description\">Se transformer en Chevalier d'Inferno pour lancer jusqu'à 3 attaques consécutives. Ces attaques infligent respectivement <span class=\"param\">151.50%/174.23%/196.95%/219.68%/242.40%</span>, <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span>, et <span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span> de Dégâts Fusion.\nAprès le dernier coup, les Dégâts Fusion du personnage augmentent : <span class=\"param\">12.00%</span>. Ceux des Dégâts d'Attaque normale augmentent : <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nAppuyez longuement la touche de la Compétence d'Écho pour se transformer en Chevalier d'Inferno et entrer en Mode Chevalier. En sortant du Mode Chevalier, vous infligez 282.80% de Dégâts Fusion aux ennemis devant vous.\nTemps de recharge : <span class=\"param\">20</span>s.</span>"
+  },
+  "IronRoar": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer un Rugissement de fer, il attaque l'ennemi, le premier coup inflige <span class=\"param\">42.80%/51.36%/59.92%/68.48%/77.04%</span> de Dégâts Spectro et le seconde <span class=\"param\">64.20%/77.04%/89.88%/102.72%/115.56%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "IronRoarFractured": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour vous transformer en Rugissement de fer endommagé et infliger <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
   },
   "Ironhoof": {
     "details": "<span class=\"description\">Lancez la Compétence d'Écho pour vous transformer en Sabot-de-fer. Il foncera vers l'avant pour infliger <span class=\"param\">29.80%/35.76%/41.72%/47.68%/53.64%</span> de Dégâts Fusion, puis exécutera un coup d'ascendant qui inflige <span class=\"param\">7.45%/8.94%/10.43%/11.92%/13.41%</span> de Dégâts Fusion 3 fois, suivis de <span class=\"param\">96.85%/116.22%/135.59%/154.96%/174.33%</span> de Dégâts Fusion 1 fois.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
@@ -301,6 +325,12 @@
   },
   "MiningReindeer": {
     "details": "<span class=\"description\">Lancez la compétence d'Écho pour invoquer un Renne minier. Il lance un coup fort pour infliger <span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span> de dégâts Electro aux cibles.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
+  },
+  "MirabelleMbd01": {
+    "details": "<span class=\"description\">Lancez la compétence d'Écho pour invoquer une Mirabelle MBD-01 qui attaque continuellement l'ennemi. Inflige jusqu'à deux fois <span class=\"param\">21.40%/25.68%/29.96%/34.24%/38.52%</span> de Dégâts Spectro, suivis de quatre fois <span class=\"param\">16.05%/19.26%/22.47%/25.68%/28.89%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "MirabelleMbd01Fractured": {
+    "details": "<span class=\"description\">Lancez la compétence d'Écho pour invoquer une Mirabelle MBD-01 endommagée qui attaque continuellement l'ennemi. Inflige jusqu'à deux fois <span class=\"param\">21.40%/25.68%/29.96%/34.24%/38.52%</span> de Dégâts Spectro, suivis de quatre fois <span class=\"param\">16.05%/19.26%/22.47%/25.68%/28.89%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
   },
   "MourningAix": {
     "details": "<span class=\"description\">Se transformer en Vautour plaignant et effectuer deux attaques consécutives. Chaque attaque inflige respectivement <span class=\"param\">98.40%/113.16%/127.92%/142.68%/157.44%</span> et <span class=\"param\">147.60%/169.74%/191.88%/214.02%/236.16%</span>  Dégâts Spectro.\nAprès la transformation, augmenter les  Dégâts Spectro du personnage actuel de <span class=\"param\">12.00%</span> et les  Dégâts de la Libération résonatrice de <span class=\"param\">12.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
@@ -518,11 +548,21 @@
   "PilgrimsShell": {
     "details": "<span class=\"description\">Se transformer en Carapace du pèlerin pour attaquer les ennemis et infliger <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
   },
+  "Polemos": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Polemos, qui attaque une fois pour infliger <span class=\"param\">22.80%/27.36%/31.92%/36.48%/41.04%</span> de Dégâts Fusion, il attaque six fois pour infliger <span class=\"param\">5.06%/6.07%/7.08%/8.09%/9.12%</span> de Dégâts Fusion puis il écrase l'ennemi pour infliger <span class=\"param\">98.80%/118.56%/138.32%/158.08%/177.84%</span> de Dégâts Fusion.\nSi le personnage lance la Compétence d'Intro dans <span class=\"param\">15</span> secondes après le lancement de cette compétence, l'ATQ du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">10.00%</span> pendant <span class=\"param\">15</span> secondes.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>",
+    "teamBuff": "Si le personnage lance la Compétence d'Intro dans <span class=\"param\">15</span> secondes après le lancement de cette compétence, l'ATQ du prochain membre actif qui entre en combat en utilisant une Compétence d'Intro est augmenté de <span class=\"param\">10.00%</span> pendant <span class=\"param\">15</span> secondes. Temps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
   "PorcelainPicket": {
     "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer un Piquet de porcelaine qui lance 2 coups pour infliger 2 fois <span class=\"param\">10.80%/12.96%/15.12%/17.28%/19.44%</span> de Dégâts Aero, puis, il avance en tournant pour attaquer, infligeant 7 fois <span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
   },
   "QuestlessKnight": {
     "details": "<span class=\"description\">Lancer la compétence d'Écho pour se transformer en Chevalier vagabond et attaquer les ennemis autour de vous. Cela inflige <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> de Dégâts Electro.\nTemps de recharge : <span class=\"param\">20</span> seconde(s).</span>"
+  },
+  "R8DioLdr600": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en R<span class=\"param\">8</span>-DIO LDR600 et infliger deux fois <span class=\"param\">57.00%/68.40%/79.80%/91.20%/102.60%</span> de dégâts Electro.\nTemps de recharge : 8 secondes</span>"
+  },
+  "R8DioLdr600Fractured": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer une R<span class=\"param\">8</span>-DIO LDR600 endommagée qui attaque l'ennemi 2 fois, le premier coup inflige <span class=\"param\">28.80%/34.56%/40.32%/46.08%/51.84%</span> de Dégâts Electro et le seconde <span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span> de Dégâts Electro.\nTemps de recharge : 8 secondes</span>"
   },
   "RageAgainsttheStatue": {
     "details": "<span class=\"description\">Lancez la Compétence d'Écho pour se transformer en Rage contre la Statue. Les attaques infligent <span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span> de Dégâts Spectro. Appuyez longuement sur la Compétence d'Écho pour maintenir l'état de transformation et s'avancer pour attaquer et infliger <span class=\"param\">261.00%/313.20%/365.40%/417.60%/469.80%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">20</span> secondes.</span>"
@@ -545,6 +585,9 @@
   },
   "ReminiscenceNightmareAdamSmasher": {
     "details": "<span class=\"description\">Lancer la Compétence d'Écho pour infliger 16 fois <span class=\"param\">5.70%/6.84%/7.98%/9.12%/10.26%</span> de Dégâts physiques.\nS'il est équipé en tant que l'Écho principal de Rebecca ou de Lucy, son Taux critique augmente de <span class=\"param\">15%</span> et la Compétence d'Écho sera changée selon le personnage qui l'équipe.\nLa Compétence d'Écho de Lucy devient :\n- Appuyez brièvement sur la Compétence d'Écho pour infliger <span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span> de Dégâts Spectro aux ennemis proches.\n- Maintenez la Compétence d'Écho pour infliger 273.60% de Dégâts Spectro aux ennemis à proximité, Lucy entre dans un état de déplacement spécial, ce qui augmente sa vitesse de déplacement tout en ralentissant les ennemis proches.\nLa Compétence d'Écho de Rebecca devient :\n- Lance la Compétence d'Écho pour lancer des projectiles et infliger 16 fois <span class=\"param\">9.50%/11.40%/13.30%/15.20%/17.10%</span> de Dégâts Electro.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "ReminiscenceSatoris": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour infliger des dégâts Spectro équivalents à <span class=\"param\">5.22%/6.27%/7.31%/8.36%/9.40%</span> de ses PV max. Invoque six éclairs, chacun inflige des Dégâts Spectro équivalents à <span class=\"param\">0.71%/0.85%/0.99%/1.14%/1.28%</span> de ses PV max.\nS'il est équipé en tant que l'Écho principal, la Recharge résonante est augmentée de <span class=\"param\">10.00%</span>.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
   },
   "ReminiscenceSuhsintheInevitable": {
     "buffs": {
@@ -578,6 +621,12 @@
   },
   "Sagittario": {
     "details": "<span class=\"description\">Lancer la Compétence d'Écho pour se transformer en Sagittaire qui se déplace pour lancer une Attaque à distance, cela inflige <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Spectro.\nSi vous avez esquivé une attaque de l'ennemi quand vous vous déplacez, vous esquivez le dégât et une Contre-attaque renforcée sera déclenchée pour infliger 1 fois de <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> et 5 fois de <span class=\"param\">29.80%/35.76%/41.72%/47.68%/53.64%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">15</span> secondes.</span>"
+  },
+  "ScavengingMiner": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer un Mineur récupérateur, qui lance des objets pour infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégâts Aero à l'ennemi.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "ScavengingMinerFractured": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour se transformer en Mineur récupérateur endommagé et provoquer un choc qui inflige <span class=\"param\">22.80%/27.36%/31.92%/36.48%/41.04%</span> de Dégâts Aero et <span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
   },
   "SentryConstruct": {
     "details": "<span class=\"description\">Se transformer en l'Arsenal hybride et attaquer l'ennemi devant vous pour infliger <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Glacio.\nLe personnage qui a équipé cet Écho peut augmenter continuellement sa « Puissance d'attaque ». Si celle-ci atteint son maximum, le Temps de recharge de la Compétence d'Écho est réinitialisé. Vous pouvez lancer la Compétence d'Écho et vous transformer en l'Arsenal hybride pour s'enfoncer et attaquer l'ennemi, lançant une attaque qui inflige <span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span> de Dégâts Glacio. L'ennemi sera gelé.\nSi cet Écho est équipé en tant que l'Écho principal, le Bonus de Dégât Glacio est augmenté de <span class=\"param\">12.00%</span> et celui de Compétence résonatrice est augmenté de <span class=\"param\">12.00%</span>.\nTemps de recharge : <span class=\"param\">25</span> secondes.</span>"
@@ -615,6 +664,9 @@
   },
   "SpectroPrism": {
     "details": "<span class=\"description\">Invoquer un Prisme Spectro qui émet un laser qui frappe l'ennemi jusqu'à <span class=\"param\">8</span> fois, infligeant <span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span> Dégâts Spectro à chaque fois.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
+  },
+  "SpinySaucer": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour invoquer une Soucoupe hérissée pour infliger <span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span> de Dégâts Spectro.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
   },
   "StonePicket": {
     "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer un Piquet de pierre pour infliger <span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span> de Dégât Aero.\nTemps de recharge : <span class=\"param\">8</span> secondes</span>"
@@ -673,6 +725,21 @@
   },
   "WindlashColeoid": {
     "details": "<span class=\"description\">Lancez la Compétence d'Écho pour se transformer en Coleoïde des rafales. Un coup descendant sera lancé pour infliger <span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "WreckShark": {
+    "details": "<span class=\"description\">Lancer la Compétence d'Écho pour invoquer Requin des épaves, qui attaque jusqu'à huit <span class=\"param\">13.37%/16.04%/18.71%/21.39%/24.06%</span> fois pour infliger des Dégâts Fusion, puis il écrase la cible pour infliger <span class=\"param\">25.01%/30.01%/35.01%/40.01%/45.01%</span> de Dégâts Fusion.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "WreckSharkBlast": {
+    "details": "<span class=\"description\">Lancer la compétence d'Écho pour invoquer un Requin des épaves : Explosif. Il lance un coup à distance pour infliger huit fois <span class=\"param\">13.37%/16.04%/18.71%/21.39%/24.06%</span> de Dégâts Fusion.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "WreckSharkSwift": {
+    "details": "<span class=\"description\">Lancez la Compétence d'Écho pour se transformer en Requin des épaves : Véloce, qui sort de la terre pour infliger <span class=\"param\">59.60%/71.52%/83.44%/95.36%/107.28%</span> de Dégâts Fusion, puis il écrase l'ennemi pour infliger trois fois <span class=\"param\">29.80%/35.76%/41.72%/47.68%/53.64%</span> de Dégâts Fusion.\nTemps de recharge : <span class=\"param\">15</span> secondes</span>"
+  },
+  "WreckbornSiren": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer Sirène des épaves pour infliger <span class=\"param\">121.60%/145.92%/170.24%/194.56%/218.88%</span> de Dégât Aero.\nS'il est équipé en tant que l'Écho principal, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">12.00%</span>, celui d'Attaque normale est augmenté de <span class=\"param\">12.00%</span>. La Sirène des épaves est invoquée lorsque le personnage entre en combat en lançant sa Compétence d'Intro, infligeant <span class=\"param\">30.40%/36.48%/42.56%/48.64%/54.72%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
+  },
+  "WreckbornSirenFractured": {
+    "details": "<span class=\"description\">Lance la Compétence d'Écho pour invoquer Sirène des épaves : Fracturée pour infliger <span class=\"param\">121.60%/145.92%/170.24%/194.56%/218.88%</span> de Dégâts Aero.\nS'il est équipé en tant que l'Écho principal, le Bonus de Dégâts Aero est augmenté de <span class=\"param\">12.00%</span>, celui d'Attaque normale est augmenté de <span class=\"param\">12.00%</span>. La Sirène des épaves : Fracturée est invoquée lorsque le personnage entre en combat en lançant sa Compétence d'Intro, infligeant <span class=\"param\">30.40%/36.48%/42.56%/48.64%/54.72%</span> de Dégâts Aero.\nTemps de recharge : <span class=\"param\">20</span> secondes</span>"
   },
   "ZigZag": {
     "details": "<span class=\"description\">Utiliser la Compétence d'Écho pour invoquer un Zig Zag pour déclencher une explosion d'énergie lumineuse, infligeant <span class=\"param\">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span> Dégâts Spectro et créant une zone stagnante qui dure 1,8 secondes.\nTemps de recharge de la compétence : <span class=\"param\">15</span> secondes.</span>"

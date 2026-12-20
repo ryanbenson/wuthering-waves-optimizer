@@ -32,6 +32,12 @@
   "BloomburstPuppet": {
     "details": "<span class=\"description\">使用声骸技能，召唤奇绽傀，威慑敌人造成一段<span class=\"param\">14.40%/17.28%/20.16%/23.04%/25.92%</span>的冷凝伤害，随后造成两段<span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span>和一段<span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span>的冷凝伤害。\n技能冷却：<span class=\"param\">8</span>秒</span>"
   },
+  "BoomieZoomie": {
+    "details": "<span class=\"description\">使用声骸技能，召唤爆爆飞弹犬，撞击敌人造成<span class=\"param\">68.48%/82.17%/95.87%/109.56%/123.26%</span>的热熔伤害，随后造成六段<span class=\"param\">6.42%/7.70%/8.98%/10.27%/11.55%</span>的热熔伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
+  },
+  "BoomieZoomieFractured": {
+    "details": "<span class=\"description\">使用声骸技能，召唤爆爆飞弹犬·破损，撞击敌人造成<span class=\"param\">68.48%/82.17%/95.87%/109.56%/123.26%</span>的热熔伤害，随后造成六段<span class=\"param\">6.42%/7.70%/8.98%/10.27%/11.55%</span>的热熔伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
+  },
   "CalamityEffigy": {
     "details": "<span class=\"description\">使用声骸技能，幻形为天傀劫煞，对敌人造成<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>的气动伤害。\n在首位装配该声骸技能时，自身气动伤害加成提升<span class=\"param\">10.00%</span>；为目标附加【集谐·偏移】时，自身气动伤害加成额外提升<span class=\"param\">10.00%</span>，持续<span class=\"param\">15</span>秒。\n技能冷却：<span class=\"param\">25</span>秒</span>"
   },
@@ -43,6 +49,9 @@
   },
   "Carapace": {
     "details": "<span class=\"description\">使用声骸技能，幻形为车刃镰，发动旋转冲击造成<span class=\"param\">70.00%/80.50%/91.00%/101.50%/112.00%</span>气动伤害，旋转冲击结束后发动挥砍造成<span class=\"param\">105.00%/120.75%/136.50%/152.25%/168.00%</span>气动伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
+  },
+  "Ceto": {
+    "details": "<span class=\"description\">使用声骸技能，召唤刻托，攻击敌人造成<span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>的衍射伤害。\n在首位装配该声骸技能时，自身衍射伤害加成提升<span class=\"param\">12.00%</span>。\n技能冷却：<span class=\"param\">20</span>秒</span>"
   },
   "ChasmGuardian": {
     "details": "<span class=\"description\">使用声骸技能，幻形为冥渊守卫施放跃击。命中时造成<span class=\"param\">171.00%/196.65%/222.30%/247.95%/273.60%</span>湮灭伤害，命中敌人后扣除自身<span class=\"param\">10.00%</span>的生命值，<span class=\"param\">5</span>秒后周期性回复自身生命值，共回复生命上限<span class=\"param\">10.00%</span>的生命值。\n技能冷却：<span class=\"param\">15</span>秒</span>"
@@ -82,6 +91,9 @@
   },
   "CyanFeatheredHeron": {
     "details": "<span class=\"description\">使用声骸技能，幻形为青羽鹭，携卷旋风进行冲锋，造成<span class=\"param\">148.00%/170.20%/192.40%/214.60%/236.80%</span>气动伤害；对施放特殊技的敌人造成伤害时能够击破对方的特殊技。\n技能冷却：<span class=\"param\">15</span>秒</span>"
+  },
+  "DeepDigger": {
+    "details": "<span class=\"description\">使用声骸技能，幻形为深掘者，冲向敌人造成<span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span>的冷凝伤害，期间可调整方向。\n技能冷却：<span class=\"param\">8</span>秒</span>"
   },
   "DevoteesFlesh": {
     "details": "<span class=\"description\">使用声骸技能，召唤苦信者的作俑，造成三次每次<span class=\"param\">24.00%/28.80%/33.60%/38.40%/43.20%</span>的气动伤害。\n技能冷却：<span class=\"param\">8</span>秒</span>"
@@ -229,6 +241,12 @@
     "details": "<span class=\"description\">使用声骸技能，召唤海维夏，在空中发射激光对敌人造成十段<span class=\"param\">15.20%/18.24%/21.28%/24.32%/27.36%</span>的衍射伤害。\n在此后<span class=\"param\">15</span>秒内，若自身施放延奏技能，使下一个变奏技能登场的角色全属性伤害加成提升<span class=\"param\">10.00%</span>，持续<span class=\"param\">15</span>秒。\n技能冷却：<span class=\"param\">20</span>秒</span>",
     "teamBuff": "在此后<span class=\"param\">15</span>秒内，若自身施放延奏技能，使下一个变奏技能登场的角色全属性伤害加成提升<span class=\"param\">10.00%</span>，持续<span class=\"param\">15</span>秒。"
   },
+  "IbarV2Blast": {
+    "details": "<span class=\"description\">使用声骸技能，召唤埃巴尔V2·爆破，重重砸向敌人造成<span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span>的导电伤害。\n技能冷却：<span class=\"param\">20</span>秒</span>"
+  },
+  "IbarV2Laser": {
+    "details": "<span class=\"description\">使用声骸技能，召唤埃巴尔V2·激光，扫射前方所有敌人造成<span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span>的导电伤害。\n技能冷却：<span class=\"param\">20</span>秒</span>"
+  },
   "IceglintDancer": {
     "details": "<span class=\"description\">使用声骸技能，幻形为冰盈舞者，对敌人造成<span class=\"param\">114.00%/136.80%/159.60%/182.40%/205.20%</span>的冷凝伤害。\n技能冷却：<span class=\"param\">8</span>秒</span>"
   },
@@ -237,6 +255,12 @@
   },
   "InfernoRider": {
     "details": "<span class=\"description\">短按声骸技能，幻形为燎照之骑发动斩击，可连续使用最多3次。分别造成<span class=\"param\">151.50%/174.23%/196.95%/219.68%/242.40%</span>、<span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span>、<span class=\"param\">176.75%/203.26%/229.78%/256.29%/282.80%</span>的热熔伤害。\n最后一段命中敌人后，自身热熔伤害加成提升<span class=\"param\">12.00%</span>，普攻伤害加成提升<span class=\"param\">12.00%</span>，持续<span class=\"param\">15</span>秒。\n长按声骸技能，持续幻形为燎照之骑并进入骑行状态，结束时对前方的目标造成一次282.80%的热熔伤害。\n技能冷却：<span class=\"param\">20</span>秒</span>"
+  },
+  "IronRoar": {
+    "details": "<span class=\"description\">使用声骸技能，召唤铁吼，对敌人造成一段<span class=\"param\">42.80%/51.36%/59.92%/68.48%/77.04%</span>和一段<span class=\"param\">64.20%/77.04%/89.88%/102.72%/115.56%</span>的衍射伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
+  },
+  "IronRoarFractured": {
+    "details": "<span class=\"description\">使用声骸技能，幻形为铁吼·破损，重重砸向敌人造成<span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>的衍射伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
   },
   "Ironhoof": {
     "details": "<span class=\"description\">使用声骸技能，幻形为重工铁蹄，冲向敌人造成<span class=\"param\">29.80%/35.76%/41.72%/47.68%/53.64%</span>的热熔伤害，并在终点处进行一次强力的上撩攻击造成三段<span class=\"param\">7.45%/8.94%/10.43%/11.92%/13.41%</span>和一段<span class=\"param\">96.85%/116.22%/135.59%/154.96%/174.33%</span>的热熔伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
@@ -303,6 +327,12 @@
   },
   "MiningReindeer": {
     "details": "<span class=\"description\">使用声骸技能，召唤矿岩机麋，蓄力一击对敌人造成<span class=\"param\">132.00%/158.40%/184.80%/211.20%/237.60%</span>的导电伤害。\n技能冷却：<span class=\"param\">20</span>秒</span>"
+  },
+  "MirabelleMbd01": {
+    "details": "<span class=\"description\">使用声骸技能，召唤米拉波MBD-01，持续攻击敌人至多造成两段<span class=\"param\">21.40%/25.68%/29.96%/34.24%/38.52%</span>和四段<span class=\"param\">16.05%/19.26%/22.47%/25.68%/28.89%</span>的衍射伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
+  },
+  "MirabelleMbd01Fractured": {
+    "details": "<span class=\"description\">使用声骸技能，召唤米拉波MBD-01·破损，持续攻击敌人至多造成两段<span class=\"param\">21.40%/25.68%/29.96%/34.24%/38.52%</span>和四段<span class=\"param\">16.05%/19.26%/22.47%/25.68%/28.89%</span>的衍射伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
   },
   "MourningAix": {
     "details": "<span class=\"description\">使用声骸技能，幻形为哀声鸷发动二连爪击，分别造成<span class=\"param\">98.40%/113.16%/127.92%/142.68%/157.44%</span>、<span class=\"param\">147.60%/169.74%/191.88%/214.02%/236.16%</span>衍射伤害。\n幻形后，自身衍射伤害加成提升<span class=\"param\">12.00%</span>，共鸣解放伤害加成提升<span class=\"param\">12.00%</span>，持续<span class=\"param\">15</span>秒。\n技能冷却：<span class=\"param\">20</span>秒</span>"
@@ -523,11 +553,21 @@
   "PilgrimsShell": {
     "details": "<span class=\"description\">使用声骸技能，幻形为传道者的遗形，对周围敌人造成<span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>的气动伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
   },
+  "Polemos": {
+    "details": "<span class=\"description\">使用声骸技能，召唤波莱莫斯，在空中远程攻击敌人造成一段<span class=\"param\">22.80%/27.36%/31.92%/36.48%/41.04%</span>和六段<span class=\"param\">5.06%/6.07%/7.08%/8.09%/9.12%</span>的热熔伤害，随后俯冲而下造成<span class=\"param\">98.80%/118.56%/138.32%/158.08%/177.84%</span>的热熔伤害。\n在此后<span class=\"param\">15</span>秒内，若自身施放延奏技能，使下一个变奏技能登场的角色攻击提升<span class=\"param\">10.00%</span>，持续<span class=\"param\">15</span>秒。\n技能冷却：<span class=\"param\">20</span>秒</span>",
+    "teamBuff": "在此后<span class=\"param\">15</span>秒内，若自身施放延奏技能，使下一个变奏技能登场的角色攻击提升<span class=\"param\">10.00%</span>，持续<span class=\"param\">15</span>秒。技能冷却：<span class=\"param\">20</span>秒</span>"
+  },
   "PorcelainPicket": {
     "details": "<span class=\"description\">使用声骸技能，召唤瓷庭候，斩击前方敌人造成两段<span class=\"param\">10.80%/12.96%/15.12%/17.28%/19.44%</span>的气动伤害，随后旋转突进对路径上的敌人造成七段<span class=\"param\">7.20%/8.64%/10.08%/11.52%/12.96%</span>的气动伤害。\n技能冷却：<span class=\"param\">8</span>秒</span>"
   },
   "QuestlessKnight": {
     "details": "<span class=\"description\">使用声骸技能，幻形为巡游骑士，下砸攻击周围敌人，造成<span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span>的导电伤害。\n技能冷却：<span class=\"param\">20</span>秒</span>"
+  },
+  "R8DioLdr600": {
+    "details": "<span class=\"description\">使用声骸技能，幻形为雷迪欧LDR600，撞向敌人造成两段<span class=\"param\">57.00%/68.40%/79.80%/91.20%/102.60%</span>的导电伤害。\n技能冷却：<span class=\"param\">8</span>秒</span>"
+  },
+  "R8DioLdr600Fractured": {
+    "details": "<span class=\"description\">使用声骸技能，召唤雷迪欧LDR600·破损，攻击敌人造成一段<span class=\"param\">28.80%/34.56%/40.32%/46.08%/51.84%</span>和一段<span class=\"param\">43.20%/51.84%/60.48%/69.12%/77.76%</span>的导电伤害。\n技能冷却：<span class=\"param\">8</span>秒</span>"
   },
   "RageAgainsttheStatue": {
     "details": "<span class=\"description\">使用声骸技能，幻形为重塑雕像的拳砾攻击目标，造成<span class=\"param\">174.00%/208.80%/243.60%/278.40%/313.20%</span>的衍射伤害。长按声骸技能，持续幻形，前冲并攻击目标造成<span class=\"param\">261.00%/313.20%/365.40%/417.60%/469.80%</span>的衍射伤害。\n技能冷却：<span class=\"param\">20</span>秒</span>"
@@ -550,6 +590,9 @@
   },
   "ReminiscenceNightmareAdamSmasher": {
     "details": "<span class=\"description\">使用声骸技能，对范围内敌人造成总共十六段<span class=\"param\">5.70%/6.84%/7.98%/9.12%/10.26%</span>的物理伤害。\n在首位装配该声骸技能时，若装配角色为露西或丽贝卡，则自身暴击提升<span class=\"param\">15%</span>，且声骸技能也将根据其装配角色替换为对应的特殊效果。\n若装配角色为露西，则声骸技能替换为：\n·短按声骸技能，对周围敌人造成<span class=\"param\">152.00%/182.40%/212.80%/243.20%/273.60%</span>的衍射伤害。\n·长按声骸技能，对周围敌人造成273.60%的衍射伤害，并进入特殊的移动状态，持续期间提高露西的移动速度并减缓周围敌人的时间流速。\n若装配角色为丽贝卡，则声骸技能替换为：\n·使用声骸技能，发射导弹，对敌人造成十六段<span class=\"param\">9.50%/11.40%/13.30%/15.20%/17.10%</span>的导电伤害。\n技能冷却：<span class=\"param\">20</span>秒</span>"
+  },
+  "ReminiscenceSatoris": {
+    "details": "<span class=\"description\">使用声骸技能，对敌人造成<span class=\"param\">5.22%/6.27%/7.31%/8.36%/9.40%</span>生命上限的衍射伤害，并召唤六道落雷，每道落雷对敌人造成<span class=\"param\">0.71%/0.85%/0.99%/1.14%/1.28%</span>生命上限的衍射伤害。\n在首位装配该声骸技能时，自身共鸣效率提升<span class=\"param\">10.00%</span>。\n技能冷却：<span class=\"param\">20</span>秒</span>"
   },
   "ReminiscenceSuhsintheInevitable": {
     "details": "<span class=\"description\">使用声骸技能，对敌人造成四段<span class=\"param\">15.20%/18.24%/21.28%/24.32%/27.36%</span>和一段<span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span>的导电伤害。\n若装配角色为心，则声骸技能将变为对更大范围内的敌人造成至多五段<span class=\"param\">4.56%/5.47%/6.38%/7.29%/8.20%</span>和一段<span class=\"param\">129.20%/155.04%/180.88%/206.72%/232.56%</span>的导电伤害。\n在首位装配该声骸技能时，自身导电伤害加成提升<span class=\"param\">10.00%</span>；自身为目标附加【电磁效应】后，或自身获得同奏、响应同奏时，自身导电伤害加成额外提升<span class=\"param\">10.00%</span>，持续<span class=\"param\">30</span>秒。\n技能冷却：<span class=\"param\">20</span>秒</span>"
@@ -580,6 +623,12 @@
   },
   "Sagittario": {
     "details": "<span class=\"description\">使用声骸技能，幻形为赦罪节使，位移一段距离后进行一次远程攻击，造成<span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>的衍射伤害。\n位移期间受到攻击，可以规避伤害并触发强化反击，造成一次<span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>和五次每次<span class=\"param\">29.80%/35.76%/41.72%/47.68%/53.64%</span>的衍射伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
+  },
+  "ScavengingMiner": {
+    "details": "<span class=\"description\">使用声骸技能，召唤巡掘矿工，投掷物体对敌人造成<span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>的气动伤害。\n技能冷却：<span class=\"param\">8</span>秒</span>"
+  },
+  "ScavengingMinerFractured": {
+    "details": "<span class=\"description\">使用声骸技能，幻形为巡掘矿工·破损，冲击敌人造成一段<span class=\"param\">22.80%/27.36%/31.92%/36.48%/41.04%</span>和一段<span class=\"param\">91.20%/109.44%/127.68%/145.92%/164.16%</span>的气动伤害。\n技能冷却：<span class=\"param\">8</span>秒</span>"
   },
   "SentryConstruct": {
     "details": "<span class=\"description\">使用声骸技能，幻形为异构武装，攻击前方目标，造成<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>的冷凝伤害。装配角色施放共鸣解放时，可持续提升「强袭功率」。\n「强袭功率」升满时，重置声骸技能的冷却时间，可使用声骸技能幻形为异构武装，起飞后向目标俯冲，造成<span class=\"param\">225.00%/270.00%/315.00%/360.00%/405.00%</span>的冷凝伤害，并冻结目标。\n在首位装配该声骸技能时，自身获得<span class=\"param\">12.00%</span>冷凝伤害加成提升，<span class=\"param\">12.00%</span>共鸣技能伤害加成提升。\n技能冷却：<span class=\"param\">25</span>秒</span>"
@@ -617,6 +666,9 @@
   },
   "SpectroPrism": {
     "details": "<span class=\"description\">使用声骸技能，召唤衍射棱镜发射一道激光，最多造成<span class=\"param\">8</span>次伤害，每次造成<span class=\"param\">9.00%/10.35%/11.70%/13.05%/14.40%</span>衍射伤害。\n技能冷却：<span class=\"param\">8</span>秒</span>"
+  },
+  "SpinySaucer": {
+    "details": "<span class=\"description\">使用声骸技能，召唤沙星棘盘，对敌人造成<span class=\"param\">107.00%/128.40%/149.80%/171.20%/192.60%</span>的衍射伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
   },
   "StonePicket": {
     "details": "<span class=\"description\">使用声骸技能，召唤石庭候，对敌人造成<span class=\"param\">72.00%/86.40%/100.80%/115.20%/129.60%</span>的气动伤害。\n技能冷却：<span class=\"param\">8</span>秒</span>"
@@ -678,6 +730,21 @@
   },
   "WindlashColeoid": {
     "details": "<span class=\"description\">使用声骸技能，幻形为风鳞蜃甲，使出一记强力下踢对敌人造成<span class=\"param\">149.00%/178.80%/208.60%/238.40%/268.20%</span>的气动伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
+  },
+  "WreckShark": {
+    "details": "<span class=\"description\">使用声骸技能，召唤失航机鲨，远程攻击敌人造成至多八段<span class=\"param\">13.37%/16.04%/18.71%/21.39%/24.06%</span>的热熔伤害，随后俯冲对敌人造成<span class=\"param\">25.01%/30.01%/35.01%/40.01%/45.01%</span>的热熔伤害。\n技能冷却：<span class=\"param\">20</span>秒</span>"
+  },
+  "WreckSharkBlast": {
+    "details": "<span class=\"description\">使用声骸技能，召唤失航机鲨·爆破，远程攻击敌人造成至多八段<span class=\"param\">13.37%/16.04%/18.71%/21.39%/24.06%</span>的热熔伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
+  },
+  "WreckSharkSwift": {
+    "details": "<span class=\"description\">使用声骸技能，幻形为失航机鲨·疾速，从地面钻出对敌人造成<span class=\"param\">59.60%/71.52%/83.44%/95.36%/107.28%</span>的热熔伤害，随后落下攻击敌人造成三段<span class=\"param\">29.80%/35.76%/41.72%/47.68%/53.64%</span>的热熔伤害。\n技能冷却：<span class=\"param\">15</span>秒</span>"
+  },
+  "WreckbornSiren": {
+    "details": "<span class=\"description\">使用声骸技能，召唤沉舰圣女，对敌人造成<span class=\"param\">121.60%/145.92%/170.24%/194.56%/218.88%</span>的气动伤害。\n在首位装配该声骸技能时，自身气动伤害加成提升<span class=\"param\">12.00%</span>，普攻伤害加成提升<span class=\"param\">12.00%</span>；使用变奏技能登场时也将召唤沉舰圣女，对敌人造成<span class=\"param\">30.40%/36.48%/42.56%/48.64%/54.72%</span>的气动伤害。\n技能冷却：<span class=\"param\">20</span>秒</span>"
+  },
+  "WreckbornSirenFractured": {
+    "details": "<span class=\"description\">使用声骸技能，召唤沉舰圣女·破损，对敌人造成<span class=\"param\">121.60%/145.92%/170.24%/194.56%/218.88%</span>的气动伤害。\n在首位装配该声骸技能时，自身气动伤害加成提升<span class=\"param\">12.00%</span>，普攻伤害加成提升<span class=\"param\">12.00%</span>；使用变奏技能登场时也将召唤沉舰圣女·破损，对敌人造成<span class=\"param\">30.40%/36.48%/42.56%/48.64%/54.72%</span>的气动伤害。\n技能冷却：<span class=\"param\">20</span>秒</span>"
   },
   "ZigZag": {
     "details": "<span class=\"description\">使用声骸技能，召唤阿嗞嗞引爆光能，造成<span class=\"param\">30.00%+60/34.50%+69/39.00%+78/43.50%+87/48.00%+96</span>衍射伤害并制造持续1.8秒的停滞区域。\n技能冷却：<span class=\"param\">15</span>秒</span>"

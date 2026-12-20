@@ -736,6 +736,7 @@ const enemyConfig = computed(() => ({
   enemyType:
     (currentCharacter.value as { enemyType?: string }).enemyType ?? "Calamity",
   enemyBaseDef: resolveEnemyBaseDef((currentCharacter.value as { enemyBaseDef?: number }).enemyBaseDef),
+  enemyBrowserKey: (currentCharacter.value as { enemyBrowserKey?: string | null }).enemyBrowserKey ?? null,
 }));
 
 function formatImpact(range: WeaponImpactRange | null | undefined): string {

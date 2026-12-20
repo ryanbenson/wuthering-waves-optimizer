@@ -53,6 +53,7 @@
     "TrailblazingStar5Set": "角色为敌人添加【聚爆效应】或【震谐·偏移】时，自身暴击提升<span class=\"Param\">20%</span>，热熔伤害提升<span class=\"Param\">20%</span>，持续<span class=\"Param\">8</span>秒。",
     "VoidThunder2SetElectro": "导电伤害提升<span class=\"Param\">10%</span>",
     "VowforTomorrow": "治疗效果提升<span class=\"Param\">10%</span>",
+    "VowforTomorrow5SetAllDMG": "为队伍中角色提供治疗时，自身获得【薄暮】，持续<span class=\"Param\">3</span>秒；每次扣除自身生命时，自身获得【破晓】，持续<span class=\"Param\">3</span>秒。自身同时持有【薄暮】和【破晓】时，将移除【薄暮】和【破晓】，并根据自身每<span class=\"Param\">0.1%</span>共鸣效率使附近队伍中角色全属性伤害提升<span class=\"Param\">0.01%</span>，上限<span class=\"Param\">25%</span>，持续<span class=\"Param\">30</span>秒。",
     "WindwardPilgrimage2Set": "气动伤害提升<span class=\"Param\">10%</span>",
     "WishesofQuietSnowfall2Set": "冷凝伤害提升<span class=\"Param\">10%</span>"
   },
@@ -65,6 +66,8 @@
     "ReelofSplicedMemories": "角色为敌人添加【震谐·偏移】或【集谐·偏移】时，队伍中角色谐度破坏增幅提升<span class=\"Param\">20</span>点，持续<span class=\"Param\">30</span>秒，同名效果之间不可叠加。",
     "RejuvenatingGlow": "自身为友方提供治疗时，全队共鸣者攻击提升<span class=\"Param\">15%</span>，持续30秒",
     "SongofFeatheredTrace": "角色为敌人添加【霜渐效应】时，获得【重明之羽】：自身每<span class=\"Param\">1%</span>的共鸣效率使队伍中角色攻击提升<span class=\"Param\">0.1%</span>，上限<span class=\"Param\">25%</span>，持续<span class=\"Param\">10</span>秒。",
+    "ThornsofAmbition": "角色为自身提供治疗时，获得【止战】，持续<span class=\"Param\">10</span>秒；角色为敌人添加【恒谐·偏移】时，自身获得【强欲】，持续<span class=\"Param\">10</span>秒。自身同时持有【止战】和【强欲】时，施放延奏技能后，将移除【止战】和【强欲】，使下一个变奏技能登场的角色攻击提升<span class=\"Param\">40%</span>，持续<span class=\"Param\">15</span>秒，若切换至其他角色则该效果提前结束。",
+    "VowforTomorrow": "为队伍中角色提供治疗时，自身获得【薄暮】，持续<span class=\"Param\">3</span>秒；每次扣除自身生命时，自身获得【破晓】，持续<span class=\"Param\">3</span>秒。自身同时持有【薄暮】和【破晓】时，将移除【薄暮】和【破晓】，并根据自身每<span class=\"Param\">0.1%</span>共鸣效率使附近队伍中角色全属性伤害提升<span class=\"Param\">0.01%</span>，上限<span class=\"Param\">25%</span>，持续<span class=\"Param\">30</span>秒。",
     "WishesofQuietSnowfall": "·角色施放延奏技能时，将清除【落雪】效果，使下一个变奏技能登场的角色冷凝伤害提升<span class=\"Param\">25%</span>，持续<span class=\"Param\">15</span>秒。"
   }
 }

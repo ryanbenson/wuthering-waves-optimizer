@@ -220,6 +220,7 @@ const enemyConfig = computed(() => {
     enemyResist: data.enemyResist ?? 0.1,
     enemyType: data.enemyType ?? "Calamity",
     enemyBaseDef: resolveEnemyBaseDef(data.enemyBaseDef),
+    enemyBrowserKey: data.enemyBrowserKey ?? null,
   };
 });
 
