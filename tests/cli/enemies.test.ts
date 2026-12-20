@@ -10,6 +10,7 @@ import {
   hasUsableResistData,
   insertEnemyBlocks,
   parseEnemiesFile,
+  parseEnemyVulnerability,
   resolveEnemyImageUrl,
   selectNewEnemies,
   shouldSkipApiMonster,
@@ -145,6 +146,45 @@ describe("base DEF (#791)", () => {
 
   it("is left out when the API has none", () => {
     expect(getNonDefaultBaseDef({})).toBeUndefined();
+  });
+});
+
+describe("damage-taken bonus (#827)", () => {
+  const polemos =
+    '<span>Havoc DMG</span>.<br>This enemy\'s DEF is increased.<br>Polemos takes 60% more total Tune Concord DMG.<br><br>An aggregate of the lingering frequencies.';
+  const ceto =
+    "This enemy's DEF is increased.<br>When Ceto the Lost Beast is inflicted with Tune Rupture - Shifting, it takes 20% more total DMG.<br>Ceto the Lost Beast takes 80% more total Tune Rupture DMG.<br><br>Lore.";
+  const satoris =
+    "When hit by an Echo Skill, Satoris takes 12% more total Echo Skill DMG, stacking up to 5 times.<br><br>Lore.";
+
+  it("reads a plain Tune Concord line", () => {
+    expect(parseEnemyVulnerability(polemos)).toEqual({
+      vulnerability: { kind: "TuneConcord", value: 60 },
+      otherLines: [],
+    });
+  });
+
+  it("reads the Tune Rupture line and lists the conditional one for review", () => {
+    const parsed = parseEnemyVulnerability(ceto);
+    expect(parsed.vulnerability).toEqual({ kind: "TuneRupture", value: 80 });
+    expect(parsed.otherLines).toEqual([
+      "When Ceto the Lost Beast is inflicted with Tune Rupture - Shifting, it takes 20% more total DMG.",
+    ]);
+  });
+
+  it("skips conditional and other-kind lines", () => {
+    const parsed = parseEnemyVulnerability(satoris);
+    expect(parsed.vulnerability).toBeUndefined();
+    expect(parsed.otherLines).toHaveLength(1);
+    expect(parseEnemyVulnerability("Porcelain Picket takes 60% more total Heavy Attack DMG.").vulnerability).toBeUndefined();
+    expect(parseEnemyVulnerability(undefined)).toEqual({ otherLines: [] });
+  });
+
+  it("is written into the entry when given", () => {
+    const monster = { Id: 1, Icon: "", Name: "Test", Rarity: "Overlord Class", RarityId: 3, Element: { Id: 0, Name: "" } };
+    const block = buildEnemyEntryBlock(monster, "test", makeDetail({}), { kind: "TuneConcord", value: 60 });
+    expect(block).toContain('    vulnerability: { kind: "TuneConcord", value: 60 },');
+    expect(buildEnemyEntryBlock(monster, "test", makeDetail({}))).not.toContain("vulnerability");
   });
 });
 

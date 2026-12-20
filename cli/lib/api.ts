@@ -413,6 +413,8 @@ export interface ApiMonsterDetail {
   Icon: string;
   Rarity: string;
   Properties: Record<string, ApiMonsterProperty>;
+  /** The in-game description, with <br> line breaks. */
+  DiscoveredDes?: string;
 }
 
 export async function fetchMonsterDetail(id: number): Promise<ApiMonsterDetail> {
