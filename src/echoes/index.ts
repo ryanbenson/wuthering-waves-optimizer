@@ -6132,7 +6132,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Boomie Zoomie",
     class: "Common",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31112_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31112_UI.webp",
     details: `<span class="description">Summon a Boomie Zoomie to ram enemies, dealing <span class="param">68.48%/82.17%/95.87%/109.56%/123.26%</span> Fusion DMG, followed by 6 instances of <span class="param">6.42%/7.70%/8.98%/10.27%/11.55%</span> Fusion DMG.
     CD: <span class="param">15</span>s</span>`,
     modifiers: [],
@@ -6173,7 +6173,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Boomie Zoomie: Fractured",
     class: "Common",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31113_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31113_UI.webp",
     details: `<span class="description">Summon a Boomie Zoomie: Fractured to ram enemies, dealing <span class="param">68.48%/82.17%/95.87%/109.56%/123.26%</span> Fusion DMG, followed by 6 instances of <span class="param">6.42%/7.70%/8.98%/10.27%/11.55%</span> Fusion DMG.
     CD: <span class="param">15</span>s</span>`,
     modifiers: [],
@@ -6215,7 +6215,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Ceto",
     class: "Overlord",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34034_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34034_UI.webp",
     details: `<span class="description">Summon Ceto to attack enemies, dealing <span class="param">152.00%/182.40%/212.80%/243.20%/273.60%</span> Spectro DMG.
     The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Spectro DMG Bonus.
     CD: <span class="param">20</span>s</span>`,
@@ -6248,7 +6248,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Deep Digger",
     class: "Common",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31106_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31106_UI.webp",
     details: `<span class="description">Transform into a Deep Digger and charge at enemies, dealing <span class="param">114.00%/136.80%/159.60%/182.40%/205.20%</span> Glacio DMG. Directions can be adjusted while charging.
     CD: <span class="param">8</span>s</span>`,
     modifiers: [],
@@ -6275,7 +6275,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Ibar V2: Blast",
     class: "Elite",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32080_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32080_UI.webp",
     details: `<span class="description">Summon an Ibar V2: Blast to slam heavily into enemies, dealing <span class="param">132.00%/158.40%/184.80%/211.20%/237.60%</span> Electro DMG.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [],
@@ -6302,7 +6302,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Ibar V2: Laser",
     class: "Elite",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32079_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32079_UI.webp",
     details: `<span class="description">Summon an Ibar V2: Laser to strafe all enemies ahead, dealing <span class="param">132.00%/158.40%/184.80%/211.20%/237.60%</span> Electro DMG.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [],
@@ -6329,7 +6329,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Iron Roar",
     class: "Elite",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32077_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32077_UI.webp",
     details: `<span class="description">Summon an Iron Roar to deal 1 instance of <span class="param">42.80%/51.36%/59.92%/68.48%/77.04%</span> and 1 instance of <span class="param">64.20%/77.04%/89.88%/102.72%/115.56%</span> Spectro DMG to enemies.
     CD: <span class="param">15</span>s</span>`,
     modifiers: [],
@@ -6356,7 +6356,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Iron Roar: Fractured",
     class: "Elite",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32078_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32078_UI.webp",
     details: `<span class="description">Transform into an Iron Roar: Fractured and slam heavily into enemies, dealing <span class="param">149.00%/178.80%/208.60%/238.40%/268.20%</span> Spectro DMG.
     CD: <span class="param">15</span>s</span>`,
     modifiers: [],
@@ -6383,7 +6383,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Mirabelle MBD-01",
     class: "Common",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31107_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31107_UI.webp",
     details: `<span class="description">Summon a Mirabelle MBD-01 to continuously attack enemies, dealing up to 2 instances of <span class="param">21.40%/25.68%/29.96%/34.24%/38.52%</span> and 4 instances of <span class="param">16.05%/19.26%/22.47%/25.68%/28.89%</span> Spectro DMG.
     CD: <span class="param">15</span>s</span>`,
     modifiers: [],
@@ -6410,7 +6410,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Mirabelle MBD-01: Fractured",
     class: "Common",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31114_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31114_UI.webp",
     details: `<span class="description">Summon a Mirabelle MBD-01: Fractured to continuously attack enemies, dealing up to 2 instances of <span class="param">21.40%/25.68%/29.96%/34.24%/38.52%</span> and 4 instances of <span class="param">16.05%/19.26%/22.47%/25.68%/28.89%</span> Spectro DMG.
     CD: <span class="param">15</span>s</span>`,
     modifiers: [],
@@ -6437,7 +6437,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Polemos",
     class: "Overlord",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34035_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34035_UI.webp",
     details: `<span class="description">Summon Polemos to attack enemies from the air, dealing 1 instance of <span class="param">22.80%/27.36%/31.92%/36.48%/41.04%</span> and 6 instances of <span class="param">5.06%/6.07%/7.08%/8.09%/9.12%</span> Fusion DMG, and then dive down to deal <span class="param">98.80%/118.56%/138.32%/158.08%/177.84%</span> Fusion DMG.
     Casting Outro Skill within <span class="param">15</span>s after summoning Polemos increases the incoming Resonator's ATK by <span class="param">10.00%</span> for <span class="param">15</span>s.
     CD: <span class="param">20</span>s</span>`,
@@ -6479,7 +6479,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "R8-DIO LDR600",
     class: "Common",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31110_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31110_UI.webp",
     details: `<span class="description">Transform into a R<span class="param">8</span>-DIO LDR600 and ram enemies, dealing 2 instances of <span class="param">57.00%/68.40%/79.80%/91.20%/102.60%</span> Electro DMG.
     CD: 8s</span>`,
     modifiers: [],
@@ -6506,7 +6506,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "R8-DIO LDR600: Fractured",
     class: "Common",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31111_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31111_UI.webp",
     details: `<span class="description">Summon a R<span class="param">8</span>-DIO LDR600: Fractured to attack enemies, dealing 1 instance of <span class="param">28.80%/34.56%/40.32%/46.08%/51.84%</span> and 1 instance of <span class="param">43.20%/51.84%/60.48%/69.12%/77.76%</span> Electro DMG.
     CD: 8s</span>`,
     modifiers: [],
@@ -6534,7 +6534,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Reminiscence: Satoris",
     class: "Calamity",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34038_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34038_UI.webp",
     details: `<span class="description">Cast Echo Skill to deal Spectro DMG equal to <span class="param">5.22%/6.27%/7.31%/8.36%/9.40%</span> of the Resonator's Max HP and summon 6 thunderbolts, each dealing Spectro DMG equal to <span class="param">0.71%/0.85%/0.99%/1.14%/1.28%</span> of the Resonator's Max HP.
     The Resonator with this Echo equipped in their main slot gains <span class="param">10.00%</span> Energy Regen.
     CD: <span class="param">20</span>s</span>`,
@@ -6583,7 +6583,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Scavenging Miner",
     class: "Common",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31108_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31108_UI.webp",
     details: `<span class="description">Summon a Scavenging Miner to hurl objects at enemies, dealing <span class="param">72.00%/86.40%/100.80%/115.20%/129.60%</span> Aero DMG.
     CD: <span class="param">8</span>s</span>`,
     modifiers: [],
@@ -6610,7 +6610,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Scavenging Miner: Fractured",
     class: "Common",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31109_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31109_UI.webp",
     details: `<span class="description">Transform into a Scavenging Miner: Fractured and charge into enemies, dealing 1 instance of <span class="param">22.80%/27.36%/31.92%/36.48%/41.04%</span> and 1 instance of <span class="param">91.20%/109.44%/127.68%/145.92%/164.16%</span> Aero DMG.
     CD: <span class="param">8</span>s</span>`,
     modifiers: [],
@@ -6637,7 +6637,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Spiny Saucer",
     class: "Elite",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32081_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32081_UI.webp",
     details: `<span class="description">Summon a Spiny Saucer to attack enemies, dealing <span class="param">107.00%/128.40%/149.80%/171.20%/192.60%</span> Spectro DMG.
     CD: <span class="param">15</span>s</span>`,
     modifiers: [],
@@ -6665,7 +6665,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Wreckborn Siren",
     class: "Elite",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32072_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32072_UI.webp",
     details: `<span class="description">Summon a Wreckborn Siren to attack enemies, dealing <span class="param">121.60%/145.92%/170.24%/194.56%/218.88%</span> Aero DMG.
     The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Aero DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus. Entering the field with an Intro Skill also summons the Wreckborn Siren, dealing <span class="param">30.40%/36.48%/42.56%/48.64%/54.72%</span> Aero DMG to enemies.
     CD: <span class="param">20</span>s</span>`,
@@ -6717,7 +6717,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Wreckborn Siren: Fractured",
     class: "Elite",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32073_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32073_UI.webp",
     details: `<span class="description">Summon a Wreckborn Siren: Fractured to attack enemies, dealing <span class="param">121.60%/145.92%/170.24%/194.56%/218.88%</span> Aero DMG.
     The Resonator with this Echo equipped in their main slot gains <span class="param">12.00%</span> Aero DMG Bonus and <span class="param">12.00%</span> Basic Attack DMG Bonus. Entering the field with an Intro Skill also summons the Wreckborn Siren: Fractured, dealing <span class="param">30.40%/36.48%/42.56%/48.64%/54.72%</span> Aero DMG to enemies.
     CD: <span class="param">20</span>s</span>`,
@@ -6768,7 +6768,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Wreck Shark",
     class: "Elite",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32074_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32074_UI.webp",
     details: `<span class="description">Summon a Wreck Shark to attack enemies from a distance, dealing up to 8 instances of <span class="param">13.37%/16.04%/18.71%/21.39%/24.06%</span> Fusion DMG, and then dive at enemies to deal <span class="param">25.01%/30.01%/35.01%/40.01%/45.01%</span> Fusion DMG.
     CD: <span class="param">20</span>s</span>`,
     modifiers: [],
@@ -6809,7 +6809,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Wreck Shark: Blast",
     class: "Elite",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32075_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32075_UI.webp",
     details: `<span class="description">Summon a Wreck Shark: Blast to attack enemies from a distance, dealing up to 8 instances of <span class="param">13.37%/16.04%/18.71%/21.39%/24.06%</span> Fusion DMG.
     CD: <span class="param">15</span>s</span>`,
     modifiers: [],
@@ -6836,7 +6836,7 @@ Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.`,
     name: "Wreck Shark: Swift",
     class: "Elite",
     image:
-      "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32076_UI.webp",
+      "https://s3-storage-api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32076_UI.webp",
     details: `<span class="description">Transform into a Wreck Shark: Swift to burst out of the ground, dealing <span class="param">59.60%/71.52%/83.44%/95.36%/107.28%</span> Fusion DMG, and then plunge to deal 3 instances of <span class="param">29.80%/35.76%/41.72%/47.68%/53.64%</span> Fusion DMG to enemies.
     CD: <span class="param">15</span>s</span>`,
     modifiers: [],
