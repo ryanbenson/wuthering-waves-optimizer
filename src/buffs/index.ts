@@ -3938,29 +3938,30 @@ export const allWeaponTeamBuffs = [
     details: `When the wielder provides healing with Heavy Attack, the active Resonator gains 24%/30%/36%/42%/48% Echo Skill DMG Bonus for 30s. Effects of the same name do not stack.`,
     alwaysEnabled: false,
   },
-  {
-    name: "Meow",
-    key: "MeowATK",
-    weaponType: "Pistol",
-    hasStacks: false,
-    imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/weapons/Meow.png",
-    modifiers: [
-      {
-        modifier: "ATK",
-        modifierByRefinement: {
-          "1": 0.2,
-          "2": 0.25,
-          "3": 0.3,
-          "4": 0.35,
-          "5": 0.4,
-        },
-      },
-    ],
-    minStacks: 0,
-    maxStacks: 0,
-    details: `When the wielder gains 3 stacks of Final Blaze by consuming HP through their own skills or effects, the ATK of all nearby Resonators in the team is increased by 20%/25%/30%/35%/40% for 30s. Effects of the same name do not stack.`,
-    alwaysEnabled: false,
-  },
+  // Meow (Lucielle's signature) is held back from 4.0. Uncomment when she's released.
+  // {
+  //   name: "Meow",
+  //   key: "MeowATK",
+  //   weaponType: "Pistol",
+  //   hasStacks: false,
+  //   imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/weapons/Meow.png",
+  //   modifiers: [
+  //     {
+  //       modifier: "ATK",
+  //       modifierByRefinement: {
+  //         "1": 0.2,
+  //         "2": 0.25,
+  //         "3": 0.3,
+  //         "4": 0.35,
+  //         "5": 0.4,
+  //       },
+  //     },
+  //   ],
+  //   minStacks: 0,
+  //   maxStacks: 0,
+  //   details: `When the wielder gains 3 stacks of Final Blaze by consuming HP through their own skills or effects, the ATK of all nearby Resonators in the team is increased by 20%/25%/30%/35%/40% for 30s. Effects of the same name do not stack.`,
+  //   alwaysEnabled: false,
+  // },
   {
     name: "Nightmare's Desire",
     key: "NightmaresDesireTeamDMG",

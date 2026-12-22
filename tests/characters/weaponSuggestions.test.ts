@@ -8,7 +8,13 @@ const basics = import.meta.glob<{ getCharacterBasicInfo: () => CharacterBasicInf
   { eager: true },
 );
 
-const characters = Object.values(basics).map((module) => module.getCharacterBasicInfo());
+// Lucielle is held back from 4.0 (her signature weapon Meow is commented out).
+// Remove her from this list when she's released.
+const HELD_CHARACTERS = new Set(["Lucielle"]);
+
+const characters = Object.values(basics)
+  .map((module) => module.getCharacterBasicInfo())
+  .filter((info) => !HELD_CHARACTERS.has(info.name));
 
 function weaponKeys(type: string): Set<string> {
   const lists = Object.values(getWeaponsByType(type)) as { key: string }[][];

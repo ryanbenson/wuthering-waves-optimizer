@@ -114,6 +114,8 @@ describe("generated game text (#783)", () => {
     const keysOf = (list: Array<{ key: string }> | undefined) => new Set((list ?? []).map((b) => b.key));
     for (const file of fs.readdirSync(path.join(contentDir, lang, "characters"))) {
       const character = path.basename(file, ".json");
+      // Lucielle is held back from 4.0, so her buffs are commented out. Remove this when she's released.
+      if (character === "Lucielle") continue;
       const kit = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "characters", file), "utf8"));
       const own = keysOf((buffsByCharacter as Record<string, Array<{ key: string }>>)[character]);
       for (const key of Object.keys(kit.teamBuffs ?? {})) expect(own.has(key), `${lang} ${character} team buff ${key}`).toBe(true);
@@ -130,6 +132,8 @@ describe("generated game text (#783)", () => {
     const weaponBuffKeys = keysOf(allWeaponTeamBuffs as Array<{ key: string }>);
     const weapons = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "weapons.json"), "utf8"));
     for (const [weaponKey, buffs] of Object.entries((weapons.teamBuffs ?? {}) as Record<string, Record<string, string>>)) {
+      // Meow (Lucielle's signature) is held back from 4.0, so its team buff is commented out. Remove this when she's released.
+      if (weaponKey === "Meow") continue;
       for (const [key, html] of Object.entries(buffs)) {
         expect(weaponBuffKeys.has(key) && isSafeHtml(html), `${lang} weapon team buff ${weaponKey}.${key}`).toBe(true);
       }
