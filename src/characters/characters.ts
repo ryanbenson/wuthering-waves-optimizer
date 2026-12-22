@@ -255,13 +255,13 @@ export const allCharactersList = [
     rarity: 5,
     weapon: "Gauntlet",
   },
-  {
-    key: "Lucielle",
-    name: "Lucielle",
-    element: "Spectro",
-    rarity: 5,
-    weapon: "Pistol",
-  },
+  // {
+  //   key: "Lucielle",
+  //   name: "Lucielle",
+  //   element: "Spectro",
+  //   rarity: 5,
+  //   weapon: "Pistol",
+  // },
   {
     key: "Lucilla",
     name: "Lucilla",
