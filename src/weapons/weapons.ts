@@ -123,7 +123,7 @@ const pistolsList = {
   five: [
     { key: "Lullaby", name: "Lullaby", mainStat: "EnergyRegen" },
     { key: "LuxUmbra", name: "Lux & Umbra", mainStat: "CritDMG" },
-    { key: "Meow", name: "Meow", mainStat: "EnergyRegen" },
+    // { key: "Meow", name: "Meow", mainStat: "EnergyRegen" },
     { key: "PhasicHomogenizer", name: "Phasic Homogenizer", mainStat: "CritDMG" },
     { key: "SkullThrasher", name: "Skull Thrasher", mainStat: "CritDMG" },
     { key: "SpectralTrigger", name: "Spectral Trigger", mainStat: "CritDMG" },
