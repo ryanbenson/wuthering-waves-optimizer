@@ -33,7 +33,7 @@ export const characterPickerRoster: CharacterList = {
     { key: "Jiyan", name: "Jiyan" },
     { key: "Lily", name: "Lily" },
     { key: "Lingyang", name: "Lingyang" },
-    { key: "Lucielle", name: "Lucielle" },
+    // { key: "Lucielle", name: "Lucielle" },
     { key: "Lucilla", name: "Lucilla" },
     { key: "Lucy", name: "Lucy" },
     { key: "Lupa", name: "Lupa" },
