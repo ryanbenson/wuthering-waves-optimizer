@@ -132,6 +132,8 @@ describe("generated game text (#783)", () => {
     const weaponBuffKeys = keysOf(allWeaponTeamBuffs as Array<{ key: string }>);
     const weapons = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "weapons.json"), "utf8"));
     for (const [weaponKey, buffs] of Object.entries((weapons.teamBuffs ?? {}) as Record<string, Record<string, string>>)) {
+      // Meow (Lucielle's signature) is held back from 4.0, so its team buff is commented out. Remove this when she's released.
+      if (weaponKey === "Meow") continue;
       for (const [key, html] of Object.entries(buffs)) {
         expect(weaponBuffKeys.has(key) && isSafeHtml(html), `${lang} weapon team buff ${weaponKey}.${key}`).toBe(true);
       }

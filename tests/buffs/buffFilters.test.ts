@@ -76,9 +76,7 @@ describe("buffIsPossibleForTeam", () => {
 describe("allWeaponTeamBuffs weaponType", () => {
   // The imageUrl basename is the weapon's registry key for every entry, so
   // this cross-checks the hand-written weaponType against src/weapons.
-  // Meow (Lucielle's signature) is held back from 4.0, so it isn't registered. Remove this when she's released.
-  const HELD_WEAPON_BUFFS = new Set(["MeowATK"]);
-  it.each(allWeaponTeamBuffs.filter((b) => !HELD_WEAPON_BUFFS.has(b.key)).map((b) => [b.key, b] as const))(
+  it.each(allWeaponTeamBuffs.map((b) => [b.key, b] as const))(
     "%s is tagged with the weapon type it's registered under",
     (_key, buff) => {
       const weaponKey = /\/weapons\/([^./]+)\./.exec(buff.imageUrl ?? "")?.[1];
