@@ -24,6 +24,7 @@
         <p v-if="selectedEnemyEntry?.type" class="text-sm opacity-80 mt-[-0.25rem] mb-2">
           {{ t("teamRotations.enemy.type", { type: echoClassText(mapEnemyTypeToBrowserCategory(selectedEnemyEntry?.type)) }) }}
         </p>
+        <EnemyVulnerabilityNote :vulnerability="selectedEnemyEntry?.vulnerability" />
         <div class="flex flex-wrap gap-2">
           <button
             type="button"
@@ -68,6 +69,15 @@
         :class="rangeClasses"
         data-test-enemy-level-input />
     </div>
+  </div>
+
+  <div class="mb-12">
+    <h3 class="text-2xl font-bold mb-2 ml-2">{{ t("enemy.defenseLevel.title") }}</h3>
+    <EnemyDefenseLevelControl
+      :key="enemyBrowserKey"
+      v-model="enemyBaseDef"
+      classic
+      :enemy-level="enemyLevel" />
   </div>
 
   <div class="data-input--talents mt-8" data-test-enemy-resist>
@@ -353,6 +363,9 @@
 </template>
 
 <script setup lang="ts">
+import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
+import { resolveEnemyBaseDef } from "../enemies/defenseLevel";
+import EnemyDefenseLevelControl from "./EnemyDefenseLevelControl.vue";
 import { echoClassText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";
 import { enemyDisplayName } from "../i18n/displayNames";
@@ -452,6 +465,15 @@ const enemyLevel = computed({
   },
 });
 
+const enemyBaseDef = computed({
+  get() {
+    return resolveEnemyBaseDef((currentCharacter.value as { enemyBaseDef?: number }).enemyBaseDef);
+  },
+  set(value: number) {
+    void characterStore.setCharacterData(props.character, { enemyBaseDef: value });
+  },
+});
+
 const enemyResist = computed({
   get() {
     const ch = currentCharacter.value as { enemyResist?: number };
@@ -485,6 +507,7 @@ function onEnemyChosenFromBrowser(key: string) {
   if (!entry) return;
   enemyBrowserKey.value = key;
   enemyType.value = mapEnemyTypeToBrowserCategory(entry.type);
+  enemyBaseDef.value = resolveEnemyBaseDef(entry.baseDef);
   enemyResist.value = props.characterElement
     ? getEnemyResistFractionForElement(entry.resist, props.characterElement)
     : 0.1;
@@ -597,7 +620,9 @@ const strainStacks = computed({
 
 watchEffect(() => {
   emit("updated-enemy-data", {
+    enemyBrowserKey: enemyBrowserKey.value || null,
     enemyLevel: enemyLevel.value,
+    enemyBaseDef: enemyBaseDef.value,
     enemyResist: enemyResist.value,
     enemyType: enemyType.value,
     spectroFrazzleStacks: spectroFrazzleStacks.value,

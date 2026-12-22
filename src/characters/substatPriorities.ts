@@ -30,10 +30,14 @@ import {
  * issue #718), scaled so the top stat is 4 and rounded to 0.5. Characters
  * built around a high Energy Regen target (Lily 260%, Shorekeeper 250%,
  * Mornye) weight it 3.5, since every ER roll counts until they reach it.
+ * Anna comes from a damage-per-substat chart the same way (S0R1, #827).
+ * Lucielle has no chart yet: she's a healer like Lily, built on HP with a high
+ * Energy Regen target, and most of her damage is Resonance Liberation (#827).
  */
 export const characterSubstatPriorities: Record<string, SubstatWeights> = {
   Aalto: { CritRate: 4, CritDMG: 4, EnergyRegen: 2, ATK: 2, ATK_FLAT: 1 },
   Aemeath: { CritRate: 4, CritDMG: 4, EnergyRegen: 1, ATK: 2, ResonanceLiberationDMGBonus: 1.5, ATK_FLAT: 1 },
+  Anna: { CritRate: 4, CritDMG: 3.5, ATK: 1.5, ATK_FLAT: 0.5, BasicAttackDMGBonus: 0.5, ResonanceLiberationDMGBonus: 0.5 },
   Augusta: { CritRate: 3.5, CritDMG: 4, EnergyRegen: 1, ATK: 1.5, HeavyAttackDMGBonus: 1.5, ATK_FLAT: 0.5 },
   Brant: { EnergyRegen: 2, CritRate: 4, CritDMG: 4, BasicAttackDMGBonus: 3, ATK: 2, ATK_FLAT: 1 },
   Buling: { CritRate: 3, CritDMG: 4, EnergyRegen: 1, ATK: 2.5, ResonanceSkillDMGBonus: 0.5, ResonanceLiberationDMGBonus: 2, BasicAttackDMGBonus: 1, ATK_FLAT: 1.5 },
@@ -57,6 +61,7 @@ export const characterSubstatPriorities: Record<string, SubstatWeights> = {
   Jingran: { CritRate: 4, CritDMG: 4, EnergyRegen: 1, HP: 0.5, HeavyAttackDMGBonus: 1.5, ATK: 1, ATK_FLAT: 0.5 },
   Jiyan: { EnergyRegen: 2, CritRate: 4, CritDMG: 4, ATK: 2, HeavyAttackDMGBonus: 3, ATK_FLAT: 1 },
   Lily: { HP: 4, HeavyAttackDMGBonus: 3.5, CritDMG: 3.5, EnergyRegen: 3.5, CritRate: 2, ATK: 1.5, HP_FLAT: 1, ATK_FLAT: 1, BasicAttackDMGBonus: 0.5, ResonanceSkillDMGBonus: 0.5 },
+  Lucielle: { HP: 4, EnergyRegen: 3.5, ResonanceLiberationDMGBonus: 2, CritRate: 1.5, CritDMG: 1.5, HP_FLAT: 1 },
   Lucilla: { CritRate: 3.5, CritDMG: 4, EnergyRegen: 1, ATK: 2, BasicAttackDMGBonus: 1.5, ResonanceSkillDMGBonus: 0.5, ATK_FLAT: 1 },
   Lucy: { CritRate: 4, CritDMG: 3.5, EnergyRegen: 1, ATK: 1.5, HeavyAttackDMGBonus: 1.5, ATK_FLAT: 1 },
   Lupa: { CritRate: 4, CritDMG: 3, EnergyRegen: 1, ATK: 2, ResonanceLiberationDMGBonus: 1.5, ATK_FLAT: 1 },

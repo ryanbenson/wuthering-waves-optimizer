@@ -274,6 +274,9 @@ const CONVERTED = [
   "src/components/info/InfoCredits.vue",
   // PR 8d: the Convene odds page.
   "src/pages/ConveneView.vue",
+  // Version 4.0 Defense Levels (#791, #827).
+  "src/components/EnemyDefenseLevelControl.vue",
+  "src/components/DefenseModifierBreakdown.vue",
   // The guides (#784): the hub, article page, drawer and their pieces, and the Optimizer Guide.
   "src/components/CalculatorOptimizerGuide.vue",
   "src/components/guides/GuideContent.vue",

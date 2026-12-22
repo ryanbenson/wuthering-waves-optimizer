@@ -185,15 +185,26 @@
     "MeditationsonMercy": {
       "RhetoricATK": "Quand vous infligez des Dégâts à un ennemi affecté par les « Effets négatifs », l'ATQ est augmentée de <span class=\"param\">4%/5%/6%/7%/8%</span> pendant <span class=\"param\">10</span> seconde(s). Cet effet peut être cumulé <span class=\"param\">4</span> fois et il peut être déclenché 1 fois par seconde."
     },
+    "Meow": {
+      "MeowHP": "Le PV maximum augmente de <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
     "MoongazersSigil": {
       "PleniluneRadianceATK": "L'ATQ est augmentée de <span class=\"param\">12%/15%/18%/21%/24%</span>.",
       "PleniluneRadianceResLibBonus": "Quand la Compétence d'Intro ou la Libération résonatrice est lancée, les Dégâts de Libération résonatrice sont augmentés de <span class=\"param\">20%/25%/30%/35%/40%</span> pendant <span class=\"param\">15</span> secondes."
+    },
+    "NightmaresDesire": {
+      "NightmaresDesireATK": "L'ATQ augmente de <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "NightmaresDesireBasicDMGBonus": "Lors du lancement de la Compétence résonatrice, les dégâts de l'Attaque normale augmentent de <span class=\"param\">12%/15%/18%/21%/24%</span> pendant <span class=\"param\">8</span> secondes."
     },
     "Novaburst": {
       "NovaburstATK": "Quand le personnage sprinte ou esquive, son ATQ est augmentée de <span class=\"param\">4%/5%/6%/7%/8%</span> pendant <span class=\"param\">8</span> secondes. Cet effet peut être cumulé <span class=\"param\">3</span> fois."
     },
     "OceansGift": {
       "OceansGiftSpectro": "Quand vous infligez des dégâts aux cibles affectées par l'Effet de la lumière spectro, vos dégâts Spectro sont augmentés de <span class=\"param\">6%/7%/8%/9%/10%</span>. L'effet peut être cumulé 1 fois par seconde, il dure 6 secondes et il se cumule jusqu'à 4 fois."
+    },
+    "OldFang": {
+      "OldFangCalcharoLawlessZoneCritDMG": "- Dans la Zone de non-droit, les dégâts critiques infligés par Calcharo augmentent de <span class=\"param\">100%</span>.",
+      "OldFangLiberationDMGBonus": "Le Bonus de dégâts de Libération résonatrice augmente de <span class=\"param\">12%/15%/18%/21%/24%</span>."
     },
     "Overture": {
       "OvertureConcertoEnergy": "Quand vous utilisez la Compétence résonatrice, vous récupérez <span class=\"param\">8/10/12/14/16</span> points d'Énergie concertante. Cet effet peut être déclenché <span class=\"param\">1</span> fois toutes les <span class=\"param\">20</span> secondes."
@@ -388,6 +399,9 @@
     },
     "LuminousHymn": {
       "LuminousHymnSpectroFrazzle": "Quand la Compétence d'Outro est lancée, les dégâts infligés par l'Effet de la lumière spectro aux cibles autour du membre actif sont intensifiés de <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> pendant <span class=\"param\">30</span> secondes."
+    },
+    "Meow": {
+      "MeowATK": "Tous les cumuls de « Flamme finale » peuvent être consommés lorsqu'il y en a 3, ce qui augmente l'ATQ de tous les membres de l'équipe à proximité de <span class=\"param\">20%/25%/30%/35%/40%</span> pendant 30 secondes."
     },
     "SpectrumBlaster": {
       "SpectrumBlasterAllDMG": "Chaque fois que la Rupture d'accord - Basculement ou la Tension d'accord - Basculement est appliquée par l'Attaque normale du personnage, les dégâts de tous les membres de l'équipe augmentent de <span class=\"param\">8%/10%/12%/14%/16%</span>. L'effet peut être cumulé <span class=\"param\">3</span> fois et il dure <span class=\"param\">30</span> secondes."
@@ -632,9 +646,17 @@
       "description": "Cette arme tire son inspiration d'une pièce de théâtre « Méditations sur la Miséricorde ». Dans les brèves pauses entre chaque coup, un guerrier lutte avec un conflit intérieur : infliger une punition juste ou tendre une main de rédemption ? Derrière chaque choc des lames se trouve la lutte entre la colère et la miséricorde",
       "passiveName": "Rhétorique"
     },
+    "Meow": {
+      "description": "Tout le monde avance comme il peut dans la vie, alors pourquoi ne pas prendre les choses du bon côté ? Laisse tourner la roue et remets tes soucis à demain. On a le droit de s'arrêter pour verser quelques larmes. Quand tu te réveilleras, étire-toi tranquillement au soleil comme un chat, sans te presser.",
+      "passiveName": "Rêves anciens, lumière nouvelle"
+    },
     "MoongazersSigil": {
       "description": "Par quels moyens toute chose perdure-t-elle ? Par la lumière et la chaleur, par la matière et la parole, par le jeu des hasards qui se rencontrent, par la douce disparition dans le silence, par un instant qui semble toucher l'éternité… Toute chose s'élève et retombe dans un rythme sans fin, chacune portant son propre sens. Pour elle, ce sens est ici, à portée de main.",
       "passiveName": "Radiance de la pleine lune"
+    },
+    "NightmaresDesire": {
+      "description": "La fumée se dissipe vite, mais le gouffre des désirs est difficile à combler. Elle s'enfonce dans le bourbier, au-delà de la frontière entre le bien et le mal. Pour s'épanouir, elle se précipite vers le flétrissement qui lui est promis.",
+      "passiveName": "Désirs en fleurs"
     },
     "Novaburst": {
       "description": "Des pistolets nés des phénomènes étranges dans le ciel. Son créateur a infusé l'arme avec les sentiments ressentis en observant l'étoile, la rendant creuse et légère, mais extrêmement stable, avec une puissance remarquable lorsqu'on le tire.",
@@ -643,6 +665,10 @@
     "OceansGift": {
       "description": "La mer nourrit les pêcheurs de ses richesses. Dans leurs filets, ils remontent l'espoir.",
       "passiveName": "Pêche"
+    },
+    "OldFang": {
+      "description": "Le vieux croc du chiot est enfoui sous le sable depuis bien longtemps. Cette arme appartenait à Calcharo lorsqu'il était plus jeune. De nouveaux mots ont été gravés à l'intérieur de la poignée : « Œil pour œil. »",
+      "passiveName": "Poignée d'os"
     },
     "OriginiteTypeI": {
       "passiveName": "Traitement d'urgence"

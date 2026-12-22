@@ -155,12 +155,23 @@
     "Marcato": {
       "MarcatoConcertoEnergy": "共鳴スキル発動時、協奏エネルギーを<span class=\"param\">8/10/12/14/16</span>Pt獲得する。この効果は<span class=\"param\">20</span>秒ごとに<span class=\"param\">1</span>回発動可能。"
     },
+    "Meow": {
+      "MeowHP": "HP上限<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
+    },
     "MoongazersSigil": {
       "PleniluneRadianceATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
       "PleniluneRadianceResLibBonus": "変奏スキルまたは共鳴解放を発動時、共鳴解放ダメージが<span class=\"param\">20%/25%/30%/35%/40%</span>アップ、<span class=\"param\">15</span>秒間持続。"
     },
+    "NightmaresDesire": {
+      "NightmaresDesireATK": "攻撃力<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。",
+      "NightmaresDesireBasicDMGBonus": "共鳴スキルを発動時、自身の通常攻撃ダメージが<span class=\"param\">12%/15%/18%/21%/24%</span>アップ、<span class=\"param\">8</span>秒間持続。"
+    },
     "Novaburst": {
       "NovaburstATK": "ダッシュ・回避時、攻撃力が<span class=\"param\">4%/5%/6%/7%/8%</span>アップ、この効果は<span class=\"param\">8</span>秒間持続、最大<span class=\"param\">3</span>スタック。"
+    },
+    "OldFang": {
+      "OldFangCalcharoLawlessZoneCritDMG": "· 無法地帯にいる間、クリティカル率が<span class=\"param\">100%</span>アップ。",
+      "OldFangLiberationDMGBonus": "共鳴解放ダメージが<span class=\"param\">12%/15%/18%/21%/24%</span>アップ。"
     },
     "Overture": {
       "OvertureConcertoEnergy": "共鳴スキル発動時、協奏エネルギーを<span class=\"param\">8/10/12/14/16</span>Pt獲得する。この効果は<span class=\"param\">20</span>秒ごとに<span class=\"param\">1</span>回発動可能。"
@@ -335,6 +346,9 @@
     },
     "LuminousHymn": {
       "LuminousHymnSpectroFrazzle": "終奏スキル発動時、【騒光効果】がチーム内登場キャラ近くの目標に与えるダメージに<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>のダメージブーストが付き、<span class=\"param\">30</span>秒間持続。"
+    },
+    "Meow": {
+      "MeowATK": "【残耀】が3スタックに達すると、すべての【残耀】を消費し、近くにいるチーム内全員の攻撃力が<span class=\"param\">20%/25%/30%/35%/40%</span>アップ、30秒間持続。"
     },
     "SpectrumBlaster": {
       "SpectrumBlasterAllDMG": "自身が通常攻撃スキルを発動中に目標に【震撃協和・オフセット】または【密集協和・オフセット】を付与するたび、チーム内キャラの与ダメージが<span class=\"param\">8%/10%/12%/14%/16%</span>アップ、最大<span class=\"param\">3</span>スタック、<span class=\"param\">30</span>秒間持続。"
@@ -579,9 +593,17 @@
       "description": "演劇『寛恕のタ・エイス・ヘアウトン』から着想を得た武器。 利刃を振り下ろす瞬間、それを握る者は迷うだろう。——罪を背負う者の宿命を断つべきか、それとも深淵を彷徨う魂に慈悲を与えるべきか。理性と感性が交錯する中、決断を下す者にはいつも苦しみが付きまとう。",
       "passiveName": "レトリック"
     },
+    "Meow": {
+      "description": "人生では、誰もが手探り。ならば肩の力を抜いて、悩みはルーレットと明日に預ければいい。 立ち止まって泣いたって構わない。夢から覚めたら、猫のように日向ぼっこして、ぐーっと伸びでもしよう。",
+      "passiveName": "光を宿す旧夢"
+    },
     "MoongazersSigil": {
       "description": "万物は何を以て存在しているのだろうか。光や熱に、実体や言葉、演算された作動や沈んだ口付けに、永遠に続きそうな一瞬……それらを以て、万物は絶えず変わり続け、それぞれの運命を宿している。そして、彼女の運命もまたここに、自分の手の中にある。",
       "passiveName": "万物を綴る月"
+    },
+    "NightmaresDesire": {
+      "description": "硝煙は消えど、渇きは癒えず。 彼女は泥沼に踏み込み、白も黒も置き去る。咲き誇るという名のもと、定められた散り際へと赴く。",
+      "passiveName": "万の欲より咲く花"
     },
     "Novaburst": {
       "description": "空に発生する奇象で誕生した拳銃。その鍛造者は星々を見た時に感じた情緒をそれと融合させたおかげで、軽やかな見た目に反して、実は安定性が高く、銃弾の雨を敵に降らせられる。",
@@ -590,6 +612,10 @@
     "OceansGift": {
       "description": "海原は、漁民たちの麦畑。その収穫は、希望が実った果実。",
       "passiveName": "魚の力"
+    },
+    "OldFang": {
+      "description": "幼き猟犬の古き牙は、風に運ばれる砂の中へと埋もれていった。 カカロがかつて手にした武器。その柄の内側には、今なお生々しい刻み跡が残されている――「仇は、必ず討つ」。",
+      "passiveName": "骨を銜む"
     },
     "OriginiteTypeI": {
       "passiveName": "緊急回復"

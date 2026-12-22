@@ -172,6 +172,9 @@
         <div class="text-sm">
           <div v-if="selectedEnemyEntry" class="font-semibold">{{ enemyDisplayName(team.enemyConfig?.enemyBrowserKey, selectedEnemyEntry.name) }}</div>
           <div>{{ t("teamRotations.enemy.lv", { n: team.enemyConfig?.enemyLevel ?? 90 }) }}</div>
+          <div v-if="enemyBaseDef !== DEFAULT_ENEMY_BASE_DEF" data-test-team-rotation-summary-defense-level>
+            {{ t("enemy.defenseLevel.withBase", { n: getDefenseLevel(enemyBaseDef), def: enemyBaseDef }) }}
+          </div>
           <template v-if="team.enemyConfig?.enemyResistByElement && teamElements.length">
             <div
               v-for="element in teamElements"
@@ -192,6 +195,8 @@
 </template>
 
 <script setup lang="ts">
+import { DEFAULT_ENEMY_BASE_DEF } from "@wutheringtools/formulas";
+import { getDefenseLevel, resolveEnemyBaseDef } from "../enemies/defenseLevel";
 import { formatInt, formatPercent } from "../i18n/formatNumber";
 import { dpsReadingText, echoClassText, elementText } from "../i18n/ui/labels";
 import { enemyDisplayName } from "../i18n/displayNames";
@@ -257,6 +262,7 @@ const damageMetric = ref<ChartDamageMetric>(
 );
 
 const team = computed(() => teamRotationsStore.getTeamById(props.teamId));
+const enemyBaseDef = computed(() => resolveEnemyBaseDef(team.value?.enemyConfig?.enemyBaseDef));
 
 function displayName(characterId: string) {
   return characterDisplayName(characterId);

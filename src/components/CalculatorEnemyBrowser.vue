@@ -62,7 +62,8 @@
               <h3 class="card-title text-base leading-tight line-clamp-2">
                 {{ enemyDisplayName(enemy.key, enemy.name) }}
               </h3>
-              <p class="text-xs opacity-70">{{ echoClassText(enemy.browserType) }}</p>
+              <p class="text-xs opacity-70">{{ echoClassText(enemy.browserType) }} · {{ t("enemy.defenseLevel.level", { n: getDefenseLevel(enemy.baseDef) }) }}</p>
+              <EnemyVulnerabilityNote :vulnerability="enemy.vulnerability" />
               <button
                 type="button"
                 class="btn btn-sm btn-primary self-start"
@@ -79,6 +80,8 @@
 </template>
 
 <script setup lang="ts">
+import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
+import { getDefenseLevel } from "../enemies/defenseLevel";
 import { echoClassText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";
 import { enemyDisplayName, enemyMatches } from "../i18n/displayNames";

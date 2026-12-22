@@ -1,5 +1,5 @@
 import fs from "fs";
-import type { ApiEchoListItem } from "./api.js";
+import { preferEncoreStorageHost, type ApiEchoListItem } from "./api.js";
 import { toEchoKey } from "./naming.js";
 import {
   parseEchoEntries,
@@ -270,7 +270,7 @@ function buildEchoEntryFromApi(
   const objectKey = existingEntry?.objectKey ?? toEchoKey(echo.Name);
   const isNew = !existingEntry;
   // Keep an existing entry's image (often hand-fixed); new entries hot-link the API icon.
-  const imageUrl = existingEntry?.image || echo.Icon || "";
+  const imageUrl = existingEntry?.image || preferEncoreStorageHost(echo.Icon ?? "");
 
   const block = formatEchoEntryBlock({
     objectKey,

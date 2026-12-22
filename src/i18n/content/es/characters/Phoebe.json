@@ -38,7 +38,7 @@
       "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el daño de la Habilidad Outro a los objetivos afectados por <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span> se amplifica en un 120%.</div>"
     },
     "SequenceNode2ABoatAdriftinTearsConfession": {
-      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, el efecto de amplificación del daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span>, activado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración silenciosa</span>, se incrementa en un 120%</div>"
+      "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Confesión</span>, el efecto de Amplificación del daño de <span style=\"color:#ffd12f;\" class=\"font-bold\">Espectro estridente</span>, activado por <span style=\"color:#ffd12f;\" class=\"font-bold\">Oración silenciosa</span>, se incrementa en un 120%</div>"
     },
     "SequenceNode3DaisyWreathsandDreamsAbsolution": {
       "details": "<div>En el estado de <span style=\"color:#ffd12f;\" class=\"font-bold\">Absolución</span>, el multiplicador de daño de Ataque cargado <span style=\"color:#ffd12f;\" class=\"font-bold\">Brillo estelar</span> aumenta un 91%.</div>"

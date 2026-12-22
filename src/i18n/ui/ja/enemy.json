@@ -27,5 +27,21 @@
     "empty": "敵が見つかりません",
     "selected": "選択中",
     "choose": "選ぶ"
+  },
+  "defenseLevel": {
+    "title": "防御レベル",
+    "level": "防御レベル{n}",
+    "withBase": "防御レベル{n}（基礎防御力 {def}）",
+    "custom": "カスタム",
+    "baseDef": "基礎防御力",
+    "note": "敵の防御力 {def}。防御レベルはゲーム内で敵のHPバーの横に表示されます。ほとんどの敵は2です。",
+    "ignoresDef": "防御無視",
+    "enemyDef": "敵の防御力",
+    "roundedDown": "（切り捨て）"
+  },
+  "vulnerability": {
+    "TuneConcord": "恒定協和ダメージを{value}%多く受ける",
+    "TuneRupture": "震撃協和ダメージを{value}%多く受ける",
+    "hint": "ゲームと同じく、この敵の特性です。自動で適用されます。"
   }
 }

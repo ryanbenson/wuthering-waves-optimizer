@@ -27,5 +27,21 @@
     "empty": "No enemies found",
     "selected": "Selected",
     "choose": "Choose"
+  },
+  "defenseLevel": {
+    "title": "Defense Level",
+    "level": "Defense Level {n}",
+    "withBase": "Defense Level {n} (base DEF {def})",
+    "custom": "Custom",
+    "baseDef": "Base DEF",
+    "note": "Enemy DEF {def}. The game shows the Defense Level by the enemy's HP bar. Most enemies are 2.",
+    "ignoresDef": "Ignores DEF",
+    "enemyDef": "Enemy DEF",
+    "roundedDown": ", rounded down"
+  },
+  "vulnerability": {
+    "TuneConcord": "Takes {value}% more Tune Concord DMG",
+    "TuneRupture": "Takes {value}% more Tune Rupture DMG",
+    "hint": "From this enemy, as in the game. It's applied automatically."
   }
 }

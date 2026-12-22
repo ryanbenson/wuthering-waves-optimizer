@@ -10,7 +10,20 @@ export interface WeaponPassiveDef {
   alwaysEnabled?: boolean;
   details?: string;
   mutuallyExclusiveWith?: MutuallyExclusiveRef[];
+  /** Only this character gets the passive ("When Calcharo is the wielder"); others never see or use it. */
+  requiredCharacter?: string;
   [k: string]: unknown;
+}
+
+/** The passives a character can use: drops ones meant for another wielder (`requiredCharacter`). */
+export function passivesForWielder<T extends object>(
+  passives: readonly T[] | undefined | null,
+  characterKey: string | null | undefined,
+): T[] {
+  return (passives ?? []).filter((passive) => {
+    const required = (passive as { requiredCharacter?: unknown }).requiredCharacter;
+    return !required || required === characterKey;
+  });
 }
 
 export interface WeaponPassiveConfigEntry {

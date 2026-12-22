@@ -27,5 +27,21 @@
     "empty": "未找到敌人",
     "selected": "已选择",
     "choose": "选择"
+  },
+  "defenseLevel": {
+    "title": "防御等级",
+    "level": "防御等级 {n}",
+    "withBase": "防御等级 {n}（基础防御 {def}）",
+    "custom": "自定义",
+    "baseDef": "基础防御",
+    "note": "敌人防御 {def}。游戏会在敌人生命条旁显示防御等级。大多数敌人为 2。",
+    "ignoresDef": "无视防御",
+    "enemyDef": "敌人防御",
+    "roundedDown": "（向下取整）"
+  },
+  "vulnerability": {
+    "TuneConcord": "受到的恒谐伤害提高{value}%",
+    "TuneRupture": "受到的震谐伤害提高{value}%",
+    "hint": "与游戏中一致，来自该敌人，自动生效。"
   }
 }

@@ -130,12 +130,15 @@
       "defense": "Defense Multiplier",
       "resist": "Resistance Multiplier",
       "healing": "Shields & Healing",
-      "status": "Negative Status DMG (Fusion, Frazzle, Erosion, Chafe, Flare)"
+      "status": "Negative Status DMG (Fusion, Frazzle, Erosion, Chafe, Flare)",
+      "enemyDef": "Enemy DEF"
     },
     "notes": {
       "crit": "Looking at no-crit? Ignore this, or use 1. Looking for crit damage? Use totalCritDamage, and do not add 1 to it.",
       "resist": "If resistanceReduction pushes total resistance under 0, the remainder is halved.",
-      "status": "Damage-over-time effects from stacking a status - Fusion Burst, Spectro Frazzle, Aero Erosion, Glacio Chafe, Electro Flare - use a level-based constant instead of ATK. DEF Ignore and Resist Ignore don't apply to this damage type."
+      "status": "Damage-over-time effects from stacking a status - Fusion Burst, Spectro Frazzle, Aero Erosion, Glacio Chafe, Electro Flare - use a level-based constant instead of ATK. DEF Ignore and Resist Ignore don't apply to this damage type.",
+      "enemyDef": "The base DEF depends on the enemy's Defense Level, shown by its HP bar: 0 for level 1, 800 for level 2 (most enemies) and 1600 for level 3. Round the result down.",
+      "defense": "Tune Concord DMG ignores all of the enemy's DEF, so its Defense Multiplier is always 1."
     },
     "example": "e.g. {example}"
   },

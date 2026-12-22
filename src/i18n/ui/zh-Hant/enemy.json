@@ -27,5 +27,21 @@
     "empty": "找不到敵人",
     "selected": "已選擇",
     "choose": "選擇"
+  },
+  "defenseLevel": {
+    "title": "防禦等級",
+    "level": "防禦等級 {n}",
+    "withBase": "防禦等級 {n}（基礎防禦 {def}）",
+    "custom": "自訂",
+    "baseDef": "基礎防禦",
+    "note": "敵人防禦 {def}。遊戲會在敵人生命條旁顯示防禦等級。大多數敵人為 2。",
+    "ignoresDef": "無視防禦",
+    "enemyDef": "敵人防禦",
+    "roundedDown": "（無條件捨去）"
+  },
+  "vulnerability": {
+    "TuneConcord": "受到的恆諧傷害提高{value}%",
+    "TuneRupture": "受到的震諧傷害提高{value}%",
+    "hint": "與遊戲中一致，來自該敵人，自動生效。"
   }
 }

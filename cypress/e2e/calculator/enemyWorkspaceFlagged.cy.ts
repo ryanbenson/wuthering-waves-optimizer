@@ -155,4 +155,51 @@ describe("Enemy Workspace (liveResultBar flag)", () => {
     cy.get("[data-test-enemy-workspace-type-badge]").should("contain.text", "Calamity");
     cy.get('[data-test-enemy-workspace-type-option="Calamity"]').should("have.class", "btn-active");
   });
+
+  it("changes the damage shown when the Defense Level changes, and keeps it after a reload (#791)", () => {
+    visitWithFlagEnabled();
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="enemy"]').click();
+    cy.get('[data-test-enemy-defense-level-option="2"]').should("have.attr", "aria-pressed", "true");
+    cy.get("[data-test-live-result-bar-toggle]").click();
+    cy.get("[data-test-live-result-detail-tab-attacks]").click();
+    cy.get("[data-test-live-result-attacks-expand-all]").click();
+    cy.get("[data-test-live-result-detail]")
+      .invoke("text")
+      .then((before) => {
+        cy.get('[data-test-enemy-defense-level-option="3"]').click({ force: true });
+        cy.get("[data-test-enemy-defense-value]").should("have.text", "3024");
+        cy.get("[data-test-live-result-detail]").invoke("text").should("not.equal", before);
+      });
+    cy.reload();
+    cy.get('[data-test-calculator-nav="enemy"]').click();
+    cy.get('[data-test-enemy-defense-level-option="3"]').should("have.attr", "aria-pressed", "true");
+  });
+
+  it("applies a 4.0 enemy's Defense Level and damage-taken bonus when it's picked (#827)", () => {
+    visitWithFlagEnabled();
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="enemy"]').click();
+    cy.get("[data-test-enemy-vulnerability]").should("not.exist");
+
+    cy.get("[data-test-enemy-workspace-browse-open]").click();
+    cy.get("[data-test-enemy-browser-search]").type("Polemos", { force: true });
+    cy.get("[data-test-enemy-browser-list] [data-test-enemy-vulnerability]").should(
+      "contain.text",
+      "Takes 60% more Tune Concord DMG",
+    );
+    cy.get("[data-test-enemy-browser-choose='polemos']").click({ force: true });
+
+    cy.get("[data-test-enemy-workspace-name]").should("contain.text", "Polemos");
+    cy.get("[data-test-enemy-vulnerability]").should("contain.text", "Takes 60% more Tune Concord DMG");
+    cy.get('[data-test-enemy-defense-level-option="3"]').should("have.attr", "aria-pressed", "true");
+
+    // Level 1 (no DEF) can be picked by hand; the bonus stays with the enemy.
+    cy.get('[data-test-enemy-defense-level-option="1"]').click({ force: true });
+    cy.get('[data-test-enemy-defense-level-option="1"]').should("have.attr", "aria-pressed", "true");
+    cy.get("[data-test-enemy-vulnerability]").should("exist");
+
+    cy.get("[data-test-enemy-workspace-clear]").click();
+    cy.get("[data-test-enemy-vulnerability]").should("not.exist");
+  });
 });

@@ -48,11 +48,14 @@
     "SongofFeatheredTrace5SetXuanling": "キャラが敵に【虚滅効果】を付与時、【玄翎の羽】を獲得：自身のクリティカル率が<span class=\"Param\">20%</span>アップ、重撃ダメージが<span class=\"Param\">35%</span>アップ、<span class=\"Param\">15</span>秒間持続。",
     "SoundofTrueName2Set": "キャラが音骸スキルダメージを与えた時、音骸スキルダメージのクリティカル率が<span class=\"Param\">20%</span>、自身の気動ダメージが<span class=\"Param\">15%</span>アップ、<span class=\"Param\">5</span>秒間持続。",
     "SoundofTrueName2SetAero": "気動ダメージが<span class=\"Param\">10%</span>アップ",
+    "ThornsofAmbitionFusion": "焦熱ダメージが<span class=\"Param\">10%</span>アップ",
     "ThreadofSeveredFateATKLiberation": "キャラが敵に【虚滅効果】を付与時、自身の攻撃力が<span class=\"Param\">20%</span>アップ、共鳴解放ダメージが<span class=\"Param\">30%</span>アップ、<span class=\"Param\">5</span>秒間持続。",
     "TidebreakingCourage2SetEnergyRegen": "共鳴効率が<span class=\"Param\">10%</span>アップ",
     "TrailblazingStar2Set": "焦熱ダメージが<span class=\"Param\">10%%</span>アップ",
     "TrailblazingStar5Set": "キャラが敵に【斉爆効果】または【震撃協和・オフセット】を付与時、自身のクリティカル率が<span class=\"Param\">20%</span>、焦熱ダメージが<span class=\"Param\">20%</span>アップ、<span class=\"Param\">8</span>秒間持続。",
     "VoidThunder2SetElectro": "電導ダメージが<span class=\"Param\">10%</span>アップ",
+    "VowforTomorrow": "HP回復効果<span class=\"Param\">10%</span>アップ",
+    "VowforTomorrow5SetAllDMG": "チーム内キャラのHPを回復すると、自身は【薄暮】を獲得する（<span class=\"Param\">3</span>秒間持続）。自身のHPを減らすと、自身は【暁】を獲得する（<span class=\"Param\">3</span>秒間持続）。自身が【薄暮】と【暁】を同時に所持している場合、両方を解除し、自身の共鳴効率<span class=\"Param\">0.1%</span>ごとに、近くにいるチーム内キャラの全属性ダメージが<span class=\"Param\">0.01%</span>アップ（最大<span class=\"Param\">25%</span>）、<span class=\"Param\">30</span>秒間持続。",
     "WindwardPilgrimage2Set": "気動ダメージが<span class=\"Param\">10%</span>アップ",
     "WishesofQuietSnowfall2Set": "凝縮ダメージ<span class=\"Param\">10%</span>アップ"
   },
@@ -66,6 +69,8 @@
     "ReelofSplicedMemories": "キャラが敵に【震撃協和・オフセット】または【密集協和・オフセット】を付与時、チーム内キャラの協和破壊増強が<span class=\"Param\">20</span>Ptアップ、<span class=\"Param\">30</span>秒間持続。",
     "RejuvenatingGlow": "味方を回復後、チーム内全員の攻撃力が<span class=\"Param\">15%</span>アップ、30秒間持続",
     "SongofFeatheredTrace": "キャラが敵に【結霜効果】を付与時、【重明の羽】を獲得：自身の共鳴効率<span class=\"Param\">1%</span>ごとに、チーム内キャラの攻撃力が<span class=\"Param\">0.1%</span>アップ、最大<span class=\"Param\">25%</span>、<span class=\"Param\">10</span>秒間持続。",
+    "ThornsofAmbition": "自身のHPを回復すると、キャラは【止戈】を獲得する（<span class=\"Param\">10</span>秒間持続）。敵に【恒定協和・オフセット】を付与すると、自身は【強欲】を獲得する（<span class=\"Param\">10</span>秒間持続）。自身が【止戈】と【強欲】を同時に所持している場合、終奏スキルを発動後、【止戈】と【強欲】を解除し、次に変奏スキルで登場するキャラの攻撃力が<span class=\"Param\">40%</span>アップ、<span class=\"Param\">15</span>秒間持続。",
+    "VowforTomorrow": "チーム内キャラのHPを回復すると、自身は【薄暮】を獲得する（<span class=\"Param\">3</span>秒間持続）。自身のHPを減らすと、自身は【暁】を獲得する（<span class=\"Param\">3</span>秒間持続）。自身が【薄暮】と【暁】を同時に所持している場合、両方を解除し、自身の共鳴効率<span class=\"Param\">0.1%</span>ごとに、近くにいるチーム内キャラの全属性ダメージが<span class=\"Param\">0.01%</span>アップ（最大<span class=\"Param\">25%</span>）、<span class=\"Param\">30</span>秒間持続。",
     "WishesofQuietSnowfall": "· キャラが終奏スキルを発動時、【降雪】効果を消費して、次の変奏スキルで登場するキャラの凝縮ダメージを<span class=\"Param\">25%</span>アップ、<span class=\"Param\">15</span>秒間持続。"
   }
 }

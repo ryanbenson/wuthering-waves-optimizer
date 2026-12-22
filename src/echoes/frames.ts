@@ -3,7 +3,7 @@
 // re-run the import, or add an override in cli/lib/frameOverrides.ts.
 import type { AttackFrames } from "../calculator/frameData";
 
-export const echoFramesSyncedAt = "2026-10-29";
+export const echoFramesSyncedAt = "2026-12-20";
 
 /** Echo key → our echo attack key → frames. */
 export const echoFrames: Record<string, Record<string, AttackFrames>> = {
@@ -84,6 +84,9 @@ export const echoFrames: Record<string, Record<string, AttackFrames>> = {
     NightmareFeilianAttackDMG: {"ability":"Nightmare: Feilian Beringal","total":0,"cooldown":1200,"hits":[[75,0,228,0],[96,0,30,0],[126,0,30,0],[156,0,30,0],[186,0,30,0],[216,0,30,0]],"shared":true},
     NightmareFeilianWhirlwindDMG: {"ability":"Nightmare: Feilian Beringal","total":0,"cooldown":1200,"hits":[[75,0,228,0],[96,0,30,0],[126,0,30,0],[156,0,30,0],[186,0,30,0],[216,0,30,0]],"shared":true},
   },
+  Hecate: {
+    CrescentServantsDMG: {"ability":"Hecate","total":0,"cooldown":1200,"hits":[[0,0,63,0],[0,0,63,0],[0,0,63,0],[30,0,63,0],[30,0,63,0],[30,0,63,0],[60,0,63,0],[60,0,63,0],[60,0,63,0]],"shared":true},
+  },
   DragonofDirge: {
     GriefRiftDMG: {"ability":"Dragon of Dirge","total":108,"cancel":27,"cooldown":1500,"hits":[[46,27,51,0],[76,27,51,0],[106,27,51,0],[137,27,51,0],[167,27,51,0],[197,27,51,0],[226,27,51,0],[256,27,51,0],[287,27,51,0],[317,27,51,0],[346,27,51,0]],"shared":true},
   },
@@ -107,9 +110,10 @@ export const echoFrames: Record<string, Record<string, AttackFrames>> = {
     DreamlessFinalStrike: {"ability":"Dreamless","total":143,"cancel":110,"cooldown":1200,"hits":[[31,12,84,0],[39,20,84,0],[48,29,84,0],[54,35,84,0],[62,43,84,0],[129,110,422,0]],"shared":true},
   },
   ImpermanenceHeron: {
-    ImpermanenceHeronFlySmack: {"ability":"Impermanence Heron","total":120,"cancel":57,"cooldown":1200,"hits":[[76,57,485,0]]},
+    ImpermanenceHeronFlySmack: {"ability":"Impermanence Heron","total":102,"cancel":59,"cooldown":1200,"hits":[[78,59,485,0]]},
   },
   MechAbomination: {
+    MechAbominationStrike: {"ability":"Mech Abomination","total":32,"cooldown":1200,"hits":[[0,0,76,0],[53,0,152,0],[121,0,0,0]],"shared":true},
     MechAbominationMechWaste: {"ability":"Mech Abomination","total":32,"cooldown":1200,"hits":[[0,0,76,0],[53,0,152,0],[121,0,0,0]],"shared":true},
     MechAbominationMechWasteExplosion: {"ability":"Mech Abomination","total":32,"cooldown":1200,"hits":[[0,0,76,0],[53,0,152,0],[121,0,0,0]],"shared":true},
   },
@@ -150,5 +154,8 @@ export const echoFrames: Record<string, Record<string, AttackFrames>> = {
   },
   Corrosaurus: {
     CorrosaurusAttack: {"ability":"Corrosaurus","total":0,"cooldown":1200,"hits":[[22,0,380,0]]},
+  },
+  Capitaneus: {
+    CapitaneusDMG: {"ability":"Capitaneus","total":0,"cooldown":1200,"hits":[[41,0,165,0],[43,0,82,0],[43,0,82,0],[43,0,82,0],[43,0,82,0]]},
   },
 };

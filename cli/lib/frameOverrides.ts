@@ -247,4 +247,8 @@ export const echoFrameOverrides: Record<string, FrameOverrides> = {
     SentryConstructAttack: "Sentry Construct",
     SentryConstructUpgradedAttack: "Sentry Construct (Enhanced)",
   },
+  // Its motion values no longer match ours exactly, so name the ability (#827).
+  ReminiscenceSuhsintheInevitable: {
+    HsinCastDMG: "Reminiscence: Suhsin the Inevitable (Hsin)",
+  },
 };

@@ -10,6 +10,7 @@ interface CharacterListItem {
 export const characterPickerRoster: CharacterList = {
   five: [
     { key: "Aemeath", name: "Aemeath" },
+    { key: "Anna", name: "Anna" },
     { key: "Augusta", name: "Augusta" },
     { key: "Brant", name: "Brant" },
     { key: "Calcharo", name: "Calcharo" },
@@ -32,6 +33,7 @@ export const characterPickerRoster: CharacterList = {
     { key: "Jiyan", name: "Jiyan" },
     { key: "Lily", name: "Lily" },
     { key: "Lingyang", name: "Lingyang" },
+    { key: "Lucielle", name: "Lucielle" },
     { key: "Lucilla", name: "Lucilla" },
     { key: "Lucy", name: "Lucy" },
     { key: "Lupa", name: "Lupa" },
@@ -91,6 +93,13 @@ export const allCharactersList = [
     element: "Fusion",
     rarity: 5,
     weapon: "Sword",
+  },
+  {
+    key: "Anna",
+    name: "Anna",
+    element: "Fusion",
+    rarity: 5,
+    weapon: "Rectifier",
   },
   {
     key: "Augusta",
@@ -245,6 +254,13 @@ export const allCharactersList = [
     element: "Glacio",
     rarity: 5,
     weapon: "Gauntlet",
+  },
+  {
+    key: "Lucielle",
+    name: "Lucielle",
+    element: "Spectro",
+    rarity: 5,
+    weapon: "Pistol",
   },
   {
     key: "Lucilla",

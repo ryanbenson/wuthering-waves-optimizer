@@ -30,6 +30,7 @@ export type TeamBuffDefault = {
 };
 
 export const TEAM_BUFF_DEFAULTS: Record<string, TeamBuffDefault[]> = {
+  Aemeath: [{ key: "SilentProtectionTuneRupture" }, { key: "SilentProtectionTuneRuptureShifting" }],
   Augusta: [{ key: "OutroSkillBattlesongoftheUnyielding" }, { key: "SequenceNode4AscentinSunandGlory" }],
   Brant: [{ key: "OutroSkillAttentiveHeart" }],
   Calcharo: [{ key: "SequenceNode4DarkAlliance" }],

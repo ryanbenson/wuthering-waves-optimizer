@@ -44,6 +44,7 @@
             <p v-if="selectedEnemyEntry?.type" class="text-sm opacity-80">
               {{ t("teamRotations.enemy.type", { type: echoClassText(mapEnemyTypeToBrowserCategory(selectedEnemyEntry.type)) }) }}
             </p>
+            <EnemyVulnerabilityNote :vulnerability="selectedEnemyEntry?.vulnerability" />
             <div class="flex flex-wrap gap-2">
               <button
                 type="button"
@@ -84,6 +85,15 @@
             class="range range-xs"
             data-test-team-rotation-enemy-level-input />
         </div>
+      </div>
+
+      <div class="mb-4">
+        <h3 class="text-2xl font-bold mb-2 ml-2">{{ t("enemy.defenseLevel.title") }}</h3>
+        <EnemyDefenseLevelControl
+          :key="enemyBrowserKey"
+          v-model="enemyBaseDef"
+          classic
+          :enemy-level="enemyLevel" />
       </div>
 
       <label class="label cursor-pointer justify-start gap-2 mt-2">
@@ -319,6 +329,10 @@
 </template>
 
 <script setup lang="ts">
+import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
+import { DEFAULT_ENEMY_BASE_DEF } from "@wutheringtools/formulas";
+import { getDefenseLevel, resolveEnemyBaseDef } from "../enemies/defenseLevel";
+import EnemyDefenseLevelControl from "./EnemyDefenseLevelControl.vue";
 import { echoClassText, elementText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";
 import { enemyDisplayName } from "../i18n/displayNames";
@@ -337,6 +351,7 @@ const { t } = useUiText();
 
 export interface TeamEnemySettingsValue {
   enemyLevel: number;
+  enemyBaseDef?: number;
   enemyResist: number;
   enemyType: string;
   enemyResistByElement?: Record<string, number> | null;
@@ -392,6 +407,11 @@ function patch(next: Partial<TeamEnemySettingsValue>) {
 const enemyLevel = computed({
   get: () => props.modelValue.enemyLevel ?? 90,
   set: (value: number) => patch({ enemyLevel: value }),
+});
+
+const enemyBaseDef = computed({
+  get: () => resolveEnemyBaseDef(props.modelValue.enemyBaseDef),
+  set: (value: number) => patch({ enemyBaseDef: value }),
 });
 
 const enemyResist = computed({
@@ -512,6 +532,9 @@ const enemySummaryMeta = computed(() => {
         .join(" / ")
     : t("teamRotations.summary.resist", { pct: Math.round(enemyResist.value * 100) });
   const parts: string[] = [t("teamRotations.enemy.lv", { n: enemyLevel.value }), resistPart, echoClassText(enemyType.value)];
+  if (enemyBaseDef.value !== DEFAULT_ENEMY_BASE_DEF) {
+    parts.splice(1, 0, t("enemy.defenseLevel.level", { n: getDefenseLevel(enemyBaseDef.value) }));
+  }
   return parts.join(" · ");
 });
 
@@ -537,6 +560,7 @@ function onEnemyChosenFromBrowser(key: string) {
   patch({
     enemyBrowserKey: key,
     enemyType: mapEnemyTypeToBrowserCategory(entry.type),
+    enemyBaseDef: resolveEnemyBaseDef(entry.baseDef),
     enemyResist: resist,
     enemyResistByElement: usePerAttribute ? seedResistByElement(entry) : null,
   });

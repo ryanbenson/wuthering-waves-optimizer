@@ -47,6 +47,7 @@ export function calcHitDamage(
   resistanceIgnore: number = 0,
   totalDamage: number = 0,
   totalDamageEndgame: number = 0,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
   // critRate: number,
   // critDamage: number,
 ): number {
@@ -76,6 +77,7 @@ export function calcHitDamage(
     enemyLevel,
     defIgnore,
     defReduction,
+    enemyBaseDef,
   );
   const resistValue = getEnemyResistValue(
     enemyResist,
@@ -136,6 +138,7 @@ export function getDefenseModifier(
   enemyLevel: number,
   defIgnore: number,
   defReduction: number = 0,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
 ): number {
   enemyLevel = toNum(enemyLevel);
   defIgnore = toNum(defIgnore);
@@ -143,15 +146,29 @@ export function getDefenseModifier(
   const charLevel = Number.parseInt(
     charLevelSpec.slice(-1) == "+" ? charLevelSpec.slice(0, -1) : charLevelSpec,
   );
-  const enemyDef = getEnemyDefense(enemyLevel);
+  const enemyDef = getEnemyDefense(enemyLevel, enemyBaseDef);
   return (
     (800 + 8 * charLevel) /
     (800 + 8 * charLevel + enemyDef * (1 - defIgnore) * (1 - defReduction))
   );
 }
 
-export function getEnemyDefense(enemyLevel: number): number {
-  return 8 * toNum(enemyLevel) + 792;
+/** Base DEF of almost every enemy (Defense Level 2 in game). */
+export const DEFAULT_ENEMY_BASE_DEF = 800;
+
+/**
+ * Enemy DEF at a level: the enemy's base DEF grows by 1% of itself per level
+ * and is rounded down, as in the game's own growth table (levels 1-120). For
+ * the default base of 800 this is exactly `8 * level + 792`.
+ */
+export function getEnemyDefense(
+  enemyLevel: number,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
+): number {
+  const defRatio = 10000 + 100 * (toNum(enemyLevel) - 1);
+  return Math.floor(
+    (toNum(enemyBaseDef, DEFAULT_ENEMY_BASE_DEF) * defRatio) / 10000,
+  );
 }
 
 export function getBonusDamageValue(
@@ -249,6 +266,7 @@ export function calcDamage(
   resistanceIgnore: number = 0,
   totalDamage: number = 0,
   totalDamageEndgame: number = 0,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
 ) {
   enemyLevel = toNum(enemyLevel);
   enemyResist = toNum(enemyResist);
@@ -456,6 +474,7 @@ export function calcDamage(
       resistanceIgnore,
       totalDamage,
       totalDamageEndgame,
+      enemyBaseDef,
     );
 
     // Store the original percentage for grouping
@@ -493,6 +512,7 @@ export function calcDamage(
     resistanceIgnore,
     totalDamage,
     totalDamageEndgame,
+    enemyBaseDef,
   );
   // multiply the final damage by the number of hits, usually 1,
   // but can be > 1 in rotations
@@ -531,6 +551,7 @@ export function calcDamage(
       enemyLevel,
       defIgnore,
       defReduction,
+      enemyBaseDef,
     ),
     resistValue: getEnemyResistValue(
       enemyResist,
@@ -558,6 +579,8 @@ export function calcDamage(
     attack,
     charLevel,
     enemyLevel,
+    enemyBaseDef,
+    enemyDef: getEnemyDefense(enemyLevel, enemyBaseDef),
     defIgnore,
     critDamage,
     critRate,
@@ -981,6 +1004,7 @@ function calcNegativeStatusStackDamage(
   count: number,
   stacks: number,
   getMotionValueByStacks: (stacks: number) => number,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
 ): any {
   enemyLevel = toNum(enemyLevel);
   enemyResist = toNum(enemyResist);
@@ -998,6 +1022,7 @@ function calcNegativeStatusStackDamage(
     enemyLevel,
     0,
     defReduction,
+    enemyBaseDef,
   );
   const resistModifier = getEnemyResistValue(enemyResist, resistanceReduction);
   const levelConstant = getNegativeStatusLevelConstant(characterLevel);
@@ -1028,6 +1053,8 @@ function calcNegativeStatusStackDamage(
       type: contextType,
       charLevel,
       enemyLevel,
+      enemyBaseDef,
+      enemyDef: getEnemyDefense(enemyLevel, enemyBaseDef),
       enemyResist,
       resistanceReduction,
       resistanceIgnore: 0,
@@ -1206,6 +1233,7 @@ export function getSpectroFrazzleDamage(
   critDamage: number = 1,
   count: number = 1,
   stacks: number = 1,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
 ): any {
   return calcNegativeStatusStackDamage(
     "spectroFrazzle",
@@ -1221,6 +1249,7 @@ export function getSpectroFrazzleDamage(
     count,
     stacks,
     getSpectroFrazzleMotionValueByStacks,
+    enemyBaseDef,
   );
 }
 
@@ -1236,6 +1265,7 @@ export function getAeroErosionDamage(
   critDamage: number = 1,
   count: number = 1,
   stacks: number = 1,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
 ): any {
   return calcNegativeStatusStackDamage(
     "aeroErosion",
@@ -1251,6 +1281,7 @@ export function getAeroErosionDamage(
     count,
     stacks,
     getAeroErosionMotionValueByStacks,
+    enemyBaseDef,
   );
 }
 
@@ -1287,6 +1318,7 @@ export function calcTuneBreak(
   critDamage: number = 1,
   count: number = 1,
   resistanceIgnore: number = 0,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
 ): any {
   enemyLevel = toNum(enemyLevel);
   enemyResist = toNum(enemyResist);
@@ -1307,6 +1339,7 @@ export function calcTuneBreak(
     enemyLevel,
     defIgnore,
     defReduction,
+    enemyBaseDef,
   );
   const resistModifier = getEnemyResistValue(
     enemyResist,
@@ -1397,6 +1430,8 @@ export function calcTuneBreak(
       totalTalent,
       charLevel,
       enemyLevel,
+      enemyBaseDef,
+      enemyDef: getEnemyDefense(enemyLevel, enemyBaseDef),
       enemyResist,
       enemyType,
       resistanceReduction,
@@ -1489,6 +1524,7 @@ export function getFusionBurstDamage(
   critDamage: number = 1,
   count: number = 1,
   stacks: number = 1,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
 ): any {
   return calcNegativeStatusStackDamage(
     "fusionBurst",
@@ -1504,6 +1540,7 @@ export function getFusionBurstDamage(
     count,
     stacks,
     getFusionBurstMotionValueByStacks,
+    enemyBaseDef,
   );
 }
 
@@ -1519,6 +1556,7 @@ export function getGlacioChafeDamage(
   critDamage: number = 1,
   count: number = 1,
   stacks: number = 1,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
 ): any {
   return calcNegativeStatusStackDamage(
     "glacioChafe",
@@ -1534,6 +1572,7 @@ export function getGlacioChafeDamage(
     count,
     stacks,
     getGlacioChafeMotionValueByStacks,
+    enemyBaseDef,
   );
 }
 
@@ -1567,6 +1606,7 @@ export function getGlacioBiteForteDamage(
   count: number = 1,
   forteTalentString: string,
   totalDamageEndgame: number = 0,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
 ): any {
   enemyLevel = toNum(enemyLevel);
   enemyResist = toNum(enemyResist);
@@ -1584,6 +1624,7 @@ export function getGlacioBiteForteDamage(
     enemyLevel,
     0,
     defReduction,
+    enemyBaseDef,
   );
   const resistModifier = getEnemyResistValue(enemyResist, resistanceReduction);
   const levelConstant = getNegativeStatusLevelConstant(characterLevel);
@@ -1621,6 +1662,8 @@ export function getGlacioBiteForteDamage(
       type: "glacioBiteForte",
       charLevel,
       enemyLevel,
+      enemyBaseDef,
+      enemyDef: getEnemyDefense(enemyLevel, enemyBaseDef),
       enemyResist,
       resistanceReduction,
       resistanceIgnore: 0,
@@ -1656,6 +1699,7 @@ export function getElectroFlareDamage(
   count: number = 1,
   stacks: number = 1,
   electroRageStacks: number = 0,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
 ): any {
   enemyLevel = toNum(enemyLevel);
   enemyResist = toNum(enemyResist);
@@ -1674,6 +1718,7 @@ export function getElectroFlareDamage(
     enemyLevel,
     0,
     defReduction,
+    enemyBaseDef,
   );
   const resistModifier = getEnemyResistValue(enemyResist, resistanceReduction);
   const levelConstant = getNegativeStatusLevelConstant(characterLevel);
@@ -1708,6 +1753,8 @@ export function getElectroFlareDamage(
       type: "electroFlare",
       charLevel,
       enemyLevel,
+      enemyBaseDef,
+      enemyDef: getEnemyDefense(enemyLevel, enemyBaseDef),
       enemyResist,
       resistanceReduction,
       resistanceIgnore: 0,

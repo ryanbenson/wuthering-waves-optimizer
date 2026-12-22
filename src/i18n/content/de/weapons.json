@@ -169,13 +169,24 @@
       "ToFireSheReturnsDmgDeepenEcho": "Wenn der Träger Schwerer Angriff-Schaden verursacht, wird Echo-Skill-Schaden um <span class=\"param\">24%/30%/36%/42%/48%</span> für <span class=\"param\">6</span> Sek. erhöht. Die SCH-Verstärkung bei jedem Angriff ist auf <span class=\"param\">24%/30%/36%/42%/48%</span> begrenzt.",
       "ToFireSheReturnsDmgDeepenHeavy": "Wenn der Träger Schwerer Angriff-Schaden verursacht, wird Echo-Skill-Schaden um <span class=\"param\">24%/30%/36%/42%/48%</span> für <span class=\"param\">6</span> Sek. erhöht. Die SCH-Verstärkung bei jedem Angriff ist auf <span class=\"param\">24%/30%/36%/42%/48%</span> begrenzt."
     },
+    "Meow": {
+      "MeowHP": "Die max. LP steigen um <span class=\"param\">12%/15%/18%/21%/24%</span>."
+    },
     "MoongazersSigil": {
       "BlazingJusticeDefIgnore": "Erhält der Träger einen Schild, ignoriert sein Resonanzbefreiungs-SCH <span class=\"param\">7.2%/8.4%/9.6%/10.8%/12%</span> der VTD des Ziels. Dieser durch den Schild ausgelöste Effekt kann einmal alle <span class=\"param\">0.5</span> Sek. ausgelöst werden, dauert <span class=\"param\">7</span> Sek. an und ist bis zu <span class=\"param\">5</span>-fach stapelbar. Wird der Intro-Skill gewirkt, gilt der VTD-Ignorieren-Effekt als voll gestapelt und hält <span class=\"param\">3</span> Sek. an.",
       "PleniluneRadianceATK": "Erhöht ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
       "PleniluneRadianceResLibBonus": "Wirkt der Träger den Intro-Skill oder die Resonanzbefreiung, erhöht sich sein Resonanzbefreiungs-SCH für <span class=\"param\">15</span> Sek. um <span class=\"param\">20%/25%/30%/35%/40%</span>."
     },
+    "NightmaresDesire": {
+      "NightmaresDesireATK": "Der ANG steigt um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
+      "NightmaresDesireBasicDMGBonus": "Beim Einsatz eines Resonanzskills erhält der Träger <span class=\"param\">8</span> s lang <span class=\"param\">12%/15%/18%/21%/24%</span> Standardangriffs-SCH-Bonus."
+    },
     "Novaburst": {
       "NovaburstATK": "Wenn der Träger sprint oder ausweicht, erhöht sich ANG um <span class=\"param\">4%/5%/6%/7%/8%</span> für <span class=\"param\">8</span> s, stapelbar bis zu <span class=\"param\">3</span>-mal."
+    },
+    "OldFang": {
+      "OldFangCalcharoLawlessZoneCritDMG": "- In der Gesetzlosen Zone steigt Calcharos Krit. SCH um <span class=\"param\">100%</span>.",
+      "OldFangLiberationDMGBonus": "Gewährt <span class=\"param\">12%/15%/18%/21%/24%</span> Resonanzbefreiungs-SCH-Bonus."
     },
     "PhasicHomogenizer": {
       "PhasicHomogenizerATK": "Erhöht ANG um <span class=\"param\">12%/15%/18%/21%/24%</span>.",
@@ -357,6 +368,9 @@
     },
     "LuminousHymn": {
       "LuminousHymnSpectroFrazzle": "Beim Einsatz des Outro-Skills erhöht sich die Schadensverstärkung gegen Ziele mit dem „Spectro-Frazzle-Effekt“ um <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> für <span class=\"param\">30</span> Sekunden."
+    },
+    "Meow": {
+      "MeowATK": "Bei 3 Stapeln werden alle verbraucht und der ANG aller Resonatoren im Team in der Nähe steigt 30 s lang um <span class=\"param\">20%/25%/30%/35%/40%</span>."
     },
     "StarfieldCalibrator": {
       "StarfieldCalibratorCritDMG": "Beim Heilen wird der Krit. SCH aller nahegelegenen Resonatoren im Team um <span class=\"param\">20%/25%/30%/35%/40%</span> für <span class=\"param\">4</span> Sek. erhöht."
@@ -598,9 +612,17 @@
       "description": "Diese Waffe ist inspiriert von dem Theaterstück Meditationen über Barmherzigkeit. In den kurzen Atemzügen zwischen jedem Schwung kämpft der Krieger mit sich selbst: Soll er die gerechte Strafe vollstrecken oder die Hand zur Erlösung ausstrecken? Hinter jedem Stahlgewitter brodelt der innere Konflikt zwischen Zorn und Barmherzigkeit.",
       "passiveName": "Rhetorik"
     },
+    "Meow": {
+      "description": "Wir alle müssen erst herausfinden, wie das Leben geht. Also lass es ruhig angehen. Überlass deine Sorgen dem Rad und dem Morgen. Du darfst auch mal stehen bleiben und ein paar Tränen vergießen. Und wenn du aus deinen Träumen erwachst, streck dich einfach in der Sonne, ganz lang und gemütlich wie eine Katze.",
+      "passiveName": "Alte Träume, neues Licht"
+    },
     "MoongazersSigil": {
       "description": "Wodurch bestehen alle Dinge? Durch Licht und Glut, durch Stoff und Wort, durch das Räderwerk sich kreuzender Zufälle, durch das sanfte Vergehen ins Schweigen, durch einen Moment, der das Ewige nachahmt ... Alles erhebt sich und fällt im endlosen Rhythmus, und jedes trägt darin seinen Sinn. Der ihre liegt hier – in ihren Händen.",
       "passiveName": "Glanz des Vollmonds"
+    },
+    "NightmaresDesire": {
+      "description": "Rauch verzieht sich schnell. Der Abgrund der Begierde aber lässt sich kaum füllen. Sie tritt in den Morast, dorthin, wo Gut und Böse verschwimmen. Im Namen des Erblühens eilt sie ihrem unausweichlichen Verwelken entgegen.",
+      "passiveName": "Erblühende Begierden"
     },
     "Novaburst": {
       "description": "Pistolen, geboren aus den seltsamen Phänomenen am Himmel. Der Schmied hat die Waffe mit den Gefühlen aus der Beobachtung des seltsamen Sterns durchdrungen, was sie hohl und leicht, aber extrem stabil aussehen lässt, mit der Kraft des Donners, wenn sie feuert.",
@@ -609,6 +631,10 @@
     "OceansGift": {
       "description": "Für Fischer ist das Meer ihr Erntefeld. Ernte bedeutet Hoffnung.",
       "passiveName": "Fang"
+    },
+    "OldFang": {
+      "description": "Den alten Fang des jungen Köters hat der Sand längst begraben. Die Waffe gehörte Calcharo in jungen Jahren. Auf der Innenseite des Griffs stehen die frisch eingeritzten Worte: „Auge um Auge.“",
+      "passiveName": "Knochengriff"
     },
     "OriginiteTypeI": {
       "passiveName": "Erholung"

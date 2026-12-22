@@ -6,8 +6,10 @@ import {
   getDamageTypeBonusByType,
 } from "./stats.ts";
 
+import { enemyVulnerabilityFor, type EnemyVulnerability } from "../enemies/vulnerability";
 import {
   calcFixedDamage,
+  DEFAULT_ENEMY_BASE_DEF,
   calcMidnightVeilDMG,
   getSpectroFrazzleDamage,
   getAeroErosionDamage,
@@ -1105,7 +1107,11 @@ export const calculateAttackDamage = (
     // Lynae, and others, have special Tune Break type attacks that have talents leveled off of their forte
     // also, normal tune break doesn't get affected by resist or resist reduction
     // but the special attacks do element based dmg, so they do
+    // Newer kits mark these on the attack itself (`elementalTuneBreak: true`) and
+    // can name the skill tree they level with in `talentRef` (the Forte Circuit
+    // when unset); the older ones are listed here.
     if (
+      attack.elementalTuneBreak === true ||
       attack.key === "TuneRuptureResponseSpectralAnalysisDMG" ||
       attack.key === "TuneRuptureResponseParticleJetDMG" ||
       attack.key === "TuneRuptureResponseStarburstDMG" ||
@@ -1114,10 +1120,16 @@ export const calculateAttackDamage = (
       attack.key === "HackResponseDataCrashDMG" ||
       attack.key === "SpoofingProgramCrippleMovementDMG"
     ) {
-      talent = attack.talents[context.character.talentData?.forte];
+      const talentRef: keyof NonNullable<typeof context.character.talentData> =
+        attack.talentRef ?? "forte";
+      talent = attack.talents[context.character.talentData?.[talentRef]];
       resistReduction = totalResistReduction;
       resistIgnore = totalResistIgnore;
     }
+    // Tune Concord DMG ignores all of the enemy's DEF (#791). Set, not added:
+    // other DEF Ignore on top would push the DEF multiplier above 1.
+    const tuneBreakDefIgnore =
+      attack.subType === "TuneConcord" ? 1 : totalDefIgnore;
     const tuneBreakDmgBonus = n(context.buffs.customBuffs?.TuneBreakDMGBonus);
     // typically Tune Break cannot crit, but some buffs exist to make it crit
     let baseCritRate = 0;
@@ -1136,24 +1148,33 @@ export const calculateAttackDamage = (
     totalCritRate = baseCritRate + tuneBreakCritRateResoanceChains;
     totalCritDmg = baseCritDmg + tuneBreakCritDmgResoanceChains;
 
-    return calcTuneBreak(
+    // The enemy's own "takes X% more Tune Concord/Rupture DMG" (#827) is Vulnerability.
+    const enemyVulnerabilityBonus = enemyVulnerabilityFor(attack, context.enemy.enemyVulnerability);
+    const tuneBreakResult = calcTuneBreak(
       talent,
       String(context.character.characterLevel),
       context.enemy.enemyLevel,
       enemyResistVal,
       context.enemy.enemyType,
       resistReduction,
-      totalDefIgnore,
+      tuneBreakDefIgnore,
       totalDefReduction,
       totalTuneBreakBoost, // tuneBreakBoost
       totalTalentModifierMultiply,
-      totalSpecialMultiplier,
+      totalSpecialMultiplier + enemyVulnerabilityBonus,
       tuneBreakDmgBonus, // tune break bonusDmg (e.g. Hyvatia's 100% bonus)
       totalCritRate,
       totalCritDmg,
       count,
       resistIgnore,
+      context.enemy.enemyBaseDef,
     );
+    if (enemyVulnerabilityBonus > 0) {
+      // Shown in the damage breakdown as where part of the Vulnerability came from.
+      (tuneBreakResult.totalDamageContext as Record<string, unknown>).enemyVulnerability =
+        context.enemy.enemyVulnerability;
+    }
+    return tuneBreakResult;
   }
 
   // set the multiplier hard set here
@@ -1208,6 +1229,7 @@ export const calculateAttackDamage = (
       count,
       talent,
       totalDamageEndgame,
+      context.enemy.enemyBaseDef,
     );
   }
 
@@ -1269,6 +1291,7 @@ export const calculateAttackDamage = (
         totalCritDmg,
         attack?.count ?? 1,
         attack?.stacks ?? 0,
+        context.enemy.enemyBaseDef,
       );
       return elementalEffectDmg;
     }
@@ -1328,6 +1351,7 @@ export const calculateAttackDamage = (
       totalCritDmg,
       attack?.count ?? 1,
       attack?.stacks ?? 0,
+      context.enemy.enemyBaseDef,
     );
     return elementalEffectDmg;
   }
@@ -1428,6 +1452,7 @@ export const calculateAttackDamage = (
       attack?.count ?? 1,
       heartOfThunderTargetStacks,
       0,
+      context.enemy.enemyBaseDef,
     );
   }
 
@@ -1491,6 +1516,7 @@ export const calculateAttackDamage = (
         attack?.count ?? 1,
         attack?.stacks ?? 0,
         attack?.electroRageStacks ?? 0,
+        context.enemy.enemyBaseDef,
       );
       return elementalEffectDmg;
     }
@@ -1555,6 +1581,7 @@ export const calculateAttackDamage = (
         totalCritDmg,
         attack?.count ?? 1,
         attack?.stacks ?? 0,
+        context.enemy.enemyBaseDef,
       );
       return elementalEffectDmg;
     }
@@ -1620,6 +1647,7 @@ export const calculateAttackDamage = (
         totalCritDmg,
         attack?.count ?? 1,
         glacioChafeStacks,
+        context.enemy.enemyBaseDef,
       );
       return elementalEffectDmg;
     }
@@ -1787,6 +1815,7 @@ export const calculateAttackDamage = (
     totalResistIgnore,
     totalDamageMultiplier,
     totalDamageEndgame,
+    context.enemy.enemyBaseDef,
   );
 };
 
@@ -2206,6 +2235,10 @@ interface CalculationContext {
   // Enemy data
   enemy: {
     enemyLevel: number;
+    /** Base DEF before level scaling: 800 for most enemies (#791). */
+    enemyBaseDef: number;
+    /** The picked enemy's "takes X% more Tune Concord/Rupture DMG" (#827); null for most. */
+    enemyVulnerability?: EnemyVulnerability | null;
     enemyResist: number;
     enemyType: string;
     spectroFrazzle: {
@@ -2302,6 +2335,8 @@ export const getCalculationContext = (
   character: any = "",
   enemyType: string = "",
   strainStacks: number = 0,
+  enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
+  enemyVulnerability: EnemyVulnerability | null = null,
 ): CalculationContext => {
   return {
     character: {
@@ -2374,6 +2409,8 @@ export const getCalculationContext = (
     // Enemy data
     enemy: {
       enemyLevel,
+      enemyBaseDef,
+      enemyVulnerability,
       enemyResist,
       enemyType,
       spectroFrazzle: {

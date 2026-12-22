@@ -42,6 +42,7 @@
                 {{ echoClassText(enemyType) }}
               </span>
             </div>
+            <EnemyVulnerabilityNote :vulnerability="selectedEnemyEntry?.vulnerability" />
             <div class="flex gap-2 flex-wrap">
               <button
                 type="button"
@@ -255,6 +256,14 @@
       </div>
     </div>
 
+    <div class="bg-base-200 rounded-xl p-3" data-test-enemy-workspace-defense>
+      <div class="text-[.65rem] font-bold uppercase tracking-wider opacity-50 mb-2">{{ t("enemy.defenseLevel.title") }}</div>
+      <EnemyDefenseLevelControl
+        :key="`${enemyBrowserKey}-${resetCount}`"
+        v-model="enemyBaseDef"
+        :enemy-level="enemyLevel" />
+    </div>
+
     <div class="bg-base-200 rounded-xl p-4" data-test-enemy-workspace-status>
       <div class="flex items-center gap-2 mb-1">
         <span class="text-sm font-semibold">{{ t("enemy.statusEffects") }}</span>
@@ -328,6 +337,8 @@
 </template>
 
 <script setup lang="ts">
+import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
+import { resolveEnemyBaseDef } from "../enemies/defenseLevel";
 import { echoClassText, elementText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";
 import { enemyDisplayName } from "../i18n/displayNames";
@@ -349,12 +360,15 @@ import enemiesCatalog, {
   RESIST_ELEMENTS,
   type Enemy,
 } from "../enemies/index";
+import { DEFAULT_ENEMY_BASE_DEF } from "@wutheringtools/formulas";
+import EnemyDefenseLevelControl from "./EnemyDefenseLevelControl.vue";
 import WorkspaceEnemyBrowser from "./WorkspaceEnemyBrowser.vue";
 
 const { t } = useUiText();
 
 export interface EnemySettingsValue {
   enemyLevel?: number;
+  enemyBaseDef?: number;
   enemyResist?: number;
   enemyType?: string;
   enemyBrowserKey?: string | null;
@@ -462,6 +476,13 @@ const enemyLevel = computed({
   set: (value: number) => patch({ enemyLevel: value }),
 });
 
+const enemyBaseDef = computed({
+  get: () => resolveEnemyBaseDef(props.modelValue.enemyBaseDef),
+  set: (value: number) => patch({ enemyBaseDef: value }),
+});
+// Remounts the Defense Level control on reset, so an opened Custom field closes.
+const resetCount = ref(0);
+
 const enemyResist = computed(() => props.modelValue.enemyResist ?? 0.1);
 
 function toFraction(percent: number | string): number {
@@ -544,6 +565,7 @@ function applyEnemyEntry(key: string) {
   const next: Partial<EnemySettingsValue> = {
     enemyBrowserKey: key,
     enemyType: mapEnemyTypeToBrowserCategory(entry.type),
+    enemyBaseDef: resolveEnemyBaseDef(entry.baseDef),
     enemyResist: props.characterElement
       ? getEnemyResistFractionForElement(entry.resist, props.characterElement)
       : 0.1,
@@ -607,9 +629,11 @@ const activeStatusCount = computed(
 
 function handleReset() {
   showMoreStatus.value = false;
+  resetCount.value += 1;
   patch({
     enemyBrowserKey: null,
     enemyLevel: 90,
+    enemyBaseDef: DEFAULT_ENEMY_BASE_DEF,
     enemyResist: 0.1,
     enemyType: "Calamity",
     ...(isTeam.value ? { enemyResistByElement: null } : {}),

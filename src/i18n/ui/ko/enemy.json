@@ -27,5 +27,21 @@
     "empty": "적을 찾지 못했습니다",
     "selected": "선택됨",
     "choose": "선택"
+  },
+  "defenseLevel": {
+    "title": "방어 레벨",
+    "level": "방어 레벨 {n}",
+    "withBase": "방어 레벨 {n}(기본 방어력 {def})",
+    "custom": "직접 입력",
+    "baseDef": "기본 방어력",
+    "note": "적 방어력 {def}. 방어 레벨은 게임에서 적 HP 바 옆에 표시됩니다. 대부분의 적은 2입니다.",
+    "ignoresDef": "방어력 무시",
+    "enemyDef": "적 방어력",
+    "roundedDown": "(내림)"
+  },
+  "vulnerability": {
+    "TuneConcord": "조화 유지 피해를 {value}% 더 받음",
+    "TuneRupture": "조화 파동 피해를 {value}% 더 받음",
+    "hint": "게임과 같이 이 적의 특성입니다. 자동으로 적용됩니다."
   }
 }

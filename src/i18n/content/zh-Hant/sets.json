@@ -46,11 +46,14 @@
     "SongofFeatheredTrace5SetXuanling": "角色為敵人添加【虛湮效應】時，獲得【玄翎之羽】：自身暴擊提升<span class=\"Param\">20%</span>，重擊傷害加成提升<span class=\"Param\">35%</span>，持續<span class=\"Param\">15</span>秒。",
     "SoundofTrueName2Set": "角色造成聲骸技能傷害時，聲骸技能傷害的暴擊提升<span class=\"Param\">20%</span>，自身氣動傷害提升<span class=\"Param\">15%</span>，持續<span class=\"Param\">5</span>秒。",
     "SoundofTrueName2SetAero": "氣動傷害提升<span class=\"Param\">10%</span>",
+    "ThornsofAmbitionFusion": "熱熔傷害提升<span class=\"Param\">10%</span>",
     "ThreadofSeveredFateATKLiberation": "角色為敵人添加【虛湮效應】時，自身攻擊提升<span class=\"Param\">20%</span>，共鳴解放傷害加成提升<span class=\"Param\">30%</span>，持續<span class=\"Param\">5</span>秒。",
     "TidebreakingCourage2SetEnergyRegen": "共鳴效率提升<span class=\"Param\">10%</span>",
     "TrailblazingStar2Set": "熱熔傷害提升<span class=\"Param\">10%%</span>",
     "TrailblazingStar5Set": "角色為敵人添加【聚爆效應】或【震諧·偏移】時，自身暴擊提升<span class=\"Param\">20%</span>，熱熔傷害提升<span class=\"Param\">20%</span>，持續<span class=\"Param\">8</span>秒。",
     "VoidThunder2SetElectro": "導電傷害提升<span class=\"Param\">10%</span>",
+    "VowforTomorrow": "治療效果提升<span class=\"Param\">10%</span>",
+    "VowforTomorrow5SetAllDMG": "為隊伍中角色提供治療時，自身獲得【薄暮】，持續<span class=\"Param\">3</span>秒；每次扣除自身生命時，自身獲得【破曉】，持續<span class=\"Param\">3</span>秒。自身同時持有【薄暮】和【破曉】時，將移除【薄暮】和【破曉】，並根據自身每<span class=\"Param\">0.1%</span>共鳴效率使附近隊伍中角色全屬性傷害提升<span class=\"Param\">0.01%</span>，上限<span class=\"Param\">25%</span>，持續<span class=\"Param\">30</span>秒。",
     "WindwardPilgrimage2Set": "氣動傷害提升<span class=\"Param\">10%</span>",
     "WishesofQuietSnowfall2Set": "冷凝傷害提升<span class=\"Param\">10%</span>"
   },
@@ -63,6 +66,8 @@
     "ReelofSplicedMemories": "角色為敵人添加【震諧·偏移】或【集諧·偏移】時，隊伍中角色諧度破壞增幅提升<span class=\"Param\">20</span>點，持續<span class=\"Param\">30</span>秒，同名效果之間不可疊加。",
     "RejuvenatingGlow": "自身為友方提供治療時，全隊共鳴者攻擊提升<span class=\"Param\">15%</span>，持續30秒",
     "SongofFeatheredTrace": "角色為敵人添加【霜漸效應】時，獲得【重明之羽】：自身每<span class=\"Param\">1%</span>的共鳴效率使隊伍中角色攻擊提升<span class=\"Param\">0.1%</span>，上限<span class=\"Param\">25%</span>，持續<span class=\"Param\">10</span>秒。",
+    "ThornsofAmbition": "角色為自身提供治療時，獲得【止戰】，持續<span class=\"Param\">10</span>秒；角色為敵人添加【恆諧·偏移】時，自身獲得【強欲】，持續<span class=\"Param\">10</span>秒。自身同時持有【止戰】和【強欲】時，施放延奏技能後，將移除【止戰】和【強欲】，使下一個變奏技能登場的角色攻擊提升<span class=\"Param\">40%</span>，持續<span class=\"Param\">15</span>秒，若切換至其他角色則該效果提前結束。",
+    "VowforTomorrow": "為隊伍中角色提供治療時，自身獲得【薄暮】，持續<span class=\"Param\">3</span>秒；每次扣除自身生命時，自身獲得【破曉】，持續<span class=\"Param\">3</span>秒。自身同時持有【薄暮】和【破曉】時，將移除【薄暮】和【破曉】，並根據自身每<span class=\"Param\">0.1%</span>共鳴效率使附近隊伍中角色全屬性傷害提升<span class=\"Param\">0.01%</span>，上限<span class=\"Param\">25%</span>，持續<span class=\"Param\">30</span>秒。",
     "WishesofQuietSnowfall": "·角色施放延奏技能時，將清除【落雪】效果，使下一個變奏技能登場的角色冷凝傷害提升<span class=\"Param\">25%</span>，持續<span class=\"Param\">15</span>秒。"
   }
 }

@@ -130,12 +130,15 @@
       "defense": "Verteidigungsmultiplikator",
       "resist": "Resistenzmultiplikator",
       "healing": "Schilde und Heilung",
-      "status": "Schaden durch negative Status (Fusionsausbruch, Spectro-Frazzle, Aeroerosion, Glacio-Reibung, Elektroflamme)"
+      "status": "Schaden durch negative Status (Fusionsausbruch, Spectro-Frazzle, Aeroerosion, Glacio-Reibung, Elektroflamme)",
+      "enemyDef": "Gegner-VTD"
     },
     "notes": {
       "crit": "Ohne Krit? Ignoriere das oder nimm 1. Für Krit-Schaden nimm totalCritDamage und addiere nicht 1 dazu.",
       "resist": "Drückt resistanceReduction die Gesamtresistenz unter 0, wird der Rest halbiert.",
-      "status": "Schaden über Zeit durch gestapelte Status – Fusionsausbruch, Spectro-Frazzle, Aeroerosion, Glacio-Reibung, Elektroflamme – nutzt statt ANG eine stufenabhängige Konstante. VTD-Ignorieren und Resistenz-Ignorieren gelten für diese Schadensart nicht."
+      "status": "Schaden über Zeit durch gestapelte Status – Fusionsausbruch, Spectro-Frazzle, Aeroerosion, Glacio-Reibung, Elektroflamme – nutzt statt ANG eine stufenabhängige Konstante. VTD-Ignorieren und Resistenz-Ignorieren gelten für diese Schadensart nicht.",
+      "enemyDef": "Die Basis-VTD hängt von der Verteidigungsstufe des Gegners ab, die neben seiner HP-Leiste steht: 0 für Stufe 1, 800 für Stufe 2 (die meisten Gegner) und 1600 für Stufe 3. Das Ergebnis wird abgerundet.",
+      "defense": "Klangharmonie-Schaden ignoriert die gesamte VTD des Gegners, daher ist sein Verteidigungsmultiplikator immer 1."
     },
     "example": "z. B. {example}"
   },

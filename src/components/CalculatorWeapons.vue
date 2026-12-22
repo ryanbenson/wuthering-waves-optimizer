@@ -173,6 +173,7 @@ import { subStatLabelMap } from "../echoes/stats";
 import {
   aggregateWeaponPassiveStats,
   type WeaponPassiveInstanceResult,
+  passivesForWielder,
 } from "../weapons/weaponPassives";
 import { useUiDensity } from "../composables/useUiDensity";
 import { buildSimpleSelectOptions } from "../utils/richSelectOptions";
@@ -379,7 +380,7 @@ const weaponRefinementSelectOptions = buildSimpleSelectOptions(
 );
 
 const weaponPassives = computed(() => {
-  const passives = chosenWeapon.value?.info?.passiveData ?? [];
+  const passives = passivesForWielder(chosenWeapon.value?.info?.passiveData as object[] | undefined, props.character);
   return JSON.parse(JSON.stringify(passives)) as Array<{
     key: string;
     hasStacks?: boolean;

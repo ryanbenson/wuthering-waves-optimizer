@@ -27,5 +27,21 @@
     "empty": "Aucun ennemi trouvé",
     "selected": "Sélectionné",
     "choose": "Choisir"
+  },
+  "defenseLevel": {
+    "title": "Niveau de défense",
+    "level": "Niveau de défense {n}",
+    "withBase": "Niveau de défense {n} (DEF de base {def})",
+    "custom": "Personnalisé",
+    "baseDef": "DEF de base",
+    "note": "DEF de l'ennemi : {def}. Le jeu affiche le niveau de défense à côté de la barre de PV de l'ennemi. La plupart des ennemis sont au niveau 2.",
+    "ignoresDef": "Ignore la DEF",
+    "enemyDef": "DEF de l'ennemi",
+    "roundedDown": ", arrondi à l'inférieur"
+  },
+  "vulnerability": {
+    "TuneConcord": "Subit {value} % de dégâts d'Harmonie d'accord en plus",
+    "TuneRupture": "Subit {value} % de dégâts de Rupture d'accord en plus",
+    "hint": "Vient de cet ennemi, comme dans le jeu. Appliqué automatiquement."
   }
 }

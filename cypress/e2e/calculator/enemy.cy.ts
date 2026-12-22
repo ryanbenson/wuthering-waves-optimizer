@@ -67,4 +67,17 @@ describe("Calculator Enemy", () => {
       "4137",
     );
   });
+
+  it("lowers damage when the Defense Level is raised, and takes a custom base DEF (#791)", () => {
+    cy.richSelect("[data-test-character-select]", "Carlotta");
+    cy.get(".character__self-buffs").should("be.visible");
+    cy.get('[data-test-calculator-nav="enemy"]').click();
+    cy.get("[data-test-enemy-defense-level-select]").scrollIntoView().should("have.value", "2");
+    cy.get("[data-test-enemy-defense-value]").should("have.text", "1512");
+    cy.get("[data-test-enemy-defense-level-select]").select("3");
+    cy.get("[data-test-enemy-defense-value]").should("have.text", "3024");
+    cy.get("[data-test-enemy-defense-level-select]").select("custom");
+    cy.get("[data-test-enemy-defense-level-custom-input]").should("have.value", "1600").clear().type("200{enter}").blur();
+    cy.get("[data-test-enemy-defense-value]").should("have.text", "378");
+  });
 });

@@ -266,6 +266,7 @@
 </template>
 
 <script setup lang="ts">
+import { resolveEnemyBaseDef } from "../../enemies/defenseLevel";
 import { statDisplayName, weaponSuggestionText } from "../../i18n/ui/labels";
 import { useUiText } from "../../i18n/ui";
 import { weaponInfoText } from "../../i18n/passiveText";
@@ -287,7 +288,7 @@ import { useCharacterStore } from "../../stores/character";
 import { useInventoryStore } from "../../stores/inventory";
 import { subStatLabelMap } from "../../echoes/stats";
 import { formatNumber, formatPercent } from "../../i18n/formatNumber";
-import { aggregateWeaponPassiveStats } from "../../weapons/weaponPassives";
+import { aggregateWeaponPassiveStats, passivesForWielder } from "../../weapons/weaponPassives";
 import { deltaToneBadgeClass, signedImpact } from "../../utils/signedDelta";
 
 const { t } = useUiText();
@@ -495,7 +496,7 @@ function stepRefinement(direction: 1 | -1) {
 }
 
 const weaponPassives = computed(() => {
-  const passives = chosenWeapon.value?.info?.passiveData ?? [];
+  const passives = passivesForWielder(chosenWeapon.value?.info?.passiveData as object[] | undefined, props.character);
   return JSON.parse(JSON.stringify(passives)) as Array<{
     key: string;
     hasStacks?: boolean;
@@ -734,6 +735,8 @@ const enemyConfig = computed(() => ({
     (currentCharacter.value as { enemyResist?: number }).enemyResist ?? 0.1,
   enemyType:
     (currentCharacter.value as { enemyType?: string }).enemyType ?? "Calamity",
+  enemyBaseDef: resolveEnemyBaseDef((currentCharacter.value as { enemyBaseDef?: number }).enemyBaseDef),
+  enemyBrowserKey: (currentCharacter.value as { enemyBrowserKey?: string | null }).enemyBrowserKey ?? null,
 }));
 
 function formatImpact(range: WeaponImpactRange | null | undefined): string {

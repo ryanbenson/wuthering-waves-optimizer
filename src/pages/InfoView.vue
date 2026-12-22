@@ -119,10 +119,21 @@
       <code>(totalCritDamage)</code>
       . Do not add 1 to it.
     </p>
+    <h4>Enemy DEF</h4>
+    <p>
+      The base DEF depends on the enemy's Defense Level, shown by its HP bar:
+      800 for level 2 (most enemies), usually 1600 for level 3. Round the result
+      down.
+    </p>
+    <code>enemyBaseDef * (1 + 0.01 * (enemyLevel - 1))</code>
     <h4>Defense Multiplier</h4>
+    <p>
+      Tune Concord DMG ignores all of the enemy's DEF, so its Defense Multiplier
+      is always 1.
+    </p>
     <code>
-      (800 + 8 * charLevel) / (800 + 8 * charLevel + (8 * enemyLevel + 792) * (1
-      - defIgnore) * (1 - defReduction))
+      (800 + 8 * charLevel) / (800 + 8 * charLevel + enemyDef * (1 - defIgnore)
+      * (1 - defReduction))
     </code>
     <h4>Resistance Multiplier</h4>
     <p>

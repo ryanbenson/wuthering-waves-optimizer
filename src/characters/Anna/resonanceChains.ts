@@ -1,0 +1,130 @@
+export const resonanceChains = [
+  {
+    key: `SequenceNode1ScarletVerdict`,
+    name: `Sequence Node 1: Scarlet Verdict`,
+    details: `<div>The DMG Multiplier of <span style="color:#ffd12f;" class="font-bold">Basic Attack - Crescent Moon Waltz</span> is increased by 100%.<br><span style="color:#ffd12f;" class="font-bold">Basic Attack - Crescent Moon Waltz Stage 3</span> and <span style="color:#ffd12f;" class="font-bold">Basic Attack - Crescent Moon Waltz Stage 4</span> are immune to interruption.<br><span style="color:#ffd12f;" class="font-bold">Basic Attack - Crescent Moon Waltz Stage 3</span> can pull in targets within range.</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM1_UI.webp`,
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "talentModifierMultiply",
+        modifySpecificTalents: [
+          "BasicAttackCrescentMoonWaltzStage1DMG",
+          "BasicAttackCrescentMoonWaltzStage2DMG",
+          "BasicAttackCrescentMoonWaltzStage3DMG",
+          "BasicAttackCrescentMoonWaltzStage4DMG",
+          "BasicAttackCrescentMoonWaltzOvertureDMG",
+          "BasicAttackCrescentMoonWaltzFinaleDMG",
+        ],
+        modifierValue: 1,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+  },
+  {
+    key: `SequenceNode2NewMoonEclipsed`,
+    name: `Sequence Node 2: New Moon Eclipsed`,
+    details: `<div>Resonators in the <span style="color:#ffd12f;" class="font-bold">Bloodbathed</span> state additionally gain the following effects based on Anna's <span style="color:#ffd12f;" class="font-bold">Resonance Mode</span>:<br>- While Anna is in <span style="color:#ffd12f;" class="font-bold">Resonance Mode - Tune Concord</span>, after they inflict <span style="color:#ffd12f;" class="font-bold">Tune Concord - Shifting</span> for the first time during <span style="color:#ffd12f;" class="font-bold">Bloodbathed</span>, their Tune Break Boost is increased by an additional 12 points for every 10% of their Off-Tune Buildup Rate exceeding 100%, up to 60 points. This effect lasts for 30s. While <span style="color:#ffd12f;" class="font-bold">Bloodbathed</span> is active, if Anna switches Resonance Mode, the Resonator cannot gain the Tune Break Boost bonus.<br>- While Anna is in <span style="color:#ffd12f;" class="font-bold">Resonance Mode - Tune Rupture</span>, for every 1 stack of <span style="color:#ffd12f;" class="font-bold">Bloodthirst</span> consumed by casting <span style="color:#ffd12f;" class="font-bold">Basic Attack - Crescent Moon Waltz Stage 4</span>, they gain an additional 1% DMG Bonus, up to 40%. This effect lasts for 16s, or until Anna switches Resonance Mode.</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM2_UI.webp`,
+    hasStacks: false,
+    modifiers: [],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+  },
+  {
+    key: `SequenceNode3FullMoonCrowned`,
+    name: `Sequence Node 3: Full Moon Crowned`,
+    details: `<div>The DMG Multipliers of <span style="color:#ffd12f;" class="font-bold">Resonance Skill - Voracity: Eclipse</span> and <span style="color:#ffd12f;" class="font-bold">Resonance Skill - Voracity: Evernight</span> are increased by 80%.<br>Casting <span style="color:#ffd12f;" class="font-bold">Basic Attack - Crescent Moon Waltz: Finale</span> grants 20 stack of <span style="color:#ffd12f;" class="font-bold">Bloodthirst</span>.</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM3_UI.webp`,
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "talentModifierMultiply",
+        modifySpecificTalents: ["ResonanceSkillVoracityEclipseDMG", "ResonanceSkillVoracityEvernightDMG"],
+        modifierValue: 0.8,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+  },
+  {
+    key: `SequenceNode4BeyondTheSunWithinTheShade`,
+    name: `Sequence Node 4: Beyond the Sun, Within the Shade`,
+    details: `<div>Anna's ATK is increased by 20%.</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM4_UI.webp`,
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "ATK",
+        modifierValue: 0.2,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+  },
+  {
+    key: `SequenceNode5FlawedJustice`,
+    name: `Sequence Node 5: Flawed Justice`,
+    details: `<div>The DMG Multiplier of <span style="color:#ffd12f;" class="font-bold">Resonance Liberation - Moonlit Kiss</span> is increased by 50%.</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM5_UI.webp`,
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "talentModifierMultiply",
+        modifySpecificTalents: ["MoonlitKissDMG"],
+        modifierValue: 0.5,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+  },
+  {
+    key: `SequenceNode6EvernightRevelry`,
+    name: `Sequence Node 6: Evernight Revelry`,
+    details: `<div>When Anna casts Outro Skill and grants <span style="color:#ffd12f;" class="font-bold">Bloodbathed</span> to the incoming Resonator, that Resonator gains 25% All DMG Amplification for 16s. This effect ends immediately if the Resonator is switched out.<br><br>For every 1 stacks of <span style="color:#ffd12f;" class="font-bold">Bloodthirst</span> consumed when casting <span style="color:#ffd12f;" class="font-bold">Resonance Skill - Voracity: Eclipse</span>, the skill gains an additional 2% DMG Bonus. This effect is removed after casting the skill.<br><br>When Anna casts <span style="color:#ffd12f;" class="font-bold">Resonance Skill - Pyre of Desire</span>, she gains the following enhancement, triggered once every 25s:<br>For 8s, the Crit. DMG of <span style="color:#ffd12f;" class="font-bold">Basic Attack - Crescent Moon Waltz</span> and <span style="color:#ffd12f;" class="font-bold">Resonance Skill - Voracity: Eclipse</span> is increased by 300%.</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM6_UI.webp`,
+    hasStacks: false,
+    modifiers: [
+      {
+        modifier: "CritDMG",
+        modifySpecificTalents: [
+          "BasicAttackCrescentMoonWaltzStage1DMG",
+          "BasicAttackCrescentMoonWaltzStage2DMG",
+          "BasicAttackCrescentMoonWaltzStage3DMG",
+          "BasicAttackCrescentMoonWaltzStage4DMG",
+          "BasicAttackCrescentMoonWaltzOvertureDMG",
+          "BasicAttackCrescentMoonWaltzFinaleDMG",
+          "ResonanceSkillVoracityEclipseDMG",
+        ],
+        modifierValue: 3,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 0,
+    alwaysEnabled: false,
+  },
+  {
+    key: `SequenceNode6EvernightRevelryBloodthirst`,
+    name: `Sequence Node 6: Evernight Revelry`,
+    details: `<div>For every 1 stack of <span class="Highlight">Bloodthirst</span> consumed when casting <span class="Highlight">Resonance Skill - Voracity: Eclipse</span>, the skill gains an additional 2% DMG Bonus. This effect is removed after casting the skill. Stacks are the Bloodthirst consumed (up to 100).</div>`,
+    icon: `https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconDevice/T_IconDevice_AnnaM6_UI.webp`,
+    // `stacks` is the Bloodthirst Voracity: Eclipse consumes
+    hasStacks: true,
+    modifiers: [
+      {
+        modifier: "DMGBonus",
+        modifySpecificTalents: ["ResonanceSkillVoracityEclipseDMG"],
+        modifierValue: 0.02,
+      },
+    ],
+    minStacks: 0,
+    maxStacks: 100,
+    alwaysEnabled: false,
+  }
+];

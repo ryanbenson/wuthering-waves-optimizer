@@ -84,6 +84,15 @@ export interface ApiResonantChain {
 /** Encore's CDN root for asset paths returned as relative (e.g. NodeIcon) rather than absolute URLs. */
 const ENCORE_ASSET_BASE = "https://api.encore.moe/resource/Data";
 
+/**
+ * The API's own asset host (api-v2) can lag behind a new version: in 4.0 it
+ * 404'd every new echo picture while the storage host served them, old and
+ * new alike. Point resource links at the storage host instead.
+ */
+export function preferEncoreStorageHost(url: string): string {
+  return url.replace(/^https:\/\/api-v2\.encore\.moe\/resource\//, "https://s3-storage-api.encore.moe/resource/");
+}
+
 /** Normalizes an Encore asset reference to a fully-qualified URL, whether the API returned it as an absolute URL already or as a path relative to ENCORE_ASSET_BASE. */
 export function resolveEncoreAssetUrl(assetPath: string): string {
   if (/^https?:\/\//i.test(assetPath)) {
@@ -413,6 +422,8 @@ export interface ApiMonsterDetail {
   Icon: string;
   Rarity: string;
   Properties: Record<string, ApiMonsterProperty>;
+  /** The in-game description, with <br> line breaks. */
+  DiscoveredDes?: string;
 }
 
 export async function fetchMonsterDetail(id: number): Promise<ApiMonsterDetail> {

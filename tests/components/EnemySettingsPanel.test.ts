@@ -3,6 +3,7 @@ import { createPinia, setActivePinia } from "pinia";
 import { render, fireEvent } from "@testing-library/vue";
 import { defineComponent, h, ref } from "vue";
 import EnemySettingsPanel, { type EnemySettingsValue } from "../../src/components/EnemySettingsPanel.vue";
+import enemiesCatalog from "../../src/enemies/index";
 import { useSettingsStore } from "../../src/stores/settings";
 
 /** Renders the panel with a live v-model, returning the latest value. */
@@ -95,5 +96,53 @@ describe("EnemySettingsPanel (#529)", () => {
     );
     await fireEvent.click(q(container, "[data-test-enemy-workspace-reset]"));
     expect(value.value).toMatchObject({ enemyLevel: 90, enemyResist: 0.1, enemyResistByElement: null, aeroErosionStacks: 0 });
+  });
+
+  // Enemy Defense Levels (#791).
+  const level = (option: string) => `[data-test-enemy-defense-level-option="${option}"]`;
+  const defText = (container: Element) => container.querySelector("[data-test-enemy-defense-value]")?.textContent;
+
+  it("shows Defense Level 2 for a save without a base DEF", () => {
+    const { container, value } = renderPanel();
+    expect(q(container, level("2")).getAttribute("aria-pressed")).toBe("true");
+    expect(defText(container)).toBe("1512");
+    expect(value.value.enemyBaseDef).toBeUndefined();
+  });
+
+  it("stores the base DEF of the chosen level", async () => {
+    const { container, value } = renderPanel();
+    await fireEvent.click(q(container, level("3")));
+    expect(value.value.enemyBaseDef).toBe(1600);
+    expect(defText(container)).toBe("3024");
+  });
+
+  it("takes a custom base DEF, ignores an empty one, and goes back to 2 on reset", async () => {
+    const { container, value } = renderPanel();
+    await fireEvent.click(q(container, level("custom")));
+    expect(value.value.enemyBaseDef).toBeUndefined();
+    const field = () => q(container, "[data-test-enemy-defense-level-custom-input]");
+    await fireEvent.change(field(), { target: { value: "200" } });
+    expect(value.value.enemyBaseDef).toBe(200);
+    await fireEvent.change(field(), { target: { value: "" } });
+    expect(value.value.enemyBaseDef).toBe(200);
+    await fireEvent.click(q(container, "[data-test-enemy-workspace-reset]"));
+    expect(value.value.enemyBaseDef).toBe(800);
+    expect(field()).toBeNull();
+  });
+
+  it("takes the chosen enemy's base DEF, 800 when it lists none", async () => {
+    // No real enemy has base DEF 1600 yet, so one is given it for this test.
+    enemiesCatalog.scarAberrantNightmare.baseDef = 1600;
+    try {
+      useSettingsStore().config.recentEnemyKeys = ["scarAberrantNightmare", "bellBorneGeochelone"];
+      const { container, value } = renderPanel();
+      await fireEvent.click(q(container, '[data-test-enemy-workspace-recent="scarAberrantNightmare"]'));
+      expect(value.value.enemyBaseDef).toBe(1600);
+      expect(q(container, level("3")).getAttribute("aria-pressed")).toBe("true");
+      await fireEvent.click(q(container, '[data-test-enemy-workspace-recent="bellBorneGeochelone"]'));
+      expect(value.value.enemyBaseDef).toBe(800);
+    } finally {
+      delete enemiesCatalog.scarAberrantNightmare.baseDef;
+    }
   });
 });

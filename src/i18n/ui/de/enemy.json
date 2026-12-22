@@ -27,5 +27,21 @@
     "empty": "Keine Gegner gefunden",
     "selected": "Ausgewählt",
     "choose": "Wählen"
+  },
+  "defenseLevel": {
+    "title": "Verteidigungsstufe",
+    "level": "Verteidigungsstufe {n}",
+    "withBase": "Verteidigungsstufe {n} (Basis-VTD {def})",
+    "custom": "Eigene",
+    "baseDef": "Basis-VTD",
+    "note": "Gegner-VTD {def}. Das Spiel zeigt die Verteidigungsstufe neben der HP-Leiste des Gegners. Die meisten Gegner haben Stufe 2.",
+    "ignoresDef": "Ignoriert VTD",
+    "enemyDef": "Gegner-VTD",
+    "roundedDown": ", abgerundet"
+  },
+  "vulnerability": {
+    "TuneConcord": "Erleidet {value} % mehr Klangharmonie-Schaden",
+    "TuneRupture": "Erleidet {value} % mehr Klangriss-Schaden",
+    "hint": "Stammt von diesem Gegner, wie im Spiel. Wird automatisch angewendet."
   }
 }

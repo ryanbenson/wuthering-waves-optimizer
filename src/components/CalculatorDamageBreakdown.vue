@@ -329,39 +329,7 @@
           <div class="font-bold mt-2 text-lg text-primary">
             {{ t("results.breakdown.defenseModifier") }}
           </div>
-          <div class="formula bg-base-200 p-2 rounded-md font-mono">
-            <span class="text-secondary font-bold">
-              {{
-                formatPercent(
-                  damage.totalDamageContext.defenseModifier * 100,
-                  10,
-                )
-              }}
-            </span>
-            = (800 + 8 ×
-            <span class="text-primary">
-              {{ formatPlain(damage.totalDamageContext.charLevel) }}
-            </span>
-            ) / (800 + 8 ×
-            <span class="text-primary">
-              {{ formatPlain(damage.totalDamageContext.charLevel) }}
-            </span>
-            + (8 ×
-            <span class="text-primary">
-              {{ formatPlain(damage.totalDamageContext.enemyLevel) }}
-            </span>
-            + 792) (1 -
-            <span class="text-primary">
-              {{ formatPercent(damage.totalDamageContext.defIgnore * 100) }}
-            </span>
-            ) × (1 -
-            <span class="text-primary">
-              {{
-                formatPercent(damage.totalDamageContext.defReduction * 100)
-              }}
-            </span>
-            ))
-          </div>
+          <DefenseModifierBreakdown :context="damage.totalDamageContext" />
         </div>
         <div class="font-bold mt-2 text-lg text-primary">
           {{ t("results.breakdown.resistanceModifier") }}
@@ -652,6 +620,9 @@
         </span>
         )
       </div>
+      <div v-if="damage.totalDamageContext.enemyVulnerability" class="mt-1 text-xs opacity-80">
+        <EnemyVulnerabilityNote :vulnerability="damage.totalDamageContext.enemyVulnerability" />
+      </div>
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.levelModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
@@ -676,37 +647,7 @@
         </span>
       </div>
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.defenseModifier") }}</div>
-      <div class="formula bg-base-200 p-2 rounded-md font-mono">
-        <span class="text-secondary font-bold">
-          {{
-            formatPercent(
-              damage.totalDamageContext.defenseModifier * 100,
-              10,
-            )
-          }}
-        </span>
-        = (800 + 8 ×
-        <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.charLevel) }}
-        </span>
-        ) / (800 + 8 ×
-        <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.charLevel) }}
-        </span>
-        + (8 ×
-        <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.enemyLevel) }}
-        </span>
-        + 792) × (1 -
-        <span class="text-primary">
-          {{ formatPercent(damage.totalDamageContext.defIgnore * 100) }}
-        </span>
-        ) × (1 -
-        <span class="text-primary">
-          {{ formatPercent(damage.totalDamageContext.defReduction * 100) }}
-        </span>
-        ))
-      </div>
+      <DefenseModifierBreakdown :context="damage.totalDamageContext" />
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.resistanceModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
@@ -978,33 +919,7 @@
         </span><template v-if="damage.totalDamageContext.motionValueRage"> = {{ formatPlain(damage.totalDamageContext.motionValue) }} + {{ formatPlain(damage.totalDamageContext.motionValueRage) }}</template>
       </div>
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.defenseModifier") }}</div>
-      <div class="formula bg-base-200 p-2 rounded-md font-mono">
-        <span class="text-secondary font-bold">
-          {{
-            formatPercent(
-              damage.totalDamageContext.defenseModifier * 100,
-              10,
-            )
-          }}
-        </span>
-        = (800 + 8 ×
-        <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.charLevel) }}
-        </span>
-        ) / (800 + 8 ×
-        <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.charLevel) }}
-        </span>
-        + (8 ×
-        <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.enemyLevel) }}
-        </span>
-        + 792) × (1 -
-        <span class="text-primary">
-          {{ formatPercent(damage.totalDamageContext.defReduction * 100) }}
-        </span>
-        ))
-      </div>
+      <DefenseModifierBreakdown :context="damage.totalDamageContext" />
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.resistanceModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
@@ -1214,8 +1129,10 @@
 </template>
 
 <script setup lang="ts">
+import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
 import { displayDamage } from "../utils/numbers";
 import { formatInt, formatPercent, formatPlain } from "../i18n/formatNumber";
+import DefenseModifierBreakdown from "./DefenseModifierBreakdown.vue";
 import { useUiText } from "../i18n/ui";
 import { statDisplayName } from "../i18n/ui/labels";
 

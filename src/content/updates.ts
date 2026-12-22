@@ -61,13 +61,31 @@ export interface Announcement {
 //   date: "2026-09-29",
 //   headline: "Version 3.7 (first half) is up!",
 // };
+// export const currentAnnouncement: Announcement | null = {
+//   date: "2026-12-18",
+//   headline: "Now in Chinese, Japanese, Korean, German, French and Spanish. Pick one from the Language button",
+//   headlineKey: "languagesLaunch",
+// };
+// Version 4.0 (#827): any date after the languages launch re-shows the banner,
+// so this one can stay as is on release day.
 export const currentAnnouncement: Announcement | null = {
-  date: "2026-12-18",
-  headline: "Now in Chinese, Japanese, Korean, German, French and Spanish. Pick one from the Language button",
-  headlineKey: "languagesLaunch",
+  date: "2026-12-20",
+  headline: "Version 4.0 is here: Anna, Lucielle, and the new echoes and enemies",
+  headlineKey: "version40Launch",
 };
 
 export const updateEntries: UpdateEntry[] = [
+  {
+    // Version 4.0 (#827): re-date this entry to release day when feat/version-4.0 merges.
+    date: "2026-12-20",
+    dateLabel: "December 20, 2026",
+    items: [
+      "Version 4.0: Anna, Lucielle, Nightmare's Desire, Meow, Old Fang, and the new echoes and enemies",
+      "You can now set an enemy's Defense Level, so damage against tougher 4.0 bosses is accurate",
+      "Enemies with no DEF (Defense Level 1) are calculated correctly, and 4.0 enemies that take more Tune Concord or Tune Rupture DMG apply it automatically. Builds set to one of them will show higher numbers for those hits",
+    ],
+    itemDetails: { 0: { tag: "content" }, 1: { tag: "feature" }, 2: { tag: "feature" } },
+  },
   {
     date: "2026-12-19",
     dateLabel: "December 19, 2026",

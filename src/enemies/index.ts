@@ -1,3 +1,6 @@
+import { resolveEnemyBaseDef } from "./defenseLevel";
+import type { EnemyVulnerability } from "./vulnerability";
+
 export interface ResistStats {
   Aero?: number;
   Electro?: number;
@@ -13,6 +16,10 @@ export interface Enemy {
   name: string;
   type: string;
   resist: ResistStats;
+  /** Base DEF before level scaling; only listed when it isn't 800 (#791). */
+  baseDef?: number;
+  /** "Takes X% more total Tune Concord/Tune Rupture DMG", applied automatically (#827). */
+  vulnerability?: EnemyVulnerability;
 }
 
 const enemies: Record<string, Enemy> = {
@@ -3838,6 +3845,480 @@ const enemies: Record<string, Enemy> = {
       Spectro: 10,
     },
   },
+  bloomburstPuppet: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31104_UI.webp",
+    name: "Bloomburst Puppet",
+    type: "Standard",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 40,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  formrender: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32070_UI.webp",
+    name: "Formrender",
+    type: "Elite",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 40,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  soulfrayer: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32071_UI.webp",
+    name: "Soulfrayer",
+    type: "Elite",
+    resist: {
+      Aero: 10,
+      Electro: 40,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  suhsinTheInevitable: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34033_UI.webp",
+    name: "Suhsin the Inevitable",
+    type: "Calamity",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  suhsinTheInevitable2: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34033_1_UI.webp",
+    name: "Suhsin the Inevitable",
+    type: "Calamity",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  reminiscenceSuhsinTheInevitable: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34033_2_UI.webp",
+    name: "Reminiscence: Suhsin the Inevitable",
+    type: "Calamity",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  outlaw: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31105_UI.webp",
+    name: "Outlaw",
+    type: "Standard",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 40,
+      Physical: 10,
+      Spectro: 10,
+    },
+    baseDef: 0,
+  },
+  deepDigger: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31106_UI.webp",
+    name: "Deep Digger",
+    type: "Standard",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 40,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+    baseDef: 0,
+  },
+  mirabelleMbd01: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31107_UI.webp",
+    name: "Mirabelle MBD-01",
+    type: "Standard",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 40,
+    },
+    baseDef: 0,
+  },
+  scavengingMiner: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31108_UI.webp",
+    name: "Scavenging Miner",
+    type: "Standard",
+    resist: {
+      Aero: 40,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  scavengingMinerFractured: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31109_UI.webp",
+    name: "Scavenging Miner: Fractured",
+    type: "Standard",
+    resist: {
+      Aero: 40,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  r8DioLdr600: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31110_UI.webp",
+    name: "R8-DIO LDR600",
+    type: "Standard",
+    resist: {
+      Aero: 10,
+      Electro: 40,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 40,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  r8DioLdr600Fractured: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31111_UI.webp",
+    name: "R8-DIO LDR600: Fractured",
+    type: "Standard",
+    resist: {
+      Aero: 10,
+      Electro: 40,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 40,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  boomieZoomie: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31112_UI.webp",
+    name: "Boomie Zoomie",
+    type: "Standard",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 40,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  boomieZoomieFractured: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31113_UI.webp",
+    name: "Boomie Zoomie: Fractured",
+    type: "Standard",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 40,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  wreckbornSiren: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32072_UI.webp",
+    name: "Wreckborn Siren",
+    type: "Elite",
+    resist: {
+      Aero: 40,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  wreckbornSirenFractured: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32073_UI.webp",
+    name: "Wreckborn Siren: Fractured",
+    type: "Elite",
+    resist: {
+      Aero: 40,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  wreckShark: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32074_UI.webp",
+    name: "Wreck Shark",
+    type: "Elite",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 40,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+    baseDef: 1600,
+    vulnerability: { kind: "TuneConcord", value: 60 },
+  },
+  wreckSharkBlast: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32075_UI.webp",
+    name: "Wreck Shark: Blast",
+    type: "Elite",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 40,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+    baseDef: 1600,
+    vulnerability: { kind: "TuneConcord", value: 60 },
+  },
+  wreckSharkSwift: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32076_UI.webp",
+    name: "Wreck Shark: Swift",
+    type: "Elite",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 40,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+    baseDef: 1600,
+    vulnerability: { kind: "TuneConcord", value: 60 },
+  },
+  ironRoar: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32077_UI.webp",
+    name: "Iron Roar",
+    type: "Elite",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 40,
+    },
+    baseDef: 1600,
+    vulnerability: { kind: "TuneConcord", value: 60 },
+  },
+  ironRoarFractured: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32078_UI.webp",
+    name: "Iron Roar: Fractured",
+    type: "Elite",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 40,
+    },
+    baseDef: 1600,
+    vulnerability: { kind: "TuneConcord", value: 60 },
+  },
+  ibarV2Laser: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32079_UI.webp",
+    name: "Ibar V2: Laser",
+    type: "Elite",
+    resist: {
+      Aero: 10,
+      Electro: 40,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+    baseDef: 1600,
+    vulnerability: { kind: "TuneConcord", value: 60 },
+  },
+  ibarV2Blast: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32080_UI.webp",
+    name: "Ibar V2: Blast",
+    type: "Elite",
+    resist: {
+      Aero: 10,
+      Electro: 40,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+    baseDef: 1600,
+    vulnerability: { kind: "TuneConcord", value: 60 },
+  },
+  spinySaucer: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32081_UI.webp",
+    name: "Spiny Saucer",
+    type: "Elite",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 40,
+    },
+    baseDef: 1600,
+    vulnerability: { kind: "TuneConcord", value: 60 },
+  },
+  ceto: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34034_UI.webp",
+    name: "Ceto",
+    type: "Overlord",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 40,
+    },
+    baseDef: 1600,
+    vulnerability: { kind: "TuneRupture", value: 80 },
+  },
+  polemos: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34035_UI.webp",
+    name: "Polemos",
+    type: "Overlord",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 40,
+      Physical: 10,
+      Spectro: 10,
+    },
+    baseDef: 1600,
+    vulnerability: { kind: "TuneConcord", value: 60 },
+  },
+  satoris: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34036_UI.webp",
+    name: "Satoris",
+    type: "Calamity",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  reminiscenceSatoris: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34038_UI.webp",
+    name: "Reminiscence: Satoris",
+    type: "Calamity",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 10,
+    },
+  },
+  mirabelleMbd01Fractured: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31114_UI.webp",
+    name: "Mirabelle MBD-01: Fractured",
+    type: "Standard",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 10,
+      Physical: 10,
+      Spectro: 40,
+    },
+    baseDef: 0,
+  },
+  outlaw2: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31105_1_UI.webp",
+    name: "Outlaw",
+    type: "Standard",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 40,
+      Physical: 10,
+      Spectro: 10,
+    },
+    baseDef: 0,
+  },
+  outlaw3: {
+    imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31105_2_UI.webp",
+    name: "Outlaw",
+    type: "Standard",
+    resist: {
+      Aero: 10,
+      Electro: 10,
+      Fusion: 10,
+      Glacio: 10,
+      Havoc: 40,
+      Physical: 10,
+      Spectro: 10,
+    },
+    baseDef: 0,
+  },
 };
 
 /** UI / tune-break categories (database uses `Standard` for common mobs). */
@@ -3867,6 +4348,8 @@ export interface ListedEnemy {
   browserType: EnemyBrowserUiType;
   imageUrl: string;
   resist: ResistStats;
+  baseDef: number;
+  vulnerability: EnemyVulnerability | null;
 }
 
 export const allEnemiesList: ListedEnemy[] = (
@@ -3878,7 +4361,15 @@ export const allEnemiesList: ListedEnemy[] = (
   browserType: mapEnemyTypeToBrowserCategory(e.type),
   imageUrl: e.imageUrl,
   resist: e.resist,
+  baseDef: resolveEnemyBaseDef(e.baseDef),
+  vulnerability: e.vulnerability ?? null,
 }));
+
+/** The picked enemy's damage-taken bonus, looked up from its saved key (#827). Not stored in builds. */
+export function resolveEnemyVulnerability(enemyKey: string | null | undefined): EnemyVulnerability | null {
+  if (!enemyKey) return null;
+  return enemies[enemyKey]?.vulnerability ?? null;
+}
 
 /**
  * The seven resistance types in canonical display order — shared so the

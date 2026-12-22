@@ -79,14 +79,62 @@ export function hasUsableResistData(properties: ApiMonsterDetail["Properties"]):
   );
 }
 
+/** Base DEF nearly every enemy has; the app assumes it when an entry lists none. */
+const DEFAULT_BASE_DEF = 800;
+
+/** The enemy's base DEF (#791), or undefined when it is the usual 800 or the API has none. */
+export function getNonDefaultBaseDef(properties: ApiMonsterDetail["Properties"]): number | undefined {
+  const value = properties?.Def?.Value;
+  return typeof value === "number" && value !== DEFAULT_BASE_DEF ? value : undefined;
+}
+
+export type EnemyVulnerabilityKind = "TuneConcord" | "TuneRupture";
+
+export interface ParsedEnemyVulnerability {
+  /** "takes X% more total Tune Concord|Tune Rupture DMG", always on (#827). */
+  vulnerability?: { kind: EnemyVulnerabilityKind; value: number };
+  /** Other "takes ... more" lines (conditional, stacking, other kinds), listed for review. */
+  otherLines: string[];
+}
+
+const VULNERABILITY_KINDS: Record<string, EnemyVulnerabilityKind> = {
+  "Tune Concord": "TuneConcord",
+  "Tune Rupture": "TuneRupture",
+};
+
+/**
+ * Reads an enemy's damage-taken bonus from its in-game description (#827). Only a
+ * plain "<Name> takes X% more total Tune Concord|Tune Rupture DMG." line counts;
+ * conditional ones ("When ...", "When hit by ...") come back in `otherLines`.
+ */
+export function parseEnemyVulnerability(description: string | undefined | null): ParsedEnemyVulnerability {
+  const lines = String(description ?? "")
+    .split(/<br\s*\/?>/i)
+    .map((line) => line.replace(/<[^>]+>/g, "").trim())
+    .filter(Boolean);
+  const result: ParsedEnemyVulnerability = { otherLines: [] };
+  for (const line of lines) {
+    if (!/\btakes\b.*\bmore\b/i.test(line)) continue;
+    const match = line.match(/^(?!When\b|If\b|While\b).+? takes (\d+(?:\.\d+)?)% more total (Tune Concord|Tune Rupture) DMG\.?$/);
+    if (match && !result.vulnerability) {
+      result.vulnerability = { kind: VULNERABILITY_KINDS[match[2]!]!, value: Number(match[1]) };
+    } else {
+      result.otherLines.push(line);
+    }
+  }
+  return result;
+}
+
 function formatEnemyEntryBlock(options: {
   objectKey: string;
   imageUrl: string;
   name: string;
   type: string;
   resist: Record<string, number>;
+  baseDef?: number;
+  vulnerability?: { kind: EnemyVulnerabilityKind; value: number };
 }): string {
-  const { objectKey, imageUrl, name, type, resist } = options;
+  const { objectKey, imageUrl, name, type, resist, baseDef, vulnerability } = options;
   const resistLines = RESIST_OUTPUT_ORDER.map(
     (element) => `      ${element}: ${resist[element]},`,
   ).join("\n");
@@ -99,6 +147,10 @@ function formatEnemyEntryBlock(options: {
     `    resist: {`,
     resistLines,
     `    },`,
+    ...(baseDef === undefined ? [] : [`    baseDef: ${baseDef},`]),
+    ...(vulnerability === undefined
+      ? []
+      : [`    vulnerability: { kind: ${JSON.stringify(vulnerability.kind)}, value: ${vulnerability.value} },`]),
     `  },`,
   ].join("\n");
 }
@@ -339,13 +391,20 @@ export function resolveEnemyImageUrl(icon: string): string {
   return icon.replace(/\.png$/i, ".webp");
 }
 
-export function buildEnemyEntryBlock(monster: ApiMonsterListItem, key: string, detail: ApiMonsterDetail): string {
+export function buildEnemyEntryBlock(
+  monster: ApiMonsterListItem,
+  key: string,
+  detail: ApiMonsterDetail,
+  vulnerability?: { kind: EnemyVulnerabilityKind; value: number },
+): string {
   return formatEnemyEntryBlock({
+    vulnerability,
     objectKey: key,
     imageUrl: resolveEnemyImageUrl(detail.Icon),
     name: monster.Name,
     type: getEnemyTypeFromRarity(monster.Rarity),
     resist: buildResistFromProperties(detail.Properties),
+    baseDef: getNonDefaultBaseDef(detail.Properties),
   });
 }
 

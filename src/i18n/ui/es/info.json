@@ -130,12 +130,15 @@
       "defense": "Multiplicador de defensa",
       "resist": "Multiplicador de resistencia",
       "healing": "Escudos y curación",
-      "status": "Daño de estados negativos (Estallido de fusión, Espectro estridente, Erosión eólica, Rozadura gélida, Llamarada eléctrica)"
+      "status": "Daño de estados negativos (Estallido de fusión, Espectro estridente, Erosión eólica, Rozadura gélida, Llamarada eléctrica)",
+      "enemyDef": "DEF del enemigo"
     },
     "notes": {
       "crit": "¿Sin crítico? Ignora esto o usa 1. ¿Buscas el daño crítico? Usa totalCritDamage y no le sumes 1.",
       "resist": "Si resistanceReduction deja la resistencia total por debajo de 0, el resto se reduce a la mitad.",
-      "status": "Los efectos de daño en el tiempo por acumular un estado (Estallido de fusión, Espectro estridente, Erosión eólica, Rozadura gélida, Llamarada eléctrica) usan una constante según el nivel en lugar del ATQ. Ignorar DEF e ignorar resistencia no se aplican a este tipo de daño."
+      "status": "Los efectos de daño en el tiempo por acumular un estado (Estallido de fusión, Espectro estridente, Erosión eólica, Rozadura gélida, Llamarada eléctrica) usan una constante según el nivel en lugar del ATQ. Ignorar DEF e ignorar resistencia no se aplican a este tipo de daño.",
+      "enemyDef": "La DEF base depende del nivel de defensa del enemigo, que aparece junto a su barra de vida: 0 en el nivel 1, 800 en el nivel 2 (la mayoría de los enemigos) y 1600 en el nivel 3. El resultado se redondea hacia abajo.",
+      "defense": "El daño de Concordia de Tonalidad ignora toda la DEF del enemigo, así que su multiplicador de defensa siempre es 1."
     },
     "example": "p. ej. {example}"
   },
