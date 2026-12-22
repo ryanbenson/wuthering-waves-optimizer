@@ -114,6 +114,8 @@ describe("generated game text (#783)", () => {
     const keysOf = (list: Array<{ key: string }> | undefined) => new Set((list ?? []).map((b) => b.key));
     for (const file of fs.readdirSync(path.join(contentDir, lang, "characters"))) {
       const character = path.basename(file, ".json");
+      // Lucielle is held back from 4.0, so her buffs are commented out. Remove this when she's released.
+      if (character === "Lucielle") continue;
       const kit = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "characters", file), "utf8"));
       const own = keysOf((buffsByCharacter as Record<string, Array<{ key: string }>>)[character]);
       for (const key of Object.keys(kit.teamBuffs ?? {})) expect(own.has(key), `${lang} ${character} team buff ${key}`).toBe(true);
