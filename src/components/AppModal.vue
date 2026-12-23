@@ -133,7 +133,10 @@ function triggerCloseModal() {
  * the parent reset filter state the same way it would on an explicit close.
  */
 function handleDialogClose() {
-  if (!isOpen.value) return;
+  // The browser fires `close` a moment after close(). If the dialog was
+  // reopened in between, that event is from the previous close: ignore it, or
+  // the open dialog would lose its content.
+  if (!isOpen.value || dialogEl.value?.open) return;
   isOpen.value = false;
   emit("close");
 }

@@ -1,11 +1,11 @@
 // Game text and the app's own text in other languages (#783, #784; ADR 0068, 0069).
 // Character names first; the language's names file loads only when chosen.
 
-function visit(path: string, settings: object) {
+function visit(path: string, settings: object, activeCharacter?: string) {
   cy.visit(path, {
     onBeforeLoad(win) {
       win.localStorage.setItem("settings", JSON.stringify(settings));
-      win.localStorage.setItem("character", JSON.stringify({ characters: { Carlotta: { level: "90" } } }));
+      win.localStorage.setItem("character", JSON.stringify({ activeCharacter, characters: { Carlotta: { level: "90" } } }));
     },
   });
 }
@@ -288,8 +288,9 @@ describe("Languages", () => {
 
   it("shows the stats and results in the chosen language with the same numbers (#784)", () => {
     const stats = (language: string) => {
-      visit("/", { config: { language }, labs: {} });
-      cy.selectWorkspaceCharacter("Carlotta");
+      // Start on Carlotta: right after a switch, the row still shows the previous character's ATK.
+      visit("/", { config: { language }, labs: {} }, "Carlotta");
+      cy.get("[data-test-workspace-buffs-enable-all]").should("be.visible");
       cy.get("[data-test-live-result-bar-toggle]").click();
       return cy.get('[data-test-live-result-stat-row-key="totalAtk"]');
     };
@@ -445,7 +446,9 @@ describe("Languages", () => {
     cy.get('[data-test-rotation-name-input="無題のローテーション"]').should("be.visible");
     cy.get('[data-test-rotation-action-add="無題のローテーション"]').should("contain.text", "アクションを追加").click();
     cy.get("[data-test-rotation-action-manage-buffs]").click();
+    // The panel opens below the screen's scroll area, so scroll to it as a player would.
     cy.get("[data-test-team-rotation-advanced-buffs]")
+      .scrollIntoView()
       .should("be.visible")
       .and("contain.text", "固有スキル: フローレス・ピュリティ")
       .and("contain.text", "散り際こそ美しく");

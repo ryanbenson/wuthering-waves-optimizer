@@ -42,6 +42,9 @@ jobs:
 
       - name: Run E2E tests (${{ matrix.shard }})
         run: |
-          npx vite dev &
+          # The built app, not the dev server: it loads in a fraction of the time,
+          # and dev page loads sometimes hung past Cypress's 60s limit.
+          npx vite build
+          npx vite preview --port 5173 --strictPort &
           npx wait-on http://localhost:5173
           npm run cypress:run:${{ matrix.shard }}

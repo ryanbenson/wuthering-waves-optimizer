@@ -84,6 +84,21 @@ describe("AppModal", () => {
     expect(closes()).toBe(3);
   });
 
+  it("keeps its content when reopened before the browser's late close event arrives", async () => {
+    // Real browsers fire close from a queued task, not inside close().
+    HTMLDialogElement.prototype.close = function () {
+      this.removeAttribute("open");
+    };
+    const { getByText, getByRole, queryByText } = renderModal();
+    await fireEvent.click(getByText("open"));
+    await fireEvent.click(getByRole("button", { name: "Close" }));
+    await fireEvent.click(getByText("open"));
+    dialog()!.dispatchEvent(new Event("close"));
+    await flushPromises();
+    expect(dialog()?.hasAttribute("open")).toBe(true);
+    expect(queryByText("Body")).not.toBeNull();
+  });
+
   it("asks beforeClose on the ✕ and Esc, and stays open while it answers false", async () => {
     let answer = false;
     const { getByText, getByRole } = renderModal({ beforeClose: async () => answer });
