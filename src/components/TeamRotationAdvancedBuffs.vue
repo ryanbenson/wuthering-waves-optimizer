@@ -3,76 +3,76 @@
     <div v-if="buffDefs.length">
       <div class="text-xs font-semibold uppercase opacity-60 mb-1">{{ t("rotations.category.buffs") }}</div>
       <TeamRotationAdvancedBuffRow
-        v-for="def in buffDefs"
-        :key="def.key"
-        :data-test-key="`buffs.${def.key}`"
-        :title="def.name ?? def.key"
-        :details="def.details ?? ''"
-        :has-stacks="def.hasStacks"
-        :min-stacks="def.minStacks"
-        :max-stacks="def.maxStacks"
-        :always-enabled="def.alwaysEnabled"
-        :model-value="modelValue.buffs?.[def.key]"
-        :is-overridden="Boolean(overrides?.buffs?.[def.key])"
+        v-for="row in localizedBuffDefs"
+        :key="row.def.key"
+        :data-test-key="`buffs.${row.def.key}`"
+        :title="row.title"
+        :details="row.details"
+        :has-stacks="row.def.hasStacks"
+        :min-stacks="row.def.minStacks"
+        :max-stacks="row.def.maxStacks"
+        :always-enabled="row.def.alwaysEnabled"
+        :model-value="modelValue.buffs?.[row.def.key]"
+        :is-overridden="Boolean(overrides?.buffs?.[row.def.key])"
         :range-actions="rangeActions"
         :action-id="actionId"
-        @update:model-value="(v) => updateCategory('buffs', def.key, v)"
-        @reset="onResetField('buffs', def.key)"
-        @bulk-apply="(payload) => onBulkApply('buffs', def.key, payload)" />
+        @update:model-value="(v) => updateCategory('buffs', row.def.key, v)"
+        @reset="onResetField('buffs', row.def.key)"
+        @bulk-apply="(payload) => onBulkApply('buffs', row.def.key, payload)" />
     </div>
 
     <div v-if="weaponPassiveDefs.length">
       <div class="text-xs font-semibold uppercase opacity-60 mb-1">{{ t("rotations.category.weaponPassives") }}</div>
       <TeamRotationAdvancedBuffRow
-        v-for="def in weaponPassiveDefs"
-        :key="def.key"
-        :data-test-key="`weaponPassives.${def.key}`"
-        :title="def.name ?? def.key"
-        :details="def.details ?? ''"
-        :has-stacks="def.hasStacks"
-        :min-stacks="def.minStacks"
-        :max-stacks="def.maxStacks"
-        :always-enabled="def.alwaysEnabled"
-        :model-value="modelValue.weaponPassives?.[def.key]"
-        :is-overridden="Boolean(overrides?.weaponPassives?.[def.key])"
+        v-for="row in localizedWeaponPassiveDefs"
+        :key="row.def.key"
+        :data-test-key="`weaponPassives.${row.def.key}`"
+        :title="row.title"
+        :details="row.details"
+        :has-stacks="row.def.hasStacks"
+        :min-stacks="row.def.minStacks"
+        :max-stacks="row.def.maxStacks"
+        :always-enabled="row.def.alwaysEnabled"
+        :model-value="modelValue.weaponPassives?.[row.def.key]"
+        :is-overridden="Boolean(overrides?.weaponPassives?.[row.def.key])"
         :range-actions="rangeActions"
         :action-id="actionId"
-        @update:model-value="(v) => updateCategory('weaponPassives', def.key, v)"
-        @reset="onResetField('weaponPassives', def.key)"
-        @bulk-apply="(payload) => onBulkApply('weaponPassives', def.key, payload)" />
+        @update:model-value="(v) => updateCategory('weaponPassives', row.def.key, v)"
+        @reset="onResetField('weaponPassives', row.def.key)"
+        @bulk-apply="(payload) => onBulkApply('weaponPassives', row.def.key, payload)" />
     </div>
 
     <div v-if="echoSetPassiveDefs.length">
       <div class="text-xs font-semibold uppercase opacity-60 mb-1">{{ t("rotations.category.echoSetPassives") }}</div>
       <TeamRotationAdvancedBuffRow
-        v-for="def in echoSetPassiveDefs"
-        :key="def.key"
-        :data-test-key="`echoSetPassives.${def.key}`"
-        :title="def.name ?? def.key"
-        :details="def.details ?? ''"
-        :has-stacks="def.hasStacks"
-        :min-stacks="def.minStacks"
-        :max-stacks="def.maxStacks"
-        :always-enabled="def.alwaysEnabled"
-        :model-value="modelValue.echoSetPassives?.[def.key]"
-        :is-overridden="Boolean(overrides?.echoSetPassives?.[def.key])"
+        v-for="row in localizedEchoSetPassiveDefs"
+        :key="row.def.key"
+        :data-test-key="`echoSetPassives.${row.def.key}`"
+        :title="row.title"
+        :details="row.details"
+        :has-stacks="row.def.hasStacks"
+        :min-stacks="row.def.minStacks"
+        :max-stacks="row.def.maxStacks"
+        :always-enabled="row.def.alwaysEnabled"
+        :model-value="modelValue.echoSetPassives?.[row.def.key]"
+        :is-overridden="Boolean(overrides?.echoSetPassives?.[row.def.key])"
         :range-actions="rangeActions"
         :action-id="actionId"
-        @update:model-value="(v) => updateCategory('echoSetPassives', def.key, v)"
-        @reset="onResetField('echoSetPassives', def.key)"
-        @bulk-apply="(payload) => onBulkApply('echoSetPassives', def.key, payload)" />
+        @update:model-value="(v) => updateCategory('echoSetPassives', row.def.key, v)"
+        @reset="onResetField('echoSetPassives', row.def.key)"
+        @bulk-apply="(payload) => onBulkApply('echoSetPassives', row.def.key, payload)" />
     </div>
 
-    <div v-if="mainEchoDef">
+    <div v-if="localizedMainEchoDef">
       <div class="text-xs font-semibold uppercase opacity-60 mb-1">{{ t("rotations.category.mainEchoBuff") }}</div>
       <TeamRotationAdvancedBuffRow
         data-test-key="mainEchoBuff"
-        :title="mainEchoDef.name ?? t('rotations.action.mainEchoBuff')"
-        :details="mainEchoDef.details ?? ''"
-        :has-stacks="mainEchoDef.hasStacks"
-        :min-stacks="mainEchoDef.minStacks"
-        :max-stacks="mainEchoDef.maxStacks"
-        :always-enabled="mainEchoDef.alwaysEnabled"
+        :title="localizedMainEchoDef.title"
+        :details="localizedMainEchoDef.details"
+        :has-stacks="localizedMainEchoDef.def.hasStacks"
+        :min-stacks="localizedMainEchoDef.def.minStacks"
+        :max-stacks="localizedMainEchoDef.def.maxStacks"
+        :always-enabled="localizedMainEchoDef.def.alwaysEnabled"
         :model-value="modelValue.mainEchoBuff"
         :is-overridden="Boolean(overrides?.mainEchoBuff)"
         :range-actions="rangeActions"
@@ -85,43 +85,43 @@
     <div v-if="teamBuffDefs.length">
       <div class="text-xs font-semibold uppercase opacity-60 mb-1">{{ t("teamBuffs.title") }}</div>
       <TeamRotationAdvancedBuffRow
-        v-for="def in teamBuffDefs"
-        :key="def.key"
-        :data-test-key="`teamBuffs.${def.key}`"
-        :title="def.name ?? def.key"
-        :details="def.details ?? ''"
-        :has-stacks="def.hasStacks"
-        :min-stacks="def.minStacks"
-        :max-stacks="def.maxStacks"
-        :always-enabled="def.alwaysEnabled"
-        :model-value="modelValue.teamBuffs?.[def.key]"
-        :is-overridden="Boolean(overrides?.teamBuffs?.[def.key])"
+        v-for="row in localizedTeamBuffDefs"
+        :key="row.def.key"
+        :data-test-key="`teamBuffs.${row.def.key}`"
+        :title="row.title"
+        :details="row.details"
+        :has-stacks="row.def.hasStacks"
+        :min-stacks="row.def.minStacks"
+        :max-stacks="row.def.maxStacks"
+        :always-enabled="row.def.alwaysEnabled"
+        :model-value="modelValue.teamBuffs?.[row.def.key]"
+        :is-overridden="Boolean(overrides?.teamBuffs?.[row.def.key])"
         :range-actions="rangeActions"
         :action-id="actionId"
-        @update:model-value="(v) => updateCategory('teamBuffs', def.key, v)"
-        @reset="onResetField('teamBuffs', def.key)"
-        @bulk-apply="(payload) => onBulkApply('teamBuffs', def.key, payload)" />
+        @update:model-value="(v) => updateCategory('teamBuffs', row.def.key, v)"
+        @reset="onResetField('teamBuffs', row.def.key)"
+        @bulk-apply="(payload) => onBulkApply('teamBuffs', row.def.key, payload)" />
     </div>
 
     <div v-if="resonanceChainDefs.length">
       <div class="text-xs font-semibold uppercase opacity-60 mb-1">{{ t("rotations.category.resonanceChains") }}</div>
       <TeamRotationAdvancedBuffRow
-        v-for="def in resonanceChainDefs"
-        :key="def.key"
-        :data-test-key="`resonanceChains.${def.key}`"
-        :title="def.name ?? def.key"
-        :details="def.details ?? ''"
-        :has-stacks="def.hasStacks"
-        :min-stacks="def.minStacks"
-        :max-stacks="def.maxStacks"
-        :always-enabled="def.alwaysEnabled"
-        :model-value="modelValue.resonanceChains?.[def.key]"
-        :is-overridden="Boolean(overrides?.resonanceChains?.[def.key])"
+        v-for="row in localizedResonanceChainDefs"
+        :key="row.def.key"
+        :data-test-key="`resonanceChains.${row.def.key}`"
+        :title="row.title"
+        :details="row.details"
+        :has-stacks="row.def.hasStacks"
+        :min-stacks="row.def.minStacks"
+        :max-stacks="row.def.maxStacks"
+        :always-enabled="row.def.alwaysEnabled"
+        :model-value="modelValue.resonanceChains?.[row.def.key]"
+        :is-overridden="Boolean(overrides?.resonanceChains?.[row.def.key])"
         :range-actions="rangeActions"
         :action-id="actionId"
-        @update:model-value="(v) => updateCategory('resonanceChains', def.key, v)"
-        @reset="onResetField('resonanceChains', def.key)"
-        @bulk-apply="(payload) => onBulkApply('resonanceChains', def.key, payload)" />
+        @update:model-value="(v) => updateCategory('resonanceChains', row.def.key, v)"
+        @reset="onResetField('resonanceChains', row.def.key)"
+        @bulk-apply="(payload) => onBulkApply('resonanceChains', row.def.key, payload)" />
     </div>
 
     <p v-if="isEmpty" class="text-xs opacity-60">
@@ -132,6 +132,14 @@
 
 <script setup lang="ts">
 import { useUiText } from "../i18n/ui";
+import {
+  rotationEchoSetPassiveText,
+  rotationMainEchoText,
+  rotationResonanceChainText,
+  rotationSelfBuffText,
+  rotationTeamBuffText,
+  rotationWeaponPassiveText,
+} from "../i18n/rotationBuffText";
 import { computed } from "vue";
 import TeamRotationAdvancedBuffRow, {
   type AdvancedBuffOverride,
@@ -146,6 +154,8 @@ type BuffCategory = "buffs" | "weaponPassives" | "echoSetPassives" | "teamBuffs"
 const props = withDefaults(
   defineProps<{
     modelValue: RotationAdvancedConfig;
+    /** Character key for translating self-buffs and resonance chains (#826). Display only. */
+    character?: string | null;
     /** The action's REAL persisted overrides (not the merged display value)
      * — used only to tell each row whether ITS key is actually overridden,
      * so the per-row "revert to sync" control knows when to appear. */
@@ -160,6 +170,7 @@ const props = withDefaults(
     actionId?: string;
   }>(),
   {
+    character: null,
     overrides: null,
     buffDefs: () => [],
     weaponPassiveDefs: () => [],
@@ -177,6 +188,27 @@ const emit = defineEmits<{
   "reset-field": [payload: { category: AdvancedConfigCategory; key: string | null }];
   "bulk-apply": [payload: { category: AdvancedConfigCategory; key: string | null; override: AdvancedBuffOverride; actionIds: string[] }];
 }>();
+
+const localizedBuffDefs = computed(() =>
+  props.buffDefs.map((def) => ({ def, ...rotationSelfBuffText(props.character, def) })),
+);
+const localizedWeaponPassiveDefs = computed(() =>
+  props.weaponPassiveDefs.map((def) => ({ def, ...rotationWeaponPassiveText(def) })),
+);
+const localizedEchoSetPassiveDefs = computed(() =>
+  props.echoSetPassiveDefs.map((def) => ({ def, ...rotationEchoSetPassiveText(def) })),
+);
+const localizedMainEchoDef = computed(() =>
+  props.mainEchoDef
+    ? { def: props.mainEchoDef, ...rotationMainEchoText(props.mainEchoDef, t("rotations.action.mainEchoBuff")) }
+    : null,
+);
+const localizedTeamBuffDefs = computed(() =>
+  props.teamBuffDefs.map((def) => ({ def, ...rotationTeamBuffText(def) })),
+);
+const localizedResonanceChainDefs = computed(() =>
+  props.resonanceChainDefs.map((def) => ({ def, ...rotationResonanceChainText(props.character, def) })),
+);
 
 const isEmpty = computed(
   () =>

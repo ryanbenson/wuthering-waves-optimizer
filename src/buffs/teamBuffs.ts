@@ -17,8 +17,17 @@ export type PartyBuffModifier = {
   modifierValueCalculated?: number;
 };
 
+export type TeamBuffTextSource =
+  | { kind: "character"; characterKey: string }
+  | { kind: "echo" }
+  | { kind: "weapon"; weaponKey?: string };
+
 export interface TeamBuffDef {
   key: string;
+  name?: string;
+  details?: string;
+  imageUrl?: string;
+  textSource?: TeamBuffTextSource;
   alwaysEnabled?: boolean;
   hasStacks?: boolean;
   hasRefinements?: boolean;
