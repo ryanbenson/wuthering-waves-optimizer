@@ -76,6 +76,14 @@ export const currentAnnouncement: Announcement | null = {
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-23",
+    dateLabel: "December 23, 2026",
+    items: [
+      "Anna's Sequence Node 6 now adds its DMG Bonus to Voracity: Eclipse (2% per Bloodthirst stack, up to 200%)",
+    ],
+    itemDetails: { 0: { tag: "fix" } },
+  },
+  {
     date: "2026-12-21",
     dateLabel: "December 21, 2026",
     items: [

@@ -2,6 +2,12 @@ import { describe, it, expect } from "vitest";
 import { buildCharacterCalculationContext } from "../../src/calculator/buildCharacterContext";
 import { resolveRotationActionToAttackData } from "../../src/calculator/resolveRotationAction";
 import { calcDamages } from "../../src/calculator/attacks";
+import { normalizeOptimizerLoadout, optimize } from "../../src/calculator/optimizer";
+import {
+  applyLoadoutToCharacterData,
+  buildOptimizerContextForCharacter,
+  resolveOptimizerEchoBuffs,
+} from "./support/optimizerFromStoredData";
 import type { TeamEnemyConfig } from "../../src/calculator/buildCharacterContext";
 
 // Anna and Lucielle updated from the official 4.0 data (#827).
@@ -13,11 +19,13 @@ async function hit(
   actionType: string,
   attackKey: string,
   config: Record<string, unknown> = {},
+  inventoryEchoes: any[] = [],
 ) {
   const built = await buildCharacterCalculationContext(
     characterKey,
     { [characterKey]: { talents: allTen, buffs: {}, resonanceChains: {}, ...config } },
     enemyConfig,
+    inventoryEchoes,
   );
   const action = { id: "a1", order: 0, type: actionType, key: attackKey, count: 1 };
   const resolvedAttack = resolveRotationActionToAttackData(action, built.chosenChar, built.characterLevel);
@@ -45,6 +53,76 @@ describe("Anna (official 4.0)", () => {
     // +200% DMG Bonus on top of the build's own bonus
     expect(full).toBeGreaterThan(none * 1.5);
   });
+
+  describe("Sequence Node 6's 2% DMG Bonus per Bloodthirst on Voracity: Eclipse (#833)", () => {
+    const eclipse = "ResonanceSkillVoracityEclipseDMG";
+    const forte = { ForteCircuitBloodthirstEclipse: { isEnabled: true, stacks: 100 } };
+    const s6 = (stacks: number) => ({ SequenceNode6EvernightRevelryBloodthirst: { isEnabled: true, stacks } });
+
+    // A bare Anna has no other DMG Bonus, so the ratio is exactly 1 + the bonus.
+    it("adds 200% at 100 stacks and 100% at 50", async () => {
+      const none = await hit("Anna", "forteCircuit", eclipse);
+      expect(none).toBeGreaterThan(0);
+      expect((await hit("Anna", "forteCircuit", eclipse, { resonanceChains: s6(100) })) / none).toBeCloseTo(3, 6);
+      expect((await hit("Anna", "forteCircuit", eclipse, { resonanceChains: s6(50) })) / none).toBeCloseTo(2, 6);
+    });
+
+    it("adds to the Forte Circuit's own 200%", async () => {
+      const none = await hit("Anna", "forteCircuit", eclipse);
+      const both = await hit("Anna", "forteCircuit", eclipse, { buffs: forte, resonanceChains: s6(100) });
+      expect(both / none).toBeCloseTo(5, 6);
+    });
+
+    it("leaves Voracity: Evernight alone", async () => {
+      const evernight = "ResonanceSkillVoracityEvernightDMG";
+      const none = await hit("Anna", "forteCircuit", evernight);
+      const withS6 = await hit("Anna", "forteCircuit", evernight, { resonanceChains: s6(100) });
+      expect(withS6).toBeCloseTo(none, 6);
+    });
+
+    it("scores the same in the optimizer as in the calculator", async () => {
+      const mainEcho = "FallacyOfNoReturn";
+      const costs: Array<[string, number]> = [
+        [mainEcho, 4],
+        ["BellBorneGeochelone", 3],
+        ["ChasmGuardian", 3],
+        ["RocksteadyGuardian", 1],
+        ["Hoochief", 1],
+      ];
+      const loadout = costs.map(([echo, type], index) => ({
+        echoId: `e${index}`,
+        echo,
+        type,
+        rank: 5,
+        stat: "ATK",
+        echoSet: "RejuvenatingGlow",
+      }));
+      const compare = async (resonanceChains: Record<string, unknown>) => {
+        const data = { talents: allTen, buffs: forte, resonanceChains, optimizer: { echoSetPassives: {} } };
+        const context = await buildOptimizerContextForCharacter("Anna", data, enemyConfig, loadout);
+        const echoBuffs = resolveOptimizerEchoBuffs("Anna", data, [mainEcho], context.talentData);
+        const [best] = optimize(
+          loadout as any[],
+          context,
+          [],
+          1,
+          [mainEcho],
+          [],
+          echoBuffs.echoSetPassiveBuffs,
+          echoBuffs.mainEchoStats,
+          `Attack:forteCircuitAttacks|${eclipse}`,
+          "Normal",
+        ) as any[];
+        const equipped = applyLoadoutToCharacterData(data, normalizeOptimizerLoadout(best.loadout), echoBuffs);
+        return { optimizer: best.targetValue as number, calculator: await hit("Anna", "forteCircuit", eclipse, equipped, loadout) };
+      };
+      const without = await compare({});
+      const withS6 = await compare(s6(100));
+      expect(withS6.optimizer).toBeGreaterThan(without.optimizer);
+      expect(without.optimizer).toBeCloseTo(without.calculator, 4);
+      expect(withS6.optimizer).toBeCloseTo(withS6.calculator, 4);
+    });
+  });
 });
 
 describe("Lucielle (official 4.0)", () => {
@@ -61,6 +139,18 @@ describe("Lucielle (official 4.0)", () => {
     });
     expect(s1).toBeGreaterThan(0);
     expect(s4 / s1).toBeCloseTo(1.3, 3);
+  });
+
+  it("Sequence Node 5 gives Wave Chaser 0.25% DMG Bonus per 1% Energy Regen over 100%", async () => {
+    const key = "BasicAttackWaveChaserStage1DMG";
+    const customBuffs = { EnergyRegen: 40 };
+    const none = await hit("Lucielle", "forteCircuit", key, { customBuffs });
+    const s5 = await hit("Lucielle", "forteCircuit", key, {
+      customBuffs,
+      resonanceChains: { SequenceNode5UnspokenUnderstanding: { isEnabled: true } },
+    });
+    expect(none).toBeGreaterThan(0);
+    expect(s5 / none).toBeCloseTo(1.1, 6);
   });
 
   it("Sequence Node 6 raises Reel in the Big One's multiplier by 40%", async () => {
