@@ -110,6 +110,7 @@
         </div>
         <TeamRotationAdvancedBuffs
           :model-value="displayedAdvancedConfig"
+          :character="character"
           :overrides="action.advancedConfig ?? null"
           :buff-defs="definitions?.buffs ?? []"
           :weapon-passive-defs="definitions?.weaponPassives ?? []"
@@ -140,6 +141,15 @@
 
 <script setup lang="ts">
 import { useUiText } from "../i18n/ui";
+import {
+  rotationEchoSetPassiveText,
+  rotationMainEchoText,
+  rotationResonanceChainText,
+  rotationSelfBuffText,
+  rotationTeamBuffText,
+  rotationWeaponPassiveText,
+  type RotationBuffLike,
+} from "../i18n/rotationBuffText";
 import { computed, ref } from "vue";
 import { useSettingsStore } from "../stores/settings";
 import { isV3UiEnabled } from "../utils/uiVersion";
@@ -304,17 +314,21 @@ const badgeText = computed(() => {
 function collectCategoryChips(
   category: Exclude<AdvancedConfigCategory, "mainEchoBuff">,
   overrides: Record<string, { isEnabled?: boolean }> | undefined,
-  defs: Array<{ key: string; name?: string }> | undefined,
+  defs: RotationBuffLike[] | undefined,
+  resolveTitle: (def: RotationBuffLike) => string,
 ): AdvancedBuffChip[] {
   if (!overrides) return [];
   const defsByKey = new Map((defs ?? []).map((d) => [d.key, d]));
   return Object.entries(overrides)
     .filter(([, override]) => override?.isEnabled)
-    .map(([key]) => ({
-      category,
-      key,
-      label: defsByKey.get(key)?.name ?? key,
-    }));
+    .map(([key]) => {
+      const def = defsByKey.get(key);
+      return {
+        category,
+        key,
+        label: def ? resolveTitle(def) : key,
+      };
+    });
 }
 
 const advancedBuffChips = computed<AdvancedBuffChip[]>(() => {
@@ -325,17 +339,29 @@ const advancedBuffChips = computed<AdvancedBuffChip[]>(() => {
   if (!props.definitions || !isCustomized.value) return [];
   const config = displayedAdvancedConfig.value;
   const chips: AdvancedBuffChip[] = [
-    ...collectCategoryChips("buffs", config.buffs, props.definitions.buffs),
-    ...collectCategoryChips("weaponPassives", config.weaponPassives, props.definitions.weaponPassives),
-    ...collectCategoryChips("echoSetPassives", config.echoSetPassives, echoSetPassiveDefs.value),
-    ...collectCategoryChips("teamBuffs", config.teamBuffs, props.definitions.teamBuffs),
-    ...collectCategoryChips("resonanceChains", config.resonanceChains, props.definitions.resonanceChains),
+    ...collectCategoryChips("buffs", config.buffs, props.definitions.buffs, (def) =>
+      rotationSelfBuffText(props.character, def).title,
+    ),
+    ...collectCategoryChips("weaponPassives", config.weaponPassives, props.definitions.weaponPassives, (def) =>
+      rotationWeaponPassiveText(def).title,
+    ),
+    ...collectCategoryChips("echoSetPassives", config.echoSetPassives, echoSetPassiveDefs.value, (def) =>
+      rotationEchoSetPassiveText(def).title,
+    ),
+    ...collectCategoryChips("teamBuffs", config.teamBuffs, props.definitions.teamBuffs, (def) =>
+      rotationTeamBuffText(def).title,
+    ),
+    ...collectCategoryChips("resonanceChains", config.resonanceChains, props.definitions.resonanceChains, (def) =>
+      rotationResonanceChainText(props.character, def).title,
+    ),
   ];
   if (config.mainEchoBuff?.isEnabled) {
     chips.push({
       category: "mainEchoBuff",
       key: "mainEchoBuff",
-      label: props.definitions.mainEchoDef?.name ?? t("rotations.action.mainEchoBuff"),
+      label: props.definitions.mainEchoDef
+        ? rotationMainEchoText(props.definitions.mainEchoDef, t("rotations.action.mainEchoBuff")).title
+        : t("rotations.action.mainEchoBuff"),
     });
   }
   return chips;

@@ -14,7 +14,12 @@ import {
 } from "../echoes/mainEchoBuffs";
 import { applyMainEchoBuffEffects } from "../echoes/applyMainEchoBuffEffects";
 import { mainEchoesData } from "../echoes/index";
-import { setBonusEffectsOnePiece, setBonusEffectsOne, setBonusEffectsTwo } from "../echoes/sets";
+import {
+  getEchoSetKeyFromBonusLabel,
+  setBonusEffectsOnePiece,
+  setBonusEffectsOne,
+  setBonusEffectsTwo,
+} from "../echoes/sets";
 import {
   resolveTeamBuffInstance,
   aggregateTeamBuffStats,
@@ -168,8 +173,16 @@ export function resolveCharacterEchoes(
   return resolved;
 }
 
-function namePassivesWithSet(setBonusDef: { name?: string; passives?: any[] } | null | undefined): any[] {
-  return (setBonusDef?.passives ?? []).map((passive) => ({ ...passive, name: setBonusDef?.name }));
+function namePassivesWithSet(
+  setBonusDef: { name?: string; passives?: any[] } | null | undefined,
+  setBonusLabel?: string | null,
+): any[] {
+  const setKey = setBonusLabel ? getEchoSetKeyFromBonusLabel(setBonusLabel) : null;
+  return (setBonusDef?.passives ?? []).map((passive) => ({
+    ...passive,
+    name: setBonusDef?.name,
+    ...(setKey ? { setKey } : {}),
+  }));
 }
 
 export interface BuildCharacterContextOptions {
@@ -265,6 +278,7 @@ export async function buildCharacterCalculationContext(
       weaponPassiveDefs = passivesForWielder((chosenWeapon.info?.passiveData ?? []) as any[], characterId).map((passive) => ({
         ...passive,
         name: chosenWeapon.info?.passiveName,
+        weaponKey,
       }));
       const weaponLevel =
         characterData.weapons?.[weaponKey]?.weaponLevel ?? chosenWeapon.info?.maxLevel ?? "90";
@@ -373,10 +387,26 @@ export async function buildCharacterCalculationContext(
     ? ((buffsByCharacter as Record<string, TeamBuffDef[]>)[teamBuffsConfig.selectedCharacter2] ?? [])
     : [];
   const teamBuffDefs: TeamBuffDef[] = [
-    ...char1Buffs.map((def) => ({ ...def, hasRefinements: false })),
-    ...char2Buffs.map((def) => ({ ...def, hasRefinements: false })),
-    ...(allEchoBuffs as TeamBuffDef[]).map((def) => ({ ...def, hasRefinements: false })),
-    ...(allWeaponTeamBuffs as TeamBuffDef[]).map((def) => ({ ...def, hasRefinements: true })),
+    ...char1Buffs.map((def) => ({
+      ...def,
+      hasRefinements: false,
+      textSource: { kind: "character" as const, characterKey: teamBuffsConfig.selectedCharacter1 as string },
+    })),
+    ...char2Buffs.map((def) => ({
+      ...def,
+      hasRefinements: false,
+      textSource: { kind: "character" as const, characterKey: teamBuffsConfig.selectedCharacter2 as string },
+    })),
+    ...(allEchoBuffs as TeamBuffDef[]).map((def) => ({
+      ...def,
+      hasRefinements: false,
+      textSource: { kind: "echo" as const },
+    })),
+    ...(allWeaponTeamBuffs as TeamBuffDef[]).map((def) => ({
+      ...def,
+      hasRefinements: true,
+      textSource: { kind: "weapon" as const },
+    })),
   ];
   const resolvedTeamBuffs: TeamBuffInstanceResult[] = teamBuffDefs.map((def) =>
     resolveTeamBuffInstance(def, teamBuffsBuffsConfig[def.key], characterId, {}, teamBuffsBuffsConfig),
@@ -542,9 +572,9 @@ export async function buildCharacterCalculationContext(
       // the parent set's name (e.g. "Freezing Frost") applies to all of
       // them, so attach it for UIs that need a title alongside the
       // description (same reasoning as weaponPassives above).
-      echoSetPassivesOnePiece: namePassivesWithSet(setBonusOnePieceDef),
-      echoSetPassivesOne: namePassivesWithSet(setBonusOneDef),
-      echoSetPassivesTwo: namePassivesWithSet(setBonusTwoDef),
+      echoSetPassivesOnePiece: namePassivesWithSet(setBonusOnePieceDef, echoSetBonus.setBonusOnePiece),
+      echoSetPassivesOne: namePassivesWithSet(setBonusOneDef, echoSetBonus.setBonusOne),
+      echoSetPassivesTwo: namePassivesWithSet(setBonusTwoDef, echoSetBonus.setBonusTwo),
       mainEchoDef,
       teamBuffs: teamBuffDefs,
     },
