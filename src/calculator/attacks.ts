@@ -432,6 +432,10 @@ export const calculateAttackDamage = (
   const specificSkillDmgFromResonanceChains =
     context.buffs.charResonanceChainsData?.specificTalentBuffs?.[attack.key] ??
     0;
+  const specificSkillDmgFromResonanceChainsDmgBonus =
+    context.buffs.charResonanceChainsData?.specificTalentBuffs?.[
+      `${attack.key}:DMGBonus`
+    ] ?? 0;
   // apply echo based coordianted dmg bonus (both echo set and main echo)
   // as well as custom buffs for coordinated attacks
   let coordinatedEchoDmgBonus = 0;
@@ -656,6 +660,7 @@ export const calculateAttackDamage = (
     ] ?? 0;
   let specificSkillDmg =
     specificSkillDmgFromResonanceChains +
+    specificSkillDmgFromResonanceChainsDmgBonus +
     specificSkillDmgFromCharBuffs +
     specificSkillDmgFromCharBuffsDmgBonus +
     specificSkillDmgFromCharBuffsWithElement +
