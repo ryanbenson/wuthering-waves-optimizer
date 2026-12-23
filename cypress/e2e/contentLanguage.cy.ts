@@ -443,7 +443,12 @@ describe("Languages", () => {
 
     // A new rotation's name is a prefill in the language showing.
     cy.get('[data-test-rotation-name-input="無題のローテーション"]').should("be.visible");
-    cy.get('[data-test-rotation-action-add="無題のローテーション"]').should("contain.text", "アクションを追加");
+    cy.get('[data-test-rotation-action-add="無題のローテーション"]').should("contain.text", "アクションを追加").click();
+    cy.get("[data-test-rotation-action-manage-buffs]").click();
+    cy.get("[data-test-team-rotation-advanced-buffs]")
+      .should("be.visible")
+      .and("contain.text", "固有スキル: フローレス・ピュリティ")
+      .and("contain.text", "散り際こそ美しく");
     cy.get("[data-test-rotation-quick-add]").should("contain.text", "アクションを1つ追加");
     cy.get("[data-test-rotation-detail-back]").should("contain.text", "ローテーション一覧に戻る");
   });

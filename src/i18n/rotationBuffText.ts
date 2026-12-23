@@ -6,6 +6,7 @@
  * Display only: keys, `data-test` attributes and saved rotation overrides
  * stay on their English ids, and the calculator and workers never import this.
  */
+import type { TeamBuffTextSource } from "../buffs/teamBuffs";
 import { isStatBonusBuff } from "../characters/statBonusBuffs";
 import { getEchoData, getMainEchoBuffs } from "../echoes";
 import { getReadableSubStatLabel } from "../echoes/stats";
@@ -31,10 +32,7 @@ export interface RotationBuffLike {
   weaponKey?: string | null;
   setKey?: string | null;
   imageUrl?: string | null;
-  textSource?:
-    | { kind: "character"; characterKey?: string | null }
-    | { kind: "echo" }
-    | { kind: "weapon"; weaponKey?: string | null };
+  textSource?: TeamBuffTextSource;
 }
 
 /** A character self-buff (inherent skill, kit buff, or Stat Bonus node). */

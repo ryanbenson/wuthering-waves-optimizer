@@ -188,9 +188,12 @@ describe("rotation action Buffs panel localization (#826)", () => {
       expect(mainEchoText).not.toContain("Sentry Construct");
 
       // 6. Team buffs: teammate, echo/set, and weapon
+      const expectedSanhuaTitle = rotationTeamBuffText(sanhuaTeamBuff).title;
+      expect(expectedSanhuaTitle).not.toBe(sanhuaTeamBuff.name);
       const sanhuaText = rowText(`teamBuffs.${sanhuaTeamBuff.key}`);
-      expect(sanhuaText).toContain("38%");
-      expect(sanhuaText).not.toBe(sanhuaTeamBuff.name + sanhuaTeamBuff.details);
+      expect(sanhuaText).toContain(expectedSanhuaTitle);
+      expect(sanhuaText).not.toContain(sanhuaTeamBuff.name);
+      expect(sanhuaText).toMatch(/38\s*%/);
 
       const moonlitText = rowText(`teamBuffs.${moonlitTeamBuff.key}`);
       expect(moonlitText).not.toContain("Moonlit Clouds");
@@ -221,18 +224,45 @@ describe("rotation action Buffs panel localization (#826)", () => {
       DEFAULT_ENEMY,
     );
     const defs = ctx.definitions;
+    const setPassives = [...defs.echoSetPassivesOne, ...defs.echoSetPassivesTwo];
     const inherent = defs.buffs.find((b) => b.key === "InherentSkillFlawlessPurity")!;
+    const wp = defs.weaponPassives.find((p) => p.key === "StaticMistEnergyRegen") ?? defs.weaponPassives[0];
+    const sp = setPassives.find((p) => p.key === "FreezingFrost2SetGlacio") ?? setPassives[0];
+    const sanhuaTeamBuff = defs.teamBuffs.find((b) => b.key === "Silversnow")!;
+    const chain = defs.resonanceChains[0];
 
     await loadAllLang("ja");
-    const expectedTitle = rotationSelfBuffText("Carlotta", inherent).title;
+    const expectedSelfTitle = rotationSelfBuffText("Carlotta", inherent).title;
+    const expectedWeaponTitle = rotationWeaponPassiveText(wp).title;
+    const expectedSetTitle = rotationEchoSetPassiveText(sp).title;
     const expectedEchoTitle = rotationMainEchoText(defs.mainEchoDef, "Main Echo Buff").title;
-    expect(expectedTitle).not.toBe(inherent.name);
+    const expectedTeamTitle = rotationTeamBuffText(sanhuaTeamBuff).title;
+    const expectedChainTitle = rotationResonanceChainText("Carlotta", chain).title;
+
+    expect(expectedSelfTitle).not.toBe(inherent.name);
+    expect(expectedWeaponTitle).not.toBe(wp.name);
+    expect(expectedSetTitle).not.toBe(sp.name);
     expect(expectedEchoTitle).not.toBe(defs.mainEchoDef.name);
+    expect(expectedTeamTitle).not.toBe(sanhuaTeamBuff.name);
+    expect(expectedChainTitle).not.toBe(chain.name);
 
     const advancedConfig = {
       buffs: { [inherent.key]: { isEnabled: true } },
+      weaponPassives: { [wp.key]: { isEnabled: true } },
+      echoSetPassives: { [sp.key]: { isEnabled: true } },
       mainEchoBuff: { isEnabled: true },
+      teamBuffs: { [sanhuaTeamBuff.key]: { isEnabled: true } },
+      resonanceChains: { [chain.key]: { isEnabled: true } },
     };
+
+    const expectedChipTitles = [
+      expectedSelfTitle,
+      expectedWeaponTitle,
+      expectedSetTitle,
+      expectedEchoTitle,
+      expectedTeamTitle,
+      expectedChainTitle,
+    ];
 
     const charRender = render(CalculatorRotationActionEditor, {
       props: {
@@ -247,8 +277,9 @@ describe("rotation action Buffs panel localization (#826)", () => {
         directives: { tooltip: () => {} },
       },
     });
-    expect(charRender.container.textContent).toContain(expectedTitle);
-    expect(charRender.container.textContent).toContain(expectedEchoTitle);
+    for (const title of expectedChipTitles) {
+      expect(charRender.container.textContent).toContain(title);
+    }
 
     const teamRender = render(TeamRotationActionEditor, {
       props: {
@@ -266,8 +297,9 @@ describe("rotation action Buffs panel localization (#826)", () => {
         directives: { tooltip: () => {} },
       },
     });
-    expect(teamRender.container.textContent).toContain(expectedTitle);
-    expect(teamRender.container.textContent).toContain(expectedEchoTitle);
+    for (const title of expectedChipTitles) {
+      expect(teamRender.container.textContent).toContain(title);
+    }
   });
 
   it("falls back to English for defs without translations or source metadata", async () => {
