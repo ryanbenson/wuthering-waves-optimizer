@@ -91,7 +91,7 @@
       {{ t("results.panelPinnedNote") }}
     </div>
 
-    <div v-if="pinnedRows.length" class="pin-strip shrink-0" data-test-live-result-detail-pin-strip>
+    <div v-if="pinnedRows.length" class="pin-strip shrink-0" :class="{ invisible: !areResultsReady }" data-test-live-result-detail-pin-strip>
       <button
         v-for="row in pinnedRows"
         :key="row.key"
@@ -135,51 +135,53 @@
     </div>
 
     <div class="flex-1 overflow-y-auto p-2">
-      <CalculatorLiveResultOverview
-        v-show="activeTab === 'overview'"
-        :key="character + weaponAtk"
-        :total-hp="totalHp"
-        :total-atk="totalAtk"
-        :total-def="totalDef"
-        :total-crit-rate="totalCritRate"
-        :total-crit-dmg="totalCritDmg"
-        :energy-regen="energyRegen"
-        :basic-attack-dmg-bonus="basicAttackDmgBonus"
-        :heavy-attack-dmg-bonus="heavyAttackDmgBonus"
-        :resonance-skill-dmg-bonus="resonanceSkillDmgBonus"
-        :resonance-liberation-dmg-bonus="resonanceLiberationDmgBonus"
-        :glacio="glacio"
-        :fusion="fusion"
-        :electro="electro"
-        :aero="aero"
-        :spectro="spectro"
-        :havoc="havoc"
-        :healing-bonus="healingBonus"
-        :tune-break-boost="tuneBreakBoost"
-        :element-filter="elementFilter"
-        :pinned-keys="pinnedKeys"
-        :build-stats="buildStats"
-        @toggle-pin="togglePin"
-        @stat-selected="emit('stat-selected', $event)"></CalculatorLiveResultOverview>
+      <ResultsLoadingCover>
+        <CalculatorLiveResultOverview
+          v-show="activeTab === 'overview'"
+          :key="character + weaponAtk"
+          :total-hp="totalHp"
+          :total-atk="totalAtk"
+          :total-def="totalDef"
+          :total-crit-rate="totalCritRate"
+          :total-crit-dmg="totalCritDmg"
+          :energy-regen="energyRegen"
+          :basic-attack-dmg-bonus="basicAttackDmgBonus"
+          :heavy-attack-dmg-bonus="heavyAttackDmgBonus"
+          :resonance-skill-dmg-bonus="resonanceSkillDmgBonus"
+          :resonance-liberation-dmg-bonus="resonanceLiberationDmgBonus"
+          :glacio="glacio"
+          :fusion="fusion"
+          :electro="electro"
+          :aero="aero"
+          :spectro="spectro"
+          :havoc="havoc"
+          :healing-bonus="healingBonus"
+          :tune-break-boost="tuneBreakBoost"
+          :element-filter="elementFilter"
+          :pinned-keys="pinnedKeys"
+          :build-stats="buildStats"
+          @toggle-pin="togglePin"
+          @stat-selected="emit('stat-selected', $event)"></CalculatorLiveResultOverview>
 
-      <CalculatorLiveResultAttacks
-        v-show="activeTab === 'attacks'"
-        :key="characterBuildKey"
-        :character="character"
-        :all-damages="allDamages"
-        :target="target"
-        @selected-attack="(...args) => emit('selected-attack', ...args)"></CalculatorLiveResultAttacks>
+        <CalculatorLiveResultAttacks
+          v-show="activeTab === 'attacks'"
+          :key="characterBuildKey"
+          :character="character"
+          :all-damages="allDamages"
+          :target="target"
+          @selected-attack="(...args) => emit('selected-attack', ...args)"></CalculatorLiveResultAttacks>
 
-      <CalculatorLiveResultRotations
-        v-show="activeTab === 'rotations'"
-        :key="characterBuildKey"
-        :character="character"
-        :all-damages="allDamages"
-        :rotations-list="rotationsList"
-        :char-buffs-data="charBuffsData"
-        :char-resonance-chains-data="charResonanceChainsData"
-        :target="target"
-        @selected-attack="(...args) => emit('selected-attack', ...args)"></CalculatorLiveResultRotations>
+        <CalculatorLiveResultRotations
+          v-show="activeTab === 'rotations'"
+          :key="characterBuildKey"
+          :character="character"
+          :all-damages="allDamages"
+          :rotations-list="rotationsList"
+          :char-buffs-data="charBuffsData"
+          :char-resonance-chains-data="charResonanceChainsData"
+          :target="target"
+          @selected-attack="(...args) => emit('selected-attack', ...args)"></CalculatorLiveResultRotations>
+      </ResultsLoadingCover>
     </div>
   </div>
 </template>
@@ -191,6 +193,8 @@ import { computed, onBeforeUnmount, ref } from "vue";
 import { storeToRefs } from "pinia";
 import CalculatorLiveResultOverview from "./CalculatorLiveResultOverview.vue";
 import CalculatorLiveResultAttacks from "./CalculatorLiveResultAttacks.vue";
+import ResultsLoadingCover from "./ResultsLoadingCover.vue";
+import { useResultsReady } from "../composables/useBuildReady";
 import CalculatorLiveResultRotations from "./CalculatorLiveResultRotations.vue";
 import { useSettingsStore } from "../stores/settings";
 import { usePinnedStats } from "../composables/usePinnedStats";
@@ -199,6 +203,7 @@ import { useLiveResultPanelMemory } from "../composables/useLiveResultPanelMemor
 import type { LiveStatValues } from "../calculator/buildOnlyStats";
 
 const { t } = useUiText();
+const areResultsReady = useResultsReady();
 
 defineOptions({ name: "CalculatorLiveResultDetail" });
 

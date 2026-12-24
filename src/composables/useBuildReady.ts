@@ -15,3 +15,16 @@ export function useBuildReady(): ComputedRef<boolean> {
   const isReady = inject(BUILD_READY, null);
   return computed(() => isReady?.value ?? true);
 }
+
+const RESULTS_READY: InjectionKey<Readonly<Ref<boolean>>> = Symbol("resultsReady");
+
+/** Calculator.vue shares whether the stats and damage on screen are final. */
+export function provideResultsReady(areReady: Readonly<Ref<boolean>>) {
+  provide(RESULTS_READY, areReady);
+}
+
+/** False until the loaded build has been fully calculated, rotations included (#836). */
+export function useResultsReady(): ComputedRef<boolean> {
+  const areReady = inject(RESULTS_READY, null);
+  return computed(() => areReady?.value ?? true);
+}

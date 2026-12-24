@@ -1,4 +1,5 @@
 {
+  "loading": "Ergebnisse werden geladen",
   "damageNote": "Alle Werte sind Gesamtschaden. Trifft ein Angriff mehrmals, wird der Gesamtschaden gezeigt. Fahre mit der Maus über den Schaden, um ihn pro Treffer zu sehen.",
   "group": {
     "basicAttacks": "Normale Angriffe",

@@ -83,8 +83,9 @@ export const updateEntries: UpdateEntry[] = [
       "Turn an echo's Phantom skin on or off when editing it. Scanning an echo you own, or importing it from Wavescan, updates its skin too",
       "Rotation timing now works with Phantom main echoes",
       "The optimizer now waits for your build to finish loading, so starting it right after switching characters or importing data no longer gives wrong results",
+      "Stats and damage now wait for your build to finish loading, instead of briefly showing wrong numbers",
     ],
-    itemDetails: { 0: { tag: "improvement" }, 1: { tag: "feature" }, 2: { tag: "fix" }, 3: { tag: "fix" } },
+    itemDetails: { 0: { tag: "improvement" }, 1: { tag: "feature" }, 2: { tag: "fix" }, 3: { tag: "fix" }, 4: { tag: "fix" } },
   },
   {
     date: "2026-12-23",

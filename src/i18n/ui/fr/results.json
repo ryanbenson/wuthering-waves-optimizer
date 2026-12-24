@@ -1,4 +1,5 @@
 {
+  "loading": "Chargement des résultats",
   "damageNote": "Toutes les valeurs sont des dégâts totaux. Si une attaque touche plusieurs fois, les dégâts totaux sont affichés. Survole les dégâts pour voir le détail par coup.",
   "group": {
     "basicAttacks": "Attaques normales",
