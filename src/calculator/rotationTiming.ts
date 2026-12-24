@@ -1,3 +1,4 @@
+import { pickBySkin } from "../echoes/phantomSkins";
 import { FRAMES_PER_SECOND, type AttackFrames, type FrameDataFile } from "./frameData";
 
 /**
@@ -246,7 +247,7 @@ export function buildTimingActions(
         return { ...base, frames: null, noFieldTime: true };
       }
       if (action.type === "echoAttacks") {
-        return { ...base, frames: echoFrames[action.mainEcho ?? defaultEcho]?.[action.key] ?? null };
+        return { ...base, frames: pickBySkin(echoFrames, action.mainEcho ?? defaultEcho)?.[action.key] ?? null };
       }
       return { ...base, frames: characterData(characterId)?.frames?.attacks[action.key] ?? null };
     });

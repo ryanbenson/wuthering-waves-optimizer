@@ -13,6 +13,7 @@
  * optimizer, it follows the calculator. Classic's optimizer doesn't pass
  * `calculatorFallback`, so it only ever sees source 1.
  */
+import { buffKeyForSkin, isSameEcho } from "../echoes/phantomSkins";
 import type { MainEchoBuffState, MainEchoState, OptimizerMainEchoBuffEntry } from "../echoes/mainEchoBuffs";
 
 export type OptimizerBuffEntry = { isEnabled?: boolean; stacks?: number };
@@ -110,14 +111,15 @@ export function getMainEchoBuffEntry(
 }
 
 /** The calculator's setting for a main echo buff, only if that echo is the
- *  calculator's equipped main echo (it saves settings for that one only). */
+ *  calculator's equipped main echo, in either skin (it saves settings for
+ *  that one only). */
 export function getCalculatorMainEchoBuffEntry(
   mainEcho: MainEchoState | null | undefined,
   echoKey: string,
   buffKey: string,
 ): OptimizerBuffEntry | undefined {
-  if (!mainEcho || mainEcho.echo !== echoKey) return undefined;
-  return getMainEchoBuffEntry(mainEcho, buffKey);
+  if (!mainEcho?.echo || !isSameEcho(mainEcho.echo, echoKey)) return undefined;
+  return getMainEchoBuffEntry(mainEcho, buffKeyForSkin(buffKey, echoKey, mainEcho.echo));
 }
 
 /** One buff the optimizer setup lists, with its resolved setting. */
