@@ -238,7 +238,7 @@
           <p v-if="topUpLines.length > 0" class="text-xs opacity-80">
             <template v-for="(part, i) in topUpParts" :key="i">
               <strong v-if="part.slot === 'lunite'">{{ plainNumber(luniteFromTopUps) }}</strong>
-              <strong v-else-if="part.slot === 'usd'">${{ topUpUsdTotal.toFixed(2) }}</strong>
+              <strong v-else-if="part.slot === 'usd'">${{ formatPlain(topUpUsdTotal.toFixed(2)) }}</strong>
               <template v-else>{{ part.text }}</template>
             </template>
           </p>
@@ -395,7 +395,7 @@
 </template>
 
 <script setup lang="ts">
-import { formatNumber } from "../i18n/formatNumber";
+import { formatNumber, formatPlain } from "../i18n/formatNumber";
 import { i18n } from "../i18n/ui";
 import { messageParts } from "../i18n/ui/messageParts";
 import { useUiText } from "../i18n/ui";
@@ -708,7 +708,7 @@ const tierSelectOptions = computed((): AppRichSelectOption[] =>
   LUNITE_TOPUP_TIERS.map((tier, ti) => ({
     value: ti,
     label: t("convene.tierOption", {
-      price: `$${tier.priceUsd.toFixed(2)}`,
+      price: `$${formatPlain(tier.priceUsd.toFixed(2))}`,
       normal: plainNumber(tier.totalNormal),
       bonus: plainNumber(tier.totalFirstBonus),
     }),

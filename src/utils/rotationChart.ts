@@ -1,7 +1,7 @@
 // Layout helpers shared by the rotation editors' SVG charts (ADR 0049).
 import { FRAMES_PER_SECOND } from "../calculator/frameData";
 import { framesToSeconds } from "../calculator/rotationTiming";
-import { formatInt, formatNumber } from "../i18n/formatNumber";
+import { formatInt, formatNumber, formatPlain } from "../i18n/formatNumber";
 import { uiText } from "../i18n/ui";
 
 /** A round axis maximum at or above `value`. */
@@ -17,14 +17,15 @@ export function niceMax(value: number): number {
 /** 950, 8.5k, 1.2M: short enough for axis labels and small marks. */
 export function compactNumber(value: number): string {
   const abs = Math.abs(value);
-  if (abs >= 1_000_000) return `${trimZero((value / 1_000_000).toFixed(1))}M`;
+  if (abs >= 1_000_000) return `${shortDecimal(value / 1_000_000)}M`;
   if (abs >= 10_000) return `${Math.round(value / 1000)}k`;
-  if (abs >= 1000) return `${trimZero((value / 1000).toFixed(1))}k`;
+  if (abs >= 1000) return `${shortDecimal(value / 1000)}k`;
   return String(Math.round(value));
 }
 
-function trimZero(text: string): string {
-  return text.endsWith(".0") ? text.slice(0, -2) : text;
+/** One decimal, or none when it's zero, with the language's decimal mark. */
+function shortDecimal(value: number): string {
+  return formatPlain(Number(value.toFixed(1)));
 }
 
 export function fullNumber(value: number): string {

@@ -31,7 +31,7 @@
               :data-test-cv-roll="`${substat.stat}:${rollIndex + 1}`"
               @click="setTier(index, rollIndex + 1)"></button>
           </div>
-          <span class="font-mono tabular-nums text-right text-base-content">{{ getSampleEchoRolls(index)[tiers[index] - 1] }}%</span>
+          <span class="font-mono tabular-nums text-right text-base-content">{{ formatPlain(getSampleEchoRolls(index)[tiers[index] - 1]) }}%</span>
         </div>
       </div>
 
@@ -52,7 +52,7 @@
             <span class="badge badge-lg font-bold" :class="getRatingBadgeClasses(score.color)" data-test-cv-grade>
               {{ score.grade }}
             </span>
-            <span class="font-mono tabular-nums text-4xl leading-none text-base-content" data-test-cv-percent>{{ score.percent }}%</span>
+            <span class="font-mono tabular-nums text-4xl leading-none text-base-content" data-test-cv-percent>{{ formatPlain(score.percent) }}%</span>
           </span>
           <span class="text-sm leading-snug">
             {{ t("info.cv.echoRatingBody") }}
@@ -61,11 +61,11 @@
         </div>
         <div class="flex flex-col gap-1">
           <span class="font-semibold">{{ t("info.cv.critValue") }}</span>
-          <span class="font-mono tabular-nums text-4xl leading-none text-base-content" data-test-cv-value>{{ formattedCv }}%</span>
+          <span class="font-mono tabular-nums text-4xl leading-none text-base-content" data-test-cv-value>{{ formatPlain(formattedCv) }}%</span>
           <span class="text-sm leading-snug">
             {{ t("info.cv.critValueBody") }}
 
-            <span class="font-mono">{{ score.critRate }} × 2 + {{ score.critDamage }}</span>
+            <span class="font-mono">{{ formatPlain(score.critRate) }} × 2 + {{ formatPlain(score.critDamage) }}</span>
           </span>
         </div>
       </div>
@@ -162,7 +162,7 @@
 
 <script setup lang="ts">
 import { characterDisplayName, echoDisplayName } from "../../i18n/displayNames";
-import { formatNumber } from "../../i18n/formatNumber";
+import { formatNumber, formatPlain } from "../../i18n/formatNumber";
 import { messageParts } from "../../i18n/ui/messageParts";
 import { echoStatText } from "../../i18n/ui/labels";
 import { useUiText } from "../../i18n/ui";

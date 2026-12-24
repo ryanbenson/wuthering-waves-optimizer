@@ -14,11 +14,11 @@
       </div>
       <div class="flex items-center gap-5 mt-2.5">
         <span v-if="weapon.attack != null" class="build-card-weapon__stat">
-          <img :src="atkIcon" :alt="statDisplayName('ATK')" class="size-5" />{{ displayInt(weapon.attack) }}
+          <img :src="atkIcon" :alt="statDisplayName('ATK')" class="size-5" />{{ formatInt(weapon.attack) }}
         </span>
         <span v-if="weapon.modifierLabel && weapon.modifierValue != null" class="build-card-weapon__stat">
           <img v-if="weapon.modifierImage" :src="weapon.modifierImage" :alt="weapon.modifierLabel" class="size-5" />{{
-            displayPercentage(weapon.modifierValue * 100)
+            formatPercent(weapon.modifierValue * 100)
           }}
         </span>
       </div>
@@ -30,7 +30,7 @@
 import { statDisplayName } from "../../i18n/ui/labels";
 import { useUiText } from "../../i18n/ui";
 import { computed } from "vue";
-import { displayInt, displayPercentage } from "../../utils/numbers";
+import { formatInt, formatPercent } from "../../i18n/formatNumber";
 import { ICON_BASE } from "../../buildCard/theme";
 import type { BuildCardWeaponView } from "../../buildCard/view";
 import BuildCardStars from "./BuildCardStars.vue";
