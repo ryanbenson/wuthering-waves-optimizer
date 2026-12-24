@@ -44,7 +44,7 @@
       </div>
       <button
         class="btn btn-primary shrink-0"
-        :disabled="!isValid"
+        :disabled="!isValid || !isBuildReady"
         data-test-optimizer-workspace-optimize-btn
         @click="emit('run')">
         <span class="sm:hidden">{{ t("optimizer.runBar.run") }}</span><span class="hidden sm:inline">{{ t("optimizer.runBar.runOptimizer") }}</span>
@@ -66,9 +66,11 @@
 
 <script setup lang="ts">
 import { useUiText } from "../../i18n/ui";
+import { useBuildReady } from "../../composables/useBuildReady";
 import { computed, ref } from "vue";
 
 const { t } = useUiText();
+const isBuildReady = useBuildReady();
 
 defineOptions({ name: "OptimizerWorkspaceRunBar" });
 

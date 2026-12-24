@@ -284,7 +284,7 @@
       <button
         class="btn btn-primary btn-block"
         @click="handleOptimize"
-        :disabled="!isValid"
+        :disabled="!isValid || !isBuildReady"
         data-test-optimizer-optimize-btn>
         {{ t("optimizer.classic.optimize") }}
       </button>
@@ -363,6 +363,7 @@
 import { echoClassText } from "../i18n/ui/labels";
 import { messageParts } from "../i18n/ui/messageParts";
 import { useUiText } from "../i18n/ui";
+import { useBuildReady } from "../composables/useBuildReady";
 import { echoDisplayName } from "../i18n/displayNames";
 import type { CurrentStatParts } from "../utils/statDeltas";
 import { computed, onMounted, reactive, ref } from "vue";
@@ -403,6 +404,7 @@ import {
 } from "../calculator/rotationAdvancedBuffs";
 
 const { t } = useUiText();
+const isBuildReady = useBuildReady();
 
 const props = defineProps<{
   character: string;
