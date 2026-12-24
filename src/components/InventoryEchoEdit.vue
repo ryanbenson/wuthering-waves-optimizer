@@ -49,6 +49,10 @@
           searchable
           :placeholder="t('echoes.selectEcho')"
           :aria-label="t('echoes.mainEcho')" />
+        <EchoPhantomToggle
+          :target="{ context: 'inventory', echoId }"
+          :echo-key="echo"
+          :disabled="isEchoLocked" />
 
         <AppRichSelect
           v-model="stat"
@@ -586,10 +590,11 @@ import {
   echoSetLabelMap,
 } from "../echoes/stats";
 import {
-  mainEchoesData,
   getEchoData,
   getCostByClass,
 } from "../echoes/index.ts";
+import { isSameEcho, pickableEchoes } from "../echoes/phantomSkins";
+import EchoPhantomToggle from "./EchoPhantomToggle.vue";
 import { subStatsTable } from "../echoes/stats.ts";
 import Range from "./input/Range.vue";
 import EchoFavoriteButton from "./EchoFavoriteButton.vue";
@@ -605,7 +610,7 @@ defineProps<{ isCreating?: boolean }>();
 
 const { t } = useUiText();
 
-type MainEchoRow = (typeof mainEchoesData)[keyof typeof mainEchoesData];
+type MainEchoRow = ReturnType<typeof getEchoData>;
 
 const inventoryStore = useInventoryStore();
 const { getEchoPresetsByEchoId } = inventoryStore;
@@ -1015,7 +1020,8 @@ function resetFilters() {
 
 function chooseMainEcho(echoKey: string) {
   if (isEchoLocked.value) return;
-  echo.value = echoKey;
+  // Picking the echo it already is keeps its Phantom skin; the skin has its own toggle.
+  if (!isSameEcho(echo.value, echoKey)) echo.value = echoKey;
   if (!echoSet.value) {
     echoSet.value = echoSetFilter.value;
   }
@@ -1043,8 +1049,6 @@ const rangeClasses = computed(() => {
   return classes;
 });
 
-const mainEchoesDataComputed = computed(() => ({ ...mainEchoesData }));
-
 const mainEchoOptions = computed(() => {
   const buckets: Record<MainEchoRow["class"], MainEchoRow[]> = {
     Calamity: [],
@@ -1052,7 +1056,7 @@ const mainEchoOptions = computed(() => {
     Elite: [],
     Common: [],
   };
-  const mainEchoValues = Object.values(mainEchoesDataComputed.value);
+  const mainEchoValues = pickableEchoes(echo.value);
   mainEchoValues.forEach((e) => {
     if (e?.class && buckets[e.class]) {
       buckets[e.class].push(e);
@@ -1179,9 +1183,7 @@ const allEchoesListFiltered = computed(() => {
     Elite: 2,
     Common: 3,
   };
-  let allEchoes = Object.values(
-    mainEchoesDataComputed.value,
-  ) as MainEchoRow[];
+  let allEchoes = pickableEchoes() as MainEchoRow[];
   if (echoSetFilter.value) {
     allEchoes = allEchoes.filter((e) =>
       e.sets.includes(echoSetFilter.value!),

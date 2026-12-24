@@ -215,6 +215,7 @@ import SettingsWavescanLoadout from "./SettingsWavescanLoadout.vue";
 import { useInventoryStore } from "../stores/inventory";
 import { useConfirm } from "../composables/useConfirm";
 import { useEchoInventory } from "../composables/useEchoInventory";
+import { useEchoSkin } from "../composables/useEchoSkin";
 import { useToast } from "../composables/useToast";
 import { pluralEchoes, useWavescanLoadouts } from "../composables/useWavescanLoadouts";
 import { parseWavescanFile, type WavescanMeta } from "../wavescan/format";
@@ -229,6 +230,7 @@ const { t } = useUiText();
 const inventoryStore = useInventoryStore();
 const { confirm } = useConfirm();
 const { removeEchoesFully } = useEchoInventory();
+const { setInventoryEchoSkin } = useEchoSkin();
 const { showToast } = useToast();
 
 const parseError = ref<string | null>(null);
@@ -358,10 +360,17 @@ async function handleImportEchoes() {
     for (const echo of plan.toAdd) {
       await inventoryStore.saveEcho(echo);
     }
+    // Before equipping, so a main echo's buff settings follow its skin.
+    for (const { echoId, echo } of plan.skinUpdates) {
+      setInventoryEchoSkin(echoId, echo);
+    }
     applyLoadoutWrites(writes);
     const parts = [t("wavescan.done.imported", { echoes: pluralEchoes(plan.toAdd.length) })];
     if (plan.alreadyOwnedCount) {
       parts.push(t("wavescan.done.owned", { n: formatInt(plan.alreadyOwnedCount) }));
+    }
+    if (plan.skinUpdates.length) {
+      parts.push(t("wavescan.done.skins", { n: formatInt(plan.skinUpdates.length) }));
     }
     if (plan.toRemoveIds.length) {
       parts.push(t("wavescan.done.removed", { n: formatInt(plan.toRemoveIds.length) }));

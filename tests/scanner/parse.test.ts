@@ -323,6 +323,11 @@ describe("inferCostFromSecondaryStat", () => {
 });
 
 describe("resolveEchoByNameAndCost", () => {
+  it("reads a Phantom's name as the Phantom, not its regular version (#837)", () => {
+    expect(resolveEchoByNameAndCost("Phantom: Crownless", "ATK 150").echo).toBe("PhantomCrownless");
+    expect(resolveEchoByNameAndCost("Crownless", "ATK 150").echo).toBe("Crownless");
+  });
+
   it("resolves a single-set echo from name + cost alone, reporting exactly one candidate set (no image matching needed)", () => {
     // Impermanence Heron: cost 4 (Overlord, secondary ATK 150), sets: [MoonlitClouds].
     const result = resolveEchoByNameAndCost("Impermanence Heron", "ATK 150");

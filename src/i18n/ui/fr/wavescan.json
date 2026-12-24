@@ -67,6 +67,7 @@
   "done": {
     "imported": "{echoes} importés",
     "owned": "{n} déjà dans ton inventaire",
+    "skins": "{n} apparences Variante mises à jour",
     "removed": "{n} retirés",
     "equipped": "{characters} équipés",
     "toast": "{parts}."

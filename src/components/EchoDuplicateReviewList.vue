@@ -38,7 +38,10 @@
             class="badge badge-sm badge-warning">
             {{ t("echoes.duplicates.possible") }}
           </span>
-          <span v-else class="badge badge-sm badge-success">
+          <span v-if="item.skinUpdate && !item.selected" class="badge badge-sm badge-info" data-test-duplicate-skin>
+            {{ t("echoes.duplicates.skinUpdate") }}
+          </span>
+          <span v-if="!item.isDuplicate" class="badge badge-sm badge-success">
             {{ t("echoes.duplicates.new") }}
           </span>
         </div>
@@ -75,9 +78,9 @@
       <button
         type="button"
         class="btn btn-primary"
-        :disabled="!hasSelectedEchoes"
+        :disabled="!canConfirmReview"
         @click="emit('confirm')">
-        {{ t("echoes.duplicates.saveSelected", { n: selectedCount }) }}
+        {{ selectedCount || !canConfirmReview ? t("echoes.duplicates.saveSelected", { n: selectedCount }) : t("echoes.duplicates.updateSkins") }}
       </button>
     </template>
     <template v-else>
@@ -90,7 +93,7 @@
       <button
         type="button"
         class="btn btn-primary"
-        :disabled="!hasSelectedEchoes"
+        :disabled="!canConfirmReview"
         @click="emit('confirm')">
         {{ t("echoes.duplicates.saveApply", { n: selectedCount }) }}
       </button>
@@ -118,7 +121,7 @@ const { t } = useUiText();
 const props = defineProps<{
   items: DuplicateReviewItem[];
   inventoryOnly: boolean;
-  hasSelectedEchoes: boolean;
+  canConfirmReview: boolean;
 }>();
 
 const selectedCount = computed(() => props.items.filter((item) => item.selected).length);

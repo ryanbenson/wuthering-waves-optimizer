@@ -67,6 +67,7 @@
   "done": {
     "imported": "{echoes} importiert",
     "owned": "{n} schon in deinem Inventar",
+    "skins": "{n} Phantom-Varianten angepasst",
     "removed": "{n} entfernt",
     "equipped": "{characters} ausgerüstet",
     "toast": "{parts}."

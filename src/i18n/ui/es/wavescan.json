@@ -67,6 +67,7 @@
   "done": {
     "imported": "Se importaron {echoes}",
     "owned": "{n} ya en tu inventario",
+    "skins": "{n} apariencias Fantasma actualizadas",
     "removed": "{n} quitados",
     "equipped": "se equiparon {characters}",
     "toast": "{parts}."

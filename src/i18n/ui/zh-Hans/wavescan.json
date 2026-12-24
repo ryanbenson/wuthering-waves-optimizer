@@ -67,6 +67,7 @@
   "done": {
     "imported": "已导入{echoes}",
     "owned": "{n} 个已在背包中",
+    "skins": "已更新 {n} 个异相外观",
     "removed": "已移除 {n} 个",
     "equipped": "已装备{characters}",
     "toast": "{parts}。"

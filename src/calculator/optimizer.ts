@@ -9,6 +9,7 @@ import {
   setBonusEffectsOne,
   setBonusEffectsTwo,
 } from "../echoes/sets";
+import { baseEchoKey, isSameEcho, pickBySkin } from "../echoes/phantomSkins";
 import { resolveSetBonusStats } from "../echoes/echoSetPassives";
 import {
   computeSelfBuffs,
@@ -260,7 +261,7 @@ export function* generateLoadouts(
   if (mainEchoKeys.length > 0 && combo.length === 0) {
     // Find all echoes that match the main echo keys
     // @ts-ignore
-    const mainEchoCopies = echoes.filter((e) => mainEchoKeys.includes(e.echo));
+    const mainEchoCopies = echoes.filter((e) => mainEchoKeys.some((key) => isSameEcho(key, e.echo)));
 
     // For each copy of the main echo, start a new combination
     for (let mainEchoIndex = 0; mainEchoIndex < mainEchoCopies.length; mainEchoIndex++) {
@@ -277,7 +278,7 @@ export function* generateLoadouts(
         const groupUsedEchoIds = new Set([mainEcho.echoId]);
         // add the main echo to the list of echoes already used so we dont try to use
         // another copy of the same echo
-        const groupUsedEchoes = new Set([mainEcho.echo]);
+        const groupUsedEchoes = new Set([baseEchoKey(mainEcho.echo)]);
         const groupRemainingCosts = costsRemaining
           ? { ...costsRemaining }
           : null;
@@ -326,7 +327,9 @@ export function* generateLoadouts(
     // Skip if already used
     if (usedEchoIds.has(next.echoId)) continue;
     // Skip if the echo has
-    if (usedEchoes.has(next.echo)) continue;
+    // A Phantom is the same echo as its regular version (ADR 0071)
+    const nextEcho = baseEchoKey(next.echo);
+    if (usedEchoes.has(nextEcho)) continue;
 
     const nextEchoCost = echoCost(next);
     if (!canUseEchoForFormat(costsRemaining, nextEchoCost)) continue;
@@ -336,7 +339,7 @@ export function* generateLoadouts(
       // Add to used set instead of filtering
       usedEchoIds.add(next.echoId);
       // Add the echo key instead of filtering
-      usedEchoes.add(next.echo);
+      usedEchoes.add(nextEcho);
       consumeFormatCost(costsRemaining, nextEchoCost);
       // @ts-ignore
       combo.push(next); // Mutate instead of creating new array
@@ -353,7 +356,7 @@ export function* generateLoadouts(
       );
       combo.pop(); // Backtrack
       usedEchoIds.delete(next.echoId); // Backtrack
-      usedEchoes.delete(next.echo);
+      usedEchoes.delete(nextEcho);
       restoreFormatCost(costsRemaining, nextEchoCost);
     }
   }
@@ -521,7 +524,8 @@ export function computeLoadoutFinalStats(
   const setBonusOne = echoSetBonuses?.setBonusOne ?? null;
   const setBonusTwo = echoSetBonuses?.setBonusTwo ?? null;
   const mainEchoKey = loadout[0]?.echo;
-  const mainEchoBuff = mainEchoStats?.[mainEchoKey] ?? {};
+  // Keyed by the version chosen in the setup; the loadout may wear the other skin.
+  const mainEchoBuff = pickBySkin(mainEchoStats, mainEchoKey) ?? {};
 
   const setBonusOnePieceBuffs = echoSetPassiveBuffs?.[setBonusOnePiece as string] ?? {};
   const setBonusOneBuffs = echoSetPassiveBuffs?.[setBonusOne as string] ?? {};

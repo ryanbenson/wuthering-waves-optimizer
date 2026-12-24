@@ -43,7 +43,7 @@
         v-if="isReviewingDuplicates"
         :items="duplicateReviewItems"
         inventory-only
-        :has-selected-echoes="hasSelectedEchoes"
+        :can-confirm-review="canConfirmReview"
         @cancel="handleCancelDuplicateReview"
         @confirm="handleConfirmDuplicateReview"></EchoDuplicateReviewList>
     </template>
@@ -141,7 +141,7 @@ async function confirmLeaveScan(): Promise<boolean> {
 const {
   isReviewingDuplicates,
   duplicateReviewItems,
-  hasSelectedEchoes,
+  canConfirmReview,
   resetDuplicateReview,
   handleEchoesParsed,
   handleConfirmDuplicateReview,
@@ -149,16 +149,24 @@ const {
   inventoryOnly: () => true,
   character: () => "",
   onFinalized: handleFinalized,
+  updatesSkins: true,
 });
 
 const { showToast } = useToast();
 
-function handleFinalized(savedCount: number) {
+function finishedText(savedCount: number, skinCount: number) {
+  const parts: string[] = [];
+  if (savedCount) parts.push(t("scanners.modal.saved", { n: formatInt(savedCount) }, savedCount));
+  if (skinCount) parts.push(t("scanners.modal.skins", { n: formatInt(skinCount) }, skinCount));
+  return parts.length ? parts.join(" ") : t("scanners.modal.noneSaved");
+}
+
+function handleFinalized(savedCount: number, skinCount: number) {
   captureRef.value?.discardScan();
   triggerCloseModal();
   showToast(
-    savedCount ? t("scanners.modal.saved", { n: formatInt(savedCount) }, savedCount) : t("scanners.modal.noneSaved"),
-    savedCount ? "success" : "info",
+    finishedText(savedCount, skinCount),
+    savedCount || skinCount ? "success" : "info",
   );
 }
 

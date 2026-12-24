@@ -5,6 +5,7 @@
  */
 import { getCostByClass, mainEchoesData } from "../echoes";
 import { echoSetLabelMap, statsTable, subStatRanges, subStats } from "../echoes/stats";
+import { matchOwnedEchoes, type SkinUpdate } from "../echoes/phantomSkins";
 import { getEchoIdentityKey } from "../utils/echoIdentity";
 import { randomString } from "../utils/strings";
 import type { WavescanEcho } from "./format";
@@ -201,6 +202,8 @@ export type WavescanEchoImportPlan = {
    * added, or the kept echo it matched. Loadouts equip these ids.
    */
   resolvedIds: Record<string, string>;
+  /** Owned echoes scanned with a different Phantom skin, to match the game (ADR 0071). */
+  skinUpdates: SkinUpdate[];
 };
 
 /**
@@ -221,23 +224,19 @@ export function planWavescanEchoImport(
       ? inventory.filter((echo) => !echo.locked).map((echo) => echo.echoId)
       : [];
 
-  // Ids rather than a count, so a matched scan echo knows which owned
+  // Pairs rather than a count, so a matched scan echo knows which owned
   // echo it is (a loadout equips that one instead of adding a copy).
-  const ownedIds = new Map<string, string[]>();
-  for (const echo of kept) {
-    const key = getEchoIdentityKey(echo);
-    const ids = ownedIds.get(key);
-    if (ids) ids.push(echo.echoId);
-    else ownedIds.set(key, [echo.echoId]);
-  }
+  const matches = matchOwnedEchoes(scanned, kept, getEchoIdentityKey);
 
   const toAdd: WavescanInventoryEcho[] = [];
   const resolvedIds: Record<string, string> = {};
+  const skinUpdates: SkinUpdate[] = [];
   let alreadyOwnedCount = 0;
   for (const echo of scanned) {
-    const ownedId = ownedIds.get(getEchoIdentityKey(echo))?.shift();
-    if (ownedId !== undefined) {
-      resolvedIds[echo.echoId] = ownedId;
+    const match = matches.get(echo);
+    if (match) {
+      resolvedIds[echo.echoId] = match.echoId;
+      if (match.skinUpdate) skinUpdates.push(match.skinUpdate);
       alreadyOwnedCount++;
     } else {
       resolvedIds[echo.echoId] = echo.echoId;
@@ -251,5 +250,6 @@ export function planWavescanEchoImport(
     alreadyOwnedCount,
     keptLockedCount: mode === "replace" ? kept.length : 0,
     resolvedIds,
+    skinUpdates,
   };
 }

@@ -7,9 +7,11 @@ import {
   type OptimizerMainEchoBuffEntry,
 } from "../echoes/mainEchoBuffs";
 import { mainEchoesData } from "../echoes/index";
+import { buffKeyForSkin, isSameEcho } from "../echoes/phantomSkins";
 
 type OptimizerBuffSource = {
   optimizer?: {
+    mainEchoes?: string[];
     mainEchoBuffs?: Record<string, OptimizerMainEchoBuffEntry>;
     echoSetPassives?: Record<string, MainEchoBuffState>;
   };
@@ -45,18 +47,22 @@ export function buildCharacterBuffUpdatesFromOptimizer(
       : undefined);
 
   if (mainEchoKey) {
-    const mainEchoBuffEntry = optimizer.mainEchoBuffs?.[mainEchoKey];
+    // The setting the search used: saved under the version chosen in the
+    // setup, which may not be the skin this loadout wears.
+    const chosenKey =
+      optimizer.mainEchoes?.find((key) => isSameEcho(key, mainEchoKey)) ?? mainEchoKey;
+    const mainEchoBuffEntry = optimizer.mainEchoBuffs?.[chosenKey];
     const echoData = mainEchoesData[mainEchoKey];
     const buffs = getMainEchoBuffs(echoData);
     const buffUpdates: Record<string, MainEchoBuffState> = {};
 
     for (const buff of buffs) {
-      if (!isMainEchoBuffEnabled(mainEchoBuffEntry, buff.key)) {
+      if (!isMainEchoBuffEnabled(mainEchoBuffEntry, buffKeyForSkin(buff.key, mainEchoKey, chosenKey))) {
         continue;
       }
       const entry: MainEchoBuffState = { isEnabled: true };
       if (buff.hasStacks) {
-        const stacks = getMainEchoBuffStacks(mainEchoBuffEntry, buff.key);
+        const stacks = getMainEchoBuffStacks(mainEchoBuffEntry, buffKeyForSkin(buff.key, mainEchoKey, chosenKey));
         if (stacks != null) {
           entry.stacks = stacks;
         }

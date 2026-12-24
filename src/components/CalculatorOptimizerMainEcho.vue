@@ -1,6 +1,6 @@
 <template>
   <div class="optimizer-echo-set mb-2">
-    <h3 class="card-title text-lg mb-2">{{ echoDisplayName(echoKey, name) }}</h3>
+    <h3 class="card-title text-lg mb-2">{{ echoDisplayName(baseEchoKey(echoKey), name) }}</h3>
     <CalculatorMainEchoBuff
       v-for="buff in buffList"
       :key="buff.key"
@@ -21,6 +21,7 @@
 
 <script setup lang="ts">
 import { echoDisplayName } from "../i18n/displayNames";
+import { baseEchoKey } from "../echoes/phantomSkins";
 import { computed, onBeforeUnmount, reactive, watch } from "vue";
 import CalculatorMainEchoBuff from "./CalculatorMainEchoBuff.vue";
 import { getMainEchoBuffs, type EchoModifier } from "../echoes/mainEchoBuffs";

@@ -109,6 +109,7 @@
       "keep": "Keep and close"
     },
     "saved": "Saved {n} echo to your inventory. | Saved {n} echoes to your inventory.",
+    "skins": "Updated the Phantom skin on {n} echo. | Updated the Phantom skin on {n} echoes.",
     "noneSaved": "No echoes were saved."
   },
   "result": {

@@ -133,7 +133,7 @@
                     backgroundImage: `url(${echo.image})`,
                   }"></div>
                 <div class="text-center text-sm grow">
-                  {{ echoDisplayName(echo.key, echo.name) }}
+                  {{ echoDisplayName(baseEchoKey(echo.key), echo.name) }}
                 </div>
                 <div class="card-actions">
                   <button
@@ -201,7 +201,7 @@
                   :key="echo.key"
                   :character="character"
                   :echo-key="echo.key"
-                  :name="echoDisplayName(echo.key, echo.name)"
+                  :name="echoDisplayName(baseEchoKey(echo.key), echo.name)"
                   :echo-class="echo.class"
                   :image="echo.image"
                   :sets="echo.sets"
@@ -372,6 +372,14 @@ import {
   getSetLabelByKey,
 } from "../echoes/sets";
 import { mainEchoesData, getEchoData } from "../echoes/index";
+import type { OptimizerMainEchoBuffEntry } from "../echoes/mainEchoBuffs";
+import {
+  baseEchoKey,
+  dedupeEchoKeys,
+  isSameEcho,
+  optimizerMainEchoKey,
+  pickableEchoes,
+} from "../echoes/phantomSkins";
 import { useCharacterStore } from "../stores/character";
 import CalculatorOptimizerMinStats from "./CalculatorOptimizerMinStats.vue";
 import type { OptimizerMinStatRow } from "./CalculatorOptimizerMinStats.vue";
@@ -439,6 +447,8 @@ const pickerRef = ref<InstanceType<typeof AppModal> | null>(null);
 const echoSetFilter = ref<string | null>(null);
 const setFilters = ref<string[]>([]);
 const mainEchoes = ref<string[]>([]);
+// An older setup may hold an echo and its Phantom; they're the same echo (ADR 0071).
+const chosenMainEchoes = computed(() => dedupeEchoKeys(mainEchoes.value));
 const minStats = ref<OptimizerMinStatRow[]>([]);
 const optimizationTarget = ref<unknown>(null);
 const damageType = ref("Average");
@@ -546,7 +556,7 @@ type EchoListEntry = {
 };
 
 const allEchoesListFiltered = computed((): EchoListEntry[] => {
-  let allEchoes = Object.values(mainEchoesData) as EchoListEntry[];
+  let allEchoes = pickableEchoes() as EchoListEntry[];
   if (echoSetFilter.value) {
     allEchoes = allEchoes.filter((echo) =>
       echo.sets.includes(echoSetFilter.value!),
@@ -601,9 +611,11 @@ const echoSetDataByLabel = computed(() => {
 
 const allMainEchoesData = computed(() => {
   const echoData: ReturnType<typeof getEchoData>[] = [];
-  mainEchoes.value.forEach((echoKey) => {
+  chosenMainEchoes.value.forEach((echoKey) => {
     if (mainEchoesData[echoKey as keyof typeof mainEchoesData]) {
-      echoData.push(getEchoData(echoKey));
+      // Settings stay under the saved key; it's shown as the regular echo.
+      const { name, image } = getEchoData(baseEchoKey(echoKey));
+      echoData.push({ ...getEchoData(echoKey), name, image });
     }
   });
   return echoData;
@@ -614,7 +626,7 @@ function handleOptimize() {
   emit(
     "optimizer:optimize",
     setFilters.value,
-    mainEchoes.value,
+    chosenMainEchoes.value,
     minStats.value,
     echoSetDataByLabel.value,
     { ...mainEchoStats },
@@ -625,8 +637,15 @@ function handleOptimize() {
   );
 }
 
+function currentMainEchoBuffs() {
+  return (currentCharacter.value as { optimizer?: { mainEchoBuffs?: Record<string, OptimizerMainEchoBuffEntry> } })
+    .optimizer?.mainEchoBuffs;
+}
+
 function chooseMainEcho(echoKey: string) {
-  mainEchoes.value.push(echoKey);
+  if (!mainEchoes.value.some((key) => isSameEcho(key, echoKey))) {
+    mainEchoes.value.push(optimizerMainEchoKey(echoKey, currentMainEchoBuffs()));
+  }
   void syncOptimizerConfig();
   closeEchoChooser();
 }
@@ -712,11 +731,14 @@ function handleUpdatedMinStats(stats: OptimizerMinStatRow[]) {
 }
 
 function removeMainEcho(echoKey: string) {
-  const index = mainEchoes.value.findIndex((echo) => echo === echoKey);
-  if (index >= 0) {
+  // Both versions, for setups saved when pickers listed them separately.
+  let removed = false;
+  for (let index = mainEchoes.value.length - 1; index >= 0; index -= 1) {
+    if (!isSameEcho(mainEchoes.value[index], echoKey)) continue;
     mainEchoes.value.splice(index, 1);
-    void syncOptimizerConfig();
+    removed = true;
   }
+  if (removed) void syncOptimizerConfig();
 }
 
 function handleUpdatedSetStats(payload: {

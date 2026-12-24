@@ -109,6 +109,7 @@
       "keep": "Conservar y cerrar"
     },
     "saved": "Se guardó {n} eco en tu inventario. | Se guardaron {n} ecos en tu inventario.",
+    "skins": "Se actualizó la apariencia Fantasma de {n} eco. | Se actualizó la apariencia Fantasma de {n} ecos.",
     "noneSaved": "No se guardó ningún eco."
   },
   "result": {

@@ -76,6 +76,16 @@ export const currentAnnouncement: Announcement | null = {
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-24",
+    dateLabel: "December 24, 2026",
+    items: [
+      "Phantom echoes now count as the same echo as their regular version, so the optimizer finds either one",
+      "Turn an echo's Phantom skin on or off when editing it. Scanning an echo you own, or importing it from Wavescan, updates its skin too",
+      "Rotation timing now works with Phantom main echoes",
+    ],
+    itemDetails: { 0: { tag: "improvement" }, 1: { tag: "feature" }, 2: { tag: "fix" } },
+  },
+  {
     date: "2026-12-23",
     dateLabel: "December 23, 2026",
     items: [

@@ -12,7 +12,7 @@
       v-else
       :items="duplicateReviewItems"
       :inventory-only="inventoryOnly"
-      :has-selected-echoes="hasSelectedEchoes"
+      :can-confirm-review="canConfirmReview"
       @cancel="handleCancelDuplicateReview"
       @confirm="handleConfirmDuplicateReview"
       @apply-to-character-only="handleApplyToCharacterOnly"></EchoDuplicateReviewList>
@@ -56,7 +56,7 @@ function triggerCloseModal() {
 const {
   isReviewingDuplicates,
   duplicateReviewItems,
-  hasSelectedEchoes,
+  canConfirmReview,
   resetDuplicateReview,
   handleEchoesParsed,
   handleConfirmDuplicateReview,

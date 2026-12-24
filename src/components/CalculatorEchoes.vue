@@ -319,6 +319,7 @@
 import { useUiText } from "../i18n/ui";
 import { echoDisplayName } from "../i18n/displayNames";
 import { computed, ref, watch } from "vue";
+import { switchMainEchoSkin } from "../echoes/phantomSkins";
 import { mainEchoesData, getEchoData, getMainEchoBuffs, mergeMainEchoBuffStats } from "../echoes/index.ts";
 import { getSetBonusEffects } from "../echoes/sets.ts";
 import CalculatorEcho from "./CalculatorEcho.vue";
@@ -451,7 +452,12 @@ const currentCharacter = computed(
 const mainEcho = computed({
   get: () => currentCharacter.value?.mainEcho?.echo ?? null,
   set: async (value: string | null) => {
-    await characterStore.setCharacterData(props.character, { mainEcho: { echo: value } });
+    await characterStore.setCharacterData(props.character, {
+      // A skin switch keeps the main echo's buff settings (ADR 0071).
+      mainEcho: value
+        ? switchMainEchoSkin(currentCharacter.value?.mainEcho, value, { keepExisting: true })
+        : { echo: value },
+    });
   },
 });
 

@@ -109,6 +109,7 @@
       "keep": "Garder et fermer"
     },
     "saved": "{n} écho enregistré dans ton inventaire. | {n} échos enregistrés dans ton inventaire.",
+    "skins": "Apparence Variante mise à jour sur {n} écho. | Apparence Variante mise à jour sur {n} échos.",
     "noneSaved": "Aucun écho n'a été enregistré."
   },
   "result": {

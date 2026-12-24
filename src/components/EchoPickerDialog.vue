@@ -96,7 +96,7 @@
 <script setup lang="ts">
 import { echoClassText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";
-import { echoDisplayName, echoMatches } from "../i18n/displayNames";
+import { echoDisplayName } from "../i18n/displayNames";
 // Echo/set picker dialog extracted from CalculatorEchoEditPanel.vue — see
 // docs/adr/0030-echoes-tab-v3-redesign.md decision #6. Self-sources via
 // useEchoEditFields(target), same as EchoEditFields.vue, and exposes
@@ -107,7 +107,9 @@ import { computed, ref } from "vue";
 import { useEchoEditFields, type EchoEditTarget } from "../composables/useEchoEditFields";
 import { useEchoInventory } from "../composables/useEchoInventory";
 import { getEchoSetIconByType, echoSetLabelMap } from "../echoes/stats";
-import { mainEchoesData, getCostByClass } from "../echoes/index.ts";
+import { getCostByClass } from "../echoes/index.ts";
+import { isSameEcho, pickableEchoes } from "../echoes/phantomSkins";
+import { echoOrSkinMatches } from "../utils/echoNameSearch";
 import AppFilterPanel from "./AppFilterPanel.vue";
 import { useEchoFinderFilters } from "../composables/useEchoFinderFilters";
 import AppModal from "./AppModal.vue";
@@ -149,7 +151,8 @@ function closeEchoChooser() {
 
 function chooseMainEcho(echoKey: string) {
   if (isEchoLocked.value) return;
-  echo.value = echoKey;
+  // Picking the echo it already is keeps its Phantom skin; the skin has its own toggle.
+  if (!isSameEcho(echo.value, echoKey)) echo.value = echoKey;
   if (props.target.context === "inventory") {
     if (!echoSet.value) echoSet.value = echoSetFilter.value;
   } else if (echoSetFilter.value) {
@@ -191,7 +194,7 @@ const ECHO_COST_TIERS = [4, 3, 1];
 type EchoListEntry = { key: string; name: string; class: string; sets: string[]; image?: string };
 const classOrder: Record<string, number> = { Calamity: 0, Overlord: 1, Elite: 2, Common: 3 };
 const allEchoesListFiltered = computed((): EchoListEntry[] => {
-  let allEchoes = Object.values(mainEchoesData) as EchoListEntry[];
+  let allEchoes = pickableEchoes() as EchoListEntry[];
   if (echoSetFilter.value) {
     allEchoes = allEchoes.filter((e) => e.sets.includes(echoSetFilter.value!));
   }
@@ -202,7 +205,7 @@ const allEchoesListFiltered = computed((): EchoListEntry[] => {
   }
   // The shown name or the English one, sorted by the shown name (#783).
   if (echoSearch.value.trim()) {
-    allEchoes = allEchoes.filter((e) => echoMatches(e, echoSearch.value));
+    allEchoes = allEchoes.filter((e) => echoOrSkinMatches(e.key, echoSearch.value));
   }
   return [...allEchoes].sort((a, b) => {
     const cmp = classOrder[a.class] - classOrder[b.class];
