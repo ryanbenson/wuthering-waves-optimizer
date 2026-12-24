@@ -1,4 +1,5 @@
 {
+  "loading": "Loading results",
   "damageNote": "All damages are total damage. If an attack hits multiple times, it will show the total damage. Hover over the damage to see it broken down per hit.",
   "group": {
     "basicAttacks": "Basic Attacks",

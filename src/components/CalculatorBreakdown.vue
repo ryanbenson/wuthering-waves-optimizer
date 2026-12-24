@@ -5,50 +5,51 @@
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
       </svg>
     </button>
-    <CalculatorStatsBreakdownV3
-      v-if="stat && statSplit"
-      :stat="stat"
-      :split="statSplit"></CalculatorStatsBreakdownV3>
-    <CalculatorStatsBreakdown
-      v-else-if="stat"
-      :character="character"
-      :stat="stat"
-      :character-level="characterLevel"
-      :weapon-atk="weaponAtk"
-      :total-atk="totalAtk"
-      :total-atk-percent="totalAtkPercent"
-      :total-atk-flat="totalAtkFlat"
-      :total-hp="totalHp"
-      :total-hp-percent="totalHpPercent"
-      :total-hp-flat="totalHpFlat"
-      :total-def="totalDef"
-      :total-def-percent="totalDefPercent"
-      :total-def-flat="totalDefFlat"
-      :total-crit-rate="totalCritRate"
-      :total-crit-dmg="totalCritDmg"
-      :energy-regen="energyRegen"
-      :basic-attack-dmg-bonus="basicAttackDmgBonus"
-      :heavy-attack-dmg-bonus="heavyAttackDmgBonus"
-      :resonance-skill-dmg-bonus="resonanceSkillDmgBonus"
-      :resonance-liberation-dmg-bonus="resonanceLiberationDmgBonus"
-      :glacio="glacio"
-      :fusion="fusion"
-      :electro="electro"
-      :aero="aero"
-      :spectro="spectro"
-      :havoc="havoc"
-      :healing-bonus="healingBonus"
-      :tune-break-boost="tuneBreakBoost"
-      :base-hp="baseHp"
-      :base-atk="baseAtk"
-      :base-def="baseDef"
-      :weapon-data="weaponData"
-      :custom-buffs="customBuffs"
-      :team-buffs-data="teamBuffsData"
-      :char-buffs-data="charBuffsData"
-      :char-resonance-chains-data="charResonanceChainsData"
-      :echo-stats="echoStats"
-      :echo-set-additional-base-buffs-data="echoSetAdditionalBaseBuffsData"></CalculatorStatsBreakdown>
+    <ResultsLoadingCover>
+      <CalculatorStatsBreakdownV3
+        v-if="stat && statSplit"
+        :stat="stat"
+        :split="statSplit"></CalculatorStatsBreakdownV3>
+      <CalculatorStatsBreakdown
+        v-else-if="stat"
+        :character="character"
+        :stat="stat"
+        :character-level="characterLevel"
+        :weapon-atk="weaponAtk"
+        :total-atk="totalAtk"
+        :total-atk-percent="totalAtkPercent"
+        :total-atk-flat="totalAtkFlat"
+        :total-hp="totalHp"
+        :total-hp-percent="totalHpPercent"
+        :total-hp-flat="totalHpFlat"
+        :total-def="totalDef"
+        :total-def-percent="totalDefPercent"
+        :total-def-flat="totalDefFlat"
+        :total-crit-rate="totalCritRate"
+        :total-crit-dmg="totalCritDmg"
+        :energy-regen="energyRegen"
+        :basic-attack-dmg-bonus="basicAttackDmgBonus"
+        :heavy-attack-dmg-bonus="heavyAttackDmgBonus"
+        :resonance-skill-dmg-bonus="resonanceSkillDmgBonus"
+        :resonance-liberation-dmg-bonus="resonanceLiberationDmgBonus"
+        :glacio="glacio"
+        :fusion="fusion"
+        :electro="electro"
+        :aero="aero"
+        :spectro="spectro"
+        :havoc="havoc"
+        :healing-bonus="healingBonus"
+        :tune-break-boost="tuneBreakBoost"
+        :base-hp="baseHp"
+        :base-atk="baseAtk"
+        :base-def="baseDef"
+        :weapon-data="weaponData"
+        :custom-buffs="customBuffs"
+        :team-buffs-data="teamBuffsData"
+        :char-buffs-data="charBuffsData"
+        :char-resonance-chains-data="charResonanceChainsData"
+        :echo-stats="echoStats"
+        :echo-set-additional-base-buffs-data="echoSetAdditionalBaseBuffsData"></CalculatorStatsBreakdown>
 
       <CalculatorDamageBreakdown
         v-else-if="attackKey"
@@ -56,11 +57,13 @@
         :attack-key="attackKey"
         :attack-label="attackLabel ?? ''"
         :damage="(damage ?? {}) as any"></CalculatorDamageBreakdown>
+    </ResultsLoadingCover>
   </div>
 </template>
 
 <script setup lang="ts">
 import CalculatorStatsBreakdown from "./CalculatorStatsBreakdown.vue";
+import ResultsLoadingCover from "./ResultsLoadingCover.vue";
 import CalculatorStatsBreakdownV3 from "./CalculatorStatsBreakdownV3.vue";
 import type { StatSplit } from "../calculator/statSplit";
 import CalculatorDamageBreakdown from "./CalculatorDamageBreakdown.vue";

@@ -1,4 +1,5 @@
 {
+  "loading": "Cargando resultados",
   "damageNote": "Todos los valores son daño total. Si un ataque golpea varias veces, se muestra el daño total. Pasa el cursor sobre el daño para verlo desglosado por golpe.",
   "group": {
     "basicAttacks": "Ataques normales",

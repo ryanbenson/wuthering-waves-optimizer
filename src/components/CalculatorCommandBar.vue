@@ -393,7 +393,7 @@ const { t } = useUiText();
 
 defineOptions({ name: "CalculatorCommandBar" });
 
-const props = defineProps<{
+const props = withDefaults(defineProps<{
   character: string;
   characterRarity?: number | string | null;
   characterName?: string | null;
@@ -410,8 +410,10 @@ const props = defineProps<{
   allDamages: Record<string, any> | null | undefined;
   isDetailOpen: boolean;
   isLoading?: boolean;
+  /** False while the numbers may come from a partly loaded build (#836). */
+  areResultsReady?: boolean;
   characterStances?: string[];
-}>();
+}>(), { areResultsReady: true });
 
 const emit = defineEmits<{
   "update:target": [target: string | null];
@@ -517,13 +519,13 @@ const statChips = computed(() =>
     .map((key) => ({
       key,
       label: LIVE_RESULT_BAR_STAT_META[key].label,
-      display: formatStatValue(key, props.stats[key] ?? 0),
+      display: props.areResultsReady ? formatStatValue(key, props.stats[key] ?? 0) : "–",
       ...chipSplit(key),
     })),
 );
 
 function chipSplit(key: string): { share: StatShare | null; tooltip: string } {
-  const share = props.buildStats
+  const share = props.buildStats && props.areResultsReady
     ? statShare(key, props.buildStats[key] ?? 0, props.stats[key] ?? 0, SCREEN_STAT_FORMAT)
     : null;
   return {
@@ -554,9 +556,6 @@ const heroLabel = computed(() => {
 // Reads as "unresolved" (no delta flash on the value that eventually
 // lands) while a character switch is still settling, rather than flashing
 // a spurious delta between two transient in-flight computations.
-const heroValueSource = computed(() =>
-  props.isLoading ? null : (resolved.value?.value ?? null),
-);
 // What heroValueSource currently measures — target + damage-type mode
 // together fully determine that. Calculator.vue can silently reselect
 // `target` (e.g. the previously-pinned attack/rotation transiently fails to
@@ -565,10 +564,20 @@ const heroValueSource = computed(() =>
 // it being a real "the build got better/worse" event. Passed to
 // useAnimatedNumber so it snaps to the new number instead of flashing a
 // delta between two unrelated quantities.
-const heroValueIdentity = computed(() => `${props.target ?? ""}::${props.damageType}`);
+// While a weapon loads, the last final number is held (shown as "–"), so the
+// change it makes is still measured against that and not a partial one.
+type HeroSource = { value: number | null; identity: string };
+const heroSource = computed<HeroSource>((previous) => {
+  const identity = `${props.target ?? ""}::${props.damageType}`;
+  if (props.isLoading) return { value: null, identity };
+  if (!props.areResultsReady) return previous ?? { value: null, identity };
+  return { value: resolved.value?.value ?? null, identity };
+});
+const heroValueSource = computed(() => heroSource.value.value);
+const heroValueIdentity = computed(() => heroSource.value.identity);
 const { displayValue, delta } = useAnimatedNumber(heroValueSource, heroValueIdentity);
 const heroDisplay = computed(() =>
-  displayValue.value === null ? "–" : formatInt(displayValue.value),
+  displayValue.value === null || !props.areResultsReady ? "–" : formatInt(displayValue.value),
 );
 // Sign, color and visibility all come from the rounded change, so a change
 // under 1 doesn't flash a green "+0" or red "−0" (#703).

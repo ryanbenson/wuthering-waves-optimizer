@@ -40,6 +40,7 @@
       :all-damages="allDamages.value"
       :is-detail-open="isLiveResultDetailOpen"
       :is-loading="isLoading"
+      :are-results-ready="areResultsReady"
       :character-stances="!isLoading ? characterStances : []"
       @stat-selected="handleStatSelected"
       @updated-character-stance="handleUpdatedCharacterStance"
@@ -303,48 +304,50 @@
           :is-glacio-chafe-enabled="isGlacioChafeEnabled"></CalculatorEnemyWorkspace>
       </div>
       <div class="screen--results" v-show="curScreen === 'results'">
-        <CalculatorStats
-          :key="character + weaponAtk"
-          :character="character"
-          :character-level="characterLevel"
-          :weapon-atk="weaponAtk"
-          :total-atk="totalAtk"
-          :total-atk-percent="totalAtkPercent"
-          :total-atk-flat="totalAtkFlat"
-          :total-hp="totalHp"
-          :total-hp-percent="totalHpPercent"
-          :total-hp-flat="totalHpFlat"
-          :total-def="totalDef"
-          :total-def-percent="totalDefPercent"
-          :total-def-flat="totalDefFlat"
-          :total-crit-rate="totalCritRate"
-          :total-crit-dmg="totalCritDMG"
-          :energy-regen="energyRegen"
-          :basic-attack-dmg-bonus="BasicAttackDMGBonus"
-          :heavy-attack-dmg-bonus="HeavyAttackDMGBonus"
-          :resonance-skill-dmg-bonus="ResonanceSkillDMGBonus"
-          :resonance-liberation-dmg-bonus="ResonanceLiberationDMGBonus"
-          :glacio="Glacio"
-          :fusion="Fusion"
-          :electro="Electro"
-          :aero="Aero"
-          :spectro="Spectro"
-          :havoc="Havoc"
-          :healing-bonus="healingBonus"
-          :tune-break-boost="tuneBreakBoost"
-          @stat-selected="handleStatSelected"></CalculatorStats>
-        <CalculatorDamages
-          :key="characterBuildKey"
-          :character="character"
-          :all-damages="allDamages"
-          :rotations-list="rotationsList"
-          :chosen-char="chosenChar"
-          :chosen-echo-name="mainEcho"
-          :is-missing-spectro-data="isMissingSpectroData"
-          :is-missing-aero-erosion-data="isMissingAeroErosionData"
-          :char-buffs-data="charBuffsData"
-          :char-resonance-chains-data="charResonanceChainsData"
-          @selected-attack="handleSelectedAttack"></CalculatorDamages>
+        <ResultsLoadingCover>
+          <CalculatorStats
+            :key="character + weaponAtk"
+            :character="character"
+            :character-level="characterLevel"
+            :weapon-atk="weaponAtk"
+            :total-atk="totalAtk"
+            :total-atk-percent="totalAtkPercent"
+            :total-atk-flat="totalAtkFlat"
+            :total-hp="totalHp"
+            :total-hp-percent="totalHpPercent"
+            :total-hp-flat="totalHpFlat"
+            :total-def="totalDef"
+            :total-def-percent="totalDefPercent"
+            :total-def-flat="totalDefFlat"
+            :total-crit-rate="totalCritRate"
+            :total-crit-dmg="totalCritDMG"
+            :energy-regen="energyRegen"
+            :basic-attack-dmg-bonus="BasicAttackDMGBonus"
+            :heavy-attack-dmg-bonus="HeavyAttackDMGBonus"
+            :resonance-skill-dmg-bonus="ResonanceSkillDMGBonus"
+            :resonance-liberation-dmg-bonus="ResonanceLiberationDMGBonus"
+            :glacio="Glacio"
+            :fusion="Fusion"
+            :electro="Electro"
+            :aero="Aero"
+            :spectro="Spectro"
+            :havoc="Havoc"
+            :healing-bonus="healingBonus"
+            :tune-break-boost="tuneBreakBoost"
+            @stat-selected="handleStatSelected"></CalculatorStats>
+          <CalculatorDamages
+            :key="characterBuildKey"
+            :character="character"
+            :all-damages="allDamages"
+            :rotations-list="rotationsList"
+            :chosen-char="chosenChar"
+            :chosen-echo-name="mainEcho"
+            :is-missing-spectro-data="isMissingSpectroData"
+            :is-missing-aero-erosion-data="isMissingAeroErosionData"
+            :char-buffs-data="charBuffsData"
+            :char-resonance-chains-data="charResonanceChainsData"
+            @selected-attack="handleSelectedAttack"></CalculatorDamages>
+        </ResultsLoadingCover>
       </div>
     </div>
     <CalculatorLiveResultDetail
@@ -390,48 +393,50 @@
       @close="isLiveResultDetailOpen = false"></CalculatorLiveResultDetail>
     </div>
     <div class="results" v-if="!isLiveResultBarEnabled">
-      <CalculatorStats
-        :key="character + weaponAtk"
-        :character="character"
-        :character-level="characterLevel"
-        :weapon-atk="weaponAtk"
-        :total-atk="totalAtk"
-        :total-atk-percent="totalAtkPercent"
-        :total-atk-flat="totalAtkFlat"
-        :total-hp="totalHp"
-        :total-hp-percent="totalHpPercent"
-        :total-hp-flat="totalHpFlat"
-        :total-def="totalDef"
-        :total-def-percent="totalDefPercent"
-        :total-def-flat="totalDefFlat"
-        :total-crit-rate="totalCritRate"
-        :total-crit-dmg="totalCritDMG"
-        :energy-regen="energyRegen"
-        :basic-attack-dmg-bonus="BasicAttackDMGBonus"
-        :heavy-attack-dmg-bonus="HeavyAttackDMGBonus"
-        :resonance-skill-dmg-bonus="ResonanceSkillDMGBonus"
-        :resonance-liberation-dmg-bonus="ResonanceLiberationDMGBonus"
-        :glacio="Glacio"
-        :fusion="Fusion"
-        :electro="Electro"
-        :aero="Aero"
-        :spectro="Spectro"
-        :havoc="Havoc"
-        :healing-bonus="healingBonus"
-        :tune-break-boost="tuneBreakBoost"
-        @stat-selected="handleStatSelected"></CalculatorStats>
-      <CalculatorDamages
-        :key="characterBuildKey"
-        :character="character"
-        :all-damages="allDamages"
-        :rotations-list="rotationsList"
-        :chosen-char="chosenChar"
-        :chosen-echo-name="mainEcho"
-        :is-missing-spectro-data="isMissingSpectroData"
-        :is-missing-aero-erosion-data="isMissingAeroErosionData"
-        :char-buffs-data="charBuffsData"
-        :char-resonance-chains-data="charResonanceChainsData"
-        @selected-attack="handleSelectedAttack"></CalculatorDamages>
+      <ResultsLoadingCover>
+        <CalculatorStats
+          :key="character + weaponAtk"
+          :character="character"
+          :character-level="characterLevel"
+          :weapon-atk="weaponAtk"
+          :total-atk="totalAtk"
+          :total-atk-percent="totalAtkPercent"
+          :total-atk-flat="totalAtkFlat"
+          :total-hp="totalHp"
+          :total-hp-percent="totalHpPercent"
+          :total-hp-flat="totalHpFlat"
+          :total-def="totalDef"
+          :total-def-percent="totalDefPercent"
+          :total-def-flat="totalDefFlat"
+          :total-crit-rate="totalCritRate"
+          :total-crit-dmg="totalCritDMG"
+          :energy-regen="energyRegen"
+          :basic-attack-dmg-bonus="BasicAttackDMGBonus"
+          :heavy-attack-dmg-bonus="HeavyAttackDMGBonus"
+          :resonance-skill-dmg-bonus="ResonanceSkillDMGBonus"
+          :resonance-liberation-dmg-bonus="ResonanceLiberationDMGBonus"
+          :glacio="Glacio"
+          :fusion="Fusion"
+          :electro="Electro"
+          :aero="Aero"
+          :spectro="Spectro"
+          :havoc="Havoc"
+          :healing-bonus="healingBonus"
+          :tune-break-boost="tuneBreakBoost"
+          @stat-selected="handleStatSelected"></CalculatorStats>
+        <CalculatorDamages
+          :key="characterBuildKey"
+          :character="character"
+          :all-damages="allDamages"
+          :rotations-list="rotationsList"
+          :chosen-char="chosenChar"
+          :chosen-echo-name="mainEcho"
+          :is-missing-spectro-data="isMissingSpectroData"
+          :is-missing-aero-erosion-data="isMissingAeroErosionData"
+          :char-buffs-data="charBuffsData"
+          :char-resonance-chains-data="charResonanceChainsData"
+          @selected-attack="handleSelectedAttack"></CalculatorDamages>
+      </ResultsLoadingCover>
     </div>
   </div>
   <Teleport to="#sidebar">
@@ -596,6 +601,7 @@ import CalculatorBreakdown from "./CalculatorBreakdown.vue";
 import CalculatorCommandBar from "./CalculatorCommandBar.vue";
 import WorkspaceCharacterBrowser from "./characterWorkspace/WorkspaceCharacterBrowser.vue";
 import CalculatorManageBuilds from "./CalculatorManageBuilds.vue";
+import ResultsLoadingCover from "./ResultsLoadingCover.vue";
 import CalculatorLiveResultDetail from "./CalculatorLiveResultDetail.vue";
 import {
   defaultLiveResultBarTarget,
@@ -603,7 +609,7 @@ import {
   DEFAULT_LIVE_RESULT_BAR_STATS,
 } from "../calculator/liveResultBar";
 // Note: Workers are spawned by src/workers/optimizerRun.ts
-import { provideBuildReady } from "../composables/useBuildReady";
+import { provideBuildReady, provideResultsReady } from "../composables/useBuildReady";
 import { runOptimizerWorkers } from "../workers/optimizerRun";
 import {
   createOptimizerRunSnapshot,
@@ -653,6 +659,7 @@ export default defineComponent({
     WorkspaceCharacterBrowser,
     CalculatorManageBuilds,
     CalculatorLiveResultDetail,
+    ResultsLoadingCover,
   },
   emits: ["stat-selected", "attack-selected", "breakdown-closed"],
   setup(props, { emit }) {
@@ -840,6 +847,28 @@ export default defineComponent({
     const isWeaponLoading = ref(true);
     const isBuildReady = computed(() => !isLoading.value && !isWeaponLoading.value);
     provideBuildReady(isBuildReady);
+    // False until the loaded build has been fully calculated, so a number from
+    // a partly loaded build never shows (#836). Ordinary changes leave it on.
+    const areResultsReady = ref(false);
+    provideResultsReady(areResultsReady);
+    let isBuildSettled = false;
+    watch(
+      isBuildReady,
+      async (isReady) => {
+        isBuildSettled = false;
+        if (!isReady) {
+          areResultsReady.value = false;
+          return;
+        }
+        // The buff panels mount once loading ends and report their own data.
+        await nextTick();
+        if (!isBuildReady.value) return;
+        isBuildSettled = true;
+        // Nothing else recalculates when the build has no buffs to report.
+        calcAllDamages();
+      },
+      { flush: "sync" },
+    );
     const enemyLevel = ref(90);
     const enemyBaseDef = ref(DEFAULT_ENEMY_BASE_DEF);
     // The picked enemy's "takes X% more Tune Concord/Rupture DMG" (#827): looked up, never saved.
@@ -1031,6 +1060,18 @@ export default defineComponent({
 
     const calcAllDamages = async () => {
       const requestId = ++damagesRequestId;
+      const isFinal = isBuildSettled;
+      try {
+        await runDamageCalculation(requestId);
+      } finally {
+        // Also after a failure, so an error can't leave the results hidden.
+        if (isFinal && isBuildSettled && requestId === damagesRequestId) {
+          areResultsReady.value = true;
+        }
+      }
+    };
+
+    const runDamageCalculation = async (requestId: number) => {
       const context = getCalculationContext(
         chosenChar.value,
         echoStats.value,
@@ -2201,6 +2242,7 @@ export default defineComponent({
       characterElement,
       isLoading,
       isWeaponLoading,
+      areResultsReady,
       mainEcho,
       // elemental effects
       isSpectroFrazzleEnabled,
