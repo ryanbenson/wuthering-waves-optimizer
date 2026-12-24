@@ -331,6 +331,7 @@
 </template>
 
 <script setup lang="ts">
+import { formatDamage } from "../i18n/formatNumber";
 import { attackGroupText, attackSubTypeText, attackTypeText, buffCategoryText } from "../i18n/ui/rotationLabels";
 import { useUiText } from "../i18n/ui";
 import { kitAttack } from "../i18n/kitText";
@@ -970,7 +971,7 @@ const groupedAdvancedBuffChips = computed(() => {
 
 const formattedDamageValue = computed(() => {
   if (props.damageValue === null || props.damageValue === undefined) return null;
-  return Math.round(props.damageValue).toLocaleString();
+  return formatDamage(props.damageValue);
 });
 
 function onDragReorderStart(event: DragEvent) {

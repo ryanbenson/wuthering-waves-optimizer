@@ -11,11 +11,10 @@
 </template>
 
 <script setup lang="ts">
-import { formatInt, formatNumber } from "../i18n/formatNumber";
+import { formatDamage, formatNumber } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import Chart from "chart.js/auto";
-import { displayDamage } from "../utils/numbers";
 import type { TimelinePoint } from "../calculator/teamRotation";
 
 const { t } = useUiText();
@@ -78,7 +77,7 @@ function initChart() {
         y: {
           title: { display: true, text: t("teamRotations.chart.damage") },
           ticks: {
-            callback: (value) => formatInt(displayDamage(Number(value))),
+            callback: (value) => formatDamage(Number(value)),
           },
         },
       },
@@ -94,7 +93,7 @@ function initChart() {
           callbacks: {
             label: (context) => {
               const parsed = context.parsed as { x: number; y: number };
-              return t("teamRotations.chart.at", { label: context.dataset.label ?? "", amount: formatInt(displayDamage(parsed.y)), t: formatNumber(parsed.x, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) });
+              return t("teamRotations.chart.at", { label: context.dataset.label ?? "", amount: formatDamage(parsed.y), t: formatNumber(parsed.x, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) });
             },
           },
         },

@@ -1,5 +1,4 @@
-import { displayDamage } from "../../utils/numbers";
-import { formatInt, formatPercent, formatPlain } from "../../i18n/formatNumber";
+import { formatDamage, formatInt, formatPercent } from "../../i18n/formatNumber";
 import { uiText } from "../../i18n/ui";
 import { statDisplayName } from "../../i18n/ui/labels";
 import { kitAttack } from "../../i18n/kitText";
@@ -46,5 +45,5 @@ export function formatTargetValue(
     if (PERCENT_STATS.has(targetValue)) return formatPercent(rawValue * 100);
     return formatInt(rawValue);
   }
-  return formatPlain(displayDamage(rawValue));
+  return formatDamage(rawValue);
 }

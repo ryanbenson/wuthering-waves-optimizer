@@ -43,7 +43,7 @@
             v-if="!isOpen(rotation, index) && rotation.damageAggregation?.avgDamage"
             class="rotation__peek font-mono tabular-nums"
             data-test-live-result-rotation-peek>
-            {{ formatAggregateDamage(rotation.damageAggregation.avgDamage) }}
+            {{ formatDamage(rotation.damageAggregation.avgDamage) }}
             <span class="rotation__peek-unit">{{ t("results.avg") }}</span>
           </span>
         </button>
@@ -69,7 +69,7 @@
               class="rotation__summary-chip rotation__summary-chip--healing">
               <span class="rotation__summary-chip-label">{{ t("results.totalHealing") }}</span>
               <span class="rotation__summary-chip-value font-mono font-bold tabular-nums">{{
-                formatAggregateDamage(rotation.damageAggregation.healing)
+                formatDamage(rotation.damageAggregation.healing)
               }}</span>
             </div>
             <div
@@ -77,7 +77,7 @@
               class="rotation__summary-chip rotation__summary-chip--shield">
               <span class="rotation__summary-chip-label">{{ t("results.totalShield") }}</span>
               <span class="rotation__summary-chip-value font-mono font-bold tabular-nums">{{
-                formatAggregateDamage(rotation.damageAggregation.shield)
+                formatDamage(rotation.damageAggregation.shield)
               }}</span>
             </div>
             <FrameDataNote v-if="hasFrameReading(rotation)" :missing="rotation.frameLength?.missing ?? 0" />
@@ -129,18 +129,18 @@
                   class="rotation-total-damage">
                   <td>{{ t("results.totalDamage") }}</td>
                   <td>
-                    {{ displayDamage(rotation.damageAggregation.normalDamage) }}
+                    {{ formatDamage(rotation.damageAggregation.normalDamage) }}
                   </td>
-                  <td>{{ displayDamage(rotation.damageAggregation.avgDamage) }}</td>
+                  <td>{{ formatDamage(rotation.damageAggregation.avgDamage) }}</td>
                   <td>
-                    {{ displayDamage(rotation.damageAggregation.critDamage) }}
+                    {{ formatDamage(rotation.damageAggregation.critDamage) }}
                   </td>
                 </tr>
                 <tr
                   v-if="rotation.damageAggregation.healing"
                   class="calculation__damage__item--healing">
                   <td>{{ t("results.totalHealing") }}</td>
-                  <td>{{ displayDamage(rotation.damageAggregation.healing) }}</td>
+                  <td>{{ formatDamage(rotation.damageAggregation.healing) }}</td>
                   <td></td>
                   <td></td>
                 </tr>
@@ -148,7 +148,7 @@
                   v-if="rotation.damageAggregation.shield"
                   class="calculation__damage__item--shield">
                   <td>{{ t("results.totalShield") }}</td>
-                  <td>{{ displayDamage(rotation.damageAggregation.shield) }}</td>
+                  <td>{{ formatDamage(rotation.damageAggregation.shield) }}</td>
                   <td></td>
                   <td></td>
                 </tr>
@@ -162,12 +162,11 @@
 </template>
 
 <script setup lang="ts">
+import { formatDamage } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import { dpsReadingText } from "../i18n/ui/labels";
-import { formatInt } from "../i18n/formatNumber";
 import { kitAttack } from "../i18n/kitText";
 import { computed } from "vue";
-import { displayDamage } from "../utils/numbers";
 import { rotationDpsReadings } from "../calculator/teamRotation";
 import { rotationIdForTarget } from "../calculator/liveResultBar";
 import { useLiveResultPanelMemory } from "../composables/useLiveResultPanelMemory";
@@ -239,13 +238,6 @@ function setAllOpen(open: boolean) {
   setRotationsOpen(sortedDamageRotations.value.map((rotation) => rotation.id), open);
 }
 
-// Comma-formats the otherwise-unformatted Math.ceil() displayDamage() gives —
-// worth it here since these are the headline aggregate numbers for the
-// rotation, unlike the many small per-attack cells in the table below.
-function formatAggregateDamage(value: number): string {
-  return formatInt(displayDamage(value));
-}
-
 function rotationSummaryBlocks(rotation: { damageAggregation: any; duration: unknown; frameLength?: RotationLength | null }) {
   const agg = rotation.damageAggregation;
   const blocks = [
@@ -253,9 +245,9 @@ function rotationSummaryBlocks(rotation: { damageAggregation: any; duration: unk
       key: "total",
       label: t("results.totalDmg"),
       cells: [
-        { label: t("common.damage.normal"), value: formatAggregateDamage(agg.normalDamage) },
-        { label: t("common.damage.average"), value: formatAggregateDamage(agg.avgDamage) },
-        { label: t("common.damage.crit"), value: formatAggregateDamage(agg.critDamage) },
+        { label: t("common.damage.normal"), value: formatDamage(agg.normalDamage) },
+        { label: t("common.damage.average"), value: formatDamage(agg.avgDamage) },
+        { label: t("common.damage.crit"), value: formatDamage(agg.critDamage) },
       ],
     },
   ];
@@ -264,9 +256,9 @@ function rotationSummaryBlocks(rotation: { damageAggregation: any; duration: unk
       key: reading.source === "typed" ? "dps" : "dps-frames",
       label: dpsReadingText(reading),
       cells: [
-        { label: t("common.damage.normal"), value: formatAggregateDamage(reading.dps.normal) },
-        { label: t("common.damage.average"), value: formatAggregateDamage(reading.dps.avg) },
-        { label: t("common.damage.crit"), value: formatAggregateDamage(reading.dps.crit) },
+        { label: t("common.damage.normal"), value: formatDamage(reading.dps.normal) },
+        { label: t("common.damage.average"), value: formatDamage(reading.dps.avg) },
+        { label: t("common.damage.crit"), value: formatDamage(reading.dps.crit) },
       ],
     });
   }
@@ -369,6 +361,9 @@ function hasFrameReading(rotation: { damageAggregation: any; duration: unknown; 
     font-size: 15px;
   }
   :deep(td:not(:first-child)) {
+    // Fits three 7-digit totals with separators in the default panel and on a phone (#841).
+    font-size: 13px;
+    padding-inline: 4px;
     font-family:
       ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;

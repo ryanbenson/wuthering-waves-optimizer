@@ -70,7 +70,7 @@ describe("Team Rotations enemy settings (v3)", () => {
     cy.get("[data-test-team-rotation-enemy-summary]").should("not.contain.text", "Defense Level");
     cy.get("[data-test-team-rotation-enemy-collapse-toggle]").click({ force: true });
     cy.get('[data-test-enemy-defense-level-option="3"]').click();
-    cy.get("[data-test-enemy-defense-value]").should("have.text", "3024");
+    cy.get("[data-test-enemy-defense-value]").should("have.text", "3,024");
     cy.get("[data-test-team-rotation-enemy-collapse-toggle]").click({ force: true });
     cy.get("[data-test-team-rotation-enemy-summary]").should("contain.text", "Defense Level 3");
   });

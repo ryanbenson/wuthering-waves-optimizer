@@ -590,9 +590,9 @@
         <span class="font-bold">{{ t("results.totalDmg") }}</span>
         {{
           t("results.damageLine", {
-            normal: displayDamage(rotation.damageAggregation.normalDamage),
-            average: displayDamage(rotation.damageAggregation.avgDamage),
-            crit: displayDamage(rotation.damageAggregation.critDamage),
+            normal: formatDamage(rotation.damageAggregation.normalDamage),
+            average: formatDamage(rotation.damageAggregation.avgDamage),
+            crit: formatDamage(rotation.damageAggregation.critDamage),
           })
         }}
       </h4>
@@ -604,9 +604,9 @@
         <span class="font-bold">{{ dpsReadingText(reading) }}</span>
         {{
           t("results.damageLine", {
-            normal: displayDamage(reading.dps.normal),
-            average: displayDamage(reading.dps.avg),
-            crit: displayDamage(reading.dps.crit),
+            normal: formatDamage(reading.dps.normal),
+            average: formatDamage(reading.dps.avg),
+            crit: formatDamage(reading.dps.crit),
           })
         }}
       </h4>
@@ -617,13 +617,13 @@
         v-if="rotation.damageAggregation.healing"
         class="text calculation__damage__item--healing">
         <span class="font-bold">{{ t("results.totalHealing") }}</span>
-        {{ displayDamage(rotation.damageAggregation.healing) }}
+        {{ formatDamage(rotation.damageAggregation.healing) }}
       </h4>
       <h4
         v-if="rotation.damageAggregation.shield"
         class="text calculation__damage__item--shield">
         <span class="font-bold">{{ t("results.totalShield") }}</span>
-        {{ displayDamage(rotation.damageAggregation.shield) }}
+        {{ formatDamage(rotation.damageAggregation.shield) }}
       </h4>
 
       <template v-if="!rotation.attacks?.length">
@@ -671,18 +671,18 @@
               class="rotation-total-damage">
               <td>{{ t("results.totalDamage") }}</td>
               <td>
-                {{ displayDamage(rotation.damageAggregation.normalDamage) }}
+                {{ formatDamage(rotation.damageAggregation.normalDamage) }}
               </td>
-              <td>{{ displayDamage(rotation.damageAggregation.avgDamage) }}</td>
+              <td>{{ formatDamage(rotation.damageAggregation.avgDamage) }}</td>
               <td>
-                {{ displayDamage(rotation.damageAggregation.critDamage) }}
+                {{ formatDamage(rotation.damageAggregation.critDamage) }}
               </td>
             </tr>
             <tr
               v-if="rotation.damageAggregation.healing"
               class="calculation__damage__item--healing">
               <td>{{ t("results.totalHealing") }}</td>
-              <td>{{ displayDamage(rotation.damageAggregation.healing) }}</td>
+              <td>{{ formatDamage(rotation.damageAggregation.healing) }}</td>
               <td></td>
               <td></td>
             </tr>
@@ -690,7 +690,7 @@
               v-if="rotation.damageAggregation.shield"
               class="calculation__damage__item--shield">
               <td>{{ t("results.totalShield") }}</td>
-              <td>{{ displayDamage(rotation.damageAggregation.shield) }}</td>
+              <td>{{ formatDamage(rotation.damageAggregation.shield) }}</td>
               <td></td>
               <td></td>
             </tr>
@@ -702,13 +702,13 @@
 </template>
 
 <script setup lang="ts">
+import { formatDamage } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import { dpsReadingText } from "../i18n/ui/labels";
 import { echoSkillText } from "../i18n/passiveText";
 import { characterDisplayName, echoDisplayName } from "../i18n/displayNames";
 import { kitAttack, kitSkill } from "../i18n/kitText";
 import { computed, ref } from "vue";
-import { displayDamage } from "../utils/numbers";
 import { getEchoData } from "../echoes";
 import { rotationDpsReadings } from "../calculator/teamRotation";
 import CalculatorDamage from "./CalculatorDamage.vue";

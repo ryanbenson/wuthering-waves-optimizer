@@ -36,11 +36,11 @@
       </td>
       <td
         v-tooltip="{
-          content: damage.detailedCalculation,
+          content: formatFormula(damage.detailedCalculation),
           html: true,
         }"
         colspan="3">
-        {{ displayDamage(damage.healAmount) }}
+        {{ formatDamage(damage.healAmount) }}
       </td>
       <td v-if="$slots['row-end']" class="row-end"><slot name="row-end"></slot></td>
     </template>
@@ -65,11 +65,11 @@
       </td>
       <td
         v-tooltip="{
-          content: damage.detailedCalculation,
+          content: formatFormula(damage.detailedCalculation),
           html: true,
         }"
         colspan="3">
-        {{ displayDamage(damage.shieldAmount) }}
+        {{ formatDamage(damage.shieldAmount) }}
       </td>
       <td v-if="$slots['row-end']" class="row-end"><slot name="row-end"></slot></td>
     </template>
@@ -103,7 +103,7 @@
           html: true,
         }">
         <template v-if="!alwaysCrit">
-          {{ displayDamage(damage.totalDamage) }}
+          {{ formatDamage(damage.totalDamage) }}
         </template>
       </td>
       <td
@@ -112,15 +112,15 @@
           html: true,
         }">
         <template v-if="!alwaysCrit">
-          {{ displayDamage(damage.avgDamage) }}
+          {{ formatDamage(damage.avgDamage) }}
         </template>
       </td>
       <td
         v-tooltip="{
-          content: damage.detailedCalculationCrit,
+          content: formatFormula(damage.detailedCalculationCrit),
           html: true,
         }">
-        {{ displayDamage(damage.critDamage) }}
+        {{ formatDamage(damage.critDamage) }}
       </td>
       <td v-if="$slots['row-end']" class="row-end"><slot name="row-end"></slot></td>
     </template>
@@ -128,10 +128,10 @@
 </template>
 
 <script setup lang="ts">
+import { formatDamage, formatFormula } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
-import { displayDamage } from "../utils/numbers";
 import { slugify } from "../utils/strings";
 import { getEchoData } from "../echoes";
 import { useCharacterStore } from "../stores/character";
@@ -194,10 +194,10 @@ const countLabel = computed(() => {
   return `${n}x`;
 });
 const normalDmgTooltipText = computed(() =>
-  props.alwaysCrit ? null : props.damage.detailedCalculation,
+  props.alwaysCrit ? null : formatFormula(props.damage.detailedCalculation),
 );
 const avgDmgTooltipText = computed(() =>
-  props.alwaysCrit ? null : props.damage.detailedCalculationAvg,
+  props.alwaysCrit ? null : formatFormula(props.damage.detailedCalculationAvg),
 );
 const mainEchoData = computed(() => {
   if (!props.mainEcho) return null;

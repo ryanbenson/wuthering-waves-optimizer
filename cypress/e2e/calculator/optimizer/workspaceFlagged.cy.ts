@@ -1,3 +1,4 @@
+import { shownDamage } from "../utils/attackUtils";
 // Covers the redesigned Optimizer workspace (src/components/optimizerWorkspace/)
 // behind the "UI Overhaul 3.0" liveResultBar labs flag. Reuses the same Augusta
 // fixture/expected numbers as the legacy-path spec (../optimizer/augusta.cy.ts)
@@ -48,17 +49,17 @@ describe("Optimizer Workspace (liveResultBar flag): Augusta golden path", () => 
       "[data-test-optimizer-workspace-spotlight] [data-test-optimizer-rotation-damage-total]",
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalNormal);
+      .should("contain", shownDamage(optimizerResults.totalNormal));
     cy.get(
       "[data-test-optimizer-workspace-spotlight] [data-test-optimizer-rotation-damage-total-avg]",
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalAverage);
+      .should("contain", shownDamage(optimizerResults.totalAverage));
     cy.get(
       "[data-test-optimizer-workspace-spotlight] [data-test-optimizer-rotation-damage-total-crit]",
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalCrit);
+      .should("contain", shownDamage(optimizerResults.totalCrit));
 
     // Issue #744: Equip counts down with a Cancel button; cancelling leaves the build alone.
     cy.get("[data-test-optimizer-workspace-equip-btn]").click();
@@ -84,16 +85,16 @@ describe("Optimizer Workspace (liveResultBar flag): Augusta golden path", () => 
       "[data-test-optimizer-workspace-spotlight] [data-test-optimizer-rotation-damage-total]",
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalNormalAfterEquip);
+      .should("contain", shownDamage(optimizerResults.totalNormalAfterEquip));
     cy.get(
       "[data-test-optimizer-workspace-spotlight] [data-test-optimizer-rotation-damage-total-avg]",
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalAverageAfterEquip);
+      .should("contain", shownDamage(optimizerResults.totalAverageAfterEquip));
     cy.get(
       "[data-test-optimizer-workspace-spotlight] [data-test-optimizer-rotation-damage-total-crit]",
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalCritAfterEquip);
+      .should("contain", shownDamage(optimizerResults.totalCritAfterEquip));
   });
 });

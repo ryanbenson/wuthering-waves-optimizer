@@ -38,7 +38,7 @@
       </svg>
       <span class="badge badge-sm font-mono">{{ t("echoes.costN", { cost: type ?? "—" }) }}</span>
       <span v-if="freeStatType" class="badge badge-sm badge-ghost font-mono">
-        {{ echoStatText(freeStatType) }} +{{ formatPlain(freeStatValue) }}
+        {{ echoStatText(freeStatType) }} +{{ formatExact(freeStatValue) }}
       </span>
     </div>
 
@@ -94,7 +94,7 @@
 </template>
 
 <script setup lang="ts">
-import { formatPlain } from "../i18n/formatNumber";
+import { formatExact } from "../i18n/formatNumber";
 import { echoStatText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";
 // Field-editing body extracted from CalculatorEchoEditPanel.vue — see

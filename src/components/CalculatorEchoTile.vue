@@ -294,7 +294,7 @@
       <div v-if="mainStatValue" class="flex items-center gap-3 mt-2 text-xs flex-wrap">
         <span>{{ echoStatText(stat) }} <b class="font-mono">{{ formatPlain(mainStatValue) }}%</b></span>
         <span v-if="freeStatType" class="opacity-60">
-          {{ echoStatText(freeStatType) }} <b class="font-mono">+{{ formatPlain(freeStatValue) }}</b>
+          {{ echoStatText(freeStatType) }} <b class="font-mono">+{{ formatExact(freeStatValue) }}</b>
         </span>
       </div>
 
@@ -434,7 +434,7 @@
 </template>
 
 <script setup lang="ts">
-import { formatPlain } from "../i18n/formatNumber";
+import { formatExact, formatPlain } from "../i18n/formatNumber";
 import { echoStatText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";
 import { setDisplayName } from "../i18n/displayNames";

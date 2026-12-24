@@ -6,7 +6,7 @@
         :key="segment.characterId"
         class="h-full"
         :style="{ width: `${segment.percentage}%`, backgroundColor: palette[index % palette.length] }"
-        :title="`${segment.label}: ${displayDamage(segment.value)} (${formatPercent(segment.percentage)})`"
+        :title="`${segment.label}: ${formatDamage(segment.value)} (${formatPercent(segment.percentage)})`"
         :data-test-team-rotation-damage-bar-segment="segment.characterId"></div>
     </div>
     <div v-if="!compact" class="flex flex-wrap gap-x-3 gap-y-0.5 text-xs opacity-80">
@@ -24,10 +24,9 @@
 </template>
 
 <script setup lang="ts">
-import { formatPercent } from "../i18n/formatNumber";
+import { formatDamage, formatPercent } from "../i18n/formatNumber";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed } from "vue";
-import { displayDamage } from "../utils/numbers";
 import { palette } from "../utils/chartColors";
 import type { TeamRotationCharacterResult } from "../calculator/teamRotation";
 

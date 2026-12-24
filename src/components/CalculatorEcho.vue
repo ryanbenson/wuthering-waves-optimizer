@@ -803,7 +803,7 @@
                   <img :src="echoFreeSubStatIcon" />
                   {{ subStatLabel(echoFreeSubStatType) }}
                 </td>
-                <td class="text-right">{{ formatPlain(echoFreeSubStatValue) }}</td>
+                <td class="text-right">{{ formatExact(echoFreeSubStatValue) }}</td>
               </tr>
               <tr v-if="hasSubStats" class="substats__label">
                 <td class="font-bold font-size-8">{{ t("echoes.substats") }}</td>
@@ -855,7 +855,7 @@
 
 <script setup lang="ts">
 import { characterDisplayName } from "../i18n/displayNames";
-import { formatPlain } from "../i18n/formatNumber";
+import { formatExact, formatPlain } from "../i18n/formatNumber";
 import { echoClassText, echoStatText } from "../i18n/ui/labels";
 import { escapeHtml } from "../utils/escapeHtml";
 import { useUiText } from "../i18n/ui";

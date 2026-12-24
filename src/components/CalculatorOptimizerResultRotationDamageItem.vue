@@ -31,10 +31,10 @@
       </td>
       <td
         v-tooltip="{
-          content: damage.detailedCalculation,
+          content: formatFormula(damage.detailedCalculation),
           html: true,
         }">
-        {{ displayDamage(damage.healAmount ?? 0) }}
+        {{ formatDamage(damage.healAmount ?? 0) }}
         <AppDeltaPercent :value="healingDiffPercentage" parens />
       </td>
     </template>
@@ -55,10 +55,10 @@
       </td>
       <td
         v-tooltip="{
-          content: damage.detailedCalculation,
+          content: formatFormula(damage.detailedCalculation),
           html: true,
         }">
-        {{ displayDamage(damage.shieldAmount ?? 0) }}
+        {{ formatDamage(damage.shieldAmount ?? 0) }}
         <AppDeltaPercent :value="shieldDiffPercentage" parens />
       </td>
     </template>
@@ -83,7 +83,7 @@
           html: true,
         }">
         <template v-if="!alwaysCrit">
-          {{ displayDamage(damage.totalDamage ?? 0) }}
+          {{ formatDamage(damage.totalDamage ?? 0) }}
           <AppDeltaPercent :value="normalDiffPercentage" parens />
         </template>
       </td>
@@ -93,16 +93,16 @@
           html: true,
         }">
         <template v-if="!alwaysCrit">
-          {{ displayDamage(damage.avgDamage ?? 0) }}
+          {{ formatDamage(damage.avgDamage ?? 0) }}
           <AppDeltaPercent :value="avgDiffPercentage" parens />
         </template>
       </td>
       <td
         v-tooltip="{
-          content: damage.detailedCalculationCrit,
+          content: formatFormula(damage.detailedCalculationCrit),
           html: true,
         }">
-        {{ displayDamage(damage.critDamage ?? 0) }}
+        {{ formatDamage(damage.critDamage ?? 0) }}
         <AppDeltaPercent :value="critDiffPercentage" parens />
       </td>
     </template>
@@ -110,10 +110,10 @@
 </template>
 
 <script setup lang="ts">
+import { formatDamage, formatFormula } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import AppDeltaPercent from "./AppDeltaPercent.vue";
 import { computed } from "vue";
-import { displayDamage } from "../utils/numbers";
 import { slugify } from "../utils/strings";
 import { getEchoData } from "../echoes";
 
@@ -186,14 +186,14 @@ const normalDmgTooltipText = computed(() => {
   if (props.alwaysCrit) {
     return undefined;
   }
-  return props.damage.detailedCalculation;
+  return formatFormula(props.damage.detailedCalculation);
 });
 
 const avgDmgTooltipText = computed(() => {
   if (props.alwaysCrit) {
     return undefined;
   }
-  return props.damage.detailedCalculationAvg;
+  return formatFormula(props.damage.detailedCalculationAvg);
 });
 
 const originalDamageInstance = computed(() =>

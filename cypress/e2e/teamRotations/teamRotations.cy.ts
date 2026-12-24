@@ -264,7 +264,7 @@ describe("Team Rotations", () => {
         .then((text) => {
           cy.get(".drawer-overlay").click();
           cy.wait(350);
-          return cy.wrap(Number(text.trim()));
+          return cy.wrap(Number(text.replace(/,/g, "")));
         });
     };
 
@@ -342,7 +342,7 @@ describe("Team Rotations", () => {
       .eq(1)
       .invoke("text")
       .then((baselineText) => {
-        const baseline = Number(baselineText.trim());
+        const baseline = Number(baselineText.replace(/,/g, ""));
         expect(baseline).to.be.greaterThan(0);
         cy.get(".drawer-overlay").click();
         cy.wait(350);
@@ -359,7 +359,7 @@ describe("Team Rotations", () => {
           .eq(1)
           .invoke("text")
           .should((newText) => {
-            expect(Number(newText.trim())).to.not.equal(baseline);
+            expect(Number(newText.replace(/,/g, ""))).to.not.equal(baseline);
           });
         cy.get(".drawer-overlay").click();
         cy.wait(350);
