@@ -128,6 +128,7 @@
           :key="characterBuildKey"
           :character="character"
           @update-weapon="handleWeaponUpdated"
+          @weapon-loading="isWeaponLoading = $event"
           :weapon-type="weaponType"
           :signature-weapon="chosenChar.value?.basic?.signatureWeapon"></CalculatorWeapons>
         <!-- Labs flag "UI Overhaul 3.0" (liveResultBar) on: redesigned weapon workspace. -->
@@ -139,7 +140,8 @@
           :weapon-type="weaponType"
           :signature-weapon="chosenChar.value?.basic?.signatureWeapon"
           :suggested-weapons="chosenChar.value?.basic?.suggestedWeapons"
-          @update-weapon="handleWeaponUpdated" />
+          @update-weapon="handleWeaponUpdated"
+          @weapon-loading="isWeaponLoading = $event" />
       </div>
 
       <div class="screen--echoes" v-show="curScreen === 'echoes'">
@@ -601,6 +603,7 @@ import {
   DEFAULT_LIVE_RESULT_BAR_STATS,
 } from "../calculator/liveResultBar";
 // Note: Workers are spawned by src/workers/optimizerRun.ts
+import { provideBuildReady } from "../composables/useBuildReady";
 import { runOptimizerWorkers } from "../workers/optimizerRun";
 import {
   createOptimizerRunSnapshot,
@@ -833,6 +836,10 @@ export default defineComponent({
     const ResistReduction = ref(0);
     const tuneBreakBoost = ref(0);
     const isLoading = ref(false);
+    // Reported by the weapon panel, which loads the weapon's data on its own.
+    const isWeaponLoading = ref(true);
+    const isBuildReady = computed(() => !isLoading.value && !isWeaponLoading.value);
+    provideBuildReady(isBuildReady);
     const enemyLevel = ref(90);
     const enemyBaseDef = ref(DEFAULT_ENEMY_BASE_DEF);
     // The picked enemy's "takes X% more Tune Concord/Rupture DMG" (#827): looked up, never saved.
@@ -926,6 +933,8 @@ export default defineComponent({
 
     watch(character, async (charName) => {
       isLoading.value = true;
+      // A run for the previous character must not show its results on this one.
+      currentOptimizerCleanup?.();
       // Restore this character's own remembered target/damage type if one
       // was saved before; otherwise null so the calcAllDamages pass below
       // resolves this character's declared default instead of keeping the
@@ -941,6 +950,8 @@ export default defineComponent({
       await nextTick();
       isRestoringLiveResultBarPreference = false;
       const chosen = await getCharByName(charName);
+      // Switched again while this one was loading.
+      if (character.value !== charName) return;
       chosenChar.value = chosen;
       // set the character in the store
       characterStore.setActiveCharacter(charName);
@@ -1008,7 +1019,7 @@ export default defineComponent({
       optimizerElapsedMs.value = 0;
       optimizerTimerStartMs = 0;
       setTimeout(() => {
-        isLoading.value = false;
+        if (character.value === charName) isLoading.value = false;
       }, 10);
       const { finalStats, selfBuffsData, resonanceChainsBuffsData } =
         computeAllBuffsWithBreakdown();
@@ -1530,6 +1541,9 @@ export default defineComponent({
       ignoreOtherResonantorEchoes = false,
       loadoutFormat = "Any",
     ) => {
+      if (!isBuildReady.value) return;
+      // Only one run at a time, or the older one's results could land last.
+      currentOptimizerCleanup?.();
       lastOptimizeArgs = [
         setFilters,
         mainEchoes,
@@ -2186,6 +2200,7 @@ export default defineComponent({
       weaponAtk,
       characterElement,
       isLoading,
+      isWeaponLoading,
       mainEcho,
       // elemental effects
       isSpectroFrazzleEnabled,

@@ -271,7 +271,7 @@ import { statDisplayName, weaponSuggestionText } from "../../i18n/ui/labels";
 import { useUiText } from "../../i18n/ui";
 import { weaponInfoText } from "../../i18n/passiveText";
 import { weaponDisplayName } from "../../i18n/displayNames";
-import { computed, onBeforeUnmount, ref, watch } from "vue";
+import { computed, nextTick, onBeforeUnmount, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
 import { getWeaponsByType, getWeaponByName } from "../../weapons/weapons";
 import {
@@ -348,6 +348,7 @@ const emit = defineEmits<{
       refinement: string;
     },
   ];
+  "weapon-loading": [isLoading: boolean];
 }>();
 
 const characterStore = useCharacterStore();
@@ -611,22 +612,39 @@ async function handleUpdatedWeaponStats(data: {
   await updateWeaponStats();
 }
 
+let weaponLoadId = 0;
+
+/** The passives' own stats arrive a tick after the weapon, once they're mounted. */
+async function finishWeaponLoad(loadId: number) {
+  await nextTick();
+  if (loadId === weaponLoadId) emit("weapon-loading", false);
+}
+
 async function weaponChanged() {
+  const loadId = ++weaponLoadId;
+  emit("weapon-loading", true);
   weaponPassiveData.value = [];
   if (!props.weaponType) return;
   if (!weapon.value) {
     chosenWeapon.value = null;
     await updateWeaponStats();
+    await finishWeaponLoad(loadId);
     return;
   }
   try {
-    chosenWeapon.value = (await getWeaponByName(
+    const loaded = (await getWeaponByName(
       props.weaponType,
       weapon.value,
     )) as ChosenWeapon;
+    // A newer load has started (another weapon, or the weapon type changed).
+    if (loadId !== weaponLoadId) return;
+    chosenWeapon.value = loaded;
     await updateWeaponStats();
+    await finishWeaponLoad(loadId);
   } catch {
+    if (loadId !== weaponLoadId) return;
     chosenWeapon.value = null;
+    await finishWeaponLoad(loadId);
   }
 }
 
