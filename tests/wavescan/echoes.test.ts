@@ -165,3 +165,21 @@ describe("planWavescanEchoImport", () => {
     expect(plan.alreadyOwnedCount).toBe(1);
   });
 });
+
+describe("Phantom echoes (#837)", () => {
+  const row = { ...validRow, echo: "PhantomCrownless", echoSet: "HavocEclipse" };
+
+  it("updates the skin of an owned echo instead of adding a copy", () => {
+    const { echoes, skipped } = mapWavescanEchoes([row]);
+    expect(skipped).toEqual([]);
+    const plan = planWavescanEchoImport(echoes, [{ ...echoes[0], echoId: "own", echo: "Crownless", locked: true }], "replace");
+    expect(plan).toMatchObject({ toAdd: [], toRemoveIds: [], alreadyOwnedCount: 1 });
+    expect(plan.skinUpdates).toEqual([{ echoId: "own", echo: "PhantomCrownless" }]);
+    expect(plan.resolvedIds[echoes[0].echoId]).toBe("own");
+  });
+
+  it("changes nothing when the skin already matches", () => {
+    const { echoes } = mapWavescanEchoes([row]);
+    expect(planWavescanEchoImport(echoes, [{ ...echoes[0], echoId: "own" }], "append").skinUpdates).toEqual([]);
+  });
+});

@@ -1,3 +1,4 @@
+import { switchMainEchoSkin } from "../echoes/phantomSkins";
 import { characterDisplayName, echoDisplayName } from "../i18n/displayNames";
 /**
  * Review state and apply step for the loadouts in a Wavescan export
@@ -419,7 +420,11 @@ export function useWavescanLoadouts(options: {
         fillSlots: write.echoIds.length,
       });
       if (write.mainEcho) {
-        characterStore.setCharacterData(characterKey, { mainEcho: write.mainEcho });
+        // The same echo in another skin keeps its buff settings (ADR 0071).
+        const current = characterStore.characters?.[characterKey]?.mainEcho;
+        characterStore.setCharacterData(characterKey, {
+          mainEcho: { ...write.mainEcho, ...switchMainEchoSkin(current, write.mainEcho.echo, { keepExisting: true }) },
+        });
       }
     }
   }

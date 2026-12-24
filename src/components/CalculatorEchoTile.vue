@@ -48,6 +48,7 @@
           </div>
           <div class="flex-1 min-w-0">
             <div class="font-bold text-sm truncate">{{ echoName ?? t("echoes.noEchoSelected") }}</div>
+            <EchoPhantomToggle class="mt-0.5" :target="target" :echo-key="echo" :disabled="isEchoLocked" />
             <div v-if="hasSubStats" class="flex items-center gap-1.5 flex-wrap mt-0.5">
               <span class="badge badge-xs text-nowrap" :class="critValueBadgeClass">
                 {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
@@ -456,6 +457,7 @@ import EchoLockTrashActions from "./EchoLockTrashActions.vue";
 import EchoFavoriteButton from "./EchoFavoriteButton.vue";
 import EchoEditFields from "./EchoEditFields.vue";
 import EchoOddsDialog from "./EchoOddsDialog.vue";
+import EchoPhantomToggle from "./EchoPhantomToggle.vue";
 import EchoPickerDialog from "./EchoPickerDialog.vue";
 
 const { t } = useUiText();

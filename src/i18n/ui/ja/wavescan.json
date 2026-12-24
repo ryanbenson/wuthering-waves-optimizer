@@ -67,6 +67,7 @@
   "done": {
     "imported": "{echoes}を取り込みました",
     "owned": "{n}個はすでに所持品にあり",
+    "skins": "{n}個の異相の見た目を更新",
     "removed": "{n}個を外しました",
     "equipped": "{characters}に装備",
     "toast": "{parts}。"

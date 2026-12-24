@@ -109,6 +109,7 @@
       "keep": "Behalten und schließen"
     },
     "saved": "{n} Echo im Inventar gespeichert. | {n} Echos im Inventar gespeichert.",
+    "skins": "Phantom-Variante bei {n} Echo angepasst. | Phantom-Variante bei {n} Echos angepasst.",
     "noneSaved": "Es wurden keine Echos gespeichert."
   },
   "result": {

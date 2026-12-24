@@ -523,9 +523,9 @@ import Range from "./input/Range.vue";
 import { getEchoSetIconByType, echoSetLabelMap } from "../echoes/stats";
 import { useCharacterStore } from "../stores/character";
 import {
-  mainEchoesData,
   getEchoData,
 } from "../echoes/index.ts";
+import { pickableEchoes } from "../echoes/phantomSkins";
 import { useToast } from "../composables/useToast";
 import { setDragPreview, useDragReorder } from "../composables/useDragReorder";
 import { useSettingsStore } from "../stores/settings";
@@ -916,7 +916,7 @@ function handleBulkApplyActionBuff(payload: { modifier: string; modifierValue: u
 const echoSetsList = computed(() => Object.keys(echoSetLabelMap));
 
 const allEchoesListFiltered = computed(() => {
-  let allEchoes = Object.values(mainEchoesData) as unknown as EchoGridRow[];
+  let allEchoes = pickableEchoes() as unknown as EchoGridRow[];
   if (echoSetFilter.value) {
     allEchoes = allEchoes.filter((echo) =>
       echo.sets.includes(echoSetFilter.value!),

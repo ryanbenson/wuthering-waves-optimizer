@@ -12,6 +12,8 @@
  * both callers feed it the same ParsedEcho[] shape.
  */
 import { computed, ref } from "vue";
+import { matchOwnedEchoes, type SkinUpdate } from "../echoes/phantomSkins";
+import { useEchoSkin } from "./useEchoSkin";
 import { mapParsedEchoes, type MappedEcho, type ParsedEcho } from "../echoes/parsedEchoMapping";
 import { useCharacterStore } from "../stores/character";
 import { useInventoryStore } from "../stores/inventory";
@@ -21,6 +23,8 @@ export type DuplicateReviewItem = {
   index: number;
   echo: MappedEcho;
   isDuplicate: boolean;
+  /** The owned echo it matches has another Phantom skin and will switch to this one. */
+  skinUpdate: SkinUpdate | null;
   selected: boolean;
 };
 
@@ -29,17 +33,28 @@ export function useEchoDuplicateReview(options: {
   inventoryOnly: () => boolean;
   character: () => string;
   /** Called once an import/scan has been fully applied, with how many echoes were saved to the inventory — the caller closes its own modal in response. */
-  onFinalized: (savedCount: number) => void;
+  onFinalized: (savedCount: number, skinCount: number) => void;
+  /**
+   * Whether an owned echo takes the imported one's Phantom skin (ADR 0071).
+   * Only for sources that read the echo's name; build cards guess it from
+   * the picture.
+   */
+  updatesSkins?: boolean;
 }) {
   const characterStore = useCharacterStore();
   const inventoryStore = useInventoryStore();
+  const { setInventoryEchoSkin } = useEchoSkin();
 
   const isReviewingDuplicates = ref(false);
   const duplicateReviewItems = ref<DuplicateReviewItem[]>([]);
   /** Every parsed slot, in card order — the review items leave out empty slots, but applying to the character must keep positions. */
   const reviewEchoes = ref<MappedEcho[]>([]);
-  const hasSelectedEchoes = computed(() =>
-    duplicateReviewItems.value.some((item) => item.selected),
+  /** Unselected echoes still update their skin; a selected one is added as its own copy instead. */
+  const pendingSkinUpdates = computed(() =>
+    duplicateReviewItems.value.flatMap((item) => (item.skinUpdate && !item.selected ? [item.skinUpdate] : [])),
+  );
+  const canConfirmReview = computed(
+    () => duplicateReviewItems.value.some((item) => item.selected) || pendingSkinUpdates.value.length > 0,
   );
 
   function resetDuplicateReview() {
@@ -74,12 +89,13 @@ export function useEchoDuplicateReview(options: {
   async function finalizeImport(
     echoes: MappedEcho[],
     inventoryEchoIndexes: Set<number> | null,
+    skinCount = 0,
   ) {
     if (options.inventoryOnly()) {
       const savedCount = inventoryEchoIndexes
         ? await saveSelectedToInventory(echoes, inventoryEchoIndexes)
         : 0;
-      options.onFinalized(savedCount);
+      options.onFinalized(savedCount, skinCount);
       return;
     }
 
@@ -112,7 +128,7 @@ export function useEchoDuplicateReview(options: {
       }
     }
 
-    options.onFinalized(savedCount);
+    options.onFinalized(savedCount, skinCount);
   }
 
   async function handleApplyToCharacterOnly() {
@@ -120,15 +136,19 @@ export function useEchoDuplicateReview(options: {
   }
 
   async function handleConfirmDuplicateReview() {
-    if (!hasSelectedEchoes.value) {
+    if (!canConfirmReview.value) {
       return;
+    }
+    const skinUpdates = pendingSkinUpdates.value;
+    for (const { echoId, echo } of skinUpdates) {
+      setInventoryEchoSkin(echoId, echo);
     }
     const inventoryEchoIndexes = new Set(
       duplicateReviewItems.value
         .filter((item) => item.selected)
         .map((item) => item.index),
     );
-    await finalizeImport(reviewEchoes.value, inventoryEchoIndexes);
+    await finalizeImport(reviewEchoes.value, inventoryEchoIndexes, skinUpdates.length);
   }
 
   async function handleEchoesParsed(
@@ -144,13 +164,16 @@ export function useEchoDuplicateReview(options: {
     }
 
     const inventoryKeys = buildIdentityKeySet(inventoryStore.echoes);
+    const matches = options.updatesSkins
+      ? matchOwnedEchoes(echoes.filter((echo) => echo.echoId && echo.echo), inventoryStore.echoes, getEchoIdentityKey)
+      : null;
     // Empty slots (no echoId — see mapParsedEchoes) have nothing to review or save.
     const reviewItems: DuplicateReviewItem[] = echoes.flatMap((echo, index) => {
       if (!echo.echoId) {
         return [];
       }
       const isDuplicate = isExactInventoryMatch(echo, inventoryKeys);
-      return [{ index, echo, isDuplicate, selected: !isDuplicate }];
+      return [{ index, echo, isDuplicate, skinUpdate: matches?.get(echo)?.skinUpdate ?? null, selected: !isDuplicate }];
     });
 
     const hasDuplicates = reviewItems.some((item) => item.isDuplicate);
@@ -167,7 +190,7 @@ export function useEchoDuplicateReview(options: {
   return {
     isReviewingDuplicates,
     duplicateReviewItems,
-    hasSelectedEchoes,
+    canConfirmReview,
     resetDuplicateReview,
     handleEchoesParsed,
     handleConfirmDuplicateReview,

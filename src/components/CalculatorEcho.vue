@@ -48,6 +48,10 @@
           searchable
           :placeholder="t('echoes.selectEcho')"
           :aria-label="t('echoes.mainEcho')" />
+        <EchoPhantomToggle
+          :target="{ context: 'build', character, index }"
+          :echo-key="echo"
+          :disabled="isEchoLocked" />
 
         <AppRichSelect
           v-model="stat"
@@ -872,10 +876,11 @@ import {
 import { getSubstatScoreGrade } from "../echoes/rating";
 import { getRatingBadgeClasses } from "../composables/useEchoRating";
 import {
-  mainEchoesData,
   getEchoData,
   getCostByClass,
 } from "../echoes/index.ts";
+import { isSameEcho, pickableEchoes } from "../echoes/phantomSkins";
+import EchoPhantomToggle from "./EchoPhantomToggle.vue";
 import { subStatsTable } from "../echoes/stats.ts";
 import Range from "./input/Range.vue";
 import EchoLockTrashActions from "./EchoLockTrashActions.vue";
@@ -1135,8 +1140,6 @@ const rangeClasses = computed(() => {
   return classes;
 });
 
-const mainEchoesDataComputed = computed(() => ({ ...mainEchoesData }));
-
 const mainEchoOptions = computed(() => {
   const echoes: Record<string, { key: string; name: string; class: string; image?: string }[]> =
     {
@@ -1145,9 +1148,7 @@ const mainEchoOptions = computed(() => {
       Elite: [],
       Common: [],
     };
-  const mainEchoValues = Object.values(
-    mainEchoesDataComputed.value,
-  ) as { class?: keyof typeof echoes; key: string; name: string; image?: string }[];
+  const mainEchoValues = pickableEchoes(echo.value) as { class?: keyof typeof echoes; key: string; name: string; image?: string }[];
   mainEchoValues.forEach((e) => {
     if (e?.class && echoes[e.class]) {
       echoes[e.class].push(e as { key: string; name: string; class: string; image?: string });
@@ -1379,7 +1380,7 @@ type EchoListEntry = {
 };
 
 const allEchoesListFiltered = computed((): EchoListEntry[] => {
-  let allEchoes = Object.values(mainEchoesDataComputed.value) as EchoListEntry[];
+  let allEchoes = pickableEchoes() as EchoListEntry[];
   if (echoSetFilter.value) {
     allEchoes = allEchoes.filter((e) =>
       e.sets.includes(echoSetFilter.value!),
@@ -1908,7 +1909,8 @@ function resetFilters() {
 
 async function chooseMainEcho(echoKey: string) {
   if (isEchoLocked.value) return;
-  echo.value = echoKey;
+  // Picking the echo it already is keeps its Phantom skin; the skin has its own toggle.
+  if (!isSameEcho(echo.value, echoKey)) echo.value = echoKey;
   if (echoSetFilter.value) {
     echoSet.value = echoSetFilter.value;
   }

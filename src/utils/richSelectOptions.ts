@@ -1,5 +1,6 @@
 import type { AppRichSelectOption } from "../components/AppRichSelect.vue";
 import { echoSetLabelMap, getEchoSetIconByType } from "../echoes/stats";
+import { echoSearchText } from "./echoNameSearch";
 import { echoDisplayName, setBonusDisplayName, setDisplayName } from "../i18n/displayNames";
 
 type EchoListItem = {
@@ -21,7 +22,7 @@ export function buildEchoSelectOptions(
       value: echo.key,
       // In the chosen language (#783); the search still finds the English name.
       label: echoDisplayName(echo.key, echo.name),
-      searchText: echo.name,
+      searchText: echoSearchText(echo.key, echo.name),
       group,
       image: echo.image ?? null,
     })),

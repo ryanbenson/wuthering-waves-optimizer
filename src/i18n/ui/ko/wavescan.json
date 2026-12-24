@@ -67,6 +67,7 @@
   "done": {
     "imported": "{echoes} 가져옴",
     "owned": "{n}개는 이미 인벤토리에 있음",
+    "skins": "이상 외형 {n}개 변경",
     "removed": "{n}개 제거",
     "equipped": "{characters} 장착",
     "toast": "{parts}."

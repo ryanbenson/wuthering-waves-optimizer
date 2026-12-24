@@ -938,7 +938,10 @@ question.
 - **Already in inventory** uses the same exact identity-key rule as the
   duplicate step (`useEchoDuplicateReview`), via `buildIdentityKeySet`
   (`src/utils/echoIdentity.ts`), a set lookup instead of scanning the
-  inventory for each echo.
+  inventory for each echo. A Phantom counts as its regular version there
+  (ADR [0071](./adr/0071-phantom-echo-skins.md)); the scanner itself still
+  matches Phantom names, so the skin is read. Confirming the duplicate step
+  updates an owned echo's skin to the scanned one (`updatesSkins`).
 
 The results view (`EchoScannerCapture.vue` + `EchoScannerResultCard.vue`):
 
@@ -976,7 +979,7 @@ what will happen:
   now reads "Save N selected".
 
 A summary line above the button shows the new / already-in-inventory /
-still-flagged / unknown counts. After saving, `onFinalized(savedCount)`
+still-flagged / unknown counts. After saving, `onFinalized(savedCount, skinCount)`
 drives a "Saved N echoes to your inventory" toast.
 
 ## Debug view

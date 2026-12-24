@@ -7,6 +7,7 @@
       @click="!isEchoLocked && pickerRef?.openPicker()"></div>
     <div class="flex-1 min-w-0">
       <div class="font-bold text-sm truncate">{{ echoName ?? t("echoes.noEchoSelected") }}</div>
+      <EchoPhantomToggle class="mt-0.5" :target="target" :echo-key="echo" :disabled="isEchoLocked" />
       <div v-if="hasSubStats" class="flex items-center gap-1.5 flex-wrap mt-0.5">
         <span class="badge badge-xs text-nowrap" :class="critValueBadgeClass">
           {{ t("echoes.cv", { value: formatPlain(formattedCritValue) }) }}
@@ -101,6 +102,7 @@ import { SHOW_ROLL_VALUE_BADGE } from "../echoes/stats";
 import { ECHO_SUBSTAT_SLOTS } from "../echoes/tuningOdds";
 import { useEchoCardStats, type EchoCardStatsProps } from "../composables/useEchoCardStats";
 import { useEchoRating, type EchoRatingProps } from "../composables/useEchoRating";
+import EchoPhantomToggle from "./EchoPhantomToggle.vue";
 import EchoPickerDialog from "./EchoPickerDialog.vue";
 
 const { t } = useUiText();

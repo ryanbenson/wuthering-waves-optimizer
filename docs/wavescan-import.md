@@ -52,6 +52,7 @@ Values use this app's keys (`mainEchoesData`, `echoSetLabelMap`, `statsTable`, `
 - **Add to my inventory** (append) keeps every existing echo.
 - **Replace my inventory** removes every *unlocked* echo with `removeEchoesFully`, after a confirmation, and keeps locked echoes.
 - **Duplicates.** In both modes, scanned echoes that exactly match a kept echo (`getEchoIdentityKey`) aren't added. Matches are counted, so two identical scanned copies against one owned copy still add one.
+- **Phantom skins.** A Phantom matches its regular version (ADR [0071](./adr/0071-phantom-echo-skins.md)). An owned echo scanned with a different skin takes the scanned one (`skinUpdates`), even when locked; copies with the same skin are matched first.
 - **Ignored for now.** `level` (inventory echoes have no level).
 
 ## Equipped echoes (`equippedBy`)
