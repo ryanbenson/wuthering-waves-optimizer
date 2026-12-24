@@ -63,27 +63,27 @@
       <div v-if="preview.stats" class="build-preview__stats grid grid-cols-3 gap-x-2 gap-y-1">
         <div class="flex items-center gap-1" v-tooltip="statDisplayName('HP')">
           <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/hp.png" class="size-4" />
-          <span>{{ displayInt(preview.stats.totalHp) }}</span>
+          <span>{{ formatInt(preview.stats.totalHp) }}</span>
         </div>
         <div class="flex items-center gap-1" v-tooltip="statDisplayName('ATK')">
           <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/atk.png" class="size-4" />
-          <span>{{ displayInt(preview.stats.totalAtk) }}</span>
+          <span>{{ formatInt(preview.stats.totalAtk) }}</span>
         </div>
         <div class="flex items-center gap-1" v-tooltip="statDisplayName('DEF')">
           <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/def.png" class="size-4" />
-          <span>{{ displayInt(preview.stats.totalDef) }}</span>
+          <span>{{ formatInt(preview.stats.totalDef) }}</span>
         </div>
         <div class="flex items-center gap-1" v-tooltip="statDisplayName('Crit Rate')">
           <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/critrate.png" class="size-4" />
-          <span>{{ displayPercentage(preview.stats.critRate) }}</span>
+          <span>{{ formatPercent(preview.stats.critRate) }}</span>
         </div>
         <div class="flex items-center gap-1" v-tooltip="statDisplayName('Crit DMG')">
           <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/critdamage.png" class="size-4" />
-          <span>{{ displayPercentage(preview.stats.critDMG) }}</span>
+          <span>{{ formatPercent(preview.stats.critDMG) }}</span>
         </div>
         <div class="flex items-center gap-1" v-tooltip="statDisplayName('Energy Regen')">
           <img src="https://ryanbenson.github.io/wuthering-waves-assets/images/energyregen.png" class="size-4" />
-          <span>{{ displayPercentage(preview.stats.energyRegen) }}</span>
+          <span>{{ formatPercent(preview.stats.energyRegen) }}</span>
         </div>
       </div>
     </div>
@@ -101,7 +101,7 @@ import { useCharacterStore } from "../stores/character";
 import { useInventoryStore } from "../stores/inventory";
 import { computeBuildPreview, type BuildPreview } from "../calculator/buildPreview";
 import { getStanceIconConfig } from "../calculator/stanceIcons";
-import { displayInt, displayPercentage } from "../utils/numbers";
+import { formatInt, formatPercent } from "../i18n/formatNumber";
 
 const { t } = useUiText();
 

@@ -32,6 +32,7 @@
 <script setup lang="ts">
 import { useUiText } from "../../i18n/ui";
 import { computed } from "vue";
+import { formatPlain } from "../../i18n/formatNumber";
 import { getGradeColor } from "../../buildCard/theme";
 import type { TeamSubstatScoreRollup } from "../../composables/useTeamSubstatScoreRollup";
 
@@ -57,7 +58,7 @@ const color = computed(() => getGradeColor(props.score.color));
 const percentText = computed(
   () => `${Math.round(props.score.percent)}%${props.score.provisional ? "*" : ""}`,
 );
-const formattedCv = computed(() => (props.totalCv ?? 0).toFixed(1));
+const formattedCv = computed(() => formatPlain((props.totalCv ?? 0).toFixed(1)));
 </script>
 
 <style scoped>

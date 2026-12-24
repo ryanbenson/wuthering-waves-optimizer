@@ -1,6 +1,8 @@
 // Game text and the app's own text in other languages (#783, #784; ADR 0068, 0069).
 // Character names first; the language's names file loads only when chosen.
 
+import { config } from "./calculator/data/Augusta/data";
+
 function visit(path: string, settings: object, activeCharacter?: string) {
   cy.visit(path, {
     onBeforeLoad(win) {
@@ -555,6 +557,25 @@ describe("Languages", () => {
     cy.get("[data-test-build-card-name]").should("contain.text", "カルロッタ");
     cy.get(".build-card-forte__label").first().should("have.text", "通常");
     cy.get("[data-test-build-card]").should("contain.text", "武器が選ばれていません").and("contain.text", "Lv.90");
+  });
+
+  it("shows the build card's numbers in German style (#825)", () => {
+    cy.visit("/");
+    cy.importCharacterData(config);
+    cy.visit("/", {
+      onBeforeLoad(win) {
+        win.localStorage.setItem("settings", JSON.stringify({ config: { language: "de" }, labs: {} }));
+      },
+    });
+    cy.get('[data-test-workspace-avatar="Augusta"]').should("exist");
+    cy.get('[data-test-calculator-nav="buildCard"]').click();
+    // English: 2,515 ATK, 16,175 HP and 88.8% Crit. Rate.
+    cy.get("[data-test-build-card]")
+      .should("contain.text", "2.515")
+      .and("contain.text", "16.175")
+      .and("contain.text", "88,8%")
+      .invoke("text")
+      .should("not.match", /\d\.\d%/);
   });
 
   it("shows the Info pages in Japanese", () => {

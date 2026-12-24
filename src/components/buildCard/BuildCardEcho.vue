@@ -18,7 +18,7 @@
           <div v-if="mainStatValue" class="build-card-echo__main">
             <img :src="getSubStatIconByType(stat)" alt="" class="size-4" />
             <span class="build-card-echo__main-label">{{ echoStatText(stat) }}</span>
-            <span class="build-card-echo__main-value">{{ mainStatValue }}%</span>
+            <span class="build-card-echo__main-value">{{ formatPlain(mainStatValue) }}%</span>
           </div>
         </div>
       </div>
@@ -34,7 +34,7 @@
           <span v-if="substatScore" class="build-card-echo__grade" :style="{ color: gradeColor }" data-test-build-card-echo-grade>{{ substatScore.grade }}</span>
           <span v-if="substatScore" class="build-card-echo__grade-pct">{{ scorePercentText }}</span>
           <span class="build-card-echo__cv-label">{{ t("echoes.cvShort") }}</span>
-          <span class="build-card-echo__cv">{{ formattedCritValue }}</span>
+          <span class="build-card-echo__cv">{{ formatPlain(formattedCritValue) }}</span>
         </template>
       </div>
     </template>
@@ -49,7 +49,7 @@
             {{ substatScore.grade }}
             <span class="build-card-echo__grade-pct-inline">{{ scorePercentText }}</span>
           </span>
-          <span class="build-card-echo__cv-inline">{{ t("echoes.cvShort") }} {{ formattedCritValue }}</span>
+          <span class="build-card-echo__cv-inline">{{ t("echoes.cvShort") }} {{ formatPlain(formattedCritValue) }}</span>
         </div>
         <div class="build-card-echo__tags build-card-echo__tags--right">
           <span v-if="hasEcho" class="build-card-echo__cost">{{ t("buildCard.costShort", { n: type }) }}</span>
@@ -61,7 +61,7 @@
         <div v-if="mainStatValue" class="build-card-echo__main build-card-echo__main--row">
           <img :src="getSubStatIconByType(stat)" alt="" class="size-[18px]" />
           <span class="build-card-echo__main-label">{{ shortLabel(stat) }}</span>
-          <span class="build-card-echo__main-value">{{ mainStatValue }}%</span>
+          <span class="build-card-echo__main-value">{{ formatPlain(mainStatValue) }}%</span>
         </div>
         <div class="build-card-echo__substats" data-test-build-card-echo-substats>
           <div v-for="sub in substats" :key="sub.index" class="build-card-echo__bar-row" :class="{ 'is-dim': !sub.counts }">
@@ -87,13 +87,13 @@
       <div class="build-card-echo__row-identity">
         <div class="build-card-echo__name build-card-echo__name--row">{{ echoShownName ?? t("buildCard.emptySlot") }}</div>
         <div v-if="hasEcho" class="build-card-echo__row-meta">
-          {{ t("buildCard.cost", { n: type }) }}<template v-if="hasSubStats"> · {{ t("echoes.cvShort") }} <span class="build-card-echo__cv">{{ formattedCritValue }}</span></template>
+          {{ t("buildCard.cost", { n: type }) }}<template v-if="hasSubStats"> · {{ t("echoes.cvShort") }} <span class="build-card-echo__cv">{{ formatPlain(formattedCritValue) }}</span></template>
         </div>
       </div>
       <div class="build-card-echo__main build-card-echo__main--compact">
         <template v-if="mainStatValue">
           <img :src="getSubStatIconByType(stat)" alt="" class="size-[18px]" />
-          <span class="build-card-echo__main-value">{{ mainStatValue }}%</span>
+          <span class="build-card-echo__main-value">{{ formatPlain(mainStatValue) }}%</span>
           <span class="build-card-echo__main-label">{{ shortLabel(stat) }}</span>
         </template>
       </div>
@@ -119,6 +119,7 @@
 </template>
 
 <script setup lang="ts">
+import { formatPlain } from "../../i18n/formatNumber";
 import { echoStatText, shortStatText } from "../../i18n/ui/labels";
 import { useUiText } from "../../i18n/ui";
 import { computed } from "vue";
@@ -239,7 +240,7 @@ const substats = computed(() => {
       label: echoStatText(type),
       shortLabel: shortStatText(type),
       icon: getSubStatIconByType(type),
-      display: displays[i - 1].value,
+      display: formatPlain(displays[i - 1].value),
       colorClass: colors[i - 1].value,
       counts: !weights.value || (weights.value[type] ?? 1) > 0,
       rollPercent: rolled ? rolled.score : 0,
