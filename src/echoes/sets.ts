@@ -125,6 +125,23 @@ const has2SetBonusKeys = setKeysFromBonusLabels(twoSetBonuses, "2 Set");
 const has3SetBonusKeys = setKeysFromBonusLabels(threeSetBonuses, "3 Set");
 const has5SetBonusKeys = setKeysFromBonusLabels(fiveSetBonuses, "5 Set");
 
+/** Whether `setTypeKey` unlocks a set bonus at the given piece count. */
+export function hasSetBonusAtCount(
+  setTypeKey: string,
+  count: 1 | 2 | 3 | 5,
+): boolean {
+  switch (count) {
+    case 1:
+      return has1SetBonusKeys.has(setTypeKey);
+    case 2:
+      return has2SetBonusKeys.has(setTypeKey);
+    case 3:
+      return has3SetBonusKeys.has(setTypeKey);
+    case 5:
+      return has5SetBonusKeys.has(setTypeKey);
+  }
+}
+
 // The minimum piece count needed for a set's *first* bonus to activate.
 // Every twoSetBonuses set also has a matching fiveSetBonuses entry (5pc is
 // always an upgrade on the same set, never a separate unlock), so 2 is a

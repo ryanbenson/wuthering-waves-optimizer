@@ -36,7 +36,9 @@ import {
   normalizeOptimizerLoadout,
   filterEchoesForOptimizer,
   normalizeLoadoutFormat,
+  normalizeSetFormat,
   type OptimizerLoadoutFormat,
+  type OptimizerSetFormat,
 } from "../calculator/optimizer";
 
 /**
@@ -49,6 +51,7 @@ interface GeneratorMessage {
     mainEchoKeys: string[]; // Array of main echo keys (for filtering)
     batchSize: number; // Number of loadouts per batch
     loadoutFormat?: OptimizerLoadoutFormat | string; // Cost composition constraint
+    setFormat?: OptimizerSetFormat | string; // Echo set requirement constraint
     /** This worker's slice index when generation is sharded across multiple generator workers. */
     shardIndex?: number;
     /** Total number of generator shards; 1 (default) means no sharding. */
@@ -116,10 +119,12 @@ async function runGeneration(data: NonNullable<GeneratorMessage["data"]>) {
     mainEchoKeys,
     batchSize,
     loadoutFormat,
+    setFormat,
     shardIndex = 0,
     shardCount = 1,
   } = data;
   const format = normalizeLoadoutFormat(loadoutFormat);
+  const normalizedSetFormat = normalizeSetFormat(setFormat);
   const optimizerEchoes = filterEchoesForOptimizer(echoes) as any[];
   let batch: any[] = [];
   let totalGenerated = 0;
@@ -154,6 +159,7 @@ async function runGeneration(data: NonNullable<GeneratorMessage["data"]>) {
       undefined,
       shardIndex,
       shardCount,
+      normalizedSetFormat,
     )) {
       if (stopped) {
         break;

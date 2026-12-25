@@ -44,6 +44,48 @@
     </div>
     <div class="form-control mt-2">
       <label class="label flex-col items-start gap-1">
+        <h3>{{ t("optimizer.settings.setFormat") }}</h3>
+        <span class="text-sm opacity-70">
+          {{ t("optimizer.settings.setFormatHint") }}
+        </span>
+      </label>
+      <div class="join">
+        <input
+          v-model="setFormat"
+          value="Any"
+          class="join-item btn btn-sm"
+          type="radio"
+          name="set-format"
+          :aria-label="t('optimizer.settings.any')"
+          data-test-optimizer-set-format-any />
+        <input
+          v-model="setFormat"
+          value="5"
+          class="join-item btn btn-sm"
+          type="radio"
+          name="set-format"
+          aria-label="5"
+          data-test-optimizer-set-format-5 />
+        <input
+          v-model="setFormat"
+          value="2/3"
+          class="join-item btn btn-sm"
+          type="radio"
+          name="set-format"
+          aria-label="2/3"
+          data-test-optimizer-set-format-2-3 />
+        <input
+          v-model="setFormat"
+          value="2/2/1"
+          class="join-item btn btn-sm"
+          type="radio"
+          name="set-format"
+          aria-label="2/2/1"
+          data-test-optimizer-set-format-2-2-1 />
+      </div>
+    </div>
+    <div class="form-control mt-2">
+      <label class="label flex-col items-start gap-1">
         <h3>{{ t("optimizer.settings.workers") }}</h3>
         <span class="text-sm text-neutral-content">
           {{ t("optimizer.settings.workersHint") }}
@@ -71,7 +113,9 @@ import { ref, computed, watch, onMounted } from "vue";
 import { storeToRefs } from "pinia";
 import {
   normalizeLoadoutFormat,
+  normalizeSetFormat,
   type OptimizerLoadoutFormat,
+  type OptimizerSetFormat,
 } from "../calculator/optimizer";
 import { useSettingsStore } from "../stores/settings";
 import {
@@ -88,6 +132,7 @@ const props = defineProps<{
   character: string;
   currentIgnoreOtherResonantorEchoes?: boolean | string;
   currentLoadoutFormat?: OptimizerLoadoutFormat | string | null;
+  currentSetFormat?: OptimizerSetFormat | string | null;
 }>();
 
 const emit = defineEmits<{
@@ -95,12 +140,14 @@ const emit = defineEmits<{
     payload: {
       ignoreOtherResonantorEchoes: boolean;
       loadoutFormat: OptimizerLoadoutFormat;
+      setFormat: OptimizerSetFormat;
     },
   ];
 }>();
 
 const ignoreOtherResonantorEchoes = ref(false);
 const loadoutFormat = ref<OptimizerLoadoutFormat>("Any");
+const setFormat = ref<OptimizerSetFormat>("Any");
 
 // Worker count is a global device preference (not per-character), so it reads/writes
 // the same settings store field as Settings → Preferences directly — no props/emit
@@ -123,6 +170,7 @@ function updatedSettings() {
   emit("optimizer:settings-updated", {
     ignoreOtherResonantorEchoes: ignoreOtherResonantorEchoes.value,
     loadoutFormat: loadoutFormat.value,
+    setFormat: setFormat.value,
   });
 }
 
@@ -134,9 +182,14 @@ watch(loadoutFormat, () => {
   updatedSettings();
 });
 
+watch(setFormat, () => {
+  updatedSettings();
+});
+
 onMounted(() => {
   const v = props.currentIgnoreOtherResonantorEchoes;
   ignoreOtherResonantorEchoes.value = typeof v === "boolean" ? v : false;
   loadoutFormat.value = normalizeLoadoutFormat(props.currentLoadoutFormat);
+  setFormat.value = normalizeSetFormat(props.currentSetFormat);
 });
 </script>

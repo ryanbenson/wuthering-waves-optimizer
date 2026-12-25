@@ -1580,6 +1580,7 @@ export default defineComponent({
       damageType = "Average",
       ignoreOtherResonantorEchoes = false,
       loadoutFormat = "Any",
+      setFormat = "Any",
     ) => {
       if (!isBuildReady.value) return;
       // Only one run at a time, or the older one's results could land last.
@@ -1594,6 +1595,7 @@ export default defineComponent({
         damageType,
         ignoreOtherResonantorEchoes,
         loadoutFormat,
+        setFormat,
       ];
       pendingOptimizerSnapshot = createOptimizerRunSnapshot(
         currentOptimizerRunInputs(),
@@ -1777,6 +1779,7 @@ export default defineComponent({
         rotationData,
         loadoutFormat,
         emptyReasonContext,
+        setFormat,
       );
     };
 
@@ -1798,6 +1801,7 @@ export default defineComponent({
         inventoryCount: number;
         setFilteredCount: number;
       } = { inventoryCount: 0, setFilteredCount: 0 },
+      setFormat: string = "Any",
     ) => {
       const run = runOptimizerWorkers(
         {
@@ -1812,6 +1816,7 @@ export default defineComponent({
           damageType,
           rotationData,
           loadoutFormat,
+          setFormat,
           // Worker count is user-configurable (Settings → Preferences).
           workerCount: resolveOptimizerWorkerCount(
             (settingsStore.config as { optimizerWorkerCount?: unknown })

@@ -79,9 +79,10 @@ export const updateEntries: UpdateEntry[] = [
     date: "2026-12-25",
     dateLabel: "December 25, 2026",
     items: [
+      "You can now choose a Set requirement (Any, 5, 2/3, or 2/2/1) in the optimizer settings to keep results to complete set bonus combinations",
       "Hovering over the average or crit damage of a negative status, such as Aemeath's Fusion Burst, now shows the right numbers",
     ],
-    itemDetails: { 0: { tag: "fix" } },
+    itemDetails: { 0: { tag: "feature" }, 1: { tag: "fix" } },
   },
   {
     date: "2026-12-24",

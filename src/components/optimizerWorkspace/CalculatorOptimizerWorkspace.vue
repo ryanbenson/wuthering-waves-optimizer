@@ -69,6 +69,7 @@ import OptimizerWorkspaceResults from "./OptimizerWorkspaceResults.vue";
 import {
   type OptimizerEmptyReason,
   type OptimizerLoadoutFormat,
+  type OptimizerSetFormat,
 } from "../../calculator/optimizer";
 
 const { t } = useUiText();
@@ -125,6 +126,7 @@ const emit = defineEmits<{
     damageType: string,
     ignoreOtherResonantorEchoes: boolean,
     loadoutFormat: OptimizerLoadoutFormat,
+    setFormat: OptimizerSetFormat,
   ];
   "optimizer:cancel": [];
   "optimizer:rerun": [];

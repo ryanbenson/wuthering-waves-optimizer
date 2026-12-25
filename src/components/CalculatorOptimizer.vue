@@ -274,6 +274,7 @@
               ignoreOtherResonantorEchoes
             "
             :current-loadout-format="loadoutFormat"
+            :current-set-format="setFormat"
             @optimizer:settings-updated="
               handleUpdatedSettings
             "></CalculatorOptimizerSettings>
@@ -395,8 +396,10 @@ import CalculatorOptimizerSettings from "./CalculatorOptimizerSettings.vue";
 import AppModal from "./AppModal.vue";
 import {
   normalizeLoadoutFormat,
+  normalizeSetFormat,
   type OptimizerEmptyReason,
   type OptimizerLoadoutFormat,
+  type OptimizerSetFormat,
 } from "../calculator/optimizer";
 import {
   mainEchoBuffOverrideDiffersFromCharacter,
@@ -440,6 +443,7 @@ const emit = defineEmits<{
     damageType: string,
     ignoreOtherResonantorEchoes: boolean,
     loadoutFormat: OptimizerLoadoutFormat,
+    setFormat: OptimizerSetFormat,
   ];
 }>();
 
@@ -462,6 +466,7 @@ const echoSetPassiveStats = reactive<
 const mainEchoStats = reactive<Record<string, Record<string, number>>>({});
 const ignoreOtherResonantorEchoes = ref(false);
 const loadoutFormat = ref<OptimizerLoadoutFormat>("Any");
+const setFormat = ref<OptimizerSetFormat>("Any");
 
 const optimizerGuide = ref<{ triggerOpenModal: () => void } | null>(null);
 
@@ -636,6 +641,7 @@ function handleOptimize() {
     damageType.value,
     ignoreOtherResonantorEchoes.value,
     loadoutFormat.value,
+    setFormat.value,
   );
 }
 
@@ -682,6 +688,7 @@ async function syncOptimizerConfig() {
       damageType: damageType.value,
       ignoreOtherResonantorEchoes: ignoreOtherResonantorEchoes.value,
       loadoutFormat: loadoutFormat.value,
+      setFormat: setFormat.value,
     },
   });
 }
@@ -770,10 +777,12 @@ function handleOpenOptimizerGuide() {
 function handleUpdatedSettings(settings: {
   ignoreOtherResonantorEchoes?: boolean;
   loadoutFormat?: OptimizerLoadoutFormat;
+  setFormat?: OptimizerSetFormat;
 }) {
   ignoreOtherResonantorEchoes.value =
     settings.ignoreOtherResonantorEchoes ?? false;
   loadoutFormat.value = settings.loadoutFormat ?? "Any";
+  setFormat.value = settings.setFormat ?? "Any";
   void syncOptimizerConfig();
 }
 
@@ -788,6 +797,7 @@ onMounted(() => {
       ignoreOtherResonantorEchoes?: boolean;
       damageType?: string;
       loadoutFormat?: OptimizerLoadoutFormat | string;
+      setFormat?: OptimizerSetFormat | string;
     };
   };
   mainEchoes.value = ch.optimizer?.mainEchoes ?? [];
@@ -797,6 +807,7 @@ onMounted(() => {
   ignoreOtherResonantorEchoes.value =
     ch.optimizer?.ignoreOtherResonantorEchoes ?? false;
   loadoutFormat.value = normalizeLoadoutFormat(ch.optimizer?.loadoutFormat);
+  setFormat.value = normalizeSetFormat(ch.optimizer?.setFormat);
   if (ch.optimizer?.damageType) {
     damageType.value = ch.optimizer.damageType;
   }
