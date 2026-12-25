@@ -5,6 +5,7 @@ import { getCombinedEchoStats } from "../echoes/stats";
 import {
   getSetsFromEchoes,
   getSetBonusEffects,
+  hasSetBonusAtCount,
   setBonusEffectsOnePiece,
   setBonusEffectsOne,
   setBonusEffectsTwo,
@@ -37,6 +38,7 @@ function echoCost(echo: { type?: unknown }): number {
 }
 
 export type OptimizerLoadoutFormat = "Any" | "43311" | "44111";
+export type OptimizerSetFormat = "Any" | "5" | "2/3" | "2/2/1";
 
 const LOADOUT_FORMAT_COST_COUNTS: Record<
   Exclude<OptimizerLoadoutFormat, "Any">,
@@ -53,6 +55,214 @@ export function normalizeLoadoutFormat(
     return value;
   }
   return "Any";
+}
+
+export function normalizeSetFormat(value: unknown): OptimizerSetFormat {
+  if (
+    value === "Any" ||
+    value === "5" ||
+    value === "2/3" ||
+    value === "2/2/1"
+  ) {
+    return value;
+  }
+  return "Any";
+}
+
+function echoSetKey(echo: { echoSet?: unknown }): string {
+  return typeof echo?.echoSet === "string" ? echo.echoSet : "";
+}
+
+type SetCountTracker = {
+  keys: string[];
+  counts: number[];
+  emptyCount: number;
+  nonTwoSetCount: number;
+};
+
+function createSetCountTracker(): SetCountTracker {
+  return { keys: [], counts: [], emptyCount: 0, nonTwoSetCount: 0 };
+}
+
+function cloneSetCountTracker(tracker: SetCountTracker): SetCountTracker {
+  return {
+    keys: tracker.keys.slice(),
+    counts: tracker.counts.slice(),
+    emptyCount: tracker.emptyCount,
+    nonTwoSetCount: tracker.nonTwoSetCount,
+  };
+}
+
+function canUseEchoForSetFormat(
+  setFormat: OptimizerSetFormat,
+  tracker: SetCountTracker,
+  nextSet: string,
+): boolean {
+  if (setFormat === "Any") {
+    return true;
+  }
+  if (setFormat === "5") {
+    if (!nextSet || !hasSetBonusAtCount(nextSet, 5)) return false;
+    return tracker.keys.length === 0 || tracker.keys[0] === nextSet;
+  }
+  if (setFormat === "2/3") {
+    if (!nextSet) return false;
+    const idx = tracker.keys.indexOf(nextSet);
+    const existing = idx === -1 ? 0 : tracker.counts[idx];
+    const nextCount = existing + 1;
+    if (nextCount > 3) return false;
+    const distinctAfter =
+      idx === -1 ? tracker.keys.length + 1 : tracker.keys.length;
+    if (distinctAfter > 2) return false;
+    if (distinctAfter === 1) {
+      return (
+        (nextCount <= 3 && hasSetBonusAtCount(nextSet, 3)) ||
+        (nextCount <= 2 && hasSetBonusAtCount(nextSet, 2))
+      );
+    }
+    const otherIdx = idx === 0 ? 1 : 0;
+    const otherKey = tracker.keys[otherIdx];
+    const otherCount = tracker.counts[otherIdx];
+    const nextAs3 =
+      nextCount <= 3 &&
+      hasSetBonusAtCount(nextSet, 3) &&
+      otherCount <= 2 &&
+      hasSetBonusAtCount(otherKey, 2);
+    const otherAs3 =
+      otherCount <= 3 &&
+      hasSetBonusAtCount(otherKey, 3) &&
+      nextCount <= 2 &&
+      hasSetBonusAtCount(nextSet, 2);
+    return nextAs3 || otherAs3;
+  }
+  // Strictly "2/2/1": 5 echoes across 3 distinct sets — two with 2 pieces each
+  // (both having a 2-piece bonus) and 1 echo from a third set.
+  if (!nextSet) {
+    if (tracker.emptyCount >= 1 || tracker.nonTwoSetCount >= 1) return false;
+    return tracker.keys.length <= 2;
+  }
+  const idx = tracker.keys.indexOf(nextSet);
+  const existing = idx === -1 ? 0 : tracker.counts[idx];
+  const nextCount = existing + 1;
+  if (nextCount > 2) return false;
+  const nextHas2 = hasSetBonusAtCount(nextSet, 2);
+  if (nextCount === 2 && !nextHas2) return false;
+  const distinctAfter =
+    (idx === -1 ? tracker.keys.length + 1 : tracker.keys.length) +
+    tracker.emptyCount;
+  if (distinctAfter > 3) return false;
+  const nonTwoAfter =
+    tracker.nonTwoSetCount +
+    tracker.emptyCount +
+    (idx === -1 && !nextHas2 ? 1 : 0);
+  return nonTwoAfter <= 1;
+}
+
+function consumeSetCount(tracker: SetCountTracker, setKey: string): void {
+  if (!setKey) {
+    tracker.emptyCount += 1;
+    return;
+  }
+  const idx = tracker.keys.indexOf(setKey);
+  if (idx !== -1) {
+    tracker.counts[idx] += 1;
+  } else {
+    tracker.keys.push(setKey);
+    tracker.counts.push(1);
+    if (!hasSetBonusAtCount(setKey, 2)) {
+      tracker.nonTwoSetCount += 1;
+    }
+  }
+}
+
+function restoreSetCount(tracker: SetCountTracker, setKey: string): void {
+  if (!setKey) {
+    tracker.emptyCount -= 1;
+    return;
+  }
+  const idx = tracker.keys.indexOf(setKey);
+  if (idx === -1) return;
+  const next = tracker.counts[idx] - 1;
+  if (next > 0) {
+    tracker.counts[idx] = next;
+  } else {
+    const last = tracker.keys.length - 1;
+    if (idx !== last) {
+      tracker.keys[idx] = tracker.keys[last];
+      tracker.counts[idx] = tracker.counts[last];
+    }
+    tracker.keys.pop();
+    tracker.counts.pop();
+    if (!hasSetBonusAtCount(setKey, 2)) {
+      tracker.nonTwoSetCount -= 1;
+    }
+  }
+}
+
+function isCompleteSetFormatLoadout(
+  setFormat: OptimizerSetFormat,
+  tracker: SetCountTracker,
+  comboLength: number,
+): boolean {
+  if (setFormat === "Any") {
+    return true;
+  }
+  if (comboLength !== 5) {
+    return false;
+  }
+  if (setFormat === "5") {
+    return (
+      tracker.emptyCount === 0 &&
+      tracker.keys.length === 1 &&
+      tracker.counts[0] === 5 &&
+      hasSetBonusAtCount(tracker.keys[0], 5)
+    );
+  }
+  if (setFormat === "2/3") {
+    if (tracker.emptyCount !== 0 || tracker.keys.length !== 2) return false;
+    const [k0, k1] = tracker.keys;
+    const [c0, c1] = tracker.counts;
+    return (
+      (c0 === 3 &&
+        c1 === 2 &&
+        hasSetBonusAtCount(k0, 3) &&
+        hasSetBonusAtCount(k1, 2)) ||
+      (c1 === 3 &&
+        c0 === 2 &&
+        hasSetBonusAtCount(k1, 3) &&
+        hasSetBonusAtCount(k0, 2))
+    );
+  }
+  let twoBonusPairs = 0;
+  let hasSingle = false;
+  for (let i = 0; i < tracker.keys.length; i++) {
+    const count = tracker.counts[i];
+    if (count === 2 && hasSetBonusAtCount(tracker.keys[i], 2)) {
+      twoBonusPairs += 1;
+    } else if (count === 1) {
+      hasSingle = true;
+    } else {
+      return false;
+    }
+  }
+  return (
+    twoBonusPairs === 2 &&
+    ((hasSingle && tracker.emptyCount === 0) ||
+      (!hasSingle && tracker.emptyCount === 1))
+  );
+}
+
+export function loadoutMatchesSetFormat(
+  loadout: readonly { echoSet?: unknown }[],
+  setFormat: OptimizerSetFormat,
+): boolean {
+  const normalized = normalizeSetFormat(setFormat);
+  if (normalized === "Any") return true;
+  const tracker = createSetCountTracker();
+  for (const echo of loadout) {
+    consumeSetCount(tracker, echoSetKey(echo));
+  }
+  return isCompleteSetFormatLoadout(normalized, tracker, loadout.length);
 }
 
 function getFormatCostCounts(
@@ -251,11 +461,20 @@ export function* generateLoadouts(
    * partition generation across multiple generator workers; defaults are a no-op for single-shard use. */
   shardIndex = 0,
   shardCount = 1,
+  setFormat: OptimizerSetFormat = "Any",
+  setCounts?: SetCountTracker | null,
 ): any {
   const format = normalizeLoadoutFormat(loadoutFormat);
-  // Initialize remaining cost budget on the root call only
+  const normalizedSetFormat = normalizeSetFormat(setFormat);
+  // Initialize remaining cost budget and set-count tracker on the root call only
   let costsRemaining: Record<number, number> | null =
     remainingCosts === undefined ? getFormatCostCounts(format) : remainingCosts;
+  let activeSetCounts: SetCountTracker | null =
+    setCounts === undefined
+      ? normalizedSetFormat === "Any"
+        ? null
+        : createSetCountTracker()
+      : setCounts;
 
   // If we have main echo keys and combo is empty, we need to start with one of those
   if (mainEchoKeys.length > 0 && combo.length === 0) {
@@ -272,6 +491,19 @@ export function* generateLoadouts(
       if (!canUseEchoForFormat(costsRemaining, mainCost)) {
         continue;
       }
+      let mainSet = "";
+      if (activeSetCounts) {
+        mainSet = echoSetKey(mainEcho);
+        if (
+          !canUseEchoForSetFormat(
+            normalizedSetFormat,
+            activeSetCounts,
+            mainSet,
+          )
+        ) {
+          continue;
+        }
+      }
       const nextCost = cost + mainCost;
       if (nextCost <= 12) {
         // Create a fresh usedEchoIds Set for each main echo group
@@ -283,6 +515,10 @@ export function* generateLoadouts(
           ? { ...costsRemaining }
           : null;
         consumeFormatCost(groupRemainingCosts, mainCost);
+        const groupSetCounts = activeSetCounts
+          ? cloneSetCountTracker(activeSetCounts)
+          : null;
+        if (groupSetCounts) consumeSetCount(groupSetCounts, mainSet);
         yield* generateLoadouts(
           echoes,
           mainEchoKeys,
@@ -294,6 +530,10 @@ export function* generateLoadouts(
           groupUsedEchoes,
           format,
           groupRemainingCosts,
+          0,
+          1,
+          normalizedSetFormat,
+          groupSetCounts,
         );
       }
     }
@@ -301,8 +541,16 @@ export function* generateLoadouts(
   }
 
   // Format-constrained mode: only yield complete matching 5-echo loadouts
-  if (costsRemaining) {
-    if (isCompleteFormatLoadout(costsRemaining, combo.length)) {
+  if (costsRemaining || activeSetCounts) {
+    if (
+      (!costsRemaining || isCompleteFormatLoadout(costsRemaining, combo.length)) &&
+      (!activeSetCounts ||
+        isCompleteSetFormatLoadout(
+          normalizedSetFormat,
+          activeSetCounts,
+          combo.length,
+        ))
+    ) {
       yield combo;
     }
   } else if (combo.length > 0 && combo.length <= 5 && cost <= 12) {
@@ -334,6 +582,20 @@ export function* generateLoadouts(
     const nextEchoCost = echoCost(next);
     if (!canUseEchoForFormat(costsRemaining, nextEchoCost)) continue;
 
+    let nextSet = "";
+    if (activeSetCounts) {
+      nextSet = echoSetKey(next);
+      if (
+        !canUseEchoForSetFormat(
+          normalizedSetFormat,
+          activeSetCounts,
+          nextSet,
+        )
+      ) {
+        continue;
+      }
+    }
+
     const nextCost = cost + nextEchoCost;
     if (nextCost <= 12) {
       // Add to used set instead of filtering
@@ -341,6 +603,7 @@ export function* generateLoadouts(
       // Add the echo key instead of filtering
       usedEchoes.add(nextEcho);
       consumeFormatCost(costsRemaining, nextEchoCost);
+      if (activeSetCounts) consumeSetCount(activeSetCounts, nextSet);
       // @ts-ignore
       combo.push(next); // Mutate instead of creating new array
       yield* generateLoadouts(
@@ -353,11 +616,16 @@ export function* generateLoadouts(
         usedEchoes,
         format,
         costsRemaining,
+        0,
+        1,
+        normalizedSetFormat,
+        activeSetCounts,
       );
       combo.pop(); // Backtrack
       usedEchoIds.delete(next.echoId); // Backtrack
       usedEchoes.delete(nextEcho);
       restoreFormatCost(costsRemaining, nextEchoCost);
+      if (activeSetCounts) restoreSetCount(activeSetCounts, nextSet);
     }
   }
 }

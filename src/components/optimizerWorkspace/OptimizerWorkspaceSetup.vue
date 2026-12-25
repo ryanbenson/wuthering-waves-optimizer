@@ -179,6 +179,7 @@
             :character="character"
             :current-ignore-other-resonantor-echoes="ignoreOtherResonantorEchoes"
             :current-loadout-format="loadoutFormat"
+            :current-set-format="setFormat"
             @optimizer:settings-updated="
               handleUpdatedSettings
             "></CalculatorOptimizerSettings>
@@ -309,7 +310,9 @@ import OptimizerWorkspaceRunBar, {
 import { useOptimizerEchoBuffs } from "../../composables/useOptimizerEchoBuffs";
 import {
   normalizeLoadoutFormat,
+  normalizeSetFormat,
   type OptimizerLoadoutFormat,
+  type OptimizerSetFormat,
 } from "../../calculator/optimizer";
 
 const { t } = useUiText();
@@ -329,6 +332,7 @@ const emit = defineEmits<{
     damageType: string,
     ignoreOtherResonantorEchoes: boolean,
     loadoutFormat: OptimizerLoadoutFormat,
+    setFormat: OptimizerSetFormat,
   ];
 }>();
 
@@ -350,6 +354,7 @@ const echoSetPassiveStats = reactive<
 const mainEchoStats = reactive<Record<string, Record<string, number>>>({});
 const ignoreOtherResonantorEchoes = ref(false);
 const loadoutFormat = ref<OptimizerLoadoutFormat>("Any");
+const setFormat = ref<OptimizerSetFormat>("Any");
 
 const quickAddStats = [
   { stat: "energyRegen", label: "Energy Regen" },
@@ -476,6 +481,7 @@ function handleOptimizeClick() {
     damageType.value,
     ignoreOtherResonantorEchoes.value,
     loadoutFormat.value,
+    setFormat.value,
   );
 }
 
@@ -519,6 +525,7 @@ async function syncOptimizerConfig() {
       damageType: damageType.value,
       ignoreOtherResonantorEchoes: ignoreOtherResonantorEchoes.value,
       loadoutFormat: loadoutFormat.value,
+      setFormat: setFormat.value,
     },
   });
 }
@@ -591,9 +598,11 @@ function handleUpdatedMainEchoBuffs(payload: {
 function handleUpdatedSettings(settings: {
   ignoreOtherResonantorEchoes?: boolean;
   loadoutFormat?: OptimizerLoadoutFormat;
+  setFormat?: OptimizerSetFormat;
 }) {
   ignoreOtherResonantorEchoes.value = settings.ignoreOtherResonantorEchoes ?? false;
   loadoutFormat.value = settings.loadoutFormat ?? "Any";
+  setFormat.value = settings.setFormat ?? "Any";
   void syncOptimizerConfig();
 }
 
@@ -608,6 +617,7 @@ onMounted(() => {
       ignoreOtherResonantorEchoes?: boolean;
       damageType?: string;
       loadoutFormat?: OptimizerLoadoutFormat | string;
+      setFormat?: OptimizerSetFormat | string;
     };
   };
   mainEchoes.value = ch.optimizer?.mainEchoes ?? [];
@@ -616,6 +626,7 @@ onMounted(() => {
   optimizationTarget.value = ch.optimizer?.optimizationTarget ?? null;
   ignoreOtherResonantorEchoes.value = ch.optimizer?.ignoreOtherResonantorEchoes ?? false;
   loadoutFormat.value = normalizeLoadoutFormat(ch.optimizer?.loadoutFormat);
+  setFormat.value = normalizeSetFormat(ch.optimizer?.setFormat);
   if (ch.optimizer?.damageType) damageType.value = ch.optimizer.damageType;
   isLoading.value = false;
 });

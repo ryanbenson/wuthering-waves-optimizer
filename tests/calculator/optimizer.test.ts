@@ -2,6 +2,8 @@ import { describe, it, expect } from "vitest";
 import {
   generateLoadouts,
   normalizeLoadoutFormat,
+  normalizeSetFormat,
+  loadoutMatchesSetFormat,
   getOptimizerLoadoutKey,
   getOptimizerLoadoutHash,
   hashOptimizerLoadoutKey,
@@ -9,6 +11,7 @@ import {
   resolveOptimizerEmptyReason,
   splitOptimizerWorkerCount,
   OPTIMIZER_EMPTY_REASON_MESSAGES,
+  type OptimizerSetFormat,
 } from "../../src/calculator/optimizer";
 
 function makeEcho(echo: string, type: number, echoId: string) {
@@ -347,5 +350,255 @@ describe("splitOptimizerWorkerCount", () => {
       generatorCount: 4,
       processorCount: 28,
     });
+  });
+});
+
+describe("normalizeSetFormat", () => {
+  it("returns Any for missing or invalid values", () => {
+    expect(normalizeSetFormat(undefined)).toBe("Any");
+    expect(normalizeSetFormat(null)).toBe("Any");
+    expect(normalizeSetFormat("4/1")).toBe("Any");
+  });
+
+  it("accepts valid set formats", () => {
+    expect(normalizeSetFormat("Any")).toBe("Any");
+    expect(normalizeSetFormat("5")).toBe("5");
+    expect(normalizeSetFormat("2/3")).toBe("2/3");
+    expect(normalizeSetFormat("2/2/1")).toBe("2/2/1");
+  });
+});
+
+describe("generateLoadouts set formats (#446)", () => {
+  function makeSetEcho(echo: string, type: number, echoId: string, echoSet: string) {
+    return { echo, type, echoId, echoSet, rank: 5, stat: "ATK" };
+  }
+
+  function setCountSignature(loadout: { echoSet: string }[]): string {
+    const counts = new Map<string, number>();
+    for (const e of loadout) {
+      counts.set(e.echoSet, (counts.get(e.echoSet) ?? 0) + 1);
+    }
+    return [...counts.values()].sort((a, b) => b - a).join("/");
+  }
+
+  function collectWithSetFormat(
+    echoes: any[],
+    mainEchoKeys: string[],
+    loadoutFormat: "Any" | "43311" | "44111",
+    setFormat: OptimizerSetFormat,
+    shardIndex = 0,
+    shardCount = 1,
+  ) {
+    return Array.from(
+      generateLoadouts(
+        echoes,
+        mainEchoKeys,
+        0,
+        [],
+        0,
+        new Set(),
+        new Set(),
+        loadoutFormat,
+        undefined,
+        shardIndex,
+        shardCount,
+        setFormat,
+      ),
+      (loadout: any[]) => loadout.slice(),
+    );
+  }
+
+  const mixedEchoes = [
+    // VoidThunder: 2pc + 5pc set (5 echoes available)
+    makeSetEcho("BossVT", 4, "vt4", "VoidThunder"),
+    makeSetEcho("EliteVT1", 3, "vt3_1", "VoidThunder"),
+    makeSetEcho("EliteVT2", 3, "vt3_2", "VoidThunder"),
+    makeSetEcho("CommonVT1", 1, "vt1_1", "VoidThunder"),
+    makeSetEcho("CommonVT2", 1, "vt1_2", "VoidThunder"),
+    // MoltenRift: 2pc + 5pc set (3 echoes available)
+    makeSetEcho("BossMR", 4, "mr4", "MoltenRift"),
+    makeSetEcho("EliteMR1", 3, "mr3_1", "MoltenRift"),
+    makeSetEcho("CommonMR1", 1, "mr1_1", "MoltenRift"),
+    // CrownofValor: 3pc-only set (5 echoes available — no 2pc or 5pc bonus)
+    makeSetEcho("BossCV", 4, "cv4", "CrownofValor"),
+    makeSetEcho("EliteCV1", 3, "cv3_1", "CrownofValor"),
+    makeSetEcho("EliteCV2", 3, "cv3_2", "CrownofValor"),
+    makeSetEcho("CommonCV1", 1, "cv1_1", "CrownofValor"),
+    makeSetEcho("CommonCV2", 1, "cv1_2", "CrownofValor"),
+    // ShadowofShatteredDreams: 1pc-only set
+    makeSetEcho("CommonSSD1", 1, "ssd1_1", "ShadowofShatteredDreams"),
+  ];
+
+  it("5 yields only complete 5-echo loadouts for sets with a 5pc bonus and matches brute-force filter", () => {
+    const prunedLoadouts = collectWithSetFormat(mixedEchoes, [], "Any", "5");
+    const pruned = prunedLoadouts.map((l) => getOptimizerLoadoutKey(l)).sort();
+    const bruteForce = collectWithSetFormat(mixedEchoes, [], "Any", "Any")
+      .filter((l) => loadoutMatchesSetFormat(l, "5"))
+      .map((l) => getOptimizerLoadoutKey(l))
+      .sort();
+    expect(pruned.length).toBeGreaterThan(0);
+    expect(pruned).toEqual(bruteForce);
+    for (const loadout of prunedLoadouts) {
+      expect(loadout.length).toBe(5);
+      expect(setCountSignature(loadout)).toBe("5");
+      expect(loadout.every((e) => e.echoSet === "VoidThunder")).toBe(true);
+    }
+    // 5 CrownofValor has no 5-piece bonus and must be rejected.
+    expect(
+      loadoutMatchesSetFormat(
+        mixedEchoes.filter((e) => e.echoSet === "CrownofValor"),
+        "5",
+      ),
+    ).toBe(false);
+  });
+
+  it("2/3 yields only 3pc-set + 2pc-set loadouts (never dead 2pc or 3pc groups) and matches brute-force filter", () => {
+    const prunedLoadouts = collectWithSetFormat(mixedEchoes, ["BossCV"], "Any", "2/3");
+    const pruned = prunedLoadouts.map((l) => getOptimizerLoadoutKey(l)).sort();
+    const bruteForce = collectWithSetFormat(mixedEchoes, ["BossCV"], "Any", "Any")
+      .filter((l) => loadoutMatchesSetFormat(l, "2/3"))
+      .map((l) => getOptimizerLoadoutKey(l))
+      .sort();
+    expect(pruned.length).toBeGreaterThan(0);
+    expect(pruned).toEqual(bruteForce);
+    for (const loadout of prunedLoadouts) {
+      expect(loadout.length).toBe(5);
+      expect(setCountSignature(loadout)).toBe("3/2");
+      const cvCount = loadout.filter((e) => e.echoSet === "CrownofValor").length;
+      expect(cvCount).toBe(3);
+    }
+    // 3 VoidThunder + 2 CrownofValor leaves CrownofValor inactive -> rejected.
+    expect(
+      loadoutMatchesSetFormat(
+        [
+          makeSetEcho("A", 4, "1", "VoidThunder"),
+          makeSetEcho("B", 3, "2", "VoidThunder"),
+          makeSetEcho("C", 1, "3", "VoidThunder"),
+          makeSetEcho("D", 3, "4", "CrownofValor"),
+          makeSetEcho("E", 1, "5", "CrownofValor"),
+        ],
+        "2/3",
+      ),
+    ).toBe(false);
+    // 3 VoidThunder + 2 MoltenRift has no 3pc set bonus -> rejected.
+    expect(
+      loadoutMatchesSetFormat(
+        [
+          makeSetEcho("A", 4, "1", "VoidThunder"),
+          makeSetEcho("B", 3, "2", "VoidThunder"),
+          makeSetEcho("C", 1, "3", "VoidThunder"),
+          makeSetEcho("D", 3, "4", "MoltenRift"),
+          makeSetEcho("E", 1, "5", "MoltenRift"),
+        ],
+        "2/3",
+      ),
+    ).toBe(false);
+  });
+
+  it("2/2/1 yields strictly 2+2+1 loadouts with two active 2pc bonuses and matches brute-force filter", () => {
+    const prunedLoadouts = collectWithSetFormat(mixedEchoes, ["BossVT"], "Any", "2/2/1");
+    const pruned = prunedLoadouts.map((l) => getOptimizerLoadoutKey(l)).sort();
+    const bruteForce = collectWithSetFormat(mixedEchoes, ["BossVT"], "Any", "Any")
+      .filter((l) => loadoutMatchesSetFormat(l, "2/2/1"))
+      .map((l) => getOptimizerLoadoutKey(l))
+      .sort();
+    expect(pruned.length).toBeGreaterThan(0);
+    expect(pruned).toEqual(bruteForce);
+    for (const loadout of prunedLoadouts) {
+      expect(loadout.length).toBe(5);
+      expect(setCountSignature(loadout)).toBe("2/2/1");
+      const vtCount = loadout.filter((e) => e.echoSet === "VoidThunder").length;
+      const mrCount = loadout.filter((e) => e.echoSet === "MoltenRift").length;
+      expect(vtCount).toBe(2);
+      expect(mrCount).toBe(2);
+    }
+    // 2 CrownofValor + 2 VoidThunder + 1 other only activates one 2pc bonus -> rejected.
+    expect(
+      loadoutMatchesSetFormat(
+        [
+          makeSetEcho("A", 4, "1", "CrownofValor"),
+          makeSetEcho("B", 3, "2", "CrownofValor"),
+          makeSetEcho("C", 3, "3", "VoidThunder"),
+          makeSetEcho("D", 1, "4", "VoidThunder"),
+          makeSetEcho("E", 1, "5", "ShadowofShatteredDreams"),
+        ],
+        "2/2/1",
+      ),
+    ).toBe(false);
+    // 3+2 builds are not returned under strict 2/2/1.
+    expect(
+      loadoutMatchesSetFormat(
+        [
+          makeSetEcho("A", 4, "1", "VoidThunder"),
+          makeSetEcho("B", 3, "2", "VoidThunder"),
+          makeSetEcho("C", 1, "3", "VoidThunder"),
+          makeSetEcho("D", 3, "4", "MoltenRift"),
+          makeSetEcho("E", 1, "5", "MoltenRift"),
+        ],
+        "2/2/1",
+      ),
+    ).toBe(false);
+  });
+
+  it("combines setFormat with loadoutFormat (43311) and shards without loss or duplication", () => {
+    const baseLoadouts = collectWithSetFormat(mixedEchoes, ["BossCV"], "43311", "2/3");
+    expect(baseLoadouts.length).toBeGreaterThan(0);
+    for (const loadout of baseLoadouts) {
+      expect(costSignature(loadout)).toBe("43311");
+      expect(setCountSignature(loadout)).toBe("3/2");
+    }
+
+    const sharded = Array.from({ length: 3 }, (_, i) =>
+      collectWithSetFormat(mixedEchoes, [], "Any", "2/2/1", i, 3),
+    )
+      .flat()
+      .map((l) => getOptimizerLoadoutKey(l))
+      .sort();
+    const unsharded = collectWithSetFormat(mixedEchoes, [], "Any", "2/2/1")
+      .map((l) => getOptimizerLoadoutKey(l))
+      .sort();
+    expect(sharded).toEqual(unsharded);
+  });
+
+  it("handles echoes with empty echoSet across all set formats consistently with brute force", () => {
+    const echoesWithEmpty = [
+      ...mixedEchoes,
+      makeSetEcho("CommonEmpty1", 1, "empty1", ""),
+      makeSetEcho("CommonEmpty2", 1, "empty2", ""),
+    ];
+    for (const fmt of ["5", "2/3", "2/2/1"] as const) {
+      const pruned = collectWithSetFormat(echoesWithEmpty, [], "Any", fmt)
+        .map((l) => getOptimizerLoadoutKey(l))
+        .sort();
+      const bruteForce = collectWithSetFormat(echoesWithEmpty, [], "Any", "Any")
+        .filter((l) => loadoutMatchesSetFormat(l, fmt))
+        .map((l) => getOptimizerLoadoutKey(l))
+        .sort();
+      expect(pruned).toEqual(bruteForce);
+    }
+    expect(
+      loadoutMatchesSetFormat(
+        [
+          makeSetEcho("A", 4, "1", "VoidThunder"),
+          makeSetEcho("B", 3, "2", "VoidThunder"),
+          makeSetEcho("C", 3, "3", "MoltenRift"),
+          makeSetEcho("D", 1, "4", "MoltenRift"),
+          makeSetEcho("E", 1, "5", ""),
+        ],
+        "2/2/1",
+      ),
+    ).toBe(true);
+    expect(
+      loadoutMatchesSetFormat(
+        [
+          makeSetEcho("A", 4, "1", "VoidThunder"),
+          makeSetEcho("B", 3, "2", "VoidThunder"),
+          makeSetEcho("C", 3, "3", "CrownofValor"),
+          makeSetEcho("D", 1, "4", ""),
+          makeSetEcho("E", 1, "5", ""),
+        ],
+        "2/2/1",
+      ),
+    ).toBe(false);
   });
 });

@@ -101,6 +101,8 @@
   "settings": {
     "ignoreEquipped": "Echos ignorieren, die andere Resonatoren tragen",
     "loadoutFormat": "Kombinationsformat",
+    "setFormat": "Set-Anforderung",
+    "setFormatHint": "5: ein vollständiges 5-teiliges Set. 2/3: ein 3-teiliger Bonus plus ein 2-teiliger Bonus. 2/2/1: zwei 2-teilige Boni plus ein Echo aus einem anderen Set.",
     "any": "Beliebig",
     "workers": "Anzahl der Worker",
     "workersHint": "Hintergrund-Threads für die Suche nach Echo-Kombinationen. Mehr Worker sind schneller, brauchen aber mehr CPU, Akku und Speicher – mehr als die Anzahl der CPU-Kerne deines Geräts hilft meist nicht. Das gilt auch unter Einstellungen → Präferenzen."
