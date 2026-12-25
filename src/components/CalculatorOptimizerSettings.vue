@@ -43,8 +43,11 @@
       </div>
     </div>
     <div class="form-control mt-2">
-      <label class="label">
+      <label class="label flex-col items-start gap-1">
         <h3>{{ t("optimizer.settings.setFormat") }}</h3>
+        <span class="text-sm opacity-70">
+          {{ t("optimizer.settings.setFormatHint") }}
+        </span>
       </label>
       <div class="join">
         <input

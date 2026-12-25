@@ -102,6 +102,7 @@
     "ignoreEquipped": "Ignorar ecos equipados por otros resonadores",
     "loadoutFormat": "Formato de combinación",
     "setFormat": "Requisito de conjunto",
+    "setFormatHint": "5: un conjunto completo de 5 piezas. 2/3: una bonificación de 3 piezas más una de 2 piezas. 2/2/1: dos bonificaciones de 2 piezas más un eco de otro conjunto.",
     "any": "Cualquiera",
     "workers": "Número de workers",
     "workersHint": "Hilos en segundo plano para buscar combinaciones de ecos. Más workers terminan antes, pero usan más CPU, batería y memoria; pasar del número de núcleos de tu dispositivo no suele ayudar. También se aplica en Ajustes → Preferencias."
