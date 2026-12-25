@@ -559,4 +559,46 @@ describe("generateLoadouts set formats (#446)", () => {
       .sort();
     expect(sharded).toEqual(unsharded);
   });
+
+  it("handles echoes with empty echoSet across all set formats consistently with brute force", () => {
+    const echoesWithEmpty = [
+      ...mixedEchoes,
+      makeSetEcho("CommonEmpty1", 1, "empty1", ""),
+      makeSetEcho("CommonEmpty2", 1, "empty2", ""),
+    ];
+    for (const fmt of ["5", "2/3", "2/2/1"] as const) {
+      const pruned = collectWithSetFormat(echoesWithEmpty, [], "Any", fmt)
+        .map((l) => getOptimizerLoadoutKey(l))
+        .sort();
+      const bruteForce = collectWithSetFormat(echoesWithEmpty, [], "Any", "Any")
+        .filter((l) => loadoutMatchesSetFormat(l, fmt))
+        .map((l) => getOptimizerLoadoutKey(l))
+        .sort();
+      expect(pruned).toEqual(bruteForce);
+    }
+    expect(
+      loadoutMatchesSetFormat(
+        [
+          makeSetEcho("A", 4, "1", "VoidThunder"),
+          makeSetEcho("B", 3, "2", "VoidThunder"),
+          makeSetEcho("C", 3, "3", "MoltenRift"),
+          makeSetEcho("D", 1, "4", "MoltenRift"),
+          makeSetEcho("E", 1, "5", ""),
+        ],
+        "2/2/1",
+      ),
+    ).toBe(true);
+    expect(
+      loadoutMatchesSetFormat(
+        [
+          makeSetEcho("A", 4, "1", "VoidThunder"),
+          makeSetEcho("B", 3, "2", "VoidThunder"),
+          makeSetEcho("C", 3, "3", "CrownofValor"),
+          makeSetEcho("D", 1, "4", ""),
+          makeSetEcho("E", 1, "5", ""),
+        ],
+        "2/2/1",
+      ),
+    ).toBe(false);
+  });
 });
