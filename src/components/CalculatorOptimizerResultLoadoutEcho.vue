@@ -80,7 +80,7 @@
         <div v-if="mainStatValue" class="flex items-center gap-2 text-[11px] flex-wrap">
           <span>{{ echoStatText(stat) }} <b class="font-mono">{{ formatPlain(mainStatValue) }}%</b></span>
           <span v-if="echoFreeSubStatType" class="opacity-60">
-            {{ echoStatText(echoFreeSubStatType) }} <b class="font-mono">+{{ formatPlain(echoFreeSubStatValue) }}</b>
+            {{ echoStatText(echoFreeSubStatType) }} <b class="font-mono">+{{ formatExact(echoFreeSubStatValue) }}</b>
           </span>
         </div>
 
@@ -194,7 +194,7 @@
 
 <script setup lang="ts">
 import { echoStatText } from "../i18n/ui/labels";
-import { formatPlain } from "../i18n/formatNumber";
+import { formatExact, formatPlain } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { getEchoSetIconByType, SHOW_ROLL_VALUE_BADGE } from "../echoes/stats";

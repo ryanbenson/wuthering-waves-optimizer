@@ -226,7 +226,7 @@
               @click="selectedTeamId = strongestTeamByDamage!.team.id; showSummary = false">
               <div class="text-xs opacity-70 mb-1">{{ t("teamRotations.strongestTeam") }}</div>
               <div class="font-semibold truncate">{{ strongestTeamByDamage.team.name }}</div>
-              <div>{{ displayDamage(strongestTeamByDamage.value) }}</div>
+              <div>{{ formatDamage(strongestTeamByDamage.value) }}</div>
             </button>
             <button
               v-if="bestDpsTeam"
@@ -236,7 +236,7 @@
               @click="selectedTeamId = bestDpsTeam!.team.id; showSummary = false">
               <div class="text-xs opacity-70 mb-1">{{ t("rotations.bestDps") }}</div>
               <div class="font-semibold truncate">{{ bestDpsTeam.team.name }}</div>
-              <div>{{ displayDamage(bestDpsTeam.value) }}</div>
+              <div>{{ formatDamage(bestDpsTeam.value) }}</div>
             </button>
             <button
               v-if="strongestHitTeam"
@@ -246,7 +246,7 @@
               @click="selectedTeamId = strongestHitTeam!.team.id; showSummary = false">
               <div class="text-xs opacity-70 mb-1">{{ t("rotations.strongestHit") }}</div>
               <div class="font-semibold truncate">{{ strongestHitTeam.team.name }}</div>
-              <div>{{ displayDamage(strongestHitTeam.value) }}</div>
+              <div>{{ formatDamage(strongestHitTeam.value) }}</div>
             </button>
             <button
               v-if="mostHealingTeam"
@@ -256,7 +256,7 @@
               @click="selectedTeamId = mostHealingTeam!.team.id; showSummary = false">
               <div class="text-xs opacity-70 mb-1">{{ t("teamRotations.mostHealing") }}</div>
               <div class="font-semibold truncate">{{ mostHealingTeam.team.name }}</div>
-              <div>{{ displayDamage(mostHealingTeam.value) }}</div>
+              <div>{{ formatDamage(mostHealingTeam.value) }}</div>
             </button>
             <button
               v-if="mostShieldTeam"
@@ -266,7 +266,7 @@
               @click="selectedTeamId = mostShieldTeam!.team.id; showSummary = false">
               <div class="text-xs opacity-70 mb-1">{{ t("teamRotations.mostShield") }}</div>
               <div class="font-semibold truncate">{{ mostShieldTeam.team.name }}</div>
-              <div>{{ displayDamage(mostShieldTeam.value) }}</div>
+              <div>{{ formatDamage(mostShieldTeam.value) }}</div>
             </button>
           </div>
         </div>
@@ -550,7 +550,7 @@
 </template>
 
 <script setup lang="ts">
-import { formatNumber } from "../i18n/formatNumber";
+import { formatDamage, formatNumber } from "../i18n/formatNumber";
 import { buildStatusText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";
 import { characterDisplayName } from "../i18n/displayNames";
@@ -583,7 +583,6 @@ import { getCharactersAvailable } from "../characters/characters";
 import { calcTeamRotationDamage, calcStrongestHit, headlineDps, rotationDpsReadings } from "../calculator/teamRotation";
 import { framesToSeconds, rotationLength, type RotationLength } from "../calculator/rotationTiming";
 import { resolveCharactersForBuild } from "../calculator/buildOverride";
-import { displayDamage } from "../utils/numbers";
 import type { TeamExportData } from "../teamRotations/exportImport";
 import { teamRotationPresets, type TeamRotationPreset } from "../teamRotations/presets";
 
@@ -1062,7 +1061,7 @@ watch(filteredTeams, scheduleRecomputeTeamStats);
 
 function teamTotalDamage(teamId: string, variant: "normal" | "avg" | "crit"): string {
   const stats = teamStats.value[teamId];
-  return stats !== undefined ? String(displayDamage(stats[variant])) : "—";
+  return stats !== undefined ? formatDamage(stats[variant]) : "—";
 }
 
 // Cross-team leaderboard — one "strongest team" per metric, scoped to

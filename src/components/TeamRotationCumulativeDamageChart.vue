@@ -11,12 +11,11 @@
 </template>
 
 <script setup lang="ts">
-import { formatInt, formatNumber } from "../i18n/formatNumber";
+import { formatDamage, formatNumber } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import Chart from "chart.js/auto";
-import { displayDamage } from "../utils/numbers";
 import { palette } from "../utils/chartColors";
 import type { TimelinePoint } from "../calculator/teamRotation";
 import { CHART_DAMAGE_METRIC_OPTIONS, type ChartDamageMetric } from "../utils/chartPreferences";
@@ -106,7 +105,7 @@ function initChart() {
           stacked: true,
           title: { display: true, text: t("teamRotations.chart.cumulative", { metric: metricLabel.value }) },
           ticks: {
-            callback: (value) => formatInt(displayDamage(Number(value))),
+            callback: (value) => formatDamage(Number(value)),
           },
         },
       },
@@ -119,7 +118,7 @@ function initChart() {
           callbacks: {
             label: (context) => {
               const parsed = context.parsed as { x: number; y: number };
-              return t("teamRotations.chart.by", { label: context.dataset.label ?? "", amount: formatInt(displayDamage(parsed.y)), t: formatNumber(parsed.x, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) });
+              return t("teamRotations.chart.by", { label: context.dataset.label ?? "", amount: formatDamage(parsed.y), t: formatNumber(parsed.x, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) });
             },
           },
         },

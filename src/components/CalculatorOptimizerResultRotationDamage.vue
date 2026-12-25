@@ -44,15 +44,15 @@
         class="rotation-total-damage">
         <td>{{ t("results.totalDamage") }}</td>
         <td data-test-optimizer-rotation-damage-total>
-          {{ displayDamage(rotation.damageAggregation.normalDamage ?? 0) }}
+          {{ formatDamage(rotation.damageAggregation.normalDamage ?? 0) }}
           <AppDeltaPercent :value="normalDiffPercentage" parens data-test-optimizer-result-rotation-total-dmg-diff />
         </td>
         <td data-test-optimizer-rotation-damage-total-avg>
-          {{ displayDamage(rotation.damageAggregation.avgDamage ?? 0) }}
+          {{ formatDamage(rotation.damageAggregation.avgDamage ?? 0) }}
           <AppDeltaPercent :value="avgDiffPercentage" parens data-test-optimizer-result-rotation-total-avg-dmg-diff />
         </td>
         <td data-test-optimizer-rotation-damage-total-crit>
-          {{ displayDamage(rotation.damageAggregation.critDamage ?? 0) }}
+          {{ formatDamage(rotation.damageAggregation.critDamage ?? 0) }}
           <AppDeltaPercent :value="critDiffPercentage" parens data-test-optimizer-result-rotation-total-crit-dmg-diff />
         </td>
       </tr>
@@ -61,7 +61,7 @@
         class="calculation__damage__item--healing">
         <td>{{ t("results.totalHealing") }}</td>
         <td data-test-optimizer-result-rotation-total-healing>
-          {{ displayDamage(rotation.damageAggregation.healing ?? 0) }}
+          {{ formatDamage(rotation.damageAggregation.healing ?? 0) }}
           <AppDeltaPercent :value="healingDiffPercentage" parens data-test-optimizer-result-rotation-total-healing-diff />
         </td>
         <td></td>
@@ -72,7 +72,7 @@
         class="calculation__damage__item--shield">
         <td>{{ t("results.totalShield") }}</td>
         <td data-test-optimizer-result-rotation-total-shield>
-          {{ displayDamage(rotation.damageAggregation.shield ?? 0) }}
+          {{ formatDamage(rotation.damageAggregation.shield ?? 0) }}
           <AppDeltaPercent :value="shieldDiffPercentage" parens data-test-optimizer-result-rotation-total-shield-diff />
         </td>
         <td></td>
@@ -83,11 +83,11 @@
 </template>
 
 <script setup lang="ts">
+import { formatDamage } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import { kitAttack } from "../i18n/kitText";
 import AppDeltaPercent from "./AppDeltaPercent.vue";
 import { computed, ref } from "vue";
-import { displayDamage } from "../utils/numbers";
 import CalculatorOptimizerResultRotationDamageItem from "./CalculatorOptimizerResultRotationDamageItem.vue";
 
 const { t } = useUiText();

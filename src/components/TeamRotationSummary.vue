@@ -24,17 +24,17 @@
       data-test-team-rotation-summary-stats>
       <div class="card bg-base-200 p-3">
         <div class="text-xs opacity-70 mb-1">{{ t("teamRotations.totalDmg") }}</div>
-        <div class="text-sm">{{ t("teamRotations.damageNormal", { n: formatInt(displayDamage(result.total.normalDamage ?? 0)) }) }}</div>
-        <div class="text-sm">{{ t("teamRotations.damageAverage", { n: formatInt(displayDamage(result.total.avgDamage ?? 0)) }) }}</div>
-        <div class="text-sm">{{ t("teamRotations.damageCrit", { n: formatInt(displayDamage(result.total.critDamage ?? 0)) }) }}</div>
+        <div class="text-sm">{{ t("teamRotations.damageNormal", { n: formatDamage(result.total.normalDamage ?? 0) }) }}</div>
+        <div class="text-sm">{{ t("teamRotations.damageAverage", { n: formatDamage(result.total.avgDamage ?? 0) }) }}</div>
+        <div class="text-sm">{{ t("teamRotations.damageCrit", { n: formatDamage(result.total.critDamage ?? 0) }) }}</div>
       </div>
       <div class="card bg-base-200 p-3 gap-2" data-test-team-rotation-summary-dps>
         <template v-if="dpsReadings.length">
           <div v-for="reading in dpsReadings" :key="reading.source" :data-test-team-rotation-summary-dps-reading="reading.source">
             <div class="text-xs opacity-70 mb-1">{{ dpsReadingText(reading) }}</div>
-            <div class="text-sm">{{ t("teamRotations.damageNormal", { n: formatInt(displayDamage(reading.dps.normal)) }) }}</div>
-            <div class="text-sm">{{ t("teamRotations.damageAverage", { n: formatInt(displayDamage(reading.dps.avg)) }) }}</div>
-            <div class="text-sm">{{ t("teamRotations.damageCrit", { n: formatInt(displayDamage(reading.dps.crit)) }) }}</div>
+            <div class="text-sm">{{ t("teamRotations.damageNormal", { n: formatDamage(reading.dps.normal) }) }}</div>
+            <div class="text-sm">{{ t("teamRotations.damageAverage", { n: formatDamage(reading.dps.avg) }) }}</div>
+            <div class="text-sm">{{ t("teamRotations.damageCrit", { n: formatDamage(reading.dps.crit) }) }}</div>
           </div>
           <FrameDataNote v-if="frameLength && frameLength.gameFrames > 0" :missing="frameLength.missing" />
         </template>
@@ -45,9 +45,9 @@
       </div>
       <div class="card bg-base-200 p-3" data-test-team-rotation-summary-strongest-hit>
         <div class="text-xs opacity-70 mb-1">{{ t("rotations.strongestHit") }}</div>
-        <div class="text-sm">{{ t("teamRotations.damageNormal", { n: formatInt(displayDamage(strongestHit.normal)) }) }}</div>
-        <div class="text-sm">{{ t("teamRotations.damageAverage", { n: formatInt(displayDamage(strongestHit.avg)) }) }}</div>
-        <div class="text-sm">{{ t("teamRotations.damageCrit", { n: formatInt(displayDamage(strongestHit.crit)) }) }}</div>
+        <div class="text-sm">{{ t("teamRotations.damageNormal", { n: formatDamage(strongestHit.normal) }) }}</div>
+        <div class="text-sm">{{ t("teamRotations.damageAverage", { n: formatDamage(strongestHit.avg) }) }}</div>
+        <div class="text-sm">{{ t("teamRotations.damageCrit", { n: formatDamage(strongestHit.crit) }) }}</div>
         <div v-if="strongestHit.strongestAction" class="text-xs opacity-60 mt-1 truncate">
           {{ displayName(strongestHit.strongestAction.characterId) }} —
           {{ kitAttack(strongestHit.strongestAction.characterId, strongestHit.strongestAction.attack.key, strongestHit.strongestAction.attack.label) }}
@@ -55,11 +55,11 @@
       </div>
       <div v-if="result.total.healing" class="card bg-base-200 p-3">
         <div class="text-xs opacity-70 mb-1">{{ t("results.totalHealing") }}</div>
-        <div class="text-sm">{{ formatInt(displayDamage(result.total.healing)) }}</div>
+        <div class="text-sm">{{ formatDamage(result.total.healing) }}</div>
       </div>
       <div v-if="result.total.shield" class="card bg-base-200 p-3">
         <div class="text-xs opacity-70 mb-1">{{ t("results.totalShield") }}</div>
-        <div class="text-sm">{{ formatInt(displayDamage(result.total.shield)) }}</div>
+        <div class="text-sm">{{ formatDamage(result.total.shield) }}</div>
       </div>
     </div>
 
@@ -195,9 +195,9 @@
 </template>
 
 <script setup lang="ts">
+import { formatDamage, formatInt, formatPercent } from "../i18n/formatNumber";
 import { DEFAULT_ENEMY_BASE_DEF } from "@wutheringtools/formulas";
 import { getDefenseLevel, resolveEnemyBaseDef } from "../enemies/defenseLevel";
-import { formatInt, formatPercent } from "../i18n/formatNumber";
 import { dpsReadingText, echoClassText, elementText } from "../i18n/ui/labels";
 import { enemyDisplayName } from "../i18n/displayNames";
 import { useUiText } from "../i18n/ui";
@@ -214,7 +214,6 @@ import { rotationLength, type RotationTiming } from "../calculator/rotationTimin
 import FrameDataNote from "./FrameDataNote.vue";
 import { getWeaponByName } from "../weapons/weapons";
 import enemiesCatalog, { type Enemy } from "../enemies/index";
-import { displayDamage } from "../utils/numbers";
 import {
   CHART_DAMAGE_METRIC_OPTIONS,
   resolveChartDamageMetric,

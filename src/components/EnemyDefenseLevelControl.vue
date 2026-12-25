@@ -49,7 +49,7 @@
 
     <p class="text-xs opacity-60 mt-2">
       <template v-for="(part, i) in noteParts" :key="i">
-        <span v-if="part.slot === 'def'" class="font-mono font-bold" data-test-enemy-defense-value>{{ formatPlain(enemyDef) }}</span>
+        <span v-if="part.slot === 'def'" class="font-mono font-bold" data-test-enemy-defense-value>{{ formatExact(enemyDef) }}</span>
         <template v-else>{{ part.text }}</template>
       </template>
     </p>
@@ -64,7 +64,7 @@
 import { computed, ref } from "vue";
 import { getEnemyDefense } from "@wutheringtools/formulas";
 import { DEFENSE_LEVEL_OPTIONS } from "../enemies/defenseLevel";
-import { formatPlain } from "../i18n/formatNumber";
+import { formatExact } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import { messageParts } from "../i18n/ui/messageParts";
 

@@ -9,8 +9,8 @@ const text = (context: Record<string, unknown>) =>
 describe("DefenseModifierBreakdown (#791)", () => {
   it("shows the enemy's DEF and where it comes from", () => {
     const shown = text({ ...base, defIgnore: 0.2, defenseModifier: 0.386 });
-    expect(shown).toContain("3024");
-    expect(shown).toContain("1600");
+    expect(shown).toContain("3,024");
+    expect(shown).toContain("1,600");
     expect(shown).toContain("20");
     expect(shown).not.toContain("Ignores DEF");
   });
@@ -18,6 +18,6 @@ describe("DefenseModifierBreakdown (#791)", () => {
   it("says so when the hit ignores DEF", () => {
     const shown = text({ ...base, defIgnore: 1, defenseModifier: 1 });
     expect(shown).toContain("Ignores DEF");
-    expect(shown).not.toContain("3024");
+    expect(shown).not.toContain("3,024");
   });
 });

@@ -7,7 +7,7 @@
     <template v-else>
       <h4 class="text">
         <span class="font-bold">{{ t("teamRotations.totalDmg") }}</span>
-        {{ t("teamRotations.damageLine", { normal: displayDamage(result.total.normalDamage ?? 0), avg: displayDamage(result.total.avgDamage ?? 0), crit: displayDamage(result.total.critDamage ?? 0) }) }}
+        {{ t("teamRotations.damageLine", { normal: formatDamage(result.total.normalDamage ?? 0), avg: formatDamage(result.total.avgDamage ?? 0), crit: formatDamage(result.total.critDamage ?? 0) }) }}
       </h4>
       <h4
         v-for="reading in dpsReadings"
@@ -15,16 +15,16 @@
         class="text"
         :data-test-team-rotation-dps="reading.source === 'typed' ? '' : reading.source">
         <span class="font-bold">{{ dpsReadingText(reading) }}</span>
-        {{ t("teamRotations.damageLine", { normal: displayDamage(reading.dps.normal), avg: displayDamage(reading.dps.avg), crit: displayDamage(reading.dps.crit) }) }}
+        {{ t("teamRotations.damageLine", { normal: formatDamage(reading.dps.normal), avg: formatDamage(reading.dps.avg), crit: formatDamage(reading.dps.crit) }) }}
       </h4>
       <FrameDataNote v-if="frameLength && frameLength.gameFrames > 0" :missing="frameLength.missing" />
       <h4 v-if="result.total.healing" class="text calculation__damage__item--healing">
         <span class="font-bold">{{ t("results.totalHealing") }}</span>
-        {{ displayDamage(result.total.healing) }}
+        {{ formatDamage(result.total.healing) }}
       </h4>
       <h4 v-if="result.total.shield" class="text calculation__damage__item--shield">
         <span class="font-bold">{{ t("results.totalShield") }}</span>
-        {{ displayDamage(result.total.shield) }}
+        {{ formatDamage(result.total.shield) }}
       </h4>
 
       <div class="flex items-center justify-between gap-2 mt-4 mb-2 flex-wrap">
@@ -82,12 +82,12 @@
 </template>
 
 <script setup lang="ts">
+import { formatDamage } from "../i18n/formatNumber";
 import { dpsReadingText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";
 import { kitAttack } from "../i18n/kitText";
 import { computed, ref } from "vue";
 import { storeToRefs } from "pinia";
-import { displayDamage } from "../utils/numbers";
 import { useSettingsStore } from "../stores/settings";
 import {
   CHART_DAMAGE_METRIC_OPTIONS,

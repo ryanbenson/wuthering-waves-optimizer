@@ -31,7 +31,3 @@ export function displayPercentage(number: number, decimalPlaces: number = 1): st
 export function displayInt(number: number): string {
   return numberFormatter.format(number);
 }
-
-export function displayDamage(number: number): number {
-  return Math.ceil(number);
-}

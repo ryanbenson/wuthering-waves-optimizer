@@ -1,4 +1,5 @@
 import { config, dataAttacks } from "./data/Augusta/data";
+import { shownDamage } from "./utils/attackUtils";
 
 // Until every piece of a build has loaded, its numbers are wrong, so they
 // must never show (#836). `watchNumber` records everything a player could
@@ -49,7 +50,7 @@ describe("Results wait for the build to load", () => {
     cy.get(".results [data-test-results-spinner]").should("not.exist");
     cy.get(".results .stat-atk").should("contain.text", FINAL_ATK);
     const { selector, values } = dataAttacks[0];
-    cy.get(`.results ${selector}`).should("contain.text", values[1]);
+    cy.get(`.results ${selector}`).should("contain.text", shownDamage(values[1]));
     cy.wait(500).then(() => expect([...seen]).to.deep.equal([FINAL_ATK]));
   });
 

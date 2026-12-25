@@ -85,8 +85,9 @@ export const updateEntries: UpdateEntry[] = [
       "The optimizer now waits for your build to finish loading, so starting it right after switching characters or importing data no longer gives wrong results",
       "Stats and damage now wait for your build to finish loading, instead of briefly showing wrong numbers",
       "Build cards and the Manage Builds preview now show numbers in your language's style, such as 12.450 and 75,4% in German",
+      "Damage numbers now have separators, such as 12,345, and follow your language's style everywhere",
     ],
-    itemDetails: { 0: { tag: "improvement" }, 1: { tag: "feature" }, 2: { tag: "fix" }, 3: { tag: "fix" }, 4: { tag: "fix" }, 5: { tag: "fix" } },
+    itemDetails: { 0: { tag: "improvement" }, 1: { tag: "feature" }, 2: { tag: "fix" }, 3: { tag: "fix" }, 4: { tag: "fix" }, 5: { tag: "fix" }, 6: { tag: "improvement" } },
   },
   {
     date: "2026-12-23",

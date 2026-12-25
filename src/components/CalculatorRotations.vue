@@ -126,7 +126,7 @@
           @click="openRotationId = strongestRotationByDamage!.rotation.id">
           <div class="text-xs opacity-70 mb-1">{{ t("rotations.strongestDmg") }}</div>
           <div class="font-semibold truncate">{{ strongestRotationByDamage.rotation.name }}</div>
-          <div>{{ displayDamage(strongestRotationByDamage.value) }}</div>
+          <div>{{ formatDamage(strongestRotationByDamage.value) }}</div>
         </button>
         <button
           v-if="strongestRotationByDps"
@@ -136,7 +136,7 @@
           @click="openRotationId = strongestRotationByDps!.rotation.id">
           <div class="text-xs opacity-70 mb-1">{{ t("rotations.bestDps") }}</div>
           <div class="font-semibold truncate">{{ strongestRotationByDps.rotation.name }}</div>
-          <div>{{ displayDamage(strongestRotationByDps.value) }}</div>
+          <div>{{ formatDamage(strongestRotationByDps.value) }}</div>
         </button>
         <button
           v-if="strongestRotationByHit"
@@ -146,7 +146,7 @@
           @click="openRotationId = strongestRotationByHit!.rotation.id">
           <div class="text-xs opacity-70 mb-1">{{ t("rotations.strongestHit") }}</div>
           <div class="font-semibold truncate">{{ strongestRotationByHit.rotation.name }}</div>
-          <div>{{ displayDamage(strongestRotationByHit.value) }}</div>
+          <div>{{ formatDamage(strongestRotationByHit.value) }}</div>
         </button>
       </div>
     </div>
@@ -228,6 +228,7 @@
 </template>
 
 <script setup lang="ts">
+import { formatDamage } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import { computed, nextTick, onMounted, ref, watch } from "vue";
 import { storeToRefs } from "pinia";
@@ -527,10 +528,6 @@ const HIT_KEY: Record<"normal" | "avg" | "crit", keyof RotationStats> = {
 const strongestRotationByDamage = computed(() => findStrongestBy((s) => s[DAMAGE_KEY[leaderboardMetric.value]]));
 const strongestRotationByDps = computed(() => findStrongestBy((s) => s[DPS_KEY[leaderboardMetric.value]]));
 const strongestRotationByHit = computed(() => findStrongestBy((s) => s[HIT_KEY[leaderboardMetric.value]]));
-
-function displayDamage(value: number): string {
-  return Math.round(value).toLocaleString();
-}
 
 async function toggleFavoriteRotation(id: string) {
   const next = rotations.value.map((rotation) =>

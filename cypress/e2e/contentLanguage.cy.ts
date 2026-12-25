@@ -1,7 +1,7 @@
 // Game text and the app's own text in other languages (#783, #784; ADR 0068, 0069).
 // Character names first; the language's names file loads only when chosen.
 
-import { config } from "./calculator/data/Augusta/data";
+import { config, dataAttacks } from "./calculator/data/Augusta/data";
 
 function visit(path: string, settings: object, activeCharacter?: string) {
   cy.visit(path, {
@@ -576,6 +576,21 @@ describe("Languages", () => {
       .and("contain.text", "88,8%")
       .invoke("text")
       .should("not.match", /\d\.\d%/);
+  });
+
+  it("shows damage and its hover formula in German style (#841)", () => {
+    cy.visit("/");
+    cy.importCharacterData(config);
+    cy.visit("/", {
+      onBeforeLoad(win) {
+        win.localStorage.setItem("settings", JSON.stringify({ config: { language: "de", useClassicUi: true }, labs: {} }));
+      },
+    });
+    const { selector, values } = dataAttacks.find(({ values }) => Number(values[1]) >= 1000)!;
+    const german = (text: string) => Number(text).toLocaleString("de-DE");
+    cy.get(`.results ${selector}`).should("contain.text", german(values[1]));
+    cy.get(`.results ${selector} td`).eq(1).trigger("mouseenter");
+    cy.get(".v-popper__popper--shown strong").first().invoke("text").should("match", /^\d{1,3}(\.\d{3})*$/);
   });
 
   it("shows the Info pages in Japanese", () => {

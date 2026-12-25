@@ -4,6 +4,7 @@
 // (./enemy.cy.ts) so this proves parity through the new steppers/inline
 // resistance editor, not just "renders something" — the flag-off path is
 // left untouched and covered separately.
+import { shownDamage } from "./utils/attackUtils";
 import { carlottaEnemyFifty } from "./data/Carlotta/index";
 
 function visitWithFlagEnabled() {
@@ -24,7 +25,7 @@ function testAttacksInDetail(attackTests: AttackTests) {
   attackTests.forEach(({ selector, values }) => {
     cy.get(`[data-test-live-result-detail] ${selector}`).should(($el) => {
       values.forEach((text) => {
-        expect($el).to.contain.text(text);
+        expect($el).to.contain.text(shownDamage(text));
       });
     });
   });
@@ -168,7 +169,7 @@ describe("Enemy Workspace (liveResultBar flag)", () => {
       .invoke("text")
       .then((before) => {
         cy.get('[data-test-enemy-defense-level-option="3"]').click({ force: true });
-        cy.get("[data-test-enemy-defense-value]").should("have.text", "3024");
+        cy.get("[data-test-enemy-defense-value]").should("have.text", "3,024");
         cy.get("[data-test-live-result-detail]").invoke("text").should("not.equal", before);
       });
     cy.reload();

@@ -1,3 +1,4 @@
+import { shownDamage } from "../utils/attackUtils";
 import { configOptimizer, optimizerResults } from "../data/Phrolova/data";
 
 describe("Calculator Data Verification: Phrolova", () => {
@@ -18,17 +19,17 @@ describe("Calculator Data Verification: Phrolova", () => {
     cy.get('[data-test-optimizer-results-index="0"]').should("exist");
     cy.get(
       `[data-test-optimizer-results-index="0"] [data-test-optimizer-rotation-damage-total]`,
-    ).contains(optimizerResults.totalNormal);
+    ).contains(shownDamage(optimizerResults.totalNormal));
     cy.get(
       `[data-test-optimizer-results-index="0"] [data-test-optimizer-rotation-damage-total-avg]`,
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalAverage);
+      .should("contain", shownDamage(optimizerResults.totalAverage));
     cy.get(
       `[data-test-optimizer-results-index="0"] [data-test-optimizer-rotation-damage-total-crit]`,
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalCrit);
+      .should("contain", shownDamage(optimizerResults.totalCrit));
     cy.equipOptimizerLoadout(
       '[data-test-optimizer-results-index="0"] [data-test-optimizer-results-equip-btn]',
     );
@@ -36,16 +37,16 @@ describe("Calculator Data Verification: Phrolova", () => {
       `[data-test-optimizer-results-index="0"] [data-test-optimizer-rotation-damage-total]`,
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalNormalAfterEquip);
+      .should("contain", shownDamage(optimizerResults.totalNormalAfterEquip));
     cy.get(
       `[data-test-optimizer-results-index="0"] [data-test-optimizer-rotation-damage-total-avg]`,
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalAverageAfterEquip);
+      .should("contain", shownDamage(optimizerResults.totalAverageAfterEquip));
     cy.get(
       `[data-test-optimizer-results-index="0"] [data-test-optimizer-rotation-damage-total-crit]`,
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalCritAfterEquip);
+      .should("contain", shownDamage(optimizerResults.totalCritAfterEquip));
   });
 });

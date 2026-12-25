@@ -5,18 +5,18 @@
       <span data-test-defense-modifier-ignored> ({{ t("enemy.defenseLevel.ignoresDef") }})</span>
     </template>
     <template v-else>
-      = (800 + 8 × <span class="text-primary">{{ formatPlain(context.charLevel) }}</span>
-      ) / (800 + 8 × <span class="text-primary">{{ formatPlain(context.charLevel) }}</span>
-      + <span class="text-primary">{{ formatPlain(context.enemyDef) }}</span>
+      = (800 + 8 × <span class="text-primary">{{ formatExact(context.charLevel) }}</span>
+      ) / (800 + 8 × <span class="text-primary">{{ formatExact(context.charLevel) }}</span>
+      + <span class="text-primary">{{ formatExact(context.enemyDef) }}</span>
       <template v-if="context.defIgnore !== undefined">
         × (1 - <span class="text-primary">{{ formatPercent(context.defIgnore * 100) }}</span>)
       </template>
       × (1 - <span class="text-primary">{{ formatPercent(context.defReduction * 100) }}</span>))
       <div class="mt-1" data-test-defense-modifier-enemy-def>
         {{ t("enemy.defenseLevel.enemyDef") }}
-        <span class="text-secondary font-bold">{{ formatPlain(context.enemyDef) }}</span>
-        = <span class="text-primary">{{ formatPlain(context.enemyBaseDef) }}</span>
-        × (1 + 1% × (<span class="text-primary">{{ formatPlain(context.enemyLevel) }}</span> - 1)){{ t("enemy.defenseLevel.roundedDown") }}
+        <span class="text-secondary font-bold">{{ formatExact(context.enemyDef) }}</span>
+        = <span class="text-primary">{{ formatExact(context.enemyBaseDef) }}</span>
+        × (1 + 1% × (<span class="text-primary">{{ formatExact(context.enemyLevel) }}</span> - 1)){{ t("enemy.defenseLevel.roundedDown") }}
       </div>
     </template>
   </div>
@@ -25,7 +25,7 @@
 <script setup lang="ts">
 /** The "Defense modifier" line of the damage breakdown, shared by every damage type that uses DEF. */
 import { computed } from "vue";
-import { formatPercent, formatPlain } from "../i18n/formatNumber";
+import { formatPercent, formatExact } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 
 const { t } = useUiText();

@@ -109,7 +109,7 @@
         <div v-if="mainStatValue" class="flex items-center gap-2 text-[11px] flex-wrap">
           <span>{{ echoStatText(stat) }} <b class="font-mono">{{ formatPlain(mainStatValue) }}%</b></span>
           <span v-if="echoFreeSubStatType" class="opacity-60">
-            {{ echoStatText(echoFreeSubStatType) }} <b class="font-mono">+{{ formatPlain(echoFreeSubStatValue) }}</b>
+            {{ echoStatText(echoFreeSubStatType) }} <b class="font-mono">+{{ formatExact(echoFreeSubStatValue) }}</b>
           </span>
         </div>
 
@@ -351,7 +351,7 @@
         <div v-if="mainStatValue" class="flex items-center gap-3 text-xs flex-wrap">
           <span>{{ echoStatText(stat) }} <b class="font-mono">{{ formatPlain(mainStatValue) }}%</b></span>
           <span v-if="echoFreeSubStatType" class="opacity-60">
-            {{ echoStatText(echoFreeSubStatType) }} <b class="font-mono">+{{ formatPlain(echoFreeSubStatValue) }}</b>
+            {{ echoStatText(echoFreeSubStatType) }} <b class="font-mono">+{{ formatExact(echoFreeSubStatValue) }}</b>
           </span>
         </div>
 
@@ -479,7 +479,7 @@
                   <img :src="echoFreeSubStatIcon" />
                   {{ echoStatText(echoFreeSubStatType) }}
                 </td>
-                <td>{{ formatPlain(echoFreeSubStatValue) }}</td>
+                <td>{{ formatExact(echoFreeSubStatValue) }}</td>
               </tr>
               <tr v-if="hasSubStats" class="substats__label">
                 <td class="font-bold font-size-8">{{ t("echoes.substats") }}</td>
@@ -534,7 +534,7 @@
 </template>
 
 <script setup lang="ts">
-import { formatPlain } from "../i18n/formatNumber";
+import { formatExact, formatPlain } from "../i18n/formatNumber";
 import { echoStatText } from "../i18n/ui/labels";
 import { escapeHtml } from "../utils/escapeHtml";
 import { useUiText } from "../i18n/ui";

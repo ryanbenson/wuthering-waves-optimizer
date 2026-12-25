@@ -64,7 +64,7 @@ describe("Calculator Enemy", () => {
     );
     cy.get(".calculator__damages .spectro-frazzle").should(
       "contain.text",
-      "4137",
+      "4,137",
     );
   });
 
@@ -73,9 +73,9 @@ describe("Calculator Enemy", () => {
     cy.get(".character__self-buffs").should("be.visible");
     cy.get('[data-test-calculator-nav="enemy"]').click();
     cy.get("[data-test-enemy-defense-level-select]").scrollIntoView().should("have.value", "2");
-    cy.get("[data-test-enemy-defense-value]").should("have.text", "1512");
+    cy.get("[data-test-enemy-defense-value]").should("have.text", "1,512");
     cy.get("[data-test-enemy-defense-level-select]").select("3");
-    cy.get("[data-test-enemy-defense-value]").should("have.text", "3024");
+    cy.get("[data-test-enemy-defense-value]").should("have.text", "3,024");
     cy.get("[data-test-enemy-defense-level-select]").select("custom");
     cy.get("[data-test-enemy-defense-level-custom-input]").should("have.value", "1600").clear().type("200{enter}").blur();
     cy.get("[data-test-enemy-defense-value]").should("have.text", "378");

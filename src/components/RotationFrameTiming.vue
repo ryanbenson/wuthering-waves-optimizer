@@ -57,14 +57,13 @@
 </template>
 
 <script setup lang="ts">
-import { formatInt, formatPlain } from "../i18n/formatNumber";
+import { formatDamage, formatPlain } from "../i18n/formatNumber";
 import { messageParts } from "../i18n/ui/messageParts";
 import { actionEndText } from "../i18n/ui/rotationLabels";
 import { secondsText } from "../utils/rotationChart";
 import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { damagePerSecond, type RotationTiming } from "../calculator/rotationTiming";
-import { displayDamage } from "../utils/numbers";
 
 const { t } = useUiText();
 
@@ -98,6 +97,6 @@ const badgeText = computed(() => `${secondsText(37)} · ${actionEndText("full")}
 const badgeHintParts = computed(() => messageParts((values) => t("rotations.timing.badgeHint", values), ["badge"]));
 
 function formatDps(value: number): string {
-  return value > 0 ? formatInt(displayDamage(value)) : "—";
+  return value > 0 ? formatDamage(value) : "—";
 }
 </script>

@@ -62,5 +62,21 @@ export function formatPlain(value: number | string | null | undefined): string {
   return formatNumber(0.5).includes(",") ? text.replace(".", ",") : text;
 }
 
+/** Damage, healing, shields and DPS: rounded up to a whole number, as they always are on screen (#841). */
+export function formatDamage(value: number): string {
+  return formatInt(Math.ceil(value) + 0); // "+ 0" turns -0 into 0
+}
+
+/** Every decimal kept, with separators: the exact values in the damage breakdown. Text that isn't a number stays as it is. */
+export function formatExact(value: number | string | null | undefined): string {
+  if (value === null || value === undefined || value === "" || Number.isNaN(Number(value))) return formatPlain(value);
+  return formatNumber(Number(value), { maximumFractionDigits: 20 });
+}
+
+/** The numbers in a formula from the formulas package, such as "2 x <strong>1234</strong>", which stays free of display code (ADR 0036). */
+export function formatFormula<T extends string | null | undefined>(formula: T): T {
+  return (formula && formula.replace(/\d+(?:\.\d+)?/g, (number) => formatExact(number))) as T;
+}
+
 /** For `formatLiveStatValue`, `statShare` and `formatSplitRow` (src/calculator/statSplit.ts). */
 export const SCREEN_STAT_FORMAT = { int: formatInt, percent: formatPercent };

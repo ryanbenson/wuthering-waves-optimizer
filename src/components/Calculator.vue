@@ -618,7 +618,6 @@ import {
   type OptimizerRunInputs,
   type OptimizerRunSnapshot,
 } from "../calculator/optimizerRunSnapshot";
-import { displayPercentage, displayInt } from "../utils/numbers";
 import { characterDisplayName } from "../i18n/displayNames";
 
 export default defineComponent({
@@ -2276,8 +2275,6 @@ export default defineComponent({
       optimizerCompareDamages,
       rerunOptimizer,
       // data for the sidebar
-      displayPercentage,
-      displayInt,
       baseHp,
       baseAtk,
       baseDef,

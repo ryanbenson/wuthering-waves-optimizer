@@ -8,7 +8,7 @@
       class="damage-breakdown--healing">
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="font-bold text-secondary">
-          {{ displayDamage(damage.healAmount) }}
+          {{ formatDamage(damage.healAmount) }}
         </span>
         = (
         <span class="text-primary">
@@ -16,11 +16,11 @@
         </span>
         ×
         <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.finalAtkDefHpVal) }}
+          {{ formatExact(damage.totalDamageContext.finalAtkDefHpVal) }}
         </span>
         +
         <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.flatBase) }}
+          {{ formatExact(damage.totalDamageContext.flatBase) }}
         </span>
         ) × (1 +
         <span class="text-primary">
@@ -46,7 +46,7 @@
             </span>
             +
             <span class="text-primary">
-              {{ formatPlain(damage.totalDamageContext.talentModifierAdd) }}
+              {{ formatExact(damage.totalDamageContext.talentModifierAdd) }}
             </span>
             × ( 1 +
             <span class="text-primary">
@@ -68,7 +68,7 @@
             </span>
             ) ) +
             <span class="text-primary">
-              {{ formatPlain(damage.totalDamageContext.originalFlatBase) }}
+              {{ formatExact(damage.totalDamageContext.originalFlatBase) }}
             </span>
             × ( 1 +
             <span class="text-primary">
@@ -113,7 +113,7 @@
       class="damage-breakdown--shield">
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="font-bold text-secondary">
-          {{ displayDamage(damage.shieldAmount) }}
+          {{ formatDamage(damage.shieldAmount) }}
         </span>
         = (
         <span class="text-primary">
@@ -121,11 +121,11 @@
         </span>
         ×
         <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.finalAtkDefHpVal) }}
+          {{ formatExact(damage.totalDamageContext.finalAtkDefHpVal) }}
         </span>
         +
         <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.flatBase) }}
+          {{ formatExact(damage.totalDamageContext.flatBase) }}
         </span>
         ) × (1 +
         <span class="text-primary">
@@ -151,7 +151,7 @@
             </span>
             +
             <span class="text-primary">
-              {{ formatPlain(damage.totalDamageContext.talentModifierAdd) }}
+              {{ formatExact(damage.totalDamageContext.talentModifierAdd) }}
             </span>
             × ( 1 +
             <span class="text-primary">
@@ -164,7 +164,7 @@
             </span>
             ) ) +
             <span class="text-primary">
-              {{ formatPlain(damage.totalDamageContext.originalFlatBase) }}
+              {{ formatExact(damage.totalDamageContext.originalFlatBase) }}
             </span>
             × ( 1 +
             <span class="text-primary">
@@ -203,7 +203,7 @@
       class="damage-breakdown--attack-fixed">
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="font-bold text-secondary">
-          {{ displayDamage(damage.totalDamage) }}
+          {{ formatDamage(damage.totalDamage) }}
         </span>
       </div>
     </div>
@@ -216,7 +216,7 @@
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <div>
           <span class="font-bold text-secondary">
-            {{ displayDamage(damage.totalDamage) }}
+            {{ formatDamage(damage.totalDamage) }}
           </span>
           =
           <span class="text-primary">
@@ -229,7 +229,7 @@
           </span>
           ×
           <span class="text-primary">
-            {{ formatPlain(damage.totalDamageContext.attack) }}
+            {{ formatExact(damage.totalDamageContext.attack) }}
           </span>
           × (1 +
           <span class="text-primary">
@@ -499,11 +499,11 @@
         <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.critDamage") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="font-bold text-secondary">
-            {{ displayDamage(damage.critDamage) }}
+            {{ formatDamage(damage.critDamage) }}
           </span>
           =
           <span class="text-primary">
-            {{ displayDamage(damage.totalDamage) }}
+            {{ formatDamage(damage.totalDamage) }}
           </span>
           ×
           <span class="text-primary">
@@ -515,11 +515,11 @@
         <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.averageDamage") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="font-bold text-secondary">
-            {{ displayDamage(damage.avgDamage) }}
+            {{ formatDamage(damage.avgDamage) }}
           </span>
           =
           <span class="text-primary">
-            {{ displayDamage(damage.totalDamage) }}
+            {{ formatDamage(damage.totalDamage) }}
           </span>
           × (1 +
           <template v-if="damage.totalDamageContext.critRate > 1">
@@ -555,11 +555,11 @@
       class="damage-breakdown--tuneBreak">
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="font-bold text-secondary">
-          {{ displayDamage(damage.totalDamage) }}
+          {{ formatDamage(damage.totalDamage) }}
         </span>
         =
         <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.levelModifier) }}
+          {{ formatExact(damage.totalDamageContext.levelModifier) }}
         </span>
         × (
         <span class="text-primary">
@@ -609,7 +609,7 @@
         </span>
         ) ×
         <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.enemyTypeMultiplier) }}
+          {{ formatExact(damage.totalDamageContext.enemyTypeMultiplier) }}
         </span>
         × (
         <span class="text-primary">
@@ -626,7 +626,7 @@
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.levelModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
-          {{ formatPlain(damage.totalDamageContext.levelModifier) }}
+          {{ formatExact(damage.totalDamageContext.levelModifier) }}
         </span>
       </div>
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.dmgMultiplier") }}</div>
@@ -643,7 +643,7 @@
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.tuneAmp") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
-          {{ formatPlain(damage.totalDamageContext.talent) }}
+          {{ formatExact(damage.totalDamageContext.talent) }}
         </span>
       </div>
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.defenseModifier") }}</div>
@@ -738,7 +738,7 @@
       </div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
-          {{ formatPlain(damage.totalDamageContext.enemyTypeMultiplier) }}
+          {{ formatExact(damage.totalDamageContext.enemyTypeMultiplier) }}
         </span>
       </div>
       <div class="font-bold mt-2 text-lg text-primary">{{ statDisplayName("Tune Break Boost") }}</div>
@@ -754,11 +754,11 @@
         <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.critDamage") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="font-bold text-secondary">
-            {{ displayDamage(damage.critDamage) }}
+            {{ formatDamage(damage.critDamage) }}
           </span>
           =
           <span class="text-primary">
-            {{ displayDamage(damage.totalDamage) }}
+            {{ formatDamage(damage.totalDamage) }}
           </span>
           ×
           <span class="text-primary">
@@ -770,11 +770,11 @@
         <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.averageDamage") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="font-bold text-secondary">
-            {{ displayDamage(damage.avgDamage) }}
+            {{ formatDamage(damage.avgDamage) }}
           </span>
           =
           <span class="text-primary">
-            {{ displayDamage(damage.totalDamage) }}
+            {{ formatDamage(damage.totalDamage) }}
           </span>
           × (1 +
           <template v-if="damage.totalDamageContext.critRate > 1">
@@ -817,11 +817,11 @@
       class="damage-breakdown--fusionBurst">
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="font-bold text-secondary">
-          {{ displayDamage(damage.totalDamage) }}
+          {{ formatDamage(damage.totalDamage) }}
         </span>
         =
         <span class="text-primary">
-          {{ formatPlain(damage.totalDamageContext.levelConstant) }}
+          {{ formatExact(damage.totalDamageContext.levelConstant) }}
         </span>
         × (
         <span class="text-primary">
@@ -898,7 +898,7 @@
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.levelModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
-          {{ formatPlain(damage.totalDamageContext.levelConstant) }}
+          {{ formatExact(damage.totalDamageContext.levelConstant) }}
         </span>
       </div>
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.dmgMultiplier") }}</div>
@@ -915,8 +915,8 @@
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.motionValue") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
-          {{ formatPlain(damage.totalDamageContext.motionValue + (damage.totalDamageContext.motionValueRage ?? 0)) }}
-        </span><template v-if="damage.totalDamageContext.motionValueRage"> = {{ formatPlain(damage.totalDamageContext.motionValue) }} + {{ formatPlain(damage.totalDamageContext.motionValueRage) }}</template>
+          {{ formatExact(damage.totalDamageContext.motionValue + (damage.totalDamageContext.motionValueRage ?? 0)) }}
+        </span><template v-if="damage.totalDamageContext.motionValueRage"> = {{ formatExact(damage.totalDamageContext.motionValue) }} + {{ formatExact(damage.totalDamageContext.motionValueRage) }}</template>
       </div>
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.defenseModifier") }}</div>
       <DefenseModifierBreakdown :context="damage.totalDamageContext" />
@@ -1074,11 +1074,11 @@
         <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.critDamage") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="font-bold text-secondary">
-            {{ displayDamage(damage.critDamage) }}
+            {{ formatDamage(damage.critDamage) }}
           </span>
           =
           <span class="text-primary">
-            {{ displayDamage(damage.totalDamage) }}
+            {{ formatDamage(damage.totalDamage) }}
           </span>
           ×
           <span class="text-primary">
@@ -1090,11 +1090,11 @@
         <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.averageDamage") }}</div>
         <div class="formula bg-base-200 p-2 rounded-md font-mono">
           <span class="font-bold text-secondary">
-            {{ displayDamage(damage.avgDamage) }}
+            {{ formatDamage(damage.avgDamage) }}
           </span>
           =
           <span class="text-primary">
-            {{ displayDamage(damage.totalDamage) }}
+            {{ formatDamage(damage.totalDamage) }}
           </span>
           × (1 +
           <template v-if="damage.totalDamageContext.critRate > 1">
@@ -1129,9 +1129,8 @@
 </template>
 
 <script setup lang="ts">
+import { formatDamage, formatExact, formatInt, formatPercent } from "../i18n/formatNumber";
 import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
-import { displayDamage } from "../utils/numbers";
-import { formatInt, formatPercent, formatPlain } from "../i18n/formatNumber";
 import DefenseModifierBreakdown from "./DefenseModifierBreakdown.vue";
 import { useUiText } from "../i18n/ui";
 import { statDisplayName } from "../i18n/ui/labels";

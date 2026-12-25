@@ -26,10 +26,10 @@
       </div>
       <span class="opacity-70 shrink-0">{{ t("rotations.actions", { n: actionCount }, actionCount) }}</span>
       <span class="font-semibold shrink-0">
-        {{ t("teamRotations.damageLine", { normal: displayDamage(result.total.normalDamage ?? 0), avg: displayDamage(result.total.avgDamage ?? 0), crit: displayDamage(result.total.critDamage ?? 0) }) }}
+        {{ t("teamRotations.damageLine", { normal: formatDamage(result.total.normalDamage ?? 0), avg: formatDamage(result.total.avgDamage ?? 0), crit: formatDamage(result.total.critDamage ?? 0) }) }}
       </span>
       <span v-if="headline" class="opacity-70 shrink-0" :title="dpsReadingText(headline)" data-test-team-rotation-header-dps>
-        {{ t(headline.source === "frames" ? "teamRotations.header.dpsFrames" : "teamRotations.header.dps", { n: displayDamage(headline.dps.normal) }) }}
+        {{ t(headline.source === "frames" ? "teamRotations.header.dpsFrames" : "teamRotations.header.dps", { n: formatDamage(headline.dps.normal) }) }}
       </span>
       <div class="flex-1 min-w-[100px] max-w-xs">
         <TeamRotationDamageBar :per-character="result.perCharacter" compact />
@@ -72,11 +72,11 @@
       <div class="flex flex-wrap gap-x-6 gap-y-1 text-sm">
         <span>
           <span class="font-bold">{{ t("teamRotations.totalDmgColon") }}</span>
-          {{ t("teamRotations.damageLine", { normal: displayDamage(result.total.normalDamage ?? 0), avg: displayDamage(result.total.avgDamage ?? 0), crit: displayDamage(result.total.critDamage ?? 0) }) }}
+          {{ t("teamRotations.damageLine", { normal: formatDamage(result.total.normalDamage ?? 0), avg: formatDamage(result.total.avgDamage ?? 0), crit: formatDamage(result.total.critDamage ?? 0) }) }}
         </span>
         <span v-if="headline" :title="dpsReadingText(headline)" data-test-team-rotation-header-dps>
           <span class="font-bold">{{ t(headline.source === "frames" ? "teamRotations.header.dpsFramesColon" : "teamRotations.header.dpsColon") }}</span>
-          {{ displayDamage(headline.dps.normal) }}
+          {{ formatDamage(headline.dps.normal) }}
         </span>
         <span class="opacity-70">{{ t("rotations.actions", { n: actionCount }, actionCount) }}</span>
       </div>
@@ -86,11 +86,11 @@
 </template>
 
 <script setup lang="ts">
+import { formatDamage } from "../i18n/formatNumber";
 import { dpsReadingText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
 import TeamRotationDamageBar from "./TeamRotationDamageBar.vue";
-import { displayDamage } from "../utils/numbers";
 import {
   headlineDps,
   rotationDpsReadings,

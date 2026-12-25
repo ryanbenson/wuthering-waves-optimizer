@@ -70,7 +70,7 @@
       <div v-if="mainStatValue" class="flex items-center gap-3 mt-2 text-xs flex-wrap">
         <span>{{ echoStatText(stat) }} <b class="font-mono">{{ formatPlain(mainStatValue) }}%</b></span>
         <span v-if="echoFreeSubStatType" class="opacity-60">
-          {{ echoStatText(echoFreeSubStatType) }} <b class="font-mono">+{{ formatPlain(echoFreeSubStatValue) }}</b>
+          {{ echoStatText(echoFreeSubStatType) }} <b class="font-mono">+{{ formatExact(echoFreeSubStatValue) }}</b>
         </span>
       </div>
 
@@ -142,7 +142,7 @@
 
 <script setup lang="ts">
 import { echoStatText } from "../i18n/ui/labels";
-import { formatPlain } from "../i18n/formatNumber";
+import { formatExact, formatPlain } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import { setDisplayName } from "../i18n/displayNames";
 // v3 (liveResultBar) inventory tile: same layout as CalculatorEchoTile.vue's

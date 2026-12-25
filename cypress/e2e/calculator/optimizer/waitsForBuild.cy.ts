@@ -1,3 +1,4 @@
+import { shownDamage } from "../utils/attackUtils";
 import { configOptimizer, optimizerResults } from "../data/Augusta/data";
 
 // A run copies the build's stats when it starts, so starting before the
@@ -24,6 +25,6 @@ describe("Optimizer: waits for the build to load", () => {
     cy.get("[data-test-optimizer-optimize-btn]").should("be.enabled").dblclick();
     cy.get('[data-test-optimizer-results-index="0"] [data-test-optimizer-rotation-damage-total]')
       .invoke("text")
-      .should("contain", optimizerResults.totalNormal);
+      .should("contain", shownDamage(optimizerResults.totalNormal));
   });
 });

@@ -105,7 +105,7 @@ describe("EnemySettingsPanel (#529)", () => {
   it("shows Defense Level 2 for a save without a base DEF", () => {
     const { container, value } = renderPanel();
     expect(q(container, level("2")).getAttribute("aria-pressed")).toBe("true");
-    expect(defText(container)).toBe("1512");
+    expect(defText(container)).toBe("1,512");
     expect(value.value.enemyBaseDef).toBeUndefined();
   });
 
@@ -113,7 +113,7 @@ describe("EnemySettingsPanel (#529)", () => {
     const { container, value } = renderPanel();
     await fireEvent.click(q(container, level("3")));
     expect(value.value.enemyBaseDef).toBe(1600);
-    expect(defText(container)).toBe("3024");
+    expect(defText(container)).toBe("3,024");
   });
 
   it("takes a custom base DEF, ignores an empty one, and goes back to 2 on reset", async () => {

@@ -6,6 +6,8 @@ import BuildCardScore from "../../src/components/buildCard/BuildCardScore.vue";
 import BuildCardWeapon from "../../src/components/buildCard/BuildCardWeapon.vue";
 import { buildCardStatRows } from "../../src/buildCard/statRows";
 import { setContentLanguage } from "../../src/i18n/contentLanguage";
+import { formatDamage, formatExact, formatFormula } from "../../src/i18n/formatNumber";
+import { calcDamage, calcFixedDamage, calcHeal, calcMidnightVeilDMG } from "../../src/calculator/calculator";
 import { compactNumber } from "../../src/utils/rotationChart";
 
 // Build cards and chart labels follow the chosen language's number style (#825).
@@ -57,5 +59,66 @@ describe("numbers on screen (#825)", () => {
       expect(echoText(variant)).toEqual({ subs: ["7,5%", "16,2%", "50"], main: "22%", cv: "31,2" });
     }
     expect([950, 8460, 1_250_000].map(compactNumber)).toEqual(["950", "8,5k", "1,3M"]);
+  });
+});
+
+describe("damage on screen (#841)", () => {
+  afterEach(() => setContentLanguage("en"));
+
+  it("rounds up, then adds the language's separators", async () => {
+    const values = [0, 0.2, -0.4, 999.1, 1234, 1423676.2];
+    expect(values.map(formatDamage)).toEqual(["0", "1", "0", "1,000", "1,234", "1,423,677"]);
+    await setContentLanguage("de");
+    expect(values.map(formatDamage)).toEqual(["0", "1", "0", "1.000", "1.234", "1.423.677"]);
+    await setContentLanguage("fr");
+    expect(formatDamage(1423676.2)).toMatch(/^1\s423\s677$/u);
+  });
+
+  it("keeps every decimal of an exact value", async () => {
+    const values = [2743.123456789, 0.1 + 0.2, 1000, "2743.5", "51.70%*2", null, undefined];
+    expect(values.map(formatExact)).toEqual(["2,743.123456789", "0.30000000000000004", "1,000", "2,743.5", "51.70%*2", "", ""]);
+    await setContentLanguage("de");
+    expect(formatExact(2743.123456789)).toBe("2.743,123456789");
+  });
+
+  it("formats the numbers in a hover formula and nothing else", async () => {
+    // The real strings, so a change to the formulas package's text shows up here.
+    const hits = calcDamage("90", 90, 0.1, "500.00%*2+900.00%", 2000, 0, 0, 0, 0, 0, 0, 0.5, 1.5);
+    const digits = (text: string) => text.replace(/[.,]/g, "");
+    const formulas = [
+      hits.detailedCalculation,
+      hits.detailedCalculationAvg,
+      hits.detailedCalculationCrit,
+      calcHeal("12000", 0, 0, 0, 0, 0, 0, 3).detailedCalculation,
+      calcFixedDamage("12345", 2).detailedCalculation,
+      calcMidnightVeilDMG().detailedCalculation,
+    ];
+    for (const formula of formulas) {
+      expect(formula).toMatch(/<strong>\d+<\/strong>/);
+      expect(digits(formatFormula(formula))).toBe(formula);
+    }
+    expect(formatFormula("3 x <strong>12345</strong> * 2 + <strong>678</strong>")).toBe("3 x <strong>12,345</strong> * 2 + <strong>678</strong>");
+    expect([formatFormula(null), formatFormula(undefined)]).toEqual([null, undefined]);
+    await setContentLanguage("de");
+    expect(formatFormula("3 x <strong>12345</strong> * 2 + <strong>678</strong>")).toBe("3 x <strong>12.345</strong> * 2 + <strong>678</strong>");
+  });
+});
+
+// Every number on screen goes through src/i18n/formatNumber.ts, so the app never mixes styles again.
+describe("components use the shared number helpers", () => {
+  const files = import.meta.glob(["../../src/components/**/*.{vue,ts}", "../../src/pages/**/*.{vue,ts}", "../../src/composables/**/*.ts", "../../src/buildCard/**/*.ts"], {
+    query: "?raw",
+    import: "default",
+    eager: true,
+  }) as Record<string, string>;
+  // A date, not a number.
+  const ALLOWED = new Set(["../../src/components/SettingsWavescan.vue"]);
+
+  it("never the English-only ones or the browser's own style", () => {
+    expect(Object.keys(files).length).toBeGreaterThan(200);
+    const offenders = Object.entries(files)
+      .filter(([path, code]) => !ALLOWED.has(path) && /\b(displayInt|displayPercentage)\(|\.toLocaleString\(|new Intl\.NumberFormat/.test(code))
+      .map(([path]) => path);
+    expect(offenders).toEqual([]);
   });
 });

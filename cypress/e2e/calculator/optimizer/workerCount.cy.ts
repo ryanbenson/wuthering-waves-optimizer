@@ -1,3 +1,4 @@
+import { shownDamage } from "../utils/attackUtils";
 import { configOptimizer, optimizerResults } from "../data/Lupa/data";
 
 describe("Calculator Data Verification: Lupa (32 workers, sharded generator)", () => {
@@ -36,16 +37,16 @@ describe("Calculator Data Verification: Lupa (32 workers, sharded generator)", (
     cy.get(
       `[data-test-optimizer-results-index="0"] [data-test-optimizer-rotation-damage-total]`,
       { timeout: 60000 },
-    ).should("contain", optimizerResults.totalNormal);
+    ).should("contain", shownDamage(optimizerResults.totalNormal));
     cy.get(
       `[data-test-optimizer-results-index="0"] [data-test-optimizer-rotation-damage-total-avg]`,
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalAverage);
+      .should("contain", shownDamage(optimizerResults.totalAverage));
     cy.get(
       `[data-test-optimizer-results-index="0"] [data-test-optimizer-rotation-damage-total-crit]`,
     )
       .invoke("text")
-      .should("contain", optimizerResults.totalCrit);
+      .should("contain", shownDamage(optimizerResults.totalCrit));
   });
 });

@@ -3,6 +3,7 @@
 // fixture/expected numbers as the legacy-path spec (./teamBuffs.cy.ts) so this
 // proves parity, not just "renders something" — the flag-off path is left
 // untouched and covered separately.
+import { shownDamage } from "./utils/attackUtils";
 import {
   carlottaDamagesAfterAllTeamBuffs,
   carlottaStatsAfterAllTeamBuffs,
@@ -57,7 +58,7 @@ function testAttacksInDetail(attackTests: AttackTests) {
   attackTests.forEach(({ selector, values }) => {
     cy.get(`[data-test-live-result-detail] ${selector}`).should(($el) => {
       values.forEach((text) => {
-        expect($el).to.contain.text(text);
+        expect($el).to.contain.text(shownDamage(text));
       });
     });
   });

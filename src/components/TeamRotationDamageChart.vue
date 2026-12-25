@@ -16,7 +16,7 @@
           <span class="truncate">{{ entry.label }}</span>
         </span>
         <span class="shrink-0 opacity-80">
-          {{ displayDamage(entry.value) }} ({{ formatPercent(entry.percentage) }})
+          {{ formatDamage(entry.value) }} ({{ formatPercent(entry.percentage) }})
         </span>
       </li>
     </ul>
@@ -24,12 +24,11 @@
 </template>
 
 <script setup lang="ts">
-import { formatNumber, formatPercent } from "../i18n/formatNumber";
+import { formatDamage, formatPercent } from "../i18n/formatNumber";
 import { characterDisplayName } from "../i18n/displayNames";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import Chart from "chart.js/auto";
 import ChartDataLabels from "chartjs-plugin-datalabels";
-import { displayDamage } from "../utils/numbers";
 import { palette } from "../utils/chartColors";
 import type { DamageAggregation, TeamRotationCharacterResult } from "../calculator/teamRotation";
 import type { ChartDamageMetric } from "../utils/chartPreferences";
@@ -108,7 +107,7 @@ function initChart() {
           callbacks: {
             label: (context: any) => {
               const value = context.parsed as number;
-              return `${context.label}: ${formatNumber(value)} (${formatPercent(total > 0 ? (value / total) * 100 : 0)})`;
+              return `${context.label}: ${formatDamage(value)} (${formatPercent(total > 0 ? (value / total) * 100 : 0)})`;
             },
           },
         },
