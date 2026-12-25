@@ -76,6 +76,14 @@ export const currentAnnouncement: Announcement | null = {
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-25",
+    dateLabel: "December 25, 2026",
+    items: [
+      "You can now choose a Set requirement (Any, 5, 2/3, or 2/2/1) in the optimizer settings to keep results to complete set bonus combinations",
+    ],
+    itemDetails: { 0: { tag: "feature" } },
+  },
+  {
     date: "2026-12-24",
     dateLabel: "December 24, 2026",
     items: [

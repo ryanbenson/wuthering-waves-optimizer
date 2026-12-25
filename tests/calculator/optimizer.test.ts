@@ -409,66 +409,141 @@ describe("generateLoadouts set formats (#446)", () => {
   }
 
   const mixedEchoes = [
-    makeSetEcho("BossA", 4, "a4", "SetA"),
-    makeSetEcho("EliteA1", 3, "a3_1", "SetA"),
-    makeSetEcho("EliteA2", 3, "a3_2", "SetA"),
-    makeSetEcho("CommonA1", 1, "a1_1", "SetA"),
-    makeSetEcho("CommonA2", 1, "a1_2", "SetA"),
-    makeSetEcho("BossB", 4, "b4", "SetB"),
-    makeSetEcho("EliteB1", 3, "b3_1", "SetB"),
-    makeSetEcho("CommonB1", 1, "b1_1", "SetB"),
-    makeSetEcho("CommonB2", 1, "b1_2", "SetB"),
-    makeSetEcho("CommonC1", 1, "c1_1", "SetC"),
+    // VoidThunder: 2pc + 5pc set (5 echoes available)
+    makeSetEcho("BossVT", 4, "vt4", "VoidThunder"),
+    makeSetEcho("EliteVT1", 3, "vt3_1", "VoidThunder"),
+    makeSetEcho("EliteVT2", 3, "vt3_2", "VoidThunder"),
+    makeSetEcho("CommonVT1", 1, "vt1_1", "VoidThunder"),
+    makeSetEcho("CommonVT2", 1, "vt1_2", "VoidThunder"),
+    // MoltenRift: 2pc + 5pc set (3 echoes available)
+    makeSetEcho("BossMR", 4, "mr4", "MoltenRift"),
+    makeSetEcho("EliteMR1", 3, "mr3_1", "MoltenRift"),
+    makeSetEcho("CommonMR1", 1, "mr1_1", "MoltenRift"),
+    // CrownofValor: 3pc-only set (5 echoes available — no 2pc or 5pc bonus)
+    makeSetEcho("BossCV", 4, "cv4", "CrownofValor"),
+    makeSetEcho("EliteCV1", 3, "cv3_1", "CrownofValor"),
+    makeSetEcho("EliteCV2", 3, "cv3_2", "CrownofValor"),
+    makeSetEcho("CommonCV1", 1, "cv1_1", "CrownofValor"),
+    makeSetEcho("CommonCV2", 1, "cv1_2", "CrownofValor"),
+    // ShadowofShatteredDreams: 1pc-only set
+    makeSetEcho("CommonSSD1", 1, "ssd1_1", "ShadowofShatteredDreams"),
   ];
 
-  it("5 yields only complete 5-echo single-set loadouts (never 4-echo builds)", () => {
-    const loadouts = collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "5");
-    expect(loadouts.length).toBeGreaterThan(0);
-    for (const loadout of loadouts) {
-      expect(loadout.length).toBe(5);
-      expect(setCountSignature(loadout)).toBe("5");
-      expect(loadoutMatchesSetFormat(loadout, "5")).toBe(true);
-    }
-  });
-
-  it("2/3 yields only complete 5-echo 3+2 loadouts and matches brute-force filter", () => {
-    const pruned = collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "2/3")
+  it("5 yields only complete 5-echo loadouts for sets with a 5pc bonus and matches brute-force filter", () => {
+    const prunedLoadouts = collectWithSetFormat(mixedEchoes, [], "Any", "5");
+    const pruned = prunedLoadouts.map((l) => getOptimizerLoadoutKey(l)).sort();
+    const bruteForce = collectWithSetFormat(mixedEchoes, [], "Any", "Any")
+      .filter((l) => loadoutMatchesSetFormat(l, "5"))
       .map((l) => getOptimizerLoadoutKey(l))
       .sort();
-    const bruteForce = collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "Any")
+    expect(pruned.length).toBeGreaterThan(0);
+    expect(pruned).toEqual(bruteForce);
+    for (const loadout of prunedLoadouts) {
+      expect(loadout.length).toBe(5);
+      expect(setCountSignature(loadout)).toBe("5");
+      expect(loadout.every((e) => e.echoSet === "VoidThunder")).toBe(true);
+    }
+    // 5 CrownofValor has no 5-piece bonus and must be rejected.
+    expect(
+      loadoutMatchesSetFormat(
+        mixedEchoes.filter((e) => e.echoSet === "CrownofValor"),
+        "5",
+      ),
+    ).toBe(false);
+  });
+
+  it("2/3 yields only 3pc-set + 2pc-set loadouts (never dead 2pc or 3pc groups) and matches brute-force filter", () => {
+    const prunedLoadouts = collectWithSetFormat(mixedEchoes, ["BossCV"], "Any", "2/3");
+    const pruned = prunedLoadouts.map((l) => getOptimizerLoadoutKey(l)).sort();
+    const bruteForce = collectWithSetFormat(mixedEchoes, ["BossCV"], "Any", "Any")
       .filter((l) => loadoutMatchesSetFormat(l, "2/3"))
       .map((l) => getOptimizerLoadoutKey(l))
       .sort();
     expect(pruned.length).toBeGreaterThan(0);
     expect(pruned).toEqual(bruteForce);
-    for (const loadout of collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "2/3")) {
+    for (const loadout of prunedLoadouts) {
       expect(loadout.length).toBe(5);
       expect(setCountSignature(loadout)).toBe("3/2");
+      const cvCount = loadout.filter((e) => e.echoSet === "CrownofValor").length;
+      expect(cvCount).toBe(3);
     }
+    // 3 VoidThunder + 2 CrownofValor leaves CrownofValor inactive -> rejected.
+    expect(
+      loadoutMatchesSetFormat(
+        [
+          makeSetEcho("A", 4, "1", "VoidThunder"),
+          makeSetEcho("B", 3, "2", "VoidThunder"),
+          makeSetEcho("C", 1, "3", "VoidThunder"),
+          makeSetEcho("D", 3, "4", "CrownofValor"),
+          makeSetEcho("E", 1, "5", "CrownofValor"),
+        ],
+        "2/3",
+      ),
+    ).toBe(false);
+    // 3 VoidThunder + 2 MoltenRift has no 3pc set bonus -> rejected.
+    expect(
+      loadoutMatchesSetFormat(
+        [
+          makeSetEcho("A", 4, "1", "VoidThunder"),
+          makeSetEcho("B", 3, "2", "VoidThunder"),
+          makeSetEcho("C", 1, "3", "VoidThunder"),
+          makeSetEcho("D", 3, "4", "MoltenRift"),
+          makeSetEcho("E", 1, "5", "MoltenRift"),
+        ],
+        "2/3",
+      ),
+    ).toBe(false);
   });
 
-  it("2/2/1 yields only 5-echo loadouts with two distinct 2pc sets and matches brute-force filter", () => {
-    const pruned = collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "2/2/1")
-      .map((l) => getOptimizerLoadoutKey(l))
-      .sort();
-    const bruteForce = collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "Any")
+  it("2/2/1 yields strictly 2+2+1 loadouts with two active 2pc bonuses and matches brute-force filter", () => {
+    const prunedLoadouts = collectWithSetFormat(mixedEchoes, ["BossVT"], "Any", "2/2/1");
+    const pruned = prunedLoadouts.map((l) => getOptimizerLoadoutKey(l)).sort();
+    const bruteForce = collectWithSetFormat(mixedEchoes, ["BossVT"], "Any", "Any")
       .filter((l) => loadoutMatchesSetFormat(l, "2/2/1"))
       .map((l) => getOptimizerLoadoutKey(l))
       .sort();
     expect(pruned.length).toBeGreaterThan(0);
     expect(pruned).toEqual(bruteForce);
-    for (const loadout of collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "2/2/1")) {
+    for (const loadout of prunedLoadouts) {
       expect(loadout.length).toBe(5);
-      expect(["2/2/1", "3/2"]).toContain(setCountSignature(loadout));
+      expect(setCountSignature(loadout)).toBe("2/2/1");
+      const vtCount = loadout.filter((e) => e.echoSet === "VoidThunder").length;
+      const mrCount = loadout.filter((e) => e.echoSet === "MoltenRift").length;
+      expect(vtCount).toBe(2);
+      expect(mrCount).toBe(2);
     }
+    // 2 CrownofValor + 2 VoidThunder + 1 other only activates one 2pc bonus -> rejected.
+    expect(
+      loadoutMatchesSetFormat(
+        [
+          makeSetEcho("A", 4, "1", "CrownofValor"),
+          makeSetEcho("B", 3, "2", "CrownofValor"),
+          makeSetEcho("C", 3, "3", "VoidThunder"),
+          makeSetEcho("D", 1, "4", "VoidThunder"),
+          makeSetEcho("E", 1, "5", "ShadowofShatteredDreams"),
+        ],
+        "2/2/1",
+      ),
+    ).toBe(false);
+    // 3+2 builds are not returned under strict 2/2/1.
+    expect(
+      loadoutMatchesSetFormat(
+        [
+          makeSetEcho("A", 4, "1", "VoidThunder"),
+          makeSetEcho("B", 3, "2", "VoidThunder"),
+          makeSetEcho("C", 1, "3", "VoidThunder"),
+          makeSetEcho("D", 3, "4", "MoltenRift"),
+          makeSetEcho("E", 1, "5", "MoltenRift"),
+        ],
+        "2/2/1",
+      ),
+    ).toBe(false);
   });
 
   it("combines setFormat with loadoutFormat (43311) and shards without loss or duplication", () => {
-    const base = collectWithSetFormat(mixedEchoes, ["BossA"], "43311", "2/3")
-      .map((l) => getOptimizerLoadoutKey(l))
-      .sort();
-    expect(base.length).toBeGreaterThan(0);
-    for (const loadout of collectWithSetFormat(mixedEchoes, ["BossA"], "43311", "2/3")) {
+    const baseLoadouts = collectWithSetFormat(mixedEchoes, ["BossCV"], "43311", "2/3");
+    expect(baseLoadouts.length).toBeGreaterThan(0);
+    for (const loadout of baseLoadouts) {
       expect(costSignature(loadout)).toBe("43311");
       expect(setCountSignature(loadout)).toBe("3/2");
     }

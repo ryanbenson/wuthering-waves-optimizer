@@ -5,6 +5,7 @@ import { getCombinedEchoStats } from "../echoes/stats";
 import {
   getSetsFromEchoes,
   getSetBonusEffects,
+  hasSetBonusAtCount,
   setBonusEffectsOnePiece,
   setBonusEffectsOne,
   setBonusEffectsTwo,
@@ -82,42 +83,69 @@ function canUseEchoForSetFormat(
     return true;
   }
   if (setFormat === "5") {
-    if (!nextSet) return false;
+    if (!nextSet || !hasSetBonusAtCount(nextSet, 5)) return false;
     return setCounts.size === 0 || setCounts.has(nextSet);
   }
   if (setFormat === "2/3") {
     if (!nextSet) return false;
     const existing = setCounts.get(nextSet) ?? 0;
-    if (existing >= 3) return false;
-    if (existing === 0 && setCounts.size >= 2) return false;
-    return true;
+    const nextCount = existing + 1;
+    if (nextCount > 3) return false;
+    const distinctAfter = existing === 0 ? setCounts.size + 1 : setCounts.size;
+    if (distinctAfter > 2) return false;
+    if (distinctAfter === 1) {
+      return (
+        (nextCount <= 3 && hasSetBonusAtCount(nextSet, 3)) ||
+        (nextCount <= 2 && hasSetBonusAtCount(nextSet, 2))
+      );
+    }
+    let otherKey = "";
+    let otherCount = 0;
+    for (const [key, count] of setCounts) {
+      if (key !== nextSet) {
+        otherKey = key;
+        otherCount = count;
+        break;
+      }
+    }
+    const nextAs3 =
+      nextCount <= 3 &&
+      hasSetBonusAtCount(nextSet, 3) &&
+      otherCount <= 2 &&
+      hasSetBonusAtCount(otherKey, 2);
+    const otherAs3 =
+      otherCount <= 3 &&
+      hasSetBonusAtCount(otherKey, 3) &&
+      nextCount <= 2 &&
+      hasSetBonusAtCount(nextSet, 2);
+    return nextAs3 || otherAs3;
   }
-  // "2/2/1": 5 echoes with at least two distinct sets having >= 2 pieces
-  // (covers [2, 2, 1] and [3, 2], never [4, 1], [5], or partial <5 loadouts).
-  const remainingAfter = 5 - (currentLength + 1);
-  let top1 = 0;
-  let top2 = 0;
-  let sawNext = false;
+  // Strictly "2/2/1": 5 echoes across 3 distinct sets — two with 2 pieces each
+  // (both having a 2-piece bonus) and 1 echo from a third set.
+  let distinctCount = setCounts.size;
+  let emptyCount = currentLength;
+  let nonTwoSetCount = 0;
   for (const [key, count] of setCounts) {
-    const nextCount = key === nextSet ? count + 1 : count;
-    if (key === nextSet) sawNext = true;
-    if (nextCount >= top1) {
-      top2 = top1;
-      top1 = nextCount;
-    } else if (nextCount > top2) {
-      top2 = nextCount;
-    }
+    emptyCount -= count;
+    if (!hasSetBonusAtCount(key, 2)) nonTwoSetCount += 1;
   }
-  if (nextSet && !sawNext) {
-    if (1 >= top1) {
-      top2 = top1;
-      top1 = 1;
-    } else if (1 > top2) {
-      top2 = 1;
-    }
+  if (!nextSet) {
+    if (emptyCount >= 1) return false;
+    if (nonTwoSetCount >= 1) return false;
+    return distinctCount + emptyCount + 1 <= 3;
   }
-  const needed = Math.max(0, 2 - top1) + Math.max(0, 2 - top2);
-  return needed <= remainingAfter;
+  const existing = setCounts.get(nextSet) ?? 0;
+  const nextCount = existing + 1;
+  if (nextCount > 2) return false;
+  const nextHas2 = hasSetBonusAtCount(nextSet, 2);
+  if (nextCount === 2 && !nextHas2) return false;
+  if (existing === 0) {
+    distinctCount += 1;
+    if (!nextHas2) nonTwoSetCount += 1;
+  }
+  if (distinctCount + emptyCount > 3) return false;
+  if (nonTwoSetCount + emptyCount > 1) return false;
+  return true;
 }
 
 function consumeSetCount(
@@ -151,24 +179,39 @@ function isCompleteSetFormatLoadout(
   }
   if (setFormat === "5") {
     if (setCounts.size !== 1) return false;
-    for (const count of setCounts.values()) return count === 5;
+    for (const [key, count] of setCounts) {
+      return count === 5 && hasSetBonusAtCount(key, 5);
+    }
     return false;
   }
   if (setFormat === "2/3") {
     if (setCounts.size !== 2) return false;
     let has3 = false;
     let has2 = false;
-    for (const count of setCounts.values()) {
-      if (count === 3) has3 = true;
-      else if (count === 2) has2 = true;
+    for (const [key, count] of setCounts) {
+      if (count === 3 && hasSetBonusAtCount(key, 3)) has3 = true;
+      else if (count === 2 && hasSetBonusAtCount(key, 2)) has2 = true;
     }
     return has3 && has2;
   }
-  let setsWithTwoPlus = 0;
-  for (const count of setCounts.values()) {
-    if (count >= 2) setsWithTwoPlus += 1;
+  let twoBonusPairs = 0;
+  let totalNamed = 0;
+  let hasSingle = false;
+  for (const [key, count] of setCounts) {
+    totalNamed += count;
+    if (count === 2 && hasSetBonusAtCount(key, 2)) {
+      twoBonusPairs += 1;
+    } else if (count === 1) {
+      hasSingle = true;
+    } else {
+      return false;
+    }
   }
-  return setsWithTwoPlus >= 2;
+  const emptyCount = comboLength - totalNamed;
+  return (
+    twoBonusPairs === 2 &&
+    ((hasSingle && emptyCount === 0) || (!hasSingle && emptyCount === 1))
+  );
 }
 
 export function loadoutMatchesSetFormat(
