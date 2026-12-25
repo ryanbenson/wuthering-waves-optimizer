@@ -20,10 +20,7 @@
         <template v-if="attackInfo.type === 'Healing'">
           <td>{{ attackLabel }}</td>
           <td
-            v-tooltip="{
-              content: formatFormula(damageBlock.detailedCalculation),
-              html: true,
-            }">
+            v-tooltip="damageFormulaTooltip(damageBlock)">
             {{ formatDamage(damageBlock.healAmount ?? 0) }}
             <AppDeltaPercent :value="healingDiffPercentage" parens />
           </td>
@@ -31,10 +28,7 @@
         <template v-else-if="attackInfo.type === 'Shield'">
           <td>{{ attackLabel }}</td>
           <td
-            v-tooltip="{
-              content: formatFormula(damageBlock.detailedCalculation),
-              html: true,
-            }">
+            v-tooltip="damageFormulaTooltip(damageBlock)">
             {{ formatDamage(damageBlock.shieldAmount ?? 0) }}
             <AppDeltaPercent :value="shieldDiffPercentage" parens />
           </td>
@@ -53,30 +47,21 @@
         <template v-else>
           <td>{{ attackLabel }}</td>
           <td
-            v-tooltip="{
-              content: formatFormula(damageBlock.detailedCalculation),
-              html: true,
-            }">
+            v-tooltip="damageFormulaTooltip(damageBlock)">
             <template v-if="!alwaysCrit">
               {{ formatDamage(damageBlock.totalDamage ?? 0) }}
               <AppDeltaPercent :value="normalDiffPercentage" parens />
             </template>
           </td>
           <td
-            v-tooltip="{
-              content: formatFormula(damageBlock.detailedCalculationAvg),
-              html: true,
-            }">
+            v-tooltip="damageFormulaTooltip(damageBlock, 'average')">
             <template v-if="!alwaysCrit">
               {{ formatDamage(damageBlock.avgDamage ?? 0) }}
               <AppDeltaPercent :value="avgDiffPercentage" parens />
             </template>
           </td>
           <td
-            v-tooltip="{
-              content: formatFormula(damageBlock.detailedCalculationCrit),
-              html: true,
-            }">
+            v-tooltip="damageFormulaTooltip(damageBlock, 'crit')">
             {{ formatDamage(damageBlock.critDamage ?? 0) }}
             <AppDeltaPercent :value="critDiffPercentage" parens />
           </td>
@@ -87,7 +72,8 @@
 </template>
 
 <script setup lang="ts">
-import { formatDamage, formatFormula } from "../i18n/formatNumber";
+import { damageFormulaTooltip } from "../utils/damageFormula";
+import { formatDamage } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import AppDeltaPercent from "./AppDeltaPercent.vue";
 import { computed } from "vue";
@@ -97,9 +83,6 @@ const { t } = useUiText();
 defineOptions({ name: "CalculatorOptimizerResultDamage" });
 
 type DamageBlock = {
-  detailedCalculation?: string;
-  detailedCalculationAvg?: string;
-  detailedCalculationCrit?: string;
   totalDamage?: number;
   avgDamage?: number;
   critDamage?: number;

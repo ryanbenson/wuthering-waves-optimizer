@@ -76,6 +76,14 @@ export const currentAnnouncement: Announcement | null = {
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-25",
+    dateLabel: "December 25, 2026",
+    items: [
+      "Hovering over the average or crit damage of a negative status, such as Aemeath's Fusion Burst, now shows the right numbers",
+    ],
+    itemDetails: { 0: { tag: "fix" } },
+  },
+  {
     date: "2026-12-24",
     dateLabel: "December 24, 2026",
     items: [

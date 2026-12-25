@@ -35,10 +35,7 @@
         <slot name="after-label"></slot>
       </td>
       <td
-        v-tooltip="{
-          content: formatFormula(damage.detailedCalculation),
-          html: true,
-        }"
+        v-tooltip="damageFormulaTooltip(damage)"
         colspan="3">
         {{ formatDamage(damage.healAmount) }}
       </td>
@@ -64,10 +61,7 @@
         <slot name="after-label"></slot>
       </td>
       <td
-        v-tooltip="{
-          content: formatFormula(damage.detailedCalculation),
-          html: true,
-        }"
+        v-tooltip="damageFormulaTooltip(damage)"
         colspan="3">
         {{ formatDamage(damage.shieldAmount) }}
       </td>
@@ -98,28 +92,19 @@
         </template>
       </td>
       <td
-        v-tooltip="{
-          content: normalDmgTooltipText,
-          html: true,
-        }">
+        v-tooltip="normalDmgTooltip">
         <template v-if="!alwaysCrit">
           {{ formatDamage(damage.totalDamage) }}
         </template>
       </td>
       <td
-        v-tooltip="{
-          content: avgDmgTooltipText,
-          html: true,
-        }">
+        v-tooltip="avgDmgTooltip">
         <template v-if="!alwaysCrit">
           {{ formatDamage(damage.avgDamage) }}
         </template>
       </td>
       <td
-        v-tooltip="{
-          content: formatFormula(damage.detailedCalculationCrit),
-          html: true,
-        }">
+        v-tooltip="damageFormulaTooltip(damage, 'crit')">
         {{ formatDamage(damage.critDamage) }}
       </td>
       <td v-if="$slots['row-end']" class="row-end"><slot name="row-end"></slot></td>
@@ -128,7 +113,8 @@
 </template>
 
 <script setup lang="ts">
-import { formatDamage, formatFormula } from "../i18n/formatNumber";
+import { damageFormulaTooltip } from "../utils/damageFormula";
+import { formatDamage } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import { computed } from "vue";
 import { storeToRefs } from "pinia";
@@ -193,12 +179,8 @@ const countLabel = computed(() => {
   if (Number.isNaN(n) || n <= 0) return null;
   return `${n}x`;
 });
-const normalDmgTooltipText = computed(() =>
-  props.alwaysCrit ? null : formatFormula(props.damage.detailedCalculation),
-);
-const avgDmgTooltipText = computed(() =>
-  props.alwaysCrit ? null : formatFormula(props.damage.detailedCalculationAvg),
-);
+const normalDmgTooltip = computed(() => (props.alwaysCrit ? null : damageFormulaTooltip(props.damage)));
+const avgDmgTooltip = computed(() => (props.alwaysCrit ? null : damageFormulaTooltip(props.damage, "average")));
 const mainEchoData = computed(() => {
   if (!props.mainEcho) return null;
   return getEchoData(props.mainEcho);

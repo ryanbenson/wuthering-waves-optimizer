@@ -30,10 +30,7 @@
         <span>{{ label }}</span>
       </td>
       <td
-        v-tooltip="{
-          content: formatFormula(damage.detailedCalculation),
-          html: true,
-        }">
+        v-tooltip="damageFormulaTooltip(damage)">
         {{ formatDamage(damage.healAmount ?? 0) }}
         <AppDeltaPercent :value="healingDiffPercentage" parens />
       </td>
@@ -54,10 +51,7 @@
         <span>{{ label }}</span>
       </td>
       <td
-        v-tooltip="{
-          content: formatFormula(damage.detailedCalculation),
-          html: true,
-        }">
+        v-tooltip="damageFormulaTooltip(damage)">
         {{ formatDamage(damage.shieldAmount ?? 0) }}
         <AppDeltaPercent :value="shieldDiffPercentage" parens />
       </td>
@@ -78,30 +72,21 @@
         <span>{{ label }}</span>
       </td>
       <td
-        v-tooltip="{
-          content: normalDmgTooltipText,
-          html: true,
-        }">
+        v-tooltip="normalDmgTooltip">
         <template v-if="!alwaysCrit">
           {{ formatDamage(damage.totalDamage ?? 0) }}
           <AppDeltaPercent :value="normalDiffPercentage" parens />
         </template>
       </td>
       <td
-        v-tooltip="{
-          content: avgDmgTooltipText,
-          html: true,
-        }">
+        v-tooltip="avgDmgTooltip">
         <template v-if="!alwaysCrit">
           {{ formatDamage(damage.avgDamage ?? 0) }}
           <AppDeltaPercent :value="avgDiffPercentage" parens />
         </template>
       </td>
       <td
-        v-tooltip="{
-          content: formatFormula(damage.detailedCalculationCrit),
-          html: true,
-        }">
+        v-tooltip="damageFormulaTooltip(damage, 'crit')">
         {{ formatDamage(damage.critDamage ?? 0) }}
         <AppDeltaPercent :value="critDiffPercentage" parens />
       </td>
@@ -110,7 +95,8 @@
 </template>
 
 <script setup lang="ts">
-import { formatDamage, formatFormula } from "../i18n/formatNumber";
+import { damageFormulaTooltip } from "../utils/damageFormula";
+import { formatDamage } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import AppDeltaPercent from "./AppDeltaPercent.vue";
 import { computed } from "vue";
@@ -122,9 +108,6 @@ const { t } = useUiText();
 defineOptions({ name: "CalculatorOptimizerResultRotationDamageItem" });
 
 type DamageRow = {
-  detailedCalculation?: string;
-  detailedCalculationAvg?: string;
-  detailedCalculationCrit?: string;
   totalDamage?: number;
   damage?: number;
   avgDamage?: number;
@@ -182,19 +165,8 @@ const mainEchoData = computed(() =>
 
 const mainEchoImage = computed(() => mainEchoData.value?.image ?? null);
 
-const normalDmgTooltipText = computed(() => {
-  if (props.alwaysCrit) {
-    return undefined;
-  }
-  return formatFormula(props.damage.detailedCalculation);
-});
-
-const avgDmgTooltipText = computed(() => {
-  if (props.alwaysCrit) {
-    return undefined;
-  }
-  return formatFormula(props.damage.detailedCalculationAvg);
-});
+const normalDmgTooltip = computed(() => (props.alwaysCrit ? null : damageFormulaTooltip(props.damage)));
+const avgDmgTooltip = computed(() => (props.alwaysCrit ? null : damageFormulaTooltip(props.damage, "average")));
 
 const originalDamageInstance = computed(() =>
   props.matchedRotationFromCurrentDamages?.attacks?.find(
