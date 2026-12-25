@@ -477,7 +477,7 @@ export function calcDamage(
       enemyBaseDef,
     );
 
-    // Store the original percentage for grouping
+    // Store the original percentage
     let percentageString = (originalTalent * 100).toFixed(2).toString() + "%";
 
     // Add to instance damage entries for detailed breakdown
@@ -488,7 +488,6 @@ export function calcDamage(
     });
 
     // Keep the old instanceDamage structure for backward compatibility
-    // But now we'll handle grouping properly in buildDetailedCalculationString
     if (!instanceDamage[percentageString]) {
       instanceDamage[percentageString] = damage;
     }
@@ -517,31 +516,6 @@ export function calcDamage(
   // multiply the final damage by the number of hits, usually 1,
   // but can be > 1 in rotations
   finalDamage = finalDamage * count;
-  // Build the detailed damage calculation string
-  let detailedCalculation = buildDetailedCalculationString(
-    talent,
-    instanceDamageEntries,
-    critRate,
-    critDamage,
-    null,
-    count,
-  );
-  let detailedCalculationCrit = buildDetailedCalculationString(
-    talent,
-    instanceDamageEntries,
-    critRate,
-    critDamage,
-    "crit",
-    count,
-  );
-  let detailedCalculationAvg = buildDetailedCalculationString(
-    talent,
-    instanceDamageEntries,
-    critRate,
-    critDamage,
-    "average",
-    count,
-  );
 
   let totalCritDmg = calcCritDamage(finalDamage, critDamage);
   let totalAvgDmg = calcAvgDamage(finalDamage, critRate, critDamage);
@@ -587,6 +561,8 @@ export function calcDamage(
     type: "attack",
     isFixed: false,
     defReduction,
+    talent,
+    count,
   };
 
   // Return detailed damage information
@@ -596,9 +572,6 @@ export function calcDamage(
     totalDamage: finalDamage,
     critDamage: totalCritDmg,
     avgDamage: totalAvgDmg,
-    detailedCalculation,
-    detailedCalculationCrit,
-    detailedCalculationAvg,
     totalDamageContext,
   };
 }
@@ -607,30 +580,27 @@ export function calcFixedDamage(talent: string, count: number = 1): any {
   count = toNum(count, 1);
   const finalDamage = Number(talent) * count;
   const instanceDamage = { talent: Number(talent) };
-  let detailedCalculation = buildDetailedCalculationStringFixedDamage(
-    talent,
-    count,
-  );
   return {
     instanceDamage,
     totalDamage: finalDamage,
     critDamage: finalDamage,
     avgDamage: finalDamage,
-    detailedCalculation,
-    detailedCalculationCrit: detailedCalculation,
-    detailedCalculationAvg: detailedCalculation,
     totalDamageContext: {
       type: "attack",
       isFixed: true,
+      talent,
+      count,
     },
   };
 }
 
-function calcCritDamage(damage: number, critDamage: number): number {
+/** The damage of a hit that crits. `critDamage` is the whole multiplier: 2.5 is 250%. */
+export function calcCritDamage(damage: number, critDamage: number): number {
   return toNum(damage) * toNum(critDamage);
 }
 
-function calcAvgDamage(
+/** The expected damage of a hit at this crit rate, which counts up to 100%. */
+export function calcAvgDamage(
   damage: number,
   critRate: number,
   critDamage: number,
@@ -666,110 +636,6 @@ function parseTalentString(talent: string) {
     }
   });
   return talents;
-}
-
-function buildDetailedCalculationStringFixedDamage(
-  talent: string,
-  count: number = 1,
-): string {
-  let countPrefix = "";
-  if (count > 1) {
-    countPrefix = `${count} x `;
-  }
-  const calcString = `<strong>${Number(talent)}</strong>`;
-  const finalCalcString = `${countPrefix}${calcString}`;
-  return finalCalcString;
-}
-
-// Helper function to build the detailed calculation string
-function buildDetailedCalculationString(
-  talent: string,
-  instanceDamageEntries: InstanceDamageEntry[],
-  critRate: number,
-  critDamage: number,
-  adjustDamage: string | null = null,
-  count: number = 1,
-): string {
-  let talentParts = talent.split("+").map((part) => part.trim());
-  let countPrefix = "";
-  if (count > 1) {
-    countPrefix = `${count} x `;
-  }
-
-  let detailedParts: string[] = [];
-  let entryIndex = 0;
-
-  talentParts.forEach((part) => {
-    if (part.includes("*")) {
-      let [percentage, times] = part.split("*").map((str) => str.trim());
-      let percentageValue = parseFloat(percentage.replace("%", ""));
-      let timesNum = parseInt(times);
-
-      // Group consecutive entries with the same percentage
-      let groupedDamage = 0;
-      let groupedCount = 0;
-
-      while (
-        entryIndex < instanceDamageEntries.length &&
-        groupedCount < timesNum
-      ) {
-        const entry = instanceDamageEntries[entryIndex];
-        let entryPercentageValue = parseFloat(
-          entry.percentage.replace("%", ""),
-        );
-
-        // Check if this entry matches the current part's percentage (with small tolerance for floating point)
-        if (Math.abs(entryPercentageValue - percentageValue) < 0.01) {
-          let damage = entry.damage;
-          if (adjustDamage === "average") {
-            damage = calcAvgDamage(damage, critRate, critDamage);
-          }
-          if (adjustDamage === "crit") {
-            damage = calcCritDamage(damage, critDamage);
-          }
-          groupedDamage += damage;
-          groupedCount++;
-          entryIndex++;
-        } else {
-          break;
-        }
-      }
-
-      if (groupedCount > 0) {
-        const avgDamage = groupedDamage / groupedCount;
-        detailedParts.push(
-          `<strong>${Math.ceil(avgDamage)}</strong> * ${times}`,
-        );
-      }
-    } else {
-      let percentageValue = parseFloat(part.replace("%", ""));
-
-      // Get the next entry
-      if (entryIndex < instanceDamageEntries.length) {
-        const entry = instanceDamageEntries[entryIndex];
-        let entryPercentageValue = parseFloat(
-          entry.percentage.replace("%", ""),
-        );
-
-        // Check if this entry matches the current part's percentage (with small tolerance for floating point)
-        if (Math.abs(entryPercentageValue - percentageValue) < 0.01) {
-          let damage = entry.damage;
-          if (adjustDamage === "average") {
-            damage = calcAvgDamage(damage, critRate, critDamage);
-          }
-          if (adjustDamage === "crit") {
-            damage = calcCritDamage(damage, critDamage);
-          }
-          detailedParts.push(`<strong>${Math.ceil(damage)}</strong>`);
-          entryIndex++;
-        }
-      }
-    }
-  });
-
-  const calcString = detailedParts.join(" + ");
-  const finalCalcString = `${countPrefix}${calcString}`;
-  return finalCalcString;
 }
 
 export function calcHeal(
@@ -827,19 +693,9 @@ export function calcHeal(
   // multiply the heal by the number of count, usually 1
   const finalHealAmount = count * healAmount;
 
-  // make the detailed calc for the tooltip
-  let countPrefix = "";
-  if (count > 1) {
-    countPrefix = `${count} x `;
-  }
-  let detailedCalculation = `${countPrefix}<strong>${Math.ceil(
-    healAmount,
-  )}</strong>`;
-
   // Return detailed damage information
   return {
     healAmount: finalHealAmount,
-    detailedCalculation,
     totalDamageContext: {
       talentVal,
       flatBase,
@@ -850,6 +706,8 @@ export function calcHeal(
       talentModifierSpecialMultiply,
       talentModifierAdd,
       totalHealBonus,
+      amountPerCast: healAmount,
+      count,
       type: "healing",
     },
   };
@@ -927,19 +785,9 @@ export function calcShield(
 
   // multiply the heal by the number of count, usually 1
   const finalShieldAmount = count * shieldAmount;
-
-  // make the detailed calc for the tooltip
-  let countPrefix = "";
-  if (count > 1) {
-    countPrefix = `${count} x `;
-  }
-  let detailedCalculation = `${countPrefix}<strong>${Math.ceil(
-    shieldAmount,
-  )}</strong>`;
   // Return detailed damage information
   return {
     shieldAmount: finalShieldAmount,
-    detailedCalculation,
     totalDamageContext: {
       talentVal,
       flatBase,
@@ -949,6 +797,8 @@ export function calcShield(
       totalShieldBonus,
       talentModifierAdd,
       talentModifierMultiply,
+      amountPerCast: shieldAmount,
+      count,
       type: "shield",
     },
   };
@@ -1037,18 +887,11 @@ function calcNegativeStatusStackDamage(
   const finalDamage = baseDamage * count;
   const finalDamageCrit = calcCritDamage(finalDamage, critDamage);
   const finalDamageAverage = calcAvgDamage(finalDamage, critRate, critDamage);
-  const breakdownCountStr = count > 1 ? `${count} x ` : "";
-  const detailedCalculation = `${breakdownCountStr}${Math.ceil(baseDamage)}`;
-  const detailedCalculationCrit = `${breakdownCountStr}${Math.ceil(baseDamage)}`;
-  const detailedCalculationAverage = `${breakdownCountStr}${Math.ceil(baseDamage)}`;
 
   return {
     totalDamage: finalDamage,
     critDamage: finalDamageCrit,
     avgDamage: finalDamageAverage,
-    detailedCalculation,
-    detailedCalculationCrit,
-    detailedCalculationAvg: detailedCalculationAverage,
     totalDamageContext: {
       type: contextType,
       charLevel,
@@ -1295,9 +1138,12 @@ export function calcMidnightVeilDMG() {
     totalDamage: 100,
     critDamage: 100,
     avgDamage: 100,
-    detailedCalculation: "<strong>5</strong> * 20",
-    detailedCalculationCrit: "<strong>5</strong> * 20",
-    detailedCalculationAvg: "<strong>5</strong> * 20",
+    totalDamageContext: {
+      type: "attack",
+      isFixed: true,
+      talent: "5*20",
+      count: 1,
+    },
   };
 }
 
@@ -1370,7 +1216,7 @@ export function calcTuneBreak(
     totalDamage += damage;
     totalTalent += talent;
 
-    // Store the original percentage for grouping
+    // Store the original percentage
     let percentageString = (talent * 100).toFixed(2).toString() + "%";
 
     // Add to instance damage entries for detailed breakdown
@@ -1381,7 +1227,6 @@ export function calcTuneBreak(
     });
 
     // Keep the old instanceDamage structure for backward compatibility
-    // But now we'll handle grouping properly in buildDetailedCalculationString
     if (!instanceDamage[percentageString]) {
       instanceDamage[percentageString] = damage;
     }
@@ -1389,41 +1234,13 @@ export function calcTuneBreak(
   const finalDamage = totalDamage * count;
   const finalDamageCrit = calcCritDamage(finalDamage, critDamage);
   const finalDamageAverage = calcAvgDamage(finalDamage, critRate, critDamage);
-  let detailedCalculation = buildDetailedCalculationString(
-    talent,
-    instanceDamageEntries,
-    critRate, // don't pass in Crit
-    critDamage, // don't pass in Crit
-    null,
-    count,
-  );
-  let detailedCalculationCrit = buildDetailedCalculationString(
-    talent,
-    instanceDamageEntries,
-    critRate, // don't pass in Crit
-    critDamage, // don't pass in Crit
-    "crit",
-    count,
-  );
-  let detailedCalculationAverage = buildDetailedCalculationString(
-    talent,
-    instanceDamageEntries,
-    critRate, // don't pass in Crit
-    critDamage, // don't pass in Crit
-    "average",
-    count,
-  );
 
-  // const detailedCalculation = instanceDamage;
   return {
     instanceDamage,
     instanceDamageEntries,
     totalDamage: finalDamage,
     critDamage: finalDamageCrit,
     avgDamage: finalDamageAverage,
-    detailedCalculation,
-    detailedCalculationCrit: detailedCalculationCrit,
-    detailedCalculationAvg: detailedCalculationAverage,
     totalDamageContext: {
       type: "tuneBreak",
       talent,
@@ -1646,18 +1463,11 @@ export function getGlacioBiteForteDamage(
   const critDamage = 1;
   const finalDamageCrit = calcCritDamage(finalDamage, critDamage);
   const finalDamageAverage = calcAvgDamage(finalDamage, critRate, critDamage);
-  const breakdownCountStr = count > 1 ? `${count} x ` : "";
-  const detailedCalculation = `${breakdownCountStr}${Math.ceil(baseDamage)}`;
-  const detailedCalculationCrit = `${breakdownCountStr}${Math.ceil(baseDamage)}`;
-  const detailedCalculationAverage = `${breakdownCountStr}${Math.ceil(baseDamage)}`;
 
   return {
     totalDamage: finalDamage,
     critDamage: finalDamageCrit,
     avgDamage: finalDamageAverage,
-    detailedCalculation,
-    detailedCalculationCrit,
-    detailedCalculationAvg: detailedCalculationAverage,
     totalDamageContext: {
       type: "glacioBiteForte",
       charLevel,
@@ -1737,18 +1547,11 @@ export function getElectroFlareDamage(
   const finalDamage = baseDamage * count;
   const finalDamageCrit = calcCritDamage(finalDamage, critDamage);
   const finalDamageAverage = calcAvgDamage(finalDamage, critRate, critDamage);
-  const breakdownCountStr = count > 1 ? `${count} x ` : '';
-  let detailedCalculation = `${breakdownCountStr}${Math.ceil(baseDamage)}`;
-  let detailedCalculationCrit = `${breakdownCountStr}${Math.ceil(baseDamage)}`;
-  let detailedCalculationAverage = `${breakdownCountStr}${Math.ceil(baseDamage)}`;
 
   return {
     totalDamage: finalDamage,
     critDamage: finalDamageCrit,
     avgDamage: finalDamageAverage,
-    detailedCalculation,
-    detailedCalculationCrit: detailedCalculationCrit,
-    detailedCalculationAvg: detailedCalculationAverage,
     totalDamageContext: {
       type: "electroFlare",
       charLevel,

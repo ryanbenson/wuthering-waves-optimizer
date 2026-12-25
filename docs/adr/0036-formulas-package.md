@@ -21,6 +21,7 @@ Other tools (bots, spreadsheets, collaborators' apps) want the same numbers. Cop
   - Auth is npm Trusted Publishing (OIDC) with staged publishing, exactly as in ADR 0034. 0.1.0 has to be published by hand to create the package.
 - The build targets `ES2020` with **no DOM lib**, so the package can't start depending on browser APIs without the build failing.
 - The public API is today's positional functions, untouched. Precise return types and a named-options `calcDamage` are left for a later minor version.
+  - **Superseded 2026-12-25 (#846):** results no longer include the hover text (`detailedCalculation*`, HTML). The package returns numbers only; the app writes the text in `src/utils/damageFormula.ts` in the language showing. Removed in 0.3.0.
 
 ## Consequences
 
@@ -35,7 +36,8 @@ Other tools (bots, spreadsheets, collaborators' apps) want the same numbers. Cop
 ## Guidance
 
 - **Do** edit formulas in `packages/formulas/src/`, not the shim, and add tests under `tests/calculator/`.
-- **Do** bump the package version when a fix should reach npm. Patch for corrected numbers, minor for new functions or trailing parameters.
+- **Do** bump the package version when a fix should reach npm. Patch for corrected numbers, minor for new functions or trailing parameters. While it's `0.x`, a breaking change to results is a minor too (`^0.2.0` doesn't pick up 0.3.0), noted in the package README.
+- **Don't** add display text, HTML or number formatting to the package (#846).
 - **Don't** import app modules (characters, buffs, echoes) into the package. It takes numbers and talent strings only.
 - **Don't** reorder or remove parameters without a major version bump.
 

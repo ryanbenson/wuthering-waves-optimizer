@@ -73,10 +73,5 @@ export function formatExact(value: number | string | null | undefined): string {
   return formatNumber(Number(value), { maximumFractionDigits: 20 });
 }
 
-/** The numbers in a formula from the formulas package, such as "2 x <strong>1234</strong>", which stays free of display code (ADR 0036). */
-export function formatFormula<T extends string | null | undefined>(formula: T): T {
-  return (formula && formula.replace(/\d+(?:\.\d+)?/g, (number) => formatExact(number))) as T;
-}
-
 /** For `formatLiveStatValue`, `statShare` and `formatSplitRow` (src/calculator/statSplit.ts). */
 export const SCREEN_STAT_FORMAT = { int: formatInt, percent: formatPercent };

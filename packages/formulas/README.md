@@ -47,7 +47,7 @@ This package answers one question: **given final stats and a skill's multiplier,
 | Computes non-crit, crit and average (expected) damage | Sum a rotation |
 | Healing and shield amounts, including flat-base talents | |
 | Tune Break and every negative status effect, with their level constants and motion-value tables | |
-| A human-readable breakdown of each hit for tooltips | |
+| The damage of each hit, and every factor behind it | Write any text about it: numbers only, no HTML or language |
 
 There's **no character, weapon, echo or buff data** in here, and no stat aggregation. That keeps the package small and means a new character doesn't need a new version. Wuthering Tools layers its stat engine on top of these functions.
 
@@ -271,7 +271,7 @@ amount = (talent × final stat + flat base) × (1 + bonus + specific bonus)
 
 The talent string is either `"20%"` or `"1200 + 20%"` (flat base first). Talent multipliers scale both the percentage and the flat base for heals; for shields they scale the percentage only.
 
-Returns `{ healAmount | shieldAmount, detailedCalculation, totalDamageContext }`.
+Returns `{ healAmount | shieldAmount, totalDamageContext }`.
 
 ### Fixed damage
 
@@ -354,11 +354,6 @@ Returned by `calcDamage`, `calcFixedDamage`, `calcTuneBreak` and the negative-st
   instanceDamage: Record<string, number>, // "51.70%" → damage of one such hit
   instanceDamageEntries: { percentage: string; damage: number; count: number }[],
 
-  // Breakdown for tooltips: an HTML string such as "2 x <strong>540</strong> * 2 + <strong>831</strong>"
-  detailedCalculation: string,
-  detailedCalculationCrit: string,
-  detailedCalculationAvg: string,
-
   // Every factor that went into the number, for "show your work" UIs
   totalDamageContext: {
     type: "attack" | "tuneBreak" | "spectroFrazzle" | "aeroErosion"
@@ -368,13 +363,13 @@ Returned by `calcDamage`, `calcFixedDamage`, `calcTuneBreak` and the negative-st
 }
 ```
 
-> The breakdown strings contain `<strong>` tags. Escape or strip them if you render them somewhere that isn't HTML.
+To show how a number adds up, use `instanceDamageEntries` with `totalDamageContext.talent`, `count`, `critRate` and `critDamage`, plus `calcCritDamage(damage, critDamage)` and `calcAvgDamage(damage, critRate, critDamage)`. Negative statuses have one hit: `totalDamageContext.baseDamage`. Wuthering Tools does this in [`src/utils/damageFormula.ts`](https://github.com/ryanbenson/wuthering-waves-optimizer/blob/master/src/utils/damageFormula.ts).
 
 ### Heal and shield results
 
 ```ts
-{ healAmount: number, detailedCalculation: string, totalDamageContext: { type: "healing", ... } }
-{ shieldAmount: number, detailedCalculation: string, totalDamageContext: { type: "shield", ... } }
+{ healAmount: number, totalDamageContext: { type: "healing", amountPerCast, count, ... } }
+{ shieldAmount: number, totalDamageContext: { type: "shield", amountPerCast, count, ... } }
 ```
 
 ---
@@ -424,7 +419,9 @@ The keys are Wuthering Tools' internal attack keys. Any other `skillKey` uses th
 The package follows [semver](https://semver.org). While it's `0.x`:
 
 - **Patch** (`0.1.x`): formula fixes and new lookup values. Numbers can change when a fix makes them more accurate. That's the point of the package, so pin a version if you need stable output.
-- **Minor** (`0.x.0`): new functions or parameters. Existing positional parameters keep their order.
+- **Minor** (`0.x.0`): new functions or parameters, and breaking changes to results, listed below. Existing positional parameters keep their order.
+
+**0.3.0** removes `detailedCalculation`, `detailedCalculationCrit` and `detailedCalculationAvg`, the HTML text for tooltips: build it from the numbers instead (see [Result objects](#result-objects)). It adds `calcCritDamage`, `calcAvgDamage`, and `talent`, `count` and `amountPerCast` in `totalDamageContext`. No damage number changes.
 
 Planned for 1.0: precise return types and a named-options variant of `calcDamage`.
 

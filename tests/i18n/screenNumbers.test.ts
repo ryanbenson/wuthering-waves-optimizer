@@ -6,8 +6,7 @@ import BuildCardScore from "../../src/components/buildCard/BuildCardScore.vue";
 import BuildCardWeapon from "../../src/components/buildCard/BuildCardWeapon.vue";
 import { buildCardStatRows } from "../../src/buildCard/statRows";
 import { setContentLanguage } from "../../src/i18n/contentLanguage";
-import { formatDamage, formatExact, formatFormula } from "../../src/i18n/formatNumber";
-import { calcDamage, calcFixedDamage, calcHeal, calcMidnightVeilDMG } from "../../src/calculator/calculator";
+import { formatDamage, formatExact } from "../../src/i18n/formatNumber";
 import { compactNumber } from "../../src/utils/rotationChart";
 
 // Build cards and chart labels follow the chosen language's number style (#825).
@@ -79,28 +78,6 @@ describe("damage on screen (#841)", () => {
     expect(values.map(formatExact)).toEqual(["2,743.123456789", "0.30000000000000004", "1,000", "2,743.5", "51.70%*2", "", ""]);
     await setContentLanguage("de");
     expect(formatExact(2743.123456789)).toBe("2.743,123456789");
-  });
-
-  it("formats the numbers in a hover formula and nothing else", async () => {
-    // The real strings, so a change to the formulas package's text shows up here.
-    const hits = calcDamage("90", 90, 0.1, "500.00%*2+900.00%", 2000, 0, 0, 0, 0, 0, 0, 0.5, 1.5);
-    const digits = (text: string) => text.replace(/[.,]/g, "");
-    const formulas = [
-      hits.detailedCalculation,
-      hits.detailedCalculationAvg,
-      hits.detailedCalculationCrit,
-      calcHeal("12000", 0, 0, 0, 0, 0, 0, 3).detailedCalculation,
-      calcFixedDamage("12345", 2).detailedCalculation,
-      calcMidnightVeilDMG().detailedCalculation,
-    ];
-    for (const formula of formulas) {
-      expect(formula).toMatch(/<strong>\d+<\/strong>/);
-      expect(digits(formatFormula(formula))).toBe(formula);
-    }
-    expect(formatFormula("3 x <strong>12345</strong> * 2 + <strong>678</strong>")).toBe("3 x <strong>12,345</strong> * 2 + <strong>678</strong>");
-    expect([formatFormula(null), formatFormula(undefined)]).toEqual([null, undefined]);
-    await setContentLanguage("de");
-    expect(formatFormula("3 x <strong>12345</strong> * 2 + <strong>678</strong>")).toBe("3 x <strong>12.345</strong> * 2 + <strong>678</strong>");
   });
 });
 
