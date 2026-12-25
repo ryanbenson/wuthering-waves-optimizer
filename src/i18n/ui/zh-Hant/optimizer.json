@@ -101,6 +101,7 @@
   "settings": {
     "ignoreEquipped": "忽略其他共鳴者裝備的聲骸",
     "loadoutFormat": "配置格式",
+    "setFormat": "套裝要求",
     "any": "不限",
     "workers": "執行緒數",
     "workersHint": "用於搜尋聲骸配置的背景執行緒。執行緒越多完成越快，但會占用更多 CPU、電量和記憶體；超過裝置的 CPU 核心數通常沒有幫助。也會套用到設定 → 偏好設定。"

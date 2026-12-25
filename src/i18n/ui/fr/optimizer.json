@@ -101,6 +101,7 @@
   "settings": {
     "ignoreEquipped": "Ignorer les échos équipés par d'autres résonateurs",
     "loadoutFormat": "Format de combinaison",
+    "setFormat": "Exigence d'ensemble",
     "any": "Tous",
     "workers": "Nombre de workers",
     "workersHint": "Threads en arrière-plan qui cherchent les combinaisons d'échos. Plus de workers finissent plus vite mais utilisent plus de CPU, de batterie et de mémoire ; dépasser le nombre de cœurs de ton appareil n'aide généralement pas. S'applique aussi dans Paramètres → Préférences."

@@ -101,6 +101,7 @@
   "settings": {
     "ignoreEquipped": "忽略其他共鸣者装备的声骸",
     "loadoutFormat": "搭配格式",
+    "setFormat": "套装要求",
     "any": "不限",
     "workers": "线程数",
     "workersHint": "用于搜索声骸搭配的后台线程。线程越多完成越快，但会占用更多 CPU、电量和内存；超过设备的 CPU 核心数通常没有帮助。也会应用到设置 → 偏好设置。"

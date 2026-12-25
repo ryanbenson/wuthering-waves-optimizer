@@ -37,6 +37,7 @@ function echoCost(echo: { type?: unknown }): number {
 }
 
 export type OptimizerLoadoutFormat = "Any" | "43311" | "44111";
+export type OptimizerSetFormat = "Any" | "5" | "2/3" | "2/2/1";
 
 const LOADOUT_FORMAT_COST_COUNTS: Record<
   Exclude<OptimizerLoadoutFormat, "Any">,
@@ -53,6 +54,134 @@ export function normalizeLoadoutFormat(
     return value;
   }
   return "Any";
+}
+
+export function normalizeSetFormat(value: unknown): OptimizerSetFormat {
+  if (
+    value === "Any" ||
+    value === "5" ||
+    value === "2/3" ||
+    value === "2/2/1"
+  ) {
+    return value;
+  }
+  return "Any";
+}
+
+function echoSetKey(echo: { echoSet?: unknown }): string {
+  return typeof echo?.echoSet === "string" ? echo.echoSet : "";
+}
+
+function canUseEchoForSetFormat(
+  setFormat: OptimizerSetFormat,
+  setCounts: Map<string, number> | null,
+  nextSet: string,
+  currentLength: number,
+): boolean {
+  if (!setCounts || setFormat === "Any") {
+    return true;
+  }
+  if (setFormat === "5") {
+    if (!nextSet) return false;
+    return setCounts.size === 0 || setCounts.has(nextSet);
+  }
+  if (setFormat === "2/3") {
+    if (!nextSet) return false;
+    const existing = setCounts.get(nextSet) ?? 0;
+    if (existing >= 3) return false;
+    if (existing === 0 && setCounts.size >= 2) return false;
+    return true;
+  }
+  // "2/2/1": 5 echoes with at least two distinct sets having >= 2 pieces
+  // (covers [2, 2, 1] and [3, 2], never [4, 1], [5], or partial <5 loadouts).
+  const remainingAfter = 5 - (currentLength + 1);
+  let top1 = 0;
+  let top2 = 0;
+  let sawNext = false;
+  for (const [key, count] of setCounts) {
+    const nextCount = key === nextSet ? count + 1 : count;
+    if (key === nextSet) sawNext = true;
+    if (nextCount >= top1) {
+      top2 = top1;
+      top1 = nextCount;
+    } else if (nextCount > top2) {
+      top2 = nextCount;
+    }
+  }
+  if (nextSet && !sawNext) {
+    if (1 >= top1) {
+      top2 = top1;
+      top1 = 1;
+    } else if (1 > top2) {
+      top2 = 1;
+    }
+  }
+  const needed = Math.max(0, 2 - top1) + Math.max(0, 2 - top2);
+  return needed <= remainingAfter;
+}
+
+function consumeSetCount(
+  setCounts: Map<string, number> | null,
+  setKey: string,
+): void {
+  if (!setCounts || !setKey) return;
+  setCounts.set(setKey, (setCounts.get(setKey) ?? 0) + 1);
+}
+
+function restoreSetCount(
+  setCounts: Map<string, number> | null,
+  setKey: string,
+): void {
+  if (!setCounts || !setKey) return;
+  const next = (setCounts.get(setKey) ?? 0) - 1;
+  if (next <= 0) setCounts.delete(setKey);
+  else setCounts.set(setKey, next);
+}
+
+function isCompleteSetFormatLoadout(
+  setFormat: OptimizerSetFormat,
+  setCounts: Map<string, number> | null,
+  comboLength: number,
+): boolean {
+  if (!setCounts || setFormat === "Any") {
+    return true;
+  }
+  if (comboLength !== 5) {
+    return false;
+  }
+  if (setFormat === "5") {
+    if (setCounts.size !== 1) return false;
+    for (const count of setCounts.values()) return count === 5;
+    return false;
+  }
+  if (setFormat === "2/3") {
+    if (setCounts.size !== 2) return false;
+    let has3 = false;
+    let has2 = false;
+    for (const count of setCounts.values()) {
+      if (count === 3) has3 = true;
+      else if (count === 2) has2 = true;
+    }
+    return has3 && has2;
+  }
+  let setsWithTwoPlus = 0;
+  for (const count of setCounts.values()) {
+    if (count >= 2) setsWithTwoPlus += 1;
+  }
+  return setsWithTwoPlus >= 2;
+}
+
+export function loadoutMatchesSetFormat(
+  loadout: readonly { echoSet?: unknown }[],
+  setFormat: OptimizerSetFormat,
+): boolean {
+  const normalized = normalizeSetFormat(setFormat);
+  if (normalized === "Any") return true;
+  const counts = new Map<string, number>();
+  for (const echo of loadout) {
+    consumeSetCount(counts, echoSetKey(echo));
+  }
+  return isCompleteSetFormatLoadout(normalized, counts, loadout.length);
 }
 
 function getFormatCostCounts(
@@ -251,11 +380,20 @@ export function* generateLoadouts(
    * partition generation across multiple generator workers; defaults are a no-op for single-shard use. */
   shardIndex = 0,
   shardCount = 1,
+  setFormat: OptimizerSetFormat = "Any",
+  setCounts?: Map<string, number> | null,
 ): any {
   const format = normalizeLoadoutFormat(loadoutFormat);
-  // Initialize remaining cost budget on the root call only
+  const normalizedSetFormat = normalizeSetFormat(setFormat);
+  // Initialize remaining cost budget and set-count tracker on the root call only
   let costsRemaining: Record<number, number> | null =
     remainingCosts === undefined ? getFormatCostCounts(format) : remainingCosts;
+  let activeSetCounts: Map<string, number> | null =
+    setCounts === undefined
+      ? normalizedSetFormat === "Any"
+        ? null
+        : new Map<string, number>()
+      : setCounts;
 
   // If we have main echo keys and combo is empty, we need to start with one of those
   if (mainEchoKeys.length > 0 && combo.length === 0) {
@@ -272,6 +410,17 @@ export function* generateLoadouts(
       if (!canUseEchoForFormat(costsRemaining, mainCost)) {
         continue;
       }
+      const mainSet = echoSetKey(mainEcho);
+      if (
+        !canUseEchoForSetFormat(
+          normalizedSetFormat,
+          activeSetCounts,
+          mainSet,
+          0,
+        )
+      ) {
+        continue;
+      }
       const nextCost = cost + mainCost;
       if (nextCost <= 12) {
         // Create a fresh usedEchoIds Set for each main echo group
@@ -283,6 +432,10 @@ export function* generateLoadouts(
           ? { ...costsRemaining }
           : null;
         consumeFormatCost(groupRemainingCosts, mainCost);
+        const groupSetCounts = activeSetCounts
+          ? new Map(activeSetCounts)
+          : null;
+        consumeSetCount(groupSetCounts, mainSet);
         yield* generateLoadouts(
           echoes,
           mainEchoKeys,
@@ -294,6 +447,10 @@ export function* generateLoadouts(
           groupUsedEchoes,
           format,
           groupRemainingCosts,
+          0,
+          1,
+          normalizedSetFormat,
+          groupSetCounts,
         );
       }
     }
@@ -301,8 +458,16 @@ export function* generateLoadouts(
   }
 
   // Format-constrained mode: only yield complete matching 5-echo loadouts
-  if (costsRemaining) {
-    if (isCompleteFormatLoadout(costsRemaining, combo.length)) {
+  if (costsRemaining || activeSetCounts) {
+    if (
+      (!costsRemaining || isCompleteFormatLoadout(costsRemaining, combo.length)) &&
+      (!activeSetCounts ||
+        isCompleteSetFormatLoadout(
+          normalizedSetFormat,
+          activeSetCounts,
+          combo.length,
+        ))
+    ) {
       yield combo;
     }
   } else if (combo.length > 0 && combo.length <= 5 && cost <= 12) {
@@ -334,6 +499,18 @@ export function* generateLoadouts(
     const nextEchoCost = echoCost(next);
     if (!canUseEchoForFormat(costsRemaining, nextEchoCost)) continue;
 
+    const nextSet = echoSetKey(next);
+    if (
+      !canUseEchoForSetFormat(
+        normalizedSetFormat,
+        activeSetCounts,
+        nextSet,
+        combo.length,
+      )
+    ) {
+      continue;
+    }
+
     const nextCost = cost + nextEchoCost;
     if (nextCost <= 12) {
       // Add to used set instead of filtering
@@ -341,6 +518,7 @@ export function* generateLoadouts(
       // Add the echo key instead of filtering
       usedEchoes.add(nextEcho);
       consumeFormatCost(costsRemaining, nextEchoCost);
+      consumeSetCount(activeSetCounts, nextSet);
       // @ts-ignore
       combo.push(next); // Mutate instead of creating new array
       yield* generateLoadouts(
@@ -353,11 +531,16 @@ export function* generateLoadouts(
         usedEchoes,
         format,
         costsRemaining,
+        0,
+        1,
+        normalizedSetFormat,
+        activeSetCounts,
       );
       combo.pop(); // Backtrack
       usedEchoIds.delete(next.echoId); // Backtrack
       usedEchoes.delete(nextEcho);
       restoreFormatCost(costsRemaining, nextEchoCost);
+      restoreSetCount(activeSetCounts, nextSet);
     }
   }
 }

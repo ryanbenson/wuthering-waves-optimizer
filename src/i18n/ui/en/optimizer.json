@@ -101,6 +101,7 @@
   "settings": {
     "ignoreEquipped": "Ignore echoes equipped by other resonators",
     "loadoutFormat": "Loadout format",
+    "setFormat": "Set requirement",
     "any": "Any",
     "workers": "Worker count",
     "workersHint": "Background threads used to search echo loadouts. More workers finish faster but use more CPU, battery, and memory — going above your device's CPU core count usually won't help. This also applies in Settings → Preferences."

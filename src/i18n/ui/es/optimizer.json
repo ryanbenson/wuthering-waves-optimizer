@@ -101,6 +101,7 @@
   "settings": {
     "ignoreEquipped": "Ignorar ecos equipados por otros resonadores",
     "loadoutFormat": "Formato de combinación",
+    "setFormat": "Requisito de conjunto",
     "any": "Cualquiera",
     "workers": "Número de workers",
     "workersHint": "Hilos en segundo plano para buscar combinaciones de ecos. Más workers terminan antes, pero usan más CPU, batería y memoria; pasar del número de núcleos de tu dispositivo no suele ayudar. También se aplica en Ajustes → Preferencias."

@@ -2,6 +2,8 @@ import { describe, it, expect } from "vitest";
 import {
   generateLoadouts,
   normalizeLoadoutFormat,
+  normalizeSetFormat,
+  loadoutMatchesSetFormat,
   getOptimizerLoadoutKey,
   getOptimizerLoadoutHash,
   hashOptimizerLoadoutKey,
@@ -9,6 +11,7 @@ import {
   resolveOptimizerEmptyReason,
   splitOptimizerWorkerCount,
   OPTIMIZER_EMPTY_REASON_MESSAGES,
+  type OptimizerSetFormat,
 } from "../../src/calculator/optimizer";
 
 function makeEcho(echo: string, type: number, echoId: string) {
@@ -347,5 +350,138 @@ describe("splitOptimizerWorkerCount", () => {
       generatorCount: 4,
       processorCount: 28,
     });
+  });
+});
+
+describe("normalizeSetFormat", () => {
+  it("returns Any for missing or invalid values", () => {
+    expect(normalizeSetFormat(undefined)).toBe("Any");
+    expect(normalizeSetFormat(null)).toBe("Any");
+    expect(normalizeSetFormat("4/1")).toBe("Any");
+  });
+
+  it("accepts valid set formats", () => {
+    expect(normalizeSetFormat("Any")).toBe("Any");
+    expect(normalizeSetFormat("5")).toBe("5");
+    expect(normalizeSetFormat("2/3")).toBe("2/3");
+    expect(normalizeSetFormat("2/2/1")).toBe("2/2/1");
+  });
+});
+
+describe("generateLoadouts set formats (#446)", () => {
+  function makeSetEcho(echo: string, type: number, echoId: string, echoSet: string) {
+    return { echo, type, echoId, echoSet, rank: 5, stat: "ATK" };
+  }
+
+  function setCountSignature(loadout: { echoSet: string }[]): string {
+    const counts = new Map<string, number>();
+    for (const e of loadout) {
+      counts.set(e.echoSet, (counts.get(e.echoSet) ?? 0) + 1);
+    }
+    return [...counts.values()].sort((a, b) => b - a).join("/");
+  }
+
+  function collectWithSetFormat(
+    echoes: any[],
+    mainEchoKeys: string[],
+    loadoutFormat: "Any" | "43311" | "44111",
+    setFormat: OptimizerSetFormat,
+    shardIndex = 0,
+    shardCount = 1,
+  ) {
+    return Array.from(
+      generateLoadouts(
+        echoes,
+        mainEchoKeys,
+        0,
+        [],
+        0,
+        new Set(),
+        new Set(),
+        loadoutFormat,
+        undefined,
+        shardIndex,
+        shardCount,
+        setFormat,
+      ),
+      (loadout: any[]) => loadout.slice(),
+    );
+  }
+
+  const mixedEchoes = [
+    makeSetEcho("BossA", 4, "a4", "SetA"),
+    makeSetEcho("EliteA1", 3, "a3_1", "SetA"),
+    makeSetEcho("EliteA2", 3, "a3_2", "SetA"),
+    makeSetEcho("CommonA1", 1, "a1_1", "SetA"),
+    makeSetEcho("CommonA2", 1, "a1_2", "SetA"),
+    makeSetEcho("BossB", 4, "b4", "SetB"),
+    makeSetEcho("EliteB1", 3, "b3_1", "SetB"),
+    makeSetEcho("CommonB1", 1, "b1_1", "SetB"),
+    makeSetEcho("CommonB2", 1, "b1_2", "SetB"),
+    makeSetEcho("CommonC1", 1, "c1_1", "SetC"),
+  ];
+
+  it("5 yields only complete 5-echo single-set loadouts (never 4-echo builds)", () => {
+    const loadouts = collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "5");
+    expect(loadouts.length).toBeGreaterThan(0);
+    for (const loadout of loadouts) {
+      expect(loadout.length).toBe(5);
+      expect(setCountSignature(loadout)).toBe("5");
+      expect(loadoutMatchesSetFormat(loadout, "5")).toBe(true);
+    }
+  });
+
+  it("2/3 yields only complete 5-echo 3+2 loadouts and matches brute-force filter", () => {
+    const pruned = collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "2/3")
+      .map((l) => getOptimizerLoadoutKey(l))
+      .sort();
+    const bruteForce = collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "Any")
+      .filter((l) => loadoutMatchesSetFormat(l, "2/3"))
+      .map((l) => getOptimizerLoadoutKey(l))
+      .sort();
+    expect(pruned.length).toBeGreaterThan(0);
+    expect(pruned).toEqual(bruteForce);
+    for (const loadout of collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "2/3")) {
+      expect(loadout.length).toBe(5);
+      expect(setCountSignature(loadout)).toBe("3/2");
+    }
+  });
+
+  it("2/2/1 yields only 5-echo loadouts with two distinct 2pc sets and matches brute-force filter", () => {
+    const pruned = collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "2/2/1")
+      .map((l) => getOptimizerLoadoutKey(l))
+      .sort();
+    const bruteForce = collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "Any")
+      .filter((l) => loadoutMatchesSetFormat(l, "2/2/1"))
+      .map((l) => getOptimizerLoadoutKey(l))
+      .sort();
+    expect(pruned.length).toBeGreaterThan(0);
+    expect(pruned).toEqual(bruteForce);
+    for (const loadout of collectWithSetFormat(mixedEchoes, ["BossA"], "Any", "2/2/1")) {
+      expect(loadout.length).toBe(5);
+      expect(["2/2/1", "3/2"]).toContain(setCountSignature(loadout));
+    }
+  });
+
+  it("combines setFormat with loadoutFormat (43311) and shards without loss or duplication", () => {
+    const base = collectWithSetFormat(mixedEchoes, ["BossA"], "43311", "2/3")
+      .map((l) => getOptimizerLoadoutKey(l))
+      .sort();
+    expect(base.length).toBeGreaterThan(0);
+    for (const loadout of collectWithSetFormat(mixedEchoes, ["BossA"], "43311", "2/3")) {
+      expect(costSignature(loadout)).toBe("43311");
+      expect(setCountSignature(loadout)).toBe("3/2");
+    }
+
+    const sharded = Array.from({ length: 3 }, (_, i) =>
+      collectWithSetFormat(mixedEchoes, [], "Any", "2/2/1", i, 3),
+    )
+      .flat()
+      .map((l) => getOptimizerLoadoutKey(l))
+      .sort();
+    const unsharded = collectWithSetFormat(mixedEchoes, [], "Any", "2/2/1")
+      .map((l) => getOptimizerLoadoutKey(l))
+      .sort();
+    expect(sharded).toEqual(unsharded);
   });
 });

@@ -101,6 +101,7 @@
   "settings": {
     "ignoreEquipped": "Echos ignorieren, die andere Resonatoren tragen",
     "loadoutFormat": "Kombinationsformat",
+    "setFormat": "Set-Anforderung",
     "any": "Beliebig",
     "workers": "Anzahl der Worker",
     "workersHint": "Hintergrund-Threads für die Suche nach Echo-Kombinationen. Mehr Worker sind schneller, brauchen aber mehr CPU, Akku und Speicher – mehr als die Anzahl der CPU-Kerne deines Geräts hilft meist nicht. Das gilt auch unter Einstellungen → Präferenzen."

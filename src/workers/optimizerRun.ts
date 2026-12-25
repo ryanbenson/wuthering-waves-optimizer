@@ -22,6 +22,7 @@ export interface OptimizerRunInput {
   damageType: string;
   rotationData?: any;
   loadoutFormat?: string;
+  setFormat?: string;
   /** Total worker budget, resolved by the caller from Settings → Preferences. */
   workerCount: number;
 }
@@ -200,6 +201,7 @@ export function runOptimizerWorkers(
     damageType,
     rotationData = null,
     loadoutFormat = "Any",
+    setFormat = "Any",
     workerCount,
   } = input;
 
@@ -564,6 +566,7 @@ export function runOptimizerWorkers(
               mainEchoKeys: plainMainEchoKeys,
               batchSize,
               loadoutFormat,
+              setFormat,
               shardIndex,
               shardCount: generatorCount,
             },
