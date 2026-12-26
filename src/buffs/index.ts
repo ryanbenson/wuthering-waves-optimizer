@@ -3894,7 +3894,8 @@ export const allWeaponTeamBuffs = [
   },
   {
     name: "Lullaby",
-    key: "LullabyATK",
+    // Was two buffs; this one's key is kept so saved builds with it on still work (#849).
+    key: "LullabyEchoDMG",
     weaponType: "Pistol",
     hasStacks: false,
     imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/weapons/Lullaby.png",
@@ -3909,19 +3910,6 @@ export const allWeaponTeamBuffs = [
           "5": 0.32,
         },
       },
-    ],
-    minStacks: 0,
-    maxStacks: 0,
-    details: `All Resonators in the team gain Soothed Soul for 30s when the wielder provides healing with Heavy Attack. When Soothed Soul is active, if a Resonator in the team gains Unison or triggers Unison Response, that Resonator gains 16%/20%/24%/28%/32% ATK increase for 30s. This effect is removed when Soothed Soul ends.`,
-    alwaysEnabled: false,
-  },
-  {
-    name: "Lullaby",
-    key: "LullabyEchoDMG",
-    weaponType: "Pistol",
-    hasStacks: false,
-    imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/weapons/Lullaby.png",
-    modifiers: [
       {
         modifier: "EchoDMGBonus",
         modifierByRefinement: {
@@ -3935,7 +3923,7 @@ export const allWeaponTeamBuffs = [
     ],
     minStacks: 0,
     maxStacks: 0,
-    details: `When the wielder provides healing with Heavy Attack, the active Resonator gains 24%/30%/36%/42%/48% Echo Skill DMG Bonus for 30s. Effects of the same name do not stack.`,
+    details: `All Resonators in the team gain Soothed Soul for 30s when the wielder provides healing with Heavy Attack. When Soothed Soul is active, if a Resonator in the team gains Unison or triggers Unison Response, that Resonator gains 16%/20%/24%/28%/32% ATK increase for 30s. This effect is removed when Soothed Soul ends. When the wielder provides healing with Heavy Attack, the active Resonator also gains 24%/30%/36%/42%/48% Echo Skill DMG Bonus for 30s. Effects of the same name do not stack.`,
     alwaysEnabled: false,
   },
   // Meow (Lucielle's signature) is held back from 4.0. Uncomment when she's released.

@@ -341,8 +341,7 @@
       "ThreadofFateAllAttribute": "スタックが最大になった状態で、チーム内キャラが【異常効果】を付与した時、付与したキャラの全属性ダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">15</span>秒間持続。"
     },
     "Lullaby": {
-      "LullabyATK": "重撃によるHP回復効果を発動時、チーム内キャラが<span class=\"param\">30</span>秒間持続する【魂を導く夢】を獲得する。【魂を導く夢】の持続時間中、そのキャラが同奏を獲得する、または同奏にレスポンスすると、そのキャラの攻撃力が<span class=\"param\">16%/20%/24%/28%/32%</span>アップ、<span class=\"param\">30</span>秒間持続。",
-      "LullabyEchoDMG": "重撃によるHP回復効果を発動時、チーム内登場キャラの音骸スキルダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">30</span>秒間持続。"
+      "LullabyEchoDMG": "重撃によるHP回復効果を発動時、チーム内キャラが<span class=\"param\">30</span>秒間持続する【魂を導く夢】を獲得する。【魂を導く夢】の持続時間中、そのキャラが同奏を獲得する、または同奏にレスポンスすると、そのキャラの攻撃力が<span class=\"param\">16%/20%/24%/28%/32%</span>アップ、<span class=\"param\">30</span>秒間持続。重撃によるHP回復効果を発動時、チーム内登場キャラの音骸スキルダメージが<span class=\"param\">24%/30%/36%/42%/48%</span>アップ、<span class=\"param\">30</span>秒間持続。"
     },
     "LuminousHymn": {
       "LuminousHymnSpectroFrazzle": "終奏スキル発動時、【騒光効果】がチーム内登場キャラ近くの目標に与えるダメージに<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>のダメージブーストが付き、<span class=\"param\">30</span>秒間持続。"
