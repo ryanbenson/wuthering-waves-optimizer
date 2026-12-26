@@ -22,6 +22,7 @@ Other tools (bots, spreadsheets, collaborators' apps) want the same numbers. Cop
 - The build targets `ES2020` with **no DOM lib**, so the package can't start depending on browser APIs without the build failing.
 - The public API is today's positional functions, untouched. Precise return types and a named-options `calcDamage` are left for a later minor version.
   - **Superseded 2026-12-25 (#846):** results no longer include the hover text (`detailedCalculation*`, HTML). The package returns numbers only; the app writes the text in `src/utils/damageFormula.ts` in the language showing. Removed in 0.3.0.
+  - **Superseded 2026-12-25 (#846):** the single `src/index.ts` is split by topic (`damage.ts`, `healing.ts`, `tuneBreak.ts`, `negativeStatus.ts`, `negativeStatusTables.ts`, `modifiers.ts`), and results have precise types (`types.ts`) since 0.4.0. `index.ts` re-exports everything except `internal.ts`, so the public functions are the same.
 
 ## Consequences
 
@@ -37,6 +38,7 @@ Other tools (bots, spreadsheets, collaborators' apps) want the same numbers. Cop
 
 - **Do** edit formulas in `packages/formulas/src/`, not the shim, and add tests under `tests/calculator/`.
 - **Do** bump the package version when a fix should reach npm. Patch for corrected numbers, minor for new functions or trailing parameters. While it's `0.x`, a breaking change to results is a minor too (`^0.2.0` doesn't pick up 0.3.0), noted in the package README.
+- **Do** put helpers shared between the package's files in `internal.ts`. Anything exported from the other files is public.
 - **Don't** add display text, HTML or number formatting to the package (#846).
 - **Don't** import app modules (characters, buffs, echoes) into the package. It takes numbers and talent strings only.
 - **Don't** reorder or remove parameters without a major version bump.

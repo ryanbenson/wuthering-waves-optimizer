@@ -338,7 +338,7 @@ getGlacioBiteForteDamage(charLevel, enemyLevel, enemyResist, resistanceReduction
 
 ## Result objects
 
-Functions return plain objects, so they're safe to `postMessage` between workers or serialize to JSON. They're typed loosely (`any`) today; precise types are planned.
+Functions return plain objects, so they're safe to `postMessage` between workers or serialize to JSON. Their types are exported too: `AttackResult`, `FixedDamageResult`, `TuneBreakResult`, `NegativeStatusResult`, `HealResult` and `ShieldResult`.
 
 ### Damage result
 
@@ -423,7 +423,9 @@ The package follows [semver](https://semver.org). While it's `0.x`:
 
 **0.3.0** removes `detailedCalculation`, `detailedCalculationCrit` and `detailedCalculationAvg`, the HTML text for tooltips: build it from the numbers instead (see [Result objects](#result-objects)). It adds `calcCritDamage`, `calcAvgDamage`, and `talent`, `count` and `amountPerCast` in `totalDamageContext`. No damage number changes.
 
-Planned for 1.0: precise return types and a named-options variant of `calcDamage`.
+**0.4.0** types what every function returns, instead of `any`, and exports those types. Nothing changes at runtime, but TypeScript may point out mistakes it couldn't see before.
+
+Planned for 1.0: a named-options variant of `calcDamage`.
 
 Source lives in [`packages/formulas`](https://github.com/ryanbenson/wuthering-waves-optimizer/tree/master/packages/formulas). Bumping its `version` on `master` publishes it automatically ([ADR 0036](https://github.com/ryanbenson/wuthering-waves-optimizer/blob/master/docs/adr/0036-formulas-package.md)).
 
