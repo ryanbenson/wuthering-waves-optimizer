@@ -6,6 +6,7 @@ import {
   getModifierLabel,
   type TeamBuffDef,
 } from "../../src/buffs/teamBuffs";
+import { allWeaponTeamBuffs } from "../../src/buffs/index";
 
 describe("resolveTeamBuffInstance", () => {
   it("returns empty data when disabled", () => {
@@ -346,5 +347,29 @@ describe("getModifierLabel", () => {
 
   it("falls back to the raw key for anything it doesn't recognize", () => {
     expect(getModifierLabel("SomeBrandNewModifier")).toBe("SomeBrandNewModifier");
+  });
+});
+
+describe("allWeaponTeamBuffs", () => {
+  it("lists each weapon once", () => {
+    const names = allWeaponTeamBuffs.map((buff) => buff.name);
+    expect(names.filter((name, i) => names.indexOf(name) !== i)).toEqual([]);
+  });
+
+  it.each([
+    ["1", 0.16, 0.24],
+    ["5", 0.32, 0.48],
+  ])("gives both of Lullaby's stats at refinement %s", (refinement, atk, echoDmg) => {
+    const [lullaby] = allWeaponTeamBuffs.filter((buff) => buff.name === "Lullaby");
+    // The key builds were saved with before the two buffs were merged (#849).
+    expect(lullaby!.key).toBe("LullabyEchoDMG");
+    const { data } = resolveTeamBuffInstance(
+      { ...lullaby, hasRefinements: true } as TeamBuffDef,
+      { isEnabled: true, refinement },
+      "Jinhsi",
+      {},
+      {},
+    );
+    expect(data).toEqual({ ATK: atk, EchoDMGBonus: echoDmg });
   });
 });

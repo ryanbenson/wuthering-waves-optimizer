@@ -363,8 +363,7 @@
       "ThreadofFateAllAttribute": "Bei maximalen Stapeln erhält der Träger <span class=\"param\">24%/30%/36%/42%/48%</span> All-Attribut-Schadensbonus für <span class=\"param\">15</span> Sek., wenn ein Resonator im Team Abnormale Effekte zufügt."
     },
     "Lullaby": {
-      "LullabyATK": "Wenn die Schweren Angriffe des Trägers Heilung gewähren, erhalten alle Resonatoren im Team für <span class=\"param\">30</span> Sek. den Effekt Seelenruhe. Wenn ein Resonator während Seelenruhe Unisono erhält oder eine Unisono-Reaktion auslöst, erhält er für <span class=\"param\">30</span> Sek. einen ANG-Bonus von <span class=\"param\">16%/20%/24%/28%/32%</span>.",
-      "LullabyEchoDMG": "Wenn die Schweren Angriffe des Trägers Heilung gewähren, erhält der aktive Resonator im Team für <span class=\"param\">30</span> Sek. einen Echo-Skill-SCH-Bonus von <span class=\"param\">24%/30%/36%/42%/48%</span>."
+      "LullabyEchoDMG": "Wenn die Schweren Angriffe des Trägers Heilung gewähren, erhalten alle Resonatoren im Team für <span class=\"param\">30</span> Sek. den Effekt Seelenruhe. Wenn ein Resonator während Seelenruhe Unisono erhält oder eine Unisono-Reaktion auslöst, erhält er für <span class=\"param\">30</span> Sek. einen ANG-Bonus von <span class=\"param\">16%/20%/24%/28%/32%</span>. Wenn die Schweren Angriffe des Trägers Heilung gewähren, erhält der aktive Resonator im Team für <span class=\"param\">30</span> Sek. einen Echo-Skill-SCH-Bonus von <span class=\"param\">24%/30%/36%/42%/48%</span>."
     },
     "LuminousHymn": {
       "LuminousHymnSpectroFrazzle": "Beim Einsatz des Outro-Skills erhöht sich die Schadensverstärkung gegen Ziele mit dem „Spectro-Frazzle-Effekt“ um <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> für <span class=\"param\">30</span> Sekunden."

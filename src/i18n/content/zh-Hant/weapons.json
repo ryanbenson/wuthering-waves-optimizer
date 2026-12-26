@@ -342,8 +342,7 @@
       "ThreadofFateAllAttribute": "該效果疊加至滿層時，隊伍中的角色附加【異常效應】時，該角色全屬性傷害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持續<span class=\"param\">15</span>秒，同名效果之間不可疊加。"
     },
     "Lullaby": {
-      "LullabyATK": "重擊造成治療時，隊伍中的角色獲得【落夢歸魂】狀態，持續<span class=\"param\">30</span>秒。【落夢歸魂】持續期間，若該角色獲得同奏或響應同奏，該角色攻擊提升<span class=\"param\">16%/20%/24%/28%/32%</span>，持續<span class=\"param\">30</span>秒，【落夢歸魂】持續時間結束時移除該效果。",
-      "LullabyEchoDMG": "重擊造成治療時，隊伍中的登場角色獲得<span class=\"param\">24%/30%/36%/42%/48%</span>聲骸技能傷害加成，持續<span class=\"param\">30</span>秒。"
+      "LullabyEchoDMG": "重擊造成治療時，隊伍中的角色獲得【落夢歸魂】狀態，持續<span class=\"param\">30</span>秒。【落夢歸魂】持續期間，若該角色獲得同奏或響應同奏，該角色攻擊提升<span class=\"param\">16%/20%/24%/28%/32%</span>，持續<span class=\"param\">30</span>秒，【落夢歸魂】持續時間結束時移除該效果。重擊造成治療時，隊伍中的登場角色獲得<span class=\"param\">24%/30%/36%/42%/48%</span>聲骸技能傷害加成，持續<span class=\"param\">30</span>秒。"
     },
     "LuminousHymn": {
       "LuminousHymnSpectroFrazzle": "施放延奏技能時，使隊伍中登場角色周圍的目標受到【光噪效應】傷害加深<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持續<span class=\"param\">30</span>秒，同名效果之間不可疊加。"

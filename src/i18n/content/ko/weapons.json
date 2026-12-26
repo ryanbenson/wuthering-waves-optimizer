@@ -342,8 +342,7 @@
       "ThreadofFateAllAttribute": "해당 효과가 스택 최대치까지 중첩될 경우, 파티 내 캐릭터가 「이상 효과」 추가 시 해당 캐릭터의 전체 속성 피해 보너스가 <span class=\"param\">24%/30%/36%/42%/48%</span> 증가되고, <span class=\"param\">15</span>초간 지속된다."
     },
     "Lullaby": {
-      "LullabyATK": "강공격이 치료 효과 발동 시, 파티 내 캐릭터가 「꿈으로 돌아간 영혼」 상태를 획득하고, <span class=\"param\">30</span>초간 지속된다. 「꿈으로 돌아간 영혼」 지속 기간 동안, 해당 캐릭터가 합일을 획득하거나 혹은 합일 대응하면, 해당 캐릭터의 공격력이 <span class=\"param\">16%/20%/24%/28%/32%</span> 증가되고, <span class=\"param\">30</span>초간 지속된다.",
-      "LullabyEchoDMG": "강공격이 치료 효과 발동 시, 파티 내 등장 캐릭터는 <span class=\"param\">24%/30%/36%/42%/48%</span>의 에코 어빌리티 피해 보너스를 획득하고, <span class=\"param\">30</span>초간 지속된다."
+      "LullabyEchoDMG": "강공격이 치료 효과 발동 시, 파티 내 캐릭터가 「꿈으로 돌아간 영혼」 상태를 획득하고, <span class=\"param\">30</span>초간 지속된다. 「꿈으로 돌아간 영혼」 지속 기간 동안, 해당 캐릭터가 합일을 획득하거나 혹은 합일 대응하면, 해당 캐릭터의 공격력이 <span class=\"param\">16%/20%/24%/28%/32%</span> 증가되고, <span class=\"param\">30</span>초간 지속된다. 강공격이 치료 효과 발동 시, 파티 내 등장 캐릭터는 <span class=\"param\">24%/30%/36%/42%/48%</span>의 에코 어빌리티 피해 보너스를 획득하고, <span class=\"param\">30</span>초간 지속된다."
     },
     "LuminousHymn": {
       "LuminousHymnSpectroFrazzle": "반주 스킬 발동 시, 파티 내 등장 캐릭터 주변의 목표에게 주는 「광학 효과」 피해가 <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> 부스트되고, <span class=\"param\">30</span>초간 지속된다."

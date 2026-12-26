@@ -375,8 +375,7 @@
       "ThreadofFateAllAttribute": "Al alcanzar el número máximo de acumulaciones, aumenta un <span class=\"param\">24%/30%/36%/42%/48%</span> la Bonif. de daño de todos los atributos del personaje del equipo que aplica Efectos Negativos durante <span class=\"param\">15</span> s."
     },
     "Lullaby": {
-      "LullabyATK": "Cuando un Ataque cargado provoca curación, los personajes del equipo obtienen Alma aliviada durante <span class=\"param\">30</span> s. Mientras Alma aliviada esté activa, si un personaje del equipo obtiene Unísono o activa Respuesta a Unísono, el ATQ de este personaje aumenta un <span class=\"param\">16%/20%/24%/28%/32%</span> durante <span class=\"param\">30</span> s.",
-      "LullabyEchoDMG": "Cuando un Ataque cargado provoca curación, el personaje activo del equipo obtiene un <span class=\"param\">24%/30%/36%/42%/48%</span> de Bonif. de daño de Habilidad de Eco durante <span class=\"param\">30</span> s."
+      "LullabyEchoDMG": "Cuando un Ataque cargado provoca curación, los personajes del equipo obtienen Alma aliviada durante <span class=\"param\">30</span> s. Mientras Alma aliviada esté activa, si un personaje del equipo obtiene Unísono o activa Respuesta a Unísono, el ATQ de este personaje aumenta un <span class=\"param\">16%/20%/24%/28%/32%</span> durante <span class=\"param\">30</span> s. Cuando un Ataque cargado provoca curación, el personaje activo del equipo obtiene un <span class=\"param\">24%/30%/36%/42%/48%</span> de Bonif. de daño de Habilidad de Eco durante <span class=\"param\">30</span> s."
     },
     "LuminousHymn": {
       "LuminousHymnSpectroFrazzle": "Al lanzar la Habilidad Outro, el daño de Espectro estridente a los objetivos cercanos al personaje entrante se amplifica en un <span class=\"param\">30%/37.5%/45%/52.5%/60%</span> durante <span class=\"param\">30</span> s."

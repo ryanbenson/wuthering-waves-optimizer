@@ -76,6 +76,14 @@ export const currentAnnouncement: Announcement | null = {
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-26",
+    dateLabel: "December 26, 2026",
+    items: [
+      "Lullaby is now one team buff with both its ATK and Echo Skill DMG Bonus. If you only had the ATK one on, turn Lullaby on again",
+    ],
+    itemDetails: { 0: { tag: "qol" } },
+  },
+  {
     date: "2026-12-25",
     dateLabel: "December 25, 2026",
     items: [
