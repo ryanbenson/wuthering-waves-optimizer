@@ -34,8 +34,9 @@
       <div class="build-card-glass px-7 pt-5 pb-6">
         <BuildCardForte :talents="card.talents" :icons="card.forteIcons" />
       </div>
-      <div class="build-card-glass flex-1 min-h-0 px-5 py-1.5">
-        <BuildCardStatList :rows="card.statRows" :font-size="18" :row-padding="9" />
+      <div class="build-card-glass flex-1 min-h-0 flex flex-col px-5 py-1.5">
+        <!-- Three sets can take two lines of labels below, so the rows give way (#842). -->
+        <BuildCardStatList :rows="card.statRows" :font-size="18" :row-padding="9" fit-height />
       </div>
       <BuildCardSetPills v-if="card.sets.length" :sets="card.sets" justify="center" />
     </div>
