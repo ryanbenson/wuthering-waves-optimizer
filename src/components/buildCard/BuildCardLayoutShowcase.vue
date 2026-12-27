@@ -43,9 +43,10 @@
       <BuildCardStatList :rows="card.statRows" :columns="3" short-labels :font-size="16" :row-padding="7" />
 
       <div data-test-build-card-echoes class="build-card-showcase__echoes">
-        <div class="flex items-center justify-between">
+        <div class="flex items-center gap-4">
           <span class="build-card-showcase__section">{{ t("wavescan.echoes") }}</span>
-          <BuildCardSetPills v-if="card.sets.length" :sets="card.sets" :size="14" justify="end" />
+          <!-- Fills the row: the export freezes measured widths, so a box sized to its labels can wrap them (#842). -->
+          <BuildCardSetPills v-if="card.sets.length" class="flex-1 min-w-0" :sets="card.sets" :size="14" justify="end" />
         </div>
         <BuildCardEcho
           v-for="(echo, index) in card.echoes"

@@ -35,7 +35,7 @@
           <div class="build-card-hero__panel-head">
             <BuildCardScore v-if="card.score" :score="card.score" :total-cv="card.totalCv" :size="68" />
           </div>
-          <BuildCardStatList class="mt-1" :rows="card.statRows" :columns="2" split-by-group :font-size="17" :row-padding="8" />
+          <BuildCardStatList class="mt-1" :rows="card.statRows" :columns="2" split-by-group :short-labels="needsShortLabels" :font-size="17" :row-padding="8" />
         </div>
         <div class="build-card-hero__side">
           <BuildCardWeapon v-if="card.weapon" :weapon="card.weapon" :icon-size="100" :name-size="22" />
@@ -62,6 +62,7 @@
 </template>
 
 <script setup lang="ts">
+import { computed } from "vue";
 import { useUiText } from "../../i18n/ui";
 import type { BuildCardView } from "../../buildCard/view";
 import CalculatorBuildCardPortraitUpload from "../CalculatorBuildCardPortraitUpload.vue";
@@ -78,7 +79,12 @@ import BuildCardWeapon from "./BuildCardWeapon.vue";
 
 const { t } = useUiText();
 
-defineProps<{ card: BuildCardView }>();
+const props = defineProps<{ card: BuildCardView }>();
+
+// The longest full name that fits beside its value here. French and Spanish
+// have longer ones, so the whole list switches to short names (#842).
+const MAX_LABEL_LENGTH = 36;
+const needsShortLabels = computed(() => props.card.statRows.some((row) => row.label.length > MAX_LABEL_LENGTH));
 </script>
 
 <style scoped>

@@ -76,6 +76,16 @@ export const currentAnnouncement: Announcement | null = {
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-27",
+    dateLabel: "December 27, 2026",
+    items: [
+      "Downloaded Showcase build cards no longer show an echo set label on top of the first echo, which happened in French",
+      "Stats on Columns build cards no longer run under the echo set labels when three sets are active",
+      "Long stat names no longer run into their values on Hero build cards in French and Spanish",
+    ],
+    itemDetails: { 0: { tag: "fix" }, 1: { tag: "fix" }, 2: { tag: "fix" } },
+  },
+  {
     date: "2026-12-26",
     dateLabel: "December 26, 2026",
     items: [

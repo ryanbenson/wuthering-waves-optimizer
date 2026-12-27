@@ -1,3 +1,4 @@
+import { config } from "./data/Augusta/data";
 import { configureEcho } from "./utils/echoesUtils";
 
 describe("Calculator Build Card", () => {
@@ -301,5 +302,67 @@ describe("Calculator Build Card", () => {
     cy.readFile(`${Cypress.config("downloadsFolder")}/Carlotta-build-card.png`, {
       timeout: 10000,
     }).should("exist");
+  });
+});
+
+describe("Build Card long names", () => {
+  /** Opens Augusta's card in French, optionally with other echo sets on her five echoes. */
+  function openFrenchCard(layout: string, echoSets?: string[]) {
+    cy.visit("/", {
+      onBeforeLoad(win) {
+        const character = JSON.parse(config.data.character);
+        echoSets?.forEach((set, i) => {
+          character.characters.Augusta.echoes[i].echoSet = set;
+        });
+        win.localStorage.setItem("character", JSON.stringify(character));
+        win.localStorage.setItem("dataVersion", config.meta.version);
+        win.localStorage.setItem("settings", JSON.stringify({ config: { language: "fr" }, labs: {} }));
+      },
+    });
+    cy.get('[data-test-workspace-avatar="Augusta"]').should("exist");
+    cy.get('[data-test-calculator-nav="buildCard"]').click();
+    cy.get(`[data-test-build-card-layout-option="${layout}"]`).click();
+  }
+
+  it("leaves the Showcase set labels room to spare, so the export can't wrap them", () => {
+    // The export freezes each measured width, rounded. A box exactly as wide as
+    // its labels then wrapped in French, over the first echo (#842). The card on
+    // screen looked fine, so check the spare room, not just the line count.
+    openFrenchCard("showcase");
+    cy.get("[data-test-build-card-echo-sets]")
+      .should("contain.text", "Couronne de vaillance")
+      .should(($box) => {
+        const labels = [...$box[0].children] as HTMLElement[];
+        expect(labels).to.have.length(2);
+        expect(labels[1].offsetTop).to.equal(labels[0].offsetTop);
+        const used = labels.reduce((sum, label) => sum + label.offsetWidth, 0);
+        expect($box[0].clientWidth - used).to.be.greaterThan(100);
+      });
+  });
+
+  it("keeps the Columns stats inside their panel above two lines of set labels", () => {
+    openFrenchCard("columns", [
+      "ShadowofShatteredDreams",
+      "CelestialLight",
+      "CelestialLight",
+      "EternalRadiance",
+      "EternalRadiance",
+    ]);
+    cy.get("[data-test-build-card-echo-sets] > div").should(($labels) => {
+      expect($labels).to.have.length(3);
+      expect($labels[2].offsetTop).to.be.greaterThan($labels[0].offsetTop);
+    });
+    cy.get("[data-test-build-card-stat]").last().should(($row) => {
+      const panel = $row[0].closest(".build-card-glass")!.getBoundingClientRect();
+      expect($row[0].getBoundingClientRect().bottom).to.be.at.most(panel.bottom);
+    });
+  });
+
+  it("uses short stat names in Hero when the full ones would run into their values", () => {
+    openFrenchCard("hero");
+    cy.get('[data-test-build-card-stat="resonanceSkillDMGBonus"]').should("contain.text", "Compétence");
+    cy.get(".build-card-stats__label").should(($labels) => {
+      [...$labels].forEach((label) => expect(label.scrollWidth, label.textContent!).to.be.at.most(label.clientWidth));
+    });
   });
 });
