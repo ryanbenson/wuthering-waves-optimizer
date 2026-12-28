@@ -475,5 +475,34 @@
       "closer": "此聲骸大約接近{times}倍。",
       "freshBetter": "全新的+0聲骸達成機率為{fresh}，高於此聲骸的{mine}。"
     }
+  },
+  "transducer": {
+    "reroll": "重置",
+    "openTip": "看看 Transducer 能把此聲骸的副詞條變成什麼樣",
+    "title": "Transducer",
+    "used": "已使用",
+    "lock": "鎖定",
+    "now": "目前",
+    "newRoll": "新結果",
+    "lockStat": "鎖定{stat}",
+    "nothingLocked": "未鎖定",
+    "lockedCount": "已鎖定 {n} 條",
+    "cost": "每次重置消耗 {n} 個 Transducer | 每次重置消耗 {n} 個 Transducer",
+    "allLocked": "解鎖一條後才能重置",
+    "keep": "保留新結果",
+    "note": "再次重置會放棄新結果。選擇「儲存」之前不會儲存任何內容。按已公布的副詞條機率假定。",
+    "startOver": "重新開始",
+    "save": "儲存…",
+    "saveTitle": "儲存此結果",
+    "copyTitle": "另存為副本",
+    "copyBody": "在背包中新增一個聲骸，原聲骸保持不變。",
+    "replaceTitle": "取代原聲骸",
+    "replaceBody": "所有使用此聲骸的地方都會改變，且無法復原。",
+    "equippedOn": "已裝備：{names}",
+    "echoLocked": "此聲骸在背包中已鎖定，解鎖後才能取代。",
+    "saveCopy": "儲存副本",
+    "replaceAction": "取代原聲骸",
+    "copySaved": "副本已儲存到背包",
+    "replaced": "聲骸已更新為新的副詞條"
   }
 }

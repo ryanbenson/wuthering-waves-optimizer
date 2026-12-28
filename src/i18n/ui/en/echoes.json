@@ -475,5 +475,34 @@
       "closer": "This echo is about {times}× closer.",
       "freshBetter": "A fresh +0 echo gets there {fresh} of the time, more than this one's {mine}."
     }
+  },
+  "transducer": {
+    "reroll": "Reroll",
+    "openTip": "See what Transducers could do to this echo's substats",
+    "title": "Transducer",
+    "used": "used so far",
+    "lock": "Lock",
+    "now": "Now",
+    "newRoll": "New roll",
+    "lockStat": "Lock {stat}",
+    "nothingLocked": "Nothing locked",
+    "lockedCount": "{n} locked",
+    "cost": "{n} Transducer per reroll | {n} Transducers per reroll",
+    "allLocked": "Unlock one to reroll",
+    "keep": "Keep new roll",
+    "note": "Rerolling again drops the new roll. Nothing is saved until you choose Save. Assumes the published substat rates.",
+    "startOver": "Start over",
+    "save": "Save…",
+    "saveTitle": "Save this roll",
+    "copyTitle": "Save as a copy",
+    "copyBody": "Adds a new echo to your inventory. Your original stays the same.",
+    "replaceTitle": "Replace the original",
+    "replaceBody": "Changes this echo everywhere it's used. This can't be undone.",
+    "equippedOn": "Equipped on {names}.",
+    "echoLocked": "This echo is locked in your inventory. Unlock it there to replace it.",
+    "saveCopy": "Save copy",
+    "replaceAction": "Replace original",
+    "copySaved": "Saved a copy to your inventory",
+    "replaced": "Echo updated with the new substats"
   }
 }

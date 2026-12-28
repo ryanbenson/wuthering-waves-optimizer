@@ -475,5 +475,34 @@
       "closer": "この音骸は約{times}倍近い位置にいます。",
       "freshBetter": "+0の新しい音骸は{fresh}の確率で届き、この音骸の{mine}より高いです。"
     }
+  },
+  "transducer": {
+    "reroll": "再抽選",
+    "openTip": "Transducerでこの音骸のサブステータスがどう変わるか試す",
+    "title": "Transducer",
+    "used": "使用数",
+    "lock": "固定",
+    "now": "現在",
+    "newRoll": "新しい結果",
+    "lockStat": "{stat}を固定",
+    "nothingLocked": "固定なし",
+    "lockedCount": "{n}個固定中",
+    "cost": "1回につきTransducer {n}個 | 1回につきTransducer {n}個",
+    "allLocked": "再抽選するには1つ解除してください",
+    "keep": "新しい結果を採用",
+    "note": "もう一度再抽選すると、新しい結果は破棄されます。「保存」を選ぶまで何も保存されません。公開されているサブステータスの出現率を前提としています。",
+    "startOver": "最初からやり直す",
+    "save": "保存…",
+    "saveTitle": "この結果を保存",
+    "copyTitle": "コピーとして保存",
+    "copyBody": "所持品に新しい音骸を追加します。元の音骸は変わりません。",
+    "replaceTitle": "元の音骸を置き換える",
+    "replaceBody": "この音骸を使用しているすべての場所に反映されます。元に戻せません。",
+    "equippedOn": "装備中：{names}",
+    "echoLocked": "この音骸は所持品でロック中です。置き換えるにはロックを解除してください。",
+    "saveCopy": "コピーを保存",
+    "replaceAction": "元の音骸を置き換える",
+    "copySaved": "コピーを所持品に保存しました",
+    "replaced": "音骸を新しいサブステータスに更新しました"
   }
 }

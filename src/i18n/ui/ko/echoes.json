@@ -475,5 +475,34 @@
       "closer": "이 에코는 약 {times}배 더 가깝습니다.",
       "freshBetter": "+0 새 에코는 {fresh} 확률로 도달해 이 에코의 {mine}보다 높습니다."
     }
+  },
+  "transducer": {
+    "reroll": "다시 뽑기",
+    "openTip": "Transducer로 이 에코의 부 옵션이 어떻게 바뀔지 확인해 보세요",
+    "title": "Transducer",
+    "used": "지금까지 사용",
+    "lock": "고정",
+    "now": "현재",
+    "newRoll": "새 결과",
+    "lockStat": "{stat} 고정",
+    "nothingLocked": "고정 없음",
+    "lockedCount": "{n}개 고정",
+    "cost": "회당 Transducer {n}개 | 회당 Transducer {n}개",
+    "allLocked": "다시 뽑으려면 하나를 해제하세요",
+    "keep": "새 결과 유지",
+    "note": "다시 뽑으면 새 결과가 사라집니다. 저장을 선택하기 전에는 아무것도 저장되지 않습니다. 공개된 부 옵션 확률을 가정합니다.",
+    "startOver": "처음부터 다시",
+    "save": "저장…",
+    "saveTitle": "이 결과 저장",
+    "copyTitle": "복사본으로 저장",
+    "copyBody": "보유 목록에 새 에코를 추가합니다. 원본은 그대로 유지됩니다.",
+    "replaceTitle": "원본 교체",
+    "replaceBody": "이 에코가 사용되는 모든 곳에서 바뀝니다. 되돌릴 수 없습니다.",
+    "equippedOn": "장착 중: {names}",
+    "echoLocked": "이 에코는 보유 목록에서 잠겨 있습니다. 교체하려면 잠금을 해제하세요.",
+    "saveCopy": "복사본 저장",
+    "replaceAction": "원본 교체",
+    "copySaved": "보유 목록에 복사본을 저장했습니다",
+    "replaced": "에코를 새 부 옵션으로 업데이트했습니다"
   }
 }

@@ -475,5 +475,34 @@
       "closer": "Cet écho en est environ {times}× plus proche.",
       "freshBetter": "Un écho neuf +0 y arrive dans {fresh} des cas, plus que les {mine} de celui-ci."
     }
+  },
+  "transducer": {
+    "reroll": "Relancer",
+    "openTip": "Vois ce que des Transducers pourraient faire des stats secondaires de cet écho",
+    "title": "Transducer",
+    "used": "utilisés jusqu'ici",
+    "lock": "Verrou",
+    "now": "Actuel",
+    "newRoll": "Nouveau tirage",
+    "lockStat": "Verrouiller {stat}",
+    "nothingLocked": "Rien de verrouillé",
+    "lockedCount": "{n} verrouillée(s)",
+    "cost": "{n} Transducer par relance | {n} Transducers par relance",
+    "allLocked": "Déverrouille une stat pour relancer",
+    "keep": "Garder le nouveau",
+    "note": "Relancer encore abandonne le nouveau tirage. Rien n'est enregistré avant de choisir Enregistrer. On suppose les taux de stats secondaires publiés.",
+    "startOver": "Recommencer",
+    "save": "Enregistrer…",
+    "saveTitle": "Enregistrer ce tirage",
+    "copyTitle": "Enregistrer une copie",
+    "copyBody": "Ajoute un nouvel écho à ton inventaire. L'original ne change pas.",
+    "replaceTitle": "Remplacer l'original",
+    "replaceBody": "Change cet écho partout où il est utilisé. C'est irréversible.",
+    "equippedOn": "Équipé sur : {names}.",
+    "echoLocked": "Cet écho est verrouillé dans ton inventaire. Déverrouille-le là-bas pour le remplacer.",
+    "saveCopy": "Enregistrer la copie",
+    "replaceAction": "Remplacer l'original",
+    "copySaved": "Copie enregistrée dans ton inventaire",
+    "replaced": "Écho mis à jour avec les nouvelles stats secondaires"
   }
 }
