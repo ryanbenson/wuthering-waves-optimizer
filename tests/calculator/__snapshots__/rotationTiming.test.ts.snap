@@ -20,6 +20,12 @@ exports[`preset rotation lengths > matches the reviewed lengths 1`] = `
     "missing": 0,
     "real": 1629,
   },
+  "Anna / Sub DPS rotation": {
+    "actions": 9,
+    "game": 0,
+    "missing": 9,
+    "real": 0,
+  },
   "Augusta / 12s Rot (preferably pre-stacking ascendancy to get faster griffin time)": {
     "actions": 20,
     "game": 618,
