@@ -80,8 +80,9 @@ export const updateEntries: UpdateEntry[] = [
     dateLabel: "December 28, 2026",
     items: [
       "Try out Transducers for free: press Reroll on a finished 5★ echo to lock substats and reroll the rest. Nothing changes unless you save, as a copy or over the original",
+      "Set a goal for an echo's substats and see how many Transducers it should take: the average, how many give a 50% and a 90% chance, and what to lock next",
     ],
-    itemDetails: { 0: { tag: "feature" } },
+    itemDetails: { 0: { tag: "feature" }, 1: { tag: "feature" } },
   },
   {
     date: "2026-12-27",

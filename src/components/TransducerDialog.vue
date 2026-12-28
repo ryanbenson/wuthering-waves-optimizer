@@ -5,6 +5,20 @@
     box-class="max-w-xl"
     close-test-attr="data-test-transducer-close">
     <div class="flex flex-col gap-4" data-test-transducer-dialog>
+      <div v-if="!isSaving" role="tablist" class="tabs tabs-boxed grid grid-cols-2">
+        <button
+          v-for="tab in TABS"
+          :key="tab.key"
+          type="button"
+          role="tab"
+          class="tab"
+          :class="{ 'tab-active': activeTab === tab.key }"
+          :aria-selected="activeTab === tab.key"
+          :data-test-transducer-tab="tab.key"
+          @click="activeTab = tab.key">
+          {{ t(tab.label) }}
+        </button>
+      </div>
       <div class="flex items-center gap-3">
         <div
           class="size-14 shrink-0 rounded-full border-2 border-amber-300 bg-cover"
@@ -30,6 +44,7 @@
         :echo-locked="isEchoLocked"
         @back="isSaving = false"
         @save="handleSave" />
+      <TransducerGoalPanel v-else-if="activeTab === 'goal'" :current="current" />
       <template v-else>
         <TransducerRerollPanel
           :current="current"
@@ -70,6 +85,7 @@ import { formatNumber, formatPlain } from "../i18n/formatNumber";
 import { useUiText } from "../i18n/ui";
 import { echoStatText } from "../i18n/ui/labels";
 import AppModal from "./AppModal.vue";
+import TransducerGoalPanel from "./TransducerGoalPanel.vue";
 import TransducerRerollPanel from "./TransducerRerollPanel.vue";
 import TransducerSaveStep from "./TransducerSaveStep.vue";
 
@@ -108,9 +124,16 @@ const {
 const modalRef = ref<InstanceType<typeof AppModal> | null>(null);
 const isSaving = ref(false);
 
+const TABS = [
+  { key: "reroll", label: "echoes.transducer.reroll" },
+  { key: "goal", label: "echoes.transducer.goalTab" },
+] as const;
+const activeTab = ref<(typeof TABS)[number]["key"]>("reroll");
+
 function open() {
   start();
   isSaving.value = false;
+  activeTab.value = "reroll";
   modalRef.value?.triggerOpenModal();
 }
 

@@ -371,7 +371,8 @@
     "anyRoll": "Any roll",
     "remove": "Remove {stat}",
     "addAria": "Add a substat to the goal",
-    "add": "Add a substat…"
+    "add": "Add a substat…",
+    "hasIt": "Has it"
   },
   "presetsHelp": {
     "titleClassic": "Presets Guide",
@@ -503,6 +504,16 @@
     "saveCopy": "Save copy",
     "replaceAction": "Replace original",
     "copySaved": "Saved a copy to your inventory",
-    "replaced": "Echo updated with the new substats"
+    "replaced": "Echo updated with the new substats",
+    "goalTab": "Set a goal",
+    "goalTitle": "Substats you want",
+    "goalEmpty": "Add a substat to see how many Transducers it takes.",
+    "goalMet": "This echo already meets your goal.",
+    "average": "Transducers on average",
+    "forChance": "for a {chance}% chance",
+    "nextStep": "Best next step:",
+    "lockThese": "lock {stats}.",
+    "lockNothing": "lock nothing.",
+    "goalNote": "Counts from the substats under Now, locking the best ones each time. Assumes the published substat rates."
   }
 }

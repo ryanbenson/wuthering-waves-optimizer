@@ -371,7 +371,8 @@
     "anyRoll": "Beliebiger Wurf",
     "remove": "{stat} entfernen",
     "addAria": "Nebenwert zum Ziel hinzufügen",
-    "add": "Nebenwert hinzufügen…"
+    "add": "Nebenwert hinzufügen…",
+    "hasIt": "Vorhanden"
   },
   "presetsHelp": {
     "titleClassic": "Vorlagen-Anleitung",
@@ -503,6 +504,16 @@
     "saveCopy": "Kopie speichern",
     "replaceAction": "Original ersetzen",
     "copySaved": "Kopie im Inventar gespeichert",
-    "replaced": "Echo mit den neuen Nebenwerten aktualisiert"
+    "replaced": "Echo mit den neuen Nebenwerten aktualisiert",
+    "goalTab": "Ziel setzen",
+    "goalTitle": "Gewünschte Nebenwerte",
+    "goalEmpty": "Füge einen Nebenwert hinzu, um zu sehen, wie viele Transducer er braucht.",
+    "goalMet": "Dieses Echo erfüllt dein Ziel bereits.",
+    "average": "Transducer im Schnitt",
+    "forChance": "für eine Chance von {chance} %",
+    "nextStep": "Bester nächster Schritt:",
+    "lockThese": "{stats} sperren.",
+    "lockNothing": "nichts sperren.",
+    "goalNote": "Gerechnet ab den Nebenwerten unter „Jetzt“, wobei jedes Mal die besten gesperrt werden. Es gelten die veröffentlichten Nebenwert-Raten als Annahme."
   }
 }

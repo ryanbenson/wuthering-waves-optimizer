@@ -27,7 +27,15 @@
       :key="line.stat"
       class="flex items-center gap-2"
       :data-test-tuning-goal-line="line.stat">
-      <span class="text-sm flex-1 min-w-0 truncate">{{ echoStatText(line.stat) }}</span>
+      <div class="flex-1 min-w-0">
+        <div class="text-sm truncate">{{ echoStatText(line.stat) }}</div>
+        <div
+          v-if="met?.includes(line.stat)"
+          class="text-xs font-semibold text-success"
+          data-test-tuning-goal-met>
+          {{ t("echoes.goal.hasIt") }}
+        </div>
+      </div>
       <select
         class="select select-bordered select-sm w-40"
         :aria-label="t('echoes.goal.minAria', { stat: echoStatText(line.stat) })"
@@ -87,6 +95,8 @@ const props = defineProps<{
   modelValue: TuningGoal;
   /** Shown after the built-in presets, e.g. a character's top substats. */
   extraPresets?: TuningGoalPresetOption[];
+  /** Goal substats the echo already has, marked "Has it". */
+  met?: string[];
 }>();
 const emit = defineEmits<{ "update:modelValue": [goal: TuningGoal] }>();
 

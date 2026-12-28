@@ -141,6 +141,7 @@ const CONVERTED = [
   "src/components/EchoInsightsTryChange.vue",
   "src/components/EchoOddsDialog.vue",
   "src/components/TransducerDialog.vue",
+  "src/components/TransducerGoalPanel.vue",
   "src/components/TransducerRerollPanel.vue",
   "src/components/TransducerSaveStep.vue",
   "src/components/TransducerSubstat.vue",

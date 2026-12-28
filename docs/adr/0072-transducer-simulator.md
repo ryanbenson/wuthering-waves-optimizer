@@ -17,6 +17,7 @@ Since version 3.1 the game lets players spend Transducers to reroll a finished e
 - **A session works on a copy.** `useTransducer` reads the echo's substats when the dialog opens and writes nothing to the stores until the player saves. The session isn't persisted, so there's no store field or migration.
 - **Now and New roll sit side by side**, because the choice is always "old or new?". Rerolling starts again from Now, so a roll that isn't kept is dropped, as in the game. Changing locks never drops a roll.
 - **Saving is its own step, and a copy is the default.** Replacing the original is a second choice that names the characters wearing it. An echo locked in the inventory can be rerolled and copied, never replaced.
+- **Goal odds are solved exactly, in `src/echoes/transducerOdds.ts`.** An echo is reduced to which goal substats it meets, at most 32 states. The solver finds the cheapest substats to lock from each state, assuming a roll is kept only when it leaves the player closer. That gives the average and the fewest Transducers for a 50% and a 90% chance. The hardest goals take a few milliseconds, so there is no worker. The goal is the session goal the Odds dialog uses (ADR 0044).
 - **v3 UI only**, on the inventory tiles (both densities) and the calculator's echo tiles, like the Odds button (ADR 0044).
 
 ## Consequences
@@ -27,12 +28,12 @@ Since version 3.1 the game lets players spend Transducers to reroll a finished e
 
 ## Guidance
 
-- **Don't** estimate odds by repeating `rerollSubstats`. ADR 0044's rule still applies: odds are calculated exactly.
+- **Don't** estimate odds by repeating `rerollSubstats`. ADR 0044's rule still applies: odds are calculated exactly, in `transducerOdds.ts`. Tests may simulate, to check the maths against the simulator's own rerolls.
 - **Do** keep `src/echoes/transducer.ts` and `tests/echoes/transducer.test.ts` in step if the costs or rules change.
 
 ## Related
 
-- `src/echoes/transducer.ts`, `src/echoes/echoCopy.ts`, `src/composables/useTransducer.ts`
-- `src/components/TransducerDialog.vue`, `TransducerRerollPanel.vue`, `TransducerSaveStep.vue`, `TransducerSubstat.vue`
-- `tests/echoes/transducer.test.ts`, `tests/composables/useTransducer.test.ts`, `cypress/e2e/inventory/transducer.cy.ts`
+- `src/echoes/transducer.ts`, `src/echoes/transducerOdds.ts`, `src/echoes/echoCopy.ts`, `src/composables/useTransducer.ts`
+- `src/components/TransducerDialog.vue`, `TransducerRerollPanel.vue`, `TransducerGoalPanel.vue`, `TransducerSaveStep.vue`, `TransducerSubstat.vue`
+- `tests/echoes/transducer.test.ts`, `tests/echoes/transducerOdds.test.ts`, `tests/composables/useTransducer.test.ts`, `cypress/e2e/inventory/transducer.cy.ts`
 - ADR 0012 (substat ratings), ADR 0044 (tuning odds), ADR 0062 (dialog shell)
