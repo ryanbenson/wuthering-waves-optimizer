@@ -371,7 +371,8 @@
     "anyRoll": "수치 무관",
     "remove": "{stat} 제거",
     "addAria": "목표에 부 옵션 추가",
-    "add": "부 옵션 추가…"
+    "add": "부 옵션 추가…",
+    "hasIt": "보유"
   },
   "presetsHelp": {
     "titleClassic": "프리셋 가이드",
@@ -503,6 +504,16 @@
     "saveCopy": "복사본 저장",
     "replaceAction": "원본 교체",
     "copySaved": "보유 목록에 복사본을 저장했습니다",
-    "replaced": "에코를 새 부 옵션으로 업데이트했습니다"
+    "replaced": "에코를 새 부 옵션으로 업데이트했습니다",
+    "goalTab": "목표 설정",
+    "goalTitle": "원하는 부 옵션",
+    "goalEmpty": "부 옵션을 추가하면 필요한 Transducer 수를 볼 수 있습니다.",
+    "goalMet": "이 에코는 이미 목표를 충족합니다.",
+    "average": "개의 Transducer (평균)",
+    "forChance": "{chance}% 확률에 필요한 수",
+    "nextStep": "다음 추천:",
+    "lockThese": "{stats} 고정.",
+    "lockNothing": "아무것도 고정하지 않기.",
+    "goalNote": "현재 부 옵션에서 시작해 매번 가장 좋은 것을 고정한다고 계산합니다. 공개된 부 옵션 확률을 가정합니다."
   }
 }

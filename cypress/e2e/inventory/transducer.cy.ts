@@ -70,6 +70,22 @@ describe("Transducer simulator", () => {
     cy.get("[data-test-transducer-reroll]").should("be.disabled");
   });
 
+  it("shows what a goal takes from the echo's own substats", () => {
+    cy.get('[data-test-echo-action-transducer="done"]').click();
+    cy.get('[data-test-transducer-tab="goal"]').click();
+    // The starting goal is double crit, which this echo has.
+    cy.get("[data-test-transducer-goal-met]").should("be.visible");
+    cy.get("[data-test-tuning-goal-met]").should("have.length", 2);
+    cy.get("[data-test-tuning-goal-add]").select("ATK");
+    cy.get('[data-test-tuning-goal-line="ATK"] select').select("8.6");
+    cy.get("[data-test-transducer-goal-average]").should("contain.text", "5.6");
+    cy.get('[data-test-transducer-goal-mark="50"]').should("contain.text", "4");
+    cy.get('[data-test-transducer-goal-mark="90"]').should("contain.text", "12");
+    cy.get("[data-test-transducer-goal-next]").should("contain.text", "Crit Rate").and("contain.text", "Crit DMG");
+    cy.get("[data-test-tuning-goal-clear]").click();
+    cy.get("[data-test-transducer-goal-empty]").should("be.visible");
+  });
+
   it("saves a copy by default and leaves the original as it was", () => {
     cy.get('[data-test-echo-action-transducer="done"]').click();
     [0, 1, 2, 3].forEach((i) => cy.get(`[data-test-transducer-lock="${i}"]`).click());

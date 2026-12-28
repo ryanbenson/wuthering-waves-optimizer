@@ -371,7 +371,8 @@
     "anyRoll": "数値は問わない",
     "remove": "{stat}を外す",
     "addAria": "目標にサブステータスを追加",
-    "add": "サブステータスを追加…"
+    "add": "サブステータスを追加…",
+    "hasIt": "達成済み"
   },
   "presetsHelp": {
     "titleClassic": "プリセットガイド",
@@ -503,6 +504,16 @@
     "saveCopy": "コピーを保存",
     "replaceAction": "元の音骸を置き換える",
     "copySaved": "コピーを所持品に保存しました",
-    "replaced": "音骸を新しいサブステータスに更新しました"
+    "replaced": "音骸を新しいサブステータスに更新しました",
+    "goalTab": "目標を設定",
+    "goalTitle": "欲しいサブステータス",
+    "goalEmpty": "サブステータスを追加すると、必要なTransducerの数が表示されます。",
+    "goalMet": "この音骸はすでに目標を満たしています。",
+    "average": "個のTransducer（平均）",
+    "forChance": "{chance}%の確率に必要な数",
+    "nextStep": "次のおすすめ：",
+    "lockThese": "{stats}を固定。",
+    "lockNothing": "何も固定しない。",
+    "goalNote": "「現在」のサブステータスから、毎回最適なものを固定した場合の計算です。公開されているサブステータスの出現率を前提としています。"
   }
 }

@@ -371,7 +371,8 @@
     "anyRoll": "N'importe quel tirage",
     "remove": "Retirer {stat}",
     "addAria": "Ajouter une stat à l'objectif",
-    "add": "Ajouter une stat…"
+    "add": "Ajouter une stat…",
+    "hasIt": "Déjà là"
   },
   "presetsHelp": {
     "titleClassic": "Guide des préréglages",
@@ -503,6 +504,16 @@
     "saveCopy": "Enregistrer la copie",
     "replaceAction": "Remplacer l'original",
     "copySaved": "Copie enregistrée dans ton inventaire",
-    "replaced": "Écho mis à jour avec les nouvelles stats secondaires"
+    "replaced": "Écho mis à jour avec les nouvelles stats secondaires",
+    "goalTab": "Fixer un objectif",
+    "goalTitle": "Stats secondaires voulues",
+    "goalEmpty": "Ajoute une stat secondaire pour voir combien de Transducers il faut.",
+    "goalMet": "Cet écho remplit déjà ton objectif.",
+    "average": "Transducers en moyenne",
+    "forChance": "pour {chance} % de chances",
+    "nextStep": "Meilleure prochaine étape :",
+    "lockThese": "verrouiller {stats}.",
+    "lockNothing": "ne rien verrouiller.",
+    "goalNote": "Calculé à partir des stats de la colonne Actuel, en verrouillant les meilleures à chaque fois. On suppose les taux de stats secondaires publiés."
   }
 }

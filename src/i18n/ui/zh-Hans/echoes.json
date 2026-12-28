@@ -371,7 +371,8 @@
     "anyRoll": "任意数值",
     "remove": "移除{stat}",
     "addAria": "向目标添加副词条",
-    "add": "添加副词条…"
+    "add": "添加副词条…",
+    "hasIt": "已有"
   },
   "presetsHelp": {
     "titleClassic": "预设指南",
@@ -503,6 +504,16 @@
     "saveCopy": "保存副本",
     "replaceAction": "替换原声骸",
     "copySaved": "副本已保存到背包",
-    "replaced": "声骸已更新为新的副词条"
+    "replaced": "声骸已更新为新的副词条",
+    "goalTab": "设定目标",
+    "goalTitle": "想要的副词条",
+    "goalEmpty": "添加一条副词条，查看需要多少个 Transducer。",
+    "goalMet": "此声骸已达成目标。",
+    "average": "个 Transducer（平均）",
+    "forChance": "达到 {chance}% 概率所需",
+    "nextStep": "下一步建议：",
+    "lockThese": "锁定{stats}。",
+    "lockNothing": "不锁定任何词条。",
+    "goalNote": "从“当前”的副词条算起，每次都锁定最合适的词条。按已公布的副词条概率假定。"
   }
 }

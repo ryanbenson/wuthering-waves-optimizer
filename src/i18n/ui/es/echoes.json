@@ -371,7 +371,8 @@
     "anyRoll": "Cualquier tirada",
     "remove": "Quitar {stat}",
     "addAria": "Añadir un secundario al objetivo",
-    "add": "Añadir un secundario…"
+    "add": "Añadir un secundario…",
+    "hasIt": "Lo tiene"
   },
   "presetsHelp": {
     "titleClassic": "Guía de preajustes",
@@ -503,6 +504,16 @@
     "saveCopy": "Guardar copia",
     "replaceAction": "Reemplazar original",
     "copySaved": "Copia guardada en tu inventario",
-    "replaced": "Eco actualizado con los nuevos atributos secundarios"
+    "replaced": "Eco actualizado con los nuevos atributos secundarios",
+    "goalTab": "Fijar un objetivo",
+    "goalTitle": "Atributos secundarios que quieres",
+    "goalEmpty": "Añade un atributo secundario para ver cuántos Transducers hacen falta.",
+    "goalMet": "Este eco ya cumple tu objetivo.",
+    "average": "Transducers de media",
+    "forChance": "para un {chance} % de probabilidad",
+    "nextStep": "Mejor siguiente paso:",
+    "lockThese": "fijar {stats}.",
+    "lockNothing": "no fijar nada.",
+    "goalNote": "Se cuenta desde los atributos de «Ahora», fijando los mejores cada vez. Se asumen las tasas de secundarios publicadas."
   }
 }
