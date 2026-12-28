@@ -151,6 +151,17 @@
         </li>
 
         <li class="subnav__eyebrow">{{ t("nav.resources") }}</li>
+        <!-- Phones only: on desktop it's in the side rail. -->
+        <li v-if="appearance" class="mb-1">
+          <RouterLink
+            to="/transducer"
+            @click="closeMenu"
+            :class="{ active: curPage === 'transducer' }"
+            data-test-options-transducer>
+            <NavIcon :icon="NAV_ICONS.transducer" class="size-4" />
+            {{ t("nav.transducer") }}
+          </RouterLink>
+        </li>
         <li class="mb-1">
           <RouterLink
             to="/scanners"

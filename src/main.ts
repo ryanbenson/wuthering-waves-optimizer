@@ -26,6 +26,7 @@ import SettingsView from "./pages/SettingsView.vue";
 import LegalView from "./pages/LegalView.vue";
 import InventoryView from "./pages/InventoryView.vue";
 import ConveneView from "./pages/ConveneView.vue";
+import TransducerView from "./pages/TransducerView.vue";
 import TeamRotationsView from "./pages/TeamRotationsView.vue";
 import ScannersView from "./pages/ScannersView.vue";
 import LoginView from "./pages/LoginView.vue";
@@ -60,6 +61,7 @@ const routes = [
   { path: "/legal", component: LegalView, name: "LegalView" },
   { path: "/inventory", component: InventoryView, name: "InventoryView" },
   { path: "/convene", component: ConveneView, name: "ConveneView" },
+  { path: "/transducer", component: TransducerView, name: "TransducerView" },
   { path: "/teams", component: TeamRotationsView, name: "TeamRotationsView" },
   { path: "/scanners", component: ScannersView, name: "ScannersView" },
   // Private sign-in (ADR 0064): unlisted, nothing in the app links here.

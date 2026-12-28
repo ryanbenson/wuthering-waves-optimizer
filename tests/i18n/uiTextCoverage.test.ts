@@ -141,7 +141,9 @@ const CONVERTED = [
   "src/components/EchoInsightsTryChange.vue",
   "src/components/EchoOddsDialog.vue",
   "src/components/TransducerDialog.vue",
+  "src/components/TransducerEchoMaker.vue",
   "src/components/TransducerGoalPanel.vue",
+  "src/components/TransducerInventoryEcho.vue",
   "src/components/TransducerRerollPanel.vue",
   "src/components/TransducerSaveStep.vue",
   "src/components/TransducerSubstat.vue",
@@ -279,6 +281,7 @@ const CONVERTED = [
   "src/components/info/InfoCredits.vue",
   // PR 8d: the Convene odds page.
   "src/pages/ConveneView.vue",
+  "src/pages/TransducerView.vue",
   // Version 4.0 Defense Levels (#791, #827).
   "src/components/EnemyDefenseLevelControl.vue",
   "src/components/DefenseModifierBreakdown.vue",

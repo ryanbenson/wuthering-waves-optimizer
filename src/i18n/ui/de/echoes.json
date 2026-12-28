@@ -514,6 +514,20 @@
     "nextStep": "Bester nächster Schritt:",
     "lockThese": "{stats} sperren.",
     "lockNothing": "nichts sperren.",
-    "goalNote": "Gerechnet ab den Nebenwerten unter „Jetzt“, wobei jedes Mal die besten gesperrt werden. Es gelten die veröffentlichten Nebenwert-Raten als Annahme."
+    "goalNote": "Gerechnet ab den Nebenwerten unter „Jetzt“, wobei jedes Mal die besten gesperrt werden. Es gelten die veröffentlichten Nebenwert-Raten als Annahme.",
+    "page": {
+      "title": "Transducer-Simulator",
+      "intro": "Würfle die Nebenwerte eines Echos so oft neu, wie du willst, ganz kostenlos. Nimm eins aus deinem Inventar oder denk dir eins aus.",
+      "yourEcho": "Dein Echo",
+      "fromInventory": "Aus Inventar",
+      "makeOne": "Ausdenken",
+      "chooseDifferent": "Anderes Echo wählen",
+      "startingSubstats": "Start-Nebenwerte",
+      "random": "Zufällige Nebenwerte",
+      "saveToInventory": "Im Inventar speichern",
+      "added": "Zum Inventar hinzugefügt",
+      "pickOne": "Wähle ein Echo, um zu starten.",
+      "noFinished": "Du hast noch keine fertigen 5★-Echos. Denk dir stattdessen eins aus."
+    }
   }
 }

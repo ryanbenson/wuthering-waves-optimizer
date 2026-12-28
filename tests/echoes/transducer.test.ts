@@ -3,6 +3,7 @@ import { subStats, subStatsTable } from "../../src/echoes/stats";
 import { getSubStatRollDistribution } from "../../src/echoes/substatRollRates";
 import {
   canUseTransducer,
+  randomSubstats,
   rerollSubstats,
   substatFields,
   transducerCost,
@@ -105,5 +106,9 @@ describe("rerollSubstats", () => {
         expect(subStatsTable[stat]).toContain(value);
       }
     }
+  });
+
+  it("makes up a finished echo's substats", () => {
+    for (let i = 0; i < 200; i++) expect(canUseTransducer({ rank: 5, ...substatFields(randomSubstats()) })).toBe(true);
   });
 });

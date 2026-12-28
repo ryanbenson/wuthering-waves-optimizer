@@ -23,6 +23,10 @@ export function useEchoSkin() {
   function setPhantomSkin(target: EchoEditTarget, currentKey: string, isOn: boolean) {
     const echoKey = withPhantomSkin(currentKey, isOn);
     if (echoKey === currentKey) return;
+    if (target.context === "draft") {
+      target.draft.echo = echoKey;
+      return;
+    }
     const character = target.context === "build" ? characterStore.characters?.[target.character] : null;
     const echoId =
       target.context === "inventory" ? target.echoId : (character?.echoes?.[target.index]?.echoId ?? null);

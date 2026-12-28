@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach } from "vitest";
-import { nextTick } from "vue";
+import { nextTick, reactive } from "vue";
 import { createPinia, setActivePinia } from "pinia";
-import { useEchoEditFields, type EchoEditTarget } from "../../src/composables/useEchoEditFields";
+import { useEchoEditFields, type DraftEcho, type EchoEditTarget } from "../../src/composables/useEchoEditFields";
 import { useCharacterStore } from "../../src/stores/character";
 import { useInventoryStore } from "../../src/stores/inventory";
 
@@ -178,6 +178,26 @@ describe("useEchoEditFields", () => {
       const values = fields.mainStatOptions.value.map((o) => o.value);
       expect(values).toContain("ATK");
       expect(values).not.toContain("CritRate");
+    });
+  });
+
+  describe("draft context", () => {
+    it("edits the host's object and never the stores", async () => {
+      const characterStore = useCharacterStore() as any;
+      const inventoryStore = useInventoryStore() as any;
+      const before = JSON.stringify([characterStore.$state, inventoryStore.$state]);
+      const draft = reactive<DraftEcho>({ echo: "Jué", echoSet: "CelestialLight", rank: 5, stat: "CritRate", type: 4 });
+      const fields = useEchoEditFields(() => ({ context: "draft", draft }));
+      expect(fields.echoId.value).toBeNull();
+      expect(fields.mainStatValue.value).toBe(22);
+
+      fields.slots[0].type.value = "ATK";
+      fields.slots[0].value.value = 8.6;
+      fields.echo.value = "AeroDrake";
+      await nextTick();
+      // A cost 1 echo can't have Crit Rate, the same rule as a saved echo.
+      expect(draft).toMatchObject({ echo: "AeroDrake", type: 1, stat: "none", echoSubStatsType1: "ATK", echoSubStatsValue1: 8.6 });
+      expect(JSON.stringify([characterStore.$state, inventoryStore.$state])).toBe(before);
     });
   });
 });

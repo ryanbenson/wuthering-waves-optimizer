@@ -120,6 +120,7 @@ export const NAV_ICONS = {
   overview: outline("M2 12a10 10 0 1020 0 10 10 0 10-20 0z", "M12 16v-4M12 8h.01"),
   echoRating: outline("M6 8a6 6 0 1012 0 6 6 0 10-12 0z", "M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"),
   tuningOdds: outline("M4 17l6-6 4 4 6-8", "M14 7h6v6"),
+  transducer: outline("M20 11a8 8 0 0 0-14.5-4L4 9", "M4 4v5h5M4 13a8 8 0 0 0 14.5 4l1.5-2M20 20v-5h-5"),
   formulas: outline("M4 9h16M4 15h16M10 3 8 21M16 3l-2 18"),
   guides: outline("M4 19.5A2.5 2.5 0 016.5 17H20", "M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"),
   credits: outline(
@@ -139,6 +140,8 @@ export interface NavMainSection {
   icon: NavIconDef;
   /** Kept from the old icon nav so existing specs still find it. */
   testAttr: string;
+  /** Under More on phones: the bottom bar only has room for four sections. */
+  phoneMore?: boolean;
 }
 
 export const MAIN_SECTIONS: NavMainSection[] = [
@@ -146,13 +149,18 @@ export const MAIN_SECTIONS: NavMainSection[] = [
   { page: "inventory", to: "/inventory", get label() { return uiText("nav.inventory"); }, icon: NAV_ICONS.inventory, testAttr: "data-test-nav-inventory" },
   { page: "team-rotations", to: "/teams", get label() { return uiText("nav.teams"); }, icon: NAV_ICONS.teams, testAttr: "data-test-nav-team-rotations" },
   { page: "convene", to: "/convene", get label() { return uiText("nav.convene"); }, icon: NAV_ICONS.convene, testAttr: "data-test-nav-convene" },
+  { page: "transducer", to: "/transducer", get label() { return uiText("nav.transducer"); }, icon: NAV_ICONS.transducer, testAttr: "data-test-nav-transducer", phoneMore: true },
 ];
+
+/** The main sections in the phone bottom bar. */
+export const BOTTOM_BAR_SECTIONS = MAIN_SECTIONS.filter((section) => !section.phoneMore);
 
 const PAGE_LABELS: Record<string, string> = {
   home: "nav.calculator",
   inventory: "nav.inventory",
   "team-rotations": "nav.teams",
   convene: "nav.convene",
+  transducer: "nav.transducer",
   scanners: "nav.scanners",
   info: "nav.info",
   updates: "nav.updates",
@@ -166,9 +174,9 @@ export function pageLabel(curPage: string): string {
   return uiText(key ?? "common.appName");
 }
 
-/** Whether a page lives under the phone bottom bar's More (not a main section). */
+/** Whether a page lives under the phone bottom bar's More (not in the bar itself). */
 export function isMorePage(curPage: string): boolean {
-  return curPage in PAGE_LABELS && !MAIN_SECTIONS.some((section) => section.page === curPage);
+  return curPage in PAGE_LABELS && !BOTTOM_BAR_SECTIONS.some((section) => section.page === curPage);
 }
 
 /** Calculator screens, keyed by Calculator.vue's curScreen values. */

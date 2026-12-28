@@ -514,6 +514,20 @@
     "nextStep": "Best next step:",
     "lockThese": "lock {stats}.",
     "lockNothing": "lock nothing.",
-    "goalNote": "Counts from the substats under Now, locking the best ones each time. Assumes the published substat rates."
+    "goalNote": "Counts from the substats under Now, locking the best ones each time. Assumes the published substat rates.",
+    "page": {
+      "title": "Transducer simulator",
+      "intro": "Reroll an echo's substats as often as you like, for free. Pick one you own or make one up.",
+      "yourEcho": "Your echo",
+      "fromInventory": "From inventory",
+      "makeOne": "Make one up",
+      "chooseDifferent": "Choose a different echo",
+      "startingSubstats": "Starting substats",
+      "random": "Random substats",
+      "saveToInventory": "Save to inventory",
+      "added": "Added to your inventory",
+      "pickOne": "Pick an echo to start.",
+      "noFinished": "You don't have any finished 5★ echoes yet. Make one up instead."
+    }
   }
 }

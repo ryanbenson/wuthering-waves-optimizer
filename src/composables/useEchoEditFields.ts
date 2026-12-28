@@ -15,7 +15,12 @@ import { isApplyingEchoLoadout } from "../echoes/echoLoadout";
 
 export type EchoEditTarget =
   | { context: "build"; character: string; index: number }
-  | { context: "inventory"; echoId: string | null };
+  | { context: "inventory"; echoId: string | null }
+  /** A made-up echo held by the host as a reactive object; edits never reach the stores. */
+  | { context: "draft"; draft: DraftEcho };
+
+/** An echo's saved fields, without an id. */
+export type DraftEcho = Record<string, string | number | null>;
 
 export interface EchoSubstatSlot {
   type: WritableComputedRef<string>;
@@ -44,6 +49,7 @@ export function useEchoEditFields(getTarget: () => EchoEditTarget) {
   const echoId = computed<string | null>(() => {
     const t = target.value;
     if (t.context === "inventory") return t.echoId;
+    if (t.context === "draft") return null;
     const ch = currentCharacter.value as {
       echoes?: Record<number, { echoId?: string | null }>;
     } | null;
@@ -71,6 +77,7 @@ export function useEchoEditFields(getTarget: () => EchoEditTarget) {
         }
         const t = target.value;
         if (t.context === "inventory") return defaultValue;
+        if (t.context === "draft") return (t.draft[key] ?? defaultValue) as V;
         const ch = currentCharacter.value as {
           echoes?: Record<number, Record<string, unknown>>;
         } | null;
@@ -84,6 +91,10 @@ export function useEchoEditFields(getTarget: () => EchoEditTarget) {
         }
         const t = target.value;
         if (t.context === "inventory") return;
+        if (t.context === "draft") {
+          t.draft[key] = value as string | number | null;
+          return;
+        }
         void characterStore.setCharacterData(t.character, {
           echoes: { [t.index]: { [key]: value } },
         });

@@ -60,6 +60,12 @@ export function rerollSubstats(
   });
 }
 
+/** Five random substats, as a freshly tuned echo gets them. */
+export function randomSubstats(random: () => number = Math.random): EchoSubstat[] {
+  const blank = Array.from({ length: ECHO_SUBSTAT_SLOTS }, (): EchoSubstat => ["none", 0]);
+  return rerollSubstats(blank, blank.map(() => false), random);
+}
+
 /** Substats as the flat fields an echo is saved with. */
 export function substatFields(substats: EchoSubstat[]): Record<string, string | number> {
   return Object.fromEntries(

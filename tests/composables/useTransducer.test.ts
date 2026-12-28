@@ -1,6 +1,6 @@
 import { createPinia, setActivePinia } from "pinia";
 import { beforeEach, describe, expect, it } from "vitest";
-import { effectScope } from "vue";
+import { effectScope, reactive } from "vue";
 import { useTransducer } from "../../src/composables/useTransducer";
 import type { EchoEditTarget } from "../../src/composables/useEchoEditFields";
 import { getEchoSubStatEntries } from "../../src/echoes/stats";
@@ -135,5 +135,20 @@ describe("useTransducer", () => {
     expect(inventory().echoes[1]).toMatchObject({ echo: "InfernoRider", ...substatFields(result) });
     transducer.replaceOriginal();
     expect(getEchoSubStatEntries(characters.characters.Changli.echoes[1])).toEqual(result);
+  });
+
+  it("works on a made-up echo, which only saving puts in the inventory", () => {
+    const draft = reactive({ ...ECHO });
+    const before = JSON.stringify([inventory().$state, useCharacterStore().$state]);
+    const transducer = session({ context: "draft", draft });
+    expect(transducer.current.value).toEqual(SUBSTATS);
+    expect(transducer.equippedOn.value).toEqual([]);
+    rerollToChange(transducer);
+    expect(transducer.replaceOriginal()).toBe(false);
+    expect(JSON.stringify([inventory().$state, useCharacterStore().$state])).toBe(before);
+    transducer.saveCopy();
+    expect(inventory().echoes).toHaveLength(2);
+    expect(inventory().echoes[1]).toMatchObject({ ...ECHO, ...substatFields(transducer.result.value) });
+    expect(getEchoSubStatEntries(draft)).toEqual(SUBSTATS);
   });
 });

@@ -514,6 +514,20 @@
     "nextStep": "下一步建议：",
     "lockThese": "锁定{stats}。",
     "lockNothing": "不锁定任何词条。",
-    "goalNote": "从“当前”的副词条算起，每次都锁定最合适的词条。按已公布的副词条概率假定。"
+    "goalNote": "从“当前”的副词条算起，每次都锁定最合适的词条。按已公布的副词条概率假定。",
+    "page": {
+      "title": "Transducer 模拟器",
+      "intro": "免费重置声骸的副词条，次数不限。可以选择你拥有的声骸，也可以自己编一个。",
+      "yourEcho": "你的声骸",
+      "fromInventory": "从背包选择",
+      "makeOne": "自己编一个",
+      "chooseDifferent": "选择其他声骸",
+      "startingSubstats": "初始副词条",
+      "random": "随机副词条",
+      "saveToInventory": "保存到背包",
+      "added": "已添加到背包",
+      "pickOne": "选择一个声骸开始。",
+      "noFinished": "你还没有调谐完成的 5★ 声骸，可以自己编一个。"
+    }
   }
 }

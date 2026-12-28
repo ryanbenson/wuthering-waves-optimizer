@@ -6,6 +6,7 @@ const BASE_TITLE = "Wuthering Waves Calculator & Optimizer";
 const pages = [
   { path: "/updates", title: "Updates" },
   { path: "/convene", title: "Convene odds" },
+  { path: "/transducer", title: "Transducer simulator" },
   { path: "/privacy", title: "Privacy Policy" },
   { path: "/legal", title: "Legal" },
   { path: "/settings", title: "Settings" },

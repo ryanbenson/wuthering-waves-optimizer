@@ -23,7 +23,7 @@
             :aria-label="t('echoes.browser.sort')"
             data-test-workspace-echoes-browser-sort>
             <option value="default">{{ t("echoes.browser.sortInventory") }}</option>
-            <option value="impact">{{ t("echoes.browser.sortImpact") }}</option>
+            <option v-if="character" value="impact">{{ t("echoes.browser.sortImpact") }}</option>
           </select>
         </template>
 
@@ -255,8 +255,17 @@ const { t } = useUiText();
 
 const { showToast } = useToast();
 const { isCompact } = useUiDensity();
-const props = defineProps<{ character: string }>();
-const emit = defineEmits<{ "chosen-echo-inventory": [] }>();
+const props = defineProps<{
+  /** The build a chosen echo goes into, or null to only pick one (see `pick`). */
+  character: string | null;
+  /** Limits the list, e.g. to echoes a Transducer works on. */
+  eligible?: (echo: any) => boolean;
+}>();
+const emit = defineEmits<{
+  "chosen-echo-inventory": [];
+  /** Without a character: the chosen echo. Nothing is equipped or changed. */
+  pick: [echoId: string];
+}>();
 
 const inventoryStore = useInventoryStore();
 const characterStore = useCharacterStore();
@@ -302,7 +311,7 @@ const slotLabel = computed(() =>
 );
 
 const equippedEchoIdInSlot = computed(() => {
-  if (echoIndex.value == null) return null;
+  if (echoIndex.value == null || !props.character) return null;
   return characters.value?.[props.character]?.echoes?.[echoIndex.value]?.echoId ?? null;
 });
 
@@ -333,6 +342,7 @@ const echoSetsList = computed(() => Object.keys(echoSetLabelMap));
 
 const echoesFiltered = computed(() => {
   let allEchoes = echoes.value ?? [];
+  if (props.eligible) allEchoes = allEchoes.filter(props.eligible);
   if (allEchoes.length <= 0) return allEchoes;
   if (echoSet.value) {
     allEchoes = allEchoes.filter((item: any) => item.echoSet === echoSet.value);
@@ -349,7 +359,7 @@ const echoesFiltered = computed(() => {
     allEchoes = allEchoes.filter((item: any) => item.stat === mainStatFilter.value);
   }
   if (equippedFilter.value) {
-    if (equippedFilter.value === "self") {
+    if (equippedFilter.value === "self" && props.character) {
       const equippedEchoIds = inventoryStore.echoIdsEquippedByChar(props.character);
       allEchoes = allEchoes.filter((item: any) => !equippedEchoIds.includes(item.echoId));
     }
@@ -427,14 +437,14 @@ const totalPages = computed(() =>
  * estimate overstated a real damage change by several times.
  */
 const liveResultBarPreference = computed(() => {
-  const saved = settingsStore.config?.liveResultBarByCharacter?.[props.character];
+  const saved = settingsStore.config?.liveResultBarByCharacter?.[props.character ?? ""];
   return {
     target: saved?.target ?? null,
     damageType: saved?.damageType ?? "Average",
   };
 });
 
-const enemyConfig = computed(() => resolveTeamEnemyConfig(characters.value[props.character]));
+const enemyConfig = computed(() => resolveTeamEnemyConfig(characters.value[props.character ?? ""]));
 
 /**
  * Each candidate costs a full headless context rebuild (~1-6ms), so this is
@@ -444,7 +454,7 @@ const enemyConfig = computed(() => resolveTeamEnemyConfig(characters.value[props
  * just the ones on screen. Already-computed echoes are never recomputed.
  */
 async function loadImpactsFor(items: any[]) {
-  if (echoIndex.value == null) return;
+  if (echoIndex.value == null || !props.character) return;
   const slotIndex = echoIndex.value;
   const candidates: EchoSwapCandidate[] = items
     .filter(
@@ -542,7 +552,9 @@ const mainStatFilterOptions = computed((): AppRichSelectOption[] =>
   buildSimpleSelectOptions(allMainStats.value, (stat) => echoStatText(String(stat))),
 );
 const equippedFilterOptions = computed((): AppRichSelectOption[] => [
-  { value: "self", label: t("echoes.browser.hideEquippedBy", { name: characterDisplayName(props.character) }) },
+  ...(props.character
+    ? [{ value: "self", label: t("echoes.browser.hideEquippedBy", { name: characterDisplayName(props.character) }) }]
+    : []),
   { value: "any", label: t("echoes.browser.hideEquippedAny") },
 ]);
 const substatFilterOptions = computed(() => buildSimpleSelectOptions(subStats, (stat) => echoStatText(String(stat))));
@@ -568,7 +580,7 @@ function getCharImg(character: string) {
   return `https://ryanbenson.github.io/wuthering-waves-assets/images/${character}.png`;
 }
 
-async function triggerOpenModal(index: number) {
+async function triggerOpenModal(index: number | null = null) {
   // Always start from a clean slate: the character's build (this slot's own
   // echo, another slot's set bonus, a buff toggle — anything) can have
   // changed since this modal was last open, even for the exact same slot
@@ -586,6 +598,11 @@ function triggerCloseModal() {
 }
 
 async function assignEcho(echoId: string) {
+  if (!props.character) {
+    triggerCloseModal();
+    emit("pick", echoId);
+    return;
+  }
   const result = await assignEchoToCharacterSlot(
     props.character,
     echoIndex.value as number,

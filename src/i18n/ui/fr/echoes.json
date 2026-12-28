@@ -514,6 +514,20 @@
     "nextStep": "Meilleure prochaine étape :",
     "lockThese": "verrouiller {stats}.",
     "lockNothing": "ne rien verrouiller.",
-    "goalNote": "Calculé à partir des stats de la colonne Actuel, en verrouillant les meilleures à chaque fois. On suppose les taux de stats secondaires publiés."
+    "goalNote": "Calculé à partir des stats de la colonne Actuel, en verrouillant les meilleures à chaque fois. On suppose les taux de stats secondaires publiés.",
+    "page": {
+      "title": "Simulateur de Transducer",
+      "intro": "Relance les stats secondaires d'un écho autant que tu veux, gratuitement. Choisis-en un à toi ou invente-le.",
+      "yourEcho": "Ton écho",
+      "fromInventory": "De l'inventaire",
+      "makeOne": "En inventer un",
+      "chooseDifferent": "Choisir un autre écho",
+      "startingSubstats": "Stats secondaires de départ",
+      "random": "Stats au hasard",
+      "saveToInventory": "Enregistrer dans l'inventaire",
+      "added": "Ajouté à ton inventaire",
+      "pickOne": "Choisis un écho pour commencer.",
+      "noFinished": "Tu n'as pas encore d'écho 5★ terminé. Inventes-en un."
+    }
   }
 }

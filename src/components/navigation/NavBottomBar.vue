@@ -8,7 +8,7 @@
     @focusin="hasFocus = true"
     @focusout="onFocusOut">
     <RouterLink
-      v-for="section in MAIN_SECTIONS"
+      v-for="section in BOTTOM_BAR_SECTIONS"
       :key="section.page"
       :to="section.to"
       class="nav-bottom-bar__item"
@@ -42,13 +42,13 @@ import { useUiText } from "../../i18n/ui";
 import { computed, ref } from "vue";
 import NavIcon from "./NavIcon.vue";
 import NavUtilityMenu from "./NavUtilityMenu.vue";
-import { MAIN_SECTIONS, NAV_ICONS, isMorePage, pageLabel } from "./navSections";
+import { BOTTOM_BAR_SECTIONS, NAV_ICONS, isMorePage, pageLabel } from "./navSections";
 import { useSizeCssVar } from "../../composables/useSizeCssVar";
 import { useScrollCollapse } from "../../composables/useScrollCollapse";
 
 const { t } = useUiText();
 
-// The v3 phone bottom bar (ADR 0045): the main sections, then More.
+// The v3 phone bottom bar (ADR 0045): the main sections it has room for, then More.
 defineOptions({ name: "NavBottomBar" });
 
 defineProps<{ curPage: string }>();

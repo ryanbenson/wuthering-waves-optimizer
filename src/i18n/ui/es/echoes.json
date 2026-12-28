@@ -514,6 +514,20 @@
     "nextStep": "Mejor siguiente paso:",
     "lockThese": "fijar {stats}.",
     "lockNothing": "no fijar nada.",
-    "goalNote": "Se cuenta desde los atributos de «Ahora», fijando los mejores cada vez. Se asumen las tasas de secundarios publicadas."
+    "goalNote": "Se cuenta desde los atributos de «Ahora», fijando los mejores cada vez. Se asumen las tasas de secundarios publicadas.",
+    "page": {
+      "title": "Simulador de Transducer",
+      "intro": "Vuelve a tirar los atributos secundarios de un eco tantas veces como quieras, gratis. Elige uno tuyo o invéntate uno.",
+      "yourEcho": "Tu eco",
+      "fromInventory": "Del inventario",
+      "makeOne": "Inventar uno",
+      "chooseDifferent": "Elegir otro eco",
+      "startingSubstats": "Atributos secundarios iniciales",
+      "random": "Atributos al azar",
+      "saveToInventory": "Guardar en el inventario",
+      "added": "Añadido a tu inventario",
+      "pickOne": "Elige un eco para empezar.",
+      "noFinished": "Aún no tienes ecos 5★ terminados. Invéntate uno."
+    }
   }
 }
