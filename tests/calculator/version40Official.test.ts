@@ -8,6 +8,7 @@ import {
   buildOptimizerContextForCharacter,
   resolveOptimizerEchoBuffs,
 } from "./support/optimizerFromStoredData";
+import { rotations as annaRotations } from "../../src/characters/Anna/presets";
 import type { TeamEnemyConfig } from "../../src/calculator/buildCharacterContext";
 
 // Anna and Lucielle updated from the official 4.0 data (#827).
@@ -34,6 +35,23 @@ async function hit(
 }
 
 describe("Anna (official 4.0)", () => {
+  it("every action of the Sub DPS rotation preset is one of her attacks and deals damage (#852)", async () => {
+    const preset = annaRotations.find((rotation) => rotation.name === "Sub DPS rotation");
+    const actions = preset!.data.actions as { type: string; key: string }[];
+    expect(actions.map(({ type, key }) => `${type}/${key}`)).toEqual([
+      "intro/ThornroseBloodriteDMG",
+      "skill/ResonanceSkillRosetteVoracityDMG",
+      "liberation/MoonlitKissDMG",
+      "forteCircuit/ResonanceSkillPyreOfDesireDMG",
+      "skill/ResonanceSkillVoracityThorncageDMG",
+      "basic/BasicAttackCrescentMoonWaltzStage2DMG",
+      "basic/BasicAttackCrescentMoonWaltzStage3DMG",
+      "basic/BasicAttackCrescentMoonWaltzStage4DMG",
+      "forteCircuit/ResonanceSkillVoracityEclipseDMG",
+    ]);
+    for (const { type, key } of actions) expect(await hit("Anna", type, key), key).toBeGreaterThan(0);
+  });
+
   it("Sequence Node 3 raises Voracity: Evernight's multiplier by 80% too", async () => {
     const key = "ResonanceSkillVoracityEvernightDMG";
     const base = await hit("Anna", "forteCircuit", key);

@@ -1,4 +1,11 @@
-export const rotations: RotationPreset[] = [];
+export const rotations: RotationPreset[] = [
+  {
+    name: `Sub DPS rotation`,
+    description: `Add your own Echo and Tune Rupture/Concord triggers`,
+    author: `Dorito`,
+    data: {"name":"Sub DPS rotation","description":"Add your own Echo and Tune Rupture/Concord triggers","duration":"8","echo":null,"echoRank":5,"actions":[{"type":"intro","order":1,"count":1,"negativeStatusStacks":1,"electroRageStacks":0,"heartOfThunderStacks":0,"key":"ThornroseBloodriteDMG","isDisabled":false,"buffs":[]},{"type":"skill","order":2,"count":1,"negativeStatusStacks":1,"electroRageStacks":0,"heartOfThunderStacks":0,"key":"ResonanceSkillRosetteVoracityDMG","isDisabled":false,"buffs":[]},{"type":"liberation","order":3,"count":1,"negativeStatusStacks":1,"electroRageStacks":0,"heartOfThunderStacks":0,"key":"MoonlitKissDMG","isDisabled":false,"buffs":[]},{"type":"forteCircuit","order":4,"count":1,"negativeStatusStacks":1,"electroRageStacks":0,"heartOfThunderStacks":0,"key":"ResonanceSkillPyreOfDesireDMG","isDisabled":false,"buffs":[]},{"type":"skill","order":5,"count":1,"negativeStatusStacks":1,"electroRageStacks":0,"heartOfThunderStacks":0,"key":"ResonanceSkillVoracityThorncageDMG","isDisabled":false,"buffs":[]},{"type":"basic","order":6,"count":1,"negativeStatusStacks":1,"electroRageStacks":0,"heartOfThunderStacks":0,"key":"BasicAttackCrescentMoonWaltzStage2DMG","isDisabled":false,"buffs":[]},{"type":"basic","order":7,"count":1,"negativeStatusStacks":1,"electroRageStacks":0,"heartOfThunderStacks":0,"key":"BasicAttackCrescentMoonWaltzStage3DMG","isDisabled":false,"buffs":[]},{"type":"basic","order":8,"count":1,"negativeStatusStacks":1,"electroRageStacks":0,"heartOfThunderStacks":0,"key":"BasicAttackCrescentMoonWaltzStage4DMG","isDisabled":false,"buffs":[]},{"type":"forteCircuit","order":9,"count":1,"negativeStatusStacks":1,"electroRageStacks":0,"heartOfThunderStacks":0,"key":"ResonanceSkillVoracityEclipseDMG","isDisabled":false,"buffs":[]}]}
+  },
+];
 export const echoes = [
     {
         name: `Standard CR Build`,

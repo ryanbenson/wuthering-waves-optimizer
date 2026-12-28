@@ -82,8 +82,9 @@ export const updateEntries: UpdateEntry[] = [
       "Downloaded Showcase build cards no longer show an echo set label on top of the first echo, which happened in French",
       "Stats on Columns build cards no longer run under the echo set labels when three sets are active",
       "Long stat names no longer run into their values on Hero build cards in French and Spanish",
+      "Adds a Sub DPS rotation preset for Anna (thanks Dorito)",
     ],
-    itemDetails: { 0: { tag: "fix" }, 1: { tag: "fix" }, 2: { tag: "fix" } },
+    itemDetails: { 0: { tag: "fix" }, 1: { tag: "fix" }, 2: { tag: "fix" }, 3: { tag: "content" } },
   },
   {
     date: "2026-12-26",
