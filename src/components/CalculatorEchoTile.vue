@@ -375,6 +375,18 @@
             </svg>
             {{ t("echoes.odds") }}
           </button>
+          <button
+            v-if="canReroll"
+            type="button"
+            class="btn btn-xs btn-ghost justify-start"
+            v-tooltip="t('echoes.transducer.openTip')"
+            :data-test-echo-item-transducer="index"
+            @click="transducerDialogRef?.open()">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="size-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 11a8 8 0 0 0-14.5-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14.5 4l1.5-2M20 20v-5h-5" />
+            </svg>
+            {{ t("echoes.transducer.reroll") }}
+          </button>
         </div>
         <div class="flex flex-col gap-1 flex-1 min-w-0">
           <div
@@ -431,6 +443,7 @@
     ref="oddsDialogRef"
     :target="target"
     @edit-weights="emit('open-weights-editor')" />
+  <TransducerDialog ref="transducerDialogRef" :target="target" />
 </template>
 
 <script setup lang="ts">
@@ -452,11 +465,13 @@ import { useEchoCardStats, getSubstatRollQualityClasses, type EchoCardStatsProps
 import { useEchoRating, type EchoRatingProps } from "../composables/useEchoRating";
 import { useEchoEditFields, type EchoEditTarget, type EchoSubstatSlot } from "../composables/useEchoEditFields";
 import { usePrioritySubstats } from "../composables/usePrioritySubstats";
+import { canUseTransducer, substatFields } from "../echoes/transducer";
 import { randomString } from "../utils/strings.ts";
 import EchoLockTrashActions from "./EchoLockTrashActions.vue";
 import EchoFavoriteButton from "./EchoFavoriteButton.vue";
 import EchoEditFields from "./EchoEditFields.vue";
 import EchoOddsDialog from "./EchoOddsDialog.vue";
+import TransducerDialog from "./TransducerDialog.vue";
 import EchoPhantomToggle from "./EchoPhantomToggle.vue";
 import EchoPickerDialog from "./EchoPickerDialog.vue";
 
@@ -535,6 +550,15 @@ const pickerRef = ref<InstanceType<typeof EchoPickerDialog> | null>(null);
 const oddsDialogRef = ref<InstanceType<typeof EchoOddsDialog> | null>(null);
 const isEchoFinished = computed(
   () => slots.filter((slot) => slot.type.value && slot.type.value !== "none").length >= 5,
+);
+// "Reroll" simulates Transducers, which only work on finished 5★ echoes.
+const transducerDialogRef = ref<InstanceType<typeof TransducerDialog> | null>(null);
+const canReroll = computed(() =>
+  Boolean(echo.value) &&
+  canUseTransducer({
+    rank: rank.value,
+    ...substatFields(slots.map((slot) => [slot.type.value, Number(slot.value.value)])),
+  }),
 );
 const oddsTooltip = computed(() =>
   isEchoFinished.value

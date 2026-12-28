@@ -475,5 +475,34 @@
       "closer": "Este eco está unas {times}× más cerca.",
       "freshBetter": "Un eco nuevo +0 lo consigue el {fresh} de las veces, más que el {mine} de este."
     }
+  },
+  "transducer": {
+    "reroll": "Volver a tirar",
+    "openTip": "Mira qué podrían hacer los Transducers con los atributos secundarios de este eco",
+    "title": "Transducer",
+    "used": "usados hasta ahora",
+    "lock": "Fijar",
+    "now": "Ahora",
+    "newRoll": "Nueva tirada",
+    "lockStat": "Fijar {stat}",
+    "nothingLocked": "Nada fijado",
+    "lockedCount": "{n} fijados",
+    "cost": "{n} Transducer por tirada | {n} Transducers por tirada",
+    "allLocked": "Libera uno para volver a tirar",
+    "keep": "Quedarse la nueva",
+    "note": "Volver a tirar descarta la nueva tirada. No se guarda nada hasta que elijas Guardar. Se asumen las tasas de secundarios publicadas.",
+    "startOver": "Empezar de nuevo",
+    "save": "Guardar…",
+    "saveTitle": "Guardar esta tirada",
+    "copyTitle": "Guardar como copia",
+    "copyBody": "Añade un eco nuevo a tu inventario. El original no cambia.",
+    "replaceTitle": "Reemplazar el original",
+    "replaceBody": "Cambia este eco en todos los sitios donde se usa. No se puede deshacer.",
+    "equippedOn": "Equipado en: {names}.",
+    "echoLocked": "Este eco está bloqueado en tu inventario. Desbloquéalo allí para reemplazarlo.",
+    "saveCopy": "Guardar copia",
+    "replaceAction": "Reemplazar original",
+    "copySaved": "Copia guardada en tu inventario",
+    "replaced": "Eco actualizado con los nuevos atributos secundarios"
   }
 }

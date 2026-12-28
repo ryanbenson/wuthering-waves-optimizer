@@ -377,3 +377,29 @@ describe("CalculatorEchoTile echo set (issue #708)", () => {
     expect(container.querySelector("[data-test-echo-item-set-icon]")).toBeNull();
   });
 });
+
+describe("CalculatorEchoTile Reroll button", () => {
+  beforeEach(() => {
+    setActivePinia(createPinia());
+  });
+
+  const finished = {
+    echoSubStatsType2: "CritDMG", echoSubStatsValue2: 15,
+    echoSubStatsType3: "ATK", echoSubStatsValue3: 8.6,
+    echoSubStatsType4: "HP", echoSubStatsValue4: 7.9,
+    echoSubStatsType5: "DEF", echoSubStatsValue5: 10,
+  };
+  const rerollButton = () => renderTile(0).container.querySelector('[data-test-echo-item-transducer="0"]');
+
+  it("shows on a finished 5★ echo", () => {
+    setInlineEcho(0, finished);
+    expect(rerollButton()).not.toBeNull();
+  });
+
+  it("doesn't show on an unfinished or lower-rank echo", () => {
+    setInlineEcho(0);
+    expect(rerollButton()).toBeNull();
+    setInlineEcho(0, { ...finished, rank: "4" });
+    expect(rerollButton()).toBeNull();
+  });
+});

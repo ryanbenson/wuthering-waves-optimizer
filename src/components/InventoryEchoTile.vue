@@ -115,6 +115,18 @@
             </svg>
             {{ t("echoes.odds") }}
           </button>
+          <button
+            v-if="showReroll && echo && canUseTransducer(props)"
+            type="button"
+            class="btn btn-xs btn-ghost justify-start"
+            v-tooltip="t('echoes.transducer.openTip')"
+            :data-test-echo-action-transducer="echoId"
+            @click="emit('reroll')">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="size-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 11a8 8 0 0 0-14.5-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14.5 4l1.5-2M20 20v-5h-5" />
+            </svg>
+            {{ t("echoes.transducer.reroll") }}
+          </button>
           <span
             v-tooltip="locked ? t('inventory.lockedNoDelete') : (deleteTooltip ?? t('inventory.deleteTip'))">
             <button
@@ -153,6 +165,7 @@ import { setDisplayName } from "../i18n/displayNames";
 // non-compact layout only; the dense compact grid keeps CalculatorEchoCard.
 import { computed } from "vue";
 import { getEchoSetIconByType, getEchoSetLabelByType, SHOW_ROLL_VALUE_BADGE } from "../echoes/stats";
+import { canUseTransducer } from "../echoes/transducer";
 import { useEchoCardStats } from "../composables/useEchoCardStats";
 import { useEchoRating } from "../composables/useEchoRating";
 import EchoFavoriteButton from "./EchoFavoriteButton.vue";
@@ -190,16 +203,19 @@ const props = withDefaults(
     deleteTooltip?: string;
     /** Show an "Odds" button on unfinished echoes; the parent hosts EchoOddsDialog. */
     showOdds?: boolean;
+    /** Show a "Reroll" button on finished 5★ echoes; the parent hosts TransducerDialog. */
+    showReroll?: boolean;
   }>(),
   {
     locked: false,
     showOdds: false,
+    showReroll: false,
     hideInventoryActions: false,
     hideEdit: false,
   },
 );
 
-const emit = defineEmits<{ edit: []; duplicate: []; delete: []; odds: [] }>();
+const emit = defineEmits<{ edit: []; duplicate: []; delete: []; odds: []; reroll: [] }>();
 
 const isEchoFinished = computed(() =>
   [props.echoSubStatsType1, props.echoSubStatsType2, props.echoSubStatsType3, props.echoSubStatsType4, props.echoSubStatsType5]

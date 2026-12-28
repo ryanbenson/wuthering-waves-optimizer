@@ -3,6 +3,10 @@
     v-if="isLiveResultBarEnabled"
     ref="inventoryEchoEditRef"
     :is-creating="isCreatingEcho" />
+  <TransducerDialog
+    v-if="isLiveResultBarEnabled"
+    ref="transducerDialogRef"
+    :target="{ context: 'inventory', echoId: transducerEchoId }" />
   <EchoOddsDialog
     v-if="isLiveResultBarEnabled"
     ref="oddsDialogRef"
@@ -601,8 +605,10 @@
                 v-bind="echoCardBinder(echoRow)"
                 :locked="Boolean(echoRow.locked)"
                 show-odds
+                show-reroll
                 @edit="handleEditEcho(echoRow.echoId)"
                 @odds="openOdds(echoRow.echoId)"
+                @reroll="openTransducer(echoRow.echoId)"
                 @duplicate="duplicateEcho(echoRow.echoId)"
                 @delete="removeEcho(echoRow.echoId)">
                 <div v-if="getCharsEquipped(echoRow).length" class="avatar-group -space-x-6 rtl:space-x-reverse mt-1">
@@ -664,6 +670,18 @@
                       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M4 17l6-6 4 4 6-8" />
                         <path d="M14 7h6v6" />
+                      </svg>
+                    </button>
+                    <button
+                      v-if="echoRow.echo && canUseTransducer(echoRow)"
+                      type="button"
+                      class="btn btn-sm btn-square"
+                      v-tooltip="t('echoes.transducer.openTip')"
+                      :aria-label="t('echoes.transducer.openTip')"
+                      :data-test-echo-action-transducer="echoRow.echoId"
+                      @click="openTransducer(echoRow.echoId)">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20 11a8 8 0 0 0-14.5-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14.5 4l1.5-2M20 20v-5h-5" />
                       </svg>
                     </button>
                     <span
@@ -752,7 +770,7 @@ import { messageParts } from "../i18n/ui/messageParts";
 import { chanceText } from "../i18n/ui/echoOdds";
 import { useUiText } from "../i18n/ui";
 import { echoDisplayName } from "../i18n/displayNames";
-import { computed, onMounted, ref, watch } from "vue";
+import { computed, nextTick, onMounted, ref, watch } from "vue";
 import GuideChevron from "./guides/GuideChevron.vue";
 import { useRoute, useRouter } from "vue-router";
 import { storeToRefs } from "pinia";
@@ -803,6 +821,7 @@ import EchoOptimizerVisibilityIcon from "./icons/EchoOptimizerVisibilityIcon.vue
 import InventoryEchoEdit from "./InventoryEchoEdit.vue";
 import InventoryEchoEditPanel from "./InventoryEchoEditPanel.vue";
 import EchoOddsDialog from "./EchoOddsDialog.vue";
+import TransducerDialog from "./TransducerDialog.vue";
 import CalculatorEchoImporter from "./CalculatorEchoImporter.vue";
 import EchoScannerModal from "./EchoScannerModal.vue";
 import PaginationControls from "./PaginationControls.vue";
@@ -814,6 +833,8 @@ import AppFilterPanel from "./AppFilterPanel.vue";
 import AppBulkActionBar from "./AppBulkActionBar.vue";
 import { buildSimpleSelectOptions } from "../utils/richSelectOptions";
 import { echoMatchesNameSearch } from "../utils/echoNameSearch";
+import { copyEcho } from "../echoes/echoCopy";
+import { canUseTransducer } from "../echoes/transducer";
 import { randomString } from "../utils/strings";
 import { getEchoIdentityKey } from "../utils/echoIdentity";
 import { useConfirm } from "../composables/useConfirm";
@@ -1185,6 +1206,16 @@ function openOdds(echoId: string) {
   oddsDialogRef.value?.open();
 }
 
+// Tile "Reroll" buttons share one Transducer simulator (ADR 0072).
+const transducerEchoId = ref<string | null>(null);
+const transducerDialogRef = ref<InstanceType<typeof TransducerDialog> | null>(null);
+async function openTransducer(echoId: string) {
+  transducerEchoId.value = echoId;
+  // open() reads the echo's substats, so the dialog needs its new target first.
+  await nextTick();
+  transducerDialogRef.value?.open();
+}
+
 function toggleDuplicatesFilter() {
   duplicatesFilter.value = !duplicatesFilter.value;
 }
@@ -1393,16 +1424,7 @@ async function duplicateEcho(sourceEchoId: string) {
   const source = getEchoById(sourceEchoId);
   if (!source) return;
 
-  const echoId = randomString();
-  await saveEcho({
-    ...source,
-    echoId,
-    locked: false,
-    trash: false,
-    temp: false,
-    ignoreFromOptimizer: false,
-    favorite: false,
-  });
+  await saveEcho(copyEcho(source, randomString()));
 }
 
 async function createEcho() {

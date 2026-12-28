@@ -116,6 +116,7 @@ Architecture ADRs (0001–0012, 0029, 0031, 0032, 0034, 0035, 0036, 0037, 0038, 
 | [0069](./0069-app-text-languages.md) | The app's own text in other languages: vue-i18n, machine-translated with the game's glossary | accepted | | i18n, components, ui, cli |
 | [0070](./0070-enemy-defense-levels.md) | Enemy Defense Levels: store the base DEF; Tune Concord ignores all DEF | accepted | | calculator, enemies, formulas, components |
 | [0071](./0071-phantom-echo-skins.md) | Phantom echoes are a skin: keep their saved keys, compare by the regular echo | accepted | | echoes, optimizer, inventory, scanner, wavescan |
+| [0072](./0072-transducer-simulator.md) | Transducer simulator: reroll a copy, save only on request | accepted | | echoes, components, composables |
 | [0061](./0061-team-optimizer-rotation-as-written.md) | Team optimizer: the rotation as written, and saving only touches the team | accepted (parked on `labs/team-optimizer`, #748; decision 1 still applies) | | calculator, components, labs, team-rotations |
 
 ## When to write a new ADR

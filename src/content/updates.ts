@@ -76,6 +76,14 @@ export const currentAnnouncement: Announcement | null = {
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-28",
+    dateLabel: "December 28, 2026",
+    items: [
+      "Try out Transducers for free: press Reroll on a finished 5★ echo to lock substats and reroll the rest. Nothing changes unless you save, as a copy or over the original",
+    ],
+    itemDetails: { 0: { tag: "feature" } },
+  },
+  {
     date: "2026-12-27",
     dateLabel: "December 27, 2026",
     items: [

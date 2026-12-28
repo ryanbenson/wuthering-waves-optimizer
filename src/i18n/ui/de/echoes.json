@@ -475,5 +475,34 @@
       "closer": "Dieses Echo ist etwa {times}× näher dran.",
       "freshBetter": "Ein frisches +0-Echo schafft es in {fresh} der Fälle, öfter als dieses mit {mine}."
     }
+  },
+  "transducer": {
+    "reroll": "Neu würfeln",
+    "openTip": "Sieh dir an, was Transducer mit den Nebenwerten dieses Echos machen könnten",
+    "title": "Transducer",
+    "used": "bisher verwendet",
+    "lock": "Sperre",
+    "now": "Jetzt",
+    "newRoll": "Neuer Wurf",
+    "lockStat": "{stat} sperren",
+    "nothingLocked": "Nichts gesperrt",
+    "lockedCount": "{n} gesperrt",
+    "cost": "{n} Transducer pro Wurf | {n} Transducer pro Wurf",
+    "allLocked": "Entsperre einen Wert, um neu zu würfeln",
+    "keep": "Neuen Wurf behalten",
+    "note": "Erneutes Würfeln verwirft den neuen Wurf. Gespeichert wird erst, wenn du Speichern wählst. Es gelten die veröffentlichten Nebenwert-Raten als Annahme.",
+    "startOver": "Von vorn",
+    "save": "Speichern…",
+    "saveTitle": "Diesen Wurf speichern",
+    "copyTitle": "Als Kopie speichern",
+    "copyBody": "Fügt deinem Inventar ein neues Echo hinzu. Das Original bleibt gleich.",
+    "replaceTitle": "Original ersetzen",
+    "replaceBody": "Ändert dieses Echo überall, wo es verwendet wird. Das lässt sich nicht rückgängig machen.",
+    "equippedOn": "Ausgerüstet bei: {names}.",
+    "echoLocked": "Dieses Echo ist im Inventar gesperrt. Entsperre es dort, um es zu ersetzen.",
+    "saveCopy": "Kopie speichern",
+    "replaceAction": "Original ersetzen",
+    "copySaved": "Kopie im Inventar gespeichert",
+    "replaced": "Echo mit den neuen Nebenwerten aktualisiert"
   }
 }
