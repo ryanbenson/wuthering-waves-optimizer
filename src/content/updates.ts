@@ -68,11 +68,12 @@ export interface Announcement {
 // };
 // Version 4.0 (#827): any date after the languages launch re-shows the banner,
 // so this one can stay as is on release day.
-export const currentAnnouncement: Announcement | null = {
-  date: "2026-12-20",
-  headline: "Version 4.0 is here: Anna and the new echoes and enemies",
-  headlineKey: "version40Launch",
-};
+// export const currentAnnouncement: Announcement | null = {
+//   date: "2026-12-20",
+//   headline: "Version 4.0 is here: Anna and the new echoes and enemies",
+//   headlineKey: "version40Launch",
+// };
+export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
