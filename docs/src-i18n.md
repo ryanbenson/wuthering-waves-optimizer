@@ -44,7 +44,9 @@ Players can see game names in Chinese (Simplified or Traditional), Japanese, Kor
 
 ## Generated files (`src/i18n/content/<lang>/`)
 
-Written by the CLI; don't edit by hand, rerun it.
+Written by the CLI; don't edit by hand, rerun it. For text the game data can't fill in, use an override:
+
+- **Hand-written names (#860):** `src/i18n/overrides/<lang>.json`, `{ characters: { <Key>: { attacks: { <attackKey>: name } } } }`. `backfill text` puts them on top of the generated text (`applyKitOverrides`), so they survive a rerun. Attack names only for now. The app reads just the generated files, so after adding one, rerun `backfill text --character <Key>` or add the same line to `content/<lang>/characters/<Key>.json`; `contentSafety.test.ts` fails if the two differ.
 
 - `names.json`: `{ characters, weapons, echoes, sets, enemies }`, each key → name.
 - `weapons.json`: `weapons` (flavor `description`, `passiveName` by weapon key) and `passives` (toggle text by weapon key, then passive key: a weapon series like the Rhetoric weapons shares passive keys).
@@ -101,7 +103,7 @@ To convert an area: give each string a key in `en/<area>.json`, add all seven tr
 - `tests/i18n/kitText.test.ts`: English while loading, then the language; the sequence prefix; inherent versus hand-written buffs; fallbacks; switching back.
 - `tests/i18n/contentLanguage.test.ts`: fallback, loading, a later choice winning, search, the browser guess.
 - `tests/composables/useContentLanguage.test.ts`: first-visit guess saved once, a saved choice kept, English for an English browser, unsupported values ignored.
-- `tests/i18n/contentSafety.test.ts`: every generated name, weapon and toggle belongs to something the app has; set passive keys are unique; no imports from the calculator or workers; saved data and exports (including set bonus labels) unchanged in every language; identical damage in every language.
+- `tests/i18n/contentSafety.test.ts`: every generated name, weapon and toggle belongs to something the app has; every override names a real attack and is in the generated file; set passive keys are unique; no imports from the calculator or workers; saved data and exports (including set bonus labels) unchanged in every language; identical damage in every language.
 - `tests/cli/echoText.test.ts`: the rank rebuild, older wording accepted, changed values or paragraphs refused, buff text.
 - `tests/cli/passiveText.test.ts`: number reading, sentence splitting, toggle matching and its refusals, weapon text, set templates.
 - `tests/i18n/passiveText.test.ts`: English while loading, then the language; the note for a missing toggle.

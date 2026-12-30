@@ -28,6 +28,7 @@ import { SKILL_TYPE_TO_EXPORT } from "./skillAttacks.js";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(__dirname, "../..");
 export const CONTENT_TEXT_DIR = path.join(projectRoot, "src/i18n/content");
+export const TEXT_OVERRIDES_DIR = path.join(projectRoot, "src/i18n/overrides");
 
 export type ContentArea = "characters" | "weapons" | "echoes" | "sets" | "enemies";
 
@@ -473,6 +474,29 @@ export function namesFilePath(lang: ContentLanguage): string {
 
 export function kitFilePath(lang: ContentLanguage, characterKey: string): string {
   return path.join(CONTENT_TEXT_DIR, lang, "characters", `${characterKey}.json`);
+}
+
+/**
+ * `src/i18n/overrides/<lang>.json`: names written by hand (#860), for text the
+ * game data has no match for. Attack names by character, then attack key.
+ */
+export interface TextOverrides {
+  characters?: Record<string, { attacks?: Record<string, string> }>;
+}
+
+export function overridesFilePath(lang: ContentLanguage): string {
+  return path.join(TEXT_OVERRIDES_DIR, `${lang}.json`);
+}
+
+export function readOverrides(lang: ContentLanguage): TextOverrides {
+  const file = overridesFilePath(lang);
+  return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as TextOverrides) : {};
+}
+
+/** The generated kit text with the hand-written names on top. */
+export function applyKitOverrides(text: CharacterKitText, characterKey: string, overrides: TextOverrides): CharacterKitText {
+  const attacks = overrides.characters?.[characterKey]?.attacks;
+  return attacks ? { ...text, attacks: { ...text.attacks, ...attacks } } : text;
 }
 
 export function readNames(lang: ContentLanguage): ContentNames {

@@ -77,6 +77,12 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-30",
+    dateLabel: "December 30, 2026",
+    items: ["Aemeath's Sequence 5 shield now shows its correct name, S5 Digital Ghost Shield"],
+    itemDetails: { 0: { tag: "fix" } },
+  },
+  {
     date: "2026-12-28",
     dateLabel: "December 28, 2026",
     items: [

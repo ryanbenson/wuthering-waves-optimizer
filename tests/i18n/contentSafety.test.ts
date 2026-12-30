@@ -12,8 +12,9 @@ import { useCharacterStore } from "../../src/stores/character";
 import { useContentLanguageSync } from "../../src/composables/useContentLanguage";
 import { CONTENT_LANGUAGES, contentLanguage, setContentLanguage } from "../../src/i18n/contentLanguage";
 import { getExportData } from "../../src/utils/settingsBackup";
-import { isSafeHtml } from "../../cli/lib/contentText";
+import { isSafeHtml, kitFilePath, readOverrides } from "../../cli/lib/contentText";
 import {
+  loadCharacterLocalKeys,
   loadLocalEchoTexts,
   loadLocalSetBonuses,
   loadLocalWeaponTexts,
@@ -93,6 +94,17 @@ describe("generated game text (#783)", () => {
     for (const [key, text] of Object.entries(setsText.passives as Record<string, string>)) {
       expect(setPassiveKeys.has(key), `${lang} set passive ${key}`).toBe(true);
       expect(isSafeHtml(text) && text.trim() !== "", `${lang} set passive ${key}`).toBe(true);
+    }
+  });
+
+  it.each(OTHER_LANGUAGES)("%s: hand-written names belong to real attacks and are in the generated files (#860)", async (lang) => {
+    for (const [character, { attacks = {} }] of Object.entries(readOverrides(lang).characters ?? {})) {
+      const known = new Set((await loadCharacterLocalKeys(character)).attacks.map((attack) => attack.key));
+      const kit = JSON.parse(fs.readFileSync(kitFilePath(lang, character), "utf8"));
+      for (const [key, name] of Object.entries(attacks)) {
+        expect(known.has(key) && name.trim() !== "", `${lang} ${character} ${key}`).toBe(true);
+        expect(kit.attacks?.[key], `${lang} ${character} ${key}: rerun backfill text`).toBe(name);
+      }
     }
   });
 

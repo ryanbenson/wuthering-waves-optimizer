@@ -23,6 +23,7 @@ import { getCharacterFolderKeys, resolveCharacterIds, sleep } from "../lib/chara
 import { echoIdsByKey } from "../lib/echoValues.js";
 import { toCharacterKey, toEchoKey } from "../lib/naming.js";
 import {
+  applyKitOverrides,
   buildCharacterKitText,
   buildEchoText,
   echoesTextFilePath,
@@ -41,6 +42,7 @@ import {
   enemyNames,
   kitFilePath,
   readNames,
+  readOverrides,
   setNames,
   stableJson,
   weaponNames,
@@ -371,7 +373,8 @@ export async function writeCharacterText(
     const fromList = options.otherLists?.get(lang)?.find((entry) => entry.Id === id)?.Name;
     const raw = fromList ?? (typeof other.Name === "string" ? other.Name : (other.Name?.Content ?? ""));
     const name = characterNames([{ key, id }], [{ Id: id, Name: raw } as ApiCharacterListItem])[key];
-    const { text, unmatched: missing } = buildCharacterKitText(en, other, local, { name });
+    const { text: generated, unmatched: missing } = buildCharacterKitText(en, other, local, { name });
+    const text = applyKitOverrides(generated, key, readOverrides(lang));
     for (const item of missing) unmatched.add(item);
     if (writeIfChanged(kitFilePath(lang, key), stableJson(text))) changed.push(`${lang}/characters/${key}.json`);
     if (name) {

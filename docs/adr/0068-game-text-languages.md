@@ -42,7 +42,8 @@ The issue proposed moving all display text out of the logic files into per-langu
 
 - Show a game name through `src/i18n/displayNames.ts` (or `contentName`), never by reading the content file's `name` in a component. Never store, compare or export a display name.
 - After adding content, run the generator (it writes the other languages) or `npm run cli -- backfill text`. Don't edit `src/i18n/content/` by hand.
-- When a hand-renamed label should be translated, give it the API's name, or translate it once the UI translation (#784) exists.
+  **Extended 2026-12-30 (#860):** names the game data can't fill in go in `src/i18n/overrides/<lang>.json`, which `backfill text` applies on top (attack names only for now). See [docs/src-i18n.md](../src-i18n.md).
+- When a hand-renamed label should be translated, give it the API's name, or add an override (#860).
 - Don't name or link the data source anywhere in the UI.
 
 ## Related
