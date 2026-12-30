@@ -1,7 +1,13 @@
 {
   "passives": {
     "AbyssSurges": {
-      "AbyssSurgesEnergyRegen": "共鸣效率提升<span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>。"
+      "AbyssSurgesBasicAttackDMGBonus": "造成共鸣技能伤害时，普攻伤害加成提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续8秒。",
+      "AbyssSurgesEnergyRegen": "共鸣效率提升<span class=\"param\">12.8%/16%/19.2%/22.4%/25.6%</span>。",
+      "AbyssSurgesResonanceSkillDMGBonus": "造成普攻伤害时，共鸣技能伤害加成提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续8秒。"
+    },
+    "AetherStrike": {
+      "OathofTideHuntersATK": "施放共鸣解放时，攻击提升<span class=\"param\">7.2%/11.1%/15.1%/19%/23%</span>，持续15秒。",
+      "OathofTideHuntersResonanceLiberation": "施放共鸣解放时，共鸣解放伤害加成提升<span class=\"param\">10.8%/16.7%/22.6%/28.6%/34.5%</span>，持续15秒。"
     },
     "AgesOfHarvest": {
       "AgesofHarvestAllElementAttributeBonus": "全属性伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
@@ -13,24 +19,41 @@
     "Augment": {
       "AugmentATK": "施放共鸣解放时，自身攻击提升<span class=\"param\">15%/23.25%/31.5%/39.75%/48%</span>，持续<span class=\"param\">15</span>秒。"
     },
+    "AureateZenith": {
+      "OathofTideHuntersATK": "施放共鸣解放时，攻击提升<span class=\"param\">7.2%/11.1%/15.1%/19%/23%</span>，持续15秒。",
+      "OathofTideHuntersATKHeavy": "施放共鸣解放时，重击伤害加成提升<span class=\"param\">10.8%/16.7%/22.6%/28.6%/34.5%</span>，持续15秒。"
+    },
+    "Autumntrace": {
+      "AutumntraceATK": "造成普攻或重击伤害时，攻击提升<span class=\"param\">4%/6.2%/8.4%/10.6%/12.8%</span>，可叠加5层，持续7秒，每1秒可触发1次。"
+    },
     "AzureOath": {
-      "AzureOathAllElementAttributeBonus": "全属性伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "AzureOathAllElementAttributeBonus": "全属性伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "AzureOathHeavyAmplify": "附加虚湮效应后，重击伤害加深<span class=\"param\">36%/45%/54%/63%/72%</span>，持续8秒。",
+      "AzureOathHeavyDefIgnore": "附加虚湮效应后，重击伤害无视目标<span class=\"param\">12%/15%/18%/21%/24%</span>防御，持续8秒。"
     },
     "BlazingBrilliance": {
-      "BlazingBrillianceATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "BlazingBrillianceATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "BlazingBrillianceResonanceSkillDMGBonus": "造成伤害时获得1层【灼羽】，每0.5秒可获得1层。施放共鸣技能时额外获得5层。每层【灼羽】使共鸣技能伤害加成提升<span class=\"param\">4%/5%/6%/7%/8%</span>，可叠加14层。【灼羽】达到14层的12秒后，清空全部层数。"
     },
     "BlazingJustice": {
-      "BlazingJusticeATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "BlazingJusticeATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "BlazingJusticeDefIgnore": "施放普攻时，获得以下效果：自身造成伤害无视目标<span class=\"param\">8%/10%/12%/14%/16%</span>防御，持续6秒。",
+      "BlazingJusticeSpectroFrazzle": "施放普攻时，获得以下效果：自身直接造成的【光噪效应】伤害加深<span class=\"param\">50%/62.5%/75%/87.5%/100%</span>，持续6秒。重复获得时刷新持续时间。"
     },
     "BloodpactsPledge": {
       "BloodpactsPledgeAeroDeepen": "漂泊者·气动施放共鸣技能·缥缈无相时，附近队伍中登场角色气动伤害加深<span class=\"param\">10%/14%/18%/22%/26%</span>，持续<span class=\"param\">30</span>秒。",
       "BloodpactsPledgeSkillDMG": "造成治疗时，自身共鸣技能伤害提升<span class=\"param\">10%/14%/18%/22%/26%</span>，持续<span class=\"param\">6</span>秒。"
     },
     "BloomingJadehaven": {
-      "BloomingsJadehavenAllElementAttributeBonus": "全属性伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "BloomingsJadehavenAllElementAttributeBonus": "全属性伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "BloomingsJadehavenFlareAmp": "且自身为队伍中登场角色时，一定范围内的目标受到电磁效应伤害加深<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持续30秒，每0.1秒可触发1次。同名效果之间取最高值。",
+      "BloomingsJadehavenSkill": "附加电磁效应后或响应同奏时，共鸣技能伤害加深<span class=\"param\">36%/45%/54%/63%/72%</span>",
+      "BloomingsJadehavenSkillShred": "附加电磁效应后或响应同奏时，共鸣技能伤害无视目标<span class=\"param\">10%/13.5%/17%/20.5%/24%</span>导电伤害抗性"
     },
     "BosonAstrolabe": {
-      "BosonAstrolabeATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "BosonAstrolabeATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "BosonAstrolabeATK2": "队伍中的角色施放【谐度破坏技】后，自身攻击提升<span class=\"param\">12%/13.5%/15%/16.5%/18%</span>，持续14秒。",
+      "BosonAstrolabeBasic": "队伍中的角色施放【谐度破坏技】后，自身普攻伤害加成提升<span class=\"param\">12%/13.5%/15%/16.5%/18%</span>，持续14秒。"
     },
     "BroadbladeOfNight": {
       "BroadbladeofNightATK": "施放变奏技能时，攻击提升<span class=\"param\">8%/10%/12%/14%/16%</span>，持续<span class=\"param\">10</span>秒。"
@@ -40,6 +63,9 @@
     },
     "CalloftheAbyss": {
       "PoleoftheCelestialDomeHealingBonus": "施放共鸣解放时，自身治疗效果加成提升<span class=\"param\">16%/20%/24%/28%/32%</span>，持续<span class=\"param\">15</span>秒。"
+    },
+    "CelestialSpiral": {
+      "CelestialSpiralATK": "施放共鸣技能时，获得<span class=\"param\">6/7/8/9/10</span>点共鸣能量，且攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续16秒。该效果每20秒可触发1次。"
     },
     "CommandoOfConviction": {
       "CommandoofConvictionATK": "施放变奏技能时，自身攻击提升<span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span>。持续<span class=\"param\">15</span>秒。"
@@ -54,9 +80,13 @@
     },
     "DaybreakersSpine": {
       "DaybreakersSpineATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "DaybreakersSpineBasicDeepen": "每次为敌方怪物附加【集谐·偏移】后，普攻伤害加深<span class=\"param\">20%/25%/30%/35%/40%</span>，持续6秒。",
+      "DaybreakersSpineDefIgnore": "每次为敌方怪物附加【集谐·偏移】后，普攻伤害能无视目标<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>防御，持续6秒。",
       "DaybreakersSpineSpectro": "造成普攻伤害后，衍射伤害加成提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持续<span class=\"param\">4</span>秒。"
     },
     "DefiersThorn": {
+      "DefiersThornAmplify": "施放变奏技能或普攻后15秒内，当目标的风蚀效应不少于1层时，对目标造成的伤害加深<span class=\"param\">20%/25%/30%/35%/40%</span>。",
+      "DefiersThornDEFIgnore": "施放变奏技能或普攻后15秒内，自身造成伤害无视目标<span class=\"param\">8%/10%/12%/14%/16%</span>防御",
       "DefiersThornHP": "生命提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
     },
     "Discord": {
@@ -68,13 +98,23 @@
     },
     "EmeraldSentence": {
       "WhenAHeartSettlesATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
-      "WhenAHeartSettlesEcho": "施放变奏技能时，队伍中的角色声骸技能伤害加成提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持续<span class=\"param\">30</span>秒，同名效果之间不可叠加。"
+      "WhenAHeartSettlesEcho": "施放变奏技能时，队伍中的角色声骸技能伤害加成提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持续<span class=\"param\">30</span>秒，同名效果之间不可叠加。",
+      "WhenAHeartSettlesHeavy": "施放变奏技能或普攻后10秒内，施放声骸技能时，获得1层【解竹】，重击伤害加成提升<span class=\"param\">30/37.5/45/52.5/60%</span>，同名声骸只可触发一次，最多可叠加2层，持续12秒，叠加至2层后施放声骸技能不刷新持续时间。该效果10秒内最多生效1次，若切换至其他角色则该效果提前结束。"
+    },
+    "EndlessCollapse": {
+      "EndlessCollapseATK": "施放共鸣技能时，获得<span class=\"param\">6/7/8/9/10</span>点共鸣能量，且攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续16秒。该效果每20秒可触发1次。"
     },
     "EverbrightPolestar": {
-      "EverbrightPolestarAllElementAttributeBonus": "全属性伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "EverbrightPolestarAllElementAttributeBonus": "全属性伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "EverbrightPolestarDefIgnore": "附加震谐·偏移或聚爆效应时，共鸣解放伤害无视目标<span class=\"param\">32%/40%/48%/56%/64%</span>防御，持续8秒。",
+      "EverbrightPolestarResistShred": "附加震谐·偏移或聚爆效应时，共鸣解放伤害无视目标<span class=\"param\">10%/15%/20%/25%/30%</span>热熔抗性，持续8秒。"
     },
     "FablesofWisdom": {
       "RhetoricATK": "对带有【异常效应】的怪物造成伤害时，自身攻击提升<span class=\"param\">4%/5%/6%/7%/8%</span>，持续<span class=\"param\">10</span>秒，每秒可触发1次，可叠加<span class=\"param\">4</span>层。"
+    },
+    "FeatherEdge": {
+      "OathofTideHuntersATK": "施放共鸣解放时，攻击提升<span class=\"param\">7.2%/11.1%/15.1%/19%/23%</span>，持续15秒。",
+      "OathofTideHuntersLiberation": "施放共鸣解放时，共鸣解放伤害加成提升<span class=\"param\">10.8%/16.7%/22.6%/28.6%/34.5%</span>，持续15秒。"
     },
     "FirstlightsHerald": {
       "FirstlightsHeraldIntroSkillResonatorATKBonus": "每次附加霜渐效应时，获得【染雪色】，持续6秒；每次造成治疗时，获得【生漪】，持续6秒。若自身为队伍中登场角色时附加过霜渐效应且造成过治疗，则下次施放延奏技能时获得6秒的【染雪色】与【生漪】。自身同时持有【染雪色】和【生漪】时，附近队伍中所有角色攻击提升<span class=\"param\">20%/25%/30%/35%/40%</span>。",
@@ -86,16 +126,31 @@
       "ForgedDwarfStarResonanceLiberationDMGBonus": "附加聚爆效应或集谐·偏移后，共鸣解放伤害加成提升<span class=\"param\">36%/45%/54%/63%/72%</span>，持续<span class=\"param\">5</span>秒。"
     },
     "FreezeFrame": {
-      "FreezeFrameATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "FreezeFrameATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "FreezeFrameGlacioChafeDMGBonus": "附加霜渐效应后，自身冷凝伤害加成提升<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持续12秒",
+      "FreezeFrameResonatorsATKBonus": "附加霜渐效应后，队伍中的角色攻击提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。"
     },
     "Frostburn": {
-      "FrostburnATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "FrostburnATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "FrostburnDMGDeepenGlacioChafe": "自身为队伍中登场角色时，一定范围内的目标受到霜渐效应伤害加深<span class=\"param\">20%/25%/30%/35%/40%</span>，持续6秒，每0.1秒可触发1次。同名效果之间取最高值。",
+      "FrostburnGlacioDMGBonus": "自身附加霜渐效应后，冷凝伤害加深<span class=\"param\">28%/35%/42%/49%/56%</span>",
+      "FrostburnResonanceLiberationDMGIgnoreDEF": "自身附加霜渐效应后，共鸣解放伤害无视目标<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>的防御"
+    },
+    "FusionAccretion": {
+      "FusionAccretionATK": "施放共鸣技能时，获得<span class=\"param\">6/7/8/9/10</span>点共鸣能量，且攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续16秒。该效果每20秒可触发1次。"
+    },
+    "Gauntlets21D": {
+      "Gauntlets21DATK": "闪避或冲刺时，攻击提升<span class=\"param\">8%/10%/12%/14%/16%</span>",
+      "Gauntlets21DCounterAttackDmg": "闪避或冲刺时，闪避反击造成的伤害提升<span class=\"param\">50%/62.5%/75%/87.5%/100%</span>，持续8秒。",
+      "Gauntlets21DHP": "施放闪避反击时，回复角色<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>生命，每6秒可触发1次。"
     },
     "GauntletsOfNight": {
       "GauntletsofNightATK": "施放变奏技能时，攻击提升<span class=\"param\">8%/10%/12%/14%/16%</span>，持续<span class=\"param\">10</span>秒。"
     },
     "GlintOfClouds": {
-      "CloudJasperATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "CloudJasperATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "CloudJasperAeroDMGBonus": "附加集谐偏移后，获得气动伤害加成提升<span class=\"param\">11.2%/14%/16.8%/19.6%/22.4%</span>，持续2秒，最多叠加5层，该效果每0.5秒可触发1次。",
+      "CloudJasperDefIgnore": "达到上限后，获得下列效果：该气动伤害加成提升效果持续时间延长至30秒；效果持续期间，气动伤害无视目标<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>的防御。"
     },
     "GuardianBroadblade": {
       "GuardianBroadbladeBasicAttackDMGBonus": "普攻和重击伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
@@ -117,6 +172,14 @@
     "HeliosCleaver": {
       "HeliosCleaverATK": "施放共鸣技能后<span class=\"param\">12</span>秒内，每<span class=\"param\">2</span>秒攻击提升<span class=\"param\">3%/3.75%/4.5%/5.25%/6%</span>，可叠加<span class=\"param\">4</span>层。每<span class=\"param\">12</span>秒可触发<span class=\"param\">1</span>次。"
     },
+    "HollowMirage": {
+      "HollowMirageATK": "施放共鸣解放时，获得3层【铁甲】效果，每层使攻击和防御提升<span class=\"param\">3%/3.5%/4%/4.5%/5%</span>，可叠加3层，每次受到伤害时减少1层。",
+      "HollowMirageDEF": "施放共鸣解放时，获得3层【铁甲】效果，每层使攻击和防御提升<span class=\"param\">3%/3.5%/4%/4.5%/5%</span>，可叠加3层，每次受到伤害时减少1层。"
+    },
+    "JinzhouKeeper": {
+      "JinzhouKeeperATK": "施放变奏技能时，自身攻击提升<span class=\"param\">8%/10%/12%/14%/16%</span>",
+      "JinzhouKeeperHP": "施放变奏技能时，自身生命提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续15秒。"
+    },
     "Kumokiri": {
       "ThreadofFateATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
       "ThreadofFateAllAttribute": "该效果叠加至满层时，队伍中的角色附加【异常效应】时，该角色全属性伤害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续<span class=\"param\">15</span>秒，同名效果之间不可叠加。",
@@ -130,7 +193,10 @@
       "RhetoricATK": "对带有【异常效应】的怪物造成伤害时，自身攻击提升<span class=\"param\">4%/5%/6%/7%/8%</span>，持续<span class=\"param\">10</span>秒，每秒可触发1次，可叠加<span class=\"param\">4</span>层。"
     },
     "LetheanElegy": {
-      "LetheanElegyATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "LetheanElegyATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "LetheanElegyDefIgnore": "造成声骸技能伤害后12秒内，造成伤害时无视目标<span class=\"param\">8%/10%/12%/14%/16%</span>防御。",
+      "LetheanElegyEchoDMGAmplification": "造成声骸技能伤害后12秒内，声骸技能伤害加深<span class=\"param\">32%/40%/48%/56%/64%</span>",
+      "LetheanElegySkillDMGBonus": "造成声骸技能伤害后12秒内，共鸣技能伤害加成提升<span class=\"param\">32%/40%/48%/56%/64%</span>"
     },
     "Lullaby": {
       "LullabyATK": "重击造成治疗时，队伍中的角色获得【落梦归魂】状态，持续<span class=\"param\">30</span>秒。【落梦归魂】持续期间，若该角色获得同奏或响应同奏，该角色攻击提升<span class=\"param\">16%/20%/24%/28%/32%</span>，持续<span class=\"param\">30</span>秒，【落梦归魂】持续时间结束时移除该效果。",
@@ -143,6 +209,8 @@
     },
     "LuminousHymn": {
       "LuminousHymnATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "LuminousHymnBasicDMGBonus": "对附加了【光噪效应】的目标造成伤害时，自身普攻伤害加成提升<span class=\"param\">14%/17.5%/21%/24.5%/28%</span>，可以叠加3层，持续6秒。",
+      "LuminousHymnHeavyDMGBonus": "对附加了【光噪效应】的目标造成伤害时，自身重击伤害加成提升<span class=\"param\">14%/17.5%/21%/24.5%/28%</span>，可以叠加3层，持续6秒。",
       "LuminousHymnSpectroFrazzle": "施放延奏技能时，使队伍中登场角色周围的目标受到【光噪效应】伤害加深<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持续<span class=\"param\">30</span>秒，同名效果之间不可叠加。"
     },
     "LunarCutter": {
@@ -154,7 +222,9 @@
     },
     "LuxUmbra": {
       "ToFireSheReturnsATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
-      "ToFireSheReturnsDefIgnore": "同时拥有两种效果时，造成伤害时无视目标<span class=\"param\">8%/10%/12%/14%/16%</span>防御。"
+      "ToFireSheReturnsDefIgnore": "同时拥有两种效果时，造成伤害时无视目标<span class=\"param\">8%/10%/12%/14%/16%</span>防御。",
+      "ToFireSheReturnsDmgDeepenEcho": "造成重击伤害时，声骸技能伤害加深<span class=\"param\">24%/30%/36%/42%/48%</span>，持续6秒",
+      "ToFireSheReturnsDmgDeepenHeavy": "造成声骸技能伤害时，重击伤害加深<span class=\"param\">24%/30%/36%/42%/48%</span>，持续6秒"
     },
     "Marcato": {
       "MarcatoConcertoEnergy": "施放共鸣技能时，回复<span class=\"param\">8/10/12/14/16</span>点协奏能量，每<span class=\"param\">20</span>秒可触发<span class=\"param\">1</span>次。"
@@ -166,14 +236,25 @@
       "MeowHP": "生命提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
     },
     "MoongazersSigil": {
+      "BlazingJusticeDefIgnore": "自身获得护盾时：共鸣解放伤害无视目标<span class=\"param\">7.2%/8.4%/9.6%/10.8%/12.0%</span>防御，每0.5秒可生效1次，可叠加5层，持续7秒；施放变奏技能时，无视目标防御的效果视为满层，持续3秒。",
       "PleniluneRadianceATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
       "PleniluneRadianceResLibBonus": "施放变奏技能或共鸣解放时，共鸣解放伤害提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持续<span class=\"param\">15</span>秒。"
+    },
+    "NightmaresDesire": {
+      "NightmaresDesireATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>",
+      "NightmaresDesireBasicDMGBonus": "施放共鸣技能时使自身普攻伤害提升<span class=\"param\">12%/15%/18%/21%/24%</span>，持续8秒。",
+      "NightmaresDesireFusion": "为目标添加【恒谐·偏移】或【震谐·偏移】后，使自身热熔伤害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>",
+      "NightmaresDesireTeamDMG": "为目标添加【恒谐·偏移】或【震谐·偏移】后，使队伍中的角色造成的伤害提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。"
     },
     "Novaburst": {
       "NovaburstATK": "角色冲刺或闪避时，攻击提升<span class=\"param\">4%/5%/6%/7%/8%</span>，持续<span class=\"param\">8</span>秒，可叠加<span class=\"param\">3</span>层。"
     },
+    "OceansGift": {
+      "OceansGiftSpectro": "对带有【光噪效应】的敌人造成伤害时获得效果：自身衍射伤害提升<span class=\"param\">6%/7%/8%/9%/10%</span>，每1秒可获得1层，持续6秒，可叠加4层。"
+    },
     "OldFang": {
       "OldFangCalcharoLawlessZoneCritDMG": "·若处于无法地带，暴击提升<span class=\"param\">100%</span>。",
+      "OldFangCalcharoLiberationCritDMG": "当装配角色为卡卡罗时：造成共鸣解放伤害后，共鸣解放伤害的暴击伤害提升<span class=\"param\">12%/15%/18%/21%/24%</span>，每0.5秒可生效1次，可叠加3层，持续30秒。",
       "OldFangLiberationDMGBonus": "共鸣解放伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
     },
     "Overture": {
@@ -183,20 +264,40 @@
       "PhasicHomogenizerATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
       "PhasicHomogenizerAllAttribute": "队伍中的角色施放【谐度破坏技】后，自身全属性伤害加成提升<span class=\"param\">20%/22.5%/25%/27.5%/30%</span>，持续<span class=\"param\">14</span>秒。"
     },
+    "Pistols26": {
+      "Pistols26ATK": "角色没有受到伤害时，每5秒攻击提升<span class=\"param\">6%/7.5%/9%/10.5%/12%</span>，可叠加2层，持续8秒。"
+    },
     "PistolsOfNight": {
       "PistolsofNightATK": "施放变奏技能时，攻击提升<span class=\"param\">8%/10%/12%/14%/16%</span>，持续<span class=\"param\">10</span>秒。"
     },
     "PulsationBracer": {
-      "PulsationBracerATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "PulsationBracerATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "PulsationBracerBasic": "对处于【集谐·干涉】状态的敌人造成伤害后，普攻伤害加成提升<span class=\"param\">6%/6.7%/7.5%/8.2%/9%</span>，持续3秒，可叠加4层，每0.5秒触发1次，重复触发时刷新持续时间。"
     },
     "RadianceCleaver": {
       "RadianceCleaverATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
       "RadianceCleaverLiberation": "对处于【集谐·干涉】状态的敌人造成伤害后，共鸣解放伤害加成提升<span class=\"param\">24%/27%/30%/33%/36%</span>，持续<span class=\"param\">3</span>秒，重复触发时刷新持续时间。"
     },
+    "RadiantDawn": {
+      "OathofTideHuntersATK": "施放共鸣技能时，攻击提升<span class=\"param\">9%/13.9%/18.9%/23.8%/28.8%</span>，持续10秒。",
+      "OathofTideHuntersBasic": "施放共鸣技能时，普攻伤害加成提升<span class=\"param\">9%/13.9%/18.9%/23.8%/28.8%</span>，持续10秒。"
+    },
+    "Rectifier25": {
+      "Rectifier25ATK": "施放共鸣技能时，若角色生命高于<span class=\"param\">60%</span>，则攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>，持续10秒。"
+    },
     "RectifierOfNight": {
       "RectifierofNightATK": "施放变奏技能时，攻击提升<span class=\"param\">8%/10%/12%/14%/16%</span>，持续<span class=\"param\">10</span>秒。"
     },
+    "RedSpring": {
+      "BeyondtheCycleAtk": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "BeyondtheCycleBasicBonus": "造成普攻伤害时，自身普攻伤害加成提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续14秒，每秒可触发1次，可叠加3层",
+      "BeyondtheCycleBasicBonusOutro": "自身的协奏能量消耗时，自身普攻伤害加成提升<span class=\"param\">40%/50%/60%/70%/80%</span>，持续10秒，每秒可触发1次，若切换至其他角色则该效果提前结束。"
+    },
+    "RelativisticJet": {
+      "RelativisticJetATK": "施放共鸣技能时，获得<span class=\"param\">6/7/8/9/10</span>点共鸣能量，且攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续16秒。该效果每20秒可触发1次。"
+    },
     "RimeDrapedSprouts": {
+      "RimeDrapedSproutsATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
       "RimeDrapedSproutsBasicAtkBonus1": "施放共鸣技能时，获得效果：自身在场时普攻伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。该效果可叠加<span class=\"param\">3</span>层，持续<span class=\"param\">6</span>秒。",
       "RimeDrapedSproutsBasicAtkBonus2": "施放延奏技能时，若已累计<span class=\"param\">3</span>层效果，则移除全部层数，使自身不在场时普攻伤害加成提升<span class=\"param\">52%/65%/78%/91%/104%</span>，持续<span class=\"param\">27</span>秒。"
     },
@@ -205,6 +306,8 @@
     },
     "SkullThrasher": {
       "SkullThrasherATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "SkullThrasherHackShiftingATKBonus": "附加【骇破·偏移】时，队伍中的角色攻击提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。",
+      "SkullThrasherHackShiftingBonus": "附加【骇破·偏移】时，自身普攻伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>，持续14秒",
       "SkullThrasherIntroSkillBonus": "施放变奏技能时，自身普攻伤害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续<span class=\"param\">14</span>秒。"
     },
     "SolswornCiphers": {
@@ -217,6 +320,8 @@
     },
     "SpectralTrigger": {
       "SpectralTriggerATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "SpectralTriggerHeavyAttackDMGBonus": "每次为敌方怪物附加【骇破·偏移】后，重击伤害加深<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持续14秒",
+      "SpectralTriggerHeavyAttackDefIgnore": "每次为敌方怪物附加【骇破·偏移】后，重击伤害能无视目标<span class=\"param\">10/12.5/15/17.5/20%</span>防御，持续14秒。",
       "SpectralTriggerSpectroDMGBonus": "施放共鸣技能时，自身衍射伤害加成提升<span class=\"param\">20%/25%/30%/35%/40%</span>，最多叠加<span class=\"param\">2</span>层，持续<span class=\"param\">14</span>秒。"
     },
     "SpectrumBlaster": {
@@ -238,6 +343,11 @@
     "Stonard": {
       "StonardResonanceLiberationDMGBonus": "施放共鸣技能时，自身共鸣解放伤害加成提升<span class=\"param\">18%/27%/36%/45%/54%</span>，效果持续<span class=\"param\">15</span>秒。"
     },
+    "Stringmaster": {
+      "StringmasterATK1": "造成共鸣技能伤害时，自身攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>，可叠加2层，效果持续5秒。",
+      "StringmasterATK2": "自身不在场时，该效果攻击额外提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "StringmasterAllElementAttributeBonus": "全属性伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+    },
     "SwordOfNight": {
       "SwordofNightATK": "施放变奏技能时，攻击提升<span class=\"param\">8%/10%/12%/14%/16%</span>，持续<span class=\"param\">10</span>秒。"
     },
@@ -247,11 +357,17 @@
     },
     "ThousandfoldDeliverance": {
       "CallUponStarsAndGhostsAllElementAttributeBonus": "全属性伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "CallUponStarsAndGhostsCradleOfLife": "载物：施放重击时，消耗最多2层【载物】，每消耗1层【载物】，重击伤害无视目标<span class=\"param\">15%/17.5%/20%/22.5%/25%</span>防御，最多无视目标<span class=\"param\">30%/35%/40%/45%/50%</span>防御，持续2秒。",
       "CallUponStarsAndGhostsNaturesOrder": "承天：暴击伤害提升<span class=\"param\">4%/5%/6%/7%/8%</span>，最多提升<span class=\"param\">24%/30%/36%/42%/48%</span>。",
       "CallUponStarsAndGhostsNaturesOrderCritRate": "【承天】达到<span class=\"param\">6</span>层时，重击伤害的暴击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
     },
+    "Thunderbolt": {
+      "ThunderboltResonanceSkillDMGBonus": "造成普攻或重击伤害时，自身共鸣技能伤害加成提升<span class=\"param\">7%/11%/15%/19%/23%</span>，可叠加3层，持续10秒。每1秒可触发1次。"
+    },
     "ThunderflareDominion": {
-      "ThunderblazeEminenceATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "ThunderblazeEminenceATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "ThunderblazeEminenceDefIgnore": "自身获得护盾时，重击伤害无视目标<span class=\"param\">7.2%/8.4%/9.6%/10.8%/12%</span>防御，每0.5秒可生效1次，可叠加5层，持续7秒。",
+      "ThunderblazeEminenceHeavy": "施放变奏技能或共鸣技能时，重击伤害提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持续15秒"
     },
     "Tragicomedy": {
       "TragicomedyATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
@@ -271,6 +387,9 @@
     },
     "TrainingSword": {
       "TrainingSwordATK": "攻击提升<span class=\"param\">4%/5%/6%/7%/8%</span>。"
+    },
+    "TyroBroadblade": {
+      "TyroBroadbladeATK": "攻击提升<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>。"
     },
     "TyroGauntlets": {
       "TyroGauntletsATK": "攻击提升<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>。"
@@ -295,7 +414,8 @@
     "UnspokenRue": {
       "UnspokenRueAtk": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
       "UnspokenRueElectro": "未拥有并获得同奏时，导电伤害提升<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持续<span class=\"param\">30</span>秒。",
-      "UnspokenRueElectro2": "未拥有并获得同奏时，队伍中角色获得【羁念】效果并移除【怅念】，导电伤害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续<span class=\"param\">30</span>秒。"
+      "UnspokenRueElectro2": "未拥有并获得同奏时，队伍中角色获得【羁念】效果并移除【怅念】，导电伤害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续<span class=\"param\">30</span>秒。",
+      "UnspokenRueElectro3": "自身的协奏能量消耗，且消耗值低于100点时，获得【怅念】效果并移除队伍中角色的【羁念】，自身导电伤害额外提升<span class=\"param\">40%/50%/60%/70%/80%</span>，持续14秒，切换至其他角色时，该效果提前结束。"
     },
     "Variation": {
       "VariationConcertoEnergy": "施放共鸣技能时，回复<span class=\"param\">8/10/12/14/16</span>点协奏能量，每<span class=\"param\">20</span>秒可触发<span class=\"param\">1</span>次。"
@@ -311,8 +431,13 @@
     "WaltzinMasquerade": {
       "RhetoricATK": "对带有【异常效应】的怪物造成伤害时，自身攻击提升<span class=\"param\">4%/5%/6%/7%/8%</span>，持续<span class=\"param\">10</span>秒，每秒可触发1次，可叠加<span class=\"param\">4</span>层。"
     },
+    "WaningRedshift": {
+      "WaningRedshiftATK": "施放共鸣技能时，获得<span class=\"param\">6/7/8/9/10</span>点共鸣能量，且攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续16秒。该效果每20秒可触发1次。"
+    },
     "WhispersofSirens": {
-      "WhispersofSirensATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      "WhispersofSirensATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+      "WhispersofSirensBasicAttackDMG": "施放变奏技能或普攻后10秒内，施放声骸技能时，获得1层【柔软的梦】，同名声骸只可触发一次，最多可叠加2层，持续10秒，叠加至2层后施放声骸技能不刷新持续时间。该效果10秒内最多生效1次，若切换至其他角色则该效果提前结束。叠加1层时：普攻伤害加成提升<span class=\"param\">40%/50%/60%/70%/80%</span>。",
+      "WhispersofSirensHavocShred": "施放变奏技能或普攻后10秒内，施放声骸技能时，获得1层【柔软的梦】，同名声骸只可触发一次，最多可叠加2层，持续10秒，叠加至2层后施放声骸技能不刷新持续时间。该效果10秒内最多生效1次，若切换至其他角色则该效果提前结束。叠加2层时：无视目标<span class=\"param\">12%/15%/18%/21%/24%</span>湮灭属性抗性。"
     },
     "WildfireMark": {
       "WildfireMarkATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
@@ -338,6 +463,9 @@
     "ForgedDwarfStar": {
       "ForgedDwarfStarATKBonus": "附加聚爆效应或集谐·偏移后，共鸣解放伤害加成提升<span class=\"param\">36%/45%/54%/63%/72%</span>，持续<span class=\"param\">5</span>秒。该效果生效期间，队伍中的角色附加聚爆效应或集谐·偏移后，该角色攻击提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续<span class=\"param\">15</span>秒，同名效果之间不可叠加。"
     },
+    "FreezeFrame": {
+      "FreezeFrameResonatorsATKBonus": "附加霜渐效应后，队伍中的角色攻击提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。"
+    },
     "Kumokiri": {
       "ThreadofFateAllAttribute": "该效果叠加至满层时，队伍中的角色附加【异常效应】时，该角色全属性伤害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续<span class=\"param\">15</span>秒，同名效果之间不可叠加。"
     },
@@ -349,6 +477,12 @@
     },
     "Meow": {
       "MeowATK": "拥有3层【残耀】时，消耗所有【残耀】，使附近队伍中所有角色攻击提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持续30秒。"
+    },
+    "NightmaresDesire": {
+      "NightmaresDesireTeamDMG": "为目标添加【恒谐·偏移】或【震谐·偏移】后，使队伍中的角色造成的伤害提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。"
+    },
+    "SkullThrasher": {
+      "SkullThrasherHackShiftingATKBonus": "附加【骇破·偏移】时，队伍中的角色攻击提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。"
     },
     "SpectrumBlaster": {
       "SpectrumBlasterAllDMG": "每次自身施放普攻技能期间为目标附加【震谐·偏移】或【集谐·偏移】时，使队伍中的角色造成的伤害提升<span class=\"param\">8%/10%/12%/14%/16%</span>，最多叠加<span class=\"param\">3</span>层，持续<span class=\"param\">30</span>秒，同名效果之间不可叠加。"
@@ -381,11 +515,16 @@
       "description": "七丘授予杰出角斗士的臂铠。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
       "passiveName": "狩潮之誓"
     },
+    "AgesOfHarvest": {
+      "description": "剑刃挥斩之间，得以窥见日月流转、物换星移。剑中似有万象，而万象归于其一。温润的剑气仿佛能化解这世上一切坚不可摧之物，不论是凝结千年的寒冰，还是停滞不前的时光。",
+      "passiveName": "承天之祐"
+    },
     "AmityAccord": {
       "description": "为纪念夜归战士的同袍之义而打造的臂铠。有诗赞曰“薄衣难抵霜晨月，铁甲能断星垂寒。”",
       "passiveName": "无衣长歌"
     },
     "Augment": {
+      "description": "此音感仪是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
       "passiveName": "刚柔并出"
     },
     "AureateZenith": {
@@ -393,6 +532,7 @@
       "passiveName": "狩潮之誓"
     },
     "Autumntrace": {
+      "description": "此长刃是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
       "passiveName": "锋芒所向"
     },
     "AzureOath": {
@@ -400,7 +540,8 @@
       "passiveName": "千仞无枝"
     },
     "BeguilingMelody": {
-      "description": "据说是由角褪下的龙鳞打造而成的礼器，比起刀剑，更像是一把乐器。"
+      "description": "据说是由角褪下的龙鳞打造而成的礼器，比起刀剑，更像是一把乐器。",
+      "passiveName": "轻拢慢捻"
     },
     "BlazingBrilliance": {
       "description": "据传由灵鸟的心血与飞翎化火凝铸。持纵横玄素，引万象流明，离火蔓延之处，锋芒赫奕，诸恶形消神灭，不留尘埃。",
@@ -419,13 +560,16 @@
       "passiveName": "百巧琢锋"
     },
     "BosonAstrolabe": {
+      "description": "深空联合「共生武装」系列，型号-SCSA-LHRi-RCTF325062- 仪表采用隧者生物化构件与黑石复合工艺制造，实现「频率自适应」与「使用者绑定」的两项核心特性。「共生武装」的性能上限取决于使用者的异能力，通过对异能力的训练与开发，可进一步提升武装的输出表现。 仪器由光谱环镜与多层玻片构成，能捕捉到频率的细微流变，犹如一颗启明之星，引导求知者于纷繁的思绪之海中辨明方向，预演万变，适合知几而先觉的观测者。",
       "passiveName": "观测者"
     },
     "Broadblade41": {
+      "description": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一把极具实用性的高性能长刃，代表着研究院的理性与开放，坚不可摧。",
       "passiveName": "兼收并蓄"
     },
     "BroadbladeOfNight": {
-      "description": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。"
+      "description": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+      "passiveName": "无归"
     },
     "BroadbladeOfVoyager": {
       "description": "先行公约为远行者提供的长刃，色泽鲜明，不易丢失，质地坚硬，能长期应对多种极端环境，在探险家群体中极受欢迎。",
@@ -444,6 +588,7 @@
       "passiveName": "彼岸眼瞳"
     },
     "CometFlare": {
+      "description": "因空中奇象而生的音感仪。锻造者将目睹异星的感受融于武器之中，使它看起来纤巧轻盈、却能沉稳恒定、应变有方。",
       "passiveName": "重光护持"
     },
     "CommandoOfConviction": {
@@ -471,6 +616,7 @@
       "passiveName": "咏叹之音"
     },
     "EmeraldOfGenesis": {
+      "description": "倾听它——在冷峭的刀刃之下，仿佛能听见极寒冰流暗涌的声音，思想渐渐如水般聚流成涡。跟随此流向翻飞，手中的迅刀将吞噬一切落入其中的敌人。",
       "passiveName": "流涡无垠"
     },
     "EmeraldSentence": {
@@ -486,6 +632,7 @@
       "passiveName": "逐星"
     },
     "FablesofWisdom": {
+      "description": "武器的设计灵感取材自剧目——《风流的寓言诗》。 以浪客之风流，携笑语之巧妙，携此迅刀讲述寓言之诗——言辞风趣，却蕴藏着真理的暗喻。对明智之人而言，寓言的真谛显而易见；对那些不解之人而言，这不过是一笑置之的玩笑罢了。",
       "passiveName": "修辞"
     },
     "FeatherEdge": {
@@ -497,7 +644,8 @@
       "passiveName": "簪春"
     },
     "ForgedDwarfStar": {
-      "description": "如泡沫消解般，褪去梦幻，只留下沉寂的矮星。 可即便如此，那曾点亮宇宙的光辉却并未消逝。 她静静地等待着，将那借来的光明还给主序星的时刻。"
+      "description": "如泡沫消解般，褪去梦幻，只留下沉寂的矮星。 可即便如此，那曾点亮宇宙的光辉却并未消逝。 她静静地等待着，将那借来的光明还给主序星的时刻。",
+      "passiveName": "寂静"
     },
     "FreezeFrame": {
       "description": "我记得夕阳西斜，温室中的花鸟虫鸣。 我记得夜深人静，新月下的踽踽独行。 我是我的定帧，也是我的余像。",
@@ -515,6 +663,10 @@
       "description": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一套极具实用性的高性能臂铠，代表着研究院的关怀与温情，稳固持久。",
       "passiveName": "谋定入微"
     },
+    "GauntletsOfNight": {
+      "description": "夜归常用臂铠，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+      "passiveName": "无归"
+    },
     "GauntletsOfVoyager": {
       "description": "先行公约为远行者提供的臂铠，色泽鲜明，不易丢失，质地坚硬，能长期应对多种极端环境，在探险家群体中极受欢迎。",
       "passiveName": "远涉"
@@ -528,6 +680,7 @@
       "passiveName": "合意"
     },
     "GuardianGauntlets": {
+      "description": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
       "passiveName": "众力"
     },
     "GuardianPistols": {
@@ -535,6 +688,7 @@
       "passiveName": "同心"
     },
     "GuardianRectifier": {
+      "description": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
       "passiveName": "相行"
     },
     "GuardianSword": {
@@ -550,6 +704,7 @@
       "passiveName": "旋星相佑"
     },
     "JinzhouKeeper": {
+      "description": "为纪念夜归战士对今州的守护而打造的音感仪。有诗赞曰：“湖城北望荒石岭，氤氲暗雨遮朔关。”",
       "passiveName": "忠诚卫士"
     },
     "Kumokiri": {
@@ -557,6 +712,7 @@
       "passiveName": "命弦"
     },
     "LaserShearer": {
+      "description": "深空联合「共生武装」系列，型号-SCSA-LHRi-SWD201052- 刃身采用隧者生物化构件与黑石复合工艺制造，实现「频率自适应」与「使用者绑定」两项核心特性。「共生武装」的性能上限取决于使用者的异能力，通过对异能力的训练与开发，可进一步提升武装的输出表现。 刀面的光谱随使用者的频率而产生流变，每一击都映照着使用者独一无二的精准直觉，如同去繁求简的“剃刀”，适合见微知著、擅于明辨的先觉者。",
       "passiveName": "先觉者"
     },
     "LegendofDrunkenHero": {
@@ -572,6 +728,7 @@
       "passiveName": "幻梦安魂语"
     },
     "Lumingloss": {
+      "description": "此迅刀是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
       "passiveName": "白刃疾风"
     },
     "LuminousHymn": {
@@ -582,7 +739,12 @@
       "description": "因空中奇象而生的迅刀。锻造者将目睹异星的感受融于武器之中，使它看起来轻快锋利，却能发挥出利破长空、削铁如泥的能量。",
       "passiveName": "天时引动"
     },
+    "LustrousRazor": {
+      "description": "凝视它——在凛冽的刃锋之中，仿佛能看到微风骤起，那片无止尽的湖水泛起阵阵冰寒粼光。忘我地挥舞这把长刃，便能感觉到如水般清澈的刀身中积蓄的能量。",
+      "passiveName": "扬波无止"
+    },
     "LuxUmbra": {
+      "description": "她自黑暗夺取力量，将罪恶加注其上，为狩猎，为杀戮，为给恶魔带去决然致命的毁伤。 她自光明失坠陨落，将初誓铭刻其上，为逝者，为生者，为清晰自己的枪口该对准何方。",
       "passiveName": "复归于火"
     },
     "Marcato": {
@@ -618,18 +780,23 @@
       "passiveName": "衔骨"
     },
     "OriginiteTypeI": {
+      "description": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型长刃，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
       "passiveName": "急疗"
     },
     "OriginiteTypeII": {
+      "description": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型迅刀，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
       "passiveName": "复苏"
     },
     "OriginiteTypeIII": {
+      "description": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型佩枪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
       "passiveName": "迅生"
     },
     "OriginiteTypeIV": {
+      "description": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型臂铠，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
       "passiveName": "愈合"
     },
     "OriginiteTypeV": {
+      "description": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型音感仪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
       "passiveName": "扶助"
     },
     "Overture": {
@@ -637,19 +804,23 @@
       "passiveName": "咏叹之音"
     },
     "PhasicHomogenizer": {
+      "description": "深空联合「共生武装」系列，型号-SCSA-LHRi-PSTL325052- 铳身采用隧者生物化构件与黑石复合工艺制造，实现「频率自适应」与「使用者绑定」的两项核心特性。「共生武装」的性能上限取决于使用者的异能力，通过对异能力的训练与开发，可进一步提升武装的输出表现。 弹体与膛线经光谱调谐，击发时能产生强大的频率扰流，暴露并破坏目标的弱点——既成领挈靶心的基线，亦是一发破的之杀器，适合审慎而独具慧眼的洞见者。",
       "passiveName": "洞见者"
     },
     "Pistols26": {
+      "description": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一把极具实用性的高性能佩枪，代表着研究院的精研与缜密，直指深邃。",
       "passiveName": "穷理洞彻"
     },
     "PistolsOfNight": {
-      "description": "夜归常用佩枪，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。"
+      "description": "夜归常用佩枪，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+      "passiveName": "无归"
     },
     "PistolsOfVoyager": {
       "description": "先行公约为远行者提供的佩枪，色泽鲜明，不易丢失，质地坚硬，能长期应对多种极端环境，在探险家群体中极受欢迎。",
       "passiveName": "远涉"
     },
     "PulsationBracer": {
+      "description": "深空联合「共生武装」系列，型号-SCSA-LHRi-GNTL522152- 铠身采用隧者生物化构件与黑石复合工艺制造，实现「频率自适应」与「使用者绑定」的两项核心特性。「共生武装」的性能上限取决于使用者的异能力，通过对异能力的训练与开发，可进一步提升武装的输出表现。 铠面的光谱随动能的回收而流变。脉冲协臂能预判使用者的架势，将存储的活性力矩迅速放大并回授至佩戴者，在瞬间给出决定性的助力，适合持重而处变不惊的攻关者。",
       "passiveName": "攻关者"
     },
     "RadianceCleaver": {
@@ -661,6 +832,7 @@
       "passiveName": "狩潮之誓"
     },
     "Rectifier25": {
+      "description": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一个极具实用性的高性能音感仪，代表着研究院的多元与创新，瞬息万状。",
       "passiveName": "创制开先"
     },
     "RectifierOfNight": {
@@ -680,7 +852,8 @@
       "passiveName": "彼岸眼瞳"
     },
     "RimeDrapedSprouts": {
-      "description": "奇峰搜尽，遍览山林，玉印见证了无数胜景离跃纸上的生机，攀援而出的花枝指向即将新生的又一处深远画境。"
+      "description": "奇峰搜尽，遍览山林，玉印见证了无数胜景离跃纸上的生机，攀援而出的花枝指向即将新生的又一处深远画境。",
+      "passiveName": "景外之景"
     },
     "RomanceinFarewell": {
       "description": "武器的设计灵感取材自剧目——《叙别的罗曼史》。 手中紧握的佩枪，是争夺名利的承诺，是不得之爱的沉重，是未言的词句，颤抖中的沉默，更是永远无法实现的爱的阴影。终幕，它竟成了那最后的告别——扳机声扣响，幕布落下时的轰然震动，徒留一片无法言说的哀伤，回荡在未亡人的心头。",
@@ -699,6 +872,7 @@
       "passiveName": "近日点"
     },
     "SomnoireAnchor": {
+      "description": "曾被白色守门人用于稳定心之集域的锚定装置。 在白色守门人被变化为了白猫的形态后，这个装置的外形也发生了一些变化……",
       "passiveName": "喵呜！"
     },
     "SpectralTrigger": {
@@ -717,26 +891,40 @@
       "description": "抓住它——在凄清的枪身之中，仿佛能抓住那宛若静止的万里湖烟，瞬间冻结的冰砾停于指缝。握住这佩枪的扳机，让喷吐出的浓厚湖烟，蔓延在战场的每一个角落。",
       "passiveName": "削肉蚀骨"
     },
+    "StellarSymphony": {
+      "description": "载有能量的核心，拟造着群星演化的循环。无限以奇点为源，将牵引的星团抛散，但寂灭流转，末陨尽头处又总传来不息的回声——那是新星诞生时的问候。",
+      "passiveName": "群星迭律"
+    },
     "Stonard": {
+      "description": "此臂铠是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
       "passiveName": "破壁攻坚"
     },
     "Stringmaster": {
+      "description": "金掌张开，绳索引动，凌空天象凝集其中，所向之敌会被无形的气势所压迫而无法动作，千束疾电造成的伤痕将永远无法愈合。",
       "passiveName": "密电增幅"
     },
     "Sword18": {
+      "description": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一把极具实用性的高性能迅刀，代表着研究院的过往与发展，历久弥新。",
       "passiveName": "踔时之进"
     },
     "SwordOfNight": {
-      "description": "夜归常用迅刀，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。"
+      "description": "夜归常用迅刀，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+      "passiveName": "无归"
     },
     "SwordOfVoyager": {
       "description": "先行公约为远行者提供的迅刀，色泽鲜明，不易丢失，质地坚硬，能长期应对多种极端环境，在探险家群体中极受欢迎。",
       "passiveName": "远涉"
     },
     "TheLastDance": {
+      "description": "溢彩的晶质，暗藏解构与重塑的诡计，它邀你同舞，共赴以生命为筹码的宴请。切步、再切步……无礼的迫近唤起最原始的渴求，直至距离归零，只余战栗颤音……用璀璨的殷红来殉葬吧，请勿忘记，我们终有一死。",
       "passiveName": "缄默悼词"
     },
+    "ThousandfoldDeliverance": {
+      "description": "晦冥未尽，长夜无涯。群鬼噤声，万响俱寂。 当黑金寒芒照彻幽关，沉没百年的旧梦，亦会于刹那间显出真形。",
+      "passiveName": "召鬼呼星"
+    },
     "Thunderbolt": {
+      "description": "此佩枪是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
       "passiveName": "锐不可当"
     },
     "ThunderflareDominion": {
@@ -806,6 +994,9 @@
     "VerdantSummit": {
       "description": "千年高山为脊，万载江水为刃，天地自化，凝成此器。利刃出鞘，龙吟破空，顷刻间白波若山，海水震荡，声侔鬼神，惮赫千里。",
       "passiveName": "金戈铁马"
+    },
+    "VeritysHandle": {
+      "passiveName": "探源逐本"
     },
     "WaltzinMasquerade": {
       "description": "武器的设计灵感取材自剧目——《虚饰的华尔兹》。 华尔兹，形式而非实质之舞，恢弘的交响掩盖了耳鬓的密谋和私语，飞旋的衣摆遮蔽了悄然交换的字据与书信——心照不宣，如同脚下的舞步般默契，一切悄然流转，犹如音感仪的无声协音。",

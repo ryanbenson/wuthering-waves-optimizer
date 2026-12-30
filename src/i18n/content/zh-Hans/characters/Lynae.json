@@ -24,10 +24,12 @@
     "KaleidoscopicParadeGroundHeavyAttackDMG": "绮彩巡游·地面重击伤害",
     "KaleidoscopicParadeMidAirAttackDMG": "绮彩巡游·空中攻击伤害",
     "KaleidoscopicParadeMidairHeavyAttackDMG": "绮彩巡游·空中重击伤害",
+    "LetsHittheRoadDMG": "有空一起兜风！",
     "LynaeStylePalettesDMG": "琳奈式创想伤害",
     "MidairAttackDMG": "空中攻击伤害",
     "PrismaticOverblastDMG": "爆炸喷涂伤害",
     "TimetoShowSomeColorsDMG": "来点儿颜色瞧瞧！伤害",
+    "TuneBreakDMG": "谐度破坏伤害",
     "TuneRuptureResponseSpectralAnalysisDMG": "震谐响应·光谱解析伤害"
   },
   "buffs": {
@@ -38,6 +40,12 @@
     "InherentSkillColorsNeverFade": {
       "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·视觉冲击</span>后，琳奈会在地面留下<span style=\"color:#ffd12f;\" class=\"font-bold\">颜料</span>。处于<span style=\"color:#ffd12f;\" class=\"font-bold\">颜料</span>内的目标会被持续附加<span style=\"color:#ffd12f;\" class=\"font-bold\">光致变染</span>，每2秒触发一次，持续5秒。<span style=\"color:#ffd12f;\" class=\"font-bold\">颜料</span>存在时，切换<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态</span>不会影响该<span style=\"color:#ffd12f;\" class=\"font-bold\">光致变染</span>的附加效果。</span><br><br>琳奈处于队伍中时，科考摩托的动能储备上限提升600点。驾驶科考摩托时，自动进入<span style=\"color:#ffd12f;\" class=\"font-bold\">绮彩巡游</span>状态，且每秒回复20%的<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>。</div>",
       "name": "固有技能: 永不褪色！"
+    },
+    "PrismaticOverblast": {
+      "name": "爆炸喷涂"
+    },
+    "TuneBreakBoost": {
+      "name": "谐度破坏增幅"
     }
   },
   "chains": {
@@ -51,6 +59,9 @@
     },
     "SequenceNode3ForOneBrilliantMoment": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·视觉冲击</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·虹彩飞溅</span>的伤害倍率提升90%。<br>战斗状态期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>大于等于120点时，每1秒获得一层<span style=\"color:#ffd12f;\" class=\"font-bold\">预调色</span>，上限25层。每层<span style=\"color:#ffd12f;\" class=\"font-bold\">预调色</span>使<span style=\"color:#ffd12f;\" class=\"font-bold\">加色混合</span>的衍射伤害加成提升55%。施放<span style=\"color:#ffd12f;\" class=\"font-bold\">加色混合</span>期间不会获得<span style=\"color:#ffd12f;\" class=\"font-bold\">预调色</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">加色混合</span>结束时，移除所有<span style=\"color:#ffd12f;\" class=\"font-bold\">预调色</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>小于120点时，每0.5秒失去一层预调色。<br>非战斗状态期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>大于等于120点时，每0.5秒获取一层<span style=\"color:#ffd12f;\" class=\"font-bold\">预调色</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">【流光】</span>小于120点时，每1秒失去一层<span style=\"color:#ffd12f;\" class=\"font-bold\">预调色</span>。</div>",
+      "name": "为一瞬的绚烂"
+    },
+    "SequenceNode3ForOneBrilliantMomentAdditiveColor": {
       "name": "为一瞬的绚烂"
     },
     "SequenceNode4ShadowsofaWindRacer": {

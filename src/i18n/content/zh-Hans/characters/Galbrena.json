@@ -1,5 +1,6 @@
 {
   "attacks": {
+    "AshenPursuitDMG": "驱猎逐烬",
     "BasicAttackSeraphicExecutionStage1DMG": "普攻·炽天猎杀第一段伤害",
     "BasicAttackSeraphicExecutionStage2DMG": "普攻·炽天猎杀第二段伤害",
     "BasicAttackSeraphicExecutionStage3DMG": "普攻·炽天猎杀第三段伤害",
@@ -17,6 +18,8 @@
     "HeavyAttackVolleyofDeathStage1DMG": "重击·燧发杀戮第一段伤害",
     "HeavyAttackVolleyofDeathStage2DMG": "重击·燧发杀戮第二段伤害",
     "HeavyAttackVolleyofDeathStage3DMG": "重击·燧发杀戮第三段伤害",
+    "HellfireAbsolutionDMG": "炼净",
+    "HellflareOverloadDMG": "永火上膛",
     "HellstrideDMG": "地狱穿行伤害",
     "MidairAttackAshfallBarragePlungingAttackDMG": "空中攻击·枪弹暴雨下落攻击伤害",
     "MidairAttackAshfallBarrageSustainedFireDMG": "空中攻击·枪弹暴雨持续扫射伤害",
@@ -24,9 +27,13 @@
     "MidairAttackHellsentBarrageSustainedFireDMG": "空中攻击·火狱暴雨持续扫射伤害",
     "ResonanceSkillAscentofMaliceDMG": "共鸣技能·恶翼扬升伤害",
     "ResonanceSkillEncroachDMG": "共鸣技能·迫近伤害",
-    "ResonanceSkillRavageDMG": "共鸣技能·掠袭伤害"
+    "ResonanceSkillRavageDMG": "共鸣技能·掠袭伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "Afterflame": {
+      "name": "【余火】"
+    },
     "BurningDrive": {
       "details": "<div><span class=\"Title\">内燃烧</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">地狱穿行</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·炽天猎杀第4段</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·迫近</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·恶翼扬升</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·掠袭</span>时，嘉贝莉娜的攻击提升20%，抗打断能力提升，持续4秒。</span></div>",
       "name": "内燃烧"

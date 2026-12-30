@@ -11,10 +11,13 @@
     "BasicAttackPresentSelfStage3DMG": "普攻·常世身第三段伤害",
     "DodgeCounterForeclaimedSelfDMG": "闪避反击·预求身伤害",
     "DodgeCounterPresentSelfDMG": "闪避反击·常世身伤害",
+    "ElementalEffectGlacioBite": "霜冻伤害",
     "ForeclaimingBladeLiberationBaseDMG": "预求我身·归刃基础伤害",
     "ForeclaimingInwardVisionDMG": "预求我身·见心伤害",
     "FrostblightJadeCleaveDMG": "霜罚·白玉切伤害",
     "FrostblightPetalfallDMG": "霜罚·落华伤害",
+    "FrostedgeDMG": "霜锋",
+    "GlacioBiteDMG": "固有技能：细雪 霜冻伤害",
     "HeavyAttackBitterfrostForeclaimedSelfDMG": "重击·枯霜·预求身伤害",
     "HeavyAttackForeclaimedSelfDMG": "重击·预求身伤害",
     "HeavyAttackFrostSplinterPresentSelfDMG": "重击·寒簇·常世身伤害",
@@ -22,7 +25,9 @@
     "MidAirAttackForeclaimedSelfStage2DMG": "空中攻击·预求身第二段伤害",
     "MidAirAttackPresentSelfDMG": "空中攻击·常世身伤害",
     "MidAirPlungingAttackForeclaimedSelfDMG": "空中下落攻击·预求身伤害",
-    "ResonanceSkillPresentSelfDMG": "共鸣技能·常世身伤害"
+    "ResonanceSkillPresentSelfDMG": "共鸣技能·常世身伤害",
+    "SequenceNode4LikeReedsonTides": "共鸣链4：霜罚 治疗量",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "InherentSkillEphemeralRealm": {
@@ -32,6 +37,9 @@
     "InherentSkillFineSnow": {
       "details": "<div>队伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">【虚湮效应】</span>时，绯雪获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【雪锈】</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">【雪锈】</span>最多可叠加3层，每名角色仅可通过上述方式使绯雪获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【雪锈】</span>。绯雪根据持有的<span style=\"color:#ffd12f;\" class=\"font-bold\">【雪锈】</span>层数，获得以下增益，可叠加：<br>1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【雪锈】</span>：自身为队伍中登场角色时，一定范围内的目标受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜冻效应】</span>伤害加深30%。绯雪的暴击伤害提升40%。<br>2层<span style=\"color:#ffd12f;\" class=\"font-bold\">【雪锈】</span>：自身为队伍中登场角色时，每次自身附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜渐效应】</span>时，额外附加一段102%异常倍率的<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜冻效应】</span>伤害。<br>3层<span style=\"color:#ffd12f;\" class=\"font-bold\">【雪锈】</span>：自身为队伍中登场角色时，一定范围内的目标受到<span style=\"color:#ffd12f;\" class=\"font-bold\">【霜冻效应】</span>伤害额外加深30%。<br>角色编入队伍时，重置该效果。</div>",
       "name": "固有技能: 细雪"
+    },
+    "SnowforgedBlade": {
+      "name": "【锻雪·归刃】"
     }
   },
   "chains": {

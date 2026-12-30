@@ -1,14 +1,28 @@
 {
   "attacks": {
+    "AncientArtsDMG": "冲掌·势式相承伤害",
     "FeralGyrateStage1DMG": "狂态·摇光金狮舞第一段伤害",
     "FeralGyrateStage2DMG": "狂态·摇光金狮舞第二段伤害",
+    "FeralRoarsDamage": "崩拳·当头咆哮伤害",
+    "FuriousPunchesDMG": "惊跃·郁怒追逃伤害",
+    "GloriousPlungeDMG": "起势·纵地金光伤害",
+    "InherentSkillDiligentPractice": "固有技能：勤修苦练，锯牙磨砺",
+    "LionAwakensDMG": "出洞·睡狮蛰醒",
+    "LionsVigorDMG": "奋进·狮子奋迅，俱足万行",
     "MajesticFistDodgeCounterDMG": "闪避反击伤害",
     "MajesticFistHeavyAttackDMG": "重击伤害",
     "MajesticFistMidAirAttackDMG": "空中攻击伤害",
     "MajesticFistStage1DMG": "第一段伤害",
     "MajesticFistStage2DMG": "第二段伤害",
     "MajesticFistStage3DMG": "第三段伤害",
-    "MajesticFistStage5DMG": "第五段伤害"
+    "MajesticFistStage4DMG": "第四段伤害",
+    "MajesticFistStage5DMG": "第五段伤害",
+    "MountainRoamerDMG": "飞身式·翻山越涧伤害",
+    "OutroSkillDMG": "留痕·踏雪点星",
+    "SequenceNode5SevenStarsShineSteppeduponHigh": "共鸣链5：蹑罡踏斗，七星悬朗 伤害",
+    "StormyKicksDMG": "凌云式·腿打连环伤害",
+    "TailStrikeDMG": "登楼·尾坠千斤伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "InherentSkillDiligentPractice": {
@@ -18,6 +32,9 @@
     "InherentSkillLionsPride": {
       "details": "<div>变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">出洞·睡狮蛰醒</span>的伤害提升50%。</div>",
       "name": "固有技能: 狮班免掠，逢场避让"
+    },
+    "LionsVigor": {
+      "name": "狮子奋迅"
     }
   },
   "chains": {

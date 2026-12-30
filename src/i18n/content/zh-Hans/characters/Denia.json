@@ -26,9 +26,13 @@
     "MidAirAttackBreakdownFormStage4DMG": "空中攻击·幻灭之形第四段伤害",
     "MidAirAttackStagecraftFormDMG": "空中攻击·布景之形伤害",
     "MidAirHeavyAttackBreakdownFormDMG": "空中重击·幻灭之形伤害",
-    "PhantomBubbleStagecraftFormDMG": "拟态泡泡·布景之形伤害"
+    "PhantomBubbleStagecraftFormDMG": "拟态泡泡·布景之形伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "DarkCore": {
+      "name": "黯核"
+    },
     "EntropyShiftBreakdownForm": {
       "details": "<div>攻击提升30%。<br>获得该效果时，移除<span style=\"color:#ffd12f;\" class=\"font-bold\">熵变强化·布景之形</span>。</span></div>",
       "name": "熵变强化·幻灭之形"
@@ -58,6 +62,9 @@
     },
     "SequenceNode2TossedintheTidesofReality": {
       "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·聚爆</span>，队伍中的角色施加<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>后，该角色热熔伤害加成提升50%，持续15秒。登场角色附近的敌人触发<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>引爆后，达妮娅获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">简并虚质</span>，持续15秒，上限10层。每层<span style=\"color:#ffd12f;\" class=\"font-bold\">简并虚质</span>使达妮娅造成伤害无视目标1%热熔伤害抗性。<br>达妮娅切换模态时，该效果提前结束。</span><br><br>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·集谐</span>，<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣回路</span>效果提升：队伍中的角色施加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>后，该角色谐度破坏增幅提升20点，持续15秒，目标将积累偏谐值上限100%的<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>，积累<span style=\"color:#ffd12f;\" class=\"font-bold\">【偏谐值】</span>效果对同一目标300秒内只能触发1次。<br>达妮娅切换模态时，该效果提前结束。</span><br><br>共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">放逐·幻灭之形</span>伤害倍率提升40%。</div>",
+      "name": "坠入此世一片潮水"
+    },
+    "SequenceNode2TossedintheTidesofRealityFusionBurst": {
       "name": "坠入此世一片潮水"
     },
     "SequenceNode2TossedintheTidesofRealityTuneStrain": {
@@ -117,6 +124,9 @@
     }
   },
   "teamBuffs": {
+    "InherentSkillEtchedColorsFusionBurst": {
+      "name": "固有技能: 蚀刻繁彩"
+    },
     "InherentSkillEtchedColorsOffTuneBuildupRate": {
       "details": "·若处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·集谐</span>，队伍中的角色谐度破坏增幅提升10点。队伍中的角色偏谐值累积效率超过100%时，每超过10%的偏谐值累积效率使对应角色谐度破坏增幅提升8点，上限40点。"
     },
@@ -134,6 +144,9 @@
     },
     "SequenceNode2TossedintheTidesofRealityFusionBurst": {
       "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·聚爆</span>，队伍中的角色施加<span style=\"color:#ffd12f;\" class=\"font-bold\">【聚爆效应】</span>后，该角色热熔伤害加成提升50%，持续15秒。"
+    },
+    "SequenceNode2TossedintheTidesofRealityTuneStrain": {
+      "name": "共鸣链2：坠入此世一片潮水"
     }
   }
 }

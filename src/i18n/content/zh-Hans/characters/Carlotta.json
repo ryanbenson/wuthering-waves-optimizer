@@ -1,20 +1,30 @@
 {
   "attacks": {
+    "ArtofViolenceDMG": "暴力美学",
     "BasicAttackStage1DMG": "普攻第一段伤害",
+    "BasicAttackStage2DMG": "普攻第二段伤害",
     "ChromaticSplendorDMG": "示我璀璨伤害",
+    "ClosingRemarkDMG": "致辞",
     "ContainmentTacticsDMG": "限制性策略伤害",
     "CustomaryGreetingsDMG": "礼节性问候伤害",
     "DeathKnellDMG": "死兆伤害",
     "DodgeCounterDMG": "闪避反击伤害",
+    "EraofNewWaveDMG": "新浪潮时代",
     "FatalFinaleDMG": "致死以终伤害",
     "HeavyAttackDMG": "重击伤害",
     "ImminentOblivionDMG": "末路见行伤害",
     "MidairAttackDMG": "空中攻击伤害",
     "NecessaryMeasuresStage1DMG": "必要性手段第一段伤害",
     "NecessaryMeasuresStage2DMG": "必要性手段第二段伤害",
-    "NecessaryMeasuresStage3DMG": "必要性手段第三段伤害"
+    "NecessaryMeasuresStage3DMG": "必要性手段第三段伤害",
+    "S3StepForwardEleganceinProgressionDMG": "共鸣链3：向前，此为优雅的进行式 伤害",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "WintertimeAriaDMG": "入冬叹调"
   },
   "buffs": {
+    "Deconstruction": {
+      "name": "解离"
+    },
     "FinalBow": {
       "details": "<div><span class=\"Title\">揭幕者</span></span><br>【灵萃】达到上限时，获得<span style=\"color:#ffd12f;\" class=\"font-bold\">揭幕者</span>效果。<br>共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">新浪潮时代</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">死兆</span>、共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">致死以终</span>的伤害倍率提升80%，<span style=\"color:#ffd12f;\" class=\"font-bold\">枪花轮舞</span>状态时若切换至其他角色或<span style=\"color:#ffd12f;\" class=\"font-bold\">枪花轮舞</span>状态结束时，效果结束。</div>",
       "name": "揭幕者"

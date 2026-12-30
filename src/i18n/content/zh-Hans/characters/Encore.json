@@ -1,17 +1,27 @@
 {
   "attacks": {
+    "CloudyFrenzyDamage": "白咩·失控之炎伤害",
     "CosmosDodgeCounterDMG": "黑咩·闪避反击伤害",
     "CosmosFrolickingStage1DMG": "黑咩·胡闹第一段伤害",
     "CosmosFrolickingStage2DMG": "黑咩·胡闹第二段伤害",
     "CosmosFrolickingStage3DMG": "黑咩·胡闹第三段伤害",
+    "CosmosFrolickingStage4DMG": "黑咩·胡闹第四段伤害",
     "CosmosHeavyAttackDMG": "黑咩·重击伤害",
+    "CosmosRampageDamage": "黑咩·狂热伤害",
+    "CosmosRuptureDamage": "黑咩·暴走之炎伤害",
     "DodgeCounterDMG": "闪避反击伤害",
+    "EnergeticWelcomeDamage": "热情欢迎式伤害",
+    "FlamingWooliesDamage": "热力羊咩伤害",
     "HeavyAttackDMG": "重击伤害",
     "MidAirAttack": "空中攻击",
+    "OutroSkillDMG": "热场伤害",
+    "SkillDMG": "咩咩帮手",
     "Stage1DMG": "第一段伤害",
     "Stage2DMG": "第二段伤害",
     "Stage3DMG": "第三段伤害",
-    "Stage4DMG": "第四段伤害"
+    "Stage4DMG": "第四段伤害",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "WooliesDamage": "咩咩伤害"
   },
   "buffs": {
     "InherentSkillAngryCosmos": {

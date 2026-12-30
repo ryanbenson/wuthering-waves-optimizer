@@ -46,15 +46,15 @@ export interface CharacterKitText {
    * Sequence nodes by key: the node's own name (no "Sequence Node N:" prefix)
    * and its details. A node split by hand may have details only.
    */
-  chains?: Record<string, { name?: string; details: string }>;
+  chains?: Record<string, { name?: string; details?: string }>;
   /** Buffs by key: inherent skills, and hand-written buffs made of whole game paragraphs (name only when it's a game title). */
-  buffs?: Record<string, { name?: string; details: string }>;
+  buffs?: Record<string, { name?: string; details?: string }>;
   /**
    * The character's team buffs (what they give teammates, src/buffs/index.ts)
    * by key, matched by value (PR 3e). The name only when it's a skill or
    * sequence node's own, after the app's English prefix ("Outro: ").
    */
-  teamBuffs?: Record<string, { name?: string; details: string }>;
+  teamBuffs?: Record<string, { name?: string; details?: string }>;
 }
 
 /** One attack as the app has it: which attack file, its key, English label and level 1 multiplier. */
@@ -477,11 +477,18 @@ export function kitFilePath(lang: ContentLanguage, characterKey: string): string
 }
 
 /**
- * `src/i18n/overrides/<lang>.json`: names written by hand (#860), for text the
- * game data has no match for. Attack names by character, then attack key.
+ * `src/i18n/overrides/<lang>.json`: text written by hand (#860, #858), for
+ * what the game data has no match for. The areas have the same shape as the
+ * generated files they go on top of. An entry may have a name only: its
+ * description stays English until someone translates it.
  */
 export interface TextOverrides {
-  characters?: Record<string, { attacks?: Record<string, string> }>;
+  /** Attack names shared by many characters, by English label ("Tune Break DMG"). */
+  attackNames?: Record<string, string>;
+  characters?: Record<string, Pick<CharacterKitText, "attacks" | "chains" | "buffs" | "teamBuffs">>;
+  weapons?: Partial<WeaponsText>;
+  sets?: Partial<SetsText>;
+  echoes?: EchoesText;
 }
 
 export function overridesFilePath(lang: ContentLanguage): string {
@@ -493,10 +500,33 @@ export function readOverrides(lang: ContentLanguage): TextOverrides {
   return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as TextOverrides) : {};
 }
 
-/** The generated kit text with the hand-written names on top. */
-export function applyKitOverrides(text: CharacterKitText, characterKey: string, overrides: TextOverrides): CharacterKitText {
-  const attacks = overrides.characters?.[characterKey]?.attacks;
-  return attacks ? { ...text, attacks: { ...text.attacks, ...attacks } } : text;
+/** Generated text with hand-written text on top, field by field. Neither input is changed. */
+export function mergeText<T extends object>(generated: T, overrides: object | undefined): T {
+  if (!overrides) return generated;
+  const isObject = (value: unknown): value is object => !!value && typeof value === "object";
+  const merged = { ...generated } as Record<string, unknown>;
+  for (const [key, value] of Object.entries(overrides)) {
+    const current = merged[key];
+    merged[key] = isObject(value) ? mergeText(isObject(current) ? current : {}, value) : value;
+  }
+  return merged as T;
+}
+
+/** One character's generated kit text with the hand-written text on top. */
+export function applyKitOverrides(
+  text: CharacterKitText,
+  characterKey: string,
+  attacks: LocalAttack[],
+  overrides: TextOverrides,
+): CharacterKitText {
+  // A shared name only fills a gap, and only when the key has that one English name.
+  const shared: Record<string, string> = {};
+  for (const { key, label } of attacks) {
+    const name = overrides.attackNames?.[label];
+    if (name && !text.attacks?.[key] && attacks.every((other) => other.key !== key || other.label === label)) shared[key] = name;
+  }
+  const withShared = Object.keys(shared).length ? mergeText(text, { attacks: shared }) : text;
+  return mergeText(withShared, overrides.characters?.[characterKey]);
 }
 
 export function readNames(lang: ContentLanguage): ContentNames {

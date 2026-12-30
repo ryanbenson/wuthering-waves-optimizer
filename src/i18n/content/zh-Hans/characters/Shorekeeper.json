@@ -1,19 +1,24 @@
 {
   "attacks": {
+    "ChaosTheoryHealing": "混沌理论",
     "DeductionDMG": "演绎伤害",
     "DimStarButterflyDMG": "黯星·蝶伤害",
     "DiscernmentDMG": "洞悉伤害",
     "DiscernmentHealing": "洞悉治疗量",
+    "EndLoopDMG": "终末回环",
     "EnlightenmentDMG": "启迪伤害",
     "EnlightenmentHealing": "启迪治疗量",
     "FlareStarButterflyDMG": "耀星·蝶伤害",
+    "OriginCalculusDodgeCounterDMG": "闪避反击伤害",
     "OriginCalculusHeavyAttackDMG": "重击伤害",
     "OriginCalculusPlungingAttackDMG": "下落攻击伤害",
     "OriginCalculusStage1DMG": "普攻第一段伤害",
     "OriginCalculusStage2DMG": "普攻第二段伤害",
     "OriginCalculusStage3DMG": "普攻第三段伤害",
     "OriginCalculusStage4DMG": "普攻第四段伤害",
-    "TransmutationDMG": "衍变伤害"
+    "SequenceNode2NightsGiftandRefusal": "共鸣链2：夜幕的赠予与拒绝 治疗量",
+    "TransmutationDMG": "衍变伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "InherentSkillLifeEntwined": {
@@ -23,6 +28,9 @@
     "InherentSkillSelfGravitation": {
       "details": "<div>队伍中登场角色处于<span style=\"color:#ffd12f;\" class=\"font-bold\">星域</span>生效范围内时，守岸人共鸣效率提升10%，若漂泊者处于同一编队中，漂泊者共鸣效率提升10%。</div>",
       "name": "固有技能: 自我引力"
+    },
+    "OutroSkillBinaryButterfly": {
+      "name": "延奏技能：双联合相"
     },
     "ReleasedStellarealmCritDMG": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">深潜星域</span>持续期间，当附近队伍中的角色使用<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能</span>时，将进入<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>。<span style=\"color:#ffd12f;\" class=\"font-bold\">解限星域</span>生效范围内附近队伍中所有角色暴击伤害提升：守岸人自身每0.1%共鸣效率计算为0.01%暴击伤害提升，上限25%。</div>",
@@ -52,6 +60,12 @@
     "SequenceNode5EchoesinSilence": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻第三段</span>牵引范围增加50%，共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">演绎</span>牵引范围增加30%。</div>",
       "name": "来自缄默的回声"
+    },
+    "SequenceNode6TotheNewWorldCritDMG": {
+      "name": "我所驶向的新世界"
+    },
+    "SequenceNode6TotheNewWorldThusProved": {
+      "name": "我所驶向的新世界"
     }
   },
   "name": "守岸人",

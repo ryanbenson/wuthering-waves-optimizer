@@ -18,9 +18,16 @@
     "MidairAttackReminiscenceDMG": "空中攻击·追忆伤害",
     "OblivionDMG": "遗忘伤害",
     "PhantomFrameDMG": "幻象定帧伤害",
-    "SpotlightDMG": "追光伤害"
+    "SpotlightDMG": "追光伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "ClearAsDayEcho": {
+      "name": "历历在目"
+    },
+    "ClearAsDayGlacioChafe": {
+      "name": "历历在目"
+    },
     "InherentSkillRemembrance": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">胶卷</span>的可叠加层数上限增加至10层，<span style=\"color:#ffd12f;\" class=\"font-bold\">变焦</span>的可叠加层数上限增加至4层。<br>洛瑟菈每次消耗<span style=\"color:#ffd12f;\" class=\"font-bold\">【照片】</span>时，若处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·霜渐</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·声骸</span>，获得2层<span style=\"color:#ffd12f;\" class=\"font-bold\">胶卷</span>/1层<span style=\"color:#ffd12f;\" class=\"font-bold\">变焦</span>。</div>",
       "name": "固有技能: 铭记"
@@ -39,8 +46,14 @@
       "details": "<div>对范围内的目标造成<span style=\"color:#a2fbfc;\">冷凝伤害</span>，洛瑟菈处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·霜渐</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·声骸</span>时，此次伤害为<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻伤害</span>/<span style=\"color:#ffd12f;\" class=\"font-bold\">声骸技能伤害</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">断舍离</span>免疫伤害和受击，期间不能切换角色。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">断舍离</span>期间，洛瑟菈额外回复自身20点协奏能量。</div>",
       "name": "断舍离"
     },
+    "MontageGlacioChafe": {
+      "name": "蒙太奇"
+    },
     "OblivionEcho": {
       "details": "<div><span class=\"Title\">遗忘</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·溯念留形第3段</span>期间，洛瑟菈每隔一段时间将消耗1张<span style=\"color:#ffd12f;\" class=\"font-bold\">【照片】</span>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">遗忘</span>造成1次<span style=\"color:#a2fbfc;\">冷凝伤害</span>:<br>·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·声骸</span>时，此次伤害为<span style=\"color:#ffd12f;\" class=\"font-bold\">声骸技能伤害</span>。每次施放<span style=\"color:#ffd12f;\" class=\"font-bold\">遗忘</span>时，视为施放不同名的声骸技能。</div>",
+      "name": "遗忘"
+    },
+    "OblivionGlacioChafe": {
       "name": "遗忘"
     },
     "Zoom": {
@@ -125,6 +138,9 @@
     "SequenceNode2SlumberingMoonlightEcho": {
       "details": "·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·声骸</span>时，队伍中角色的声骸技能伤害加成提升40%。<span style=\"color:#ffd12f;\" class=\"font-bold\">追忆状态</span>持续期间，上述效果持续存在。退出<span style=\"color:#ffd12f;\" class=\"font-bold\">追忆状态</span>后，上述效果保留30秒。",
       "name": "Sequence Node 2: 酣睡的月光"
+    },
+    "SequenceNode2SlumberingMoonlightGlacioChafe": {
+      "name": "共鸣链2：酣睡的月光"
     },
     "Zoom": {
       "details": "每层<span style=\"color:#ffd12f;\" class=\"font-bold\">变焦</span>使队伍中登场角色造成声骸技能伤害的暴击伤害提升10%。"

@@ -32,7 +32,7 @@ export function teamBuffText(
     const translated = !!text?.details?.trim();
     return {
       name: text?.name?.trim() ? text.name : buff.name,
-      details: translated ? text!.details : buff.details,
+      details: translated ? text!.details! : buff.details,
       untranslated: !!kit && !translated && !!buff.details.trim(),
     };
   }

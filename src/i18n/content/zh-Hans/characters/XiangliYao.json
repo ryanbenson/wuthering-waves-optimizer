@@ -2,18 +2,26 @@
   "attacks": {
     "CogitationModelDMG": "思维矩阵伤害",
     "DecipherDMG": "应刃伤害",
+    "DeductionSkillDMG": "基本推衍",
     "DivergenceDMG": "一相万殊伤害",
+    "DodgeAttackUnfathomedDMG": "知无定形伤害",
     "LawofReignsDMG": "万方法则伤害",
+    "OutroSkillDMG": "延奏技能：链式协同伤害",
     "PivotImpaleStage1DMG": "枢机·勘破第一段伤害",
     "PivotImpaleStage2DMG": "枢机·勘破第二段伤害",
     "PivotImpaleStage3DMG": "枢机·勘破第三段伤害",
+    "PrincipleSkillDMG": "正理",
     "ProbeDodgeCounterDMG": "闪避反击伤害",
+    "ProbeHeavyAttackDMG": "重击伤害",
     "ProbeMidAirAttackDMG": "空中攻击伤害",
     "ProbeStage1DMG": "第一段伤害",
     "ProbeStage2DMG": "第二段伤害",
     "ProbeStage3DMG": "第三段伤害",
+    "ProbeStage4DMG": "第四段伤害",
     "ProbeStage5DMG": "第五段伤害",
-    "RevampDMG": "解裂重构伤害"
+    "RevampDMG": "解裂重构伤害",
+    "SequenceNode1ProdigyofProteges": "共鸣链1：卓异的门生 伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "InherentSkillKnowing": {

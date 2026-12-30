@@ -4,6 +4,7 @@
     "AbsoluteFullnessHealing": "至臻的完满治疗量",
     "ArcBeyondtheEdgeDMG": "越限的弦引伤害",
     "ArcBeyondtheEdgeHealing": "越限的弦引治疗量",
+    "BeneathLunarTidesDMG": "溺失月海",
     "ClosingRefrainDMG": "告终的喧响伤害",
     "EnhancedArcBeyondtheEdgeDMG": "越限的弦引强化伤害",
     "EnhancedMoonbowBasicAttack1DMG": "月弓·普攻第一段强化伤害",
@@ -12,7 +13,10 @@
     "EnhancedMoonbowDodgeCounterDMG": "月弓·闪避反击强化伤害",
     "FluxMoonbowDMG": "流变·月弓伤害",
     "FluxMoonringDMG": "流变·月环伤害",
+    "FromGloomtoGleamDMG": "晦渡为明",
     "FullMoonDomainHealing": "满月领域周期治疗量",
+    "IlluminatedManifestationDMG": "照我以显",
+    "InherentSkillWaxingAscent": "盈昇",
     "MidairAttack": "空中攻击",
     "MoonbowBasicAttack1DMG": "月弓·普攻第一段伤害",
     "MoonbowBasicAttack1Healing": "月弓·普攻第一段治疗量",
@@ -27,9 +31,14 @@
     "MoonringBasicAttack3DMG": "月环·普攻第三段伤害",
     "MoonringDodgeCounter": "月环·闪避反击",
     "PulseofOriginsDMG": "原初的律动伤害",
+    "SequenceNode4RainySeasonDwellinMyEyes": "至臻的完满护盾",
+    "TuneBreakDMG": "谐度破坏伤害",
     "UnfinishedRefrainDMG": "未终的喧响伤害"
   },
   "buffs": {
+    "BlessingoftheWanLight": {
+      "name": "苍白死光的祝颂"
+    },
     "InherentSkillDerivation": {
       "details": "<div>尤诺施放变奏技能或共鸣解放时，自身可直接获得5层<span style=\"color:#ffd12f;\" class=\"font-bold\">苍白死光的祝颂</span>。</div>",
       "name": "固有技能: 新衍"
@@ -97,6 +106,12 @@
     }
   },
   "teamBuffs": {
+    "BlessingoftheWanLight": {
+      "name": "苍白死光的祝颂"
+    },
+    "OutroSkillFromGloomtoGleam": {
+      "name": "延奏技能：晦渡为明"
+    },
     "SequenceNode2DayorNightLetThisBeEternal": {
       "details": "<div>队伍中的角色的<span style=\"color:#ffd12f;\" class=\"font-bold\">苍白死光的祝颂</span>叠加至10层时，其额外获得40%全伤害加深。",
       "name": "Sequence Node 2: 昼或夜，且以它为永恒"

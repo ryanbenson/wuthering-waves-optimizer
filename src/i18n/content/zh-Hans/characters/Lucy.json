@@ -8,12 +8,16 @@
     "BasicAttackThreadShreddingStage2DMG": "普攻·线程撕裂第二段伤害",
     "BasicAttackThreadShreddingStage3DMG": "普攻·线程撕裂第三段伤害",
     "BasicAttackThreadShreddingStage4DMG": "普攻·线程撕裂第四段伤害",
+    "DodgeCounterAlgorithmCompaction": "闪避反击·算法压缩伤害",
     "DodgeCounterDMG": "闪避反击伤害",
+    "HackResponseDataCrashDMG": "骇破响应·数据崩解",
     "HeavyAttack1DMG": "重击第一段伤害",
     "HeavyAttack2DMG": "重击第二段伤害",
     "HeavyAttackDualThreadingDMG": "重击·双线程伤害",
     "HeavyAttackMultithreadingDMG": "重击·多线程伤害",
     "HeavyAttackSingleThreadingDMG": "重击·单线程伤害",
+    "IntroSkillOutdatedHallucination": "变奏技能·过时幻觉",
+    "MidairAttackAlgorithmCompaction": "空中攻击·算法压缩伤害",
     "PlungingAttackDMG": "空中攻击伤害",
     "ResonanceLiberationNetrunnerOverrideDMG": "共鸣解放·网络行者·覆写篡改伤害",
     "ResonanceLiberationOldNetDeepDiveOverrideDMG": "共鸣解放·暗网深潜·覆写篡改伤害",
@@ -21,11 +25,17 @@
     "ResonanceSkillPayloadChargeDMG": "共鸣技能·有效载荷突进攻击伤害",
     "ResonanceSkillPayloadFollowUpAttackDMG": "共鸣技能·有效载荷追加攻击伤害",
     "ResonanceSkillPulseInterferenceDMG": "共鸣技能·脉冲干扰伤害",
+    "SequenceNode2TheBlackwallthePasttheEscape": "共鸣链2：黑墙、过去与逃离 伤害",
+    "SequenceNode5ABrokenPathtoHell": "共鸣链5：前往地狱的断路 护盾",
     "SpoofingProgramCrippleMovementDMG": "欺骗程式·运动失能伤害",
     "SpoofingProgramPingDMG": "欺骗程式·集群入侵伤害",
-    "SpoofingProgramSynapseBurnoutDMG": "欺骗程式·突触熔融伤害"
+    "SpoofingProgramSynapseBurnoutDMG": "欺骗程式·突触熔融伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "AlgorithmCompaction": {
+      "name": "算法压缩"
+    },
     "InherentSkillFunctionCracking": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·有效载荷</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·脉冲干扰</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·死锁</span>对<span style=\"color:#ffd12f;\" class=\"font-bold\">怒涛级</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">海啸级</span>敌人造成伤害时，露西为其附加<span style=\"color:#ffd12f;\" class=\"font-bold\">傀儡标记</span>，持续2分钟。<span style=\"color:#ffd12f;\" class=\"font-bold\">傀儡标记</span>持续时间内，队伍中的角色直接造成的伤害击败该目标时，露西获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【网络后门】</span>效果，若丽贝卡在队伍中则也能获得同等效果。</span><br><br><span class=\"Title\">【网络后门】</span></span><br>全伤害加深10%，骇破伤害倍率提升10%。效果持续2分钟，最多叠加2层。当叠加至2层时，额外获得全伤害加深5%，骇破伤害倍率提升5%。露西失去意识时，不会继续获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【网络后门】</span>效果，同时已有的<span style=\"color:#ffd12f;\" class=\"font-bold\">【网络后门】</span>效果失效。</div>",
       "name": "固有技能: 进程破解"
@@ -33,6 +43,9 @@
     "InherentSkillGhostCyberware": {
       "details": "<div>露西为队伍中登场角色且8秒内不受到任何伤害时，为自身添加1层<span style=\"color:#ffd12f;\" class=\"font-bold\">光学欺骗</span>效果，该效果初始上限为1层。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">光学欺骗</span>：受到攻击时使该次伤害降低100%，若该次攻击使自身处于受击或被击飞状态，将会立即自动脱离受击状态或被击飞状态，若此时处于地面则触发成功<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避</span>效果，效果触发后移除1层<span style=\"color:#ffd12f;\" class=\"font-bold\">光学欺骗</span>。该效果0.5秒内只能触发1次。</div>",
       "name": "固有技能: 幽灵义体"
+    },
+    "SQL": {
+      "name": "SQL"
     },
     "SpoofingProgramBreachProtocol": {
       "details": "<div>消耗4点Ram。使所有标记目标降低5%的防御，持续30秒。</div>",
@@ -110,6 +123,12 @@
     "SequenceNode4NoLivingLegendsinNightCity": {
       "details": "<div>队伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·偏移】</span>后，使队伍中的角色全属性伤害加成提升20%，持续20秒。",
       "name": "Sequence Node 4: 夜之城没有活着的传奇"
+    },
+    "SpoofingProgramBreachProtocol": {
+      "name": "欺骗程式·突破协议"
+    },
+    "SpoofingProgramCyberwareMalfunction": {
+      "name": "欺骗程式·义体故障"
     }
   }
 }

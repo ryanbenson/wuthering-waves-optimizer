@@ -1,20 +1,29 @@
 {
   "attacks": {
     "AbsolutionLitanyDMG": "圣祷赦罪伤害",
+    "AttentiveHeartDMG": "倾听之心",
     "ChamuelsStarDodgeCounterDMG": "夏弥尔之星·闪避反击伤害",
     "ChamuelsStarStage1DMG": "夏弥尔之星第一段伤害",
     "ChamuelsStarStage2DMG": "夏弥尔之星第二段伤害",
     "ChamuelsStarStage3DMG": "夏弥尔之星第三段伤害",
+    "DawnofEnlightenmentDMG": "启明之誓愿",
     "DodgeCounterDMG": "闪避反击伤害",
+    "GoldenGraceDMG": "金色恩典",
     "HeavyAttackDMG": "重击伤害",
     "HeavyAttackStarflashDMG": "重击·星辉伤害",
+    "PlungingAttackDMG": "下落攻击伤害",
     "RingofMirrorsRefractedHolyLightDMG": "【镜之环】折射圣辉伤害",
     "Stage1DMG": "第一段伤害",
     "Stage2DMG": "第二段伤害",
     "Stage3DMG": "第三段伤害",
+    "ToWhereLightShinesDMG": "追寻光芒之所",
+    "TuneBreakDMG": "谐度破坏伤害",
     "UtterConfessionDMG": "显明告解伤害"
   },
   "buffs": {
+    "Absolution": {
+      "name": "赦罪"
+    },
     "Confession": {
       "details": "<div>·<span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>状态：队伍中登场角色获得<span style=\"color:#ffd12f;\" class=\"font-bold\">默祷</span>效果：使一定范围内的目标衍射伤害抗性减少10%，<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效应】</span>伤害加深100%。目标身上的<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效应】</span>触发伤害后，<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效应】</span>下一次造成伤害的周期延长50%。效果持续30秒，若菲比进入<span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>状态则该效果提前结束。</div>"
     },
@@ -94,6 +103,9 @@
     "OutroSkillAttentiveHeart": {
       "details": "·<span style=\"color:#ffd12f;\" class=\"font-bold\">告解</span>状态：队伍中登场角色获得<span style=\"color:#ffd12f;\" class=\"font-bold\">默祷</span>效果：使一定范围内的目标衍射伤害抗性减少10%，<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效应】</span>伤害加深100%。目标身上的<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效应】</span>触发伤害后，<span style=\"color:#ffd12f;\" class=\"font-bold\">【光噪效应】</span>下一次造成伤害的周期延长50%。效果持续30秒，若菲比进入<span style=\"color:#ffd12f;\" class=\"font-bold\">赦罪</span>状态则该效果提前结束。",
       "name": "Outro Skill: 倾听之心"
+    },
+    "SequenceNode2ABoatAdriftinTears": {
+      "name": "共鸣链2：泪水中飘摇的孤船"
     },
     "SequenceNode4RingingBellsonWingsAloft": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>、普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">夏弥尔之星</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">夏弥尔之星·闪避反击</span>命中目标时，目标衍射伤害抗性降低10%，持续30秒。",

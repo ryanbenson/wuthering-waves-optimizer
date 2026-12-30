@@ -13,13 +13,23 @@
     "ChimeiWangliangDMG": "魑魅魍魉伤害",
     "DodgeCounterLightWatchDMG": "闪避反击·守明伤害",
     "DodgeCounterNetherDiveDMG": "闪避反击·探幽伤害",
+    "EarthCharmShield": "画地",
+    "EarthCharmYinghuoShield": "画地（荧惑状态时）",
+    "GroundEncroachingYinDMG": "阴蚀骨伤害",
+    "GroundScorchingYangDMG": "阳焚身伤害",
     "HeavyAttackSoulRaidDMG": "重击·劫魄伤害",
     "HeavyAttackStardomeMeanderDMG": "重击·踏罡伤害",
     "MidAirAttackDMG": "空中攻击伤害",
     "NetherworldTraverseDMG": "黄泉渡伤害",
-    "ShadowStepDMG": "潜影伤害"
+    "QuestiontheTombsDMG": "挑灯问冢",
+    "RisingFortuneAndEbbingEvilDMG": "收山出煞",
+    "ShadowStepDMG": "潜影伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "FireOfLife": {
+      "name": "命火"
+    },
     "FortuneInDisguise": {
       "details": "<div><span class=\"Title\">祸兮福兮</span></span><br><span style=\"color:#ffd12f;\" class=\"font-bold\">祸兮福兮</span>上限为50层，每层<span style=\"color:#ffd12f;\" class=\"font-bold\">祸兮福兮</span>使得景燃基于生命上限获得额外热熔伤害加成提升：景燃每1000生命上限获得0.05%热熔伤害加成提升，每层最多以此方式使得景燃获得2.5%热熔伤害加成提升，持续15秒。<br>若切换至其他角色则该效果提前结束。</span></div>",
       "name": "祸兮福兮"
@@ -31,6 +41,12 @@
     "InherentSkillTraceTheVestige": {
       "details": "<div>每次进入战斗时，若景燃持有的【<span style=\"color:#ffd12f;\" class=\"font-bold\">鬼护</span>】不足25点，补充至25点，每4秒可触发1次。</span><br><br>附近队伍中除景燃以外的角色获得护盾时，景燃获得2点【<span style=\"color:#ffd12f;\" class=\"font-bold\">鬼护</span>】，每0.5秒可触发一次。</span><br><br><span class=\"Title\">敛神</span></span><br>·每次进入战斗时，景燃获得<span style=\"color:#ffd12f;\" class=\"font-bold\">敛神</span>，每4秒可触发1次。<br>·施放<span style=\"color:#ffd12f;\" class=\"font-bold\">延奏技能·收山出煞</span>时，景燃获得<span style=\"color:#ffd12f;\" class=\"font-bold\">敛神</span>。<br>·附近队伍中除景燃以外的角色获得护盾时，景燃获得15点【<span style=\"color:#ffd12f;\" class=\"font-bold\">鬼护</span>】，并移除<span style=\"color:#ffd12f;\" class=\"font-bold\">敛神</span>。</div>",
       "name": "固有技能: 扫痕观迹"
+    },
+    "NetherToLight": {
+      "name": "幽而复明"
+    },
+    "YangChangesYinUnites": {
+      "name": "阳变阴合"
     }
   },
   "chains": {
@@ -40,6 +56,9 @@
     },
     "SequenceNode2ASolitaryLanternAcrossLandsShadeTrodden": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·劫魄</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·踏罡</span>伤害倍率提升46%。<span style=\"color:#ffd12f;\" class=\"font-bold\">荧惑</span>状态下【<span style=\"color:#ffd12f;\" class=\"font-bold\">命火</span>】对<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·劫魄</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·踏罡</span>的倍率增加效果提升46%。</span><br><br>每次进入战斗时，景燃获得下述效果，每4秒可触发1次。<br>·获得300点【<span style=\"color:#ffd12f;\" class=\"font-bold\">炁</span>】。<br>·景燃获得<span style=\"color:#ffd12f;\" class=\"font-bold\">通幽</span>。</span><br><br><span class=\"Title\">通幽</span></span><br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·劫魄</span>或<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·踏罡</span>时，回复共鸣能量上限25%的共鸣能量且<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·劫魄</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·踏罡</span>造成的伤害加深180%，持续4秒。</div>",
+      "name": "孤灯踩影，有迹山河"
+    },
+    "SequenceNode2ASolitaryLanternAcrossLandsShadeTroddenNether": {
       "name": "孤灯踩影，有迹山河"
     },
     "SequenceNode3WorldSCourseShiftsEachToTheirRightfulPaths": {

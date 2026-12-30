@@ -12,12 +12,16 @@
     "ForteCircuitLearnMyTrueNameDMG": "共鸣回路·我即语义伤害",
     "HeavyAttackDMG": "重击伤害",
     "HeavyAttackSchemataofRunesDMG": "重击·符语本源伤害",
+    "InThisVeryMomentDMG": "在这一瞬间",
     "MidairAttackDMG": "空中攻击伤害",
     "MidairDodgeCounterDMG": "空中闪避反击伤害",
     "RunicChainWhipDMG": "符语链刃伤害",
     "RunicOutburstDMG": "符语爆破伤害",
     "RunicSoliskinDMG": "符语日灵伤害",
-    "SoliskintotheAidDMG": "日灵帮帮忙伤害"
+    "SoliskintotheAidDMG": "日灵帮帮忙伤害",
+    "SolswornEtymologyDMG": "昭日的语源",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "WhereTrustLeadsMeDMG": "如那期望般！"
   },
   "buffs": {
     "BlessingOfRunesEnergy": {
@@ -31,6 +35,15 @@
     "InherentSkillTrueNamesInvoked": {
       "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·昭日的语源</span>后，西格莉卡获得<span style=\"color:#ffd12f;\" class=\"font-bold\">回声</span>，持续20秒。</span><br><br><span class=\"Title\">回声</span></span><br>西格莉卡下一次获取<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>时，可额外获取一枚相同的<span style=\"color:#ffd12f;\" class=\"font-bold\">【符文】</span>，并移除<span style=\"color:#ffd12f;\" class=\"font-bold\">回声</span>。<br>西格莉卡同时拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">专注</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">回声</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">回声</span>优先生效。<br>西格莉卡<span style=\"color:#ffd12f;\" class=\"font-bold\">【句点】</span>为100点时，<span style=\"color:#ffd12f;\" class=\"font-bold\">回声</span>不生效。</div>",
       "name": "固有技能: 语义复现"
+    },
+    "InnateGift": {
+      "name": "「天赋？」"
+    },
+    "SchemataofRunes": {
+      "name": "符语本源"
+    },
+    "SoliskinVitality": {
+      "name": "【日灵能量】"
     }
   },
   "chains": {

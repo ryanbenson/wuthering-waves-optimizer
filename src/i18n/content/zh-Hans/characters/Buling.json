@@ -1,6 +1,7 @@
 {
   "attacks": {
     "DodgeCounterDMG": "闪避反击伤害",
+    "ExorcismSpellHealing": "役将驱邪治疗量",
     "FiveThundersSpellArrayContinuousDMG": "五雷荡煞阵持续伤害",
     "FlashingThunderSpellDMG": "飞雷诀伤害",
     "FlashingThunderSpellHarmonyDMG": "飞雷诀·归一伤害",
@@ -10,11 +11,26 @@
     "HeavyAttackTwinThundersHealing": "重击·震为雷治疗量",
     "MidairAttackDMG": "空中攻击伤害",
     "PullinEffectContinuousDMG": "牵引持续伤害",
+    "SequenceNode3SummonerofSpiritsSeekerofFate": "共鸣链3：召灵遣将，窥探天机 治疗量",
     "Stage1DMG": "第一段伤害",
     "Stage2DMG": "第二段伤害",
     "Stage3DMG": "第三段伤害",
     "Stage4DMG": "第四段伤害",
-    "ThunderTalismanDMG": "引雷符伤害"
+    "SummonandSmiteDMG": "召劾鬼神伤害",
+    "SummonandSmiteHealing": "召劾鬼神治疗量",
+    "ThunderTalismanDMG": "引雷符伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
+  },
+  "buffs": {
+    "ExorcismSpell": {
+      "name": "役将驱邪"
+    },
+    "ThunderSpellHeavenEarthMind": {
+      "name": "雷法·三才合一"
+    },
+    "ThunderSpellYinandYang": {
+      "name": "雷法·两仪交泰"
+    }
   },
   "chains": {
     "SequenceNode1ExorcistGadgetsLendMeYourPower": {

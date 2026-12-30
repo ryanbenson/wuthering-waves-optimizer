@@ -1,11 +1,19 @@
 {
   "attacks": {
+    "CeruleanSongSkillDMG": "湛蓝礼赞",
+    "FeatherReleaseDamage": "释羽伤害",
     "FeatherasBladeDodgeCounterDMG": "闪避反击伤害",
     "FeatherasBladeHeavyAttackDMG": "重击伤害",
     "FeatherasBladeMidAirAttackDMG": "空中攻击伤害",
     "FeatherasBladeStage1DMG": "第一段伤害",
     "FeatherasBladeStage2DMG": "第二段伤害",
-    "FeatherasBladeStage3DMG": "第三段伤害"
+    "FeatherasBladeStage3DMG": "第三段伤害",
+    "FeatherasBladeStage4DMG": "第四段伤害",
+    "FeatherasBladeZephyrSongDamage": "风吟伤害",
+    "StormyStrikeDamage": "风袭伤害",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "WindSpiralsSkillDMG": "朔风旋涌",
+    "ZephyrDomainSkillDMG": "流风载域"
   },
   "buffs": {
     "InherentSkillLazulineMercy": {

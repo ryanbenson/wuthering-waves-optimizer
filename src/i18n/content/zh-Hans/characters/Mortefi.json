@@ -1,9 +1,21 @@
 {
   "attacks": {
+    "DissonanceSkillDMG": "不协和音",
+    "FuryFugueDamage": "怒火赋格伤害",
+    "ImpromptuShowAimedShotDMG": "瞄准伤害",
     "ImpromptuShowDodgeCounterDMG": "闪避反击伤害",
+    "ImpromptuShowFullyChargedAimedShotDMG": "瞄准完全蓄力伤害",
+    "ImpromptuShowMidAirAttackStage1DMG": "空中攻击第一段伤害",
+    "ImpromptuShowMidAirAttackStage2DMG": "空中攻击第二段伤害",
     "ImpromptuShowStage1DMG": "第一段伤害",
     "ImpromptuShowStage2DMG": "第二段伤害",
-    "ImpromptuShowStage3DMG": "第三段伤害"
+    "ImpromptuShowStage3DMG": "第三段伤害",
+    "ImpromptuShowStage4DMG": "第四段伤害",
+    "MarcatoDamage": "加强音伤害",
+    "PassionateVariation": "激昂变奏",
+    "SequenceNodeFuneraryQuartet": "共鸣链5：葬送的四重奏 伤害",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "ViolentFinaleDamage": "暴烈终曲伤害"
   },
   "buffs": {
     "InherentSkillHarmonicControl": {

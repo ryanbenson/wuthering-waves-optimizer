@@ -8,6 +8,8 @@
     "BasicAttackStage2DMG": "普攻第二段伤害",
     "BasicAttackStage3DMG": "普攻第三段伤害",
     "BasicAttackStage4DMG": "普攻第四段伤害",
+    "BeforeInjectionofDawnDMG": "注入黎明以前",
+    "BowtotheLastLightDMG": "致濒死以答",
     "GavelofEarthshakerDMG": "判决大地裂响伤害",
     "GoldenRefluxDMG": "流金回潮伤害",
     "GroundDodgeCounterDMG": "地面闪避反击伤害",
@@ -19,9 +21,17 @@
     "MidairAttackStage3ScytheDissectionDMG": "空中攻击第三段·镰刀·剖解伤害",
     "MidairAttackStage3ScytheResctionDMG": "空中攻击第三段·镰刀·裁断伤害",
     "MidairAttackStage4DMG": "空中攻击第四段伤害",
-    "MidairDodgeCounterDMG": "空中闪避反击伤害"
+    "MidairDodgeCounterDMG": "空中闪避反击伤害",
+    "RewritteninWintersMargins": "于永冻中释义",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "AureateJudge": {
+      "name": "黄金的裁量"
+    },
+    "AureateJudgeGavelofEarthshaker": {
+      "name": "黄金的裁量·判决大地裂响"
+    },
     "EndnotesontheEndgame": {
       "details": "<div>使共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">于永冻中释义</span>伤害倍率提升25%，可叠加3层，施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">于永冻中释义</span>或切换至下个角色后移除。</div>",
       "name": "终局之释义"

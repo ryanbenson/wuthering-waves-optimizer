@@ -17,12 +17,12 @@ export interface CharacterKitText {
   name?: string;
   skills?: Record<string, { name: string; description: string }>;
   attacks?: Record<string, string>;
-  /** A node split by hand may have details only: its English name stays. */
-  chains?: Record<string, { name?: string; details: string }>;
+  /** A node or buff may have details only (its English name stays), or a hand-written name only (#858). */
+  chains?: Record<string, { name?: string; details?: string }>;
   /** Inherent skills, and hand-written buffs made of whole game paragraphs (name only when it's a game title). */
-  buffs?: Record<string, { name?: string; details: string }>;
+  buffs?: Record<string, { name?: string; details?: string }>;
   /** The character's team buffs (what they give teammates), matched by value (PR 3e). */
-  teamBuffs?: Record<string, { name?: string; details: string }>;
+  teamBuffs?: Record<string, { name?: string; details?: string }>;
 }
 
 const kitLoaders = import.meta.glob<CharacterKitText>("./content/*/characters/*.json", { import: "default" });
@@ -101,7 +101,7 @@ export function kitChain(
   const prefix = node ? uiText("character.sequenceNode", { n: node }) : null;
   const name = text?.name?.trim() ? (prefix ? `${prefix} ${text.name}` : text.name) : chain.name;
   const translated = !!text?.details?.trim();
-  return { name, details: translated ? text!.details : chain.details, untranslated: !!kit && !translated };
+  return { name, details: translated ? text!.details! : chain.details, untranslated: !!kit && !translated };
 }
 
 /**
@@ -118,7 +118,7 @@ export function kitBuff(
   const translated = !!text?.details?.trim();
   return {
     name: text?.name?.trim() ? text.name : buff.name,
-    details: translated ? text!.details : buff.details,
+    details: translated ? text!.details! : buff.details,
     // Stat bonuses are app text ("Stat Bonus: ATK+"), translated with the UI (#784), not game text.
     untranslated: !!kit && !translated && !buff.key.startsWith("StatBonus"),
   };

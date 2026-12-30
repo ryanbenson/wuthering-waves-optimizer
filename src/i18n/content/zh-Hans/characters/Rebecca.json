@@ -21,11 +21,14 @@
     "Mk31HMG1stEnhancementDMG": "【31型重机枪】威力提升1次伤害",
     "Mk31HMG2ndEnhancementDMG": "【31型重机枪】威力提升2次伤害",
     "Mk31HMGDMG": "【31型重机枪】伤害",
+    "PreemChoomDMG": "好搭档",
     "RattattatHuntressDMG": "哒哒哒！·猎手伤害",
+    "SequenceNode6MaybeJustMaybe": "共鸣链6：也许…… 伤害",
     "TacticalDodgeGutsDMG": "战术闪避·铁胆伤害",
     "TacticalDodgeGutsSuccessfulDodgeDMG": "战术闪避·铁胆闪避成功伤害",
     "TacticalDodgeHuntressDMG": "战术闪避·猎手伤害",
     "TacticalDodgeHuntressSuccessfulDodgeDMG": "战术闪避·猎手闪避成功伤害",
+    "TuneBreakDMG": "谐度破坏伤害",
     "YoItsBigBoominTimeDMG": "呜呼，来发大的！伤害"
   },
   "buffs": {
@@ -42,6 +45,12 @@
     },
     "PreemChoomLucy": {
       "details": "<div>机枪塔可被露西强化，伤害倍率提升250%，但持续时间变为4秒。</div>"
+    },
+    "SwitchGearsGuts": {
+      "name": "该用这个了！·铁胆"
+    },
+    "SwitchGearsHuntress": {
+      "name": "该用这个了！·猎手"
     }
   },
   "chains": {
@@ -105,6 +114,9 @@
     }
   },
   "teamBuffs": {
+    "InherentSkillLeftanOpening": {
+      "name": "固有技能: 有破绽！"
+    },
     "InherentSkillTagYoureItTuneBreakBoost": {
       "details": "队伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·偏移】</span>时，谐度破坏增幅提升30点，持续30秒。"
     },
@@ -113,6 +125,9 @@
     },
     "PreemChoomHeavyAmplify": {
       "details": "持有<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羁绊</span>的角色每0.2秒会获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">超限</span>，造成重击伤害加深0.5%（若是露西持有<span style=\"color:#ffd12f;\" class=\"font-bold\">浪客羁绊</span>，则直接获得满层），上限为35%。"
+    },
+    "SequenceNode2OhHeyChoom": {
+      "name": "共鸣链2：哦，原来是你啊！"
     },
     "SequenceNode2OhHeyChoomDMGDeepen": {
       "details": "队伍中的角色附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【骇破·偏移】</span>时，全伤害加深15%，持续30秒。"

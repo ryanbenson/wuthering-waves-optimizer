@@ -1,5 +1,7 @@
 {
   "attacks": {
+    "AnchorsAweighDMG": "起锚！",
+    "ApplaudforMeDMG": "为我！",
     "DodgeCounterDMG": "闪避反击伤害",
     "HeavyAttackDMG": "重击伤害",
     "HeavyAttackRhapsodicRiffDMG": "重击·狂想即兴伤害",
@@ -15,10 +17,17 @@
     "MidairAttackStage4DMG": "空中攻击第四段伤害",
     "PlungingAttackDMG": "下落攻击伤害",
     "ReturnedfromAshesDMG": "火焰归亡曲伤害",
+    "ReturnedfromAshesShield": "火焰归亡曲护盾量",
+    "S6AlltheWorldsaCaptainsCarnevaleBlastDMG": "共鸣链6：船长答：狂欢即世界！ 额外伤害",
+    "SequenceNode2ForSmilesandCheersBlastDMG": "共鸣链2：掠夺欢声与笑颜 额外伤害",
+    "SequenceNode4ToFreedomISingHealing": "共鸣链4：纵情放声歌唱 治疗量",
     "Stage1DMG": "第一段伤害",
     "Stage2DMG": "第二段伤害",
     "Stage3DMG": "第三段伤害",
     "Stage4DMG": "第四段伤害",
+    "TotheHorizonDMG": "直到世界尽头伤害",
+    "TotheHorizonHealing": "直到世界尽头治疗量",
+    "TuneBreakDMG": "谐度破坏伤害",
     "WavesofAcclaimsHealing": "涛声喝彩治疗量"
   },
   "buffs": {

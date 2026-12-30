@@ -8,6 +8,8 @@
     "HeavySlashDaybreakDMG": "重斩·破晓伤害",
     "HeavySlashLightsmashDMG": "重斩·闪裂伤害",
     "HeavySlashNightfallDMG": "重斩·终夜伤害",
+    "ImmediateExecutionDMG": "即刻执行",
+    "OutroSkillBeaconFortheFutureDMG": "来日道标",
     "PinpointStrikeDMG": "精准反击伤害",
     "PlungingAttackDMG": "空中攻击伤害",
     "RekindleDMG": "重燃伤害",
@@ -17,9 +19,19 @@
     "Stage4DMG": "第四段伤害",
     "StandardDefenseProtocolDMG": "标准防卫预案伤害",
     "TargetedActionDMG": "集中压制伤害",
-    "TheLastStandDMG": "终绝将至之刻伤害"
+    "TheLastStandDMG": "终绝将至之刻伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "HeavySlashNightfallBlazeStacks": {
+      "name": "重斩·终夜【焰光】层数"
+    },
+    "HeliacalEmber": {
+      "name": "烈阳余烬"
+    },
+    "InfernoMode": {
+      "name": "灼焰形态"
+    },
     "InherentSkillFearNoPain": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">准备架势</span>期间，受到伤害降低40%。</div>",
       "name": "固有技能: 无惧苦痛"
@@ -27,6 +39,9 @@
     "InherentSkillQuickResponse": {
       "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">即刻执行</span>时，衍射伤害加成提升12%，持续14秒。</div>",
       "name": "固有技能: 快速响应"
+    },
+    "Sunburst": {
+      "name": "斩棘状态"
     }
   },
   "chains": {

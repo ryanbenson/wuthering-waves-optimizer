@@ -7,6 +7,8 @@
     "BasicAttackWideFieldObservationModeStage1DMG": "普攻·广域观测模式第一段伤害",
     "BasicAttackWideFieldObservationModeStage2DMG": "普攻·广域观测模式第二段伤害",
     "BasicAttackWideFieldObservationModeStage3DMG": "普攻·广域观测模式第三段伤害",
+    "ConvergenceDMG": "归敛",
+    "CriticalProtocolDMG": "临界协议",
     "DistributedArrayDMG": "分布式阵列伤害",
     "DistributedArrayHealing": "分布式阵列治疗量",
     "DodgeCounterDMG": "闪避反击伤害",
@@ -15,15 +17,20 @@
     "HeavyAttackDMG": "重击伤害",
     "HeavyAttackGeopotentialShiftDMG": "重击·位势转换伤害",
     "HeavyAttackInversionDMG": "重击·反演伤害",
+    "InherentSkillBoundedness": "有界",
     "MidairAttackDMG": "空中攻击伤害",
     "OptimalSolutionDMG": "最优求解伤害",
     "SyntonyFieldDMG": "谐振场伤害",
     "SyntonyFieldHealing": "谐振场治疗量",
+    "TuneBreakDMG": "谐度破坏伤害",
     "TuneRuptureResponseParticleJetDMG": "震谐响应·粒子射流伤害"
   },
   "buffs": {
     "CriticalProtocol": {
       "details": "<div>莫宁自身共鸣效率大于100%时，每超过1%的共鸣效率使该技能造成伤害的暴击提升0.5%，上限80%，并使造成的暴击伤害提升1%，上限160%。</div>"
+    },
+    "HighSyntonyField": {
+      "name": "强谐振场"
     },
     "InherentSkillBlueprint": {
       "details": "<div>莫宁的共鸣效率提升10%。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·归敛</span>时，回复自身20点协奏能量，每20秒可触发1次。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·广域观测模式第3段</span>时，回复自身20点协奏能量，每20秒可触发1次。</div>",

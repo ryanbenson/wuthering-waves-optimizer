@@ -74,7 +74,8 @@
       "frazzle": "Spectro Frazzle formula",
       "tuneBreak": "Tune Break",
       "erosion": "Aero Erosion data",
-      "frames": "Action frame data for rotation timing"
+      "frames": "Action frame data for rotation timing",
+      "zhHans": "Simplified Chinese translation"
     },
     "privacy": "Privacy Policy"
   },

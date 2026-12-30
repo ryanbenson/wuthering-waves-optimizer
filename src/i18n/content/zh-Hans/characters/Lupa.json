@@ -1,9 +1,11 @@
 {
   "attacks": {
     "BasicAttackStarfallDMG": "普攻·星灭伤害",
+    "DanceWiththeWolfClimaxDMG": "狼舞的决意·极伤害",
     "DanceWiththeWolfDMG": "狼舞的决意伤害",
     "DodgeCounterDMG": "闪避反击伤害",
     "FeralFangDMG": "凶噬伤害",
+    "FireKissedGloryDMG": "荣光欢酣于火",
     "FoebreakerDMG": "破敌伤害",
     "HeavyAttack": "重击伤害",
     "HeavyAttackWolfsClawDMG": "重击·锐爪伤害",
@@ -15,19 +17,34 @@
     "NowheretoRunDMG": "你无法逃离！伤害",
     "PlungingAttackDMG": "空中下落攻击伤害",
     "SettheArenaAblazeDMG": "此刻，让火焰延燃赛场伤害",
+    "ShewolfsHuntDMG": "围猎",
     "Stage1DMG": "第一段伤害",
     "Stage2DMG": "第二段伤害",
     "Stage3DMG": "第三段伤害",
-    "Stage4DMG": "第四段伤害"
+    "Stage4DMG": "第四段伤害",
+    "TryFocusingEhDMG": "你在看哪里？伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "FeralFangMarked": {
+      "name": "凶噬"
+    },
     "InherentSkillApplauseofVictory": {
       "details": "<div>露帕击杀受到<span style=\"color:#ffd12f;\" class=\"font-bold\">标记</span>的目标时，重置共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">围猎</span>的冷却时间。<br><br><span class=\"Title\">共鸣解放·荣光</span></span><br>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">荣光欢酣于火</span>时，额外获得<span style=\"color:#ffd12f;\" class=\"font-bold\">荣光</span>效果，35秒内：<br>队伍中的角色攻击时无视3%热熔抗性，并且队伍中每有一名除露帕外的热熔属性角色，无视热熔抗性效果增加3%，上限为9%，当队伍中的热熔属性角色达到3名时，无视热熔抗性的效果额外增加6%。</div>",
       "name": "固有技能: 胜利为我呼嚎"
     },
+    "InherentSkillApplauseofVictoryFullFusionTeam": {
+      "name": "荣光"
+    },
     "InherentSkillRememberMyName": {
       "details": "<div>露帕保持冲刺状态2.5秒后，进入加速冲刺状态，下一次常态攻击<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻</span>替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·星灭</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">重击·狼咬</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·锐爪</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击·焰袭</span>抗打断能力提升。</div>",
       "name": "固有技能: 记住我的名字"
+    },
+    "PackHunt": {
+      "name": "追猎"
+    },
+    "WildfireBanner": {
+      "name": "燃旗"
     }
   },
   "chains": {
@@ -41,6 +58,9 @@
     },
     "SequenceNode3WolflameHowlsinHerWake": {
       "details": "<div>·变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">你无法逃离！</span>的伤害倍率提升100%。<br>·共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">追猎</span>额外效果不再需要队伍中的热熔属性角色达到3名。<br>·共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">荣光</span>效果替换为：<br>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">荣光欢酣于火</span>时，额外获得<span style=\"color:#ffd12f;\" class=\"font-bold\">荣光</span>效果，35秒内：队伍中的角色攻击时无视15%热熔抗性。</div>",
+      "name": "狼影随焰咆哮"
+    },
+    "SequenceNode3WolflameHowlsinHerWakeIgnoreFusion": {
       "name": "狼影随焰咆哮"
     },
     "SequenceNode4HighandAflameIsHerBanner": {
@@ -88,6 +108,12 @@
     }
   },
   "teamBuffs": {
+    "InherentSkillApplauseofVictory": {
+      "name": "固有技能: 胜利为我呼嚎"
+    },
+    "InherentSkillApplauseofVictoryFullFusionTeam": {
+      "name": "荣光"
+    },
     "OutroSkillStandbyMeWarrior": {
       "details": "<div>下一位登场角色热熔伤害加深20%，普攻伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。",
       "name": "Outro Skill: 搭档啊，与我并肩"

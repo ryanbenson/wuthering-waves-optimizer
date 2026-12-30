@@ -1,8 +1,24 @@
 {
   "attacks": {
+    "DefenseFormation": "携攻守阵",
     "DodgeCounterDMG": "闪避反击伤害",
+    "FortifiedDefenseHPRecovery": "回复生命值",
     "HeavyAttackDMG": "重击攻击伤害",
-    "MidAirAttackDMG": "空中攻击伤害"
+    "MidAirAttackDMG": "空中攻击伤害",
+    "Part1DMG": "第一段伤害",
+    "Part2DMG": "第二段伤害",
+    "Part3DMG": "第三段伤害",
+    "Part4DMG": "第四段伤害",
+    "SkillDMG": "固若金汤",
+    "StrategicParryDMG": "后发制人伤害",
+    "TimedCountersPart1DMG": "御反之隙第一段伤害",
+    "TimedCountersPart1Shield": "御反之隙第一段护盾",
+    "TimedCountersPart2DMG": "御反之隙第二段伤害",
+    "TimedCountersPart2Shield": "御反之隙第二段护盾",
+    "TimedCountersPart3DMG": "御反之隙第三段伤害",
+    "TimedCountersPart3Shield": "御反之隙第三段护盾",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "Unmovable": "不动如山"
   },
   "buffs": {
     "InherentSkillSteadfastProtection": {

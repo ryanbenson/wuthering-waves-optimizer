@@ -79,8 +79,11 @@ export const updateEntries: UpdateEntry[] = [
   {
     date: "2026-12-30",
     dateLabel: "December 30, 2026",
-    items: ["Aemeath's Sequence 5 shield now shows its correct name, S5 Digital Ghost Shield"],
-    itemDetails: { 0: { tag: "fix" } },
+    items: [
+      "Aemeath's Sequence 5 shield now shows its correct name, S5 Digital Ghost Shield",
+      "Much more of the game text is now in Simplified Chinese, including weapon passives, echo set effects and attack names. Thanks to loading for translating it!",
+    ],
+    itemDetails: { 0: { tag: "fix" }, 1: { tag: "improvement" } },
   },
   {
     date: "2026-12-28",

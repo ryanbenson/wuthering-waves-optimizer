@@ -82,6 +82,7 @@ const THANKS: { key: string; title: string; people: string[]; link?: { name: str
   { key: "frazzle", title: "Spectro Frazzle formula", people: ["Namelag", "Dustin"] },
   { key: "tuneBreak", title: "Tune Break", people: ["F.I.S.H.", "invidia.exe"] },
   { key: "erosion", title: "Aero Erosion data", people: ["noyaosu"] },
+  { key: "zhHans", title: "Simplified Chinese translation", people: ["loading"] },
   {
     key: "frames",
     title: "Action frame data for rotation timing",

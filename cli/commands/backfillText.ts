@@ -41,6 +41,7 @@ import {
   echoNames,
   enemyNames,
   kitFilePath,
+  mergeText,
   readNames,
   readOverrides,
   setNames,
@@ -245,14 +246,14 @@ export async function refreshPassiveText(
       for (const key of built.unmatched) unmatched.add(`${local.key}: ${key}`);
     }
     if (!Object.keys(next.teamBuffs ?? {}).length) delete next.teamBuffs;
-    if (!options.setsOnly && writeIfChanged(file, stableJson(next))) changed.push(`${lang}/weapons.json`);
+    if (!options.setsOnly && writeIfChanged(file, stableJson(mergeText(next, readOverrides(lang).weapons)))) changed.push(`${lang}/weapons.json`);
 
     if (!options.weaponKey) {
       const sets = buildSetsText(setLocals, enEchoes, await fetchEchoList({ lang }), setTeamBuffs);
       for (const key of sets.unmatched) unmatched.add(`set: ${key}`);
       const text: SetsText = { passives: sets.passives };
       if (Object.keys(sets.teamBuffs).length) text.teamBuffs = sets.teamBuffs;
-      if (writeIfChanged(setsTextFilePath(lang), stableJson(text))) changed.push(`${lang}/sets.json`);
+      if (writeIfChanged(setsTextFilePath(lang), stableJson(mergeText(text, readOverrides(lang).sets)))) changed.push(`${lang}/sets.json`);
       await sleep(REQUEST_GAP_MS);
     }
   }
@@ -314,7 +315,7 @@ export async function refreshEchoText(options: { echoKeys?: string[] } = {}): Pr
       if (built.text.details || built.text.buffs) next[local.key] = built.text;
       for (const item of built.unmatched) unmatched.add(item);
     }
-    if (writeIfChanged(file, stableJson(next))) changed.push(`${lang}/echoes.json`);
+    if (writeIfChanged(file, stableJson(mergeText(next, readOverrides(lang).echoes)))) changed.push(`${lang}/echoes.json`);
   }
   return { changed, unmatched: [...unmatched] };
 }
@@ -374,7 +375,7 @@ export async function writeCharacterText(
     const raw = fromList ?? (typeof other.Name === "string" ? other.Name : (other.Name?.Content ?? ""));
     const name = characterNames([{ key, id }], [{ Id: id, Name: raw } as ApiCharacterListItem])[key];
     const { text: generated, unmatched: missing } = buildCharacterKitText(en, other, local, { name });
-    const text = applyKitOverrides(generated, key, readOverrides(lang));
+    const text = applyKitOverrides(generated, key, local.attacks, readOverrides(lang));
     for (const item of missing) unmatched.add(item);
     if (writeIfChanged(kitFilePath(lang, key), stableJson(text))) changed.push(`${lang}/characters/${key}.json`);
     if (name) {
@@ -385,6 +386,31 @@ export async function writeCharacterText(
     }
   }
   return { changed, unmatched: [...unmatched] };
+}
+
+/**
+ * `backfill overrides`: puts src/i18n/overrides/<lang>.json on top of the
+ * files already there, with no download. For adding hand-written text; a
+ * removed override needs `backfill text` to bring the generated text back.
+ */
+export async function runApplyOverrides(): Promise<void> {
+  const keys = getCharacterFolderKeys();
+  const attacks = new Map<string, CharacterLocalKeys["attacks"]>();
+  for (const key of keys) attacks.set(key, (await loadCharacterLocalKeys(key)).attacks);
+  const changed: string[] = [];
+  const apply = (file: string, merge: (current: object) => object) => {
+    const current = fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as object) : {};
+    const next = merge(current);
+    if (next !== current && writeIfChanged(file, stableJson(next))) changed.push(path.relative(projectRoot, file));
+  };
+  for (const lang of CONTENT_LANGUAGES) {
+    const overrides = readOverrides(lang);
+    for (const key of keys) apply(kitFilePath(lang, key), (text) => applyKitOverrides(text, key, attacks.get(key)!, overrides));
+    apply(weaponsTextFilePath(lang), (text) => mergeText(text, overrides.weapons));
+    apply(setsTextFilePath(lang), (text) => mergeText(text, overrides.sets));
+    apply(echoesTextFilePath(lang), (text) => mergeText(text, overrides.echoes));
+  }
+  console.log(changed.length ? `Updated ${changed.length} file(s):\n${changed.join("\n")}` : "Already up to date.");
 }
 
 /**

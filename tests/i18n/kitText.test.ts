@@ -1,4 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
+import { resonanceChains } from "../../src/characters/Jiyan/resonanceChains";
 import { basicAttacks } from "../../src/characters/Aemeath/basicAttacks";
 import { setContentLanguage } from "../../src/i18n/contentLanguage";
 import { i18n, loadUiText } from "../../src/i18n/ui";
@@ -94,6 +95,18 @@ describe("kit text (#783 PR 2)", () => {
     expect(kitAttack("Carlotta", "NightmareHeckerAttack", "Heckler")).toBe("Heckler");
     expect(kitAttack("Carlotta", undefined, "Chromatic Splendor DMG")).toBe("Chromatic Splendor DMG");
     expect(kitAttack(null, "ChromaticSplendorDMG", "Chromatic Splendor DMG")).toBe("Chromatic Splendor DMG");
+  });
+
+  it("shows a hand-written name while the description is still English (#858)", async () => {
+    await setContentLanguage("zh-Hans");
+    await loadUiText("zh-Hans");
+    await loadKitText("zh-Hans", "Carlotta");
+    await loadKitText("zh-Hans", "Jiyan");
+    const buff = { key: "Deconstruction", name: "Deconstruction", details: "English details" };
+    expect(kitBuff("Carlotta", buff)).toEqual({ name: "解离", details: "English details", untranslated: true });
+    // The "Sequence Node N:" prefix is the app's, so the override holds only the node's name.
+    const node = resonanceChains.find((entry) => entry.key === "SequenceNode5ResolutionOutro")!;
+    expect(kitChain("Jiyan", node)).toMatchObject({ name: "共鸣链 5： 明断", untranslated: true });
   });
 
   it("names Aemeath's S5 shield, with its hand-written Simplified Chinese name (#860)", async () => {

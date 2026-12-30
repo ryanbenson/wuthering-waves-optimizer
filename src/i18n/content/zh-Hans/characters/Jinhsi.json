@@ -1,20 +1,31 @@
 {
   "attacks": {
     "BasicAttack1DMG": "凌霄·普攻第一段伤害",
+    "BasicAttack2DMG": "凌霄·普攻第二段伤害",
+    "BasicAttack3DMG": "凌霄·普攻第三段伤害",
+    "BasicAttack4DMG": "凌霄·普攻第四段伤害",
     "CrescentDivinityDMG": "逐天取月技能伤害",
     "DodgeCounterDMG": "闪避反击伤害",
+    "ForteDodgeCounterDMG": "凌霄·闪避反击伤害",
     "HeavyAttackDMG": "重击伤害",
     "IncarnationHeavyAttackDMG": "凌霄·重击伤害",
+    "LoongsHalo": "蟠龙清辉",
     "MidAirAttackDMG": "空中攻击伤害",
     "OverflowingRadianceDMG": "神霓飞芒伤害",
+    "PurgeOfLight": "移岁诛邪",
+    "SkillDMG": "流光夕影",
     "SolarFlareDMG": "惊龙破空·熠日伤害",
     "Stage1DMG": "第一段伤害",
     "Stage2DMG": "第二段伤害",
     "Stage3DMG": "第三段伤害",
     "Stage4DMG": "第四段伤害",
-    "StarGlamourDMG": "惊龙破空·炳星伤害"
+    "StarGlamourDMG": "惊龙破空·炳星伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "Incandescence": {
+      "name": "韶光"
+    },
     "InherentSkillConvergedFlash": {
       "details": "<div>变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">蟠龙清辉</span>伤害倍率提升50%。</div>",
       "name": "固有技能: 凝神"

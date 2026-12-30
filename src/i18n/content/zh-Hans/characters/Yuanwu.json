@@ -1,16 +1,30 @@
 {
   "attacks": {
+    "BlazingMightSkillDMG": "寂土重明",
+    "LeihuangMasterSkillDMG": "拳震凌武",
     "LeihuangquanDodgeCounterDMG": "闪避反击伤害",
     "LeihuangquanHeavyAttackDMG": "重击伤害",
     "LeihuangquanMidairAttackDMG": "空中攻击伤害",
     "LeihuangquanStage1DMG": "第一段伤害",
+    "LeihuangquanStage2DMG": "第二段伤害",
+    "LeihuangquanStage3DMG": "第三段伤害",
+    "LeihuangquanStage4DMG": "第四段伤害",
+    "LeihuangquanStage5DMG": "第五段伤害",
+    "LightningInfusedBasicAttackPartVDMG": "雷厉风行普攻第五段伤害",
     "LightningInfusedBasicAttackStage1DMG": "雷厉风行普攻第一段伤害",
     "LightningInfusedBasicAttackStage2DMG": "雷厉风行普攻第二段伤害",
     "LightningInfusedBasicAttackStage3DMG": "雷厉风行普攻第三段伤害",
     "LightningInfusedBasicAttackStage4DMG": "雷厉风行普攻第四段伤害",
     "LightningInfusedDodgeCounterDMG": "雷厉风行闪避反击伤害",
     "LightningInfusedHeavyAttackDMG": "雷厉风行重击伤害",
-    "ThunderWedgeCoordinatedAttackDMG": "雷之楔协同攻击伤害"
+    "RetributiveKnucklesShield": "挥刚猛之拳",
+    "RumblingSparkDMG": "万壑雷伤害",
+    "ThunderBombardmentSkillDMG": "轰雷",
+    "ThunderUprisingDMG": "掀雷伤害",
+    "ThunderWedgeCoordinatedAttackDMG": "雷之楔协同攻击伤害",
+    "ThunderWedgeDetonationDMG": "雷之楔引爆伤害",
+    "ThunderweaverDMG": "蹑风追雷伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "InherentSkillThunderousDetermination": {

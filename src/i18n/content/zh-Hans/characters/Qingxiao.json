@@ -8,18 +8,32 @@
     "BasicAttackStringbladeStage2DMG": "普攻·弦剑第二段伤害",
     "BasicAttackStringbladeStage3DMG": "普攻·弦剑第三段伤害",
     "BasicAttackStringbladeStage4DMG": "普攻·弦剑第四段伤害",
+    "BillowsBeneathHeavenDMG": "天光云影沧澜兴",
     "DodgeCounterEphemeralTranscendenceDMG": "闪避反击·昙体仙身伤害",
     "DodgeCounterStringbladeDMG": "闪避反击·弦剑伤害",
     "HeavenSReckoningEphemeralTranscendenceDMG": "天钧荡煞·昙体仙身伤害",
     "HeavyAttackStringbladeDMG": "重击·弦剑伤害",
+    "LingeringSongDMG": "弦歌不绝",
     "MidAirAttackStringbladeStage1DMG": "空中攻击·弦剑第一段伤害",
     "MidAirAttackStringbladeStage2DMG": "空中攻击·弦剑第二段伤害",
     "MidAirAttackStringbladeStage3DMG": "空中攻击·弦剑第三段伤害",
     "PlungingAttackDMG": "空中下落攻击伤害",
+    "SequenceNode1LikeCloudsThatMeetAndDriftApart": "共鸣链1：巨阙灭迹 伤害",
     "SeveringNoteAscendantDMG": "浮声一刹·凌霄伤害",
-    "SeveringNoteJudgementDMG": "浮声一刹·行罚伤害"
+    "SeveringNoteJudgementDMG": "浮声一刹·行罚伤害",
+    "TonalityShiftDMG": "改韵易调",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "BasicAttackEphemeralTranscendence": {
+      "name": "普攻·昙体仙身"
+    },
+    "DodgeCounterEphemeralTranscendence": {
+      "name": "闪避反击·昙体仙身"
+    },
+    "HeavensClarity": {
+      "name": "天心空明"
+    },
     "InherentSkillSeaOfThoughtWorldOfDust": {
       "details": "<div>进入战斗时，获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【凝识】</span>。</span><br><br>队伍中的角色直接造成的伤害击败带有<span style=\"color:#ffd12f;\" class=\"font-bold\">心识锁定</span>效果的目标后：<br>如果清宵没有<span style=\"color:#ffd12f;\" class=\"font-bold\">【凝识】</span>效果，则获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【凝识】</span>效果，且层数与目标的<span style=\"color:#ffd12f;\" class=\"font-bold\">心识锁定</span>层数相同。<br>如果清宵已有<span style=\"color:#ffd12f;\" class=\"font-bold\">【凝识】</span>效果，且目标的<span style=\"color:#ffd12f;\" class=\"font-bold\">心识锁定</span>层数不小于清宵的<span style=\"color:#ffd12f;\" class=\"font-bold\">【凝识】</span>层数，则使清宵的<span style=\"color:#ffd12f;\" class=\"font-bold\">【凝识】</span>层数变为与目标的<span style=\"color:#ffd12f;\" class=\"font-bold\">心识锁定</span>层数相同。</span><br><br><span class=\"Title\"><span style=\"color:#ffd12f;\" class=\"font-bold\">【凝识】</span></span></span><br><br>队伍中的角色对目标造成伤害后，将附加等同清宵的<span style=\"color:#ffd12f;\" class=\"font-bold\">【凝识】</span>层数的<span style=\"color:#ffd12f;\" class=\"font-bold\">心识锁定</span>，该效果对同一目标只能触发1次。<br>队伍中的角色施放<span style=\"color:#ffd12f;\" class=\"font-bold\">【谐度破坏】</span>时，如果目标有<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·偏移】</span>效果，将额外附加1层<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>，该效果对同一目标只能触发1次。<br>清宵失去意识时，不会继续获得<span style=\"color:#ffd12f;\" class=\"font-bold\">【凝识】</span>效果，同时已有的<span style=\"color:#ffd12f;\" class=\"font-bold\">【凝识】</span>效果失效。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">【凝识】</span>层数上限为15，持续30秒。</div>",
       "name": "固有技能: 识海浩渺，尘世万千"
@@ -27,11 +41,17 @@
     "InherentSkillToKnowToBanish": {
       "details": "<div>清宵以下技能对拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">心识锁定</span>的目标造成伤害提升，每层提升2%，前7层每层额外提升5%。<br>·<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·弦剑</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·昙体仙身</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">闪避反击·昙体仙身</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·天钧荡煞·昙体仙身</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·天光云影沧澜兴</span>。</span><br><br>每次队伍中的角色对怒涛级或海啸级目标附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【集谐·干涉】</span>后，对目标额外附加1层<span style=\"color:#ffd12f;\" class=\"font-bold\">心识锁定</span>。</div>",
       "name": "固有技能: 通晓万物，指名破祟"
+    },
+    "Mindlock": {
+      "name": "心识锁定"
     }
   },
   "chains": {
     "SequenceNode1LikeCloudsThatMeetAndDriftApart": {
       "details": "<div>暴击提升16%。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">护体剑光</span>层数上限提升至2层，施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·弦剑</span>时，可额外获得1层<span style=\"color:#ffd12f;\" class=\"font-bold\">护体剑光</span>。</span><br><br>进入战斗后，获得25层的<span style=\"color:#ffd12f;\" class=\"font-bold\">清邪剑诀</span>。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·弦剑</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">空中攻击·弦剑</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·昙体仙身</span>造成伤害后，若拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">清邪剑诀</span>，将移除<span style=\"color:#ffd12f;\" class=\"font-bold\">清邪剑诀</span>，触发<span style=\"color:#ffd12f;\" class=\"font-bold\">巨阙灭迹</span>，造成清宵攻击400%的<span style=\"color:#c7ffed\";>气动伤害</span>，本次伤害为普攻伤害，该效果每秒最多触发1次。每移除一层<span style=\"color:#ffd12f;\" class=\"font-bold\">清邪剑诀</span>，使目标受到<span style=\"color:#ffd12f;\" class=\"font-bold\">巨阙灭迹</span>伤害提升4%，该效果持续2秒。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">清邪剑诀</span>层数上限为25。</div>",
+      "name": "起若流云聚还散"
+    },
+    "SequenceNode1LikeCloudsThatMeetAndDriftApartExorcisingSeal": {
       "name": "起若流云聚还散"
     },
     "SequenceNode2LikePetalsThatFallWithoutASound": {

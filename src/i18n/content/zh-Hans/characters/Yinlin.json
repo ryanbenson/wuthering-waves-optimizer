@@ -1,8 +1,21 @@
 {
   "attacks": {
+    "ChameleonCipherDMG": "千面魅影伤害",
     "DodgeCounterDMG": "闪避反击伤害",
+    "ElectromagneticBlastDamage": "磁殛爆发伤害",
     "HeavyAttackDMG": "重击伤害",
-    "MidAirAttackDMG": "空中攻击伤害"
+    "JudgmentStrikeDMG": "审判之雷伤害",
+    "LightningExecutionDamage": "召雷磁爆伤害",
+    "MagneticRoarDamage": "磁殛咆哮伤害",
+    "MidAirAttackDMG": "空中攻击伤害",
+    "Part1DMG": "第一段伤害",
+    "Part2DMG": "第二段伤害",
+    "Part3DMG": "第三段伤害",
+    "Part4DMG": "第四段伤害",
+    "RagingStorm": "狂雷飓风",
+    "SequenceNode6PursuitofJustice": "共鸣链6：疾霆昭彰 伤害",
+    "ThunderingWrath": "破天雷灭击",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "InherentSkillDeadlyFocus": {

@@ -10,9 +10,15 @@
     "CrimsonBlossomDMG": "红椿盛绽伤害",
     "DodgeCounterDMG": "闪避反击伤害",
     "EphemeralDMG": "一日花伤害",
+    "EverbloomingDMG": "八千春秋伤害",
+    "FervorEfflorescentDMG": "芳华绽烬伤害",
     "FloralRavageDMG": "黯蕊猎心伤害",
     "HeavyAttackDMG": "重击伤害",
     "MidAirAttackDMG": "空中攻击伤害",
+    "SequenceNode6PerennialDMG": "共鸣链6：永生花 伤害",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "TwiningDMG": "缠绕伤害",
+    "TwiningEphemeralDMG": "缠绕额外伤害",
     "ViningRondeDMG": "旋舞伤害",
     "ViningWaltz1DMG": "蔓舞第一段伤害",
     "ViningWaltz2DMG": "蔓舞第二段伤害",
@@ -27,6 +33,9 @@
     "InherentSkillSeedbed": {
       "details": "<div>湮灭伤害加成提升15%，重击<span style=\"color:#ffd12f;\" class=\"font-bold\">修枝</span>伤害视为普攻伤害。</div>",
       "name": "固有技能: 温床"
+    },
+    "SweetDreamMultiplier": {
+      "name": "酣梦"
     }
   },
   "chains": {
@@ -36,8 +45,17 @@
     "S2CallingUpontheSilentRose": {
       "details": "<div>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>伤害倍率提升120%。</div>"
     },
+    "S3ABudAdornedbyThornsATK": {
+      "name": "一根荆棘胜过千颗花种"
+    },
+    "S3ABudAdornedbyThornsDMG": {
+      "name": "一根荆棘胜过千颗花种"
+    },
     "S4RootsSetDeepInEternity": {
       "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">八千春秋</span>后，队伍中的角色普攻伤害加成提升25%，持续30秒。</div>"
+    },
+    "S5InfinityHeldinYourPalm": {
+      "name": "将那无限置于你的手掌"
     },
     "S6BBloomForYouThousandTimesOverDeepSlumberBuff": {
       "details": "<div>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">酣梦</span>的伤害倍率提升效果额外提升150%；<br>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>：施放共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>后15秒内，协奏能量充满时，若<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>不处于冷却状态，共鸣技能替换为<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>时，消耗50点协奏值，回复50点【红椿·蕊】，造成共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">一日花</span>100%的<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为普攻伤害，每25秒可施放1次。<br>共鸣回路<span style=\"color:#ffd12f;\" class=\"font-bold\">永生花</span>免疫打断。</div>"

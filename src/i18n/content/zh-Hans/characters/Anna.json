@@ -14,15 +14,21 @@
     "DodgeCounterRosedSilverthornDMG": "闪避反击·瑰染银棘伤害",
     "MidAirAttackEclipsePhantomDMG": "空中攻击·赤月魅影伤害",
     "MidAirAttackRosedSilverthornDMG": "空中攻击·瑰染银棘伤害",
+    "MoonlitKissDMG": "吻以月色",
     "ResonanceSkillPyreOfDesireDMG": "共鸣技能·繁欲烬身伤害",
     "ResonanceSkillRosetteVoracityDMG": "共鸣技能·妄欲如玫伤害",
     "ResonanceSkillVoracityEclipseDMG": "共鸣技能·妄欲·月蚀伤害",
     "ResonanceSkillVoracityEvernightDMG": "共鸣技能·妄欲·永夜伤害",
     "ResonanceSkillVoracityThorncageDMG": "共鸣技能·妄欲·荆牢伤害",
+    "ThornroseBloodriteDMG": "荆玫血刑",
+    "TuneBreakDMG": "谐度破坏伤害",
     "TuneConcordResponseBloomOfVoracityDMG": "恒谐响应·裁妄作蕊伤害",
     "TuneRuptureResponseBloomOfVoracityDMG": "震谐响应·裁妄作蕊伤害"
   },
   "buffs": {
+    "ForteCircuitBloodthirstEclipse": {
+      "name": "共鸣回路：嗜血（妄欲·月蚀）"
+    },
     "InherentSkillAbloom": {
       "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣解放·吻以月色</span>时：<br>·若处于<span style=\"color:#ffd12f;\" class=\"font-bold\">瑰染银棘</span>形态期间，8秒内首次进入<span style=\"color:#ffd12f;\" class=\"font-bold\">赤月魅影</span>形态时，谐度破坏增幅提升40点，持续30秒。普攻伤害加成提升40%，持续8秒，切换至其他角色时，该效果提前结束。<br>·若处于<span style=\"color:#ffd12f;\" class=\"font-bold\">赤月魅影</span>形态期间，谐度破坏增幅提升40点，持续30秒。普攻伤害加成提升40%，持续8秒，切换至其他角色时，该效果提前结束。<br>·以上两种方式获得的增益效果不可叠加。</div>",
       "name": "固有技能: 生花"
@@ -55,6 +61,9 @@
     },
     "SequenceNode6EvernightRevelry": {
       "details": "<div>施放延奏技能并使下一个登场的角色获得<span style=\"color:#ffd12f;\" class=\"font-bold\">浴血</span>时，该角色全伤害加深25%，持续16秒。切换至其他角色时，该效果提前结束。<br><br>每通过施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·妄欲·月蚀</span>消耗1层<span style=\"color:#ffd12f;\" class=\"font-bold\">嗜血</span>，使该技能伤害加成额外提升2%，施放该技能后移除此效果。<br><br>安娜施放<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·繁欲烬身</span>时，获得强化效果，每25秒可触发1次：<br>强化效果持续8秒，持续期间内，<span style=\"color:#ffd12f;\" class=\"font-bold\">普攻·黯月轮舞</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·妄欲·月蚀</span>造成的暴击伤害提升300%。</div>",
+      "name": "永夜狂欢"
+    },
+    "SequenceNode6EvernightRevelryBloodthirst": {
       "name": "永夜狂欢"
     }
   },
@@ -90,11 +99,23 @@
     }
   },
   "teamBuffs": {
+    "Bloodbathed": {
+      "name": "浴血"
+    },
+    "BloodbathedTuneBreakBoost": {
+      "name": "浴血（谐度破坏增幅）"
+    },
     "OutroSkillLingeringScentTuneConcord": {
       "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·恒谐</span>时，下一个登场的角色全伤害加深15%，普攻伤害加深25%，持续16秒。"
     },
     "OutroSkillLingeringScentTuneRupture": {
       "details": "处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·震谐</span>时，下一个登场的角色全伤害加深15%，持续16秒。"
+    },
+    "OutroSkillLingeringScentTuneRuptureShifting": {
+      "name": "延奏技能：残香（附加【震谐·偏移】）"
+    },
+    "SequenceNode2NewMoonEclipsed": {
+      "name": "共鸣链2：新月有蚀"
     },
     "SequenceNode2NewMoonEclipsedTuneConcord": {
       "details": "处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·恒谐</span>时，在<span style=\"color:#ffd12f;\" class=\"font-bold\">浴血</span>持续期间首次附加<span style=\"color:#ffd12f;\" class=\"font-bold\">【恒谐·偏移】</span>后，若该角色偏谐值累积效率超过100%，每超过10%的偏谐值累积效率使该角色谐度破坏增幅额外提升12点，最多额外提升60点，持续30秒。",
