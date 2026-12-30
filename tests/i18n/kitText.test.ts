@@ -1,4 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
+import { basicAttacks } from "../../src/characters/Aemeath/basicAttacks";
 import { setContentLanguage } from "../../src/i18n/contentLanguage";
 import { i18n, loadUiText } from "../../src/i18n/ui";
 import { kitAttack, kitBuff, kitChain, kitSkill, kitText, loadKitText } from "../../src/i18n/kitText";
@@ -93,5 +94,16 @@ describe("kit text (#783 PR 2)", () => {
     expect(kitAttack("Carlotta", "NightmareHeckerAttack", "Heckler")).toBe("Heckler");
     expect(kitAttack("Carlotta", undefined, "Chromatic Splendor DMG")).toBe("Chromatic Splendor DMG");
     expect(kitAttack(null, "ChromaticSplendorDMG", "Chromatic Splendor DMG")).toBe("Chromatic Splendor DMG");
+  });
+
+  it("names Aemeath's S5 shield, with its hand-written Simplified Chinese name (#860)", async () => {
+    const shield = basicAttacks.attacks.find((attack) => attack.key === "SequenceNode5VoyagetotheAstralShore")!;
+    expect(shield.label).toBe("S5 Digital Ghost Shield");
+    await setContentLanguage("zh-Hans");
+    await loadKitText("zh-Hans", "Aemeath");
+    expect(kitAttack("Aemeath", shield.key, shield.label)).toBe("共鸣链5：二维电子幽灵 护盾");
+    await setContentLanguage("ja");
+    await loadKitText("ja", "Aemeath");
+    expect(kitAttack("Aemeath", shield.key, shield.label)).toBe("S5 Digital Ghost Shield");
   });
 });

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { ApiCharacterDetail, ApiEchoListItem, ApiMonsterListItem } from "../../cli/lib/api";
 import {
+  applyKitOverrides,
   buildCharacterKitText,
   characterNames,
   enemyNames,
@@ -124,6 +125,19 @@ describe("buildCharacterKitText (#783)", () => {
     expect(text.chains).toBeUndefined();
     expect(text.buffs).toBeUndefined();
     expect(unmatched).toEqual(["buff InherentSkillFlawlessPurity"]);
+  });
+});
+
+describe("hand-written names (#860)", () => {
+  const overrides = { characters: { Carlotta: { attacks: { ArtofViolenceDMG: "Gewalt-SCH" } } } };
+
+  it("puts them on top of regenerated text, and leaves other characters alone", () => {
+    const { text } = buildCharacterKitText(detail("en"), detail("de"), local());
+    const merged = applyKitOverrides(text, "Carlotta", overrides);
+    expect(merged.attacks).toEqual({ ChromaticSplendorDMG: "SCH der Pracht", ArtofViolenceDMG: "Gewalt-SCH" });
+    expect(merged.skills).toEqual(text.skills);
+    expect(applyKitOverrides(text, "Aemeath", overrides)).toBe(text);
+    expect(applyKitOverrides({}, "Carlotta", overrides).attacks).toEqual({ ArtofViolenceDMG: "Gewalt-SCH" });
   });
 });
 

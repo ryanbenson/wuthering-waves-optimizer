@@ -141,7 +141,7 @@ export const basicAttacks = {
     },
     {
       key: "SequenceNode5VoyagetotheAstralShore",
-      label: "S3 Hazey Transition Stage 1 DMG",
+      label: "S5 Digital Ghost Shield",
       talents: {
         "1": "360.00%",
         "2": "360.00%",
