@@ -5,10 +5,20 @@
     "DestinedPromiseHeavyAttackDMG": "重击伤害",
     "DestinedPromiseMidAirAttackDMG": "空中攻击伤害",
     "DestinedPromiseStage1DMG": "第一段伤害",
+    "DestinedPromiseStage2DMG": "第二段伤害",
     "DestinedPromiseStage3DMG": "第三段伤害",
+    "DestinedPromiseStage4DMG": "第四段伤害",
+    "EmergencyPlanHealing": "应急预案治疗量",
+    "EmergencyPlanSkillDMG": "应急预案伤害",
+    "InherentSkillStimulusFeedback": "固有技能：激策回馈治疗量",
+    "LightningManipulationHealing": "命源输送治疗量",
     "MomentaryUnionHealing": "刹那合弥治疗量",
+    "OverflowingFrostDMG": "覆雪流盈伤害",
     "OverflowingFrostHealing": "覆雪流盈治疗量",
-    "RemnantEntitiesHealing": "频隙回响治疗量"
+    "RemnantEntitiesDamage": "频隙回响伤害",
+    "RemnantEntitiesHealing": "频隙回响治疗量",
+    "SequenceNode4EternalVerity": "共鸣链4：被追溯的本源 额外伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "InherentSkillHarmonicRange": {

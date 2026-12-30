@@ -15,6 +15,7 @@
     "DodgeCounterAnsweringFormDMG": "闪避反击·应世相伤害",
     "DodgeCounterIlluminingFormDMG": "闪避反击·照世相伤害",
     "DodgeCounterIlluminingFormPillarsAlignedDMG": "闪避反击·照世相·万阙连衡伤害",
+    "HeartOfThunderDelayedDMG": "电磁伤害（霆心域）",
     "HeavyAttackAnsweringFormDMG": "重击·应世相伤害",
     "HeavyAttackAnsweringFormRealmProtectorDMG": "重击·应世相·镇红尘伤害",
     "HeavyAttackAnsweringFormRealmWandererDMG": "重击·应世相·步红尘伤害",
@@ -22,6 +23,7 @@
     "HeavyAttackIlluminingFormBeholdingAllHorizonsDMG": "重击·照世相·临寰宇伤害",
     "HeavyAttackIlluminingFormDMG": "重击·照世相伤害",
     "HeavyAttackIlluminingFormStillingAllHorizonsDMG": "重击·照世相·镇寰宇伤害",
+    "HerselfAThousandLanternsDMG": "身作千灯",
     "IntroSkillAnsweringFormElectroFlareDMG": "共鸣模态·电磁下变奏技能·应世相伤害",
     "IntroSkillAnsweringFormManifoldUnisonDMG": "变奏技能·应世相·诸相同奏伤害",
     "IntroSkillAnsweringFormUnisonDMG": "共鸣模态·同奏下变奏技能·应世相伤害",
@@ -35,8 +37,33 @@
     "ResonanceSkillAnsweringFormDMG": "共鸣技能·应世相伤害",
     "ResonanceSkillIlluminingFormDMG": "共鸣技能·照世相伤害",
     "ResonanceSkillIlluminingFormPillarsAlignedDMG": "共鸣技能·照世相·万阙连衡伤害",
+    "SequenceNode3PillarsAcrossHeavenElectroFlareDMG": "共鸣链3：溪山深处留归梦 电磁伤害",
     "SoaringPillarDMG": "飞阙伤害",
+    "TuneBreakDMG": "谐度破坏伤害",
     "UpwardCutIlluminingFormDMG": "上挑攻击·照世相伤害"
+  },
+  "buffs": {
+    "InherentSkillGleaningSimpleJoysElectroFlare": {
+      "name": "固有技能: 信步拾清欢"
+    },
+    "InherentSkillGleaningSimpleJoysUnison": {
+      "name": "固有技能: 信步拾清欢"
+    },
+    "InherentSkillTidesOfSuccessionElectroFlare": {
+      "name": "固有技能: 循流引兴替"
+    },
+    "InherentSkillTidesOfSuccessionElectroFlareERover": {
+      "name": "固有技能: 循流引兴替"
+    },
+    "InherentSkillTidesOfSuccessionUnison": {
+      "name": "固有技能: 循流引兴替"
+    },
+    "ResonanceModeElectroFlareHeartOfThunderDelayedDMG": {
+      "name": "共鸣模态·电磁霆心域(延迟触发)"
+    },
+    "UnisonBoon": {
+      "name": "同奏增益"
+    }
   },
   "chains": {
     "SequenceNode1ABoatToCrossTheRisingTide": {
@@ -111,8 +138,23 @@
     }
   },
   "teamBuffs": {
+    "InherentSkillGleaningSimpleJoysUnison": {
+      "name": "固有技能: 信步拾清欢"
+    },
+    "InherentSkillTidesOfSuccessionElectroFlareERover": {
+      "name": "固有技能: 循流引兴替"
+    },
+    "OutroSkillHerselfaThousandLanterns": {
+      "name": "延奏技能：身作千灯"
+    },
     "OutroSkillHerselfaThousandLanternsElectroFlare": {
       "details": "·处于<span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣模态·电磁</span>时，队伍中除心之外的角色导电伤害加深20%，持续20秒。"
+    },
+    "SequenceNode4ARiverOfLanternsARiverOfWishes": {
+      "name": "共鸣链4：浮灯照水藏微愿"
+    },
+    "SequenceNode6TheMoonOwesItsLightToTheLiving": {
+      "name": "共鸣链6：不教朝月负今人"
     }
   }
 }

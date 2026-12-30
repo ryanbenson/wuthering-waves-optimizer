@@ -1,20 +1,36 @@
 {
   "attacks": {
+    "BrillianceInABrushDMG": "柔翰生辉伤害",
+    "CompositionDMG": "重击·构形伤害",
     "CreationsZenithDMG": "极意·神来之笔伤害",
     "InklitSpiritDMG": "墨鹤伤害",
+    "ManifestationHoldDMG": "以形写神长按技能伤害",
+    "ManifestationMidAirDMG": "以形写神空中短按伤害",
+    "ManifestationPressDMG": "以形写神短按技能伤害",
     "NormalAttackDodgeCounterDMG": "闪避反击伤害",
+    "NormalAttackHeavyAttackDMG": "重击伤害",
+    "NormalAttackMidAirAttackDMG": "空中攻击伤害",
     "NormalAttackStage1DMG": "第一段伤害",
     "NormalAttackStage2DMG": "第二段伤害",
     "NormalAttackStage3DMG": "第三段伤害",
-    "StrokeOfGeniusDMG": "神来之笔伤害"
+    "SequenceNode5CompositionsClue": "共鸣链5：经营位置 协同攻击伤害",
+    "SequenceNode6InfiniteLegacy": "共鸣链6：传移摹写白鹤 伤害",
+    "StrokeOfGeniusDMG": "神来之笔伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "CreationsZenith": {
+      "name": "极意·神来之笔"
+    },
     "InherentSkillCalligraphersTouch": {
       "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神来之笔</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">极意·神来之笔</span>时，攻击提升6%，可叠加3层，持续27秒。</div>",
       "name": "固有技能: 挥毫"
     }
   },
   "chains": {
+    "SequenceNode1BrushworkFinish": {
+      "name": "骨法用笔"
+    },
     "SequenceNode3ReflectionsGrace": {
       "details": "<div>折枝施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">以形写神</span>、共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">神来之笔</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">极意·神来之笔</span>时，攻击提升15%，可叠加3层，持续27秒。</div>",
       "name": "应物象形"

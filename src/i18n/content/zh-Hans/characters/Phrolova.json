@@ -1,7 +1,9 @@
 {
   "attacks": {
+    "ApparitionofBeyondHecate": "共鸣链6：重世幻象·赫卡忒 伤害",
     "BasicAttackHecateStage1DMG": "普攻·赫卡忒第一段伤害",
     "BasicAttackHecateStage2DMG": "普攻·赫卡忒第二段伤害",
+    "CurtainCallHecateDMG": "谢幕·赫卡忒伤害",
     "DodgeCounterDMG": "闪避反击伤害",
     "EnhancedAttackHecateCadenzaDMG": "强化攻击·彩乐·赫卡忒伤害",
     "EnhancedAttackHecateStringsDMG": "强化攻击·弦乐·赫卡忒伤害",
@@ -15,9 +17,14 @@
     "Stage2DMG": "第二段伤害",
     "Stage3DMG": "第三段伤害",
     "SuiteofImmortalityDMG": "永生组歌伤害",
-    "SuiteofQuietusDMG": "致命组歌伤害"
+    "SuiteofQuietusDMG": "致命组歌伤害",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "WhispersinaFleetingDreamDMG": "稍纵即逝的梦呓"
   },
   "buffs": {
+    "Aftersound": {
+      "name": "余响"
+    },
     "InherentSkillAccidental": {
       "details": "<div>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">声骸技能</span>时，抗打断能力提升，受到伤害降低30%，持续15秒。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">致命组歌</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">永生组歌</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">声骸技能</span>时，下一枚获得的<span style=\"color:#ffd12f;\" class=\"font-bold\">【乐声】</span>会变为<span style=\"color:#ffd12f;\" class=\"font-bold\">【乐声·彩乐】</span>。</div>",
       "name": "固有技能: 变音符"
@@ -25,6 +32,9 @@
     "InherentSkillOctet": {
       "details": "<div>进入战斗状态获得10层<span style=\"color:#ffd12f;\" class=\"font-bold\">余响</span>，退出战斗状态4秒内无法触发该效果。<br>每拥有1层<span style=\"color:#ffd12f;\" class=\"font-bold\">余响</span>，暴击伤害提升2.5%。<br><span style=\"color:#ffd12f;\" class=\"font-bold\">余响</span>层数达上限时，再次获得<span style=\"color:#ffd12f;\" class=\"font-bold\">余响</span>，每溢出1层<span style=\"color:#ffd12f;\" class=\"font-bold\">余响</span>，弗洛洛暴击伤害提升1%，最多通过该方式提升100%，<span style=\"color:#ffd12f;\" class=\"font-bold\">余响</span>层数清除时，同时清除该方式提供的暴击伤害提升效果。</div>",
       "name": "固有技能: 八重奏"
+    },
+    "InherentSkillOctetAdditionalStacks": {
+      "name": "固有技能: 八重奏（额外层数）"
     },
     "Maestro": {
       "details": "<div>攻击提升120%。</div>",

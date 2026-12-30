@@ -1,5 +1,9 @@
 {
   "attacks": {
+    "BlazingFlamesSkillDMG": "炽烈焰火",
+    "BoomBoomDamage": "轰轰伤害",
+    "GrandEntranceSkillDMG": "堂堂登场",
+    "OutroSkillDMG": "跃焰",
     "PowPowDodgeCounterDMG": "闪避反击伤害",
     "PowPowFullChargeHeavyAttackDMG": "满蓄力重击伤害",
     "PowPowHeavyAttackDMG": "重击伤害",
@@ -7,7 +11,10 @@
     "PowPowStage1DMG": "第一段伤害",
     "PowPowStage2DMG": "第二段伤害",
     "PowPowStage3DMG": "第三段伤害",
-    "PowPowStage4DMG": "第四段伤害"
+    "PowPowStage4DMG": "第四段伤害",
+    "ThermobaricBulletsDamage": "热压弹伤害",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "WhizzingFightSpiritSkillDMG": "咻咻斗意"
   },
   "buffs": {
     "InherentSkillNumbinglySpicy": {

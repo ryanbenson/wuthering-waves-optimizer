@@ -1,16 +1,23 @@
 {
   "attacks": {
+    "EchoingOrchestraSkillDMG": "回响奏鸣",
     "ResonatingEchoesStage1DMG": "浮声千斩·回声一段伤害",
     "ResonatingEchoesStage2DMG": "浮声千斩·回声二段伤害",
+    "ResonatingSlashesSkillDMG": "浮声千斩",
     "ResonatingSpinDMG": "浮声千斩·旋音伤害",
     "ResonatingWhirlDMG": "浮声千斩·旋音飞轮伤害",
+    "SequenceNode4ResonatingLamella": "共鸣链4：连音扫弦",
+    "TuneBreakDMG": "谐度破坏伤害",
     "VibrationManifestationBasicAttack1DMG": "第一段伤害",
     "VibrationManifestationDodgeCounterDMG": "闪避反击伤害",
     "VibrationManifestationHeavyAttackAftertuneDMG": "余音伤害",
     "VibrationManifestationHeavyAttackDMG": "重击伤害",
+    "VibrationManifestationHeavyAttackResonanceDMG": "鸣奏伤害",
     "VibrationManifestationMidAirAttackDMG": "空中攻击伤害",
+    "VibrationManifestationStage2DMG": "第二段伤害",
     "VibrationManifestationStage3DMG": "第三段伤害",
-    "VibrationManifestationStage4DMG": "第四段伤害"
+    "VibrationManifestationStage4DMG": "第四段伤害",
+    "WaveshockSkillDMG": "震声"
   },
   "buffs": {
     "InherentSkillReticence": {

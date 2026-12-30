@@ -7,6 +7,7 @@ import {
   enemyNames,
   isSafeHtml,
   matchParagraphs,
+  mergeText,
   paragraphs,
   namesById,
   setNames,
@@ -128,16 +129,32 @@ describe("buildCharacterKitText (#783)", () => {
   });
 });
 
-describe("hand-written names (#860)", () => {
-  const overrides = { characters: { Carlotta: { attacks: { ArtofViolenceDMG: "Gewalt-SCH" } } } };
+describe("hand-written text (#860, #858)", () => {
+  const overrides = { characters: { Carlotta: { attacks: { ArtofViolenceDMG: "Gewalt-SCH" }, buffs: { Deconstruction: { name: "Zerlegung" } } } } };
 
-  it("puts them on top of regenerated text, and leaves other characters alone", () => {
+  it("goes on top of regenerated text, and leaves other characters alone", () => {
     const { text } = buildCharacterKitText(detail("en"), detail("de"), local());
-    const merged = applyKitOverrides(text, "Carlotta", overrides);
+    const merged = applyKitOverrides(text, "Carlotta", [], overrides);
     expect(merged.attacks).toEqual({ ChromaticSplendorDMG: "SCH der Pracht", ArtofViolenceDMG: "Gewalt-SCH" });
+    expect(merged.buffs).toEqual({ ...text.buffs, Deconstruction: { name: "Zerlegung" } });
     expect(merged.skills).toEqual(text.skills);
-    expect(applyKitOverrides(text, "Aemeath", overrides)).toBe(text);
-    expect(applyKitOverrides({}, "Carlotta", overrides).attacks).toEqual({ ArtofViolenceDMG: "Gewalt-SCH" });
+    expect(applyKitOverrides(text, "Aemeath", [], overrides)).toBe(text);
+  });
+
+  it("keeps the fields it doesn't mention, and changes neither input", () => {
+    const generated = { a: { name: "x", details: "y" } };
+    expect(mergeText(generated, { a: { name: "z" }, b: "new" })).toEqual({ a: { name: "z", details: "y" }, b: "new" });
+    expect(generated).toEqual({ a: { name: "x", details: "y" } });
+    expect(mergeText(generated, undefined)).toBe(generated);
+  });
+
+  it("fills shared attack names by English label, only where there's a gap and one English name", () => {
+    const shared = { attackNames: { "Tune Break DMG": "Bruch-SCH" } };
+    const attack = (key: string, label: string) => ({ group: "g", key, label });
+    const attacks = [attack("A", "Tune Break DMG"), attack("B", "Tune Break DMG"), attack("C", "Tune Break DMG"), attack("C", "Other")];
+    expect(applyKitOverrides({ attacks: { B: "Eigen" } }, "X", attacks, shared).attacks).toEqual({ A: "Bruch-SCH", B: "Eigen" });
+    const text = {};
+    expect(applyKitOverrides(text, "X", [attack("D", "Other")], shared)).toBe(text);
   });
 });
 

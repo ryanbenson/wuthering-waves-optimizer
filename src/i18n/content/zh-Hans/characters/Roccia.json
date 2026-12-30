@@ -1,13 +1,25 @@
 {
   "attacks": {
+    "AcrobaticTrickDMG": "高难度设计",
     "AerialAttackDMG": "空中攻击伤害",
     "BasicAttackStage1DMG": "第一段伤害",
     "BasicAttackStage2DMG": "第二段伤害",
+    "BasicAttackStage3DMG": "第三段伤害",
     "BasicAttackStage4DMG": "第四段伤害",
+    "CommediaImprovvisoDMG": "即兴喜剧，开场伤害",
     "DodgeCounterattackDMG": "闪避反击伤害",
-    "HeavyAttackDMG": "重击伤害"
+    "HeavyAttackDMG": "重击伤害",
+    "PeroHelpDMG": "佩洛，来帮忙伤害",
+    "RealFantasyStage1DMG": "普攻·幻想照进现实第一段伤害",
+    "RealFantasyStage2DMG": "普攻·幻想照进现实第二段伤害",
+    "RealFantasyStage3DMG": "普攻·幻想照进现实第三段伤害",
+    "SequenceNode6WhentheGoldenWingsFlyDMG": "共鸣链6：构筑现实 伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "CommediaImprovvisoATK": {
+      "name": "即兴喜剧，开场"
+    },
     "InherentSkillSuperAttractiveMagicBox": {
       "details": "<div>施放延奏技能后，下一个登场角色的探索工具，替换为【珍奇箱】。<br> </span><br><br><span class=\"Title\">【珍奇箱】</span></span><br>·使用后以【珍奇箱】为中心牵引周围目标，造成共计100点的<span style=\"color:#fcc4db;\">湮灭伤害</span>，此次伤害为探索工具伤害。该技能施放时，视为施放声骸技能。<br>·【珍奇箱】持续14秒，若切换至其他角色则【珍奇箱】提前消失。</div>",
       "name": "固有技能: 无尽引力珍奇箱"
@@ -20,6 +32,12 @@
     "SequenceNode1WhenShadowsEngulftheHull": {
       "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">高难度设计</span>时，额外回复100点【想象力】与10点协奏能量。<br>普攻<span style=\"color:#ffd12f;\" class=\"font-bold\">幻想照进现实</span>免疫打断。</div>",
       "name": "沉闷的灰暗涌进船舱"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+      "name": "海萤石闪烁着微弱光芒"
+    },
+    "SequenceNode2WhentheLuceaniteGleamsHavocMaxed": {
+      "name": "海萤石闪烁着微弱光芒"
     },
     "SequenceNode3WhentheHeartSeesandHandsFeel": {
       "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">佩洛，来帮忙</span>时，洛可可暴击提升10%，暴击伤害提升30%，持续15秒。</div>",

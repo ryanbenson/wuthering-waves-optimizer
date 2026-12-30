@@ -17,9 +17,14 @@
     "MidAirAttackZephyrStanceDMG": "空中攻击·浣尘时伤害",
     "ResonanceSkillDrizzleStanceDMG": "共鸣技能·濯雨时伤害",
     "ResonanceSkillZephyrStanceDMG": "共鸣技能·浣尘时伤害",
-    "SwallowSCutDMG": "飞燕裁风伤害"
+    "SwallowSCutDMG": "飞燕裁风伤害",
+    "TinklingJadeDMG": "泠泠漱玉声",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "CarelessLandscape": {
+      "name": "山河水境"
+    },
     "InherentSkillGlimmeringGold": {
       "details": "<div>队伍中有穗穗以外的角色受到致死伤害时，此次伤害不会使该角色倒下并获得穗穗当前50%生命值，穗穗扣除等量生命值。穗穗最少保留1点生命值。该效果每10分钟可触发一次。</div>",
       "name": "固有技能: 浮光跃金处"
@@ -27,6 +32,9 @@
     "InherentSkillSkyOverWater": {
       "details": "<div><span style=\"color:#ffd12f;\" class=\"font-bold\">润物</span>被消耗时，该角色还会获得10层<span style=\"color:#ffd12f;\" class=\"font-bold\">春生</span>，上限10层。拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">春生</span>的角色如果当前生命值未达生命上限，则每2秒消耗1层<span style=\"color:#ffd12f;\" class=\"font-bold\">春生</span>，穗穗为其回复62+0.34%穗穗生命上限的生命值。</span><br><br><span style=\"color:#ffd12f;\" class=\"font-bold\">共鸣技能·醒春潮</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">变奏技能·泠泠漱玉声</span>命中目标时，额外回复18点协奏和13点共鸣能量，并使该次攻击的暴击率提升80%，造成的冷凝伤害提升240%。每25秒最多触发1次。</div>",
       "name": "固有技能: 近水纳天光"
+    },
+    "OutroSkillRipplingWaters": {
+      "name": "延奏技能：渌水盈盈"
     }
   },
   "chains": {
@@ -96,6 +104,12 @@
     },
     "OutroSkillRipplingWaters400FloralEpistle": {
       "details": "消耗至少400点<span style=\"color:#ffd12f;\" class=\"font-bold\">【芳菲信】</span>： ·本次<span style=\"color:#ffd12f;\" class=\"font-bold\">仙游碧落</span>状态期间，<span style=\"color:#ffd12f;\" class=\"font-bold\">山河水境</span>内登场角色获得额外效果：若持有<span style=\"color:#ffd12f;\" class=\"font-bold\">重明照影</span>，则造成的伤害提升：穗穗自身共鸣效率大于200%时，每超过1%的共鸣效率计算为0.2%的伤害提升，上限12%。"
+    },
+    "OutroSkillRipplingWaters600FloralEpistle": {
+      "name": "延奏技能：渌水盈盈 - 消耗至少600点【芳菲信】"
+    },
+    "S2CloudsPourLikeMoltenGold": {
+      "name": "共鸣链2：霞铺万顷欲流金"
     }
   }
 }

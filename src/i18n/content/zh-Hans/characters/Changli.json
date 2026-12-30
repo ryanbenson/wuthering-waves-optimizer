@@ -5,11 +5,19 @@
     "BasicAttack3DMG": "普攻第三段伤害",
     "BasicAttack4DMG": "普攻第四段伤害",
     "DodgeCounterDMG": "闪避反击",
+    "FlamingVowDMG": "焚身以火伤害",
+    "HeavyAttackDMG": "重击伤害",
     "MidAirAttack1DMG": "空中攻击第一段伤害",
     "MidAirAttack2DMG": "空中攻击第二段伤害",
     "MidAirAttack3DMG": "空中攻击第三段伤害",
     "MidAirAttack4DMG": "空中攻击第四段伤害",
-    "MidAirHeavyAttackDMG": "空中重击"
+    "MidAirHeavyAttackDMG": "空中重击",
+    "ObedienceofRulesSkillDMG": "天道持枢",
+    "RadianceofFealty": "离火照丹心",
+    "TrueSightCaptureDMG": "心眼·劫伤害",
+    "TrueSightChargeDMG": "心眼·征伤害",
+    "TrueSightConquestDMG": "心眼·冲伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "FieryFeather": {

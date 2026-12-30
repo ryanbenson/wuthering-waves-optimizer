@@ -21,7 +21,9 @@
     "Stage1DMG": "第一段伤害",
     "Stage2DMG": "第二段伤害",
     "Stage3DMG": "第三段伤害",
-    "TidalSurgeDMG": "逐浪伤害"
+    "TidalSurgeCoordinatedDMG": "逐浪协同攻击伤害",
+    "TidalSurgeDMG": "逐浪伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "InherentSkillCure": {

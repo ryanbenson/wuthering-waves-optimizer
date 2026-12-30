@@ -1,5 +1,8 @@
 {
   "attacks": {
+    "DetonateDMG": "爆裂伤害",
+    "EternalFrostSkillDMG": "朔雪永冻",
+    "FreezingThornsSkillDMG": "凛刺",
     "FrigidLightDodgeCounterDMG": "闪避反击伤害",
     "FrigidLightHeavyAttackDMG": "重击伤害",
     "FrigidLightMidAirAttackDMG": "空中攻击伤害",
@@ -7,7 +10,12 @@
     "FrigidLightStage2DMG": "第二段伤害",
     "FrigidLightStage3DMG": "第三段伤害",
     "FrigidLightStage4DMG": "第四段伤害",
-    "FrigidLightStage5DMG": "第五段伤害"
+    "FrigidLightStage5DMG": "第五段伤害",
+    "GlacialGazeSkillDMG": "焦瞑冻土",
+    "GlacierBurstDMG": "冰川爆炸伤害",
+    "IcePrismBurstDMG": "冰棱爆炸伤害",
+    "IceThornBurstDMG": "冰棘爆炸伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "InherentSkillAvalanche": {

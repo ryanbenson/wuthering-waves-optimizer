@@ -1,10 +1,30 @@
 {
   "attacks": {
+    "CalmingAirChiCounterDamage": "行气反击伤害",
+    "CalmingAirChiParryDamage": "降气反击伤害",
+    "EssenceofTaoSkillDMG": "掌息之要",
+    "FengyiquanDodgeCounterDMG": "闪避反击伤害",
     "FengyiquanHeavyAttackDMG": "重击伤害",
     "FengyiquanMidAirAttackDMG": "空中攻击伤害",
     "FengyiquanStage1DMG": "第一段伤害",
+    "FengyiquanStage2DMG": "第二段伤害",
     "FengyiquanStage3DMG": "第三段伤害",
-    "FengyiquanStage4DMG": "第四段伤害"
+    "FengyiquanStage4DMG": "第四段伤害",
+    "PrimordialChiSpiralIncompleteMinorZhoutianFinalShield": "未达小周天最终盾量",
+    "PrimordialChiSpiralMajorZhoutianInnerFinalShield": "大周天·内最终盾量",
+    "PrimordialChiSpiralMajorZhoutianInnerShockDMG": "大周天·内震气伤害",
+    "PrimordialChiSpiralMajorZhoutianOuterFinalShield": "大周天·外最终盾量",
+    "PrimordialChiSpiralMajorZhoutianOuterShockDMG": "大周天·外震气伤害",
+    "PrimordialChiSpiralMinorZhoutianFinalShield": "小周天最终盾量",
+    "PrimordialChiSpiralMinorZhoutianShockDMG": "小周天震气伤害",
+    "PrimordialChiSpiralPushingPunchDMG": "冲拳伤害",
+    "PrimordialChiSpiralShieldHealing": "混元气旋护盾回复生命值",
+    "PrimordialChiSpiralYieldingPullDMG": "推手伤害",
+    "PrimordialChiSpiralZhoutianProgressContinuousDMG": "运气持续伤害",
+    "PurificationForceFieldResonanceLiberationContinuousDamage": "共鸣解放持续伤害",
+    "PurificationForceFieldResonanceLiberationExplosionDamage": "共鸣解放炸裂伤害",
+    "SequenceNode6TruthfromWithinSpecialChiCounter": "共鸣链6：向己而生 伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "InherentSkillFormlessRelease": {

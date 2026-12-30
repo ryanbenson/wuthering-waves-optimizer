@@ -1,5 +1,11 @@
 {
   "attacks": {
+    "DeadeningAbyssSkillDMG": "临渊死寂",
+    "DevastationDamage": "灭音伤害",
+    "InstantofAnnihilationSkillDMG": "化刹",
+    "OutroSkillDMG": "唤声持续伤害",
+    "SequenceNode5AeonSymphony": "共鸣链5：万物寂听",
+    "TuneBreakDMG": "谐度破坏伤害",
     "TuneslayerBasicAttack1DMG": "第一段伤害",
     "TuneslayerBasicAttack2DMG": "第二段伤害",
     "TuneslayerBasicAttack3DMG": "第三段伤害",
@@ -11,9 +17,14 @@
     "UmbraBasicAttack1DMG": "暗流·普攻第一段伤害",
     "UmbraBasicAttack2DMG": "暗流·普攻第二段伤害",
     "UmbraBasicAttack3DMG": "暗流·普攻第三段伤害",
+    "UmbraBasicAttack4DMG": "暗流·普攻第四段伤害",
+    "UmbraBasicAttack5DMG": "暗流·普攻第五段伤害",
     "UmbraDodgeCounterDMG": "暗流·闪避反击伤害",
     "UmbraHeavyAttackDMG": "暗流·重击伤害",
-    "UmbraPlungingAttackDMG": "暗流·下落攻击伤害"
+    "UmbraLifetakerDamage": "暗流·破命伤害",
+    "UmbraPlungingAttackDMG": "暗流·下落攻击伤害",
+    "UmbraThwackbladeDamage": "暗流·鸣刃伤害",
+    "WingbladeSkillDMG": "行刃"
   },
   "buffs": {
     "InherentSkillMetamorph": {

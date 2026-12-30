@@ -1,6 +1,10 @@
 {
   "attacks": {
+    "ArborealFlourishCoordinatedAttackDMG": "草木生长协同攻击伤害",
+    "ArborealFlourishCoordinatedAttackHealing": "草木生长协同攻击治疗量",
+    "ArborealFlourishDMG": "草木生长",
     "ArborealFlourishHealing": "草木生长治疗量",
+    "BotanyExperimentDMG": "扩繁试验",
     "CultivationHeavyAttackDMG": "重击伤害",
     "CultivationMidAirAttackStage1DMG": "空中攻击第一段伤害",
     "CultivationMidAirAttackStage2DMG": "空中攻击第二段伤害",
@@ -12,10 +16,17 @@
     "CultivationNormalAttackStage4DMG": "第四段伤害",
     "CultivationNormalAttackStage5DMG": "第五段伤害",
     "DodgeCounterDMG": "闪避反击伤害",
+    "HeavyAttackStarflowerBloomsDMG": "重击·星星花绽放伤害",
+    "InherentSkillGraceofLifeShield": "生命的恩惠",
     "MidAirAttackStarflowerBloomsStage1DMG": "空中攻击·星星花绽放第一段伤害",
     "MidAirAttackStarflowerBloomsStage2DMG": "空中攻击·星星花绽放第二段伤害",
     "MidAirAttackStarflowerBloomsStage3DMG": "空中攻击·星星花绽放第三段伤害",
-    "StarflowerBloomsHealing": "星星花绽放治疗量"
+    "SequenceNode1MomentofEmergence": "共鸣链1：萌芽的一瞬 持续回复生命效果",
+    "SequenceNode6JoyousHarvestDMG": "共鸣链6：丰收的喜悦 伤害",
+    "SequenceNode6JoyousHarvestHealing": "共鸣链6：丰收的喜悦 治疗量",
+    "StarflowerBloomsHealing": "星星花绽放治疗量",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "VerdantGrowthDMG": "蔓延"
   },
   "buffs": {
     "InherentSkillGiftofNature": {
@@ -25,6 +36,9 @@
     "InherentSkillGraceofLife": {
       "details": "<div>队伍中有角色受到致死伤害时，此次伤害不会使该角色倒下，并获得基于维里奈120%攻击的护盾，护盾持续10秒，该效果每10分钟可触发1次。</div>",
       "name": "固有技能: 生命的恩惠"
+    },
+    "OutroSkillBlossom": {
+      "name": "延奏技能：盛放"
     }
   },
   "chains": {

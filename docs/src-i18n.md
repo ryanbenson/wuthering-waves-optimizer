@@ -46,7 +46,8 @@ Players can see game names in Chinese (Simplified or Traditional), Japanese, Kor
 
 Written by the CLI; don't edit by hand, rerun it. For text the game data can't fill in, use an override:
 
-- **Hand-written names (#860):** `src/i18n/overrides/<lang>.json`, `{ characters: { <Key>: { attacks: { <attackKey>: name } } } }`. `backfill text` puts them on top of the generated text (`applyKitOverrides`), so they survive a rerun. Attack names only for now. The app reads just the generated files, so after adding one, rerun `backfill text --character <Key>` or add the same line to `content/<lang>/characters/<Key>.json`; `contentSafety.test.ts` fails if the two differ.
+- **Hand-written text (#860, #858):** `src/i18n/overrides/<lang>.json`. `characters`, `weapons`, `sets` and `echoes` have the same shape as the generated files; `attackNames` holds names many characters share, by English label ("Tune Break DMG"), and only fills gaps. `backfill text` puts it all on top of the generated text (`mergeText`, `applyKitOverrides`), so it survives a rerun. A buff, sequence node or team buff may have a name only: its description stays English with the "not translated" note.
+- **Adding some:** edit the overrides file, then run `npm run cli -- backfill overrides` (no download). The app reads only the generated files, and `contentSafety.test.ts` fails if they don't have it. A sequence node's name goes without its "Sequence Node N:" prefix. Keep every number the same as the English, and don't give two entries one name when their English names differ.
 
 - `names.json`: `{ characters, weapons, echoes, sets, enemies }`, each key → name.
 - `weapons.json`: `weapons` (flavor `description`, `passiveName` by weapon key) and `passives` (toggle text by weapon key, then passive key: a weapon series like the Rhetoric weapons shares passive keys).
@@ -57,6 +58,7 @@ Written by the CLI; don't edit by hand, rerun it. For text the game data can't f
 ```bash
 npm run cli -- backfill text                        # every language, all names and kits
 npm run cli -- backfill text --character Carlotta   # one character's kit and name
+npm run cli -- backfill overrides                   # only put the hand-written text on top
 ```
 
 `generate character` writes that character's text; `generate weapon`, `import echoes` and `generate enemies` refresh their names, and `generate weapon` and `import echoes` also that weapon's or the sets' text (echo skill text needs `backfill text`, which `import echoes` reminds you of) (a new weapon's toggles are written by hand afterwards, so its review list says to run `backfill text` then). If that step fails (say the API is down), the generator still finishes and its review list says to run `backfill text`.
@@ -103,7 +105,7 @@ To convert an area: give each string a key in `en/<area>.json`, add all seven tr
 - `tests/i18n/kitText.test.ts`: English while loading, then the language; the sequence prefix; inherent versus hand-written buffs; fallbacks; switching back.
 - `tests/i18n/contentLanguage.test.ts`: fallback, loading, a later choice winning, search, the browser guess.
 - `tests/composables/useContentLanguage.test.ts`: first-visit guess saved once, a saved choice kept, English for an English browser, unsupported values ignored.
-- `tests/i18n/contentSafety.test.ts`: every generated name, weapon and toggle belongs to something the app has; every override names a real attack and is in the generated file; set passive keys are unique; no imports from the calculator or workers; saved data and exports (including set bonus labels) unchanged in every language; identical damage in every language.
+- `tests/i18n/contentSafety.test.ts`: every generated name, weapon and toggle belongs to something the app has; every override is in the generated files; set passive keys are unique; no imports from the calculator or workers; saved data and exports (including set bonus labels) unchanged in every language; identical damage in every language.
 - `tests/cli/echoText.test.ts`: the rank rebuild, older wording accepted, changed values or paragraphs refused, buff text.
 - `tests/cli/passiveText.test.ts`: number reading, sentence splitting, toggle matching and its refusals, weapon text, set templates.
 - `tests/i18n/passiveText.test.ts`: English while loading, then the language; the note for a missing toggle.

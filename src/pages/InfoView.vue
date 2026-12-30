@@ -193,6 +193,7 @@
       <li>
         F.I.S.H. and invidia.exe for your help in figuring out Tune Break!
       </li>
+      <li>loading for translating the game text into Simplified Chinese!</li>
     </ul>
     <h3>Privacy</h3>
     <p>

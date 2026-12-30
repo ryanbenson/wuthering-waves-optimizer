@@ -1,8 +1,1644 @@
 {
+  "attackNames": {
+    "Tune Break DMG": "谐度破坏伤害"
+  },
   "characters": {
+    "Aalto": {
+      "attacks": {
+        "FeintShotSkillDMG": "虚晃一枪",
+        "FlowerintheMistDamage": "雾里观花",
+        "MistBulletDamage": "雾化子弹",
+        "SequenceNode3HazeyTransitionHalfTruthsMidAirAttackDMG": "共鸣链3：额外子弹·空中攻击",
+        "SequenceNode3HazeyTransitionHalfTruthsStage1DMG": "共鸣链3：额外子弹·第一段伤害",
+        "SequenceNode3HazeyTransitionHalfTruthsStage2DMG": "共鸣链3：额外子弹·第二段伤害",
+        "SequenceNode3HazeyTransitionHalfTruthsStage3DMG": "共鸣链3：额外子弹·第三段伤害",
+        "SequenceNode3HazeyTransitionHalfTruthsStage4DMG": "共鸣链3：额外子弹·第四段伤害",
+        "SequenceNode3HazeyTransitionHalfTruthsStage5DMG": "共鸣链3：额外子弹·第五段伤害"
+      },
+      "buffs": {
+        "GateofQuandary": {
+          "name": "虚实之门"
+        }
+      },
+      "teamBuffs": {
+        "GateofQuandary": {
+          "name": "虚实之门"
+        }
+      }
+    },
     "Aemeath": {
       "attacks": {
-        "SequenceNode5VoyagetotheAstralShore": "共鸣链5：二维电子幽灵 护盾"
+        "SequenceNode5VoyagetotheAstralShore": "共鸣链5：二维电子幽灵 护盾",
+        "SeraphicDuetBonusDMGPerInstance": "光翼共奏追加伤害（每次）"
+      },
+      "buffs": {
+        "InherentSkillBetweentheStarsFusionBurst": {
+          "name": "固有技能: 星与星之间"
+        },
+        "InherentSkillBetweentheStarsTuneRupture": {
+          "name": "固有技能: 星与星之间"
+        },
+        "SeraphicDuetFusionBurst": {
+          "name": "光翼共奏"
+        },
+        "SeraphicDuetTuneRupture": {
+          "name": "光翼共奏"
+        }
+      },
+      "chains": {
+        "SequenceNode2DownyNotesofSnowfluffFusionBurst": {
+          "name": "如雪绒般漂浮的音符"
+        },
+        "SequenceNode2DownyNotesofSnowfluffTuneRupture": {
+          "name": "如雪绒般漂浮的音符"
+        }
+      },
+      "teamBuffs": {
+        "SilentProtectionFusionBurst": {
+          "name": "不可见的守候 - 共鸣模态·聚爆"
+        },
+        "SilentProtectionFusionBurstAppliers": {
+          "name": "不可见的守候 - 附加【聚爆效应】"
+        },
+        "SilentProtectionTuneRupture": {
+          "name": "不可见的守候 - 共鸣模态·震谐"
+        },
+        "SilentProtectionTuneRuptureShifting": {
+          "name": "不可见的守候 - 附加【震谐·偏移】"
+        }
+      }
+    },
+    "Anna": {
+      "attacks": {
+        "MoonlitKissDMG": "吻以月色",
+        "ThornroseBloodriteDMG": "荆玫血刑"
+      },
+      "buffs": {
+        "ForteCircuitBloodthirstEclipse": {
+          "name": "共鸣回路：嗜血（妄欲·月蚀）"
+        }
+      },
+      "chains": {
+        "SequenceNode6EvernightRevelryBloodthirst": {
+          "name": "永夜狂欢"
+        }
+      },
+      "teamBuffs": {
+        "Bloodbathed": {
+          "name": "浴血"
+        },
+        "BloodbathedTuneBreakBoost": {
+          "name": "浴血（谐度破坏增幅）"
+        },
+        "OutroSkillLingeringScentTuneRuptureShifting": {
+          "name": "延奏技能：残香（附加【震谐·偏移】）"
+        },
+        "SequenceNode2NewMoonEclipsed": {
+          "name": "共鸣链2：新月有蚀"
+        }
+      }
+    },
+    "Augusta": {
+      "attacks": {
+        "InherentSkillGlorysFavor": "荣誉的加护",
+        "RulersRealm": "王之界域",
+        "SequenceNode6EngravedinRadiantLight": "共鸣链6：于耀光中刻名 伤害",
+        "StrideofGoldenflareDMG": "灼金的巡行",
+        "SwordofEternalOathDMG": "誓锋不殒伤害",
+        "WarriorsBladeDMG": "斩锋"
+      },
+      "buffs": {
+        "RulersRealm": {
+          "name": "王之界域"
+        }
+      }
+    },
+    "Baizhi": {
+      "attacks": {
+        "DestinedPromiseStage2DMG": "第二段伤害",
+        "DestinedPromiseStage4DMG": "第四段伤害",
+        "EmergencyPlanHealing": "应急预案治疗量",
+        "EmergencyPlanSkillDMG": "应急预案伤害",
+        "InherentSkillStimulusFeedback": "固有技能：激策回馈治疗量",
+        "LightningManipulationHealing": "命源输送治疗量",
+        "OverflowingFrostDMG": "覆雪流盈伤害",
+        "RemnantEntitiesDamage": "频隙回响伤害",
+        "SequenceNode4EternalVerity": "共鸣链4：被追溯的本源 额外伤害"
+      }
+    },
+    "Brant": {
+      "attacks": {
+        "AnchorsAweighDMG": "起锚！",
+        "ApplaudforMeDMG": "为我！",
+        "ReturnedfromAshesShield": "火焰归亡曲护盾量",
+        "S6AlltheWorldsaCaptainsCarnevaleBlastDMG": "共鸣链6：船长答：狂欢即世界！ 额外伤害",
+        "SequenceNode2ForSmilesandCheersBlastDMG": "共鸣链2：掠夺欢声与笑颜 额外伤害",
+        "SequenceNode4ToFreedomISingHealing": "共鸣链4：纵情放声歌唱 治疗量",
+        "TotheHorizonDMG": "直到世界尽头伤害",
+        "TotheHorizonHealing": "直到世界尽头治疗量"
+      }
+    },
+    "Buling": {
+      "attacks": {
+        "ExorcismSpellHealing": "役将驱邪治疗量",
+        "SequenceNode3SummonerofSpiritsSeekerofFate": "共鸣链3：召灵遣将，窥探天机 治疗量",
+        "SummonandSmiteDMG": "召劾鬼神伤害",
+        "SummonandSmiteHealing": "召劾鬼神治疗量"
+      },
+      "buffs": {
+        "ExorcismSpell": {
+          "name": "役将驱邪"
+        },
+        "ThunderSpellHeavenEarthMind": {
+          "name": "雷法·三才合一"
+        },
+        "ThunderSpellYinandYang": {
+          "name": "雷法·两仪交泰"
+        }
+      }
+    },
+    "Calcharo": {
+      "attacks": {
+        "DeathMessengerDamage": "「死告」伤害",
+        "DodgeCounterDamage": "闪避反击伤害",
+        "ExterminationOrderPart1DMG": "灭杀指令第一段伤害",
+        "ExterminationOrderPart2DMG": "灭杀指令第二段伤害",
+        "ExterminationOrderPart3DMG": "灭杀指令第三段伤害",
+        "HoundsRoarPart1DMG": "猎犬剑技·狂噬影狱第一段",
+        "HoundsRoarPart2DMG": "猎犬剑技·狂噬影狱第二段",
+        "HoundsRoarPart3DMG": "猎犬剑技·狂噬影狱第三段",
+        "HoundsRoarPart4DMG": "猎犬剑技·狂噬影狱第四段",
+        "HoundsRoarPart5DMG": "猎犬剑技·狂噬影狱第五段",
+        "MercyDamage": "「仁慈」伤害",
+        "NecessaryMeansDMG": "必要的手段",
+        "Part3Damage": "第三段伤害",
+        "Part4Damage": "第四段伤害",
+        "PhantomEtchingDodgeCounterDMG": "杀戮武装闪避反击伤害",
+        "PhantomEtchingHeavyAttackDMG": "杀戮武装重击伤害",
+        "PhantomEtchingSkillDMG": "幻影蚀刻",
+        "SequenceNode6TheUltimatum": "共鸣链6：最后通牒 伤害",
+        "ShadowyRaidOutroSkillDMG": "掠影奇袭",
+        "WantedOutlawSkillDMG": "全境通缉"
+      }
+    },
+    "Camellya": {
+      "attacks": {
+        "EverbloomingDMG": "八千春秋伤害",
+        "FervorEfflorescentDMG": "芳华绽烬伤害",
+        "SequenceNode6PerennialDMG": "共鸣链6：永生花 伤害",
+        "TwiningDMG": "缠绕伤害",
+        "TwiningEphemeralDMG": "缠绕额外伤害"
+      },
+      "buffs": {
+        "SweetDreamMultiplier": {
+          "name": "酣梦"
+        }
+      },
+      "chains": {
+        "S3ABudAdornedbyThornsATK": {
+          "name": "一根荆棘胜过千颗花种"
+        },
+        "S3ABudAdornedbyThornsDMG": {
+          "name": "一根荆棘胜过千颗花种"
+        },
+        "S5InfinityHeldinYourPalm": {
+          "name": "将那无限置于你的手掌"
+        }
+      }
+    },
+    "Cantarella": {
+      "attacks": {
+        "TidalSurgeCoordinatedDMG": "逐浪协同攻击伤害"
+      }
+    },
+    "Carlotta": {
+      "attacks": {
+        "ArtofViolenceDMG": "暴力美学",
+        "BasicAttackStage2DMG": "普攻第二段伤害",
+        "ClosingRemarkDMG": "致辞",
+        "EraofNewWaveDMG": "新浪潮时代",
+        "S3StepForwardEleganceinProgressionDMG": "共鸣链3：向前，此为优雅的进行式 伤害",
+        "WintertimeAriaDMG": "入冬叹调"
+      },
+      "buffs": {
+        "Deconstruction": {
+          "name": "解离"
+        }
+      }
+    },
+    "Cartethyia": {
+      "attacks": {
+        "DodgeCounterDMG": "闪避反击伤害",
+        "ForteDodgeCounterDMG": "闪避反击伤害",
+        "ForteHeavyAttackDMG": "重击伤害",
+        "HeavyAttackDMG": "重击伤害",
+        "MidairAttack1SwordShadowRecalledDMG": "空中攻击回收一剑伤害",
+        "MidairAttack3SwordShadowsRecalledDMG": "空中攻击回收三剑伤害",
+        "MidairAttackDMG": "空中攻击伤害",
+        "Sequence5HopeReshapedinStormsShield": "共鸣链5：将烈风重塑希望 护盾",
+        "SwordtoBearTheirNamesDMG": "此剑以人之名"
+      },
+      "buffs": {
+        "BladeofHowlingSquallAeroErosionStacks": {
+          "name": "看潮怒风哮之刃：风蚀效应层数"
+        },
+        "InherentSkillWindsIndelibleImprintAdditionalStacks": {
+          "name": "固有技能: 以风刻痕留蚀：额外层数"
+        },
+        "MandateofDivinity": {
+          "name": "神权之意"
+        }
+      }
+    },
+    "Changli": {
+      "attacks": {
+        "FlamingVowDMG": "焚身以火伤害",
+        "HeavyAttackDMG": "重击伤害",
+        "ObedienceofRulesSkillDMG": "天道持枢",
+        "RadianceofFealty": "离火照丹心",
+        "TrueSightCaptureDMG": "心眼·劫伤害",
+        "TrueSightChargeDMG": "心眼·征伤害",
+        "TrueSightConquestDMG": "心眼·冲伤害"
+      }
+    },
+    "Chisa": {
+      "attacks": {
+        "MomentofNihilityDMG": "即刻·归无伤害",
+        "MomentofNihilityHealing": "即刻·归无治疗量",
+        "ReverberanceReturnDMG": "鸣响·再临",
+        "SequenceNode1WanderingThroughtheDesolateCorridors": "共鸣链1：穿行于荒芜长廊 伤害"
+      },
+      "teamBuffs": {
+        "SequenceNode2IntotheWebofEndlessBonds": {
+          "name": "共鸣链2：织作牵绊的弦网"
+        }
+      }
+    },
+    "Chixia": {
+      "attacks": {
+        "BlazingFlamesSkillDMG": "炽烈焰火",
+        "BoomBoomDamage": "轰轰伤害",
+        "GrandEntranceSkillDMG": "堂堂登场",
+        "OutroSkillDMG": "跃焰",
+        "ThermobaricBulletsDamage": "热压弹伤害",
+        "WhizzingFightSpiritSkillDMG": "咻咻斗意"
+      }
+    },
+    "Ciaccona": {
+      "attacks": {
+        "HarmonicAllegroDMG": "谐律速奏",
+        "InherentSkillStimulusFeedback": "固有技能：幕间伴奏",
+        "RoamingwiththeWindDMG": "携风吟游",
+        "SequenceNode6UnendingCadence": "共鸣链6：终曲未终"
+      },
+      "buffs": {
+        "SoloConcert": {
+          "name": "音律独奏"
+        }
+      },
+      "teamBuffs": {
+        "SequenceNode2SongoftheFourSeasons": {
+          "name": "共鸣链2：四季的连奏之音"
+        },
+        "SequenceNode5EternalIdylltoLastingSummer": {
+          "name": "共鸣链5：献予长夏的永恒叙诗"
+        }
+      }
+    },
+    "Danjin": {
+      "attacks": {
+        "CarmineGleam": "赤华伤害",
+        "ChaoscleaveDamage": "缭乱伤害",
+        "CrimsonBloomContinuousATKDMG": "绯红绽放持续伤害",
+        "CrimsonBloomScarletBurstDMG": "绯刹爆发伤害",
+        "CrimsonErosion1": "朱蚀一段伤害",
+        "CrimsonErosion2": "朱蚀二段伤害",
+        "FullChaoscleaveDamage": "满能缭乱伤害",
+        "FullScatterbloomDamage": "满能纷落伤害",
+        "Part1DMG": "第一段伤害",
+        "Part2DMG": "第二段伤害",
+        "Part3DMG": "第三段伤害",
+        "SanguinePulse1": "烬灭第一段伤害",
+        "SanguinePulse2": "烬灭第二段伤害",
+        "SanguinePulse3": "烬灭第三段伤害",
+        "ScatterbloomDamage": "纷落伤害",
+        "SkillDMG": "击雠"
+      },
+      "chains": {
+        "SequenceNode4": {
+          "name": "孤艳难红"
+        },
+        "SequenceNode51": {
+          "name": "剑扫春秋"
+        },
+        "SequenceNode52": {
+          "name": "剑扫春秋"
+        }
+      }
+    },
+    "Denia": {
+      "buffs": {
+        "DarkCore": {
+          "name": "黯核"
+        }
+      },
+      "chains": {
+        "SequenceNode2TossedintheTidesofRealityFusionBurst": {
+          "name": "坠入此世一片潮水"
+        }
+      },
+      "teamBuffs": {
+        "InherentSkillEtchedColorsFusionBurst": {
+          "name": "固有技能: 蚀刻繁彩"
+        },
+        "SequenceNode2TossedintheTidesofRealityTuneStrain": {
+          "name": "共鸣链2：坠入此世一片潮水"
+        }
+      }
+    },
+    "Encore": {
+      "attacks": {
+        "CloudyFrenzyDamage": "白咩·失控之炎伤害",
+        "CosmosFrolickingStage4DMG": "黑咩·胡闹第四段伤害",
+        "CosmosRampageDamage": "黑咩·狂热伤害",
+        "CosmosRuptureDamage": "黑咩·暴走之炎伤害",
+        "EnergeticWelcomeDamage": "热情欢迎式伤害",
+        "FlamingWooliesDamage": "热力羊咩伤害",
+        "OutroSkillDMG": "热场伤害",
+        "SkillDMG": "咩咩帮手",
+        "WooliesDamage": "咩咩伤害"
+      }
+    },
+    "Galbrena": {
+      "attacks": {
+        "AshenPursuitDMG": "驱猎逐烬",
+        "HellfireAbsolutionDMG": "炼净",
+        "HellflareOverloadDMG": "永火上膛"
+      },
+      "buffs": {
+        "Afterflame": {
+          "name": "【余火】"
+        }
+      }
+    },
+    "Hiyuki": {
+      "attacks": {
+        "ElementalEffectGlacioBite": "霜冻伤害",
+        "FrostedgeDMG": "霜锋",
+        "GlacioBiteDMG": "固有技能：细雪 霜冻伤害",
+        "SequenceNode4LikeReedsonTides": "共鸣链4：霜罚 治疗量"
+      },
+      "buffs": {
+        "SnowforgedBlade": {
+          "name": "【锻雪·归刃】"
+        }
+      }
+    },
+    "Hsin": {
+      "attacks": {
+        "HeartOfThunderDelayedDMG": "电磁伤害（霆心域）",
+        "HerselfAThousandLanternsDMG": "身作千灯",
+        "SequenceNode3PillarsAcrossHeavenElectroFlareDMG": "共鸣链3：溪山深处留归梦 电磁伤害"
+      },
+      "buffs": {
+        "InherentSkillGleaningSimpleJoysElectroFlare": {
+          "name": "固有技能: 信步拾清欢"
+        },
+        "InherentSkillGleaningSimpleJoysUnison": {
+          "name": "固有技能: 信步拾清欢"
+        },
+        "InherentSkillTidesOfSuccessionElectroFlare": {
+          "name": "固有技能: 循流引兴替"
+        },
+        "InherentSkillTidesOfSuccessionElectroFlareERover": {
+          "name": "固有技能: 循流引兴替"
+        },
+        "InherentSkillTidesOfSuccessionUnison": {
+          "name": "固有技能: 循流引兴替"
+        },
+        "ResonanceModeElectroFlareHeartOfThunderDelayedDMG": {
+          "name": "共鸣模态·电磁霆心域(延迟触发)"
+        },
+        "UnisonBoon": {
+          "name": "同奏增益"
+        }
+      },
+      "teamBuffs": {
+        "InherentSkillGleaningSimpleJoysUnison": {
+          "name": "固有技能: 信步拾清欢"
+        },
+        "InherentSkillTidesOfSuccessionElectroFlareERover": {
+          "name": "固有技能: 循流引兴替"
+        },
+        "OutroSkillHerselfaThousandLanterns": {
+          "name": "延奏技能：身作千灯"
+        },
+        "SequenceNode4ARiverOfLanternsARiverOfWishes": {
+          "name": "共鸣链4：浮灯照水藏微愿"
+        },
+        "SequenceNode6TheMoonOwesItsLightToTheLiving": {
+          "name": "共鸣链6：不教朝月负今人"
+        }
+      }
+    },
+    "Iuno": {
+      "attacks": {
+        "BeneathLunarTidesDMG": "溺失月海",
+        "FromGloomtoGleamDMG": "晦渡为明",
+        "IlluminatedManifestationDMG": "照我以显",
+        "InherentSkillWaxingAscent": "盈昇",
+        "SequenceNode4RainySeasonDwellinMyEyes": "至臻的完满护盾"
+      },
+      "buffs": {
+        "BlessingoftheWanLight": {
+          "name": "苍白死光的祝颂"
+        }
+      },
+      "teamBuffs": {
+        "BlessingoftheWanLight": {
+          "name": "苍白死光的祝颂"
+        },
+        "OutroSkillFromGloomtoGleam": {
+          "name": "延奏技能：晦渡为明"
+        }
+      }
+    },
+    "Jianxin": {
+      "attacks": {
+        "CalmingAirChiCounterDamage": "行气反击伤害",
+        "CalmingAirChiParryDamage": "降气反击伤害",
+        "EssenceofTaoSkillDMG": "掌息之要",
+        "FengyiquanDodgeCounterDMG": "闪避反击伤害",
+        "FengyiquanStage2DMG": "第二段伤害",
+        "PrimordialChiSpiralIncompleteMinorZhoutianFinalShield": "未达小周天最终盾量",
+        "PrimordialChiSpiralMajorZhoutianInnerFinalShield": "大周天·内最终盾量",
+        "PrimordialChiSpiralMajorZhoutianInnerShockDMG": "大周天·内震气伤害",
+        "PrimordialChiSpiralMajorZhoutianOuterFinalShield": "大周天·外最终盾量",
+        "PrimordialChiSpiralMajorZhoutianOuterShockDMG": "大周天·外震气伤害",
+        "PrimordialChiSpiralMinorZhoutianFinalShield": "小周天最终盾量",
+        "PrimordialChiSpiralMinorZhoutianShockDMG": "小周天震气伤害",
+        "PrimordialChiSpiralPushingPunchDMG": "冲拳伤害",
+        "PrimordialChiSpiralShieldHealing": "混元气旋护盾回复生命值",
+        "PrimordialChiSpiralYieldingPullDMG": "推手伤害",
+        "PrimordialChiSpiralZhoutianProgressContinuousDMG": "运气持续伤害",
+        "PurificationForceFieldResonanceLiberationContinuousDamage": "共鸣解放持续伤害",
+        "PurificationForceFieldResonanceLiberationExplosionDamage": "共鸣解放炸裂伤害",
+        "SequenceNode6TruthfromWithinSpecialChiCounter": "共鸣链6：向己而生 伤害"
+      }
+    },
+    "Jingran": {
+      "attacks": {
+        "EarthCharmShield": "画地",
+        "EarthCharmYinghuoShield": "画地（荧惑状态时）",
+        "GroundEncroachingYinDMG": "阴蚀骨伤害",
+        "GroundScorchingYangDMG": "阳焚身伤害",
+        "QuestiontheTombsDMG": "挑灯问冢",
+        "RisingFortuneAndEbbingEvilDMG": "收山出煞"
+      },
+      "buffs": {
+        "FireOfLife": {
+          "name": "命火"
+        },
+        "NetherToLight": {
+          "name": "幽而复明"
+        },
+        "YangChangesYinUnites": {
+          "name": "阳变阴合"
+        }
+      },
+      "chains": {
+        "SequenceNode2ASolitaryLanternAcrossLandsShadeTroddenNether": {
+          "name": "孤灯踩影，有迹山河"
+        }
+      }
+    },
+    "Jinhsi": {
+      "attacks": {
+        "BasicAttack2DMG": "凌霄·普攻第二段伤害",
+        "BasicAttack3DMG": "凌霄·普攻第三段伤害",
+        "BasicAttack4DMG": "凌霄·普攻第四段伤害",
+        "ForteDodgeCounterDMG": "凌霄·闪避反击伤害",
+        "LoongsHalo": "蟠龙清辉",
+        "PurgeOfLight": "移岁诛邪",
+        "SkillDMG": "流光夕影"
+      },
+      "buffs": {
+        "Incandescence": {
+          "name": "韶光"
+        }
+      }
+    },
+    "Jiyan": {
+      "attacks": {
+        "AbyssalSlashDMG": "潜渊斩伤害",
+        "BannerOfTriumphDMG": "长空不坠伤害",
+        "EmeraldStormFinaleDamage": "苍躣八荒·后动伤害",
+        "LanceOfQingloongPart1DMG": "破阵之枪第一段伤害",
+        "LanceOfQingloongPart2DMG": "破阵之枪第二段伤害",
+        "LanceOfQingloongPart3DMG": "破阵之枪第三段伤害",
+        "OutroSkillDMG": "协同延奏技能伤害",
+        "Part1DMG": "第一段伤害",
+        "Part2DMG": "第二段伤害",
+        "Part3DMG": "第三段伤害",
+        "Part4DMG": "第四段伤害",
+        "Part5DMG": "第五段伤害",
+        "SkillDMG": "攻其不备",
+        "WindborneStrikeDMG": "凌空击伤害",
+        "Windqueller": "枪扫风定"
+      },
+      "buffs": {
+        "ForteCircuitQingloongatWar1": {
+          "name": "共鸣回路：苍龙破阵"
+        }
+      },
+      "chains": {
+        "SequenceNode5ResolutionOutro": {
+          "name": "明断"
+        }
+      }
+    },
+    "Lily": {
+      "buffs": {
+        "DreamAroma": {
+          "name": "梦芳"
+        },
+        "DreamlandEnergyRegenCrit": {
+          "name": "梦之童话的落幕"
+        }
+      },
+      "teamBuffs": {
+        "SilveredDreamEchoCrit": {
+          "name": "斑白眠梦-声骸暴击"
+        }
+      }
+    },
+    "Lingyang": {
+      "attacks": {
+        "AncientArtsDMG": "冲掌·势式相承伤害",
+        "FeralRoarsDamage": "崩拳·当头咆哮伤害",
+        "FuriousPunchesDMG": "惊跃·郁怒追逃伤害",
+        "GloriousPlungeDMG": "起势·纵地金光伤害",
+        "InherentSkillDiligentPractice": "固有技能：勤修苦练，锯牙磨砺",
+        "LionAwakensDMG": "出洞·睡狮蛰醒",
+        "LionsVigorDMG": "奋进·狮子奋迅，俱足万行",
+        "MajesticFistStage4DMG": "第四段伤害",
+        "MountainRoamerDMG": "飞身式·翻山越涧伤害",
+        "OutroSkillDMG": "留痕·踏雪点星",
+        "SequenceNode5SevenStarsShineSteppeduponHigh": "共鸣链5：蹑罡踏斗，七星悬朗 伤害",
+        "StormyKicksDMG": "凌云式·腿打连环伤害",
+        "TailStrikeDMG": "登楼·尾坠千斤伤害"
+      },
+      "buffs": {
+        "LionsVigor": {
+          "name": "狮子奋迅"
+        }
+      }
+    },
+    "Lucilla": {
+      "buffs": {
+        "ClearAsDayEcho": {
+          "name": "历历在目"
+        },
+        "ClearAsDayGlacioChafe": {
+          "name": "历历在目"
+        },
+        "MontageGlacioChafe": {
+          "name": "蒙太奇"
+        },
+        "OblivionGlacioChafe": {
+          "name": "遗忘"
+        }
+      },
+      "teamBuffs": {
+        "SequenceNode2SlumberingMoonlightGlacioChafe": {
+          "name": "共鸣链2：酣睡的月光"
+        }
+      }
+    },
+    "Lucy": {
+      "attacks": {
+        "DodgeCounterAlgorithmCompaction": "闪避反击·算法压缩伤害",
+        "HackResponseDataCrashDMG": "骇破响应·数据崩解",
+        "IntroSkillOutdatedHallucination": "变奏技能·过时幻觉",
+        "MidairAttackAlgorithmCompaction": "空中攻击·算法压缩伤害",
+        "SequenceNode2TheBlackwallthePasttheEscape": "共鸣链2：黑墙、过去与逃离 伤害",
+        "SequenceNode5ABrokenPathtoHell": "共鸣链5：前往地狱的断路 护盾"
+      },
+      "buffs": {
+        "AlgorithmCompaction": {
+          "name": "算法压缩"
+        },
+        "SQL": {
+          "name": "SQL"
+        }
+      },
+      "teamBuffs": {
+        "SpoofingProgramBreachProtocol": {
+          "name": "欺骗程式·突破协议"
+        },
+        "SpoofingProgramCyberwareMalfunction": {
+          "name": "欺骗程式·义体故障"
+        }
+      }
+    },
+    "Lumi": {
+      "attacks": {
+        "RedLightPlungingAttack": "红灯·下落攻击伤害",
+        "RedLightStage2DMG": "红灯·普攻二段伤害",
+        "RedLightStage3DMG": "红灯·普攻三段伤害",
+        "SpecialDeliveryDMG": "专项派送",
+        "SqueakieExpressSkillDMG": "啾啾专送技能伤害"
+      }
+    },
+    "Lupa": {
+      "attacks": {
+        "DanceWiththeWolfClimaxDMG": "狼舞的决意·极伤害",
+        "FireKissedGloryDMG": "荣光欢酣于火",
+        "ShewolfsHuntDMG": "围猎",
+        "TryFocusingEhDMG": "你在看哪里？伤害"
+      },
+      "buffs": {
+        "FeralFangMarked": {
+          "name": "凶噬"
+        },
+        "InherentSkillApplauseofVictoryFullFusionTeam": {
+          "name": "荣光"
+        },
+        "PackHunt": {
+          "name": "追猎"
+        },
+        "WildfireBanner": {
+          "name": "燃旗"
+        }
+      },
+      "chains": {
+        "SequenceNode3WolflameHowlsinHerWakeIgnoreFusion": {
+          "name": "狼影随焰咆哮"
+        }
+      },
+      "teamBuffs": {
+        "InherentSkillApplauseofVictory": {
+          "name": "固有技能: 胜利为我呼嚎"
+        },
+        "InherentSkillApplauseofVictoryFullFusionTeam": {
+          "name": "荣光"
+        }
+      }
+    },
+    "LuukHerssen": {
+      "attacks": {
+        "BeforeInjectionofDawnDMG": "注入黎明以前",
+        "BowtotheLastLightDMG": "致濒死以答",
+        "RewritteninWintersMargins": "于永冻中释义"
+      },
+      "buffs": {
+        "AureateJudge": {
+          "name": "黄金的裁量"
+        },
+        "AureateJudgeGavelofEarthshaker": {
+          "name": "黄金的裁量·判决大地裂响"
+        }
+      }
+    },
+    "Lynae": {
+      "attacks": {
+        "LetsHittheRoadDMG": "有空一起兜风！"
+      },
+      "buffs": {
+        "PrismaticOverblast": {
+          "name": "爆炸喷涂"
+        },
+        "TuneBreakBoost": {
+          "name": "谐度破坏增幅"
+        }
+      },
+      "chains": {
+        "SequenceNode3ForOneBrilliantMomentAdditiveColor": {
+          "name": "为一瞬的绚烂"
+        }
+      }
+    },
+    "Mornye": {
+      "attacks": {
+        "ConvergenceDMG": "归敛",
+        "CriticalProtocolDMG": "临界协议",
+        "InherentSkillBoundedness": "有界"
+      },
+      "buffs": {
+        "HighSyntonyField": {
+          "name": "强谐振场"
+        }
+      }
+    },
+    "Mortefi": {
+      "attacks": {
+        "DissonanceSkillDMG": "不协和音",
+        "FuryFugueDamage": "怒火赋格伤害",
+        "ImpromptuShowAimedShotDMG": "瞄准伤害",
+        "ImpromptuShowFullyChargedAimedShotDMG": "瞄准完全蓄力伤害",
+        "ImpromptuShowMidAirAttackStage1DMG": "空中攻击第一段伤害",
+        "ImpromptuShowMidAirAttackStage2DMG": "空中攻击第二段伤害",
+        "ImpromptuShowStage4DMG": "第四段伤害",
+        "MarcatoDamage": "加强音伤害",
+        "PassionateVariation": "激昂变奏",
+        "SequenceNodeFuneraryQuartet": "共鸣链5：葬送的四重奏 伤害",
+        "ViolentFinaleDamage": "暴烈终曲伤害"
+      }
+    },
+    "Phoebe": {
+      "attacks": {
+        "AttentiveHeartDMG": "倾听之心",
+        "DawnofEnlightenmentDMG": "启明之誓愿",
+        "GoldenGraceDMG": "金色恩典",
+        "PlungingAttackDMG": "下落攻击伤害",
+        "ToWhereLightShinesDMG": "追寻光芒之所"
+      },
+      "buffs": {
+        "Absolution": {
+          "name": "赦罪"
+        }
+      },
+      "teamBuffs": {
+        "SequenceNode2ABoatAdriftinTears": {
+          "name": "共鸣链2：泪水中飘摇的孤船"
+        }
+      }
+    },
+    "Phrolova": {
+      "attacks": {
+        "ApparitionofBeyondHecate": "共鸣链6：重世幻象·赫卡忒 伤害",
+        "CurtainCallHecateDMG": "谢幕·赫卡忒伤害",
+        "WhispersinaFleetingDreamDMG": "稍纵即逝的梦呓"
+      },
+      "buffs": {
+        "Aftersound": {
+          "name": "余响"
+        },
+        "InherentSkillOctetAdditionalStacks": {
+          "name": "固有技能: 八重奏（额外层数）"
+        }
+      }
+    },
+    "Qingxiao": {
+      "attacks": {
+        "BillowsBeneathHeavenDMG": "天光云影沧澜兴",
+        "LingeringSongDMG": "弦歌不绝",
+        "SequenceNode1LikeCloudsThatMeetAndDriftApart": "共鸣链1：巨阙灭迹 伤害",
+        "TonalityShiftDMG": "改韵易调"
+      },
+      "buffs": {
+        "BasicAttackEphemeralTranscendence": {
+          "name": "普攻·昙体仙身"
+        },
+        "DodgeCounterEphemeralTranscendence": {
+          "name": "闪避反击·昙体仙身"
+        },
+        "HeavensClarity": {
+          "name": "天心空明"
+        },
+        "Mindlock": {
+          "name": "心识锁定"
+        }
+      },
+      "chains": {
+        "SequenceNode1LikeCloudsThatMeetAndDriftApartExorcisingSeal": {
+          "name": "起若流云聚还散"
+        }
+      }
+    },
+    "Qiuyuan": {
+      "attacks": {
+        "AttacktheMustDefendDMG": "攻其必救",
+        "SequenceNode3OBladeIWhoSaveNoMore": "共鸣链3：荷蓑出林 伤害",
+        "SequenceNode3OBladeIWhoSaveNoMore2": "共鸣链3：新筠坠箨 伤害",
+        "SequenceNode6ThusIHeardThusISawThusISpoke": "共鸣链6：淋漓醉墨 伤害",
+        "StrikeBeforeReadyDMG": "出其不趋",
+        "SunderingStrikeDMG": "万钧一断",
+        "ThroughtheGrovesDMG": "穿林打叶"
+      },
+      "buffs": {
+        "BamboosShade": {
+          "name": "【竹照】"
+        }
+      },
+      "chains": {
+        "SequenceNode3OBladeIWhoSaveNoMoreInksplashofMind": {
+          "name": "剑啊，谓我弃绝割股之心"
+        }
+      }
+    },
+    "Rebecca": {
+      "attacks": {
+        "PreemChoomDMG": "好搭档",
+        "SequenceNode6MaybeJustMaybe": "共鸣链6：也许…… 伤害"
+      },
+      "buffs": {
+        "SwitchGearsGuts": {
+          "name": "该用这个了！·铁胆"
+        },
+        "SwitchGearsHuntress": {
+          "name": "该用这个了！·猎手"
+        }
+      },
+      "teamBuffs": {
+        "InherentSkillLeftanOpening": {
+          "name": "固有技能: 有破绽！"
+        },
+        "SequenceNode2OhHeyChoom": {
+          "name": "共鸣链2：哦，原来是你啊！"
+        }
+      }
+    },
+    "Roccia": {
+      "attacks": {
+        "AcrobaticTrickDMG": "高难度设计",
+        "BasicAttackStage3DMG": "第三段伤害",
+        "CommediaImprovvisoDMG": "即兴喜剧，开场伤害",
+        "PeroHelpDMG": "佩洛，来帮忙伤害",
+        "RealFantasyStage1DMG": "普攻·幻想照进现实第一段伤害",
+        "RealFantasyStage2DMG": "普攻·幻想照进现实第二段伤害",
+        "RealFantasyStage3DMG": "普攻·幻想照进现实第三段伤害",
+        "SequenceNode6WhentheGoldenWingsFlyDMG": "共鸣链6：构筑现实 伤害"
+      },
+      "buffs": {
+        "CommediaImprovvisoATK": {
+          "name": "即兴喜剧，开场"
+        }
+      },
+      "chains": {
+        "SequenceNode2WhentheLuceaniteGleamsHavoc": {
+          "name": "海萤石闪烁着微弱光芒"
+        },
+        "SequenceNode2WhentheLuceaniteGleamsHavocMaxed": {
+          "name": "海萤石闪烁着微弱光芒"
+        }
+      }
+    },
+    "RoverAeroFemale": {
+      "attacks": {
+        "BladeFlurryDMG": "刃舞伤害",
+        "OmegaStormDMG": "万象归墟伤害",
+        "OmegaStormHealing": "万象归墟治疗量",
+        "RelentlessSquallDMG": "狂岚未尽",
+        "SequenceNode2GlimmersFadeintotheDarkHeal1": "共鸣链2：流光乍隐于长夜 治疗量"
+      }
+    },
+    "RoverAeroMale": {
+      "attacks": {
+        "BladeFlurryDMG": "刃舞伤害",
+        "OmegaStormDMG": "万象归墟伤害",
+        "OmegaStormHealing": "万象归墟治疗量",
+        "RelentlessSquallDMG": "狂岚未尽",
+        "SequenceNode2GlimmersFadeintotheDarkHeal1": "共鸣链2：流光乍隐于长夜 治疗量"
+      }
+    },
+    "RoverHavocFemale": {
+      "attacks": {
+        "DeadeningAbyssSkillDMG": "临渊死寂",
+        "DevastationDamage": "灭音伤害",
+        "InstantofAnnihilationSkillDMG": "化刹",
+        "OutroSkillDMG": "唤声持续伤害",
+        "SequenceNode5AeonSymphony": "共鸣链5：万物寂听 伤害",
+        "UmbraBasicAttack4DMG": "暗流·普攻第四段伤害",
+        "UmbraBasicAttack5DMG": "暗流·普攻第五段伤害",
+        "UmbraLifetakerDamage": "暗流·破命伤害",
+        "UmbraThwackbladeDamage": "暗流·鸣刃伤害",
+        "WingbladeSkillDMG": "行刃"
+      }
+    },
+    "RoverHavocMale": {
+      "attacks": {
+        "DeadeningAbyssSkillDMG": "临渊死寂",
+        "DevastationDamage": "灭音伤害",
+        "InstantofAnnihilationSkillDMG": "化刹",
+        "OutroSkillDMG": "唤声持续伤害",
+        "SequenceNode5AeonSymphony": "共鸣链5：万物寂听",
+        "UmbraBasicAttack4DMG": "暗流·普攻第四段伤害",
+        "UmbraBasicAttack5DMG": "暗流·普攻第五段伤害",
+        "UmbraLifetakerDamage": "暗流·破命伤害",
+        "UmbraThwackbladeDamage": "暗流·鸣刃伤害",
+        "WingbladeSkillDMG": "行刃"
+      }
+    },
+    "RoverSpectroFemale": {
+      "attacks": {
+        "EchoingOrchestraSkillDMG": "回响奏鸣",
+        "ResonatingSlashesSkillDMG": "浮声千斩",
+        "SequenceNode4ResonatingLamella": "共鸣链4：连音扫弦",
+        "VibrationManifestationHeavyAttackResonanceDMG": "鸣奏伤害",
+        "VibrationManifestationStage2DMG": "第二段伤害",
+        "WaveshockSkillDMG": "震声"
+      }
+    },
+    "RoverSpectroMale": {
+      "attacks": {
+        "EchoingOrchestraSkillDMG": "回响奏鸣",
+        "ResonatingSlashesSkillDMG": "浮声千斩",
+        "SequenceNode4ResonatingLamella": "共鸣链4：连音扫弦",
+        "VibrationManifestationHeavyAttackResonanceDMG": "鸣奏伤害",
+        "VibrationManifestationStage2DMG": "第二段伤害",
+        "WaveshockSkillDMG": "震声"
+      }
+    },
+    "Roverelectrofemale": {
+      "attacks": {
+        "PlungingAttackDMG": "下落攻击伤害",
+        "RiposteStrikeCrumbleDMG": "普攻·逆转一击·崩解伤害",
+        "RiposteStrikeDMG": "普攻·逆转一击伤害",
+        "ThunderclapDMG": "雷引",
+        "ThunderousFuryDMG": "不啻惊雷",
+        "UltimateTacticsDMG": "最终战略"
+      },
+      "buffs": {
+        "Overshock": {
+          "name": "超负荷"
+        }
+      }
+    },
+    "Roverelectromale": {
+      "attacks": {
+        "PlungingAttackDMG": "下落攻击伤害",
+        "RiposteStrikeCrumbleDMG": "普攻·逆转一击·崩解伤害",
+        "RiposteStrikeDMG": "普攻·逆转一击伤害",
+        "ThunderclapDMG": "雷引",
+        "ThunderousFuryDMG": "不啻惊雷",
+        "UltimateTacticsDMG": "最终战略"
+      },
+      "buffs": {
+        "Overshock": {
+          "name": "超负荷"
+        }
+      }
+    },
+    "Sanhua": {
+      "attacks": {
+        "DetonateDMG": "爆裂伤害",
+        "EternalFrostSkillDMG": "朔雪永冻",
+        "FreezingThornsSkillDMG": "凛刺",
+        "GlacialGazeSkillDMG": "焦瞑冻土",
+        "GlacierBurstDMG": "冰川爆炸伤害",
+        "IcePrismBurstDMG": "冰棱爆炸伤害",
+        "IceThornBurstDMG": "冰棘爆炸伤害"
+      }
+    },
+    "Shorekeeper": {
+      "attacks": {
+        "ChaosTheoryHealing": "混沌理论",
+        "EndLoopDMG": "终末回环",
+        "OriginCalculusDodgeCounterDMG": "闪避反击伤害",
+        "SequenceNode2NightsGiftandRefusal": "共鸣链2：夜幕的赠予与拒绝 治疗量"
+      },
+      "buffs": {
+        "OutroSkillBinaryButterfly": {
+          "name": "延奏技能：双联合相"
+        }
+      },
+      "chains": {
+        "SequenceNode6TotheNewWorldCritDMG": {
+          "name": "我所驶向的新世界"
+        },
+        "SequenceNode6TotheNewWorldThusProved": {
+          "name": "我所驶向的新世界"
+        }
+      }
+    },
+    "Sigrika": {
+      "attacks": {
+        "InThisVeryMomentDMG": "在这一瞬间",
+        "SolswornEtymologyDMG": "昭日的语源",
+        "WhereTrustLeadsMeDMG": "如那期望般！"
+      },
+      "buffs": {
+        "InnateGift": {
+          "name": "「天赋？」"
+        },
+        "SchemataofRunes": {
+          "name": "符语本源"
+        },
+        "SoliskinVitality": {
+          "name": "【日灵能量】"
+        }
+      }
+    },
+    "Suisui": {
+      "attacks": {
+        "TinklingJadeDMG": "泠泠漱玉声"
+      },
+      "buffs": {
+        "CarelessLandscape": {
+          "name": "山河水境"
+        },
+        "OutroSkillRipplingWaters": {
+          "name": "延奏技能：渌水盈盈"
+        }
+      },
+      "teamBuffs": {
+        "OutroSkillRipplingWaters600FloralEpistle": {
+          "name": "延奏技能：渌水盈盈 - 消耗至少600点【芳菲信】"
+        },
+        "S2CloudsPourLikeMoltenGold": {
+          "name": "共鸣链2：霞铺万顷欲流金"
+        }
+      }
+    },
+    "Suoming": {
+      "buffs": {
+        "UnisonBoon": {
+          "name": "同奏增益"
+        }
+      },
+      "teamBuffs": {
+        "OutroSkillCanopyRumbleUnison": {
+          "name": "延奏技能：伞机鸣动（同奏）"
+        },
+        "SunkenSealForgedLock": {
+          "name": "沉契凝锁"
+        },
+        "SunkenSealForgedLockUnison": {
+          "name": "沉契凝锁（同奏）"
+        }
+      }
+    },
+    "Taoqi": {
+      "attacks": {
+        "DefenseFormation": "携攻守阵",
+        "FortifiedDefenseHPRecovery": "回复生命值",
+        "Part1DMG": "第一段伤害",
+        "Part2DMG": "第二段伤害",
+        "Part3DMG": "第三段伤害",
+        "Part4DMG": "第四段伤害",
+        "SkillDMG": "固若金汤",
+        "StrategicParryDMG": "后发制人伤害",
+        "TimedCountersPart1DMG": "御反之隙第一段伤害",
+        "TimedCountersPart1Shield": "御反之隙第一段护盾",
+        "TimedCountersPart2DMG": "御反之隙第二段伤害",
+        "TimedCountersPart2Shield": "御反之隙第二段护盾",
+        "TimedCountersPart3DMG": "御反之隙第三段伤害",
+        "TimedCountersPart3Shield": "御反之隙第三段护盾",
+        "Unmovable": "不动如山"
+      }
+    },
+    "Verina": {
+      "attacks": {
+        "ArborealFlourishCoordinatedAttackDMG": "草木生长协同攻击伤害",
+        "ArborealFlourishCoordinatedAttackHealing": "草木生长协同攻击治疗量",
+        "ArborealFlourishDMG": "草木生长",
+        "BotanyExperimentDMG": "扩繁试验",
+        "HeavyAttackStarflowerBloomsDMG": "重击·星星花绽放伤害",
+        "InherentSkillGraceofLifeShield": "生命的恩惠",
+        "SequenceNode1MomentofEmergence": "共鸣链1：萌芽的一瞬 持续回复生命效果",
+        "SequenceNode6JoyousHarvestDMG": "共鸣链6：丰收的喜悦 伤害",
+        "SequenceNode6JoyousHarvestHealing": "共鸣链6：丰收的喜悦 治疗量",
+        "VerdantGrowthDMG": "蔓延"
+      },
+      "buffs": {
+        "OutroSkillBlossom": {
+          "name": "延奏技能：盛放"
+        }
+      }
+    },
+    "XiangliYao": {
+      "attacks": {
+        "DeductionSkillDMG": "基本推衍",
+        "DodgeAttackUnfathomedDMG": "知无定形伤害",
+        "OutroSkillDMG": "延奏技能：链式协同伤害",
+        "PrincipleSkillDMG": "正理",
+        "ProbeHeavyAttackDMG": "重击伤害",
+        "ProbeStage4DMG": "第四段伤害",
+        "SequenceNode1ProdigyofProteges": "共鸣链1：卓异的门生 伤害"
+      }
+    },
+    "Yangyang": {
+      "attacks": {
+        "CeruleanSongSkillDMG": "湛蓝礼赞",
+        "FeatherReleaseDamage": "释羽伤害",
+        "FeatherasBladeStage4DMG": "第四段伤害",
+        "FeatherasBladeZephyrSongDamage": "风吟伤害",
+        "StormyStrikeDamage": "风袭伤害",
+        "WindSpiralsSkillDMG": "朔风旋涌",
+        "ZephyrDomainSkillDMG": "流风载域"
+      }
+    },
+    "YangyangXuanling": {
+      "attacks": {
+        "AsTheWindWillsDMG": "且随风引",
+        "SequenceNode1AtTheWindSBreathTheBlossomsWake": "共鸣链1：玄翎之影·抗坠 伤害",
+        "SequenceNode2RiverCarriesHerSongAway": "共鸣链2：玄翎之影·贯珠 伤害",
+        "SequenceNode6LetTheAzureKeepItsLight": "共鸣链6：玄翎之影·止如槁木 伤害"
+      },
+      "buffs": {
+        "BatedBreath": {
+          "name": "绝息"
+        },
+        "DriftingMist": {
+          "name": "流岚"
+        },
+        "FeatheredOath": {
+          "name": "羽誓"
+        }
+      },
+      "teamBuffs": {
+        "OutroSkillAsTheWindWills": {
+          "name": "延奏技能：且随风引"
+        },
+        "SequenceNode4AcrossTheMilesALetterAndMyLonging": {
+          "name": "共鸣链4：一纸信笺遥眷"
+        }
+      }
+    },
+    "Yinlin": {
+      "attacks": {
+        "ChameleonCipherDMG": "千面魅影伤害",
+        "ElectromagneticBlastDamage": "磁殛爆发伤害",
+        "JudgmentStrikeDMG": "审判之雷伤害",
+        "LightningExecutionDamage": "召雷磁爆伤害",
+        "MagneticRoarDamage": "磁殛咆哮伤害",
+        "Part1DMG": "第一段伤害",
+        "Part2DMG": "第二段伤害",
+        "Part3DMG": "第三段伤害",
+        "Part4DMG": "第四段伤害",
+        "RagingStorm": "狂雷飓风",
+        "SequenceNode6PursuitofJustice": "共鸣链6：疾霆昭彰 伤害",
+        "ThunderingWrath": "破天雷灭击"
+      }
+    },
+    "Youhu": {
+      "attacks": {
+        "FortunesFavorDamage": "如意卜",
+        "FrostyPunchesHeavyAttackDMG": "重击伤害",
+        "FrostyPunchesStage2DMG": "第二段伤害",
+        "FrostyPunchesStage3DMG": "第三段伤害",
+        "InherentSkillTreasuredPiece": "片玉",
+        "ScrollDivinationChimeDMG": "编钟伤害",
+        "ScrollDivinationDingDMG": "鼎伤害",
+        "ScrollDivinationMaskDMG": "面具伤害",
+        "ScrollDivinationRuyiDMG": "如意伤害",
+        "ScrollDivinationSkillDMG": "匣中问祯",
+        "ScrollOfWondersDMG": "遂心匣"
+      },
+      "buffs": {
+        "Antithesis": {
+          "name": "对偶"
+        },
+        "Triplet": {
+          "name": "联珠"
+        }
+      }
+    },
+    "Yuanwu": {
+      "attacks": {
+        "BlazingMightSkillDMG": "寂土重明",
+        "LeihuangMasterSkillDMG": "拳震凌武",
+        "LeihuangquanStage2DMG": "第二段伤害",
+        "LeihuangquanStage3DMG": "第三段伤害",
+        "LeihuangquanStage4DMG": "第四段伤害",
+        "LeihuangquanStage5DMG": "第五段伤害",
+        "LightningInfusedBasicAttackPartVDMG": "雷厉风行普攻第五段伤害",
+        "RetributiveKnucklesShield": "挥刚猛之拳",
+        "RumblingSparkDMG": "万壑雷伤害",
+        "ThunderBombardmentSkillDMG": "轰雷",
+        "ThunderUprisingDMG": "掀雷伤害",
+        "ThunderWedgeDetonationDMG": "雷之楔引爆伤害",
+        "ThunderweaverDMG": "蹑风追雷伤害"
+      }
+    },
+    "Zani": {
+      "attacks": {
+        "ImmediateExecutionDMG": "即刻执行",
+        "OutroSkillBeaconFortheFutureDMG": "来日道标"
+      },
+      "buffs": {
+        "HeavySlashNightfallBlazeStacks": {
+          "name": "重斩·终夜【焰光】层数"
+        },
+        "HeliacalEmber": {
+          "name": "烈阳余烬"
+        },
+        "InfernoMode": {
+          "name": "灼焰形态"
+        },
+        "Sunburst": {
+          "name": "斩棘状态"
+        }
+      }
+    },
+    "Zhezhi": {
+      "attacks": {
+        "BrillianceInABrushDMG": "柔翰生辉伤害",
+        "CompositionDMG": "重击·构形伤害",
+        "ManifestationHoldDMG": "以形写神长按技能伤害",
+        "ManifestationMidAirDMG": "以形写神空中短按伤害",
+        "ManifestationPressDMG": "以形写神短按技能伤害",
+        "NormalAttackHeavyAttackDMG": "重击伤害",
+        "NormalAttackMidAirAttackDMG": "空中攻击伤害",
+        "SequenceNode5CompositionsClue": "共鸣链5：经营位置 协同攻击伤害",
+        "SequenceNode6InfiniteLegacy": "共鸣链6：传移摹写白鹤 伤害"
+      },
+      "buffs": {
+        "CreationsZenith": {
+          "name": "极意·神来之笔"
+        }
+      },
+      "chains": {
+        "SequenceNode1BrushworkFinish": {
+          "name": "骨法用笔"
+        }
+      }
+    }
+  },
+  "echoes": {
+    "BellBorneGeochelone": {
+      "teamBuff": "发动鸣钟之龟的加护，获得鸣钟之盾，持续15秒。\n鸣钟之盾能为队伍中登场角色提供<span class=\"param\">50.00%</span>的减伤和<span class=\"param\">10.00%</span>的伤害提升，受到3次攻击后消失。\n技能冷却：20秒"
+    },
+    "CalamityEffigy": {
+      "buffs": {
+        "CalamityEffigyAero": "在首位装配该声骸技能时，自身气动伤害加成提升<span class=\"param\">10.00%</span>",
+        "CalamityEffigyAeroStrain": "为目标附加【集谐·偏移】时，自身气动伤害加成额外提升<span class=\"param\">10.00%</span>，持续15秒"
+      }
+    },
+    "FallacyOfNoReturn": {
+      "teamBuff": "全队角色攻击提升<span class=\"param\">10%</span>，持续20秒。"
+    },
+    "Formrender": {
+      "buffs": {
+        "FormrenderER": "使用声骸技能，召唤解形煞，对敌人造成<span class=\"param\">182.40%/212.80%/243.20%/273.60%</span>的热熔伤害。在首位装配该声骸技能时，自身共鸣效率提升<span class=\"param\">10.00%</span>。"
+      }
+    },
+    "ImpermanenceHeron": {
+      "teamBuff": "在此后15秒内，若自身施放延奏技能，则可使下一个变奏登场的角色伤害提升<span class=\"param\">12%</span>，持续15秒。"
+    },
+    "Jué": {
+      "details": "<span class=\"description\">使用声骸技能，召唤「角」腾跃而起，对目标造成<span class=\"param\">34.96%/39.52%/44.08%/48.64%</span>的衍射伤害并降下光雷，光雷对周围目标造成最多五段，每段<span class=\"param\">13.98%/15.81%/17.63%/19.46%</span>的衍射伤害。随后「角」向下盘旋攻击周围敌人，连续两次造成<span class=\"param\">34.96%/39.52%/44.08%/48.64%</span>的衍射伤害。施放声骸技能时，获得「光阴之祝」，持续15秒。「光阴之祝」持续期间：自身的共鸣技能伤害加成提升<span class=\"param\">16.00%</span>；自身的共鸣技能命中目标后，目标每秒受到1次<span class=\"param\">11.50%/13.00%/14.50%/16.00%</span>衍射伤害，此次伤害为角色的共鸣技能伤害，持续15秒。技能冷却：20秒</span>"
+    },
+    "ReminiscenceSuhsintheInevitable": {
+      "buffs": {
+        "ReminiscenceSuhsintheInevitableElectro1": "使用声骸技能，对敌人造成四段<span class=\"param\">21.28%/24.32%/27.36%</span>和一段<span class=\"param\">109.44%/127.68%/145.92%/164.16%</span>的导电伤害。若装配角色为心，则声骸技能将变为对更大范围内的敌人造成五段<span class=\"param\">13.68%</span>和一段<span class=\"param\">232.56%</span>的导电伤害。在首位装配该声骸技能时，自身导电伤害加成提升<span class=\"param\">10.00%</span>",
+        "ReminiscenceSuhsintheInevitableElectro2": "角色为敌人添加【电磁效应】时，或自身获得同奏、响应同奏时，自身导电伤害加成额外提升<span class=\"param\">10.00%</span>，持续30秒"
+      }
+    },
+    "YoungRoseshroom": {
+      "details": "<span class=\"description\">使用声骸技能，召唤刺玫菇（稚形），发射一道激光，造成<span class=\"param\">20.00%</span>+<span class=\"param\">40/23.00%</span>+<span class=\"param\">46/26.00%</span>+<span class=\"param\">52/29.00%</span>+<span class=\"param\">58/32.00%</span>+64湮灭伤害。技能冷却：8秒</span>"
+    }
+  },
+  "sets": {
+    "passives": {
+      "ChromaticFoam5SetFusion": "角色为敌人添加【聚爆效应】时，自身获得下述效果：热熔伤害提升<span class=\"Param\">10%</span>，持续15秒。",
+      "EmpyreanAnthem5SetATK": "协同攻击命中敌人且暴击时，队伍中登场角色攻击力提升<span class=\"Param\">20%</span>，持续4秒。",
+      "EmpyreanAnthem5SetCoordinatedDMGBonus": "当前角色协同攻击造成的伤害提升<span class=\"Param\">80%</span>",
+      "EternalRadiance5SetCritRate": "角色为敌人添加【光噪效应】时，自身暴击提升<span class=\"Param\">20%</span>，持续15秒",
+      "EternalRadiance5SetSpectro": "攻击存在10层【光噪效应】的敌人时，自身衍射伤害加成提升<span class=\"Param\">15%</span>，持续15秒。",
+      "FlamewingsShadowCritRateEcho": "造成重击伤害时，声骸技能伤害的暴击提升<span class=\"Param\">20%</span>，持续6秒",
+      "FlamewingsShadowCritRateHeavy": "角色造成声骸技能伤害时，重击伤害的暴击提升<span class=\"Param\">20%</span>，持续6秒",
+      "FlamingClawprintFusion": "施放共鸣解放时，队伍中角色热熔伤害提升<span class=\"Param\">15%</span>，持续35秒",
+      "FlamingClawprintLiberation": "自身共鸣解放伤害提升<span class=\"Param\">20%</span>，持续35秒",
+      "FreezingFrost5SetGlacio": "使用普攻或重击时，冷凝伤害提升<span class=\"Param\">10%</span>，该效果可叠加三层，持续15秒",
+      "FrostyResolve5Set5SetGlacioDMGBonus": "施放共鸣技能时，自身冷凝伤害提升<span class=\"Param\">22.5%</span>，持续15秒",
+      "FrostyResolve5Set5SetSkillDMGBonus": "施放共鸣解放时，自身共鸣技能伤害提升<span class=\"Param\">18%</span>，持续5秒，可叠加2层",
+      "GustsofWelkin5SetAeroAll": "角色为敌人添加【风蚀效应】时，队伍中角色气动伤害提升<span class=\"Param\">15%</span>",
+      "GustsofWelkin5SetAeroSelf": "自身气动伤害额外提升<span class=\"Param\">15%</span>，持续20秒",
+      "HavocEclipse5SetHavoc": "使用普攻或重击时，湮灭伤害提升<span class=\"Param\">7.5%</span>，该效果可叠加四层，持续15秒",
+      "LawofHarmonyEchoSkill": "队伍中角色声骸技能伤害加成提升<span class=\"Param\">4%</span>，该效果可叠加4层，持续30秒，同名声骸仅可触发1次该效果，效果消失时重置同名声骸记录，4层时施放声骸技能可刷新持续时间。",
+      "LawofHarmonyHeavy": "角色施放声骸技能时，自身重击伤害加成提升<span class=\"Param\">30%</span>，持续4秒",
+      "LingeringTunes5SetATK": "在场时，自身攻击每1.5秒提升<span class=\"Param\">5%</span>，该效果最多叠加四层",
+      "MidnightVeil5SetAttack": "角色触发延奏技能离场时，额外对周围敌人造成<span class=\"Param\">480%</span>的湮灭伤害，该伤害为延奏技能伤害，并使下一个登场角色湮灭属性伤害加成提升<span class=\"Param\">15%</span>，持续15秒。",
+      "PactofNeonlightLeap": "角色施放延奏技能后，下一个变奏技能登场的角色攻击提升<span class=\"Param\">15%</span>，其每点谐度破坏增幅还会使攻击额外提升<span class=\"Param\">0.3%</span>，上限<span class=\"Param\">15%</span>，持续15秒，若切换至其他角色则该效果提前结束。",
+      "RiteofGildedRevelationLiberation": "叠至3层时，施放共鸣解放时，普攻伤害加成提升<span class=\"Param\">40%</span>。",
+      "RiteofGildedRevelationSpectro": "角色造成普攻伤害时，自身衍射伤害提升<span class=\"Param\">10%</span>，该效果可叠加3层，持续5秒。",
+      "ShadowofShatteredDreams1Set": "角色为敌人添加【骇破·偏移】时，自身普攻伤害加成和重击伤害加成提升<span class=\"Param\">35%</span>，持续15秒。",
+      "TidebreakingCourage5SetATK": "角色攻击提升<span class=\"Param\">15%</span>",
+      "TidebreakingCourage5SetAllElementAttributeBonus": "共鸣效率达到<span class=\"Param\">250%</span>后，当前角色全属性伤害提升<span class=\"Param\">30%</span>。",
+      "VoidThunder5SetElectro": "使用重击或共鸣技能时，各获得一层导电伤害提升<span class=\"Param\">15%</span>的效果，该效果可叠加两层，每层各持续15秒",
+      "WindwardPilgrimage5SetAero": "自身气动伤害提升<span class=\"Param\">30%</span>，持续10秒",
+      "WindwardPilgrimage5SetCritRate": "攻击命中存在【风蚀效应】的敌人时，自身暴击提升<span class=\"Param\">10%</span>，持续10秒",
+      "WishesofQuietSnowfall5SetCritRate": "角色造成共鸣解放伤害时，将清除【落雪】效果，使自身暴击提升<span class=\"Param\">25%</span>，持续6秒。该效果持续期间角色造成共鸣解放伤害时，将延长4秒的持续时间，每0.5秒可触发1次，每次清除【落雪】后该效果至多触发6次。",
+      "WishesofQuietSnowfall5SetGlacio": "角色为敌人添加【霜渐效应】时，冷凝伤害提升<span class=\"Param\">10%</span>，持续15秒。自身获得【落雪】效果，持续15秒，该效果每25秒可触发1次。"
+    },
+    "teamBuffs": {
+      "ChromaticFoam": "角色为敌人添加【聚爆效应】时，自身获得下述效果：热熔伤害提升<span class=\"Param\">10%</span>，持续15秒。持续期间内施放延奏技能后，下一个变奏技能登场的角色热熔伤害提升<span class=\"Param\">25%</span>，持续15秒。",
+      "EmpyreanAnthem": "协同攻击命中敌人且暴击时，队伍中登场角色攻击力提升<span class=\"Param\">20%</span>，持续4秒。",
+      "FlamingClawprint": "施放共鸣解放时，队伍中角色热熔伤害提升<span class=\"Param\">15%</span>，持续35秒",
+      "GustsofWelkin": "角色为敌人添加【风蚀效应】时，队伍中角色气动伤害提升<span class=\"Param\">15%</span>",
+      "LawofHarmony": "队伍中角色声骸技能伤害加成提升<span class=\"Param\">4%</span>，该效果可叠加4层，持续30秒，同名声骸仅可触发1次该效果，效果消失时重置同名声骸记录，4层时施放声骸技能可刷新持续时间。",
+      "MidnightVeil": "使下一个登场角色湮灭属性伤害加成提升<span class=\"Param\">15%</span>，持续15秒。",
+      "PactofNeonlightLeap": "角色施放延奏技能后，下一个变奏技能登场的角色攻击提升<span class=\"Param\">15%</span>，其每点谐度破坏增幅还会使攻击额外提升<span class=\"Param\">0.3%</span>，上限<span class=\"Param\">15%</span>，持续15秒，若切换至其他角色则该效果提前结束。"
+    }
+  },
+  "weapons": {
+    "passives": {
+      "AbyssSurges": {
+        "AbyssSurgesBasicAttackDMGBonus": "造成共鸣技能伤害时，普攻伤害加成提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续8秒。",
+        "AbyssSurgesResonanceSkillDMGBonus": "造成普攻伤害时，共鸣技能伤害加成提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续8秒。"
+      },
+      "AetherStrike": {
+        "OathofTideHuntersATK": "施放共鸣解放时，攻击提升<span class=\"param\">7.2%/11.1%/15.1%/19%/23%</span>，持续15秒。",
+        "OathofTideHuntersResonanceLiberation": "施放共鸣解放时，共鸣解放伤害加成提升<span class=\"param\">10.8%/16.7%/22.6%/28.6%/34.5%</span>，持续15秒。"
+      },
+      "AureateZenith": {
+        "OathofTideHuntersATK": "施放共鸣解放时，攻击提升<span class=\"param\">7.2%/11.1%/15.1%/19%/23%</span>，持续15秒。",
+        "OathofTideHuntersATKHeavy": "施放共鸣解放时，重击伤害加成提升<span class=\"param\">10.8%/16.7%/22.6%/28.6%/34.5%</span>，持续15秒。"
+      },
+      "Autumntrace": {
+        "AutumntraceATK": "造成普攻或重击伤害时，攻击提升<span class=\"param\">4%/6.2%/8.4%/10.6%/12.8%</span>，可叠加5层，持续7秒，每1秒可触发1次。"
+      },
+      "AzureOath": {
+        "AzureOathHeavyAmplify": "附加虚湮效应后，重击伤害加深<span class=\"param\">36%/45%/54%/63%/72%</span>，持续8秒。",
+        "AzureOathHeavyDefIgnore": "附加虚湮效应后，重击伤害无视目标<span class=\"param\">12%/15%/18%/21%/24%</span>防御，持续8秒。"
+      },
+      "BlazingBrilliance": {
+        "BlazingBrillianceResonanceSkillDMGBonus": "造成伤害时获得1层【灼羽】，每0.5秒可获得1层。施放共鸣技能时额外获得5层。每层【灼羽】使共鸣技能伤害加成提升<span class=\"param\">4%/5%/6%/7%/8%</span>，可叠加14层。【灼羽】达到14层的12秒后，清空全部层数。"
+      },
+      "BlazingJustice": {
+        "BlazingJusticeDefIgnore": "施放普攻时，获得以下效果：自身造成伤害无视目标<span class=\"param\">8%/10%/12%/14%/16%</span>防御，持续6秒。",
+        "BlazingJusticeSpectroFrazzle": "施放普攻时，获得以下效果：自身直接造成的【光噪效应】伤害加深<span class=\"param\">50%/62.5%/75%/87.5%/100%</span>，持续6秒。重复获得时刷新持续时间。"
+      },
+      "BloomingJadehaven": {
+        "BloomingsJadehavenFlareAmp": "且自身为队伍中登场角色时，一定范围内的目标受到电磁效应伤害加深<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持续30秒，每0.1秒可触发1次。同名效果之间取最高值。",
+        "BloomingsJadehavenSkill": "附加电磁效应后或响应同奏时，共鸣技能伤害加深<span class=\"param\">36%/45%/54%/63%/72%</span>",
+        "BloomingsJadehavenSkillShred": "附加电磁效应后或响应同奏时，共鸣技能伤害无视目标<span class=\"param\">10%/13.5%/17%/20.5%/24%</span>导电伤害抗性"
+      },
+      "BosonAstrolabe": {
+        "BosonAstrolabeATK2": "队伍中的角色施放【谐度破坏技】后，自身攻击提升<span class=\"param\">12%/13.5%/15%/16.5%/18%</span>，持续14秒。",
+        "BosonAstrolabeBasic": "队伍中的角色施放【谐度破坏技】后，自身普攻伤害加成提升<span class=\"param\">12%/13.5%/15%/16.5%/18%</span>，持续14秒。"
+      },
+      "CelestialSpiral": {
+        "CelestialSpiralATK": "施放共鸣技能时，获得<span class=\"param\">6/7/8/9/10</span>点共鸣能量，且攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续16秒。该效果每20秒可触发1次。"
+      },
+      "DaybreakersSpine": {
+        "DaybreakersSpineBasicDeepen": "每次为敌方怪物附加【集谐·偏移】后，普攻伤害加深<span class=\"param\">20%/25%/30%/35%/40%</span>，持续6秒。",
+        "DaybreakersSpineDefIgnore": "每次为敌方怪物附加【集谐·偏移】后，普攻伤害能无视目标<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>防御，持续6秒。"
+      },
+      "DefiersThorn": {
+        "DefiersThornAmplify": "施放变奏技能或普攻后15秒内，当目标的风蚀效应不少于1层时，对目标造成的伤害加深<span class=\"param\">20%/25%/30%/35%/40%</span>。",
+        "DefiersThornDEFIgnore": "施放变奏技能或普攻后15秒内，自身造成伤害无视目标<span class=\"param\">8%/10%/12%/14%/16%</span>防御"
+      },
+      "EmeraldSentence": {
+        "WhenAHeartSettlesHeavy": "施放变奏技能或普攻后10秒内，施放声骸技能时，获得1层【解竹】，重击伤害加成提升<span class=\"param\">30/37.5/45/52.5/60%</span>，同名声骸只可触发一次，最多可叠加2层，持续12秒，叠加至2层后施放声骸技能不刷新持续时间。该效果10秒内最多生效1次，若切换至其他角色则该效果提前结束。"
+      },
+      "EndlessCollapse": {
+        "EndlessCollapseATK": "施放共鸣技能时，获得<span class=\"param\">6/7/8/9/10</span>点共鸣能量，且攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续16秒。该效果每20秒可触发1次。"
+      },
+      "EverbrightPolestar": {
+        "EverbrightPolestarDefIgnore": "附加震谐·偏移或聚爆效应时，共鸣解放伤害无视目标<span class=\"param\">32%/40%/48%/56%/64%</span>防御，持续8秒。",
+        "EverbrightPolestarResistShred": "附加震谐·偏移或聚爆效应时，共鸣解放伤害无视目标<span class=\"param\">10%/15%/20%/25%/30%</span>热熔抗性，持续8秒。"
+      },
+      "FeatherEdge": {
+        "OathofTideHuntersATK": "施放共鸣解放时，攻击提升<span class=\"param\">7.2%/11.1%/15.1%/19%/23%</span>，持续15秒。",
+        "OathofTideHuntersLiberation": "施放共鸣解放时，共鸣解放伤害加成提升<span class=\"param\">10.8%/16.7%/22.6%/28.6%/34.5%</span>，持续15秒。"
+      },
+      "FreezeFrame": {
+        "FreezeFrameGlacioChafeDMGBonus": "附加霜渐效应后，自身冷凝伤害加成提升<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持续12秒",
+        "FreezeFrameResonatorsATKBonus": "附加霜渐效应后，队伍中的角色攻击提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。"
+      },
+      "Frostburn": {
+        "FrostburnDMGDeepenGlacioChafe": "自身为队伍中登场角色时，一定范围内的目标受到霜渐效应伤害加深<span class=\"param\">20%/25%/30%/35%/40%</span>，持续6秒，每0.1秒可触发1次。同名效果之间取最高值。",
+        "FrostburnGlacioDMGBonus": "自身附加霜渐效应后，冷凝伤害加深<span class=\"param\">28%/35%/42%/49%/56%</span>",
+        "FrostburnResonanceLiberationDMGIgnoreDEF": "自身附加霜渐效应后，共鸣解放伤害无视目标<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>的防御"
+      },
+      "FusionAccretion": {
+        "FusionAccretionATK": "施放共鸣技能时，获得<span class=\"param\">6/7/8/9/10</span>点共鸣能量，且攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续16秒。该效果每20秒可触发1次。"
+      },
+      "Gauntlets21D": {
+        "Gauntlets21DATK": "闪避或冲刺时，攻击提升<span class=\"param\">8%/10%/12%/14%/16%</span>",
+        "Gauntlets21DCounterAttackDmg": "闪避或冲刺时，闪避反击造成的伤害提升<span class=\"param\">50%/62.5%/75%/87.5%/100%</span>，持续8秒。",
+        "Gauntlets21DHP": "施放闪避反击时，回复角色<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>生命，每6秒可触发1次。"
+      },
+      "GlintOfClouds": {
+        "CloudJasperAeroDMGBonus": "附加集谐偏移后，获得气动伤害加成提升<span class=\"param\">11.2%/14%/16.8%/19.6%/22.4%</span>，持续2秒，最多叠加5层，该效果每0.5秒可触发1次。",
+        "CloudJasperDefIgnore": "达到上限后，获得下列效果：该气动伤害加成提升效果持续时间延长至30秒；效果持续期间，气动伤害无视目标<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>的防御。"
+      },
+      "HollowMirage": {
+        "HollowMirageATK": "施放共鸣解放时，获得3层【铁甲】效果，每层使攻击和防御提升<span class=\"param\">3%/3.5%/4%/4.5%/5%</span>，可叠加3层，每次受到伤害时减少1层。",
+        "HollowMirageDEF": "施放共鸣解放时，获得3层【铁甲】效果，每层使攻击和防御提升<span class=\"param\">3%/3.5%/4%/4.5%/5%</span>，可叠加3层，每次受到伤害时减少1层。"
+      },
+      "JinzhouKeeper": {
+        "JinzhouKeeperATK": "施放变奏技能时，自身攻击提升<span class=\"param\">8%/10%/12%/14%/16%</span>",
+        "JinzhouKeeperHP": "施放变奏技能时，自身生命提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续15秒。"
+      },
+      "LetheanElegy": {
+        "LetheanElegyDefIgnore": "造成声骸技能伤害后12秒内，造成伤害时无视目标<span class=\"param\">8%/10%/12%/14%/16%</span>防御。",
+        "LetheanElegyEchoDMGAmplification": "造成声骸技能伤害后12秒内，声骸技能伤害加深<span class=\"param\">32%/40%/48%/56%/64%</span>",
+        "LetheanElegySkillDMGBonus": "造成声骸技能伤害后12秒内，共鸣技能伤害加成提升<span class=\"param\">32%/40%/48%/56%/64%</span>"
+      },
+      "LuminousHymn": {
+        "LuminousHymnBasicDMGBonus": "对附加了【光噪效应】的目标造成伤害时，自身普攻伤害加成提升<span class=\"param\">14%/17.5%/21%/24.5%/28%</span>，可以叠加3层，持续6秒。",
+        "LuminousHymnHeavyDMGBonus": "对附加了【光噪效应】的目标造成伤害时，自身重击伤害加成提升<span class=\"param\">14%/17.5%/21%/24.5%/28%</span>，可以叠加3层，持续6秒。"
+      },
+      "LuxUmbra": {
+        "ToFireSheReturnsDmgDeepenEcho": "造成重击伤害时，声骸技能伤害加深<span class=\"param\">24%/30%/36%/42%/48%</span>，持续6秒",
+        "ToFireSheReturnsDmgDeepenHeavy": "造成声骸技能伤害时，重击伤害加深<span class=\"param\">24%/30%/36%/42%/48%</span>，持续6秒"
+      },
+      "MoongazersSigil": {
+        "BlazingJusticeDefIgnore": "自身获得护盾时：共鸣解放伤害无视目标<span class=\"param\">7.2%/8.4%/9.6%/10.8%/12.0%</span>防御，每0.5秒可生效1次，可叠加5层，持续7秒；施放变奏技能时，无视目标防御的效果视为满层，持续3秒。"
+      },
+      "NightmaresDesire": {
+        "NightmaresDesireATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>",
+        "NightmaresDesireBasicDMGBonus": "施放共鸣技能时使自身普攻伤害提升<span class=\"param\">12%/15%/18%/21%/24%</span>，持续8秒。",
+        "NightmaresDesireFusion": "为目标添加【恒谐·偏移】或【震谐·偏移】后，使自身热熔伤害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>",
+        "NightmaresDesireTeamDMG": "为目标添加【恒谐·偏移】或【震谐·偏移】后，使队伍中的角色造成的伤害提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。"
+      },
+      "OceansGift": {
+        "OceansGiftSpectro": "对带有【光噪效应】的敌人造成伤害时获得效果：自身衍射伤害提升<span class=\"param\">6%/7%/8%/9%/10%</span>，每1秒可获得1层，持续6秒，可叠加4层。"
+      },
+      "OldFang": {
+        "OldFangCalcharoLiberationCritDMG": "当装配角色为卡卡罗时：造成共鸣解放伤害后，共鸣解放伤害的暴击伤害提升<span class=\"param\">12%/15%/18%/21%/24%</span>，每0.5秒可生效1次，可叠加3层，持续30秒。"
+      },
+      "Pistols26": {
+        "Pistols26ATK": "角色没有受到伤害时，每5秒攻击提升<span class=\"param\">6%/7.5%/9%/10.5%/12%</span>，可叠加2层，持续8秒。"
+      },
+      "PulsationBracer": {
+        "PulsationBracerBasic": "对处于【集谐·干涉】状态的敌人造成伤害后，普攻伤害加成提升<span class=\"param\">6%/6.7%/7.5%/8.2%/9%</span>，持续3秒，可叠加4层，每0.5秒触发1次，重复触发时刷新持续时间。"
+      },
+      "RadiantDawn": {
+        "OathofTideHuntersATK": "施放共鸣技能时，攻击提升<span class=\"param\">9%/13.9%/18.9%/23.8%/28.8%</span>，持续10秒。",
+        "OathofTideHuntersBasic": "施放共鸣技能时，普攻伤害加成提升<span class=\"param\">9%/13.9%/18.9%/23.8%/28.8%</span>，持续10秒。"
+      },
+      "Rectifier25": {
+        "Rectifier25ATK": "施放共鸣技能时，若角色生命高于<span class=\"param\">60%</span>，则攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>，持续10秒。"
+      },
+      "RedSpring": {
+        "BeyondtheCycleAtk": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+        "BeyondtheCycleBasicBonus": "造成普攻伤害时，自身普攻伤害加成提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续14秒，每秒可触发1次，可叠加3层",
+        "BeyondtheCycleBasicBonusOutro": "自身的协奏能量消耗时，自身普攻伤害加成提升<span class=\"param\">40%/50%/60%/70%/80%</span>，持续10秒，每秒可触发1次，若切换至其他角色则该效果提前结束。"
+      },
+      "RelativisticJet": {
+        "RelativisticJetATK": "施放共鸣技能时，获得<span class=\"param\">6/7/8/9/10</span>点共鸣能量，且攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续16秒。该效果每20秒可触发1次。"
+      },
+      "RimeDrapedSprouts": {
+        "RimeDrapedSproutsATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      },
+      "SkullThrasher": {
+        "SkullThrasherHackShiftingATKBonus": "附加【骇破·偏移】时，队伍中的角色攻击提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。",
+        "SkullThrasherHackShiftingBonus": "附加【骇破·偏移】时，自身普攻伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>，持续14秒"
+      },
+      "SpectralTrigger": {
+        "SpectralTriggerHeavyAttackDMGBonus": "每次为敌方怪物附加【骇破·偏移】后，重击伤害加深<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持续14秒",
+        "SpectralTriggerHeavyAttackDefIgnore": "每次为敌方怪物附加【骇破·偏移】后，重击伤害能无视目标<span class=\"param\">10/12.5/15/17.5/20%</span>防御，持续14秒。"
+      },
+      "Stringmaster": {
+        "StringmasterATK1": "造成共鸣技能伤害时，自身攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>，可叠加2层，效果持续5秒。",
+        "StringmasterATK2": "自身不在场时，该效果攻击额外提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",
+        "StringmasterAllElementAttributeBonus": "全属性伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>。"
+      },
+      "ThousandfoldDeliverance": {
+        "CallUponStarsAndGhostsCradleOfLife": "载物：施放重击时，消耗最多2层【载物】，每消耗1层【载物】，重击伤害无视目标<span class=\"param\">15%/17.5%/20%/22.5%/25%</span>防御，最多无视目标<span class=\"param\">30%/35%/40%/45%/50%</span>防御，持续2秒。"
+      },
+      "Thunderbolt": {
+        "ThunderboltResonanceSkillDMGBonus": "造成普攻或重击伤害时，自身共鸣技能伤害加成提升<span class=\"param\">7%/11%/15%/19%/23%</span>，可叠加3层，持续10秒。每1秒可触发1次。"
+      },
+      "ThunderflareDominion": {
+        "ThunderblazeEminenceDefIgnore": "自身获得护盾时，重击伤害无视目标<span class=\"param\">7.2%/8.4%/9.6%/10.8%/12%</span>防御，每0.5秒可生效1次，可叠加5层，持续7秒。",
+        "ThunderblazeEminenceHeavy": "施放变奏技能或共鸣技能时，重击伤害提升<span class=\"param\">20%/25%/30%/35%/40%</span>，持续15秒"
+      },
+      "TyroBroadblade": {
+        "TyroBroadbladeATK": "攻击提升<span class=\"param\">5%/6.25%/7.5%/8.75%/10%</span>。"
+      },
+      "UnspokenRue": {
+        "UnspokenRueElectro3": "自身的协奏能量消耗，且消耗值低于100点时，获得【怅念】效果并移除队伍中角色的【羁念】，自身导电伤害额外提升<span class=\"param\">40%/50%/60%/70%/80%</span>，持续14秒，切换至其他角色时，该效果提前结束。"
+      },
+      "WaningRedshift": {
+        "WaningRedshiftATK": "施放共鸣技能时，获得<span class=\"param\">6/7/8/9/10</span>点共鸣能量，且攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续16秒。该效果每20秒可触发1次。"
+      },
+      "WhispersofSirens": {
+        "WhispersofSirensBasicAttackDMG": "施放变奏技能或普攻后10秒内，施放声骸技能时，获得1层【柔软的梦】，同名声骸只可触发一次，最多可叠加2层，持续10秒，叠加至2层后施放声骸技能不刷新持续时间。该效果10秒内最多生效1次，若切换至其他角色则该效果提前结束。叠加1层时：普攻伤害加成提升<span class=\"param\">40%/50%/60%/70%/80%</span>。",
+        "WhispersofSirensHavocShred": "施放变奏技能或普攻后10秒内，施放声骸技能时，获得1层【柔软的梦】，同名声骸只可触发一次，最多可叠加2层，持续10秒，叠加至2层后施放声骸技能不刷新持续时间。该效果10秒内最多生效1次，若切换至其他角色则该效果提前结束。叠加2层时：无视目标<span class=\"param\">12%/15%/18%/21%/24%</span>湮灭属性抗性。"
+      }
+    },
+    "teamBuffs": {
+      "FreezeFrame": {
+        "FreezeFrameResonatorsATKBonus": "附加霜渐效应后，队伍中的角色攻击提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。"
+      },
+      "NightmaresDesire": {
+        "NightmaresDesireTeamDMG": "为目标添加【恒谐·偏移】或【震谐·偏移】后，使队伍中的角色造成的伤害提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。"
+      },
+      "SkullThrasher": {
+        "SkullThrasherHackShiftingATKBonus": "附加【骇破·偏移】时，队伍中的角色攻击提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。"
+      }
+    },
+    "weapons": {
+      "AgesOfHarvest": {
+        "description": "剑刃挥斩之间，得以窥见日月流转、物换星移。剑中似有万象，而万象归于其一。温润的剑气仿佛能化解这世上一切坚不可摧之物，不论是凝结千年的寒冰，还是停滞不前的时光。",
+        "passiveName": "承天之祐"
+      },
+      "Augment": {
+        "description": "此音感仪是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。"
+      },
+      "Autumntrace": {
+        "description": "此长刃是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。"
+      },
+      "BeguilingMelody": {
+        "passiveName": "轻拢慢捻"
+      },
+      "BosonAstrolabe": {
+        "description": "深空联合「共生武装」系列，型号-SCSA-LHRi-RCTF325062- 仪表采用隧者生物化构件与黑石复合工艺制造，实现「频率自适应」与「使用者绑定」的两项核心特性。「共生武装」的性能上限取决于使用者的异能力，通过对异能力的训练与开发，可进一步提升武装的输出表现。 仪器由光谱环镜与多层玻片构成，能捕捉到频率的细微流变，犹如一颗启明之星，引导求知者于纷繁的思绪之海中辨明方向，预演万变，适合知几而先觉的观测者。"
+      },
+      "Broadblade41": {
+        "description": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一把极具实用性的高性能长刃，代表着研究院的理性与开放，坚不可摧。"
+      },
+      "BroadbladeOfNight": {
+        "passiveName": "无归"
+      },
+      "CometFlare": {
+        "description": "因空中奇象而生的音感仪。锻造者将目睹异星的感受融于武器之中，使它看起来纤巧轻盈、却能沉稳恒定、应变有方。"
+      },
+      "EmeraldOfGenesis": {
+        "description": "倾听它——在冷峭的刀刃之下，仿佛能听见极寒冰流暗涌的声音，思想渐渐如水般聚流成涡。跟随此流向翻飞，手中的迅刀将吞噬一切落入其中的敌人。"
+      },
+      "FablesofWisdom": {
+        "description": "武器的设计灵感取材自剧目——《风流的寓言诗》。 以浪客之风流，携笑语之巧妙，携此迅刀讲述寓言之诗——言辞风趣，却蕴藏着真理的暗喻。对明智之人而言，寓言的真谛显而易见；对那些不解之人而言，这不过是一笑置之的玩笑罢了。"
+      },
+      "ForgedDwarfStar": {
+        "passiveName": "寂静"
+      },
+      "GauntletsOfNight": {
+        "description": "夜归常用臂铠，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+        "passiveName": "无归"
+      },
+      "GuardianGauntlets": {
+        "description": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。"
+      },
+      "GuardianRectifier": {
+        "description": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。"
+      },
+      "JinzhouKeeper": {
+        "description": "为纪念夜归战士对今州的守护而打造的音感仪。有诗赞曰：“湖城北望荒石岭，氤氲暗雨遮朔关。”"
+      },
+      "LaserShearer": {
+        "description": "深空联合「共生武装」系列，型号-SCSA-LHRi-SWD201052- 刃身采用隧者生物化构件与黑石复合工艺制造，实现「频率自适应」与「使用者绑定」两项核心特性。「共生武装」的性能上限取决于使用者的异能力，通过对异能力的训练与开发，可进一步提升武装的输出表现。 刀面的光谱随使用者的频率而产生流变，每一击都映照着使用者独一无二的精准直觉，如同去繁求简的“剃刀”，适合见微知著、擅于明辨的先觉者。"
+      },
+      "Lumingloss": {
+        "description": "此迅刀是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。"
+      },
+      "LustrousRazor": {
+        "description": "凝视它——在凛冽的刃锋之中，仿佛能看到微风骤起，那片无止尽的湖水泛起阵阵冰寒粼光。忘我地挥舞这把长刃，便能感觉到如水般清澈的刀身中积蓄的能量。",
+        "passiveName": "扬波无止"
+      },
+      "LuxUmbra": {
+        "description": "她自黑暗夺取力量，将罪恶加注其上，为狩猎，为杀戮，为给恶魔带去决然致命的毁伤。 她自光明失坠陨落，将初誓铭刻其上，为逝者，为生者，为清晰自己的枪口该对准何方。"
+      },
+      "OriginiteTypeI": {
+        "description": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型长刃，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。"
+      },
+      "OriginiteTypeII": {
+        "description": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型迅刀，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。"
+      },
+      "OriginiteTypeIII": {
+        "description": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型佩枪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。"
+      },
+      "OriginiteTypeIV": {
+        "description": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型臂铠，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。"
+      },
+      "OriginiteTypeV": {
+        "description": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型音感仪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。"
+      },
+      "PhasicHomogenizer": {
+        "description": "深空联合「共生武装」系列，型号-SCSA-LHRi-PSTL325052- 铳身采用隧者生物化构件与黑石复合工艺制造，实现「频率自适应」与「使用者绑定」的两项核心特性。「共生武装」的性能上限取决于使用者的异能力，通过对异能力的训练与开发，可进一步提升武装的输出表现。 弹体与膛线经光谱调谐，击发时能产生强大的频率扰流，暴露并破坏目标的弱点——既成领挈靶心的基线，亦是一发破的之杀器，适合审慎而独具慧眼的洞见者。"
+      },
+      "Pistols26": {
+        "description": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一把极具实用性的高性能佩枪，代表着研究院的精研与缜密，直指深邃。"
+      },
+      "PistolsOfNight": {
+        "passiveName": "无归"
+      },
+      "PulsationBracer": {
+        "description": "深空联合「共生武装」系列，型号-SCSA-LHRi-GNTL522152- 铠身采用隧者生物化构件与黑石复合工艺制造，实现「频率自适应」与「使用者绑定」的两项核心特性。「共生武装」的性能上限取决于使用者的异能力，通过对异能力的训练与开发，可进一步提升武装的输出表现。 铠面的光谱随动能的回收而流变。脉冲协臂能预判使用者的架势，将存储的活性力矩迅速放大并回授至佩戴者，在瞬间给出决定性的助力，适合持重而处变不惊的攻关者。"
+      },
+      "Rectifier25": {
+        "description": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一个极具实用性的高性能音感仪，代表着研究院的多元与创新，瞬息万状。"
+      },
+      "RimeDrapedSprouts": {
+        "passiveName": "景外之景"
+      },
+      "SomnoireAnchor": {
+        "description": "曾被白色守门人用于稳定心之集域的锚定装置。 在白色守门人被变化为了白猫的形态后，这个装置的外形也发生了一些变化……"
+      },
+      "StellarSymphony": {
+        "description": "载有能量的核心，拟造着群星演化的循环。无限以奇点为源，将牵引的星团抛散，但寂灭流转，末陨尽头处又总传来不息的回声——那是新星诞生时的问候。",
+        "passiveName": "群星迭律"
+      },
+      "Stonard": {
+        "description": "此臂铠是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。"
+      },
+      "Stringmaster": {
+        "description": "金掌张开，绳索引动，凌空天象凝集其中，所向之敌会被无形的气势所压迫而无法动作，千束疾电造成的伤痕将永远无法愈合。"
+      },
+      "Sword18": {
+        "description": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一把极具实用性的高性能迅刀，代表着研究院的过往与发展，历久弥新。"
+      },
+      "SwordOfNight": {
+        "passiveName": "无归"
+      },
+      "TheLastDance": {
+        "description": "溢彩的晶质，暗藏解构与重塑的诡计，它邀你同舞，共赴以生命为筹码的宴请。切步、再切步……无礼的迫近唤起最原始的渴求，直至距离归零，只余战栗颤音……用璀璨的殷红来殉葬吧，请勿忘记，我们终有一死。"
+      },
+      "ThousandfoldDeliverance": {
+        "description": "晦冥未尽，长夜无涯。群鬼噤声，万响俱寂。 当黑金寒芒照彻幽关，沉没百年的旧梦，亦会于刹那间显出真形。",
+        "passiveName": "召鬼呼星"
+      },
+      "Thunderbolt": {
+        "description": "此佩枪是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。"
+      },
+      "VeritysHandle": {
+        "passiveName": "探源逐本"
       }
     }
   }

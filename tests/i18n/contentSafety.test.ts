@@ -12,7 +12,14 @@ import { useCharacterStore } from "../../src/stores/character";
 import { useContentLanguageSync } from "../../src/composables/useContentLanguage";
 import { CONTENT_LANGUAGES, contentLanguage, setContentLanguage } from "../../src/i18n/contentLanguage";
 import { getExportData } from "../../src/utils/settingsBackup";
-import { isSafeHtml, kitFilePath, readOverrides } from "../../cli/lib/contentText";
+import {
+  echoesTextFilePath,
+  isSafeHtml,
+  kitFilePath,
+  readOverrides,
+  setsTextFilePath,
+  weaponsTextFilePath,
+} from "../../cli/lib/contentText";
 import {
   loadCharacterLocalKeys,
   loadLocalEchoTexts,
@@ -67,9 +74,9 @@ describe("generated game text (#783)", () => {
       const kit = JSON.parse(fs.readFileSync(path.join(contentDir, lang, "characters", file), "utf8"));
       const html = [
         ...Object.values(kit.skills ?? {}).map((s: { description: string }) => s.description),
-        ...Object.values(kit.chains ?? {}).map((c: { details: string }) => c.details),
-        ...Object.values(kit.buffs ?? {}).map((b: { details: string }) => b.details),
-        ...Object.values(kit.teamBuffs ?? {}).map((b: { details: string }) => b.details),
+        ...Object.values(kit.chains ?? {}).flatMap((c: { name?: string; details?: string }) => [c.name, c.details].filter((text) => text !== undefined)),
+        ...Object.values(kit.buffs ?? {}).flatMap((b: { name?: string; details?: string }) => [b.name, b.details].filter((text) => text !== undefined)),
+        ...Object.values(kit.teamBuffs ?? {}).flatMap((b: { name?: string; details?: string }) => [b.name, b.details].filter((text) => text !== undefined)),
       ];
       for (const text of html) expect(isSafeHtml(text), `${lang}/${file}`).toBe(true);
     }
@@ -97,16 +104,35 @@ describe("generated game text (#783)", () => {
     }
   });
 
-  it.each(OTHER_LANGUAGES)("%s: hand-written names belong to real attacks and are in the generated files (#860)", async (lang) => {
-    for (const [character, { attacks = {} }] of Object.entries(readOverrides(lang).characters ?? {})) {
-      const known = new Set((await loadCharacterLocalKeys(character)).attacks.map((attack) => attack.key));
-      const kit = JSON.parse(fs.readFileSync(kitFilePath(lang, character), "utf8"));
-      for (const [key, name] of Object.entries(attacks)) {
-        expect(known.has(key) && name.trim() !== "", `${lang} ${character} ${key}`).toBe(true);
-        expect(kit.attacks?.[key], `${lang} ${character} ${key}: rerun backfill text`).toBe(name);
-      }
+  // Whether the keys are real is covered by the tests of the generated files, which hold every override.
+  it.each(OTHER_LANGUAGES)("%s: every override is in the generated files (#860, #858)", async (lang) => {
+    const overrides = readOverrides(lang);
+    const read = (file: string) => JSON.parse(fs.readFileSync(file, "utf8"));
+    const hint = `${lang}: run \`npm run cli -- backfill overrides\``;
+    for (const [area, file] of [
+      ["weapons", weaponsTextFilePath(lang)],
+      ["sets", setsTextFilePath(lang)],
+      ["echoes", echoesTextFilePath(lang)],
+    ] as const) {
+      if (overrides[area]) expect(read(file), hint).toMatchObject(overrides[area]);
     }
-  });
+    for (const [character, text] of Object.entries(overrides.characters ?? {})) {
+      expect(read(kitFilePath(lang, character)), hint).toMatchObject(text);
+      const known = await loadCharacterLocalKeys(character);
+      for (const key of Object.keys(text.attacks ?? {})) {
+        const labels = new Set(known.attacks.filter((attack) => attack.key === key).map((attack) => attack.label));
+        expect(labels.size, `${lang} ${character} attack ${key}`).toBe(1);
+      }
+      for (const key of Object.keys(text.chains ?? {})) expect(known.chains.has(key), `${lang} ${character} sequence ${key}`).toBe(true);
+      for (const key of Object.keys(text.buffs ?? {})) expect(known.buffs.has(key), `${lang} ${character} buff ${key}`).toBe(true);
+    }
+    for (const name of [
+      ...Object.values(overrides.attackNames ?? {}),
+      ...Object.values(overrides.characters ?? {}).flatMap((text) => Object.values(text.attacks ?? {})),
+    ]) {
+      expect(name.trim() !== "" && isSafeHtml(name), `${lang} ${name}`).toBe(true);
+    }
+  }, 30_000); // loads every overridden character
 
   it.each(OTHER_LANGUAGES)("%s: echo text belongs to echoes and buffs the app has, and is safe HTML (PR 3d)", async (lang) => {
     const echoes = new Map((await loadLocalEchoTexts()).map((e) => [e.key, new Set(e.buffs.map((b) => b.key))]));

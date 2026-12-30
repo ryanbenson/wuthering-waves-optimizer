@@ -1,8 +1,25 @@
 {
   "attacks": {
+    "CarmineGleam": "赤华伤害",
+    "ChaoscleaveDamage": "缭乱伤害",
+    "CrimsonBloomContinuousATKDMG": "绯红绽放持续伤害",
+    "CrimsonBloomScarletBurstDMG": "绯刹爆发伤害",
+    "CrimsonErosion1": "朱蚀一段伤害",
+    "CrimsonErosion2": "朱蚀二段伤害",
     "DodgeCounterDMG2": "闪避反击伤害",
+    "FullChaoscleaveDamage": "满能缭乱伤害",
+    "FullScatterbloomDamage": "满能纷落伤害",
     "HeavyAttackDMG2": "重击伤害",
-    "MidAirAttackDMG2": "空中攻击伤害"
+    "MidAirAttackDMG2": "空中攻击伤害",
+    "Part1DMG": "第一段伤害",
+    "Part2DMG": "第二段伤害",
+    "Part3DMG": "第三段伤害",
+    "SanguinePulse1": "烬灭第一段伤害",
+    "SanguinePulse2": "烬灭第二段伤害",
+    "SanguinePulse3": "烬灭第三段伤害",
+    "ScatterbloomDamage": "纷落伤害",
+    "SkillDMG": "击雠",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "IncineratingWill": {
@@ -27,6 +44,15 @@
     },
     "SequenceNode3": {
       "details": "<div>共鸣解放伤害加成提升30%。</div>"
+    },
+    "SequenceNode4": {
+      "name": "孤艳难红"
+    },
+    "SequenceNode51": {
+      "name": "剑扫春秋"
+    },
+    "SequenceNode52": {
+      "name": "剑扫春秋"
     },
     "SequenceNode6": {
       "details": "<div>施放重击<span style=\"color:#ffd12f;\" class=\"font-bold\">缭乱</span>时，队伍中的角色的攻击提升20%，持续20秒。</div>"

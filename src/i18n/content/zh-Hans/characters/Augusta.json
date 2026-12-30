@@ -7,18 +7,25 @@
     "HeavyAttackThunderoarBackstepDMG": "重击·烁雷·后撤伤害",
     "HeavyAttackThunderoarSpinslashDMG": "重击·烁雷·旋切伤害",
     "HeavyAttackThunderoarUppercutDMG": "重击·烁雷·升拳伤害",
+    "InherentSkillGlorysFavor": "荣誉的加护",
     "MidairAttackDMG": "空中攻击伤害",
     "MidairDodgeCounterDMG": "空中闪避反击伤害",
     "MidairDodgeCounterUndyingSunlightStrikeDMG": "空中闪避反击·不败恒阳·迅击伤害",
     "ResonanceSkillUndyingSunlightLeapDMG": "共鸣技能·不败恒阳·跃空伤害",
     "ResonanceSkillUndyingSunlightPlungeDMG": "共鸣技能·不败恒阳·落袭伤害",
     "ResonanceSkillUndyingSunlightStrikeDMG": "共鸣技能·不败恒阳·迅击伤害",
+    "RulersRealm": "王之界域",
+    "SequenceNode6EngravedinRadiantLight": "共鸣链6：于耀光中刻名 伤害",
     "Stage1DMG": "第一段伤害",
     "Stage2DMG": "第二段伤害",
     "Stage3DMG": "第三段伤害",
     "Stage4DMG": "第四段伤害",
+    "StrideofGoldenflareDMG": "灼金的巡行",
     "SublimeistheSunEverbrightProtectorDMG": "赫日威临·不朽者之肃伤害",
-    "SublimeistheSunSunborneDMG": "赫日威临·烈阳伤害"
+    "SublimeistheSunSunborneDMG": "赫日威临·烈阳伤害",
+    "SwordofEternalOathDMG": "誓锋不殒伤害",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "WarriorsBladeDMG": "斩锋"
   },
   "buffs": {
     "CrownofWills": {
@@ -32,6 +39,9 @@
     "InherentSkillGlorysFavor": {
       "details": "<div>奥古斯塔造成伤害时，获得最大生命2.5%+350的护盾，不可叠加，持续5秒，每0.5秒可生效1次。该护盾在切换至其他角色时不会继承。</div>",
       "name": "固有技能: 荣誉的加护"
+    },
+    "RulersRealm": {
+      "name": "王之界域"
     }
   },
   "chains": {

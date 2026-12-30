@@ -1,11 +1,30 @@
 {
   "attacks": {
+    "AbyssalSlashDMG": "潜渊斩伤害",
+    "BannerOfTriumphDMG": "长空不坠伤害",
     "DodgeCounterDMG2": "闪避反击伤害",
+    "EmeraldStormFinaleDamage": "苍躣八荒·后动伤害",
     "HeavyAttackDMG2": "重击伤害",
+    "LanceOfQingloongPart1DMG": "破阵之枪第一段伤害",
+    "LanceOfQingloongPart2DMG": "破阵之枪第二段伤害",
+    "LanceOfQingloongPart3DMG": "破阵之枪第三段伤害",
     "MidAirAttackDMG2": "空中攻击伤害",
-    "MidAirAttackFollowUpDMG": "空中攻击追击伤害"
+    "MidAirAttackFollowUpDMG": "空中攻击追击伤害",
+    "OutroSkillDMG": "协同延奏技能伤害",
+    "Part1DMG": "第一段伤害",
+    "Part2DMG": "第二段伤害",
+    "Part3DMG": "第三段伤害",
+    "Part4DMG": "第四段伤害",
+    "Part5DMG": "第五段伤害",
+    "SkillDMG": "攻其不备",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "WindborneStrikeDMG": "凌空击伤害",
+    "Windqueller": "枪扫风定"
   },
   "buffs": {
+    "ForteCircuitQingloongatWar1": {
+      "name": "共鸣回路：苍龙破阵"
+    },
     "ForteCircuitQingloongatWar2": {
       "details": "<div>处于<span style=\"color:#ffd12f;\" class=\"font-bold\">破阵状态</span>时，共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">枪扫风定</span>伤害提升20%，且不再消耗【破阵值】。</div>"
     },
@@ -37,6 +56,9 @@
     },
     "SequenceNode5ResolutionATK": {
       "details": "<div>攻击命中目标时，忌炎的攻击提升3%，效果持续8秒，可叠加15层；施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攻其不备</span>后叠加至满层。</div>"
+    },
+    "SequenceNode5ResolutionOutro": {
+      "name": "明断"
     },
     "SequenceNode6Fortitude": {
       "details": "<div>每次使用<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>、变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">攻其不备</span>或共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">枪扫风定</span>时，获得1层【锐意之势】，最多可叠加2层。<br>施放共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">苍躣八荒·后动</span>会消耗所有【锐意之势】，每层【锐意之势】使共鸣解放<span style=\"color:#ffd12f;\" class=\"font-bold\">苍躣八荒·后动</span>的伤害倍率提升120%。</div>",

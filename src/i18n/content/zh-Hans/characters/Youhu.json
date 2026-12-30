@@ -1,15 +1,30 @@
 {
   "attacks": {
     "DoublePunBonusHealing": "双关额外治疗量",
+    "FortunesFavorDamage": "如意卜",
     "FrostyPunchesDodgeCounterDMG": "闪避反击伤害",
+    "FrostyPunchesHeavyAttackDMG": "重击伤害",
     "FrostyPunchesMidAirAttackDMG": "空中攻击伤害",
     "FrostyPunchesStage1DMG": "第一段伤害",
+    "FrostyPunchesStage2DMG": "第二段伤害",
+    "FrostyPunchesStage3DMG": "第三段伤害",
     "FrostyPunchesStage4DMG": "第四段伤害",
+    "InherentSkillTreasuredPiece": "片玉",
     "PoeticEssenceHealing": "诗中物治疗量",
     "PoeticEssenceSkillDMG": "诗中物技能伤害",
-    "ScrollDivinationHealing": "匣中问祯治疗量"
+    "ScrollDivinationChimeDMG": "编钟伤害",
+    "ScrollDivinationDingDMG": "鼎伤害",
+    "ScrollDivinationHealing": "匣中问祯治疗量",
+    "ScrollDivinationMaskDMG": "面具伤害",
+    "ScrollDivinationRuyiDMG": "如意伤害",
+    "ScrollDivinationSkillDMG": "匣中问祯",
+    "ScrollOfWondersDMG": "遂心匣",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "Antithesis": {
+      "name": "对偶"
+    },
     "InherentSkillRareFind": {
       "details": "<div>施放变奏技能<span style=\"color:#ffd12f;\" class=\"font-bold\">遂心匣</span>时，釉瑚的冷凝伤害加成提升15%，持续14秒。</div>",
       "name": "固有技能: 珠玑"
@@ -17,6 +32,9 @@
     "InherentSkillTreasuredPiece": {
       "details": "<div>施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">奇珍赏</span>时，回复附近队伍中所有角色的生命值，回复量为共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">匣中问祯</span>治疗量的30%。</div>",
       "name": "固有技能: 片玉"
+    },
+    "Triplet": {
+      "name": "联珠"
     }
   },
   "chains": {

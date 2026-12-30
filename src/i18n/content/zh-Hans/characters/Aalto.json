@@ -1,5 +1,7 @@
 {
   "attacks": {
+    "FeintShotSkillDMG": "虚晃一枪",
+    "FlowerintheMistDamage": "雾里观花",
     "HalfTruthsAimedShotDMG": "瞄准伤害",
     "HalfTruthsChargedAimedShotDMG": "瞄准完全蓄力伤害",
     "HalfTruthsDodgeCounterDMG": "闪避反击伤害",
@@ -9,9 +11,20 @@
     "HalfTruthsStage3DMG": "第三段伤害",
     "HalfTruthsStage4DMG": "第四段伤害",
     "HalfTruthsStage5DMG": "第五段伤害",
-    "MistBulletDMG": "雾化子弹伤害"
+    "MistBulletDMG": "雾化子弹伤害",
+    "MistBulletDamage": "雾化子弹",
+    "SequenceNode3HazeyTransitionHalfTruthsMidAirAttackDMG": "共鸣链3：额外子弹·空中攻击",
+    "SequenceNode3HazeyTransitionHalfTruthsStage1DMG": "共鸣链3：额外子弹·第一段伤害",
+    "SequenceNode3HazeyTransitionHalfTruthsStage2DMG": "共鸣链3：额外子弹·第二段伤害",
+    "SequenceNode3HazeyTransitionHalfTruthsStage3DMG": "共鸣链3：额外子弹·第三段伤害",
+    "SequenceNode3HazeyTransitionHalfTruthsStage4DMG": "共鸣链3：额外子弹·第四段伤害",
+    "SequenceNode3HazeyTransitionHalfTruthsStage5DMG": "共鸣链3：额外子弹·第五段伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "GateofQuandary": {
+      "name": "虚实之门"
+    },
     "InherentSkillPerfectPerformance": {
       "details": "<div>秋水的<span style=\"color:#ffd12f;\" class=\"font-bold\">重击</span>必定暴击，每30秒可触发1次。</div>",
       "name": "固有技能: 零失误演绎"
@@ -78,6 +91,9 @@
     "DissolvingMist": {
       "details": "<div>下一位登场角色气动伤害加深23%，效果持续14秒，若切换至其他角色则该效果提前结束。",
       "name": "雾解"
+    },
+    "GateofQuandary": {
+      "name": "虚实之门"
     }
   }
 }

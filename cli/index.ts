@@ -8,7 +8,7 @@ import { runGenerateEchoPreset } from "./commands/generateEchoPreset.js";
 import { runGenerateEnemies, type EnemyGeneratorMode } from "./commands/generateEnemies.js";
 import { runBackfillIcons } from "./commands/backfillIcons.js";
 import { runBackfillGlossary } from "./commands/backfillGlossary.js";
-import { runBackfillText } from "./commands/backfillText.js";
+import { runApplyOverrides, runBackfillText } from "./commands/backfillText.js";
 import { runEditTeamData } from "./commands/editTeamData.js";
 import { runCheckEchoValues } from "./commands/checkEchoValues.js";
 import { runRefreshEchoText } from "./commands/refreshEchoText.js";
@@ -185,6 +185,19 @@ backfill
   .action(async (commandOptions: { character?: string }) => {
     try {
       await runBackfillText({ character: commandOptions.character });
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      console.error(`Error: ${message}`);
+      process.exit(1);
+    }
+  });
+
+backfill
+  .command("overrides")
+  .description("Put the hand-written text in src/i18n/overrides on top of the files under src/i18n/content, with no download")
+  .action(async () => {
+    try {
+      await runApplyOverrides();
     } catch (error) {
       const message = error instanceof Error ? error.message : String(error);
       console.error(`Error: ${message}`);

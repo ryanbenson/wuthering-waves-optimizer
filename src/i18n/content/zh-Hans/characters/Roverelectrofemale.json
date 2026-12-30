@@ -10,6 +10,9 @@
     "MidAirAttackHavocStage2DMG": "空中攻击·湮灭第二段伤害",
     "MidAirAttackHavocStage3DMG": "空中攻击·湮灭第三段伤害",
     "OvershockDMG": "超负荷伤害",
+    "PlungingAttackDMG": "下落攻击伤害",
+    "RiposteStrikeCrumbleDMG": "普攻·逆转一击·崩解伤害",
+    "RiposteStrikeDMG": "普攻·逆转一击伤害",
     "ThrumOfAllSoundsAeroDMG": "千声翻涌·气动伤害",
     "ThrumOfAllSoundsAeroMidAirAttackHealing": "千声翻涌·气动空中攻击治疗量",
     "ThrumOfAllSoundsAeroMidAirAttackStage1DMG": "千声翻涌·气动空中攻击第一段伤害",
@@ -25,7 +28,11 @@
     "ThrumOfAllSoundsSpectroStage1DMG": "千声翻涌·衍射第一段伤害",
     "ThrumOfAllSoundsSpectroStage2DMG": "千声翻涌·衍射第二段伤害",
     "ThrumOfAllSoundsSpectroStage3DMG": "千声翻涌·衍射第三段伤害",
-    "ThunderBaneDMG": "雷陨伤害"
+    "ThunderBaneDMG": "雷陨伤害",
+    "ThunderclapDMG": "雷引",
+    "ThunderousFuryDMG": "不啻惊雷",
+    "TuneBreakDMG": "谐度破坏伤害",
+    "UltimateTacticsDMG": "最终战略"
   },
   "buffs": {
     "InherentSkillDecipher": {
@@ -35,6 +42,9 @@
     "InherentSkillRegression": {
       "details": "<div>长按施放共鸣技能<span style=\"color:#ffd12f;\" class=\"font-bold\">超负荷</span>后，自身共鸣技能伤害加成提升20%，持续20秒，若切换至其他角色则该效果提前结束。</div>",
       "name": "固有技能: 归枢"
+    },
+    "Overshock": {
+      "name": "超负荷"
     }
   },
   "chains": {

@@ -8,28 +8,45 @@
     "BladeofHowlingSquallDMG": "看潮怒风哮之刃伤害",
     "DodgeCounterDMG": "闪避反击伤害",
     "EnhancedHeavyAttackDMG": "强化重击伤害",
+    "ForteDodgeCounterDMG": "闪避反击伤害",
+    "ForteHeavyAttackDMG": "重击伤害",
     "HeavyAttackDMG": "重击伤害",
     "MayTempestBreakTheTidesDMG": "共鸣技能·凭风斩浪破敌伤害",
     "MidairAttack1DMG": "空中攻击第一段伤害",
+    "MidairAttack1SwordShadowRecalledDMG": "空中攻击回收一剑伤害",
     "MidairAttack2DMG": "空中攻击第二段伤害",
     "MidairAttack2SwordShadowsRecalledDMG": "空中攻击回收二剑",
     "MidairAttack3DMG": "空中攻击第三段伤害",
+    "MidairAttack3SwordShadowsRecalledDMG": "空中攻击回收三剑伤害",
+    "MidairAttackDMG": "空中攻击伤害",
+    "Sequence5HopeReshapedinStormsShield": "共鸣链5：将烈风重塑希望 护盾",
     "Stage1DMG": "第一段伤害",
     "Stage2DMG": "第二段伤害",
     "Stage3DMG": "第三段伤害",
     "Stage4DMG": "第四段伤害",
     "SwordToAnswerWavesCallDMG": "共鸣技能·此剑为潮浪之意伤害",
+    "SwordtoBearTheirNamesDMG": "此剑以人之名",
     "SwordtoCallforFreedomDMG": "此剑，为自由的未来伤害",
     "SwordtoMarkTidesTraceDMG": "此剑，为潮水的过去伤害",
+    "TuneBreakDMG": "谐度破坏伤害",
     "UpwardCutDMG": "上挑攻击伤害"
   },
   "buffs": {
+    "BladeofHowlingSquallAeroErosionStacks": {
+      "name": "看潮怒风哮之刃：风蚀效应层数"
+    },
     "InherentSkillAHeartsTruestWishes": {
       "details": "<div>队伍中除<span style=\"color:#ffd12f;\" class=\"font-bold\">【卡提希娅】</span>、<span style=\"color:#ffd12f;\" class=\"font-bold\">【芙露德莉斯】</span>以外的角色受到的治疗效果提升20%，抗打断能力提升；若漂泊者·气动处于同一编队中，则漂泊者·气动施放<span style=\"color:#ffd12f;\" class=\"font-bold\">万象归墟</span>时，额外获得25点<span style=\"color:#ffd12f;\" class=\"font-bold\">【弦风息】</span>。</div>",
       "name": "固有技能: 以心织就颂愿"
     },
+    "InherentSkillWindsIndelibleImprintAdditionalStacks": {
+      "name": "固有技能: 以风刻痕留蚀：额外层数"
+    },
     "InherentSkillWindsIndelibleImprintFirstStacks": {
       "details": "<div>当目标拥有1到3层<span style=\"color:#c7ffed\";>【风蚀效应】</span>时，<span style=\"color:#ffd12f;\" class=\"font-bold\">【卡提希娅】</span>与<span style=\"color:#ffd12f;\" class=\"font-bold\">【芙露德莉斯】</span>对其造成的伤害提升30%；当目标拥有3层以上<span style=\"color:#c7ffed\";>【风蚀效应】</span>时，每层<span style=\"color:#c7ffed\";>【风蚀效应】</span>使<span style=\"color:#ffd12f;\" class=\"font-bold\">【卡提希娅】</span>与<span style=\"color:#ffd12f;\" class=\"font-bold\">【芙露德莉斯】</span>对其造成的伤害额外提升10%，该效果最多可叠加3层。</div>"
+    },
+    "MandateofDivinity": {
+      "name": "神权之意"
     }
   },
   "chains": {

@@ -17,9 +17,16 @@
     "PlungingAttackDMG": "下落攻击伤害",
     "ResonanceSkillNightmareBlendDMG": "共鸣技能·梦魇调和伤害",
     "ResonanceSkillReverieBlendDMG": "共鸣技能·美梦调和伤害",
-    "SlumberlandHealing": "梦乡治疗量"
+    "SlumberlandHealing": "梦乡治疗量",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
+    "DreamAroma": {
+      "name": "梦芳"
+    },
+    "DreamlandEnergyRegenCrit": {
+      "name": "梦之童话的落幕"
+    },
     "InherentSkillFlowersForYou": {
       "details": "<div>当附近队伍中登场角色生命值不低于50%时，莉莉为其提供10%伤害减免。<br>队伍中有角色受到致死伤害时，此次伤害不会使该角色倒下，并获得基于莉莉10%生命上限的护盾，护盾持续10秒，该效果每5分钟可触发1次。<br>施放<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之童话的落幕</span>和<span style=\"color:#ffd12f;\" class=\"font-bold\">重击·梦之魇影的终结</span>时，莉莉获得<span style=\"color:#ffd12f;\" class=\"font-bold\">花束的祝福</span>。</span><br><br><span class=\"Title\">花束的祝福</span></span><br>持续60秒。队伍中的存活角色当前生命值低于生命上限的50%时，回复该角色生命上限50%的生命值，并移除<span style=\"color:#ffd12f;\" class=\"font-bold\">花束的祝福</span>，该效果每120秒可触发1次。</div>",
       "name": "固有技能: 献花予你"
@@ -103,6 +110,9 @@
     },
     "SilveredDreamATK": {
       "details": "上限4层。每层提升队伍中所有角色攻击：莉莉自身共鸣效率大于190%时，每超过1%的共鸣效率计算为0.1%的攻击提升，上限7%。"
+    },
+    "SilveredDreamEchoCrit": {
+      "name": "斑白眠梦-声骸暴击"
     }
   }
 }

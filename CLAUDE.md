@@ -33,6 +33,7 @@ npm run fixtures:wuwalab             # fetch the gitignored reference rotations 
 npm run agent:eval                   # build assistant evals against the real model (spends tokens; needs OPENAI_API_KEY)
 npm run cli -- backfill icons        # or: backfill icons --character <Key> for one character
 npm run cli -- backfill text         # game text in other languages into src/i18n/content (#783); --character <Key> for one
+npm run cli -- backfill overrides    # put hand-written translations (src/i18n/overrides) on top of the game text, no download (#858)
 npm run cli -- backfill glossary     # the game's words for elements, stats and skills per language, for translating the app's text (#784)
 npm run guides:screenshots           # recapture the guide images into guide-images/ (needs `npm run dev`); upload to the assets repo's wt-info/
 ```

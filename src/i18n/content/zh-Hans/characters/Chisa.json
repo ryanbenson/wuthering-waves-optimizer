@@ -11,7 +11,10 @@
     "HangingFinalityDMG": "垂落终焉伤害",
     "HeavyAttackDMG": "重击伤害",
     "MidairAttackDMG": "空中攻击伤害",
+    "MomentofNihilityDMG": "即刻·归无伤害",
+    "MomentofNihilityHealing": "即刻·归无治疗量",
     "RendingLungeDMG": "纷裂贯穿伤害",
+    "ReverberanceReturnDMG": "鸣响·再临",
     "SawringBlitzStage1DMG": "锯环·疾攻第一段伤害",
     "SawringBlitzStage2DMG": "锯环·疾攻第二段伤害",
     "SawringBlitzStage2DiscordanceDMG": "锯环·疾攻第二段·折鸣伤害",
@@ -21,12 +24,14 @@
     "SawringBlitzStage3HoldDMG": "锯环·疾攻第三段长按伤害",
     "SawringEradicationDMG": "锯环·终结伤害",
     "SawringEradicationShield": "锯环·终结护盾量",
+    "SequenceNode1WanderingThroughtheDesolateCorridors": "共鸣链1：穿行于荒芜长廊 伤害",
     "SerratedLoopDMG": "齿轨轮回伤害",
     "SerratedLoopHoldDMG": "齿轨轮回长按伤害",
     "SeveredFacetDMG": "碎响切面伤害",
     "Stage1DMG": "第一段伤害",
     "Stage2DMG": "第二段伤害",
-    "ThreadWithdrawnDMG": "撤弦伤害"
+    "ThreadWithdrawnDMG": "撤弦伤害",
+    "TuneBreakDMG": "谐度破坏伤害"
   },
   "buffs": {
     "InherentSkillAllEndsHere": {
@@ -108,6 +113,9 @@
     }
   },
   "teamBuffs": {
+    "SequenceNode2IntotheWebofEndlessBonds": {
+      "name": "共鸣链2：织作牵绊的弦网"
+    },
     "SequenceNode6ThusHopeisRekindledwiththeRisingDawn": {
       "details": "·拥有<span style=\"color:#ffd12f;\" class=\"font-bold\">虚无绞痕·终焉</span>的目标受到异常效应伤害加深30%。",
       "name": "Sequence Node 6: 由此重铸希望，与天光"
