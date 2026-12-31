@@ -4,6 +4,8 @@ import {
   aggregateWeaponPassiveStats,
   computeWeaponPassiveStats,
 } from "../../src/weapons/weaponPassives";
+import { getWeapon as getSolarFlame } from "../../src/weapons/Pistols/SolarFlame";
+import { getWeapon as getCometFlare } from "../../src/weapons/Rectifiers/CometFlare";
 
 describe("resolveWeaponPassiveInstance", () => {
   it("returns zero value when disabled", () => {
@@ -121,5 +123,28 @@ describe("computeWeaponPassiveStats", () => {
       "1",
     );
     expect(result.ATK).toBeCloseTo(0.14);
+  });
+});
+
+describe("weapon values that were wrong (#862)", () => {
+  const byRefinement = (info: { passiveData?: unknown }, key: string, stacks: number) =>
+    ["1", "2", "3", "4", "5"].map((refinement) => {
+      const passive = (info.passiveData as Array<{ key: string }>).find((p) => p.key === key)!;
+      return Number(resolveWeaponPassiveInstance(passive, { isEnabled: true, stacks }, refinement).value.toFixed(4));
+    });
+
+  it("Solar Flame: ATK and Heavy Attack DMG stack up to 4 times", () => {
+    const { info } = getSolarFlame();
+    for (const key of ["OathofTideHuntersATK", "OathofTideHuntersHeavy"]) {
+      expect(byRefinement(info, key, 1)).toEqual([0.022, 0.034, 0.047, 0.059, 0.072]);
+      expect(byRefinement(info, key, 4)).toEqual([0.088, 0.136, 0.188, 0.236, 0.288]);
+    }
+    expect(info.passiveData.map((p: { maxStacks?: number }) => p.maxStacks)).toEqual([4, 4]);
+  });
+
+  it("Comet Flare: Healing Bonus stacks up to 3 times", () => {
+    const { info } = getCometFlare();
+    expect(byRefinement(info, "CometFlareHealingBonus", 1)).toEqual([0.03, 0.0375, 0.045, 0.0525, 0.06]);
+    expect(byRefinement(info, "CometFlareHealingBonus", 3)).toEqual([0.09, 0.1125, 0.135, 0.1575, 0.18]);
   });
 });

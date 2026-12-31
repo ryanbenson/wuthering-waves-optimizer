@@ -1363,6 +1363,9 @@
       "CelestialSpiral": {
         "CelestialSpiralATK": "施放共鸣技能时，获得<span class=\"param\">6/7/8/9/10</span>点共鸣能量，且攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续16秒。该效果每20秒可触发1次。"
       },
+      "CometFlare": {
+        "CometFlareHealingBonus": "造成普攻或重击伤害时，治疗效果加成提升<span class=\"param\">3%/3.75%/4.5%/5.25%/6%</span>，持续8秒，可叠加3层，每0.6秒可触发1次。"
+      },
       "DaybreakersSpine": {
         "DaybreakersSpineBasicDeepen": "每次为敌方怪物附加【集谐·偏移】后，普攻伤害加深<span class=\"param\">20%/25%/30%/35%/40%</span>，持续6秒。",
         "DaybreakersSpineDefIgnore": "每次为敌方怪物附加【集谐·偏移】后，普攻伤害能无视目标<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>防御，持续6秒。"
@@ -1469,6 +1472,10 @@
       "SkullThrasher": {
         "SkullThrasherHackShiftingATKBonus": "附加【骇破·偏移】时，队伍中的角色攻击提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。",
         "SkullThrasherHackShiftingBonus": "附加【骇破·偏移】时，自身普攻伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>，持续14秒"
+      },
+      "SolarFlame": {
+        "OathofTideHuntersATK": "造成普攻或重击伤害时，攻击提升<span class=\"param\">2.2%/3.4%/4.7%/5.9%/7.2%</span>，可叠加4层，持续7秒，每1秒可触发1次。",
+        "OathofTideHuntersHeavy": "造成普攻或重击伤害时，重击伤害加成提升<span class=\"param\">2.2%/3.4%/4.7%/5.9%/7.2%</span>，可叠加4层，持续7秒，每1秒可触发1次。"
       },
       "SpectralTrigger": {
         "SpectralTriggerHeavyAttackDMGBonus": "每次为敌方怪物附加【骇破·偏移】后，重击伤害加深<span class=\"param\">30%/37.5%/45%/52.5%/60%</span>，持续14秒",

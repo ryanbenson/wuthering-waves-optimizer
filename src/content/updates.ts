@@ -77,6 +77,16 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2026-12-31",
+    dateLabel: "December 31, 2026",
+    items: [
+      "Solar Flame's bonuses now match the game: 2.2% to 7.2% ATK and Heavy Attack DMG per stack, up to 4 stacks. Builds that had them switched on are set to 4 stacks, so their damage will change a little",
+      "Comet Flare now gives the right Healing Bonus at ranks 2 to 5, up to 6% per stack",
+      "Solar Flame and Comet Flare are now in Simplified Chinese too. Thanks again to loading!",
+    ],
+    itemDetails: { 0: { tag: "fix" }, 1: { tag: "fix" }, 2: { tag: "improvement" } },
+  },
+  {
     date: "2026-12-30",
     dateLabel: "December 30, 2026",
     items: [

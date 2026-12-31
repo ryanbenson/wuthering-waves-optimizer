@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import { DATA_VERSION_KEY, runMigrations, applyMigrationTransforms } from "./index";
+import { CURRENT_DATA_VERSION, DATA_VERSION_KEY, runMigrations, applyMigrationTransforms } from "./index";
 import { renameJinhsiIncarnationHeavy } from "./versions/011_renameJinhsiIncarnationHeavy";
 import { parseTeamImportPayload } from "../teamRotations/exportImport";
 
@@ -100,7 +100,7 @@ describe("migration 11: Jinhsi's Forte heavy attack key", () => {
       JSON.stringify({ config: { liveResultBarByCharacter: { Jinhsi: { target: "Attack:forteCircuitAttacks|HeavyAttackDMG" } } } }),
     );
     runMigrations();
-    expect(localStorage.getItem(DATA_VERSION_KEY)).toBe("11");
+    expect(localStorage.getItem(DATA_VERSION_KEY)).toBe(String(CURRENT_DATA_VERSION));
     const character = JSON.parse(localStorage.getItem("character")!);
     expect(character.characters.Jinhsi.rotations[0].actions[0].key).toBe("IncarnationHeavyAttackDMG");
     expect(JSON.parse(localStorage.getItem("settings")!).config.liveResultBarByCharacter.Jinhsi.target).toBe(

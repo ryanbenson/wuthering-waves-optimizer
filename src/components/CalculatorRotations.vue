@@ -240,6 +240,7 @@ import CalculatorRotation from "./CalculatorRotation.vue";
 import CalculatorRotationRow from "./CalculatorRotationRow.vue";
 import CalculatorRotationsImportModal from "./CalculatorRotationsImportModal.vue";
 import { JINHSI, renameAction } from "../migrations/versions/011_renameJinhsiIncarnationHeavy";
+import { PISTOL_CHARACTERS, addSolarFlameStacks } from "../migrations/versions/012_solarFlameStacks";
 import CalculatorRotationsPresetsModal from "./CalculatorRotationsPresetsModal.vue";
 import AppOverflowMenu from "./AppOverflowMenu.vue";
 import { useToast } from "../composables/useToast";
@@ -642,6 +643,8 @@ async function handleImportedRotation(data: RotationExportData) {
   // Rotation exports don't say whose they are; an old one of Jinhsi's may use
   // her Forte heavy attack's former key (migration 11).
   if (props.character === JINHSI) data.actions.forEach(renameAction);
+  // Older exports have no stacks for Solar Flame (migration 12).
+  if (PISTOL_CHARACTERS.includes(props.character)) addSolarFlameStacks(data.actions);
   await importRotationFromData({ id: "", order: 0, ...data } as RotationRow);
 }
 
