@@ -6,6 +6,8 @@ import {
 } from "../../src/weapons/weaponPassives";
 import { getWeapon as getSolarFlame } from "../../src/weapons/Pistols/SolarFlame";
 import { getWeapon as getCometFlare } from "../../src/weapons/Rectifiers/CometFlare";
+import { getWeapon as getFreezeFrame } from "../../src/weapons/Rectifiers/FreezeFrame";
+import { getWeapon as getCommandoOfConviction } from "../../src/weapons/Swords/CommandoOfConviction";
 
 describe("resolveWeaponPassiveInstance", () => {
   it("returns zero value when disabled", () => {
@@ -146,5 +148,15 @@ describe("weapon values that were wrong (#862)", () => {
     const { info } = getCometFlare();
     expect(byRefinement(info, "CometFlareHealingBonus", 1)).toEqual([0.03, 0.0375, 0.045, 0.0525, 0.06]);
     expect(byRefinement(info, "CometFlareHealingBonus", 3)).toEqual([0.09, 0.1125, 0.135, 0.1575, 0.18]);
+  });
+
+  it("Freeze Frame: rank 2 Glacio DMG Bonus is 37.5%", () => {
+    const { info } = getFreezeFrame();
+    expect(byRefinement(info, "FreezeFrameGlacioChafeDMGBonus", 0)).toEqual([0.3, 0.375, 0.45, 0.525, 0.6]);
+  });
+
+  it("Commando of Conviction: rank 4 ATK is 26.25%", () => {
+    const { info } = getCommandoOfConviction();
+    expect(byRefinement(info, "CommandoofConvictionATK", 0)).toEqual([0.15, 0.1875, 0.225, 0.2625, 0.3]);
   });
 });
