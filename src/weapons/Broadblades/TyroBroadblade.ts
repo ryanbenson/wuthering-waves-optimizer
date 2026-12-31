@@ -21,7 +21,7 @@ const weaponInfo: WeaponInfo = {
       },
       minStacks: 0,
       maxStacks: 0,
-      details: "Increases ATK by 4%/5%/6%/7%/8%.",
+      details: "Increases ATK by 5%/6.25%/7.5%/8.75%/10%.",
       alwaysEnabled: true,
     },
   ],

@@ -83,8 +83,10 @@ export const updateEntries: UpdateEntry[] = [
       "Solar Flame's bonuses now match the game: 2.2% to 7.2% ATK and Heavy Attack DMG per stack, up to 4 stacks. Builds that had them switched on are set to 4 stacks, so their damage will change a little",
       "Comet Flare now gives the right Healing Bonus at ranks 2 to 5, up to 6% per stack",
       "Solar Flame and Comet Flare are now in Simplified Chinese too. Thanks again to loading!",
+      "Freeze Frame now gives the right Glacio DMG Bonus at rank 2 (37.5%), and Commando of Conviction the right ATK at rank 4 (26.25%)",
+      "Corrected the descriptions of Tyro Broadblade, Glint of Clouds and Radiant Dawn. Their results were already right",
     ],
-    itemDetails: { 0: { tag: "fix" }, 1: { tag: "fix" }, 2: { tag: "improvement" } },
+    itemDetails: { 0: { tag: "fix" }, 1: { tag: "fix" }, 2: { tag: "improvement" }, 3: { tag: "fix" }, 4: { tag: "fix" } },
   },
   {
     date: "2026-12-30",

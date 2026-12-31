@@ -19,7 +19,7 @@ const weaponInfo: WeaponInfo = {
         "4": 0.2385,
         "5": 0.288,
       },
-      details: `Casting Resonance Skill increases ATK by <span class="param">9%/13.95%/18.9%/23.85%/28.8%</span> for <span class="param">15</span>s.</span>`,
+      details: `Casting Resonance Skill increases ATK by <span class="param">9%/13.95%/18.9%/23.85%/28.8%</span> for <span class="param">10</span>s.`,
       alwaysEnabled: false,
     },
     {

@@ -32,7 +32,7 @@ I am my own freeze frame. I am my own afterimage.`,
       modifier: "Glacio",
       modifierByRefinement: {
         "1": 0.3,
-        "2": 0.4,
+        "2": 0.375,
         "3": 0.45,
         "4": 0.525,
         "5": 0.6,

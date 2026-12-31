@@ -6,7 +6,7 @@ May I bear this jade blade into the mortal realm, cleanse a tarnished age, and p
   type: "Sword",
   rarity: 5,
   passiveName: "Evil's Scourge",
-  passiveValue: "Increases ATK by 12%/15%/18%/21%/24%. After applying Tune Strain - Shifting, gain 11.2%/14%/16.8%/19.6%/22.4% Aero DMG Bonus, lasting 2/2/2/2/2s, stacking up to 5/5/5/5/5 times. This effect can trigger once every 0.5/0.5/0.5/0.5/0.5s. Upon reaching the max stack limit, gain the following effects:\n- This Aero DMG Bonus effect's duration is extended to 15/15/15/15/15s.\n- While the effect persists, Aero DMG ignores 10%/12.5%/15%/17.5%/20% of the target's DEF.",
+  passiveValue: "Increases ATK by 12%/15%/18%/21%/24%. After applying Tune Strain - Shifting, gain 11.2%/14%/16.8%/19.6%/22.4% Aero DMG Bonus, lasting 2/2/2/2/2s, stacking up to 5/5/5/5/5 times. This effect can trigger once every 0.5/0.5/0.5/0.5/0.5s. Upon reaching the max stack limit, gain the following effects:\n- This Aero DMG Bonus effect's duration is extended to 30/30/30/30/30s.\n- While the effect persists, Aero DMG ignores 10%/12.5%/15%/17.5%/20% of the target's DEF.",
   passiveData: [
     {
       key: "CloudJasperATK",
@@ -48,7 +48,7 @@ May I bear this jade blade into the mortal realm, cleanse a tarnished age, and p
         "4": 0.175,
         "5": 0.20,
       },
-      details: "Upon reaching the max stack limit, gain the following effects:\n- This Aero DMG Bonus effect's duration is extended to 15/15/15/15/15s.\n- While the effect persists, Aero DMG ignores 10%/12.5%/15%/17.5%/20% of the target's DEF.",
+      details: "Upon reaching the max stack limit, gain the following effects:\n- This Aero DMG Bonus effect's duration is extended to 30/30/30/30/30s.\n- While the effect persists, Aero DMG ignores 10%/12.5%/15%/17.5%/20% of the target's DEF.",
       alwaysEnabled: false,
     },
   ],
