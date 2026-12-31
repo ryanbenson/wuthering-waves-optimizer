@@ -14,6 +14,7 @@
  *   9 — resolve echoes with both locked and trash set (now mutually exclusive)
  *  10 — rename mistyped attack/buff/resonance chain/weapon passive keys
  *  11 — Jinhsi's Forte Circuit HeavyAttackDMG → IncarnationHeavyAttackDMG
+ *  12 — Solar Flame passives now stack: switched-on ones get 4 stacks
  *
  * On load, compare the user's version to CURRENT_DATA_VERSION and run each
  * pending migration in order.
@@ -34,6 +35,7 @@ import addCharacterBuildsMigration from "./versions/008_addCharacterBuilds";
 import resolveEchoLockTrashConflictsMigration from "./versions/009_resolveEchoLockTrashConflicts";
 import renameMistypedKeysMigration from "./versions/010_renameMistypedKeys";
 import renameJinhsiIncarnationHeavyMigration from "./versions/011_renameJinhsiIncarnationHeavy";
+import solarFlameStacksMigration from "./versions/012_solarFlameStacks";
 
 /** localStorage key that mirrors export `meta.version`. */
 export const DATA_VERSION_KEY = "dataVersion";
@@ -42,7 +44,7 @@ export const DATA_VERSION_KEY = "dataVersion";
  * Latest data version. Bump when adding a migration.
  * Also written to export `meta.version`.
  */
-export const CURRENT_DATA_VERSION = 11;
+export const CURRENT_DATA_VERSION = 12;
 
 /**
  * Version assumed when an existing user has data but no data-version key yet
@@ -64,6 +66,7 @@ const migrations: Migration[] = [
   resolveEchoLockTrashConflictsMigration,
   renameMistypedKeysMigration,
   renameJinhsiIncarnationHeavyMigration,
+  solarFlameStacksMigration,
 ];
 
 function parseVersion(raw: string | null | undefined): number | null {

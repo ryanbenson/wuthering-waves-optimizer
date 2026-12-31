@@ -67,6 +67,9 @@
     "CelestialSpiral": {
       "CelestialSpiralATK": "施放共鸣技能时，获得<span class=\"param\">6/7/8/9/10</span>点共鸣能量，且攻击提升<span class=\"param\">10%/12.5%/15%/17.5%/20%</span>，持续16秒。该效果每20秒可触发1次。"
     },
+    "CometFlare": {
+      "CometFlareHealingBonus": "造成普攻或重击伤害时，治疗效果加成提升<span class=\"param\">3%/3.75%/4.5%/5.25%/6%</span>，持续8秒，可叠加3层，每0.6秒可触发1次。"
+    },
     "CommandoOfConviction": {
       "CommandoofConvictionATK": "施放变奏技能时，自身攻击提升<span class=\"param\">15%/18.75%/22.5%/26.25%/30%</span>。持续<span class=\"param\">15</span>秒。"
     },
@@ -309,6 +312,10 @@
       "SkullThrasherHackShiftingATKBonus": "附加【骇破·偏移】时，队伍中的角色攻击提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续30秒，同名效果之间不可叠加。",
       "SkullThrasherHackShiftingBonus": "附加【骇破·偏移】时，自身普攻伤害加成提升<span class=\"param\">12%/15%/18%/21%/24%</span>，持续14秒",
       "SkullThrasherIntroSkillBonus": "施放变奏技能时，自身普攻伤害加成提升<span class=\"param\">24%/30%/36%/42%/48%</span>，持续<span class=\"param\">14</span>秒。"
+    },
+    "SolarFlame": {
+      "OathofTideHuntersATK": "造成普攻或重击伤害时，攻击提升<span class=\"param\">2.2%/3.4%/4.7%/5.9%/7.2%</span>，可叠加4层，持续7秒，每1秒可触发1次。",
+      "OathofTideHuntersHeavy": "造成普攻或重击伤害时，重击伤害加成提升<span class=\"param\">2.2%/3.4%/4.7%/5.9%/7.2%</span>，可叠加4层，持续7秒，每1秒可触发1次。"
     },
     "SolswornCiphers": {
       "SolswornCiphersATK": "攻击提升<span class=\"param\">12%/15%/18%/21%/24%</span>。",

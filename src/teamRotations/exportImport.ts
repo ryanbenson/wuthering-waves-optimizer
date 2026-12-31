@@ -1,5 +1,6 @@
 import { slugify } from "../utils/strings";
 import { renameJinhsiIncarnationHeavy, renameTeamActions } from "../migrations/versions/011_renameJinhsiIncarnationHeavy";
+import { addTeamSolarFlameStacks } from "../migrations/versions/012_solarFlameStacks";
 import { renameMistypedKeys } from "../migrations/versions/010_renameMistypedKeys";
 
 /**
@@ -88,6 +89,7 @@ export function parseTeamImportPayload(raw: string): TeamExportData {
   if (!candidate || typeof candidate !== "object") {
     throw new Error("That doesn't look like a team export.");
   }
+  addTeamSolarFlameStacks(candidate); // migration 12
   const team = candidate as Partial<TeamExportData>;
   if (!Array.isArray(team.characterIds)) {
     throw new Error("That doesn't look like a team export — missing characterIds.");
