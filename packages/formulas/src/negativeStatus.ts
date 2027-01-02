@@ -4,7 +4,7 @@ import { DEFAULT_ENEMY_BASE_DEF, calcAvgDamage, calcCritDamage, getDefenseModifi
 import { getAeroErosionMotionValueByStacks, getElectroFlareMotionValueByStacks, getFusionBurstMotionValueByStacks, getGlacioChafeMotionValueByStacks, getNegativeStatusLevelConstant, getSpectroFrazzleMotionValueByStacks } from "./negativeStatusTables.js";
 import type { NegativeStatusResult } from "./types.js";
 
-/** Shared formula: levelConstant × (MV ÷ 10000) × DEF × RES × (1 + amp), same as Fusion Burst. DEF ignore does not apply to this damage type in-game. */
+/** Shared formula: levelConstant × (MV ÷ 10000) × DEF × RES × (1 + amp) × (1 + specialMultiplier), same as Fusion Burst. DEF ignore does not apply to this damage type in-game. */
 function calcNegativeStatusStackDamage(
   contextType:
     | "fusionBurst"
@@ -24,6 +24,7 @@ function calcNegativeStatusStackDamage(
   stacks: number,
   getMotionValueByStacks: (stacks: number) => number,
   enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
+  specialMultiplier: number = 0,
 ): NegativeStatusResult {
   enemyLevel = toNum(enemyLevel);
   enemyResist = toNum(enemyResist);
@@ -31,6 +32,7 @@ function calcNegativeStatusStackDamage(
   defReduction = toNum(defReduction);
   talentModifierMultiply = toNum(talentModifierMultiply);
   totalDeepenEffect = toNum(totalDeepenEffect);
+  specialMultiplier = toNum(specialMultiplier);
   critRate = toNum(critRate);
   critDamage = toNum(critDamage);
   count = toNum(count, 1);
@@ -52,7 +54,8 @@ function calcNegativeStatusStackDamage(
     (1 + talentModifierMultiply) *
     defenseModifier *
     resistModifier *
-    (1 + totalDeepenEffect);
+    (1 + totalDeepenEffect) *
+    (1 + specialMultiplier);
   const finalDamage = baseDamage * count;
   const finalDamageCrit = calcCritDamage(finalDamage, critDamage);
   const finalDamageAverage = calcAvgDamage(finalDamage, critRate, critDamage);
@@ -76,6 +79,7 @@ function calcNegativeStatusStackDamage(
       resistModifier,
       talentModifierMultiply,
       totalDeepenEffect,
+      specialMultiplier,
       critRate,
       critDamage,
       baseDamage,
@@ -100,6 +104,7 @@ export function getSpectroFrazzleDamage(
   count: number = 1,
   stacks: number = 1,
   enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
+  specialMultiplier: number = 0,
 ): NegativeStatusResult {
   return calcNegativeStatusStackDamage(
     "spectroFrazzle",
@@ -116,6 +121,7 @@ export function getSpectroFrazzleDamage(
     stacks,
     getSpectroFrazzleMotionValueByStacks,
     enemyBaseDef,
+    specialMultiplier,
   );
 }
 
@@ -132,6 +138,7 @@ export function getAeroErosionDamage(
   count: number = 1,
   stacks: number = 1,
   enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
+  specialMultiplier: number = 0,
 ): NegativeStatusResult {
   return calcNegativeStatusStackDamage(
     "aeroErosion",
@@ -148,6 +155,7 @@ export function getAeroErosionDamage(
     stacks,
     getAeroErosionMotionValueByStacks,
     enemyBaseDef,
+    specialMultiplier,
   );
 }
 
@@ -164,6 +172,7 @@ export function getFusionBurstDamage(
   count: number = 1,
   stacks: number = 1,
   enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
+  specialMultiplier: number = 0,
 ): NegativeStatusResult {
   return calcNegativeStatusStackDamage(
     "fusionBurst",
@@ -180,6 +189,7 @@ export function getFusionBurstDamage(
     stacks,
     getFusionBurstMotionValueByStacks,
     enemyBaseDef,
+    specialMultiplier,
   );
 }
 
@@ -196,6 +206,7 @@ export function getGlacioChafeDamage(
   count: number = 1,
   stacks: number = 1,
   enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
+  specialMultiplier: number = 0,
 ): NegativeStatusResult {
   return calcNegativeStatusStackDamage(
     "glacioChafe",
@@ -212,6 +223,7 @@ export function getGlacioChafeDamage(
     stacks,
     getGlacioChafeMotionValueByStacks,
     enemyBaseDef,
+    specialMultiplier,
   );
 }
 
@@ -332,6 +344,7 @@ export function getElectroFlareDamage(
   stacks: number = 1,
   electroRageStacks: number = 0,
   enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
+  specialMultiplier: number = 0,
 ): NegativeStatusResult {
   enemyLevel = toNum(enemyLevel);
   enemyResist = toNum(enemyResist);
@@ -339,6 +352,7 @@ export function getElectroFlareDamage(
   defReduction = toNum(defReduction);
   talentModifierMultiply = toNum(talentModifierMultiply);
   totalDeepenEffect = toNum(totalDeepenEffect);
+  specialMultiplier = toNum(specialMultiplier);
   critRate = toNum(critRate);
   critDamage = toNum(critDamage);
   count = toNum(count, 1);
@@ -365,7 +379,8 @@ export function getElectroFlareDamage(
     (1 + talentModifierMultiply) *
     defenseModifier *
     resistModifier *
-    (1 + totalDeepenEffect);
+    (1 + totalDeepenEffect) *
+    (1 + specialMultiplier);
   const finalDamage = baseDamage * count;
   const finalDamageCrit = calcCritDamage(finalDamage, critDamage);
   const finalDamageAverage = calcAvgDamage(finalDamage, critRate, critDamage);
@@ -389,6 +404,7 @@ export function getElectroFlareDamage(
       resistModifier,
       talentModifierMultiply,
       totalDeepenEffect,
+      specialMultiplier,
       critRate,
       critDamage,
       baseDamage,

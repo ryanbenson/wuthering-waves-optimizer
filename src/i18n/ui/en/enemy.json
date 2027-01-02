@@ -39,9 +39,13 @@
     "enemyDef": "Enemy DEF",
     "roundedDown": ", rounded down"
   },
-  "vulnerability": {
+  "damageTaken": {
     "TuneConcord": "Takes {value}% more Tune Concord DMG",
     "TuneRupture": "Takes {value}% more Tune Rupture DMG",
+    "Hack": "Takes {value}% more Hack DMG",
+    "EchoSkill": "Takes {value}% more Echo Skill DMG",
+    "NegativeStatus": "Takes {value}% more Negative Status DMG",
+    "NegativeStatusExcept": "Takes {value}% more Negative Status DMG, except {status}",
     "hint": "From this enemy, as in the game. It's applied automatically."
   }
 }

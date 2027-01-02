@@ -1,5 +1,5 @@
 // Import necessary functions and types
-import type { EnemyVulnerability } from "../enemies/vulnerability";
+import type { EnemyDamageTaken } from "../enemies/damageTaken";
 import { getAttackData } from "../characters/characters";
 import { getCombinedEchoStats } from "../echoes/stats";
 import {
@@ -687,8 +687,8 @@ export interface OptimizerContext {
   // Enemy data
   enemyLevel: number;
   enemyBaseDef?: number;
-  /** The picked enemy's damage-taken bonus (#827), resolved on the main thread. */
-  enemyVulnerability?: EnemyVulnerability | null;
+  /** The picked enemy's damage-taken bonuses (#827), resolved on the main thread. */
+  enemyDamageTaken?: EnemyDamageTaken[];
   enemyResist: number;
   enemyType: string;
   isSpectroFrazzleEnabled: boolean;
@@ -931,7 +931,7 @@ export function buildOptimizerCalculationContext(
     context.enemyType,
     context.strainStacks,
     context.enemyBaseDef,
-    context.enemyVulnerability ?? null,
+    context.enemyDamageTaken ?? [],
   );
 }
 

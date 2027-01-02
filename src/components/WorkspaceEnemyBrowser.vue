@@ -75,7 +75,7 @@
                 :data-test-enemy-browser-defense-level="enemy.key">
                 {{ t("enemy.defenseLevel.level", { n: getDefenseLevel(enemy.baseDef) }) }}
               </span>
-              <EnemyVulnerabilityNote :vulnerability="enemy.vulnerability" />
+              <EnemyDamageTakenNote :damageTaken="enemy.damageTaken" />
             </div>
             <!-- The resistances that actually change this character's numbers
             lead: their own element first, then Physical, then the rest. -->
@@ -93,7 +93,7 @@
 
           <div class="flex items-center gap-2 shrink-0">
             <span
-              v-if="enemy.key === currentEnemy"
+              v-if="enemy.key === shownEnemyKey(currentEnemy)"
               class="badge badge-primary badge-sm">
               {{ t("enemy.browser.selected") }}
             </span>
@@ -113,7 +113,7 @@
 </template>
 
 <script setup lang="ts">
-import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
+import EnemyDamageTakenNote from "./EnemyDamageTakenNote.vue";
 import { getDefenseLevel } from "../enemies/defenseLevel";
 import { echoClassText, elementText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";
@@ -122,7 +122,8 @@ import { computed, ref } from "vue";
 import {
   ENEMY_BROWSER_UI_TYPES,
   RESIST_ELEMENTS,
-  allEnemiesList,
+  browsableEnemies,
+  shownEnemyKey,
   type EnemyBrowserUiType,
   type ListedEnemy,
   type ResistStats,
@@ -159,7 +160,7 @@ const activeFilterCount = computed(() => {
 
 const enemiesFilteredSorted = computed((): ListedEnemy[] => {
   const q = filterName.value.trim().toLowerCase();
-  let list = allEnemiesList.slice();
+  let list = browsableEnemies.slice();
   if (q) {
     // The shown name or the English one (#783).
     list = list.filter((e) => enemyMatches(e, q));

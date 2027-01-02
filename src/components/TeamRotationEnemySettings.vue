@@ -44,7 +44,7 @@
             <p v-if="selectedEnemyEntry?.type" class="text-sm opacity-80">
               {{ t("teamRotations.enemy.type", { type: echoClassText(mapEnemyTypeToBrowserCategory(selectedEnemyEntry.type)) }) }}
             </p>
-            <EnemyVulnerabilityNote :vulnerability="selectedEnemyEntry?.vulnerability" />
+            <EnemyDamageTakenNote :damageTaken="selectedEnemyEntry?.damageTaken" />
             <div class="flex flex-wrap gap-2">
               <button
                 type="button"
@@ -329,7 +329,7 @@
 </template>
 
 <script setup lang="ts">
-import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
+import EnemyDamageTakenNote from "./EnemyDamageTakenNote.vue";
 import { DEFAULT_ENEMY_BASE_DEF } from "@wutheringtools/formulas";
 import { getDefenseLevel, resolveEnemyBaseDef } from "../enemies/defenseLevel";
 import EnemyDefenseLevelControl from "./EnemyDefenseLevelControl.vue";

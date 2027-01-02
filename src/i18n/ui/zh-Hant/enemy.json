@@ -39,9 +39,13 @@
     "enemyDef": "敵人防禦",
     "roundedDown": "（無條件捨去）"
   },
-  "vulnerability": {
+  "damageTaken": {
     "TuneConcord": "受到的恆諧傷害提高{value}%",
     "TuneRupture": "受到的震諧傷害提高{value}%",
+    "Hack": "受到的駭破傷害提高{value}%",
+    "EchoSkill": "受到的聲骸技能傷害提高{value}%",
+    "NegativeStatus": "受到的異常效應傷害提高{value}%",
+    "NegativeStatusExcept": "受到的異常效應傷害提高{value}%（{status}除外）",
     "hint": "與遊戲中一致，來自該敵人，自動生效。"
   }
 }

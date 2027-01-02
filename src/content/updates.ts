@@ -77,6 +77,16 @@ export const currentAnnouncement: Announcement | null = null;
 
 export const updateEntries: UpdateEntry[] = [
   {
+    date: "2027-01-02",
+    dateLabel: "January 2, 2027",
+    items: [
+      "Hyvatia, Denia, Nightmare: Adam Smasher, Fog Lionarch and the Coleoids now take the extra damage their in-game descriptions list. If you added a custom buff for this, remove it so it isn't counted twice",
+      "Extra Tune Concord and Tune Rupture DMG from 4.0 enemies like Polemos and Ceto now adds together with other DMG Multiplier buffs, as in game",
+      "The enemy finder no longer lists the same enemy more than once",
+    ],
+    itemDetails: { 0: { tag: "fix" }, 1: { tag: "fix" }, 2: { tag: "fix" } },
+  },
+  {
     date: "2026-12-31",
     dateLabel: "December 31, 2026",
     items: [

@@ -88,41 +88,78 @@ export function getNonDefaultBaseDef(properties: ApiMonsterDetail["Properties"])
   return typeof value === "number" && value !== DEFAULT_BASE_DEF ? value : undefined;
 }
 
-export type EnemyVulnerabilityKind = "TuneConcord" | "TuneRupture";
+export type DamageTakenKind = "TuneConcord" | "TuneRupture" | "Hack" | "EchoSkill" | "NegativeStatus";
 
-export interface ParsedEnemyVulnerability {
-  /** "takes X% more total Tune Concord|Tune Rupture DMG", always on (#827). */
-  vulnerability?: { kind: EnemyVulnerabilityKind; value: number };
-  /** Other "takes ... more" lines (conditional, stacking, other kinds), listed for review. */
+export interface EnemyDamageTakenEntry {
+  kind: DamageTakenKind;
+  value: number;
+  /** Set for lines without "total", which are Vulnerability; the rest raise the DMG Multiplier (#828). */
+  zone?: "vulnerability";
+  /** NegativeStatus only: the status the enemy is immune to. */
+  except?: string;
+}
+
+export interface ParsedEnemyDamageTaken {
+  /** Always-on "takes X% more total ... DMG" lines of a kind the app applies (#827, #828). */
+  damageTaken: EnemyDamageTakenEntry[];
+  /** Other damage-taken lines (conditional, stacking, other kinds), listed for review. */
   otherLines: string[];
 }
 
-const VULNERABILITY_KINDS: Record<string, EnemyVulnerabilityKind> = {
-  "Tune Concord": "TuneConcord",
-  "Tune Rupture": "TuneRupture",
+const DAMAGE_TAKEN_KINDS: Record<string, DamageTakenKind> = {
+  "tune concord dmg": "TuneConcord",
+  "tune rupture dmg": "TuneRupture",
+  "hack dmg": "Hack",
+  "echo skill dmg": "EchoSkill",
+  "dmg from all negative statuses": "NegativeStatus",
 };
 
+const ALWAYS_ON_LINE =
+  /^(?!When\b|If\b|While\b).+? takes (\d+(?:\.\d+)?)% more (total )?((?:Tune Concord|Tune Rupture|Hack|Echo Skill) DMG|DMG from all Negative Statuses)\.?$/i;
+const IMMUNE_LINE =
+  /is immune to ([A-Z][\w ]+?), but takes (\d+(?:\.\d+)?)% more total DMG taken from other Negative Statuses and Echo Skill\.?$/i;
+
 /**
- * Reads an enemy's damage-taken bonus from its in-game description (#827). Only a
- * plain "<Name> takes X% more total Tune Concord|Tune Rupture DMG." line counts;
- * conditional ones ("When ...", "When hit by ...") come back in `otherLines`.
+ * Reads an enemy's damage-taken bonuses from its in-game description (#827, #828).
+ * Only lines that always hold count; conditional ones ("When ...", "While ...")
+ * come back in `otherLines`.
  */
-export function parseEnemyVulnerability(description: string | undefined | null): ParsedEnemyVulnerability {
-  const lines = String(description ?? "")
+export function parseEnemyDamageTaken(description: string | undefined | null): ParsedEnemyDamageTaken {
+  const sentences = String(description ?? "")
     .split(/<br\s*\/?>/i)
-    .map((line) => line.replace(/<[^>]+>/g, "").trim())
+    .flatMap((line) => line.replace(/<[^>]+>/g, "").trim().split(/(?<=\.)\s+(?=[A-Z])/))
     .filter(Boolean);
-  const result: ParsedEnemyVulnerability = { otherLines: [] };
-  for (const line of lines) {
-    if (!/\btakes\b.*\bmore\b/i.test(line)) continue;
-    const match = line.match(/^(?!When\b|If\b|While\b).+? takes (\d+(?:\.\d+)?)% more total (Tune Concord|Tune Rupture) DMG\.?$/);
-    if (match && !result.vulnerability) {
-      result.vulnerability = { kind: VULNERABILITY_KINDS[match[2]!]!, value: Number(match[1]) };
+  const result: ParsedEnemyDamageTaken = { damageTaken: [], otherLines: [] };
+  for (const sentence of sentences) {
+    // "deals ... more" is here because the English text says it by mistake for a damage-taken line (Adam Smasher).
+    if (!/\b(takes|deals)\b.*\bmore\b/i.test(sentence)) continue;
+    const plain = sentence.match(ALWAYS_ON_LINE);
+    const immune = sentence.match(IMMUNE_LINE);
+    if (plain) {
+      result.damageTaken.push({
+        kind: DAMAGE_TAKEN_KINDS[plain[3]!.toLowerCase()]!,
+        value: Number(plain[1]),
+        ...(plain[2] ? {} : { zone: "vulnerability" as const }),
+      });
+    } else if (immune) {
+      const value = Number(immune[2]);
+      result.damageTaken.push(
+        { kind: "EchoSkill", value },
+        { kind: "NegativeStatus", value, except: immune[1]!.replace(/\s+/g, "") },
+      );
     } else {
-      result.otherLines.push(line);
+      result.otherLines.push(sentence);
     }
   }
   return result;
+}
+
+function formatDamageTaken(entries: EnemyDamageTakenEntry[]): string {
+  const items = entries.map(
+    ({ kind, value, zone, except }) =>
+      `{ kind: ${JSON.stringify(kind)}, value: ${value}${zone ? `, zone: ${JSON.stringify(zone)}` : ""}${except ? `, except: ${JSON.stringify(except)}` : ""} }`,
+  );
+  return `    damageTaken: [${items.join(", ")}],`;
 }
 
 function formatEnemyEntryBlock(options: {
@@ -132,9 +169,9 @@ function formatEnemyEntryBlock(options: {
   type: string;
   resist: Record<string, number>;
   baseDef?: number;
-  vulnerability?: { kind: EnemyVulnerabilityKind; value: number };
+  damageTaken?: EnemyDamageTakenEntry[];
 }): string {
-  const { objectKey, imageUrl, name, type, resist, baseDef, vulnerability } = options;
+  const { objectKey, imageUrl, name, type, resist, baseDef, damageTaken } = options;
   const resistLines = RESIST_OUTPUT_ORDER.map(
     (element) => `      ${element}: ${resist[element]},`,
   ).join("\n");
@@ -148,9 +185,7 @@ function formatEnemyEntryBlock(options: {
     resistLines,
     `    },`,
     ...(baseDef === undefined ? [] : [`    baseDef: ${baseDef},`]),
-    ...(vulnerability === undefined
-      ? []
-      : [`    vulnerability: { kind: ${JSON.stringify(vulnerability.kind)}, value: ${vulnerability.value} },`]),
+    ...(damageTaken?.length ? [formatDamageTaken(damageTaken)] : []),
     `  },`,
   ].join("\n");
 }
@@ -395,10 +430,10 @@ export function buildEnemyEntryBlock(
   monster: ApiMonsterListItem,
   key: string,
   detail: ApiMonsterDetail,
-  vulnerability?: { kind: EnemyVulnerabilityKind; value: number },
+  damageTaken?: EnemyDamageTakenEntry[],
 ): string {
   return formatEnemyEntryBlock({
-    vulnerability,
+    damageTaken,
     objectKey: key,
     imageUrl: resolveEnemyImageUrl(detail.Icon),
     name: monster.Name,

@@ -1,5 +1,5 @@
 import { resolveEnemyBaseDef } from "./defenseLevel";
-import type { EnemyVulnerability } from "./vulnerability";
+import type { EnemyDamageTaken } from "./damageTaken";
 
 export interface ResistStats {
   Aero?: number;
@@ -18,8 +18,8 @@ export interface Enemy {
   resist: ResistStats;
   /** Base DEF before level scaling; only listed when it isn't 800 (#791). */
   baseDef?: number;
-  /** "Takes X% more total Tune Concord/Tune Rupture DMG", applied automatically (#827). */
-  vulnerability?: EnemyVulnerability;
+  /** "Takes X% more total ... DMG" lines that always hold, applied automatically (#827, #828). */
+  damageTaken?: EnemyDamageTaken[];
 }
 
 const enemies: Record<string, Enemy> = {
@@ -554,6 +554,7 @@ const enemies: Record<string, Enemy> = {
       Physical: 10,
       Spectro: 40,
     },
+    damageTaken: [{ kind: "TuneRupture", value: 100 }],
   },
   reactorHusk: {
     imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/enemies/340000220.webp",
@@ -596,6 +597,7 @@ const enemies: Record<string, Enemy> = {
       Physical: 10,
       Spectro: 40,
     },
+    damageTaken: [{ kind: "TuneRupture", value: 100 }],
   },
   namelessExplorer: {
     imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/enemies/340000260.webp",
@@ -1464,6 +1466,7 @@ const enemies: Record<string, Enemy> = {
       Physical: 10,
       Spectro: 10,
     },
+    damageTaken: [{ kind: "EchoSkill", value: 80 }, { kind: "NegativeStatus", value: 80, except: "GlacioChafe" }],
   },
   windlashColeoid: {
     imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/enemies/320000580.webp",
@@ -1478,6 +1481,7 @@ const enemies: Record<string, Enemy> = {
       Physical: 10,
       Spectro: 10,
     },
+    damageTaken: [{ kind: "EchoSkill", value: 80 }, { kind: "NegativeStatus", value: 80, except: "AeroErosion" }],
   },
   floraReindeer: {
     imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/enemies/320000510.webp",
@@ -2906,6 +2910,7 @@ const enemies: Record<string, Enemy> = {
       Physical: 10,
       Spectro: 10,
     },
+    damageTaken: [{ kind: "NegativeStatus", value: 25, zone: "vulnerability" }],
   },
   ReminiscenceDenia: {
     imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/enemies/ReminiscenseDenia.webp",
@@ -2920,6 +2925,7 @@ const enemies: Record<string, Enemy> = {
       Physical: 10,
       Spectro: 10,
     },
+    damageTaken: [{ kind: "NegativeStatus", value: 25, zone: "vulnerability" }],
   },
   NightmareArmedCorpo: {
     imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/enemies/NightmareArmedCorpo.webp",
@@ -2976,6 +2982,7 @@ const enemies: Record<string, Enemy> = {
       Physical: 10,
       Spectro: 10,
     },
+    damageTaken: [{ kind: "Hack", value: 60 }],
   },
   ReminiscenceNightmareAdamSmasher: {
     imageUrl: "https://ryanbenson.github.io/wuthering-waves-assets/images/enemies/ReminiscenceNightmareAdamSmasher.webp",
@@ -2990,6 +2997,7 @@ const enemies: Record<string, Enemy> = {
       Physical: 10,
       Spectro: 10,
     },
+    damageTaken: [{ kind: "Hack", value: 60 }],
   },
   exile3: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_977_UI.webp",
@@ -3662,6 +3670,7 @@ const enemies: Record<string, Enemy> = {
       Physical: 10,
       Spectro: 10,
     },
+    damageTaken: [{ kind: "EchoSkill", value: 60 }],
   },
   forbiddenBastion: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32068_UI.webp",
@@ -3774,6 +3783,7 @@ const enemies: Record<string, Enemy> = {
       Physical: 10,
       Spectro: 40,
     },
+    damageTaken: [{ kind: "TuneRupture", value: 100 }],
   },
   starGazerOfSilentVoid2: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34021_UI.webp",
@@ -3788,6 +3798,7 @@ const enemies: Record<string, Enemy> = {
       Physical: 10,
       Spectro: 40,
     },
+    damageTaken: [{ kind: "TuneRupture", value: 100 }],
   },
   feralMeltdown: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34022_UI.webp",
@@ -4100,7 +4111,7 @@ const enemies: Record<string, Enemy> = {
       Spectro: 10,
     },
     baseDef: 1600,
-    vulnerability: { kind: "TuneConcord", value: 60 },
+    damageTaken: [{ kind: "TuneConcord", value: 60 }],
   },
   wreckSharkBlast: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32075_UI.webp",
@@ -4116,7 +4127,7 @@ const enemies: Record<string, Enemy> = {
       Spectro: 10,
     },
     baseDef: 1600,
-    vulnerability: { kind: "TuneConcord", value: 60 },
+    damageTaken: [{ kind: "TuneConcord", value: 60 }],
   },
   wreckSharkSwift: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32076_UI.webp",
@@ -4132,7 +4143,7 @@ const enemies: Record<string, Enemy> = {
       Spectro: 10,
     },
     baseDef: 1600,
-    vulnerability: { kind: "TuneConcord", value: 60 },
+    damageTaken: [{ kind: "TuneConcord", value: 60 }],
   },
   ironRoar: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32077_UI.webp",
@@ -4148,7 +4159,7 @@ const enemies: Record<string, Enemy> = {
       Spectro: 40,
     },
     baseDef: 1600,
-    vulnerability: { kind: "TuneConcord", value: 60 },
+    damageTaken: [{ kind: "TuneConcord", value: 60 }],
   },
   ironRoarFractured: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32078_UI.webp",
@@ -4164,7 +4175,7 @@ const enemies: Record<string, Enemy> = {
       Spectro: 40,
     },
     baseDef: 1600,
-    vulnerability: { kind: "TuneConcord", value: 60 },
+    damageTaken: [{ kind: "TuneConcord", value: 60 }],
   },
   ibarV2Laser: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32079_UI.webp",
@@ -4180,7 +4191,7 @@ const enemies: Record<string, Enemy> = {
       Spectro: 10,
     },
     baseDef: 1600,
-    vulnerability: { kind: "TuneConcord", value: 60 },
+    damageTaken: [{ kind: "TuneConcord", value: 60 }],
   },
   ibarV2Blast: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32080_UI.webp",
@@ -4196,7 +4207,7 @@ const enemies: Record<string, Enemy> = {
       Spectro: 10,
     },
     baseDef: 1600,
-    vulnerability: { kind: "TuneConcord", value: 60 },
+    damageTaken: [{ kind: "TuneConcord", value: 60 }],
   },
   spinySaucer: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32081_UI.webp",
@@ -4212,7 +4223,7 @@ const enemies: Record<string, Enemy> = {
       Spectro: 40,
     },
     baseDef: 1600,
-    vulnerability: { kind: "TuneConcord", value: 60 },
+    damageTaken: [{ kind: "TuneConcord", value: 60 }],
   },
   ceto: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34034_UI.webp",
@@ -4228,7 +4239,7 @@ const enemies: Record<string, Enemy> = {
       Spectro: 40,
     },
     baseDef: 1600,
-    vulnerability: { kind: "TuneRupture", value: 80 },
+    damageTaken: [{ kind: "TuneRupture", value: 80 }],
   },
   polemos: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34035_UI.webp",
@@ -4244,7 +4255,7 @@ const enemies: Record<string, Enemy> = {
       Spectro: 10,
     },
     baseDef: 1600,
-    vulnerability: { kind: "TuneConcord", value: 60 },
+    damageTaken: [{ kind: "TuneConcord", value: 60 }],
   },
   satoris: {
     imageUrl: "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34036_UI.webp",
@@ -4349,7 +4360,7 @@ export interface ListedEnemy {
   imageUrl: string;
   resist: ResistStats;
   baseDef: number;
-  vulnerability: EnemyVulnerability | null;
+  damageTaken: EnemyDamageTaken[];
 }
 
 export const allEnemiesList: ListedEnemy[] = (
@@ -4362,14 +4373,8 @@ export const allEnemiesList: ListedEnemy[] = (
   imageUrl: e.imageUrl,
   resist: e.resist,
   baseDef: resolveEnemyBaseDef(e.baseDef),
-  vulnerability: e.vulnerability ?? null,
+  damageTaken: e.damageTaken ?? [],
 }));
-
-/** The picked enemy's damage-taken bonus, looked up from its saved key (#827). Not stored in builds. */
-export function resolveEnemyVulnerability(enemyKey: string | null | undefined): EnemyVulnerability | null {
-  if (!enemyKey) return null;
-  return enemies[enemyKey]?.vulnerability ?? null;
-}
 
 /**
  * The seven resistance types in canonical display order — shared so the
@@ -4384,6 +4389,39 @@ export const RESIST_ELEMENTS: (keyof ResistStats)[] = [
   "Physical",
   "Spectro",
 ];
+
+/** Everything about an enemy that a player can tell apart or that changes damage; not its key or picture. */
+function enemySignature({ name, type, baseDef, resist, damageTaken }: ListedEnemy): string {
+  return JSON.stringify([name, type, baseDef, RESIST_ELEMENTS.map((element) => resist[element]), damageTaken]);
+}
+
+/**
+ * The game lists some enemies several times (one entry per phase or location)
+ * with the same name and stats. Maps each key to the one shown for it.
+ */
+const shownEnemyKeys = new Map<string, string>();
+const firstKeyBySignature = new Map<string, string>();
+for (const enemy of allEnemiesList) {
+  const signature = enemySignature(enemy);
+  if (!firstKeyBySignature.has(signature)) firstKeyBySignature.set(signature, enemy.key);
+  shownEnemyKeys.set(enemy.key, firstKeyBySignature.get(signature)!);
+}
+
+/** The enemies to choose from: identical ones once. Saved builds can still use any key in `allEnemiesList`. */
+export const browsableEnemies: ListedEnemy[] = allEnemiesList.filter(
+  (enemy) => shownEnemyKeys.get(enemy.key) === enemy.key,
+);
+
+/** The key `browsableEnemies` shows for a saved enemy key. */
+export function shownEnemyKey(enemyKey: string | null | undefined): string | null {
+  return enemyKey ? (shownEnemyKeys.get(enemyKey) ?? enemyKey) : null;
+}
+
+/** The picked enemy's damage-taken bonuses, looked up from its saved key (#827). Not stored in builds. */
+export function resolveEnemyDamageTaken(enemyKey: string | null | undefined): EnemyDamageTaken[] {
+  if (!enemyKey) return [];
+  return enemies[enemyKey]?.damageTaken ?? [];
+}
 
 /** Resist percent in data (e.g. 10) → fraction used by the calculator (e.g. 0.1). */
 export function getEnemyResistFractionForElement(

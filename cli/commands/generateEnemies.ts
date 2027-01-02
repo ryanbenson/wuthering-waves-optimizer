@@ -10,7 +10,7 @@ import {
   hasUsableResistData,
   insertEnemyBlocks,
   parseEnemiesFile,
-  parseEnemyVulnerability,
+  parseEnemyDamageTaken,
   selectNewEnemies,
 } from "../lib/enemies.js";
 import { createProgressSpinner, withSpinner } from "../lib/progress.js";
@@ -111,10 +111,10 @@ export async function runGenerateEnemies(options: {
 
   // Damage-taken bonuses (#827) are added for new enemies only; an overwrite keeps
   // them on the enemies that already had one, so older bosses don't change silently.
-  const keysWithVulnerability = new Set(
+  const keysWithDamageTaken = new Set(
     fileContent
       .split(/\n  \},\n/)
-      .filter((entry) => /^    vulnerability:/m.test(entry))
+      .filter((entry) => /^    damageTaken:/m.test(entry))
       .map((entry) => entry.match(/^  (\w+): \{/m)?.[1])
       .filter((key): key is string => Boolean(key)),
   );
@@ -128,12 +128,14 @@ export async function runGenerateEnemies(options: {
       );
       return;
     }
-    const { vulnerability, otherLines } = parseEnemyVulnerability(detail.DiscoveredDes);
-    const mayApply = mode === "fill" || keysWithVulnerability.has(key);
+    const { damageTaken, otherLines } = parseEnemyDamageTaken(detail.DiscoveredDes);
+    const mayApply = mode === "fill" || keysWithDamageTaken.has(key);
     const typeName = getEnemyTypeFromRarity(monster.Rarity);
-    const applied = mayApply && typeName !== "Standard" ? vulnerability : undefined;
-    if (vulnerability && !applied) {
-      notices.push(`"${monster.Name}" (${key}) takes ${vulnerability.value}% more ${vulnerability.kind} DMG; not applied, check whether it should be`);
+    const applied = mayApply && typeName !== "Standard" ? damageTaken : undefined;
+    if (!applied) {
+      for (const { kind, value } of damageTaken) {
+        notices.push(`"${monster.Name}" (${key}) takes ${value}% more ${kind} DMG; not applied, check whether it should be`);
+      }
     }
     for (const line of otherLines) {
       notices.push(`"${monster.Name}" (${key}) has a damage-taken line the app doesn't apply: ${line}`);

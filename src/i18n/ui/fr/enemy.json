@@ -39,9 +39,13 @@
     "enemyDef": "DEF de l'ennemi",
     "roundedDown": ", arrondi à l'inférieur"
   },
-  "vulnerability": {
+  "damageTaken": {
     "TuneConcord": "Subit {value} % de dégâts d'Harmonie d'accord en plus",
     "TuneRupture": "Subit {value} % de dégâts de Rupture d'accord en plus",
+    "Hack": "Subit {value} % de dégâts de piratage en plus",
+    "EchoSkill": "Subit {value} % de dégâts de Compétence d'écho en plus",
+    "NegativeStatus": "Subit {value} % de dégâts d'effets négatifs en plus",
+    "NegativeStatusExcept": "Subit {value} % de dégâts d'effets négatifs en plus, sauf {status}",
     "hint": "Vient de cet ennemi, comme dans le jeu. Appliqué automatiquement."
   }
 }

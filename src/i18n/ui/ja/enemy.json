@@ -39,9 +39,13 @@
     "enemyDef": "敵の防御力",
     "roundedDown": "（切り捨て）"
   },
-  "vulnerability": {
+  "damageTaken": {
     "TuneConcord": "恒定協和ダメージを{value}%多く受ける",
     "TuneRupture": "震撃協和ダメージを{value}%多く受ける",
+    "Hack": "ハックブレイクダメージを{value}%多く受ける",
+    "EchoSkill": "音骸スキルダメージを{value}%多く受ける",
+    "NegativeStatus": "異常効果ダメージを{value}%多く受ける",
+    "NegativeStatusExcept": "異常効果ダメージを{value}%多く受ける（{status}を除く）",
     "hint": "ゲームと同じく、この敵の特性です。自動で適用されます。"
   }
 }

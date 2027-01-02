@@ -181,26 +181,50 @@ describe("Enemy Workspace (liveResultBar flag)", () => {
     visitWithFlagEnabled();
     cy.selectWorkspaceCharacter("Carlotta");
     cy.get('[data-test-calculator-nav="enemy"]').click();
-    cy.get("[data-test-enemy-vulnerability]").should("not.exist");
+    cy.get("[data-test-enemy-damage-taken]").should("not.exist");
 
     cy.get("[data-test-enemy-workspace-browse-open]").click();
     cy.get("[data-test-enemy-browser-search]").type("Polemos", { force: true });
-    cy.get("[data-test-enemy-browser-list] [data-test-enemy-vulnerability]").should(
+    cy.get("[data-test-enemy-browser-list] [data-test-enemy-damage-taken]").should(
       "contain.text",
       "Takes 60% more Tune Concord DMG",
     );
     cy.get("[data-test-enemy-browser-choose='polemos']").click({ force: true });
 
     cy.get("[data-test-enemy-workspace-name]").should("contain.text", "Polemos");
-    cy.get("[data-test-enemy-vulnerability]").should("contain.text", "Takes 60% more Tune Concord DMG");
+    cy.get("[data-test-enemy-damage-taken]").should("contain.text", "Takes 60% more Tune Concord DMG");
     cy.get('[data-test-enemy-defense-level-option="3"]').should("have.attr", "aria-pressed", "true");
 
     // Level 1 (no DEF) can be picked by hand; the bonus stays with the enemy.
     cy.get('[data-test-enemy-defense-level-option="1"]').click({ force: true });
     cy.get('[data-test-enemy-defense-level-option="1"]').should("have.attr", "aria-pressed", "true");
-    cy.get("[data-test-enemy-vulnerability]").should("exist");
+    cy.get("[data-test-enemy-damage-taken]").should("exist");
 
     cy.get("[data-test-enemy-workspace-clear]").click();
-    cy.get("[data-test-enemy-vulnerability]").should("not.exist");
+    cy.get("[data-test-enemy-damage-taken]").should("not.exist");
+  });
+
+  it("shows each of an older enemy's damage-taken bonuses (#828)", () => {
+    visitWithFlagEnabled();
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="enemy"]').click();
+    cy.get("[data-test-enemy-workspace-browse-open]").click();
+    cy.get("[data-test-enemy-browser-search]").type("Frostbite Coleoid", { force: true });
+    cy.get("[data-test-enemy-browser-choose='frostbiteColeoid']").click({ force: true });
+
+    cy.get("[data-test-enemy-workspace-name]").should("contain.text", "Frostbite Coleoid");
+    cy.get("[data-test-enemy-workspace-identity] [data-test-enemy-damage-taken]")
+      .should("have.length", 2)
+      .and("contain.text", "Takes 80% more Echo Skill DMG")
+      .and("contain.text", "Takes 80% more Negative Status DMG, except Glacio Chafe");
+  });
+
+  it("lists an enemy with several identical entries once", () => {
+    visitWithFlagEnabled();
+    cy.selectWorkspaceCharacter("Carlotta");
+    cy.get('[data-test-calculator-nav="enemy"]').click();
+    cy.get("[data-test-enemy-workspace-browse-open]").click();
+    cy.get("[data-test-enemy-browser-search]").type("Hyvatia", { force: true });
+    cy.get("[data-test-enemy-browser-list] [data-test-enemy-browser-choose]").should("have.length", 1);
   });
 });

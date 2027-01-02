@@ -6,7 +6,7 @@ import {
   getDamageTypeBonusByType,
 } from "./stats.ts";
 
-import { enemyVulnerabilityFor, type EnemyVulnerability } from "../enemies/vulnerability";
+import { enemyDamageTakenFor, sumDamageTaken, type EnemyDamageTaken } from "../enemies/damageTaken";
 import {
   calcFixedDamage,
   DEFAULT_ENEMY_BASE_DEF,
@@ -1104,6 +1104,22 @@ export const calculateAttackDamage = (
     customBuffAttackSpecialMultiplier +
     coreofCollapseDMGSpecialMultiplier;
 
+  // The enemy's own "takes X% more total ... DMG" (#827, #828) raises the
+  // hit's DMG Multiplier, or its Vulnerability for the few lines without "total".
+  const enemyDamageTaken = enemyDamageTakenFor(
+    { type: attack.type === "TuneBreak" ? attack.type : attackType, subType: attack.subType },
+    context.enemy.enemyDamageTaken,
+  );
+  const enemyDmgMultiplierBonus = sumDamageTaken(enemyDamageTaken, "dmgMultiplier");
+  const enemyVulnerabilityBonus = sumDamageTaken(enemyDamageTaken, "vulnerability");
+  /** Shows in the damage breakdown which of the enemy's bonuses the hit got. */
+  const withEnemyDamageTaken = <T extends { totalDamageContext: object }>(result: T): T => {
+    if (enemyDamageTaken.length) {
+      (result.totalDamageContext as Record<string, unknown>).enemyDamageTaken = enemyDamageTaken;
+    }
+    return result;
+  };
+
   if (attack.type === "TuneBreak") {
     let talent = attack.talent;
     let enemyResistVal = context.enemy.enemyResist;
@@ -1153,8 +1169,6 @@ export const calculateAttackDamage = (
     totalCritRate = baseCritRate + tuneBreakCritRateResoanceChains;
     totalCritDmg = baseCritDmg + tuneBreakCritDmgResoanceChains;
 
-    // The enemy's own "takes X% more Tune Concord/Rupture DMG" (#827) is Vulnerability.
-    const enemyVulnerabilityBonus = enemyVulnerabilityFor(attack, context.enemy.enemyVulnerability);
     const tuneBreakResult = calcTuneBreak(
       talent,
       String(context.character.characterLevel),
@@ -1165,7 +1179,7 @@ export const calculateAttackDamage = (
       tuneBreakDefIgnore,
       totalDefReduction,
       totalTuneBreakBoost, // tuneBreakBoost
-      totalTalentModifierMultiply,
+      totalTalentModifierMultiply + enemyDmgMultiplierBonus,
       totalSpecialMultiplier + enemyVulnerabilityBonus,
       tuneBreakDmgBonus, // tune break bonusDmg (e.g. Hyvatia's 100% bonus)
       totalCritRate,
@@ -1174,12 +1188,7 @@ export const calculateAttackDamage = (
       resistIgnore,
       context.enemy.enemyBaseDef,
     );
-    if (enemyVulnerabilityBonus > 0) {
-      // Shown in the damage breakdown as where part of the Vulnerability came from.
-      (tuneBreakResult.totalDamageContext as Record<string, unknown>).enemyVulnerability =
-        context.enemy.enemyVulnerability;
-    }
-    return tuneBreakResult;
+    return withEnemyDamageTaken(tuneBreakResult);
   }
 
   // set the multiplier hard set here
@@ -1191,6 +1200,8 @@ export const calculateAttackDamage = (
   if (talentModifierMultiplySet) {
     totalTalentModifierMultiply = talentModifierMultiplySet;
   }
+  // After the set value above, which only replaces the character's own buffs.
+  totalTalentModifierMultiply += enemyDmgMultiplierBonus;
 
   // Forte MV + bite formula; must stay before ElementalEffect + GlacioChafe (rotation uses stacks MV).
   if (attack.key === "GlacioBiteDMG") {
@@ -1221,7 +1232,7 @@ export const calculateAttackDamage = (
         "GlacioChafe",
       ) +
       getAttackBuffNegativeStatusDeepen(attack.buffs, "GlacioChafe");
-    return getGlacioBiteForteDamage(
+    return withEnemyDamageTaken(getGlacioBiteForteDamage(
       String(context.character.characterLevel),
       context.enemy.enemyLevel,
       context.enemy.enemyResist,
@@ -1229,13 +1240,13 @@ export const calculateAttackDamage = (
       totalDefReduction,
       totalTalentModifierMultiply,
       totalGlacioChafeDeepenForBite,
-      totalSpecialMultiplier,
+      totalSpecialMultiplier + enemyVulnerabilityBonus,
       totalDamageMultiplier,
       count,
       talent,
       totalDamageEndgame,
       context.enemy.enemyBaseDef,
-    );
+    ));
   }
 
   if (
@@ -1297,8 +1308,9 @@ export const calculateAttackDamage = (
         attack?.count ?? 1,
         attack?.stacks ?? 0,
         context.enemy.enemyBaseDef,
+        enemyVulnerabilityBonus,
       );
-      return elementalEffectDmg;
+      return withEnemyDamageTaken(elementalEffectDmg);
     }
   }
 
@@ -1357,8 +1369,9 @@ export const calculateAttackDamage = (
       attack?.count ?? 1,
       attack?.stacks ?? 0,
       context.enemy.enemyBaseDef,
+      enemyVulnerabilityBonus,
     );
-    return elementalEffectDmg;
+    return withEnemyDamageTaken(elementalEffectDmg);
   }
 
   // Hsin's Heart of Thunder procs (and Sequence Node 3's bonus Electro
@@ -1441,10 +1454,13 @@ export const calculateAttackDamage = (
     // Relies on totalTalentModifierMultiply defaulting to 0 for these
     // unique attack keys (nothing else targets them today). A future
     // talentModifierMultiplySetValue override on these keys would replace
-    // this base rather than compose with it.
+    // this base rather than compose with it. The enemy's bonus is the
+    // exception: it raises the kit multiplier itself.
     const hsinTalentModifierMultiply =
-      totalTalentModifierMultiply + (kitMultiplier - 1);
-    return getElectroFlareDamage(
+      totalTalentModifierMultiply -
+      enemyDmgMultiplierBonus +
+      (kitMultiplier * (1 + enemyDmgMultiplierBonus) - 1);
+    return withEnemyDamageTaken(getElectroFlareDamage(
       String(context.character.characterLevel),
       context.enemy.enemyLevel,
       context.enemy.enemyResist,
@@ -1458,7 +1474,8 @@ export const calculateAttackDamage = (
       heartOfThunderTargetStacks,
       0,
       context.enemy.enemyBaseDef,
-    );
+      enemyVulnerabilityBonus,
+    ));
   }
 
   if (
@@ -1522,8 +1539,9 @@ export const calculateAttackDamage = (
         attack?.stacks ?? 0,
         attack?.electroRageStacks ?? 0,
         context.enemy.enemyBaseDef,
+        enemyVulnerabilityBonus,
       );
-      return elementalEffectDmg;
+      return withEnemyDamageTaken(elementalEffectDmg);
     }
   }
 
@@ -1587,8 +1605,9 @@ export const calculateAttackDamage = (
         attack?.count ?? 1,
         attack?.stacks ?? 0,
         context.enemy.enemyBaseDef,
+        enemyVulnerabilityBonus,
       );
-      return elementalEffectDmg;
+      return withEnemyDamageTaken(elementalEffectDmg);
     }
   }
 
@@ -1639,7 +1658,6 @@ export const calculateAttackDamage = (
         attack?.stacks ??
         context.enemy?.glacioChafe?.glacioChafeStacks ??
         1;
-      console.log(attack.key, totalTalentModifierMultiply);
       const elementalEffectDmg = getGlacioChafeDamage(
         String(context.character.characterLevel),
         context.enemy.enemyLevel,
@@ -1653,8 +1671,9 @@ export const calculateAttackDamage = (
         attack?.count ?? 1,
         glacioChafeStacks,
         context.enemy.enemyBaseDef,
+        enemyVulnerabilityBonus,
       );
-      return elementalEffectDmg;
+      return withEnemyDamageTaken(elementalEffectDmg);
     }
   }
 
@@ -1794,7 +1813,7 @@ export const calculateAttackDamage = (
   //   totalTalentModifierSpecialMultiply,
   //   count,
   // });
-  return calcDamage(
+  return withEnemyDamageTaken(calcDamage(
     String(context.character.characterLevel),
     context.enemy.enemyLevel,
     context.enemy.enemyResist,
@@ -1815,13 +1834,13 @@ export const calculateAttackDamage = (
     attack.key,
     additiveMultiplierStacks,
     additiveMultiplierPercent,
-    totalSpecialMultiplier,
+    totalSpecialMultiplier + enemyVulnerabilityBonus,
     totalDefReduction,
     totalResistIgnore,
     totalDamageMultiplier,
     totalDamageEndgame,
     context.enemy.enemyBaseDef,
-  );
+  ));
 };
 
 /**
@@ -2242,8 +2261,8 @@ interface CalculationContext {
     enemyLevel: number;
     /** Base DEF before level scaling: 800 for most enemies (#791). */
     enemyBaseDef: number;
-    /** The picked enemy's "takes X% more Tune Concord/Rupture DMG" (#827); null for most. */
-    enemyVulnerability?: EnemyVulnerability | null;
+    /** The picked enemy's "takes X% more total ... DMG" bonuses (#827); empty for most. */
+    enemyDamageTaken?: EnemyDamageTaken[];
     enemyResist: number;
     enemyType: string;
     spectroFrazzle: {
@@ -2341,7 +2360,7 @@ export const getCalculationContext = (
   enemyType: string = "",
   strainStacks: number = 0,
   enemyBaseDef: number = DEFAULT_ENEMY_BASE_DEF,
-  enemyVulnerability: EnemyVulnerability | null = null,
+  enemyDamageTaken: EnemyDamageTaken[] = [],
 ): CalculationContext => {
   return {
     character: {
@@ -2415,7 +2434,7 @@ export const getCalculationContext = (
     enemy: {
       enemyLevel,
       enemyBaseDef,
-      enemyVulnerability,
+      enemyDamageTaken,
       enemyResist,
       enemyType,
       spectroFrazzle: {

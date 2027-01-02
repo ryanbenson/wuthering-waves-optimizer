@@ -10,7 +10,7 @@ import {
   hasUsableResistData,
   insertEnemyBlocks,
   parseEnemiesFile,
-  parseEnemyVulnerability,
+  parseEnemyDamageTaken,
   resolveEnemyImageUrl,
   selectNewEnemies,
   shouldSkipApiMonster,
@@ -158,33 +158,62 @@ describe("damage-taken bonus (#827)", () => {
     "When hit by an Echo Skill, Satoris takes 12% more total Echo Skill DMG, stacking up to 5 times.<br><br>Lore.";
 
   it("reads a plain Tune Concord line", () => {
-    expect(parseEnemyVulnerability(polemos)).toEqual({
-      vulnerability: { kind: "TuneConcord", value: 60 },
+    expect(parseEnemyDamageTaken(polemos)).toEqual({
+      damageTaken: [{ kind: "TuneConcord", value: 60 }],
       otherLines: [],
     });
   });
 
   it("reads the Tune Rupture line and lists the conditional one for review", () => {
-    const parsed = parseEnemyVulnerability(ceto);
-    expect(parsed.vulnerability).toEqual({ kind: "TuneRupture", value: 80 });
+    const parsed = parseEnemyDamageTaken(ceto);
+    expect(parsed.damageTaken).toEqual([{ kind: "TuneRupture", value: 80 }]);
     expect(parsed.otherLines).toEqual([
       "When Ceto the Lost Beast is inflicted with Tune Rupture - Shifting, it takes 20% more total DMG.",
     ]);
   });
 
   it("skips conditional and other-kind lines", () => {
-    const parsed = parseEnemyVulnerability(satoris);
-    expect(parsed.vulnerability).toBeUndefined();
+    const parsed = parseEnemyDamageTaken(satoris);
+    expect(parsed.damageTaken).toEqual([]);
     expect(parsed.otherLines).toHaveLength(1);
-    expect(parseEnemyVulnerability("Porcelain Picket takes 60% more total Heavy Attack DMG.").vulnerability).toBeUndefined();
-    expect(parseEnemyVulnerability(undefined)).toEqual({ otherLines: [] });
+    expect(parseEnemyDamageTaken("Porcelain Picket takes 60% more total Heavy Attack DMG.").damageTaken).toEqual([]);
+    expect(parseEnemyDamageTaken(undefined)).toEqual({ damageTaken: [], otherLines: [] });
+  });
+
+  it("reads the other always-on kinds (#828)", () => {
+    const read = (text: string) => parseEnemyDamageTaken(text).damageTaken;
+    expect(read("Fog Lionarch takes 60% more total Echo Skill DMG.")).toEqual([{ kind: "EchoSkill", value: 60 }]);
+    expect(read("Denia takes 25% more DMG from all Negative Statuses.")).toEqual([
+      { kind: "NegativeStatus", value: 25, zone: "vulnerability" },
+    ]);
+    expect(
+      read("The Windlash Coleoid is immune to Aero Erosion, but takes 80% more total DMG taken from other Negative Statuses and Echo Skill."),
+    ).toEqual([
+      { kind: "EchoSkill", value: 80 },
+      { kind: "NegativeStatus", value: 80, except: "AeroErosion" },
+    ]);
+  });
+
+  it("splits a line that has an always-on and a conditional sentence", () => {
+    const hyvatia = parseEnemyDamageTaken(
+      "Hyvatia takes 100% more total Tune Rupture DMG. When it's under Tune Rupture - Shifting and hit by Tune Break, it takes 15% more total DMG for 15s.",
+    );
+    expect(hyvatia.damageTaken).toEqual([{ kind: "TuneRupture", value: 100 }]);
+    expect(hyvatia.otherLines).toHaveLength(1);
+    const smasher = parseEnemyDamageTaken(
+      "When inflicted with Hack - Shifting, Nightmare: Adam Smasher deals 20% more Total DMG for 15s. He takes 60% more Total Hack DMG.",
+    );
+    expect(smasher.damageTaken).toEqual([{ kind: "Hack", value: 60 }]);
+    expect(smasher.otherLines).toHaveLength(1);
   });
 
   it("is written into the entry when given", () => {
     const monster = { Id: 1, Icon: "", Name: "Test", Rarity: "Overlord Class", RarityId: 3, Element: { Id: 0, Name: "" } };
-    const block = buildEnemyEntryBlock(monster, "test", makeDetail({}), { kind: "TuneConcord", value: 60 });
-    expect(block).toContain('    vulnerability: { kind: "TuneConcord", value: 60 },');
-    expect(buildEnemyEntryBlock(monster, "test", makeDetail({}))).not.toContain("vulnerability");
+    const block = buildEnemyEntryBlock(monster, "test", makeDetail({}), [{ kind: "TuneConcord", value: 60 }, { kind: "NegativeStatus", value: 80, except: "AeroErosion" }]);
+    expect(block).toContain(
+      '    damageTaken: [{ kind: "TuneConcord", value: 60 }, { kind: "NegativeStatus", value: 80, except: "AeroErosion" }],',
+    );
+    expect(buildEnemyEntryBlock(monster, "test", makeDetail({}))).not.toContain("damageTaken");
   });
 });
 

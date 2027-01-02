@@ -128,7 +128,7 @@ DEF multiplier = (800 + 8 × charLevel)
                / (800 + 8 × charLevel + enemy DEF × (1 − DEF ignore) × (1 − DEF reduction))
 ```
 
-`enemyBaseDef` is the enemy's DEF before level scaling. It defaults to 800 (`DEFAULT_ENEMY_BASE_DEF`), which nearly every enemy has and which makes enemy DEF exactly `8 × enemyLevel + 792`. Version 4.0 adds enemies with 1600 (Defense Level 3 in game). Every formula that uses DEF takes it as an optional last argument.
+`enemyBaseDef` is the enemy's DEF before level scaling. It defaults to 800 (`DEFAULT_ENEMY_BASE_DEF`), which nearly every enemy has and which makes enemy DEF exactly `8 × enemyLevel + 792`. Version 4.0 adds enemies with 1600 (Defense Level 3 in game). Every formula that uses DEF takes it as an optional argument.
 
 At level 90 vs. level 90 with no DEF ignore that's `1520 / 3032 ≈ 0.5013`, or `1520 / 4544 ≈ 0.3345` against a base DEF of 1600.
 
@@ -424,6 +424,8 @@ The package follows [semver](https://semver.org). While it's `0.x`:
 **0.3.0** removes `detailedCalculation`, `detailedCalculationCrit` and `detailedCalculationAvg`, the HTML text for tooltips: build it from the numbers instead (see [Result objects](#result-objects)). It adds `calcCritDamage`, `calcAvgDamage`, and `talent`, `count` and `amountPerCast` in `totalDamageContext`. No damage number changes.
 
 **0.4.0** types what every function returns, instead of `any`, and exports those types. Nothing changes at runtime, but TypeScript may point out mistakes it couldn't see before.
+
+**0.5.0** adds an optional `specialMultiplier` (Vulnerability, 0 by default) as the last argument of the Spectro Frazzle, Aero Erosion, Fusion Burst, Glacio Chafe and Electro Flare formulas, and to their `totalDamageContext`. No damage number changes unless you pass it.
 
 Planned for 1.0: a named-options variant of `calcDamage`.
 

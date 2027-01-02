@@ -39,9 +39,13 @@
     "enemyDef": "적 방어력",
     "roundedDown": "(내림)"
   },
-  "vulnerability": {
+  "damageTaken": {
     "TuneConcord": "조화 유지 피해를 {value}% 더 받음",
     "TuneRupture": "조화 파동 피해를 {value}% 더 받음",
+    "Hack": "해킹 피해를 {value}% 더 받음",
+    "EchoSkill": "에코 스킬 피해를 {value}% 더 받음",
+    "NegativeStatus": "이상 효과 피해를 {value}% 더 받음",
+    "NegativeStatusExcept": "이상 효과 피해를 {value}% 더 받음 ({status} 제외)",
     "hint": "게임과 같이 이 적의 특성입니다. 자동으로 적용됩니다."
   }
 }

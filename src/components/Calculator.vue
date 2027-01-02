@@ -492,8 +492,8 @@
 // @ts-nocheck
 import { DEFAULT_ENEMY_BASE_DEF } from "@wutheringtools/formulas";
 import { resolveEnemyBaseDef } from "../enemies/defenseLevel";
-import { resolveEnemyVulnerability } from "../enemies";
-import type { EnemyVulnerability } from "../enemies/vulnerability";
+import { resolveEnemyDamageTaken } from "../enemies";
+import type { EnemyDamageTaken } from "../enemies/damageTaken";
 import { pickStatParts } from "../utils/statDeltas";
 import {
   defineComponent,
@@ -871,7 +871,7 @@ export default defineComponent({
     const enemyLevel = ref(90);
     const enemyBaseDef = ref(DEFAULT_ENEMY_BASE_DEF);
     // The picked enemy's "takes X% more Tune Concord/Rupture DMG" (#827): looked up, never saved.
-    const enemyVulnerability = ref<EnemyVulnerability | null>(null);
+    const enemyDamageTaken = ref<EnemyDamageTaken[]>([]);
     const enemyResist = ref(0.1);
     const enemyType = ref("Calamity");
     const characterElement = ref("");
@@ -1008,7 +1008,7 @@ export default defineComponent({
       // update the enemy data
       enemyLevel.value = characters.value?.[charName]?.enemyLevel ?? 90;
       enemyBaseDef.value = resolveEnemyBaseDef(characters.value?.[charName]?.enemyBaseDef);
-      enemyVulnerability.value = resolveEnemyVulnerability(characters.value?.[charName]?.enemyBrowserKey);
+      enemyDamageTaken.value = resolveEnemyDamageTaken(characters.value?.[charName]?.enemyBrowserKey);
       enemyResist.value = characters.value?.[charName]?.enemyResist ?? 0.1;
       // update any elemental effects
       isSpectroFrazzleEnabled.value =
@@ -1133,7 +1133,7 @@ export default defineComponent({
         enemyType.value,
         strainStacks.value,
         enemyBaseDef.value,
-        enemyVulnerability.value,
+        enemyDamageTaken.value,
       );
       const damageData = calcDamages(context);
       // Bail if a newer calcAllDamages call has started since this one began
@@ -1250,7 +1250,7 @@ export default defineComponent({
     // seed initial enemy data with store data or default
     enemyLevel.value = characters.value?.[character.value]?.enemyLevel ?? 90;
     enemyBaseDef.value = resolveEnemyBaseDef(characters.value?.[character.value]?.enemyBaseDef);
-    enemyVulnerability.value = resolveEnemyVulnerability(characters.value?.[character.value]?.enemyBrowserKey);
+    enemyDamageTaken.value = resolveEnemyDamageTaken(characters.value?.[character.value]?.enemyBrowserKey);
     enemyResist.value = characters.value?.[character.value]?.enemyResist ?? 0.1;
 
     // set the character value
@@ -1480,7 +1480,7 @@ export default defineComponent({
     const handleUpdatedEnemy = (data) => {
       enemyLevel.value = data.enemyLevel;
       enemyBaseDef.value = resolveEnemyBaseDef(data.enemyBaseDef);
-      enemyVulnerability.value = resolveEnemyVulnerability(data.enemyBrowserKey);
+      enemyDamageTaken.value = resolveEnemyDamageTaken(data.enemyBrowserKey);
       enemyResist.value = data.enemyResist;
       enemyType.value = data.enemyType;
       spectroFrazzleStacks.value = data.spectroFrazzleStacks;
@@ -1697,7 +1697,7 @@ export default defineComponent({
         // Enemy data
         enemyLevel: enemyLevel.value,
         enemyBaseDef: enemyBaseDef.value,
-        enemyVulnerability: enemyVulnerability.value,
+        enemyDamageTaken: enemyDamageTaken.value,
         enemyResist: enemyResist.value,
         enemyType: enemyType.value,
         isSpectroFrazzleEnabled: isSpectroFrazzleEnabled.value,
@@ -1922,7 +1922,7 @@ export default defineComponent({
         enemy: {
           enemyLevel: enemyLevel.value,
           enemyBaseDef: enemyBaseDef.value,
-          enemyVulnerability: enemyVulnerability.value,
+          enemyDamageTaken: enemyDamageTaken.value,
           enemyResist: enemyResist.value,
           enemyType: enemyType.value,
           isSpectroFrazzleEnabled: isSpectroFrazzleEnabled.value,

@@ -111,8 +111,8 @@ export type NegativeStatusContext = EnemyContext & {
   stacks: number;
   /** Electro Flare only: the value added by Electro Rage stacks. */
   motionValueRage?: number;
-  /** Glacio Bite only. */
-  specialMultiplier?: number;
+  /** Vulnerability. */
+  specialMultiplier: number;
   /** Glacio Bite only. */
   totalDamage?: number;
 };
