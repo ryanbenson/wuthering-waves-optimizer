@@ -63,7 +63,7 @@
                 {{ enemyDisplayName(enemy.key, enemy.name) }}
               </h3>
               <p class="text-xs opacity-70">{{ echoClassText(enemy.browserType) }} · {{ t("enemy.defenseLevel.level", { n: getDefenseLevel(enemy.baseDef) }) }}</p>
-              <EnemyVulnerabilityNote :vulnerability="enemy.vulnerability" />
+              <EnemyDamageTakenNote :damageTaken="enemy.damageTaken" />
               <button
                 type="button"
                 class="btn btn-sm btn-primary self-start"
@@ -80,7 +80,7 @@
 </template>
 
 <script setup lang="ts">
-import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
+import EnemyDamageTakenNote from "./EnemyDamageTakenNote.vue";
 import { getDefenseLevel } from "../enemies/defenseLevel";
 import { echoClassText } from "../i18n/ui/labels";
 import { useUiText } from "../i18n/ui";
@@ -88,7 +88,7 @@ import { enemyDisplayName, enemyMatches } from "../i18n/displayNames";
 import { computed, ref } from "vue";
 import {
   ENEMY_BROWSER_UI_TYPES,
-  allEnemiesList,
+  browsableEnemies,
   type EnemyBrowserUiType,
   type ListedEnemy,
 } from "../enemies/index";
@@ -128,7 +128,7 @@ const activeFilterCount = computed(() => {
 
 const enemiesFilteredSorted = computed((): ListedEnemy[] => {
   const q = filterName.value.trim().toLowerCase();
-  let list = allEnemiesList.slice();
+  let list = browsableEnemies.slice();
   if (q) {
     // The shown name or the English one (#783).
     list = list.filter((e) => enemyMatches(e, q));

@@ -39,9 +39,13 @@
     "enemyDef": "Gegner-VTD",
     "roundedDown": ", abgerundet"
   },
-  "vulnerability": {
+  "damageTaken": {
     "TuneConcord": "Erleidet {value} % mehr Klangharmonie-Schaden",
     "TuneRupture": "Erleidet {value} % mehr Klangriss-Schaden",
+    "Hack": "Erleidet {value} % mehr Hack-Schaden",
+    "EchoSkill": "Erleidet {value} % mehr Echo-Skill-Schaden",
+    "NegativeStatus": "Erleidet {value} % mehr Schaden durch abnormale Effekte",
+    "NegativeStatusExcept": "Erleidet {value} % mehr Schaden durch abnormale Effekte, außer {status}",
     "hint": "Stammt von diesem Gegner, wie im Spiel. Wird automatisch angewendet."
   }
 }

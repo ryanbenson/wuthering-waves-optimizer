@@ -39,9 +39,13 @@
     "enemyDef": "敌人防御",
     "roundedDown": "（向下取整）"
   },
-  "vulnerability": {
+  "damageTaken": {
     "TuneConcord": "受到的恒谐伤害提高{value}%",
     "TuneRupture": "受到的震谐伤害提高{value}%",
+    "Hack": "受到的骇破伤害提高{value}%",
+    "EchoSkill": "受到的声骸技能伤害提高{value}%",
+    "NegativeStatus": "受到的异常效应伤害提高{value}%",
+    "NegativeStatusExcept": "受到的异常效应伤害提高{value}%（{status}除外）",
     "hint": "与游戏中一致，来自该敌人，自动生效。"
   }
 }

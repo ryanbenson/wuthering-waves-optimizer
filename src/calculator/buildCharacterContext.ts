@@ -1,5 +1,5 @@
 import { getCharByName } from "../characters/characters";
-import { resolveEnemyVulnerability } from "../enemies";
+import { resolveEnemyDamageTaken } from "../enemies";
 import { isStatBonusBuff } from "../characters/statBonusBuffs";
 import { getWeaponByName } from "../weapons/weapons";
 import { computeWeaponPassiveStats, passivesForWielder } from "../weapons/weaponPassives";
@@ -542,7 +542,7 @@ export async function buildCharacterCalculationContext(
     enemyConfig.enemyType,
     enemyConfig.strainStacks ?? 0,
     resolveEnemyBaseDef(enemyConfig.enemyBaseDef),
-    resolveEnemyVulnerability(enemyConfig.enemyBrowserKey),
+    resolveEnemyDamageTaken(enemyConfig.enemyBrowserKey),
   );
 
   return {

@@ -276,6 +276,9 @@
           </span>
         </div>
       </div>
+      <div v-if="damage.totalDamageContext.enemyDamageTaken" class="mt-1 text-xs opacity-80">
+        <EnemyDamageTakenNote :damageTaken="damage.totalDamageContext.enemyDamageTaken" />
+      </div>
       <div class="divider mt-2"></div>
       <div class="mv-breakdown">
         <div class="total-mv">
@@ -620,8 +623,8 @@
         </span>
         )
       </div>
-      <div v-if="damage.totalDamageContext.enemyVulnerability" class="mt-1 text-xs opacity-80">
-        <EnemyVulnerabilityNote :vulnerability="damage.totalDamageContext.enemyVulnerability" />
+      <div v-if="damage.totalDamageContext.enemyDamageTaken" class="mt-1 text-xs opacity-80">
+        <EnemyDamageTakenNote :damageTaken="damage.totalDamageContext.enemyDamageTaken" />
       </div>
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.levelModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
@@ -895,6 +898,9 @@
           )
         </template>
       </div>
+      <div v-if="damage.totalDamageContext.enemyDamageTaken" class="mt-1 text-xs opacity-80">
+        <EnemyDamageTakenNote :damageTaken="damage.totalDamageContext.enemyDamageTaken" />
+      </div>
       <div class="font-bold mt-2 text-lg text-primary">{{ t("results.breakdown.levelModifier") }}</div>
       <div class="formula bg-base-200 p-2 rounded-md font-mono">
         <span class="text-secondary font-bold">
@@ -1130,7 +1136,7 @@
 
 <script setup lang="ts">
 import { formatDamage, formatExact, formatInt, formatPercent } from "../i18n/formatNumber";
-import EnemyVulnerabilityNote from "./EnemyVulnerabilityNote.vue";
+import EnemyDamageTakenNote from "./EnemyDamageTakenNote.vue";
 import DefenseModifierBreakdown from "./DefenseModifierBreakdown.vue";
 import { useUiText } from "../i18n/ui";
 import { statDisplayName } from "../i18n/ui/labels";
